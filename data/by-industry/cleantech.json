@@ -35,7 +35,12 @@
     },
     "id": "techstars-twelve",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
+    "sameAs": [
+      "startx-opus-12"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1520,6 +1525,8 @@
     "id": "techstars-hammerhead",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "SRAM",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "sram.com"
@@ -14663,7 +14670,9 @@
       "sosv-planetarians"
     ],
     "websiteFrom": "sosv-planetarians",
-    "foundersFrom": "sosv-planetarians"
+    "foundersFrom": "sosv-planetarians",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -16375,7 +16384,7 @@
   {
     "source": "parallel18",
     "name": "Pycno",
-    "description": "",
+    "description": "Easy to use, professional weather stations and soil sensors. Data visualisation, crop analytics and predictions aggregated in one platform.",
     "logo": "",
     "website": "https://pycno.co/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -16397,8 +16406,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pycno",
+      "twitter": "https://x.com/pycno",
       "facebook": "",
       "crunchbase": ""
     },
@@ -16407,12 +16416,14 @@
     },
     "id": "parallel18-pycno",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Qualtics (formerly Apagón)",
-    "description": "",
+    "description": "iOS and Android app to report and track power outages. Community-driven outage mapping with real-time notifications.",
     "logo": "",
     "website": "https://apagonapp.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -16435,7 +16446,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/ApagonApp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -16447,7 +16458,10 @@
       "Apagón"
     ],
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@apagonapp.com"
   },
   {
     "source": "parallel18",
@@ -16474,7 +16488,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/raya-power",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -16484,7 +16498,10 @@
     },
     "id": "parallel18-raya-power",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@rayapower.com"
   },
   {
     "source": "parallel18",
@@ -16558,7 +16575,9 @@
     },
     "id": "parallel18-stark-controls",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -16595,12 +16614,14 @@
     },
     "id": "parallel18-sunne-cleantech-lab",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Turbulent Hydro",
-    "description": "",
+    "description": "Turbulent's hydroelectric turbines bring clean, reliable and affordable renewable energy to thousands of remote locations where hydropower was never viable before.",
     "logo": "",
     "website": "https://www.turbulent.be/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -16632,7 +16653,9 @@
     },
     "id": "parallel18-turbulent-hydro",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -16669,12 +16692,14 @@
     },
     "id": "parallel18-vestigium-environmental-group-llc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "VITAL",
-    "description": "",
+    "description": "Still seeing plastic and single-use products around your home instead of sustainable options? We're not here to judge --we're here to get you started. Shop zero-waste and locally sourced products from Puerto Rico to the world!",
     "logo": "",
     "website": "https://vitalmarket.co/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -16706,7 +16731,9 @@
     },
     "id": "parallel18-vital",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -16792,7 +16819,9 @@
     },
     "id": "startmate-thermal-dawn",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -16839,7 +16868,9 @@
     },
     "id": "startmate-kiwifibre",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -16881,7 +16912,9 @@
     },
     "id": "startmate-kelpy-australia",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -16917,7 +16950,9 @@
     },
     "id": "startmate-sicona-battery-technologies",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -16993,7 +17028,9 @@
     },
     "id": "startupwiseguys-makrr-ai-ex-trashify-tech",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -17072,6 +17109,8 @@
     },
     "id": "startupwiseguys-ciclogreen",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

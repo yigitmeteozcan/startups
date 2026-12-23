@@ -231,6 +231,9 @@
     "id": "plugandplay-flip",
     "country": "Germany",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-flip-u-g"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -626,6 +629,8 @@
     "alsoIn": [
       "startx"
     ],
+    "status": "acquired",
+    "acquirer": "Nubank",
     "sameAs": [
       "startx-hyperplane-ai"
     ],
@@ -722,7 +727,12 @@
     },
     "id": "plugandplay-aiden",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-aiden-auto"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "aidenauto.com",
@@ -931,7 +941,12 @@
     },
     "id": "plugandplay-about-energy",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-about-energy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "aboutenergy.io",
@@ -1027,6 +1042,8 @@
     "id": "plugandplay-orby-ai",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Uniphore",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "uniphore.com"
@@ -1857,6 +1874,8 @@
     "id": "plugandplay-swipeguide-capture",
     "country": "Netherlands",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "L2L",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "l2l.com"
@@ -4321,6 +4340,8 @@
     "id": "plugandplay-senseye-senseye-io",
     "country": "United Kingdom",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Siemens",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "siemens.com",
@@ -6496,7 +6517,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/flip-app",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -6509,6 +6530,9 @@
     "id": "plugandplay-flip-u-g",
     "country": "Germany",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-flip"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "getflip.com"
@@ -8967,7 +8991,9 @@
     "sameAs": [
       "speedrun-botbot"
     ],
-    "foundersFrom": "speedrun-botbot"
+    "foundersFrom": "speedrun-botbot",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -9005,6 +9031,9 @@
     "id": "plugandplay-blockbrain",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "blockbrain.ai",
     "rounds": [
       {
         "date": "2026-02-13",
@@ -9088,7 +9117,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tg0technology",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9100,7 +9129,10 @@
     },
     "id": "plugandplay-tg0-material-sensing",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@tg0.co.uk"
   },
   {
     "source": "plugandplay",
@@ -9126,7 +9158,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/RICOS_ltd",
       "facebook": "",
       "crunchbase": ""
     },
@@ -9140,7 +9172,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-ricos-ricos-co-jp-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -9165,8 +9199,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/kiq-robotics",
+      "twitter": "https://x.com/KiQ_Robotics",
       "facebook": "",
       "crunchbase": ""
     },
@@ -9181,7 +9215,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-kiq-robotics-kiq-robotics-co-jp-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@kiq-robotics.co.jp"
   },
   {
     "source": "plugandplay",
@@ -9258,7 +9295,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-public-technologies-public-technologies-com-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -9298,7 +9337,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-forcesteed-robotics-forcesteed-com-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -9338,7 +9379,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-3d-printing-corporation-3dpc-co-jp-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -9415,7 +9458,9 @@
     },
     "id": "plugandplay-measurement-labs",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -9440,8 +9485,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/xpressiveai",
+      "twitter": "https://x.com/xpressiveai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -9452,7 +9497,9 @@
     },
     "id": "plugandplay-xpressive-ai",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -9618,7 +9665,9 @@
     ],
     "sameAs": [
       "jstartup-smartdrive-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -9697,7 +9746,10 @@
     ],
     "sameAs": [
       "jstartup-asilla-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "jp.asilla.com"
   },
   {
     "source": "plugandplay",
@@ -9722,8 +9774,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rapyutarobotics",
+      "twitter": "https://x.com/rapyuta_ja",
       "facebook": "",
       "crunchbase": ""
     },
@@ -9740,6 +9792,8 @@
     "sameAs": [
       "jstartup-rapyuta-robotics"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2016-09-01",
@@ -9784,8 +9838,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hacarusinc",
+      "twitter": "https://x.com/hacarusinc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -9796,7 +9850,9 @@
     },
     "id": "plugandplay-hacarus",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -9833,7 +9889,10 @@
     },
     "id": "plugandplay-neural-pocket",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "neural-group.com"
   },
   {
     "source": "plugandplay",
@@ -9944,7 +10003,9 @@
     },
     "id": "plugandplay-synapse-japan",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -10093,7 +10154,9 @@
     },
     "id": "plugandplay-agasta",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -10159,8 +10222,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/shipandco",
+      "twitter": "https://x.com/shipandco",
       "facebook": "",
       "crunchbase": ""
     },
@@ -10171,7 +10234,9 @@
     },
     "id": "plugandplay-ship-co",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -10282,7 +10347,9 @@
     },
     "id": "plugandplay-development",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -10320,7 +10387,9 @@
     "id": "plugandplay-epicbase-inc",
     "country": "Japan",
     "descriptionOriginal": "音声自動文字起こしサービス 「スマート書記」の運営",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -10383,7 +10452,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/dreamdrive_jp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -10394,7 +10463,10 @@
     },
     "id": "plugandplay-dreamdrive-life",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@dreamdrive.life"
   },
   {
     "source": "plugandplay",
@@ -10468,7 +10540,9 @@
     },
     "id": "plugandplay-data-scope",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -10551,7 +10625,9 @@
     "sameAs": [
       "plugandplay-aeterlink-inc",
       "jstartup-aeterlink-corp"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -10709,7 +10785,9 @@
     },
     "id": "plugandplay-tokyo-institute-of-technology",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -10783,7 +10861,9 @@
     },
     "id": "plugandplay-fanuc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -10845,8 +10925,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/algo-artis",
+      "twitter": "https://x.com/algo_artis",
       "facebook": "",
       "crunchbase": ""
     },
@@ -10857,7 +10937,9 @@
     },
     "id": "plugandplay-algo-artis",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -10919,7 +11001,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eve-autonomy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -10931,7 +11013,9 @@
     },
     "id": "plugandplay-eve-autonomy-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -10973,7 +11057,9 @@
     ],
     "sameAs": [
       "jstartup-thermalytica-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -11013,7 +11099,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-vitaars"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -11132,7 +11220,9 @@
     "id": "plugandplay-power-wave-co-ltd",
     "country": "Japan",
     "descriptionOriginal": "Developed a wireless power supply system using electric field combination technology / 電界結合技術を用いたワイヤレス給電システムを開発",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -11170,7 +11260,9 @@
     "id": "plugandplay-safamii-inc",
     "country": "Japan",
     "descriptionOriginal": "Providing a service that allows you to customize your own \"calm place\" on the app / 自分だけの「落ち着く場所」をアプリ上でカスタムメイド出来るサービスを提供",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -11322,7 +11414,9 @@
     "id": "plugandplay-jikantechno-corporation",
     "country": "Japan",
     "descriptionOriginal": "world's first! Manufacture and development of biomassnano carbon / 世界初！バイオマスナノカーボンの製造、開発",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -11386,7 +11480,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Luup_Official",
       "facebook": "",
       "crunchbase": ""
     },
@@ -11403,7 +11497,9 @@
     ],
     "sameAs": [
       "jstartup-luup-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -11543,7 +11639,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/nearme_jp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -11555,7 +11651,9 @@
     "id": "plugandplay-nearme",
     "country": "Japan",
     "descriptionOriginal": "\"Shaving\" service. Match the people who want to go in the same direction by taxi, reduce the waiting time, and save money / 「相乗り」サービス。タクシーで同じ方向に行きたい人をマッチングし待ち時間を減らして料金をお得にする",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -11619,7 +11717,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/aptpod_tech",
       "facebook": "",
       "crunchbase": ""
     },
@@ -11631,7 +11729,9 @@
     "id": "plugandplay-aptpod",
     "country": "Japan",
     "descriptionOriginal": "Providing infrastructure framework and end -to -end software that realizes a high -speed data connected environment / 高速データコネクテッド環境を実現するインフラフレームワークとエンドツーエンドソフトウェアを提供",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -11742,7 +11842,9 @@
     },
     "id": "plugandplay-renatus-robotics",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -11816,7 +11918,9 @@
     },
     "id": "plugandplay-kenma",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12006,7 +12110,9 @@
     },
     "id": "plugandplay-bhi",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12107,7 +12213,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/glafit_official",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12118,7 +12224,9 @@
     },
     "id": "plugandplay-glafit",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12197,7 +12305,9 @@
     ],
     "sameAs": [
       "jstartup-global-mobility-service-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12234,7 +12344,9 @@
     },
     "id": "plugandplay-openstreet",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12260,7 +12372,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/ryde_inc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12271,7 +12383,9 @@
     },
     "id": "plugandplay-ryde",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12297,7 +12411,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/tomataro_jp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12308,7 +12422,9 @@
     },
     "id": "plugandplay-tomatalk",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12333,8 +12449,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/upwardinc",
+      "twitter": "https://x.com/UpwardInc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12350,7 +12466,9 @@
     ],
     "sameAs": [
       "jstartup-upward-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12490,7 +12608,9 @@
     },
     "id": "plugandplay-asratec",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12552,8 +12672,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/dynamic-map-platform",
+      "twitter": "https://x.com/dynamic_maps",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12564,7 +12684,9 @@
     },
     "id": "plugandplay-dynamic-map-platform",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12590,7 +12712,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/nyle_recruit",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12601,7 +12723,9 @@
     },
     "id": "plugandplay-nyle",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12638,7 +12762,9 @@
     },
     "id": "plugandplay-unknown-pinnovation-co-jp",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12675,7 +12801,9 @@
     },
     "id": "plugandplay-unknown-folofly-com",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12786,7 +12914,10 @@
     },
     "id": "plugandplay-heiwa-auto",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@heiwa-auto.co.jp"
   },
   {
     "source": "plugandplay",
@@ -12823,7 +12954,9 @@
     },
     "id": "plugandplay-japan-communications-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12860,7 +12993,9 @@
     },
     "id": "plugandplay-airx",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12934,7 +13069,9 @@
     },
     "id": "plugandplay-azit",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12971,7 +13108,9 @@
     },
     "id": "plugandplay-back-cast-design",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -12997,7 +13136,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/HapiRobo",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13008,7 +13147,9 @@
     },
     "id": "plugandplay-hapi-robo-st",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13071,7 +13212,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/kaflixcloud",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13082,7 +13223,9 @@
     },
     "id": "plugandplay-kaflix-cloud",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13119,7 +13262,9 @@
     },
     "id": "plugandplay-maas-tech-japan",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13145,7 +13290,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Mellow_corp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13156,7 +13301,9 @@
     },
     "id": "plugandplay-mellow",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13230,7 +13377,9 @@
     },
     "id": "plugandplay-nana-music",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13267,7 +13416,9 @@
     },
     "id": "plugandplay-pyrenee",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13293,7 +13444,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/RICOS_ltd",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13307,7 +13458,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-ricos-ricos-co-jp"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13344,7 +13497,9 @@
     },
     "id": "plugandplay-ryulog",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13369,8 +13524,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/skydrive-inc",
+      "twitter": "https://x.com/SkyDrive_jp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13386,7 +13541,10 @@
     ],
     "sameAs": [
       "jstartup-skydrive-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "skydrive.co.jp"
   },
   {
     "source": "plugandplay",
@@ -13423,7 +13581,10 @@
     },
     "id": "plugandplay-yakudo",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@yakudoh.com"
   },
   {
     "source": "plugandplay",
@@ -13486,7 +13647,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/zmp_official",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13502,7 +13663,10 @@
     ],
     "sameAs": [
       "jstartup-robo-hi-corporation"
-    ]
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "robo-hi.jp"
   },
   {
     "source": "plugandplay",
@@ -13539,7 +13703,9 @@
     },
     "id": "plugandplay-unknown-m-log-com",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13670,7 +13836,9 @@
     "sameAs": [
       "sosv-striemo"
     ],
-    "foundersFrom": "sosv-striemo"
+    "foundersFrom": "sosv-striemo",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13707,7 +13875,9 @@
     },
     "id": "plugandplay-space-shift",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13733,7 +13903,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/cheer_drive",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13744,7 +13914,9 @@
     },
     "id": "plugandplay-cheer-drive",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13818,7 +13990,9 @@
     },
     "id": "plugandplay-knowledge-communication",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13855,7 +14029,9 @@
     },
     "id": "plugandplay-hanposaki",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13892,7 +14068,9 @@
     },
     "id": "plugandplay-hitokara-media",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -13929,7 +14107,9 @@
     },
     "id": "plugandplay-broadleaf",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14003,7 +14183,9 @@
     },
     "id": "plugandplay-proto",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14028,8 +14210,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/map4",
+      "twitter": "https://x.com/map4_jp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14040,7 +14222,9 @@
     },
     "id": "plugandplay-map-iv",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14066,7 +14250,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/yappli_jp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14077,7 +14261,9 @@
     },
     "id": "plugandplay-unknown-yappli-co-jp",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14151,7 +14337,9 @@
     },
     "id": "plugandplay-mirai-share",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14177,7 +14365,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/bike_startup",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14188,7 +14376,10 @@
     },
     "id": "plugandplay-bike-startup",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@bike-startup.co.jp"
   },
   {
     "source": "plugandplay",
@@ -14225,7 +14416,9 @@
     },
     "id": "plugandplay-on-the-trip",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14251,7 +14444,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/rflocus",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14262,7 +14455,9 @@
     },
     "id": "plugandplay-rflocus",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14336,7 +14531,9 @@
     },
     "id": "plugandplay-otobank",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14373,7 +14570,9 @@
     },
     "id": "plugandplay-lyact",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14410,7 +14609,9 @@
     },
     "id": "plugandplay-pitpa",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14447,7 +14648,9 @@
     },
     "id": "plugandplay-techno-speech",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14484,7 +14687,9 @@
     },
     "id": "plugandplay-ucarpac",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14510,7 +14715,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Seibii_jp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14521,7 +14726,9 @@
     },
     "id": "plugandplay-seibii",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14547,7 +14754,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/akippa_official",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14558,7 +14765,9 @@
     },
     "id": "plugandplay-akippa-akippa-com",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14706,7 +14915,9 @@
     },
     "id": "plugandplay-rakusaga",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14743,7 +14954,9 @@
     },
     "id": "plugandplay-keeper",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14769,7 +14982,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/deepeyevision",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14780,7 +14993,9 @@
     },
     "id": "plugandplay-deepeyevision",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14817,7 +15032,9 @@
     },
     "id": "plugandplay-solairo",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14854,7 +15071,9 @@
     },
     "id": "plugandplay-ai-shift-co",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14928,7 +15147,9 @@
     },
     "id": "plugandplay-earthcar",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14965,7 +15186,9 @@
     },
     "id": "plugandplay-will-smart",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14991,7 +15214,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/groovenauts",
       "facebook": "",
       "crunchbase": ""
     },
@@ -15002,7 +15225,9 @@
     },
     "id": "plugandplay-groovenauts",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15039,7 +15264,9 @@
     },
     "id": "plugandplay-hogetic-lab",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15076,7 +15303,10 @@
     },
     "id": "plugandplay-unknown-redfox-co-jp",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cyzen.cloud"
   },
   {
     "source": "plugandplay",
@@ -15113,7 +15343,9 @@
     },
     "id": "plugandplay-justsystems",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15150,7 +15382,9 @@
     },
     "id": "plugandplay-goiku-battery",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15187,7 +15421,9 @@
     },
     "id": "plugandplay-forr-energy",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15261,7 +15497,9 @@
     },
     "id": "plugandplay-sho-engineering",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15298,7 +15536,9 @@
     },
     "id": "plugandplay-study-plus",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15335,7 +15575,9 @@
     },
     "id": "plugandplay-arrows",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15372,7 +15614,9 @@
     },
     "id": "plugandplay-btend",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15409,7 +15653,9 @@
     },
     "id": "plugandplay-linc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15446,7 +15692,9 @@
     },
     "id": "plugandplay-poper",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15520,7 +15768,9 @@
     },
     "id": "plugandplay-swallow-incubate",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15546,7 +15796,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/mirai_PR",
       "facebook": "",
       "crunchbase": ""
     },
@@ -15557,7 +15807,9 @@
     },
     "id": "plugandplay-mirai-labo",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15582,8 +15834,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/kiq-robotics",
+      "twitter": "https://x.com/KiQ_Robotics",
       "facebook": "",
       "crunchbase": ""
     },
@@ -15598,7 +15850,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-kiq-robotics-kiq-robotics-co-jp"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@kiq-robotics.co.jp"
   },
   {
     "source": "plugandplay",
@@ -15635,7 +15890,9 @@
     },
     "id": "plugandplay-zerosum",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15661,7 +15918,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/hydronext_japan",
       "facebook": "",
       "crunchbase": ""
     },
@@ -15672,7 +15929,9 @@
     },
     "id": "plugandplay-hydronext",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15734,8 +15993,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/jollygood-inc",
+      "twitter": "https://x.com/jollygood_press",
       "facebook": "",
       "crunchbase": ""
     },
@@ -15746,7 +16005,9 @@
     },
     "id": "plugandplay-jolly-good",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15772,7 +16033,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/BeRISE_Tweet",
       "facebook": "",
       "crunchbase": ""
     },
@@ -15783,7 +16044,9 @@
     },
     "id": "plugandplay-berise-co-ltd",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15820,7 +16083,9 @@
     },
     "id": "plugandplay-smile-robotics",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15885,7 +16150,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beaconforce",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -15897,7 +16162,9 @@
     },
     "id": "plugandplay-beaconforce",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15922,7 +16189,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sunmetalon",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -15939,7 +16206,9 @@
     ],
     "sameAs": [
       "jstartup-k-k-sun-metalon"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -16001,8 +16270,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nextnav",
+      "twitter": "https://x.com/NextNav",
       "facebook": "",
       "crunchbase": ""
     },
@@ -16013,7 +16282,9 @@
     },
     "id": "plugandplay-nextnav",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -16050,7 +16321,9 @@
     },
     "id": "plugandplay-ev-motors-japan",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -16087,7 +16360,10 @@
     },
     "id": "plugandplay-celera",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "celerasemi.com"
   },
   {
     "source": "plugandplay",
@@ -16162,6 +16438,8 @@
     "id": "plugandplay-lithoz",
     "country": "Austria",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -16327,7 +16605,9 @@
     },
     "id": "plugandplay-hemicellulose",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -16364,7 +16644,9 @@
     },
     "id": "plugandplay-emplif",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -16536,7 +16818,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unikie",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -16549,6 +16831,8 @@
     "id": "plugandplay-unikie",
     "country": "Finland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2020-11-19",
@@ -16631,7 +16915,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-public-technologies-public-technologies-com"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -16671,7 +16957,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-forcesteed-robotics-forcesteed-com"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -16711,7 +16999,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-3d-printing-corporation-3dpc-co-jp"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -16802,7 +17092,9 @@
     "sameAs": [
       "sosv-citydata"
     ],
-    "foundersFrom": "sosv-citydata"
+    "foundersFrom": "sosv-citydata",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -16827,7 +17119,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ailivesim",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -16839,7 +17131,10 @@
     },
     "id": "plugandplay-ailivesim",
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@ailivesim.com"
   },
   {
     "source": "plugandplay",
@@ -17051,8 +17346,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pavefi",
+      "twitter": "https://x.com/pavecashflow",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17063,7 +17358,9 @@
     },
     "id": "plugandplay-pave",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17100,7 +17397,10 @@
     },
     "id": "plugandplay-haze-automotive",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "hazecarbon.ai"
   },
   {
     "source": "plugandplay",
@@ -17190,7 +17490,10 @@
     },
     "id": "plugandplay-matched-materials",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@matchedmaterials.com"
   },
   {
     "source": "plugandplay",
@@ -17277,7 +17580,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unsupervisedai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17289,7 +17592,9 @@
     },
     "id": "plugandplay-unsupervised",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17314,7 +17619,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kosuke-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17326,7 +17631,9 @@
     },
     "id": "plugandplay-kosuke",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17378,7 +17685,9 @@
     "sameAs": [
       "sosv-yplasma"
     ],
-    "foundersFrom": "sosv-yplasma"
+    "foundersFrom": "sosv-yplasma",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17416,7 +17725,10 @@
     "id": "plugandplay-foundation-llm-technologies-inc",
     "country": "United States",
     "descriptionOriginal": "製造・設計工程をAIで自動最適化するエンジニアリング・ジェネラルインテリジェンスを開発",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "foundationegi.com"
   },
   {
     "source": "plugandplay",
@@ -17458,7 +17770,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-lightwheel-lightwheel-ai-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17537,7 +17851,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-every-will-everywill-jp-com-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17623,7 +17939,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-synra-synra-ne-jp-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17664,7 +17982,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-calmarion"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17774,7 +18094,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-nano-resonance"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17815,7 +18137,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-lightwheel-lightwheel-ai"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17894,7 +18218,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-every-will-everywill-jp-com"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17982,7 +18308,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-synra-synra-ne-jp"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18024,7 +18352,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-unknown-calmarion-com"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18151,6 +18481,8 @@
     "firstSeen": "2026-12-04",
     "country": "Netherlands",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-10-21",
@@ -18203,7 +18535,9 @@
     "id": "plugandplay-oriqx",
     "firstSeen": "2026-12-04",
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18247,7 +18581,9 @@
     "sameAs": [
       "plugandplay-inorbit-inc-inorbit-ai-2",
       "cdl-inorbit"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18292,7 +18628,9 @@
     "sameAs": [
       "plugandplay-inorbit-inc-inorbit-ai",
       "cdl-inorbit"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18334,7 +18672,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-forcix-forcixinc-jp-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18376,7 +18716,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-forcix-forcixinc-jp"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18401,7 +18743,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/uptimeai-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18415,7 +18757,9 @@
     "firstSeen": "2026-12-04",
     "country": "United States",
     "descriptionOriginal": "熟練エンジニアの推論を再現するAIエージェントにより、重工業プラント運用の意思決定を支援する。",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18457,12 +18801,14 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-loovic-loovic-co-jp-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
     "name": "Visban",
-    "description": "",
+    "description": "Visban’s V-Mesh™ uses RF-on-Glass™ repeaters and AI orchestration to extend reliable mmWave coverage across indoor, outdoor, and NLOS environments.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Visban.jpg?Expires=1796176044&Signature=I6V3m0J4iP~PXez0lGz3c8OOGmYb9YublNpj1yJzbbVBz4jC1anLS9ikJKWWr9Z7nMJV~VskLGjYsvfU6X-IsNW73ZpAdZ-wlKUQbpE0IhMbIDgny6~xvOAQBrLS2Yvp5lWfsRSqRcn6M-n1RKLAqALFHHZsbO-TWm9hhRRgBkeTV9yS2fUJQPztCl86Y8W0a4uqiQDvPeEoa92gTCpSz9iR2TL2BG4GUi7vzrYpCmNyDgLy8uzRUfj1rHASHf-MibpDA65ADRXucfUdkLzat6FNKws7PN7wxRybtfWVWGKNjLyZAI~UcfX-816Rh6Oqqz7i1cEZ~ex4iKng9uu8AA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://visban.com",
     "location": "Japan",
@@ -18495,7 +18841,9 @@
     "id": "plugandplay-visban",
     "firstSeen": "2026-12-04",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18537,7 +18885,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-kyostra-kyostra-com-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18580,6 +18930,8 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-kyostra-kyostra-com"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

@@ -1125,6 +1125,7 @@
     "id": "yc-500friends",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Merkle",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "merkle.com"
@@ -3671,6 +3672,7 @@
     "id": "yc-outbound",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Zendesk",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "zendesk.com"
@@ -8544,11 +8546,11 @@
     "programSlugs": [
       "yc-winter-2022"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "inactive",
+    "status": "acquired",
     "teamSize": 12,
     "isHiring": false,
     "stage": "Early",
@@ -8604,6 +8606,9 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2021,
+    "acquirer": "CleverTap",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://clevertap.com/news/press-release/clevertap-acquires-rehook-ai-to-strengthen-ai-driven-promotions-and-customer-retention-capabilities/",
     "latestNews": {
       "title": "CleverTap Strengthens Customer Retention Suite with Rehook.ai Acquisition | Entrepreneur",
       "url": "https://www.entrepreneur.com/en-in/news-and-trends/clevertap-strengthens-customer-retention-suite-with/490108",
@@ -15748,7 +15753,9 @@
     },
     "id": "sparklabs-kloser",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -15938,7 +15945,7 @@
   {
     "source": "parallel18",
     "name": "Survey Kiwi",
-    "description": "",
+    "description": "Learn how to create a survey with Survey Kiwi’s user-friendly features. Build, customize, and analyze surveys with ease for better insights.",
     "logo": "",
     "website": "https://surveykiwi.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -15960,7 +15967,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/survey-kiwi",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -15970,12 +15977,14 @@
     },
     "id": "parallel18-survey-kiwi",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Vozy",
-    "description": "",
+    "description": "Customer service with conversational AI, for debt collection, customer support and qualified leads.",
     "logo": "",
     "website": "https://www.vozy.co/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -15997,7 +16006,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/vozy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -16007,12 +16016,16 @@
     },
     "id": "parallel18-vozy",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Atención sin fricciones impulsada por IA conversacional. Tecnología flexible y un equipo que acompaña. Ideal para Cobranza, SAC y leads calificados.",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vozy.ai"
   },
   {
     "source": "parallel18",
     "name": "YU-TRACK",
-    "description": "",
+    "description": "Yu-Track Cobranza es un software de cobranza para la gestión de cobranza en terreno: cartera, planificación de visitas, app de cobranza y monitoreo de ejecutivos.",
     "logo": "",
     "website": "https://www.yu-track.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -16035,7 +16048,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/YuTrackApp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -16044,7 +16057,9 @@
     },
     "id": "parallel18-yu-track",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -16092,7 +16107,9 @@
     },
     "id": "startmate-brandviz-ai",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -16136,7 +16153,10 @@
     },
     "id": "startmate-glowback",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "glowback.com.au"
   },
   {
     "source": "startmate",
@@ -16179,7 +16199,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hyperlocalise",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -16189,7 +16209,9 @@
     },
     "id": "startmate-hyperlocalise",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -16294,7 +16316,9 @@
     },
     "id": "startmate-lumos",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -16330,7 +16354,9 @@
     },
     "id": "startmate-brandcrush",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -16357,8 +16383,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/competeshark",
+      "twitter": "https://x.com/competeshark",
       "facebook": "",
       "crunchbase": ""
     },
@@ -16367,7 +16393,9 @@
     },
     "id": "startmate-compete-shark",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -16396,8 +16424,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/leafgrowio",
+      "twitter": "https://x.com/leafgrowio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -16406,7 +16434,9 @@
     },
     "id": "startupwiseguys-leaf",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -16549,7 +16579,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ratingcaptain",
       "twitter": "https://twitter.com/RatingCaptain/",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/rating-captain"
@@ -16559,7 +16589,9 @@
     },
     "id": "startupwiseguys-rating-captain",
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -16766,7 +16798,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/scano-me",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -16776,7 +16808,10 @@
     },
     "id": "astanahub-scano-me",
     "country": "Kazakhstan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@scano.me"
   },
   {
     "source": "astanahub",

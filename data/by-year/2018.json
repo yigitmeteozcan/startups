@@ -35,7 +35,12 @@
     },
     "id": "techstars-twelve",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
+    "sameAs": [
+      "startx-opus-12"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1602,6 +1607,9 @@
     "id": "techstars-tradeverifyd",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-transmute"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3239,6 +3247,8 @@
     "id": "techstars-perch",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Catapult",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "catapult.com"
@@ -3907,6 +3917,8 @@
     "id": "techstars-harvest-platform",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Acorns",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "acorns.com"
@@ -5869,7 +5881,7 @@
     "social": {
       "linkedin": "https://linkedin.com/company/11186222",
       "twitter": "https://twitter.com/TransmuteNews",
-      "facebook": "",
+      "facebook": "https://facebook.com/mesur.io/",
       "crunchbase": "https://crunchbase.com/organization/transmute-industries"
     },
     "extra": {
@@ -5880,6 +5892,9 @@
     "id": "techstars-transmute",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-tradeverifyd"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "tradeverifyd.com"
@@ -28968,6 +28983,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
+    "acquirer": "Science Exchange",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "scienceexchange.com"
@@ -35685,6 +35701,8 @@
     "id": "500-lang-ai",
     "country": "Spain",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Capacity",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "capacity.com",
@@ -39296,7 +39314,9 @@
     "sameAs": [
       "sosv-neptune-robotics"
     ],
-    "websiteFrom": "sosv-neptune-robotics"
+    "websiteFrom": "sosv-neptune-robotics",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",
@@ -40004,6 +40024,8 @@
       "cdl-nodes-links",
       "seedcamp-nodes-and-links"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-02-18",
@@ -40495,7 +40517,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sixsense-pte-ltd",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40512,7 +40534,9 @@
     "sameAs": [
       "surge-sixsense"
     ],
-    "websiteFrom": "surge-sixsense"
+    "websiteFrom": "surge-sixsense",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",
@@ -40596,7 +40620,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/phantasma-labs-limited",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40614,6 +40638,8 @@
     "sameAs": [
       "cdl-phantasma-labs"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-10-08",
@@ -43558,7 +43584,9 @@
     },
     "id": "sosv-capro-x",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -43607,7 +43635,9 @@
     },
     "id": "sosv-biosapien-inc",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -43663,6 +43693,9 @@
     "id": "sosv-earnest-agriculture",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "growearnest.com",
     "milestones": [
       {
         "kind": "grant",
@@ -43724,7 +43757,10 @@
     },
     "id": "sosv-calder-biosciences",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "founders@calderbiosciences.com"
   },
   {
     "source": "sosv",
@@ -43783,7 +43819,9 @@
     },
     "id": "sosv-aciist-smart-networks-ltd",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -43838,7 +43876,9 @@
     },
     "id": "sosv-achiko",
     "country": "Indonesia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -43892,7 +43932,9 @@
     },
     "id": "sosv-thefutures-io",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -43954,7 +43996,9 @@
     },
     "id": "sosv-ten63-therapeutics",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -44035,6 +44079,8 @@
     "sameAs": [
       "eic-smartex"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2022-11-03",
@@ -44417,7 +44463,9 @@
     },
     "id": "sosv-instoried",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -44484,7 +44532,9 @@
     ],
     "sameAs": [
       "cdl-inso-biosciences"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -44539,7 +44589,9 @@
     },
     "id": "sosv-huue",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -44595,7 +44647,9 @@
     },
     "id": "sosv-avantguard",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -44721,7 +44775,11 @@
     },
     "id": "sosv-dropgenie",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "dropgenie.com",
+    "contactEmail": "hello@dropgenie.com"
   },
   {
     "source": "sosv",
@@ -44775,7 +44833,9 @@
     },
     "id": "sosv-convalesce-inc",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -44834,7 +44894,9 @@
     },
     "id": "sosv-coffee-exchange",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -44889,7 +44951,9 @@
     },
     "id": "sosv-cellari",
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -44949,7 +45013,9 @@
     },
     "id": "sosv-caspr-biotech",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -45077,7 +45143,9 @@
     },
     "id": "sosv-bistrochat",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -45261,6 +45329,9 @@
     "id": "sosv-asimica",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@asimica.com",
     "milestones": [
       {
         "kind": "grant",
@@ -45324,7 +45395,9 @@
     },
     "id": "sosv-api3",
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -45385,7 +45458,9 @@
     },
     "id": "sosv-aisight",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -45438,7 +45513,9 @@
     },
     "id": "sosv-alora",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -45586,7 +45663,10 @@
     },
     "id": "sosv-forward-robotics-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@forwardrobotics.com"
   },
   {
     "source": "sosv",
@@ -45639,7 +45719,9 @@
     },
     "id": "sosv-dxwand",
     "country": "Egypt",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -45759,7 +45841,9 @@
     },
     "id": "sosv-neufast",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -45809,7 +45893,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/in/yatir-zaluski-a7447214a/",
-      "twitter": "",
+      "twitter": "https://x.com/confirmu2",
       "facebook": "https://facebook.com/confirmu",
       "crunchbase": "https://www.crunchbase.com/organization/confirmu"
     },
@@ -45818,7 +45902,9 @@
     },
     "id": "sosv-confirmu",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -45982,7 +46068,9 @@
     },
     "id": "sosv-free-to-feed",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -46036,7 +46124,10 @@
     },
     "id": "sosv-new-culture",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "newculture.com"
   },
   {
     "source": "sosv",
@@ -46091,7 +46182,9 @@
     },
     "id": "sosv-strados-labs",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -46150,7 +46243,9 @@
     },
     "id": "sosv-presso",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -46277,7 +46372,9 @@
     },
     "id": "sosv-rizlab-health",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -46337,7 +46434,9 @@
     ],
     "sameAs": [
       "cdl-kraken-sense"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -46410,7 +46509,9 @@
     ],
     "sameAs": [
       "cdl-fluidai-formerly-nerv-technology"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -46470,6 +46571,8 @@
     "sameAs": [
       "cdl-spintex-engineering-ltd"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -46541,7 +46644,9 @@
     },
     "id": "sosv-cartesi",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -46601,7 +46706,15 @@
     },
     "id": "sosv-blue-planet-ecosystems",
     "country": "Austria",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-blue-planet-ecosystems"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "blueplanetecosystems.com"
   },
   {
     "source": "sosv",
@@ -46663,6 +46776,8 @@
     "id": "sosv-unl",
     "country": "Singapore",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2022-01-19",
@@ -46758,7 +46873,9 @@
     ],
     "sameAs": [
       "alchemist-tensorfield-agriculture"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -46811,7 +46928,9 @@
     },
     "id": "sosv-vani",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -46901,7 +47020,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/journey-foods/",
-      "twitter": "",
+      "twitter": "https://x.com/journeyfoods",
       "facebook": "",
       "crunchbase": ""
     },
@@ -46910,7 +47029,9 @@
     },
     "id": "sosv-journey-foods",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -47022,7 +47143,9 @@
     ],
     "sameAs": [
       "ef-neptune-robotics"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -47251,7 +47374,10 @@
     },
     "id": "sosv-nusic",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@nusic.fm"
   },
   {
     "source": "sosv",
@@ -47364,7 +47490,9 @@
     },
     "id": "sosv-neurocess",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -47458,7 +47586,9 @@
     },
     "id": "sosv-pencil",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -47612,7 +47742,9 @@
     },
     "id": "sosv-quidli",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -47784,7 +47916,9 @@
     },
     "id": "sparklabs-bitsensing",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -47826,7 +47960,9 @@
     },
     "id": "sparklabs-reco",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -47869,7 +48005,9 @@
     },
     "id": "sparklabs-damhwa-company-sooldamhwa",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -48419,7 +48557,9 @@
     },
     "id": "sparklabs-starteacher",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -48513,7 +48653,9 @@
     },
     "id": "sparklabs-paywatch",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -48598,7 +48740,9 @@
     },
     "id": "sparklabs-bitbyte",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -48666,7 +48810,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/16bit-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -48676,7 +48820,9 @@
     },
     "id": "cdl-16-bit",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -48712,7 +48858,9 @@
     },
     "id": "cdl-8xlabs",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -48746,7 +48894,9 @@
     },
     "id": "cdl-addy",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -48766,7 +48916,7 @@
     "programSlugs": [
       "cdl"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -48782,7 +48932,14 @@
     },
     "id": "cdl-agnostiq",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "DataRobot",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://datarobot.com/newsroom/press/datarobot-acquires-agnostiq-to-accelerate-agentic-ai-application-development",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "datarobot.com"
   },
   {
     "source": "cdl",
@@ -48818,7 +48975,10 @@
     },
     "id": "cdl-ai-spacefactory",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "spacefactory.ai"
   },
   {
     "source": "cdl",
@@ -48844,7 +49004,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/aivali",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -48854,7 +49014,10 @@
     },
     "id": "cdl-ai-vali-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ai-vali.com"
   },
   {
     "source": "cdl",
@@ -48890,7 +49053,9 @@
     },
     "id": "cdl-aifred-health",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -48914,19 +49079,48 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Inderjit Jutla",
+        "role": "Engineering Lead & Co-Founder",
+        "linkedin": "https://linkedin.com/in/isjutla",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370543/ta7gtronippev2yumdqd.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Huyson Lam",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/huysonlam",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522906419/eywt4sszlx23s7dai8cy.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Charvi Shetty",
+        "role": "Co-Founder",
+        "linkedin": "https://linkedin.com/in/charvishetty",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522906420/p1u6xgxvhcitpolov9uj.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/alunacare/",
+      "twitter": "https://x.com/alunacare",
+      "facebook": "https://facebook.com/alunacare",
+      "crunchbase": "https://www.crunchbase.com/organization/knox-medical-diagnostics"
     },
     "extra": {
       "country": ""
     },
     "id": "cdl-aluna",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-aluna-medical-diagnostics"
+    ],
+    "foundersFrom": "sosv-aluna-medical-diagnostics",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "alunacare.com"
   },
   {
     "source": "cdl",
@@ -49183,7 +49377,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beit.tech",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -49193,7 +49387,9 @@
     },
     "id": "cdl-beit",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -49229,7 +49425,10 @@
     },
     "id": "cdl-big-couch",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "filmchaingroup.co"
   },
   {
     "source": "cdl",
@@ -49487,8 +49686,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/byostech",
+      "twitter": "https://x.com/byostech",
       "facebook": "",
       "crunchbase": ""
     },
@@ -49497,7 +49696,9 @@
     },
     "id": "cdl-byos",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -49531,7 +49732,10 @@
     },
     "id": "cdl-capintel-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "capintel.com"
   },
   {
     "source": "cdl",
@@ -49557,7 +49761,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/carbonova",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -49567,7 +49771,9 @@
     },
     "id": "cdl-carbonova",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -49601,7 +49807,10 @@
     },
     "id": "cdl-cleano2",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "carbinx.com"
   },
   {
     "source": "cdl",
@@ -49637,7 +49846,9 @@
     },
     "id": "cdl-coalesce-ai",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -49699,7 +49910,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cogniframe",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -49709,7 +49920,9 @@
     },
     "id": "cdl-cogniframe-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -49827,7 +50040,9 @@
     ],
     "sameAs": [
       "plugandplay-cohesys"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -49918,7 +50133,9 @@
     },
     "id": "cdl-coloursmith",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -49994,6 +50211,8 @@
     "sameAs": [
       "startx-concha-labs"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "fda",
@@ -50038,7 +50257,10 @@
     },
     "id": "cdl-contxtful",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "getreceptiv.com"
   },
   {
     "source": "cdl",
@@ -50075,6 +50297,8 @@
     "id": "cdl-cosm-medical",
     "country": "Canada",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "fda",
@@ -50117,7 +50341,10 @@
     },
     "id": "cdl-cribcut",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "brightbreaks.com"
   },
   {
     "source": "cdl",
@@ -50179,7 +50406,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cuore-platform",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -50189,7 +50416,9 @@
     },
     "id": "cdl-cuore",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -50215,7 +50444,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/deepcure",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -50225,7 +50454,11 @@
     },
     "id": "cdl-deepcure",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "deepcure.com",
+    "contactEmail": "info@deepcure.com"
   },
   {
     "source": "cdl",
@@ -50261,7 +50494,9 @@
     },
     "id": "cdl-delphia",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -50330,8 +50565,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/eavor",
+      "twitter": "https://x.com/Eavor",
       "facebook": "",
       "crunchbase": ""
     },
@@ -50340,7 +50575,9 @@
     },
     "id": "cdl-eavor-technologies-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -50380,6 +50617,8 @@
     "sameAs": [
       "eic-eggxyt"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -50425,7 +50664,9 @@
     },
     "id": "cdl-enkidoo",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -50461,7 +50702,9 @@
     },
     "id": "cdl-entropica",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -50703,7 +50946,9 @@
     },
     "id": "cdl-fluid-biomed",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -50773,7 +51018,9 @@
     },
     "id": "cdl-fz-engineering",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -50797,8 +51044,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/g2v-optics-inc-",
+      "twitter": "https://x.com/g2voptics",
       "facebook": "",
       "crunchbase": ""
     },
@@ -50807,7 +51054,10 @@
     },
     "id": "cdl-g2v-optics",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@g2voptics.com"
   },
   {
     "source": "cdl",
@@ -50843,7 +51093,9 @@
     },
     "id": "cdl-genxys-health-care-systems",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -50869,7 +51121,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/geologicai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -50879,7 +51131,9 @@
     },
     "id": "cdl-geologic-ai",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -50941,8 +51195,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/humanfirstai",
+      "twitter": "https://x.com/HumanFirst_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -50951,7 +51205,9 @@
     },
     "id": "cdl-humanfirst",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -50987,7 +51243,9 @@
     },
     "id": "cdl-humaniti-ai",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -51013,7 +51271,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hyggepower",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -51023,7 +51281,9 @@
     },
     "id": "cdl-hygge-power",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -51049,7 +51309,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/imeka",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -51059,7 +51319,9 @@
     },
     "id": "cdl-imeka",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -51193,7 +51455,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/joyridecity",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -51203,7 +51465,9 @@
     },
     "id": "cdl-joyride",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -51416,8 +51680,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lifebooster",
+      "twitter": "https://x.com/lifebooster",
       "facebook": "",
       "crunchbase": ""
     },
@@ -51426,7 +51690,9 @@
     },
     "id": "cdl-lifebooster-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -51460,7 +51726,9 @@
     },
     "id": "cdl-llamazoo-interactive-ltd",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -51530,7 +51798,9 @@
     },
     "id": "cdl-loop-network",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -51554,7 +51824,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lumen5",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -51564,7 +51834,9 @@
     },
     "id": "cdl-lumen5",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -51634,7 +51906,9 @@
     },
     "id": "cdl-magellan-biomedical",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -51754,7 +52028,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/merinio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -51764,7 +52038,10 @@
     },
     "id": "cdl-merinio",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@merinio.com"
   },
   {
     "source": "cdl",
@@ -51865,7 +52142,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/miru-corp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -51875,7 +52152,9 @@
     },
     "id": "cdl-miru-smart-technologies",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -51901,8 +52180,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mission-control-space-services",
+      "twitter": "https://x.com/MissionCtrlSS",
       "facebook": "",
       "crunchbase": ""
     },
@@ -51911,7 +52190,10 @@
     },
     "id": "cdl-mission-control-space-services-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "missioncontrolspace.com"
   },
   {
     "source": "cdl",
@@ -51973,8 +52255,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/modl-ai",
+      "twitter": "https://x.com/modl_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -51983,7 +52265,9 @@
     },
     "id": "cdl-modl-ai",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -52017,7 +52301,9 @@
     },
     "id": "cdl-motryx",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -52053,7 +52339,9 @@
     },
     "id": "cdl-naegis-pharmaceuticals-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -52078,7 +52366,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/NanoG3DP",
       "facebook": "",
       "crunchbase": ""
     },
@@ -52087,7 +52375,9 @@
     },
     "id": "cdl-nanogrande-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -52173,6 +52463,8 @@
     "sameAs": [
       "sosv-neurocreate"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2022-03-15",
@@ -52217,7 +52509,9 @@
     },
     "id": "cdl-nimble-science",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -52241,19 +52535,42 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Milad Dagher",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/milad-dagher/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5e9b665b6c0e06ad38db091c0a3dcf258fdb1474.jpg"
+      },
+      {
+        "name": "Jeff Munzar",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jeffmunzar/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1a58ed2964c881b15c185864b39a05e0edf32114.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nomicbio",
+      "twitter": "https://x.com/nomicbio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/nplexbio"
     },
     "extra": {
       "country": ""
     },
     "id": "cdl-nomic-bio",
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-nomic-bio"
+    ],
+    "foundersFrom": "yc-nomic-bio",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "nomic.bio"
   },
   {
     "source": "cdl",
@@ -52279,8 +52596,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nplan",
+      "twitter": "https://x.com/nplanhq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -52289,7 +52606,9 @@
     },
     "id": "cdl-nplan",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -52650,7 +52969,9 @@
     },
     "id": "cdl-ptscientists-gmbh",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -52686,7 +53007,9 @@
     },
     "id": "cdl-qeynet",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -52720,7 +53043,9 @@
     },
     "id": "cdl-qreserve-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -52828,7 +53153,9 @@
     },
     "id": "cdl-quthero",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -52854,8 +53181,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ratio-city",
+      "twitter": "https://x.com/RatioCity",
       "facebook": "",
       "crunchbase": ""
     },
@@ -52864,7 +53191,10 @@
     },
     "id": "cdl-ratio-city",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@ratio.city"
   },
   {
     "source": "cdl",
@@ -53036,7 +53366,9 @@
     },
     "id": "cdl-redesign-science",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -53316,7 +53648,10 @@
     },
     "id": "cdl-sheertex",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@sheertex.com"
   },
   {
     "source": "cdl",
@@ -53352,7 +53687,9 @@
     },
     "id": "cdl-sitevue",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -53378,7 +53715,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/skyline-robotics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -53388,7 +53725,9 @@
     },
     "id": "cdl-skyline-robotics",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -53458,7 +53797,9 @@
     },
     "id": "cdl-socivolta",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -53484,8 +53825,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sonic-incytes",
+      "twitter": "https://x.com/SonicIncytes",
       "facebook": "",
       "crunchbase": ""
     },
@@ -53495,6 +53836,8 @@
     "id": "cdl-sonic-incytes-medical",
     "country": "Canada",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "fda",
@@ -53527,7 +53870,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/soundskrit",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -53537,7 +53880,9 @@
     },
     "id": "cdl-soundskrit",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -53647,8 +53992,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/spiderwort",
+      "twitter": "https://x.com/spiderwortbio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -53657,7 +54002,9 @@
     },
     "id": "cdl-spiderwort-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -53683,8 +54030,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/stamped-technologies",
+      "twitter": "https://x.com/stampedai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -53693,7 +54040,9 @@
     },
     "id": "cdl-stamped-technologies",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -53717,8 +54066,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/strandtx",
+      "twitter": "https://x.com/StrandTx",
       "facebook": "",
       "crunchbase": ""
     },
@@ -53728,6 +54077,8 @@
     "id": "cdl-strand-therapeutics",
     "country": "",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "trial",
@@ -53806,7 +54157,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/SucSeedCanada",
       "facebook": "",
       "crunchbase": ""
     },
@@ -53815,7 +54166,10 @@
     },
     "id": "cdl-sucseed",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@sucseed.ca"
   },
   {
     "source": "cdl",
@@ -53841,8 +54195,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/symroc",
+      "twitter": "https://x.com/Symroc1",
       "facebook": "",
       "crunchbase": ""
     },
@@ -53851,7 +54205,10 @@
     },
     "id": "cdl-symroc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@symroc.com"
   },
   {
     "source": "cdl",
@@ -53877,7 +54234,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/syzygy-plasmonics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -53887,7 +54244,9 @@
     },
     "id": "cdl-syzygy-plasmonics",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -53959,7 +54318,9 @@
     },
     "id": "cdl-taiga-robotics",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -54017,19 +54378,38 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eden Full Goh",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/edenfull/",
+        "twitter": "https://twitter.com/edenfull",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c0e14c5eadcb1ecb05748dd82db8e88042412700.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/team-mobot",
+      "twitter": "https://x.com/teammobot",
+      "facebook": "https://www.facebook.com/MobotQA",
+      "crunchbase": "https://www.crunchbase.com/organization/team-mobot"
     },
     "extra": {
       "country": ""
     },
     "id": "cdl-team-mobot",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-mobot",
+      "cdl-mobot"
+    ],
+    "foundersFrom": "yc-mobot",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "mobot.io",
+    "contactEmail": "sales@teammobot.com"
   },
   {
     "source": "cdl",
@@ -54123,7 +54503,9 @@
     ],
     "sameAs": [
       "alchemist-tooso"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -54425,8 +54807,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/xocean",
+      "twitter": "https://x.com/xoceansocial",
       "facebook": "",
       "crunchbase": ""
     },
@@ -54436,6 +54818,9 @@
     "id": "cdl-xocean",
     "country": "Ireland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@xocean.com",
     "rounds": [
       {
         "date": "2025-01-09",
@@ -54538,7 +54923,9 @@
     },
     "id": "cdl-zed-network",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -54574,7 +54961,9 @@
     },
     "id": "cdl-zennea-technologies-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -54600,7 +54989,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ziliahealth",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -54610,7 +54999,9 @@
     },
     "id": "cdl-zilia",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -54652,7 +55043,9 @@
     },
     "id": "era-agilis",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -54709,7 +55102,9 @@
     },
     "id": "era-bikky",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -54892,7 +55287,9 @@
     },
     "id": "era-daivergent",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -54939,7 +55336,9 @@
     },
     "id": "era-ettitude",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -54981,7 +55380,9 @@
     },
     "id": "era-flume-health",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -55080,8 +55481,15 @@
       "country": ""
     },
     "id": "era-leverage",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-lvrg"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -55123,7 +55531,9 @@
     },
     "id": "era-maivino",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -55208,7 +55618,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/prodperfect/",
-      "twitter": "",
+      "twitter": "https://x.com/prodperfectqa",
       "facebook": "",
       "crunchbase": ""
     },
@@ -55217,7 +55627,9 @@
     },
     "id": "era-prodperfect",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -55350,7 +55762,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/spin-analytics/",
-      "twitter": "",
+      "twitter": "https://x.com/spinanalytics1",
       "facebook": "",
       "crunchbase": ""
     },
@@ -55359,7 +55771,9 @@
     },
     "id": "era-spin-analytics",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -55503,7 +55917,10 @@
       "HealNow"
     ],
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@runontabz.com"
   },
   {
     "source": "era",
@@ -55635,7 +56052,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/triyosoft/",
-      "twitter": "",
+      "twitter": "https://x.com/triyosoft",
       "facebook": "",
       "crunchbase": ""
     },
@@ -55644,7 +56061,10 @@
     },
     "id": "era-triyo",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "triyo.io"
   },
   {
     "source": "era",
@@ -55813,7 +56233,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/clubzero-london",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -55823,7 +56243,10 @@
     },
     "id": "seedcamp-clubzero",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@clubzero.co"
   },
   {
     "source": "seedcamp",
@@ -55861,6 +56284,8 @@
     "id": "seedcamp-metaview",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-09-30",
@@ -55965,7 +56390,9 @@
     },
     "id": "seedcamp-taxfix",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -56001,7 +56428,10 @@
     },
     "id": "seedcamp-spill",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hi@spill.chat"
   },
   {
     "source": "seedcamp",
@@ -56027,8 +56457,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/gameye",
+      "twitter": "https://x.com/gogameye",
       "facebook": "",
       "crunchbase": ""
     },
@@ -56037,7 +56467,9 @@
     },
     "id": "seedcamp-gameye",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -56073,7 +56505,10 @@
     },
     "id": "seedcamp-millimetric",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@millimetric.ai"
   },
   {
     "source": "seedcamp",
@@ -56109,7 +56544,9 @@
     },
     "id": "seedcamp-reply-ai",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -56136,8 +56573,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ezrainc",
+      "twitter": "https://x.com/ezrainc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -56152,6 +56589,8 @@
     "sameAs": [
       "plugandplay-ezra-ai"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "fda",
@@ -56223,7 +56662,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/elephant-healthcare",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -56233,7 +56672,10 @@
     },
     "id": "seedcamp-elephant-healthcare",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@elephant.healthcare"
   },
   {
     "source": "seedcamp",
@@ -56259,8 +56701,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/risk-ledger",
+      "twitter": "https://x.com/riskledger",
       "facebook": "",
       "crunchbase": ""
     },
@@ -56270,6 +56712,8 @@
     "id": "seedcamp-risk-ledger",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-07-15",
@@ -56370,8 +56814,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/gosuperscript",
+      "twitter": "https://x.com/gosuperscript",
       "facebook": "",
       "crunchbase": ""
     },
@@ -56380,7 +56824,10 @@
     },
     "id": "seedcamp-superscript",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@gosuperscript.com"
   },
   {
     "source": "seedcamp",
@@ -56443,8 +56890,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rampnetwork",
+      "twitter": "https://x.com/RampNetwork",
       "facebook": "",
       "crunchbase": ""
     },
@@ -56453,7 +56900,9 @@
     },
     "id": "seedcamp-ramp",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -56479,8 +56928,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sanogenetics",
+      "twitter": "https://x.com/sanogenetics",
       "facebook": "",
       "crunchbase": ""
     },
@@ -56489,7 +56938,9 @@
     },
     "id": "seedcamp-sano",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -56515,8 +56966,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/trypeony",
+      "twitter": "https://x.com/tryPeony",
       "facebook": "",
       "crunchbase": ""
     },
@@ -56525,7 +56976,9 @@
     },
     "id": "seedcamp-peony",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -56551,8 +57004,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/synthesized",
+      "twitter": "https://x.com/synthesizedio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -56567,6 +57020,8 @@
     "sameAs": [
       "foundersfactory-synthesized"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-09-25",
@@ -56632,8 +57087,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/griffin-bank",
+      "twitter": "https://x.com/griffinbank",
       "facebook": "",
       "crunchbase": ""
     },
@@ -56642,7 +57097,9 @@
     },
     "id": "seedcamp-griffin",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -56668,7 +57125,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/harbrdata",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -56678,7 +57135,9 @@
     },
     "id": "seedcamp-harbr",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -56704,8 +57163,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mazedesign",
+      "twitter": "https://x.com/mazedesignhq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -56714,7 +57173,9 @@
     },
     "id": "seedcamp-maze",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -56751,6 +57212,8 @@
     "id": "seedcamp-this",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-06-18",
@@ -56994,7 +57457,10 @@
     },
     "id": "startmate-learned-hub",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "learned.au"
   },
   {
     "source": "startmate",
@@ -57072,7 +57538,9 @@
     },
     "id": "startmate-medulla",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -57108,7 +57576,9 @@
     },
     "id": "startmate-motherhood",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -57191,7 +57661,10 @@
     },
     "id": "startmate-seepilot",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "sitecam.io"
   },
   {
     "source": "startmate",
@@ -57269,7 +57742,9 @@
     },
     "id": "startmate-stratejos",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -57337,8 +57812,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/work180",
+      "twitter": "https://x.com/work180_",
       "facebook": "",
       "crunchbase": ""
     },
@@ -57347,7 +57822,10 @@
     },
     "id": "startmate-work180",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "work180.com"
   },
   {
     "source": "startmate",
@@ -57384,8 +57862,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/amberelectric",
+      "twitter": "https://x.com/Amberelectricau",
       "facebook": "",
       "crunchbase": ""
     },
@@ -57394,7 +57872,10 @@
     },
     "id": "startmate-amber",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "amber.com.au"
   },
   {
     "source": "startmate",
@@ -57508,7 +57989,9 @@
     },
     "id": "startmate-hampr",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -57550,7 +58033,10 @@
     },
     "id": "startmate-hecate",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "johnbarton.co"
   },
   {
     "source": "startmate",
@@ -57576,7 +58062,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/jigspace",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -57586,7 +58072,10 @@
     },
     "id": "startmate-jigspace",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "jig.com"
   },
   {
     "source": "startmate",
@@ -57618,7 +58107,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/joseflegal",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -57628,7 +58117,9 @@
     },
     "id": "startmate-josef",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -57750,8 +58241,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hackhunter",
+      "twitter": "https://x.com/WiFiHackHunter1",
       "facebook": "",
       "crunchbase": ""
     },
@@ -57765,7 +58256,10 @@
     ],
     "sameAs": [
       "cdl-hackhunter"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@hackhunter.io"
   },
   {
     "source": "startmate",
@@ -57837,7 +58331,9 @@
     },
     "id": "startmate-streamlined-main-dynamics",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -57884,7 +58380,10 @@
     },
     "id": "startmate-swoop-aero",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "kite.aero"
   },
   {
     "source": "startupwiseguys",
@@ -57916,7 +58415,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/simporter",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -57931,7 +58430,10 @@
     ],
     "sameAs": [
       "cdl-simporter"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@simporter.com"
   },
   {
     "source": "startupwiseguys",
@@ -57969,7 +58471,9 @@
     },
     "id": "startupwiseguys-precision-navigation-ex-hive",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -58044,8 +58548,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lappa.software",
+      "twitter": "https://x.com/Lappa_software",
       "facebook": "",
       "crunchbase": ""
     },
@@ -58054,7 +58558,9 @@
     },
     "id": "startupwiseguys-lappa-ex-lovat",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -58092,7 +58598,10 @@
     },
     "id": "startupwiseguys-calidity-ex-smartvent",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "calidityapp.com"
   },
   {
     "source": "startupwiseguys",
@@ -58128,7 +58637,9 @@
     },
     "id": "startupwiseguys-payqin",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -58166,7 +58677,9 @@
     },
     "id": "startupwiseguys-boom-events-ex-trisbee",
     "country": "Czechia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -58195,7 +58708,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/jetbeep",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -58205,7 +58718,9 @@
     },
     "id": "startupwiseguys-jetbeep",
     "country": "Ukraine",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -58235,7 +58750,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/ConsortoGlobal",
       "facebook": "",
       "crunchbase": ""
     },
@@ -58244,7 +58759,10 @@
     },
     "id": "startupwiseguys-consorto",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@consorto.com"
   },
   {
     "source": "startupwiseguys",
@@ -58274,8 +58792,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/vumonic-datalabs",
+      "twitter": "https://x.com/vumonic",
       "facebook": "",
       "crunchbase": ""
     },
@@ -58284,7 +58802,9 @@
     },
     "id": "startupwiseguys-vumonic",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -59346,6 +59866,9 @@
     "country": "Denmark",
     "alsoIn": [],
     "id": "eic-2curex",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@2curex.com",
     "milestones": [
       {
         "kind": "eu",
@@ -61818,7 +62341,9 @@
     "id": "eic-rebelroam",
     "sameAs": [
       "startupwiseguys-rebelroam"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -72762,6 +73287,8 @@
       "sosv-metabolomic-diagnostics"
     ],
     "foundersFrom": "sosv-metabolomic-diagnostics",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",

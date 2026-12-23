@@ -37,7 +37,12 @@
     },
     "id": "techstars-vidi-labs-ltd",
     "country": "Hong Kong",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-vidi-labs"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "vidilabs.ai",
@@ -1784,7 +1789,9 @@
     "sameAs": [
       "sosv-neptune-robotics"
     ],
-    "websiteFrom": "sosv-neptune-robotics"
+    "websiteFrom": "sosv-neptune-robotics",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",
@@ -2620,7 +2627,9 @@
     },
     "id": "plugandplay-vivid-digital-limited",
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2646,7 +2655,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Deep_Longevity",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2657,7 +2666,9 @@
     },
     "id": "plugandplay-deep-longevity",
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2683,7 +2694,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/eyes3Tennis",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2694,7 +2705,9 @@
     },
     "id": "plugandplay-eyes3",
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2719,8 +2732,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/braillic",
+      "twitter": "https://x.com/braillic",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2731,7 +2744,9 @@
     },
     "id": "plugandplay-braillic",
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -2796,7 +2811,9 @@
     ],
     "sameAs": [
       "ef-neptune-robotics"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -2877,7 +2894,9 @@
     },
     "id": "founderinstitute-expando",
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "founderinstitute",
@@ -2963,5 +2982,48 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@ixon.com.hk"
+  },
+  {
+    "source": "cdl",
+    "name": "Vidi Labs",
+    "description": "Developer of a wearable technology intended to assist the visually impaired and elderly. The company’s technology uses real-time vision aid and Artificial Intelligence algorithms to provide intuitive feedback on surroundings, enabling independent living and enhancing the quality of life for those with visual impairments.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/05/Vidi-Labs.jpg",
+    "website": "https://seekr.hk/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/vidi-labs/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Creative Destruction Lab Melbourne",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/vidi-labs",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-vidi-labs",
+    "country": "Hong Kong",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-vidi-labs-ltd"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vidilabs.ai",
+    "contactEmail": "info@vidilabs.ai"
   }
 ]

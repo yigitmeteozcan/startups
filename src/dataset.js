@@ -3,6 +3,7 @@ const path = require('path');
 const { buildWorkbook } = require('./excel');
 const { renderReadme } = require('./readme');
 const { finalizeCompanies, shareFacts, slugify } = require('./finalize');
+const { correct } = require('./corrections');
 const { buildGeo } = require('./geo');
 const { toCsv: toPipelineCsv } = require('../docs/pipeline');
 const { applyFunding, loadFunding, loadSites, readJson } = require('./funding');
@@ -14,7 +15,7 @@ const { writeSearchIndex } = require('./search-index');
 const { writeFeed } = require('./feed');
 const { markNew } = require('./newness');
 const { applyYcPages, jobsAndNews, loadPages } = require('./sources/yc-pages');
-const { applyWebsites, loadWebsites } = require('./websites');
+const { applyWebsites, loadWebsites, opensAt } = require('./websites');
 const { writeTrends } = require('./trends');
 const { countStartups, once } = require('./unique');
 const { writeGame } = require('./game');
@@ -378,10 +379,12 @@ function buildSourceStatus(bySource, sourceStatus, prevMeta, generatedAt) {
 // Repair and enrich every record; never drops one. What we learned from company
 // pages, websites and the funding feed is kept in data/_state and put on here.
 function complete(companies, rootDir = '.') {
-  const out = finalizeCompanies(companies, { sites: loadSites(rootDir) });
+  const websites = loadWebsites(rootDir);
+  const out = finalizeCompanies(companies, { sites: loadSites(rootDir), opens: opensAt(websites) });
   const pages = loadPages(rootDir);
   applyYcPages(out, pages);
-  applyWebsites(out, loadWebsites(rootDir));
+  applyWebsites(out, websites);
+  correct(out); // a website's own text can be in another language too
   shareFacts(out);
   if (fs.existsSync(path.join(rootDir, 'data', '_state', 'funding.json'))) {
     const { rounds, state } = loadFunding(rootDir);

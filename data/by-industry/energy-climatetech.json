@@ -502,7 +502,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John Bogil",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tristan Springer",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/valorizesystems",
       "twitter": "",
@@ -514,7 +525,13 @@
     },
     "id": "antler-carbonpilot-dba-valorize-systems",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "era"
+    ],
+    "sameAs": [
+      "era-valorize-systems-fka-carbonpilot"
+    ],
+    "foundersFrom": "era-valorize-systems-fka-carbonpilot",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

@@ -611,6 +611,8 @@
     "id": "techstars-jebbit",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "BlueConic",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "blueconic.com"
@@ -1360,6 +1362,8 @@
     "id": "techstars-cobalt",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "FactSet",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "factset.com"
@@ -1889,6 +1893,8 @@
     "id": "techstars-starstreet",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "DraftKings",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "draftkings.com"
@@ -2433,6 +2439,8 @@
     "alsoIn": [
       "500"
     ],
+    "status": "acquired",
+    "acquirer": "Quadient",
     "sameAs": [
       "500-yaypay"
     ],
@@ -2888,7 +2896,12 @@
     },
     "id": "techstars-piction-health",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
+    "sameAs": [
+      "startx-piction-health"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "pictionhealth.com",

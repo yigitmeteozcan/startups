@@ -117,6 +117,8 @@
     "id": "techstars-starstreet",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "DraftKings",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "draftkings.com"
@@ -1475,6 +1477,7 @@
     "alsoIn": [
       "500"
     ],
+    "acquirer": "LinkedIn",
     "sameAs": [
       "500-rapportive"
     ],
@@ -3382,6 +3385,7 @@
     "id": "yc-500friends",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Merkle",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "merkle.com"
@@ -5287,6 +5291,8 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
+    "acquirer": "LinkedIn",
     "sameAs": [
       "yc-rapportive"
     ],
@@ -6025,6 +6031,8 @@
     "alsoIn": [
       "techstars"
     ],
+    "status": "acquired",
+    "acquirer": "Twilio",
     "sameAs": [
       "techstars-sendgrid"
     ],
@@ -7698,6 +7706,8 @@
     "id": "sosv-storyful",
     "country": "Ireland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2016-10-01",
@@ -7950,7 +7960,9 @@
     },
     "id": "sosv-jump-bikes",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -7995,7 +8007,9 @@
     },
     "id": "sosv-play140",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -8047,7 +8061,9 @@
     },
     "id": "sosv-refill-assistant",
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -8089,7 +8105,9 @@
     },
     "id": "sparklabs-memebox",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -8263,7 +8281,9 @@
     },
     "id": "sparklabs-kloser",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -8289,7 +8309,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/profitero",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8299,7 +8319,9 @@
     },
     "id": "seedcamp-profitero",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -8325,7 +8347,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/edited",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8335,6 +8357,8 @@
     },
     "id": "seedcamp-edited",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

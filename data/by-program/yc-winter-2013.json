@@ -190,6 +190,7 @@
     "id": "yc-screenhero",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Slack",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "slack.com"
@@ -1609,8 +1610,13 @@
     "extra": {},
     "id": "yc-heap",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "startx-heap"
+    ],
     "latestNews": {
       "title": "Heap raises $110M to automate analytics for digital experiences | VentureBeat",
       "url": "https://venturebeat.com/2021/12/07/heap-raises-110-to-automate-analytics-for-digital-experiences/",

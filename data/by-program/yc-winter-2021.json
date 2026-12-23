@@ -6286,11 +6286,11 @@
     "programSlugs": [
       "yc-winter-2021"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 10,
     "isHiring": false,
     "stage": "Early",
@@ -6324,6 +6324,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
+    "acquirer": "Hyperproof",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://hyperproof.io/resource/hyperproof-acquires-expent-ai/",
     "latestNews": {
       "title": "Hyperproof Acquires Expent.ai to Redefine Trust Management",
       "url": "https://hyperproof.io/resource/hyperproof-acquires-expent-ai/",
@@ -7213,6 +7216,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
+    "acquirer": "Brex",
     "latestNews": {
       "title": "Here’s why Brex just paid $90M for 10-person software startup Pry Financials – TechCrunch",
       "url": "https://techcrunch.com/2022/04/19/brex-just-paid-90m-for-pry-financials-a-10-person-financial-planning-software-startup-and-heres-why/?tpcc=tcplustwitter",
@@ -11043,11 +11047,13 @@
     "firstSeen": "2026-12-16",
     "country": "Singapore",
     "alsoIn": [
+      "antler",
       "iterative"
     ],
     "founded": 2019,
     "sameAs": [
       "yc-homebase",
+      "antler-homebase-homebase-com-vn",
       "iterative-homebase"
     ],
     "latestNews": {
@@ -12024,6 +12030,7 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2020,
+    "acquirer": "Cloudflare",
     "latestNews": {
       "title": "Dyte raises $11.6M to help developers build better video calls – TechCrunch",
       "url": "https://techcrunch.com/2022/04/07/dyte-raises-11-6m-to-help-developers-build-better-video-calls/",
@@ -17940,11 +17947,13 @@
     "id": "yc-peoplecq",
     "country": "Egypt",
     "alsoIn": [
-      "500"
+      "500",
+      "plugandplay"
     ],
     "founded": 2019,
     "sameAs": [
-      "500-nowpay"
+      "500-nowpay",
+      "plugandplay-nowpay"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -20737,6 +20746,7 @@
     "country": "Denmark",
     "alsoIn": [],
     "founded": 2020,
+    "acquirer": "Benchling",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "benchling.com"
@@ -21944,12 +21954,14 @@
     "extra": {},
     "country": "Singapore",
     "alsoIn": [
+      "antler",
       "iterative"
     ],
     "listed": false,
     "delistedAt": "2026-12-16",
     "sameAs": [
       "yc-flowmingo",
+      "antler-homebase-homebase-com-vn",
       "iterative-homebase"
     ],
     "websiteStatus": "ok",

@@ -100,7 +100,9 @@ test('failing sites first, then never checked, then the oldest', async () => {
   const list = ['a', 'b', 'c', 'd', 'e'].map((x) => company({ id: x, name: x, website: `https://${x}.io` }));
   list.push(company({ id: 'li', website: 'https://www.linkedin.com/company/x' }), company({ id: 'none', website: '' }));
   const state = { 'a.io': { at: '2026-12-01', s: 'ok' }, 'b.io': { at: '2026-11-20', s: 'ok' }, 'c.io': { at: '2026-12-19', s: 'ok', bad: '2026-12-19' }, 'd.io': { at: '2026-12-20', s: 'ok' } };
-  assert.deepEqual(pickSites(list, state, { now: NOW }).map((s) => s.domain), ['c.io', 'e.io', 'b.io', 'a.io']);
+  assert.deepEqual(pickSites(list, state, { now: NOW }).map((s) => s.domain), ['c.io', 'e.io', 'd.io', 'b.io', 'a.io'], 'd.io: open, its country not read yet');
+  const read = Object.fromEntries(Object.entries(state).map(([k, v]) => [k, { ...v, c: '' }]));
+  assert.deepEqual(pickSites(list, read, { now: NOW }).map((s) => s.domain), ['c.io', 'e.io', 'b.io', 'a.io']);
   const stats = await checkWebsites(list, state, { now: NOW, batch: 2, check: async () => ({ s: 'ok' }), log: () => {} });
   assert.equal(stats.checked, 2);
   assert.deepEqual([state['c.io'], state['e.io']], [{ at: '2026-12-22', s: 'ok' }, { at: '2026-12-22', s: 'ok' }]);
@@ -153,4 +155,47 @@ test('sites of startups without a text are visited first', () => {
   const co = (name, description) => ({ name, website: `https://${name}.com`, description, tags: [] });
   const { pickSites } = require('../src/websites');
   assert.deepEqual(pickSites([co('aaa', 'Makes things for people'), co('bbb', ''), co('ccc', 'Sells other things'), co('ddd', '')], {}, { batch: 3 }).map((s) => s.domain), ['bbb.com', 'ddd.com', 'aaa.com']);
+});
+
+test('the country a startup gives on its own page, and only a clear one', () => {
+  const { placeOf } = require('../src/place');
+  const c = (html) => { const p = placeOf(html); return p ? `${p.c}/${p.cf}` : ''; };
+  const card = (o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`;
+  assert.equal(c(card({ '@type': 'Organization', address: { addressCountry: 'US' } })), 'United States/ld');
+  assert.equal(c(card({ '@graph': [{ '@type': 'Event', location: { address: { addressCountry: 'DE' } } }, { '@type': 'Organization', address: [{ addressCountry: { name: 'Canada' } }] }] })), 'Canada/ld', 'where its event is, is not where it is');
+  assert.equal(c(card({ '@type': 'Organization', address: [{ addressCountry: 'US' }, { addressCountry: 'GB' }] })), '', 'two offices');
+  assert.equal(c('<footer><p>548 Market St<br>San Francisco, CA 94104</p></footer>'), 'United States/addr');
+  assert.equal(c('<p>MaRS Centre, Toronto, ON M5G 1L7</p>'), 'Canada/addr');
+  assert.equal(c('<p>1 Poultry, London EC2R 8EJ</p>'), 'United Kingdom/addr');
+  assert.equal(c('<p>Toronto, Canada</p>'), 'Canada/addr');
+  assert.equal(c('<p>Toronto, Canada</p><p>Berlin, Germany</p>'), '');
+  assert.equal(c('<p>San Juan, PR 00907</p>'), 'Puerto Rico/addr');
+  assert.equal(c('<p>We help farmers in Kenya, Canada and India grow more.</p>'), '');
+  assert.equal(c('<p>Atlanta, Georgia</p>'), '');
+  assert.equal(c('<p>Santa Fe, New Mexico</p>'), '');
+  assert.equal(c('<p>Perth ABN 12 345 678 901</p>'), 'Australia/reg');
+  assert.equal(c('<a href="tel:+442071234567">Call</a>'), 'United Kingdom/tel');
+  assert.equal(c('<a href="tel:+14155551212">Call</a>'), '', 'the United States and Canada share +1');
+  assert.equal(c('<a href="tel:+442071234567">a</a><a href="tel:+4930123456">b</a>'), '');
+});
+
+test('that country fills a blank, is marked, and goes again when the page no longer says it', () => {
+  const { withoutLoans } = require('../src/twins');
+  const state = { 'acme.io': { at: '2026-12-22', s: 'ok', c: 'Canada', cf: 'addr' } };
+  const run = (o) => { const c = company(o); applyWebsites([c], state); return c; };
+  const c = run({ country: '' });
+  assert.deepEqual([c.country, c.countryVia], ['Canada', 'website']);
+  assert.deepEqual([run({ country: 'Turkey' }).country, run({ country: 'Turkey' }).countryVia], ['Turkey', undefined], 'the portfolio says it');
+  assert.deepEqual([withoutLoans(c).country, withoutLoans(c).countryVia], ['', undefined]);
+  assert.equal(remember(state['acme.io'], { s: 'ok', c: '' }, NOW).c, 'Canada', 'seen before stays');
+});
+
+test('an address somebody else has now, or one of the startup\'s own under another name', async () => {
+  const { opensAt } = require('../src/websites');
+  const { assignAlsoIn } = require('../src/finalize');
+  const opens = opensAt({ 'lovys.fr': { s: 'ok', to: 'lovys.com' }, 'sold.io': { s: 'moved', to: 'bigbuyer.com' } });
+  assert.equal(opens(company({ name: 'Lovys', website: 'https://lovys.fr' })), 'lovys.com');
+  assert.ok(!opens(company({ name: 'Sold', website: 'https://sold.io' })), 'a buyer is another company');
+  const two = [company({ id: 'a', source: 'yc', name: 'Lovys', website: 'https://lovys.fr' }), company({ id: 'b', source: '500', name: 'Lovys', website: 'https://www.lovys.com' })];
+  assert.deepEqual(assignAlsoIn(two, opens).map((x) => (x.sameAs || []).join()), ['b', 'a']);
 });

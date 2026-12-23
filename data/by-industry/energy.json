@@ -10053,6 +10053,8 @@
     "id": "plugandplay-prevedere",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Board",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "board.com"
@@ -10222,6 +10224,8 @@
     "id": "plugandplay-xinaps-b-v",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Solibri",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "solibri.com"
@@ -10319,7 +10323,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -10338,6 +10342,10 @@
     "id": "plugandplay-cloudvector",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Imperva",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.imperva.com/company/press_releases/imperva-to-acquire-cloudvector/",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "imperva.com"
@@ -10748,6 +10756,8 @@
     "id": "plugandplay-breezometer",
     "country": "Israel",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Google",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "mapsplatform.google.com",
@@ -11064,6 +11074,8 @@
     "alsoIn": [
       "500"
     ],
+    "status": "acquired",
+    "acquirer": "Nearmap",
     "sameAs": [
       "500-betterview-marketplace"
     ],
@@ -12589,7 +12601,13 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rob Henning",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/esusu",
       "twitter": "",
@@ -12603,7 +12621,13 @@
     },
     "id": "plugandplay-esusu-financial",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "founderinstitute"
+    ],
+    "sameAs": [
+      "founderinstitute-esusu"
+    ],
+    "foundersFrom": "founderinstitute-esusu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "esusurent.com"
@@ -12793,6 +12817,8 @@
     "id": "plugandplay-properly-goproperly-com",
     "country": "Canada",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Pine",
     "sameAs": [
       "plugandplay-properly-properly-ca"
     ],
@@ -14966,7 +14992,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -14985,6 +15011,10 @@
     "id": "plugandplay-evopark",
     "country": "Germany",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Scheidt & Bachmann",
+    "acquiredYear": 2017,
+    "acquiredSource": "https://www.deutsche-startups.de/2017/12/06/evopark-porsche-digital-steigt-schon-wieder-aus/",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "scheidt-bachmann.de",
@@ -15113,6 +15143,8 @@
     "id": "plugandplay-behaviosec",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "LexisNexis Risk Solutions",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "lexisnexisrisk.com",
@@ -15357,7 +15389,12 @@
     },
     "id": "plugandplay-moment-energy",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-moment-energy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "momentenergy.com"
@@ -15818,6 +15855,8 @@
     "id": "plugandplay-reflekt",
     "country": "Germany",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "PTC",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "ptc.com",
@@ -17056,7 +17095,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nepsis-energy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17068,7 +17107,9 @@
     },
     "id": "plugandplay-nepsis",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17105,7 +17146,9 @@
     },
     "id": "plugandplay-helix-carbon",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17130,7 +17173,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/solaris-vita",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17142,7 +17185,9 @@
     },
     "id": "plugandplay-solaris-vita",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17167,7 +17212,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/enersion.com",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17179,7 +17224,10 @@
     },
     "id": "plugandplay-enersion",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@enersion.com"
   },
   {
     "source": "plugandplay",
@@ -17204,8 +17252,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/multiversecomputing",
+      "twitter": "https://x.com/multiversecompu",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17224,6 +17272,8 @@
       "cdl-multiverse-computing",
       "eic-multiverse-computing"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-07-27",
@@ -17418,7 +17468,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ht-materials-science",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17431,6 +17481,8 @@
     "id": "plugandplay-ht-materials-science",
     "country": "Ireland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2021-08-23",
@@ -17467,7 +17519,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/clever-solar-devices",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17480,6 +17532,9 @@
     "id": "plugandplay-clever-solar-devices",
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@cleversd.com",
     "rounds": [
       {
         "date": "2020-11-20",
@@ -17562,7 +17617,9 @@
     },
     "id": "plugandplay-beyond-captur",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17587,8 +17644,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/neuralwatt",
+      "twitter": "https://x.com/Neuralwatt",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17599,7 +17656,9 @@
     },
     "id": "plugandplay-neuralwatt",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17639,7 +17698,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-phydrogen-phydrogen-co-jp-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17709,7 +17770,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/SpaceSolarSSL",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17720,7 +17781,9 @@
     },
     "id": "plugandplay-space-solar",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17758,6 +17821,8 @@
     "id": "plugandplay-seatom",
     "country": "Finland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-17",
@@ -17793,8 +17858,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/soracom-inc.",
+      "twitter": "https://x.com/SoracomIoT",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17805,7 +17870,9 @@
     },
     "id": "plugandplay-soracom",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17867,8 +17934,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/psygig",
+      "twitter": "https://x.com/psygig_en",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17879,7 +17946,9 @@
     },
     "id": "plugandplay-psygig",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18064,7 +18133,9 @@
     },
     "id": "plugandplay-u-map",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18126,8 +18197,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/elephantech-inc",
+      "twitter": "https://x.com/elephantech_Inc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -18143,7 +18214,10 @@
     ],
     "sameAs": [
       "jstartup-elephantech-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "elephantech.com"
   },
   {
     "source": "plugandplay",
@@ -18180,7 +18254,9 @@
     },
     "id": "plugandplay-azul-energy",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18279,7 +18355,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/groundinc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18291,7 +18367,10 @@
     },
     "id": "plugandplay-ground",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@groundinc.co.jp"
   },
   {
     "source": "plugandplay",
@@ -18328,7 +18407,9 @@
     },
     "id": "plugandplay-ixs",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18513,7 +18594,9 @@
     },
     "id": "plugandplay-atomis",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18550,7 +18633,9 @@
     },
     "id": "plugandplay-3dom",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18613,7 +18698,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/PLASTECO4",
       "facebook": "",
       "crunchbase": ""
     },
@@ -18624,7 +18709,9 @@
     },
     "id": "plugandplay-plasteco",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18723,8 +18810,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/zeroboard",
+      "twitter": "https://x.com/zeroboard_",
       "facebook": "",
       "crunchbase": ""
     },
@@ -18735,7 +18822,9 @@
     },
     "id": "plugandplay-zeroboard",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18846,7 +18935,9 @@
     },
     "id": "plugandplay-powerx",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18883,7 +18974,9 @@
     },
     "id": "plugandplay-fomm",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18957,7 +19050,9 @@
     },
     "id": "plugandplay-minna-electric-power",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19073,7 +19168,9 @@
     ],
     "sameAs": [
       "jstartup-emulsion-flow-technologies-ltd"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19225,7 +19322,9 @@
     "id": "plugandplay-optmass-co-ltd",
     "country": "Japan",
     "descriptionOriginal": "Development, manufacturing and sales of heat ray shielding nanoparticles and transparent solar cells / 熱線遮蔽ナノ粒子及び透明太陽電池の開発・製造・販売",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19263,6 +19362,8 @@
     "id": "plugandplay-qunasys",
     "country": "Japan",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -19530,7 +19631,9 @@
     },
     "id": "plugandplay-enechange",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19567,7 +19670,9 @@
     },
     "id": "plugandplay-muni",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19593,7 +19698,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/everbluetech",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19604,7 +19709,9 @@
     },
     "id": "plugandplay-everblue-technologies",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19641,7 +19748,9 @@
     },
     "id": "plugandplay-unknown-mobike-com",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19704,7 +19813,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/nihontechno",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19715,7 +19824,9 @@
     },
     "id": "plugandplay-nihon-techno",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19752,7 +19863,9 @@
     },
     "id": "plugandplay-enechain",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19778,7 +19891,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/eneres_service",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19789,7 +19902,9 @@
     },
     "id": "plugandplay-eneres",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19826,7 +19941,9 @@
     },
     "id": "plugandplay-sharing-energy",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19851,8 +19968,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/tier-iv-inc",
+      "twitter": "https://x.com/tier_iv_japan",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19868,7 +19985,10 @@
     ],
     "sameAs": [
       "jstartup-tier-iv"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "tier4.co.jp"
   },
   {
     "source": "plugandplay",
@@ -19942,7 +20062,9 @@
     },
     "id": "plugandplay-amica-terra",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19979,7 +20101,9 @@
     },
     "id": "plugandplay-a-l-i-technologies",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -20016,7 +20140,9 @@
     },
     "id": "plugandplay-unknown-nanomembrane-jp",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -20054,7 +20180,9 @@
     "id": "plugandplay-midriq",
     "country": "Japan",
     "descriptionOriginal": "MiDriq is a science-based nature data and software provider for companies and financial institution.\n\n企業や金融機関向けの自然資本・生物多様性の依存と影響、リスクと機会の分析ソリューションを提供します。",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -20092,7 +20220,10 @@
     "id": "plugandplay-greenai",
     "country": "Japan",
     "descriptionOriginal": "GreenAI provides an AI-powered service that helps companies easily create decarbonization plans\n\n企業が脱炭素計画を簡単に作成できるよう支援するAIを活用したサービスを提供",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "greenai.app"
   },
   {
     "source": "plugandplay",
@@ -20129,7 +20260,10 @@
     },
     "id": "plugandplay-hiringa-energy",
     "country": "New Zealand",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "hiringaenergy.com"
   },
   {
     "source": "plugandplay",
@@ -20166,7 +20300,9 @@
     },
     "id": "plugandplay-riv",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -20208,7 +20344,9 @@
     ],
     "sameAs": [
       "jstartup-terramotors"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -20270,7 +20408,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/omniscience-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -20282,7 +20420,9 @@
     },
     "id": "plugandplay-omniscience",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -20307,7 +20447,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/standard-robots",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -20319,7 +20459,9 @@
     },
     "id": "plugandplay-standard-robots",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -20356,7 +20498,9 @@
     },
     "id": "plugandplay-vortex-power-systems",
     "country": "New Zealand",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -20430,7 +20574,9 @@
     },
     "id": "plugandplay-zypp-electric",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -20467,7 +20613,9 @@
     },
     "id": "plugandplay-cac-h2-pte-ltd",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -20504,7 +20652,9 @@
     },
     "id": "plugandplay-prometheus-hyperscale",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -20529,8 +20679,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mapmyindia",
+      "twitter": "https://x.com/mapmyindia",
       "facebook": "",
       "crunchbase": ""
     },
@@ -20541,7 +20691,10 @@
     },
     "id": "plugandplay-mapmyindia",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@mapmyindia.com"
   },
   {
     "source": "plugandplay",
@@ -20581,7 +20734,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-phydrogen-phydrogen-co-jp"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -20624,6 +20779,8 @@
     "sameAs": [
       "eic-industrial-phycology"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2019-10-01",
@@ -20725,6 +20882,8 @@
     "id": "plugandplay-wild-microbes",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "grant",
@@ -20848,8 +21007,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/general-compute",
+      "twitter": "https://x.com/general_compute",
       "facebook": "",
       "crunchbase": ""
     },
@@ -20865,7 +21024,9 @@
     ],
     "sameAs": [
       "villageglobal-general-compute"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -20890,7 +21051,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/microvitality",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -20902,7 +21063,10 @@
     },
     "id": "plugandplay-microvitality",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@microvitalitybio.com"
   },
   {
     "source": "plugandplay",
@@ -20973,7 +21137,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/exnaton",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -20987,6 +21151,10 @@
     "country": "Switzerland",
     "descriptionOriginal": "電力使用量のAI解析により、動的料金やEnergy Sharingの迅速な市場展開を実現する",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "exnaton.ai",
+    "contactEmail": "info@exnaton.com",
     "rounds": [
       {
         "date": "2025-10-23",
@@ -21044,7 +21212,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/oktogrid",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21061,6 +21229,9 @@
     "sameAs": [
       "plugandplay-oktogrid-oktogrid-io-2"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@oktogrid.io",
     "rounds": [
       {
         "date": "2022-12-12",
@@ -21098,8 +21269,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/floatsync",
+      "twitter": "https://x.com/floatsync",
       "facebook": "",
       "crunchbase": ""
     },
@@ -21114,7 +21285,11 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-floatsync"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "floatsync.com",
+    "contactEmail": "info@floatsync.org"
   },
   {
     "source": "plugandplay",
@@ -21139,7 +21314,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/equiumacousticheating",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21155,7 +21330,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-equium-equium-fr-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@equium.fr"
   },
   {
     "source": "plugandplay",
@@ -21196,7 +21374,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-bolo-ai-bolo-ai-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -21237,7 +21417,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-greenpow-greenpow-io-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -21262,7 +21444,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/terraton",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21275,7 +21457,10 @@
     "id": "plugandplay-terraton-industrial",
     "country": "United States",
     "descriptionOriginal": "製造からMRVまで垂直統合した標準パッケージを武器に、バイオ炭施設の迅速な横展開を実現する",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@terraton.ai"
   },
   {
     "source": "plugandplay",
@@ -21300,7 +21485,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/exnaton",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21314,6 +21499,10 @@
     "firstSeen": "2026-12-04",
     "country": "Switzerland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "exnaton.ai",
+    "contactEmail": "info@exnaton.com",
     "rounds": [
       {
         "date": "2025-10-23",
@@ -21417,7 +21606,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/oktogrid",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21433,6 +21622,9 @@
     "sameAs": [
       "plugandplay-oktogrid-oktogrid-io"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@oktogrid.io",
     "rounds": [
       {
         "date": "2022-12-12",
@@ -21470,7 +21662,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/equiumacousticheating",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21485,7 +21677,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-equium-equium-fr"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@equium.fr"
   },
   {
     "source": "plugandplay",
@@ -21525,7 +21720,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-bolo-ai-bolo-ai"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -21563,7 +21760,9 @@
     "id": "plugandplay-unknown-chem-eng-kyushu-u-ac-jp",
     "country": "Japan",
     "descriptionOriginal": "マイクロ波と流動層バイオマスを融合したプロセスにより、経済合理性の高いカーボンリサイクルを実現する",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -21601,7 +21800,9 @@
     "id": "plugandplay-unknown-atierraclimate-com",
     "country": "Japan",
     "descriptionOriginal": "独自の二段階培養プロセスにより、SAF製造コストの低減と原料供給の安定化を実現する",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -21639,7 +21840,9 @@
     "id": "plugandplay-atierra",
     "firstSeen": "2026-12-04",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -21664,7 +21867,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/enphos",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21676,7 +21879,9 @@
     },
     "id": "plugandplay-enphos",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -21754,7 +21959,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-q-pixel-inc-quantum-pixel-com-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@quantum-pixel.com"
   },
   {
     "source": "plugandplay",
@@ -21797,7 +22005,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-q-pixel-inc-quantum-pixel-com"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@quantum-pixel.com"
   },
   {
     "source": "plugandplay",
@@ -21838,7 +22049,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-megacool-technologies-megacool-technologies-com-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@megacool-technologies.com"
   },
   {
     "source": "plugandplay",
@@ -21881,7 +22095,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-megacool-technologies-megacool-technologies-com"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@megacool-technologies.com"
   },
   {
     "source": "plugandplay",
@@ -21920,7 +22137,10 @@
     "firstSeen": "2026-12-04",
     "country": "United States",
     "descriptionOriginal": "AIビジョンと機械学習を用いた層剥離技術により、化学品・熱を使わずに太陽光パネルから高純度・高価値の原料を回収する。",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@pvcirconomy.com"
   },
   {
     "source": "plugandplay",
@@ -21961,7 +22181,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-vionano-vionano-com-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -22004,7 +22226,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-vionano-vionano-com"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -22029,7 +22253,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eneida",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -22043,7 +22267,9 @@
     "firstSeen": "2026-12-04",
     "country": "Portugal",
     "descriptionOriginal": "低圧配電網の後付けセンサーとAI解析により、設備増強なしの再エネ・EV受入拡大を実現する。",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22124,7 +22350,9 @@
     },
     "id": "sosv-radianx",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22181,7 +22409,10 @@
     },
     "id": "sosv-lambda-agri",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@lambda.energy"
   },
   {
     "source": "sosv",
@@ -22232,7 +22463,9 @@
     ],
     "sameAs": [
       "plugandplay-yplasma"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22273,7 +22506,9 @@
     },
     "id": "sosv-nascent-materials",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22369,7 +22604,9 @@
     },
     "id": "sosv-infinite-elements",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22506,7 +22743,10 @@
     ],
     "sameAs": [
       "ef-green-li-ion"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@greenli-ion.com"
   },
   {
     "source": "sosv",
@@ -22555,7 +22795,9 @@
     },
     "id": "sosv-swap-robotics",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22601,7 +22843,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/xfuelhq",
-      "twitter": "",
+      "twitter": "https://x.com/xfuelhq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22611,6 +22853,8 @@
     "id": "sosv-xfuel",
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2022-07-15",
@@ -22740,7 +22984,9 @@
     },
     "id": "sosv-solid-ox-motors",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22795,7 +23041,9 @@
     },
     "id": "sosv-electro-active-technologies",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22856,7 +23104,9 @@
     ],
     "sameAs": [
       "techstars-khepra"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22911,7 +23161,9 @@
     },
     "id": "sosv-flair",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -23125,7 +23377,10 @@
     },
     "id": "sosv-hearth-labs",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@hearthlabs.com"
   },
   {
     "source": "itucekirdek",
@@ -23265,7 +23520,9 @@
     },
     "id": "itucekirdek-miote",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "itucekirdek",
@@ -23300,7 +23557,9 @@
     },
     "id": "itucekirdek-rotamen",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "itucekirdek",
@@ -23325,7 +23584,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rumitech-enerji-ve-teknoloji",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23336,6 +23595,9 @@
     "id": "itucekirdek-rumitech",
     "country": "Turkey",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@rumitech.co",
     "rounds": [
       {
         "date": "2024-12-20",
@@ -23383,7 +23645,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/torkman",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23393,7 +23655,9 @@
     },
     "id": "itucekirdek-torkman",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "itucekirdek",
@@ -23488,7 +23752,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wererenergy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23499,6 +23763,9 @@
     "id": "itucekirdek-werer-energy",
     "country": "Turkey",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@wererenergy.com",
     "rounds": [
       {
         "date": "2025-11-26",
@@ -23535,8 +23802,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/2s-water",
+      "twitter": "https://x.com/2s_water",
       "facebook": "",
       "crunchbase": ""
     },
@@ -23548,7 +23815,9 @@
     "alsoIn": [],
     "sameAs": [
       "cdl-2s-water-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -23574,7 +23843,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/automated-cleaning",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23584,7 +23853,10 @@
     },
     "id": "cdl-acs-automated-cleaning-services-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@automated.cleaning"
   },
   {
     "source": "cdl",
@@ -23633,7 +23905,9 @@
     ],
     "sameAs": [
       "sosv-altiro-energy"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -23659,8 +23933,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/alumapower",
+      "twitter": "https://x.com/alumapower",
       "facebook": "",
       "crunchbase": ""
     },
@@ -23669,7 +23943,10 @@
     },
     "id": "cdl-alumapower-corporation",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@alumapower.com"
   },
   {
     "source": "cdl",
@@ -23736,8 +24013,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/antora-energy",
+      "twitter": "https://x.com/antoraenergy",
       "facebook": "",
       "crunchbase": ""
     },
@@ -23746,7 +24023,10 @@
     },
     "id": "cdl-antora-energy",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "antora.com"
   },
   {
     "source": "cdl",
@@ -23772,7 +24052,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/aqua-cell-energy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23782,7 +24062,9 @@
     },
     "id": "cdl-aqua-cell-energy-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -23808,7 +24090,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/arix-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23818,7 +24100,9 @@
     },
     "id": "cdl-arix-technologies",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -23844,7 +24128,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/arolytics-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23854,7 +24138,9 @@
     },
     "id": "cdl-arolytics",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -23890,7 +24176,9 @@
     },
     "id": "cdl-aurora-hydrogen",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -23945,7 +24233,9 @@
     ],
     "sameAs": [
       "sosv-ayrton-energy"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -23986,7 +24276,10 @@
     ],
     "sameAs": [
       "sosv-blaze-energy"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@blazeenergytech.com"
   },
   {
     "source": "cdl",
@@ -24179,7 +24472,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/carbonova",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -24189,7 +24482,9 @@
     },
     "id": "cdl-carbonova",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -24215,7 +24510,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/chargelab",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -24225,7 +24520,9 @@
     },
     "id": "cdl-chargelab",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -24294,8 +24591,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/copperstonetech",
+      "twitter": "https://x.com/CopperstoneTech",
       "facebook": "",
       "crunchbase": ""
     },
@@ -24304,7 +24601,9 @@
     },
     "id": "cdl-copperstone",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -24438,8 +24737,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/eavor",
+      "twitter": "https://x.com/Eavor",
       "facebook": "",
       "crunchbase": ""
     },
@@ -24448,7 +24747,9 @@
     },
     "id": "cdl-eavor-technologies-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -24693,7 +24994,10 @@
     },
     "id": "cdl-geogen-technologies-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@geogen.com"
   },
   {
     "source": "cdl",
@@ -24729,7 +25033,9 @@
     },
     "id": "cdl-geolabe",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -24755,7 +25061,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/geologicai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -24765,7 +25071,9 @@
     },
     "id": "cdl-geologic-ai",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -24801,7 +25109,9 @@
     },
     "id": "cdl-haztrack",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -24827,7 +25137,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hyggepower",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -24837,7 +25147,9 @@
     },
     "id": "cdl-hygge-power",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -24909,7 +25221,9 @@
     },
     "id": "cdl-impossible-sensing-energy",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -24945,7 +25259,9 @@
     },
     "id": "cdl-innova-cleantech",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -25007,7 +25323,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ironsight-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -25017,7 +25333,9 @@
     },
     "id": "cdl-ironsight",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -25226,7 +25544,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/momentenergy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -25235,8 +25553,15 @@
       "country": ""
     },
     "id": "cdl-moment-energy",
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-moment-energy"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -25349,7 +25674,9 @@
     },
     "id": "cdl-nth-cycle",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -25385,7 +25712,9 @@
     },
     "id": "cdl-occam-s-technologies-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -25464,7 +25793,9 @@
     },
     "id": "cdl-opencycle-technologies-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -25490,7 +25821,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/oplii",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -25500,7 +25831,10 @@
     },
     "id": "cdl-oplii",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@oplii.com"
   },
   {
     "source": "cdl",
@@ -25526,8 +25860,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/optimus-technologies",
+      "twitter": "https://x.com/optimuspgh",
       "facebook": "",
       "crunchbase": ""
     },
@@ -25536,7 +25870,9 @@
     },
     "id": "cdl-optimus-technologies",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -25572,7 +25908,9 @@
     },
     "id": "cdl-origen",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -25832,8 +26170,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sensenetinc",
+      "twitter": "https://x.com/SenseNet_inc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -25842,7 +26180,10 @@
     },
     "id": "cdl-sensenet-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "sensenet.ai"
   },
   {
     "source": "cdl",
@@ -25868,7 +26209,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/solidec-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -25878,7 +26219,9 @@
     },
     "id": "cdl-solidec",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -25914,7 +26257,10 @@
     },
     "id": "cdl-spark-thermionics-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@sparkthermionics.com"
   },
   {
     "source": "cdl",
@@ -25940,7 +26286,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/splice-n-connect",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -25950,7 +26296,9 @@
     },
     "id": "cdl-splice-n-connect-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -25986,7 +26334,9 @@
     },
     "id": "cdl-statvis-analytics",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -26012,7 +26362,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/summitlithiumtechnologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26022,7 +26372,10 @@
     },
     "id": "cdl-summit-lithium-technologies",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@summitlithium.tech"
   },
   {
     "source": "cdl",
@@ -26102,8 +26455,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/symroc",
+      "twitter": "https://x.com/Symroc1",
       "facebook": "",
       "crunchbase": ""
     },
@@ -26112,7 +26465,10 @@
     },
     "id": "cdl-symroc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@symroc.com"
   },
   {
     "source": "cdl",
@@ -26138,7 +26494,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/syzygy-plasmonics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26148,7 +26504,9 @@
     },
     "id": "cdl-syzygy-plasmonics",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -26208,9 +26566,25 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bosco Raj",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/boscoraj/"
+      },
+      {
+        "name": "Janith Kaushalya",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/janith-kaushalya3453b0184/"
+      },
+      {
+        "name": "Berlin Raj",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/berlinrajm/"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/totex/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26219,8 +26593,16 @@
       "country": ""
     },
     "id": "cdl-totex",
-    "country": "",
-    "alsoIn": []
+    "country": "Australia",
+    "alsoIn": [
+      "startmate"
+    ],
+    "sameAs": [
+      "startmate-totex"
+    ],
+    "foundersFrom": "startmate-totex",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -26246,7 +26628,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tressl",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26256,7 +26638,10 @@
     },
     "id": "cdl-tressl",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@tressl.ca"
   },
   {
     "source": "cdl",
@@ -26318,7 +26703,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/uc2c-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26328,7 +26713,10 @@
     },
     "id": "cdl-uc2c-ai",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@uc2c.ai"
   },
   {
     "source": "cdl",
@@ -26354,7 +26742,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/variablegrid-adaptive-power-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26364,7 +26752,9 @@
     },
     "id": "cdl-variablegrid-adaptive-power-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -26390,7 +26780,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/vl-energy-ltd",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26400,7 +26790,10 @@
     },
     "id": "cdl-vl-energy",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@vlenergy.ca"
   },
   {
     "source": "cdl",
@@ -26426,7 +26819,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/westgentech",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26436,7 +26829,9 @@
     },
     "id": "cdl-westgen-technologies-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -26699,7 +27094,7 @@
   {
     "source": "parallel18",
     "name": "Pycno",
-    "description": "",
+    "description": "Easy to use, professional weather stations and soil sensors. Data visualisation, crop analytics and predictions aggregated in one platform.",
     "logo": "",
     "website": "https://pycno.co/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -26721,8 +27116,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pycno",
+      "twitter": "https://x.com/pycno",
       "facebook": "",
       "crunchbase": ""
     },
@@ -26731,12 +27126,14 @@
     },
     "id": "parallel18-pycno",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Qualtics (formerly Apagón)",
-    "description": "",
+    "description": "iOS and Android app to report and track power outages. Community-driven outage mapping with real-time notifications.",
     "logo": "",
     "website": "https://apagonapp.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -26759,7 +27156,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/ApagonApp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -26771,7 +27168,10 @@
       "Apagón"
     ],
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@apagonapp.com"
   },
   {
     "source": "parallel18",
@@ -26798,7 +27198,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/raya-power",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26808,7 +27208,10 @@
     },
     "id": "parallel18-raya-power",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@rayapower.com"
   },
   {
     "source": "parallel18",
@@ -26882,7 +27285,9 @@
     },
     "id": "parallel18-stark-controls",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -26919,12 +27324,14 @@
     },
     "id": "parallel18-sunne-cleantech-lab",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Turbulent Hydro",
-    "description": "",
+    "description": "Turbulent's hydroelectric turbines bring clean, reliable and affordable renewable energy to thousands of remote locations where hydropower was never viable before.",
     "logo": "",
     "website": "https://www.turbulent.be/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -26956,7 +27363,9 @@
     },
     "id": "parallel18-turbulent-hydro",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -26993,12 +27402,14 @@
     },
     "id": "parallel18-vestigium-environmental-group-llc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "VITAL",
-    "description": "",
+    "description": "Still seeing plastic and single-use products around your home instead of sustainable options? We're not here to judge --we're here to get you started. Shop zero-waste and locally sourced products from Puerto Rico to the world!",
     "logo": "",
     "website": "https://vitalmarket.co/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -27030,7 +27441,9 @@
     },
     "id": "parallel18-vital",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -27116,7 +27529,9 @@
     },
     "id": "startmate-thermal-dawn",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -27163,7 +27578,9 @@
     },
     "id": "startmate-gridmo",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -27210,7 +27627,9 @@
     },
     "id": "startmate-kapture",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -27262,7 +27681,10 @@
     ],
     "sameAs": [
       "cdl-aquila"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "aquila.space"
   },
   {
     "source": "startmate",
@@ -27362,7 +27784,9 @@
     },
     "id": "startmate-energybank",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -27419,7 +27843,10 @@
     },
     "id": "startmate-vertus-energy",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vertusenergy.com"
   },
   {
     "source": "startmate",
@@ -27456,7 +27883,10 @@
     },
     "id": "startmate-5b",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "5b.co"
   },
   {
     "source": "startmate",
@@ -27492,7 +27922,9 @@
     },
     "id": "startmate-bygen",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -27555,7 +27987,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/gridcognition",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -27565,7 +27997,10 @@
     },
     "id": "startmate-gridcognition",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "gridcog.com"
   },
   {
     "source": "startmate",
@@ -27602,8 +28037,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/amberelectric",
+      "twitter": "https://x.com/Amberelectricau",
       "facebook": "",
       "crunchbase": ""
     },
@@ -27612,7 +28047,10 @@
     },
     "id": "startmate-amber",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "amber.com.au"
   },
   {
     "source": "startmate",
@@ -27644,8 +28082,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pylon-energy",
+      "twitter": "https://x.com/getpylon",
       "facebook": "",
       "crunchbase": ""
     },
@@ -27654,7 +28092,9 @@
     },
     "id": "startmate-pylon",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -27692,7 +28132,10 @@
     },
     "id": "startupwiseguys-calidity-ex-smartvent",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "calidityapp.com"
   },
   {
     "source": "startupwiseguys",
@@ -27723,8 +28166,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/vsight",
+      "twitter": "https://x.com/vsightio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -27733,7 +28176,10 @@
     },
     "id": "startupwiseguys-vsight",
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@vsight.io"
   },
   {
     "source": "startupwiseguys",
@@ -27764,7 +28210,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/blue-auditor",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -27774,7 +28220,9 @@
     },
     "id": "startupwiseguys-blue-auditor",
     "country": "Austria",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -27844,7 +28292,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wearevool",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -27860,6 +28308,8 @@
     "sameAs": [
       "cdl-vool"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-05-13",
@@ -28195,7 +28645,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Innoqua_inc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -28209,7 +28659,10 @@
     ],
     "sameAs": [
       "plugandplay-innoqua"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@innoqua.jp"
   },
   {
     "source": "jstartup",
@@ -28251,7 +28704,10 @@
     ],
     "sameAs": [
       "plugandplay-asuene"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "asuene.com"
   },
   {
     "source": "jstartup",
@@ -28293,7 +28749,9 @@
     ],
     "sameAs": [
       "plugandplay-uuuo"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -28335,7 +28793,9 @@
     ],
     "sameAs": [
       "plugandplay-emulsion-flow-technologies"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -28363,7 +28823,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/KEN_ROBOTECH",
       "facebook": "",
       "crunchbase": ""
     },
@@ -28377,7 +28837,9 @@
     ],
     "sameAs": [
       "plugandplay-ken-robotec"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -28441,8 +28903,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/kyoto-fusioneering",
+      "twitter": "https://x.com/kyotofusioneer",
       "facebook": "",
       "crunchbase": ""
     },
@@ -28456,7 +28918,9 @@
     ],
     "sameAs": [
       "plugandplay-kyoto-fusioneering"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -28571,7 +29035,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/heralbony",
       "facebook": "",
       "crunchbase": ""
     },
@@ -28585,7 +29049,9 @@
     ],
     "sameAs": [
       "plugandplay-heralbony"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -28706,7 +29172,9 @@
     },
     "id": "jstartup-serendix-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -28748,7 +29216,9 @@
     ],
     "sameAs": [
       "plugandplay-shizen-energy"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -28790,7 +29260,9 @@
     ],
     "sameAs": [
       "plugandplay-gra"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -28827,7 +29299,9 @@
     },
     "id": "jstartup-sproutx-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -28864,7 +29338,9 @@
     },
     "id": "jstartup-challenergy-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -28891,8 +29367,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/tbmlimex",
+      "twitter": "https://x.com/LIMEX_TBM",
       "facebook": "",
       "crunchbase": ""
     },
@@ -28909,7 +29385,9 @@
     ],
     "sameAs": [
       "plugandplay-limex"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -28951,7 +29429,9 @@
     ],
     "sameAs": [
       "plugandplay-jeplan"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -28979,7 +29459,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/PIRIKA_info",
       "facebook": "",
       "crunchbase": ""
     },
@@ -28993,7 +29473,9 @@
     ],
     "sameAs": [
       "plugandplay-pirika"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -29058,7 +29540,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/PlantioI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -29072,7 +29554,9 @@
     ],
     "sameAs": [
       "plugandplay-plantio"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -29109,7 +29593,9 @@
     },
     "id": "jstartup-plantx-corp",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -29230,7 +29716,9 @@
     ],
     "sameAs": [
       "plugandplay-routrek-networks"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -29294,7 +29782,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wassha",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -29309,7 +29797,9 @@
     ],
     "sameAs": [
       "startx-digital-grid-co-ltd"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -29337,7 +29827,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Waqua2024",
       "facebook": "",
       "crunchbase": ""
     },
@@ -29351,7 +29841,9 @@
     ],
     "sameAs": [
       "plugandplay-waqua-co"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -29379,7 +29871,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/wotacorp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -29393,6 +29885,8 @@
     ],
     "sameAs": [
       "plugandplay-wota"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

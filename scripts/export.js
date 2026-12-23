@@ -12,6 +12,7 @@ const path = require('path');
 const { buildWorkbook } = require('../src/excel');
 const { finalizeCompanies } = require('../src/finalize');
 const { loadSites } = require('../src/funding');
+const { loadWebsites, opensAt } = require('../src/websites');
 
 async function main() {
   const args = process.argv.slice(2);
@@ -44,7 +45,7 @@ async function main() {
 
   const outPath = outArg ? path.resolve(outArg) : path.resolve(process.cwd(), defaultName);
   console.log(`Building Excel workbook for ${companies.length} companies...`);
-  await buildWorkbook(finalizeCompanies(companies, { sites: loadSites(path.resolve(__dirname, '..')) })).xlsx.writeFile(outPath);
+  await buildWorkbook(finalizeCompanies(companies, { sites: loadSites(path.resolve(__dirname, '..')), opens: opensAt(loadWebsites(path.resolve(__dirname, '..'))) })).xlsx.writeFile(outPath);
   console.log(`\n✅ Saved ${companies.length} companies to:\n   ${outPath}`);
 }
 

@@ -339,6 +339,8 @@
     "id": "techstars-plated",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Albertsons",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "safeway.com"
@@ -702,6 +704,8 @@
     "id": "techstars-jebbit",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "BlueConic",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "blueconic.com"
@@ -1129,6 +1133,8 @@
     "id": "techstars-hammerhead",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "SRAM",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "sram.com"
@@ -2391,6 +2397,8 @@
     "id": "techstars-sameroom",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "8x8",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "help.8x8.com"
@@ -5459,6 +5467,7 @@
     "id": "yc-screenhero",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Slack",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "slack.com"
@@ -6878,8 +6887,13 @@
     "extra": {},
     "id": "yc-heap",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "startx-heap"
+    ],
     "latestNews": {
       "title": "Heap raises $110M to automate analytics for digital experiences | VentureBeat",
       "url": "https://venturebeat.com/2021/12/07/heap-raises-110-to-automate-analytics-for-digital-experiences/",
@@ -16751,7 +16765,9 @@
     },
     "id": "sosv-smartac-com",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -16799,7 +16815,9 @@
     },
     "id": "sosv-preemadonna",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -16858,7 +16876,9 @@
     },
     "id": "sosv-trainersvault",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -16993,7 +17013,9 @@
     },
     "id": "sosv-pix-moving",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -17095,7 +17117,9 @@
     },
     "id": "sosv-lattis",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -17141,6 +17165,8 @@
     "id": "sosv-kolibree",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2016-01-01",
@@ -17236,6 +17262,9 @@
     "id": "sosv-kokoon-technology",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "philips.co.uk",
     "rounds": [
       {
         "date": "2019-04-01",
@@ -17295,7 +17324,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/jointechlabs",
-      "twitter": "",
+      "twitter": "https://x.com/jointechlabs",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17304,7 +17333,9 @@
     },
     "id": "sosv-jointechlabs-inc",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -17357,7 +17388,9 @@
     },
     "id": "sosv-chekk",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -17413,6 +17446,9 @@
     "id": "sosv-braingaze",
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@braingaze.com",
     "rounds": [
       {
         "date": "2024-03-08",
@@ -17572,7 +17608,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/alunacare/",
-      "twitter": "",
+      "twitter": "https://x.com/alunacare",
       "facebook": "https://facebook.com/alunacare",
       "crunchbase": "https://www.crunchbase.com/organization/knox-medical-diagnostics"
     },
@@ -17581,7 +17617,14 @@
     },
     "id": "sosv-aluna-medical-diagnostics",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-aluna"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -17633,7 +17676,9 @@
     },
     "id": "sosv-supplybetter",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -17692,7 +17737,9 @@
     },
     "id": "sosv-glocoach",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -17748,7 +17795,9 @@
     },
     "id": "sosv-appfuel",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -17809,7 +17858,9 @@
     ],
     "sameAs": [
       "techstars-planetarians"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -17869,7 +17920,10 @@
     ],
     "sameAs": [
       "startx-quantumcyte-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@quantumcyte.com"
   },
   {
     "source": "sosv",
@@ -17923,7 +17977,10 @@
     },
     "id": "sosv-mycoworks",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@mycoworks.com"
   },
   {
     "source": "sosv",
@@ -18026,7 +18083,9 @@
     },
     "id": "sosv-givn-goods",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -18078,7 +18137,9 @@
     },
     "id": "sosv-tappytoon",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -18137,7 +18198,10 @@
     },
     "id": "sosv-fleetoperate",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@fleetoperate.com"
   },
   {
     "source": "sosv",
@@ -18247,7 +18311,9 @@
     },
     "id": "sosv-stamm",
     "country": "Argentina",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -18307,7 +18373,10 @@
     },
     "id": "sosv-lingrove",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ekoa.design"
   },
   {
     "source": "sosv",
@@ -18502,7 +18571,9 @@
     },
     "id": "sosv-innatrix",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -18701,7 +18772,9 @@
     },
     "id": "cdl-kiwi-ai",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -18735,7 +18808,9 @@
     },
     "id": "cdl-minuum",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -19260,7 +19335,9 @@
       "Agolo"
     ],
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -19297,8 +19374,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/katapultpay",
+      "twitter": "https://x.com/katapultpay",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19307,7 +19384,9 @@
     },
     "id": "era-katapult",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -19450,7 +19529,9 @@
     },
     "id": "era-monaeo",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -19594,7 +19675,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/rockerbox/",
-      "twitter": "",
+      "twitter": "https://x.com/rockerbox",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19603,7 +19684,9 @@
     },
     "id": "era-rockerbox",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -19660,7 +19743,9 @@
     },
     "id": "era-squarefoot",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -19923,8 +20008,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/satago-ltd",
+      "twitter": "https://x.com/SatagoHQ",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19933,7 +20018,10 @@
     },
     "id": "seedcamp-satago",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@satago.com"
   },
   {
     "source": "seedcamp",
@@ -19959,8 +20047,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/fishbrain-ab",
+      "twitter": "https://x.com/fishbrainapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19969,7 +20057,9 @@
     },
     "id": "seedcamp-fishbrain",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -19995,7 +20085,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/countly",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -20005,7 +20095,9 @@
     },
     "id": "seedcamp-countly",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -20031,7 +20123,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/minubo",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -20041,7 +20133,9 @@
     },
     "id": "seedcamp-minubo",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -20199,7 +20293,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/SessionLab",
       "facebook": "",
       "crunchbase": ""
     },
@@ -20208,7 +20302,9 @@
     },
     "id": "startupwiseguys-sessionlab",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -20237,8 +20333,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/leafgrowio",
+      "twitter": "https://x.com/leafgrowio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -20247,6 +20343,8 @@
     },
     "id": "startupwiseguys-leaf",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

@@ -42,6 +42,9 @@ function weigher(companies) {
 }
 const ENOUGH = 11.5;
 
+const DIFFERENT = new Set(LOOKED_UP.filter((x) => x.different).map((x) => [...x.ids].sort().join(' ')));
+const apart = (a, b) => DIFFERENT.has([a.id, b.id].sort().join(' '));
+
 const alike = (a, b) => plain(a) === plain(b);
 const agree = (a, b) => !a || !b || a === b;
 
@@ -68,7 +71,6 @@ function findTwins(companies, groups = []) {
   for (const g of groups) for (const c of g.slice(1)) join(g[0], c);
 
   const shared = weigher(companies);
-  const apart = new Set(LOOKED_UP.filter((x) => x.different).map((x) => [...x.ids].sort().join(' ')));
   const byName = new Map();
   for (const c of companies) {
     // Under its old names too: PeopleCQ was NowPay, and still is in 500's list.
@@ -84,7 +86,7 @@ function findTwins(companies, groups = []) {
     for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
       const [a, b] = [list[i], list[j]];
       // Sendwave and Wave, once Sendwave: two in one portfolio are two startups.
-      const no = apart.has([a.id, b.id].sort().join(' ')) || (a.source === b.source && !alike(a, b));
+      const no = apart(a, b) || (a.source === b.source && !alike(a, b));
       const sure = no ? 0 : sameStartup(a, b, shared);
       if (sure === 2) join(a, b);
       // Two of one portfolio are two startups unless a fact says otherwise.
@@ -148,11 +150,12 @@ function renames(companies) {
 // What another record of the same startup lent to this one, taken off again:
 // before the records are read, so that a loan never turns into a fact.
 function withoutLoans(c) {
-  if (!c.foundersFrom && !c.websiteFrom && !c.websiteVia) return c;
-  const { foundersFrom, websiteFrom, websiteVia, ...own } = c;
+  if (!c.foundersFrom && !c.websiteFrom && !c.websiteVia && !c.countryVia) return c;
+  const { foundersFrom, websiteFrom, websiteVia, countryVia, ...own } = c;
   if (foundersFrom) own.founders = [];
   if (websiteFrom || websiteVia) own.website = '';
+  if (countryVia) { own.country = ''; if (own.extra && own.extra.country) own.extra = { ...own.extra, country: '' }; }
   return own;
 }
 
-module.exports = { findTwins, renames, sameStartup, weigher, withoutLoans, plain };
+module.exports = { apart, findTwins, renames, sameStartup, weigher, withoutLoans, plain };

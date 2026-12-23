@@ -1335,6 +1335,8 @@
     "id": "techstars-alyne",
     "country": "Germany",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Mitratech",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "mitratech.com",
@@ -2052,7 +2054,7 @@
     "social": {
       "linkedin": "https://linkedin.com/company/11186222",
       "twitter": "https://twitter.com/TransmuteNews",
-      "facebook": "",
+      "facebook": "https://facebook.com/mesur.io/",
       "crunchbase": "https://crunchbase.com/organization/transmute-industries"
     },
     "extra": {
@@ -2063,6 +2065,9 @@
     "id": "techstars-transmute",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-tradeverifyd"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "tradeverifyd.com"
@@ -10119,6 +10124,8 @@
     "id": "500-kondukto",
     "country": "Turkey",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Invicti",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "invicti.com"
@@ -11537,7 +11544,10 @@
     "extra": {},
     "id": "speedrun-k-id",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@k-id.com"
   },
   {
     "source": "speedrun",
@@ -11593,7 +11603,9 @@
     "extra": {},
     "id": "speedrun-quago",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "speedrun",
@@ -11690,7 +11702,10 @@
     "extra": {},
     "id": "speedrun-safeworld",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@safeworld.ai"
   },
   {
     "source": "speedrun",
@@ -11734,7 +11749,9 @@
     "extra": {},
     "id": "speedrun-zerodrift",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "speedrun",
@@ -11784,7 +11801,10 @@
     "extra": {},
     "id": "speedrun-kairo",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "kairo.security"
   },
   {
     "source": "speedrun",
@@ -11834,7 +11854,10 @@
     "extra": {},
     "id": "speedrun-keythorn",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "founders@keythorn.com"
   },
   {
     "source": "speedrun",
@@ -11878,7 +11901,9 @@
     "extra": {},
     "id": "speedrun-switchfrog",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -11920,7 +11945,10 @@
     },
     "id": "sparklabs-fescaro",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@fescaro.com"
   },
   {
     "source": "sparklabs",
@@ -11962,7 +11990,9 @@
     },
     "id": "sparklabs-ssenstone",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -11994,7 +12024,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/qubit-security",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12004,7 +12034,9 @@
     },
     "id": "sparklabs-qubit-security",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -12205,8 +12237,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/security-break",
+      "twitter": "https://x.com/SecurityBreakAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12215,7 +12247,9 @@
     },
     "id": "startmate-securitybreak",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -12263,7 +12297,10 @@
     },
     "id": "startmate-vulnetix",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vulnes.is"
   },
   {
     "source": "startmate",
@@ -12305,7 +12342,9 @@
     },
     "id": "startmate-cipherstash",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -12331,8 +12370,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hackhunter",
+      "twitter": "https://x.com/WiFiHackHunter1",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12346,7 +12385,10 @@
     ],
     "sameAs": [
       "cdl-hackhunter"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@hackhunter.io"
   },
   {
     "source": "startmate",
@@ -12378,8 +12420,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bugcrowd",
+      "twitter": "https://x.com/bugcrowd",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12388,7 +12430,9 @@
     },
     "id": "startmate-bugcrowd",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -12470,7 +12514,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/bugherd",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12479,7 +12523,9 @@
     },
     "id": "startmate-bugherd",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -12520,7 +12566,9 @@
     },
     "id": "startupwiseguys-store-dna-monolith",
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -12557,7 +12605,10 @@
     },
     "id": "startupwiseguys-trapmine",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@trapmine.com"
   },
   {
     "source": "startupwiseguys",
@@ -12594,7 +12645,9 @@
     },
     "id": "startupwiseguys-webtotem",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -12632,7 +12685,9 @@
     },
     "id": "startupwiseguys-iriscan",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -12698,8 +12753,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cursor-insight",
+      "twitter": "https://x.com/cursorinsight",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12708,7 +12763,9 @@
     },
     "id": "startupwiseguys-cursor-insight",
     "country": "Hungary",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -12772,8 +12829,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sensusq",
+      "twitter": "https://x.com/SensusQ",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12783,6 +12840,8 @@
     "id": "startupwiseguys-sensusq",
     "country": "Estonia",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-06-05",
@@ -13223,7 +13282,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/butterflydecision",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -13233,7 +13292,9 @@
     },
     "id": "startupwiseguys-butterfly-decisions",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -13371,7 +13432,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ethiack",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -13382,6 +13443,8 @@
     "id": "startupwiseguys-ethiack",
     "country": "Portugal",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-12-12",
@@ -13480,7 +13543,10 @@
       "SigningServices"
     ],
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "trustlynx.com"
   },
   {
     "source": "startupwiseguys",
@@ -13507,7 +13573,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/senkrondata-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -13517,7 +13583,10 @@
     },
     "id": "startupwiseguys-senkrondata-ai",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@senkrondata.com"
   },
   {
     "source": "startupwiseguys",
@@ -13548,7 +13617,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bytehide",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -13558,7 +13627,9 @@
     },
     "id": "startupwiseguys-bytehide",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -13623,7 +13694,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/letsdata",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -13634,6 +13705,8 @@
     "id": "startupwiseguys-let-s-data",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-01-15",
@@ -13676,8 +13749,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/resilientx",
+      "twitter": "https://x.com/resilientxcyber",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/resilientx-security"
     },
@@ -13686,7 +13759,10 @@
     },
     "id": "startupwiseguys-resilientx-security",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@resilientx.com"
   },
   {
     "source": "startupwiseguys",
@@ -13717,7 +13793,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bluelockai",
       "twitter": "",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/blue-lock-ai"
@@ -13727,7 +13803,9 @@
     },
     "id": "startupwiseguys-blue-lock-ai",
     "country": "Chile",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -13804,7 +13882,9 @@
     },
     "id": "startupwiseguys-cyberdart",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -13869,7 +13949,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/block-auth",
       "twitter": "https://twitter.com/block_auth",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/block-auth"
@@ -13879,7 +13959,9 @@
     },
     "id": "startupwiseguys-block-auth",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -13916,7 +13998,11 @@
     },
     "id": "startupwiseguys-eonil-ex-rblox",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "eonil.net",
+    "contactEmail": "hello@eonil.net"
   },
   {
     "source": "startupwiseguys",
@@ -13948,7 +14034,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/klart-ai",
       "twitter": "https://twitter.com/OfficialKlartAI",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/klart-ai"
@@ -13958,7 +14044,9 @@
     },
     "id": "startupwiseguys-klart-ai",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -14075,8 +14163,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/theodosian",
+      "twitter": "https://x.com/theodosianinc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14085,7 +14173,10 @@
     },
     "id": "startupwiseguys-theodosian-ex-goaccess",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "theodosian.com"
   },
   {
     "source": "startupwiseguys",

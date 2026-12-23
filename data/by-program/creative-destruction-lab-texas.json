@@ -186,9 +186,25 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bosco Raj",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/boscoraj/"
+      },
+      {
+        "name": "Janith Kaushalya",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/janith-kaushalya3453b0184/"
+      },
+      {
+        "name": "Berlin Raj",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/berlinrajm/"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/totex/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -197,8 +213,16 @@
       "country": ""
     },
     "id": "cdl-totex",
-    "country": "",
-    "alsoIn": []
+    "country": "Australia",
+    "alsoIn": [
+      "startmate"
+    ],
+    "sameAs": [
+      "startmate-totex"
+    ],
+    "foundersFrom": "startmate-totex",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -224,7 +248,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/uc2c-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -234,6 +258,9 @@
     },
     "id": "cdl-uc2c-ai",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@uc2c.ai"
   }
 ]

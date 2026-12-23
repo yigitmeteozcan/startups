@@ -1906,7 +1906,7 @@
       "ef-shiok-meats",
       "cdl-shiok-meats"
     ],
-    "websiteStatus": "ok",
+    "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
@@ -2426,11 +2426,13 @@
     "firstSeen": "2026-12-16",
     "country": "Singapore",
     "alsoIn": [
+      "antler",
       "iterative"
     ],
     "founded": 2019,
     "sameAs": [
       "yc-homebase",
+      "antler-homebase-homebase-com-vn",
       "iterative-homebase"
     ],
     "latestNews": {
@@ -4546,12 +4548,14 @@
     "extra": {},
     "country": "Singapore",
     "alsoIn": [
+      "antler",
       "iterative"
     ],
     "listed": false,
     "delistedAt": "2026-12-16",
     "sameAs": [
       "yc-flowmingo",
+      "antler-homebase-homebase-com-vn",
       "iterative-homebase"
     ],
     "websiteStatus": "ok",
@@ -5020,7 +5024,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kaniyet Rayev",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/boxoplatform",
       "twitter": "https://x.com/boxohq",
@@ -5032,7 +5042,15 @@
     },
     "id": "antler-boxo",
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "500",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "500-appboxo",
+      "plugandplay-appboxo"
+    ],
+    "foundersFrom": "500-appboxo",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6478,19 +6496,37 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jun Yuan Tan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jy-tan/",
+        "bio": "JY is the Co-founder and CEO of Flowmingo. Before this, he was CEO & Co-founder of Homebase, a real-estate financing company that has raised more than $30M; Reprice Technologies, a VC-backed software company; and Atlantis Lab, a blockchain development & advisory firm. JY studied computer science at University of Pennsylvania, business at University of Manchester and is a CFA Charterholder.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a15a3f092a25d2da10328c8ae964062aa6830cdb.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/flowmingo-ai",
+      "twitter": "https://x.com/FlowmingoAI",
+      "facebook": "https://www.facebook.com/p/Flowmingo-AI-61574937291017",
+      "crunchbase": "https://www.crunchbase.com/organization/flowmingo-ai",
+      "github": "https://github.com/flowmingoai"
     },
     "extra": {
       "country": "Singapore"
     },
     "id": "antler-homebase-homebase-com-vn",
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-flowmingo",
+      "yc-homebase",
+      "iterative-homebase"
+    ],
+    "foundersFrom": "yc-flowmingo",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9817,8 +9853,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/boxoplatform",
+      "twitter": "https://x.com/boxohq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -9828,9 +9864,11 @@
     "id": "500-appboxo",
     "country": "Singapore",
     "alsoIn": [
+      "antler",
       "plugandplay"
     ],
     "sameAs": [
+      "antler-boxo",
       "plugandplay-appboxo"
     ],
     "websiteStatus": "ok",
@@ -16009,7 +16047,10 @@
     "sameAs": [
       "sosv-green-li-ion"
     ],
-    "websiteFrom": "sosv-green-li-ion"
+    "websiteFrom": "sosv-green-li-ion",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@greenli-ion.com"
   },
   {
     "source": "ef",
@@ -16274,7 +16315,9 @@
     "sameAs": [
       "sosv-allozymes"
     ],
-    "websiteFrom": "sosv-allozymes"
+    "websiteFrom": "sosv-allozymes",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",
@@ -16923,7 +16966,9 @@
     "sameAs": [
       "sosv-drip-ai"
     ],
-    "websiteFrom": "sosv-drip-ai"
+    "websiteFrom": "sosv-drip-ai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",
@@ -17493,7 +17538,10 @@
     "sameAs": [
       "sosv-fairmart"
     ],
-    "websiteFrom": "sosv-fairmart"
+    "websiteFrom": "sosv-fairmart",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@fairmart.app"
   },
   {
     "source": "ef",
@@ -17671,7 +17719,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sixsense-pte-ltd",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17688,7 +17736,9 @@
     "sameAs": [
       "surge-sixsense"
     ],
-    "websiteFrom": "surge-sixsense"
+    "websiteFrom": "surge-sixsense",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",
@@ -19243,7 +19293,7 @@
       "cdl-shiok-meats"
     ],
     "websiteFrom": "yc-shiok-meats",
-    "websiteStatus": "ok",
+    "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
@@ -20166,8 +20216,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/boxoplatform",
+      "twitter": "https://x.com/boxohq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -20179,9 +20229,11 @@
     "id": "plugandplay-appboxo",
     "country": "Singapore",
     "alsoIn": [
-      "500"
+      "500",
+      "antler"
     ],
     "sameAs": [
+      "antler-boxo",
       "500-appboxo"
     ],
     "foundersFrom": "500-appboxo",
@@ -20269,6 +20321,7 @@
       "cdl"
     ],
     "sameAs": [
+      "plugandplay-umami-bioworks",
       "cdl-umami-meats"
     ],
     "websiteStatus": "ok",
@@ -21118,7 +21171,9 @@
     },
     "id": "plugandplay-umami-united",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -21155,7 +21210,9 @@
     },
     "id": "plugandplay-ycp-holdings-global-limited",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -21217,7 +21274,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/umamibioworks",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21229,7 +21286,16 @@
     },
     "id": "plugandplay-umami-bioworks",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "plugandplay-umami-meats",
+      "cdl-umami-meats"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "partnerships@umamibioworks.com"
   },
   {
     "source": "plugandplay",
@@ -21254,7 +21320,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/thermapet-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21266,7 +21332,9 @@
     },
     "id": "plugandplay-thermapet",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -21303,7 +21371,9 @@
     },
     "id": "plugandplay-n-e-innovations",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -21328,8 +21398,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/floatsync",
+      "twitter": "https://x.com/floatsync",
       "facebook": "",
       "crunchbase": ""
     },
@@ -21344,7 +21414,11 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-floatsync-ltd"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "floatsync.com",
+    "contactEmail": "info@floatsync.org"
   },
   {
     "source": "plugandplay",
@@ -21382,7 +21456,9 @@
     "id": "plugandplay-max-now-pte-ltd",
     "country": "Singapore",
     "descriptionOriginal": "日常支払いでポイントとMilesを二重取りし、航空券等に転換できるAI駆動型リワードアプリを提供",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -21420,7 +21496,9 @@
     "id": "plugandplay-heymax-ai",
     "firstSeen": "2026-12-04",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -21461,7 +21539,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-hivebotics-pte-ltd-hivebotics-tech-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -21503,7 +21583,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-hivebotics-pte-ltd-hivebotics-tech"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -21782,7 +21864,9 @@
     },
     "id": "sosv-mobio-interactive",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -21842,7 +21926,9 @@
     ],
     "sameAs": [
       "ef-kinexcs"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -21914,7 +22000,10 @@
     ],
     "sameAs": [
       "ef-green-li-ion"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@greenli-ion.com"
   },
   {
     "source": "sosv",
@@ -21971,7 +22060,10 @@
     ],
     "sameAs": [
       "ef-fairmart"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@fairmart.app"
   },
   {
     "source": "sosv",
@@ -22025,7 +22117,9 @@
     },
     "id": "sosv-ensuro",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22137,7 +22231,10 @@
     },
     "id": "sosv-insightgenie",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@insightgenie.ai"
   },
   {
     "source": "sosv",
@@ -22198,7 +22295,9 @@
     },
     "id": "sosv-betagged",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22312,7 +22411,9 @@
     },
     "id": "sosv-allrites",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22383,7 +22484,9 @@
     ],
     "sameAs": [
       "ef-allozymes"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22433,7 +22536,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/in/yatir-zaluski-a7447214a/",
-      "twitter": "",
+      "twitter": "https://x.com/confirmu2",
       "facebook": "https://facebook.com/confirmu",
       "crunchbase": "https://www.crunchbase.com/organization/confirmu"
     },
@@ -22442,7 +22545,9 @@
     },
     "id": "sosv-confirmu",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22607,7 +22712,10 @@
     },
     "id": "sosv-goama",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@goama.com"
   },
   {
     "source": "sosv",
@@ -22723,7 +22831,9 @@
     },
     "id": "sosv-bounty-media",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22789,7 +22899,9 @@
     },
     "id": "sosv-handlpay",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22851,7 +22963,9 @@
     },
     "id": "sosv-sequential-skin",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22910,7 +23024,9 @@
     },
     "id": "sosv-klaud9",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -22964,7 +23080,9 @@
     },
     "id": "sosv-cartesi",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -23079,6 +23197,8 @@
     "id": "sosv-unl",
     "country": "Singapore",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2022-01-19",
@@ -23222,7 +23342,9 @@
     ],
     "sameAs": [
       "ef-drip-ai"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "speedrun",
@@ -23265,6 +23387,8 @@
     "id": "speedrun-original-games",
     "country": "Singapore",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2021-10-07",
@@ -23336,7 +23460,10 @@
     "extra": {},
     "id": "speedrun-supergaming",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "partnerships@supergaming.com"
   },
   {
     "source": "speedrun",
@@ -23398,7 +23525,10 @@
     "extra": {},
     "id": "speedrun-k-id",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@k-id.com"
   },
   {
     "source": "sparklabs",
@@ -23775,7 +23905,7 @@
       "yc-shiok-meats",
       "ef-shiok-meats"
     ],
-    "websiteStatus": "ok",
+    "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
@@ -23870,7 +24000,8 @@
       "plugandplay"
     ],
     "sameAs": [
-      "plugandplay-umami-meats"
+      "plugandplay-umami-meats",
+      "plugandplay-umami-bioworks"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -23974,7 +24105,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/interviewerai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23984,7 +24115,9 @@
     },
     "id": "startupwiseguys-interviewer-ai",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "iterative",
@@ -24384,11 +24517,13 @@
     "id": "iterative-homebase",
     "country": "Singapore",
     "alsoIn": [
+      "antler",
       "yc"
     ],
     "sameAs": [
       "yc-flowmingo",
-      "yc-homebase"
+      "yc-homebase",
+      "antler-homebase-homebase-com-vn"
     ],
     "websiteFrom": "yc-homebase",
     "foundersFrom": "yc-flowmingo",
@@ -24649,7 +24784,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sixsense-pte-ltd",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -24664,7 +24799,9 @@
     ],
     "sameAs": [
       "ef-sixsense"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "surge",

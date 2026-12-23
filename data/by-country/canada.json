@@ -3113,6 +3113,8 @@
     "id": "techstars-eddy-travels",
     "country": "Canada",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "TripAdd",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "tripadd.com",
@@ -5895,6 +5897,9 @@
     "id": "techstars-attention-labs",
     "country": "Canada",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-between"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10815,6 +10820,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-11-17",
+    "sameAs": [
+      "techstars-attention-labs"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "attentionlabs.ai"
@@ -13192,8 +13200,13 @@
     "extra": {},
     "id": "yc-humi",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "500-humi-ca"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -13428,6 +13441,7 @@
     "id": "yc-lyrebird",
     "country": "Canada",
     "alsoIn": [],
+    "acquirer": "Descript",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "descript.com"
@@ -15476,9 +15490,14 @@
     "extra": {},
     "id": "yc-nomic-bio",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
     "founded": 2017,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "cdl-nomic-bio"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "100 Million-Cell AI-Ready Dataset with Single-Cell and Proteomic Data Created by Parse and Nomic",
@@ -17897,11 +17916,11 @@
     "programSlugs": [
       "yc-winter-2022"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 16,
     "isHiring": false,
     "stage": "Early",
@@ -17935,6 +17954,9 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Brad Flora",
+    "acquirer": "Dayforce",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.dayforce.com/who-we-are/newsroom/dayforce-launches-strategic-workforce-planning",
     "latestNews": {
       "title": "Dayforce acquires Agentnoon",
       "url": "https://www.dayforce.com/ca/who-we-are/newsroom/dayforce-launches-strategic-workforce-planning",
@@ -23044,17 +23066,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/humi-hr",
+      "twitter": "https://x.com/gethumi",
+      "facebook": "https://www.facebook.com/gethumi",
+      "crunchbase": "https://www.crunchbase.com/organization/humi-hr"
     },
     "extra": {
       "country": "Canada"
     },
     "id": "500-humi-ca",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "status": "acquired",
+    "acquirer": "Employment Hero",
+    "sameAs": [
+      "yc-humi"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "employmenthero.com"
@@ -25519,7 +25548,9 @@
     "sameAs": [
       "cdl-mycro-harvest"
     ],
-    "websiteFrom": "cdl-mycro-harvest"
+    "websiteFrom": "cdl-mycro-harvest",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",
@@ -29364,7 +29395,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -29383,6 +29414,10 @@
     "id": "plugandplay-railz",
     "country": "Canada",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "FIS",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://www.fisglobal.com/de-de/about-us/company-history",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "fisglobal.com"
@@ -29914,6 +29949,8 @@
     "id": "plugandplay-properly-goproperly-com",
     "country": "Canada",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Pine",
     "sameAs": [
       "plugandplay-properly-properly-ca"
     ],
@@ -30936,7 +30973,12 @@
     },
     "id": "plugandplay-moment-energy",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-moment-energy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "momentenergy.com"
@@ -34217,7 +34259,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Swirltex",
       "facebook": "",
       "crunchbase": ""
     },
@@ -34233,7 +34275,9 @@
     ],
     "sameAs": [
       "cdl-swirltex"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -34270,7 +34314,9 @@
     },
     "id": "plugandplay-livestock-water-recycling",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -34307,7 +34353,9 @@
     },
     "id": "plugandplay-bluicity",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -34332,7 +34380,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sultech-global-innovation-corp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -34344,7 +34392,10 @@
     },
     "id": "plugandplay-sultech-global-innovation-corp",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@sultechglobal.com"
   },
   {
     "source": "plugandplay",
@@ -34406,8 +34457,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pathoscan",
+      "twitter": "https://x.com/pathoscan",
       "facebook": "",
       "crunchbase": ""
     },
@@ -34418,7 +34469,10 @@
     },
     "id": "plugandplay-pathoscan-technologies",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@pathoscan.com"
   },
   {
     "source": "plugandplay",
@@ -34480,7 +34534,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/agrivanna",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -34492,7 +34546,10 @@
     },
     "id": "plugandplay-agrivanna",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@agrivanna.com"
   },
   {
     "source": "plugandplay",
@@ -34529,7 +34586,9 @@
     },
     "id": "plugandplay-bioeureka",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -34608,7 +34667,10 @@
     },
     "id": "plugandplay-pulr-technologies",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "meerv.ink"
   },
   {
     "source": "plugandplay",
@@ -34670,7 +34732,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/reach-orthopaedics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -34687,7 +34749,9 @@
     ],
     "sameAs": [
       "cdl-reach-orthopaedics-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -34724,7 +34788,10 @@
     },
     "id": "plugandplay-nuvessl",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@nuvessl.com"
   },
   {
     "source": "plugandplay",
@@ -34749,7 +34816,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/enersion.com",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -34761,7 +34828,10 @@
     },
     "id": "plugandplay-enersion",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@enersion.com"
   },
   {
     "source": "plugandplay",
@@ -34803,7 +34873,9 @@
     ],
     "sameAs": [
       "cdl-cohesys"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -34840,7 +34912,9 @@
     },
     "id": "plugandplay-conscia",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -34901,7 +34975,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/future-fertility",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -34914,6 +34988,8 @@
     "id": "plugandplay-future-fertility",
     "country": "Canada",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "fda",
@@ -34955,7 +35031,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/xlynx",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -34967,7 +35043,9 @@
     },
     "id": "plugandplay-xlynx",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -34992,8 +35070,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/creative-global-services-inc",
+      "twitter": "https://x.com/cgstape",
       "facebook": "",
       "crunchbase": ""
     },
@@ -35004,7 +35082,10 @@
     },
     "id": "plugandplay-creative-global-services-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@cgstape.com"
   },
   {
     "source": "plugandplay",
@@ -35072,7 +35153,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/reforus",
       "facebook": "",
       "crunchbase": ""
     },
@@ -35083,7 +35164,9 @@
     },
     "id": "plugandplay-reforus",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -35120,7 +35203,9 @@
     },
     "id": "plugandplay-wuxly",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -35145,8 +35230,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/terraverdae-bioworks-inc.",
+      "twitter": "https://x.com/terraverdae",
       "facebook": "",
       "crunchbase": ""
     },
@@ -35158,6 +35243,8 @@
     "id": "plugandplay-terraverdae-bioworks",
     "country": "Canada",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -35230,7 +35317,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/oraq-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -35242,7 +35329,9 @@
     },
     "id": "plugandplay-oraq-ai",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -35321,7 +35410,9 @@
     },
     "id": "plugandplay-rozieai-journey",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -35358,7 +35449,9 @@
     },
     "id": "plugandplay-workind",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -35395,7 +35488,9 @@
     },
     "id": "plugandplay-tedy",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -35476,7 +35571,9 @@
     },
     "id": "plugandplay-rnarevive",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -35515,7 +35612,9 @@
     "firstSeen": "2026-12-04",
     "country": "Canada",
     "descriptionOriginal": "既存の未発電ダムへの組立式水力レトロフィットにより、早いかつ安い分散型ベースロード電源を実現する。",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -35553,7 +35652,10 @@
     "sameAs": [
       "sosv-topologiq-topologiq-ai-2",
       "sosv-topologiq-topologiq-ai-3"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@topologiq.ai"
   },
   {
     "source": "sosv",
@@ -35591,7 +35693,10 @@
     "sameAs": [
       "sosv-topologiq-topologiq-ai",
       "sosv-topologiq-topologiq-ai-3"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@topologiq.ai"
   },
   {
     "source": "sosv",
@@ -35629,7 +35734,10 @@
     "sameAs": [
       "sosv-topologiq-topologiq-ai",
       "sosv-topologiq-topologiq-ai-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@topologiq.ai"
   },
   {
     "source": "sosv",
@@ -35680,7 +35788,9 @@
     },
     "id": "sosv-chemshift-technologies",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -35752,7 +35862,10 @@
     ],
     "sameAs": [
       "cdl-materia-bioworks-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@materiabioworks.com"
   },
   {
     "source": "sosv",
@@ -35808,7 +35921,10 @@
     ],
     "sameAs": [
       "cdl-hyivy-health"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@hyivy.com"
   },
   {
     "source": "sosv",
@@ -35828,7 +35944,7 @@
     "programSlugs": [
       "sosv"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -35849,9 +35965,16 @@
     "alsoIn": [
       "cdl"
     ],
+    "status": "acquired",
+    "acquirer": "Credo",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.nasdaq.com/press-release/credo-acquire-hyperlume-inc-2025-09-29",
     "sameAs": [
       "cdl-hyperlume"
-    ]
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "credosemi.com"
   },
   {
     "source": "sosv",
@@ -35904,7 +36027,10 @@
     },
     "id": "sosv-bryosphere-biotechnologies",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@bryosphere.ca"
   },
   {
     "source": "sosv",
@@ -35958,7 +36084,9 @@
     },
     "id": "sosv-terra-bioindustries",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -36011,7 +36139,9 @@
     },
     "id": "sosv-afynia",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -36062,7 +36192,9 @@
     ],
     "sameAs": [
       "cdl-altiro-energy"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -36121,7 +36253,9 @@
     },
     "id": "sosv-mazlite",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -36178,7 +36312,9 @@
     ],
     "sameAs": [
       "cdl-ayrton-energy"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -36296,7 +36432,11 @@
     },
     "id": "sosv-qidni-labs-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "qidni.life",
+    "contactEmail": "info@qidni.com"
   },
   {
     "source": "sosv",
@@ -36359,7 +36499,9 @@
     },
     "id": "sosv-lux-bio",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -36425,7 +36567,9 @@
     ],
     "sameAs": [
       "cdl-liberum-biotech"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -36546,7 +36690,9 @@
       "FreshSpoke"
     ],
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -36610,7 +36756,11 @@
     },
     "id": "sosv-dropgenie",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "dropgenie.com",
+    "contactEmail": "hello@dropgenie.com"
   },
   {
     "source": "sosv",
@@ -36665,7 +36815,9 @@
     },
     "id": "sosv-contextere",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -36725,7 +36877,9 @@
     ],
     "sameAs": [
       "cdl-chinova-bioworks"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -36786,7 +36940,9 @@
     },
     "id": "sosv-ceragen",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -36831,7 +36987,9 @@
     },
     "id": "sosv-bartesian",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -37030,7 +37188,11 @@
     },
     "id": "sosv-skygauge-robotics",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "skygauge.com",
+    "contactEmail": "contact@skygauge.co"
   },
   {
     "source": "sosv",
@@ -37082,7 +37244,10 @@
     },
     "id": "sosv-forward-robotics-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@forwardrobotics.com"
   },
   {
     "source": "sosv",
@@ -37135,7 +37300,9 @@
     },
     "id": "sosv-amino-labs",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -37273,7 +37440,9 @@
     },
     "id": "sosv-chirp",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -37382,7 +37551,9 @@
     },
     "id": "sosv-reazent",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -37431,7 +37602,9 @@
     },
     "id": "sosv-swap-robotics",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -37534,7 +37707,14 @@
     },
     "id": "sosv-grounded-ai",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-groundedai"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -37598,7 +37778,9 @@
     ],
     "sameAs": [
       "cdl-pulsenics"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -37644,7 +37826,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/in/khorcheska-batyrova-20661634/",
-      "twitter": "",
+      "twitter": "https://x.com/OzoneBio",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/ozonebio"
     },
@@ -37653,7 +37835,10 @@
     },
     "id": "sosv-ozone-bio",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ozonebio.ca"
   },
   {
     "source": "sosv",
@@ -37712,7 +37897,10 @@
     },
     "id": "sosv-neupeak-robotics",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "nupeak.com"
   },
   {
     "source": "sosv",
@@ -37819,7 +38007,9 @@
     },
     "id": "sosv-spindle-biotech-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -37869,7 +38059,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/27208353/admin/",
-      "twitter": "",
+      "twitter": "https://x.com/mechasys",
       "facebook": "https://facebook.com/mechasysfb",
       "crunchbase": ""
     },
@@ -37878,7 +38068,10 @@
     },
     "id": "sosv-mechasys",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "mechasys.com"
   },
   {
     "source": "sosv",
@@ -37938,7 +38131,9 @@
     ],
     "sameAs": [
       "cdl-kraken-sense"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -38011,7 +38206,9 @@
     ],
     "sameAs": [
       "cdl-fluidai-formerly-nerv-technology"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -38070,7 +38267,10 @@
     },
     "id": "sosv-fleetoperate",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@fleetoperate.com"
   },
   {
     "source": "sosv",
@@ -38128,7 +38328,10 @@
     },
     "id": "sosv-revol-technologies-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "logievents.myshopify.com"
   },
   {
     "source": "sosv",
@@ -38287,7 +38490,10 @@
     },
     "id": "sosv-nuro-corp",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "nuro.world"
   },
   {
     "source": "speedrun",
@@ -38335,7 +38541,10 @@
     "extra": {},
     "id": "speedrun-greathorn-games",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@greathorn.games"
   },
   {
     "source": "speedrun",
@@ -38371,7 +38580,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/trophi-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -38384,7 +38593,9 @@
     ],
     "sameAs": [
       "cdl-trophi-ai"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "speedrun",
@@ -38434,7 +38645,9 @@
     "extra": {},
     "id": "speedrun-general-magic",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "founderinstitute",
@@ -38664,7 +38877,9 @@
     },
     "id": "founderinstitute-expedier",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "founderinstitute",
@@ -38729,8 +38944,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/20-20-optimeyes",
+      "twitter": "https://x.com/2020optimeyes",
       "facebook": "",
       "crunchbase": ""
     },
@@ -38739,7 +38954,10 @@
     },
     "id": "cdl-20-20-optimeyes-technologies",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@2020optimeyes.ca"
   },
   {
     "source": "cdl",
@@ -38765,7 +38983,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/9bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -38775,7 +38993,10 @@
     },
     "id": "cdl-9bio",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "9biotx.com"
   },
   {
     "source": "cdl",
@@ -38844,8 +39065,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/advanced-intelligent-systems-inc-",
+      "twitter": "https://x.com/advancedintsys",
       "facebook": "",
       "crunchbase": ""
     },
@@ -38854,7 +39075,10 @@
     },
     "id": "cdl-advanced-intelligent-systems",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@ai-systems.ca"
   },
   {
     "source": "cdl",
@@ -38880,7 +39104,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/aivali",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -38890,7 +39114,10 @@
     },
     "id": "cdl-ai-vali-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ai-vali.com"
   },
   {
     "source": "cdl",
@@ -38998,7 +39225,9 @@
     ],
     "sameAs": [
       "sosv-altiro-energy"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -39210,7 +39439,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/atmose-ltd",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -39220,7 +39449,10 @@
     },
     "id": "cdl-atmose-ltd",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@atmose.ca"
   },
   {
     "source": "cdl",
@@ -39292,7 +39524,9 @@
     },
     "id": "cdl-autonomous-vehicle-organization-avo",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -39525,7 +39759,9 @@
     ],
     "sameAs": [
       "sosv-ayrton-energy"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -39600,7 +39836,9 @@
     },
     "id": "cdl-barrelwise",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -39698,7 +39936,9 @@
     },
     "id": "cdl-biomimir",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -39871,7 +40111,10 @@
     },
     "id": "cdl-broadsight-technology-corp",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "broadsight.ca"
   },
   {
     "source": "cdl",
@@ -39931,7 +40174,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/strategicmissions",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -39941,7 +40184,9 @@
     },
     "id": "cdl-canadian-strategic-missions-corporation",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -40080,7 +40325,9 @@
     ],
     "sameAs": [
       "sosv-chinova-bioworks"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -40114,7 +40361,9 @@
     },
     "id": "cdl-chroma-technologies",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -40148,7 +40397,10 @@
     },
     "id": "cdl-cleano2",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "carbinx.com"
   },
   {
     "source": "cdl",
@@ -40232,7 +40484,9 @@
     ],
     "sameAs": [
       "plugandplay-cohesys"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -40315,7 +40569,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/connektica",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40325,7 +40579,11 @@
     },
     "id": "cdl-connektica",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "connektica.com",
+    "contactEmail": "info@connektica.com"
   },
   {
     "source": "cdl",
@@ -40360,6 +40618,8 @@
     "id": "cdl-convergence-medical-sciences",
     "country": "Canada",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "fda",
@@ -40405,6 +40665,8 @@
     "id": "cdl-cosm-medical",
     "country": "Canada",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "fda",
@@ -40573,7 +40835,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/deepsight-augmented-reality",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40583,7 +40845,10 @@
     },
     "id": "cdl-deepsight-realite-augmentee",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@deepsight.ca"
   },
   {
     "source": "cdl",
@@ -40609,7 +40874,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/dispersa",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40619,7 +40884,10 @@
     },
     "id": "cdl-dispersa",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@dispersa.ca"
   },
   {
     "source": "cdl",
@@ -40832,7 +41100,9 @@
     },
     "id": "cdl-echo-labs",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -40868,7 +41138,9 @@
     },
     "id": "cdl-ehva",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -40895,8 +41167,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ekidnasensing",
+      "twitter": "https://x.com/ekidnasensing",
       "facebook": "",
       "crunchbase": ""
     },
@@ -40905,7 +41177,9 @@
     },
     "id": "cdl-ekidna",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -40974,8 +41248,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/elemission",
+      "twitter": "https://x.com/elemission",
       "facebook": "",
       "crunchbase": ""
     },
@@ -40984,7 +41258,9 @@
     },
     "id": "cdl-elemission",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -41019,6 +41295,9 @@
     "id": "cdl-elle-md-biotechnologies",
     "country": "Canada",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@ellemd.ca",
     "milestones": [
       {
         "kind": "trial",
@@ -41088,7 +41367,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/emergconnect",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -41098,7 +41377,10 @@
     },
     "id": "cdl-emergconnect-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "emergconnect.com"
   },
   {
     "source": "cdl",
@@ -41124,7 +41406,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/empego-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -41134,7 +41416,9 @@
     },
     "id": "cdl-empego-technologies",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -41170,7 +41454,9 @@
     },
     "id": "cdl-encephalx",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -41808,7 +42094,9 @@
     "sameAs": [
       "sosv-fluidai"
     ],
-    "foundersFrom": "sosv-fluidai"
+    "foundersFrom": "sosv-fluidai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -41832,7 +42120,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/foodmesh",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -41842,7 +42130,9 @@
     },
     "id": "cdl-foodmesh",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -41868,8 +42158,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ftexcanada",
+      "twitter": "https://x.com/ftexdrives",
       "facebook": "",
       "crunchbase": ""
     },
@@ -41878,7 +42168,10 @@
     },
     "id": "cdl-ftex",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@ftex.ca"
   },
   {
     "source": "cdl",
@@ -41912,7 +42205,9 @@
     },
     "id": "cdl-gastronomous-technologies-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -42039,7 +42334,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/geomate",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -42049,7 +42344,10 @@
     },
     "id": "cdl-geomate",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "geomate.ai"
   },
   {
     "source": "cdl",
@@ -42152,8 +42450,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/granularityltd",
+      "twitter": "https://x.com/GranularityLtd",
       "facebook": "",
       "crunchbase": ""
     },
@@ -42162,7 +42460,9 @@
     },
     "id": "cdl-granularity",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -42187,7 +42487,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/GranvilleBiomed",
       "facebook": "",
       "crunchbase": ""
     },
@@ -42196,7 +42496,9 @@
     },
     "id": "cdl-granville-biomedical",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -42262,10 +42564,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shelby Yee",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/shelbyyee/",
+        "twitter": "https://twitter.com/shelbyyee",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1526595124/bea0xtetb6lyq0avuzxm.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/grounded-ai-make-the-underground-visible/",
+      "twitter": "https://twitter.com/rockmasstech",
       "facebook": "",
       "crunchbase": ""
     },
@@ -42274,7 +42584,16 @@
     },
     "id": "cdl-groundedai",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-grounded-ai"
+    ],
+    "foundersFrom": "sosv-grounded-ai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "groundedai.com"
   },
   {
     "source": "cdl",
@@ -42298,8 +42617,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/h2nano",
+      "twitter": "https://x.com/h2nano",
       "facebook": "",
       "crunchbase": ""
     },
@@ -42308,7 +42627,10 @@
     },
     "id": "cdl-h2nano",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@h2nano.ca"
   },
   {
     "source": "cdl",
@@ -42334,8 +42656,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/harvest-systems",
+      "twitter": "https://x.com/HARv_EST",
       "facebook": "",
       "crunchbase": ""
     },
@@ -42344,7 +42666,9 @@
     },
     "id": "cdl-harvest-systems-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -42380,7 +42704,9 @@
     },
     "id": "cdl-healthchain",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -42465,7 +42791,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/humaninmotionrobotics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -42475,7 +42801,10 @@
     },
     "id": "cdl-human-in-motion-robotics",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "humaninmotion.com"
   },
   {
     "source": "cdl",
@@ -42524,7 +42853,10 @@
     ],
     "sameAs": [
       "sosv-hyivy-health"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@hyivy.com"
   },
   {
     "source": "cdl",
@@ -42542,7 +42874,7 @@
     "programSlugs": [
       "cdl"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -42561,9 +42893,16 @@
     "alsoIn": [
       "sosv"
     ],
+    "status": "acquired",
+    "acquirer": "Credo",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.nasdaq.com/press-release/credo-acquire-hyperlume-inc-2025-09-29",
     "sameAs": [
       "sosv-hyperlume"
-    ]
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "credosemi.com"
   },
   {
     "source": "cdl",
@@ -42589,7 +42928,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/imeka",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -42599,7 +42938,9 @@
     },
     "id": "cdl-imeka",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -42635,7 +42976,9 @@
     },
     "id": "cdl-impossible-sensing-energy",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -43008,7 +43351,9 @@
     },
     "id": "cdl-intuitive",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -43044,7 +43389,10 @@
     },
     "id": "cdl-inventorr-m-d-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "abclomedical.com"
   },
   {
     "source": "cdl",
@@ -43106,7 +43454,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kaster42",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -43116,7 +43464,9 @@
     },
     "id": "cdl-kaster-technologies",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -43215,7 +43565,9 @@
     ],
     "sameAs": [
       "sosv-krakensense"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -43313,7 +43665,9 @@
     ],
     "sameAs": [
       "sosv-liberum-bio"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -43337,8 +43691,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lifebooster",
+      "twitter": "https://x.com/lifebooster",
       "facebook": "",
       "crunchbase": ""
     },
@@ -43347,7 +43701,9 @@
     },
     "id": "cdl-lifebooster-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -43710,7 +44066,10 @@
     },
     "id": "cdl-liven-proteins",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@livenproteins.ca"
   },
   {
     "source": "cdl",
@@ -43827,7 +44186,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/maia-farms",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -43837,7 +44196,10 @@
     },
     "id": "cdl-maia-farms-inc-kinoko-farm-corp",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "maiafarms.com"
   },
   {
     "source": "cdl",
@@ -43886,7 +44248,7 @@
   {
     "source": "cdl",
     "name": "Mastercard",
-    "description": "",
+    "description": "We connect and power a digital economy that benefits people, businesses and governments worldwide by making transactions safe, simple and accessible.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2016/10/mastercard.jpg",
     "website": "https://www.mastercard.ca/en-ca.html",
     "sourceUrl": "https://creativedestructionlab.com/companies/mastercard/",
@@ -43905,7 +44267,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mastercard",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -43915,7 +44277,11 @@
     },
     "id": "cdl-mastercard",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "partner",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "mastercard.com"
   },
   {
     "source": "cdl",
@@ -43982,7 +44348,10 @@
     ],
     "sameAs": [
       "sosv-materia-bioworks"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@materiabioworks.com"
   },
   {
     "source": "cdl",
@@ -44047,7 +44416,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mediphage",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -44057,7 +44426,9 @@
     },
     "id": "cdl-mediphage-bioceuticals",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -44177,7 +44548,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mining-microbiome-analytics-platform",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -44187,7 +44558,9 @@
     },
     "id": "cdl-mining-microbiome-analytics-platform",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -44249,6 +44622,49 @@
   },
   {
     "source": "cdl",
+    "name": "Moment Energy",
+    "description": "Moment Energy provides affordable, performant, and reliable energy storage by repurposing retired electric vehicle (EV) batteries. Moment Energy provides cost-effective, robust grid storage solutions by working with utilities and major automotive companies to take advantage of the 80 percent remaining capacity in retired EV batteries.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Moment-Energy-Logo.png",
+    "website": "https://www.momentenergy.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/moment-energy/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2021,
+    "program": "Creative Destruction Lab Rockies",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/momentenergy",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-moment-energy",
+    "country": "Canada",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-moment-energy"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "cdl",
     "name": "Mycro Harvest",
     "description": "Mycro Harvest is developing robotic mushroom farms that combine low-cost automation to reduce labor and an AI crop management system to accelerate the scalable production of mushrooms for low-carbon foods, bio-materials, supplements, among others. The Mycro Harvest system nearly halves the production cost of mushrooms while doubling the yield, increasing availability and affordability, and eliminating production bottlenecks for mushrooms, the key ingredient in sustainable products.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/mycro-harvest.jpg",
@@ -44297,7 +44713,9 @@
     ],
     "sameAs": [
       "ef-mycro-harvest"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -44378,6 +44796,65 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "cdl",
+    "name": "Nomic Bio",
+    "description": "Nomic Bio (formerly nplex biosciences) is a biotechnology company that offers pharma and academia the ability to measure many proteins from blood samples with high sensitivity and cost efficiency. Its platform is immediately deployable in many research facilities as it is compatible with current workflows, read-out instruments, and automation tools.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2019/06/nplex-biosciences.png",
+    "website": "https://www.nplexbio.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/nplex-biosciences/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Health"
+    ],
+    "year": 2018,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Milad Dagher",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/milad-dagher/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5e9b665b6c0e06ad38db091c0a3dcf258fdb1474.jpg"
+      },
+      {
+        "name": "Jeff Munzar",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jeffmunzar/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1a58ed2964c881b15c185864b39a05e0edf32114.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/nomicbio",
+      "twitter": "https://x.com/nomicbio",
+      "facebook": "",
+      "crunchbase": "",
+      "github": "https://github.com/nplexbio"
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-nomic-bio",
+    "country": "Canada",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-nomic-bio"
+    ],
+    "foundersFrom": "yc-nomic-bio",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "nomic.bio"
   },
   {
     "source": "cdl",
@@ -44463,7 +44940,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/northernmostmedicaldevices",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -44473,7 +44950,10 @@
     },
     "id": "cdl-northernmost-nomo",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@northernmost.ca"
   },
   {
     "source": "cdl",
@@ -44533,7 +45013,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/noze-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -44543,7 +45023,9 @@
     },
     "id": "cdl-noze",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -44567,7 +45049,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/optiml-fintech-solutions",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -44577,7 +45059,9 @@
     },
     "id": "cdl-oltre-financial-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -44604,7 +45088,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/ucalgary",
       "facebook": "",
       "crunchbase": ""
     },
@@ -44613,7 +45097,9 @@
     },
     "id": "cdl-oncobiotix-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -44740,7 +45226,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/orca-water",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -44750,7 +45236,9 @@
     },
     "id": "cdl-orca-water-solutions",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -44786,7 +45274,9 @@
     },
     "id": "cdl-pakville",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -45031,7 +45521,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ph7technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -45041,7 +45531,10 @@
     },
     "id": "cdl-ph7-technologies",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ph7technologies.com"
   },
   {
     "source": "cdl",
@@ -45077,7 +45570,9 @@
     },
     "id": "cdl-phantom-photonics",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -45113,7 +45608,9 @@
     },
     "id": "cdl-phoenix-impact",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -45308,7 +45805,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/propra",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -45318,7 +45815,11 @@
     },
     "id": "cdl-propra-technologies-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "propra.tech",
+    "contactEmail": "hello@propra.tech"
   },
   {
     "source": "cdl",
@@ -45352,7 +45853,9 @@
     },
     "id": "cdl-prosaris-solutions-ltd",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -45484,7 +45987,9 @@
     ],
     "sameAs": [
       "sosv-pulsenics"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -45533,7 +46038,7 @@
   {
     "source": "cdl",
     "name": "Quebec Government",
-    "description": "",
+    "description": "Find government information and services for everyday life, including health care, education, employment, taxes and immigration.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2018/12/QuebecGovernment.png",
     "website": "https://www.quebec.ca/en/",
     "sourceUrl": "https://creativedestructionlab.com/companies/quebec-government/",
@@ -45562,7 +46067,10 @@
     },
     "id": "cdl-quebec-government",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "partner",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -45666,7 +46174,9 @@
     },
     "id": "cdl-railvision-analytics",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -45690,7 +46200,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/reach-orthopaedics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -45705,7 +46215,9 @@
     ],
     "sameAs": [
       "plugandplay-reach-orthopaedics-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -46024,8 +46536,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sensenetinc",
+      "twitter": "https://x.com/SenseNet_inc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -46034,7 +46546,10 @@
     },
     "id": "cdl-sensenet-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "sensenet.ai"
   },
   {
     "source": "cdl",
@@ -46117,7 +46632,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/siftmed",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -46130,7 +46645,9 @@
       "ReportMate"
     ],
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -46199,7 +46716,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/silicolabs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -46209,7 +46726,9 @@
     },
     "id": "cdl-silicolabs",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -46245,7 +46764,9 @@
     },
     "id": "cdl-sitevue",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -46271,7 +46792,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sixone-labs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -46281,7 +46802,11 @@
     },
     "id": "cdl-sixone-labs-ltd",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "sixone.com",
+    "contactEmail": "contact@sixone.com"
   },
   {
     "source": "cdl",
@@ -46307,8 +46832,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sonic-incytes",
+      "twitter": "https://x.com/SonicIncytes",
       "facebook": "",
       "crunchbase": ""
     },
@@ -46318,6 +46843,8 @@
     "id": "cdl-sonic-incytes-medical",
     "country": "Canada",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "fda",
@@ -46391,7 +46918,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/soundskrit",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -46401,7 +46928,9 @@
     },
     "id": "cdl-soundskrit",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -46462,7 +46991,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/SucSeedCanada",
       "facebook": "",
       "crunchbase": ""
     },
@@ -46471,7 +47000,10 @@
     },
     "id": "cdl-sucseed",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@sucseed.ca"
   },
   {
     "source": "cdl",
@@ -46496,7 +47028,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Swirltex",
       "facebook": "",
       "crunchbase": ""
     },
@@ -46510,7 +47042,9 @@
     ],
     "sameAs": [
       "plugandplay-swirltex"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -46607,7 +47141,9 @@
     },
     "id": "cdl-sysnergie",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -46726,7 +47262,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/livingsafe-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -46736,12 +47272,14 @@
     },
     "id": "cdl-technologies-livingsafe",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
     "name": "The Canadian Special Operation Forces Command",
-    "description": "",
+    "description": "The organizational profile of the Canadian Special Operations Forces Command within the National Defence and the Canadian Armed Forces.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2018/12/CONSOFCOM.png",
     "website": "https://www.canada.ca/en/special-operations-forces-command.html",
     "sourceUrl": "https://creativedestructionlab.com/companies/the-canadian-special-operation-forces-command/",
@@ -46760,8 +47298,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/canadian-forces",
+      "twitter": "https://x.com/CanadianForces",
       "facebook": "",
       "crunchbase": ""
     },
@@ -46770,7 +47308,10 @@
     },
     "id": "cdl-the-canadian-special-operation-forces-command",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "partner",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -46914,8 +47455,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/training-works-ca",
+      "twitter": "https://x.com/trainingworksNL",
       "facebook": "",
       "crunchbase": ""
     },
@@ -46924,7 +47465,9 @@
     },
     "id": "cdl-training-works",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -46950,7 +47493,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/traqc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -46960,7 +47503,10 @@
     },
     "id": "cdl-traqc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@traqc.ca"
   },
   {
     "source": "cdl",
@@ -47029,7 +47575,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/treetrack",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -47039,7 +47585,11 @@
     },
     "id": "cdl-tree-track-intelligence-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "treetrack.ai",
+    "contactEmail": "office@treetrack.ai"
   },
   {
     "source": "cdl",
@@ -47065,7 +47615,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tressl",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -47075,7 +47625,10 @@
     },
     "id": "cdl-tressl",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@tressl.ca"
   },
   {
     "source": "cdl",
@@ -47217,7 +47770,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/trophi-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -47232,7 +47785,9 @@
     ],
     "sameAs": [
       "speedrun-trophi-ai"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -47258,8 +47813,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/umny-inc",
+      "twitter": "https://x.com/Umny_Inc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -47268,7 +47823,9 @@
     },
     "id": "cdl-umny-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -47392,7 +47949,10 @@
     },
     "id": "cdl-vetson",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vetson.ai"
   },
   {
     "source": "cdl",
@@ -47418,7 +47978,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/vl-energy-ltd",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -47428,7 +47988,10 @@
     },
     "id": "cdl-vl-energy",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@vlenergy.ca"
   },
   {
     "source": "cdl",
@@ -47462,7 +48025,10 @@
     },
     "id": "cdl-vodasafe",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "aquaeye.com"
   },
   {
     "source": "cdl",
@@ -47498,7 +48064,9 @@
     },
     "id": "cdl-voltai",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -47534,7 +48102,9 @@
     },
     "id": "cdl-wittaya-aqua-international-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -47644,7 +48214,10 @@
     },
     "id": "cdl-xo-technology-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "xotechnology.ai"
   },
   {
     "source": "cdl",
@@ -47806,8 +48379,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/getaboard",
+      "twitter": "https://x.com/get_aboard",
       "facebook": "",
       "crunchbase": ""
     },
@@ -47816,7 +48389,9 @@
     },
     "id": "startupwiseguys-aboard",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -47846,7 +48421,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/illumiaLabs",
       "facebook": "",
       "crunchbase": ""
     },
@@ -47858,7 +48433,10 @@
       "Delphi"
     ],
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@illumialabs.ai"
   },
   {
     "source": "startupchile",

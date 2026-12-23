@@ -441,6 +441,8 @@
     "alsoIn": [
       "500"
     ],
+    "status": "acquired",
+    "acquirer": "Twilio",
     "sameAs": [
       "500-sendgrid"
     ],
@@ -531,6 +533,9 @@
     "id": "techstars-door",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-latch"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -728,7 +733,12 @@
     },
     "id": "techstars-twelve",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
+    "sameAs": [
+      "startx-opus-12"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1260,6 +1270,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-11-17",
+    "sameAs": [
+      "techstars-door"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "door.com"
@@ -4709,6 +4722,7 @@
       "plugandplay"
     ],
     "founded": 2015,
+    "acquirer": "Rocket Companies",
     "sameAs": [
       "plugandplay-truebill"
     ],
@@ -10918,6 +10932,8 @@
     "alsoIn": [
       "techstars"
     ],
+    "status": "acquired",
+    "acquirer": "Twilio",
     "sameAs": [
       "techstars-sendgrid"
     ],
@@ -12328,7 +12344,13 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rob Henning",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/esusu",
       "twitter": "",
@@ -12342,7 +12364,13 @@
     },
     "id": "plugandplay-esusu-financial",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "founderinstitute"
+    ],
+    "sameAs": [
+      "founderinstitute-esusu"
+    ],
+    "foundersFrom": "founderinstitute-esusu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "esusurent.com"
@@ -12743,6 +12771,49 @@
         "url": "https://funding.tech.eu/deals/E45540E9-A952-4AAD-9FEF-08D91092C887"
       }
     ]
+  },
+  {
+    "source": "plugandplay",
+    "name": "Front",
+    "description": "Real-time data aggregation and asset transfer solutions for modern FinTech.",
+    "logo": "https://cdn.playbook.vc/media/thumbnails/Screen_Shot_2021-06-14_at_7.43.01_AM.png?Expires=1722944179&Signature=EI0qsUL8-2JFDFCGwSm9n31K4q6fn86P4mEjoFUGTwLNdQt8WYxZFxdFL9q0nHQu4~HbWddTdFNAWNjzF0yC6GWzOhty~AL1o~vRMyaRC2UG8XCmkSPyCPHFhUjGMWc5yPdQFkJn1ykR2nph5NpcmdRwcn39Qb9wAihtaVf4SUR9t3Op-A5t5DefNvFG1UWjavtYhstGid05RLp0FA-W-cOjXTnfHx~il~wNbZ4DJX1HfoJVM4mpR7H-e1P0lyy6gNIRUuPoiPI~ePNl0NcLT8vdLWDsnN9p-c93ULF2FEy36WU-eavEfdh4Ln3nVCFVAU3xko~j9ZDybT349dO9zA__&Key-Pair-Id=K1EZH924FG48TE",
+    "website": "http://getfront.com",
+    "location": "United States",
+    "region": "Americas",
+    "subregion": "",
+    "tags": [
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/meshpay",
+      "twitter": "https://x.com/meshpay",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Silicon Valley",
+      "state_province": "California",
+      "country": "United States"
+    },
+    "id": "plugandplay-front",
+    "country": "United States",
+    "alsoIn": [],
+    "sameAs": [
+      "plugandplay-mesh"
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "meshpay.com"
   },
   {
     "source": "plugandplay",
@@ -13174,6 +13245,8 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
+    "acquirer": "Rocket Companies",
     "sameAs": [
       "yc-truebill"
     ],
@@ -13846,8 +13919,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/meshpay",
+      "twitter": "https://x.com/meshpay",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13858,7 +13931,12 @@
     },
     "id": "plugandplay-mesh",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "plugandplay-front"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14111,7 +14189,10 @@
     },
     "id": "plugandplay-eliyan",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@eliyan.com"
   },
   {
     "source": "sosv",
@@ -14171,7 +14252,9 @@
     },
     "id": "sosv-formlabs",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -14219,7 +14302,9 @@
     },
     "id": "sosv-upside-foods",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -14275,7 +14360,10 @@
     },
     "id": "sosv-perfect-day",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "perfectday.com"
   },
   {
     "source": "sosv",
@@ -14406,7 +14494,14 @@
     },
     "id": "sosv-notco",
     "country": "Chile",
-    "alsoIn": []
+    "alsoIn": [
+      "startupchile"
+    ],
+    "sameAs": [
+      "startupchile-notco"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "founderinstitute",
@@ -14452,6 +14547,52 @@
     "id": "founderinstitute-udemy",
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "source": "founderinstitute",
+    "name": "Esusu",
+    "description": "Esusu reports on-time rent payments to credit bureaus, helping renters boost their credit scores. They became a unicorn in January 2022 with SoftBank Vision Fund 2-led $130M Series B.",
+    "logo": "https://fi-hatchbox-production-active-storage-blobs.s3.amazonaws.com/d7gdjql1qon0r3dtbj3f9yin6c6l",
+    "website": "https://esusurent.com/",
+    "location": "San Francisco, US",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Founder Institute",
+    "programSlugs": [
+      "founder-institute"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Rob Henning",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/esusu",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "id": "founderinstitute-esusu",
+    "country": "United States",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-esusu-financial"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -14584,7 +14725,7 @@
   {
     "source": "startx",
     "name": "Gametime",
-    "description": "",
+    "description": "Get the cheapest tickets to the most popular events in sports, music, and theater in 60+ cities, with seat view photos and the best prices - guaranteed!",
     "logo": "",
     "website": "http://www.gametime.co/",
     "sourceUrl": "https://startx.com/companies",
@@ -14613,7 +14754,51 @@
     },
     "id": "startx-gametime",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "startx",
+    "name": "Opus 12",
+    "description": "We are the carbon transformation(tm) company. We make the world's most critical chemicals, materials and fuels from air with our revolutionary carbon transformation(tm) technology.",
+    "logo": "https://startx.com/system/companies/logos/000/000/420/medium/OPUS_12_Logo_Basic_large.jpg?1548978093",
+    "website": "http://www.opus-12.com",
+    "sourceUrl": "https://startx.com/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "StartX",
+    "programSlugs": [
+      "startx"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/twelveco2",
+      "twitter": "https://twitter.com/twelve_co2",
+      "facebook": "https://facebook.com/twelve.co2/",
+      "crunchbase": "https://crunchbase.com/organization/opus-12"
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "startx-opus-12",
+    "country": "United States",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-twelve"
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "twelve.co"
   },
   {
     "source": "startx",
@@ -14834,8 +15019,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wiseaccount",
+      "twitter": "https://x.com/wise",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14844,7 +15029,9 @@
     },
     "id": "seedcamp-wise",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "iterative",
@@ -14944,6 +15131,72 @@
       "antler-airalo",
       "plugandplay-airalo"
     ]
+  },
+  {
+    "source": "startupchile",
+    "name": "NotCo",
+    "description": "Food made from plants instead of animals, with recipes found by artificial intelligence.",
+    "logo": "https://startupchile.org/content/uploads/2020/02/NotCo_Logo.png",
+    "website": "https://notco.com",
+    "sourceUrl": "https://startupchile.org/portafolio/notco/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Retail",
+      "Consumer"
+    ],
+    "year": "",
+    "program": "Start-Up Chile",
+    "programSlugs": [
+      "startupchile"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Matias Muchnick",
+        "role": "CEO & Founder",
+        "linkedin": "https://linkedin.com/in/mmuchnick",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1510638139/ux809opgbeyrwbxh22zf.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Pablo Zamora",
+        "role": "CSO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/pablo-zamora-b5033b16",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1550186992/d0sufqwkyyk0x5goictw.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Karim Pichara",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/karim-pichara-baksai-89903432/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522909442/qqpdjiwqckofytqe94gi.jpg?_a=BACMTiGT"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/the-not-co-",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "startupchile-notco",
+    "country": "Chile",
+    "descriptionOriginal": "Es un gran y exitoso exponente de nuestro país que innovó en el consumo de alimentos de origen animal, entregando distintas opciones basadas en inteligencia artificial.",
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-notco"
+    ],
+    "foundersFrom": "sosv-notco",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "villageglobal",

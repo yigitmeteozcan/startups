@@ -23,7 +23,7 @@ const { deriveCountry } = require('./data/countries');
 const { isKnownUnicorn, domainOf } = require('./data/unicorns');
 const { realText, cleanText, intro, cleanWebsite, readFounder, splitPeople, readName } = require('./clean');
 const { SHARED_HOSTS } = require('./shared-hosts');
-const { findTwins, renames, withoutLoans, plain: nameKey } = require('./twins');
+const { apart, findTwins, renames, withoutLoans, plain: nameKey } = require('./twins');
 const { correct } = require('./corrections');
 const M = require('../docs/match.js');
 
@@ -354,10 +354,12 @@ function sharesTheme(a, b) {
 
 // alsoIn: the other portfolios a company (matched by website domain) is in,
 // e.g. SendGrid is in both Techstars and 500 Global.
-function assignAlsoIn(companies) {
+function assignAlsoIn(companies, opens = () => '') {
   const byDomain = new Map();
+  const at = new Map(); // an address -> the one it leads to, for everybody who gives it
+  for (const c of companies) if (opens(c)) at.set(domainOf(c.website), opens(c));
   for (const c of companies) {
-    const d = domainOf(c.website);
+    const own = domainOf(c.website), d = at.get(own) || own;
     if (!d || SHARED_HOSTS.has(d)) continue;
     if (!byDomain.has(d)) byDomain.set(d, []);
     byDomain.get(d).push(c);
@@ -372,7 +374,7 @@ function assignAlsoIn(companies) {
       // Two programmes of one accelerator: only under the same name.
       if (list.length < 2) continue;
       for (const c of list) {
-        const same = list.filter((o) => o !== c && plain(o) === plain(c)).map((o) => o.id);
+        const same = list.filter((o) => o !== c && plain(o) === plain(c) && !apart(o, c)).map((o) => o.id);
         if (same.length) sameAs.set(c, same);
       }
       continue;
@@ -388,7 +390,7 @@ function assignAlsoIn(companies) {
     for (const c of list) {
       if (unicorn) unicorns.add(c);
       alsoIn.set(c, [...sources].filter((s) => s !== c.source).sort());
-      const same = list.filter((o) => o !== c && (!mixed || plain(o) === plain(c))).map((o) => o.id);
+      const same = list.filter((o) => o !== c && (!mixed || plain(o) === plain(c)) && !apart(o, c)).map((o) => o.id);
       if (same.length) sameAs.set(c, same);
     }
   }
@@ -438,7 +440,7 @@ function shareFacts(companies) {
     for (const c of list) done.add(c);
     const exit = list.find((c) => c.isExit && c.status) || list.find((c) => c.isExit);
     // Best told by a record with the same website.
-    const placeOf = (c) => (list.find((o) => o.country && c.website && domainOf(o.website) === domainOf(c.website)) || list.find((o) => o.country) || {}).country;
+    const placeOf = (c) => (list.find((o) => o.country && c.website && domainOf(o.website) === domainOf(c.website)) || list.find((o) => o.country) || {});
     // A startup that left the page under one name and is there under another
     // often does something else now: the old text and site are not its own.
     const lends = (o, c) => nameKey(o) === nameKey(c) || (o.listed !== false && c.listed !== false);
@@ -450,9 +452,9 @@ function shareFacts(companies) {
       if (exit && !c.isExit && !c.status) {
         c.isExit = true;
         if (exit.status) c.status = exit.status;
-        if (exit.acquirer) c.acquirer = exit.acquirer;
+        for (const k of ['acquirer', 'acquiredYear', 'acquiredSource']) if (exit[k]) c[k] = exit[k];
       }
-      if (!c.country && placeOf(c)) c.country = placeOf(c);
+      if (!c.country && placeOf(c).country) { const from = placeOf(c); c.country = from.country; if (from.countryVia) c.countryVia = from.countryVia; }
       const said = !c.description && lender(c, texts);
       if (said) c.description = said.description;
       const site = !c.website && lender(c, sites);
@@ -477,7 +479,7 @@ function countryOfSite(website) {
 }
 
 // `sites`: id -> website of startups whose portfolio names none (src/funding.js).
-function finalizeCompanies(companies, { sites = {} } = {}) {
+function finalizeCompanies(companies, { sites = {}, opens } = {}) {
   let out = splitGluedTags(dropSharedSocial(companies.map(withoutLoans).map(repairCompany)));
   out = canonicalizeTags(out);
   out = out.map((c) => ({
@@ -487,7 +489,7 @@ function finalizeCompanies(companies, { sites = {} } = {}) {
   }));
   out = correct(assignIds(out));
   for (const c of out) if (!c.website && sites[c.id]) { c.website = cleanWebsite(addHttps(sites[c.id])); if (c.website) c.websiteVia = 'Tech.eu'; }
-  return shareFacts(assignAlsoIn(borrowSites(out)));
+  return shareFacts(assignAlsoIn(borrowSites(out), opens));
 }
 
 module.exports = {

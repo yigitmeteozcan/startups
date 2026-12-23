@@ -674,11 +674,13 @@
     "id": "yc-peoplecq",
     "country": "Egypt",
     "alsoIn": [
-      "500"
+      "500",
+      "plugandplay"
     ],
     "founded": 2019,
     "sameAs": [
-      "500-nowpay"
+      "500-nowpay",
+      "plugandplay-nowpay"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -2377,10 +2379,12 @@
     "id": "500-nowpay",
     "country": "Egypt",
     "alsoIn": [
+      "plugandplay",
       "yc"
     ],
     "sameAs": [
-      "yc-peoplecq"
+      "yc-peoplecq",
+      "plugandplay-nowpay"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -3675,7 +3679,9 @@
     },
     "id": "plugandplay-octo",
     "country": "Egypt",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -3782,7 +3788,9 @@
     },
     "id": "sosv-dxwand",
     "country": "Egypt",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -3874,7 +3882,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/theleadsmart",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3884,7 +3892,9 @@
     },
     "id": "founderinstitute-leadsmart",
     "country": "Egypt",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "baobab",
@@ -3956,6 +3966,8 @@
     },
     "id": "baobab-opus",
     "country": "Egypt",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

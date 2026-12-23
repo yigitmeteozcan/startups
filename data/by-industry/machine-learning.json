@@ -3716,6 +3716,7 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2021,
+    "acquirer": "Flexera",
     "latestNews": {
       "title": "Snowflake spend on the rise? How to tackle the ‘chaos’ | VentureBeat",
       "url": "https://venturebeat.com/data-infrastructure/chaos-genius-to-reduce-snowflake-spending/",
@@ -5881,11 +5882,11 @@
     "programSlugs": [
       "yc-winter-2021"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 10,
     "isHiring": false,
     "stage": "Early",
@@ -5919,6 +5920,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
+    "acquirer": "Hyperproof",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://hyperproof.io/resource/hyperproof-acquires-expent-ai/",
     "latestNews": {
       "title": "Hyperproof Acquires Expent.ai to Redefine Trust Management",
       "url": "https://hyperproof.io/resource/hyperproof-acquires-expent-ai/",
@@ -6325,6 +6329,7 @@
     "country": "Denmark",
     "alsoIn": [],
     "founded": 2020,
+    "acquirer": "Benchling",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "benchling.com"
@@ -17139,7 +17144,11 @@
     },
     "id": "startupwiseguys-scoriff",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "scoriff.co.uk",
+    "contactEmail": "info@scoriff.com"
   },
   {
     "source": "startupwiseguys",
@@ -17244,7 +17253,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ifactor-your-money-faster",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17254,7 +17263,10 @@
     },
     "id": "startupwiseguys-lendox-ex-ifactor",
     "country": "Romania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@ifactor.ai"
   },
   {
     "source": "startupwiseguys",
@@ -17285,7 +17297,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ratingcaptain",
       "twitter": "https://twitter.com/RatingCaptain/",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/rating-captain"
@@ -17295,7 +17307,9 @@
     },
     "id": "startupwiseguys-rating-captain",
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -17326,7 +17340,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bluelockai",
       "twitter": "",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/blue-lock-ai"
@@ -17336,6 +17350,8 @@
     },
     "id": "startupwiseguys-blue-lock-ai",
     "country": "Chile",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

@@ -42,3 +42,16 @@ test('the list of corrections fits the data, and none is left to make', () => {
     else assert.ok(by.get(x.id)[x.field], x.id);
   }
 });
+
+test('who bought a startup: with a source always, without one only where the portfolio says it was sold', () => {
+  const { BOUGHT } = require('../src/corrections');
+  assert.ok(BOUGHT.length > 100);
+  const known = BOUGHT.find((x) => x.source), plain = BOUGHT.find((x) => !x.source);
+  assert.match(known.source, /^https:\/\//);
+  const at = (id, isExit) => { const c = correct([{ id, isExit }])[0]; return [c.isExit, c.acquirer, c.acquiredYear, c.acquiredSource]; };
+  assert.deepEqual(at(known.ids[0], false), [true, known.acquirer, known.year, known.source]);
+  assert.deepEqual(at(plain.ids[0], false), [false, undefined, undefined, undefined]);
+  assert.deepEqual(at(plain.ids[0], true), [true, plain.acquirer, undefined, undefined]);
+  const all = new Set(JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'all.json'), 'utf8')).map((c) => c.id));
+  assert.deepEqual(BOUGHT.flatMap((x) => x.ids).filter((id) => !all.has(id)), []);
+});

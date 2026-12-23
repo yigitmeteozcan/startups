@@ -131,6 +131,8 @@
     "alsoIn": [
       "500"
     ],
+    "status": "acquired",
+    "acquirer": "Twilio",
     "sameAs": [
       "500-sendgrid"
     ],
@@ -940,6 +942,8 @@
     "id": "techstars-plated",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Albertsons",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "safeway.com"
@@ -1473,6 +1477,8 @@
     "id": "techstars-ultimate-ai",
     "country": "Finland",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Zendesk",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "zendesk.com",
@@ -2923,6 +2929,8 @@
     "id": "techstars-leanplum",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "CleverTap",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "clevertap.com"
@@ -3379,6 +3387,8 @@
     "id": "techstars-tenfold",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "LivePerson",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "liveperson.com"
@@ -5174,6 +5184,7 @@
       "plugandplay"
     ],
     "sameAs": [
+      "plugandplay-lovys-lovys-fr",
       "plugandplay-lovys-lovys-com"
     ],
     "websiteStatus": "ok",
@@ -5546,6 +5557,8 @@
     "id": "techstars-starstreet",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "DraftKings",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "draftkings.com"
@@ -5907,6 +5920,8 @@
     "id": "techstars-perch",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Catapult",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "catapult.com"
@@ -7972,7 +7987,30 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Max Greenwald",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/max-greenwald/",
+        "twitter": "https://twitter.com/MaxPGreenwald",
+        "bio": "First time founder learning a lot.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d5cb77b5f7b8d416fee0c8e0f90e39cb23e3af3f.jpg"
+      },
+      {
+        "name": "Carina Boo",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/carinaboo",
+        "bio": "Co-founder & CTO at Warmly,. Learn more about who I am at a deeper level at https://pushpull.community/user/carina.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/618536ea097c9034013d384aa6d37d97f0708f44.jpg"
+      },
+      {
+        "name": "Alan Zhao",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alan-j-zhao/",
+        "bio": "Traded foreign currency as a hobby throughout college. Joined the legacy proprietary trading group at Wells Fargo, and helped launch the bank’s first credit derivatives trading business. Saw that software and hardware breakthroughs were reaching an inflection point, and decided to transition to tech. Took a job building out the data analytics infrastructure at x.ai from scratch while picking up programming on the side. Joined On Deck, and met my current co-founders of Warmly 😊",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/85a6d1264a157ca47929fb7917a8786ed7078cbd.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/warmly-comma",
       "twitter": "https://twitter.com/WarmlyComma",
@@ -7986,7 +8024,13 @@
     },
     "id": "techstars-warmly",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-warmly"
+    ],
+    "foundersFrom": "yc-warmly",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "warmly.ai"
@@ -12576,6 +12620,8 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "status": "acquired",
+    "acquirer": "Fabric",
     "sameAs": [
       "plugandplay-gyant"
     ],
@@ -12969,7 +13015,7 @@
     "programSlugs": [
       "nyc"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -12988,6 +13034,10 @@
     "id": "techstars-vidrovr",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "CesiumAstro",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://www.cesiumastro.com/press-release/announcing-acquisition-of-vidrovr",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "cesiumastro.com"
@@ -15396,6 +15446,8 @@
     "id": "techstars-eddy-travels",
     "country": "Canada",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "TripAdd",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "tripadd.com",
@@ -15504,6 +15556,8 @@
     "id": "techstars-reflect",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Puppet",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "puppet.com"
@@ -44400,7 +44454,9 @@
     "sameAs": [
       "cdl-dapio-previously-paymob"
     ],
-    "websiteFrom": "cdl-dapio-previously-paymob"
+    "websiteFrom": "cdl-dapio-previously-paymob",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",

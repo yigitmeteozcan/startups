@@ -2328,8 +2328,13 @@
     "extra": {},
     "id": "yc-humi",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "500-humi-ca"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2564,6 +2569,7 @@
     "id": "yc-lyrebird",
     "country": "Canada",
     "alsoIn": [],
+    "acquirer": "Descript",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "descript.com"
@@ -4612,9 +4618,14 @@
     "extra": {},
     "id": "yc-nomic-bio",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
     "founded": 2017,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "cdl-nomic-bio"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "100 Million-Cell AI-Ready Dataset with Single-Cell and Proteomic Data Created by Parse and Nomic",
@@ -7033,11 +7044,11 @@
     "programSlugs": [
       "yc-winter-2022"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 16,
     "isHiring": false,
     "stage": "Early",
@@ -7071,6 +7082,9 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Brad Flora",
+    "acquirer": "Dayforce",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.dayforce.com/who-we-are/newsroom/dayforce-launches-strategic-workforce-planning",
     "latestNews": {
       "title": "Dayforce acquires Agentnoon",
       "url": "https://www.dayforce.com/ca/who-we-are/newsroom/dayforce-launches-strategic-workforce-planning",
@@ -10907,17 +10921,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/humi-hr",
+      "twitter": "https://x.com/gethumi",
+      "facebook": "https://www.facebook.com/gethumi",
+      "crunchbase": "https://www.crunchbase.com/organization/humi-hr"
     },
     "extra": {
       "country": "Canada"
     },
     "id": "500-humi-ca",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "status": "acquired",
+    "acquirer": "Employment Hero",
+    "sameAs": [
+      "yc-humi"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "employmenthero.com"

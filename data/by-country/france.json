@@ -463,6 +463,7 @@
       "plugandplay"
     ],
     "sameAs": [
+      "plugandplay-lovys-lovys-fr",
       "plugandplay-lovys-lovys-com"
     ],
     "websiteStatus": "ok",
@@ -1117,6 +1118,8 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "status": "acquired",
+    "acquirer": "Dixa",
     "sameAs": [
       "plugandplay-miuros"
     ],
@@ -1159,6 +1162,8 @@
     "id": "techstars-wisear",
     "country": "France",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Naqi Logix",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "naqilogix.com",
@@ -11456,7 +11461,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/genomines",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -11474,6 +11479,8 @@
     "sameAs": [
       "cdl-genomines"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-09-18",
@@ -12022,7 +12029,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kyron-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12040,6 +12047,9 @@
       "cdl-kyron-bio"
     ],
     "websiteFrom": "cdl-kyron-bio",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@kyron.bio",
     "rounds": [
       {
         "date": "2025-05-28",
@@ -12109,7 +12119,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/altrove-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12127,6 +12137,9 @@
       "cdl-altrove"
     ],
     "websiteFrom": "cdl-altrove",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@altrove.ai",
     "rounds": [
       {
         "date": "2025-10-31",
@@ -14394,7 +14407,9 @@
     "sameAs": [
       "cdl-carbonfarm"
     ],
-    "websiteFrom": "cdl-carbonfarm"
+    "websiteFrom": "cdl-carbonfarm",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",
@@ -14498,7 +14513,9 @@
       "sosv-kolibri",
       "cdl-kolibri"
     ],
-    "websiteFrom": "sosv-kolibri"
+    "websiteFrom": "sosv-kolibri",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",
@@ -14722,6 +14739,8 @@
     "sameAs": [
       "seedcamp-uncovr"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-06-10",
@@ -16175,6 +16194,8 @@
     "id": "plugandplay-zelros",
     "country": "France",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Earnix",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "earnix.com",
@@ -16960,8 +16981,8 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/lovys",
       "twitter": "https://x.com/LovysInsurance",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/LovysFrance/",
+      "crunchbase": "https://crunchbase.com/organization/lovys"
     },
     "extra": {
       "city": "",
@@ -16970,7 +16991,13 @@
     },
     "id": "plugandplay-lovys-lovys-fr",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-lovys",
+      "plugandplay-lovys-lovys-com"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "lovys.com",
@@ -17063,6 +17090,8 @@
     "alsoIn": [
       "techstars"
     ],
+    "status": "acquired",
+    "acquirer": "Dixa",
     "sameAs": [
       "techstars-miuros"
     ],
@@ -17927,7 +17956,8 @@
       "techstars"
     ],
     "sameAs": [
-      "techstars-lovys"
+      "techstars-lovys",
+      "plugandplay-lovys-lovys-fr"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -19301,7 +19331,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nepsis-energy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -19313,7 +19343,9 @@
     },
     "id": "plugandplay-nepsis",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19350,7 +19382,9 @@
     },
     "id": "plugandplay-loomi-sas",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19462,6 +19496,8 @@
     "id": "plugandplay-glophotonics-sas",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -19511,7 +19547,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/veso-concept",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -19524,6 +19560,8 @@
     "id": "plugandplay-veso-concept",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -19567,7 +19605,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/SINTERMAT",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19579,6 +19617,8 @@
     "id": "plugandplay-sintermat",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -19613,7 +19653,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/meccellis-biotech",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -19625,7 +19665,10 @@
     },
     "id": "plugandplay-meccellis-biotech",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@meccellis.com"
   },
   {
     "source": "plugandplay",
@@ -19687,7 +19730,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/equiumacousticheating",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -19703,7 +19746,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-equium-equium-fr-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@equium.fr"
   },
   {
     "source": "plugandplay",
@@ -19728,7 +19774,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/equiumacousticheating",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -19743,7 +19789,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-equium-equium-fr"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@equium.fr"
   },
   {
     "source": "plugandplay",
@@ -19768,7 +19817,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/twoway-finance",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -19781,6 +19830,8 @@
     "id": "plugandplay-twoway",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-13",
@@ -19820,8 +19871,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hodorai",
+      "twitter": "https://x.com/Hodor_AI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19832,7 +19883,10 @@
     },
     "id": "plugandplay-hodor",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@hodor.ai"
   },
   {
     "source": "plugandplay",
@@ -19869,7 +19923,9 @@
     },
     "id": "plugandplay-keyban",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -19907,7 +19963,9 @@
     },
     "id": "sosv-5h45",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -19946,7 +20004,9 @@
     },
     "id": "sosv-nocenergy",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -20013,6 +20073,8 @@
     "id": "sosv-biofluff",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2023-11-30",
@@ -20145,6 +20207,8 @@
     "id": "sosv-pili",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2023-02-28",
@@ -20219,6 +20283,8 @@
     "id": "sosv-kolibree",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2016-01-01",
@@ -20297,7 +20363,9 @@
     },
     "id": "sosv-japet-medical",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -20357,6 +20425,9 @@
     "id": "sosv-inbolt",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "inbolt.com",
     "rounds": [
       {
         "date": "2026-09-30",
@@ -20459,7 +20530,9 @@
     },
     "id": "sosv-protera-biosciences",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -20522,7 +20595,9 @@
     "sameAs": [
       "ef-kolibri",
       "cdl-kolibri"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -20632,7 +20707,9 @@
     },
     "id": "sosv-quidli",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "founderinstitute",
@@ -20662,7 +20739,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/travelcar",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -20673,6 +20750,9 @@
     "id": "founderinstitute-travelercar",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "travelcar.com",
     "rounds": [
       {
         "date": "2016-06-01",
@@ -20739,6 +20819,8 @@
     "id": "founderinstitute-paysika",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2021-10-11",
@@ -20836,7 +20918,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/altrove-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -20852,6 +20934,9 @@
     "sameAs": [
       "ef-altrove"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@altrove.ai",
     "rounds": [
       {
         "date": "2025-10-31",
@@ -20969,6 +21054,9 @@
     "sameAs": [
       "eic-c12-quantum-electronics"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@c12qe.com",
     "rounds": [
       {
         "date": "2025-12-19",
@@ -21068,7 +21156,9 @@
     ],
     "sameAs": [
       "ef-carbonfarm"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -21094,7 +21184,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/entroview",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21105,6 +21195,8 @@
     "id": "cdl-entroview",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-06-05",
@@ -21162,7 +21254,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/genomines",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21179,6 +21271,8 @@
       "ef-genomines"
     ],
     "foundersFrom": "ef-genomines",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-09-18",
@@ -21248,6 +21342,8 @@
     "sameAs": [
       "eic-grapheal"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-06-08",
@@ -21393,8 +21489,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/inspek-solutions",
+      "twitter": "https://x.com/InspekSolutions",
       "facebook": "",
       "crunchbase": ""
     },
@@ -21409,6 +21505,8 @@
     "sameAs": [
       "eic-inspek"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-09-25",
@@ -21473,7 +21571,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/isentroniq",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21484,6 +21582,9 @@
     "id": "cdl-isentroniq",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@isentroniq.com",
     "rounds": [
       {
         "date": "2025-10-14",
@@ -21561,7 +21662,9 @@
     "sameAs": [
       "ef-kolibri",
       "sosv-kolibri"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -21593,7 +21696,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kyron-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21609,6 +21712,9 @@
     "sameAs": [
       "ef-kyron-bio"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@kyron.bio",
     "rounds": [
       {
         "date": "2025-05-28",
@@ -21710,8 +21816,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pathway",
+      "twitter": "https://x.com/pathway_com",
       "facebook": "",
       "crunchbase": ""
     },
@@ -21721,6 +21827,8 @@
     "id": "cdl-pathway",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-12-03",
@@ -21773,7 +21881,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/quobly",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21789,6 +21897,8 @@
     "sameAs": [
       "eic-quobly"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-12-08",
@@ -22067,8 +22177,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sublime-energie",
+      "twitter": "https://x.com/sublimeenergie",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22083,6 +22193,8 @@
     "sameAs": [
       "eic-sublime-energie"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-03-11",
@@ -22119,7 +22231,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/welinqquantum",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -22135,6 +22247,9 @@
     "sameAs": [
       "eic-welinq"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@welinq.fr",
     "milestones": [
       {
         "kind": "eu",
@@ -22274,6 +22389,8 @@
       "ef-uncovr"
     ],
     "foundersFrom": "ef-uncovr",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-06-10",
@@ -22318,7 +22435,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/omniscient-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -22329,6 +22446,9 @@
     "id": "seedcamp-omniscient",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@omniscient.so",
     "rounds": [
       {
         "date": "2026-04-02",
@@ -22383,6 +22503,8 @@
     "id": "seedcamp-opio",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-09-16",
@@ -22422,7 +22544,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/massive-dynamic-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -22433,6 +22555,8 @@
     "id": "seedcamp-massive-dynamic",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-07-04",
@@ -22475,8 +22599,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/plakarkorp",
+      "twitter": "https://x.com/PlakarKorp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22486,6 +22610,8 @@
     "id": "seedcamp-plakar",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-05-15",
@@ -22542,6 +22668,8 @@
     "id": "seedcamp-freqens",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-11-21",
@@ -22643,8 +22771,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/dust-tt",
+      "twitter": "https://x.com/DustHQ",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22654,6 +22782,8 @@
     "id": "seedcamp-dust",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-18",
@@ -22795,6 +22925,8 @@
     "id": "seedcamp-rayon",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-09-29",
@@ -22874,6 +23006,8 @@
     "id": "seedcamp-popsink",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-10-01",
@@ -22925,6 +23059,8 @@
     "id": "seedcamp-sorare",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-09-03",
@@ -23179,7 +23315,9 @@
     },
     "id": "startupwiseguys-virtual-beings-sas",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -23243,7 +23381,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nefture",
       "twitter": "https://twitter.com/nefture",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/nefture"
@@ -23256,7 +23394,9 @@
       "Nefture"
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -23293,7 +23433,11 @@
     },
     "id": "startupwiseguys-eonil-ex-rblox",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "eonil.net",
+    "contactEmail": "hello@eonil.net"
   },
   {
     "source": "startupwiseguys",
@@ -23325,7 +23469,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/klart-ai",
       "twitter": "https://twitter.com/OfficialKlartAI",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/klart-ai"
@@ -23335,7 +23479,9 @@
     },
     "id": "startupwiseguys-klart-ai",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -24742,6 +24888,9 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-netris-pharma",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@netrispharma.com",
     "milestones": [
       {
         "kind": "eu",
@@ -26392,6 +26541,9 @@
     "sameAs": [
       "cdl-c12-quantum-electronics"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@c12qe.com",
     "rounds": [
       {
         "date": "2025-12-19",
@@ -29421,8 +29573,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/inspek-solutions",
+      "twitter": "https://x.com/InspekSolutions",
       "facebook": "",
       "crunchbase": ""
     },
@@ -29449,6 +29601,8 @@
     "sameAs": [
       "cdl-inspek"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-09-25",
@@ -29780,7 +29934,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/welinqquantum",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -29807,6 +29961,9 @@
     "sameAs": [
       "cdl-welinq"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@welinq.fr",
     "milestones": [
       {
         "kind": "eu",
@@ -30350,7 +30507,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/quobly",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -30377,6 +30534,8 @@
     "sameAs": [
       "cdl-quobly"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-12-08",
@@ -30571,8 +30730,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sublime-energie",
+      "twitter": "https://x.com/sublimeenergie",
       "facebook": "",
       "crunchbase": ""
     },
@@ -30598,6 +30757,8 @@
     "sameAs": [
       "cdl-sublime-energie"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-03-11",
@@ -30769,6 +30930,8 @@
     "sameAs": [
       "cdl-grapheal"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-06-08",
@@ -32512,8 +32675,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/navocap",
+      "twitter": "https://x.com/Navocap",
       "facebook": "",
       "crunchbase": ""
     },
@@ -32533,7 +32696,9 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-navocap"
+    "id": "eic-navocap",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -32989,7 +33154,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/gmi-aero",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -33011,6 +33176,8 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-gmi",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -36720,8 +36887,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/viewpoint-behavior-technology",
+      "twitter": "https://x.com/ViewpointBehav",
       "facebook": "",
       "crunchbase": ""
     },
@@ -36742,6 +36909,8 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-view-point",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -37056,6 +37225,9 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-nimesis-technology",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@nimesis.com",
     "milestones": [
       {
         "kind": "eu",

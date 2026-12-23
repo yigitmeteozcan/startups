@@ -55,6 +55,7 @@
   function closeness(c, query) {
     const site = siteOf(query);
     if (site && siteOf(c.website) === site) return 4;
+    if (site && c.websiteMovedTo === site) return 3;
     const q = M.fold(query).replace(/\s+/g, " ").trim(), t = tight(query);
     if (!t) return 0;
     const name = M.fold(c.name);
@@ -228,6 +229,7 @@
   function once(companies) {
     const seen = new Set();
     return companies.filter((c) => {
+      if (c.notStartup) return false; // a bank or a law firm that supports the accelerator
       for (const id of c.sameAs || []) if (id !== c.id && !seen.has(c.id)) seen.add(id);
       return !seen.has(c.id);
     });

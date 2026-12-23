@@ -186,3 +186,13 @@ test('startups with a round that are in no portfolio', () => {
   assert.equal(writeRaised(dir, [r('One', '2026-01-01'), r('One', '2026-05-01', { amountEur: 5e6 }), r('Two', '2026-02-01', { portfolio: ['yc-two'] })]), 1);
   assert.deepEqual(JSON.parse(fs.readFileSync(`${dir}/raised.json`)), [['One', '2026-05-01', 5000000, '', '']]);
 });
+
+test('a supporter on the list is no startup, and a new address finds the startup', () => {
+  const list = [
+    { id: 'cdl-bank', name: 'Big Bank', source: 'cdl', notStartup: 'partner', website: 'https://bigbank.com' },
+    { id: 'yc-oldname', name: 'Oldname', source: 'yc', website: 'https://oldname.com', websiteMovedTo: 'newname.ai' },
+    { id: 'yc-other', name: 'Other', source: 'yc', website: 'https://other.com' },
+  ];
+  assert.deepEqual(F.once(list).map((c) => c.id), ['yc-oldname', 'yc-other']);
+  assert.ok(F.closeness(list[1], 'newname.ai') > F.closeness(list[2], 'newname.ai'));
+});

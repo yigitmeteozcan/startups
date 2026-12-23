@@ -665,6 +665,7 @@ modules["find.js"] = (module, exports, load) => {
   function closeness(c, query) {
     const site = siteOf(query);
     if (site && siteOf(c.website) === site) return 4;
+    if (site && c.websiteMovedTo === site) return 3;
     const q = M.fold(query).replace(/\s+/g, " ").trim(), t = tight(query);
     if (!t) return 0;
     const name = M.fold(c.name);
@@ -838,6 +839,7 @@ modules["find.js"] = (module, exports, load) => {
   function once(companies) {
     const seen = new Set();
     return companies.filter((c) => {
+      if (c.notStartup) return false; // a bank or a law firm that supports the accelerator
       for (const id of c.sameAs || []) if (id !== c.id && !seen.has(c.id)) seen.add(id);
       return !seen.has(c.id);
     });
@@ -930,7 +932,7 @@ modules["note.js"] = (module, exports, load) => {
     if (c.topCompany) out.push({ kind: "top", text: "On Y Combinator’s list of top companies" });
     if (c.isUnicorn) out.push({ kind: "unicorn", text: "Unicorn" });
     if ((c.alsoIn || []).length) out.push({ kind: "also", text: `Backed by ${c.alsoIn.length + 1} accelerators` });
-    if (c.status === "acquired") out.push({ kind: "gone", text: c.acquirer ? `Acquired by ${c.acquirer}` : "Acquired" });
+    if (c.status === "acquired") out.push({ kind: "gone", text: c.acquirer ? `Acquired by ${c.acquirer}${c.acquiredYear ? ` (${c.acquiredYear})` : ""}` : "Acquired", url: http(c.acquiredSource) });
     else if (c.status === "public") out.push({ kind: "gone", text: "Listed on a stock exchange" });
     else if (c.status === "inactive") out.push({ kind: "gone", text: "No longer active" });
     else if (c.isExit) out.push({ kind: "gone", text: "Exited" });

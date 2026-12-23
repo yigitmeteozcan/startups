@@ -762,6 +762,7 @@
     "id": "yc-next-caller",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Pindrop",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "pindrop.com"
@@ -3080,15 +3081,20 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/warmly-ai",
       "twitter": "https://x.com/warmlyai",
-      "facebook": "",
+      "facebook": "https://facebook.com/WarmlyComma",
       "crunchbase": "https://www.crunchbase.com/organization/warmly"
     },
     "extra": {},
     "id": "yc-warmly",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "techstars-warmly"
+    ],
     "latestNews": {
       "title": "Warmly Is Joining HubSpot",
       "url": "https://www.warmly.ai/p/blog/warmly-is-joining-hubspot",
@@ -12721,7 +12727,7 @@
   {
     "source": "parallel18",
     "name": "Survey Kiwi",
-    "description": "",
+    "description": "Learn how to create a survey with Survey Kiwi’s user-friendly features. Build, customize, and analyze surveys with ease for better insights.",
     "logo": "",
     "website": "https://surveykiwi.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -12743,7 +12749,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/survey-kiwi",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12753,12 +12759,14 @@
     },
     "id": "parallel18-survey-kiwi",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Vozy",
-    "description": "",
+    "description": "Customer service with conversational AI, for debt collection, customer support and qualified leads.",
     "logo": "",
     "website": "https://www.vozy.co/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -12780,7 +12788,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/vozy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12790,12 +12798,16 @@
     },
     "id": "parallel18-vozy",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Atención sin fricciones impulsada por IA conversacional. Tecnología flexible y un equipo que acompaña. Ideal para Cobranza, SAC y leads calificados.",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vozy.ai"
   },
   {
     "source": "parallel18",
     "name": "YU-TRACK",
-    "description": "",
+    "description": "Yu-Track Cobranza es un software de cobranza para la gestión de cobranza en terreno: cartera, planificación de visitas, app de cobranza y monitoreo de ejecutivos.",
     "logo": "",
     "website": "https://www.yu-track.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -12818,7 +12830,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/YuTrackApp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12827,7 +12839,9 @@
     },
     "id": "parallel18-yu-track",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "astanahub",

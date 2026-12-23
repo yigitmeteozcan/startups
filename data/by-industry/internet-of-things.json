@@ -35,6 +35,9 @@
     "id": "techstars-door",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-latch"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2011,6 +2014,8 @@
     "id": "techstars-hammerhead",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "SRAM",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "sram.com"
@@ -2224,6 +2229,8 @@
     "id": "techstars-perch",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Catapult",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "catapult.com"
@@ -4241,6 +4248,8 @@
     "id": "techstars-wisear",
     "country": "France",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Naqi Logix",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "naqilogix.com",
@@ -5044,7 +5053,7 @@
     "social": {
       "linkedin": "https://linkedin.com/company/11186222",
       "twitter": "https://twitter.com/TransmuteNews",
-      "facebook": "",
+      "facebook": "https://facebook.com/mesur.io/",
       "crunchbase": "https://crunchbase.com/organization/transmute-industries"
     },
     "extra": {
@@ -5055,6 +5064,9 @@
     "id": "techstars-transmute",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-tradeverifyd"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "tradeverifyd.com"
@@ -9333,7 +9345,15 @@
     },
     "id": "techstars-colmenio",
     "country": "Netherlands",
-    "alsoIn": [],
+    "alsoIn": [
+      "itucekirdek",
+      "startupwiseguys"
+    ],
+    "sameAs": [
+      "techstars-beesage",
+      "itucekirdek-beesage",
+      "startupwiseguys-beesage"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@www.colmenio.com"
@@ -16957,6 +16977,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-11-17",
+    "sameAs": [
+      "techstars-door"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "door.com"
@@ -17003,6 +17026,7 @@
     "listed": false,
     "delistedAt": "2026-11-17",
     "sameAs": [
+      "techstars-colmenio",
       "itucekirdek-beesage",
       "startupwiseguys-beesage"
     ],

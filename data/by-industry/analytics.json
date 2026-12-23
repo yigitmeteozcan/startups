@@ -227,6 +227,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2011,
+    "acquirer": "Bushel",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "bushelpowered.com"
@@ -1581,8 +1582,13 @@
     "extra": {},
     "id": "yc-heap",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "startx-heap"
+    ],
     "latestNews": {
       "title": "Heap raises $110M to automate analytics for digital experiences | VentureBeat",
       "url": "https://venturebeat.com/2021/12/07/heap-raises-110-to-automate-analytics-for-digital-experiences/",
@@ -2392,6 +2398,7 @@
     "id": "yc-outbound",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Zendesk",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "zendesk.com"
@@ -3680,8 +3687,13 @@
     "extra": {},
     "id": "yc-juzibot",
     "country": "China",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "plugandplay-juzi-bot"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4291,6 +4303,7 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2021,
+    "acquirer": "Flexera",
     "latestNews": {
       "title": "Snowflake spend on the rise? How to tackle the ‘chaos’ | VentureBeat",
       "url": "https://venturebeat.com/data-infrastructure/chaos-genius-to-reduce-snowflake-spending/",

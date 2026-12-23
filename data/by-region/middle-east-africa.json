@@ -6316,6 +6316,8 @@
     "id": "500-kondukto",
     "country": "Turkey",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Invicti",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "invicti.com"
@@ -8374,10 +8376,12 @@
     "id": "500-nowpay",
     "country": "Egypt",
     "alsoIn": [
+      "plugandplay",
       "yc"
     ],
     "sameAs": [
-      "yc-peoplecq"
+      "yc-peoplecq",
+      "plugandplay-nowpay"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -13199,7 +13203,12 @@
     },
     "id": "500-360-vuz",
     "country": "United Arab Emirates",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-360vuz"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -14558,6 +14567,8 @@
     "id": "500-testfairy",
     "country": "Israel",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Sauce Labs",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "saucelabs.com"

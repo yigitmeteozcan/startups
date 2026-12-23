@@ -500,12 +500,15 @@ Each company is an object with the following fields:
 | \`latestNews\` | object | Newest press article: \`title\`, \`url\`, \`date\` (YC) |
 | \`partner\` | string | Its YC group partner |
 | \`acquirer\` | string | Who bought it, where the source says |
+| \`acquiredYear\`, \`acquiredSource\` | number, string | When it was bought and the page that says so, for sales the portfolio doesn't mention |
 | \`websiteStatus\` | string | What the last visit to its website found: \`ok\`, \`moved\` (leads to another company, see \`websiteMovedTo\`), \`parked\` (for sale, unused or taken over by somebody else), \`down\` (failed twice, days apart) or \`unknown\`; \`websiteCheckedAt\` has the date |
 | \`contactEmail\` | string | General address (\`info@\`, \`hello@\` …) the company links on its own homepage. Never a person’s address |
 | \`descriptionOriginal\` | string | What the source wrote, where the description is our translation or only its English half |
 | \`foundersFrom\` | string | Id of the startup’s other record that lists its founders; they are repeated here and counted once |
 | \`websiteFrom\` | string | Id of the startup’s other record that lists its website; it is repeated here |
 | \`websiteVia\` | string | Who told us the website, where no portfolio names one: \`Tech.eu\`, from the funding round of the company with the same name, country and work |
+| \`countryVia\` | string | \`website\`: no portfolio says the country, the startup's own home page does (its postal address, registration or phone number) |
+| \`notStartup\` | string | \`partner\`: a bank, law firm or investor that supports the accelerator and stands in the same list. Not counted as a startup |
 | \`teamNotes\` | string[] | Lines a source listed as founders that aren’t people |
 | \`social\` | object | \`linkedin\`, \`twitter\`, \`facebook\`, \`crunchbase\`, \`github\` URLs |
 | \`alsoIn\` | string[] | Other portfolios the same company is in |

@@ -87,7 +87,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cirkled-in/",
-      "twitter": "",
+      "twitter": "https://x.com/cirkledin",
       "facebook": "",
       "crunchbase": ""
     },
@@ -96,7 +96,10 @@
     },
     "id": "era-cirkled-in",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@cirkledin.com"
   },
   {
     "source": "era",
@@ -300,7 +303,9 @@
     },
     "id": "era-inner-world",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "era",
@@ -437,7 +442,11 @@
     },
     "id": "era-medcompli",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "MediSpend",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "medispend.com"
   },
   {
     "source": "era",
@@ -620,17 +629,25 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hapticworks/",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/wearworks"
     },
     "extra": {
       "country": ""
     },
     "id": "era-wearworks",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-haptic"
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "haptic.works"
   },
   {
     "source": "era",

@@ -2078,6 +2078,8 @@
     "id": "techstars-crowdtwist",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Oracle",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "oracle.com"
@@ -3871,6 +3873,9 @@
     "id": "techstars-tradeverifyd",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-transmute"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -16190,6 +16195,8 @@
     "id": "techstars-testimonial-iq",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "FMG",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "fmgsuite.com"
@@ -16954,7 +16961,12 @@
     },
     "id": "techstars-performvu",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "antler"
+    ],
+    "sameAs": [
+      "antler-lucid-fka-performvu"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -22164,6 +22176,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
+    "acquirer": "Guesty",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "guesty.com"
@@ -23116,6 +23129,7 @@
     "id": "yc-hellosign",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Dropbox",
     "latestNews": {
       "title": "Dropbox acquires e-signature startup HelloSign for $230 million | VentureBeat",
       "url": "https://venturebeat.com/business/dropbox-acquires-hellosign-for-230-million/",
@@ -24821,8 +24835,13 @@
     "extra": {},
     "id": "yc-heap",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "startx-heap"
+    ],
     "latestNews": {
       "title": "Heap raises $110M to automate analytics for digital experiences | VentureBeat",
       "url": "https://venturebeat.com/2021/12/07/heap-raises-110-to-automate-analytics-for-digital-experiences/",
@@ -27585,8 +27604,13 @@
     "extra": {},
     "id": "yc-eden-edenworkplace-com",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "plugandplay-eden"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -31775,6 +31799,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
+    "acquirer": "HomeLight",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "homelight.com"
@@ -39076,6 +39101,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
+    "acquirer": "Cloudflare",
     "latestNews": {
       "title": "Cloudflare acquires Zaraz to speed up websites and solve third-party bloat | VentureBeat",
       "url": "https://venturebeat.com/2021/12/08/cloudflare-acquires-zaraz-to-speed-up-websites-and-solve-third-party-bloat/",
@@ -46359,6 +46385,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
+    "acquirer": "SmartBear",
     "latestNews": {
       "title": "The Next Chapter: Why we are excited to join SmartBear | Reflect",
       "url": "https://reflect.run/articles/reflect-acquired-by-smartbear/",
@@ -49006,11 +49033,11 @@
     "programSlugs": [
       "yc-winter-2021"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 10,
     "isHiring": false,
     "stage": "Early",
@@ -49044,6 +49071,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
+    "acquirer": "Hyperproof",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://hyperproof.io/resource/hyperproof-acquires-expent-ai/",
     "latestNews": {
       "title": "Hyperproof Acquires Expent.ai to Redefine Trust Management",
       "url": "https://hyperproof.io/resource/hyperproof-acquires-expent-ai/",
@@ -50257,11 +50287,13 @@
     "firstSeen": "2026-12-16",
     "country": "Singapore",
     "alsoIn": [
+      "antler",
       "iterative"
     ],
     "founded": 2019,
     "sameAs": [
       "yc-homebase",
+      "antler-homebase-homebase-com-vn",
       "iterative-homebase"
     ],
     "latestNews": {
@@ -52775,6 +52807,7 @@
     "country": "Denmark",
     "alsoIn": [],
     "founded": 2020,
+    "acquirer": "Benchling",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "benchling.com"
@@ -63136,11 +63169,11 @@
     "programSlugs": [
       "yc-winter-2022"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "inactive",
+    "status": "acquired",
     "teamSize": 12,
     "isHiring": false,
     "stage": "Early",
@@ -63196,6 +63229,9 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2021,
+    "acquirer": "CleverTap",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://clevertap.com/news/press-release/clevertap-acquires-rehook-ai-to-strengthen-ai-driven-promotions-and-customer-retention-capabilities/",
     "latestNews": {
       "title": "CleverTap Strengthens Customer Retention Suite with Rehook.ai Acquisition | Entrepreneur",
       "url": "https://www.entrepreneur.com/en-in/news-and-trends/clevertap-strengthens-customer-retention-suite-with/490108",
@@ -76973,6 +77009,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "acquirer": "LaunchDarkly",
     "latestNews": {
       "title": "Highlight launches full-stack application monitoring platform, raises $8M | VentureBeat",
       "url": "https://venturebeat.com/programming-development/highlight-launches-full-stack-application-monitoring-platform-raises-8m/",
@@ -96523,17 +96560,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/humi-hr",
+      "twitter": "https://x.com/gethumi",
+      "facebook": "https://www.facebook.com/gethumi",
+      "crunchbase": "https://www.crunchbase.com/organization/humi-hr"
     },
     "extra": {
       "country": "Canada"
     },
     "id": "500-humi-ca",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "status": "acquired",
+    "acquirer": "Employment Hero",
+    "sameAs": [
+      "yc-humi"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "employmenthero.com"
@@ -100252,7 +100296,9 @@
     },
     "id": "sosv-muta",
     "country": "Colombia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -100305,7 +100351,9 @@
     },
     "id": "sosv-tappi",
     "country": "Kenya",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -100364,7 +100412,9 @@
     },
     "id": "sosv-infiniteup",
     "country": "Kenya",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -100416,7 +100466,9 @@
     },
     "id": "sosv-flokq",
     "country": "Indonesia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -100595,7 +100647,9 @@
     },
     "id": "sosv-thefutures-io",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -100654,6 +100708,8 @@
     "id": "sosv-storyful",
     "country": "Ireland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2016-10-01",
@@ -100832,7 +100888,9 @@
     },
     "id": "sosv-lattis",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -100885,7 +100943,9 @@
     },
     "id": "sosv-kalagato",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -100937,7 +100997,9 @@
     ],
     "sameAs": [
       "plugandplay-citydata"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -100990,7 +101052,9 @@
     },
     "id": "sosv-chekk",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -101162,7 +101226,10 @@
     },
     "id": "sosv-bubbleye",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "bubbleye.com"
   },
   {
     "source": "sosv",
@@ -101222,7 +101289,9 @@
     },
     "id": "sosv-bistrochat",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -101282,6 +101351,8 @@
     "sameAs": [
       "alchemist-billo"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2021-10-13",
@@ -101361,7 +101432,9 @@
     },
     "id": "sosv-betagged",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -101417,7 +101490,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/atiom",
-      "twitter": "",
+      "twitter": "https://x.com/atiom_ai",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/atiom"
     },
@@ -101426,7 +101499,11 @@
     },
     "id": "sosv-atiom",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "atiom.ai",
+    "contactEmail": "hello@atiom.ai"
   },
   {
     "source": "sosv",
@@ -101482,6 +101559,9 @@
     "id": "sosv-scantrust",
     "country": "Switzerland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@scantrust.com",
     "rounds": [
       {
         "date": "2017-11-16",
@@ -101607,7 +101687,10 @@
     },
     "id": "sosv-moodah",
     "country": "Indonesia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "hostinger.com"
   },
   {
     "source": "sosv",
@@ -101711,7 +101794,9 @@
     },
     "id": "sosv-dxwand",
     "country": "Egypt",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -101816,7 +101901,9 @@
     },
     "id": "sosv-neufast",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -101867,7 +101954,9 @@
     },
     "id": "sosv-zeemo-ai",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -101914,7 +102003,9 @@
     },
     "id": "sosv-sophie-society",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -101973,7 +102064,9 @@
     },
     "id": "sosv-esports-xo",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -102089,7 +102182,9 @@
     },
     "id": "sosv-property-passbook",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -102143,6 +102238,8 @@
     "sameAs": [
       "cdl-neurocreate"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2022-03-15",
@@ -102207,7 +102304,9 @@
     },
     "id": "sosv-bounty-media",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -102266,7 +102365,9 @@
     },
     "id": "sosv-klaud9",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -102328,6 +102429,8 @@
     "id": "sosv-unl",
     "country": "Singapore",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2022-01-19",
@@ -102506,7 +102609,12 @@
     },
     "id": "sosv-servy",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Resy",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "resy.com"
   },
   {
     "source": "sosv",
@@ -102565,7 +102673,9 @@
     },
     "id": "sosv-pickmywork",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -102867,7 +102977,9 @@
     },
     "id": "sosv-rocketship",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -103020,7 +103132,7 @@
   {
     "source": "parallel18",
     "name": "AUCO",
-    "description": "",
+    "description": "Simplifica y asegura tus procesos documentales con firmas electrónicas vía WhatsApp, validación de identidad con inteligencia artificial y automatización de documentos. Más de 1,000 clientes confían en AUCO.",
     "logo": "",
     "website": "https://www.auco.ai/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -103052,7 +103164,9 @@
     },
     "id": "parallel18-auco",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -103390,7 +103504,7 @@
   {
     "source": "parallel18",
     "name": "Clear Desk (Clear Health)",
-    "description": "",
+    "description": "ClearDesk installs an AI system that answers, routes, and manages business calls in English and Spanish.",
     "logo": "",
     "website": "https://www.cleardesk.app/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -103422,7 +103536,9 @@
     },
     "id": "parallel18-clear-desk-clear-health",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -103464,7 +103580,7 @@
   {
     "source": "parallel18",
     "name": "CryptoMate",
-    "description": "",
+    "description": "Integrate web3 functionalities in any product. Create in minutes, launch in days.",
     "logo": "",
     "website": "https://www.cryptomate.me",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -103486,8 +103602,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/crypto-mate",
+      "twitter": "https://x.com/CryptoMateLatam",
       "facebook": "",
       "crunchbase": ""
     },
@@ -103496,12 +103612,14 @@
     },
     "id": "parallel18-cryptomate",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "dME Network",
-    "description": "",
+    "description": "DME builds Rito AI to manage AI agent access and measure the value of AI at work, and DME Browse to help IT teams manage web browsing.",
     "logo": "",
     "website": "https://www.dme.network/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -103533,7 +103651,9 @@
     },
     "id": "parallel18-dme-network",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -103575,7 +103695,7 @@
   {
     "source": "parallel18",
     "name": "Ensemble Space Labs",
-    "description": "",
+    "description": "Ensemble Consultancy, a certified 8(a) government digital consultancy service, champions innovation for 21st Century governance. Click Now!",
     "logo": "",
     "website": "https://ensembleconsultancy.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -103597,8 +103717,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ensemble-consultancy",
+      "twitter": "https://x.com/EnsembleDC",
       "facebook": "",
       "crunchbase": ""
     },
@@ -103607,7 +103727,10 @@
     },
     "id": "parallel18-ensemble-space-labs",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@ensembleconsultancy.com"
   },
   {
     "source": "parallel18",
@@ -103749,7 +103872,7 @@
   {
     "source": "parallel18",
     "name": "Gasolina Móvil",
-    "description": "",
+    "description": "La forma rápida, segura y fácil de pagar la gasolina desde tu smartphone.",
     "logo": "",
     "website": "https://www.gasolinamovil.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -103781,7 +103904,9 @@
     },
     "id": "parallel18-gasolina-movil",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -103839,7 +103964,7 @@
     "programSlugs": [
       "parallel18"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -103855,7 +103980,14 @@
     },
     "id": "parallel18-groundbreaker",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Janover",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://www.sec.gov/Archives/edgar/data/1805526/000157587223001818/cm464_ex99-1.htm",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "connect.janover.co"
   },
   {
     "source": "parallel18",
@@ -103897,7 +104029,7 @@
   {
     "source": "parallel18",
     "name": "Hospitri",
-    "description": "",
+    "description": "Manage vacation rentals with Hospitri’s software, AI, and human operations team. Explore virtual management, guest communication, pricing, and channel management.",
     "logo": "",
     "website": "https://hospitri.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -103919,7 +104051,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hospitri",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -103929,7 +104061,10 @@
     },
     "id": "parallel18-hospitri",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@hospitri.com"
   },
   {
     "source": "parallel18",
@@ -104052,7 +104187,7 @@
   {
     "source": "parallel18",
     "name": "iTerra Solutions",
-    "description": "",
+    "description": "ITERRA is developing Alisios, the onboard AI engine that combines passive RF sensing and computer vision for force protection.",
     "logo": "",
     "website": "https://www.iterrasolutions.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104074,8 +104209,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/iterrasolutions",
+      "twitter": "https://x.com/iterrasolutions",
       "facebook": "",
       "crunchbase": ""
     },
@@ -104084,7 +104219,10 @@
     },
     "id": "parallel18-iterra-solutions",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@iterrasolutions.com"
   },
   {
     "source": "parallel18",
@@ -104126,7 +104264,7 @@
   {
     "source": "parallel18",
     "name": "Join a Join",
-    "description": "",
+    "description": "Short Term Rentals in Puerto Rico",
     "logo": "",
     "website": "https://www.joinajoin.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104158,12 +104296,14 @@
     },
     "id": "parallel18-join-a-join",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Leadsales.io",
-    "description": "",
+    "description": "CRM for WhatsApp and social networks, made for sales teams. Brings all chats into one place, with several agents answering.",
     "logo": "",
     "website": "https://leadsales.io/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104185,7 +104325,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/leadsalesapp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -104198,9 +104338,12 @@
     "alsoIn": [
       "startx"
     ],
+    "descriptionOriginal": "CRM para WhatsApp y redes sociales de Leadsales, ideal para equipos de venta. Centraliza chats y mejora tu atención con función multiagente.",
     "sameAs": [
       "startx-leadsales"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -104390,7 +104533,7 @@
   {
     "source": "parallel18",
     "name": "Outcome Project",
-    "description": "",
+    "description": "A technology and data science company that empowers health researchers and entrepreneurs to thrive.",
     "logo": "",
     "website": "https://outcomeproject.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104413,7 +104556,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/outcometweet",
       "facebook": "",
       "crunchbase": ""
     },
@@ -104422,7 +104565,9 @@
     },
     "id": "parallel18-outcome-project",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -104464,7 +104609,7 @@
   {
     "source": "parallel18",
     "name": "Piloto Mail",
-    "description": "",
+    "description": "Automate mail handling and scale your Virtual Office business with PilotoMail — the revenue-driving mail management platform for coworking spaces, registered agents, and property managers.",
     "logo": "",
     "website": "https://pilotomailapp.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104486,8 +104631,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pilotomail",
+      "twitter": "https://x.com/pilotomail",
       "facebook": "",
       "crunchbase": ""
     },
@@ -104496,12 +104641,14 @@
     },
     "id": "parallel18-piloto-mail",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Privacy Wall",
-    "description": "",
+    "description": "PrivacyWall is a free search engine. Preview web results with PrivateView.",
     "logo": "",
     "website": "https://www.privacywall.org/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104524,7 +104671,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/PrivacyWallOrg",
       "facebook": "",
       "crunchbase": ""
     },
@@ -104533,12 +104680,14 @@
     },
     "id": "parallel18-privacy-wall",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "ProRanked",
-    "description": "",
+    "description": "ProRanked is one REST API for EV charging — charge point management (CPMS), driver billing (eMSP), and OCPI roaming. Deterministic JSON, scoped keys, and an LLM-native design for developers and AI agents.",
     "logo": "",
     "website": "https://proranked.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104570,12 +104719,14 @@
     },
     "id": "parallel18-proranked",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "PSI LLC",
-    "description": "",
+    "description": "PSI Software es partner oficial de Odoo en Puerto Rico. Implementamos el ERP y CRM de Odoo para empresas de manufactura, distribución y servicios en Puerto Rico, con equipo local bilingüe y soporte en tu zona horaria.",
     "logo": "",
     "website": "https://www.psibusiness.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104607,12 +104758,15 @@
     },
     "id": "parallel18-psi-llc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@psibusiness.com"
   },
   {
     "source": "parallel18",
     "name": "Puny.bz",
-    "description": "",
+    "description": "Your site. Your punies. In seconds.",
     "logo": "",
     "website": "https://www.puny.bz",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104644,12 +104798,14 @@
     },
     "id": "parallel18-puny-bz",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Queritel",
-    "description": "",
+    "description": "The complete analytics stack for consumer brands: track your retail execution, identify issues in real-time and take action where it matters",
     "logo": "",
     "website": "https://queritel.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104671,8 +104827,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/queritel",
+      "twitter": "https://x.com/queritel",
       "facebook": "",
       "crunchbase": ""
     },
@@ -104681,12 +104837,15 @@
     },
     "id": "parallel18-queritel",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@queritel.com"
   },
   {
     "source": "parallel18",
     "name": "Quibble",
-    "description": "",
+    "description": "Dynamic pricing and revenue management software for vacation rental property managers. Quibble uses advanced pricing science to set each night’s price where expected revenue is highest.",
     "logo": "",
     "website": "https://quibblerm.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104708,8 +104867,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/quibblerm",
+      "twitter": "https://x.com/TeamQuibble",
       "facebook": "",
       "crunchbase": ""
     },
@@ -104718,7 +104877,9 @@
     },
     "id": "parallel18-quibble",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -104755,12 +104916,14 @@
     },
     "id": "parallel18-quotecorrect-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Roam Stay, Inc. (Roam)",
-    "description": "",
+    "description": "Roam is a property operations platform for managing communities, accounting, communications, maintenance, documents, email, and calendars in one place.",
     "logo": "",
     "website": "https://www.roamstay.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104792,7 +104955,9 @@
     },
     "id": "parallel18-roam-stay-inc-roam",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -104829,12 +104994,14 @@
     },
     "id": "parallel18-run-falcon",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Sales Layer",
-    "description": "",
+    "description": "Agentic AI PIM software to centralize, optimize, enrich and distribute product data for leading manufacturers, retailers and distributors. Get started today.",
     "logo": "",
     "website": "https://saleslayer.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104856,8 +105023,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sales-layer",
+      "twitter": "https://x.com/SalesLayer",
       "facebook": "",
       "crunchbase": ""
     },
@@ -104866,12 +105033,14 @@
     },
     "id": "parallel18-sales-layer",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Scraperapi",
-    "description": "",
+    "description": "ScraperAPI is a web scraping API that lets you collect data from any public website without worrying about proxies, browsers, or CAPTCHAs.",
     "logo": "",
     "website": "https://www.scraperapi.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104893,8 +105062,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/scraperapi",
+      "twitter": "https://x.com/ScraperAPI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -104903,12 +105072,14 @@
     },
     "id": "parallel18-scraperapi",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Sekure",
-    "description": "",
+    "description": "SaaS platform that digitises insurance operations for insurers and sponsors in Latin America.",
     "logo": "",
     "website": "https://www.sekure.com.co",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104940,7 +105111,10 @@
     },
     "id": "parallel18-sekure",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Plataforma SaaS que digitaliza operaciones de seguros para aseguradoras y sponsors en Latinoamérica.",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -104982,7 +105156,7 @@
   {
     "source": "parallel18",
     "name": "Skootel",
-    "description": "",
+    "description": "Scooters eléctricos compartidos en Puerto Rico. Movilidad rápida, sostenible y divertida. Descarga la app y comienza a rodar.",
     "logo": "",
     "website": "https://www.skootel.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -105014,12 +105188,14 @@
     },
     "id": "parallel18-skootel",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "SmartHow",
-    "description": "",
+    "description": "SmartHow is the Autonomous Management System for industrial plants: reports, procedures, briefings and lessons that do themselves. Your people only approve.",
     "logo": "",
     "website": "https://smarthow.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -105051,7 +105227,9 @@
     },
     "id": "parallel18-smarthow",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -105133,7 +105311,9 @@
     },
     "id": "parallel18-synchrolog",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -105170,7 +105350,10 @@
     },
     "id": "parallel18-tagshelf",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@tagshelf.com"
   },
   {
     "source": "parallel18",
@@ -105212,7 +105395,7 @@
   {
     "source": "parallel18",
     "name": "Teliportme Inc",
-    "description": "",
+    "description": "Virtual tour software for photographers and agencies: tours under your own brand, with a presenter, video on the walls and a 3D dollhouse. First tour free.",
     "logo": "",
     "website": "https://teliportme.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -105235,7 +105418,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/TeliportMe",
       "facebook": "",
       "crunchbase": ""
     },
@@ -105244,7 +105427,9 @@
     },
     "id": "parallel18-teliportme-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -105355,7 +105540,9 @@
     },
     "id": "parallel18-toggle-communications",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -105376,7 +105563,7 @@
     "programSlugs": [
       "parallel18"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -105392,12 +105579,19 @@
     },
     "id": "parallel18-transparent",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Lighthouse (OTA Insight)",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://www.mylighthouse.com/resources/blog/lighthouse-acquires-transparent",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "mylighthouse.com"
   },
   {
     "source": "parallel18",
     "name": "UnoSec",
-    "description": "",
+    "description": "UnoSec ofrece sistemas de control de acceso inteligente y reconocimiento de tablillas para condominios, urbanizaciones y empresas en Puerto Rico.",
     "logo": "",
     "website": "https://unosecpr.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -105429,12 +105623,14 @@
     },
     "id": "parallel18-unosec",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "uTripper",
-    "description": "",
+    "description": "Plataforma tecnológica para tour operadores, hoteles y agencias de viajes. Gestiona reservas, canales de distribución y pagos de experiencias turísticas en Colombia y el Caribe.",
     "logo": "",
     "website": "https://www.utriper.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -105466,7 +105662,9 @@
     },
     "id": "parallel18-utripper",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -105541,7 +105739,7 @@
   {
     "source": "parallel18",
     "name": "Vaca Negra",
-    "description": "",
+    "description": "Artisanal Cheeses From farm to table First and only cheeses aged in PR made with 100% whole milk. Learn More Meet Us From farm to table First and only cheeses aged in PR made with 100% whole milk. Learn More Find us Available inLocalMarkets See Where The Experience Make your own aged Cheese An experience […]",
     "logo": "",
     "website": "https://www.vacanegra.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -105573,7 +105771,9 @@
     },
     "id": "parallel18-vaca-negra",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -105610,7 +105810,9 @@
     },
     "id": "parallel18-wayru",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -105696,7 +105898,7 @@
   {
     "source": "parallel18",
     "name": "Wholesale in a Box",
-    "description": "",
+    "description": "Wholesale training and coaching built for independent makers. Connect with stores, grow on marketplaces, and build steady income — with a proven method since 2016.",
     "logo": "",
     "website": "http://www.wholesaleinabox.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -105728,7 +105930,9 @@
     },
     "id": "parallel18-wholesale-in-a-box",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -105826,7 +106030,9 @@
     },
     "id": "parallel18-woocar-woolabs-llc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -105956,7 +106162,9 @@
     },
     "id": "parallel18-xertify",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -106064,7 +106272,7 @@
   {
     "source": "parallel18",
     "name": "Yestoday",
-    "description": "",
+    "description": "En Yestoday, facilitamos el crecimiento empresarial con herramientas educativas y tecnológicas. Crea planes de negocio descargables, convierte tus ideas en acciones y recibe el apoyo de nuestros expertos. ¡Descubre tu potencial emprendedor con nosotros!",
     "logo": "",
     "website": "https://www.getyestoday.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -106096,7 +106304,9 @@
     },
     "id": "parallel18-yestoday",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -106181,7 +106391,9 @@
     },
     "id": "startmate-flowgo",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -106230,7 +106442,9 @@
     },
     "id": "startmate-lockii",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -106279,7 +106493,10 @@
     },
     "id": "startmate-tendor",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@tendor.ai"
   },
   {
     "source": "startmate",
@@ -106426,7 +106643,10 @@
     },
     "id": "startmate-vxt",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vxt.ai"
   },
   {
     "source": "startupwiseguys",
@@ -106467,7 +106687,9 @@
     },
     "id": "startupwiseguys-store-dna-monolith",
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -106663,7 +106885,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/SessionLab",
       "facebook": "",
       "crunchbase": ""
     },
@@ -106672,7 +106894,9 @@
     },
     "id": "startupwiseguys-sessionlab",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -106701,8 +106925,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/leafgrowio",
+      "twitter": "https://x.com/leafgrowio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -106711,7 +106935,9 @@
     },
     "id": "startupwiseguys-leaf",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -106741,7 +106967,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Promo_Republic",
       "facebook": "",
       "crunchbase": ""
     },
@@ -106750,7 +106976,9 @@
     },
     "id": "startupwiseguys-promorepublic",
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -106777,7 +107005,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wisboo",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -106792,7 +107020,9 @@
     ],
     "sameAs": [
       "parallel18-wisboo"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -106825,7 +107055,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/comodule",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -106835,7 +107065,9 @@
     },
     "id": "startupwiseguys-comodule",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -106863,8 +107095,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/investly",
+      "twitter": "https://x.com/investly_co",
       "facebook": "",
       "crunchbase": ""
     },
@@ -106874,6 +107106,8 @@
     "id": "startupwiseguys-investly",
     "country": "Estonia",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-08-17",
@@ -106958,8 +107192,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/estateguru-ltd",
+      "twitter": "https://x.com/Estate_Guru",
       "facebook": "",
       "crunchbase": ""
     },
@@ -106969,6 +107203,8 @@
     "id": "startupwiseguys-estateguru",
     "country": "Estonia",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-03-22",
@@ -107118,8 +107354,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/publishdrive",
+      "twitter": "https://x.com/publishdrive",
       "facebook": "",
       "crunchbase": ""
     },
@@ -107128,7 +107364,9 @@
     },
     "id": "startupwiseguys-publish-drive",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -107157,8 +107395,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mrpeasy",
+      "twitter": "https://x.com/mrpeasy",
       "facebook": "",
       "crunchbase": ""
     },
@@ -107167,7 +107405,9 @@
     },
     "id": "startupwiseguys-mrpeasy",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -107247,7 +107487,9 @@
     ],
     "sameAs": [
       "eic-rebelroam"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -107276,8 +107518,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/call-page",
+      "twitter": "https://x.com/callpage_io",
       "facebook": "",
       "crunchbase": ""
     },
@@ -107286,7 +107528,9 @@
     },
     "id": "startupwiseguys-callpage",
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -107308,7 +107552,7 @@
     "programSlugs": [
       "startupwiseguys"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -107327,7 +107571,14 @@
       "Teamscope"
     ],
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Assessio",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://tech.eu/2024/09/05/wisnio-acquired-by-talent-assessment-company-assessio-group/",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "assessio.ai"
   },
   {
     "source": "startupwiseguys",
@@ -107364,7 +107615,12 @@
     },
     "id": "startupwiseguys-stepshot",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "UiPath",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "uipath.com"
   },
   {
     "source": "startupwiseguys",
@@ -107393,7 +107649,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ratemate",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -107403,7 +107659,10 @@
     },
     "id": "startupwiseguys-event-intelligence",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@rate-mate.com"
   },
   {
     "source": "startupwiseguys",
@@ -107430,7 +107689,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/soter-analytics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -107440,7 +107699,11 @@
     },
     "id": "startupwiseguys-soter-analytics",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "soter.com",
+    "contactEmail": "info@soter.com"
   },
   {
     "source": "startupwiseguys",
@@ -107468,7 +107731,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fairmus",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -107481,7 +107744,9 @@
       "Fanvestory"
     ],
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -107698,7 +107963,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fractoryint",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -107709,6 +107974,8 @@
     "id": "startupwiseguys-fractory",
     "country": "Estonia",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-04-10",
@@ -107772,7 +108039,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/simporter",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -107787,7 +108054,10 @@
     ],
     "sameAs": [
       "cdl-simporter"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@simporter.com"
   },
   {
     "source": "startupwiseguys",
@@ -107818,8 +108088,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lappa.software",
+      "twitter": "https://x.com/Lappa_software",
       "facebook": "",
       "crunchbase": ""
     },
@@ -107828,7 +108098,9 @@
     },
     "id": "startupwiseguys-lappa-ex-lovat",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -107858,7 +108130,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/ConsortoGlobal",
       "facebook": "",
       "crunchbase": ""
     },
@@ -107867,7 +108139,10 @@
     },
     "id": "startupwiseguys-consorto",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@consorto.com"
   },
   {
     "source": "startupwiseguys",
@@ -107897,8 +108172,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/vumonic-datalabs",
+      "twitter": "https://x.com/vumonic",
       "facebook": "",
       "crunchbase": ""
     },
@@ -107907,7 +108182,9 @@
     },
     "id": "startupwiseguys-vumonic",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -108094,7 +108371,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/amio.io",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -108104,7 +108381,9 @@
     },
     "id": "startupwiseguys-amio",
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -108141,7 +108420,11 @@
     },
     "id": "startupwiseguys-meazy",
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "meazy.tech",
+    "contactEmail": "hello@meazy.tech"
   },
   {
     "source": "startupwiseguys",
@@ -108170,7 +108453,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/vits-solutions",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -108180,7 +108463,9 @@
     },
     "id": "startupwiseguys-vits",
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -108211,8 +108496,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/vsight",
+      "twitter": "https://x.com/vsightio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -108221,7 +108506,10 @@
     },
     "id": "startupwiseguys-vsight",
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@vsight.io"
   },
   {
     "source": "startupwiseguys",
@@ -108379,7 +108667,9 @@
     },
     "id": "startupwiseguys-datacalculus",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -108418,7 +108708,9 @@
     },
     "id": "startupwiseguys-moduulo",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -108455,7 +108747,9 @@
     },
     "id": "startupwiseguys-ierp",
     "country": "Slovakia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -108481,7 +108775,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/looksize",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -108491,7 +108785,9 @@
     },
     "id": "startupwiseguys-looksize",
     "country": "Ukraine",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -108707,8 +109003,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sorwe-bilgi-ve-mobil-teknolojileri-ltd.%C5%9Fti",
+      "twitter": "https://x.com/sorweglobal",
       "facebook": "",
       "crunchbase": ""
     },
@@ -108717,7 +109013,9 @@
     },
     "id": "startupwiseguys-sorwe",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -110092,8 +110390,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/elai-io",
+      "twitter": "https://x.com/elai__io",
       "facebook": "",
       "crunchbase": ""
     },
@@ -110107,7 +110405,9 @@
     ],
     "sameAs": [
       "cdl-elai-io"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -110414,7 +110714,9 @@
     },
     "id": "startupwiseguys-inksearch-co",
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -110607,7 +110909,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/profitergain",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -110617,7 +110919,9 @@
     },
     "id": "startupwiseguys-profiter",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -110745,7 +111049,9 @@
     ],
     "sameAs": [
       "plugandplay-shipbubble"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -110851,6 +111157,9 @@
     "id": "startupwiseguys-erg-controls",
     "country": "Turkey",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@ergcontrols.net",
     "rounds": [
       {
         "date": "2024-01-10",
@@ -110968,8 +111277,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/getaboard",
+      "twitter": "https://x.com/get_aboard",
       "facebook": "",
       "crunchbase": ""
     },
@@ -110978,7 +111287,9 @@
     },
     "id": "startupwiseguys-aboard",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -111014,7 +111325,9 @@
     },
     "id": "startupwiseguys-adminix",
     "country": "Ukraine",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -111042,7 +111355,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/HeavnnTax",
       "facebook": "",
       "crunchbase": ""
     },
@@ -111051,7 +111364,9 @@
     },
     "id": "startupwiseguys-heavnn",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -111078,8 +111393,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pinghome",
+      "twitter": "https://x.com/PinghomeOU",
       "facebook": "",
       "crunchbase": ""
     },
@@ -111088,7 +111403,10 @@
     },
     "id": "startupwiseguys-pinghome",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@pinghome.io"
   },
   {
     "source": "startupwiseguys",
@@ -111115,7 +111433,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/poleepoincloud",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -111126,6 +111444,8 @@
     "id": "startupwiseguys-poleepo",
     "country": "Italy",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-10-17",
@@ -111212,7 +111532,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unipiazza",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -111222,7 +111542,9 @@
     },
     "id": "startupwiseguys-unipiazza",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -111287,8 +111609,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/canveo",
+      "twitter": "https://x.com/getcanveo",
       "facebook": "",
       "crunchbase": ""
     },
@@ -111297,7 +111619,9 @@
     },
     "id": "startupwiseguys-canveo",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -111325,7 +111649,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beynex",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -111335,7 +111659,10 @@
     },
     "id": "startupwiseguys-beynex",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@beynex.com"
   },
   {
     "source": "startupwiseguys",
@@ -111361,7 +111688,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/culturatela",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -111371,7 +111698,9 @@
     },
     "id": "startupwiseguys-tela",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -111398,7 +111727,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/crono-saas",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -111409,6 +111738,8 @@
     "id": "startupwiseguys-crono",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2023-06-13",
@@ -111466,7 +111797,9 @@
     ],
     "sameAs": [
       "plugandplay-crex-capital"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -111507,7 +111840,9 @@
     },
     "id": "startupwiseguys-ciclogreen",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -111575,8 +111910,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/simplisales",
+      "twitter": "https://x.com/simplisalescom",
       "facebook": "",
       "crunchbase": ""
     },
@@ -111586,6 +111921,8 @@
     "id": "startupwiseguys-simplisales",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-06-19",
@@ -111637,7 +111974,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/interviewerai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -111647,7 +111984,9 @@
     },
     "id": "startupwiseguys-interviewer-ai",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -111675,7 +112014,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/neucurrent",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -111685,7 +112024,10 @@
     },
     "id": "startupwiseguys-neucurrent",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "business@neucurrent.com"
   },
   {
     "source": "startupwiseguys",
@@ -111715,7 +112057,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/weareplatter",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -111726,6 +112068,8 @@
     "id": "startupwiseguys-platter",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-08-07",
@@ -111813,7 +112157,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ratingcaptain",
       "twitter": "https://twitter.com/RatingCaptain/",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/rating-captain"
@@ -111823,7 +112167,9 @@
     },
     "id": "startupwiseguys-rating-captain",
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -111849,7 +112195,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/useflowapp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -111859,7 +112205,9 @@
     },
     "id": "startupwiseguys-useflow",
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -111885,7 +112233,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/glassity",
       "twitter": "",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/glassity"
@@ -111895,7 +112243,9 @@
     },
     "id": "startupwiseguys-glassity",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -111931,7 +112281,9 @@
     },
     "id": "startupwiseguys-chatty-insights",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -111959,8 +112311,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/uspacy",
+      "twitter": "https://x.com/uspacycom",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/uspacy"
     },
@@ -111970,6 +112322,8 @@
     "id": "startupwiseguys-uspacy",
     "country": "Ukraine",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-08-15",
@@ -112022,7 +112376,10 @@
     },
     "id": "startupwiseguys-biteful",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@biteful.app"
   },
   {
     "source": "startupwiseguys",
@@ -112058,7 +112415,10 @@
     },
     "id": "startupwiseguys-selectam-oy",
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hi@selectam.io"
   },
   {
     "source": "startupwiseguys",
@@ -112087,7 +112447,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/gaddexapp",
       "twitter": "",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/gaddex"
@@ -112097,7 +112457,9 @@
     },
     "id": "startupwiseguys-gaddex",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -112128,7 +112490,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bluelockai",
       "twitter": "",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/blue-lock-ai"
@@ -112138,7 +112500,9 @@
     },
     "id": "startupwiseguys-blue-lock-ai",
     "country": "Chile",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -112165,7 +112529,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/seenapse",
       "twitter": "",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/seenapse"
@@ -112175,7 +112539,10 @@
     },
     "id": "startupwiseguys-seenapse",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@seenapse.ai"
   },
   {
     "source": "startupwiseguys",
@@ -112206,7 +112573,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wearebirl",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -112217,6 +112584,9 @@
     "id": "startupwiseguys-birl",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@wearebirl.com",
     "rounds": [
       {
         "date": "2024-10-28",
@@ -112314,7 +112684,9 @@
     },
     "id": "startupwiseguys-planet-dataset",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -112340,7 +112712,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/certopus",
       "twitter": "https://twitter.com/certopus",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/certopus"
@@ -112350,7 +112722,9 @@
     },
     "id": "startupwiseguys-certopus",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -112389,7 +112763,9 @@
       "Passport.GG"
     ],
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -112425,7 +112801,9 @@
     },
     "id": "startupwiseguys-cloudtainer-s-l",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -112544,8 +112922,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/usehardal",
+      "twitter": "https://x.com/usehardal",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/hardal"
     },
@@ -112555,6 +112933,8 @@
     "id": "startupwiseguys-hardal",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-11",
@@ -112768,7 +113148,9 @@
     },
     "id": "startupwiseguys-unitesync",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -112805,7 +113187,10 @@
     },
     "id": "startupwiseguys-neolink",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@neolink.co"
   },
   {
     "source": "startupwiseguys",
@@ -112947,7 +113332,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/letsscrubin",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -112960,7 +113345,10 @@
       "Pillpulse"
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@scrubin.io"
   },
   {
     "source": "startupwiseguys",
@@ -112986,8 +113374,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cluing",
+      "twitter": "https://x.com/_Cluing",
       "facebook": "",
       "crunchbase": ""
     },
@@ -112996,7 +113384,9 @@
     },
     "id": "startupwiseguys-cluing-ex-collabwriting",
     "country": "Serbia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -113149,7 +113539,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/katanamrp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -113159,7 +113549,9 @@
     },
     "id": "startupwiseguys-katana-technologies",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -113189,8 +113581,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bolt-eu",
+      "twitter": "https://x.com/Boltapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -113200,6 +113592,8 @@
     "id": "startupwiseguys-bolt",
     "country": "Estonia",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-05-03",
@@ -113891,8 +114285,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/monolith-ai",
+      "twitter": "https://x.com/monolith_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -113901,7 +114295,9 @@
     },
     "id": "foundersfactory-monolith",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "foundersfactory",
@@ -114004,7 +114400,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/xapien-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -114015,6 +114411,8 @@
     "id": "foundersfactory-xapien",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-07-17",
@@ -114062,7 +114460,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/structureflow",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -114073,6 +114471,8 @@
     "id": "foundersfactory-structureflow",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-05-30",

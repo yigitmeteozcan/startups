@@ -895,6 +895,8 @@
     "id": "techstars-tenfold",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "LivePerson",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "liveperson.com"
@@ -1962,6 +1964,8 @@
     "id": "techstars-alyne",
     "country": "Germany",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Mitratech",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "mitratech.com",
@@ -3336,7 +3340,7 @@
     "social": {
       "linkedin": "https://linkedin.com/company/11186222",
       "twitter": "https://twitter.com/TransmuteNews",
-      "facebook": "",
+      "facebook": "https://facebook.com/mesur.io/",
       "crunchbase": "https://crunchbase.com/organization/transmute-industries"
     },
     "extra": {
@@ -3347,6 +3351,9 @@
     "id": "techstars-transmute",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-tradeverifyd"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "tradeverifyd.com"
@@ -7652,6 +7659,9 @@
     "id": "techstars-attention-labs",
     "country": "Canada",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-between"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -12969,6 +12979,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-11-17",
+    "sameAs": [
+      "techstars-attention-labs"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "attentionlabs.ai"
@@ -16344,6 +16357,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
+    "acquirer": "Harness",
     "latestNews": {
       "title": "Harness acquires Armory | TechCrunch",
       "url": "https://techcrunch.com/2024/01/11/harness-acquires-the-assets-of-continuous-deployment-service-armory/",
@@ -17051,6 +17065,7 @@
     "country": "",
     "alsoIn": [],
     "founded": 2018,
+    "acquirer": "Figma",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "figma.com"
@@ -17125,6 +17140,7 @@
     "id": "yc-elph",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Brex",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "brex.com"
@@ -20375,6 +20391,7 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2020,
+    "acquirer": "Cloudflare",
     "latestNews": {
       "title": "Dyte raises $11.6M to help developers build better video calls – TechCrunch",
       "url": "https://techcrunch.com/2022/04/07/dyte-raises-11-6m-to-help-developers-build-better-video-calls/",
@@ -22722,6 +22739,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
+    "acquirer": "MoonPay",
     "latestNews": {
       "title": "Decent Raises $3.5M to Allow the Music Industry to Embrace Web3 Seamlessly – AlleyWatch",
       "url": "https://alleywatch.com/2023/01/decent-music-nft-blockchain-infrastructure-platform-for-artists-charlie-durbin/",
@@ -26907,8 +26925,13 @@
     "extra": {},
     "id": "yc-roe",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
     "founded": 2023,
+    "sameAs": [
+      "plugandplay-roe-ai"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Announcing $3.5M Seed Round Led By Gradient Ventures",

@@ -115,7 +115,9 @@
     ],
     "sameAs": [
       "eic-rebelroam"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -144,8 +146,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/call-page",
+      "twitter": "https://x.com/callpage_io",
       "facebook": "",
       "crunchbase": ""
     },
@@ -154,7 +156,9 @@
     },
     "id": "startupwiseguys-callpage",
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -176,7 +180,7 @@
     "programSlugs": [
       "startupwiseguys"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -195,7 +199,14 @@
       "Teamscope"
     ],
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Assessio",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://tech.eu/2024/09/05/wisnio-acquired-by-talent-assessment-company-assessio-group/",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "assessio.ai"
   },
   {
     "source": "startupwiseguys",
@@ -232,6 +243,11 @@
     },
     "id": "startupwiseguys-stepshot",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "UiPath",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "uipath.com"
   }
 ]

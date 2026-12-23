@@ -176,6 +176,7 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2021,
+    "acquirer": "Flexera",
     "latestNews": {
       "title": "Snowflake spend on the rise? How to tackle the ‘chaos’ | VentureBeat",
       "url": "https://venturebeat.com/data-infrastructure/chaos-genius-to-reduce-snowflake-spending/",
@@ -851,6 +852,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
+    "acquirer": "Cloudflare",
     "latestNews": {
       "title": "Cloudflare acquires Zaraz to speed up websites and solve third-party bloat | VentureBeat",
       "url": "https://venturebeat.com/2021/12/08/cloudflare-acquires-zaraz-to-speed-up-websites-and-solve-third-party-bloat/",
@@ -1467,6 +1469,7 @@
     "id": "yc-volumetric",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "3D Systems",
     "latestNews": {
       "title": "3D Systems to expand bioprinting program after buying Volumetric Biotechnologies for $400M - 3D Printing Industry",
       "url": "https://3dprintingindustry.com/news/3d-systems-to-expand-bioprinting-program-after-buying-volumetric-biotechnologies-for-400m-198608/",
@@ -12612,9 +12615,14 @@
     "extra": {},
     "id": "yc-nomic-bio",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
     "founded": 2017,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "cdl-nomic-bio"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "100 Million-Cell AI-Ready Dataset with Single-Cell and Proteomic Data Created by Parse and Nomic",

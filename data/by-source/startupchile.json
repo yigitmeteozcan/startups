@@ -39,7 +39,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/loken-spa",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -49,7 +49,9 @@
     },
     "id": "startupchile-loken",
     "country": "Chile",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupchile",
@@ -326,8 +328,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/kuadsystem",
+      "twitter": "https://x.com/kuadsystem",
       "facebook": "",
       "crunchbase": ""
     },
@@ -337,7 +339,9 @@
     "status": "inactive",
     "id": "startupchile-kubey-machine",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupchile",
@@ -474,8 +478,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/neekids",
+      "twitter": "https://x.com/neekidsapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -484,7 +488,9 @@
     },
     "id": "startupchile-neekids",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupchile",
@@ -582,7 +588,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wibo",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -592,7 +598,9 @@
     },
     "id": "startupchile-wibo",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupchile",
@@ -719,8 +727,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lab4u",
+      "twitter": "https://x.com/lab_4u",
       "facebook": "",
       "crunchbase": ""
     },
@@ -729,7 +737,9 @@
     },
     "id": "startupchile-lab4u",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupchile",
@@ -751,12 +761,32 @@
       "startupchile"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matias Muchnick",
+        "role": "CEO & Founder",
+        "linkedin": "https://linkedin.com/in/mmuchnick",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1510638139/ux809opgbeyrwbxh22zf.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Pablo Zamora",
+        "role": "CSO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/pablo-zamora-b5033b16",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1550186992/d0sufqwkyyk0x5goictw.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Karim Pichara",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/karim-pichara-baksai-89903432/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522909442/qqpdjiwqckofytqe94gi.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/the-not-co-",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -765,8 +795,16 @@
       "country": ""
     },
     "id": "startupchile-notco",
-    "country": "",
+    "country": "Chile",
     "descriptionOriginal": "Es un gran y exitoso exponente de nuestro país que innovó en el consumo de alimentos de origen animal, entregando distintas opciones basadas en inteligencia artificial.",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-notco"
+    ],
+    "foundersFrom": "sosv-notco",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

@@ -132,6 +132,8 @@
     "alsoIn": [
       "500"
     ],
+    "status": "acquired",
+    "acquirer": "Twilio",
     "sameAs": [
       "500-sendgrid"
     ],
@@ -1437,7 +1439,30 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Max Greenwald",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/max-greenwald/",
+        "twitter": "https://twitter.com/MaxPGreenwald",
+        "bio": "First time founder learning a lot.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d5cb77b5f7b8d416fee0c8e0f90e39cb23e3af3f.jpg"
+      },
+      {
+        "name": "Carina Boo",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/carinaboo",
+        "bio": "Co-founder & CTO at Warmly,. Learn more about who I am at a deeper level at https://pushpull.community/user/carina.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/618536ea097c9034013d384aa6d37d97f0708f44.jpg"
+      },
+      {
+        "name": "Alan Zhao",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alan-j-zhao/",
+        "bio": "Traded foreign currency as a hobby throughout college. Joined the legacy proprietary trading group at Wells Fargo, and helped launch the bank’s first credit derivatives trading business. Saw that software and hardware breakthroughs were reaching an inflection point, and decided to transition to tech. Took a job building out the data analytics infrastructure at x.ai from scratch while picking up programming on the side. Joined On Deck, and met my current co-founders of Warmly 😊",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/85a6d1264a157ca47929fb7917a8786ed7078cbd.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/warmly-comma",
       "twitter": "https://twitter.com/WarmlyComma",
@@ -1451,7 +1476,13 @@
     },
     "id": "techstars-warmly",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-warmly"
+    ],
+    "foundersFrom": "yc-warmly",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "warmly.ai"
@@ -3118,6 +3149,8 @@
     "id": "techstars-sameroom",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "8x8",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "help.8x8.com"
@@ -3518,6 +3551,8 @@
     "id": "techstars-testimonial-iq",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "FMG",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "fmgsuite.com"

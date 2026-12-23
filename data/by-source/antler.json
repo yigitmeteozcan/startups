@@ -4905,7 +4905,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kaniyet Rayev",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/boxoplatform",
       "twitter": "https://x.com/boxohq",
@@ -4917,7 +4923,15 @@
     },
     "id": "antler-boxo",
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "500",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "500-appboxo",
+      "plugandplay-appboxo"
+    ],
+    "foundersFrom": "500-appboxo",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5872,7 +5886,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John Bogil",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tristan Springer",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/valorizesystems",
       "twitter": "",
@@ -5884,7 +5909,13 @@
     },
     "id": "antler-carbonpilot-dba-valorize-systems",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "era"
+    ],
+    "sameAs": [
+      "era-valorize-systems-fka-carbonpilot"
+    ],
+    "foundersFrom": "era-valorize-systems-fka-carbonpilot",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9658,7 +9689,9 @@
       "speedrun-dispatcher"
     ],
     "websiteFrom": "speedrun-dispatcher",
-    "foundersFrom": "speedrun-dispatcher"
+    "foundersFrom": "speedrun-dispatcher",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "antler",
@@ -16165,19 +16198,37 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jun Yuan Tan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jy-tan/",
+        "bio": "JY is the Co-founder and CEO of Flowmingo. Before this, he was CEO & Co-founder of Homebase, a real-estate financing company that has raised more than $30M; Reprice Technologies, a VC-backed software company; and Atlantis Lab, a blockchain development & advisory firm. JY studied computer science at University of Pennsylvania, business at University of Manchester and is a CFA Charterholder.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a15a3f092a25d2da10328c8ae964062aa6830cdb.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/flowmingo-ai",
+      "twitter": "https://x.com/FlowmingoAI",
+      "facebook": "https://www.facebook.com/p/Flowmingo-AI-61574937291017",
+      "crunchbase": "https://www.crunchbase.com/organization/flowmingo-ai",
+      "github": "https://github.com/flowmingoai"
     },
     "extra": {
       "country": "Singapore"
     },
     "id": "antler-homebase-homebase-com-vn",
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-flowmingo",
+      "yc-homebase",
+      "iterative-homebase"
+    ],
+    "foundersFrom": "yc-flowmingo",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -21500,10 +21551,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/performvu",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://crunchbase.com/organization/performvu"
     },
     "extra": {
       "country": "United States"
@@ -21513,7 +21564,12 @@
       "PerformVu"
     ],
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-performvu"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "watchlucid.com"
@@ -23226,18 +23282,40 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pamir Ehsas",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/pamirehsas/",
+        "twitter": "https://x.com/pamirehsas",
+        "bio": "We handle your startup’s legal work, with elite lawyers & same-day turnaround | Ex-outside counsel to OpenAI, Google",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9597a951dd03de00c80a0e3f511d34cf3c4f07a3.jpg"
+      },
+      {
+        "name": "Stefan Mandaric",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/stefan-mandaric/",
+        "bio": "AI-native lawyers handling startup legal work in hours | CTO, ex-Fulbright scholar at MIT",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a26b36c3614e95aac8fc244316db0acaae24e3e.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/moritzlaw",
+      "twitter": "https://x.com/moritzlaw",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/arcline"
     },
     "extra": {},
     "id": "antler-moritz",
     "firstSeen": "2026-12-07",
-    "country": "",
-    "alsoIn": [],
+    "country": "Norway",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-moritz"
+    ],
+    "foundersFrom": "yc-moritz",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "moritzlegal.com"

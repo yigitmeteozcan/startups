@@ -2967,6 +2967,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
+    "acquirer": "Harness",
     "latestNews": {
       "title": "Harness acquires Armory | TechCrunch",
       "url": "https://techcrunch.com/2024/01/11/harness-acquires-the-assets-of-continuous-deployment-service-armory/",
@@ -4366,6 +4367,7 @@
     "country": "",
     "alsoIn": [],
     "founded": 2018,
+    "acquirer": "Figma",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "figma.com"
@@ -4654,7 +4656,8 @@
     ],
     "founded": 2018,
     "sameAs": [
-      "cdl-mobot"
+      "cdl-mobot",
+      "cdl-team-mobot"
     ],
     "latestNews": {
       "title": "Mobot secures capital to grow its fleet of robots that bug-test mobile apps – TechCrunch",
@@ -9461,6 +9464,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
+    "acquirer": "SmartBear",
     "latestNews": {
       "title": "The Next Chapter: Why we are excited to join SmartBear | Reflect",
       "url": "https://reflect.run/articles/reflect-acquired-by-smartbear/",
@@ -14907,6 +14911,7 @@
     "country": "Finland",
     "alsoIn": [],
     "founded": 2016,
+    "acquirer": "Roblox",
     "latestNews": {
       "title": "Roblox acquires voice moderation startup Speechly | TechCrunch",
       "url": "https://techcrunch.com/2023/09/20/roblox-acquires-voice-moderation-startup-speechly/",
@@ -15799,6 +15804,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
+    "acquirer": "MoonPay",
     "latestNews": {
       "title": "Decent Raises $3.5M to Allow the Music Industry to Embrace Web3 Seamlessly – AlleyWatch",
       "url": "https://alleywatch.com/2023/01/decent-music-nft-blockchain-infrastructure-platform-for-artists-charlie-durbin/",
@@ -20718,6 +20724,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "acquirer": "LaunchDarkly",
     "latestNews": {
       "title": "Highlight launches full-stack application monitoring platform, raises $8M | VentureBeat",
       "url": "https://venturebeat.com/programming-development/highlight-launches-full-stack-application-monitoring-platform-raises-8m/",
@@ -39821,8 +39828,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/boxoplatform",
+      "twitter": "https://x.com/boxohq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -39832,9 +39839,11 @@
     "id": "500-appboxo",
     "country": "Singapore",
     "alsoIn": [
+      "antler",
       "plugandplay"
     ],
     "sameAs": [
+      "antler-boxo",
       "plugandplay-appboxo"
     ],
     "websiteStatus": "ok",
@@ -41709,6 +41718,8 @@
     "id": "500-kondukto",
     "country": "Turkey",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Invicti",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "invicti.com"
@@ -44802,6 +44813,8 @@
     "alsoIn": [
       "techstars"
     ],
+    "status": "acquired",
+    "acquirer": "Apptio",
     "sameAs": [
       "techstars-cloudability"
     ],
@@ -45639,6 +45652,8 @@
     "alsoIn": [
       "techstars"
     ],
+    "status": "acquired",
+    "acquirer": "Twilio",
     "sameAs": [
       "techstars-sendgrid"
     ],
@@ -46942,6 +46957,8 @@
     "id": "500-testfairy",
     "country": "Israel",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Sauce Labs",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "saucelabs.com"
@@ -48151,7 +48168,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/daisytuner",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -48162,6 +48179,8 @@
     "id": "seedcamp-daisytuner",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-11-16",
@@ -48218,8 +48237,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/getrevoxai",
+      "twitter": "https://x.com/revox_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -48228,7 +48247,9 @@
     },
     "id": "seedcamp-revox",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -48255,8 +48276,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sourcedotdev",
+      "twitter": "https://x.com/sourcedotdev",
       "facebook": "",
       "crunchbase": ""
     },
@@ -48265,7 +48286,9 @@
     },
     "id": "seedcamp-source-dev",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -48292,8 +48315,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/streambased",
+      "twitter": "https://x.com/streambasedio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -48302,7 +48325,9 @@
     },
     "id": "seedcamp-streambased",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -48329,8 +48354,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/dottxt",
+      "twitter": "https://x.com/dottxtai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -48339,7 +48364,10 @@
     },
     "id": "seedcamp-txt",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@dottxt.ai"
   },
   {
     "source": "seedcamp",
@@ -48366,7 +48394,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/askui",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -48376,7 +48404,9 @@
     },
     "id": "seedcamp-askui",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -48403,8 +48433,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/arcjet",
+      "twitter": "https://x.com/arcjet",
       "facebook": "",
       "crunchbase": ""
     },
@@ -48413,7 +48443,9 @@
     },
     "id": "seedcamp-arcjet",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -48451,6 +48483,8 @@
     "id": "seedcamp-embedd",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-08-24",
@@ -48495,8 +48529,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/getmembrane",
+      "twitter": "https://x.com/membrane_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -48505,7 +48539,9 @@
     },
     "id": "seedcamp-membrane",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -48532,7 +48568,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/runwhen",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -48542,7 +48578,9 @@
     },
     "id": "seedcamp-runwhen",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -48646,8 +48684,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/plumery",
+      "twitter": "https://x.com/Plumery_com",
       "facebook": "",
       "crunchbase": ""
     },
@@ -48657,6 +48695,8 @@
     "id": "seedcamp-plumery",
     "country": "Netherlands",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-10-02",
@@ -48719,7 +48759,9 @@
     },
     "id": "seedcamp-kubeark",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -48782,8 +48824,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rerun-io",
+      "twitter": "https://x.com/rerundotio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -48793,6 +48835,9 @@
     "id": "seedcamp-rerun",
     "country": "Sweden",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "rerun.com",
     "rounds": [
       {
         "date": "2025-03-21",
@@ -48864,6 +48909,8 @@
     "id": "seedcamp-popsink",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-10-01",
@@ -48904,7 +48951,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rollee",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -48914,7 +48961,9 @@
     },
     "id": "seedcamp-rollee",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -48940,8 +48989,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/liveblocks",
+      "twitter": "https://x.com/liveblocks",
       "facebook": "",
       "crunchbase": ""
     },
@@ -48950,7 +48999,9 @@
     },
     "id": "seedcamp-liveblocks",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -48976,8 +49027,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/medusajs",
+      "twitter": "https://x.com/medusajs",
       "facebook": "",
       "crunchbase": ""
     },
@@ -48986,7 +49037,9 @@
     },
     "id": "seedcamp-medusa",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -49013,8 +49066,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cerbos-dev",
+      "twitter": "https://x.com/cerbosdev",
       "facebook": "",
       "crunchbase": ""
     },
@@ -49023,7 +49076,9 @@
     },
     "id": "seedcamp-cerbos",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -49049,8 +49104,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/baserow",
+      "twitter": "https://x.com/baserow",
       "facebook": "",
       "crunchbase": ""
     },
@@ -49059,7 +49114,9 @@
     },
     "id": "seedcamp-baserow",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -49085,8 +49142,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/appwrite",
+      "twitter": "https://x.com/appwrite",
       "facebook": "",
       "crunchbase": ""
     },
@@ -49095,7 +49152,9 @@
     },
     "id": "seedcamp-appwrite",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -49131,7 +49190,9 @@
     },
     "id": "seedcamp-utopia",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -49157,8 +49218,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/meilisearch",
+      "twitter": "https://x.com/meilisearch",
       "facebook": "",
       "crunchbase": ""
     },
@@ -49167,7 +49228,9 @@
     },
     "id": "seedcamp-meilisearch",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -49264,7 +49327,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/primerapi",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -49274,7 +49337,9 @@
     },
     "id": "seedcamp-primer",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -49300,8 +49365,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/machinations-io",
+      "twitter": "https://x.com/machinationsio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -49310,7 +49375,9 @@
     },
     "id": "seedcamp-machinations",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -49336,8 +49403,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nevercodehq",
+      "twitter": "https://x.com/codemagicio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -49346,7 +49413,9 @@
     },
     "id": "seedcamp-nevercode",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -49372,8 +49441,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/codacy",
+      "twitter": "https://x.com/codacy",
       "facebook": "",
       "crunchbase": ""
     },
@@ -49382,7 +49451,9 @@
     },
     "id": "seedcamp-codacy",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -49503,7 +49574,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/loken-spa",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -49513,7 +49584,9 @@
     },
     "id": "startupchile-loken",
     "country": "Chile",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupchile",

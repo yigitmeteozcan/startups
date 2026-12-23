@@ -905,6 +905,9 @@
     "id": "plugandplay-flip",
     "country": "Germany",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-flip-u-g"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -3000,7 +3003,12 @@
     },
     "id": "plugandplay-about-energy",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-about-energy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "aboutenergy.io",
@@ -3970,6 +3978,8 @@
     "id": "plugandplay-zelros",
     "country": "France",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Earnix",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "earnix.com",
@@ -4819,6 +4829,8 @@
     "id": "plugandplay-swipeguide-capture",
     "country": "Netherlands",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "L2L",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "l2l.com"
@@ -6243,6 +6255,8 @@
     "id": "plugandplay-breezometer",
     "country": "Israel",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Google",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "mapsplatform.google.com",
@@ -6554,10 +6568,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Khaled Zaatarah",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/360vuz",
+      "twitter": "https://x.com/360vuz",
       "facebook": "",
       "crunchbase": ""
     },
@@ -6568,7 +6588,13 @@
     },
     "id": "plugandplay-360vuz",
     "country": "United Arab Emirates",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-360-vuz"
+    ],
+    "foundersFrom": "500-360-vuz",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "vuz.com"
@@ -6931,6 +6957,8 @@
     "id": "plugandplay-nethone",
     "country": "Poland",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Mangopay",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "mangopay.com",
@@ -7014,7 +7042,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -7033,6 +7061,10 @@
     "id": "plugandplay-aaron-ai",
     "country": "Germany",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Doctolib",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://tech.eu/2024/05/22/doctolib-acquires-aaronai/",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "info.doctolib.de",
@@ -7086,6 +7118,8 @@
     "id": "plugandplay-personify-xp",
     "country": "United Kingdom",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Aprimo",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "aprimo.com",
@@ -10162,8 +10196,8 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/lovys",
       "twitter": "https://x.com/LovysInsurance",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/LovysFrance/",
+      "crunchbase": "https://crunchbase.com/organization/lovys"
     },
     "extra": {
       "city": "",
@@ -10172,7 +10206,13 @@
     },
     "id": "plugandplay-lovys-lovys-fr",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-lovys",
+      "plugandplay-lovys-lovys-com"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "lovys.com",
@@ -10388,6 +10428,8 @@
     "id": "plugandplay-senseye-senseye-io",
     "country": "United Kingdom",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Siemens",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "siemens.com",
@@ -10514,6 +10556,9 @@
     "id": "plugandplay-idnow-idnow-de",
     "country": "Germany",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-idnow-idnow-io"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "idnow.io"
@@ -11418,6 +11463,8 @@
     "id": "plugandplay-talentspace",
     "country": "Germany",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Handshake",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "joinhandshake.com",
@@ -11655,6 +11702,8 @@
     "alsoIn": [
       "techstars"
     ],
+    "status": "acquired",
+    "acquirer": "Dixa",
     "sameAs": [
       "techstars-miuros"
     ],
@@ -13737,7 +13786,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/idnow",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -13749,7 +13798,10 @@
     },
     "id": "plugandplay-idnow-idnow-io",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "plugandplay-idnow-idnow-de"
+    ]
   },
   {
     "source": "plugandplay",
@@ -19072,7 +19124,8 @@
       "techstars"
     ],
     "sameAs": [
-      "techstars-lovys"
+      "techstars-lovys",
+      "plugandplay-lovys-lovys-fr"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -21410,7 +21463,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/flip-app",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21423,6 +21476,9 @@
     "id": "plugandplay-flip-u-g",
     "country": "Germany",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-flip"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "getflip.com"
@@ -23957,7 +24013,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -23976,6 +24032,10 @@
     "id": "plugandplay-evopark",
     "country": "Germany",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Scheidt & Bachmann",
+    "acquiredYear": 2017,
+    "acquiredSource": "https://www.deutsche-startups.de/2017/12/06/evopark-porsche-digital-steigt-schon-wieder-aus/",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "scheidt-bachmann.de",
@@ -26506,6 +26566,8 @@
     "id": "plugandplay-reflekt",
     "country": "Germany",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "PTC",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "ptc.com",
@@ -31714,7 +31776,10 @@
     },
     "id": "plugandplay-high-temperature-material-systems",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "htms-composites.com"
   },
   {
     "source": "plugandplay",
@@ -31739,7 +31804,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/solacecare",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -31751,7 +31816,9 @@
     },
     "id": "plugandplay-solace",
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -31788,7 +31855,9 @@
     },
     "id": "plugandplay-cypher-leak",
     "country": "United Arab Emirates",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -31880,7 +31949,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nepsis-energy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -31892,7 +31961,9 @@
     },
     "id": "plugandplay-nepsis",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -31929,7 +32000,10 @@
     },
     "id": "plugandplay-sax-ai",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "hiresax.ai"
   },
   {
     "source": "plugandplay",
@@ -31966,7 +32040,9 @@
     },
     "id": "plugandplay-melow",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -31989,9 +32065,36 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rory Murphy",
+        "role": "Co-Founder",
+        "linkedin": "https://linkedin.com/in/rory-murphy-53a63779",
+        "twitter": "https://twitter.com/RoryMurphy16",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1507095792/zzj0wdespbdsu9chva77.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "John Zellmer",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/john-zellmer-31151227",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522993566/awrc4utcy68c4lhmg4td.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Erik Zellmer",
+        "role": "Co-Founder",
+        "linkedin": "https://linkedin.com/in/erikzellmer",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1505195045/bdznpytya040m71x6hht.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Martin Larsson",
+        "role": "Co-Founder",
+        "linkedin": "https://linkedin.com/in/martin-larsson-0a031a10",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522907709/zl6tiub24ypaw88b3i3g.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/intelligent-implants",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -32003,7 +32106,16 @@
     },
     "id": "plugandplay-intelligent-implants",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-intelligent-implants-ltd"
+    ],
+    "foundersFrom": "sosv-intelligent-implants-ltd",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "intelligentimplants.ie",
     "rounds": [
       {
         "date": "2021-10-26",
@@ -32041,7 +32153,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pulsar-medtech",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -32053,7 +32165,9 @@
     },
     "id": "plugandplay-pulsar-medtech",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -32090,7 +32204,9 @@
     },
     "id": "plugandplay-implant-preservation-devices",
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -32115,8 +32231,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/tropico-security",
+      "twitter": "https://x.com/TropicoSecurity",
       "facebook": "",
       "crunchbase": ""
     },
@@ -32127,7 +32243,9 @@
     },
     "id": "plugandplay-tropico-security",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -32152,8 +32270,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ava-sa",
+      "twitter": "https://x.com/avacomsa",
       "facebook": "",
       "crunchbase": ""
     },
@@ -32164,7 +32282,9 @@
     },
     "id": "plugandplay-ava",
     "country": "Saudi Arabia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -32201,7 +32321,9 @@
     },
     "id": "plugandplay-loomi-sas",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -32239,6 +32361,8 @@
     "id": "plugandplay-omnispirant-limited",
     "country": "Ireland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -32318,7 +32442,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/solaris-vita",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -32330,7 +32454,9 @@
     },
     "id": "plugandplay-solaris-vita",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -32355,8 +32481,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/buildhop",
+      "twitter": "https://x.com/buildhop",
       "facebook": "",
       "crunchbase": ""
     },
@@ -32367,7 +32493,10 @@
     },
     "id": "plugandplay-buildhop",
     "country": "Cyprus",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@buildhop.com"
   },
   {
     "source": "plugandplay",
@@ -32392,7 +32521,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cbrx",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -32405,6 +32534,9 @@
     "id": "plugandplay-cbrx",
     "country": "Lithuania",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hi@cbrx.ai",
     "rounds": [
       {
         "date": "2025-10-10",
@@ -32443,7 +32575,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/luna-robotics-uab",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -32456,6 +32588,9 @@
     "id": "plugandplay-luna-robotics",
     "country": "Lithuania",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@lunarobotics.eu",
     "rounds": [
       {
         "date": "2025-10-07",
@@ -32515,6 +32650,9 @@
     "id": "plugandplay-blockbrain",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "blockbrain.ai",
     "rounds": [
       {
         "date": "2026-02-13",
@@ -32700,8 +32838,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nucaps",
+      "twitter": "https://x.com/nucaps_nano",
       "facebook": "",
       "crunchbase": ""
     },
@@ -32713,6 +32851,8 @@
     "id": "plugandplay-nucaps",
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2020-03-17",
@@ -32749,7 +32889,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mello-a-true-coreshell-company",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -32761,7 +32901,9 @@
     },
     "id": "plugandplay-mello",
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -32786,7 +32928,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/incredo1",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -32801,7 +32943,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-incredo-incredosugar-com-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "incredo.com"
   },
   {
     "source": "plugandplay",
@@ -32826,7 +32971,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tg0technology",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -32838,7 +32983,10 @@
     },
     "id": "plugandplay-tg0-material-sensing",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@tg0.co.uk"
   },
   {
     "source": "plugandplay",
@@ -32863,7 +33011,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/zutacoreinc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -32876,6 +33024,8 @@
     "id": "plugandplay-zutacore",
     "country": "Israel",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -32910,7 +33060,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/accelerated-materials-ltd",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -32923,6 +33073,8 @@
     "id": "plugandplay-accelerated-materials",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -32956,8 +33108,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/multiversecomputing",
+      "twitter": "https://x.com/multiversecompu",
       "facebook": "",
       "crunchbase": ""
     },
@@ -32976,6 +33128,8 @@
       "cdl-multiverse-computing",
       "eic-multiverse-computing"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-07-27",
@@ -33170,7 +33324,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ht-materials-science",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -33183,6 +33337,8 @@
     "id": "plugandplay-ht-materials-science",
     "country": "Ireland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2021-08-23",
@@ -33219,7 +33375,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/clever-solar-devices",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -33232,6 +33388,9 @@
     "id": "plugandplay-clever-solar-devices",
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@cleversd.com",
     "rounds": [
       {
         "date": "2020-11-20",
@@ -33277,7 +33436,9 @@
     },
     "id": "plugandplay-talio",
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -33462,6 +33623,8 @@
       "cdl-adaptronics",
       "eic-adaptronics"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-02-26",
@@ -33576,7 +33739,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/SpaceSolarSSL",
       "facebook": "",
       "crunchbase": ""
     },
@@ -33587,7 +33750,9 @@
     },
     "id": "plugandplay-space-solar",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -33625,6 +33790,8 @@
     "id": "plugandplay-seatom",
     "country": "Finland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-17",
@@ -33660,7 +33827,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sinteg-systems",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -33672,7 +33839,9 @@
     },
     "id": "plugandplay-sinteg-systems",
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -33715,6 +33884,9 @@
     "sameAs": [
       "cdl-spaceflux-ltd"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@spaceflux.io",
     "rounds": [
       {
         "date": "2026-05-01",
@@ -33784,7 +33956,9 @@
     },
     "id": "plugandplay-chimera-energy",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -33809,7 +33983,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/amorphous-ai-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -33822,6 +33996,9 @@
     "id": "plugandplay-amorphous",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@amorphous.health",
     "rounds": [
       {
         "date": "2026-12-15",
@@ -33858,7 +34035,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/orthosens",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -33871,6 +34048,9 @@
     "id": "plugandplay-orthosens-sa",
     "country": "Switzerland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@orthosens.ch",
     "milestones": [
       {
         "kind": "eu",
@@ -33904,7 +34084,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/khott-biotech",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -33916,7 +34096,9 @@
     },
     "id": "plugandplay-khott-biotech",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -33953,7 +34135,10 @@
     },
     "id": "plugandplay-jwp-gmbh-drug-eluting-solutions",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "elutiq.com"
   },
   {
     "source": "plugandplay",
@@ -34023,7 +34208,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/syntheticgestalt",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -34040,7 +34225,9 @@
     ],
     "sameAs": [
       "jstartup-syntheticgestalt-kk"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -34077,7 +34264,9 @@
     },
     "id": "plugandplay-zerobillbank-japan",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -34102,7 +34291,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beaconforce",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -34114,7 +34303,9 @@
     },
     "id": "plugandplay-beaconforce",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -34139,8 +34330,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/codasip",
+      "twitter": "https://x.com/codasip",
       "facebook": "",
       "crunchbase": ""
     },
@@ -34157,6 +34348,9 @@
     "sameAs": [
       "eic-codasip"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@codasip.com",
     "rounds": [
       {
         "date": "2018-12-04",
@@ -34249,7 +34443,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/biohalo",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -34262,7 +34456,10 @@
     "id": "plugandplay-biohalo",
     "country": "Denmark",
     "descriptionOriginal": "BioHalo is transforming the halogenated chemicals industry by developing more sustainable and bio-based fluorinated polymers.\n\n有害なPFAS化学物質を環境に優しい高性能バイオポリマーに置き換える技術を開発",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@biohalo.io"
   },
   {
     "source": "plugandplay",
@@ -34287,7 +34484,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eddytec",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -34300,6 +34497,8 @@
     "id": "plugandplay-eddytec",
     "country": "Netherlands",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2023-11-10",
@@ -34384,7 +34583,9 @@
     },
     "id": "plugandplay-inveel",
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -34421,7 +34622,10 @@
     },
     "id": "plugandplay-swissinspect",
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@swissinspect.io"
   },
   {
     "source": "plugandplay",
@@ -34447,7 +34651,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bettear",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -34459,7 +34663,9 @@
     },
     "id": "plugandplay-bettear",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -34484,7 +34690,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lofith-composites",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -34497,6 +34703,9 @@
     "id": "plugandplay-lofith-composites",
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@lofithcomposites.com",
     "milestones": [
       {
         "kind": "eu",
@@ -34581,6 +34790,8 @@
     "id": "plugandplay-lithoz",
     "country": "Austria",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -34709,7 +34920,9 @@
     },
     "id": "plugandplay-incaptek",
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -34747,6 +34960,11 @@
     "id": "plugandplay-satixfy",
     "country": "Israel",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "MDA Space",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "mda.space",
     "rounds": [
       {
         "date": "2016-11-01",
@@ -34832,6 +35050,8 @@
     "id": "plugandplay-naturemetrics",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2023-08-22",
@@ -34891,7 +35111,10 @@
     },
     "id": "plugandplay-syd",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "syd.life"
   },
   {
     "source": "plugandplay",
@@ -34917,7 +35140,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/silveray-uk",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -34930,6 +35153,8 @@
     "id": "plugandplay-silveray",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-06-22",
@@ -35013,6 +35238,8 @@
     "id": "plugandplay-viotas",
     "country": "Ireland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-05-26",
@@ -35048,7 +35275,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/plantopia-ltd",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -35060,7 +35287,9 @@
     },
     "id": "plugandplay-plantopia",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -35085,7 +35314,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nivelregulator",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -35097,7 +35326,10 @@
     },
     "id": "plugandplay-nivel-as",
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@nivel.no"
   },
   {
     "source": "plugandplay",
@@ -35135,7 +35367,10 @@
     },
     "id": "plugandplay-automata",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@automata.tech"
   },
   {
     "source": "plugandplay",
@@ -35172,7 +35407,9 @@
     },
     "id": "plugandplay-ambienttechnologies",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -35197,7 +35434,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/desk-ly",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -35210,6 +35447,8 @@
     "id": "plugandplay-desk-ly",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-05-13",
@@ -35267,7 +35506,10 @@
     },
     "id": "plugandplay-geotechnical-observations",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@geo-observations.com"
   },
   {
     "source": "plugandplay",
@@ -35293,7 +35535,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/biovitae_medtec",
       "facebook": "",
       "crunchbase": ""
     },
@@ -35304,7 +35546,9 @@
     },
     "id": "plugandplay-biovitae",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -35342,6 +35586,8 @@
     "id": "plugandplay-glophotonics-sas",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -35403,7 +35649,10 @@
     },
     "id": "plugandplay-transdermal-diagnostics-ltd",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "enquiries@transdermal-diagnostics.com"
   },
   {
     "source": "plugandplay",
@@ -35440,7 +35689,10 @@
     },
     "id": "plugandplay-harvestr-technologies",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "omernabio.com"
   },
   {
     "source": "plugandplay",
@@ -35465,7 +35717,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/xinteza",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -35477,7 +35729,10 @@
     },
     "id": "plugandplay-xinteza",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@xinteza.com"
   },
   {
     "source": "plugandplay",
@@ -35502,8 +35757,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/quantum-source-labs-ltd",
+      "twitter": "https://x.com/QS_Labs",
       "facebook": "",
       "crunchbase": ""
     },
@@ -35514,7 +35769,9 @@
     },
     "id": "plugandplay-quantum-source",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -35551,7 +35808,9 @@
     },
     "id": "plugandplay-scala-biodesign",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -35589,6 +35848,8 @@
     "id": "plugandplay-liposphere",
     "country": "Israel",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "trial",
@@ -35636,6 +35897,9 @@
     "id": "plugandplay-mofapps",
     "country": "Norway",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@mofapps.com",
     "milestones": [
       {
         "kind": "eu",
@@ -35682,7 +35946,9 @@
     },
     "id": "plugandplay-air-water-fzco",
     "country": "United Arab Emirates",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -35719,7 +35985,10 @@
     },
     "id": "plugandplay-planets-water",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@planetswater.co.uk"
   },
   {
     "source": "plugandplay",
@@ -35781,8 +36050,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bieglo",
+      "twitter": "https://x.com/Bieglo_gmbh",
       "facebook": "",
       "crunchbase": ""
     },
@@ -35793,7 +36062,10 @@
     },
     "id": "plugandplay-bieglo",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@bieglo.com"
   },
   {
     "source": "plugandplay",
@@ -35831,6 +36103,8 @@
     "id": "plugandplay-novaled",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -35932,7 +36206,9 @@
     },
     "id": "plugandplay-acua-ocean",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -35957,7 +36233,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unikie",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -35970,6 +36246,8 @@
     "id": "plugandplay-unikie",
     "country": "Finland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2020-11-19",
@@ -36037,7 +36315,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/incredo1",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -36052,7 +36330,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-incredo-incredosugar-com"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "incredo.com"
   },
   {
     "source": "plugandplay",
@@ -36155,7 +36436,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/lifesum",
       "facebook": "",
       "crunchbase": ""
     },
@@ -36167,6 +36448,8 @@
     "id": "plugandplay-lifesum",
     "country": "Sweden",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2019-01-01",
@@ -36224,7 +36507,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ailivesim",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -36236,7 +36519,10 @@
     },
     "id": "plugandplay-ailivesim",
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@ailivesim.com"
   },
   {
     "source": "plugandplay",
@@ -36261,7 +36547,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/westra-materials",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -36279,6 +36565,9 @@
     "sameAs": [
       "eic-westra-materials"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@westramaterials.com",
     "milestones": [
       {
         "kind": "eu",
@@ -36325,7 +36614,9 @@
     },
     "id": "plugandplay-aqvacomp",
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -36362,7 +36653,9 @@
     },
     "id": "plugandplay-jord-innovation",
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -36387,8 +36680,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wishbone-biotech",
+      "twitter": "https://x.com/wishbonesa",
       "facebook": "",
       "crunchbase": ""
     },
@@ -36400,6 +36693,8 @@
     "id": "plugandplay-wishbone",
     "country": "Belgium",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "fda",
@@ -36441,7 +36736,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/veso-concept",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -36454,6 +36749,8 @@
     "id": "plugandplay-veso-concept",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -36508,7 +36805,9 @@
     },
     "id": "plugandplay-nuspec-oil-ltd",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -36545,7 +36844,9 @@
     },
     "id": "plugandplay-meshlin-composites",
     "country": "Hungary",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -36571,7 +36872,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/SINTERMAT",
       "facebook": "",
       "crunchbase": ""
     },
@@ -36583,6 +36884,8 @@
     "id": "plugandplay-sintermat",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -36617,7 +36920,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/meccellis-biotech",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -36629,7 +36932,10 @@
     },
     "id": "plugandplay-meccellis-biotech",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@meccellis.com"
   },
   {
     "source": "plugandplay",
@@ -36709,7 +37015,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/orthox-limited",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -36727,6 +37033,8 @@
     "sameAs": [
       "eic-orthox"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2022-02-09",
@@ -36787,6 +37095,8 @@
     "id": "plugandplay-lgem",
     "country": "Netherlands",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-03-21",
@@ -36897,6 +37207,8 @@
     "sameAs": [
       "eic-industrial-phycology"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2019-10-01",
@@ -37029,7 +37341,10 @@
     },
     "id": "plugandplay-synthesites",
     "country": "Greece",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@synthesites.com"
   },
   {
     "source": "plugandplay",
@@ -37066,7 +37381,10 @@
     },
     "id": "plugandplay-sensor-coating-systems",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "enquiries@sensorcoatings.com"
   },
   {
     "source": "plugandplay",
@@ -37227,7 +37545,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mamahealth",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -37240,6 +37558,8 @@
     "id": "plugandplay-mama-health",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2023-06-09",
@@ -37278,7 +37598,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nuritas",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -37296,6 +37616,8 @@
     "sameAs": [
       "eic-nuritas"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2021-11-15",
@@ -37451,6 +37773,8 @@
     "id": "plugandplay-carbocode",
     "country": "Portugal",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-12-04",
@@ -37486,8 +37810,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/differential-bio",
+      "twitter": "https://x.com/differentialbio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -37499,6 +37823,8 @@
     "id": "plugandplay-differential-bio",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-03-26",
@@ -37551,7 +37877,10 @@
     },
     "id": "plugandplay-lembas",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "hellolembas.com"
   },
   {
     "source": "plugandplay",
@@ -37591,7 +37920,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-pie-systems-piesystems-io"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -37616,7 +37947,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/zepo-app",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -37628,7 +37959,10 @@
     },
     "id": "plugandplay-zepo",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "zepo.ai"
   },
   {
     "source": "plugandplay",
@@ -37665,7 +37999,9 @@
     },
     "id": "plugandplay-beam",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -37702,7 +38038,9 @@
     },
     "id": "plugandplay-gradient-labs-ai",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -37739,7 +38077,9 @@
     },
     "id": "plugandplay-nakedpak",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -37776,7 +38116,10 @@
     },
     "id": "plugandplay-bioplastics-4health",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@bioplastics4health.com"
   },
   {
     "source": "plugandplay",
@@ -37801,7 +38144,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/toristy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -37813,7 +38156,9 @@
     },
     "id": "plugandplay-toristy",
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -37850,7 +38195,10 @@
     },
     "id": "plugandplay-e23-retail",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "e23.ai"
   },
   {
     "source": "plugandplay",
@@ -37875,7 +38223,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/travlrid",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -37887,7 +38235,9 @@
     },
     "id": "plugandplay-travlr-id",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -38000,7 +38350,9 @@
     },
     "id": "plugandplay-swiipr-technologies",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -38026,7 +38378,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Auki",
       "facebook": "",
       "crunchbase": ""
     },
@@ -38037,7 +38389,10 @@
     },
     "id": "plugandplay-auki-labs-inc",
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "auki.com"
   },
   {
     "source": "plugandplay",
@@ -38129,7 +38484,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/vericasaai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -38141,7 +38496,9 @@
     },
     "id": "plugandplay-vericasa",
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -38179,6 +38536,9 @@
     "id": "plugandplay-usawa-care",
     "country": "Portugal",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@usawacare.com",
     "rounds": [
       {
         "date": "2026-09-24",
@@ -38229,7 +38589,9 @@
     },
     "id": "plugandplay-bonfi",
     "country": "Azerbaijan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -38255,7 +38617,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/pixelfork_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -38266,7 +38628,9 @@
     },
     "id": "plugandplay-pixelfork-ai",
     "country": "Azerbaijan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -38291,7 +38655,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/glacies-biome",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -38303,7 +38667,10 @@
     },
     "id": "plugandplay-glacies-biome",
     "country": "Luxembourg",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@glacies.bio"
   },
   {
     "source": "plugandplay",
@@ -38328,8 +38695,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/vissibl",
+      "twitter": "https://x.com/vissibl",
       "facebook": "",
       "crunchbase": ""
     },
@@ -38340,7 +38707,10 @@
     },
     "id": "plugandplay-vissibl",
     "country": "United Arab Emirates",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vissibl.ai"
   },
   {
     "source": "plugandplay",
@@ -38365,8 +38735,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/neurosoft-bioelectronics",
+      "twitter": "https://x.com/NeurosoftBio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -38378,6 +38748,8 @@
     "id": "plugandplay-neurosoft-bioelectronics",
     "country": "Switzerland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-20",
@@ -38450,7 +38822,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/puray-germany",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -38462,7 +38834,9 @@
     },
     "id": "plugandplay-puray",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -38499,7 +38873,9 @@
     },
     "id": "plugandplay-octo",
     "country": "Egypt",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -38522,7 +38898,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/yk-robotics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -38535,6 +38911,9 @@
     "id": "plugandplay-yk-robotics",
     "country": "Italy",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@yk-robotics.com",
     "rounds": [
       {
         "date": "2026-10-29",
@@ -38574,7 +38953,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/microamp-solutions",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -38591,7 +38970,10 @@
     ],
     "sameAs": [
       "eic-microamp-solutions"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@microamp-solutions.com"
   },
   {
     "source": "plugandplay",
@@ -38628,7 +39010,9 @@
     },
     "id": "plugandplay-mithra",
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -38653,7 +39037,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/enhance-d",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -38665,7 +39049,9 @@
     },
     "id": "plugandplay-enhance-d",
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -38707,7 +39093,9 @@
     ],
     "sameAs": [
       "startupwiseguys-shipbubble-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -38744,7 +39132,9 @@
     },
     "id": "plugandplay-hydroyal",
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -38863,7 +39253,9 @@
     },
     "id": "plugandplay-endpoint",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -38900,7 +39292,9 @@
     },
     "id": "plugandplay-upli",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -38925,7 +39319,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/swave-photonics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -38941,6 +39335,8 @@
     "alsoIn": [
       "eic"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-06-26",
@@ -39037,7 +39433,9 @@
     "descriptionOriginal": "プラズマによる空気イオン化で気流を生む、ファンレス・超静音の次世代冷却ソリューション",
     "alsoIn": [
       "sosv"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -39062,7 +39460,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ascension-earth-resources",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -39074,7 +39472,10 @@
     },
     "id": "plugandplay-ascension-earth-resources-ltd",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@ascension.global"
   },
   {
     "source": "plugandplay",
@@ -39113,6 +39514,8 @@
     "country": "Netherlands",
     "descriptionOriginal": "AIデータセンター向けに、多波長レーザーを統合した光源PICを設計するファブレス企業",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-10-21",
@@ -39162,7 +39565,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/exnaton",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -39176,6 +39579,10 @@
     "country": "Switzerland",
     "descriptionOriginal": "電力使用量のAI解析により、動的料金やEnergy Sharingの迅速な市場展開を実現する",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "exnaton.ai",
+    "contactEmail": "info@exnaton.com",
     "rounds": [
       {
         "date": "2025-10-23",
@@ -39233,7 +39640,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/oktogrid",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -39250,6 +39657,9 @@
     "sameAs": [
       "plugandplay-oktogrid-oktogrid-io-2"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@oktogrid.io",
     "rounds": [
       {
         "date": "2022-12-12",
@@ -39287,8 +39697,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/floatsync",
+      "twitter": "https://x.com/floatsync",
       "facebook": "",
       "crunchbase": ""
     },
@@ -39303,7 +39713,11 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-floatsync"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "floatsync.com",
+    "contactEmail": "info@floatsync.org"
   },
   {
     "source": "plugandplay",
@@ -39328,7 +39742,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/equiumacousticheating",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -39344,7 +39758,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-equium-equium-fr-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@equium.fr"
   },
   {
     "source": "plugandplay",
@@ -39385,7 +39802,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-greenpow-greenpow-io-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -39410,7 +39829,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/swave-photonics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -39426,6 +39845,8 @@
     "alsoIn": [
       "eic"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-06-26",
@@ -39534,7 +39955,9 @@
     "sameAs": [
       "sosv-yplasma"
     ],
-    "foundersFrom": "sosv-yplasma"
+    "foundersFrom": "sosv-yplasma",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -39559,7 +39982,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/exnaton",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -39573,6 +39996,10 @@
     "firstSeen": "2026-12-04",
     "country": "Switzerland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "exnaton.ai",
+    "contactEmail": "info@exnaton.com",
     "rounds": [
       {
         "date": "2025-10-23",
@@ -39630,7 +40057,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/oktogrid",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -39646,6 +40073,9 @@
     "sameAs": [
       "plugandplay-oktogrid-oktogrid-io"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@oktogrid.io",
     "rounds": [
       {
         "date": "2022-12-12",
@@ -39683,7 +40113,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/equiumacousticheating",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -39698,7 +40128,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-equium-equium-fr"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@equium.fr"
   },
   {
     "source": "plugandplay",
@@ -39738,7 +40171,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-greenpow-greenpow-io"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -39845,6 +40280,8 @@
     "id": "plugandplay-optiak",
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-06-16",
@@ -39897,6 +40334,9 @@
     "id": "plugandplay-unbound",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "unbound.hubspot.com",
     "rounds": [
       {
         "date": "2013-10-01",
@@ -39932,7 +40372,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/twoway-finance",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -39945,6 +40385,8 @@
     "id": "plugandplay-twoway",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-13",
@@ -40028,8 +40470,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hodorai",
+      "twitter": "https://x.com/Hodor_AI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -40040,7 +40482,10 @@
     },
     "id": "plugandplay-hodor",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@hodor.ai"
   },
   {
     "source": "plugandplay",
@@ -40114,7 +40559,9 @@
     },
     "id": "plugandplay-hyponomy",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -40140,7 +40587,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Centraleyes_",
       "facebook": "",
       "crunchbase": ""
     },
@@ -40151,7 +40598,9 @@
     },
     "id": "plugandplay-centraleyes",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -40227,7 +40676,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/enphos",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40239,7 +40688,9 @@
     },
     "id": "plugandplay-enphos",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -40276,7 +40727,10 @@
     },
     "id": "plugandplay-emomentum",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@emomentum.it"
   },
   {
     "source": "plugandplay",
@@ -40301,7 +40755,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/flowy1",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40313,7 +40767,9 @@
     },
     "id": "plugandplay-flowy",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -40338,7 +40794,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/calejo-industrial-intelligence-ab",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40350,7 +40806,9 @@
     },
     "id": "plugandplay-calejo",
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -40375,7 +40833,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/knitronix",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40387,7 +40845,9 @@
     },
     "id": "plugandplay-knitronix-srl",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -40425,6 +40885,8 @@
     "id": "plugandplay-nowvision",
     "country": "Italy",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-11-30",
@@ -40475,7 +40937,10 @@
     },
     "id": "plugandplay-wembranex",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@wembranex.com"
   },
   {
     "source": "plugandplay",
@@ -40500,8 +40965,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/zant",
+      "twitter": "https://x.com/zant_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -40512,7 +40977,9 @@
     },
     "id": "plugandplay-zant",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -40537,7 +41004,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sabiad",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40550,6 +41017,8 @@
     "id": "plugandplay-sabiad",
     "country": "Netherlands",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-01-19",
@@ -40585,7 +41054,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/head-diagnostics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40598,6 +41067,9 @@
     "id": "plugandplay-head-diagnostics",
     "country": "Ireland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@headdiagnostics.com",
     "milestones": [
       {
         "kind": "trial",
@@ -40632,7 +41104,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/appliedatomics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40644,7 +41116,9 @@
     },
     "id": "plugandplay-appliedatomics-space",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -40683,6 +41157,8 @@
     "firstSeen": "2026-12-04",
     "country": "Netherlands",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-10-21",
@@ -40734,7 +41210,9 @@
     },
     "id": "plugandplay-keyban",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -40759,8 +41237,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bondoncredit",
+      "twitter": "https://x.com/bondoncredit",
       "facebook": "",
       "crunchbase": ""
     },
@@ -40771,7 +41249,9 @@
     },
     "id": "plugandplay-bond-credit",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -40808,7 +41288,9 @@
     },
     "id": "plugandplay-xdc-ai",
     "country": "United Arab Emirates",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -40833,8 +41315,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/quote-trade",
+      "twitter": "https://x.com/Quote_Trade",
       "facebook": "",
       "crunchbase": ""
     },
@@ -40845,7 +41327,9 @@
     },
     "id": "plugandplay-quote-trade",
     "country": "United Arab Emirates",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -40882,7 +41366,9 @@
     },
     "id": "plugandplay-alinia",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -40956,7 +41442,9 @@
     },
     "id": "plugandplay-scalpel",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -40994,6 +41482,8 @@
     "id": "plugandplay-bioprex-medical",
     "country": "Netherlands",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -41026,7 +41516,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/panda-surgical",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -41038,7 +41528,9 @@
     },
     "id": "plugandplay-panda-surgical",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -41075,7 +41567,10 @@
     },
     "id": "plugandplay-orbio-ai",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "orbioai.co"
   },
   {
     "source": "plugandplay",
@@ -41113,7 +41608,9 @@
     "id": "plugandplay-oriqx",
     "firstSeen": "2026-12-04",
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -41138,8 +41635,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/asperitas",
+      "twitter": "https://x.com/asperitas_ic",
       "facebook": "",
       "crunchbase": ""
     },
@@ -41155,6 +41652,9 @@
     "sameAs": [
       "plugandplay-asperitas-asperitas-com-2"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@asperitas.com",
     "rounds": [
       {
         "date": "2025-09-09",
@@ -41204,8 +41704,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/asperitas",
+      "twitter": "https://x.com/asperitas_ic",
       "facebook": "",
       "crunchbase": ""
     },
@@ -41222,6 +41722,9 @@
     "sameAs": [
       "plugandplay-asperitas-asperitas-com"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@asperitas.com",
     "rounds": [
       {
         "date": "2025-09-09",
@@ -41270,8 +41773,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/altilium-clean-technology",
+      "twitter": "https://x.com/AltiliumM",
       "facebook": "",
       "crunchbase": ""
     },
@@ -41286,7 +41789,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-altilium-clean-technology-altilium-tech-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -41312,8 +41817,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/altilium-clean-technology",
+      "twitter": "https://x.com/AltiliumM",
       "facebook": "",
       "crunchbase": ""
     },
@@ -41329,7 +41834,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-altilium-clean-technology-altilium-tech"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -41354,7 +41861,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/delfos-energy-europe",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -41369,6 +41876,8 @@
     "country": "Spain",
     "descriptionOriginal": "デジタルツインと予測モデルにより、再エネ発電所の発電損失と故障予兆を検知し、運用判断まで支援する。",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-03-12",
@@ -41441,7 +41950,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-megacool-technologies-megacool-technologies-com-2"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@megacool-technologies.com"
   },
   {
     "source": "plugandplay",
@@ -41484,7 +41996,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-megacool-technologies-megacool-technologies-com"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@megacool-technologies.com"
   },
   {
     "source": "plugandplay",
@@ -41509,7 +42024,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eneida",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -41523,7 +42038,9 @@
     "firstSeen": "2026-12-04",
     "country": "Portugal",
     "descriptionOriginal": "低圧配電網の後付けセンサーとAI解析により、設備増強なしの再エネ・EV受入拡大を実現する。",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -41548,7 +42065,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kokomodo",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -41563,6 +42080,9 @@
     "country": "Israel",
     "descriptionOriginal": "細胞農業技術を活用し、気候変動に強い持続可能な本物のカカオを樹木不要で安定生産するスタートアップ",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@thekokomodo.com",
     "milestones": [
       {
         "kind": "eu",

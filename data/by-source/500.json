@@ -3123,7 +3123,12 @@
     },
     "id": "500-atc-alquila-tu-cancha",
     "country": "Argentina",
-    "alsoIn": [],
+    "alsoIn": [
+      "parallel18"
+    ],
+    "sameAs": [
+      "parallel18-atc"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "atcsports.io"
@@ -4370,8 +4375,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/boxoplatform",
+      "twitter": "https://x.com/boxohq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4381,9 +4386,11 @@
     "id": "500-appboxo",
     "country": "Singapore",
     "alsoIn": [
+      "antler",
       "plugandplay"
     ],
     "sameAs": [
+      "antler-boxo",
       "plugandplay-appboxo"
     ],
     "websiteStatus": "ok",
@@ -8294,6 +8301,8 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "status": "acquired",
+    "acquirer": "Nearmap",
     "sameAs": [
       "plugandplay-betterview"
     ],
@@ -29412,7 +29421,12 @@
     },
     "id": "500-genmd-ai-generative-medical-genmd",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-genmd"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -35585,17 +35599,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/humi-hr",
+      "twitter": "https://x.com/gethumi",
+      "facebook": "https://www.facebook.com/gethumi",
+      "crunchbase": "https://www.crunchbase.com/organization/humi-hr"
     },
     "extra": {
       "country": "Canada"
     },
     "id": "500-humi-ca",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "status": "acquired",
+    "acquirer": "Employment Hero",
+    "sameAs": [
+      "yc-humi"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "employmenthero.com"
@@ -42443,6 +42464,8 @@
     "id": "500-kondukto",
     "country": "Turkey",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Invicti",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "invicti.com"
@@ -43473,6 +43496,8 @@
     "id": "500-lang-ai",
     "country": "Spain",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Capacity",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "capacity.com",
@@ -54090,10 +54115,12 @@
     "id": "500-nowpay",
     "country": "Egypt",
     "alsoIn": [
+      "plugandplay",
       "yc"
     ],
     "sameAs": [
-      "yc-peoplecq"
+      "yc-peoplecq",
+      "plugandplay-nowpay"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -54838,7 +54865,12 @@
     },
     "id": "500-worknmates",
     "country": "Argentina",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-worknmates"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -61954,7 +61986,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/profe-social/",
-      "twitter": "",
+      "twitter": "https://x.com/salduu_com",
       "facebook": "",
       "crunchbase": ""
     },
@@ -81188,7 +81220,9 @@
     },
     "id": "500-videopoint",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -84730,7 +84764,12 @@
     },
     "id": "500-360-vuz",
     "country": "United Arab Emirates",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-360vuz"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -91871,6 +91910,8 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
+    "acquirer": "LinkedIn",
     "sameAs": [
       "yc-rapportive"
     ],
@@ -93213,6 +93254,8 @@
     "alsoIn": [
       "techstars"
     ],
+    "status": "acquired",
+    "acquirer": "Apptio",
     "sameAs": [
       "techstars-cloudability"
     ],
@@ -99449,6 +99492,8 @@
     "alsoIn": [
       "techstars"
     ],
+    "status": "acquired",
+    "acquirer": "Twilio",
     "sameAs": [
       "techstars-sendgrid"
     ],
@@ -100549,6 +100594,8 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
+    "acquirer": "Autodesk",
     "sameAs": [
       "yc-plangrid"
     ],
@@ -102778,6 +102825,8 @@
     "alsoIn": [
       "techstars"
     ],
+    "status": "acquired",
+    "acquirer": "Quadient",
     "sameAs": [
       "techstars-yaypay"
     ],
@@ -104274,6 +104323,8 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
+    "acquirer": "Xylem",
     "sameAs": [
       "yc-valor-water-analytics"
     ],
@@ -106180,6 +106231,8 @@
     "id": "500-testfairy",
     "country": "Israel",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Sauce Labs",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "saucelabs.com"
@@ -106679,6 +106732,8 @@
     "id": "500-enplug",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Spectrio",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "spectrio.com"
@@ -114056,6 +114111,8 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-17",
+    "status": "acquired",
+    "acquirer": "BTG Pactual",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "investimentos.btgpactual.com"

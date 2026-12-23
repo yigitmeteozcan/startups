@@ -35,6 +35,9 @@
     "id": "techstars-door",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-latch"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2164,7 +2167,7 @@
     "social": {
       "linkedin": "https://linkedin.com/company/11186222",
       "twitter": "https://twitter.com/TransmuteNews",
-      "facebook": "",
+      "facebook": "https://facebook.com/mesur.io/",
       "crunchbase": "https://crunchbase.com/organization/transmute-industries"
     },
     "extra": {
@@ -2175,6 +2178,9 @@
     "id": "techstars-transmute",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-tradeverifyd"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "tradeverifyd.com"
@@ -3768,7 +3774,12 @@
     },
     "id": "techstars-vidi-labs-ltd",
     "country": "Hong Kong",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-vidi-labs"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "vidilabs.ai",
@@ -8808,6 +8819,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-11-17",
+    "sameAs": [
+      "techstars-door"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "door.com"
@@ -17546,7 +17560,9 @@
     },
     "id": "cdl-1000-kelvin",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -17583,6 +17599,9 @@
     "id": "cdl-3d-spark",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@3dspark.de",
     "rounds": [
       {
         "date": "2025-05-05",
@@ -17651,7 +17670,9 @@
     },
     "id": "cdl-acumino-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -17695,6 +17716,8 @@
       "plugandplay-adaptronics",
       "eic-adaptronics"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-02-26",
@@ -17767,6 +17790,8 @@
     "id": "cdl-ailos-robotics",
     "country": "Belgium",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-02",
@@ -17821,7 +17846,10 @@
     },
     "id": "cdl-alphaone-robotics",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "alphaonerobotics.com"
   },
   {
     "source": "cdl",
@@ -17847,7 +17875,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cibotica",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17857,7 +17885,10 @@
     },
     "id": "cdl-cibotica-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@cibotica.com"
   },
   {
     "source": "cdl",
@@ -17883,7 +17914,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/deepsight-augmented-reality",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17893,7 +17924,10 @@
     },
     "id": "cdl-deepsight-realite-augmentee",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@deepsight.ca"
   },
   {
     "source": "cdl",
@@ -17985,8 +18019,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/easemble",
+      "twitter": "https://x.com/Easemble3D",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17995,7 +18029,9 @@
     },
     "id": "cdl-easemble",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -18015,7 +18051,7 @@
     "programSlugs": [
       "cdl"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -18031,7 +18067,14 @@
     },
     "id": "cdl-enosemi",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "AMD",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.amd.com/en/blogs/2025/amd-acquires-enosemi-to-accelerate-co-packaged-optics-innovation.html",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "amd.com"
   },
   {
     "source": "cdl",
@@ -18057,7 +18100,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eye4nir",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18073,6 +18116,8 @@
     "sameAs": [
       "eic-eye4nir"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -18267,7 +18312,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/metafold3d",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18277,7 +18322,10 @@
     },
     "id": "cdl-metafold-3d",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@metafold3d.com"
   },
   {
     "source": "cdl",
@@ -18303,7 +18351,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/muse-engine",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18313,7 +18361,9 @@
     },
     "id": "cdl-muse-engine",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -18339,8 +18389,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nanomox",
+      "twitter": "https://x.com/NanomoxLtd",
       "facebook": "",
       "crunchbase": ""
     },
@@ -18349,7 +18399,10 @@
     },
     "id": "cdl-nanomox",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@nanomox.net"
   },
   {
     "source": "cdl",
@@ -18375,7 +18428,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/neuramill",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18385,7 +18438,10 @@
     },
     "id": "cdl-neuramill",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "founders@neuramill.co"
   },
   {
     "source": "cdl",
@@ -18478,7 +18534,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nullspace-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18488,7 +18544,9 @@
     },
     "id": "cdl-nullspace-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -18586,7 +18644,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/openseam",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18596,7 +18654,9 @@
     },
     "id": "cdl-openseam",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -18622,7 +18682,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/optikan",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18632,7 +18692,9 @@
     },
     "id": "cdl-optikan",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -18669,7 +18731,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/phantasma-labs-limited",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18686,6 +18748,8 @@
       "ef-phantasma-labs"
     ],
     "foundersFrom": "ef-phantasma-labs",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-10-08",
@@ -18723,7 +18787,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/phase-3d",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18733,7 +18797,10 @@
     },
     "id": "cdl-phase3d",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@phase-3d.com"
   },
   {
     "source": "cdl",
@@ -18833,7 +18900,9 @@
     ],
     "sameAs": [
       "eic-plasmotion"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -18895,7 +18964,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/r2labs-engineering",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18905,7 +18974,9 @@
     },
     "id": "cdl-r2-labs",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -19038,7 +19109,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/syenta",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -19048,7 +19119,10 @@
     },
     "id": "cdl-syenta",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "syenta.com"
   },
   {
     "source": "cdl",
@@ -19084,7 +19158,9 @@
     },
     "id": "cdl-tera-mira",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -19199,7 +19275,9 @@
     },
     "id": "cdl-velodex-robotics",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -19509,7 +19587,7 @@
   {
     "source": "parallel18",
     "name": "Little Things",
-    "description": "",
+    "description": "We build custom furniture and decor for childrens",
     "logo": "",
     "website": "https://www.littlethingspr.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -19540,7 +19618,9 @@
     },
     "id": "parallel18-little-things",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -19603,7 +19683,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/remidi_pro",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19612,7 +19692,9 @@
     },
     "id": "parallel18-remidi",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -19756,12 +19838,14 @@
     },
     "id": "parallel18-tasty-smart-gfree-foods-llc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Yosubi, Inc.",
-    "description": "",
+    "description": "Triage maintenance requests, check pricing, and dispatch work orders to your in-house team or vetted vendors, all in one system.",
     "logo": "",
     "website": "https://www.yosubi.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -19792,7 +19876,9 @@
     },
     "id": "parallel18-yosubi-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -19935,8 +20021,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/elephantech-inc",
+      "twitter": "https://x.com/elephantech_Inc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19950,7 +20036,10 @@
     ],
     "sameAs": [
       "plugandplay-elephantech-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "elephantech.com"
   },
   {
     "source": "jstartup",
@@ -19992,7 +20081,9 @@
     ],
     "sameAs": [
       "plugandplay-enecoat-technologies"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -20071,7 +20162,9 @@
     ],
     "sameAs": [
       "plugandplay-kyulux"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -20098,8 +20191,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/spectronix-corporation",
+      "twitter": "https://x.com/spectronix2004",
       "facebook": "",
       "crunchbase": ""
     },
@@ -20108,7 +20201,9 @@
     },
     "id": "jstartup-spectronix-corporation",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -20135,7 +20230,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sunmetalon",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -20150,7 +20245,9 @@
     ],
     "sameAs": [
       "plugandplay-sun-metalon"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -20187,7 +20284,9 @@
     },
     "id": "jstartup-digitalarchi-co-ltd",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -20275,7 +20374,9 @@
     ],
     "sameAs": [
       "plugandplay-thermalytica-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -20312,7 +20413,9 @@
     },
     "id": "jstartup-nagasuna-mayu-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -20475,7 +20578,9 @@
     },
     "id": "jstartup-material-concept-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -20517,7 +20622,9 @@
     ],
     "sameAs": [
       "plugandplay-magic-shields"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "astanahub",
@@ -24313,7 +24420,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/swave-photonics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -24338,6 +24445,8 @@
     ],
     "id": "eic-swave",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-06-26",
@@ -24760,7 +24869,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/spindrive",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -24787,6 +24896,9 @@
     "sameAs": [
       "cdl-spindrive"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "spindrive.com",
     "rounds": [
       {
         "date": "2025-10-28",
@@ -24911,7 +25023,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/d-crbn",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -24938,6 +25050,9 @@
     "sameAs": [
       "cdl-d-crbn"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@d-crbn.com",
     "rounds": [
       {
         "date": "2026-05-26",
@@ -26899,7 +27014,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/quobly",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26926,6 +27041,8 @@
     "sameAs": [
       "cdl-quobly"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-12-08",
@@ -27463,7 +27580,9 @@
     "id": "eic-plasmotion",
     "sameAs": [
       "cdl-plasmotion"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -28063,6 +28182,8 @@
     "sameAs": [
       "cdl-grapheal"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-06-08",
@@ -28195,6 +28316,8 @@
       "plugandplay-adaptronics",
       "cdl-adaptronics"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-02-26",
@@ -29710,7 +29833,9 @@
     ],
     "country": "Sweden",
     "alsoIn": [],
-    "id": "eic-arcam"
+    "id": "eic-arcam",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -29945,7 +30070,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fricke-und-mallah-microwave-technology-gmbh",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -29967,6 +30092,9 @@
     "country": "Germany",
     "alsoIn": [],
     "id": "eic-fricke-und-mallah-microwave-technology",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@microwaveheating.net",
     "milestones": [
       {
         "kind": "eu",
@@ -32552,7 +32680,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/gmi-aero",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -32574,6 +32702,8 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-gmi",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -33114,6 +33244,8 @@
     "sameAs": [
       "plugandplay-industrial-phycology"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2019-10-01",
@@ -39226,6 +39358,8 @@
       "sosv-nuada"
     ],
     "foundersFrom": "sosv-nuada",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -41301,7 +41435,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/scientific-visual",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -41323,6 +41457,8 @@
     "country": "Switzerland",
     "alsoIn": [],
     "id": "eic-scientific-visual",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -43564,6 +43700,8 @@
     "sameAs": [
       "sosv-oxyle"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-01-30",

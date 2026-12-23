@@ -410,6 +410,8 @@
     "id": "techstars-crowdtwist",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Oracle",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "oracle.com"
@@ -6955,6 +6957,7 @@
     "id": "yc-hellosign",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Dropbox",
     "latestNews": {
       "title": "Dropbox acquires e-signature startup HelloSign for $230 million | VentureBeat",
       "url": "https://venturebeat.com/business/dropbox-acquires-hellosign-for-230-million/",
@@ -7693,6 +7696,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2010,
+    "acquirer": "SumUp",
     "latestNews": {
       "title": "European point of sale provider SumUp acquires customer loyalty startup Fivestars for $317M – TechCrunch",
       "url": "https://techcrunch.com/2021/10/13/european-point-of-sale-provider-sumup-acquires-customer-loyalty-startup-fivestars-for-317m/",
@@ -8090,6 +8094,7 @@
     "id": "yc-lanyrd",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Eventbrite",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "eventbrite.com",
@@ -13341,6 +13346,8 @@
     "sameAs": [
       "eic-metabolomic-diagnostics"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -13396,7 +13403,9 @@
     },
     "id": "sosv-xtool",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -13456,7 +13465,9 @@
     },
     "id": "sosv-getaround",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -13516,7 +13527,9 @@
     },
     "id": "sosv-formlabs",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -13724,7 +13737,12 @@
     },
     "id": "sosv-collaborate-com",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Cisco",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "webex.com"
   },
   {
     "source": "sosv",
@@ -13836,7 +13854,9 @@
     },
     "id": "sosv-particle",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -13902,7 +13922,10 @@
     ],
     "sameAs": [
       "startx-lief-therapeutics"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "lief.ai"
   },
   {
     "source": "sosv",
@@ -14063,7 +14086,10 @@
     },
     "id": "era-buzztable",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@trycake.com"
   },
   {
     "source": "era",
@@ -14273,7 +14299,11 @@
     },
     "id": "era-numberfire",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "FanDuel",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "fanduel.com"
   },
   {
     "source": "era",
@@ -14321,7 +14351,11 @@
     },
     "id": "era-parking-panda",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "SpotHero",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "spothero.com"
   },
   {
     "source": "era",
@@ -14499,8 +14533,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wiseaccount",
+      "twitter": "https://x.com/wise",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14509,7 +14543,9 @@
     },
     "id": "seedcamp-wise",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -14535,7 +14571,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/holvi",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -14545,7 +14581,9 @@
     },
     "id": "seedcamp-holvi",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",

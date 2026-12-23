@@ -259,8 +259,13 @@
     "extra": {},
     "id": "yc-juzibot",
     "country": "China",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "plugandplay-juzi-bot"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1109,12 +1114,35 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yuan Gao",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/yuan-gao--/",
+        "bio": "Yuan Gao, co-founder & CTO of BotOrange, one of the founding sponsors of Bot Friday Club. Yuan plays a very active role in the open source community, he is the core contributor of Wechaty, a chatbot SDK open source framework with close to 8,000 stars recognition on Github. Yuan is also the author of wechaty-puppet-padpro and the core contributor of wechaty-puppet-padplus. Yuan has accumulated many years of internet technology development experience.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c73d2649a9ada2673c7d72c4f51c9f95234204c8.jpg"
+      },
+      {
+        "name": "Huan Li",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/huan42",
+        "twitter": "https://x.com/huan42sf",
+        "bio": "I’m a solo founder building in deep partnership with AI — not as a tool, but as a creative collaborator. Through PreAngel, I run an AI-native, one-person incubator exploring what’s possible when we design products with agents from day one. I also lead Ship.Fail, a hackathon-style community for fast, one-day product experiments and small bets. My work blends human-AI interaction, agent-based systems, and narrative-driven design — with a fail-forward mindset and a love for rapid iteration.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7783a2afd37a8687494e6ca9fa133890cf078aad.jpg"
+      },
+      {
+        "name": "Jiarui Li",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/%E4%BD%B3%E8%8A%AE-%E6%9D%8E-710277b6/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6667da04ae2407fcfd61c5b38f5e3eadd6c58338.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/14510851",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/juzibot"
     },
     "extra": {
       "city": "",
@@ -1123,7 +1151,13 @@
     },
     "id": "plugandplay-juzi-bot",
     "country": "China",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-juzibot"
+    ],
+    "foundersFrom": "yc-juzibot",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "juzibot.com"
@@ -1551,7 +1585,9 @@
     },
     "id": "plugandplay-unknown-mobike-com",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -1576,7 +1612,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/standard-robots",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1588,7 +1624,9 @@
     },
     "id": "plugandplay-standard-robots",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -1613,7 +1651,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/qysea-fifish",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1625,7 +1663,9 @@
     },
     "id": "plugandplay-qysea",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -1662,7 +1702,9 @@
     },
     "id": "plugandplay-bomi-technology",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -1773,7 +1815,9 @@
     },
     "id": "plugandplay-sichuan-em-technology",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -1810,7 +1854,9 @@
     },
     "id": "plugandplay-sidtek",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -1921,7 +1967,9 @@
     },
     "id": "plugandplay-summer-sprout",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -1958,7 +2006,9 @@
     },
     "id": "plugandplay-samon-technology",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -1995,7 +2045,9 @@
     },
     "id": "plugandplay-enzymaster",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2032,7 +2084,9 @@
     },
     "id": "plugandplay-circle-dna",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2069,7 +2123,9 @@
     },
     "id": "plugandplay-sugar-energy-technology",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2106,7 +2162,9 @@
     },
     "id": "plugandplay-senqi-new-materials",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2143,7 +2201,9 @@
     },
     "id": "plugandplay-zhongke-baiyijin",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2180,7 +2240,9 @@
     },
     "id": "plugandplay-ruijiakang",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2217,7 +2279,9 @@
     },
     "id": "plugandplay-xiangya-biopharma",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2365,7 +2429,10 @@
     },
     "id": "plugandplay-oriental-electronic-international-co",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@oriental-lcd.com"
   },
   {
     "source": "plugandplay",
@@ -2402,7 +2469,10 @@
     },
     "id": "plugandplay-inmo-led",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@inmoled.com"
   },
   {
     "source": "plugandplay",
@@ -2439,7 +2509,10 @@
     },
     "id": "plugandplay-new-vision",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@newvision-cn.com"
   },
   {
     "source": "plugandplay",
@@ -2513,7 +2586,9 @@
     },
     "id": "plugandplay-shenzhen-gx-technology-co",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2550,7 +2625,10 @@
     },
     "id": "plugandplay-shanghai-top-display-optoelectronics",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@shtdo.com"
   },
   {
     "source": "plugandplay",
@@ -2587,7 +2665,9 @@
     },
     "id": "plugandplay-hongkong-eurotech-electronics-co",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2624,7 +2704,9 @@
     },
     "id": "plugandplay-jinhua-electronics",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2649,7 +2731,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/satronics-co-limited",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2661,7 +2743,10 @@
     },
     "id": "plugandplay-satronics-co",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@saclcd.com"
   },
   {
     "source": "plugandplay",
@@ -2698,7 +2783,9 @@
     },
     "id": "plugandplay-gz-leangle-co",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2723,7 +2810,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/reltek-display-technology-co-ltd",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2735,7 +2822,9 @@
     },
     "id": "plugandplay-reltek-display",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2772,7 +2861,9 @@
     },
     "id": "plugandplay-hicenda-technology-co",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2809,7 +2900,9 @@
     },
     "id": "plugandplay-ltom",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -2898,7 +2991,9 @@
     "id": "sosv-weflex",
     "country": "China",
     "descriptionOriginal": "Gym and studio management software 健身房与健身工作室管理软件",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -2958,7 +3053,9 @@
     },
     "id": "sosv-247",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -3124,7 +3221,9 @@
     },
     "id": "sosv-pix-moving",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -3215,7 +3314,9 @@
     },
     "id": "sosv-xtool",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -3383,7 +3484,9 @@
     },
     "id": "sosv-coffee-exchange",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -3436,7 +3539,9 @@
     },
     "id": "sosv-clever-robot-labs",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -3536,7 +3641,9 @@
     },
     "id": "sosv-chekk",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -3648,7 +3755,10 @@
     },
     "id": "sosv-bubbleye",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "bubbleye.com"
   },
   {
     "source": "sosv",
@@ -3701,7 +3811,9 @@
     },
     "id": "sosv-biggo",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -3757,7 +3869,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/atiom",
-      "twitter": "",
+      "twitter": "https://x.com/atiom_ai",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/atiom"
     },
@@ -3766,7 +3878,11 @@
     },
     "id": "sosv-atiom",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "atiom.ai",
+    "contactEmail": "hello@atiom.ai"
   },
   {
     "source": "sosv",
@@ -3873,7 +3989,9 @@
     },
     "id": "sosv-m5stack",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -4083,7 +4201,9 @@
     },
     "id": "sosv-glocoach",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -4128,7 +4248,9 @@
     },
     "id": "sosv-angelvest-group",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -4179,7 +4301,9 @@
     },
     "id": "sosv-zeemo-ai",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -4304,7 +4428,9 @@
     },
     "id": "sosv-youibot",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -4355,7 +4481,9 @@
     },
     "id": "sosv-fancycellar",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -4403,7 +4531,9 @@
     },
     "id": "sosv-property-passbook",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -4448,7 +4578,9 @@
     },
     "id": "sosv-ushopal",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -4494,7 +4626,9 @@
     },
     "id": "sosv-surface",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -4546,7 +4680,9 @@
     },
     "id": "sosv-elephant-robotics",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -4714,7 +4850,9 @@
     },
     "id": "sosv-tinkamo",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",

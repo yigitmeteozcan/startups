@@ -106,3 +106,10 @@ test('one LinkedIn page under one name, and a name it had before', () => {
   assert.deepEqual(pairs([co('yc-peoplecq', 'PeopleCQ', '', { formerNames: ['NowPay'], founders: [{ name: 'Mostafa Ashour' }] }), co('500-nowpay', 'NowPay', '', { founders: [{ name: 'Mostafa Ashour' }] })]), ['yc-peoplecq+500-nowpay']);
   assert.deepEqual(pairs([co('yc-new', 'New Name', '', { formerNames: ['Circle'] }), co('500-circle', 'Circle', '')]), [], 'the old name alone says nothing');
 });
+
+test('two startups with one address that we know to be different stay two', () => {
+  const { apart } = require('../src/twins');
+  assert.equal(apart({ id: 'plugandplay-telly' }, { id: 'plugandplay-telly-inc' }), true);
+  assert.equal(apart({ id: 'plugandplay-telly-inc' }, { id: 'plugandplay-telly' }), true);
+  assert.equal(apart({ id: 'plugandplay-telly' }, { id: 'yc-heap' }), false);
+});

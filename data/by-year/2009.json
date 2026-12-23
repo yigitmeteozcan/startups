@@ -53,6 +53,8 @@
     "alsoIn": [
       "500"
     ],
+    "status": "acquired",
+    "acquirer": "Twilio",
     "sameAs": [
       "500-sendgrid"
     ],
@@ -3342,7 +3344,9 @@
     ],
     "sameAs": [
       "cdl-lios"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -3436,7 +3440,9 @@
     },
     "id": "seedcamp-scoville",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -3573,7 +3579,9 @@
     },
     "id": "seedcamp-codility",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -3599,7 +3607,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/platogo",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3609,7 +3617,10 @@
     },
     "id": "seedcamp-platogo",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "office@platogo.com"
   },
   {
     "source": "seedcamp",
@@ -3681,6 +3692,8 @@
     },
     "id": "seedcamp-evercontact",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

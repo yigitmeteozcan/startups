@@ -5566,6 +5566,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2011,
+    "acquirer": "Bushel",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "bushelpowered.com"
@@ -6701,6 +6702,7 @@
       "500"
     ],
     "founded": 2013,
+    "acquirer": "Xylem",
     "sameAs": [
       "500-valor-water-analytics"
     ],
@@ -11847,6 +11849,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
+    "acquirer": "Oklo",
     "latestNews": {
       "title": "Oklo Closes Acquisition of Radioisotope Producer Atomic Alchemy",
       "url": "https://oklo.com/newsroom/news-details/2025/Oklo-Closes-Acquisition-of-Radioisotope-Producer-Atomic-Alchemy/default.aspx",
@@ -20376,9 +20379,14 @@
     "extra": {},
     "id": "yc-ohm-ohm-ai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "cdl-byterat"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Byterat nabs $4M seed round to collect and analyze data for battery labs | TechCrunch",
@@ -40278,7 +40286,9 @@
       "speedrun-dispatcher"
     ],
     "websiteFrom": "speedrun-dispatcher",
-    "foundersFrom": "speedrun-dispatcher"
+    "foundersFrom": "speedrun-dispatcher",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "antler",

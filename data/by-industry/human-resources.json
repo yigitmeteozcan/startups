@@ -875,8 +875,13 @@
     "extra": {},
     "id": "yc-eden-edenworkplace-com",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "plugandplay-eden"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1389,8 +1394,13 @@
     "extra": {},
     "id": "yc-humi",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "500-humi-ca"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4441,11 +4451,11 @@
     "programSlugs": [
       "yc-winter-2022"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 16,
     "isHiring": false,
     "stage": "Early",
@@ -4479,6 +4489,9 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Brad Flora",
+    "acquirer": "Dayforce",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.dayforce.com/who-we-are/newsroom/dayforce-launches-strategic-workforce-planning",
     "latestNews": {
       "title": "Dayforce acquires Agentnoon",
       "url": "https://www.dayforce.com/ca/who-we-are/newsroom/dayforce-launches-strategic-workforce-planning",
@@ -6017,7 +6030,9 @@
     },
     "id": "itucekirdek-hiri-ai",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "itucekirdek",
@@ -6042,7 +6057,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/meetgateai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -6053,6 +6068,8 @@
     "id": "itucekirdek-meetgate",
     "country": "Turkey",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-01-06",
@@ -6098,7 +6115,9 @@
     },
     "id": "itucekirdek-novaforge",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "itucekirdek",
@@ -6158,8 +6177,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/synaps-artificial-intelligence",
+      "twitter": "https://x.com/synapsai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -6168,7 +6187,9 @@
     },
     "id": "itucekirdek-synaps-ai",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -6221,7 +6242,9 @@
     },
     "id": "startmate-matchbox",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -6254,7 +6277,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/fairgo-ai/",
-      "twitter": "",
+      "twitter": "https://x.com/Fairgo_AI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -6263,7 +6286,9 @@
     },
     "id": "startmate-fairgo-ai",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -6305,7 +6330,9 @@
     },
     "id": "startmate-learna",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -6352,7 +6379,9 @@
     },
     "id": "startmate-empathix",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -6394,7 +6423,10 @@
     },
     "id": "startmate-chnnl",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@chnnl.app"
   },
   {
     "source": "startmate",
@@ -6511,6 +6543,8 @@
     },
     "id": "startmate-rotto",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

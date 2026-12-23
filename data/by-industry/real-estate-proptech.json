@@ -910,19 +910,37 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jun Yuan Tan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jy-tan/",
+        "bio": "JY is the Co-founder and CEO of Flowmingo. Before this, he was CEO & Co-founder of Homebase, a real-estate financing company that has raised more than $30M; Reprice Technologies, a VC-backed software company; and Atlantis Lab, a blockchain development & advisory firm. JY studied computer science at University of Pennsylvania, business at University of Manchester and is a CFA Charterholder.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a15a3f092a25d2da10328c8ae964062aa6830cdb.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/flowmingo-ai",
+      "twitter": "https://x.com/FlowmingoAI",
+      "facebook": "https://www.facebook.com/p/Flowmingo-AI-61574937291017",
+      "crunchbase": "https://www.crunchbase.com/organization/flowmingo-ai",
+      "github": "https://github.com/flowmingoai"
     },
     "extra": {
       "country": "Singapore"
     },
     "id": "antler-homebase-homebase-com-vn",
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-flowmingo",
+      "yc-homebase",
+      "iterative-homebase"
+    ],
+    "foundersFrom": "yc-flowmingo",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

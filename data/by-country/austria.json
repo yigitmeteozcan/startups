@@ -847,6 +847,8 @@
     "id": "plugandplay-lithoz",
     "country": "Austria",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -997,7 +999,10 @@
     },
     "id": "sosv-sodex-innovations",
     "country": "Austria",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@sodex-innovations.com"
   },
   {
     "source": "sosv",
@@ -1057,6 +1062,9 @@
     "id": "sosv-silana",
     "country": "Austria",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "silana.com",
     "rounds": [
       {
         "date": "2024-05-21",
@@ -1122,7 +1130,9 @@
     },
     "id": "sosv-birdshades",
     "country": "Austria",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -1171,7 +1181,9 @@
     },
     "id": "sosv-biocraft",
     "country": "Austria",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -1231,7 +1243,15 @@
     },
     "id": "sosv-blue-planet-ecosystems",
     "country": "Austria",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-blue-planet-ecosystems"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "blueplanetecosystems.com"
   },
   {
     "source": "sosv",
@@ -1329,6 +1349,9 @@
     "id": "sosv-livin-farms",
     "country": "Austria",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@livinfarms.com",
     "rounds": [
       {
         "date": "2022-09-28",
@@ -1375,7 +1398,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/aitiologic",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1386,6 +1409,8 @@
     "id": "cdl-aitiologic",
     "country": "Austria",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-09-15",
@@ -1454,6 +1479,8 @@
     "sameAs": [
       "eic-alpine-quantum-technologies"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -1520,6 +1547,68 @@
         "url": "https://cordis.europa.eu/project/id/101102140"
       }
     ]
+  },
+  {
+    "source": "cdl",
+    "name": "Blue Planet Ecosystems",
+    "description": "Blue Planet Ecosystems (BPE) has developed vertically-integrated, solar-powered, aquaculture systems for sustainable fish production. This enables growers to produce premium seafood close to the consumer on any piece of land. The core of BPE’s product is a self-optimizing control system, supported by big data and AI. The venture lowers market barriers to entry by reducing the complexity for producers who aim to enter the aquaculture market.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Blue-Planet-Ecosystems-Logo.png",
+    "website": "https://www.blueplanetecosystems.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/blue-planet-ecosystems/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2021,
+    "program": "Creative Destruction Lab Oxford",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Paul Schmitzberger",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/paul-schmitzberger-97554984/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370373/su2oi1vx71tfq10oqjqk.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Thomas Daniele",
+        "role": "Chief Biologist & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/thomas-daniele-bpe/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1557606150/cgrragsjsijognowlib5.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Georg Schmitzberger",
+        "role": "Chief Engineer & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/georg-schmitzberger-399b41172/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370353/n7knpa53yspibnprkpoc.jpg?_a=BACMTiGT"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/blue-planet-ecosystems",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-blue-planet-ecosystems",
+    "country": "Austria",
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-blue-planet-ecosystems"
+    ],
+    "foundersFrom": "sosv-blue-planet-ecosystems"
   },
   {
     "source": "cdl",
@@ -1595,8 +1684,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/syntropicmedical",
+      "twitter": "https://x.com/syntropicmed",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1606,6 +1695,8 @@
     "id": "cdl-syntropic-medical",
     "country": "Austria",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-05",
@@ -1859,7 +1950,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/blue-auditor",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1869,7 +1960,9 @@
     },
     "id": "startupwiseguys-blue-auditor",
     "country": "Austria",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "foundersfactory",
@@ -2336,6 +2429,8 @@
     "sameAs": [
       "cdl-alpine-quantum-technologies"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -3419,7 +3514,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rika-international",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3441,6 +3536,9 @@
     "country": "Austria",
     "alsoIn": [],
     "id": "eic-rika-innovative-ofentechnik",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "office@rika.at",
     "milestones": [
       {
         "kind": "eu",

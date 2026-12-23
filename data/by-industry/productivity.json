@@ -711,6 +711,7 @@
     "id": "yc-hellosign",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Dropbox",
     "latestNews": {
       "title": "Dropbox acquires e-signature startup HelloSign for $230 million | VentureBeat",
       "url": "https://venturebeat.com/business/dropbox-acquires-hellosign-for-230-million/",
@@ -889,6 +890,7 @@
     "alsoIn": [
       "500"
     ],
+    "acquirer": "LinkedIn",
     "sameAs": [
       "500-rapportive"
     ],
@@ -1937,8 +1939,13 @@
     "extra": {},
     "id": "yc-mattermost",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "startx-mattermost-inc"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2308,6 +2315,7 @@
     "id": "yc-screenhero",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Slack",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "slack.com"
@@ -4522,6 +4530,7 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Gustaf Alstromer",
+    "acquirer": "Front",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "front.com"
@@ -7753,15 +7762,20 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/warmly-ai",
       "twitter": "https://x.com/warmlyai",
-      "facebook": "",
+      "facebook": "https://facebook.com/WarmlyComma",
       "crunchbase": "https://www.crunchbase.com/organization/warmly"
     },
     "extra": {},
     "id": "yc-warmly",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "techstars-warmly"
+    ],
     "latestNews": {
       "title": "Warmly Is Joining HubSpot",
       "url": "https://www.warmly.ai/p/blog/warmly-is-joining-hubspot",
@@ -10375,9 +10389,14 @@
     "extra": {},
     "id": "yc-dart",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
     "founded": 2022,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "plugandplay-dart"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -24566,7 +24585,10 @@
     },
     "id": "startmate-glowback",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "glowback.com.au"
   },
   {
     "source": "startmate",
@@ -24619,7 +24641,9 @@
     },
     "id": "startmate-draper",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -24657,7 +24681,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/vixia-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -24667,7 +24691,10 @@
     },
     "id": "startmate-vixia",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@vixia.ai"
   },
   {
     "source": "startupwiseguys",
@@ -24695,7 +24722,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/butterflydecision",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -24705,7 +24732,9 @@
     },
     "id": "startupwiseguys-butterfly-decisions",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -24737,7 +24766,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/klart-ai",
       "twitter": "https://twitter.com/OfficialKlartAI",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/klart-ai"
@@ -24747,6 +24776,8 @@
     },
     "id": "startupwiseguys-klart-ai",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

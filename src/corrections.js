@@ -7,6 +7,11 @@
 //   data/translations.json   descriptions a source has only in another language,
 //                            the original text -> English. What the source wrote
 //                            stays on the record as `descriptionOriginal`.
+//   data/acquisitions.json   startups whose address now leads to the company that
+//                            bought them, which the portfolio doesn't say. Each
+//                            one was looked up: buyer, year, and where it says so.
+//                            Without a source: the portfolio says it was sold, and
+//                            its address leads to the buyer.
 
 const CORRECTIONS = require('./data/corrections.json');
 const TRANSLATIONS = new Map(Object.entries(require('./data/translations.json')).map(([k, v]) => [flat(k), v]));
@@ -38,6 +43,9 @@ function toEnglish(description) {
   return TRANSLATIONS.get(text) || (share(text) > 0.1 ? englishHalf(text) : '');
 }
 
+const BOUGHT = require('./data/acquisitions.json');
+const boughtBy = new Map(BOUGHT.flatMap((x) => x.ids.map((id) => [id, x])));
+
 const byId = new Map();
 for (const x of CORRECTIONS) { if (!byId.has(x.id)) byId.set(x.id, []); byId.get(x.id).push(x); }
 
@@ -48,6 +56,13 @@ function correct(companies) {
       const at = k ? (c[social] = { ...c[social] }) : c, field = k || x.field;
       if (x.was ? flat(at[field]).startsWith(x.was) : !at[field]) at[field] = x.now;
     }
+    const sale = boughtBy.get(c.id);
+    if (sale && (sale.source || c.isExit)) {
+      c.isExit = true;
+      c.status = 'acquired';
+      c.acquirer = c.acquirer || sale.acquirer;
+      if (sale.source) Object.assign(c, { acquiredYear: sale.year, acquiredSource: sale.source });
+    }
     const english = toEnglish(c.description);
     if (english) { c.descriptionOriginal = c.description; c.description = english; }
   }
@@ -56,4 +71,4 @@ function correct(companies) {
 
 const isForeign = (text) => share(flat(text)) > 0.1;
 
-module.exports = { correct, toEnglish, englishHalf, isForeign, CORRECTIONS };
+module.exports = { correct, toEnglish, englishHalf, isForeign, CORRECTIONS, BOUGHT };

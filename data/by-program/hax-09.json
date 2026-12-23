@@ -54,7 +54,9 @@
     },
     "id": "sosv-japet-medical",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -134,6 +136,8 @@
     "id": "sosv-criam",
     "country": "Portugal",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2021-11-24",
@@ -209,7 +213,10 @@
     ],
     "sameAs": [
       "villageglobal-circadia"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "circadiahealth.com"
   },
   {
     "source": "sosv",
@@ -330,7 +337,10 @@
     ],
     "sameAs": [
       "alchemist-amber-agriculture"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@amber.ag"
   },
   {
     "source": "sosv",
@@ -387,7 +397,10 @@
     },
     "id": "sosv-feel-therapeutics",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "feeltherapeutics.com"
   },
   {
     "source": "sosv",
@@ -512,7 +525,7 @@
     "programSlugs": [
       "sosv"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -555,7 +568,14 @@
     },
     "id": "sosv-amper",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "ECI Software Solutions",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.ecisolutions.com/news/eci-software-solutions-acquires-amper-technologies",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ecisolutions.com"
   },
   {
     "source": "sosv",
@@ -617,6 +637,8 @@
     },
     "id": "sosv-ray-iot",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

@@ -11,9 +11,12 @@
 //       down     no such domain, or an error on two checks days apart
 //       unknown  blocked us, too slow, ... : says nothing, so nothing is shown
 //
+//   t is the page's title where it names neither the startup nor its domain.
+//
 // The same page is read for what the company says about itself: its LinkedIn and
 // X profiles, a general contact address it links to (info@, hello@, never a
-// person's), and its own description when ours is missing or cut off.
+// person's), its own description when ours is missing or cut off, and the country
+// it gives as its own (c, cf: see src/place.js; an empty c: looked, not there).
 //
 // One request for robots.txt and one for the page, per site. Sites that don't
 // want visits from programs are left alone.
@@ -26,6 +29,7 @@ const { cleanText } = require('./clean');
 const { domainOf } = require('./data/unicorns');
 const { SHARED_HOSTS } = require('./shared-hosts');
 const { profile } = require('./sources/yc-pages');
+const { placeOf } = require('./place');
 
 const FILE = path.join('data', '_state', 'websites.json');
 const UA = 'open-dataset-sync/1.0';
@@ -139,16 +143,26 @@ function robotsAllow(text, pathname = '/') {
 }
 
 // ── What a page says ──────────────────────────────────────────────────────────
-const PARKING_HOSTS = /(^|\.)(sedo|sedoparking|hugedomains|dan|afternic|bodis|parkingcrew|above|undeveloped|atom|squadhelp|brandbucket|domainmarket|buydomains|namebright|domains\.godaddy|perfectdomain|parklogic|efty|dynadot|spaceship)\.(com|net|io)$/i;
-const PARKED = /domain (name )?(is|may be|might be) (available )?for (sale|purchase)|buy this domain|this domain (is|has been) (parked|registered at)|parked free,? courtesy of|this (web ?page|domain) is parked|inquire about this domain|make an offer on this domain|future home of something quite cool|location\.href\s*=\s*["']\/lander|sedoparking|parkingcrew|domain for sale/i;
+const PARKING_HOSTS = /(^|\.)(sedo|sedoparking|hugedomains|dan|afternic|bodis|parkingcrew|above|undeveloped|atom|squadhelp|brandbucket|domainmarket|buydomains|namebright|domains\.godaddy|perfectdomain|parklogic|efty|dynadot|spaceship|markmonitor|hostinger|gandi|networksolutions)\.(com|net|io)$/i;
+const PARKED = /domain (name )?(is|may be|might be) (available )?for (sale|purchase)|buy this domain|this domain (is|has been) (parked|registered at)|parked free,? courtesy of|this (web ?page|domain) is parked|inquire about this domain|make an offer on this domain|future home of something quite cool|location\.href\s*=\s*["']\/lander|sedoparking|parkingcrew|domain for sale|domain name has been registered|domain name registration and reservation|currently parked by/i;
 // An old domain that a betting site or a domain seller has picked up since.
-const TAKEN_PAGE = /slot gacor|situs (slot|judi|toto|togel|resmi)|\btogel\b|nhà cái|nha cai|bahis site|deneme bonusu|xoilac|soi kèo|judi (online|bola)|trực tiếp bóng đá|link vào \S+ mới nhất/i;
+const TAKEN_PAGE = /slot gacor|situs (slot|judi|toto|togel|resmi)|\btogel\b|nhà cái|nha cai|bahis site|deneme bonusu|xoilac|soi kèo|judi (online|bola)|trực tiếp bóng đá|link vào \S+ mới nhất|taraftarium|selçuksports|canlı bahis|bahis siteleri|online casinos?\b|casino bonus|sportsbooks accepting|betting (?:sites|tips)|\bgacor\b|\bmaxwin\b|main game online|anti (?:down|rungkad)|\bRTP (?:live|slot)|คาสิโน|สล็อต|บาคาร่า|หวย|แทงบอล|เว็บตรง|彩票|体彩|福彩|飞艇|博彩|棋牌|娱乐城|百家乐|казино|букмекер|(?:wow|diablo 4|warcraft) (?:guides|and (?:world|diablo))|boost(?:ing)? guides?.{0,60}(?:achievements|leveling)|cryptocurrency analytics.{0,60}informed decisions/i;
+// Read one by one: the page is about another subject than the startup (games,
+// bets, coins), or the address now leads to an unrelated shop or club.
+const TAKEN_SITES = new Set(['sleektext.com', 'omlet.me', 'nightingaleapp.com', 'everybodydancenow.org', 'vocate.me', 'neptuneffs.com', 'gumusdeposu.com', 'decorworld.com.tw', 'lantermancoalition.org']);
+// Not clear whose words these are: the address stays, the text is not taken over.
+const UNSURE_SITES = new Set(['solarunion.com', 'modewalk.com']);
+// Says nothing about the company.
+const EMPTY_TEXT = /^(?:https?:\/\/\S+|.{0,40}\blanding page|welcome to (?:the official (?:corporate )?website|our (?:website|site))\b.{0,60}|now onboarding by invitation only|sign ?up (?:for|to) .{0,40}newsletter.*|there is always a chance to win\.?|(?:home|index|untitled|coming soon|just another wordpress site)\W*)$/i;
+// A press article or another company's news page, given as the website.
+const NEWS_PAGE = /^https?:\/\/(?:newsroom|news|press|blog)\.|\/(?:newsroom|news|press(?:-releases?)?|blog|articles?|20[12]\d)\//i;
 const TAKEN_HOST = /togel|nhacai|xoilac|^situs|bahis|casino|xbet|\d{2,}bet|bet\d{2,}|(jun|ee|new|kl)\d{2,}|\d{2,}phut|soikeo|sunwin|\d{3}batman|fortunerabbit|(^|\.)(dropcatch|namebrokers|expireddomains|dan|sedo|afternic|hugedomains)\.com$|^forsale\./i;
 // A page on a service everybody uses says nothing about who owns the startup.
-const ANYBODY = /^(google|accounts\.google|github|linkedin|messenger|facebook|instagram|wellfound|ycombinator|apps\.apple|play\.google|startengine|storymaps\.arcgis|app\.youform|mysharetribe)\.com$|(^|\.)(cloudflareaccess\.com|godaddysites\.com|azure-api\.net|vercel\.app|netlify\.app|webflow\.io|framer\.website|pages\.dev|website\.builders)$/i;
+const ANYBODY = /^(google|accounts\.google|github|linkedin|messenger|facebook|instagram|wellfound|ycombinator|apps\.apple|play\.google|startengine|storymaps\.arcgis|app\.youform|mysharetribe)\.com$|(^|\.)(my\.canva\.site|imweb\.me|cloudflareaccess\.com|godaddysites\.com|azure-api\.net|vercel\.app|netlify\.app|webflow\.io|framer\.website|pages\.dev|website\.builders)$/i;
 const CLOSED = /account (has been )?suspended|this site has been suspended|website (is )?no longer available|this shop is unavailable|site not found|there isn.t a github pages site here|project not found|no such app|domain not claimed|page isn.t (connected|available)|store is unavailable/i;
 const CHALLENGE = /just a moment|attention required|checking your browser|verify you are (a )?human|access denied|captcha/i;
 
+const letters = (s) => String(s || '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 const attr = (tag, name) => { const m = new RegExp(`\\s${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))`, 'i').exec(tag); return m ? m[1] ?? m[2] ?? m[3] : ''; };
 
 function metaDescription(html) {
@@ -209,13 +223,19 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
     const small = html.length < 40000 ? html : title;
     if ([404, 410, 500, 502, 504, 521, 522, 523, 525, 530].includes(res.status)) return { s: 'down', why: String(res.status) };
     if (!res.ok || CHALLENGE.test(title)) return { s: 'unknown', why: String(res.status) };
-    if (PARKED.test(small) || TAKEN_PAGE.test(`${title} ${metaDescription(html)}`)) return { s: 'parked' };
+    const said = `${title} ${metaDescription(html)}`;
+    if (PARKED.test(small) || TAKEN_PAGE.test(said)) return { s: 'parked' };
     if (CLOSED.test(title) || (html.length < 12000 && CLOSED.test(html))) return { s: 'down', why: 'closed' };
     const out = { s: 'ok' };
+    // The page names somebody else: kept, to be able to look into it.
+    if (title && (want.names || []).length && !want.names.some((n) => letters(said).includes(n))) out.t = title.slice(0, 90);
     if (baseDomain(host) !== baseDomain(from)) {
       out.to = host.replace(/^www\./, '');
       if (brand(host) !== brand(from)) out.s = 'moved';
     }
+    const place = placeOf(html);
+    if (place) Object.assign(out, place);
+    else if (want.place) out.c = '';
     // Kept for a site that moved too: it may be the same startup under a new name.
     const li = onlyProfile(html, 'linkedin');
     const x = onlyProfile(html, 'twitter');
@@ -250,10 +270,14 @@ function sitesOf(companies) {
   for (const [domain, list] of by) {
     if (new Set(list.map((c) => c.name.toLowerCase())).size > 3) continue;
     const url = list.map((c) => c.website).sort((a, b) => a.length - b.length)[0];
-    out.push({ domain, url, want: { description: list.some(wantsText) }, list });
+    const names = [...new Set([...list.flatMap((c) => c.name.split(/\s+/).slice(0, 1).concat(c.name).map(letters)), letters(brand(domain))])].filter((n) => n.length > 2);
+    out.push({ domain, url, want: { description: list.some(wantsText), place: list.some((c) => !c.country || c.countryVia), names }, list });
   }
   return out;
 }
+
+// The same draw every time, but not in the order of the alphabet.
+const spread = (s) => [...s].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) % 1000003, 7);
 
 function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDays = REFRESH_DAYS } = {}) {
   const age = (d) => (now - Date.parse(state[d].at)) / 86400000;
@@ -262,7 +286,12 @@ function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDa
   const never = sites.filter((s) => !state[s.domain]).sort((a, b) => Number(b.want.description) - Number(a.want.description));
   const failing = sites.filter((s) => state[s.domain] && state[s.domain].bad && state[s.domain].s !== 'down' && age(s.domain) >= RETRY_DAYS);
   const old = sites.filter((s) => state[s.domain] && !failing.includes(s) && age(s.domain) >= refreshDays).sort((a, b) => age(b.domain) - age(a.domain));
-  return [...failing, ...never, ...old].slice(0, batch);
+  // Startups of which nobody says the country, and as a test of what we read a
+  // number of those whose country is known.
+  const unread = sites.filter((s) => state[s.domain] && ['ok', 'moved'].includes(state[s.domain].s) && state[s.domain].c === undefined && !failing.includes(s) && !old.includes(s));
+  const placeless = unread.filter((s) => s.want.place);
+  const proof = unread.filter((s) => !s.want.place).sort((a, b) => spread(a.domain) - spread(b.domain)).slice(0, placeless.length ? Math.min(400, Math.ceil(batch / 10)) : 0);
+  return [...failing, ...never, ...proof, ...placeless, ...old].slice(0, batch);
 }
 
 // One failed visit can be bad luck. A site is down after failing twice, at
@@ -278,6 +307,7 @@ function remember(prev, result, now = Date.now()) {
   const next = { at, ...result };
   // Links seen before stay when the page shows none today.
   if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd']) if (!next[k] && prev[k]) next[k] = prev[k];
+  if (result.s === 'ok' && prev && prev.c && !next.c) Object.assign(next, { c: prev.c, cf: prev.cf });
   return next;
 }
 
@@ -303,7 +333,6 @@ async function checkWebsites(companies, state, { batch, concurrency = 40, budget
 }
 
 // ── On the dataset ────────────────────────────────────────────────────────────
-const letters = (s) => String(s || '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 // Does "linkedin.com/company/acme-robotics" belong to Acme, acme.io? A page can
 // also link to the agency that built it, so the names must have something in common.
 function belongs(url, c) {
@@ -321,16 +350,26 @@ function sameStartup(host, c) {
   return [c.name, brand(domainOf(c.website))].map(plain).some((n) => n.length > 1 && (n === to || (Math.min(n.length, to.length) >= 4 && (n.includes(to) || to.includes(n) || n.slice(0, 5) === to.slice(0, 5)))));
 }
 
+// Where a startup's website opens today, when that is another address of its own
+// ("umamimeats.com" -> "umamibioworks.com" says nothing, "lovys.fr" -> "lovys.com"
+// does): two portfolios may each know one of the two.
+function opensAt(state) {
+  return (c) => {
+    const r = state[domainOf(c.website)];
+    return r && r.to && (r.s === 'ok' || r.s === 'moved') && sameStartup(r.to, c) && !ANYBODY.test(r.to) && !TAKEN_HOST.test(r.to) && !SHARED_HOSTS.has(r.to) ? r.to : '';
+  };
+}
+
 // Changes `companies` in place. Only blanks are filled; what a portfolio says
 // about a startup is never replaced by what we found.
 function applyWebsites(companies, state) {
   const own = new Map(sitesOf(companies).flatMap((s) => s.list.map((c) => [c, s.domain])));
-  const count = { status: 0, linkedin: 0, twitter: 0, description: 0, contact: 0 };
+  const count = { status: 0, linkedin: 0, twitter: 0, description: 0, contact: 0, country: 0 };
   for (const c of companies) {
     for (const k of ['websiteStatus', 'websiteCheckedAt', 'websiteMovedTo', 'contactEmail']) delete c[k];
     const r = own.has(c) && state[own.get(c)];
     if (!r || !['ok', 'moved', 'parked', 'down'].includes(r.s)) continue;
-    let status = r.s;
+    let status = TAKEN_SITES.has(own.get(c)) || TAKEN_SITES.has(r.to) || TAKEN_PAGE.test(`${r.t || ''} ${r.d || ''}`) || PARKED.test(r.d || '') ? 'parked' : r.s;
     if (status === 'moved') {
       if (sameStartup(r.to, c)) status = 'ok';
       else if (TAKEN_HOST.test(r.to)) status = 'parked';
@@ -341,11 +380,12 @@ function applyWebsites(companies, state) {
     count.status++;
     if (r.to && status !== 'parked') c.websiteMovedTo = r.to;
     if (status !== 'ok') continue;
+    if (!c.country && r.c) { c.country = r.c; c.countryVia = 'website'; count.country++; }
     c.social = c.social || {};
     if (r.li && !c.social.linkedin && belongs(r.li, c)) { c.social.linkedin = r.li; count.linkedin++; }
     if (r.x && !c.social.twitter && belongs(r.x, c)) { c.social.twitter = r.x; count.twitter++; }
     if (r.mail) { c.contactEmail = r.mail; count.contact++; }
-    if (r.d && wantsText(c) && !PARKED.test(r.d)) {
+    if (r.d && wantsText(c) && !UNSURE_SITES.has(own.get(c)) && !EMPTY_TEXT.test(r.d.trim()) && !NEWS_PAGE.test(c.website)) {
       const start = letters(String(c.description).replace(/(\.\.\.|…)$/, '')).slice(0, 25);
       // A cut-off text is only completed by the same text in full.
       if (!start || start === letters(c.name) || (cutOff(c.description) && letters(r.d).startsWith(start) && r.d.length > c.description.length)) { c.description = r.d; count.description++; }
@@ -363,4 +403,4 @@ function saveWebsites(rootDir, state) {
   fs.writeFileSync(file, `{\n${Object.keys(state).sort().map((k) => `${JSON.stringify(k)}:${JSON.stringify(state[k])}`).join(',\n')}\n}\n`);
 }
 
-module.exports = { checkSite, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
+module.exports = { opensAt, checkSite, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
