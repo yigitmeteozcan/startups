@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" class="has-dock">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Strict CSP: only our own scripts and styles; data comes from GitHub / jsDelivr. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://cdn.jsdelivr.net; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="author" content="Paperfinch" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#1827aa" />
+<title>Any list as an online sheet</title>
+<meta name="description" content="Turn any list of startups, rounds or investors into an online sheet with its own link. No account, nothing stored. Or a Google Sheet that updates itself." />
+<link rel="canonical" href="https://yigitmeteozcan.github.io/startups/sheet.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Paperfinch Lite" />
+<meta property="og:title" content="Any list as an online sheet" />
+<meta property="og:description" content="Turn any list of startups, rounds or investors into an online sheet with its own link. No account, nothing stored. Or a Google Sheet that updates itself." />
+<meta property="og:url" content="https://yigitmeteozcan.github.io/startups/sheet.html" />
+<meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-preview.png" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="640" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="vendor/fonts/Geist-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="style.css" />
+<script src="ui.js" defer></script>
+<script src="full.js" defer></script>
+<script src="match.js" defer></script>
+<script src="find.js" defer></script>
+<script src="follow.js" defer></script>
+<script src="desk.js" defer></script>
+<script src="tips.js" defer></script>
+<script src="export.js" defer></script>
+<script src="morning.js" defer></script>
+<script src="regions.js" defer></script>
+<script src="live.js" defer></script>
+<script src="sheet.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#os-main">Skip to the sheet</a>
+<div class="menubar" id="menubar">
+  <a class="mb-brand" href="./" title="Paperfinch Lite: free and open startup data"><span class="pf-mark" aria-hidden="true"></span><b>Paperfinch <i>Lite</i></b></a>
+  <nav class="mb-nav" aria-label="Sections">
+    <a href="today.html">Today</a>
+    <a href="./">Startups</a>
+    <a href="check.html">Check a list</a>
+    <a href="raise.html">Raise radar</a>
+    <a href="movers.html">Movers</a>
+    <a href="projects.html">Early projects</a>
+    <a href="scout.html">Scouting</a>
+    <a href="thesis.html">Thesis match</a>
+    <a href="alumni.html">Founder mafias</a>
+    <a href="investors.html">Investors</a>
+    <a href="funding.html">Funding rounds</a>
+    <a href="events.html">Hackathons &amp; calls</a>
+    <a href="parks.html">Technoparks</a>
+    <a href="play.html">Daily game</a>
+    <a href="trends.html">Trends</a>
+  </nav>
+  <div class="mb-side">
+    <a class="mb-link" href="connect.html" title="Use this data in Claude, Cursor or VS Code, or through the free API">Connect Claude</a>
+    <a class="mb-star" href="https://github.com/yigitmeteozcan/startups" target="_blank" rel="noopener">★ Star<span> on GitHub</span></a>
+    <a class="mb-full" data-full href="https://cal.com/paperfinch/demo?utm_source=startup-portfolios&amp;utm_medium=menu" target="_blank" rel="noopener" aria-haspopup="dialog">See the full one</a>
+  </div>
+</div>
+<aside class="live" id="live" aria-label="Latest changes"></aside>
+<div class="sheet">
+<span class="fold" aria-hidden="true"></span>
+<header class="wrap hero hero-sm" id="os-empty">
+  <h1>Any list here, as <span class="u">an online sheet.</span></h1>
+  <p class="lede">
+    <span>Select what you want on any page, press Export, then “Online sheet”. You get a link: whoever opens it sees the table, no account needed.</span>
+  </p>
+  <p class="os-bad" id="os-bad" role="alert" hidden>This link is not complete. A chat may have cut it: ask for it by e-mail.</p>
+  <div class="tries"><a class="btn btn-ink" href="./">Pick startups</a><a class="btn" href="funding.html">Funding rounds</a><a class="btn" href="parks.html">Technoparks</a></div>
+</header>
+
+<main class="wrap" id="os-main">
+  <section id="os-sheet" aria-label="The sheet" hidden>
+    <div class="os-bar">
+      <div><input type="text" id="os-title" maxlength="120" aria-label="Title of the sheet" /><small id="os-said"></small></div>
+      <div class="toolbar-actions">
+        <button type="button" class="btn btn-ink" id="os-link">Copy the link</button>
+        <button type="button" class="btn" id="os-google">Open in Google Sheets <small id="os-paste">then press Ctrl+V</small></button>
+        <button type="button" class="btn" id="os-xlsx">↓ Excel</button>
+      </div>
+    </div>
+    <p class="os-long" id="os-long" hidden></p>
+    <div class="os-grid" tabindex="0" aria-label="Table, scroll sideways for more columns"><table id="os-table"></table></div>
+    <p class="os-from">Made by whoever sent you this link, from the lists on <a href="./">Paperfinch Lite</a>. The rows are in the link itself and stay as they were that day; nothing is stored anywhere.</p>
+  </section>
+  <section class="os-more">
+    <h2>A Google Sheet that updates itself</h2>
+    <p>Paste one of these into the first cell of an empty sheet. Google reads the list again about every hour.</p>
+    <ul id="os-live"></ul>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="made">
+    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener"><span><b>Paperfinch Lite</b>, made by</span><span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b><span class="pf-what">Like three more associates on your team</span></a>
+    <a data-full href="https://cal.com/paperfinch/demo?utm_source=startup-portfolios&amp;utm_medium=footer" target="_blank" rel="noopener" aria-haspopup="dialog">See the full one</a>
+    <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
+  </div>
+  <p>
+    The data comes from the accelerators’ own pages and from the <a href="https://funding.tech.eu">Tech.eu Funding Explorer</a> (CC BY 4.0). ·
+    <a href="https://github.com/yigitmeteozcan/startups/blob/main/docs/sheet.js">How the link works</a>
+  </p>
+</footer>
+</div>
+</body>
+</html>

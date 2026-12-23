@@ -77,3 +77,17 @@ test('export: the Excel file is whole, escaped, and its links work', async () =>
   assert.match(files['xl/worksheets/_rels/sheet1.xml.rels'], /Target="https:\/\/example\.com\/\?a=1&amp;b=2" TargetMode="External"/);
   assert.match(files['xl/workbook.xml'], /name="Start ups  1 "/);
 });
+
+test('a list inside a link comes back as it was, and only as plain text of a fair size', async () => {
+  const sheet = { t: 'Fintech for Monday', d: '2026-12-23', h: ['Name', 'Amount', 'Website'], r: [['Çiçek “A”', 1200000, 'https://x.example'], ['Boş', '', '']] };
+  const packed = await Export.pack(sheet);
+  assert.match(packed, /^[\w-]+$/, 'safe in an address');
+  assert.deepEqual(await Export.unpack(packed), sheet);
+  await assert.rejects(Export.unpack(packed.slice(0, -12)), undefined, 'cut on the way');
+  await assert.rejects(Export.unpack('../../etc'));
+  // Somebody else's link: more than text and numbers never gets out of it.
+  const odd = await Export.unpack(await Export.pack({ t: { a: 1 }, d: null, h: ['A', 'B'], r: [[{ x: 1 }, '<b>x</b>', 'too many'], 'no row', ['only one']] }));
+  assert.deepEqual(odd, { t: '[object Object]', d: '', h: ['A', 'B'], r: [['[object Object]', '<b>x</b>'], ['only one', '']] });
+  await assert.rejects(Export.unpack(await Export.pack({ t: 'x', h: [], r: [] })));
+  await assert.rejects(Export.unpack(await Export.pack({ t: 'x', d: '', h: ['A'], r: [['a'.repeat(5e6)]] })), /too big/);
+});

@@ -885,6 +885,7 @@ a.gp-co:hover { border-color: var(--ink); }
 .pipe-x:hover { border-color: var(--line2); color: var(--ink); }
 .pipe-sub { color: var(--text2); margin: 0 0 16px; }
 .pipe-tools { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.exp .pipe-tools { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .pipe-tool {
   display: grid; gap: 2px; padding: 13px 12px; text-align: left; font: inherit; cursor: pointer;
   background: var(--card); color: var(--ink); border: 1px solid var(--line2); transition: border-color .2s var(--ease), background .2s var(--ease);
@@ -959,7 +960,7 @@ a.gp-co:hover { border-color: var(--ink); }
 }
 @media (max-width: 640px) {
   .pipe { padding: 22px 18px 20px; }
-  .pipe-tools { grid-template-columns: 1fr 1fr; }
+  .pipe-tools, .exp .pipe-tools { grid-template-columns: 1fr 1fr; }
   .cap { text-transform: capitalize; }
   .toolbar-actions .btn { padding-left: 8px; padding-right: 8px; }
 }
@@ -1540,6 +1541,38 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 .tip span { display: block; }
 .tip b { color: #fff; font-size: 14px; font-weight: 600; }
 .tip .key { height: 3px; margin-right: 7px; vertical-align: middle; }
+/* a list as an online sheet (sheet.html) */
+#os-sheet { padding-top: 26px; }
+.os-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin: 0 0 12px; }
+.os-bar > div:first-child { flex: 1 1 320px; min-width: 0; display: grid; gap: 2px; }
+#os-title { width: 100%; padding: 4px 8px; margin-left: -8px; border: 1px solid transparent; background: none; color: var(--ink); font: inherit; font-size: 22px; font-weight: 500; line-height: 1.3; }
+#os-title:hover { border-color: var(--line2); }
+#os-title:focus { border-color: var(--accent); background: var(--card); outline: none; }
+.os-bar small { color: var(--label); font-size: 13px; }
+.os-bar .btn small { font-size: 12px; margin-left: 6px; }
+.os-long, .os-from { margin: 0 0 12px; color: var(--label); font-size: 13px; }
+.os-from { margin: 12px 0 0; }
+.os-bad { margin: 0 0 16px; padding: 10px 14px; border: 1px solid var(--line2); background: var(--card); }
+.os-grid { overflow: auto; max-height: 72vh; border: 1px solid var(--line2); background: var(--card); }
+.os-grid table { border-collapse: separate; border-spacing: 0; font-size: 13.5px; }
+.os-grid th, .os-grid td { max-width: 340px; padding: 7px 10px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.os-grid thead th { position: sticky; top: 0; z-index: 2; padding: 0; background: var(--side); font-weight: 500; }
+.os-grid thead button { width: 100%; padding: 8px 10px; border: 0; background: none; color: inherit; font: inherit; text-align: left; white-space: nowrap; cursor: pointer; }
+.os-grid thead button:hover { background: var(--line); }
+.os-grid .os-n { position: sticky; left: 0; z-index: 1; min-width: 40px; background: var(--side); color: var(--label); font-weight: 400; text-align: right; }
+.os-grid thead .os-n { z-index: 3; }
+.os-grid .num { text-align: right; font-variant-numeric: tabular-nums; }
+.os-grid td.os-note { min-width: 220px; padding: 0; }
+.os-note input { width: 100%; height: 100%; min-height: 34px; padding: 7px 10px; border: 0; background: none; color: var(--ink); font: inherit; }
+.os-note input:focus { outline: 2px solid var(--accent); outline-offset: -2px; }
+.os-more { margin: 44px 0 0; }
+.os-more h2 { margin: 0 0 4px; font-size: 18px; font-weight: 500; }
+.os-more p { margin: 0 0 12px; color: var(--text2); }
+.os-more ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.os-more li { display: grid; grid-template-columns: 250px minmax(0, 1fr) auto; align-items: center; gap: 14px; padding: 10px 14px; border: 1px solid var(--line2); background: var(--card); }
+.os-more li b { font-weight: 500; }
+.os-more code { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--label); font-size: 12px; }
+@media (max-width: 760px) { .os-more li { grid-template-columns: minmax(0, 1fr) auto; } .os-more code, #os-paste { display: none; } .os-grid { max-height: 60vh; } }
 /* the note on a park company */
 .park:has(.pn) { flex-wrap: wrap; }
 .park:has(.pn) .body { flex: 1 1 0; min-width: 0; }

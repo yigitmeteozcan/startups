@@ -81,7 +81,7 @@
       const turkey = landsOf(c).includes("Turkey");
       const n = note(c, { parks: parkNames(c), market: turkey ? market : {}, turkey, accelerator: c.companyId ? NAMES[c.companyId.split("-")[0]] : "" });
       const take = h("button", { type: "button", class: "btn btn-sm" }, "Copy the note");
-      take.addEventListener("click", () => copy(n.text, "Note copied"));
+      take.addEventListener("click", () => copy(take, n.text));
       const line = (label, ...x) => h("div", {}, h("dt", {}, label), h("dd", {}, ...x));
       row.append(h("div", { class: "pn" }, h("dl", {},
         n.what && line("Sells", n.what.replace(/^Sells (its own product|services.*)\.$/, (_, x) => `${x[0].toUpperCase()}${x.slice(1)}`)),

@@ -153,6 +153,7 @@ Accelerator portfolios are scattered across more than thirty websites, each with
 - **A page for every startup.** Signals, facts, founders, known rounds, similar startups and the investors with deals like it, on a link you can send: [Stripe](${SITE}startup.html?id=yc-stripe).
 - **Analyst note.** One click writes it all up as text for an email, Notion or your CRM, with the questions the data can't answer. Fixed rules, no AI.
 - **Take a list with you.** Tick the ones you want, or all of them, and pick your columns: one row per startup or per founder, as Excel, CSV or JSON, or copied into Sheets, a mail or a chat. Works on every list of the site.
+- **Or as an online sheet.** One button turns up to 1,000 rows into a [table with its own link](${SITE}sheet.html): no account, room for your notes, and one more click into Google Sheets. The rows live in the link itself, nothing is stored.
 - **Shortlists.** Saved startups stay on your device. Share them as a link, or [push them into your pipeline](#-push-startups-into-your-pipeline).
 
 ### 📋 Check your own list

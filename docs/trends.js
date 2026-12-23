@@ -438,7 +438,7 @@
     const link = (a, params, text) => h("a", { href: `./?${new URLSearchParams({ source: a.source, ...params })}` }, text);
     return h("div", { class: "t-scroll", tabindex: "0" }, h("table", { class: "t-table t-board" },
       h("thead", {}, h("tr", {}, ["Accelerator", "Startups", "Unicorns", "Exits", "Exit rate", "Countries"].map((x) => h("th", { scope: "col" }, x)))),
-      h("tbody", {}, list.map((a) => h("tr", {}, h("th", { scope: "row" }, link(a, {}, a.label)), h("td", {}, n(a.companies)), h("td", {}, a.unicorns ? link(a, { isUnicorn: 1 }, n(a.unicorns)) : "–"), h("td", {}, a.exits ? link(a, { isExit: 1 }, n(a.exits)) : "–"), h("td", {}, a.exits ? `${a.exitRate}%` : "–"), h("td", {}, n(a.countries))))))));
+      h("tbody", {}, list.map((a) => h("tr", {}, h("th", { scope: "row" }, link(a, {}, a.label)), h("td", {}, n(a.companies)), h("td", {}, a.unicorns ? link(a, { isUnicorn: 1 }, n(a.unicorns)) : "–"), h("td", {}, a.exits ? link(a, { isExit: 1 }, n(a.exits)) : "–"), h("td", {}, a.exits ? `${a.exitRate}%` : "–"), h("td", {}, n(a.countries)))))));
   }
 
   // ── Page ────────────────────────────────────────────────────────────────────
@@ -463,7 +463,7 @@
   }
   function writeUrl() {
     const p = new URLSearchParams({ ...(deal.stage === "Seed" ? {} : { stage: deal.stage || "any" }), ...(deal.sector ? { sector: deal.sector } : {}), ...(deal.country ? { land: deal.country } : {}), ...(deal.eur === 4e6 ? {} : { eur: String(deal.eur / 1e6) }), ...(source === "all" ? {} : { source }), ...(country === "all" ? {} : { country }), ...(measure === "eur" ? { show: "money" } : {}) });
-    history.replaceState(null, "", `${location.pathname}${String(p) ? `?${p}` : ""}`);
+    window.history.replaceState(null, "", `${location.pathname}${String(p) ? `?${p}` : ""}`);
   }
   const option = (v, text) => h("option", { value: v }, text);
   $("source").addEventListener("change", (e) => { source = e.target.value; writeUrl(); drawCohorts(); });

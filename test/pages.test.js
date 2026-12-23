@@ -24,3 +24,9 @@ test('the scripts and styles of a page exist, and so do the elements the startup
   const ids = new Set([...read('index.html').matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
   for (const [, id] of read('app.js').matchAll(/\$\("([\w-]+)"\)/g)) assert.ok(ids.has(id), `app.js asks for #${id}`);
 });
+
+test('every script of the site can be read by a browser', () => {
+  const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
+  const dir = path.join(__dirname, '..', 'docs');
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.js'))) assert.doesNotThrow(() => new vm.Script(fs.readFileSync(path.join(dir, f), 'utf8'), { filename: f }), f);
+});

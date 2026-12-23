@@ -86,6 +86,37 @@
     ]);
   }
 
+  // ── A sheet inside a link ───────────────────────────────────────────────────
+  // { t: title, d: day, h: columns, r: rows } packed small enough for an address,
+  // behind the # (sheet.html opens it). Browsers don't send that part to anybody.
+  const LINK_MAX = 60000;
+  const ROWS_MAX = 1000;
+  const through = async (bytes, by) => new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(by)).arrayBuffer());
+  async function pack(data) {
+    const small = await through(new TextEncoder().encode(JSON.stringify({ t: data.t, d: data.d, h: data.h, r: data.r })), new CompressionStream("deflate-raw"));
+    let s = "";
+    for (let i = 0; i < small.length; i += 8192) s += String.fromCharCode(...small.subarray(i, i + 8192));
+    return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+  // Anybody can write a link: whatever comes out is checked, cut to size and shown as plain text.
+  async function unpack(text) {
+    if (!/^[\w-]{8,200000}$/.test(text)) throw new Error("not a sheet");
+    const bytes = Uint8Array.from(atob(text.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
+    const reader = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate-raw")).getReader(), parts = [];
+    for (let size = 0; ;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      size += value.length;
+      if (size > 4e6) { await reader.cancel(); throw new Error("too big"); }
+      parts.push(value);
+    }
+    const o = JSON.parse(await new Blob(parts).text());
+    const line = (v, n) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, n);
+    if (!o || !Array.isArray(o.h) || !Array.isArray(o.r) || !o.h.length || !o.r.length) throw new Error("not a sheet");
+    const h = o.h.slice(0, 60).map((x) => line(x, 60));
+    return { t: line(o.t, 120), d: line(o.d, 20), h, r: o.r.slice(0, ROWS_MAX).filter(Array.isArray).map((x) => h.map((_, i) => (typeof x[i] === "number" ? x[i] : line(x[i], 4000)))) };
+  }
+
   // ── The window ──────────────────────────────────────────────────────────────
   const KEEP = "startups:export";
   const COPY_MAX = 5000;
@@ -139,10 +170,10 @@
     const sub = h("p", { class: "pipe-sub" });
 
     const make = [
-      ["xlsx", "↓ Excel", "Numbers, Sheets too"], ["csv", "↓ CSV", "For any tool"], ["copy", "Copy", "Paste it anywhere"], ["json", "↓ JSON", "For code"],
+      ["xlsx", "↓ Excel", "Also for Sheets"], ["csv", "↓ CSV", "For any tool"], ["copy", "Copy", "Paste it anywhere"], ["link", "Online sheet", "A link to share"], ["json", "↓ JSON", "For code"],
     ].map(([id, label, note]) => {
       const b = h("button", { type: "button", class: `pipe-tool${id === "xlsx" ? " is-main" : ""}`, dataset: { as: id } }, h("b", {}, label), h("span", {}, note));
-      b.addEventListener("click", () => (id === "copy" ? copyMenu(b) : run(b, () => file(id))));
+      b.addEventListener("click", () => (id === "copy" ? copyMenu(b) : run(b, () => (id === "link" ? online(b) : file(id)))));
       return b;
     });
 
@@ -150,7 +181,7 @@
       const label = b.firstChild.textContent;
       make.forEach((x) => { x.disabled = true; });
       b.firstChild.textContent = "One moment…";
-      try { said.textContent = await act(); said.className = "exp-said is-done"; } catch (err) { said.textContent = `That didn’t work: ${err.message}. Check your connection and try again.`; said.className = "exp-said is-bad"; }
+      try { said.replaceChildren(...[].concat(await act())); said.className = "exp-said is-done"; } catch (err) { said.textContent = `That didn’t work: ${err.message}.${b.dataset.as === "link" ? "" : " Check your connection and try again."}`; said.className = "exp-said is-bad"; }
       b.firstChild.textContent = label;
       draw(true);
     }
@@ -164,6 +195,17 @@
       if (as === "xlsx") download(name, "", await xlsx(t, many[0].toUpperCase() + many.slice(1)));
       else download(name, as === "csv" ? "text/csv;charset=utf-8" : "application/json", as === "csv" ? "\ufeff" : "", as === "csv" ? csv(t) : json(t)); // BOM: Excel reads accents right
       return `${name} is in your downloads: ${count(t.rows.length, "row", "rows")}, ${count(t.head.length, "column", "columns")}.`;
+    }
+    // The list as a page of its own (sheet.html), the rows inside its link.
+    async function online(b) {
+      const n = rows(items()).length;
+      if (n > ROWS_MAX) throw new Error(`an online sheet takes ${nf(ROWS_MAX)} rows, this list has ${nf(n)}. Choose fewer in step 1`);
+      const t = await full(), used = t.head.map((_, i) => t.rows.some((r) => r[i] !== "")); // no empty columns
+      const url = new URL(`sheet.html#${await pack({ t: o.title || o.file.replace(/-?\d{4}-\d\d-\d\d$/, "").replace(/-/g, " ").replace(/^./, (x) => x.toUpperCase()), d: root.UI.iso(root.UI.today()), h: t.head.filter((_, i) => used[i]), r: t.rows.map((r) => r.filter((_, i) => used[i])) })}`, location.href).href;
+      if (url.length > LINK_MAX) throw new Error("this is too much for one link. Choose fewer rows or fewer columns");
+      const copied = await navigator.clipboard.writeText(url).then(() => true, () => false);
+      const a = h("a", { href: url, target: "_blank", rel: "noopener", class: "btn btn-sm btn-ink" }, "Open the sheet");
+      return [`${copied ? "The link is copied" : "Your sheet is ready"}: ${count(n, "row", "rows")}, for anybody you send it to. `, a];
     }
     const put = async (b, text, what) => { await navigator.clipboard.writeText(text); return `Copied ${what}. Paste it where you need it.`; };
     function copyMenu(b) {
@@ -394,5 +436,5 @@
     return { ...pick, sync() { for (const id of ["btn-export", "btn-select"]) if ($(id)) $(id).disabled = !o.list().length && !pick.set.size; name(); sync(); } };
   }
 
-  return { table, csv, tsv, json, markdown, xlsx, everyone, open, picker, list };
+  return { table, csv, tsv, json, markdown, xlsx, pack, unpack, LINK_MAX, ROWS_MAX, everyone, open, picker, list };
 });
