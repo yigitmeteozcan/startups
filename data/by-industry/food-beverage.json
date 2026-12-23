@@ -2611,7 +2611,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bruno Jactel",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/bjactel",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1708658237/w42zwi8ozcxninavh3nk.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Sam Jactel",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://linkedin.com/in/sam-jactel-515a229a",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1708658330/syen3zujyznytlol8poo.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hypercelltech",
       "twitter": "",
@@ -2625,7 +2639,13 @@
     },
     "id": "plugandplay-hypercell-technologies",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-hypercell-technologies"
+    ],
+    "foundersFrom": "sosv-hypercell-technologies",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

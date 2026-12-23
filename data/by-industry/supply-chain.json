@@ -1727,8 +1727,13 @@
     "extra": {},
     "id": "yc-milkrun",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "techstars-milkrun"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3099,11 +3104,11 @@
     "alsoIn": [
       "seedcamp"
     ],
+    "founded": 2021,
+    "partner": "Aaron Epstein",
     "sameAs": [
       "seedcamp-autone"
     ],
-    "founded": 2021,
-    "partner": "Aaron Epstein",
     "latestNews": {
       "title": "autone secures £13 Million Series A Investment led by General Catalyst – UK Tech Investment News by Deal Lite",
       "url": "https://www.uktechnews.info/2024/10/16/autone-secures-13-million-series-a-investment-led-by-general-catalyst/",
@@ -4090,11 +4095,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2023,
+    "partner": "Tom Blomfield",
     "sameAs": [
       "plugandplay-lighthouz-ai"
     ],
-    "founded": 2023,
-    "partner": "Tom Blomfield",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -4906,11 +4911,11 @@
     "firstSeen": "2026-12-21",
     "country": "United States",
     "alsoIn": [],
+    "founded": 2025,
+    "partner": "Ankit Gupta",
     "sameAs": [
       "yc-bidflow"
     ],
-    "founded": 2025,
-    "partner": "Ankit Gupta",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6120,10 +6125,10 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
+    "newSince": "2026-12-18",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "founders@phaserobotics.cc",
-    "newSince": "2026-12-18"
+    "contactEmail": "founders@phaserobotics.cc"
   },
   {
     "id": "yc-bidflow",
@@ -10023,11 +10028,14 @@
     "isCurrentSession": false,
     "founders": [
       {
+        "name": "Dirk-Jan van Veen",
+        "role": "Founding CEO",
+        "linkedin": "https://www.linkedin.com/in/dirk-jan-van-veen-0b625569/"
+      },
+      {
         "name": "Walter Pintor",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/walter-pintor/",
-        "bio": "Walter is the CTO and co-founder of Query Vary, a startup specializing in prompt design, testing, and refinement tools, with a focus on reliability, latency reduction, and cost optimization. Prior to this, he founded Syncware, a warehouse optimization software tool. He similarly worked automating complex systems and products during his time at the largest research institute in Singapore. His background is in aerospace engineering and mechatronics.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4d671c1d6eee0d94b8e6a4eb95a9505c81c1c11b.jpg"
+        "role": "Founding CTO",
+        "linkedin": "https://www.linkedin.com/in/walter-pintor"
       }
     ],
     "social": {
@@ -10044,12 +10052,14 @@
     "id": "plugandplay-query-vary",
     "country": "Singapore",
     "alsoIn": [
+      "ef",
       "yc"
     ],
     "sameAs": [
-      "yc-query-vary"
+      "yc-query-vary",
+      "ef-syncware"
     ],
-    "foundersFrom": "yc-query-vary"
+    "foundersFrom": "ef-syncware"
   },
   {
     "source": "plugandplay",
@@ -10270,7 +10280,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/zerio",
-      "twitter": "https://twitter.com/@getzerio",
+      "twitter": "https://twitter.com/getzerio",
       "facebook": "https://facebook.com/getzerio/",
       "crunchbase": "https://crunchbase.com/organization/zerio"
     },

@@ -1365,10 +1365,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2012,
     "sameAs": [
       "500-algolia"
     ],
-    "founded": 2012,
     "latestNews": {
       "title": "Search API startup Algolia raises $150 million at $2.25 billion valuation – TechCrunch",
       "url": "https://techcrunch.com/2021/07/28/search-api-startup-algolia-raises-150-million-at-2-25-billion-valuation/",
@@ -4652,10 +4652,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2018,
     "sameAs": [
       "cdl-mobot"
     ],
-    "founded": 2018,
     "latestNews": {
       "title": "Mobot secures capital to grow its fleet of robots that bug-test mobile apps – TechCrunch",
       "url": "https://techcrunch.com/2022/08/15/mobot-secures-capital-to-grow-its-fleet-of-robots-that-bug-test-mobile-apps/",
@@ -5623,10 +5623,10 @@
     "alsoIn": [
       "speedrun"
     ],
+    "founded": 2019,
     "sameAs": [
       "speedrun-rosebud-ai"
     ],
-    "founded": 2019,
     "latestNews": {
       "title": "Launch HN: Rosebud (YC S19) – Turn game descriptions into browser games | Hacker News",
       "url": "https://news.ycombinator.com/item?id=38868185",
@@ -5958,10 +5958,10 @@
     "alsoIn": [
       "ef"
     ],
+    "founded": 2015,
     "sameAs": [
       "ef-zeroheight"
     ],
-    "founded": 2015,
     "latestNews": {
       "title": "zeroheight raises $10M round led by Tribe Capital to scale DesignOps for UX teams – TechCrunch",
       "url": "https://techcrunch.com/2021/08/06/zeroheight-raises-10m-round-led-by-tribe-capital-to-scale-designops-for-ux-teams/",
@@ -8035,9 +8035,14 @@
     "extra": {},
     "id": "yc-airbyte",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
     "founded": 2020,
     "partner": "Brad Flora",
+    "sameAs": [
+      "plugandplay-airbyte"
+    ],
     "latestNews": {
       "title": "Data platform Airbyte can now create API connectors by reading the docs | TechCrunch",
       "url": "https://techcrunch.com/2024/09/24/data-platform-airbyte-can-now-create-api-connectors-by-reading-the-docs/",
@@ -8572,11 +8577,11 @@
     "alsoIn": [
       "seedcamp"
     ],
+    "founded": 2019,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "seedcamp-questdb"
     ],
-    "founded": 2019,
-    "partner": "Nicolas Dessaigne",
     "openRoles": 2,
     "latestNews": {
       "title": "QuestDB snares $12M Series A with hosted version coming soon – TechCrunch",
@@ -9687,10 +9692,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2017,
     "sameAs": [
       "plugandplay-taloflow"
     ],
-    "founded": 2017,
     "latestNews": {
       "title": "Taloflow puts AI to work on software vendor selection to reduce costs and save time | TechCrunch",
       "url": "https://techcrunch.com/2024/06/05/taloflow-reduces-cost-and-time-involved-in-software-vendor-selection/",
@@ -10216,12 +10221,12 @@
       "platanus",
       "plugandplay"
     ],
+    "founded": 2020,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "plugandplay-fintoc",
       "platanus-fintoc"
     ],
-    "founded": 2020,
-    "partner": "Nicolas Dessaigne",
     "latestNews": {
       "title": "Chilean instant payments API startup Fintoc raises $7 million to turn Mexico into its main market | TechCrunch",
       "url": "https://techcrunch.com/2024/04/25/fintoc-a2a-payments-chile-mexico/",
@@ -10582,11 +10587,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2018,
+    "partner": "Harj Taggar",
     "sameAs": [
       "plugandplay-tint"
     ],
-    "founded": 2018,
-    "partner": "Harj Taggar",
     "latestNews": {
       "title": "Reflections from our journey to Series A",
       "url": "https://medium.com/tint-blog/reflections-from-our-journey-to-series-a-8591c54d66",
@@ -12826,10 +12831,10 @@
     "alsoIn": [
       "alchemist"
     ],
+    "founded": 2015,
     "sameAs": [
       "alchemist-testrigor"
     ],
-    "founded": 2015,
     "openRoles": 1,
     "latestNews": {
       "title": "testRigor scores $4M seed to turn a list of actions into a QA testing script – TechCrunch",
@@ -14738,11 +14743,11 @@
     "firstSeen": "2026-12-22",
     "country": "United States",
     "alsoIn": [],
+    "founded": 2026,
+    "partner": "Brad Flora",
     "sameAs": [
       "yc-groundmail"
     ],
-    "founded": 2026,
-    "partner": "Brad Flora",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@groundbox.dev"
@@ -15954,12 +15959,14 @@
     "id": "yc-query-vary",
     "country": "United States",
     "alsoIn": [
+      "ef",
       "plugandplay"
     ],
+    "founded": 2021,
     "sameAs": [
+      "ef-syncware",
       "plugandplay-query-vary"
-    ],
-    "founded": 2021
+    ]
   },
   {
     "source": "yc",
@@ -16034,11 +16041,11 @@
       "500",
       "plugandplay"
     ],
+    "founded": 2021,
     "sameAs": [
       "500-poko",
       "plugandplay-shoppa"
     ],
-    "founded": 2021,
     "latestNews": {
       "title": "Poko raises $4.5m to reduce Web3 payments friction",
       "url": "https://www.techinasia.com/poko-raises-4-5m-to-reduce-web3-payments-friction",
@@ -17634,11 +17641,11 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2022,
+    "partner": "Jared Friedman",
     "sameAs": [
       "startx-taro"
-    ],
-    "founded": 2022,
-    "partner": "Jared Friedman"
+    ]
   },
   {
     "source": "yc",
@@ -19334,11 +19341,11 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2023,
+    "partner": "Brad Flora",
     "sameAs": [
       "cdl-extend-ai"
     ],
-    "founded": 2023,
-    "partner": "Brad Flora",
     "latestNews": {
       "title": "Extend Raises $17 Million to Build the Document Processing Cloud | Extend",
       "url": "https://www.extend.ai/resources/series-a",
@@ -20266,11 +20273,11 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2022,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "startx-dagworks-inc"
     ],
-    "founded": 2022,
-    "partner": "Nicolas Dessaigne",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -26181,11 +26188,11 @@
     "firstSeen": "2026-12-08",
     "country": "United States",
     "alsoIn": [],
+    "founded": 2021,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "yc-wordware"
     ],
-    "founded": 2021,
-    "partner": "Nicolas Dessaigne",
     "openRoles": 11,
     "latestNews": {
       "title": "Wordware raises $30 million to make AI development as easy as writing a document | VentureBeat",
@@ -26310,11 +26317,11 @@
     "firstSeen": "2026-12-10",
     "country": "United States",
     "alsoIn": [],
+    "founded": 2024,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "yc-stardrift"
     ],
-    "founded": 2024,
-    "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -26921,10 +26928,10 @@
     "firstSeen": "2026-12-16",
     "country": "United States",
     "alsoIn": [],
+    "founded": 2024,
     "sameAs": [
       "yc-opslane"
     ],
-    "founded": 2024,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -34323,11 +34330,11 @@
     "firstSeen": "2026-12-08",
     "country": "United States",
     "alsoIn": [],
+    "founded": 2026,
+    "partner": "Ankit Gupta",
     "sameAs": [
       "yc-archal"
     ],
-    "founded": 2026,
-    "partner": "Ankit Gupta",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@sensor.dev"
@@ -34940,9 +34947,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Grey Baker",
+    "newSince": "2026-12-20",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "newSince": "2026-12-20"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
@@ -35187,12 +35194,12 @@
     "firstSeen": "2026-12-04",
     "country": "United States",
     "alsoIn": [],
+    "founded": 2026,
+    "partner": "Aaron Epstein",
     "sameAs": [
       "yc-folsom-ai",
       "yc-reason-machines"
     ],
-    "founded": 2026,
-    "partner": "Aaron Epstein",
     "openRoles": 4,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -36336,11 +36343,11 @@
     "alsoIn": [
       "ef"
     ],
+    "founded": 2025,
+    "partner": "Tyler Bosmeny",
     "sameAs": [
       "ef-agnost-ai"
     ],
-    "founded": 2025,
-    "partner": "Tyler Bosmeny",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -36666,10 +36673,10 @@
     "country": "South Korea",
     "alsoIn": [],
     "partner": "Ankit Gupta",
+    "newSince": "2026-12-09",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@sisyphuslabs.ai",
-    "newSince": "2026-12-09"
+    "contactEmail": "hello@sisyphuslabs.ai"
   },
   {
     "source": "yc",
@@ -38441,11 +38448,11 @@
     "alsoIn": [
       "seedcamp"
     ],
+    "founded": 2026,
+    "partner": "Max Kolysh",
     "sameAs": [
       "seedcamp-caveman"
     ],
-    "founded": 2026,
-    "partner": "Max Kolysh",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -38704,11 +38711,11 @@
     "id": "yc-flashdrive",
     "country": "United States",
     "alsoIn": [],
+    "founded": 2026,
+    "partner": "Pete Koomen",
     "sameAs": [
       "yc-wondersearch"
     ],
-    "founded": 2026,
-    "partner": "Pete Koomen",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -39019,10 +39026,10 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Vivian Midha Shen",
+    "newSince": "2026-11-24",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "founders@spitalabs.com",
-    "newSince": "2026-11-24"
+    "contactEmail": "founders@spitalabs.com"
   },
   {
     "id": "yc-opslane",

@@ -1988,7 +1988,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/cast-dot-app",
-      "twitter": "https://twitter.com/1295476419212918784",
+      "twitter": "https://twitter.com/i/user/1295476419212918784",
       "facebook": "https://facebook.com/joincast.co/",
       "crunchbase": "https://crunchbase.com/organization/cast-7810"
     },
@@ -2621,7 +2621,12 @@
     },
     "id": "techstars-shutterspeed",
     "country": "New Zealand",
-    "alsoIn": []
+    "alsoIn": [
+      "antler"
+    ],
+    "sameAs": [
+      "antler-manifest"
+    ]
   },
   {
     "source": "techstars",
@@ -4152,7 +4157,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Michelle Reeves",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/michelle-turnbull-reeves/"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/zipline-ai",
       "twitter": "",
@@ -4166,7 +4177,13 @@
     },
     "id": "techstars-xillions",
     "country": "Australia",
-    "alsoIn": [],
+    "alsoIn": [
+      "startmate"
+    ],
+    "sameAs": [
+      "startmate-zipline"
+    ],
+    "foundersFrom": "startmate-zipline",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5981,7 +5998,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/robin-hood-pro-ltd",
-      "twitter": "https://twitter.com/ RobinConcierge",
+      "twitter": "https://twitter.com/RobinConcierge",
       "facebook": "https://facebook.com/RobinhoodproAPP",
       "crunchbase": "https://crunchbase.com/organization/robin-media-inc"
     },

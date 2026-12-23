@@ -71,7 +71,12 @@
     },
     "id": "techstars-shutterspeed",
     "country": "New Zealand",
-    "alsoIn": []
+    "alsoIn": [
+      "antler"
+    ],
+    "sameAs": [
+      "antler-manifest"
+    ]
   },
   {
     "source": "techstars",
@@ -174,7 +179,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Michelle Reeves",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/michelle-turnbull-reeves/"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/zipline-ai",
       "twitter": "",
@@ -188,7 +199,13 @@
     },
     "id": "techstars-xillions",
     "country": "Australia",
-    "alsoIn": [],
+    "alsoIn": [
+      "startmate"
+    ],
+    "sameAs": [
+      "startmate-zipline"
+    ],
+    "foundersFrom": "startmate-zipline",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -350,7 +367,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/ourlegup",
-      "twitter": "https://twitter.com/@ourlegup",
+      "twitter": "https://twitter.com/ourlegup",
       "facebook": "https://facebook.com/OurLegUp",
       "crunchbase": "https://crunchbase.com/organization/our-leg-up"
     },

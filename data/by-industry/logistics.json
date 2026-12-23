@@ -648,10 +648,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2013,
     "sameAs": [
       "500-cleanly"
-    ],
-    "founded": 2013
+    ]
   },
   {
     "source": "yc",
@@ -2814,10 +2814,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2017,
     "sameAs": [
       "500-breadfast"
     ],
-    "founded": 2017,
     "latestNews": {
       "title": "Egypt’s Breadfast wants to build ‘Gopuff for Africa and Middle East’, gets $26M backing – TechCrunch",
       "url": "https://techcrunch.com/2021/11/03/egypts-breadfast-wants-to-build-gopuff-for-africa-and-middle-east-gets-26m-backing/",
@@ -3084,10 +3084,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2019,
     "sameAs": [
       "cdl-talyn-air"
     ],
-    "founded": 2019,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3274,10 +3274,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2014,
     "sameAs": [
       "500-99-minutos"
     ],
-    "founded": 2014,
     "openRoles": 1,
     "latestNews": {
       "title": "99minutos clocks in fresh capital for logistics infrastructure in Latin America • TechCrunch",
@@ -4112,10 +4112,10 @@
     "alsoIn": [
       "techstars"
     ],
+    "founded": 2020,
     "sameAs": [
       "techstars-blink-last-mile"
-    ],
-    "founded": 2020
+    ]
   },
   {
     "source": "yc",
@@ -4634,10 +4634,10 @@
     "alsoIn": [
       "ef"
     ],
+    "founded": 2021,
     "sameAs": [
       "ef-powerhouse-ai"
     ],
-    "founded": 2021,
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "pwh.ai"
@@ -4696,11 +4696,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "plugandplay-revoy"
     ],
-    "founded": 2020,
-    "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5379,11 +5379,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2021,
+    "partner": "Aaron Epstein",
     "sameAs": [
       "plugandplay-krave-mart"
     ],
-    "founded": 2021,
-    "partner": "Aaron Epstein",
     "latestNews": {
       "title": "Pakistan Startup Raises Funds in Quest for Profitability",
       "url": "https://www.bloomberg.com/news/articles/2023-11-10/pakistan-grocery-startup-raises-funds-as-it-nears-profitability",
@@ -6231,11 +6231,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2022,
+    "partner": "Diana Hu",
     "sameAs": [
       "plugandplay-happyrobot"
     ],
-    "founded": 2022,
-    "partner": "Diana Hu",
     "openRoles": 19,
     "latestNews": {
       "title": "HappyRobot is worth $1.2 billion. Its founder says it’s just ‘getting started’ | Fortune",
@@ -6952,11 +6952,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2023,
+    "partner": "Tom Blomfield",
     "sameAs": [
       "plugandplay-lighthouz-ai"
     ],
-    "founded": 2023,
-    "partner": "Tom Blomfield",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -11322,7 +11322,7 @@
     "name": "Syncware",
     "description": "Warehouse analytics for WMS operators.",
     "logo": "",
-    "website": "",
+    "website": "https://queryvary.com",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -11352,8 +11352,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/96061039",
+      "twitter": "https://x.com/queryvary",
       "facebook": "",
       "crunchbase": ""
     },
@@ -11363,7 +11363,15 @@
     },
     "id": "ef-syncware",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-query-vary",
+      "plugandplay-query-vary"
+    ],
+    "websiteFrom": "yc-query-vary"
   },
   {
     "source": "ef",

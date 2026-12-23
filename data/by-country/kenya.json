@@ -1049,13 +1049,15 @@
     "id": "yc-triply",
     "country": "Kenya",
     "alsoIn": [
+      "500",
       "baobab"
-    ],
-    "sameAs": [
-      "baobab-triply"
     ],
     "founded": 2021,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "500-tripitaca",
+      "baobab-triply"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1822,7 +1824,14 @@
     },
     "id": "500-tripitaca",
     "country": "Kenya",
-    "alsoIn": [],
+    "alsoIn": [
+      "baobab",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-triply",
+      "baobab-triply"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "triply.co"
@@ -2707,10 +2716,12 @@
     "id": "baobab-triply",
     "country": "Kenya",
     "alsoIn": [
+      "500",
       "yc"
     ],
     "sameAs": [
-      "yc-triply"
+      "yc-triply",
+      "500-tripitaca"
     ],
     "foundersFrom": "yc-triply",
     "websiteStatus": "ok",

@@ -16235,12 +16235,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alexandre Roubaud",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alexandreroubaud/",
+        "twitter": "https://twitter.com/alexroubaud",
+        "bio": "Alexandre Roubaud is the co-founder and CEO of Bitstack. He previously led Product at Moka, Canada's fastest-growing saving and investing app (acquired by Mogo). Originally from France, Alexandre graduated from McGill University where he received a Bachelor of Commerce.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6a5850fb61b8a0ab686e82377725940d06935405.jpg"
+      },
+      {
+        "name": "Kabir Sethi",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/kabir-sethi-02148ba5/",
+        "twitter": "https://twitter.com/setkabir",
+        "bio": "Co-founder & CTO @ Bitstack: Lowering the barrier to entry to saving in Bitcoin in Europe.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e1e54815082ce271bd7662b66e8d06e75a2a67cf.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/bitstack-app",
       "twitter": "https://x.com/bitstack",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/bitstack",
+      "crunchbase": "https://www.crunchbase.com/organization/bitstack"
     },
     "extra": {
       "city": "Silicon Valley",
@@ -16249,7 +16266,13 @@
     },
     "id": "plugandplay-bitstack",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-bitstack"
+    ],
+    "foundersFrom": "yc-bitstack",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "bitstack-app.com"
@@ -18449,7 +18472,7 @@
         "name": "Ayomide Oso",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/ayomideoso/",
-        "twitter": "https://www.twitter.com/in/susanspecs/",
+        "twitter": "",
         "bio": "Ayomide is the co-founder and Head of product. Ayomide's tech journey started at Elta Solutions, a dev shop providing a range of services for building digital products. This gave her a good understanding of major problems innovators across the continent face. Ayomide worked on several products, including Ropay (https://ropay.ng/). While at this, she faced similar problem innovators across sectors are dealing with in \"sourcing API's and necessary data\" and decided to solve it once and for all.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bbf9f6923f0b5b5cd34773007d390f971718e805.jpg"
       }

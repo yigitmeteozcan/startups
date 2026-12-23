@@ -4710,10 +4710,10 @@
     "alsoIn": [
       "eic"
     ],
+    "founded": 2014,
     "sameAs": [
       "eic-anasen"
     ],
-    "founded": 2014,
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6914,10 +6914,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2020,
     "sameAs": [
       "plugandplay-sarus"
     ],
-    "founded": 2020,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -7430,9 +7430,14 @@
     "extra": {},
     "id": "yc-bitstack",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
     "founded": 2021,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "plugandplay-bitstack"
+    ],
     "latestNews": {
       "title": "Bitstack, France’s #1 Bitcoin Savings App, raises €5 million to reinvent the bank of tomorrow",
       "url": "https://www.bitstack-app.com/en/actualites/bitstack-raises-5-million-euros-to-reinvent-the-bank-of-tomorrow?c=EUR",
@@ -7840,11 +7845,11 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2022,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "cdl-hylight"
     ],
-    "founded": 2022,
-    "partner": "Nicolas Dessaigne",
     "openRoles": 11,
     "latestNews": {
       "title": "French startup HyLight raises €13 million to build autonomous airships",
@@ -8798,11 +8803,11 @@
     "alsoIn": [
       "seedcamp"
     ],
+    "founded": 2023,
+    "partner": "Aaron Epstein",
     "sameAs": [
       "seedcamp-argil"
     ],
-    "founded": 2023,
-    "partner": "Aaron Epstein",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -17030,12 +17035,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alexandre Roubaud",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alexandreroubaud/",
+        "twitter": "https://twitter.com/alexroubaud",
+        "bio": "Alexandre Roubaud is the co-founder and CEO of Bitstack. He previously led Product at Moka, Canada's fastest-growing saving and investing app (acquired by Mogo). Originally from France, Alexandre graduated from McGill University where he received a Bachelor of Commerce.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6a5850fb61b8a0ab686e82377725940d06935405.jpg"
+      },
+      {
+        "name": "Kabir Sethi",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/kabir-sethi-02148ba5/",
+        "twitter": "https://twitter.com/setkabir",
+        "bio": "Co-founder & CTO @ Bitstack: Lowering the barrier to entry to saving in Bitcoin in Europe.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e1e54815082ce271bd7662b66e8d06e75a2a67cf.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/bitstack-app",
       "twitter": "https://x.com/bitstack",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/bitstack",
+      "crunchbase": "https://www.crunchbase.com/organization/bitstack"
     },
     "extra": {
       "city": "Silicon Valley",
@@ -17044,7 +17066,13 @@
     },
     "id": "plugandplay-bitstack",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-bitstack"
+    ],
+    "foundersFrom": "yc-bitstack",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "bitstack-app.com"

@@ -2037,7 +2037,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Luis Costa Laveron",
+        "role": "Co-founder & CEO",
+        "linkedin": "https://linkedin.com/in/luis-costa-laveron",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/cdd24da3-ec6b-47a9-994a-3b902c24647b/images/T8QFK6QNR-U08UFBFSKUN-efb376a7b821-512.jpeg"
+      },
+      {
+        "name": "Enrique Goudet",
+        "role": "Co-founder",
+        "linkedin": "https://linkedin.com/in/enrique-goudet",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/cdefa3f9-c964-4d14-81b8-2cb26f6b2b4e/images/Screenshot_2026-01-27_at_5.13.39PM.png"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/cluster-software",
       "twitter": "https://x.com/getclusterai",
@@ -2051,7 +2064,13 @@
     },
     "id": "techstars-cluster",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "speedrun"
+    ],
+    "sameAs": [
+      "speedrun-cluster"
+    ],
+    "foundersFrom": "speedrun-cluster",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "getcluster.ai"
@@ -2749,7 +2768,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/tribemeets",
-      "twitter": "https://twitter.com/@TribeMeets",
+      "twitter": "https://twitter.com/TribeMeets",
       "facebook": "",
       "crunchbase": "https://crunchbase.com/organization/tribemeets"
     },

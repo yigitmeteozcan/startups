@@ -167,10 +167,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2016,
     "sameAs": [
       "plugandplay-aesculatech"
-    ],
-    "founded": 2016
+    ]
   },
   {
     "source": "yc",
@@ -1017,10 +1017,10 @@
     "country": "Australia",
     "alsoIn": [],
     "partner": "Jared Friedman",
+    "newSince": "2026-11-22",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@mail.opsis.app",
-    "newSince": "2026-11-22"
+    "contactEmail": "hello@mail.opsis.app"
   },
   {
     "id": "yc-stratify",
@@ -1070,7 +1070,7 @@
     "name": "Strive",
     "description": "1:1 coding tutoring for K–12 math.",
     "logo": "",
-    "website": "",
+    "website": "https://www.strivemath.com/",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -1100,10 +1100,11 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/strivemath",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/StriveMath"
     },
     "extra": {
       "country": "Singapore",
@@ -1111,7 +1112,16 @@
     },
     "id": "ef-strive",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-strive-math"
+    ],
+    "websiteFrom": "yc-strive-math",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@strivemath.com"
   },
   {
     "source": "ef",

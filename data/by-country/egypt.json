@@ -370,10 +370,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2017,
     "sameAs": [
       "500-breadfast"
     ],
-    "founded": 2017,
     "latestNews": {
       "title": "Egypt’s Breadfast wants to build ‘Gopuff for Africa and Middle East’, gets $26M backing – TechCrunch",
       "url": "https://techcrunch.com/2021/11/03/egypts-breadfast-wants-to-build-gopuff-for-africa-and-middle-east-gets-26m-backing/",
@@ -673,8 +673,13 @@
     "extra": {},
     "id": "yc-peoplecq",
     "country": "Egypt",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "500-nowpay"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -928,11 +933,11 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2025,
+    "partner": "Andrew Miklas",
     "sameAs": [
       "500-raspire"
     ],
-    "founded": 2025,
-    "partner": "Andrew Miklas",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2363,7 +2368,7 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/nowpay",
       "twitter": "",
-      "facebook": "",
+      "facebook": "https://www.facebook.com/NowPayDotCash",
       "crunchbase": ""
     },
     "extra": {
@@ -2371,7 +2376,12 @@
     },
     "id": "500-nowpay",
     "country": "Egypt",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-peoplecq"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

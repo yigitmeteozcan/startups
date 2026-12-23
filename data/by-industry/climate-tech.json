@@ -7780,7 +7780,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/ourlegup",
-      "twitter": "https://twitter.com/@ourlegup",
+      "twitter": "https://twitter.com/ourlegup",
       "facebook": "https://facebook.com/OurLegUp",
       "crunchbase": "https://crunchbase.com/organization/our-leg-up"
     },
@@ -9327,7 +9327,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/eolic-wall",
-      "twitter": "https://twitter.com/@EolicWall",
+      "twitter": "https://twitter.com/EolicWall",
       "facebook": "",
       "crunchbase": "https://crunchbase.com/organization/eolic-wall"
     },
@@ -10426,7 +10426,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/meredot",
-      "twitter": "https://twitter.com/@MeredotLLC",
+      "twitter": "https://twitter.com/MeredotLLC",
       "facebook": "https://facebook.com/mere-dot-169206537146239/",
       "crunchbase": "https://crunchbase.com/organization/meredot"
     },
@@ -14026,7 +14026,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/senzimeinfo",
-      "twitter": "https://twitter.com/@www.mesenzi.com",
+      "twitter": "",
       "facebook": "https://facebook.com/senzimeinfo/followers/",
       "crunchbase": "https://crunchbase.com/organization/senzi-me"
     },
@@ -15059,7 +15059,7 @@
     "name": "PLANETARIANS",
     "description": "Most sustainable and affordable protein",
     "logo": "https://apimg.techstars.com/profiles/1723668388854_678243.png",
-    "website": "",
+    "website": "http://planetarians.com",
     "location": "Palo Alto, California, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -15077,7 +15077,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anastasia Tkacheva",
+        "role": "CMO",
+        "linkedin": "https://linkedin.com/in/tkachevaanastasia",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1537869578/yibmbnasmy7jpxlpjwt9.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Aleh Manchuliantsau",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/manchuliantsau/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1701798279/xftmuegpcdkqpp0uxyls.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/planetarians",
       "twitter": "https://twitter.com/PlanetariansNet",
@@ -15091,7 +15105,14 @@
     },
     "id": "techstars-planetarians",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-planetarians"
+    ],
+    "websiteFrom": "sosv-planetarians",
+    "foundersFrom": "sosv-planetarians"
   },
   {
     "source": "techstars",
@@ -15358,7 +15379,7 @@
     "name": "MilkRun",
     "description": "A new type of food system built to deliver fresh local groceries every day of the year",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5e28e7e4a36c11304f0000c8/original/MilkRun-AppIcon-Square.png",
-    "website": "",
+    "website": "https://www.localmilkrun.com/",
     "location": "Portland, Oregon, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -15374,7 +15395,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Julia Niiro",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/julia-niiro-065b8816/",
+        "twitter": "https://twitter.com/jyniiro",
+        "bio": "Recognized as 2019 INC Magazine Female Founders. Julia left her digital marketing director position to become a farmer in 2014. A few years in she took over a USDA meat processor, Revel Meat Co, and started a wholesale company, delivering meat to local restaurants. Realizing the opportunity to expand delivery to consumers' homes.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/256405e60b3109026b43bafb4824714847251b27.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/milkrun",
       "twitter": "https://twitter.com/LocalMilkRun",
@@ -15388,7 +15418,16 @@
     },
     "id": "techstars-milkrun",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-milkrun"
+    ],
+    "websiteFrom": "yc-milkrun",
+    "foundersFrom": "yc-milkrun",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "techstars",
@@ -22676,8 +22715,8 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/planetarians/",
-      "twitter": "",
-      "facebook": "",
+      "twitter": "https://twitter.com/PlanetariansNet",
+      "facebook": "https://facebook.com/planetariansnet/",
       "crunchbase": "https://www.crunchbase.com/organization/planetarians"
     },
     "extra": {
@@ -22685,7 +22724,12 @@
     },
     "id": "sosv-planetarians",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-planetarians"
+    ]
   },
   {
     "source": "sosv",

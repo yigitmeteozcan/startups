@@ -1901,11 +1901,11 @@
       "cdl",
       "ef"
     ],
+    "founded": 2018,
     "sameAs": [
       "ef-shiok-meats",
       "cdl-shiok-meats"
     ],
-    "founded": 2018,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2428,11 +2428,11 @@
     "alsoIn": [
       "iterative"
     ],
+    "founded": 2019,
     "sameAs": [
       "yc-homebase",
       "iterative-homebase"
     ],
-    "founded": 2019,
     "latestNews": {
       "title": "Homebase raises $30M to help more people in Southeast Asia become property owners – TechCrunch",
       "url": "https://techcrunch.com/2021/11/14/homebase-raises-30m-to-help-more-people-in-southeast-asia-become-property-owners/",
@@ -2689,8 +2689,13 @@
     "extra": {},
     "id": "yc-strive-math",
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "ef-strive"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Strive gets backing from Y Combinator to show kids that coding is fun • TechCrunch",
@@ -3378,11 +3383,11 @@
     "alsoIn": [
       "ef"
     ],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "ef-peakflo"
     ],
-    "founded": 2021,
-    "partner": "Gustaf Alstromer",
     "openRoles": 6,
     "latestNews": {
       "title": "From Tools to Teammates: Peakflo Co-founders on Why AI Agents Must Evolve to Transform Enterprise Operations - Grit Daily News",
@@ -3689,11 +3694,11 @@
     "alsoIn": [
       "surge"
     ],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "surge-unravel-carbon"
     ],
-    "founded": 2021,
-    "partner": "Gustaf Alstromer",
     "openRoles": 1,
     "latestNews": {
       "title": "‘There’s a lack of urgency among companies in achieving net zero targets’: Unravel Carbon’s Grace Sai | e27",
@@ -3760,10 +3765,10 @@
     "alsoIn": [
       "ef"
     ],
+    "founded": 2021,
     "sameAs": [
       "ef-powerhouse-ai"
     ],
-    "founded": 2021,
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "pwh.ai"
@@ -3919,11 +3924,11 @@
       "500",
       "plugandplay"
     ],
+    "founded": 2021,
     "sameAs": [
       "500-poko",
       "plugandplay-shoppa"
     ],
-    "founded": 2021,
     "latestNews": {
       "title": "Poko raises $4.5m to reduce Web3 payments friction",
       "url": "https://www.techinasia.com/poko-raises-4-5m-to-reduce-web3-payments-friction",
@@ -16675,7 +16680,7 @@
     "name": "Strive",
     "description": "1:1 coding tutoring for K–12 math.",
     "logo": "",
-    "website": "",
+    "website": "https://www.strivemath.com/",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -16705,10 +16710,11 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/strivemath",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/StriveMath"
     },
     "extra": {
       "country": "Singapore",
@@ -16716,7 +16722,16 @@
     },
     "id": "ef-strive",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-strive-math"
+    ],
+    "websiteFrom": "yc-strive-math",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@strivemath.com"
   },
   {
     "source": "ef",
@@ -19332,7 +19347,7 @@
     "name": "Syncware",
     "description": "Warehouse analytics for WMS operators.",
     "logo": "",
-    "website": "",
+    "website": "https://queryvary.com",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -19362,8 +19377,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/96061039",
+      "twitter": "https://x.com/queryvary",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19373,7 +19388,15 @@
     },
     "id": "ef-syncware",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-query-vary",
+      "plugandplay-query-vary"
+    ],
+    "websiteFrom": "yc-query-vary"
   },
   {
     "source": "ef",
@@ -19929,11 +19952,14 @@
     "isCurrentSession": false,
     "founders": [
       {
+        "name": "Dirk-Jan van Veen",
+        "role": "Founding CEO",
+        "linkedin": "https://www.linkedin.com/in/dirk-jan-van-veen-0b625569/"
+      },
+      {
         "name": "Walter Pintor",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/walter-pintor/",
-        "bio": "Walter is the CTO and co-founder of Query Vary, a startup specializing in prompt design, testing, and refinement tools, with a focus on reliability, latency reduction, and cost optimization. Prior to this, he founded Syncware, a warehouse optimization software tool. He similarly worked automating complex systems and products during his time at the largest research institute in Singapore. His background is in aerospace engineering and mechatronics.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4d671c1d6eee0d94b8e6a4eb95a9505c81c1c11b.jpg"
+        "role": "Founding CTO",
+        "linkedin": "https://www.linkedin.com/in/walter-pintor"
       }
     ],
     "social": {
@@ -19950,12 +19976,14 @@
     "id": "plugandplay-query-vary",
     "country": "Singapore",
     "alsoIn": [
+      "ef",
       "yc"
     ],
     "sameAs": [
-      "yc-query-vary"
+      "yc-query-vary",
+      "ef-syncware"
     ],
-    "foundersFrom": "yc-query-vary"
+    "foundersFrom": "ef-syncware"
   },
   {
     "source": "plugandplay",

@@ -3241,7 +3241,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/buildoorlabs",
-      "twitter": "https://twitter.com/ buildoorxyz",
+      "twitter": "https://twitter.com/buildoorxyz",
       "facebook": "",
       "crunchbase": "https://crunchbase.com/organization/buildoor-labs"
     },
@@ -5699,11 +5699,14 @@
     "isCurrentSession": false,
     "founders": [
       {
+        "name": "Dirk-Jan van Veen",
+        "role": "Founding CEO",
+        "linkedin": "https://www.linkedin.com/in/dirk-jan-van-veen-0b625569/"
+      },
+      {
         "name": "Walter Pintor",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/walter-pintor/",
-        "bio": "Walter is the CTO and co-founder of Query Vary, a startup specializing in prompt design, testing, and refinement tools, with a focus on reliability, latency reduction, and cost optimization. Prior to this, he founded Syncware, a warehouse optimization software tool. He similarly worked automating complex systems and products during his time at the largest research institute in Singapore. His background is in aerospace engineering and mechatronics.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4d671c1d6eee0d94b8e6a4eb95a9505c81c1c11b.jpg"
+        "role": "Founding CTO",
+        "linkedin": "https://www.linkedin.com/in/walter-pintor"
       }
     ],
     "social": {
@@ -5720,12 +5723,14 @@
     "id": "plugandplay-query-vary",
     "country": "Singapore",
     "alsoIn": [
+      "ef",
       "yc"
     ],
     "sameAs": [
-      "yc-query-vary"
+      "yc-query-vary",
+      "ef-syncware"
     ],
-    "foundersFrom": "yc-query-vary"
+    "foundersFrom": "ef-syncware"
   },
   {
     "source": "plugandplay",

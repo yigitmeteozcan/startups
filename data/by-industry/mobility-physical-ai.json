@@ -7447,15 +7447,33 @@
       "plugandplay"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Michel Tricot",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/micheltricot/",
+        "twitter": "https://twitter.com/MichelTricot",
+        "bio": "Co-founder & CEO of Airbyte. I’ve been working in data since 2007. In 2011 I join LiveRamp where I was Head of Integrations and Director of Engineering. My team built and scaled over 1,000 data ingestion and distribution connectors to replicate hundreds of TB of data every day. After LiveRamp’s acquisition and later IPO (NYSE:RAMP), I joined rideOS as Director of Engineering, again deep in data. There, I realized that all companies are trying to solve the same problem. Airbyte was born.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/276edcf2c0db7757143437c26c39ae86039ff745.jpg"
+      },
+      {
+        "name": "Jean Lafleur",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/jeanhenrilafleur/",
+        "twitter": "https://twitter.com/JeanLafleur",
+        "bio": "- Co-founder of Airbyte, the leading open-source data integration platform. - Serial entrepreneur (4 startups incl. 2 acquired, 1 failure, 1 ongoing), - 10+ years been developing strong teams building successful products - Big believer in people, data and telling a story. - Love building new products with the right GTM and messaging. But love even more building and growing teams that do so. - Write for SDTimes, TheNewStack, Linux.com, DevOps.com, Dzone, Product Coalition...",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f32e3c407c2bb0f75b523cc45b0f2ca2759a9dcb.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/airbytehq",
       "twitter": "https://x.com/AirbyteHQ",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/airbyte-b3bb",
+      "github": "https://github.com/airbytehq"
     },
     "extra": {
       "city": "",
@@ -7464,7 +7482,13 @@
     },
     "id": "plugandplay-airbyte",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-airbyte"
+    ],
+    "foundersFrom": "yc-airbyte",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "airbyte.com"

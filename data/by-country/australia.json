@@ -696,7 +696,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Michelle Reeves",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/michelle-turnbull-reeves/"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/zipline-ai",
       "twitter": "",
@@ -710,7 +716,13 @@
     },
     "id": "techstars-xillions",
     "country": "Australia",
-    "alsoIn": [],
+    "alsoIn": [
+      "startmate"
+    ],
+    "sameAs": [
+      "startmate-zipline"
+    ],
+    "foundersFrom": "startmate-zipline",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -782,7 +794,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/ourlegup",
-      "twitter": "https://twitter.com/@ourlegup",
+      "twitter": "https://twitter.com/ourlegup",
       "facebook": "https://facebook.com/OurLegUp",
       "crunchbase": "https://crunchbase.com/organization/our-leg-up"
     },
@@ -2852,11 +2864,11 @@
     "alsoIn": [
       "startmate"
     ],
+    "founded": 2018,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "startmate-mindset-health"
     ],
-    "founded": 2018,
-    "partner": "Gustaf Alstromer",
     "latestNews": {
       "title": "Melbourne brothers build $77m business Mindset Health from hypnotherapy apps",
       "url": "https://www.afr.com/technology/melbourne-brothers-build-a-77m-business-from-hypnotherapy-apps-20230306-p5cpsk",
@@ -3597,11 +3609,11 @@
     "alsoIn": [
       "antler"
     ],
+    "founded": 2025,
+    "partner": "Tyler Bosmeny",
     "sameAs": [
       "antler-brumby"
     ],
-    "founded": 2025,
-    "partner": "Tyler Bosmeny",
     "latestNews": {
       "title": "GrazeMate Raises $1.2 Million As 19-Year-Old CEO Automates Cattle Mustering",
       "url": "https://www.forbes.com.au/news/innovation/grazemate-raises-1-2-million-19-year-old-ceo-cattle-mustering/",
@@ -3722,11 +3734,11 @@
     "alsoIn": [
       "startmate"
     ],
+    "founded": 2024,
+    "partner": "Jon Xu",
     "sameAs": [
       "startmate-caregp"
     ],
-    "founded": 2024,
-    "partner": "Jon Xu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "business@caregp.com.au"
@@ -3790,10 +3802,10 @@
     "country": "Australia",
     "alsoIn": [],
     "partner": "Jared Friedman",
+    "newSince": "2026-11-22",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@mail.opsis.app",
-    "newSince": "2026-11-22"
+    "contactEmail": "hello@mail.opsis.app"
   },
   {
     "source": "antler",
@@ -4709,9 +4721,9 @@
     "firstSeen": "2026-11-26",
     "country": "Australia",
     "alsoIn": [],
+    "newSince": "2026-11-26",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "newSince": "2026-11-26"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "antler",
@@ -5943,16 +5955,21 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/gomanifestai",
-      "twitter": "",
+      "twitter": "https://twitter.com/shutterspeed",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://crunchbase.com/organization/shutterspeed"
     },
     "extra": {
       "country": "Australia"
     },
     "id": "antler-manifest",
     "country": "Australia",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-shutterspeed"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6322,7 +6339,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/ourlegup",
-      "twitter": "https://twitter.com/@ourlegup",
+      "twitter": "https://twitter.com/ourlegup",
       "facebook": "https://facebook.com/OurLegUp",
       "crunchbase": "https://crunchbase.com/organization/our-leg-up"
     },
@@ -10636,6 +10653,54 @@
     "id": "startmate-gloss-guide",
     "country": "Australia",
     "alsoIn": []
+  },
+  {
+    "source": "startmate",
+    "name": "Zipline",
+    "description": "Powering the future of commerce by enabling brands and consumers to collaborate on products.",
+    "logo": "",
+    "website": "https://www.zipline-ai.com/",
+    "sourceUrl": "https://www.startmate.com/portfolio-companies/zipline",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Ecommerce"
+    ],
+    "year": 2025,
+    "program": "Startmate Summer 2025",
+    "programSlugs": [
+      "startmate"
+    ],
+    "status": "active",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Michelle Reeves",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/michelle-turnbull-reeves/"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/zipline-ai/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "startmate-zipline",
+    "country": "Australia",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-xillions"
+    ]
   },
   {
     "source": "startmate",

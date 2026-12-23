@@ -365,8 +365,8 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/resultid",
       "twitter": "https://x.com/resultid",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/nanovest",
+      "crunchbase": "https://crunchbase.com/organization/resultid"
     },
     "extra": {
       "city": "",
@@ -375,7 +375,12 @@
     },
     "id": "plugandplay-resultid",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-resultid"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

@@ -2832,11 +2832,14 @@
     "isCurrentSession": false,
     "founders": [
       {
+        "name": "Dirk-Jan van Veen",
+        "role": "Founding CEO",
+        "linkedin": "https://www.linkedin.com/in/dirk-jan-van-veen-0b625569/"
+      },
+      {
         "name": "Walter Pintor",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/walter-pintor/",
-        "bio": "Walter is the CTO and co-founder of Query Vary, a startup specializing in prompt design, testing, and refinement tools, with a focus on reliability, latency reduction, and cost optimization. Prior to this, he founded Syncware, a warehouse optimization software tool. He similarly worked automating complex systems and products during his time at the largest research institute in Singapore. His background is in aerospace engineering and mechatronics.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4d671c1d6eee0d94b8e6a4eb95a9505c81c1c11b.jpg"
+        "role": "Founding CTO",
+        "linkedin": "https://www.linkedin.com/in/walter-pintor"
       }
     ],
     "social": {
@@ -2853,12 +2856,14 @@
     "id": "plugandplay-query-vary",
     "country": "Singapore",
     "alsoIn": [
+      "ef",
       "yc"
     ],
     "sameAs": [
-      "yc-query-vary"
+      "yc-query-vary",
+      "ef-syncware"
     ],
-    "foundersFrom": "yc-query-vary"
+    "foundersFrom": "ef-syncware"
   },
   {
     "source": "plugandplay",
@@ -6747,7 +6752,12 @@
     },
     "id": "plugandplay-coframe",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "antler"
+    ],
+    "sameAs": [
+      "antler-coframe"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "coframe.com"
@@ -6814,7 +6824,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/zerio",
-      "twitter": "https://twitter.com/@getzerio",
+      "twitter": "https://twitter.com/getzerio",
       "facebook": "https://facebook.com/getzerio/",
       "crunchbase": "https://crunchbase.com/organization/zerio"
     },
@@ -7104,8 +7114,8 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/resultid",
       "twitter": "https://x.com/resultid",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/nanovest",
+      "crunchbase": "https://crunchbase.com/organization/resultid"
     },
     "extra": {
       "city": "",
@@ -7114,7 +7124,12 @@
     },
     "id": "plugandplay-resultid",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-resultid"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -8384,7 +8399,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bruno Jactel",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/bjactel",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1708658237/w42zwi8ozcxninavh3nk.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Sam Jactel",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://linkedin.com/in/sam-jactel-515a229a",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1708658330/syen3zujyznytlol8poo.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hypercelltech",
       "twitter": "",
@@ -8398,7 +8427,13 @@
     },
     "id": "plugandplay-hypercell-technologies",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-hypercell-technologies"
+    ],
+    "foundersFrom": "sosv-hypercell-technologies",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -54721,12 +54756,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alexandre Roubaud",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alexandreroubaud/",
+        "twitter": "https://twitter.com/alexroubaud",
+        "bio": "Alexandre Roubaud is the co-founder and CEO of Bitstack. He previously led Product at Moka, Canada's fastest-growing saving and investing app (acquired by Mogo). Originally from France, Alexandre graduated from McGill University where he received a Bachelor of Commerce.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6a5850fb61b8a0ab686e82377725940d06935405.jpg"
+      },
+      {
+        "name": "Kabir Sethi",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/kabir-sethi-02148ba5/",
+        "twitter": "https://twitter.com/setkabir",
+        "bio": "Co-founder & CTO @ Bitstack: Lowering the barrier to entry to saving in Bitcoin in Europe.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e1e54815082ce271bd7662b66e8d06e75a2a67cf.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/bitstack-app",
       "twitter": "https://x.com/bitstack",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/bitstack",
+      "crunchbase": "https://www.crunchbase.com/organization/bitstack"
     },
     "extra": {
       "city": "Silicon Valley",
@@ -54735,7 +54787,13 @@
     },
     "id": "plugandplay-bitstack",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-bitstack"
+    ],
+    "foundersFrom": "yc-bitstack",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "bitstack-app.com"
@@ -58785,7 +58843,7 @@
         "name": "Ayomide Oso",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/ayomideoso/",
-        "twitter": "https://www.twitter.com/in/susanspecs/",
+        "twitter": "",
         "bio": "Ayomide is the co-founder and Head of product. Ayomide's tech journey started at Elta Solutions, a dev shop providing a range of services for building digital products. This gave her a good understanding of major problems innovators across the continent face. Ayomide worked on several products, including Ropay (https://ropay.ng/). While at this, she faced similar problem innovators across sectors are dealing with in \"sourcing API's and necessary data\" and decided to solve it once and for all.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bbf9f6923f0b5b5cd34773007d390f971718e805.jpg"
       }
@@ -78378,15 +78436,33 @@
       "plugandplay"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Michel Tricot",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/micheltricot/",
+        "twitter": "https://twitter.com/MichelTricot",
+        "bio": "Co-founder & CEO of Airbyte. I’ve been working in data since 2007. In 2011 I join LiveRamp where I was Head of Integrations and Director of Engineering. My team built and scaled over 1,000 data ingestion and distribution connectors to replicate hundreds of TB of data every day. After LiveRamp’s acquisition and later IPO (NYSE:RAMP), I joined rideOS as Director of Engineering, again deep in data. There, I realized that all companies are trying to solve the same problem. Airbyte was born.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/276edcf2c0db7757143437c26c39ae86039ff745.jpg"
+      },
+      {
+        "name": "Jean Lafleur",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/jeanhenrilafleur/",
+        "twitter": "https://twitter.com/JeanLafleur",
+        "bio": "- Co-founder of Airbyte, the leading open-source data integration platform. - Serial entrepreneur (4 startups incl. 2 acquired, 1 failure, 1 ongoing), - 10+ years been developing strong teams building successful products - Big believer in people, data and telling a story. - Love building new products with the right GTM and messaging. But love even more building and growing teams that do so. - Write for SDTimes, TheNewStack, Linux.com, DevOps.com, Dzone, Product Coalition...",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f32e3c407c2bb0f75b523cc45b0f2ca2759a9dcb.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/airbytehq",
       "twitter": "https://x.com/AirbyteHQ",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/airbyte-b3bb",
+      "github": "https://github.com/airbytehq"
     },
     "extra": {
       "city": "",
@@ -78395,7 +78471,13 @@
     },
     "id": "plugandplay-airbyte",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-airbyte"
+    ],
+    "foundersFrom": "yc-airbyte",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "airbyte.com"

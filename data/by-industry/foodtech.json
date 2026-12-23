@@ -3720,7 +3720,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://linkedin.com/company/the-elite-sweets",
+      "linkedin": "",
       "twitter": "https://twitter.com/MkrBeer",
       "facebook": "https://facebook.com/BEERMKRbeer/",
       "crunchbase": "https://crunchbase.com/organization/beermkr"
@@ -4536,7 +4536,7 @@
     "name": "PLANETARIANS",
     "description": "Most sustainable and affordable protein",
     "logo": "https://apimg.techstars.com/profiles/1723668388854_678243.png",
-    "website": "",
+    "website": "http://planetarians.com",
     "location": "Palo Alto, California, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -4554,7 +4554,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anastasia Tkacheva",
+        "role": "CMO",
+        "linkedin": "https://linkedin.com/in/tkachevaanastasia",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1537869578/yibmbnasmy7jpxlpjwt9.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Aleh Manchuliantsau",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/manchuliantsau/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1701798279/xftmuegpcdkqpp0uxyls.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/planetarians",
       "twitter": "https://twitter.com/PlanetariansNet",
@@ -4568,7 +4582,14 @@
     },
     "id": "techstars-planetarians",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-planetarians"
+    ],
+    "websiteFrom": "sosv-planetarians",
+    "foundersFrom": "sosv-planetarians"
   },
   {
     "source": "techstars",
