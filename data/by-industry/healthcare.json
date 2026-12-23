@@ -5801,7 +5801,7 @@
     "name": "Sleep Reset",
     "description": "One clinic for every sleep issue",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b8dd7453ad7764f8762001557d8da4935d246c1c.png",
-    "website": "https://www.thesleepreset.com/?utm_source=yc",
+    "website": "https://www.thesleepreset.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/sleep-reset",
     "location": "San Francisco, CA, USA; Remote",
     "region": "United States of America",
@@ -27067,9 +27067,14 @@
     "extra": {},
     "id": "yc-luminate",
     "country": "Ireland",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "founded": 2019,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "eic-luminate-medical"
+    ],
     "latestNews": {
       "title": "Luminate raises $2.5m in additional funding for cancer care products – The Irish Times",
       "url": "https://www.irishtimes.com/business/2024/12/04/luminate-raises-25m-in-additional-funding-for-cancer-care-products/",
@@ -31844,7 +31849,7 @@
     "name": "Entvin",
     "description": "Entvin is building AI agents specifically designed to support regulatory teams in the life sciences industry. \r\n\r\nOur platform leverages AI to streamline workflows, automate complex tasks, and enhance efficiency throughout the regulatory process. By focusing on the unique needs of regulatory teams, we help companies navigate compliance, accelerate approvals, and reduce operational bottlenecks, all while ensuring data security and confidentiality.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e0d49ca07ec0976b29ec7382f9a10f4bc1568987.png",
-    "website": "http://entvin.com?utm_source=yc",
+    "website": "http://entvin.com",
     "sourceUrl": "https://www.ycombinator.com/companies/entvin",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -34446,7 +34451,7 @@
     "name": "Prosper",
     "description": "AI Phone Agents for Healthcare Operations",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dbf5a3fe66d78955d591f3cbd3eee3f1635749ff.png",
-    "website": "https://www.getprosper.ai?utm_source=yc&utm_medium=directory&utm_campaign=yc_directory",
+    "website": "https://www.getprosper.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/prosper",
     "location": "New York City, NY, USA",
     "region": "United States of America",
@@ -53759,7 +53764,7 @@
     "name": "Scarlet",
     "description": "Hastening the transition to universally accessible healthcare.",
     "logo": "",
-    "website": "",
+    "website": "https://www.scarlet.cc/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -53800,7 +53805,24 @@
     },
     "id": "ef-scarlet",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-10-12",
+        "stage": "Series B",
+        "amountEur": 44718719,
+        "investors": [
+          "Atomico",
+          "Creandum",
+          "Entrepreneurs First",
+          "Headline",
+          "Kindred Capital",
+          "Notion Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/42AC7ADE-A808-42DB-9775-F34FAAB39A4F"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -53856,7 +53878,7 @@
     "name": "Chipiron",
     "description": "Portable low-field MRI for point-of-care.",
     "logo": "",
-    "website": "",
+    "website": "https://www.chipiron.co/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -53896,7 +53918,34 @@
     },
     "id": "ef-chipiron",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "eic"
+    ],
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "eic-chipiron"
+    ],
+    "rounds": [
+      {
+        "date": "2025-04-30",
+        "stage": "Series A",
+        "amountEur": 14947683,
+        "investors": [
+          "Blast",
+          "Bpifrance",
+          "EIC Accelerator",
+          "EIC Fund",
+          "France2030",
+          "iXcore"
+        ],
+        "url": "https://funding.tech.eu/deals/7891465B-55B9-4BEE-9B24-A79294AABCC8"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "ef",
@@ -53951,7 +54000,7 @@
     "name": "Level Zero Health",
     "description": "Continuous hormone monitoring for fertility and wellness.",
     "logo": "",
-    "website": "",
+    "website": "https://www.levelzerohealth.com/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -53981,7 +54030,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/level-zero-health",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -53992,7 +54041,27 @@
     },
     "id": "ef-level-zero-health",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "sosv-level-zero-health"
+    ],
+    "rounds": [
+      {
+        "date": "2025-02-18",
+        "stage": "Pre-Seed",
+        "amountEur": 6624511,
+        "investors": [
+          "Entrepreneur First",
+          "HAX (SOSV)",
+          "industry experts",
+          "Redalpine"
+        ],
+        "url": "https://funding.tech.eu/deals/7595F036-A883-43A6-A12E-4D9C0179CF06"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -54705,7 +54774,7 @@
     "name": "TORTUS",
     "description": "AI co-pilot for clinical documentation.",
     "logo": "",
-    "website": "",
+    "website": "https://tortus.ai/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -54745,7 +54814,21 @@
     },
     "id": "ef-tortus",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-02-12",
+        "stage": "Seed",
+        "amountEur": 3898635,
+        "investors": [
+          "Entrepreneur First",
+          "Khosla Ventures",
+          "Lord David Prior"
+        ],
+        "url": "https://funding.tech.eu/deals/FFC6F969-6020-4EDB-8F14-3E2FC46C4672"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -54818,7 +54901,7 @@
     "name": "Assuric",
     "description": "Regulatory compliance for digital health teams.",
     "logo": "",
-    "website": "",
+    "website": "https://www.assuric.com/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -54859,7 +54942,22 @@
     },
     "id": "ef-assuric",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-12-03",
+        "stage": "Seed",
+        "amountEur": 2398082,
+        "investors": [
+          "Angel Investors",
+          "Eka Ventures",
+          "Founders Capital",
+          "Proximo Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/FF385CB4-4959-4768-9F54-39CDDF1252AA"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -55009,7 +55107,7 @@
     "name": "SquareMind",
     "description": "End-to-end digital skin screening for dermatologists.",
     "logo": "",
-    "website": "",
+    "website": "https://www.squaremind.com/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -55049,7 +55147,35 @@
     },
     "id": "ef-squaremind",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "eic"
+    ],
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "eic-squaremind"
+    ],
+    "rounds": [
+      {
+        "date": "2026-04-28",
+        "stage": "",
+        "amountEur": 15410959,
+        "investors": [
+          "Adamed Technology",
+          "Calm Storm Ventures",
+          "DeepTech 2030 fund",
+          "Fred Moll",
+          "other entrepreneurs",
+          "Sonder Capital",
+          "TeamPact Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B97E2377-A57C-4275-A96B-E99D2ADE9E19"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "ef",
@@ -55211,7 +55337,7 @@
     "name": "Asterix Health",
     "description": "The modern workforce solution for UK healthcare.",
     "logo": "",
-    "website": "",
+    "website": "https://www.asterix.health/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -55251,7 +55377,23 @@
     },
     "id": "ef-asterix-health",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-05-07",
+        "stage": "Pre-Seed",
+        "amountEur": 2430274,
+        "investors": [
+          "Angel Investors",
+          "Basis Capital",
+          "D2 Fund",
+          "Entrepreneurs First",
+          "Triple Point"
+        ],
+        "url": "https://funding.tech.eu/deals/AF52A4D7-91A7-4D02-933D-99B136882E79"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -55579,7 +55721,7 @@
     "name": "Polari Labs",
     "description": "Discreet and spontaneous anal prep device for sexual wellness.",
     "logo": "",
-    "website": "",
+    "website": "https://polarilabs.com/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -55620,7 +55762,19 @@
     },
     "id": "ef-polari-labs",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-11-27",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Tabu Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/851B0313-D067-4785-8CD5-BB74B3A0D6FC"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -55769,7 +55923,7 @@
     "name": "Juno Bio",
     "description": "Vaginal microbiome profiling for women’s health.",
     "logo": "",
-    "website": "",
+    "website": "https://www.juno.bio/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -55809,7 +55963,22 @@
     },
     "id": "ef-juno-bio",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-07-16",
+        "stage": "",
+        "amountEur": 3313857,
+        "investors": [
+          "Ada Ventures",
+          "Artesian VC",
+          "Entrepreneur First",
+          "Illumina Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/4E3F0486-62C8-42B7-88EE-C4E092ADA775"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -56012,7 +56181,7 @@
     "name": "ThinkSono",
     "description": "AI-guided DVT ultrasound for clinicians.",
     "logo": "",
-    "website": "",
+    "website": "https://thinksono.com/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -56053,6 +56222,24 @@
     "id": "ef-thinksono",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-03-14",
+        "stage": "",
+        "amountEur": 2458441,
+        "investors": [
+          "Angel Investors",
+          "Brandenburg Kapital",
+          "Calm Storm Ventures",
+          "Crowdcube",
+          "Cur8 Capital",
+          "Dubai Angel Investors",
+          "Id4 ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/538ADEAD-BE74-42D7-B115-584DEB367153"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",
@@ -56206,7 +56393,7 @@
     "name": "Uncovr",
     "description": "Ambient AI for surgery to automate operative reports and billing.",
     "logo": "",
-    "website": "",
+    "website": "https://www.uncovr.ai/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -56246,7 +56433,31 @@
     },
     "id": "ef-uncovr",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "seedcamp-uncovr"
+    ],
+    "rounds": [
+      {
+        "date": "2026-06-10",
+        "stage": "Seed",
+        "amountEur": 6066384,
+        "investors": [
+          "Charlie Songhurst",
+          "Dr. Jean Nehme",
+          "Entrepreneurs First",
+          "Frst",
+          "Index Ventures",
+          "No Label Ventures",
+          "Othman Laraki",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/47E21FE3-6415-4B78-A82C-95E6B2752AA6"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -58445,7 +58656,18 @@
     "isCurrentSession": false,
     "stage": "Pre-Seed",
     "teamSizeRange": "2-10",
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ula Rustamova",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/ula-rustamova/"
+      },
+      {
+        "name": "Irene Jia",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/irene-jia-248161155/"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/level-zero-health",
       "twitter": "",
@@ -58457,7 +58679,13 @@
     },
     "id": "sosv-level-zero-health",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-level-zero-health"
+    ],
+    "foundersFrom": "ef-level-zero-health",
     "rounds": [
       {
         "date": "2025-02-18",
@@ -65546,7 +65774,7 @@
     "name": "Sequentia Biotech",
     "description": "Dysbiosis (the imbalance of the microbial community that resides within and upon us) can affect health and represents a risk factor for the genesis and evolution of a plethora of chronic diseases and pathologies.",
     "logo": "",
-    "website": "",
+    "website": "https://www.sequentiabiotech.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190195702",
     "location": "Barcelona, Spain",
     "region": "",
@@ -65588,6 +65816,18 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-sequentia-biotech",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-10-08",
+        "stage": "Series A",
+        "amountEur": 10000000,
+        "investors": [
+          "Seventure Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/DB405267-248F-4A48-9FC7-8D13075492C2"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -66394,7 +66634,7 @@
     "name": "Alignedbio",
     "description": "Novel highly sensitive NanoWire sensors for disease biomarker analysis",
     "logo": "",
-    "website": "",
+    "website": "https://alignedbio.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190196128",
     "location": "Lund, Sweden",
     "region": "",
@@ -66436,7 +66676,28 @@
     ],
     "country": "Sweden",
     "alsoIn": [],
-    "id": "eic-alignedbio"
+    "id": "eic-alignedbio",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-11-04",
+        "stage": "",
+        "amountEur": 1600000,
+        "investors": [
+          "SmiLe Inject Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/68D913BC-9737-4B7C-95B9-4D00178D7A55"
+      },
+      {
+        "date": "2024-08-29",
+        "stage": "",
+        "amountEur": 350000,
+        "investors": [
+          "SmiLe Inject Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/CDF7EBB0-487C-4B47-9841-7F08C640B7D4"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -67119,7 +67380,7 @@
     "name": "TILT Biotherapeutics",
     "description": "TILT Biotherapeutics is a clinical-stage biotechnology company developing novel gene therapies for cancer.",
     "logo": "",
-    "website": "",
+    "website": "http://tiltbio.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190121193",
     "location": "Helsinki, Finland",
     "region": "",
@@ -67168,6 +67429,49 @@
     "country": "Finland",
     "alsoIn": [],
     "id": "eic-tilt-biotherapeutics",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-05-13",
+        "stage": "Series B",
+        "amountEur": 22498200,
+        "investors": [
+          "European Innovation Council (EIC) Fund",
+          "Finnish Industry Investment (Tesi)",
+          "Lifeline Ventures",
+          "Stephen Industries"
+        ],
+        "url": "https://funding.tech.eu/deals/785E8A39-EE52-4A42-8B40-A23229607295"
+      },
+      {
+        "date": "2023-02-07",
+        "stage": "",
+        "amountEur": 22000000,
+        "investors": [
+          "Lifeline Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/A6FCE46F-B164-4421-A827-D9A06A976342"
+      },
+      {
+        "date": "2022-06-14",
+        "stage": "",
+        "amountEur": 10237275,
+        "investors": [
+          "Lifeline Ventures",
+          "Tesi"
+        ],
+        "url": "https://funding.tech.eu/deals/DC9742FF-8547-4AFE-97D2-15BFD744070E"
+      },
+      {
+        "date": "2020-06-16",
+        "stage": "Early VC",
+        "amountEur": 6200000,
+        "investors": [
+          "Business Finland"
+        ],
+        "url": "https://funding.tech.eu/deals/B4B1DCB5-27CD-4971-EAE5-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",
@@ -68373,7 +68677,7 @@
     "name": "Reactive Robotics",
     "description": "Reactive Robotics has developed VEMOTION, the world’s first AI-driven robotic assistance system for early mobilisation in ICUs.",
     "logo": "",
-    "website": "",
+    "website": "http://www.reactiverobotics.net/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190171705",
     "location": "Munich, Germany",
     "region": "",
@@ -68414,7 +68718,35 @@
     ],
     "country": "Germany",
     "alsoIn": [],
-    "id": "eic-reactive-robotics"
+    "id": "eic-reactive-robotics",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-09-17",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Dr. Doll Holding GmbH",
+          "EIC Fund",
+          "Henrik Schunk",
+          "Stephan Huber",
+          "TQ-Group"
+        ],
+        "url": "https://funding.tech.eu/deals/944DF5E6-9DB1-4E77-809F-0C2C9B80A6DC"
+      },
+      {
+        "date": "2016-06-01",
+        "stage": "Series A",
+        "amountEur": null,
+        "investors": [
+          "Bayern Kapital",
+          "High-Tech Gr√ºnderfonds (HTGF)",
+          "MedTech Innovation Partners - MTIP",
+          "The TQ Group"
+        ],
+        "url": "https://funding.tech.eu/deals/B45B8C64-B18A-4A8C-B8A0-08D91092C887"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -68901,7 +69233,7 @@
     "name": "Surgify Medical",
     "description": "Surgify Safety Burrs for safer bone surgery",
     "logo": "",
-    "website": "",
+    "website": "https://surgifymedical.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190102751",
     "location": "Espoo, Finland",
     "region": "",
@@ -68943,6 +69275,21 @@
     "country": "Finland",
     "alsoIn": [],
     "id": "eic-surgify-medical",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-05-27",
+        "stage": "Series A",
+        "amountEur": 7000000,
+        "investors": [
+          "Cascara Ventures",
+          "European Innovation Council Fund",
+          "Lednil",
+          "ZEISS Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/1655488B-7418-4278-BBD7-40ED15AA4B17"
+      }
+    ],
     "milestones": [
       {
         "kind": "fda",
@@ -69438,7 +69785,7 @@
     "name": "Faradaic Sensors",
     "description": "FaradaIC: Miniaturising Gas Sensors to enable new sensing possibilities in IoT devices",
     "logo": "",
-    "website": "",
+    "website": "https://faradaic.io/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190186800",
     "location": "Berlin, Germany",
     "region": "",
@@ -69493,10 +69840,22 @@
       "alchemist"
     ],
     "id": "eic-faradaic-sensors",
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "alchemist-faradaic-sensors"
     ],
-    "foundersFrom": "alchemist-faradaic-sensors"
+    "foundersFrom": "alchemist-faradaic-sensors",
+    "rounds": [
+      {
+        "date": "2025-04-07",
+        "stage": "",
+        "amountEur": 4500000,
+        "investors": [
+          "JOIN Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/80396C0A-38B7-4B16-8217-0AB9E99084A4"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -70062,7 +70421,7 @@
     "name": "INBRAIN Neuroelectronics",
     "description": "Engineering Graphene for developing Neural Interfaces to revolutionize how we treat neurological diseases",
     "logo": "",
-    "website": "",
+    "website": "http://www.inbrain-neuroelectronics.com/media",
     "sourceUrl": "https://cordis.europa.eu/project/id/190141476",
     "location": "Barcelona, Spain",
     "region": "",
@@ -70104,6 +70463,77 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-inbrain-neuroelectronics",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-05-06",
+        "stage": "Grant",
+        "amountEur": 4000000,
+        "investors": [
+          "Spanish Ministry of Industry and Tourism"
+        ],
+        "url": "https://funding.tech.eu/deals/02EF49EE-F100-409C-AA0A-E0E5D400BA00"
+      },
+      {
+        "date": "2024-10-29",
+        "stage": "Series B",
+        "amountEur": 46408019,
+        "investors": [
+          "Aliath Bioventures",
+          "Asabys Partners",
+          "Avançsa",
+          "CDTI-Innvierte",
+          "EIC Fund",
+          "Fond ICO Next Tech",
+          "imec.xpand",
+          "Vsquared Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/2A7CBEAF-5C33-4728-ACAC-834371540C9E"
+      },
+      {
+        "date": "2023-12-28",
+        "stage": "Debt",
+        "amountEur": 20000000,
+        "investors": [
+          "European Investment Bank (EIB)"
+        ],
+        "url": "https://funding.tech.eu/deals/4F516A45-77CD-4C50-A4A4-C7737B1413A0"
+      },
+      {
+        "date": "2022-12-20",
+        "stage": "",
+        "amountEur": 17500000,
+        "investors": [
+          "EIC Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/B43DAB3F-552F-4753-890E-4E3081DC7BF2"
+      },
+      {
+        "date": "2021-04-07",
+        "stage": "Series A",
+        "amountEur": 14300000,
+        "investors": [
+          "Asabys Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/0B0CCCB3-BE46-4346-F934-08D91092C887"
+      },
+      {
+        "date": "2020-11-06",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/08327BA0-75DA-4E7F-F932-08D91092C887"
+      },
+      {
+        "date": "2020-11-04",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "BStartup Health"
+        ],
+        "url": "https://funding.tech.eu/deals/41D55A69-A542-46D8-F933-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -70151,7 +70581,12 @@
         "amountEur": 83000,
         "url": "https://cordis.europa.eu/project/id/881603"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "source": "eic",
@@ -70666,7 +71101,7 @@
     "name": "Orange QS",
     "description": "High-Throughput Quantum Chip Diagnostics",
     "logo": "",
-    "website": "",
+    "website": "https://orangeqs.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190152156",
     "location": "Delft, Netherlands",
     "region": "",
@@ -70708,6 +71143,31 @@
     "country": "Netherlands",
     "alsoIn": [],
     "id": "eic-orange-qs",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-04-21",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "European Innovation Council’s (EIC) Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/3240F6E7-EC4B-4831-BE1E-55718B149773"
+      },
+      {
+        "date": "2025-06-18",
+        "stage": "Seed",
+        "amountEur": 12000000,
+        "investors": [
+          "Cottonwood Technology Fund",
+          "Icecat Capital",
+          "InnovationQuarter Capital",
+          "QBeat Ventures",
+          "QDNL Participations"
+        ],
+        "url": "https://funding.tech.eu/deals/CF07D4CC-495F-43EE-AC36-539FC5437F57"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -70942,7 +71402,7 @@
     "name": "Stil",
     "description": "STIL is developing a medical device that will enable people with tremors to return to their activities of daily living.",
     "logo": "",
-    "website": "",
+    "website": "https://stilorthosis.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190190785",
     "location": "Delft, Netherlands",
     "region": "",
@@ -70983,7 +71443,22 @@
     ],
     "country": "Netherlands",
     "alsoIn": [],
-    "id": "eic-stil"
+    "id": "eic-stil",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-05-27",
+        "stage": "Growth/Late",
+        "amountEur": 2000000,
+        "investors": [
+          "EIC Accelerator",
+          "Health Innovations",
+          "Rabobank",
+          "the Brain Foundation Netherlands"
+        ],
+        "url": "https://funding.tech.eu/deals/899A322F-0D72-436E-85AE-32E113A805C0"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -71144,7 +71619,7 @@
     "name": "Avelios Medical",
     "description": "First modular, interconnected, data- and AI-driven software platform for the digitisation of patient care in the healthcare industry",
     "logo": "",
-    "website": "",
+    "website": "https://avelios.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190154650",
     "location": "Munich, Germany",
     "region": "",
@@ -71185,14 +71660,58 @@
     ],
     "country": "Germany",
     "alsoIn": [],
-    "id": "eic-avelios-medical"
+    "id": "eic-avelios-medical",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-10-20",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Nvidia"
+        ],
+        "url": "https://funding.tech.eu/deals/2C89221D-0B02-49BF-8AFB-EBD6666E39D5"
+      },
+      {
+        "date": "2026-05-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Fresenius"
+        ],
+        "url": "https://funding.tech.eu/deals/57518ED4-1C73-457B-91FB-54EB29526C30"
+      },
+      {
+        "date": "2025-02-06",
+        "stage": "Series A",
+        "amountEur": 30000000,
+        "investors": [
+          "Sequoia"
+        ],
+        "url": "https://funding.tech.eu/deals/128563F0-D072-4111-BB9A-ECE97E922EF8"
+      },
+      {
+        "date": "2021-11-03",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Emily Brooke",
+          "Henrik Grosse Hokamp",
+          "High-Tech Gründerfonds (HTGF)",
+          "Lauren Harrison Lentz",
+          "Otto Birnbaum",
+          "Revent"
+        ],
+        "url": "https://funding.tech.eu/deals/39280685-4A2C-4F8E-958A-F20532F35FB5"
+      }
+    ]
   },
   {
     "source": "eic",
     "name": "Vitestro",
     "description": "Vitestro has created the first fully-autonomous device that draws blood from patients.",
     "logo": "",
-    "website": "",
+    "website": "https://vitestro.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190176843",
     "location": "Utrecht, Netherlands",
     "region": "",
@@ -71242,6 +71761,52 @@
     "country": "Netherlands",
     "alsoIn": [],
     "id": "eic-vitestro",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-03-10",
+        "stage": "Series B",
+        "amountEur": 60132291,
+        "investors": [
+          "EIC Fund",
+          "Fred Moll",
+          "InterVest",
+          "Invest-NL",
+          "Labcorp Venture Fund",
+          "Mayo Clinic",
+          "MGFO",
+          "NYBC Ventures",
+          "PGGM",
+          "Puma Venture Capital",
+          "ROM Utrecht",
+          "Sonder Capital",
+          "Sutter Health"
+        ],
+        "url": "https://funding.tech.eu/deals/C8465AC2-820F-46BF-8236-C9B45D403461"
+      },
+      {
+        "date": "2024-04-30",
+        "stage": "",
+        "amountEur": 20000000,
+        "investors": [
+          "Invest-NL",
+          "NYBC Ventures",
+          "Private Investors",
+          "Sonder Capital",
+          "The European Innovation Council Fund (EIC Fund)"
+        ],
+        "url": "https://funding.tech.eu/deals/254700B2-65C3-4D9C-A950-0902E515B619"
+      },
+      {
+        "date": "2023-03-21",
+        "stage": "Series A",
+        "amountEur": 12000000,
+        "investors": [
+          "Sonder Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/FAC5F53A-E554-4656-B032-0CB77E0D50AE"
+      }
+    ],
     "milestones": [
       {
         "kind": "fda",
@@ -71250,7 +71815,12 @@
         "step": "De Novo granted",
         "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN250046"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 18,
+      "times": 3.1
+    }
   },
   {
     "source": "eic",
@@ -71563,7 +72133,7 @@
     "name": "Better Medicine",
     "description": "Empowering Radiologists in Cancer Diagnostics with Artificial Intelligence",
     "logo": "",
-    "website": "",
+    "website": "https://www.bettermedicine.ai/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190191356",
     "location": "Teeveere, Estonia",
     "region": "",
@@ -71604,7 +72174,31 @@
     ],
     "country": "Estonia",
     "alsoIn": [],
-    "id": "eic-better-medicine"
+    "id": "eic-better-medicine",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-08-14",
+        "stage": "Pre-Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "Angel Investors",
+          "Soulmates Ventures",
+          "Specialist VC",
+          "UT Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/F9671492-986D-46B4-90A2-26388211BE5F"
+      },
+      {
+        "date": "2023-07-12",
+        "stage": "Grant",
+        "amountEur": 2500000,
+        "investors": [
+          "EIC Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/16A7FB81-8225-4EAE-8D40-3995478F1CEE"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -72230,7 +72824,7 @@
     "name": "Uromems",
     "description": "Restoring a normal life and dignity for women and men suffering from severe Stress Urinary Incontinence",
     "logo": "",
-    "website": "",
+    "website": "http://uromems.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101144659",
     "location": "Eybens, France",
     "region": "",
@@ -72271,6 +72865,64 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-uromems",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-05-15",
+        "stage": "Growth/Late",
+        "amountEur": 51599587,
+        "investors": [
+          "Ajax Health Fund I"
+        ],
+        "url": "https://funding.tech.eu/deals/9B92ADE3-48D3-493A-8F55-DFE188A87045"
+      },
+      {
+        "date": "2024-06-26",
+        "stage": "Series C",
+        "amountEur": 43970437,
+        "investors": [
+          "B-to-V Partners",
+          "Bpifrance",
+          "Crédit Mutuel Innovation",
+          "European Innovation Council",
+          "Financière Arbevel",
+          "Hil-Invent",
+          "Supernova Invest",
+          "Wellington Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/270F2045-3CBE-4055-82AD-475635050361"
+      },
+      {
+        "date": "2020-05-20",
+        "stage": "Series B",
+        "amountEur": 16000000,
+        "investors": [
+          "Arbevel",
+          "Hil-Invest"
+        ],
+        "url": "https://funding.tech.eu/deals/AC0DB244-3C06-4E9E-EB39-08D91092C887"
+      },
+      {
+        "date": "2016-11-01",
+        "stage": "Grant",
+        "amountEur": 2000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/8A68441D-2964-4361-EB38-08D91092C887"
+      },
+      {
+        "date": "2016-11-01",
+        "stage": "Series A",
+        "amountEur": 12000000,
+        "investors": [
+          "B-to-V Partners",
+          "Bpifrance",
+          "CEA Investissement",
+          "CITA Investissement",
+          "Wellington Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/6952E20B-7FC0-4BC4-EB37-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",
@@ -72280,14 +72932,19 @@
         "status": "active not recruiting",
         "url": "https://clinicaltrials.gov/study/NCT06968741"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "eic",
     "name": "Peptomyc",
     "description": "Peptomycs first-in-class drug, OMO-103, is a cell-penetrating mini-protein that derives from Omomyc, the best MYC inhibitor known to date.",
     "logo": "",
-    "website": "",
+    "website": "http://www.peptomyc.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101144681",
     "location": "Barcelona, Spain",
     "region": "",
@@ -72337,6 +72994,42 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-peptomyc",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-04-09",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Alta Life Sciences",
+          "Aurora Science",
+          "CDTI Innovación",
+          "EIC Fund",
+          "Existing investors",
+          "Laudecum",
+          "SICC Innvierte fund"
+        ],
+        "url": "https://funding.tech.eu/deals/28834B3C-E912-4895-8596-15C405AA57BB"
+      },
+      {
+        "date": "2020-12-16",
+        "stage": "",
+        "amountEur": 11400000,
+        "investors": [
+          "Aurora Science"
+        ],
+        "url": "https://funding.tech.eu/deals/F7C666C2-E535-41B0-F4B8-08D91092C887"
+      },
+      {
+        "date": "2016-05-01",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "Riva y Garcia Private Equity"
+        ],
+        "url": "https://funding.tech.eu/deals/CC38B0A5-76F8-4F7F-F4B7-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -72568,7 +73261,7 @@
     "name": "Swave",
     "description": "Swave is developing HXR, the world’s first spatial light modulator specifically designed for digital holography.",
     "logo": "",
-    "website": "",
+    "website": "http://www.swave.io/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101145548",
     "location": "Leuven, Belgium",
     "region": "",
@@ -72609,8 +73302,68 @@
       }
     ],
     "country": "Belgium",
-    "alsoIn": [],
-    "id": "eic-swave"
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "id": "eic-swave",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-06-26",
+        "stage": "Series A",
+        "amountEur": 6000000,
+        "investors": [
+          "IAG Capital Partners",
+          "Samsung Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/FE48580C-31FA-47C7-ADDC-2F51E1F48CB3"
+      },
+      {
+        "date": "2025-01-03",
+        "stage": "Series A",
+        "amountEur": 27000000,
+        "investors": [
+          "EIC Fund",
+          "IAG Capital Partners",
+          "imec",
+          "Luminate",
+          "Murata Electronics North America",
+          "PMV",
+          "Qbic Fund",
+          "SFPIM Relaunch"
+        ],
+        "url": "https://funding.tech.eu/deals/BABFEB56-3073-4471-9580-EEB2F4C0D9D7"
+      },
+      {
+        "date": "2023-06-22",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "Acequia Capital",
+          "Flanders Future Techfund (FFTF)",
+          "imec.xpand",
+          "Luminate Accelerator",
+          "Qbic"
+        ],
+        "url": "https://funding.tech.eu/deals/A715230E-1C7F-4AFD-BB6F-37A0E2108993"
+      },
+      {
+        "date": "2022-06-28",
+        "stage": "Seed",
+        "amountEur": 7000000,
+        "investors": [
+          "Flanders Future Techfund (FFTF)",
+          "imec.xpand",
+          "Qbic"
+        ],
+        "url": "https://funding.tech.eu/deals/708E66BE-9D1E-492B-B086-C5FC1D518118"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "eic",
@@ -73115,7 +73868,7 @@
     "name": "ION-X",
     "description": "The Most Efficient Space Propulsion Ever Put in Space",
     "logo": "",
-    "website": "",
+    "website": "https://ion-x.space/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101163320",
     "location": "Boulogne-Billancourt, France",
     "region": "",
@@ -73157,7 +73910,22 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-ion-x"
+    "id": "eic-ion-x",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-12-10",
+        "stage": "",
+        "amountEur": 13000000,
+        "investors": [
+          "European Innovation Council Fund (EIC)",
+          "Expansion",
+          "Innovacom",
+          "Technofounders"
+        ],
+        "url": "https://funding.tech.eu/deals/F56AEB0E-1929-4AA6-A0C0-BFCAD4EAD2A3"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -73221,7 +73989,7 @@
     "name": "Millow",
     "description": "In response to this situation, Millow has developed to TRL6 a novel solid state dry fermentation production technology for mycelium-plant meat analogues.",
     "logo": "",
-    "website": "",
+    "website": "https://millow.co/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101165614",
     "location": "Stenkullen, Sweden",
     "region": "",
@@ -73263,6 +74031,29 @@
     "country": "Sweden",
     "alsoIn": [],
     "id": "eic-millow",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-08-13",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Jan Enhager",
+          "Magnus Emilson"
+        ],
+        "url": "https://funding.tech.eu/deals/00661359-53E9-4693-AD8D-A64802C42E79"
+      },
+      {
+        "date": "2024-08-01",
+        "stage": "Grant",
+        "amountEur": 2400000,
+        "investors": [
+          "EISMEA",
+          "European Innovation Council (EIC)"
+        ],
+        "url": "https://funding.tech.eu/deals/04FB7918-8D90-4738-AB0C-4F60B2A1997C"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -73397,7 +74188,7 @@
     "name": "Powerful Medical",
     "description": "OMI AI ECG Model - application for more accurate heart attack diagnosis",
     "logo": "",
-    "website": "",
+    "website": "https://www.powerfulmedical.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101165721",
     "location": "Bratislava, Slovakia",
     "region": "",
@@ -73438,7 +74229,32 @@
     ],
     "country": "Slovakia",
     "alsoIn": [],
-    "id": "eic-powerful-medical"
+    "id": "eic-powerful-medical",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-02-29",
+        "stage": "",
+        "amountEur": 7500000,
+        "investors": [
+          "EISMEA",
+          "European Innovation Council"
+        ],
+        "url": "https://funding.tech.eu/deals/A385AB1A-056C-4695-829C-72D4B03890CB"
+      },
+      {
+        "date": "2022-10-24",
+        "stage": "Seed",
+        "amountEur": 6200000,
+        "investors": [
+          "bpd partners",
+          "Business Angels",
+          "CB ESPRI Impact One",
+          "Venture to Future Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/AA10A46A-FF88-4488-A17D-0FE7535AE754"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -73719,7 +74535,7 @@
     "name": "Raidium",
     "description": "Raidium is an agile, young and ambitious French company, born from the mission of the co-founders to accelerate the application of precision medicine and relieve radiologists from their enormous workload.",
     "logo": "",
-    "website": "",
+    "website": "https://raidium.eu/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101189171",
     "location": "Aubervilliers, France",
     "region": "",
@@ -73760,7 +74576,23 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-raidium"
+    "id": "eic-raidium",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-11-29",
+        "stage": "Seed",
+        "amountEur": 13000000,
+        "investors": [
+          "European Innovation Council (EIC) Fund",
+          "Founders Future",
+          "Galion.exe",
+          "Kurma Partners",
+          "Newfund"
+        ],
+        "url": "https://funding.tech.eu/deals/921E8637-C745-4576-BA51-885D7F3E2CC4"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -73873,7 +74705,7 @@
     "name": "Vaxdyn",
     "description": "Clinical validation of an antibiotic-resistant bacteria global vaccine platform through the first vaccine against Klebsiella pneumoniae",
     "logo": "",
-    "website": "",
+    "website": "https://vaxdyn.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101189068",
     "location": "Seville, Spain",
     "region": "",
@@ -73914,7 +74746,30 @@
     ],
     "country": "Spain",
     "alsoIn": [],
-    "id": "eic-vaxdyn"
+    "id": "eic-vaxdyn",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-09-10",
+        "stage": "Series A",
+        "amountEur": 11000000,
+        "investors": [
+          "Arcano Partners",
+          "Biovance Capital",
+          "EIC Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/B0267415-C7F5-4DEF-8515-0DEF661CB424"
+      },
+      {
+        "date": "2024-09-04",
+        "stage": "",
+        "amountEur": 14500000,
+        "investors": [
+          "EIC Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/7FB65974-D5D2-43AF-ACED-14E44088570E"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -73985,7 +74840,7 @@
     "name": "Implicity",
     "description": "Implicity already provides a heart failure remote monitoring platform with symptoms-based decompensation detection features.",
     "logo": "",
-    "website": "",
+    "website": "https://www.implicity.fr/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101188592",
     "location": "Paris, France",
     "region": "",
@@ -74027,6 +74882,29 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-implicity",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-09-09",
+        "stage": "Growth/Late",
+        "amountEur": 35000000,
+        "investors": [
+          "Five Arrows",
+          "IRIS"
+        ],
+        "url": "https://funding.tech.eu/deals/8CCB9767-CAEC-4E79-BA74-659072B21914"
+      },
+      {
+        "date": "2019-01-01",
+        "stage": "Seed",
+        "amountEur": 4000000,
+        "investors": [
+          "CapDecisif",
+          "Serena Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/D8028B53-1F3F-40C3-D889-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",
@@ -74259,7 +75137,7 @@
     "name": "Neurescue",
     "description": "The Neurescue device increases blood flow to the heart and brain, which makes the patient more likely to respond to resuscitation efforts.",
     "logo": "",
-    "website": "",
+    "website": "http://www.neurescue.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101218281",
     "location": "Copenhagen, Denmark",
     "region": "",
@@ -74307,6 +75185,27 @@
     "country": "Denmark",
     "alsoIn": [],
     "id": "eic-neurescue",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-02-05",
+        "stage": "Series A",
+        "amountEur": 6700000,
+        "investors": [
+          "West Hill Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/61381083-7F4F-4DAC-8974-0AB933CAC9F7"
+      },
+      {
+        "date": "2017-04-07",
+        "stage": "",
+        "amountEur": 3496974,
+        "investors": [
+          "SEED Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/56F88213-837F-4C40-C030-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",
@@ -74323,7 +75222,7 @@
     "name": "Qdi Systems",
     "description": "Disrupting X-ray and Short-Wave Infrared Imaging Technology with Quantum Dots",
     "logo": "",
-    "website": "",
+    "website": "https://www.QDISystems.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/101217927",
     "location": "Groningen, Netherlands",
     "region": "",
@@ -74365,14 +75264,48 @@
     ],
     "country": "Netherlands",
     "alsoIn": [],
-    "id": "eic-qdi-systems"
+    "id": "eic-qdi-systems",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-02-24",
+        "stage": "Grant",
+        "amountEur": 7500000,
+        "investors": [
+          "European Innovation Council (EIC)"
+        ],
+        "url": "https://funding.tech.eu/deals/ED0839B8-152A-403E-AB20-6B7257475F3D"
+      },
+      {
+        "date": "2024-01-16",
+        "stage": "Series A",
+        "amountEur": 5000000,
+        "investors": [
+          "Carduso Capital",
+          "Maki.vc",
+          "Northern Netherlands Investment Agency (NOM)",
+          "Rug Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/695E9BC5-D9FA-4297-ADBC-C740D1A6AD36"
+      },
+      {
+        "date": "2022-05-11",
+        "stage": "Seed",
+        "amountEur": 1300000,
+        "investors": [
+          "Carduso Capital",
+          "Maki.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/820DE2F4-C85C-4BBD-B644-DD5ABC11F370"
+      }
+    ]
   },
   {
     "source": "eic",
     "name": "NanoPhoria",
     "description": "Inhalable therapeutic nanoformulations for non-invasive and selective treatments of the diseased heart",
     "logo": "",
-    "website": "",
+    "website": "https://www.nanophoria.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101217536",
     "location": "Milan, Italy",
     "region": "",
@@ -74413,7 +75346,27 @@
     ],
     "country": "Italy",
     "alsoIn": [],
-    "id": "eic-nanophoria"
+    "id": "eic-nanophoria",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-10-07",
+        "stage": "Series A",
+        "amountEur": 83500000,
+        "investors": [
+          "CDP Venture Capital",
+          "Panakès Partners",
+          "Sofinnova Partners",
+          "XGEN Venture"
+        ],
+        "url": "https://funding.tech.eu/deals/EF1CA674-B756-47BE-8C9C-78756A218B13"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "eic",
@@ -74528,7 +75481,7 @@
     "name": "CONNECTA Therapeutics",
     "description": "FRAgile X syndrome Clinical trial: Unravelling the science behind this Rare disease in Europe",
     "logo": "",
-    "website": "",
+    "website": "https://connectatherapeutics.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101217931",
     "location": "Barcelona, Spain",
     "region": "",
@@ -74570,6 +75523,31 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-connecta-therapeutics",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-09-10",
+        "stage": "",
+        "amountEur": 3100000,
+        "investors": [
+          "CDTI Innvierte",
+          "Clave Capital",
+          "Inveready",
+          "Prous Institute for Biomedical Research"
+        ],
+        "url": "https://funding.tech.eu/deals/BCC6CE47-CFCD-4C16-8F08-B7084FC07658"
+      },
+      {
+        "date": "2020-10-07",
+        "stage": "Seed",
+        "amountEur": 1700000,
+        "investors": [
+          "Centre for the Development of Industrial Technology (CDTI)",
+          "Inveready"
+        ],
+        "url": "https://funding.tech.eu/deals/57FD5F97-220E-4281-EF97-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",
@@ -74602,7 +75580,7 @@
     "name": "Star Tric",
     "description": "StarTric - A novel transcatheter medical device to treat Tricuspid Regurgitation",
     "logo": "",
-    "website": "",
+    "website": "https://www.startric.it/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101217016",
     "location": "Milan, Italy",
     "region": "",
@@ -74642,7 +75620,21 @@
     ],
     "country": "Italy",
     "alsoIn": [],
-    "id": "eic-star-tric"
+    "id": "eic-star-tric",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-07-09",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Business Angels",
+          "Growth Engine",
+          "NLC Health Impact Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/7BBF2693-6EF3-458C-9FB7-24622DD603E3"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -75001,7 +75993,7 @@
     "name": "Leyden Labs",
     "description": "Leyden Labs is pioneering a groundbreaking platform to counter evolving viral threats with nasal sprays developed using the world's most broadly neutralizing anti-influenza antibody (name disclosed in the short proposal).",
     "logo": "",
-    "website": "",
+    "website": "http://www.leydenlabs.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101218680",
     "location": "Leiden, Netherlands",
     "region": "",
@@ -75042,14 +76034,91 @@
     ],
     "country": "Netherlands",
     "alsoIn": [],
-    "id": "eic-leyden-labs"
+    "id": "eic-leyden-labs",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-06-25",
+        "stage": "",
+        "amountEur": 40000000,
+        "investors": [
+          "ClavystBio",
+          "European Innovation Council (EIC) Fund",
+          "Gates Foundation Strategic Investment Fund",
+          "Invest-NL",
+          "Other investors"
+        ],
+        "url": "https://funding.tech.eu/deals/CC72927E-DAAF-4B58-B4B4-C9CBBF776FE1"
+      },
+      {
+        "date": "2025-10-03",
+        "stage": "",
+        "amountEur": 30000000,
+        "investors": [
+          "European Innovation Council (EIC) Fund",
+          "Invest-NL"
+        ],
+        "url": "https://funding.tech.eu/deals/807C7038-D6C3-46E8-995F-B90A9F66385C"
+      },
+      {
+        "date": "2025-06-04",
+        "stage": "Debt",
+        "amountEur": 20000000,
+        "investors": [
+          "European Investment Bank (EIB)"
+        ],
+        "url": "https://funding.tech.eu/deals/D712D2BC-C585-48D4-AA8F-EDEDDF7D42D3"
+      },
+      {
+        "date": "2025-01-10",
+        "stage": "",
+        "amountEur": 67934783,
+        "investors": [
+          "Casdin Capital",
+          "ClavystBio",
+          "GV (Google Ventures)",
+          "Polaris Partners",
+          "Qiming Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/ADBAAFE1-B1BC-447E-A5D9-7A0FD7E2F0E2"
+      },
+      {
+        "date": "2022-01-25",
+        "stage": "Series B",
+        "amountEur": 124245651,
+        "investors": [
+          "Bluebird Ventures",
+          "Byers Capital",
+          "Casdin Capital",
+          "F-Prime Capital",
+          "GV",
+          "Invus",
+          "SoftBank Vision Fund 2"
+        ],
+        "url": "https://funding.tech.eu/deals/E43EC3AC-CB84-4864-8490-48DC09536A25"
+      },
+      {
+        "date": "2021-03-25",
+        "stage": "Series A",
+        "amountEur": 40000000,
+        "investors": [
+          "GV"
+        ],
+        "url": "https://funding.tech.eu/deals/EA92C483-8A35-4C9A-F9F3-08D91092C887"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 14,
+      "times": 2.4
+    }
   },
   {
     "source": "eic",
     "name": "Robeaute",
     "description": "Robeaute's microrobotics is transforming robotic surgery by enhancing surgical precision and introducing micro and nano techniques for targeting cells directly, facilitating improved diagnostics and treatments.",
     "logo": "",
-    "website": "",
+    "website": "http://www.robeaute.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101217497",
     "location": "Paris, France",
     "region": "",
@@ -75089,7 +76158,30 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-robeaute"
+    "id": "eic-robeaute",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-01-14",
+        "stage": "Series A",
+        "amountEur": 27330405,
+        "investors": [
+          "APEX Ventures",
+          "Brainlab",
+          "Cherry Ventures",
+          "Kindred Ventures",
+          "LocalGlobe",
+          "Plural",
+          "Think.Health"
+        ],
+        "url": "https://funding.tech.eu/deals/074195FF-9007-4B7D-B347-8BB6BB0F3A31"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "eic",
@@ -75271,7 +76363,7 @@
     "name": "Pixelgen Technologies",
     "description": "Proximity Network Assay: driving the future of high-resolution protein interactomics in 3D for precision medicine, drug discovery, and molecular diagnostics",
     "logo": "",
-    "website": "",
+    "website": "https://www.pixelgen.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101247618",
     "location": "Stockholm, Sweden",
     "region": "",
@@ -75313,6 +76405,29 @@
     "country": "Sweden",
     "alsoIn": [],
     "id": "eic-pixelgen-technologies",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-08-20",
+        "stage": "Series B",
+        "amountEur": 13269412,
+        "investors": [
+          "Flat Capital",
+          "Industrifonden",
+          "Navigare Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/411B87F1-2A9C-4FE9-A78E-12B340791D78"
+      },
+      {
+        "date": "2025-07-01",
+        "stage": "Grant",
+        "amountEur": 12447079,
+        "investors": [
+          "European Innovation Council (EIC) Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/74CA2E61-B0DB-48E8-BBAF-C7D6ABBB5E6A"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -75385,7 +76500,7 @@
     "name": "Symphera",
     "description": "Symphera: Revolutionizing laparoscopic surgery through automated in-body tool switching",
     "logo": "",
-    "website": "",
+    "website": "https://symphera.io/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101248263",
     "location": "Munich, Germany",
     "region": "",
@@ -75425,7 +76540,25 @@
     ],
     "country": "Germany",
     "alsoIn": [],
-    "id": "eic-symphera"
+    "id": "eic-symphera",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-09-16",
+        "stage": "Seed",
+        "amountEur": 2400000,
+        "investors": [
+          "Carma Fund",
+          "Bayern Kapital",
+          "Business Angels",
+          "High-Tech Gründerfonds (HTGF)",
+          "IRCAD",
+          "Stern Stewart Ventures",
+          "UnternehmerTUM  Funding for Innovators"
+        ],
+        "url": "https://funding.tech.eu/deals/674EF792-C964-4300-BF94-6519D739ECD7"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -76042,7 +77175,7 @@
     "name": "ArgusEye",
     "description": "With EIC support, we aim to adapt our technology, build facilities for LSPR sensor chip manufacturing, and expand on markets, positioning ArgusEye as a global leader in real-time, plug-and-play analytical solutions for bioprocessing.",
     "logo": "",
-    "website": "",
+    "website": "https://www.arguseye.se/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101294979",
     "location": "Linköping, Sweden",
     "region": "",
@@ -76083,7 +77216,19 @@
     ],
     "country": "Sweden",
     "alsoIn": [],
-    "id": "eic-arguseye"
+    "id": "eic-arguseye",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-05-13",
+        "stage": "",
+        "amountEur": 2800000,
+        "investors": [
+          "Voima Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/FA2F4CCD-0958-41DE-BE7D-468EF2DF89D7"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -76205,7 +77350,7 @@
     "name": "Pregnolia",
     "description": "The Pregnolia Diagnostic System combines cervical stiffness measurements from pregnant women with our risk prediction algorithm to precisely identify women who are truly at risk of imminent spontaneous preterm birth.",
     "logo": "",
-    "website": "",
+    "website": "https://www.pregnolia.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101298109",
     "location": "Schlieren, Switzerland",
     "region": "",
@@ -76253,6 +77398,29 @@
     "country": "Switzerland",
     "alsoIn": [],
     "id": "eic-pregnolia",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-03-13",
+        "stage": "",
+        "amountEur": 3763560,
+        "investors": [
+          "EIC Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/014EB488-7A63-4C6C-888D-23E63F93E773"
+      },
+      {
+        "date": "2018-01-01",
+        "stage": "Seed",
+        "amountEur": 2777303,
+        "investors": [
+          "CADFEM",
+          "investiere.ch",
+          "Zürcher Kantonalbank"
+        ],
+        "url": "https://funding.tech.eu/deals/77CD7BEE-85BC-432E-CBF1-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",
@@ -76450,7 +77618,7 @@
     "name": "DiaMonTech",
     "description": "Non-invasive Glucose Health Technology",
     "logo": "",
-    "website": "",
+    "website": "http://www.diamontech.de",
     "sourceUrl": "https://cordis.europa.eu/project/id/101330206",
     "location": "Berlin, Germany",
     "region": "",
@@ -76490,7 +77658,36 @@
     ],
     "country": "Germany",
     "alsoIn": [],
-    "id": "eic-diamontech"
+    "id": "eic-diamontech",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-09-17",
+        "stage": "",
+        "amountEur": 8000000,
+        "investors": [
+          "Companisto",
+          "Samsung Next"
+        ],
+        "url": "https://funding.tech.eu/deals/7B6AE120-3D12-4DDA-A0D4-C6E464442DD3"
+      },
+      {
+        "date": "2023-12-11",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Moll Family"
+        ],
+        "url": "https://funding.tech.eu/deals/474D42D8-5B2E-4B22-AC6E-B9D1B10B03A8"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series A",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/757D6562-D52B-465F-E201-08D91092C887"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -76601,7 +77798,7 @@
     "name": "Btry",
     "description": "BTRY is a Swiss deep-tech startup developing and manufacturing next-generation thin-film solid-state batteries for IoT, MedTech, and consumer electronics.",
     "logo": "",
-    "website": "",
+    "website": "https://www.btry.ch/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101329841",
     "location": "Dübendorf, Switzerland",
     "region": "",
@@ -76644,7 +77841,51 @@
     ],
     "country": "Switzerland",
     "alsoIn": [],
-    "id": "eic-btry"
+    "id": "eic-btry",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-11-06",
+        "stage": "Seed",
+        "amountEur": 4942339,
+        "investors": [
+          "Bloomhaus Ventures",
+          "High-Tech Gründerfonds",
+          "Kick Foundation",
+          "KickFund",
+          "Leopold König",
+          "Linear Capital",
+          "Redstone VC",
+          "Torge Thönnessen",
+          "Zürcher Kantonalbank (ZKB)"
+        ],
+        "url": "https://funding.tech.eu/deals/5E9A354F-4732-44AE-9E5D-E16583B456CE"
+      },
+      {
+        "date": "2024-07-15",
+        "stage": "",
+        "amountEur": 153000,
+        "investors": [
+          "Venture Kick"
+        ],
+        "url": "https://funding.tech.eu/deals/3903D52C-27B8-4836-863A-CD7B43B43C17"
+      },
+      {
+        "date": "2024-01-18",
+        "stage": "Pre-Seed",
+        "amountEur": 954198,
+        "investors": [
+          "High-Tech Gründerfonds (HTGF)",
+          "Zürcher Kantonalbank"
+        ],
+        "url": "https://funding.tech.eu/deals/0459504B-3445-4829-8516-A855059226B9"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 17,
+      "times": 2.9
+    }
   },
   {
     "source": "eic",
@@ -81314,7 +82555,7 @@
     "name": "IBEX Innovations",
     "description": "In response, we at IBEX Innovations have developed and patented IBEX-Quantitative Digital Radiography (IBEX-QDR).",
     "logo": "",
-    "website": "",
+    "website": "http://ibexinnovations.co.uk/",
     "sourceUrl": "https://cordis.europa.eu/project/id/777835",
     "location": "Sedgefield, United Kingdom",
     "region": "",
@@ -81355,6 +82596,32 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "id": "eic-ibex-innovations",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-04-22",
+        "stage": "",
+        "amountEur": 2329428,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/5B38ABBE-8E24-4C7D-A2D7-D71D5100FCA1"
+      },
+      {
+        "date": "2020-05-31",
+        "stage": "Early VC",
+        "amountEur": 593864,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/99074652-59C4-49C3-E6D3-08D91092C887"
+      },
+      {
+        "date": "2018-11-26",
+        "stage": "",
+        "amountEur": 1130199,
+        "investors": [
+          "Northeast Venture Fund ( NEVF )"
+        ],
+        "url": "https://funding.tech.eu/deals/57D4B22D-0259-4C5A-E6D2-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -81428,7 +82695,7 @@
     "name": "Verigraft",
     "description": "Personalized Tissue-Engineered Veins as the first Cure for Patients with Chronic Venous Insufficiency",
     "logo": "",
-    "website": "",
+    "website": "https://verigraft.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/778620",
     "location": "Gothenburg, Sweden",
     "region": "",
@@ -81469,6 +82736,18 @@
     "country": "Sweden",
     "alsoIn": [],
     "id": "eic-verigraft",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-02-14",
+        "stage": "Grant",
+        "amountEur": 1200000,
+        "investors": [
+          "EuroStars"
+        ],
+        "url": "https://funding.tech.eu/deals/B35B53C0-2803-4BED-804A-4BC435DBF8FE"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -81995,7 +83274,7 @@
     "name": "Puraffinity",
     "description": "A next generation nano media tailored to capture and recycle hazardous micropollutants in contaminated industrial wastewater.",
     "logo": "",
-    "website": "",
+    "website": "https://www.puraffinity.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/805997",
     "location": "London, United Kingdom",
     "region": "",
@@ -82038,6 +83317,18 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "id": "eic-puraffinity",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-09-10",
+        "stage": "",
+        "amountEur": 7986709,
+        "investors": [
+          "BGF"
+        ],
+        "url": "https://funding.tech.eu/deals/D7B805A0-52D3-439B-B355-1A363EFED338"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -83881,7 +85172,7 @@
     "name": "Cellply",
     "description": "ONCOlogic patient profiling and personalized treatment through SMART bedside diagnostics",
     "logo": "",
-    "website": "",
+    "website": "http://www.cellply.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/823614",
     "location": "Bologna, Italy",
     "region": "",
@@ -83922,6 +85213,63 @@
     "country": "Italy",
     "alsoIn": [],
     "id": "eic-cellply",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-05-13",
+        "stage": "",
+        "amountEur": 7150000,
+        "investors": [
+          "CDP Venture Capital",
+          "ENEA Tech e Biomedical",
+          "existing shareholders"
+        ],
+        "url": "https://funding.tech.eu/deals/5A0C8816-DD91-4412-AA30-924BB06E1F7B"
+      },
+      {
+        "date": "2023-09-29",
+        "stage": "",
+        "amountEur": 3600000,
+        "investors": [
+          "LIFTT",
+          "Recomec",
+          "Schia Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/A00409B4-7CEC-4F6A-9006-E6A911683182"
+      },
+      {
+        "date": "2022-01-26",
+        "stage": "",
+        "amountEur": 810000,
+        "investors": [
+          "Schia Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/8C89F43B-FB66-485C-A44F-03D13808ECD9"
+      },
+      {
+        "date": "2021-12-15",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Indaco Venture Partners",
+          "Italian Angels for Growth",
+          "LIFTT",
+          "Meta Ventures",
+          "Recomec"
+        ],
+        "url": "https://funding.tech.eu/deals/AA7AD5A4-AA91-49FB-9816-87EE6C926EAA"
+      },
+      {
+        "date": "2014-03-01",
+        "stage": "Seed",
+        "amountEur": 2000000,
+        "investors": [
+          "Italian Angels for Growth",
+          "Zernike Meta Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/F1920589-ACD5-4697-A867-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -86131,7 +87479,7 @@
     "name": "Oxford Endovascular",
     "description": "Next Generation Flow Diverter for the Treatment of Intracranial Aneurysms Delivering Improved Patient Outcomes and Healthcare Cost Savings",
     "logo": "",
-    "website": "",
+    "website": "https://oxfordendovascular.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/859001",
     "location": "Oxford, United Kingdom",
     "region": "",
@@ -86171,7 +87519,17 @@
     ],
     "country": "United Kingdom",
     "alsoIn": [],
-    "id": "eic-oxford-endovascular"
+    "id": "eic-oxford-endovascular",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-05-20",
+        "stage": "Series A",
+        "amountEur": 9351475,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B9BA151C-83DA-4793-9217-CEDC63F54D16"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -86300,7 +87658,7 @@
     "name": "Lymphatica Medtech",
     "description": "LymphoDrain: The definitive solution for chronic lymphedema",
     "logo": "",
-    "website": "",
+    "website": "https://lymphaticamedtech.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/873401",
     "location": "Lausanne, Switzerland",
     "region": "",
@@ -86341,6 +87699,32 @@
     "country": "Switzerland",
     "alsoIn": [],
     "id": "eic-lymphatica-medtech",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-10-08",
+        "stage": "",
+        "amountEur": 17900000,
+        "investors": [
+          "Business Angels",
+          "CDP Venture Capital's Digital Transition Fund",
+          "OCCIDENT",
+          "Panakes Partners",
+          "TechWald Next",
+          "Zürcher Kantonalbank"
+        ],
+        "url": "https://funding.tech.eu/deals/58B056FB-7FA8-4C77-A4EC-7148A96E9247"
+      },
+      {
+        "date": "2023-06-15",
+        "stage": "Debt",
+        "amountEur": 409794,
+        "investors": [
+          "FIT Tech Growth"
+        ],
+        "url": "https://funding.tech.eu/deals/46929DE3-9FFA-4CA4-A3E1-8DFB983D3CB1"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -86406,7 +87790,7 @@
     "name": "CathVision",
     "description": "CathVision Cube is a low-noise electrophysiology (EP) recording system that combines a cutting-edge amplifier with AI assisted decision-making and easy-to-use user interface.",
     "logo": "",
-    "website": "",
+    "website": "http://www.cathvision.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/872902",
     "location": "Copenhagen, Denmark",
     "region": "",
@@ -86447,6 +87831,54 @@
     "country": "Denmark",
     "alsoIn": [],
     "id": "eic-cathvision",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-12-07",
+        "stage": "",
+        "amountEur": 14000000,
+        "investors": [
+          "Curixus Family Office",
+          "GRAC",
+          "HealthCap",
+          "HealthTech Arkansas (HTA)",
+          "MedAxiom",
+          "Segulah Medical (SMA)"
+        ],
+        "url": "https://funding.tech.eu/deals/00D94F11-C516-4D62-9B8A-F525F3C7D430"
+      },
+      {
+        "date": "2023-07-18",
+        "stage": "",
+        "amountEur": 7996446,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/235B9691-A00A-4B3E-BE73-427499EC11DA"
+      },
+      {
+        "date": "2022-08-18",
+        "stage": "",
+        "amountEur": 7074081,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/5AF38F39-8A1E-4F80-AA92-F99D0B24ECF6"
+      },
+      {
+        "date": "2020-05-19",
+        "stage": "Early VC",
+        "amountEur": 13000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/F3C3FC7C-588C-4A8C-E469-08D91092C887"
+      },
+      {
+        "date": "2017-07-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Borean Innovation",
+          "VF Venture"
+        ],
+        "url": "https://funding.tech.eu/deals/19D44C6F-6B5C-4930-E468-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",
@@ -86989,7 +88421,7 @@
     "name": "UpSurgeOn",
     "description": "The first hybrid simulation platform for neurosurgery",
     "logo": "",
-    "website": "",
+    "website": "https://www.upsurgeon.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/880895",
     "location": "Assago MI, Italy",
     "region": "",
@@ -87031,6 +88463,22 @@
     "country": "Italy",
     "alsoIn": [],
     "id": "eic-upsurgeon",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-03-23",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Azimut Libera Impresa SGR",
+          "CDP Venture Capital",
+          "Deep Blue Ventures (DBV)",
+          "FBH S.p.A.",
+          "SIMEST"
+        ],
+        "url": "https://funding.tech.eu/deals/926351C7-D737-41C5-8881-8A51BAAB560F"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -89084,7 +90532,7 @@
     "name": "Positrigo",
     "description": "Positrigo is a Swiss start-up, aiming to develop NeuroLF brain PET system, which is only a tenth of the price (reduced device, personnel and radiotracers costs) and a fifth of the size of traditional scanners.",
     "logo": "",
-    "website": "",
+    "website": "https://www.positrigo.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/953844",
     "location": "Zurich, Switzerland",
     "region": "",
@@ -89125,6 +90573,28 @@
     "country": "Switzerland",
     "alsoIn": [],
     "id": "eic-positrigo",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-06-13",
+        "stage": "",
+        "amountEur": 7479432,
+        "investors": [
+          "HealthCap",
+          "Navivo"
+        ],
+        "url": "https://funding.tech.eu/deals/86AE2506-D4E5-469A-8DCD-4571C6DB426F"
+      },
+      {
+        "date": "2020-07-10",
+        "stage": "Series A",
+        "amountEur": 3667482,
+        "investors": [
+          "4FO Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/60E50494-4660-4A0A-EC5E-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -89303,7 +90773,7 @@
     "name": "EBAMed",
     "description": "EBAMed developed Cardio-kit, a non-invasive medical device for heart arrhythmia treatment using proton therapy.",
     "logo": "",
-    "website": "",
+    "website": "http://eba-med.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/954783",
     "location": "Geneva, Switzerland",
     "region": "",
@@ -89345,6 +90815,37 @@
     "country": "Switzerland",
     "alsoIn": [],
     "id": "eic-ebamed",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-01-24",
+        "stage": "Series A",
+        "amountEur": 1600000,
+        "investors": [
+          "CDP Venture Capital",
+          "European Union"
+        ],
+        "url": "https://funding.tech.eu/deals/E4E32991-09FE-414E-AB48-1DBADBC507CA"
+      },
+      {
+        "date": "2022-09-22",
+        "stage": "Seed",
+        "amountEur": 103263,
+        "investors": [
+          "Fongit Innovation Fund (FIF)"
+        ],
+        "url": "https://funding.tech.eu/deals/407E3741-72CD-4385-84FB-F28B2E6A6F2A"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Seed",
+        "amountEur": 1106297,
+        "investors": [
+          "Fongit Seed Invest"
+        ],
+        "url": "https://funding.tech.eu/deals/7F303B3C-7192-4538-E20E-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -89506,7 +91007,7 @@
     "name": "Archeon",
     "description": "Archeon has recently developed a medical device that provides caregivers with ventilation monitoring and real-time feedback on the quality of ventilation given to cardiac arrest patients.",
     "logo": "",
-    "website": "",
+    "website": "https://www.archeon-medical.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/962483",
     "location": "Besancon, France",
     "region": "",
@@ -89547,14 +91048,42 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-archeon"
+    "id": "eic-archeon",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-10-06",
+        "stage": "Series A",
+        "amountEur": 7986512,
+        "investors": [
+          "Eiffel Investment Group",
+          "Karot Capital",
+          "Majycc Innovation Santé",
+          "Newfund",
+          "UI Investissement"
+        ],
+        "url": "https://funding.tech.eu/deals/64703AE8-9807-49E0-AB85-DB07FB924FE8"
+      },
+      {
+        "date": "2022-03-16",
+        "stage": "Series A",
+        "amountEur": 5500000,
+        "investors": [
+          "Bpifrance",
+          "European regional development fund (ERDF)",
+          "Karot Capital",
+          "Majycc eSanté Invest"
+        ],
+        "url": "https://funding.tech.eu/deals/B2407FBE-305A-4C01-8E3C-DE6337FD1110"
+      }
+    ]
   },
   {
     "source": "eic",
     "name": "Plasmacure",
     "description": "Cold plasma cures chronic wounds: a sparkling solution",
     "logo": "",
-    "website": "",
+    "website": "http://www.plasmacure.nl/",
     "sourceUrl": "https://cordis.europa.eu/project/id/953462",
     "location": "Eindhoven, Netherlands",
     "region": "",
@@ -89594,7 +91123,20 @@
     ],
     "country": "Netherlands",
     "alsoIn": [],
-    "id": "eic-plasmacure"
+    "id": "eic-plasmacure",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-07-07",
+        "stage": "Series A",
+        "amountEur": 6000000,
+        "investors": [
+          "strategic consortium",
+          "Venture Medical"
+        ],
+        "url": "https://funding.tech.eu/deals/2AAC52D5-981B-4BEB-AE4E-E57AC0DE42D6"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -89658,7 +91200,7 @@
     "name": "MindPeak",
     "description": "MindPeak is an innovative start-up that builds diagnostic support tools for cancer diagnosis.",
     "logo": "",
-    "website": "",
+    "website": "https://www.mindpeak.ai/",
     "sourceUrl": "https://cordis.europa.eu/project/id/960426",
     "location": "Hamburg, Germany",
     "region": "",
@@ -89699,7 +91241,22 @@
     ],
     "country": "Germany",
     "alsoIn": [],
-    "id": "eic-mindpeak"
+    "id": "eic-mindpeak",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-09-30",
+        "stage": "Series A",
+        "amountEur": 13665595,
+        "investors": [
+          "AI.FUND",
+          "European Innovation Council Fund",
+          "InnoVentureFund",
+          "ZEISS Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/A88CFA13-D72B-49B3-BFD7-53C8D8E895FF"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -89909,7 +91466,7 @@
     "name": "Osivax",
     "description": "OSIVAX has developed OVX836, a best-in-class, game-changing universal flu vaccine candidate.",
     "logo": "",
-    "website": "",
+    "website": "http://www.osivax.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/961112",
     "location": "Paris, France",
     "region": "",
@@ -89950,6 +91507,37 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-osivax",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-03-04",
+        "stage": "Series B",
+        "amountEur": 9472388,
+        "investors": [
+          "Meiji Seika Pharma"
+        ],
+        "url": "https://funding.tech.eu/deals/76E11DD9-773E-42FC-AC73-A2681EF3E5C1"
+      },
+      {
+        "date": "2020-07-09",
+        "stage": "",
+        "amountEur": 32600000,
+        "investors": [
+          "Bpifrance",
+          "European Innovation Council"
+        ],
+        "url": "https://funding.tech.eu/deals/4BEF391A-BB6D-4406-EC17-08D91092C887"
+      },
+      {
+        "date": "2019-07-01",
+        "stage": "Series A",
+        "amountEur": 8000000,
+        "investors": [
+          "Meusinvest (Noshaq)"
+        ],
+        "url": "https://funding.tech.eu/deals/D37B0205-DB2D-4D37-EC16-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",
@@ -90340,7 +91928,7 @@
     "name": "Xsensio",
     "description": "Xsensio is an innovation-driven Swiss company dedicated to solving one of the biggest challenges for personalized medicine: the lack of real-time, continuous monitoring of health parameters in patients.",
     "logo": "",
-    "website": "",
+    "website": "http://xsensio.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/961703",
     "location": "Lausanne, Switzerland",
     "region": "",
@@ -90382,6 +91970,40 @@
     "country": "Switzerland",
     "alsoIn": [],
     "id": "eic-xsensio",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-03-02",
+        "stage": "Series A",
+        "amountEur": 5983929,
+        "investors": [
+          "Private Investors",
+          "Privilège Ventures",
+          "The European Innovation Council",
+          "WI Harper Group"
+        ],
+        "url": "https://funding.tech.eu/deals/329FEB14-253D-4E05-9458-7D9F2A4F7BFD"
+      },
+      {
+        "date": "2021-12-20",
+        "stage": "",
+        "amountEur": 4035357,
+        "investors": [
+          "EIC Fund",
+          "Privilège Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/FC77551A-4093-4535-B32F-02A5AF3D3A4E"
+      },
+      {
+        "date": "2020-03-04",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "DART Labs I Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/84AC1302-A033-4E16-EB9B-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -90935,7 +92557,7 @@
     "name": "TiHive",
     "description": "TiHive is a team of energetic, enthusiastic and disruptive entrepreneurs, industrialists and researchers who founded the company after ten years of advanced R&D.",
     "logo": "",
-    "website": "",
+    "website": "https://www.tihive.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/947166",
     "location": "Grenoble, France",
     "region": "",
@@ -90978,14 +92600,40 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-tihive"
+    "id": "eic-tihive",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-10-02",
+        "stage": "",
+        "amountEur": 8000000,
+        "investors": [
+          "EIC Fund",
+          "Karista",
+          "Wind"
+        ],
+        "url": "https://funding.tech.eu/deals/E3CA176B-1D5A-424D-BA1B-C5B27605A620"
+      },
+      {
+        "date": "2020-09-03",
+        "stage": "Series A",
+        "amountEur": 8600000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B0B76EEE-2898-40D3-F518-08D91092C887"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "eic",
     "name": "Mimbly",
     "description": "Mimbox - Greywater optimisation and microplastic mitigation for washing machines",
     "logo": "",
-    "website": "",
+    "website": "https://www.mimbly.se/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101010214",
     "location": "Gothenburg, Sweden",
     "region": "",
@@ -91026,14 +92674,45 @@
     ],
     "country": "Sweden",
     "alsoIn": [],
-    "id": "eic-mimbly"
+    "id": "eic-mimbly",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-11-07",
+        "stage": "",
+        "amountEur": 2987507,
+        "investors": [
+          "Almi Greentech Invest",
+          "Electrolux",
+          "Länsförsäkringar Göteborg & Bohuslän",
+          "Marinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/1536DE8B-9DAA-4AA2-A73C-8D3673EFBFC4"
+      },
+      {
+        "date": "2021-11-01",
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Green Challenge"
+        ],
+        "url": "https://funding.tech.eu/deals/7892BC01-EF2E-40EF-B6ED-BBCB341CF54F"
+      },
+      {
+        "date": "2020-01-01",
+        "stage": "",
+        "amountEur": 800000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/2ECFB963-7D6D-49D5-E7F9-08D91092C887"
+      }
+    ]
   },
   {
     "source": "eic",
     "name": "Aviloo",
     "description": "AVILOO developed the only existing independent, trustworthy and objective battery testing system for electric vehicles.",
     "logo": "",
-    "website": "",
+    "website": "http://www.aviloo.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101010406",
     "location": "Biedermannsdorf, Austria",
     "region": "",
@@ -91076,6 +92755,20 @@
     "country": "Austria",
     "alsoIn": [],
     "id": "eic-aviloo",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-02-13",
+        "stage": "",
+        "amountEur": 30000000,
+        "investors": [
+          "Armira Growth",
+          "European Innovation Council Fund (EIC)",
+          "Invest AG"
+        ],
+        "url": "https://funding.tech.eu/deals/B79378E6-2A9D-404D-834B-156025C6BE13"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -91085,7 +92778,12 @@
         "amountEur": 536750,
         "url": "https://cordis.europa.eu/project/id/963603"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 1.8
+    }
   },
   {
     "source": "eic",
@@ -91614,7 +93312,7 @@
     "name": "ORF Genetics",
     "description": "ORF Genetics is a female-lead plant biotechnology company biofarming protein in barley for use in medical research, stem cell technology and skincare.",
     "logo": "",
-    "website": "",
+    "website": "https://www.orfgenetics.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101010029",
     "location": "Kopavogur, Iceland",
     "region": "",
@@ -91655,7 +93353,17 @@
     ],
     "country": "Iceland",
     "alsoIn": [],
-    "id": "eic-orf-genetics"
+    "id": "eic-orf-genetics",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-09-11",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/8F07FB20-B81A-401B-A8A0-5857E440DEB5"
+      }
+    ]
   },
   {
     "source": "eic",

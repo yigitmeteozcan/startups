@@ -1,7 +1,7 @@
 <h1 align="center">Startup Portfolios API</h1>
 
 <p align="center">
-  <b>The free, open API for 29,573 startups funded by the world's top accelerators.</b><br>
+  <b>The free, open API for 29,560 startups funded by the world's top accelerators.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
   Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network · Start-Up Chile · Village Global · Founders Factory · EIC Accelerator<br>
   JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. Refreshed daily. No key, no rate limits.
@@ -140,7 +140,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 
 > Last updated: **2026-12-23**
 
-- **29,573** startups across **29** portfolio sources, in 31,266 records: a startup that went through two accelerators has one for each, linked by `sameAs`
+- **29,560** startups across **29** portfolio sources, in 31,266 records: a startup that went through two accelerators has one for each, linked by `sameAs`
 - **688** accelerator programs / cohorts
 - **709** industry verticals
 - **125** countries · **104** world regions, across **31** cohort years
@@ -1311,10 +1311,10 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 |---|---|---|
 | United States | 12541 | [`by-country/united-states.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json) |
 | Japan | 3123 | [`by-country/japan.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/japan.json) |
-| United Kingdom | 1510 | [`by-country/united-kingdom.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-kingdom.json) |
+| United Kingdom | 1511 | [`by-country/united-kingdom.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-kingdom.json) |
 | Canada | 1045 | [`by-country/canada.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/canada.json) |
 | Germany | 676 | [`by-country/germany.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/germany.json) |
-| France | 648 | [`by-country/france.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/france.json) |
+| France | 649 | [`by-country/france.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/france.json) |
 | India | 533 | [`by-country/india.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/india.json) |
 | Singapore | 513 | [`by-country/singapore.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/singapore.json) |
 | Spain | 445 | [`by-country/spain.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/spain.json) |
@@ -2186,6 +2186,7 @@ Each company is an object with the following fields:
 | `descriptionOriginal` | string | What the source wrote, where the description is our translation or only its English half |
 | `foundersFrom` | string | Id of the startup’s other record that lists its founders; they are repeated here and counted once |
 | `websiteFrom` | string | Id of the startup’s other record that lists its website; it is repeated here |
+| `websiteVia` | string | Who told us the website, where no portfolio names one: `Tech.eu`, from the funding round of the company with the same name, country and work |
 | `teamNotes` | string[] | Lines a source listed as founders that aren’t people |
 | `social` | object | `linkedin`, `twitter`, `facebook`, `crunchbase`, `github` URLs |
 | `alsoIn` | string[] | Other portfolios the same company is in |

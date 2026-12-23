@@ -20243,7 +20243,7 @@
     "name": "Kawada Robotics",
     "description": "Kawada Robotics is a pioneer in the development and sales of humanoid robots that work with people.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/m7nxdfwofm2xs8ulu3ox_hyvpSyY.png?Expires=1776789481&Signature=e~ogLsD3NHlzZNlEHIuq~xkXuB6Bk1pbMG5FvXGe-pUWRt~Kd5ZpC6ncMebdeqLa95bHSi8uw~44LC~2LIUz26c-U7scBFypApCLNEVHZE2Zy2Vl99mpL~G~N7z8VvjzJdz~NtZVvYfQrPQRmWx38Nq-2nyN1gRshzn9fpy6n6SMOxNZlzpkrB7OSwTBOaxZy5lGqqjko4B43a5SBGwTaF7pwD8Q6PyN8OfYYZ7GryZfbWhhZsv~OlYlT8awmP6jUMlndnGfENO7tGhSlaM4hiZjZ0cpLSm0ebUJQ0uu9VNKzrVwzBm6FeW-N97CVuLkdN6LJdjFWnk7X6nrJheVoA__&Key-Pair-Id=K1EZH924FG48TE",
-    "website": "https://www.kawadarobot.co.jp/\n\nhttps://monoist.atmarkit.co.jp/mn/articles/1701/31/news060.html",
+    "website": "https://www.kawadarobot.co.jp/",
     "location": "Japan",
     "region": "Asia",
     "subregion": "",
@@ -35113,7 +35113,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ines Iraki",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/inesiraki"
+      },
+      {
+        "name": "Johann Diep",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/johann-diep/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -35125,7 +35136,13 @@
     },
     "id": "seedcamp-uncovr",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-uncovr"
+    ],
+    "foundersFrom": "ef-uncovr",
     "rounds": [
       {
         "date": "2026-06-10",
@@ -38334,8 +38351,60 @@
       "country": ""
     },
     "id": "foundersfactory-scan-com",
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-09-01",
+        "stage": "Debt",
+        "amountEur": 112165660,
+        "investors": [
+          "Atempo Growth",
+          "VerisFi Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/98878DA0-564F-4C04-8700-9F5AD32E64BD"
+      },
+      {
+        "date": "2026-09-01",
+        "stage": "Series C",
+        "amountEur": 77653149,
+        "investors": [
+          "Aviva",
+          "Concord Health Partners",
+          "Noteus Partners",
+          "Other investors",
+          "Oxford Capital",
+          "YZR Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/25CA75E9-961C-4CEC-A72E-9BD60258868C"
+      },
+      {
+        "date": "2023-04-17",
+        "stage": "Series A",
+        "amountEur": 10927966,
+        "investors": [
+          "Aviva",
+          "Forefront Ventures Partners",
+          "Oxford Capital",
+          "Simplyhealth",
+          "Triple Point Capital",
+          "YZR Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/2FFDCCC4-81BC-4EF6-AD23-31815F53668D"
+      },
+      {
+        "date": "2022-09-08",
+        "stage": "",
+        "amountEur": 2538774,
+        "investors": [
+          "Plug and Play Ventures",
+          "Startup Health",
+          "Triple Point Ventures",
+          "YZR Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/F365E18F-CEB4-44EB-A7A4-713B433229E3"
+      }
+    ]
   },
   {
     "source": "foundersfactory",

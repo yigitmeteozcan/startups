@@ -1293,7 +1293,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tomide Adesanmi",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/tomide-adesanmi-6394b8105/"
+      },
+      {
+        "name": "Basilio Gentile",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/basilio-gentile-38a79959/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/circuit-mind",
       "twitter": "",
@@ -1306,11 +1317,14 @@
     "id": "cdl-circuit-mind-limited",
     "country": "United Kingdom",
     "alsoIn": [
+      "ef",
       "plugandplay"
     ],
     "sameAs": [
+      "ef-circuit-mind",
       "plugandplay-circuit-mind"
     ],
+    "foundersFrom": "ef-circuit-mind",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -3822,7 +3836,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Greg Lawton",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/greg-lawton-3545497b/"
+      },
+      {
+        "name": "Christos Ellinas",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/christos-ellinas-0436844b/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -3835,11 +3860,14 @@
     "id": "cdl-nodes-links",
     "country": "United Kingdom",
     "alsoIn": [
+      "ef",
       "seedcamp"
     ],
     "sameAs": [
+      "ef-nodes-links",
       "seedcamp-nodes-and-links"
     ],
+    "foundersFrom": "ef-nodes-links",
     "rounds": [
       {
         "date": "2025-02-18",

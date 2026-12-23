@@ -963,7 +963,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ines Iraki",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/inesiraki"
+      },
+      {
+        "name": "Johann Diep",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/johann-diep/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -975,7 +986,13 @@
     },
     "id": "seedcamp-uncovr",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-uncovr"
+    ],
+    "foundersFrom": "ef-uncovr",
     "rounds": [
       {
         "date": "2026-06-10",
@@ -1299,8 +1316,25 @@
       "country": ""
     },
     "id": "seedcamp-omniscient",
-    "country": "",
-    "alsoIn": []
+    "country": "France",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-04-02",
+        "stage": "Pre-Seed",
+        "amountEur": 3557484,
+        "investors": [
+          "Anamcara Capital",
+          "Drysdale Ventures",
+          "MS&AD",
+          "Plug and Play",
+          "Raise",
+          "Seedcamp",
+          "xdeck"
+        ],
+        "url": "https://funding.tech.eu/deals/0FD8C5A1-9E4A-4E5F-B1E0-E549A78BD220"
+      }
+    ]
   },
   {
     "source": "seedcamp",
@@ -9162,7 +9196,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Greg Lawton",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/greg-lawton-3545497b/"
+      },
+      {
+        "name": "Christos Ellinas",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/christos-ellinas-0436844b/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -9175,11 +9220,14 @@
     "id": "seedcamp-nodes-and-links",
     "country": "United Kingdom",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-nodes-links",
       "cdl-nodes-links"
     ],
+    "foundersFrom": "ef-nodes-links",
     "rounds": [
       {
         "date": "2025-02-18",

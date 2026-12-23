@@ -1096,7 +1096,22 @@
     "country": "Finland",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-02-26",
+        "stage": "",
+        "amountEur": 1800000,
+        "investors": [
+          "Antler",
+          "Nuard Ventures",
+          "Outlast VC",
+          "Silence VC",
+          "syndicate of operators"
+        ],
+        "url": "https://funding.tech.eu/deals/F2FC58C7-B358-467C-B640-313D87BDB65F"
+      }
+    ]
   },
   {
     "source": "antler",
@@ -1760,7 +1775,18 @@
     },
     "id": "plugandplay-seatom",
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-12-17",
+        "stage": "Grant",
+        "amountEur": 100000,
+        "investors": [
+          "DIANA’s Operations in Extreme Environments challenge"
+        ],
+        "url": "https://funding.tech.eu/deals/60238219-0263-4DFA-AF0D-0E2F27356064"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -3058,7 +3084,7 @@
     "name": "TILT Biotherapeutics",
     "description": "TILT Biotherapeutics is a clinical-stage biotechnology company developing novel gene therapies for cancer.",
     "logo": "",
-    "website": "",
+    "website": "http://tiltbio.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190121193",
     "location": "Helsinki, Finland",
     "region": "",
@@ -3107,6 +3133,49 @@
     "country": "Finland",
     "alsoIn": [],
     "id": "eic-tilt-biotherapeutics",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-05-13",
+        "stage": "Series B",
+        "amountEur": 22498200,
+        "investors": [
+          "European Innovation Council (EIC) Fund",
+          "Finnish Industry Investment (Tesi)",
+          "Lifeline Ventures",
+          "Stephen Industries"
+        ],
+        "url": "https://funding.tech.eu/deals/785E8A39-EE52-4A42-8B40-A23229607295"
+      },
+      {
+        "date": "2023-02-07",
+        "stage": "",
+        "amountEur": 22000000,
+        "investors": [
+          "Lifeline Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/A6FCE46F-B164-4421-A827-D9A06A976342"
+      },
+      {
+        "date": "2022-06-14",
+        "stage": "",
+        "amountEur": 10237275,
+        "investors": [
+          "Lifeline Ventures",
+          "Tesi"
+        ],
+        "url": "https://funding.tech.eu/deals/DC9742FF-8547-4AFE-97D2-15BFD744070E"
+      },
+      {
+        "date": "2020-06-16",
+        "stage": "Early VC",
+        "amountEur": 6200000,
+        "investors": [
+          "Business Finland"
+        ],
+        "url": "https://funding.tech.eu/deals/B4B1DCB5-27CD-4971-EAE5-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",
@@ -3139,7 +3208,7 @@
     "name": "Paptic",
     "description": "Paptic Foam is a new material for flexible packaging, combining the sustainability of paper, versatility of plastics and haptics of textiles.",
     "logo": "",
-    "website": "",
+    "website": "https://paptic.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190172256",
     "location": "Espoo, Finland",
     "region": "",
@@ -3186,14 +3255,37 @@
     ],
     "country": "Finland",
     "alsoIn": [],
-    "id": "eic-paptic"
+    "id": "eic-paptic",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-01-17",
+        "stage": "",
+        "amountEur": 4500000,
+        "investors": [
+          "UB Forest Industry Green Growth Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/362BED41-1B48-4288-A355-DA3ABDE64681"
+      },
+      {
+        "date": "2023-09-04",
+        "stage": "Series A",
+        "amountEur": 23000000,
+        "investors": [
+          "Ecolab",
+          "European Circular Bioeconomy Fund (ECBF)",
+          "Itochu Fibre Ltd"
+        ],
+        "url": "https://funding.tech.eu/deals/06DB3549-B2BF-46F6-A6C1-4EBAC991E505"
+      }
+    ]
   },
   {
     "source": "eic",
     "name": "Surgify Medical",
     "description": "Surgify Safety Burrs for safer bone surgery",
     "logo": "",
-    "website": "",
+    "website": "https://surgifymedical.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190102751",
     "location": "Espoo, Finland",
     "region": "",
@@ -3235,6 +3327,21 @@
     "country": "Finland",
     "alsoIn": [],
     "id": "eic-surgify-medical",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-05-27",
+        "stage": "Series A",
+        "amountEur": 7000000,
+        "investors": [
+          "Cascara Ventures",
+          "European Innovation Council Fund",
+          "Lednil",
+          "ZEISS Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/1655488B-7418-4278-BBD7-40ED15AA4B17"
+      }
+    ],
     "milestones": [
       {
         "kind": "fda",
@@ -3468,7 +3575,7 @@
     "name": "Skyfora",
     "description": "Breakthrough GNSS meteorology technology for accurate hyperlocal weather forecasts and prediction of severe weather across the globe",
     "logo": "",
-    "website": "",
+    "website": "https://www.skyfora.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101331305",
     "location": "Helsinki, Finland",
     "region": "",
@@ -3516,7 +3623,40 @@
     ],
     "country": "Finland",
     "alsoIn": [],
-    "id": "eic-skyfora"
+    "id": "eic-skyfora",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-06-08",
+        "stage": "",
+        "amountEur": 6500000,
+        "investors": [
+          "Business Finland",
+          "EIC Fund",
+          "Eviny Ventures",
+          "LUMO labs",
+          "Ugly Duckling Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/FD4483A9-3800-42D6-A9BC-63A613AE28B4"
+      },
+      {
+        "date": "2025-03-03",
+        "stage": "",
+        "amountEur": 4000000,
+        "investors": [
+          "EIC Fund",
+          "LUMO labs",
+          "Ugly Duckling Ventures",
+          "Voima Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/6BBF0DFE-616D-4F30-BEE5-2EF70D3A972E"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 13,
+      "times": 2.3
+    }
   },
   {
     "source": "eic",
@@ -3685,7 +3825,7 @@
     "name": "CurifyLabs",
     "description": "CurifyLabs has created a technology called MiniLab to make high-quality 3D printing of personalized medicines available on site in the pharmacies and bring industry level standards to mass customisation of medicines.",
     "logo": "",
-    "website": "",
+    "website": "https://www.curifylabs.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190157849",
     "location": "Helsinski, Finland",
     "region": "",
@@ -3727,14 +3867,49 @@
     ],
     "country": "Finland",
     "alsoIn": [],
-    "id": "eic-curifylabs"
+    "id": "eic-curifylabs",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-07-06",
+        "stage": "Series A",
+        "amountEur": 12000000,
+        "investors": [
+          "HealthCap",
+          "Lifeline Ventures",
+          "Other investors",
+          "Sandwater",
+          "Tesi"
+        ],
+        "url": "https://funding.tech.eu/deals/02C5E5B2-16D5-48D2-BDB3-5A8945C334AD"
+      },
+      {
+        "date": "2025-05-27",
+        "stage": "",
+        "amountEur": 6700000,
+        "investors": [
+          "Business Finland",
+          "Springvest"
+        ],
+        "url": "https://funding.tech.eu/deals/FAA3C042-E9FF-4142-B38D-3C103E9D8959"
+      },
+      {
+        "date": "2023-04-03",
+        "stage": "Grant",
+        "amountEur": 2500000,
+        "investors": [
+          "European Innovation Council (EIC)"
+        ],
+        "url": "https://funding.tech.eu/deals/7B6C5EE6-1DB4-45D5-B147-92F1FCCF53A8"
+      }
+    ]
   },
   {
     "source": "eic",
     "name": "Vexlum",
     "description": "Vexlum has developed a laser architecture for a high-power low-noise laser using a vertically integrated manufacturing process.",
     "logo": "",
-    "website": "",
+    "website": "https://vexlum.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101166330",
     "location": "Tampere, Finland",
     "region": "",
@@ -3776,6 +3951,31 @@
     "country": "Finland",
     "alsoIn": [],
     "id": "eic-vexlum",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-02-05",
+        "stage": "Seed",
+        "amountEur": 10000000,
+        "investors": [
+          "EIC Accelerator",
+          "EIC Fund",
+          "Kvanted",
+          "Nordea",
+          "Tesi (Finnish Industry Investment Ltd)"
+        ],
+        "url": "https://funding.tech.eu/deals/64023C33-BE6F-4E2F-9617-940D87FE332D"
+      },
+      {
+        "date": "2024-05-07",
+        "stage": "Grant",
+        "amountEur": 2400000,
+        "investors": [
+          "European Innovation Council (EIC)"
+        ],
+        "url": "https://funding.tech.eu/deals/93BFB721-A0F5-4D79-9212-48F273FB95DC"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -3816,7 +4016,12 @@
         "amountEur": 323750,
         "url": "https://cordis.europa.eu/project/id/101046846"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "eic",
@@ -3925,7 +4130,7 @@
     "name": "Basemark",
     "description": "Basemark is a company with a mission to improve driving safety and enjoyment through Augmented Reality (AR), focusing on the automotive AR market.",
     "logo": "",
-    "website": "",
+    "website": "https://www.basemark.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/101166533",
     "location": "Helsinki, Finland",
     "region": "",
@@ -3967,14 +4172,41 @@
     ],
     "country": "Finland",
     "alsoIn": [],
-    "id": "eic-basemark"
+    "id": "eic-basemark",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-04-09",
+        "stage": "Series B",
+        "amountEur": 22000000,
+        "investors": [
+          "a single family office based in Zürich",
+          "Business Finland",
+          "Constructor Capital",
+          "ETF Partners",
+          "Finnish Industry Investment (Tesi)",
+          "Private Investors",
+          "The European Innovation Council"
+        ],
+        "url": "https://funding.tech.eu/deals/8CFFEEBD-3C23-4977-90BD-007F29610EAA"
+      },
+      {
+        "date": "2020-07-07",
+        "stage": "Series A",
+        "amountEur": 7000000,
+        "investors": [
+          "ETF Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/725E4C58-8AC6-4975-EBE8-08D91092C887"
+      }
+    ]
   },
   {
     "source": "eic",
     "name": "Onego Bio",
     "description": "Onego Bio will make it possible to manufacture egg protein entirely animal-free.",
     "logo": "",
-    "website": "",
+    "website": "http://www.onego.bio/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101188965",
     "location": "Helsinki, Finland",
     "region": "",
@@ -4015,7 +4247,56 @@
     ],
     "country": "Finland",
     "alsoIn": [],
-    "id": "eic-onego-bio"
+    "id": "eic-onego-bio",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-07-18",
+        "stage": "",
+        "amountEur": 14000000,
+        "investors": [
+          "European Innovation Council (EIC) Accelerator Programme",
+          "Series A investors"
+        ],
+        "url": "https://funding.tech.eu/deals/359F82AC-848F-4F62-B80F-337F16E3D9EF"
+      },
+      {
+        "date": "2024-04-02",
+        "stage": "Series A",
+        "amountEur": 37212764,
+        "investors": [
+          "Agronomics",
+          "EIT Food",
+          "Holdix Oy Ab",
+          "Maki.vc",
+          "NordicNinja VC",
+          "Private Investors",
+          "Tesi",
+          "Turret Oy Ab"
+        ],
+        "url": "https://funding.tech.eu/deals/B24DA423-44A2-43E3-B932-F11039F19CEC"
+      },
+      {
+        "date": "2022-09-08",
+        "stage": "",
+        "amountEur": 4500000,
+        "investors": [
+          "Agronomics",
+          "Maki VC"
+        ],
+        "url": "https://funding.tech.eu/deals/EE606B1A-B388-460E-9D09-B49D30D34CB5"
+      },
+      {
+        "date": "2022-02-22",
+        "stage": "Seed",
+        "amountEur": 10000000,
+        "investors": [
+          "Agronomics Ltd",
+          "Maki VC"
+        ],
+        "url": "https://funding.tech.eu/deals/23B1BBA8-FF81-4203-AE3A-F532BCE3C22A"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -4546,7 +4827,7 @@
     "name": "Sensmet",
     "description": "Portable Optical Emission Spectrometer Enabling Real-Time Multi-Element Analysis in Liquids at the Point of Need for Critical Decisions in Industrial Environments",
     "logo": "",
-    "website": "",
+    "website": "https://www.sensmet.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101298437",
     "location": "Oulu, Finland",
     "region": "",
@@ -4587,7 +4868,28 @@
     ],
     "country": "Finland",
     "alsoIn": [],
-    "id": "eic-sensmet"
+    "id": "eic-sensmet",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-04-01",
+        "stage": "",
+        "amountEur": 1500000,
+        "investors": [
+          "EIT RawMaterials"
+        ],
+        "url": "https://funding.tech.eu/deals/9A80BE0E-F548-48A9-8D78-CC8A236F9C30"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "",
+        "amountEur": 700000,
+        "investors": [
+          "Innovestor"
+        ],
+        "url": "https://funding.tech.eu/deals/836F8C3F-9CC7-410B-DB9F-08D91092C887"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -5066,7 +5368,7 @@
     "name": "Iceye",
     "description": "The ICEYE solution will provide customers up to 25% increase in operational efficiency, reducing fleet sizes and greatly lowering the risk of tanker accidents in the Arctic.",
     "logo": "",
-    "website": "",
+    "website": "http://www.iceye.fi/",
     "sourceUrl": "https://cordis.europa.eu/project/id/683736",
     "location": "Espoo, Finland",
     "region": "",
@@ -5107,6 +5409,196 @@
     "country": "Finland",
     "alsoIn": [],
     "id": "eic-iceye",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-06-09",
+        "stage": "Series D+",
+        "amountEur": 450000000,
+        "investors": [
+          "General Atlantic",
+          "Ilmarinen",
+          "Lifeline Ventures",
+          "Nokia",
+          "Solidium Oy",
+          "TCV",
+          "Tesi",
+          "The Qatar Investment Authority (QIA)",
+          "The Scaleup Europe Fund",
+          "Varma"
+        ],
+        "url": "https://funding.tech.eu/deals/2602D1CD-61FA-4B72-B7B1-82EC292BC19F"
+      },
+      {
+        "date": "2026-05-21",
+        "stage": "Debt",
+        "amountEur": 300000000,
+        "investors": [
+          "seven-bank syndicate"
+        ],
+        "url": "https://funding.tech.eu/deals/98CC217B-C2BD-44F8-BEED-041AFA1B6E5C"
+      },
+      {
+        "date": "2026-02-12",
+        "stage": "Series D+",
+        "amountEur": 150000000,
+        "investors": [
+          "A.P. Moller Holding",
+          "Bpifrance",
+          "General Catalyst",
+          "Lifeline Ventures",
+          "RiO Family Office",
+          "Solidium Oy",
+          "Tesi",
+          "Vinci (BGK Group)"
+        ],
+        "url": "https://funding.tech.eu/deals/59F596BF-6C51-4B96-ABB3-BAB1CA397CEF"
+      },
+      {
+        "date": "2025-12-10",
+        "stage": "Series D+",
+        "amountEur": 200000000,
+        "investors": [
+          "A.P. Moller Holding",
+          "Bpifrance",
+          "European Tech Collective",
+          "General Catalyst",
+          "Ilmarinen",
+          "Keva",
+          "Lifeline Ventures",
+          "Peter Sarlin",
+          "RiO Family Office",
+          "Solidium Oy",
+          "Tesi",
+          "Varma Mutual Pension Insurance Company",
+          "Vinci (BGK Group)"
+        ],
+        "url": "https://funding.tech.eu/deals/EF20187A-025F-4EF6-A864-903469FF5A57"
+      },
+      {
+        "date": "2025-08-25",
+        "stage": "",
+        "amountEur": 9386146,
+        "investors": [
+          "Vinci Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/8406E4D8-28C1-4210-A59C-D31B8E5EA1A0"
+      },
+      {
+        "date": "2024-12-19",
+        "stage": "",
+        "amountEur": 62530063,
+        "investors": [
+          "BlackRock",
+          "Christo Georgiev",
+          "Plio Limited",
+          "Seraphim Capital",
+          "Solidium Oy"
+        ],
+        "url": "https://funding.tech.eu/deals/5512FDC2-E06A-4563-B663-BD8A0F96BEB0"
+      },
+      {
+        "date": "2024-04-17",
+        "stage": "",
+        "amountEur": 87422448,
+        "investors": [
+          "Blackwells Capital",
+          "Christo Georgiev",
+          "Existing investors",
+          "Move Capital Fund I",
+          "Solidium Oy"
+        ],
+        "url": "https://funding.tech.eu/deals/BC259DC3-D2EF-496A-9D35-8C60A1B8EA96"
+      },
+      {
+        "date": "2022-02-03",
+        "stage": "Series D+",
+        "amountEur": 120503278,
+        "investors": [
+          "BAE Systems",
+          "C16 Ventures",
+          "Chione",
+          "InnovFin For Equity",
+          "Kajima Ventures",
+          "Molten Ventures",
+          "National Security Strategic Investment Fund",
+          "OTB Ventures",
+          "Promus Ventures",
+          "Seraphim Space Fund",
+          "Services Group of America",
+          "True Ventures",
+          "VC Space Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/5D2ED355-2C6A-4014-96E2-48ACA960D14B"
+      },
+      {
+        "date": "2020-09-22",
+        "stage": "Series C",
+        "amountEur": 73810130,
+        "investors": [
+          "True Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/10A0C443-EAB5-414A-EEF8-08D91092C887"
+      },
+      {
+        "date": "2018-12-17",
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [
+          "Business Finland"
+        ],
+        "url": "https://funding.tech.eu/deals/65220791-D2A3-45FC-EEF7-08D91092C887"
+      },
+      {
+        "date": "2018-02-01",
+        "stage": "Series B",
+        "amountEur": 20069037,
+        "investors": [
+          "Draper Associates",
+          "Draper Esprit",
+          "Draper Nexus",
+          "OTB",
+          "Promus Ventures",
+          "Seraphim Capital",
+          "Space Angels",
+          "Tesi",
+          "True Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/DDCD4B32-4BA2-4320-EEF6-08D91092C887"
+      },
+      {
+        "date": "2017-07-05",
+        "stage": "",
+        "amountEur": 11450718,
+        "investors": [
+          "Draper Associates",
+          "Draper Nexus Ventures",
+          "Lifeline Ventures",
+          "Space Angels",
+          "Tekes",
+          "True Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/A139A221-EED5-4054-EEF5-08D91092C887"
+      },
+      {
+        "date": "2015-11-01",
+        "stage": "Series A",
+        "amountEur": 2541527,
+        "investors": [
+          "FOUNDER.org",
+          "Lifeline Ventures Oy",
+          "True Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/196216FA-B3A6-4A3E-EEF3-08D91092C887"
+      },
+      {
+        "date": "2015-09-01",
+        "stage": "Grant",
+        "amountEur": 2500000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/E2C1BF98-9353-4D80-EEF4-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -5139,7 +5631,12 @@
         "amountEur": 98961,
         "url": "https://cordis.europa.eu/project/id/101004372"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 40,
+      "times": 6.8
+    }
   },
   {
     "source": "eic",
@@ -7310,7 +7807,7 @@
     "name": "Desentum",
     "description": "Next generation allergen immunotherapy based on specifically modified recombinant hypoallergens",
     "logo": "",
-    "website": "",
+    "website": "https://www.desentum.fi/en/",
     "sourceUrl": "https://cordis.europa.eu/project/id/829933",
     "location": "Helsinki, Finland",
     "region": "",
@@ -7349,6 +7846,36 @@
     "country": "Finland",
     "alsoIn": [],
     "id": "eic-desentum",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-02-20",
+        "stage": "",
+        "amountEur": 12000000,
+        "investors": [
+          "Springvest Oy"
+        ],
+        "url": "https://funding.tech.eu/deals/6B4EF67F-9A88-4360-AF2B-84BE50F6B95B"
+      },
+      {
+        "date": "2022-01-21",
+        "stage": "",
+        "amountEur": 8000000,
+        "investors": [
+          "Springvest Oy"
+        ],
+        "url": "https://funding.tech.eu/deals/A8A88BF2-627B-446B-AB53-7415CBB5E0D8"
+      },
+      {
+        "date": "2018-10-01",
+        "stage": "Grant",
+        "amountEur": 1900000,
+        "investors": [
+          "EU"
+        ],
+        "url": "https://funding.tech.eu/deals/90CAE984-335C-4F73-D42F-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",
@@ -7693,7 +8220,7 @@
     "name": "Infinited Fiber Company",
     "description": "Finnish SME Infinited Fiber Company (IFC) has developed low-cost process for producing cellulose based fiber from textiles waste.",
     "logo": "",
-    "website": "",
+    "website": "https://infinitedfiber.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/872685",
     "location": "Espoo, Finland",
     "region": "",
@@ -7735,6 +8262,39 @@
     "country": "Finland",
     "alsoIn": [],
     "id": "eic-infinited-fiber-company",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-03-11",
+        "stage": "",
+        "amountEur": 27000000,
+        "investors": [
+          "Goldwind",
+          "Inditex Group",
+          "TTY Management",
+          "Youngone"
+        ],
+        "url": "https://funding.tech.eu/deals/0D1A471A-632B-4121-86EE-AF871928241A"
+      },
+      {
+        "date": "2021-09-27",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/55422F49-14E2-4E0C-A10D-79076A843FEC"
+      },
+      {
+        "date": "2021-07-07",
+        "stage": "",
+        "amountEur": 30000000,
+        "investors": [
+          "Adidas",
+          "Bestseller",
+          "H&M"
+        ],
+        "url": "https://funding.tech.eu/deals/3E865679-E4E8-4B2A-BD66-EA0EFE9E883C"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -8402,7 +8962,7 @@
     "name": "Sooma",
     "description": "Sooma Oy is a pioneering Finnish medical technology SME with a mission to bring relief to the millions of people who suffer from depression.",
     "logo": "",
-    "website": "",
+    "website": "https://www.soomamedical.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/960095",
     "location": "Helsinki, Finland",
     "region": "",
@@ -8440,14 +9000,46 @@
     ],
     "country": "Finland",
     "alsoIn": [],
-    "id": "eic-sooma"
+    "id": "eic-sooma",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-03-12",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Stephen Industries",
+          "Verge HealthTech Fund",
+          "Voima Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/12C919B7-0C17-4D22-8368-9D85CBC54F7C"
+      },
+      {
+        "date": "2020-01-01",
+        "stage": "Early VC",
+        "amountEur": 1200000,
+        "investors": [
+          "Kustaa Piha"
+        ],
+        "url": "https://funding.tech.eu/deals/BE96ED67-F962-4B4B-EA3D-08D91092C887"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "",
+        "amountEur": 1250000,
+        "investors": [
+          "Kustaa Piha"
+        ],
+        "url": "https://funding.tech.eu/deals/FEC681DC-4696-4194-E139-08D91092C887"
+      }
+    ]
   },
   {
     "source": "eic",
     "name": "IQM",
     "description": "IQM is a spin-out from Aalto University’s Quantum Computing and Devices (QCD) group and the Finnish State Research Centre (VTT).",
     "logo": "",
-    "website": "",
+    "website": "https://www.meetiqm.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/959521",
     "location": "Espoo, Finland",
     "region": "",
@@ -8488,6 +9080,103 @@
     "country": "Finland",
     "alsoIn": [],
     "id": "eic-iqm",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-12-08",
+        "stage": "",
+        "amountEur": 82500000,
+        "investors": [
+          "Ilmarinen Mutual Pension Insurance Company",
+          "undisclosed institutional investors"
+        ],
+        "url": "https://funding.tech.eu/deals/A313DB51-CE4E-4A93-AD24-59A0CD28E7EA"
+      },
+      {
+        "date": "2026-03-30",
+        "stage": "",
+        "amountEur": 50000000,
+        "investors": [
+          "BlackRock"
+        ],
+        "url": "https://funding.tech.eu/deals/A928ED59-C7CA-4723-A656-6274996021D8"
+      },
+      {
+        "date": "2025-09-04",
+        "stage": "Series B",
+        "amountEur": 274748862,
+        "investors": [
+          "Existing investors",
+          "Ten Eleven Ventures",
+          "Tesi"
+        ],
+        "url": "https://funding.tech.eu/deals/24ED4185-9684-45B8-87C8-D0FE9CEA22B7"
+      },
+      {
+        "date": "2022-07-22",
+        "stage": "Series A",
+        "amountEur": 128000000,
+        "investors": [
+          "Bayern Kapital",
+          "EIC Fund",
+          "Maki.vc",
+          "Matadero QED",
+          "MIG Fonds",
+          "OpenOcean",
+          "OurCrowd",
+          "QCI SPV",
+          "Salvia",
+          "Santo Venture Capital",
+          "Tencent",
+          "Tesi",
+          "Tofino",
+          "Varma",
+          "Vsquared Ventures",
+          "World Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/E808BAB6-C19F-4B08-BE59-9BD8981D401C"
+      },
+      {
+        "date": "2022-04-29",
+        "stage": "",
+        "amountEur": 35000000,
+        "investors": [
+          "European Investment Bank (EIB)"
+        ],
+        "url": "https://funding.tech.eu/deals/3262EA82-D5DA-4EC3-A013-F3F1AC2DCE5C"
+      },
+      {
+        "date": "2021-11-16",
+        "stage": "",
+        "amountEur": 40000000,
+        "investors": [
+          "Federal Ministry of Research"
+        ],
+        "url": "https://funding.tech.eu/deals/079ADBC7-490C-4A13-9051-F887CD09EE44"
+      },
+      {
+        "date": "2020-11-30",
+        "stage": "Series A",
+        "amountEur": 39000000,
+        "investors": [
+          "MIG Fonds"
+        ],
+        "url": "https://funding.tech.eu/deals/88D358C3-4BCB-40B1-F317-08D91092C887"
+      },
+      {
+        "date": "2019-07-01",
+        "stage": "Seed",
+        "amountEur": 11500000,
+        "investors": [
+          "Maki.vc",
+          "MIG Funds",
+          "OpenOcean",
+          "Tesi",
+          "Vito Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/24F5CFA4-4B47-4C07-F316-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",

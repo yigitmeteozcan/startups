@@ -5528,7 +5528,7 @@
     "name": "Oneleet",
     "description": "YC's most popular security compliance platform (SOC 2, ISO 27001,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/35b93ab2671a1397037aa92e0703d5f6c2ec0fba.png",
-    "website": "https://www.oneleet.com/?utm_source=yc&utm_medium=bookface",
+    "website": "https://www.oneleet.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/oneleet",
     "location": "Amsterdam, NH, Netherlands",
     "region": "Netherlands",
@@ -7915,7 +7915,7 @@
     "name": "MindFort",
     "description": "Autonomous Security Swarms",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/67f8fa73a583138ab0060e99d6a10e8341a0d040.png",
-    "website": "https://mindfort.ai/?utm_source=ycombinator&utm_medium=referral&utm_campaign=yc",
+    "website": "https://mindfort.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/mindfort",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -7978,7 +7978,7 @@
     "name": "Probo",
     "description": "We help you get compliant while you focus on your business.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c0e14dfc874747053fa6732daf6dbf9f9ed3e18d.png",
-    "website": "https://www.probo.com?utm_source=yc-bookface",
+    "website": "https://www.probo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/probo",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -8961,7 +8961,7 @@
     "name": "Parameter",
     "description": "AI pentesting, that works!",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/10c4b553697048031ea44635278f71a342e7f4dc.png",
-    "website": "https://parameter.ai?utm_source=ycombinator&utm_medium=referral&utm_campaign=parameter-profile",
+    "website": "https://parameter.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/parameter",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -11414,7 +11414,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Greg Lawton",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/greg-lawton-3545497b/"
+      },
+      {
+        "name": "Christos Ellinas",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/christos-ellinas-0436844b/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -11427,11 +11438,14 @@
     "id": "seedcamp-nodes-and-links",
     "country": "United Kingdom",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-nodes-links",
       "cdl-nodes-links"
     ],
+    "foundersFrom": "ef-nodes-links",
     "rounds": [
       {
         "date": "2025-02-18",

@@ -30361,7 +30361,7 @@
     "name": "Codingal",
     "description": "Leading online after-school for kids & teens to learn AI & coding",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/77d50a678b852201eb874c4f38a23e0db3307c4c.png",
-    "website": "https://www.codingal.com/?utm_source=yc",
+    "website": "https://www.codingal.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/codingal",
     "location": "Bengaluru, KA, India",
     "region": "India",
@@ -37928,7 +37928,37 @@
     },
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "wasp.sh"
+    "websiteMovedTo": "wasp.sh",
+    "rounds": [
+      {
+        "date": "2025-04-21",
+        "stage": "",
+        "amountEur": 3257042,
+        "investors": [
+          "Ant Wilson",
+          "Big Bets VC",
+          "Fifth Quarter Ventures",
+          "HV Capital",
+          "Metis Ventures",
+          "Søren Bramer Schmidt"
+        ],
+        "url": "https://funding.tech.eu/deals/5B4B75E4-C034-4D24-AF8C-4419C331E6A2"
+      },
+      {
+        "date": "2021-10-04",
+        "stage": "",
+        "amountEur": 1289103,
+        "investors": [
+          "468 Capital",
+          "Abstraction Capital",
+          "Acequia Capital",
+          "HV Capital",
+          "Lunar Ventures",
+          "Tokyo Black"
+        ],
+        "url": "https://funding.tech.eu/deals/F6DD2F36-1D47-4253-AD09-DB80CA61B21D"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -54270,7 +54300,7 @@
     "name": "Whalesync",
     "description": "Two-way sync for your CRM, spreadsheets, database, and website",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/859ce6355b2e4ff52655c420f97fbe51b3849528.png",
-    "website": "https://www.whalesync.com/?utm_source=ycombinator&utm_medium=directory&utm_campaign=listing&utm_content=website",
+    "website": "https://www.whalesync.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/whalesync",
     "location": "Saint Petersburg, FL, USA; Remote",
     "region": "United States of America",
@@ -63850,9 +63880,14 @@
     "extra": {},
     "id": "yc-luminate",
     "country": "Ireland",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "founded": 2019,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "eic-luminate-medical"
+    ],
     "latestNews": {
       "title": "Luminate raises $2.5m in additional funding for cancer care products – The Irish Times",
       "url": "https://www.irishtimes.com/business/2024/12/04/luminate-raises-25m-in-additional-funding-for-cancer-care-products/",
@@ -74383,7 +74418,7 @@
     "name": "Opply",
     "description": "Ingredient marketplace for small consumer goods brands.",
     "logo": "",
-    "website": "",
+    "website": "https://www.opply.com/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -74424,14 +74459,43 @@
     },
     "id": "ef-opply",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-10-21",
+        "stage": "",
+        "amountEur": 6676162,
+        "investors": [
+          "Anthemis",
+          "Chalfen Ventures",
+          "Entrepreneurs First",
+          "In This Together",
+          "Index Ventures",
+          "Ventures Together"
+        ],
+        "url": "https://funding.tech.eu/deals/366B157F-8CA0-4D95-8B07-D870F8ECCF0D"
+      },
+      {
+        "date": "2022-06-15",
+        "stage": "Seed",
+        "amountEur": 3834723,
+        "investors": [
+          "Angel Investors",
+          "Anthemis Group",
+          "Chalfen Ventures",
+          "Entrepreneur First"
+        ],
+        "url": "https://funding.tech.eu/deals/5A9A111A-F35F-466A-A4EE-B569EC3C16D0"
+      }
+    ]
   },
   {
     "source": "ef",
     "name": "Scarlet",
     "description": "Hastening the transition to universally accessible healthcare.",
     "logo": "",
-    "website": "",
+    "website": "https://www.scarlet.cc/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -74472,14 +74536,31 @@
     },
     "id": "ef-scarlet",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-10-12",
+        "stage": "Series B",
+        "amountEur": 44718719,
+        "investors": [
+          "Atomico",
+          "Creandum",
+          "Entrepreneurs First",
+          "Headline",
+          "Kindred Capital",
+          "Notion Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/42AC7ADE-A808-42DB-9775-F34FAAB39A4F"
+      }
+    ]
   },
   {
     "source": "ef",
     "name": "Genomines",
     "description": "Efficient plant-based mining.",
     "logo": "",
-    "website": "",
+    "website": "https://www.genomines.com/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -74520,14 +74601,48 @@
     },
     "id": "ef-genomines",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "cdl-genomines"
+    ],
+    "rounds": [
+      {
+        "date": "2025-09-18",
+        "stage": "Series A",
+        "amountEur": 38077509,
+        "investors": [
+          "AlphaTech Investment Group",
+          "DeepTech & Climate Fonds",
+          "Elemental Impact",
+          "Engine Ventures",
+          "Entrepreneurs First",
+          "Forbion BioEconomy",
+          "Hyundai Motor Group",
+          "Lowercarbon Capital",
+          "Prospect Innovation",
+          "Raise Phiture",
+          "Salida B.V.",
+          "TeamPact Ventures",
+          "Wind"
+        ],
+        "url": "https://funding.tech.eu/deals/97ADCED1-596A-4EF6-9B46-C3B847596C17"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "source": "ef",
     "name": "Faircraft",
     "description": "Developing a highly sustainable, lab-grown alternative to animal leather.",
     "logo": "",
-    "website": "",
+    "website": "https://www.faircraft.bio/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -74568,7 +74683,25 @@
     },
     "id": "ef-faircraft",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-11-21",
+        "stage": "",
+        "amountEur": 15000000,
+        "investors": [
+          "Alliance For Impact Ventures",
+          "BPI",
+          "Cap Horn",
+          "Entrepreneur First",
+          "Heirloom",
+          "Kindred Ventures",
+          "Sake Bosch"
+        ],
+        "url": "https://funding.tech.eu/deals/1949DF72-F11C-48C7-A3E5-BD66CD284843"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -74715,7 +74848,7 @@
     "name": "Lenkie",
     "description": "AI-driven cash flow analytics and financing.",
     "logo": "",
-    "website": "",
+    "website": "https://lenkie.com/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -74755,14 +74888,24 @@
     },
     "id": "ef-lenkie",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-03-04",
+        "stage": "Debt",
+        "amountEur": 59187322,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/36F623CE-30E9-46DF-934D-D49BFE4D7530"
+      }
+    ]
   },
   {
     "source": "ef",
     "name": "Fluent",
     "description": "The agency reporting engine that finds insights, explains performance, and builds client-ready reports.",
     "logo": "",
-    "website": "",
+    "website": "http://www.fluenthq.com/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -74802,7 +74945,20 @@
     },
     "id": "ef-fluent",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-03-06",
+        "stage": "Seed",
+        "amountEur": 6900000,
+        "investors": [
+          "Hoxton Ventures",
+          "Tiferes Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/488D0E3E-0188-4F95-AF2E-9619F7ED6088"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -75145,7 +75301,7 @@
     "name": "ever dye",
     "description": "Waterless dyeing for textile manufacturers.",
     "logo": "",
-    "website": "",
+    "website": "https://everdye.fr/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -75189,8 +75345,37 @@
     "alsoIn": [
       "eic"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-ever-dye"
+    ],
+    "rounds": [
+      {
+        "date": "2025-06-25",
+        "stage": "Series A",
+        "amountEur": 15000000,
+        "investors": [
+          "212 NexT",
+          "Asterion Ventures",
+          "Crédit Mutuel Innovation",
+          "Daphni",
+          "European Innovation Council (EIC)",
+          "Maki.vc",
+          "Ring Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/01F6E337-1FAF-416E-A31F-90F6939418A8"
+      },
+      {
+        "date": "2023-02-01",
+        "stage": "Seed",
+        "amountEur": 3400000,
+        "investors": [
+          "Asterion Ventures",
+          "Entrepreneur First",
+          "Maki.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/47100CD2-9B3C-45DF-A787-B89CB3898201"
+      }
     ]
   },
   {
@@ -75833,7 +76018,7 @@
     "name": "Freshflow",
     "description": "AI demand forecasting for grocers.",
     "logo": "",
-    "website": "",
+    "website": "https://freshflow.ai/",
     "location": "Berlin",
     "region": "",
     "subregion": "",
@@ -75874,7 +76059,55 @@
     },
     "id": "ef-freshflow",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-06-03",
+        "stage": "",
+        "amountEur": 8610298,
+        "investors": [
+          "Caesar Ventures",
+          "Capnamic",
+          "Catatumbo Capital",
+          "IBB Ventures",
+          "Reimann Investors",
+          "Venture Stars",
+          "World Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/FE303686-C603-4737-9AB9-00DAAD3FA6FC"
+      },
+      {
+        "date": "2025-05-20",
+        "stage": "",
+        "amountEur": 6500000,
+        "investors": [
+          "Caesar Ventures",
+          "Capnamic",
+          "Venture Stars",
+          "World Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/E3A6C066-4A85-469D-9F54-BA0653E94B8A"
+      },
+      {
+        "date": "2022-04-22",
+        "stage": "",
+        "amountEur": 1700000,
+        "investors": [
+          "Alexander Mrozek",
+          "Capnamic Ventures",
+          "Felix Fiege",
+          "Jens Fiege",
+          "World Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/8EC48DB5-50C7-40E7-B749-6AF3B4B17A8C"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 12,
+      "times": 2
+    }
   },
   {
     "source": "ef",
@@ -77641,7 +77874,7 @@
     "name": "FaradaIC Sensors",
     "description": "We miniaturize gas sensors for a new generation of gas sensing devices; from IoT to wearables.",
     "logo": "",
-    "website": "",
+    "website": "https://faradaic.io/",
     "location": "Berlin, Germany",
     "region": "",
     "subregion": "",
@@ -77684,8 +77917,20 @@
     "alsoIn": [
       "eic"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-faradaic-sensors"
+    ],
+    "rounds": [
+      {
+        "date": "2025-04-07",
+        "stage": "",
+        "amountEur": 4500000,
+        "investors": [
+          "JOIN Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/80396C0A-38B7-4B16-8217-0AB9E99084A4"
+      }
     ]
   },
   {
@@ -77694,7 +77939,7 @@
     "name": "Firecell",
     "description": "Helps Enterprises Accelerate their Digital Transformation by Providing Private 5G Networks as Simple as WiFi",
     "logo": "",
-    "website": "",
+    "website": "https://firecell.io/",
     "location": "Nice, France",
     "region": "",
     "subregion": "",
@@ -77739,7 +77984,39 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-02-18",
+        "stage": "",
+        "amountEur": 7900000,
+        "investors": [
+          "BPI France",
+          "Cogito Capital Partners",
+          "Matterwave Ventures",
+          "Qbic"
+        ],
+        "url": "https://funding.tech.eu/deals/12F81F59-AEEF-4CFD-BE29-3FA935E4E15A"
+      },
+      {
+        "date": "2024-03-25",
+        "stage": "Seed",
+        "amountEur": 6600000,
+        "investors": [
+          "Bouygues Telecom Initiative",
+          "Bpifrance's Digital Venture fund",
+          "Matterwave Ventures",
+          "Ventech"
+        ],
+        "url": "https://funding.tech.eu/deals/67B641F2-31DD-4914-9F33-B0B795CB156D"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.6
+    }
   },
   {
     "id": "alchemist-tensorfield-agriculture",
@@ -86493,7 +86770,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Fabien Koutchekian",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/fabien-koutchekian/"
+      },
+      {
+        "name": "Dali Rashid",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/dali-rashid-phd-69059010a/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -86505,7 +86793,13 @@
     },
     "id": "cdl-genomines",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-genomines"
+    ],
+    "foundersFrom": "ef-genomines",
     "rounds": [
       {
         "date": "2025-09-18",
@@ -86989,7 +87283,12 @@
     },
     "id": "cdl-inspek",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-inspek"
+    ],
     "rounds": [
       {
         "date": "2024-09-25",
@@ -87010,6 +87309,23 @@
           "Quantonation"
         ],
         "url": "https://funding.tech.eu/deals/41C1903B-1A7F-4115-8E27-B8A3BCBAFCE7"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2024-03-11",
+        "title": "Photoionic Light Modulators for Electrochromic Devices",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101152905"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-10-26",
+        "title": "Aluminium oxide integrated photonic platform for applications in the ultraviolet (UV)",
+        "step": "European Innovation Council",
+        "amountEur": 360693,
+        "url": "https://cordis.europa.eu/project/id/101099699"
       }
     ]
   },
@@ -89929,7 +90245,7 @@
     "name": "PlanQC",
     "description": "PlanQC is building a neutral atom quantum computer (QC) using strontium atoms. Classical computers struggle with many highly-intensive calculations and have certain problem types they cannot solve, while other QC architectures struggle with scaling qubit count, limiting their ability to perform useful calculations. PlanQC is building a quantum computer that will be more scalable than other architectures while having lower error rates than other neutral atom QCs due to their choice of atom and qubit structure.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Bavarya-QC-Logo.png",
-    "website": "",
+    "website": "https://planqc.eu/",
     "sourceUrl": "https://creativedestructionlab.com/companies/plan-qc/",
     "location": "",
     "region": "",
@@ -89961,8 +90277,57 @@
     "alsoIn": [
       "eic"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-planqc"
+    ],
+    "rounds": [
+      {
+        "date": "2026-12-03",
+        "stage": "Series B",
+        "amountEur": null,
+        "investors": [
+          "Artal Group",
+          "Firgun Ventures",
+          "The Scaleup Europe Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/3581971B-D760-4B4B-8610-1F50A851A719"
+      },
+      {
+        "date": "2024-07-08",
+        "stage": "Series A",
+        "amountEur": 50000000,
+        "investors": [
+          "Bayern Kapital",
+          "CATRON Holding",
+          "DeepTech & Climate Fonds (DTCF)",
+          "Max-Planck Foundation",
+          "Private Investors",
+          "SpeedInvest",
+          "UVC Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/AA3FA02E-B5C3-4B40-8F7D-90B69B458FF1"
+      },
+      {
+        "date": "2023-02-24",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Amadeus Capital Partners",
+          "APEX Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/0A7A5B99-31CE-4E29-986D-276CC53A3C7E"
+      },
+      {
+        "date": "2022-06-29",
+        "stage": "",
+        "amountEur": 4600000,
+        "investors": [
+          "Speedinvest",
+          "UVC Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/EE3C34E1-83BB-4FBA-882D-DB2343D358EC"
+      }
     ],
     "milestones": [
       {
@@ -97340,7 +97705,37 @@
     },
     "id": "startupwiseguys-heybooster",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-04-30",
+        "stage": "",
+        "amountEur": 770000,
+        "investors": [
+          "Ak Portföy",
+          "Arz Portföy",
+          "LEAP Investment",
+          "Lima Ventures",
+          "StartersHub"
+        ],
+        "url": "https://funding.tech.eu/deals/C23300DE-E71D-435A-B037-6F22BB102B42"
+      },
+      {
+        "date": "2022-09-16",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Aegean Ventures",
+          "Burak Dayıoğlu",
+          "Kaan Bingöl",
+          "LEAP Investment",
+          "Lima Ventures",
+          "Murat Tora",
+          "Serdar Arıkan"
+        ],
+        "url": "https://funding.tech.eu/deals/DF2890DA-E1F4-4044-991C-5A1741E9E686"
+      }
+    ]
   },
   {
     "source": "startupwiseguys",
@@ -100398,7 +100793,7 @@
     "name": "Qblox",
     "description": "Qblox is a spin-out from Delft-based QuTech, one of Europe’s leading quantum technology hubs.",
     "logo": "",
-    "website": "",
+    "website": "https://www.qblox.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/969201",
     "location": "Delft, Netherlands",
     "region": "",
@@ -100437,6 +100832,21 @@
     "country": "Netherlands",
     "alsoIn": [],
     "id": "eic-qblox",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-06-20",
+        "stage": "Series A",
+        "amountEur": 24255994,
+        "investors": [
+          "European Innovation Council (EIC)",
+          "QDNL",
+          "Quantonation",
+          "The Invest-NL Deep Tech Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/45DA0C5C-1E3A-4000-B6AB-CA9C284B53E3"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -100548,7 +100958,7 @@
     "name": "Pasqal",
     "description": "Pasqal is a spin-out from Institut d’Optique in Palaiseau, one of the leading quantum research centres in the world.",
     "logo": "",
-    "website": "",
+    "website": "https://pasqal.io/",
     "sourceUrl": "https://cordis.europa.eu/project/id/968614",
     "location": "Palaiseau, France",
     "region": "",
@@ -100587,6 +100997,48 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-pasqal",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-11-06",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "LG Electronics"
+        ],
+        "url": "https://funding.tech.eu/deals/BD10167B-2356-4259-AC78-D951F6568EF2"
+      },
+      {
+        "date": "2023-01-24",
+        "stage": "Series B",
+        "amountEur": 100000000,
+        "investors": [
+          "Bpifrance",
+          "Daphni",
+          "Eni Next",
+          "European Innovation Council (EIC) Fund",
+          "Quantonation",
+          "Temasek",
+          "the Defense Innovation Fund",
+          "Wa’ed Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/91D378FB-3D1B-4933-8BBB-634A4703D44D"
+      },
+      {
+        "date": "2021-06-09",
+        "stage": "Series A",
+        "amountEur": 25000000,
+        "investors": [
+          "Daphni",
+          "Defense Innovation Fund",
+          "Eni Next",
+          "European Innovation Council (EIC)",
+          "Quantonation",
+          "Runa Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/91FA696D-D39B-425B-B991-0FD01993B77A"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -100905,7 +101357,7 @@
     "name": "Laki Power",
     "description": "The ultimate solution for modern electricity grids",
     "logo": "",
-    "website": "",
+    "website": "http://lakipower.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/968825",
     "location": "Reykjavik, Iceland",
     "region": "",
@@ -100946,6 +101398,46 @@
     "country": "Iceland",
     "alsoIn": [],
     "id": "eic-laki-power",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-09-17",
+        "stage": "Series A",
+        "amountEur": 6000000,
+        "investors": [
+          "NATO Innovation Fund",
+          "ReykVC"
+        ],
+        "url": "https://funding.tech.eu/deals/C06F5DF9-C4D2-4E9E-8EE3-6639B088E1B2"
+      },
+      {
+        "date": "2023-08-30",
+        "stage": "",
+        "amountEur": 2755833,
+        "investors": [
+          "Brunnur Ventures",
+          "current shareholders",
+          "Eyrir Vöxtur"
+        ],
+        "url": "https://funding.tech.eu/deals/46238F37-05BD-4661-8FDC-ABFD901615C3"
+      },
+      {
+        "date": "2020-11-16",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/7E4AF768-42E3-4CBD-F265-08D91092C887"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Brunnur Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/C8427857-044F-4F23-F264-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -101346,7 +101838,7 @@
     "name": "Ineratec",
     "description": "INERATEC Modular Plants for Renewable Chemical Products",
     "logo": "",
-    "website": "",
+    "website": "https://www.ineratec.de",
     "sourceUrl": "https://cordis.europa.eu/project/id/970564",
     "location": "Karlsruhe, Germany",
     "region": "",
@@ -101388,6 +101880,69 @@
     "country": "Germany",
     "alsoIn": [],
     "id": "eic-ineratec",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-01-30",
+        "stage": "Debt",
+        "amountEur": 70000000,
+        "investors": [
+          "Breakthrough Energy Catalyst",
+          "European Investment Bank (EIB)"
+        ],
+        "url": "https://funding.tech.eu/deals/8D15BC54-0886-47CD-BBF1-04F4448F5BC2"
+      },
+      {
+        "date": "2024-01-16",
+        "stage": "",
+        "amountEur": 118000000,
+        "investors": [
+          "Copec WIND Ventures",
+          "Emerald Technology Ventures",
+          "ENGIE New Ventures",
+          "HG Ventures",
+          "High-Tech Gründerfonds (HTGF)",
+          "Honda Motor",
+          "Piva Capital",
+          "Planet A Ventures",
+          "RockCreek",
+          "Safran Corporate Ventures",
+          "Samsung Ventures",
+          "TDK Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/EC2568B6-D78B-4CEF-B632-D0882C0D9904"
+      },
+      {
+        "date": "2023-01-25",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "ENGIE New Ventures",
+          "FO Holding",
+          "High-Tech Gründerfonds (HTGF)",
+          "Honda Motor",
+          "MPC",
+          "Planet A Ventures",
+          "Safran Corporate Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/03D9807D-7970-4A34-9646-31E683B14211"
+      },
+      {
+        "date": "2022-01-24",
+        "stage": "Series A",
+        "amountEur": 17692852,
+        "investors": [
+          "ENGIE New Ventures",
+          "Extantia Capital",
+          "FO Holding",
+          "High-Tech Gründerfonds (HTGF)",
+          "MPC",
+          "Planet A Ventures",
+          "Safran"
+        ],
+        "url": "https://funding.tech.eu/deals/166408D4-CB8B-4325-9673-086A6875A0AD"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -101555,7 +102110,7 @@
     "name": "Wingtra",
     "description": "WingtraOne, the leading VTOL (Vertical Take-Off and Landing) drone for mapping and surveying, uniquely combining long range, heavy payloads and ease of use",
     "logo": "",
-    "website": "",
+    "website": "https://wingtra.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/967019",
     "location": "Zug, Switzerland",
     "region": "",
@@ -101597,6 +102152,55 @@
     "country": "Switzerland",
     "alsoIn": [],
     "id": "eic-wingtra",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-08-16",
+        "stage": "Series B",
+        "amountEur": null,
+        "investors": [
+          "Brick & Mortar Ventures",
+          "Cadence Growth Capital",
+          "DiamondStream Partners",
+          "EquityPitcher Ventures",
+          "Helvetic Trust",
+          "RKKVC",
+          "Spectrum Moonshot Fund",
+          "Spring Mountain Capital",
+          "SymbiaVC"
+        ],
+        "url": "https://funding.tech.eu/deals/A179B8A4-64F4-4368-ABFA-0A6267E8B12C"
+      },
+      {
+        "date": "2023-03-21",
+        "stage": "Series B",
+        "amountEur": 20415739,
+        "investors": [
+          "ACE & Company",
+          "DiamondStream Partners",
+          "EquityPitcher Ventures",
+          "John L. Steffens",
+          "Swiss Entrepreneurs Fund",
+          "The European Innovation Council Fund (EIC Fund)",
+          "Verve Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/2938E08F-69D4-44B9-8745-70205B97E58A"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Series A",
+        "amountEur": 9000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/54DCC769-C64A-4FB7-DB43-08D91092C887"
+      },
+      {
+        "date": "2018-01-01",
+        "stage": "",
+        "amountEur": 4836154,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B2243E72-317F-46C8-DB42-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",

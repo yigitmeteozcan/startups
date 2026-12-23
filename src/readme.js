@@ -505,6 +505,7 @@ Each company is an object with the following fields:
 | \`descriptionOriginal\` | string | What the source wrote, where the description is our translation or only its English half |
 | \`foundersFrom\` | string | Id of the startup’s other record that lists its founders; they are repeated here and counted once |
 | \`websiteFrom\` | string | Id of the startup’s other record that lists its website; it is repeated here |
+| \`websiteVia\` | string | Who told us the website, where no portfolio names one: \`Tech.eu\`, from the funding round of the company with the same name, country and work |
 | \`teamNotes\` | string[] | Lines a source listed as founders that aren’t people |
 | \`social\` | object | \`linkedin\`, \`twitter\`, \`facebook\`, \`crunchbase\`, \`github\` URLs |
 | \`alsoIn\` | string[] | Other portfolios the same company is in |

@@ -4829,7 +4829,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amine Raji",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/amine-raji/"
+      },
+      {
+        "name": "Maxime Mistretta",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/maxime-mistretta-phd-390062aa/"
+      },
+      {
+        "name": "Mohamed Tazi",
+        "role": "COO",
+        "linkedin": "https://www.linkedin.com/in/mohamed-tazi-03972961/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/spore-bio",
       "twitter": "",
@@ -4844,14 +4860,58 @@
     "id": "plugandplay-spore-biotechnologies",
     "country": "France",
     "alsoIn": [
+      "ef",
       "eic"
     ],
     "sameAs": [
+      "ef-spore-bio",
       "eic-spore-biotechnologies"
     ],
+    "foundersFrom": "ef-spore-bio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@spore.bio"
+    "contactEmail": "contact@spore.bio",
+    "rounds": [
+      {
+        "date": "2026-01-08",
+        "stage": "Grant",
+        "amountEur": null,
+        "investors": [
+          "Google.Org Fund for AI in Science"
+        ],
+        "url": "https://funding.tech.eu/deals/59A2663B-AB56-43FF-AE1D-138EA2E68F6C"
+      },
+      {
+        "date": "2025-02-20",
+        "stage": "Series A",
+        "amountEur": 22024323,
+        "investors": [
+          "1st Kind Ventures",
+          "Existing investors",
+          "Famille C Venture",
+          "LocalGlobe",
+          "Lord David Prior",
+          "No Label Ventures",
+          "Point 72 Ventures",
+          "STATION F"
+        ],
+        "url": "https://funding.tech.eu/deals/2FF9BE23-CD8D-4E86-B814-729369848474"
+      },
+      {
+        "date": "2023-12-12",
+        "stage": "Pre-Seed",
+        "amountEur": 8000000,
+        "investors": [
+          "LocalGlobe"
+        ],
+        "url": "https://funding.tech.eu/deals/5F6C6D0F-4F16-43D6-A7EE-D857C35D7F8A"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 13,
+      "times": 2.3
+    }
   },
   {
     "source": "plugandplay",
@@ -5205,7 +5265,24 @@
     "country": "Italy",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-02-25",
+        "stage": "Seed",
+        "amountEur": 9526531,
+        "investors": [
+          "CDP Ventures",
+          "Acequia Capital",
+          "byFounders",
+          "Grey Silo Ventures",
+          "Planet A Ventures",
+          "Plug and Play",
+          "Private Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/258D0370-DF45-4147-955B-B2A6775D81D7"
+      }
+    ]
   },
   {
     "source": "plugandplay",

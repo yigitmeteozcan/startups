@@ -89,8 +89,19 @@ function readName(value) {
 
 // ── Websites ──────────────────────────────────────────────────────────────────
 // Typed by hand at the source: "https://#", "https://Still in Stealth mood".
+// Also: the address inside a mail filter's link, the first of two addresses, and
+// no advertising tags ("?utm_source=…").
+const TRACKING = /^(utm_\w+|gclid|fbclid|srsltid|_hs\w+|hsCtaTracking|mc_[ce]id|igshid)$/i;
 function cleanWebsite(value) {
-  const s = String(value || '').replace(/[\u200b\u2060\ufeff\u00ad]/g, '').trim();
+  let s = String(value || '').replace(/[\u200b\u2060\ufeff\u00ad]/g, '').trim();
+  const inside = /^https?:\/\/urldefense\.(?:com|us)\/v3\/__(https?:\/+[^\s]+?)__;/i.exec(s);
+  if (inside) s = inside[1].replace(/^(https?):\/+/i, '$1://');
+  s = s.split(/\s+(?=https?:\/\/)/i)[0];
+  if (/\?/.test(s)) {
+    const [, page, query, hash] = /^([^?#]*)\??([^#]*)(#.*)?$/.exec(s);
+    const kept = query.split('&').filter((p) => p && !TRACKING.test(p.split('=')[0]));
+    if (kept.length < query.split('&').length) s = page + (kept.length ? `?${kept.join('&')}` : '') + (hash || '');
+  }
   if (!s) return '';
   const m = /^https?:\/\/([^/?#]*)/i.exec(s);
   if (!m) return s;

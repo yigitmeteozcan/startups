@@ -7457,7 +7457,12 @@
     },
     "id": "cdl-inspek",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-inspek"
+    ],
     "rounds": [
       {
         "date": "2024-09-25",
@@ -7478,6 +7483,23 @@
           "Quantonation"
         ],
         "url": "https://funding.tech.eu/deals/41C1903B-1A7F-4115-8E27-B8A3BCBAFCE7"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2024-03-11",
+        "title": "Photoionic Light Modulators for Electrochromic Devices",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101152905"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-10-26",
+        "title": "Aluminium oxide integrated photonic platform for applications in the ultraviolet (UV)",
+        "step": "European Innovation Council",
+        "amountEur": 360693,
+        "url": "https://cordis.europa.eu/project/id/101099699"
       }
     ]
   },
@@ -13697,7 +13719,7 @@
     "name": "PlanQC",
     "description": "PlanQC is building a neutral atom quantum computer (QC) using strontium atoms. Classical computers struggle with many highly-intensive calculations and have certain problem types they cannot solve, while other QC architectures struggle with scaling qubit count, limiting their ability to perform useful calculations. PlanQC is building a quantum computer that will be more scalable than other architectures while having lower error rates than other neutral atom QCs due to their choice of atom and qubit structure.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Bavarya-QC-Logo.png",
-    "website": "",
+    "website": "https://planqc.eu/",
     "sourceUrl": "https://creativedestructionlab.com/companies/plan-qc/",
     "location": "",
     "region": "",
@@ -13729,8 +13751,57 @@
     "alsoIn": [
       "eic"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-planqc"
+    ],
+    "rounds": [
+      {
+        "date": "2026-12-03",
+        "stage": "Series B",
+        "amountEur": null,
+        "investors": [
+          "Artal Group",
+          "Firgun Ventures",
+          "The Scaleup Europe Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/3581971B-D760-4B4B-8610-1F50A851A719"
+      },
+      {
+        "date": "2024-07-08",
+        "stage": "Series A",
+        "amountEur": 50000000,
+        "investors": [
+          "Bayern Kapital",
+          "CATRON Holding",
+          "DeepTech & Climate Fonds (DTCF)",
+          "Max-Planck Foundation",
+          "Private Investors",
+          "SpeedInvest",
+          "UVC Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/AA3FA02E-B5C3-4B40-8F7D-90B69B458FF1"
+      },
+      {
+        "date": "2023-02-24",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Amadeus Capital Partners",
+          "APEX Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/0A7A5B99-31CE-4E29-986D-276CC53A3C7E"
+      },
+      {
+        "date": "2022-06-29",
+        "stage": "",
+        "amountEur": 4600000,
+        "investors": [
+          "Speedinvest",
+          "UVC Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/EE3C34E1-83BB-4FBA-882D-DB2343D358EC"
+      }
     ],
     "milestones": [
       {

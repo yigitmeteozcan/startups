@@ -4,9 +4,13 @@
 //
 // Linking is strict, because a wrong round on a company page is worse than a
 // missing one: the names must match AND the company's website on Tech.eu must be
-// the one we have (or the same name and country with only another domain
-// ending, e.g. acme.io / acme.com). Each candidate costs one API request, so
+// the one we have, or the same name and country with only another domain
+// ending (acme.io / acme.com) or the same work. Each candidate costs one API request, so
 // they are checked in batches; progress is kept in data/_state/funding.json.
+//
+// Some portfolios name no website (Entrepreneur First, the EIC, Alchemist). For
+// those the name and country must agree, and what the company does or its town:
+// then it also gets the website Tech.eu has (`websiteVia` says so).
 //
 // Env: FUNDING=0 to skip, FUNDING_LOOKUPS (candidates checked per run).
 
@@ -79,7 +83,38 @@ function confirm(detail, index) {
   if (named.includes(d)) return d;
   const land = country(detail.country);
   const twins = named.filter((x) => domainLabel(x) === domainLabel(d) && index.byDomain.get(x).some((c) => c.country && c.country === land));
-  return twins.length === 1 ? twins[0] : '';
+  if (twins.length === 1) return twins[0];
+  // The company moved to another address since.
+  const moved = named.filter((x) => index.byDomain.get(x).some((c) => sameWork(detail, c)));
+  return moved.length === 1 ? moved[0] : '';
+}
+
+// Portfolio companies without a website of their own, by name.
+function indexSiteless(companies) {
+  const out = new Map();
+  for (const c of companies) {
+    const k = nameKey(c.name);
+    if (k.length > 1 && (!c.website || c.websiteVia)) out.set(k, [...(out.get(k) || []), c]);
+  }
+  return out;
+}
+
+// Words that say what a company does, not that it is one.
+const EMPTY_WORDS = new Set('that this with from they their your into more than have been being which while where also other every around without within through across company companies startup startups platform platforms software technology technologies tech solution solutions develop develops developer developing developed build builds building built make makes making help helps helping provide provides provider providing offer offers enable enables enabling using used uses based powered power driven data digital intelligent smart innovative innovation next generation leading leader world first new novel system systems service services product products production produce business businesses customer customers people user users market industry industries industrial better best high large over time real well designed design designs create creates global project projects online mobile application applications tool tools process processes work works management automated automation advanced cost costs quality support performance current currently potential including solve problem need needs reduce improve improving increase efficient efficiency european europe german germany french france danish denmark dutch swiss british london paris berlin'.split(' '));
+const telling = (...texts) => new Set((texts.join(' ').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().match(/\p{L}{4,}/gu) || []).filter((w) => !EMPTY_WORDS.has(w)).map((w) => w.slice(0, 6)));
+
+// Is the Tech.eu company of the same name this startup? "Lupa" in London is a
+// running coach in one list and software for vets in the other.
+function sameWork(detail, c) {
+  const key = nameKey(c.name);
+  if (nameKey(detail.name) !== key || !c.country || c.country !== country(detail.country)) return false;
+  const ours = telling(c.description, ...(c.tags || []));
+  const shared = [...telling(detail.description, ...(detail.sectors || []))].filter((w) => ours.has(w) && !key.includes(w)).length;
+  const town = !!detail.city && nameKey(c.location).includes(nameKey(detail.city));
+  const twoWords = /\S[\s-]+\S{2}/.test(c.name.trim());
+  // The EU's own record has the registered company, so a rare name is enough.
+  if (c.source === 'eic') return shared > 0 || town || key.length >= 7;
+  return shared > 1 || (shared > 0 && (town || twoWords)) || (town && twoWords);
 }
 
 // The short form stored on each portfolio company (all.json -> `rounds`).
@@ -100,11 +135,11 @@ function detailRounds(detail) {
     .sort(newestFirst);
 }
 
-const emptyState = () => ({ cursor: '', since: '', lookups: {}, pending: [], linked: {} });
+const emptyState = () => ({ cursor: '', since: '', lookups: {}, pending: [], linked: {}, sites: {} });
 
 // Sync with Tech.eu. Returns { rounds, state, stats }; writes nothing.
 async function syncFunding(companies, { rounds = [], state = emptyState(), client = createClient(), lookups = LOOKUPS, now = new Date(), log = console.log } = {}) {
-  state = { ...emptyState(), ...state, lookups: { ...state.lookups }, linked: structuredClone(state.linked || {}) };
+  state = { ...emptyState(), ...state, lookups: { ...state.lookups }, linked: structuredClone(state.linked || {}), sites: { ...state.sites } };
   const today = day(now);
   const known = new Map(rounds.map((r) => [r.id, r]));
   const stats = { added: 0, removed: 0, checked: 0, linked: 0 };
@@ -142,9 +177,11 @@ async function syncFunding(companies, { rounds = [], state = emptyState(), clien
   // Tech.eu companies whose name matches one of ours and that have not been
   // checked yet: newest rounds first, then what an earlier run left over.
   const index = indexPortfolio(companies);
+  const siteless = indexSiteless(companies);
+  const candidate = (r) => index.byName.has(nameKey(r.company)) || (siteless.get(nameKey(r.company)) || []).some((c) => c.country && c.country === country(r.country));
   const list = [...known.values()].sort(newestFirst);
   const queue = new Set();
-  for (const r of list) if (r.companyId && !(r.companyId in state.lookups) && index.byName.has(nameKey(r.company))) queue.add(r.companyId);
+  for (const r of list) if (r.companyId && !(r.companyId in state.lookups) && candidate(r)) queue.add(r.companyId);
   for (const id of state.pending || []) if (!(id in state.lookups)) queue.add(id);
   const todo = [...queue];
   if (!limited) {
@@ -161,7 +198,11 @@ async function syncFunding(companies, { rounds = [], state = emptyState(), clien
         detail = {};
       }
       stats.checked++;
-      const domain = confirm(detail, index);
+      const site = domainOf(detail.website);
+      const found = site && !SHARED_HOSTS.has(site) ? (siteless.get(nameKey(detail.name)) || []).filter((c) => c.id && !c.website && sameWork(detail, c)) : [];
+      for (const c of found) state.sites[c.id] = detail.website;
+      if (found.length) index.byDomain.set(site, [...(index.byDomain.get(site) || []), ...found]);
+      const domain = found.length ? site : confirm(detail, index);
       state.lookups[id] = domain;
       if (domain) {
         stats.linked++;
@@ -254,7 +295,7 @@ function saveFunding(rootDir, { rounds, state }) {
   const section = (o) => `{\n${Object.entries(sorted(o)).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(',\n')}\n}`;
   fs.writeFileSync(
     f.state,
-    `{\n"credit":${JSON.stringify(`${CREDIT} (${LICENSE})`)},\n"since":${JSON.stringify(state.since)},\n"cursor":${JSON.stringify(state.cursor)},\n"pending":${JSON.stringify(state.pending)},\n"lookups":${section(state.lookups)},\n"linked":${section(state.linked)}\n}\n`
+    `{\n"credit":${JSON.stringify(`${CREDIT} (${LICENSE})`)},\n"since":${JSON.stringify(state.since)},\n"cursor":${JSON.stringify(state.cursor)},\n"pending":${JSON.stringify(state.pending)},\n"lookups":${section(state.lookups)},\n"sites":${section(state.sites || {})},\n"linked":${section(state.linked)}\n}\n`
   );
 }
 
@@ -272,4 +313,7 @@ async function updateFunding(companies, { rootDir, ...opts } = {}) {
   }
 }
 
-module.exports = { syncFunding, applyFunding, updateFunding, loadFunding, saveFunding, toFundingCsv, indexPortfolio, confirm, nameKey, toLines, readJson, START };
+// Startup id -> the website found with its funding round.
+const loadSites = (rootDir) => loadFunding(rootDir).state.sites || {};
+
+module.exports = { sameWork, loadSites, detailRounds, syncFunding, applyFunding, updateFunding, loadFunding, saveFunding, toFundingCsv, indexPortfolio, confirm, nameKey, toLines, readJson, START };

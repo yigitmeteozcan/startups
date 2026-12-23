@@ -13,6 +13,7 @@
 //   + descriptionOriginal   what the source wrote, where we put it in English
 //   + foundersFrom   id of the startup's other record that lists its founders
 //   + websiteFrom    id of the startup's other record that names its website
+//   + websiteVia     who told us the website, when no portfolio does
 // Optional detail fields (status, teamSize, teamSizeRange, totalRaised, stage,
 // topCompany, nonprofit, formerNames) are
 // dropped when empty / false so they only appear where a source provides them.
@@ -474,7 +475,8 @@ function countryOfSite(website) {
   return (d && !SHARED_HOSTS.has(d) && ENDINGS[d.split('.').pop()]) || '';
 }
 
-function finalizeCompanies(companies) {
+// `sites`: id -> website of startups whose portfolio names none (src/funding.js).
+function finalizeCompanies(companies, { sites = {} } = {}) {
   let out = splitGluedTags(dropSharedSocial(companies.map(withoutLoans).map(repairCompany)));
   out = canonicalizeTags(out);
   out = out.map((c) => ({
@@ -483,6 +485,7 @@ function finalizeCompanies(companies) {
     isUnicorn: !!c.isUnicorn || isKnownUnicorn(c.website),
   }));
   out = correct(assignIds(out));
+  for (const c of out) if (!c.website && sites[c.id]) { c.website = cleanWebsite(addHttps(sites[c.id])); if (c.website) c.websiteVia = 'Tech.eu'; }
   return shareFacts(assignAlsoIn(borrowSites(out)));
 }
 

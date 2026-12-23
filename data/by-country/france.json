@@ -694,7 +694,36 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-05-15",
+        "stage": "Seed",
+        "amountEur": 5000000,
+        "investors": [
+          "Alven and Racine²",
+          "KFund",
+          "SpeedInvest"
+        ],
+        "url": "https://funding.tech.eu/deals/9666098D-6F80-4F32-9632-71F51B9011E1"
+      },
+      {
+        "date": "2023-06-01",
+        "stage": "",
+        "amountEur": 1500000,
+        "investors": [
+          "Andreas Wiele",
+          "Angel Investors",
+          "Eric Bergé",
+          "Evolem",
+          "Speedinvest",
+          "Stephan Rohr",
+          "Techstars Berlin",
+          "Tobias Lechtenfeld"
+        ],
+        "url": "https://funding.tech.eu/deals/31F22589-07E5-47B7-9374-1AA438766473"
+      }
+    ]
   },
   {
     "source": "techstars",
@@ -10817,7 +10846,7 @@
     "name": "Tocco",
     "description": "Tocco builds the world’s largest regenerative materials platform to connect world-changing materials with trailblazing brands, making it 10x easier and faster to make and ship cleaner products.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F5abf9b5760f027f6c0d6.png&w=640&q=80&dpl=dpl_FHp8GK9Q44qt9xboPjgRaWS3EXjk",
-    "website": "https://tocco.earth/?utm_source=LinkedIn&utm_medium=cta_tocco_page",
+    "website": "https://tocco.earth/",
     "location": "France",
     "region": "",
     "subregion": "",
@@ -11204,7 +11233,7 @@
     "name": "Spore.Bio",
     "description": "Building a new generation of microbiological technologies.",
     "logo": "",
-    "website": "",
+    "website": "https://www.spore.bio/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -11238,7 +11267,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/spore-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -11249,7 +11278,59 @@
     },
     "id": "ef-spore-bio",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "eic",
+      "plugandplay"
+    ],
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "plugandplay-spore-biotechnologies",
+      "eic-spore-biotechnologies"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@spore.bio",
+    "rounds": [
+      {
+        "date": "2026-01-08",
+        "stage": "Grant",
+        "amountEur": null,
+        "investors": [
+          "Google.Org Fund for AI in Science"
+        ],
+        "url": "https://funding.tech.eu/deals/59A2663B-AB56-43FF-AE1D-138EA2E68F6C"
+      },
+      {
+        "date": "2025-02-20",
+        "stage": "Series A",
+        "amountEur": 22024323,
+        "investors": [
+          "1st Kind Ventures",
+          "Existing investors",
+          "Famille C Venture",
+          "LocalGlobe",
+          "Lord David Prior",
+          "No Label Ventures",
+          "Point 72 Ventures",
+          "STATION F"
+        ],
+        "url": "https://funding.tech.eu/deals/2FF9BE23-CD8D-4E86-B814-729369848474"
+      },
+      {
+        "date": "2023-12-12",
+        "stage": "Pre-Seed",
+        "amountEur": 8000000,
+        "investors": [
+          "LocalGlobe"
+        ],
+        "url": "https://funding.tech.eu/deals/5F6C6D0F-4F16-43D6-A7EE-D857C35D7F8A"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 13,
+      "times": 2.3
+    }
   },
   {
     "source": "ef",
@@ -11345,7 +11426,7 @@
     "name": "Genomines",
     "description": "Efficient plant-based mining.",
     "logo": "",
-    "website": "",
+    "website": "https://www.genomines.com/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -11386,14 +11467,48 @@
     },
     "id": "ef-genomines",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "cdl-genomines"
+    ],
+    "rounds": [
+      {
+        "date": "2025-09-18",
+        "stage": "Series A",
+        "amountEur": 38077509,
+        "investors": [
+          "AlphaTech Investment Group",
+          "DeepTech & Climate Fonds",
+          "Elemental Impact",
+          "Engine Ventures",
+          "Entrepreneurs First",
+          "Forbion BioEconomy",
+          "Hyundai Motor Group",
+          "Lowercarbon Capital",
+          "Prospect Innovation",
+          "Raise Phiture",
+          "Salida B.V.",
+          "TeamPact Ventures",
+          "Wind"
+        ],
+        "url": "https://funding.tech.eu/deals/97ADCED1-596A-4EF6-9B46-C3B847596C17"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "source": "ef",
     "name": "Faircraft",
     "description": "Developing a highly sustainable, lab-grown alternative to animal leather.",
     "logo": "",
-    "website": "",
+    "website": "https://www.faircraft.bio/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -11434,14 +11549,32 @@
     },
     "id": "ef-faircraft",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-11-21",
+        "stage": "",
+        "amountEur": 15000000,
+        "investors": [
+          "Alliance For Impact Ventures",
+          "BPI",
+          "Cap Horn",
+          "Entrepreneur First",
+          "Heirloom",
+          "Kindred Ventures",
+          "Sake Bosch"
+        ],
+        "url": "https://funding.tech.eu/deals/1949DF72-F11C-48C7-A3E5-BD66CD284843"
+      }
+    ]
   },
   {
     "source": "ef",
     "name": "La Vie",
     "description": "Plant-based bacon and ham substitutes.",
     "logo": "",
-    "website": "",
+    "website": "https://www.laviefoods.com/en/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -11482,14 +11615,42 @@
     },
     "id": "ef-la-vie",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-10-04",
+        "stage": "",
+        "amountEur": 25000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/7CFD59E0-0FEA-4B51-84AB-AB8D6401D8D1"
+      },
+      {
+        "date": "2022-01-19",
+        "stage": "Series A",
+        "amountEur": 25000000,
+        "investors": [
+          "Bleu Capital",
+          "Capagro",
+          "Entrepreneur First",
+          "Eric Melloul",
+          "Frédéric Mazzella",
+          "Oyster Bay",
+          "Partech",
+          "Seventure",
+          "Thibaud Hug de Larauze",
+          "Thomas Lodewijk Plantenga"
+        ],
+        "url": "https://funding.tech.eu/deals/7F372D0F-B85F-4871-9C18-257B0D12E259"
+      }
+    ]
   },
   {
     "source": "ef",
     "name": "Syntetica",
     "description": "Nylon recycling for textile producers.",
     "logo": "",
-    "website": "",
+    "website": "https://www.syntetica.co/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -11533,16 +11694,58 @@
     "alsoIn": [
       "eic"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-syntetica"
-    ]
+    ],
+    "rounds": [
+      {
+        "date": "2026-07-16",
+        "stage": "Series A",
+        "amountEur": 26162030,
+        "investors": [
+          "Bpifrance",
+          "Ecotechnologies 2 fund",
+          "EQT Ventures",
+          "European Innovation Council (EIC)",
+          "Family Offices",
+          "lululemon",
+          "MAS Holdings",
+          "Swen Capital Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/B912F14D-543C-47BD-AEDE-CDA86ABC591C"
+      },
+      {
+        "date": "2024-07-16",
+        "stage": "Seed",
+        "amountEur": 4200000,
+        "investors": [
+          "Athletico Ventures",
+          "Bear Flag Capital",
+          "Better Angle",
+          "EQT Ventures",
+          "family offices of Peugeot and ETAM",
+          "Jean-Éric Vergne",
+          "Pareto Holdings",
+          "Patrice Lafargue",
+          "Paul-Henri Mathieu",
+          "Volta Circle"
+        ],
+        "url": "https://funding.tech.eu/deals/C52D8489-3708-4AA3-A970-AD54D6B50C55"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 1.8
+    }
   },
   {
     "source": "ef",
     "name": "Chipiron",
     "description": "Portable low-field MRI for point-of-care.",
     "logo": "",
-    "website": "",
+    "website": "https://www.chipiron.co/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -11582,7 +11785,34 @@
     },
     "id": "ef-chipiron",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "eic"
+    ],
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "eic-chipiron"
+    ],
+    "rounds": [
+      {
+        "date": "2025-04-30",
+        "stage": "Series A",
+        "amountEur": 14947683,
+        "investors": [
+          "Blast",
+          "Bpifrance",
+          "EIC Accelerator",
+          "EIC Fund",
+          "France2030",
+          "iXcore"
+        ],
+        "url": "https://funding.tech.eu/deals/7891465B-55B9-4BEE-9B24-A79294AABCC8"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "ef",
@@ -11978,7 +12208,7 @@
     "name": "retab",
     "description": "Document automation for developer teams.",
     "logo": "",
-    "website": "",
+    "website": "https://www.retab.com/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -12023,7 +12253,24 @@
     },
     "id": "ef-retab",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-07-30",
+        "stage": "Pre-Seed",
+        "amountEur": 3036349,
+        "investors": [
+          "Eric Schmidt",
+          "Florian Douetteau",
+          "K5 Global",
+          "Kima Ventures",
+          "Olivier Pomel",
+          "VentureFriends"
+        ],
+        "url": "https://funding.tech.eu/deals/2369C786-3047-490F-BC7A-11FD427F0E5C"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -12078,7 +12325,7 @@
     "name": "Guided Energy",
     "description": "Intelligence for transportation and logistics",
     "logo": "",
-    "website": "",
+    "website": "https://guided.energy/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -12119,14 +12366,27 @@
     },
     "id": "ef-guided-energy",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-02-07",
+        "stage": "",
+        "amountEur": 4825538,
+        "investors": [
+          "Dynamo Ventures",
+          "Sequoia"
+        ],
+        "url": "https://funding.tech.eu/deals/15ECA962-827A-42DA-9A01-E8FC04907B3B"
+      }
+    ]
   },
   {
     "source": "ef",
     "name": "Arago",
     "description": "Photonic computing platform to unlock AGI at scale.",
     "logo": "",
-    "website": "",
+    "website": "https://www.arago.inc/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -12166,7 +12426,34 @@
     },
     "id": "ef-arago",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-07-08",
+        "stage": "Seed",
+        "amountEur": 22188087,
+        "investors": [
+          "Bertrand Serlet",
+          "Business Angels",
+          "C4 Ventures",
+          "Christophe Frey",
+          "Earlybird",
+          "Generative IQ",
+          "Jack Abraham",
+          "Olivier Pomel",
+          "Protagonist",
+          "Thomas WOLF",
+          "Visionaries Tomorrow"
+        ],
+        "url": "https://funding.tech.eu/deals/7578C55C-FD1E-4D43-87FA-90E370C2F0DC"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 12,
+      "times": 2
+    }
   },
   {
     "source": "ef",
@@ -12458,7 +12745,7 @@
     "name": "ever dye",
     "description": "Waterless dyeing for textile manufacturers.",
     "logo": "",
-    "website": "",
+    "website": "https://everdye.fr/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -12502,8 +12789,37 @@
     "alsoIn": [
       "eic"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-ever-dye"
+    ],
+    "rounds": [
+      {
+        "date": "2025-06-25",
+        "stage": "Series A",
+        "amountEur": 15000000,
+        "investors": [
+          "212 NexT",
+          "Asterion Ventures",
+          "Crédit Mutuel Innovation",
+          "Daphni",
+          "European Innovation Council (EIC)",
+          "Maki.vc",
+          "Ring Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/01F6E337-1FAF-416E-A31F-90F6939418A8"
+      },
+      {
+        "date": "2023-02-01",
+        "stage": "Seed",
+        "amountEur": 3400000,
+        "investors": [
+          "Asterion Ventures",
+          "Entrepreneur First",
+          "Maki.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/47100CD2-9B3C-45DF-A787-B89CB3898201"
+      }
     ]
   },
   {
@@ -12559,7 +12875,7 @@
     "name": "Certo",
     "description": "Vanta for the consumer goods industry.",
     "logo": "",
-    "website": "",
+    "website": "https://askcerto.com/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -12599,7 +12915,22 @@
     },
     "id": "ef-certo",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-05-26",
+        "stage": "Seed",
+        "amountEur": 3438198,
+        "investors": [
+          "Daphni",
+          "Entrepreneurs First",
+          "Motier Ventures",
+          "Transpose Platform"
+        ],
+        "url": "https://funding.tech.eu/deals/8A14CA05-E2EF-4614-BE6D-7D1F4D559EF3"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -12695,7 +13026,7 @@
     "name": "SquareMind",
     "description": "End-to-end digital skin screening for dermatologists.",
     "logo": "",
-    "website": "",
+    "website": "https://www.squaremind.com/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -12735,7 +13066,35 @@
     },
     "id": "ef-squaremind",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "eic"
+    ],
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "eic-squaremind"
+    ],
+    "rounds": [
+      {
+        "date": "2026-04-28",
+        "stage": "",
+        "amountEur": 15410959,
+        "investors": [
+          "Adamed Technology",
+          "Calm Storm Ventures",
+          "DeepTech 2030 fund",
+          "Fred Moll",
+          "other entrepreneurs",
+          "Sonder Capital",
+          "TeamPact Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B97E2377-A57C-4275-A96B-E99D2ADE9E19"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "ef",
@@ -13075,7 +13434,7 @@
     "name": "VoltaBack",
     "description": "Charging session management for fleet EVs.",
     "logo": "",
-    "website": "",
+    "website": "https://www.voltaback.com/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -13116,7 +13475,22 @@
     },
     "id": "ef-voltaback",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-10-01",
+        "stage": "",
+        "amountEur": 2800000,
+        "investors": [
+          "Aurélien de Meaux",
+          "Business Angels",
+          "Maxime Brousse",
+          "Serena"
+        ],
+        "url": "https://funding.tech.eu/deals/65FD5852-B0B0-42F3-BCE0-2472FC6D589A"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -13170,7 +13544,7 @@
     "name": "Davis",
     "description": "Setting a new time standard for real estate development.",
     "logo": "",
-    "website": "",
+    "website": "http://meetdavis.com/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -13210,7 +13584,24 @@
     },
     "id": "ef-davis",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-05-06",
+        "stage": "Pre-Seed",
+        "amountEur": 4676075,
+        "investors": [
+          "Angel Investors",
+          "Balderton Capital",
+          "Entrepreneurs First",
+          "Evantic",
+          "Heartcore Capital",
+          "Yellow"
+        ],
+        "url": "https://funding.tech.eu/deals/E6A3015E-9339-4C57-9B20-6D450C841C5B"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -13647,7 +14038,7 @@
     "name": "Samp",
     "description": "Continuous reality capture for industrial operations.",
     "logo": "",
-    "website": "",
+    "website": "https://samp.ai/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -13687,7 +14078,36 @@
     },
     "id": "ef-samp",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "cdl-samp"
+    ],
+    "rounds": [
+      {
+        "date": "2024-09-16",
+        "stage": "",
+        "amountEur": 6000000,
+        "investors": [
+          "Kvanted",
+          "Promus Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/2C35836D-23FD-4734-922E-F1ECDD1AD1AC"
+      },
+      {
+        "date": "2022-10-13",
+        "stage": "Seed",
+        "amountEur": 4000000,
+        "investors": [
+          "ENGIE New Ventures",
+          "High-Tech Gründerfonds (HTGF)",
+          "Innovacom"
+        ],
+        "url": "https://funding.tech.eu/deals/8D8DEF2A-89E3-4C51-94D5-5E9F50B2E917"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -14085,7 +14505,7 @@
     "name": "Lemrock",
     "description": "Making the web agent native.",
     "logo": "",
-    "website": "",
+    "website": "https://www.lemrock.com/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -14130,7 +14550,29 @@
     },
     "id": "ef-lemrock",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-03-11",
+        "stage": "",
+        "amountEur": 6000000,
+        "investors": [
+          "Antoine Lizée",
+          "Emmanuelle Brizay",
+          "Frédéric Halley",
+          "Galion.exe",
+          "Gary Anssens",
+          "Michaël Benabou"
+        ],
+        "url": "https://funding.tech.eu/deals/8C476A25-80AC-4B32-8F88-BF06B876DAC3"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "source": "ef",
@@ -14233,7 +14675,7 @@
     "name": "Uncovr",
     "description": "Ambient AI for surgery to automate operative reports and billing.",
     "logo": "",
-    "website": "",
+    "website": "https://www.uncovr.ai/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -14273,14 +14715,38 @@
     },
     "id": "ef-uncovr",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "seedcamp-uncovr"
+    ],
+    "rounds": [
+      {
+        "date": "2026-06-10",
+        "stage": "Seed",
+        "amountEur": 6066384,
+        "investors": [
+          "Charlie Songhurst",
+          "Dr. Jean Nehme",
+          "Entrepreneurs First",
+          "Frst",
+          "Index Ventures",
+          "No Label Ventures",
+          "Othman Laraki",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/47E21FE3-6415-4B78-A82C-95E6B2752AA6"
+      }
+    ]
   },
   {
     "source": "ef",
     "name": "Leakmited",
     "description": "Leak detection powered by AI for water utilities.",
     "logo": "",
-    "website": "",
+    "website": "http://www.leakmited.com/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -14321,7 +14787,20 @@
     },
     "id": "ef-leakmited",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-01-14",
+        "stage": "Series A",
+        "amountEur": 5000000,
+        "investors": [
+          "Banque des Territoires",
+          "Starquest"
+        ],
+        "url": "https://funding.tech.eu/deals/3B7328C3-C603-4A22-9B26-0875716057B1"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -14386,7 +14865,7 @@
     "name": "Tellia",
     "description": "First Voice AI OS for agriculture.",
     "logo": "",
-    "website": "",
+    "website": "https://tellia.com/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -14426,7 +14905,22 @@
     },
     "id": "ef-tellia",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-09-08",
+        "stage": "Pre-Seed",
+        "amountEur": 4300000,
+        "investors": [
+          "Fund F",
+          "Grey Silo Ventures",
+          "Jeriko",
+          "Revent"
+        ],
+        "url": "https://funding.tech.eu/deals/3980A831-FCA3-4824-B850-3E0D77E49888"
+      }
+    ]
   },
   {
     "source": "ef",
@@ -15286,7 +15780,7 @@
     "name": "Firecell",
     "description": "Helps Enterprises Accelerate their Digital Transformation by Providing Private 5G Networks as Simple as WiFi",
     "logo": "",
-    "website": "",
+    "website": "https://firecell.io/",
     "location": "Nice, France",
     "region": "",
     "subregion": "",
@@ -15331,7 +15825,39 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-02-18",
+        "stage": "",
+        "amountEur": 7900000,
+        "investors": [
+          "BPI France",
+          "Cogito Capital Partners",
+          "Matterwave Ventures",
+          "Qbic"
+        ],
+        "url": "https://funding.tech.eu/deals/12F81F59-AEEF-4CFD-BE29-3FA935E4E15A"
+      },
+      {
+        "date": "2024-03-25",
+        "stage": "Seed",
+        "amountEur": 6600000,
+        "investors": [
+          "Bouygues Telecom Initiative",
+          "Bpifrance's Digital Venture fund",
+          "Matterwave Ventures",
+          "Ventech"
+        ],
+        "url": "https://funding.tech.eu/deals/67B641F2-31DD-4914-9F33-B0B795CB156D"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.6
+    }
   },
   {
     "id": "alchemist-inarix",
@@ -16102,7 +16628,36 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@sopht.com"
+    "contactEmail": "contact@sopht.com",
+    "rounds": [
+      {
+        "date": "2026-06-24",
+        "stage": "Series A",
+        "amountEur": 7500000,
+        "investors": [
+          "Axeleo Capital",
+          "FDJ United Ventures",
+          "Ternel",
+          "Wind Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/ED850A3D-360A-473B-90E2-5CA7BE08BCEE"
+      },
+      {
+        "date": "2024-06-04",
+        "stage": "",
+        "amountEur": 3300000,
+        "investors": [
+          "Axeleo Capital",
+          "Climate Club",
+          "Evolem",
+          "Plug&Play",
+          "Ring Capital",
+          "Ternel",
+          "Wind Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/9164DF49-2C41-405D-8462-9D2E8BBA6314"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -17511,7 +18066,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amine Raji",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/amine-raji/"
+      },
+      {
+        "name": "Maxime Mistretta",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/maxime-mistretta-phd-390062aa/"
+      },
+      {
+        "name": "Mohamed Tazi",
+        "role": "COO",
+        "linkedin": "https://www.linkedin.com/in/mohamed-tazi-03972961/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/spore-bio",
       "twitter": "",
@@ -17526,14 +18097,58 @@
     "id": "plugandplay-spore-biotechnologies",
     "country": "France",
     "alsoIn": [
+      "ef",
       "eic"
     ],
     "sameAs": [
+      "ef-spore-bio",
       "eic-spore-biotechnologies"
     ],
+    "foundersFrom": "ef-spore-bio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@spore.bio"
+    "contactEmail": "contact@spore.bio",
+    "rounds": [
+      {
+        "date": "2026-01-08",
+        "stage": "Grant",
+        "amountEur": null,
+        "investors": [
+          "Google.Org Fund for AI in Science"
+        ],
+        "url": "https://funding.tech.eu/deals/59A2663B-AB56-43FF-AE1D-138EA2E68F6C"
+      },
+      {
+        "date": "2025-02-20",
+        "stage": "Series A",
+        "amountEur": 22024323,
+        "investors": [
+          "1st Kind Ventures",
+          "Existing investors",
+          "Famille C Venture",
+          "LocalGlobe",
+          "Lord David Prior",
+          "No Label Ventures",
+          "Point 72 Ventures",
+          "STATION F"
+        ],
+        "url": "https://funding.tech.eu/deals/2FF9BE23-CD8D-4E86-B814-729369848474"
+      },
+      {
+        "date": "2023-12-12",
+        "stage": "Pre-Seed",
+        "amountEur": 8000000,
+        "investors": [
+          "LocalGlobe"
+        ],
+        "url": "https://funding.tech.eu/deals/5F6C6D0F-4F16-43D6-A7EE-D857C35D7F8A"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 13,
+      "times": 2.3
+    }
   },
   {
     "source": "plugandplay",
@@ -18214,7 +18829,22 @@
     },
     "id": "plugandplay-joe-ai",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-10-01",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Benjamin Chemla",
+          "Business Angels",
+          "Marc Menasé",
+          "Plug and Play Ventures",
+          "Xplore"
+        ],
+        "url": "https://funding.tech.eu/deals/20833559-0097-4340-B3EC-CDB8F09A576C"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -18332,7 +18962,35 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-03-28",
+        "stage": "",
+        "amountEur": 7500000,
+        "investors": [
+          "50 Partners Santé",
+          "Boutique Venture",
+          "Eurazeo",
+          "HCVC",
+          "Kima",
+          "MH Innov’",
+          "TeamPact Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/FD1D74B7-4072-4281-AAD4-EE369AF6CBB8"
+      },
+      {
+        "date": "2022-09-22",
+        "stage": "",
+        "amountEur": 2500000,
+        "investors": [
+          "Boutique Venture",
+          "HCVC",
+          "Nicolas Godin"
+        ],
+        "url": "https://funding.tech.eu/deals/AB1D8EB7-DEA4-4D19-A77B-37EA4F6EABCE"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -18542,7 +19200,40 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-09-16",
+        "stage": "Series C",
+        "amountEur": 107855474,
+        "investors": [
+          "Guidewire Software",
+          "One Peak Partners",
+          "Partners Group"
+        ],
+        "url": "https://funding.tech.eu/deals/E4F980B6-D21C-4489-A438-D69FF16E32C9"
+      },
+      {
+        "date": "2021-06-17",
+        "stage": "Series B",
+        "amountEur": 25131943,
+        "investors": [
+          "BlackFin Capital Partners",
+          "MTech Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/7F2BF17D-C2A3-4B5F-8DD3-B1D9C7602D59"
+      },
+      {
+        "date": "2020-12-03",
+        "stage": "Series A",
+        "amountEur": 8000000,
+        "investors": [
+          "BlackFin Capital Partners",
+          "MTech Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/7EDBB5C3-6A71-41E4-E32F-08D91092C887"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -20458,7 +21149,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Fabien Koutchekian",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/fabien-koutchekian/"
+      },
+      {
+        "name": "Dali Rashid",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/dali-rashid-phd-69059010a/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -20470,7 +21172,13 @@
     },
     "id": "cdl-genomines",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-genomines"
+    ],
+    "foundersFrom": "ef-genomines",
     "rounds": [
       {
         "date": "2025-09-18",
@@ -20695,7 +21403,12 @@
     },
     "id": "cdl-inspek",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-inspek"
+    ],
     "rounds": [
       {
         "date": "2024-09-25",
@@ -20716,6 +21429,23 @@
           "Quantonation"
         ],
         "url": "https://funding.tech.eu/deals/41C1903B-1A7F-4115-8E27-B8A3BCBAFCE7"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2024-03-11",
+        "title": "Photoionic Light Modulators for Electrochromic Devices",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101152905"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-10-26",
+        "title": "Aluminium oxide integrated photonic platform for applications in the ultraviolet (UV)",
+        "step": "European Innovation Council",
+        "amountEur": 360693,
+        "url": "https://cordis.europa.eu/project/id/101099699"
       }
     ]
   },
@@ -21259,7 +21989,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Laurent Bourgouin",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/laurent-bourgouin-8b695953"
+      },
+      {
+        "name": "Shivani Shah",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/shivanishah21"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -21271,7 +22012,13 @@
     },
     "id": "cdl-samp",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-samp"
+    ],
+    "foundersFrom": "ef-samp",
     "rounds": [
       {
         "date": "2024-09-16",
@@ -21497,7 +22244,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ines Iraki",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/inesiraki"
+      },
+      {
+        "name": "Johann Diep",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/johann-diep/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -21509,7 +22267,13 @@
     },
     "id": "seedcamp-uncovr",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-uncovr"
+    ],
+    "foundersFrom": "ef-uncovr",
     "rounds": [
       {
         "date": "2026-06-10",
@@ -21526,6 +22290,60 @@
           "Seedcamp"
         ],
         "url": "https://funding.tech.eu/deals/47E21FE3-6415-4B78-A82C-95E6B2752AA6"
+      }
+    ]
+  },
+  {
+    "source": "seedcamp",
+    "name": "Omniscient",
+    "description": "Understand your reputation, risks and supply chain",
+    "logo": "",
+    "website": "http://omniscient.so",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Enterprise"
+    ],
+    "year": 2025,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "seedcamp-omniscient",
+    "country": "France",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-04-02",
+        "stage": "Pre-Seed",
+        "amountEur": 3557484,
+        "investors": [
+          "Anamcara Capital",
+          "Drysdale Ventures",
+          "MS&AD",
+          "Plug and Play",
+          "Raise",
+          "Seedcamp",
+          "xdeck"
+        ],
+        "url": "https://funding.tech.eu/deals/0FD8C5A1-9E4A-4E5F-B1E0-E549A78BD220"
       }
     ]
   },
@@ -22524,7 +23342,7 @@
     "name": "Squaremind",
     "description": "SWAN: Blitzscaling the early detection of skin cancer",
     "logo": "",
-    "website": "",
+    "website": "https://www.squaremind.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190119289",
     "location": "Paris, France",
     "region": "",
@@ -22539,7 +23357,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ali Khachlouf",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/ali-khachlouf-17573748/"
+      },
+      {
+        "name": "Tanguy Serrat",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/tanguy-serrat-a2776289/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -22561,15 +23390,44 @@
       }
     ],
     "country": "France",
-    "alsoIn": [],
-    "id": "eic-squaremind"
+    "alsoIn": [
+      "ef"
+    ],
+    "id": "eic-squaremind",
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "ef-squaremind"
+    ],
+    "foundersFrom": "ef-squaremind",
+    "rounds": [
+      {
+        "date": "2026-04-28",
+        "stage": "",
+        "amountEur": 15410959,
+        "investors": [
+          "Adamed Technology",
+          "Calm Storm Ventures",
+          "DeepTech 2030 fund",
+          "Fred Moll",
+          "other entrepreneurs",
+          "Sonder Capital",
+          "TeamPact Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B97E2377-A57C-4275-A96B-E99D2ADE9E19"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "eic",
     "name": "SiPearl",
     "description": "Highly Efficient and Lightweight Input/output Open Silicon",
     "logo": "",
-    "website": "",
+    "website": "https://sipearl.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190183836",
     "location": "Maisons Laffitte, France",
     "region": "",
@@ -22610,6 +23468,42 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-sipearl",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-07-09",
+        "stage": "Series A",
+        "amountEur": 32000000,
+        "investors": [
+          "EIC Fund",
+          "Taiwanese Cathay Venture",
+          "The French State"
+        ],
+        "url": "https://funding.tech.eu/deals/8C1CEDA1-8882-42B9-B309-28CC1A99F620"
+      },
+      {
+        "date": "2023-04-05",
+        "stage": "Series A",
+        "amountEur": 89853748,
+        "investors": [
+          "Arm",
+          "Atos Group",
+          "European Innovation Council (EIC) Fund",
+          "industry partners",
+          "The French State"
+        ],
+        "url": "https://funding.tech.eu/deals/1913F711-3996-4D95-9A1A-F14A8305CCFA"
+      },
+      {
+        "date": "2021-12-17",
+        "stage": "",
+        "amountEur": 17500000,
+        "investors": [
+          "European Innovation Council (EIC)"
+        ],
+        "url": "https://funding.tech.eu/deals/B17026C9-6A6D-4C54-9D8D-07F706984809"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -22706,14 +23600,19 @@
         "amountEur": 64419,
         "url": "https://cordis.europa.eu/project/id/779877"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 12,
+      "times": 2
+    }
   },
   {
     "source": "eic",
     "name": "EVerZom",
     "description": "EVerZom has developed a patented, fast, cost-effective, large-scale standardized extracellular vesicles (EV) production process to address the manufacturing issues that hamper EV translation towards clinic.",
     "logo": "",
-    "website": "",
+    "website": "https://www.everzom.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190194936",
     "location": "Paris, France",
     "region": "",
@@ -22756,6 +23655,31 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-everzom",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-10-14",
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [
+          "Aloe Private Equity",
+          "Capital Cell platform",
+          "Capital Grand Est",
+          "Family Offices",
+          "Paris Business Angels",
+          "Sorbonne Venture",
+          "the European Innovation Council (EIC) Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/EC754A1D-0D7C-41B6-B8F8-2B7214EF27A0"
+      },
+      {
+        "date": "2020-12-01",
+        "stage": "",
+        "amountEur": 1100000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/168BB701-42D5-4FC4-F325-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -22773,7 +23697,12 @@
         "amountEur": 2914797,
         "url": "https://cordis.europa.eu/project/id/101057777"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.5
+    }
   },
   {
     "source": "eic",
@@ -22999,7 +23928,7 @@
     "name": "Lactips",
     "description": "Lactips is a raw material producer specialised in a thermoplastic material based on casein (milk protein resulting from an excess of production).",
     "logo": "",
-    "website": "",
+    "website": "http://lactips.com/en/home-lactips-en",
     "sourceUrl": "https://cordis.europa.eu/project/id/190151437",
     "location": "Saint-Paul-EN-Jarez, France",
     "region": "",
@@ -23047,6 +23976,28 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-lactips",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-11-28",
+        "stage": "",
+        "amountEur": 16000000,
+        "investors": [
+          "Blue Ocean Fund",
+          "Go Capital",
+          "Impact Ocean Capital Fund",
+          "Swen Capital Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/7ADFF3A3-7968-4B22-9288-B9B513D82595"
+      },
+      {
+        "date": "2020-01-06",
+        "stage": "Early VC",
+        "amountEur": 13277115,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/59663AAA-D744-45B5-E765-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -23500,7 +24451,7 @@
     "name": "Alice & Bob",
     "description": "Building universal quantum computers with self-correcting cat-qubit technology",
     "logo": "",
-    "website": "",
+    "website": "https://alice-bob.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190110172",
     "location": "Paris, France",
     "region": "",
@@ -23539,6 +24490,66 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-alice-bob",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-05-22",
+        "stage": "Series B",
+        "amountEur": null,
+        "investors": [
+          "NVentures"
+        ],
+        "url": "https://funding.tech.eu/deals/541CDD2D-614E-4078-B531-1D3B6E503968"
+      },
+      {
+        "date": "2026-04-01",
+        "stage": "Grant",
+        "amountEur": 3360620,
+        "investors": [
+          "U.S. Department of Energy’s Advanced Research Projects Agency-Energy (ARPA-E) Quantum Computing for Computational Chemistry (QC 3) programme"
+        ],
+        "url": "https://funding.tech.eu/deals/B0EC3019-ACAB-4E49-B6DB-F4D6A0638560"
+      },
+      {
+        "date": "2025-01-28",
+        "stage": "Series B",
+        "amountEur": 100000000,
+        "investors": [
+          "Axa Venture Partners (AVP)",
+          "Bpifrance",
+          "Future French Champions"
+        ],
+        "url": "https://funding.tech.eu/deals/2619C88D-1359-417C-AB57-3A63AB500899"
+      },
+      {
+        "date": "2024-03-26",
+        "stage": "Grant",
+        "amountEur": 16500000,
+        "investors": [
+          "France 2030"
+        ],
+        "url": "https://funding.tech.eu/deals/67DF69A7-6314-4CA1-8861-1FADD34CCDCA"
+      },
+      {
+        "date": "2022-03-10",
+        "stage": "Series A",
+        "amountEur": 27000000,
+        "investors": [
+          "Bpifrance’s Digital Venture fund",
+          "Breega",
+          "Elaia",
+          "Supernova Invest"
+        ],
+        "url": "https://funding.tech.eu/deals/E36F68AE-4A94-4BBA-A1EC-7791E8C44207"
+      },
+      {
+        "date": "2020-05-26",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/5FFE1483-50DE-414C-E336-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -24471,7 +25482,7 @@
     "name": "Dracula Technologies",
     "description": "Dracula Technologies has developed the LAYER, the green alternative to LIBs.",
     "logo": "",
-    "website": "",
+    "website": "http://www.dracula-technologies.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190132742",
     "location": "Valence, France",
     "region": "",
@@ -24514,6 +25525,27 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-dracula-technologies",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-10-27",
+        "stage": "Series A",
+        "amountEur": 4518900,
+        "investors": [
+          "Banque des Territoires",
+          "European Innovation Council (EIC) Fund",
+          "MGI Digital Technology Group"
+        ],
+        "url": "https://funding.tech.eu/deals/654FEBF6-09BE-4E8D-AFA3-02D5932FFCFD"
+      },
+      {
+        "date": "2017-05-09",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/05FD6F87-AE14-485B-C0E2-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -24546,7 +25578,7 @@
     "name": "Cailabs",
     "description": "Based on its unique patented technology, Cailabs has already built laser communication terminal subsystems, demonstrated performance on the ground through strong turbulence, and validated the relevance of its solution with early adopters.",
     "logo": "",
-    "website": "",
+    "website": "http://www.cailabs.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190190885",
     "location": "Rennes, France",
     "region": "",
@@ -24588,6 +25620,42 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-cailabs",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-09-12",
+        "stage": "Growth/Late",
+        "amountEur": 57000000,
+        "investors": [
+          "CAIVE",
+          "Definvest and Fonds Innovation Defense",
+          "European Innovation Council (EIC) Fund",
+          "European Investment Bank (EIB)",
+          "NewSpace Capital",
+          "Starquest Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/CD91CA08-C5D1-45A1-8766-AB3BE7670817"
+      },
+      {
+        "date": "2019-07-01",
+        "stage": "",
+        "amountEur": 8000000,
+        "investors": [
+          "Safran Corporate Ventures",
+          "Supernova Invest"
+        ],
+        "url": "https://funding.tech.eu/deals/880C8C27-6ED5-4174-DDFB-08D91092C887"
+      },
+      {
+        "date": "2017-07-19",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Safran"
+        ],
+        "url": "https://funding.tech.eu/deals/EACEABFD-2185-42D3-DDFA-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -24651,7 +25719,12 @@
         "amountEur": 990000,
         "url": "https://cordis.europa.eu/project/id/825103"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8
+    }
   },
   {
     "source": "eic",
@@ -24764,7 +25837,7 @@
     "name": "Quandela",
     "description": "Scalable Entangled-Photon based Optical Quantum Computers",
     "logo": "",
-    "website": "",
+    "website": "http://quandela.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190188855",
     "location": "Massy, France",
     "region": "",
@@ -24803,6 +25876,49 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-quandela",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-12-01",
+        "stage": "",
+        "amountEur": 130000000,
+        "investors": [
+          "574 Invest",
+          "ALC Capital",
+          "Equans",
+          "Existing investors",
+          "Firgun Ventures",
+          "Habert Dassault Finance",
+          "King William Street"
+        ],
+        "url": "https://funding.tech.eu/deals/6DD2B68D-5C11-444B-8EB8-7C2D2DDAD187"
+      },
+      {
+        "date": "2023-11-07",
+        "stage": "",
+        "amountEur": 50000000,
+        "investors": [
+          "Bpifrance",
+          "Crédit Mutuel Innovation",
+          "European Innovation Council",
+          "Omnes Capital",
+          "Quantonation",
+          "Serena"
+        ],
+        "url": "https://funding.tech.eu/deals/2CB62EC7-5101-4259-9878-390C40379A3A"
+      },
+      {
+        "date": "2021-11-16",
+        "stage": "",
+        "amountEur": 15000000,
+        "investors": [
+          "Defense Innovation Fund",
+          "Omnes Venture Capital",
+          "Quantonation"
+        ],
+        "url": "https://funding.tech.eu/deals/AA11B8EB-781D-4E3F-887A-D46ABDAF755A"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -25330,7 +26446,7 @@
     "name": "Fineheart",
     "description": "Saving patients from severe heart failure",
     "logo": "",
-    "website": "",
+    "website": "http://www.fine-heart.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/190146685",
     "location": "Pessac, France",
     "region": "",
@@ -25369,6 +26485,55 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-fineheart",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-01-09",
+        "stage": "Grant",
+        "amountEur": 48000000,
+        "investors": [
+          "EU’s IPCEI Tech4Cure initiative"
+        ],
+        "url": "https://funding.tech.eu/deals/340234E9-7B6C-45CC-B9C3-7717859FFC9E"
+      },
+      {
+        "date": "2026-01-09",
+        "stage": "Series C",
+        "amountEur": 35000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/243F28BF-691E-4668-86C5-54F45F2FD30D"
+      },
+      {
+        "date": "2021-12-17",
+        "stage": "Series B",
+        "amountEur": 21000000,
+        "investors": [
+          "Aquiti",
+          "Broadview Ventures",
+          "Doliam",
+          "Galia",
+          "IRDI",
+          "Lauak Group",
+          "M Capital",
+          "Verve Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/53710F2D-15F6-4624-BFC7-28B165D5383D"
+      },
+      {
+        "date": "2016-03-01",
+        "stage": "Series A",
+        "amountEur": 6410000,
+        "investors": [
+          "Aqui-Invest",
+          "Broadview Ventures",
+          "Galia Gestion",
+          "IRDInov",
+          "M capital (Midi Capital)",
+          "Sofimac Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/67D88705-2196-4596-B72E-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -25487,7 +26652,7 @@
     "name": "Infinite Orbits",
     "description": "In-Orbit Services to Satellites Operators",
     "logo": "",
-    "website": "",
+    "website": "https://www.infiniteorbits.io/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190119713",
     "location": "Toulouse, France",
     "region": "",
@@ -25531,6 +26696,33 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-infinite-orbits",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-11-19",
+        "stage": "",
+        "amountEur": 40000000,
+        "investors": [
+          "Balnord",
+          "IRDI",
+          "Matterwave Ventures",
+          "Newfund Capital",
+          "The European Innovation Council Fund (EIC Fund)",
+          "Wind Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/5AE97116-A991-4850-86CD-E9AE498C9E61"
+      },
+      {
+        "date": "2024-05-13",
+        "stage": "",
+        "amountEur": 12000000,
+        "investors": [
+          "EIC Fund",
+          "Newfund Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/0C09A007-5D45-4DD0-988B-BECCB7874B64"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -25540,14 +26732,19 @@
         "amountEur": 1566466,
         "url": "https://cordis.europa.eu/project/id/101135095"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 24,
+      "times": 4.1
+    }
   },
   {
     "source": "eic",
     "name": "3Deus Dynamics",
     "description": "An innovative and versatile Additive Manufacturing Process: Dynamic Molding",
     "logo": "",
-    "website": "",
+    "website": "http://www.3deusdynamics.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190125207",
     "location": "Villeurbanne, France",
     "region": "",
@@ -25589,6 +26786,18 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-3deus-dynamics",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-12-02",
+        "stage": "",
+        "amountEur": 16000000,
+        "investors": [
+          "undisclosed investors"
+        ],
+        "url": "https://funding.tech.eu/deals/8A7CE6AD-66A4-4986-8FEF-B18D4C56A93F"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -25929,7 +27138,7 @@
     "name": "Elicit Plant",
     "description": "Issued from the proprietary and patented technology developed by Elicit Plant and already authorised in France for corn and soybean: this is a first product to adapt crops to climate change.",
     "logo": "",
-    "website": "",
+    "website": "https://www.elicit-plant.com/en/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190175425",
     "location": "Moulins Sur Tardoire, France",
     "region": "",
@@ -25970,7 +27179,35 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-elicit-plant"
+    "id": "eic-elicit-plant",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-11-14",
+        "stage": "Series B",
+        "amountEur": 45571062,
+        "investors": [
+          "BPI EcoGreenTEch",
+          "Carbyne Equity Partners",
+          "European Circular Bioeconomy Fund (ECBF)",
+          "Sofinnova Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/A3079148-1E2F-4326-B8E2-72FBA39ACADA"
+      },
+      {
+        "date": "2022-02-07",
+        "stage": "Series A",
+        "amountEur": 16000000,
+        "investors": [
+          "Aquiti Gestion",
+          "Bpifrance",
+          "Credit-Agricole Charente Perigord Expansion",
+          "European Circular Bioeconomy Fund (ECBF)",
+          "Sofinnova Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/295A6231-DAF6-4B37-B28F-9CA309EEA294"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -26363,7 +27600,7 @@
     "name": "vorteX.io",
     "description": "Worlwide HYdrological Large-scale Database",
     "logo": "",
-    "website": "",
+    "website": "https://www.vortex-io.fr/en/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190153745",
     "location": "Toulouse, France",
     "region": "",
@@ -26406,6 +27643,22 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-vortex-io",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-06-10",
+        "stage": "",
+        "amountEur": 2900000,
+        "investors": [
+          "AFI Ventures",
+          "Banque des Territoires",
+          "European Innovation Council",
+          "MAIF Impact",
+          "SpaceFounders France"
+        ],
+        "url": "https://funding.tech.eu/deals/FDA6A921-992E-448F-A13B-E02E7AEC89F8"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -26543,7 +27796,7 @@
     "name": "Greenerwave",
     "description": "The first high-performance, low-cost flat panel antenna terminal at Ka band to unlock the full potential of satellite-based broadband communications",
     "logo": "",
-    "website": "",
+    "website": "https://greenerwave.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190156996",
     "location": "Paris, France",
     "region": "",
@@ -26586,6 +27839,22 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-greenerwave",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-02-01",
+        "stage": "",
+        "amountEur": 15000000,
+        "investors": [
+          "BNP Paribas Développement",
+          "Defence Innovation Fund",
+          "Intelsat",
+          "Plastic Omnium",
+          "Safran Corporate Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/73C9349B-A50E-405C-A677-D75D3BF5F9C9"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -26864,7 +28133,7 @@
     "name": "Uromems",
     "description": "Restoring a normal life and dignity for women and men suffering from severe Stress Urinary Incontinence",
     "logo": "",
-    "website": "",
+    "website": "http://uromems.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101144659",
     "location": "Eybens, France",
     "region": "",
@@ -26905,6 +28174,64 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-uromems",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-05-15",
+        "stage": "Growth/Late",
+        "amountEur": 51599587,
+        "investors": [
+          "Ajax Health Fund I"
+        ],
+        "url": "https://funding.tech.eu/deals/9B92ADE3-48D3-493A-8F55-DFE188A87045"
+      },
+      {
+        "date": "2024-06-26",
+        "stage": "Series C",
+        "amountEur": 43970437,
+        "investors": [
+          "B-to-V Partners",
+          "Bpifrance",
+          "Crédit Mutuel Innovation",
+          "European Innovation Council",
+          "Financière Arbevel",
+          "Hil-Invent",
+          "Supernova Invest",
+          "Wellington Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/270F2045-3CBE-4055-82AD-475635050361"
+      },
+      {
+        "date": "2020-05-20",
+        "stage": "Series B",
+        "amountEur": 16000000,
+        "investors": [
+          "Arbevel",
+          "Hil-Invest"
+        ],
+        "url": "https://funding.tech.eu/deals/AC0DB244-3C06-4E9E-EB39-08D91092C887"
+      },
+      {
+        "date": "2016-11-01",
+        "stage": "Grant",
+        "amountEur": 2000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/8A68441D-2964-4361-EB38-08D91092C887"
+      },
+      {
+        "date": "2016-11-01",
+        "stage": "Series A",
+        "amountEur": 12000000,
+        "investors": [
+          "B-to-V Partners",
+          "Bpifrance",
+          "CEA Investissement",
+          "CITA Investissement",
+          "Wellington Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/6952E20B-7FC0-4BC4-EB37-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",
@@ -26914,14 +28241,19 @@
         "status": "active not recruiting",
         "url": "https://clinicaltrials.gov/study/NCT06968741"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "eic",
     "name": "HEPHAISTOS-Pharma",
     "description": "HEPHAISTOS-Pharma developed ONCO-Boost, the first-in-class intravenous TLR4 immunostimulant that will be a game changer in immunotherapy.",
     "logo": "",
-    "website": "",
+    "website": "https://hephaistos-pharma.fr/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101145244",
     "location": "Orsay, France",
     "region": "",
@@ -26962,6 +28294,21 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-hephaistos-pharma",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-05-16",
+        "stage": "Seed",
+        "amountEur": 4300000,
+        "investors": [
+          "Elaia",
+          "Fondation Fournier-Majoie",
+          "Noshaq",
+          "xista science ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/C5328F94-E2E1-4F74-B222-12CF6CB842A0"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -27073,7 +28420,7 @@
     "name": "Vsora",
     "description": "Scalable Unified Processor Enhancing Revolutionary Computing, Harnessing Integrated Performance for Edge AI, Autonomous Driving, Generative AI, and Decentralized AIoT Applications",
     "logo": "",
-    "website": "",
+    "website": "https://www.vsora.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101145339",
     "location": "Meudon La Foret, France",
     "region": "",
@@ -27117,6 +28464,50 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-vsora",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-07-03",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Ardian",
+          "Capgemini",
+          "CloudHQ",
+          "Critical Path Ventures",
+          "European Innovation Council (EIC) Fund",
+          "NJJ Capital",
+          "Omnes Capital",
+          "Otium",
+          "SPRIND",
+          "XAnge"
+        ],
+        "url": "https://funding.tech.eu/deals/32DAEAD1-81D4-4596-8C6B-DD00041CF77B"
+      },
+      {
+        "date": "2025-04-30",
+        "stage": "",
+        "amountEur": 40446672,
+        "investors": [
+          "Adélie Capital",
+          "European Innovation Council (EIC) Fund",
+          "French family office",
+          "Omnes Capital",
+          "Otium"
+        ],
+        "url": "https://funding.tech.eu/deals/721B7BCE-3D9E-4B9E-9637-DE0A57D3087C"
+      },
+      {
+        "date": "2018-01-01",
+        "stage": "Series A",
+        "amountEur": 1417494,
+        "investors": [
+          "Omnes Capital",
+          "Partech Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/062A3726-A19A-432C-CAC4-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -27189,7 +28580,7 @@
     "name": "Ever Dye",
     "description": "Plug-and-play sustainable dyeing solution to help the textile industry reduce energy costs and environmental impact",
     "logo": "",
-    "website": "",
+    "website": "https://everdye.fr/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101144779",
     "location": "Bry-Sur-Marne, France",
     "region": "",
@@ -27244,10 +28635,39 @@
       "ef"
     ],
     "id": "eic-ever-dye",
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "ef-ever-dye"
     ],
-    "foundersFrom": "ef-ever-dye"
+    "foundersFrom": "ef-ever-dye",
+    "rounds": [
+      {
+        "date": "2025-06-25",
+        "stage": "Series A",
+        "amountEur": 15000000,
+        "investors": [
+          "212 NexT",
+          "Asterion Ventures",
+          "Crédit Mutuel Innovation",
+          "Daphni",
+          "European Innovation Council (EIC)",
+          "Maki.vc",
+          "Ring Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/01F6E337-1FAF-416E-A31F-90F6939418A8"
+      },
+      {
+        "date": "2023-02-01",
+        "stage": "Seed",
+        "amountEur": 3400000,
+        "investors": [
+          "Asterion Ventures",
+          "Entrepreneur First",
+          "Maki.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/47100CD2-9B3C-45DF-A787-B89CB3898201"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -27612,7 +29032,7 @@
     "name": "ION-X",
     "description": "The Most Efficient Space Propulsion Ever Put in Space",
     "logo": "",
-    "website": "",
+    "website": "https://ion-x.space/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101163320",
     "location": "Boulogne-Billancourt, France",
     "region": "",
@@ -27654,7 +29074,22 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-ion-x"
+    "id": "eic-ion-x",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-12-10",
+        "stage": "",
+        "amountEur": 13000000,
+        "investors": [
+          "European Innovation Council Fund (EIC)",
+          "Expansion",
+          "Innovacom",
+          "Technofounders"
+        ],
+        "url": "https://funding.tech.eu/deals/F56AEB0E-1929-4AA6-A0C0-BFCAD4EAD2A3"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -27757,7 +29192,7 @@
     "name": "Aura Aero",
     "description": "ERA - Electric Regional Aircraft",
     "logo": "",
-    "website": "",
+    "website": "http://www.aura-aero.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101188572",
     "location": "Cugnaux, France",
     "region": "",
@@ -27798,14 +29233,51 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-aura-aero"
+    "id": "eic-aura-aero",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-04-08",
+        "stage": "Debt",
+        "amountEur": 170000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/C5FF5CDB-A4CD-4168-AD9A-3C98CE9F7F18"
+      },
+      {
+        "date": "2026-04-08",
+        "stage": "Grant",
+        "amountEur": 120000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B0A05F3B-CDEA-4213-86B2-E34B3D8172A1"
+      },
+      {
+        "date": "2026-04-08",
+        "stage": "Series B",
+        "amountEur": 50000000,
+        "investors": [
+          "Blast",
+          "Bpifrance",
+          "EDF",
+          "European Innovation Council (EIC)",
+          "Florida Opportunity Fund",
+          "Innovacom",
+          "Safran Corporate Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3D76332F-5BC6-45CA-A406-4EB5096EE9DB"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 14,
+      "times": 2.5
+    }
   },
   {
     "source": "eic",
     "name": "Laclaree",
     "description": "Innovative Solution of Electro-Focus Eyeglasses",
     "logo": "",
-    "website": "",
+    "website": "http://www.laclaree-vision.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101188752",
     "location": "Lyon, France",
     "region": "",
@@ -27844,6 +29316,28 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-laclaree",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-01-31",
+        "stage": "Seed",
+        "amountEur": 3500000,
+        "investors": [
+          "UI-Investissement",
+          "Business Angels",
+          "High-Tech Gründerfonds (HTGF)",
+          "Rimonci Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/EF5A3357-335C-4875-BDA1-078832030B08"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Seed",
+        "amountEur": 2000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/7FBA6DB1-40D3-4B32-E08D-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -27908,7 +29402,7 @@
     "name": "InSpek",
     "description": "An innovative on-chip multi-sensing platform for single-use biopharmaceutical applications",
     "logo": "",
-    "website": "",
+    "website": "https://www.inspek-solutions.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101188575",
     "location": "Palaiseau, France",
     "region": "",
@@ -27947,8 +29441,36 @@
       }
     ],
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
     "id": "eic-inspek",
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "cdl-inspek"
+    ],
+    "rounds": [
+      {
+        "date": "2024-09-25",
+        "stage": "Seed",
+        "amountEur": 3500000,
+        "investors": [
+          "Breega",
+          "Quantonation",
+          "Wind"
+        ],
+        "url": "https://funding.tech.eu/deals/23640398-20BC-47F7-9684-E21AE428F31B"
+      },
+      {
+        "date": "2021-11-19",
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Quantonation"
+        ],
+        "url": "https://funding.tech.eu/deals/41C1903B-1A7F-4115-8E27-B8A3BCBAFCE7"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -27972,7 +29494,7 @@
     "name": "Raidium",
     "description": "Raidium is an agile, young and ambitious French company, born from the mission of the co-founders to accelerate the application of precision medicine and relieve radiologists from their enormous workload.",
     "logo": "",
-    "website": "",
+    "website": "https://raidium.eu/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101189171",
     "location": "Aubervilliers, France",
     "region": "",
@@ -28013,14 +29535,30 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-raidium"
+    "id": "eic-raidium",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-11-29",
+        "stage": "Seed",
+        "amountEur": 13000000,
+        "investors": [
+          "European Innovation Council (EIC) Fund",
+          "Founders Future",
+          "Galion.exe",
+          "Kurma Partners",
+          "Newfund"
+        ],
+        "url": "https://funding.tech.eu/deals/921E8637-C745-4576-BA51-885D7F3E2CC4"
+      }
+    ]
   },
   {
     "source": "eic",
     "name": "Chipiron",
     "description": "CHIPIRON's proprietary SQUID-based detection system provides ultra-high sensitivity to enable diagnostic-quality imaging at 100-1000x lower field strength.",
     "logo": "",
-    "website": "",
+    "website": "https://www.chipiron.co/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101189123",
     "location": "Paris, France",
     "region": "",
@@ -28035,7 +29573,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Evan Kervella",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/evankervella/"
+      },
+      {
+        "name": "Dimitri Labat",
+        "role": "CSO",
+        "linkedin": "https://www.linkedin.com/in/dimitri-labat/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -28057,15 +29606,43 @@
       }
     ],
     "country": "France",
-    "alsoIn": [],
-    "id": "eic-chipiron"
+    "alsoIn": [
+      "ef"
+    ],
+    "id": "eic-chipiron",
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "ef-chipiron"
+    ],
+    "foundersFrom": "ef-chipiron",
+    "rounds": [
+      {
+        "date": "2025-04-30",
+        "stage": "Series A",
+        "amountEur": 14947683,
+        "investors": [
+          "Blast",
+          "Bpifrance",
+          "EIC Accelerator",
+          "EIC Fund",
+          "France2030",
+          "iXcore"
+        ],
+        "url": "https://funding.tech.eu/deals/7891465B-55B9-4BEE-9B24-A79294AABCC8"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "eic",
     "name": "Latitude",
     "description": "Latitude, a French launcher company, ambitions to become a world leading end-to-end space access provider, by developing and operating a dedicated micro-launcher called “Zephyr”.",
     "logo": "",
-    "website": "",
+    "website": "http://www.latitude.eu/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101188219",
     "location": "Reims, France",
     "region": "",
@@ -28105,7 +29682,24 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-latitude"
+    "id": "eic-latitude",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-01-22",
+        "stage": "",
+        "amountEur": 27000000,
+        "investors": [
+          "Blast.club",
+          "Bpifrance",
+          "Crédit Mutuel Innovation",
+          "Expansion",
+          "Kima Ventures",
+          "UI Investissement"
+        ],
+        "url": "https://funding.tech.eu/deals/DC3CD705-3914-411F-8B35-19C533D055CD"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -28260,7 +29854,7 @@
     "name": "Implicity",
     "description": "Implicity already provides a heart failure remote monitoring platform with symptoms-based decompensation detection features.",
     "logo": "",
-    "website": "",
+    "website": "https://www.implicity.fr/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101188592",
     "location": "Paris, France",
     "region": "",
@@ -28302,6 +29896,29 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-implicity",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-09-09",
+        "stage": "Growth/Late",
+        "amountEur": 35000000,
+        "investors": [
+          "Five Arrows",
+          "IRIS"
+        ],
+        "url": "https://funding.tech.eu/deals/8CCB9767-CAEC-4E79-BA74-659072B21914"
+      },
+      {
+        "date": "2019-01-01",
+        "stage": "Seed",
+        "amountEur": 4000000,
+        "investors": [
+          "CapDecisif",
+          "Serena Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/D8028B53-1F3F-40C3-D889-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",
@@ -28476,7 +30093,7 @@
     "name": "Hummink",
     "description": "As the display and semiconductor industries face increasing demand for precision manufacturing, Hummink’s solutions provide a timely response to growing concerns over waste and yield losses.",
     "logo": "",
-    "website": "",
+    "website": "http://www.hummink.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101218193",
     "location": "Paris, France",
     "region": "",
@@ -28518,6 +30135,38 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-hummink",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-11-18",
+        "stage": "",
+        "amountEur": 15000000,
+        "investors": [
+          "Beeyond",
+          "Bpifrance",
+          "Cap Horn",
+          "Elaia Partners",
+          "European Innovation Council Fund",
+          "French Tech Seed fund",
+          "KBC Focus Fund",
+          "Sensinnovat"
+        ],
+        "url": "https://funding.tech.eu/deals/06AA46A0-7941-4F47-9778-941081B760BD"
+      },
+      {
+        "date": "2022-11-09",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Beyond",
+          "BPI France",
+          "Elaia Partners",
+          "PSL",
+          "Sensinnovat"
+        ],
+        "url": "https://funding.tech.eu/deals/9CE4E050-52B2-41D6-AD51-44C0E9CAB891"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -28541,7 +30190,7 @@
     "name": "Robeaute",
     "description": "Robeaute's microrobotics is transforming robotic surgery by enhancing surgical precision and introducing micro and nano techniques for targeting cells directly, facilitating improved diagnostics and treatments.",
     "logo": "",
-    "website": "",
+    "website": "http://www.robeaute.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101217497",
     "location": "Paris, France",
     "region": "",
@@ -28581,7 +30230,30 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-robeaute"
+    "id": "eic-robeaute",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-01-14",
+        "stage": "Series A",
+        "amountEur": 27330405,
+        "investors": [
+          "APEX Ventures",
+          "Brainlab",
+          "Cherry Ventures",
+          "Kindred Ventures",
+          "LocalGlobe",
+          "Plural",
+          "Think.Health"
+        ],
+        "url": "https://funding.tech.eu/deals/074195FF-9007-4B7D-B347-8BB6BB0F3A31"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "eic",
@@ -29413,7 +31085,7 @@
     "name": "NcodiN",
     "description": "NcodiN will establish Europe as the global leader in post-Moore computing and enable zettascale supercomputers for climate modeling, autonomous systems, & AI dominance.",
     "logo": "",
-    "website": "",
+    "website": "https://ncodin.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101297078",
     "location": "Palaiseau, France",
     "region": "",
@@ -29455,6 +31127,35 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-ncodin",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-11-21",
+        "stage": "Seed",
+        "amountEur": 16000000,
+        "investors": [
+          "MIG Capital AG",
+          "PhotonVentures",
+          "Earlybird",
+          "Elaia",
+          "Maverick Silicon",
+          "Ovni Capital",
+          "Verve Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/D8323BDB-19E2-4AF1-AAD4-1AAB92B0D48E"
+      },
+      {
+        "date": "2024-05-28",
+        "stage": "",
+        "amountEur": 3500000,
+        "investors": [
+          "Earlybird Venture Capital",
+          "Elaia",
+          "Ovni Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/4AB31B8A-8EF2-4216-B7E0-C2F1D38B4012"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -29486,7 +31187,12 @@
         "step": "Horizon Europe",
         "url": "https://cordis.europa.eu/project/id/101169118"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 16,
+      "times": 2.8
+    }
   },
   {
     "source": "eic",
@@ -29540,7 +31246,7 @@
     "name": "Syntetica",
     "description": "Syntetica offers a closed-loop chemical recycling process that converts any blended textile waste into virgin-quality polyamide 6 (PA6) and polyamide 66 (PA66).",
     "logo": "",
-    "website": "",
+    "website": "https://www.syntetica.co/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101315077",
     "location": "Reims, France",
     "region": "",
@@ -29595,10 +31301,52 @@
       "ef"
     ],
     "id": "eic-syntetica",
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "ef-syntetica"
     ],
-    "foundersFrom": "ef-syntetica"
+    "foundersFrom": "ef-syntetica",
+    "rounds": [
+      {
+        "date": "2026-07-16",
+        "stage": "Series A",
+        "amountEur": 26162030,
+        "investors": [
+          "Bpifrance",
+          "Ecotechnologies 2 fund",
+          "EQT Ventures",
+          "European Innovation Council (EIC)",
+          "Family Offices",
+          "lululemon",
+          "MAS Holdings",
+          "Swen Capital Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/B912F14D-543C-47BD-AEDE-CDA86ABC591C"
+      },
+      {
+        "date": "2024-07-16",
+        "stage": "Seed",
+        "amountEur": 4200000,
+        "investors": [
+          "Athletico Ventures",
+          "Bear Flag Capital",
+          "Better Angle",
+          "EQT Ventures",
+          "family offices of Peugeot and ETAM",
+          "Jean-Éric Vergne",
+          "Pareto Holdings",
+          "Patrice Lafargue",
+          "Paul-Henri Mathieu",
+          "Volta Circle"
+        ],
+        "url": "https://funding.tech.eu/deals/C52D8489-3708-4AA3-A970-AD54D6B50C55"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 1.8
+    }
   },
   {
     "source": "eic",
@@ -29731,7 +31479,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amine Raji",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/amine-raji/"
+      },
+      {
+        "name": "Maxime Mistretta",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/maxime-mistretta-phd-390062aa/"
+      },
+      {
+        "name": "Mohamed Tazi",
+        "role": "COO",
+        "linkedin": "https://www.linkedin.com/in/mohamed-tazi-03972961/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/spore-bio",
       "twitter": "",
@@ -29754,15 +31518,59 @@
     ],
     "country": "France",
     "alsoIn": [
+      "ef",
       "plugandplay"
     ],
     "id": "eic-spore-biotechnologies",
     "sameAs": [
+      "ef-spore-bio",
       "plugandplay-spore-biotechnologies"
     ],
+    "foundersFrom": "ef-spore-bio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@spore.bio"
+    "contactEmail": "contact@spore.bio",
+    "rounds": [
+      {
+        "date": "2026-01-08",
+        "stage": "Grant",
+        "amountEur": null,
+        "investors": [
+          "Google.Org Fund for AI in Science"
+        ],
+        "url": "https://funding.tech.eu/deals/59A2663B-AB56-43FF-AE1D-138EA2E68F6C"
+      },
+      {
+        "date": "2025-02-20",
+        "stage": "Series A",
+        "amountEur": 22024323,
+        "investors": [
+          "1st Kind Ventures",
+          "Existing investors",
+          "Famille C Venture",
+          "LocalGlobe",
+          "Lord David Prior",
+          "No Label Ventures",
+          "Point 72 Ventures",
+          "STATION F"
+        ],
+        "url": "https://funding.tech.eu/deals/2FF9BE23-CD8D-4E86-B814-729369848474"
+      },
+      {
+        "date": "2023-12-12",
+        "stage": "Pre-Seed",
+        "amountEur": 8000000,
+        "investors": [
+          "LocalGlobe"
+        ],
+        "url": "https://funding.tech.eu/deals/5F6C6D0F-4F16-43D6-A7EE-D857C35D7F8A"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 13,
+      "times": 2.3
+    }
   },
   {
     "source": "eic",
@@ -31429,7 +33237,7 @@
     "name": "Exoes",
     "description": "During 7 years of R&D, EXOES developed the most strategic component of a waste heat recovery system (ORC): the expander.",
     "logo": "",
-    "website": "",
+    "website": "http://exoes.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/733460",
     "location": "Gradignan, France",
     "region": "",
@@ -31470,6 +33278,26 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-exoes",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-04-08",
+        "stage": "",
+        "amountEur": 35000000,
+        "investors": [
+          "Bpifrance Fonds Avenir Automobile 2",
+          "Meridiam Green Impact Growth Fund (GIGF)"
+        ],
+        "url": "https://funding.tech.eu/deals/F16A4AF4-CCC1-48E6-8CEC-49BA874E3657"
+      },
+      {
+        "date": "2024-03-27",
+        "stage": "",
+        "amountEur": 35000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/A37C295A-F87C-4EBE-B744-7A2B22514B4A"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -32758,7 +34586,7 @@
     "name": "InnovaFeed",
     "description": "InnovaFeed’s insect protein is an alternative source of quality protein that will address the fish feed challenge and support the aquaculture sector’s growth.",
     "logo": "",
-    "website": "",
+    "website": "https://innovafeed.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/823566",
     "location": "Nesle, France",
     "region": "",
@@ -32799,6 +34627,68 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-innovafeed",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-06-05",
+        "stage": "",
+        "amountEur": 51000000,
+        "investors": [
+          "ABC Impact",
+          "ADM Ventures",
+          "banking partners",
+          "Creadev",
+          "FFC",
+          "QIA",
+          "Temasek"
+        ],
+        "url": "https://funding.tech.eu/deals/D67D06B4-8FA4-43C9-B510-5B4DEBF8869A"
+      },
+      {
+        "date": "2022-09-20",
+        "stage": "Series D+",
+        "amountEur": 250350491,
+        "investors": [
+          "ABC Impact",
+          "ADM Ventures",
+          "Cargill",
+          "Creadev",
+          "Future French Champions",
+          "Grow Forward",
+          "IDIA Capital Investissement",
+          "Temasek",
+          "The Qatar Investment Authority (QIA)"
+        ],
+        "url": "https://funding.tech.eu/deals/6392A6DF-F316-45F5-8559-4A48CEA9E16C"
+      },
+      {
+        "date": "2020-11-19",
+        "stage": "",
+        "amountEur": 140000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/AA6A6160-6F1C-4878-F231-08D91092C887"
+      },
+      {
+        "date": "2018-11-29",
+        "stage": "",
+        "amountEur": 40000000,
+        "investors": [
+          "Creadev"
+        ],
+        "url": "https://funding.tech.eu/deals/782FEC61-0E73-4D56-F230-08D91092C887"
+      },
+      {
+        "date": "2018-01-01",
+        "stage": "",
+        "amountEur": 15000000,
+        "investors": [
+          "Finovam Gestion",
+          "IRD Group’s Nord Création",
+          "Nord France"
+        ],
+        "url": "https://funding.tech.eu/deals/926CDC9B-1912-4BD3-F22F-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -33637,7 +35527,7 @@
     "name": "Calyxia",
     "description": "Support from H2020 SMEi2 for EnviroCaps, leveraged by Calyxia investment, would accelerate Calyxia’s access to the international market by transforming a functional microcapsule prototype (TRL6) into an industrial product (TRL9) with over 5000 tonnes EnviroCaps production in 2028 .",
     "logo": "",
-    "website": "",
+    "website": "https://calyxia.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/849456",
     "location": "Bonneuil-Sur-Marne, France",
     "region": "",
@@ -33676,6 +35566,30 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-calyxia",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-09-05",
+        "stage": "Series B",
+        "amountEur": 31500000,
+        "investors": [
+          "Astanor Ventures",
+          "Bpifrance Large Venture Fund",
+          "Lombard Odier Investment Managers",
+          "Plastic Circularity Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/28C9E448-9909-4C13-B650-248C58CA20AA"
+      },
+      {
+        "date": "2021-09-23",
+        "stage": "",
+        "amountEur": 15000000,
+        "investors": [
+          "Astanor Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/C358D274-050A-419C-A5C1-DF63559DDF84"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -33933,7 +35847,7 @@
     "name": "Eligo Bioscience",
     "description": "Sequence sPecific ELImination of shiga-Toxin E. Coli",
     "logo": "",
-    "website": "",
+    "website": "http://eligo-bioscience.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/859252",
     "location": "Paris, France",
     "region": "",
@@ -33971,7 +35885,41 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-eligo-bioscience"
+    "id": "eic-eligo-bioscience",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-05-13",
+        "stage": "Grant",
+        "amountEur": 4499640,
+        "investors": [
+          "French Government"
+        ],
+        "url": "https://funding.tech.eu/deals/188CFF88-6609-48EB-AAE7-37AD809F9243"
+      },
+      {
+        "date": "2023-12-05",
+        "stage": "Series B",
+        "amountEur": 27700000,
+        "investors": [
+          "Bpifrance",
+          "Khosla Ventures",
+          "Sanofi Ventures",
+          "Seventure Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/B2CA501B-47C3-454B-B8AC-BE6B09411BB3"
+      },
+      {
+        "date": "2017-09-19",
+        "stage": "Series A",
+        "amountEur": 16739203,
+        "investors": [
+          "Khosla Ventures",
+          "Seventure Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/482610FF-1F26-40BE-C440-08D91092C887"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -34080,7 +36028,7 @@
     "name": "Elixir Aircraft",
     "description": "Revolutionizing the general aviation industry thanks to a disruptive technology born in ocean racing to deliver a safer, environment-friendly, cost-saving and versatile new generation of aircrafts.",
     "logo": "",
-    "website": "",
+    "website": "https://elixir-aircraft.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/872440",
     "location": "Perigny, France",
     "region": "",
@@ -34121,7 +36069,19 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-elixir-aircraft"
+    "id": "eic-elixir-aircraft",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-02-27",
+        "stage": "",
+        "amountEur": 13000000,
+        "investors": [
+          "Innovacom"
+        ],
+        "url": "https://funding.tech.eu/deals/729AC2AD-5F70-41F3-B563-74B90A6092AB"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -34352,7 +36312,7 @@
     "name": "Ecoat",
     "description": "Bio-based (fully renewable) cost effective Polymer for new generation of ecological Coatings leveraging a disruptive innovation in the use of Pickering emulsion.",
     "logo": "",
-    "website": "",
+    "website": "https://www.ecoat.fr/en/",
     "sourceUrl": "https://cordis.europa.eu/project/id/880793",
     "location": "Grasse, France",
     "region": "",
@@ -34393,6 +36353,41 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-ecoat",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-04-03",
+        "stage": "",
+        "amountEur": 21000000,
+        "investors": [
+          "Bpifrance",
+          "French government’s France 2030 initiative",
+          "Starquest Capital",
+          "The European Circular Bioeconomy Fund (ECBF)",
+          "Yotta Capital Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/D78D2542-FDF9-4B8F-80E2-383348400848"
+      },
+      {
+        "date": "2023-02-20",
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [
+          "123 IM",
+          "Banque Populaire Méditeranée",
+          "BNP Paribas",
+          "Bpifrance",
+          "Caisse d’Epargne CEPAC",
+          "Caisse d’Epargne Côte d’Azur",
+          "Crédit Coopératif",
+          "French Recovery Plan Industry 2030",
+          "Lendosphere",
+          "Region Sud Investissement",
+          "Smalt Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/6ECCDC61-0019-4FD5-8A8E-700F630D166F"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -35461,7 +37456,7 @@
     "name": "Archeon",
     "description": "Archeon has recently developed a medical device that provides caregivers with ventilation monitoring and real-time feedback on the quality of ventilation given to cardiac arrest patients.",
     "logo": "",
-    "website": "",
+    "website": "https://www.archeon-medical.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/962483",
     "location": "Besancon, France",
     "region": "",
@@ -35502,7 +37497,35 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-archeon"
+    "id": "eic-archeon",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-10-06",
+        "stage": "Series A",
+        "amountEur": 7986512,
+        "investors": [
+          "Eiffel Investment Group",
+          "Karot Capital",
+          "Majycc Innovation Santé",
+          "Newfund",
+          "UI Investissement"
+        ],
+        "url": "https://funding.tech.eu/deals/64703AE8-9807-49E0-AB85-DB07FB924FE8"
+      },
+      {
+        "date": "2022-03-16",
+        "stage": "Series A",
+        "amountEur": 5500000,
+        "investors": [
+          "Bpifrance",
+          "European regional development fund (ERDF)",
+          "Karot Capital",
+          "Majycc eSanté Invest"
+        ],
+        "url": "https://funding.tech.eu/deals/B2407FBE-305A-4C01-8E3C-DE6337FD1110"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -35623,7 +37646,7 @@
     "name": "Osivax",
     "description": "OSIVAX has developed OVX836, a best-in-class, game-changing universal flu vaccine candidate.",
     "logo": "",
-    "website": "",
+    "website": "http://www.osivax.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/961112",
     "location": "Paris, France",
     "region": "",
@@ -35664,6 +37687,37 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-osivax",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-03-04",
+        "stage": "Series B",
+        "amountEur": 9472388,
+        "investors": [
+          "Meiji Seika Pharma"
+        ],
+        "url": "https://funding.tech.eu/deals/76E11DD9-773E-42FC-AC73-A2681EF3E5C1"
+      },
+      {
+        "date": "2020-07-09",
+        "stage": "",
+        "amountEur": 32600000,
+        "investors": [
+          "Bpifrance",
+          "European Innovation Council"
+        ],
+        "url": "https://funding.tech.eu/deals/4BEF391A-BB6D-4406-EC17-08D91092C887"
+      },
+      {
+        "date": "2019-07-01",
+        "stage": "Series A",
+        "amountEur": 8000000,
+        "investors": [
+          "Meusinvest (Noshaq)"
+        ],
+        "url": "https://funding.tech.eu/deals/D37B0205-DB2D-4D37-EC16-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",
@@ -35870,7 +37924,7 @@
     "name": "TiHive",
     "description": "TiHive is a team of energetic, enthusiastic and disruptive entrepreneurs, industrialists and researchers who founded the company after ten years of advanced R&D.",
     "logo": "",
-    "website": "",
+    "website": "https://www.tihive.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/947166",
     "location": "Grenoble, France",
     "region": "",
@@ -35913,7 +37967,33 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-tihive"
+    "id": "eic-tihive",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-10-02",
+        "stage": "",
+        "amountEur": 8000000,
+        "investors": [
+          "EIC Fund",
+          "Karista",
+          "Wind"
+        ],
+        "url": "https://funding.tech.eu/deals/E3CA176B-1D5A-424D-BA1B-C5B27605A620"
+      },
+      {
+        "date": "2020-09-03",
+        "stage": "Series A",
+        "amountEur": 8600000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B0B76EEE-2898-40D3-F518-08D91092C887"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "eic",
@@ -36288,7 +38368,7 @@
     "name": "Wattalps",
     "description": "That is why WATTALPS propose its innovative turnkey solution to OEMs: A versatile, modular lithium-ion battery system using patented state-of-the-art technologies to provide OEMs with a tailored solution capable of maintaining power to equipment for an entire day at a high-power rate.",
     "logo": "",
-    "website": "",
+    "website": "https://www.wattalps.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101009840",
     "location": "Moirans, France",
     "region": "",
@@ -36329,7 +38409,24 @@
     ],
     "country": "France",
     "alsoIn": [],
-    "id": "eic-wattalps"
+    "id": "eic-wattalps",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-08-27",
+        "stage": "Series A",
+        "amountEur": 11000000,
+        "investors": [
+          "EIC Fund",
+          "EIT InnoEnergy",
+          "Eximium",
+          "Move Energy",
+          "Ring Capital",
+          "Supernova Invest"
+        ],
+        "url": "https://funding.tech.eu/deals/F7481215-C3D9-4821-9526-49642E810C00"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -36717,7 +38814,7 @@
     "name": "Pasqal",
     "description": "Pasqal is a spin-out from Institut d’Optique in Palaiseau, one of the leading quantum research centres in the world.",
     "logo": "",
-    "website": "",
+    "website": "https://pasqal.io/",
     "sourceUrl": "https://cordis.europa.eu/project/id/968614",
     "location": "Palaiseau, France",
     "region": "",
@@ -36756,6 +38853,48 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-pasqal",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-11-06",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "LG Electronics"
+        ],
+        "url": "https://funding.tech.eu/deals/BD10167B-2356-4259-AC78-D951F6568EF2"
+      },
+      {
+        "date": "2023-01-24",
+        "stage": "Series B",
+        "amountEur": 100000000,
+        "investors": [
+          "Bpifrance",
+          "Daphni",
+          "Eni Next",
+          "European Innovation Council (EIC) Fund",
+          "Quantonation",
+          "Temasek",
+          "the Defense Innovation Fund",
+          "Wa’ed Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/91D378FB-3D1B-4933-8BBB-634A4703D44D"
+      },
+      {
+        "date": "2021-06-09",
+        "stage": "Series A",
+        "amountEur": 25000000,
+        "investors": [
+          "Daphni",
+          "Defense Innovation Fund",
+          "Eni Next",
+          "European Innovation Council (EIC)",
+          "Quantonation",
+          "Runa Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/91FA696D-D39B-425B-B991-0FD01993B77A"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",

@@ -3991,7 +3991,7 @@
     "name": "Orbisk",
     "description": "Founded in 2019, Orbisk is a Dutch start-up with a team of 24 engineers, data scientists and commercial specialists.",
     "logo": "",
-    "website": "",
+    "website": "https://orbisk.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190155254",
     "location": "Utrecht, Netherlands",
     "region": "",
@@ -4033,7 +4033,45 @@
     ],
     "country": "Netherlands",
     "alsoIn": [],
-    "id": "eic-orbisk"
+    "id": "eic-orbisk",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-12-10",
+        "stage": "Series A",
+        "amountEur": 8000000,
+        "investors": [
+          "Brabant Development Agency (BOM)",
+          "DOEN Participaties",
+          "EIT Food’s AgriFoodInvest",
+          "Kost Capital",
+          "Peakbridge",
+          "Regeneration.VC"
+        ],
+        "url": "https://funding.tech.eu/deals/ACE92746-5580-448F-A201-66187C8B679E"
+      },
+      {
+        "date": "2021-10-14",
+        "stage": "Grant",
+        "amountEur": 2400000,
+        "investors": [
+          "European Innovation Council (EIC)"
+        ],
+        "url": "https://funding.tech.eu/deals/57B708E9-9C4C-404D-AB65-0533A0A2675E"
+      },
+      {
+        "date": "2021-08-23",
+        "stage": "Seed",
+        "amountEur": 1050000,
+        "investors": [
+          "BOM Capital - Brabantse Ontwikkelings Maatschappij",
+          "DOEN Participaties",
+          "EIT Food",
+          "FoodSparks"
+        ],
+        "url": "https://funding.tech.eu/deals/176794AD-AF13-4F5E-848C-022A3F96C4B2"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -4752,7 +4790,7 @@
     "name": "Heart Aerospace",
     "description": "Heart Aerospace is a Swedish start-up that makes electric aircraft for regional air travel.",
     "logo": "",
-    "website": "",
+    "website": "https://heartaerospace.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101010327",
     "location": "Gothenburg, Sweden",
     "region": "",
@@ -4771,12 +4809,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anders Forslund",
+        "role": "Founder/CEO",
+        "linkedin": "http://linkedin.com/in/anders-forslund",
+        "bio": "Founder and CEO of Heart Aerospace (YC W19). PhD in aerospace design. Lives in Gothenburg, Sweden.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c3563c84315a766e5dcf1e95cc1342bdd5d958a2.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/heart-aerospace",
+      "twitter": "https://x.com/heartaerospace",
+      "facebook": "https://www.facebook.com/heartaerospace",
+      "crunchbase": "https://www.crunchbase.com/organization/heart-aerospace"
     },
     "extra": {
       "city": "Gothenburg",
@@ -4793,8 +4839,59 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
     "id": "eic-heart-aerospace",
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "yc-heart-aerospace"
+    ],
+    "foundersFrom": "yc-heart-aerospace",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-02-01",
+        "stage": "Series B",
+        "amountEur": 98945811,
+        "investors": [
+          "Air Canada",
+          "Breakthrough Energy Ventures",
+          "EQT Ventures",
+          "European Innovation Council Fund",
+          "Lower Carbon Capital",
+          "Norrsken VC",
+          "Sagitta Ventures",
+          "United Airlines",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/0861208A-0AE0-4B4B-B63A-5BD6D3FD21C2"
+      },
+      {
+        "date": "2021-07-15",
+        "stage": "",
+        "amountEur": 29315483,
+        "investors": [
+          "Breakthrough Energy Ventures",
+          "EQT",
+          "Lowercarbon Capital",
+          "Mesa Air Group",
+          "United Airlines"
+        ],
+        "url": "https://funding.tech.eu/deals/37B10357-B441-4780-B0ED-CD2E6823B3A4"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Seed",
+        "amountEur": 1869159,
+        "investors": [
+          "EQT Ventures",
+          "Norrsken Foundation"
+        ],
+        "url": "https://funding.tech.eu/deals/80E9658A-D00E-4768-DBF2-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",

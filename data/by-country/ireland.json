@@ -1883,9 +1883,14 @@
     "extra": {},
     "id": "yc-luminate",
     "country": "Ireland",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "founded": 2019,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "eic-luminate-medical"
+    ],
     "latestNews": {
       "title": "Luminate raises $2.5m in additional funding for cancer care products – The Irish Times",
       "url": "https://www.irishtimes.com/business/2024/12/04/luminate-raises-25m-in-additional-funding-for-cancer-care-products/",
@@ -5904,7 +5909,7 @@
     "name": "Luminate Medical",
     "description": "LILY: A Breakthrough Technology to Prevent Chemotherapy-Induced Hair Loss",
     "logo": "",
-    "website": "",
+    "website": "https://www.luminatemed.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190130710",
     "location": "Galway, Ireland",
     "region": "",
@@ -5919,10 +5924,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Aaron Hannon",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/aaronhannon/",
+        "twitter": "https://twitter.com/AaronDHannon",
+        "bio": "Co-Founder and CEO of Luminate Medical. Software and electronic engineer with a passion for medical devices and a better citizen experience of medicine. Thiel Fellowship, Class of 2020.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1f4df18555f9257132e0bcb25793ca917e09f81c.jpg"
+      },
+      {
+        "name": "Barbara Oliveira",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/barbaralolive/",
+        "twitter": "https://twitter.com/barbaralolive",
+        "bio": "Co-Founder and Clinical Lead of Luminate Medical, a start up medical device company based in Galway, Ireland working on empowering patients during their cancer & chemotherapy journey. Biomedical Engineer by background, with experience in leading first-in-human medical device clinical trials, and a passion for quality of life applications of medicine!",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ee137668bdea95093442d21a0970dc2199f4b282.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/luminate-medical",
+      "twitter": "https://x.com/luminatemed",
       "facebook": "",
       "crunchbase": ""
     },
@@ -5941,8 +5963,51 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": [],
-    "id": "eic-luminate-medical"
+    "alsoIn": [
+      "yc"
+    ],
+    "id": "eic-luminate-medical",
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "yc-luminate"
+    ],
+    "foundersFrom": "yc-luminate",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-01-07",
+        "stage": "Series A",
+        "amountEur": 17973297,
+        "investors": [
+          "8VC",
+          "Artis Ventures",
+          "Atlantic Bridge",
+          "Faber",
+          "Lachy Groom",
+          "other investors",
+          "SciFounders",
+          "Western Alliance Life Sciences",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/9890B977-39AA-46CE-B24B-49DF4ADE2355"
+      },
+      {
+        "date": "2022-06-03",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Elkstone",
+          "State's Disruptive Technologies Innovation Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/71625C35-7FCD-4510-B804-BA6E593851F0"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "source": "eic",
@@ -8501,7 +8566,7 @@
     "name": "Perfuze",
     "description": "Perfuze has developed aspiration catheter technology intended to ingest the clot in a single attempt.",
     "logo": "",
-    "website": "",
+    "website": "https://www.perfuze.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/873912",
     "location": "Galway, Ireland",
     "region": "",
@@ -8540,6 +8605,31 @@
     "country": "Ireland",
     "alsoIn": [],
     "id": "eic-perfuze",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-03-13",
+        "stage": "",
+        "amountEur": 22000000,
+        "investors": [
+          "Earlybird",
+          "EQT Life Sciences",
+          "Existing investors",
+          "Seroba",
+          "SV Health Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/A6F92E6D-50FC-4AF9-A7CB-700C6A58C85D"
+      },
+      {
+        "date": "2019-01-01",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "EarlyBirdCapital"
+        ],
+        "url": "https://funding.tech.eu/deals/70068003-4B41-4243-D70A-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "fda",

@@ -1,13 +1,13 @@
 # Startup brief: Climate & energy
 
-Updated 2026-12-23 00:46 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 03:12 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
 - 2026-12-21: **Adaptive Balancing Power** (Pfungstadt, Germany, Energy) raised €4.5M, from Companisto, Catalyze Capital. [source](https://funding.tech.eu/deals/84E47D71-5F9E-4294-A0DC-4BB4C8BA5566)
 - 2026-12-18: **Enmacc** (Munich, Germany, Energy) raised €75M, from Illuminate Financial, Sixth Street. [source](https://funding.tech.eu/deals/4C24D676-88B9-472B-BFC7-63EE61271C32)
-- 2026-12-18: **Solar Materials** (Braunschweig, Germany, Cleantech) raised €10M, from EIC Fund, Crédit Mutuel Impact. [source](https://funding.tech.eu/deals/35B1775E-7BDE-4402-8BBC-762D2C1B8F56)
+- 2026-12-18: **Solar Materials** (Braunschweig, Germany, Cleantech) raised €10M, from EIC Fund, Crédit Mutuel Impact. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-solar-materials) · [source](https://funding.tech.eu/deals/35B1775E-7BDE-4402-8BBC-762D2C1B8F56)
 - 2026-12-18: **PuriFire Energy** (Cambridge, United Kingdom, Energy) raised €3.5M, Grant, from UK Government. [source](https://funding.tech.eu/deals/7E0AC095-99EA-4C51-8055-90578F39D26B)
 - 2026-12-17: **Candela** (Lidingö, Sweden, Cleantech) raised €25M. [source](https://funding.tech.eu/deals/9DF23E8A-4592-433F-B62A-E3D32E5C47EC)
 - 2026-12-17: **Algodin** (Kongens Lyngby, Denmark, Energy) raised €1.7M, from Kasper Andersen, PSV Hafnium, Ehsanullah Ekhlas. [source](https://funding.tech.eu/deals/20634C30-C0BD-4E11-AD96-0E1C9B028216)
@@ -28,7 +28,7 @@ Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **Blykalla** (Stockholm, Sweden): 26% chance of a new round within 6 months, 4.4 times the usual. Last: a round, €43M, 2025-12-19. [source](https://funding.tech.eu/deals/BC3E7751-763C-4EE1-ABD0-BC390142A089)
+- **Blykalla** (Stockholm, Sweden): 26% chance of a new round within 6 months, 4.4 times the usual. Last: a round, €43M, 2025-12-19. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-blykalla) · [source](https://funding.tech.eu/deals/BC3E7751-763C-4EE1-ABD0-BC390142A089)
 - **Fuse Energy** (London, United Kingdom): 24% chance of a new round within 6 months, 4.2 times the usual. Last: Series B, €25M, 2026-06-04. [source](https://funding.tech.eu/deals/3E535B2C-365D-44C3-AA78-9F9FC27BEE50)
 - **Metafuels** (Zurich, Switzerland): 24% chance of a new round within 6 months, 4.1 times the usual. Last: a round, €20M, 2026-02-18. [source](https://funding.tech.eu/deals/D38615A4-6350-4AC9-BABB-D63E380A747B)
 - **SatVu** (London, United Kingdom): 24% chance of a new round within 6 months, 4.1 times the usual. Last: a round, €34M, 2026-02-17. [source](https://funding.tech.eu/deals/5F35B353-E5AB-4B8F-9D5F-E44158164259)

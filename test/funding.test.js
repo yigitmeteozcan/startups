@@ -195,3 +195,34 @@ test('funding feed: recent rounds only, credited, escaped, stable between runs',
   assert.match(xml, /Accelerator: Y Combinator\. Source: Tech\.eu Funding Explorer \(CC BY 4\.0\)/);
   assert.equal(xml, toFundingFeed(rounds, { labels: { yc: 'Y Combinator' }, now: new Date('2026-12-22T18:00:00Z') }));
 });
+
+test('funding: a startup without a website is found by name, country and work', async () => {
+  const { sameWork } = require('../src/funding');
+  const co = (id, name, description, more = {}) => ({ id, source: id.split('-')[0], name, website: '', country: 'United Kingdom', location: 'London', description, tags: [], ...more });
+  const vets = { name: 'Lupa', country: 'UK', city: 'London', description: 'a vet services platform', website: 'https://lupapets.com', sectors: ['Software'], rounds: [{ id: 'L1', date: '2026-10-02', amountEur: 1e6, investors: [] }] };
+  assert.equal(sameWork(vets, co('techstars-lupa', 'Lupa', 'Building the world\'s smartest running coach.')), false);
+  const omnea = { name: 'Omnea', country: 'UK', city: 'London', description: 'Intelligent procurement automation', website: 'https://www.omnea.co/', sectors: ['Software'], rounds: [{ id: 'O1', date: '2026-09-18', stage: 'Series B', amountEur: 42e6, investors: ['Accel'] }] };
+  assert.equal(sameWork(omnea, co('ef-omnea', 'Omnea', 'Effortless procurement automation.')), true);
+  assert.equal(sameWork(omnea, co('ef-omnea', 'Omnea', 'Effortless procurement automation.', { country: 'France' })), false);
+  const list = [co('techstars-lupa', 'Lupa', 'Building the world\'s smartest running coach.'), co('ef-omnea', 'Omnea', 'Effortless procurement automation.')];
+  const round = (id, cid, company) => ({ id, pageUrl: `https://funding.tech.eu/deals/${id}`, date: '2026-10-02', stage: '', amountEur: 1e6, company: { id: cid, name: company, country: 'UK', city: 'London', sectors: [] } });
+  const client = { rounds: async function* () { yield { data: [round('L1', 'CL', 'Lupa'), round('O1', 'CO', 'Omnea')] }; }, company: async (id) => (id === 'CL' ? vets : omnea) };
+  const { rounds, state } = await syncFunding(list, { client, now: new Date('2026-12-22'), log: () => {} });
+  assert.deepEqual(state.sites, { 'ef-omnea': 'https://www.omnea.co/' });
+  assert.deepEqual(rounds.map((r) => (r.portfolio || []).join()).sort(), ['', 'ef-omnea']);
+  const { finalizeCompanies } = require('../src/finalize');
+  const out = finalizeCompanies(list, { sites: state.sites });
+  assert.deepEqual(out.map((c) => [c.website, c.websiteVia]), [['', undefined], ['https://www.omnea.co/', 'Tech.eu']]);
+  assert.equal(applyFunding(out, state), 1);
+  assert.equal(out[1].rounds.length, 1);
+  assert.equal(finalizeCompanies(out)[1].website, '', 'taken back when the match is');
+});
+
+test('websites: no mail filters, no advertising tags, one address', () => {
+  const { cleanWebsite } = require('../src/clean');
+  assert.equal(cleanWebsite('https://urldefense.com/v3/__http:/www.ventriject.com__;!!Prj2KelAwpywYnARIQsmmHCn!McBq$'), 'http://www.ventriject.com');
+  assert.equal(cleanWebsite('https://a.co/x?utm_source=yc&utm_medium=directory'), 'https://a.co/x');
+  assert.equal(cleanWebsite('https://a.co/?id=4&gclid=abc#top'), 'https://a.co/?id=4#top');
+  assert.equal(cleanWebsite('https://play.google.com/store/apps/details?id=com.a&hl=en'), 'https://play.google.com/store/apps/details?id=com.a&hl=en');
+  assert.equal(cleanWebsite('https://www.kawadarobot.co.jp/\n\nhttps://monoist.jp/a'), 'https://www.kawadarobot.co.jp/');
+});

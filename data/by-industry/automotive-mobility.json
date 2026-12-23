@@ -100,7 +100,7 @@
     "name": "VoltaBack",
     "description": "Charging session management for fleet EVs.",
     "logo": "",
-    "website": "",
+    "website": "https://www.voltaback.com/",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -141,14 +141,29 @@
     },
     "id": "ef-voltaback",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-10-01",
+        "stage": "",
+        "amountEur": 2800000,
+        "investors": [
+          "Aurélien de Meaux",
+          "Business Angels",
+          "Maxime Brousse",
+          "Serena"
+        ],
+        "url": "https://funding.tech.eu/deals/65FD5852-B0B0-42F3-BCE0-2472FC6D589A"
+      }
+    ]
   },
   {
     "source": "ef",
     "name": "Phantasma Labs",
     "description": "Reinforcement learning for enterprise planning.",
     "logo": "",
-    "website": "",
+    "website": "https://www.phantasma.global/",
     "location": "Berlin",
     "region": "",
     "subregion": "",
@@ -188,7 +203,25 @@
     },
     "id": "ef-phantasma-labs",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "websiteVia": "Tech.eu",
+    "sameAs": [
+      "cdl-phantasma-labs"
+    ],
+    "rounds": [
+      {
+        "date": "2024-10-08",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Momenta Ventures",
+          "RunwayFBU"
+        ],
+        "url": "https://funding.tech.eu/deals/2A1350A7-5017-44FC-A033-289A752DAEBA"
+      }
+    ]
   },
   {
     "source": "ef",

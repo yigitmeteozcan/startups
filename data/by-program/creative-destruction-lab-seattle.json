@@ -1823,7 +1823,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rama Nanjundaiah",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/ramakrishnananjundaiah/"
+      },
+      {
+        "name": "Maria Meier",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/mariameier/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1835,7 +1846,13 @@
     },
     "id": "cdl-phantasma-labs",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-phantasma-labs"
+    ],
+    "foundersFrom": "ef-phantasma-labs",
     "rounds": [
       {
         "date": "2024-10-08",

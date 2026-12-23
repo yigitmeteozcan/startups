@@ -21,7 +21,7 @@ const { writeDataset, writeXlsx } = require('../src/dataset');
 const { enrichYcFounders } = require('../src/sources/yc-founders');
 const { enrichSosvTeam } = require('../src/sources/sosv-team');
 const { finalizeCompanies } = require('../src/finalize');
-const { updateFunding } = require('../src/funding');
+const { updateFunding, loadSites } = require('../src/funding');
 const { updateEvents } = require('../src/events');
 
 const STALE_ALERT_DAYS = Number(process.env.STALE_ALERT_DAYS || 3);
@@ -114,7 +114,7 @@ async function main() {
   }
 
   // Funding rounds, hackathons and funding calls. Failures keep what we have.
-  await updateFunding(finalizeCompanies(companies), { rootDir: root });
+  await updateFunding(finalizeCompanies(companies, { sites: loadSites(root) }), { rootDir: root });
   await updateEvents({ rootDir: root });
 
   const stats = writeDataset(companies, { rootDir: root, sourceStatus: statuses });

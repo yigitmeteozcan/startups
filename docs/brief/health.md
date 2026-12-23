@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-23 01:42 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 03:12 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -38,9 +38,9 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 ## May raise next (our estimate, not news)
 
 - **Biorce** (Barcelona, Spain): 20% chance of a new round within 6 months, 3.4 times the usual. Last: Series A, €44M, 2026-02-02. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-biorce) · [source](https://funding.tech.eu/deals/72625961-31CD-4C3C-BE64-485EF971374B)
-- **Vitestro** (Utrecht, Netherlands): 18% chance of a new round within 6 months, 3.1 times the usual. Last: Series B, €60M, 2026-03-10. [source](https://funding.tech.eu/deals/C8465AC2-820F-46BF-8236-C9B45D403461)
+- **Vitestro** (Utrecht, Netherlands): 18% chance of a new round within 6 months, 3.1 times the usual. Last: Series B, €60M, 2026-03-10. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-vitestro) · [source](https://funding.tech.eu/deals/C8465AC2-820F-46BF-8236-C9B45D403461)
 - **NUCLIDIUM** (Zurich, Switzerland): 16% chance of a new round within 6 months, 2.8 times the usual. Last: Series B, €29M, 2026-05-29. [source](https://funding.tech.eu/deals/90011673-D293-4C16-8F46-1A60C7369BD9)
-- **Leyden Labs** (Amsterdam, Netherlands): 14% chance of a new round within 6 months, 2.4 times the usual. Last: a round, €40M, 2026-06-25. [source](https://funding.tech.eu/deals/CC72927E-DAAF-4B58-B4B4-C9CBBF776FE1)
+- **Leyden Labs** (Amsterdam, Netherlands): 14% chance of a new round within 6 months, 2.4 times the usual. Last: a round, €40M, 2026-06-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-leyden-labs) · [source](https://funding.tech.eu/deals/CC72927E-DAAF-4B58-B4B4-C9CBBF776FE1)
 - **Jutro Medical** (Warsaw, Poland): 13% chance of a new round within 6 months, 2.3 times the usual. Last: Series A, €24M, 2025-12-16. [source](https://funding.tech.eu/deals/D0B68958-5029-47C7-AB62-203644F398F9)
 - And 11 more: https://yigitmeteozcan.github.io/startups/raise.html
 

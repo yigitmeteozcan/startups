@@ -5673,7 +5673,7 @@
     "name": "Ever Dye",
     "description": "Plug-and-play sustainable dyeing solution to help the textile industry reduce energy costs and environmental impact",
     "logo": "",
-    "website": "",
+    "website": "https://everdye.fr/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101144779",
     "location": "Bry-Sur-Marne, France",
     "region": "",
@@ -5728,10 +5728,39 @@
       "ef"
     ],
     "id": "eic-ever-dye",
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "ef-ever-dye"
     ],
-    "foundersFrom": "ef-ever-dye"
+    "foundersFrom": "ef-ever-dye",
+    "rounds": [
+      {
+        "date": "2025-06-25",
+        "stage": "Series A",
+        "amountEur": 15000000,
+        "investors": [
+          "212 NexT",
+          "Asterion Ventures",
+          "Crédit Mutuel Innovation",
+          "Daphni",
+          "European Innovation Council (EIC)",
+          "Maki.vc",
+          "Ring Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/01F6E337-1FAF-416E-A31F-90F6939418A8"
+      },
+      {
+        "date": "2023-02-01",
+        "stage": "Seed",
+        "amountEur": 3400000,
+        "investors": [
+          "Asterion Ventures",
+          "Entrepreneur First",
+          "Maki.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/47100CD2-9B3C-45DF-A787-B89CB3898201"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -5857,7 +5886,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amine Raji",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/amine-raji/"
+      },
+      {
+        "name": "Maxime Mistretta",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/maxime-mistretta-phd-390062aa/"
+      },
+      {
+        "name": "Mohamed Tazi",
+        "role": "COO",
+        "linkedin": "https://www.linkedin.com/in/mohamed-tazi-03972961/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/spore-bio",
       "twitter": "",
@@ -5880,15 +5925,59 @@
     ],
     "country": "France",
     "alsoIn": [
+      "ef",
       "plugandplay"
     ],
     "id": "eic-spore-biotechnologies",
     "sameAs": [
+      "ef-spore-bio",
       "plugandplay-spore-biotechnologies"
     ],
+    "foundersFrom": "ef-spore-bio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@spore.bio"
+    "contactEmail": "contact@spore.bio",
+    "rounds": [
+      {
+        "date": "2026-01-08",
+        "stage": "Grant",
+        "amountEur": null,
+        "investors": [
+          "Google.Org Fund for AI in Science"
+        ],
+        "url": "https://funding.tech.eu/deals/59A2663B-AB56-43FF-AE1D-138EA2E68F6C"
+      },
+      {
+        "date": "2025-02-20",
+        "stage": "Series A",
+        "amountEur": 22024323,
+        "investors": [
+          "1st Kind Ventures",
+          "Existing investors",
+          "Famille C Venture",
+          "LocalGlobe",
+          "Lord David Prior",
+          "No Label Ventures",
+          "Point 72 Ventures",
+          "STATION F"
+        ],
+        "url": "https://funding.tech.eu/deals/2FF9BE23-CD8D-4E86-B814-729369848474"
+      },
+      {
+        "date": "2023-12-12",
+        "stage": "Pre-Seed",
+        "amountEur": 8000000,
+        "investors": [
+          "LocalGlobe"
+        ],
+        "url": "https://funding.tech.eu/deals/5F6C6D0F-4F16-43D6-A7EE-D857C35D7F8A"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 13,
+      "times": 2.3
+    }
   },
   {
     "source": "eic",
@@ -6239,7 +6328,7 @@
     "name": "Infinited Fiber Company",
     "description": "Finnish SME Infinited Fiber Company (IFC) has developed low-cost process for producing cellulose based fiber from textiles waste.",
     "logo": "",
-    "website": "",
+    "website": "https://infinitedfiber.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/872685",
     "location": "Espoo, Finland",
     "region": "",
@@ -6281,6 +6370,39 @@
     "country": "Finland",
     "alsoIn": [],
     "id": "eic-infinited-fiber-company",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-03-11",
+        "stage": "",
+        "amountEur": 27000000,
+        "investors": [
+          "Goldwind",
+          "Inditex Group",
+          "TTY Management",
+          "Youngone"
+        ],
+        "url": "https://funding.tech.eu/deals/0D1A471A-632B-4121-86EE-AF871928241A"
+      },
+      {
+        "date": "2021-09-27",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/55422F49-14E2-4E0C-A10D-79076A843FEC"
+      },
+      {
+        "date": "2021-07-07",
+        "stage": "",
+        "amountEur": 30000000,
+        "investors": [
+          "Adidas",
+          "Bestseller",
+          "H&M"
+        ],
+        "url": "https://funding.tech.eu/deals/3E865679-E4E8-4B2A-BD66-EA0EFE9E883C"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",

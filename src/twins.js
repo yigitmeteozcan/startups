@@ -148,10 +148,10 @@ function renames(companies) {
 // What another record of the same startup lent to this one, taken off again:
 // before the records are read, so that a loan never turns into a fact.
 function withoutLoans(c) {
-  if (!c.foundersFrom && !c.websiteFrom) return c;
-  const { foundersFrom, websiteFrom, ...own } = c;
+  if (!c.foundersFrom && !c.websiteFrom && !c.websiteVia) return c;
+  const { foundersFrom, websiteFrom, websiteVia, ...own } = c;
   if (foundersFrom) own.founders = [];
-  if (websiteFrom) own.website = '';
+  if (websiteFrom || websiteVia) own.website = '';
   return own;
 }
 

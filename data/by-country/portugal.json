@@ -415,7 +415,24 @@
     "country": "Portugal",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-10-23",
+        "stage": "Seed",
+        "amountEur": 1350000,
+        "investors": [
+          "Impact Innovation Fund",
+          "3xP Global",
+          "Angels Way",
+          "Caixa Capital",
+          "COREangels Lisboa",
+          "COREangels Porto",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/37D5A971-C88A-469B-AFB1-7CFD95D1C09A"
+      }
+    ]
   },
   {
     "source": "techstars",
@@ -3521,7 +3538,7 @@
     "name": "PFx Biotech",
     "description": "PFx Biotech leverages this innovative technology to produce human milk proteins (HMPs) structurally and functionally identical to those found in human breast milk.",
     "logo": "",
-    "website": "",
+    "website": "https://www.pfxbiotech.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101218593",
     "location": "Porto, Portugal",
     "region": "",
@@ -3563,14 +3580,37 @@
     ],
     "country": "Portugal",
     "alsoIn": [],
-    "id": "eic-pfx-biotech"
+    "id": "eic-pfx-biotech",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-05-11",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "DCP - Diffusion Capital Partners (Fund II)"
+        ],
+        "url": "https://funding.tech.eu/deals/774455FB-41AA-4225-91E7-0B8D050E8633"
+      },
+      {
+        "date": "2025-06-06",
+        "stage": "Seed",
+        "amountEur": 2500000,
+        "investors": [
+          "Beta Capital",
+          "Buenavista Equity Partners",
+          "EIT Food"
+        ],
+        "url": "https://funding.tech.eu/deals/43929007-0FE0-4D0F-B5F5-988B6B0E4EF6"
+      }
+    ]
   },
   {
     "source": "eic",
     "name": "SWORD Health",
     "description": "Advanced Analytics Platform for Stroke Patients Rehabilitation",
     "logo": "",
-    "website": "",
+    "website": "https://www.swordhealth.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/672814",
     "location": "Porto, Portugal",
     "region": "",
@@ -3611,6 +3651,80 @@
     "country": "Portugal",
     "alsoIn": [],
     "id": "eic-sword-health",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-06-17",
+        "stage": "",
+        "amountEur": 34578147,
+        "investors": [
+          "Armilar",
+          "Comcast Ventures",
+          "Indico Capital Partners",
+          "Khosla Ventures",
+          "Lince Capital",
+          "Oxy Capital",
+          "Shilling"
+        ],
+        "url": "https://funding.tech.eu/deals/129BD914-F11A-4D8B-8776-2AECEB6866EC"
+      },
+      {
+        "date": "2021-11-22",
+        "stage": "Series D+",
+        "amountEur": 144529172,
+        "investors": [
+          "ADQ",
+          "Bond",
+          "Founders Fund",
+          "General Catalyst",
+          "Green Innovations",
+          "Khosla Ventures",
+          "Localglobe",
+          "Sapphire Ventures",
+          "Sozo Ventures",
+          "Transformation Capital",
+          "Willoughby Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A3F8126E-3DFD-4D47-AC7D-4E07DF600B28"
+      },
+      {
+        "date": "2021-02-03",
+        "stage": "Series B",
+        "amountEur": 20700000,
+        "investors": [
+          "Transformation Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/C24D6012-E8E4-4A31-FCAD-08D91092C887"
+      },
+      {
+        "date": "2020-02-27",
+        "stage": "Series A",
+        "amountEur": 8100000,
+        "investors": [
+          "Khosla Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/2A9FFB83-9718-4B64-FCAC-08D91092C887"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Series A",
+        "amountEur": 7000000,
+        "investors": [
+          "Khosla Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/084228F7-65A7-4CD4-FCAB-08D91092C887"
+      },
+      {
+        "date": "2018-02-01",
+        "stage": "",
+        "amountEur": 3692703,
+        "investors": [
+          "Green Innovations",
+          "Vesalius Biocapital III"
+        ],
+        "url": "https://funding.tech.eu/deals/CA79268E-5F6D-41E0-FCAA-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "trial",

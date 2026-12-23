@@ -5,7 +5,7 @@ const { renderReadme } = require('./readme');
 const { finalizeCompanies, shareFacts, slugify } = require('./finalize');
 const { buildGeo } = require('./geo');
 const { toCsv: toPipelineCsv } = require('../docs/pipeline');
-const { applyFunding, loadFunding, readJson } = require('./funding');
+const { applyFunding, loadFunding, loadSites, readJson } = require('./funding');
 const { applyMilestones } = require('./milestones');
 const { writeLive } = require('./live');
 const { writeFunds, writeRaised } = require('./funds');
@@ -376,7 +376,7 @@ function buildSourceStatus(bySource, sourceStatus, prevMeta, generatedAt) {
 // Repair and enrich every record; never drops one. What we learned from company
 // pages, websites and the funding feed is kept in data/_state and put on here.
 function complete(companies, rootDir = '.') {
-  const out = finalizeCompanies(companies);
+  const out = finalizeCompanies(companies, { sites: loadSites(rootDir) });
   const pages = loadPages(rootDir);
   applyYcPages(out, pages);
   applyWebsites(out, loadWebsites(rootDir));

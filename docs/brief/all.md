@@ -1,6 +1,6 @@
 # Startup brief: Everything
 
-Updated 2026-12-23 01:56 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 03:12 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -17,7 +17,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-21: **McMakler** (Berlin, Germany, Proptech) raised an undisclosed amount, from OneTarget, Kreos Capital. [source](https://funding.tech.eu/deals/7561920F-4FBB-4A35-80E6-AB6E9A8024DF)
 - 2026-12-18: **Enmacc** (Munich, Germany, Energy) raised €75M, from Illuminate Financial, Sixth Street. [source](https://funding.tech.eu/deals/4C24D676-88B9-472B-BFC7-63EE61271C32)
 - 2026-12-18: **XIOS/3** (Linköping, Sweden, Software) raised €12M, from Family Offices. [source](https://funding.tech.eu/deals/253D79B6-526B-473B-8DC8-B5686D50292E)
-- 2026-12-18: **Solar Materials** (Braunschweig, Germany, Cleantech) raised €10M, from EIC Fund, Crédit Mutuel Impact. [source](https://funding.tech.eu/deals/35B1775E-7BDE-4402-8BBC-762D2C1B8F56)
+- 2026-12-18: **Solar Materials** (Braunschweig, Germany, Cleantech) raised €10M, from EIC Fund, Crédit Mutuel Impact. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-solar-materials) · [source](https://funding.tech.eu/deals/35B1775E-7BDE-4402-8BBC-762D2C1B8F56)
 - 2026-12-18: **Food Brewer** (Horgen , Switzerland, Agritech) raised €9.7M, from new investors. [source](https://funding.tech.eu/deals/52A0F455-A5F0-489C-995E-C45E4EC94B93)
 - 2026-12-18: **Sablefell** (London, United Kingdom, Cybersecurity and Defence) raised €6.5M, Pre-Seed, from Seedcamp, Revent, Entrepreneurs First, Balderton Capital. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=seedcamp-sablefell) · [source](https://funding.tech.eu/deals/96D1E1D1-363A-495C-B484-796F2AD5CB20)
 - 2026-12-18: **Turnleaf Analytics** (London, United Kingdom, Fintech) raised €4.8M, Seed, from BrightCap Ventures, Fuel Ventures. [source](https://funding.tech.eu/deals/C1B603D6-0E5D-40F9-B478-DD373A8F6ABB)
@@ -57,10 +57,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## May raise next (our estimate, not news)
 
-- **Iceye** (Espoo, Finland): 40% chance of a new round within 6 months, 6.8 times the usual. Last: Series D+, €450M, 2026-06-09. [source](https://funding.tech.eu/deals/2602D1CD-61FA-4B72-B7B1-82EC292BC19F)
+- **Iceye** (Espoo, Finland): 40% chance of a new round within 6 months, 6.8 times the usual. Last: Series D+, €450M, 2026-06-09. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-iceye) · [source](https://funding.tech.eu/deals/2602D1CD-61FA-4B72-B7B1-82EC292BC19F)
 - **Lexroom.ai** (Milan, Italy): 34% chance of a new round within 6 months, 5.9 times the usual. Last: Series B, €43M, 2026-05-19. [source](https://funding.tech.eu/deals/7EC621C4-0226-4E98-B158-EBC766CC72E8)
 - **THEKER** (Barcelona, Spain): 33% chance of a new round within 6 months, 5.7 times the usual. Last: Series A, €74M, 2026-06-11. [source](https://funding.tech.eu/deals/11CF0383-EF52-4743-B583-5CEF8A50EE4C)
-- **Axelera AI** (Eindhoven, Netherlands): 32% chance of a new round within 6 months, 5.5 times the usual. Last: a round, €212M, 2026-02-25. [source](https://funding.tech.eu/deals/82527A87-A11C-4E10-8280-75A102A745DD)
+- **Axelera AI** (Eindhoven, Netherlands): 32% chance of a new round within 6 months, 5.5 times the usual. Last: a round, €212M, 2026-02-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-axelera-ai) · [source](https://funding.tech.eu/deals/82527A87-A11C-4E10-8280-75A102A745DD)
 - **Definely** (London, United Kingdom): 31% chance of a new round within 6 months, 5.4 times the usual. Last: Series B, €26M, 2025-06-09. [source](https://funding.tech.eu/deals/7EE5CDBD-AF86-4968-82D7-F6BF2C1AE193)
 - And 395 more: https://yigitmeteozcan.github.io/startups/raise.html
 
