@@ -368,7 +368,7 @@ body:has(.quiz:not([hidden])) { --ask: 51px; }
   .hero > .near.near:not([hidden]) { display: flex; min-height: 0; padding: 4px 4px 4px 11px; gap: 9px; overflow-x: auto; scrollbar-width: none; }
   .near .near-list { flex: none; flex-wrap: nowrap; overflow: visible; }
   .near .quiz-head, .near .quiz-do { flex: none; white-space: nowrap; }
-  .near .quiz-do .btn:not(.btn-ink) { display: none; }
+  .near .quiz-do .btn-ink { order: -1; }
 }
 
 @media (max-width: 640px) {

@@ -31,7 +31,7 @@
   row.replaceChildren(
     h("b", { class: "quiz-head" }, `Just raised in ${here}`),
     h("span", { class: "near-list" }, mine.latest.map((r) => h("a", { href: `${all}&${new URLSearchParams({ q: r.company })}`, title: `${r.company}, ${fmt(r.date)}${r.from ? `, from ${r.from}` : ""}` }, h("b", {}, r.company), r.eur > 0 && ` ${euros(r.eur)}`))),
-    h("span", { class: "quiz-do" }, h("a", { class: "btn", href: all }, `All ${mine.rounds.toLocaleString("en")} →`), follow));
+    h("span", { class: "quiz-do" }, h("a", { class: "btn", href: all }, `${mine.rounds.toLocaleString("en")} rounds →`), mine.startups > 9 && h("a", { class: "btn", href: `./?${new URLSearchParams({ country: here })}` }, `${mine.startups.toLocaleString("en")} startups →`), follow));
   row.hidden = false;
   if (quiz) quiz.classList.add("quiz-later"); // on a big screen one line at a time
 })();

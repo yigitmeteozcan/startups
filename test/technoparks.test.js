@@ -102,10 +102,11 @@ test('funding: a company sits where it says, and what the feed said stays', () =
   const { loadFunding } = require('../src/funding');
   const rootDir = fs.mkdtempSync(path.join(os.tmpdir(), 'seats-'));
   fs.mkdirSync(path.join(rootDir, 'data'));
-  fs.writeFileSync(path.join(rootDir, 'data', 'funding.json'), JSON.stringify([{ company: 'Fal.ai', country: 'Turkey', city: '' }, { company: 'Fal.ai', country: 'Germany', city: '' }, { company: 'Cormind', country: 'Turkey', city: 'Istanbul' }]));
-  const [a, b, c] = loadFunding(rootDir).rounds;
+  fs.writeFileSync(path.join(rootDir, 'data', 'funding.json'), JSON.stringify([{ company: 'Fal.ai', country: 'Turkey', city: '' }, { company: 'Fal.ai', country: 'Germany', city: '' }, { company: 'Cormind', country: 'Turkey', city: 'Istanbul' }, { company: 'Acme', country: 'Ireland', city: 'Belfast' }, { company: 'Acme', country: 'Ireland', city: 'Dublin' }, { company: 'Light', country: 'Netherlands', city: 'Delft' }]));
+  const [a, b, c, north, south, other] = loadFunding(rootDir).rounds;
   assert.deepEqual([a.country, a.city, a.listedCountry], ['United States', 'San Francisco', 'Turkey']);
   assert.equal(b.country, 'Germany');
   assert.equal(c.country, 'Turkey');
+  assert.deepEqual([north.country, north.listedCountry, south.country, other.country], ['United Kingdom', 'Ireland', 'Ireland', 'Netherlands']);
   for (const s of require('../src/data/round-seats.json')) assert.ok(s.reason.length > 30, s.company);
 });

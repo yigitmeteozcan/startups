@@ -304,13 +304,16 @@ const FILES = (rootDir) => ({
   state: path.join(rootDir, 'data', '_state', 'funding.json'),
 });
 
-// Where a company really sits, when the feed files it under its founders' country.
+// Where a company really sits, when the feed files it under another country (its
+// founders', an investor's). Each one was looked up.
 // What the feed says stays on the round as `listedCountry`; the day the feed says
 // something else, the feed counts again.
 const SEATS = new Map(require('./data/round-seats.json').map((s) => [s.company.toLowerCase(), s]));
+const NORTHERN = /^(belfast|derry|londonderry|lisburn|newry)$/i; // Northern Ireland is in the United Kingdom
 function seated(r) {
+  if (r.country === 'Ireland' && NORTHERN.test(r.city)) return { ...r, country: 'United Kingdom', listedCountry: 'Ireland' };
   const s = SEATS.get(String(r.company).toLowerCase());
-  return s && r.country === s.listed ? { ...r, country: s.country, city: r.city || s.city, listedCountry: s.listed } : r;
+  return s && r.country === s.listed && (!r.city || r.city === s.city) ? { ...r, country: s.country, city: r.city || s.city, listedCountry: s.listed } : r;
 }
 
 const loadFunding = (rootDir) => ({ rounds: readJson(FILES(rootDir).rounds, []).map((r) => seated({ ...r, country: country(r.country) })), state: readJson(FILES(rootDir).state, emptyState()) });

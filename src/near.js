@@ -11,8 +11,12 @@ const SHOW = 4;
 
 function nearby(companies, rounds, now = Date.now()) {
   const since = new Date(now - DAYS * 86400000).toISOString().slice(0, 10);
-  const startups = new Map();
-  for (const c of F.once(companies)) if (c.country) startups.set(c.country, (startups.get(c.country) || 0) + 1);
+  // Counted as the list counts them: first the country, then each startup once.
+  const there = new Map();
+  for (const c of companies) {
+    if (!there.has(c.country)) there.set(c.country, []);
+    there.get(c.country).push(c);
+  }
   const by = new Map();
   for (const r of rounds) if (r.country) by.set(r.country, [...(by.get(r.country) || []), r]);
   const out = {};
@@ -22,7 +26,7 @@ function nearby(companies, rounds, now = Date.now()) {
     if (once.length < 2) continue; // one round is no market
     out[country] = {
       rounds: list.length,
-      startups: startups.get(country) || 0,
+      startups: F.once(there.get(country) || []).length,
       newest: once.map((r) => r.date).sort().pop(),
       latest: once.slice(0, SHOW).map((r) => ({ company: r.company, eur: r.amountEur || 0, date: r.date, from: (r.investors || [])[0] || '' })),
     };

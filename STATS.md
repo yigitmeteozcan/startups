@@ -83,7 +83,7 @@ _Auto-generated from the dataset on 2026-12-23._
 ```
 
 ## Top countries
-1. **United States** — 12849
+1. **United States** — 12851
 2. **Japan** — 3129
 3. **United Kingdom** — 1565
 4. **Canada** — 1150
@@ -95,9 +95,9 @@ _Auto-generated from the dataset on 2026-12-23._
 10. **Israel** — 382
 11. **South Korea** — 370
 12. **Australia** — 332
-13. **Netherlands** — 316
+13. **Netherlands** — 315
 14. **Italy** — 307
-15. **Turkey** — 288
+15. **Turkey** — 286
 
 ## Top cities
 1. **Tokyo** — 2880
