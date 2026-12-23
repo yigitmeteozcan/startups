@@ -203,6 +203,21 @@
   const wordRe = (w) => new RegExp(`(?<![\\p{L}\\p{N}])${escapeRe(fold(w))}`, "u");
 
   // Prepare once per thesis; then call the result for every company.
+  // How good the moment is to talk: likely to raise soon, just joined or moving
+  // comes first. Who raised in the last six months has just closed a round.
+  const LIKELY = 1.8; // times the usual odds, as in find.js
+  function moment(c, now) {
+    const months = (date) => (now - Date.parse(date)) / 2629800000;
+    const last = (c.rounds || [])[0];
+    const since = last ? months(last.date) : null;
+    if (c.isExit || c.listed === false) return 0;
+    if (since !== null && since < 6) return -1;
+    if (c.raiseSoon && c.raiseSoon.phase === "early" && c.raiseSoon.times >= LIKELY) return 4 + Math.min(2.5, c.raiseSoon.times / 1.5);
+    if (c.newSince && months(c.newSince) < 3) return 4;
+    if (c.rise) return 4;
+    return since === null ? 0 : Math.max(0, 2.5 - Math.abs(since - 18) / 12);
+  }
+
   function matcher(thesis, { now = new Date() } = {}) {
     const t = clean(thesis);
     const year = now.getFullYear();
@@ -287,9 +302,8 @@
       if (guesses && t.confirmed) return null;
       const fit = gaps ? "possible" : guesses ? "good" : "strong";
       const share = reasons.length ? reasons.reduce((n, r) => n + WEIGHT[r.state], 0) / reasons.length : 1;
-      // Between equals: signs of life first.
-      const last = (c.rounds || [])[0];
-      const life = extra + (last ? Math.max(0, 3 - (now - Date.parse(last.date)) / 31557600000) : 0) + (c.isHiring ? 1.5 : 0) + (c.topCompany ? 1 : 0) + ((c.founders || []).length ? 0.5 : 0) +
+      // Between equals: the right moment first, then signs of life.
+      const life = extra + moment(c, now) + (c.isHiring ? 1.5 : 0) + (c.topCompany ? 1 : 0) + ((c.founders || []).length ? 0.5 : 0) +
         Math.max(0, 3 - (year - (Number(c.year) || 0))) - (c.listed === false ? 3 : 0);
       return { fit, score: { strong: 2000, good: 1000, possible: 0 }[fit] + share * 100 + life, reasons: reasons.filter((r) => r.text) };
     };

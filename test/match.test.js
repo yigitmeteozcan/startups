@@ -164,3 +164,16 @@ test('push.js --thesis uses the same matching', () => {
   assert.deepEqual(filterStartups(list, { thesis: 'fintech in Turkey' }).map((c) => c.id), ['a']);
   assert.throws(() => filterStartups(list, { thesis: 'asdf' }), /Could not find/);
 });
+
+test('among equal fits the right moment to talk comes first, a round just closed comes last', () => {
+  const now = new Date('2026-12-23');
+  const base = { source: 'yc', description: 'Payments for shops', tags: ['Fintech'], year: '2025', country: 'Germany', founders: [], website: 'https://a.example' };
+  const round = (date) => [{ date, stage: 'Seed', amountEur: 2e6 }];
+  const list = [
+    { ...base, id: 'yc-closed', name: 'Closed', rounds: round('2026-11-20') },
+    { ...base, id: 'yc-quiet', name: 'Quiet' },
+    { ...base, id: 'yc-soon', name: 'Soon', rounds: round('2025-05-01'), raiseSoon: { phase: 'early', chance: 15, times: 2.8 } },
+    { ...base, id: 'yc-new', name: 'New', newSince: '2026-12-10' },
+  ];
+  assert.deepEqual(M.rank(list, { themes: ['fintech'] }, { now }).map((x) => x.company.name), ['Soon', 'New', 'Quiet', 'Closed']);
+});
