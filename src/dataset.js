@@ -22,6 +22,8 @@ const { countStartups, once } = require('./unique');
 const { writeGame } = require('./game');
 const { writeLeads } = require('./leads');
 const { writeFirstScreen } = require('./first-screen');
+const { writeNear } = require('./near');
+const { completeTechnoparks } = require('./technoparks');
 const { writeLean, writeRounds } = require('./lean');
 const { writeRaise } = require('./raise');
 const { writeCalendars } = require('./calendar');
@@ -536,6 +538,8 @@ function writeDataset(
   // Only for the dataset the site reads, not for one written elsewhere.
   if (base === path.resolve(rootDir, 'data')) {
     writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt, raise);
+    writeNear(path.resolve(rootDir), companies, funding);
+    completeTechnoparks(path.resolve(rootDir), companies, loadWebsites(rootDir), funding);
     writeCalendars(path.resolve(rootDir), events, stats.generatedAt);
     updateBriefs(path.resolve(rootDir), { companies, labels: SOURCE_LABELS });
   }
@@ -559,6 +563,7 @@ function writeDataset(
     projects: readJson(path.join(base, 'projects.json'), []).length,
     launches: readJson(path.join(base, 'launches.json'), []).length,
     indie: readJson(path.join(base, 'indie.json'), []).length,
+    technoparks: (({ companies: list = [], parks = [] }) => ({ count: list.length, parks: parks.length }))(readJson(path.join(base, 'technoparks.json'), {})),
     grants: readJson(path.join(base, 'grants.json'), []).length,
     movers: Object.values(readJson(path.join(base, 'movers.json'), {})).filter(Array.isArray).reduce((n, l) => n + l.length, 0),
     milestones: readJson(path.join(base, 'milestones.json'), []).length,
@@ -725,6 +730,7 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.movers ? { movers: { count: counts.movers, api: url('movers.json'), note: 'Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, FDA clearances and new clinical studies; counted several times a day' } } : {}),
       ...(counts.game ? { game: { count: counts.game, api: url('game.json'), note: 'Would you have backed it? Five old startups a day, with the answers' } } : {}),
       ...(counts.indie ? { indie: { count: counts.indie, api: url('indie.json'), note: 'Independent AI startups from the open list awesome-ai-startups (CC0), newest first.' } } : {}),
+      ...(counts.technoparks && counts.technoparks.count ? { technoparks: { ...counts.technoparks, api: url('technoparks.json'), note: 'Companies with an office in Turkey’s technoparks, from the parks’ own lists. Not startups of an accelerator, and not counted among them. `raised` is the newest funding round under the same name in Turkey (Tech.eu Funding Explorer, CC BY 4.0)' } } : {}),
       ...(counts.launches ? { launches: { count: counts.launches, api: url('launches.json'), note: 'Products shown on Hacker News that sound like a company, in the makers’ own words' } } : {}),
       ...(counts.funds ? { funds: { count: counts.funds, api: url('funds.json'), credit: 'Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu' } } : {}),
       ...(counts.raise ? { raise: { count: counts.raise.count, api: url('raise.json'), log: url('raise-log.json'), tested: (({ count, ...rest }) => rest)(counts.raise), note: 'Our estimate of who raises next, with how earlier ones did. Not investment advice' } } : {}),

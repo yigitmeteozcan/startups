@@ -42,7 +42,7 @@
     for (const r of rounds) for (const v of [].concat(fn(r)).filter(Boolean)) m.set(v, (m.get(v) || 0) + 1);
     return [...m.entries()].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
   }
-  const fill = (id, entries) => $(id).append(...entries.map(([v, n]) => h("option", { value: v }, `${v} (${n.toLocaleString()})`)));
+  const fill = (id, entries) => $(id).append(...entries.map(([v, n]) => h("option", { value: v }, `${v} (${n.toLocaleString("en")})`)));
 
   function start(period) {
     if (period === "ytd") return `${new Date().getFullYear()}-01-01`;
@@ -73,12 +73,12 @@
     const sizes = filtered.map((r) => r.amount).filter(Boolean).sort((a, b) => a - b);
     const stat = (v, label) => h("div", { class: "stat" }, h("b", {}, v), h("span", {}, label));
     $("stats").replaceChildren(
-      stat(filtered.length.toLocaleString(), L.noun[1]),
+      stat(filtered.length.toLocaleString("en"), L.noun[1]),
       stat(L.money(sizes.reduce((a, b) => a + b, 0)) || "–", L.sum),
       stat(sizes.length ? L.money(sizes[Math.floor((sizes.length - 1) / 2)]) : "–", L.mid),
-      stat(filtered.filter((r) => (r.portfolio || []).length).length.toLocaleString(), "accelerator-backed"),
+      stat(filtered.filter((r) => (r.portfolio || []).length).length.toLocaleString("en"), "accelerator-backed"),
     );
-    $("count").textContent = `${filtered.length.toLocaleString()} ${L.noun[filtered.length === 1 ? 0 : 1]}`;
+    $("count").textContent = `${filtered.length.toLocaleString("en")} ${L.noun[filtered.length === 1 ? 0 : 1]}`;
     $("btn-csv").disabled = !filtered.length;
 
     // Who invests most in what is on screen: click one to see their rounds.

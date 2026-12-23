@@ -116,7 +116,7 @@ window.UI = (() => {
   // Kept in this browser only (localStorage): nothing is sent anywhere.
   const marks = (() => {
     const KEY = "startups:marks";
-    const KINDS = ["saved", "passed", "opened", "early"];
+    const KINDS = ["saved", "passed", "opened", "early", "parks"];
     let sets = null;
     const read = () => {
       let raw = {};
@@ -226,6 +226,15 @@ window.UI = (() => {
   }
   addEventListener("marks", () => document.querySelectorAll("[data-save]").forEach((b) => drawSave(b)));
 
+  // The country somebody is in, by the clock of their computer: their own market
+  // comes first. Nothing is looked up or sent.
+  const ZONES = { Istanbul: "Turkey", London: "United Kingdom", Belfast: "United Kingdom", Berlin: "Germany", Busingen: "Germany", Paris: "France", Madrid: "Spain", Canary: "Spain", Ceuta: "Spain", Rome: "Italy", Amsterdam: "Netherlands", Brussels: "Belgium", Vienna: "Austria", Zurich: "Switzerland", Stockholm: "Sweden", Oslo: "Norway", Copenhagen: "Denmark", Helsinki: "Finland", Dublin: "Ireland", Lisbon: "Portugal", Madeira: "Portugal", Azores: "Portugal", Warsaw: "Poland", Prague: "Czechia", Budapest: "Hungary", Bucharest: "Romania", Sofia: "Bulgaria", Athens: "Greece", Tallinn: "Estonia", Riga: "Latvia", Vilnius: "Lithuania", Kiev: "Ukraine", Kyiv: "Ukraine", Zagreb: "Croatia", Ljubljana: "Slovenia", Bratislava: "Slovakia", Belgrade: "Serbia", Luxembourg: "Luxembourg", Malta: "Malta", Nicosia: "Cyprus", Jerusalem: "Israel", Reykjavik: "Iceland" };
+  const here = (() => { try { const z = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; return z === "Turkey" ? z : ZONES[z.split("/").pop()] || ""; } catch (_) { return ""; } })();
+
+  // Who just raised there (docs/near.json, next to the pages), read once a page.
+  let nearby = null;
+  const near = () => (nearby = nearby || (here ? fetch("near.json").then((r) => r.json()).then((all) => all[here] || null).catch(() => null) : Promise.resolve(null)));
+
   // Lower case without accents, so "istanbul" finds "İstanbul".
   const fold = (s) => String(s || "").replace(/ı/g, "i").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
@@ -305,8 +314,8 @@ window.UI = (() => {
       b.addEventListener("click", () => go(to));
       return b;
     };
-    el.replaceChildren(btn("← Prev", page - 1, page === 0), h("span", { class: "page-of" }, `Page ${page + 1} of ${pages.toLocaleString()}`), btn("Next →", page + 1, page >= pages - 1));
+    el.replaceChildren(btn("← Prev", page - 1, page === 0), h("span", { class: "page-of" }, `Page ${page + 1} of ${pages.toLocaleString("en")}`), btn("Next →", page + 1, page >= pages - 1));
   }
 
-  return { $, h, safeUrl, extLink, getJson, euros, joined, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, menu, shareMenu, SITE, DAY };
+  return { $, h, safeUrl, extLink, getJson, euros, joined, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, menu, shareMenu, here, near, SITE, DAY };
 })();

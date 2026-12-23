@@ -85,6 +85,7 @@ function renderReadme(meta, stats) {
   const nLaunches = (E.launches && E.launches.count) || 0;
   const nGrants = (E.grants && E.grants.count) || 0;
   const nIndie = (E.indie && E.indie.count) || 0;
+  const parks = E.technoparks || {};
   const nMovers = (E.movers && E.movers.count) || 0;
   const badge = (label, query, color) =>
     `<img alt="${label}" src="https://img.shields.io/badge/dynamic/json?url=${encodeURIComponent(`${B}/stats.json`)}&query=${encodeURIComponent(query)}&label=${encodeURIComponent(label)}&color=${color}">`;
@@ -308,6 +309,12 @@ ${E.game ? `- [Would you have backed it?](${SITE}play.html) ([\`game.json\`](${E
 - For AI assistants, the best of both lists as [one short text file](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/leads.md).
 - Did you run a hackathon? [Send the list of finalists](${GH}/issues/new?template=add-project.yml). The same form takes a project off the list.
 
+` : ''}${parks.count ? `## 🏢 Companies in Turkey's technoparks
+
+[${n(parks.count)} companies in ${parks.parks} technoparks](${SITE}parks.html), from the lists the parks publish: ODTÜ, İTÜ ARI, Yıldız, Bilişim Vadisi, Teknopark İstanbul, Teknopark İzmir, GOSB and Erciyes. Name, park, sector and website; year founded and team size where the park gives them. The young ones and those in a park's incubator come first.
+
+**A list of its own.** A technopark rents offices with a tax break for R&D and picks nobody, so these companies are never mixed with the startups above or counted among them. Company facts only: no people, no e-mail addresses, no phone numbers. Data: [\`technoparks.json\`](${parks.api}).
+
 ` : ''}## 🧭 Scouting Engine: find them with your own AI
 
 The dataset has the startups that are already in a portfolio. To find the ones that are not, open the [Scouting Engine](${SITE}scout.html) (the Lite version, one open text file), write a fund's name or who you want to find, and press a button: your own ChatGPT or Claude opens with the message filled in, for **startups and for founders**.
@@ -390,7 +397,7 @@ ${B}/
 | New — companies that just joined an accelerator and were first listed in the last 30 days, newest first | [\`new.json\`](${B}/new.json) · [CSV](${B}/new.csv) · [RSS / Atom feed](${B}/new.xml) |
 ${nFunding ? `| Funding rounds since 2024 (Europe), with the accelerators behind them | [\`funding.json\`](${E.funding.api}) · [CSV](${E.funding.csv}) · [RSS / Atom feed](${E.funding.atom}) |\n` : ''}${nGrants ? `| US startups that won an SBIR or STTR grant since 2024 (National Science Foundation, National Institutes of Health) | [\`grants.json\`](${E.grants.api}) |\n` : ''}${nEvents ? `| Hackathons, competitions and funding calls (the CSV has upcoming ones only) | [\`events.json\`](${E.events.api}) · [CSV](${E.events.csv}) |\n` : ''}${nProjects ? `| Early projects: hackathon winners and finalists on GitHub, best signs first | [\`projects.json\`](${E.projects.api}) |\n` : ''}${nLaunches ? `| Hacker News launches that sound like a company, best signs first | [\`launches.json\`](${E.launches.api}) |\n` : ''}${nIndie ? `| Independent AI startups from an open list, newest first | [\`indie.json\`](${E.indie.api}) |\n` : ''}${raise.api ? `| Who may raise next in Europe, an estimate with its test on the past | [\`raise.json\`](${raise.api}) · [monthly lists](${raise.log}) |\n` : ''}| What is new, one short Markdown page per field, for your AI to read | [\`brief/all.md\`](${SITE}brief/all.md) · [\`llms.txt\`](${SITE}llms.txt) |
 ${nMovers ? `| Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, medicine | [\`movers.json\`](${E.movers.api}) |\n` : ''}${E.milestones ? `| FDA clearances and clinical studies of these startups since 2024 | [\`milestones.json\`](${E.milestones.api}) |\n` : ''}${E.euProjects ? `| EU projects these startups take part in since 2014, with the money each one gets (CORDIS) | [\`eu-projects.json\`](${E.euProjects.api}) |\n` : ''}${E.game ? `| Five old startups a day and what became of them | [\`game.json\`](${E.game.api}) |\n` : ''}${nFunds ? `| Investors with three or more European rounds since 2024: sectors, countries, stages, co-investors | [\`funds.json\`](${E.funds.api}) |\n` : ''}${E.jobs ? `| Open jobs at YC companies: title, place, salary, link | [\`jobs.json\`](${E.jobs.api}) |\n` : ''}${E.news ? `| Press coverage of YC companies, newest first | [\`news.json\`](${E.news.api}) |\n` : ''}| Everything new in the last 30 days in one list: startups, rounds, press, calls, each with the time it was added | [\`feed.json\`](${(E.feed && E.feed.api) || `${B}/feed.json`}) |
-| Digest of the last 7 and 30 days, with a text ready to post | [\`weekly.json\`](${(E.weekly && E.weekly.api) || `${B}/weekly.json`}) |
+${parks.count ? `| Companies in Turkey's technoparks | [\`technoparks.json\`](${parks.api}) |\n` : ''}| Digest of the last 7 and 30 days, with a text ready to post | [\`weekly.json\`](${(E.weekly && E.weekly.api) || `${B}/weekly.json`}) |
 | What changed in the last 7 days, as shown in the live bar | [\`live.json\`](${(E.live && E.live.api) || `${B}/live.json`}) |
 | Founder directory — every founder profile with company, role and links | [\`founders.json\`](${(E.founders && E.founders.api) || `${B}/founders.json`}) |
 | Accelerator scoreboard (exits, unicorns, countries per accelerator) | [\`leaderboard.json\`](${(E.leaderboard && E.leaderboard.api) || `${B}/leaderboard.json`}) |

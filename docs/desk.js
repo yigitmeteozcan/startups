@@ -38,12 +38,16 @@
     "investors.html": ["Investors", "investors", icon("M3.5 9.5 12 4l8.5 5.5z", "M6 10v7M10 10v7M14 10v7M18 10v7", "M3.5 20h17")],
     "funding.html": ["Rounds", "funding", icon("M17 6.8a7 7 0 1 0 0 10.4", "M4 10.5h9.5M4 13.5h8.5")],
     "events.html": ["Events", "events", icon("M6 21V4", "M6 5h11.5l-2.6 4 2.6 4H6")],
+    "parks.html": ["Parks", "parks", icon("M5 20.5V7l7-3.5V20.5", "M12 9h7v11.5", "M3 20.5h18", "M8 10.5h1M8 14h1M15 12.5h1M15 16h1")],
     "play.html": ["Play", "play", icon("M5 5h14v14H5z", "m9 12.2 2.2 2.2L15.2 9.8")],
     "trends.html": ["Trends", "trends", icon("M4 4v16h16", "m7.5 15 3.8-4.8 3 2.8L20 6.5")],
   };
 
   // ── Dock ────────────────────────────────────────────────────────────────────
   const links = [...bar.querySelectorAll(".mb-nav a")];
+  // The technoparks are in Turkey: near the front for people there, further back for others.
+  const parks = links.findIndex((a) => a.getAttribute("href") === "parks.html");
+  if (parks > 2 && window.UI.here === "Turkey") links.splice(2, 0, ...links.splice(parks, 1));
   const dock = h("nav", { class: "dock", "aria-label": "Sections, as icons" }, links.map((a) => {
     const [label, cls, pic] = APPS[a.getAttribute("href")] || [a.textContent, "week", icon()];
     return h("a", { href: a.getAttribute("href"), class: "app", "aria-current": a.getAttribute("aria-current"), title: a.textContent }, h("span", { class: `tile tile-${cls}` }, pic), h("span", { class: "app-name" }, label));
@@ -87,7 +91,7 @@
     if (!(mins >= 0)) return;
     const ago = mins < 2 ? "just now" : mins < 90 ? `${mins} min ago` : mins < 2880 ? `${Math.round(mins / 60)} h ago` : `on ${fmt(live.generatedAt.slice(0, 10), { year: undefined })}`;
     status.replaceChildren(h("i", { "aria-hidden": "true", class: mins < 2880 ? "" : "old" }), `Updated ${ago}`);
-    status.title = `${Number(live.totals.companies).toLocaleString()} startups`;
+    status.title = `${Number(live.totals.companies).toLocaleString("en")} startups`;
     status.hidden = false;
   }).catch(() => {});
 
@@ -116,6 +120,8 @@
     ["Funding rounds in Europe", "funding.html", "funding rounds deals raised europe"],
     ["US startups with a new grant", "funding.html?in=us", "us usa america grants sbir sttr nsf seed fund deep tech raised"],
     ["Hackathons, competitions and calls", "events.html", "hackathons events competitions grants calls deadlines apply"],
+    ["Companies in Turkey’s technoparks", "parks.html", "technoparks teknopark teknokent technopark turkey turkish companies odtü itü arı yıldız bilişim vadisi gosb erciyes izmir r&d"],
+    ["Young companies in Turkey’s technoparks", "parks.html?young=1", "teknopark teknokent incubator kuluçka young startups turkey"],
     ["Trends", "trends.html", "trends charts statistics numbers insights share"],
     ["This week, ready to post", "today.html?post=1", "week digest newsletter linkedin post"],
     ["The free API and downloads", `${GITHUB}#-apis`, "api json csv excel download data developers"],

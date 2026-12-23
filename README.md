@@ -283,6 +283,12 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 - For AI assistants, the best of both lists as [one short text file](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/leads.md).
 - Did you run a hackathon? [Send the list of finalists](https://github.com/yigitmeteozcan/startups/issues/new?template=add-project.yml). The same form takes a project off the list.
 
+## 🏢 Companies in Turkey's technoparks
+
+[2,587 companies in 11 technoparks](https://yigitmeteozcan.github.io/startups/parks.html), from the lists the parks publish: ODTÜ, İTÜ ARI, Yıldız, Bilişim Vadisi, Teknopark İstanbul, Teknopark İzmir, GOSB and Erciyes. Name, park, sector and website; year founded and team size where the park gives them. The young ones and those in a park's incubator come first.
+
+**A list of its own.** A technopark rents offices with a tax break for R&D and picks nobody, so these companies are never mixed with the startups above or counted among them. Company facts only: no people, no e-mail addresses, no phone numbers. Data: [`technoparks.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/technoparks.json).
+
 ## 🧭 Scouting Engine: find them with your own AI
 
 The dataset has the startups that are already in a portfolio. To find the ones that are not, open the [Scouting Engine](https://yigitmeteozcan.github.io/startups/scout.html) (the Lite version, one open text file), write a fund's name or who you want to find, and press a button: your own ChatGPT or Claude opens with the message filled in, for **startups and for founders**.
@@ -379,6 +385,7 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Open jobs at YC companies: title, place, salary, link | [`jobs.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/jobs.json) |
 | Press coverage of YC companies, newest first | [`news.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/news.json) |
 | Everything new in the last 30 days in one list: startups, rounds, press, calls, each with the time it was added | [`feed.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/feed.json) |
+| Companies in Turkey's technoparks | [`technoparks.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/technoparks.json) |
 | Digest of the last 7 and 30 days, with a text ready to post | [`weekly.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/weekly.json) |
 | What changed in the last 7 days, as shown in the live bar | [`live.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/live.json) |
 | Founder directory — every founder profile with company, role and links | [`founders.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/founders.json) |

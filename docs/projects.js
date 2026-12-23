@@ -16,7 +16,7 @@
   const newer = (key) => (a, b) => (a[key] < b[key] ? 1 : a[key] > b[key] ? -1 : 0);
   const weeks = (p) => Math.floor((Date.parse(p.pushedAt) - Date.parse(p.createdAt)) / (7 * 86400000));
   const host = (u) => new URL(u).hostname.replace(/^www\./, "");
-  const about = (n, one, many) => `${n.toLocaleString()} ${n === 1 ? one : many}`;
+  const about = (n, one, many) => `${n.toLocaleString("en")} ${n === 1 ? one : many}`;
 
   const LISTS = {
     hackathons: {
@@ -107,7 +107,7 @@
         h("div", { class: "meta" },
           p.site && extLink(p.site, host(p.site), { class: "chip" }),
           extLink(p.url, p.source === "GitHub" ? "Code on GitHub" : "Link", { class: "chip" }),
-          p.stars > 0 && h("span", { class: "chip" }, `★ ${p.stars.toLocaleString()}`),
+          p.stars > 0 && h("span", { class: "chip" }, `★ ${p.stars.toLocaleString("en")}`),
           themeChips(p),
           h("span", {}, `${p.source === "GitHub" ? "On GitHub since" : "Shown on"} ${fmt(p.createdAt)}`))),
       h("div", { class: "event-act" }, saveBtn(p), emailButton("Email it", () => projectMail(p))));
@@ -195,7 +195,7 @@
     if (mine !== turn) return;
     items = data.filter((p) => p && p.name && safeUrl(p.url)).map((p) => ({ ...p, themes: p.themes || [], signs: p.signs || [], hay: fold([...L.text(p), (p.themes || []).map((x) => THEMES.get(x)).join(" ")].join("\n")) }));
     const count = (f) => items.filter(f).length;
-    $("stats").replaceChildren(...L.stats(count, iso(today() - 30 * 86400000)).map(([v, label]) => h("div", { class: "stat" }, h("b", {}, v.toLocaleString()), h("span", {}, label))));
+    $("stats").replaceChildren(...L.stats(count, iso(today() - 30 * 86400000)).map(([v, label]) => h("div", { class: "stat" }, h("b", {}, v.toLocaleString("en")), h("span", {}, label))));
     $("results-by").replaceChildren(...["", ...Object.keys(L.kinds).filter((k) => items.some((p) => L.kindOf(p).includes(k)))].map((k) =>
       h("button", { type: "button", class: "seg", "data-result": k, "aria-pressed": "false" }, k ? L.kinds[k] : "All")));
     const themes = [...THEMES].map(([id, label]) => [id, label, count((p) => p.themes.includes(id))]).filter((x) => x[2]).sort((a, b) => b[2] - a[2]);

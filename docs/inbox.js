@@ -33,7 +33,7 @@ window.Inbox = (() => {
     function drawBoxes() {
       let group = "";
       boxes.replaceChildren(...hooks.boxes().flatMap((b) => {
-        const btn = h("button", { type: "button", class: "box", "aria-pressed": String(b.on), dataset: { box: b.id || "all" } }, h("span", {}, b.label), b.count != null && h("small", {}, b.count.toLocaleString()));
+        const btn = h("button", { type: "button", class: "box", "aria-pressed": String(b.on), dataset: { box: b.id || "all" } }, h("span", {}, b.label), b.count != null && h("small", {}, b.count.toLocaleString("en")));
         btn.addEventListener("click", () => hooks.onBox(b.id));
         const head = b.group && b.group !== group ? [h("span", { class: "boxes-label" }, b.group)] : [];
         group = b.group || group;

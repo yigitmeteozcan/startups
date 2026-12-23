@@ -74,7 +74,7 @@
   const STATUS_LABELS = { active: "Active", acquired: "Acquired", public: "Public (IPO)", inactive: "Inactive" };
 
   const $ = (id) => document.getElementById(id);
-  const plural = (n, one, many) => `${n.toLocaleString()} ${n === 1 ? one : many}`;
+  const plural = (n, one, many) => `${n.toLocaleString("en")} ${n === 1 ? one : many}`;
   const sourceLabel = (s) => SOURCE_LABELS[s] || s;
 
   // Only absolute http(s) URLs are ever put into href/src.
@@ -250,7 +250,7 @@
   }
 
   function renderStats(s) {
-    const stat = (val, label) => h("div", { class: "stat" }, h("b", {}, Number(val || 0).toLocaleString()), h("span", {}, label));
+    const stat = (val, label) => h("div", { class: "stat" }, h("b", {}, Number(val || 0).toLocaleString("en")), h("span", {}, label));
     const count = (f) => StartupFind.once(companies.filter(f)).length;
     $("stats").replaceChildren(
       stat(s?.startups ?? StartupFind.once(companies).length, "startups"),
@@ -275,7 +275,7 @@
   function fillSelect(id, entries, label = (v) => v) {
     const sel = $(id);
     const frag = document.createDocumentFragment();
-    for (const [value, n] of entries) frag.append(h("option", { value }, n == null ? label(value) : `${label(value)} (${n.toLocaleString()})`));
+    for (const [value, n] of entries) frag.append(h("option", { value }, n == null ? label(value) : `${label(value)} (${n.toLocaleString("en")})`));
     sel.append(frag);
   }
 
@@ -367,7 +367,7 @@
     $("ids-save").hidden = !ids || filtered.every((c) => UI.marks.has("saved", c.id));
     $("mine-saved").hidden = !UI.marks.count("saved") && mine !== "saved";
     $("mine-saved").setAttribute("aria-pressed", String(mine === "saved"));
-    $("mine-saved").textContent = `Saved (${UI.marks.count("saved").toLocaleString()})`;
+    $("mine-saved").textContent = `Saved (${UI.marks.count("saved").toLocaleString("en")})`;
     if (fit && !s.sort) filtered.sort((a, b) => fits.get(b).score - fits.get(a).score);
     else if (flags.isNew && !s.sort) filtered.sort((a, b) => (a.newSince < b.newSince ? 1 : a.newSince > b.newSince ? -1 : 0));
     if (terms.length && !s.sort) filtered = StartupFind.namedFirst(filtered, s.q);
@@ -431,9 +431,9 @@
     const missing = `https://github.com/yigitmeteozcan/startups/issues/new?${new URLSearchParams({ template: "data-issue.md", title: `Missing: ${s.q}` })}`;
     return h("div", { class: "nothing" },
       h("p", {}, h("b", {}, `Nothing for “${s.q}”${activeFilterCount() ? " in this selection" : ""}.`)),
-      all > 0 && h("p", {}, btn(`Look in all startups (${all.toLocaleString()})`, () => { const q = s.q; $("reset").click(); search(q); }, "btn")),
+      all > 0 && h("p", {}, btn(`Look in all startups (${all.toLocaleString("en")})`, () => { const q = s.q; $("reset").click(); search(q); }, "btn")),
       meant.length > 0 && h("div", { class: "nothing-row" }, h("span", {}, "Did you mean"), meant.map((c) => btn(c.name, () => search(c.name)))),
-      wider.length > 0 && h("div", { class: "nothing-row" }, h("span", {}, "One word less"), wider.map(([q, n]) => btn(`${q} (${n.toLocaleString()})`, () => search(q)))),
+      wider.length > 0 && h("div", { class: "nothing-row" }, h("span", {}, "One word less"), wider.map(([q, n]) => btn(`${q} (${n.toLocaleString("en")})`, () => search(q)))),
       h("small", {}, `Here are the startups of ${new Set(companies.map((c) => c.source)).size} accelerators. `, h("a", { href: missing, target: "_blank", rel: "noopener" }, "One is missing?"), " Or look in ", h("a", { href: "projects.html" }, "early projects"), "."));
   }
 
@@ -542,7 +542,7 @@
     return filtered.slice(start, start + PER_PAGE);
   }
 
-  const emptyText = () => (!partial && !mine && !ids && state().q ? nothing(state()) : h("p", {}, partial ? `Getting all ${partial.startups.toLocaleString()} startups…` : mine === "saved" ? "Nothing saved yet. Open a startup and press Save." : mine === "passed" ? "Nothing here. Startups you pass on end up in this list." : "Try removing a filter or searching for something else."));
+  const emptyText = () => (!partial && !mine && !ids && state().q ? nothing(state()) : h("p", {}, partial ? `Getting all ${partial.startups.toLocaleString("en")} startups…` : mine === "saved" ? "Nothing saved yet. Open a startup and press Save." : mine === "passed" ? "Nothing here. Startups you pass on end up in this list." : "Try removing a filter or searching for something else."));
   // While the full list is on its way, the totals come from first.json. Null: not known yet.
   function total() {
     if (!partial) return filtered.length;
@@ -624,7 +624,7 @@
     if (!openId && pushed) { pushed = false; inbox.close(); }
     $("inbox").hidden = false;
     const n = total();
-    inbox.show(filtered, n === null ? box : `${box} · ${n.toLocaleString()}`, openId && !typed && (!inbox.current || inbox.current.id !== openId) ? openId : "", typed);
+    inbox.show(filtered, n === null ? box : `${box} · ${n.toLocaleString("en")}`, openId && !typed && (!inbox.current || inbox.current.id !== openId) ? openId : "", typed);
   }
 
   // YC lists open roles at <company page>/jobs.
@@ -710,7 +710,7 @@
       (c.alsoIn || []).map((s) => h("span", { class: "chip chip-also", title: `Also in the ${sourceLabel(s)} portfolio` }, `also ${SOURCE_SHORT[s] || s}`)),
       place && h("span", {}, place),
       c.teamSize
-        ? h("span", { class: "chip", title: "Team size" }, `${Number(c.teamSize).toLocaleString()} ${c.teamSize === 1 ? "person" : "people"}`)
+        ? h("span", { class: "chip", title: "Team size" }, `${Number(c.teamSize).toLocaleString("en")} ${c.teamSize === 1 ? "person" : "people"}`)
         : c.teamSizeRange && h("span", { class: "chip", title: "Team size" }, `${c.teamSizeRange} people`),
       c.stage && !/^(exit|exited)$/i.test(c.stage) && !(c.source === "yc" && c.stage === "Early") && h("span", { class: "chip", title: "Stage" }, c.stage),
       lastRound(c) && roundChip(c),
@@ -772,10 +772,10 @@
   function updateToolbar() {
     const n = selected.size;
     const label = $("sel-label");
-    if (n > 0) label.replaceChildren(h("b", {}, n.toLocaleString()), ` ${n === 1 ? "company" : "companies"} selected`);
+    if (n > 0) label.replaceChildren(h("b", {}, n.toLocaleString("en")), ` ${n === 1 ? "company" : "companies"} selected`);
     else label.textContent = "Select all on page";
     const all = total();
-    $("count").textContent = all === null ? `Searching ${partial.startups.toLocaleString()} startups…` : `${plural(all, "startup", "startups")}${passedHidden ? `, ${passedHidden.toLocaleString()} you passed on hidden` : ""}`;
+    $("count").textContent = all === null ? `Searching ${partial.startups.toLocaleString("en")} startups…` : `${plural(all, "startup", "startups")}${passedHidden ? `, ${passedHidden.toLocaleString("en")} you passed on hidden` : ""}`;
     $("cb-all").disabled = Boolean(partial);
     $("bar").classList.toggle("is-asked", asked() && $("found").hidden);
     if (n > 0) showTools(true);
@@ -788,7 +788,7 @@
     $("btn-csv").disabled = !hasData;
     $("btn-xl").disabled = !hasData;
     $("btn-clear").disabled = n === 0;
-    const scope = n > 0 ? `${n.toLocaleString()} selected` : `all ${filtered.length.toLocaleString()} shown`;
+    const scope = n > 0 ? `${n.toLocaleString("en")} selected` : `all ${filtered.length.toLocaleString("en")} shown`;
     $("btn-pipe").title = `Send ${scope} to Google Sheets, Airtable, Notion or monday.com`;
     $("btn-csv").title = `Download ${scope} as CSV`;
     $("btn-xl").title = `Download ${scope} as Excel`;
@@ -836,7 +836,7 @@
     if (!on) return;
     const n = total();
     const searched = $("q").value.trim();
-    found.replaceChildren(h("b", {}, n === null ? what : `${n.toLocaleString()} ${what}`), ` ${n === 1 ? "startup" : "startups"}${searched ? ` for “${searched}”` : ""}, the most active first`);
+    found.replaceChildren(h("b", {}, n === null ? what : `${n.toLocaleString("en")} ${what}`), ` ${n === 1 ? "startup" : "startups"}${searched ? ` for “${searched}”` : ""}, the most active first`);
     follow.draw();
     scout.href = `scout.html?${new URLSearchParams({ mode: "startups", for: `${what} startups that nobody has funded yet` })}`;
   }
@@ -1150,7 +1150,7 @@
   function renderPager() {
     const pages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
     $("pager").hidden = view !== "list" || filtered.length <= PER_PAGE;
-    $("page-total").textContent = pages.toLocaleString();
+    $("page-total").textContent = pages.toLocaleString("en");
     $("page-input").max = String(pages);
     $("page-input").value = String(page + 1);
     $("first").disabled = $("prev").disabled = page === 0;
@@ -1257,7 +1257,7 @@
     const n = isoCounts.get(iso) || 0;
     const name = (f.properties && f.properties.name) || "";
     return `<b>${escHtml(name)}</b><br>` +
-      (n ? `${n.toLocaleString()} startup${n === 1 ? "" : "s"}<br><small>Click to filter by this country</small>` : "<small>No startups in the current filter</small>");
+      (n ? `${n.toLocaleString("en")} startup${n === 1 ? "" : "s"}<br><small>Click to filter by this country</small>` : "<small>No startups in the current filter</small>");
   }
 
   const pointAlt = (d) => 0.014 + Math.min(0.22, Math.log10(d.count + 1) * 0.055);
@@ -1283,7 +1283,7 @@
     wrap.dataset.lat = String(d.lat);
     wrap.dataset.lng = String(d.lng);
     const tag = h("button", { type: "button", class: "gl-chip", title: d.place },
-      h("span", {}, shortPlace(d)), h("b", {}, d.count.toLocaleString()));
+      h("span", {}, shortPlace(d)), h("b", {}, d.count.toLocaleString("en")));
     tag.addEventListener("click", (e) => { e.stopPropagation(); selectPlace(d.key, { fly: true }); });
     wrap.append(tag);
     return wrap;
@@ -1333,7 +1333,7 @@
         .pointRadius((d) => Math.min(0.75, 0.18 + Math.sqrt(d.count) * 0.012))
         .pointColor((d) => (d.key === selectedKey ? SELECTED : d.precision === "city" ? INK : ACCENT))
         .pointLabel((d) =>
-          `<b>${escHtml(d.place)}</b><br>${d.count.toLocaleString()} startup${d.count === 1 ? "" : "s"}` +
+          `<b>${escHtml(d.place)}</b><br>${d.count.toLocaleString("en")} startup${d.count === 1 ? "" : "s"}` +
           (d.precision === "country" ? "<br><small>City unknown — shown at the country centre</small>" : ""))
         .onPointClick((d) => selectPlace(d.key, { fly: true }))
         .onPointHover((d) => { el.style.cursor = d ? "pointer" : ""; })
@@ -1451,8 +1451,8 @@
     const cf = $("country").value;
     $("gp-title").textContent = cf ? `Startups in ${cf}` : "Startups around the world";
     $("gp-sub").textContent =
-      `${total.toLocaleString()} startup${total === 1 ? "" : "s"} in ${points.length.toLocaleString()} place${points.length === 1 ? "" : "s"}` +
-      (unplaced ? ` · ${unplaced.toLocaleString()} without a known location` : "") +
+      `${total.toLocaleString("en")} startup${total === 1 ? "" : "s"} in ${points.length.toLocaleString("en")} place${points.length === 1 ? "" : "s"}` +
+      (unplaced ? ` · ${unplaced.toLocaleString("en")} without a known location` : "") +
       (cf ? "." : ". Click a country to filter, or a bar to see who is there.");
     const rows = [];
     if (cf) {
@@ -1471,7 +1471,7 @@
     for (const p of top) {
       const bar = h("i", { class: "gp-bar" });
       bar.style.width = `${Math.max(2, Math.round((p.count / max) * 100))}%`;
-      const b = h("button", { type: "button", class: "gp-place" }, h("span", {}, p.place), h("span", {}, p.count.toLocaleString()), bar);
+      const b = h("button", { type: "button", class: "gp-place" }, h("span", {}, p.place), h("span", {}, p.count.toLocaleString("en")), bar);
       b.addEventListener("click", () => selectPlace(p.key, { fly: true }));
       rows.push(b);
     }
@@ -1488,7 +1488,7 @@
     const here = filtered.filter((c) => { const g = idToPoint.get(c.id); return g && g.key === key; });
     $("gp-title").textContent = pt.place;
     $("gp-sub").textContent =
-      `${here.length.toLocaleString()} startup${here.length === 1 ? "" : "s"}` +
+      `${here.length.toLocaleString("en")} startup${here.length === 1 ? "" : "s"}` +
       (pt.precision === "country" ? " · city unknown, shown at the country centre" : "");
     const back = h("button", { type: "button", class: "gp-place gp-back" }, h("span", {}, "← All places"), h("span", {}, ""));
     back.addEventListener("click", () => { renderOverview(globePoints, placeCounts().unplaced); });
@@ -1504,7 +1504,7 @@
     );
     const show = $("gp-show");
     show.hidden = false;
-    show.textContent = here.length > 40 ? `Show all ${here.length.toLocaleString()} in the list →` : "Show in the list →";
+    show.textContent = here.length > 40 ? `Show all ${here.length.toLocaleString("en")} in the list →` : "Show in the list →";
     if (globe) {
       globe.pointsData(globePoints);
       if (fly) {

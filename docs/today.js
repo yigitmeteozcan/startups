@@ -9,7 +9,8 @@
   const Fo = window.Follow;
   const SITE = "https://yigitmeteozcan.github.io/startups/";
   const KINDS = { startup: ["New startup", "Startups"], round: ["Raised", "Rounds"], news: ["In the news", "Press"], call: ["Open call", "Calls"] };
-  const STARTERS = ["AI in the United States", "Seed fintech in Europe", "Climate in Germany", "Health in the United Kingdom"];
+  const here = window.UI.here;
+  const STARTERS = [...(here ? [`Startups in ${here}`, `Seed in ${here}`] : []), "AI in the United States", "Seed fintech in Europe", "Climate in Germany", "Health in the United Kingdom"];
   const STEP = 60;
 
   let feed = null;
@@ -71,7 +72,7 @@
   // ── The page ────────────────────────────────────────────────────────────────
   function drawLists(now) {
     const item = (b) => {
-      const btn = h("button", { type: "button", class: "box", "aria-pressed": String(b.id === now.id) }, h("span", {}, b.name), h("small", { class: b.unread ? "is-unread" : "" }, (b.unread || b.items.length).toLocaleString()), b.unread > 0 && h("span", { class: "sr-only" }, " new"));
+      const btn = h("button", { type: "button", class: "box", "aria-pressed": String(b.id === now.id) }, h("span", {}, b.name), h("small", { class: b.unread ? "is-unread" : "" }, (b.unread || b.items.length).toLocaleString("en")), b.unread > 0 && h("span", { class: "sr-only" }, " new"));
       btn.addEventListener("click", () => { box = b.id; shown = STEP; draw(); });
       if (!["thesis", "investor"].includes(b.kind)) return btn;
       const x = h("button", { type: "button", class: "td-x", "aria-label": `Stop following ${b.name}` }, "×");
@@ -99,11 +100,11 @@
     const n = view.you.unread;
     document.title = `${n ? `(${n}) ` : ""}Today in startups: what is new for you`;
     $("lede").textContent = !view.list.length ? "Follow what you back and this page becomes yours: new startups that fit, rounds by the investors you watch, news about the ones you saved."
-      : n ? `${n.toLocaleString()} new for you${Fo.get().since ? ` since ${fmt(Fo.get().since.slice(0, 10), { year: undefined })}` : " in the last seven days"}.` : "Nothing new for you since you last looked. What is new for everyone is below.";
+      : n ? `${n.toLocaleString("en")} new for you${Fo.get().since ? ` since ${fmt(Fo.get().since.slice(0, 10), { year: undefined })}` : " in the last seven days"}.` : "Nothing new for you since you last looked. What is new for everyone is below.";
     const count = (k) => now.items.filter((i) => i.kind === k).length;
     if (kind && !count(kind)) kind = "";
     $("kinds").replaceChildren(...[["", "All", now.items.length], ...Object.keys(KINDS).map((k) => [k, KINDS[k][1], count(k)])].map(([k, label, c]) => {
-      const b = h("button", { type: "button", class: "seg", "aria-pressed": String(kind === k), disabled: !c }, label, h("small", {}, c.toLocaleString()));
+      const b = h("button", { type: "button", class: "seg", "aria-pressed": String(kind === k), disabled: !c }, label, h("small", {}, c.toLocaleString("en")));
       b.addEventListener("click", () => { kind = k; shown = STEP; draw(); });
       return b;
     }));
@@ -131,7 +132,7 @@
       const rest = everything();
       const others = rest.items.filter((i) => !mine.has(i.id)).slice(0, 10);
       if (others.length) {
-        const all = h("button", { type: "button", class: "btn td-more" }, `See all ${rest.items.length.toLocaleString()} of the last 30 days`);
+        const all = h("button", { type: "button", class: "btn td-more" }, `See all ${rest.items.length.toLocaleString("en")} of the last 30 days`);
         all.addEventListener("click", () => { box = "all"; shown = STEP; draw(); scrollTo({ top: 0 }); });
         out.push(h("h2", { class: "td-day" }, "New for everyone"), ...others.map(row), all);
       }
@@ -191,7 +192,7 @@
       size += l.length;
       lines.push(l);
     }
-    if (lines.length < items.length) lines.push(`and ${(items.length - lines.length).toLocaleString()} more`);
+    if (lines.length < items.length) lines.push(`and ${(items.length - lines.length).toLocaleString("en")} more`);
     email({ subject: now.kind === "all" || now.kind === "you" ? "New startups and rounds" : `New: ${now.name}`, body: `${lines.join("\n")}\n\n${SITE}today.html` });
   });
 

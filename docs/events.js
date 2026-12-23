@@ -26,7 +26,7 @@
     });
     const pages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
     page = keep ? Math.min(page, pages - 1) : 0;
-    $("count").textContent = `${filtered.length.toLocaleString()} ${past ? "past" : "upcoming"}`;
+    $("count").textContent = `${filtered.length.toLocaleString("en")} ${past ? "past" : "upcoming"}`;
     document.querySelectorAll("[data-type]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.type === type)));
     $("past").setAttribute("aria-pressed", String(past));
     const slice = filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE);

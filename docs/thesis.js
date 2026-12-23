@@ -94,7 +94,7 @@
     $("fund-note").hidden = !fund;
     if (fund) {
       $("fund-note").replaceChildren(
-        h("b", {}, fund.name), ` took part in ${fund.rounds.toLocaleString()} public European rounds since 2024, most recently on ${fmt(fund.last)}. These filters are the sectors, places and stages it backs most. `,
+        h("b", {}, fund.name), ` took part in ${fund.rounds.toLocaleString("en")} public European rounds since 2024, most recently on ${fmt(fund.last)}. These filters are the sectors, places and stages it backs most. `,
         h("a", { href: `investors.html?${new URLSearchParams({ q: fund.name })}` }, "See its profile"));
     }
   }
@@ -133,15 +133,15 @@
     page = Math.min(Math.max(0, page), pages - 1);
     $("fit-switch").hidden = !ranked.length;
     $("fit-switch").replaceChildren(...[["", "All", ranked.length], ...Object.keys(FIT).map((k) => [k, FIT[k].replace(" fit", ""), n[k]])].map(([k, label, count]) => {
-      const b = h("button", { type: "button", class: "seg", "aria-pressed": String(only === k), disabled: !count }, label, h("small", {}, count.toLocaleString()));
+      const b = h("button", { type: "button", class: "seg", "aria-pressed": String(only === k), disabled: !count }, label, h("small", {}, count.toLocaleString("en")));
       b.addEventListener("click", () => { only = k; page = 0; show(); });
       return b;
     }));
-    $("count").textContent = ranked.length ? `${shown.length.toLocaleString()} ${shown.length === 1 ? "startup" : "startups"}` : "";
+    $("count").textContent = ranked.length ? `${shown.length.toLocaleString("en")} ${shown.length === 1 ? "startup" : "startups"}` : "";
     $("btn-csv").disabled = !shown.length;
     const slice = shown.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     $("results").replaceChildren(...(slice.length ? window.Tips.between(["scout", "note", "founder"], slice.map(row)) : [M.isEmpty(t)
-      ? h("div", { class: "loading" }, "Write what you back above, or pick a sector, place or stage.", h("small", {}, `${companies.length.toLocaleString()} startups are ready to be matched.`))
+      ? h("div", { class: "loading" }, "Write what you back above, or pick a sector, place or stage.", h("small", {}, `${companies.length.toLocaleString("en")} startups are ready to be matched.`))
       : h("div", { class: "loading" }, "No startup here fits all of that.", h("small", {}, "Remove a filter, or widen the stage or the places."))]));
     // The founders' and company pages of the rows on screen, a moment later.
     const turn = ++drawing;

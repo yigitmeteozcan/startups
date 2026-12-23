@@ -43,7 +43,7 @@
   function render(t) {
     const pages = Math.max(1, Math.ceil(shown.length / PER_PAGE));
     page = Math.min(Math.max(0, page), pages - 1);
-    $("count").textContent = `${shown.length.toLocaleString()} ${shown.length === 1 ? "investor" : "investors"}`;
+    $("count").textContent = `${shown.length.toLocaleString("en")} ${shown.length === 1 ? "investor" : "investors"}`;
     $("btn-csv").disabled = !shown.length;
     const slice = shown.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     $("results").replaceChildren(...(slice.length ? window.Tips.between(["lp", "scout"], slice.map((x) => row(x, t))) : [h("div", { class: "loading" }, "No investor matches.", h("small", {}, "Only investors with three or more public European rounds since 2024 are listed."))]));
@@ -83,7 +83,7 @@
         f.with.length > 0 && h("div", { class: "fund-line" }, h("span", { class: "fund-label" }, "Often with"),
           h("span", { class: "fund-text" }, f.with.flatMap(([name], i) => [i ? ", " : "", fill(name)])))),
       h("div", { class: "fund-side" },
-        h("div", {}, h("b", {}, f.rounds.toLocaleString()), h("span", {}, "rounds since 2024")),
+        h("div", {}, h("b", {}, f.rounds.toLocaleString("en")), h("span", {}, "rounds since 2024")),
         f.medianEur && h("div", {}, h("b", {}, euros(f.medianEur)), h("span", {}, "usual round")),
         h("div", { class: "fund-links" },
           h("a", { class: "btn btn-sm btn-ink", href: `thesis.html?${new URLSearchParams({ fund: f.name })}`, title: `Accelerator startups that look like what ${f.name} backs` }, "Startups that fit"),
@@ -133,7 +133,7 @@
       for (const f of funds) for (const [k] of f[key]) m.set(k, (m.get(k) || 0) + 1);
       return [...m].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
     };
-    const fill = (id, entries, name) => $(id).append(...entries.map(([v, n]) => h("option", { value: v }, `${name(v)} (${n.toLocaleString()})`)));
+    const fill = (id, entries, name) => $(id).append(...entries.map(([v, n]) => h("option", { value: v }, `${name(v)} (${n.toLocaleString("en")})`)));
     fill("sector", count("themes"), themeLabel);
     fill("country", count("countries"), (k) => k);
     const stages = new Map(count("stages"));

@@ -20,7 +20,8 @@
     "export": "node scripts/export.js",
     "push": "node integrations/push.js",
     "get-key": "node scripts/get-key.js",
-    "install:browsers": "npx playwright install chromium"
+    "install:browsers": "npx playwright install chromium",
+    "fetch:technoparks": "node scripts/fetch-technoparks.js"
   },
   "dependencies": {
     "exceljs": "^4.4.0",

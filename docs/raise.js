@@ -70,7 +70,7 @@
     $("proof").replaceChildren(...(isNext
       ? [t && h("b", {}, `Tested on the past: ${Math.round(t.rate)}%`), t && ` of the top ${data.test.top} here raised within six months. Usual: ${Math.round(t.usual)}%.`].filter(Boolean)
       : [h("b", {}, "No guess here, only a fact: "), "their programme just ended and no round is known yet. This is when most of them raise."]));
-    $("count").textContent = `${list.length.toLocaleString()} ${list.length === 1 ? "startup" : "startups"}`;
+    $("count").textContent = `${list.length.toLocaleString("en")} ${list.length === 1 ? "startup" : "startups"}`;
     $("btn-csv").disabled = $("btn-share").disabled = !list.length;
     const slice = list.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     $("results").replaceChildren(...(slice.length

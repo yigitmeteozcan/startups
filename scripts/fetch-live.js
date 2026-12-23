@@ -8,6 +8,7 @@ const { updateFunding, readJson } = require('../src/funding');
 const { updateEvents } = require('../src/events');
 const { updateProjects } = require('../src/projects');
 const { updateLaunches } = require('../src/launches');
+const { writeNear } = require('../src/near');
 const { updateIndie } = require('../src/indie');
 const { updateGrants } = require('../src/grants');
 const { updateMilestones } = require('../src/milestones');
@@ -46,6 +47,7 @@ async function main() {
   writeTrends(path.join(rootDir, 'data'), { companies, rounds });
   writeLeads(path.join(rootDir, 'data'));
   updateBriefs(rootDir, { companies, labels: SOURCE_LABELS });
+  writeNear(rootDir, companies, rounds);
   const funds = writeFunds(path.join(rootDir, 'data'), rounds);
   console.log(`   Investors: ${funds.length} with three or more rounds.`);
   console.log(`✅ Live feed: ${live.items.length} lines.`);

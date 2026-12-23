@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:43:28.334Z",
+  "generatedAt": "2026-12-23T07:24:04.991Z",
   "sources": [
     {
       "name": "500",
@@ -364,6 +364,12 @@
       "count": 1941,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/indie.json",
       "note": "Independent AI startups from the open list awesome-ai-startups (CC0), newest first."
+    },
+    "technoparks": {
+      "count": 2587,
+      "parks": 11,
+      "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/technoparks.json",
+      "note": "Companies with an office in Turkey’s technoparks, from the parks’ own lists. Not startups of an accelerator, and not counted among them. `raised` is the newest funding round under the same name in Turkey (Tech.eu Funding Explorer, CC BY 4.0)"
     },
     "launches": {
       "count": 112,

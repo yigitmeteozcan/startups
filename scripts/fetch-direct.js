@@ -23,6 +23,7 @@ const { enrichSosvTeam } = require('../src/sources/sosv-team');
 const { finalizeCompanies } = require('../src/finalize');
 const { updateFunding, loadSites } = require('../src/funding');
 const { loadWebsites, opensAt } = require('../src/websites');
+const { updateTechnoparks } = require('../src/technoparks');
 const { updateEvents } = require('../src/events');
 
 const STALE_ALERT_DAYS = Number(process.env.STALE_ALERT_DAYS || 3);
@@ -117,6 +118,8 @@ async function main() {
   // Funding rounds, hackathons and funding calls. Failures keep what we have.
   await updateFunding(finalizeCompanies(companies, { sites: loadSites(root), opens: opensAt(loadWebsites(root)) }), { rootDir: root });
   await updateEvents({ rootDir: root });
+  // Once a week, the company lists of Turkey's technoparks.
+  await updateTechnoparks({ rootDir: root, companies }).catch((err) => console.log(`::warning::Technoparks were not updated: ${err.message}`));
 
   const stats = writeDataset(companies, { rootDir: root, sourceStatus: statuses });
   const xlsxFile = path.join(root, 'data', 'all.xlsx');

@@ -47,7 +47,7 @@
     return it.type === "event" ? (left === 0 ? "today" : left === 1 ? "tomorrow" : `in ${left} days`) : ago(it.date);
   }
   function entry(it, cls, just) {
-    const a = h("a", { class: cls, href: inSite(it.url) }, h("span", { class: "live-kind", dataset: { kind: it.type } }, just ? "Just in" : KINDS[it.type] || "New"), h("span", { class: "live-text" }, words(it)), when(it) && h("small", {}, when(it)));
+    const a = h("a", { class: cls, href: inSite(it.url) }, h("span", { class: "live-kind", dataset: { kind: it.type } }, just ? "Just in" : it.label || KINDS[it.type] || "New"), h("span", { class: "live-text" }, words(it)), when(it) && h("small", {}, when(it)));
     a.toggleAttribute("data-morning", it.type === "morning"); // opens its box instead of a page
     return a;
   }
@@ -170,10 +170,11 @@
   addEventListener("keydown", (e) => { if (e.key === "Escape" && box) shut(true); });
 
   // ── The data ────────────────────────────────────────────────────────────────
+  let local = []; // who raised in the reader's own country comes first
   function put(live) {
     checked = live.generatedAt || "";
     // Deadlines that passed since the file was written are not "coming up".
-    const list = (live.items || []).filter((x) => x && x.text && x.date && (x.type !== "event" || daysFromToday(x.date) >= 0));
+    const list = [...local.filter((x) => !(live.items || []).some((i) => i.url === x.url)), ...(live.items || [])].filter((x) => x && x.text && x.date && (x.type !== "event" || daysFromToday(x.date) >= 0));
     const known = new Set(items.map(keyOf));
     const came = items.length ? list.filter((x) => !known.has(keyOf(x)) && !NOT_NEWS.has(x.type)) : [];
     if (items.length && !came.length && list.length === items.length) return;
@@ -184,7 +185,9 @@
     count();
     if (came.length) toast("Just in", words(came[0]), { label: "See it", run: () => visit(inSite(came[0].url)) });
   }
-  load("live.json").then((live) => { // shared with the menu bar
+  Promise.all([load("live.json"), window.UI.near()]).then(([live, near]) => { // shared with the menu bar and the home page
+    const { here, euros } = window.UI;
+    local = ((near && near.latest) || []).map((r) => ({ type: "round", label: `In ${here}`, country: here, date: r.date, text: `${r.company} raised ${r.eur > 0 ? euros(r.eur) : "a new round"}`, url: `funding.html?q=${encodeURIComponent(r.company)}` }));
     put(live);
     const n = unseen().length;
     // Back after some hours: how much happened, one tap away.

@@ -178,7 +178,7 @@ async function syncFunding(companies, { rounds = [], state = emptyState(), clien
   let limited = '';
 
   const add = (raw) => {
-    const r = toRound(raw);
+    const r = seated(toRound(raw));
     if (!r.id || !r.company || !r.url || !(r.date >= START) || r.date > today) return;
     if (!known.has(r.id)) stats.added++;
     known.set(r.id, r);
@@ -304,7 +304,16 @@ const FILES = (rootDir) => ({
   state: path.join(rootDir, 'data', '_state', 'funding.json'),
 });
 
-const loadFunding = (rootDir) => ({ rounds: readJson(FILES(rootDir).rounds, []).map((r) => ({ ...r, country: country(r.country) })), state: readJson(FILES(rootDir).state, emptyState()) });
+// Where a company really sits, when the feed files it under its founders' country.
+// What the feed says stays on the round as `listedCountry`; the day the feed says
+// something else, the feed counts again.
+const SEATS = new Map(require('./data/round-seats.json').map((s) => [s.company.toLowerCase(), s]));
+function seated(r) {
+  const s = SEATS.get(String(r.company).toLowerCase());
+  return s && r.country === s.listed ? { ...r, country: s.country, city: r.city || s.city, listedCountry: s.listed } : r;
+}
+
+const loadFunding = (rootDir) => ({ rounds: readJson(FILES(rootDir).rounds, []).map((r) => seated({ ...r, country: country(r.country) })), state: readJson(FILES(rootDir).state, emptyState()) });
 
 const CSV_COLUMNS = [
   ['Date', (r) => r.date],

@@ -1,0 +1,130 @@
+"use strict";
+// Companies in Turkey's technoparks (data/technoparks.json), as the parks list
+// them. A list of its own: a park rents offices, it does not pick startups, so
+// nothing here is counted or shown among the startups.
+
+(() => {
+  const { $, h, extLink, load, download, csv, fold, pager, marks, emailButton, toast, euros } = window.UI;
+  const PER_PAGE = 30;
+  const NAMES = window.ThesisMatch.ACCELERATOR_NAMES;
+  const TESTS = {
+    young: (c) => c.young,
+    raised: (c) => Boolean(c.raised),
+    site: (c) => Boolean(c.website) && !["parked", "down"].includes(c.websiteStatus),
+    known: (c) => Boolean(c.companyId),
+    saved: (c) => marks.has("parks", c.id),
+  };
+  const on = Object.fromEntries(Object.keys(TESTS).map((k) => [k, false]));
+  const KEYS = ["park", "sector", "sort"];
+  let parks = new Map();
+  let all = [];
+  let filtered = [];
+  let page = 0;
+
+  const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (_) { return ""; } };
+  const parkNames = (c) => c.parks.map((p) => (parks.get(p) || {}).name).filter(Boolean);
+  const cities = (c) => [...new Set(c.parks.map((p) => (parks.get(p) || {}).city).filter(Boolean))].join(", ");
+  const az = (a, b) => a.name.localeCompare(b.name, "tr");
+  const YEAR_AGO = new Date(Date.now() - 365 * window.UI.DAY).toISOString().slice(0, 10);
+  // Young and funded first, then the ones with something to look at: picked by an accelerator, a team, a website.
+  const worth = (c) => (c.young ? 20 : 0) + (c.raised ? (c.raised.date > YEAR_AGO ? 24 : 12) : 0) + (c.companyId ? 6 : 0) + (c.team >= 5 ? 3 : 0) + (c.founded >= 2023 ? 2 : 0) + (c.description ? 3 : 0) + (TESTS.site(c) ? 2 : 0) + (c.sector ? 1 : 0);
+  const SORTS = { "": (a, b) => worth(b) - worth(a) || az(a, b), name: az, founded: (a, b) => (b.founded || 0) - (a.founded || 0) || az(a, b), team: (a, b) => (b.team || 0) - (a.team || 0) || az(a, b), raised: (a, b) => (b.raised ? b.raised.date : "").localeCompare(a.raised ? a.raised.date : "") || az(a, b) };
+
+  const month = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en", { month: "short", year: "numeric", timeZone: "UTC" });
+  const raisedText = (r) => `${r.amountEur ? `Raised ${euros(r.amountEur)}` : "Raised"}, ${month(r.date)}`;
+  function badge(c) {
+    if (c.incubator) return h("span", { class: "badge b-uni", title: "The park lists it in its incubator" }, "in the incubator");
+    return c.young && h("span", { class: "badge b-uni" }, `founded ${c.founded}`);
+  }
+  function mail(c) {
+    return { subject: `Technopark company: ${c.name}`, body: [
+      c.description || "", c.description ? "" : null, c.legalName !== c.name ? c.legalName : null, `At ${parkNames(c).join(" and ")}, ${cities(c)}`,
+      c.sector && `Sector: ${c.sector}`, c.founded && `Founded: ${c.founded}`, c.team && `Team: ${c.team} people`, c.raised && raisedText(c.raised), c.website && `Website: ${c.website}`, "",
+      `Found on ${location.origin}${location.pathname}?${new URLSearchParams({ q: c.name })}`,
+    ].filter((l) => l !== null && l !== undefined && l !== false && l !== 0).join("\n") };
+  }
+  function saveBtn(c) {
+    const b = h("button", { type: "button", class: "btn btn-sm" });
+    const draw = () => {
+      const is = marks.has("parks", c.id);
+      b.textContent = is ? "Saved" : "Save";
+      b.setAttribute("aria-pressed", String(is));
+      b.setAttribute("aria-label", `${is ? "Remove" : "Save"} ${c.name}`);
+    };
+    b.addEventListener("click", () => { marks.set("parks", c.id, !marks.has("parks", c.id)); draw(); if (on.saved) apply(true); });
+    draw();
+    return b;
+  }
+  function card(c) {
+    const site = TESTS.site(c) && c.website;
+    const other = c.companyId && NAMES[c.companyId.split("-")[0]];
+    return h("article", { class: "event proj park" },
+      h("div", { class: "logo ph", "aria-hidden": "true" }, c.name.slice(0, 2).toLocaleUpperCase("tr")),
+      h("div", { class: "body" },
+        h("div", { class: "name" }, (site && extLink(site, c.name)) || c.name, c.raised && extLink(c.raised.url, raisedText(c.raised), { class: "badge b-raised", title: `${c.raised.stage ? `${c.raised.stage}. ` : ""}The round on Tech.eu, under the same name` }), badge(c)),
+        c.description ? h("div", { class: "desc" }, c.description) : c.legalName !== c.name && h("div", { class: "said" }, c.legalName),
+        h("div", { class: "meta" },
+          site ? extLink(site, host(site), { class: "chip" }) : extLink(`https://www.google.com/search?${new URLSearchParams({ q: `"${c.name}" ${parkNames(c)[0] || ""}` })}`, "Look it up", { class: "chip", title: "The park gives no website. Opens a web search" }),
+          extLink(c.linkedin, "LinkedIn", { class: "chip" }),
+          c.sector && h("span", { class: "chip chip-src" }, c.sector),
+          c.companyId && h("a", { class: "chip chip-uni", href: `startup.html?${new URLSearchParams({ id: c.companyId })}` }, `Also in ${other || "a portfolio"} →`),
+          h("span", {}, [parkNames(c).join(" and "), !c.incubator && c.young ? "" : c.founded && `since ${c.founded}`, c.team && `${c.team.toLocaleString("en")} ${c.team === 1 ? "person" : "people"}`, c.leftAt && "no longer listed"].filter(Boolean).join(" · ")))),
+      h("div", { class: "event-act" }, saveBtn(c), emailButton("Email it", () => mail(c))));
+  }
+
+  function apply(keep) {
+    const terms = fold($("q").value).split(/\s+/).filter(Boolean);
+    filtered = all.filter((c) => (!$("park").value || c.parks.includes($("park").value)) && (!$("sector").value || c.sector === $("sector").value) &&
+      Object.keys(TESTS).every((k) => !on[k] || TESTS[k](c)) && terms.every((t) => c.hay.includes(t))).sort(SORTS[$("sort").value] || SORTS[""]);
+    const pages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
+    page = keep ? Math.min(page, pages - 1) : 0;
+    $("count").textContent = `${filtered.length.toLocaleString("en")} ${filtered.length === 1 ? "company" : "companies"}`;
+    for (const k of Object.keys(on)) $(k).setAttribute("aria-pressed", String(on[k]));
+    $("btn-csv").disabled = !filtered.length;
+    const slice = filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
+    const none = on.saved && !marks.count("parks");
+    $("results").replaceChildren(...(slice.length ? window.Tips.between(["screen"], slice.map(card)) : [h("div", { class: "loading" }, none ? "Nothing saved yet." : "No company matches.", h("small", {}, none ? "Press Save on a company to keep it here, on this device." : "Try fewer words or another park."))]));
+    pager($("pager"), page, pages, (p) => { page = p; apply(true); $("results").scrollIntoView({ block: "start" }); });
+    writeUrl();
+  }
+
+  function readUrl() {
+    const p = new URLSearchParams(location.search);
+    $("q").value = p.get("q") || "";
+    for (const k of KEYS) $(k).value = [...$(k).options].some((o) => o.value === p.get(k)) ? p.get(k) : "";
+    for (const k of Object.keys(on)) on[k] = p.get(k) === "1";
+    page = Math.max(0, (parseInt(p.get("page"), 10) || 1) - 1);
+  }
+  function writeUrl() {
+    const p = new URLSearchParams();
+    if ($("q").value.trim()) p.set("q", $("q").value.trim());
+    for (const k of KEYS) if ($(k).value) p.set(k, $(k).value);
+    for (const k of Object.keys(on)) if (on[k]) p.set(k, "1");
+    if (page) p.set("page", String(page + 1));
+    const url = `${location.pathname}${p.size ? `?${p}` : ""}`;
+    if (url !== `${location.pathname}${location.search}`) history.replaceState(null, "", url);
+  }
+
+  $("btn-csv").addEventListener("click", () => {
+    const rows = [["Name", "Registered name", "Park", "City", "Sector", "Website", "Founded", "Team", "In the incubator", "Last raised", "Amount (EUR)", "Rounds since 2024", "LinkedIn", "Description"],
+      ...filtered.map((c) => [c.name, c.legalName, parkNames(c).join("; "), cities(c), c.sector, c.website, c.founded || "", c.team || "", c.incubator ? "yes" : "", c.raised ? c.raised.date : "", (c.raised && c.raised.amountEur) || "", c.raised ? c.raised.rounds : "", c.linkedin || "", c.description || ""])];
+    download("technoparks.csv", "text/csv;charset=utf-8", "\ufeff", csv(rows));
+    toast("Downloaded", `${filtered.length.toLocaleString("en")} companies as CSV.`);
+  });
+  let t;
+  $("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(apply, 150); });
+  for (const id of KEYS) $(id).addEventListener("change", () => apply());
+  for (const k of Object.keys(on)) $(k).addEventListener("click", () => { on[k] = !on[k]; apply(); });
+
+  load("technoparks.json").then((data) => {
+    parks = new Map(data.parks.map((p) => [p.id, p]));
+    all = data.companies.map((c) => ({ ...c, hay: fold([c.name, c.legalName, c.sector, c.description, host(c.website), ...c.parks.flatMap((p) => { const x = parks.get(p); return x ? [x.name, x.city] : []; })].join("\n")) }));
+    const n = (f) => all.filter(f).length;
+    const sectors = [...new Set(all.map((c) => c.sector).filter(Boolean))].map((s) => [s, n((c) => c.sector === s)]).sort((a, b) => b[1] - a[1]);
+    $("park").append(...data.parks.map((p) => h("option", { value: p.id }, `${p.name} (${n((c) => c.parks.includes(p.id)).toLocaleString("en")})`)));
+    $("sector").append(...sectors.map(([s, k]) => h("option", { value: s }, `${s} (${k})`)));
+    $("stats").replaceChildren(...[[all.length, "companies"], [data.parks.length, "technoparks"], [n(TESTS.young), "young ones"], [n(TESTS.raised), "raised since 2024"]].map(([v, label]) => h("div", { class: "stat" }, h("b", {}, v.toLocaleString("en")), h("span", {}, label))));
+    readUrl();
+    apply(true);
+  }).catch((err) => { $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the technoparks.", h("small", {}, `${err.message}. Check your connection and refresh the page.`))); });
+})();
