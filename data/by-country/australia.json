@@ -3422,7 +3422,8 @@
       "date": "2025-10-18"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q130948825"
   },
   {
     "source": "yc",
@@ -5377,7 +5378,7 @@
       "linkedin": "https://www.linkedin.com/company/flyweel",
       "twitter": "https://x.com/flyweel_",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/flyweel"
     },
     "extra": {
       "country": "Australia"
@@ -5386,7 +5387,10 @@
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q141644139",
+    "founded": 2025,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "antler",
@@ -8246,7 +8250,7 @@
       "linkedin": "https://www.linkedin.com/company/109115283",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/chime-labs"
     },
     "extra": {
       "country": "AUSTRALIA"
@@ -8255,7 +8259,10 @@
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q140381966",
+    "founded": 2025,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -8809,7 +8816,7 @@
       "linkedin": "https://www.linkedin.com/company/airwallex",
       "twitter": "https://x.com/airwallex",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/airwallex"
     },
     "extra": {
       "city": "Silicon Valley",
@@ -8820,7 +8827,10 @@
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q112228127",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -9951,6 +9961,46 @@
   },
   {
     "source": "cdl",
+    "name": "Diraq",
+    "description": "Diraq is developing a full-stack quantum computer (QC) for enterprises to solve computation problems that are intractable to classical computers or require a tremendous amount of computing resources. Diraq’s technology has 2+ decades of R&D behind it and over 28 patents filed focused on advancements in engagement, fabrication, and operation of spin-based quantum dots (QDs).",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/Diraq-Logo.png",
+    "website": "https://diraq.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/diraq/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2022,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/diraq",
+      "twitter": "https://x.com/diraqQC",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/diraq"
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-diraq",
+    "country": "Australia",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q117406816",
+    "countryVia": "Wikidata"
+  },
+  {
+    "source": "cdl",
     "name": "Ekion",
     "description": "Ekion develops and deploys an electrokinetic in-situ recovery technology that uses electric fields to extract critical metals directly from complex ore bodies while leaving the host rock in place. This process eliminates tailings, reduces environmental impact, and unlocks stranded metal deposits.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/07/ekion-cdl.jpg",
@@ -10021,6 +10071,44 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
+  },
+  {
+    "source": "cdl",
+    "name": "KASPR Datahaus",
+    "description": "Operator of an alternative data company intended to offer real time internet insight at global scale. The company has developed a method to scan and collect internet activity and quality data in real-time at every location in the world and use this data to develop products and insights into human behavior and economic activity, enabling clients to access customized products based on real-time data.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/05/Jupiter-Ionics-1.jpg",
+    "website": "https://kasprdata.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/kaspr-datahaus/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Creative Destruction Lab Melbourne",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/kaspr-datahaus"
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-kaspr-datahaus",
+    "country": "Australia",
+    "alsoIn": [],
+    "wikidata": "Q142089083",
+    "countryVia": "Wikidata",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -11404,7 +11492,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@borne.au"
+    "contactEmail": "hello@borne.au",
+    "wikidata": "Q131388877"
   },
   {
     "source": "startmate",
@@ -13340,6 +13429,58 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "startmate",
+    "name": "Swoop Aero",
+    "description": "Redefining healthcare with airborne mobility",
+    "logo": "",
+    "website": "https://swoop.aero/",
+    "sourceUrl": "https://www.startmate.com/portfolio-companies/swoop-aero",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Health"
+    ],
+    "year": 2018,
+    "program": "Startmate Melbourne 2018",
+    "programSlugs": [
+      "startmate"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Joshua Tepper",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/josh-tepper-2a295b78/"
+      },
+      {
+        "name": "Eric Peck",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ericopeck/"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/18235159",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/swoop-aero"
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "startmate-swoop-aero",
+    "country": "Australia",
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "kite.aero",
+    "wikidata": "Q60028255",
+    "countryVia": "Wikidata"
   },
   {
     "source": "startmate",

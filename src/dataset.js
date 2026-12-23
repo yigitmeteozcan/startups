@@ -16,6 +16,7 @@ const { writeFeed } = require('./feed');
 const { markNew } = require('./newness');
 const { applyYcPages, jobsAndNews, loadPages } = require('./sources/yc-pages');
 const { applyWebsites, loadWebsites, opensAt } = require('./websites');
+const { applyWikidata, loadWikidata } = require('./wikidata');
 const { writeTrends } = require('./trends');
 const { countStartups, once } = require('./unique');
 const { writeGame } = require('./game');
@@ -402,6 +403,7 @@ function complete(companies, rootDir = '.') {
   const cleared = new Map();
   for (const m of file('milestones.json')) if (m.kind === 'fda' && m.country && (!cleared.has(m.startup) || cleared.get(m.startup) === 'United States')) cleared.set(m.startup, m.country);
   for (const c of out) if (!c.country && cleared.has(c.id)) { c.country = cleared.get(c.id); c.countryVia = 'fda'; }
+  applyWikidata(out, loadWikidata(rootDir));
   applyMilestones(out, file('milestones.json'), file('grants.json'), file('eu-projects.json'));
   return markNew(out);
 }

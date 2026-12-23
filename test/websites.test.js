@@ -205,3 +205,23 @@ test('an address somebody else has now, or one of the startup\'s own under anoth
   const two = [company({ id: 'a', source: 'yc', name: 'Lovys', website: 'https://lovys.fr' }), company({ id: 'b', source: '500', name: 'Lovys', website: 'https://www.lovys.com' })];
   assert.deepEqual(assignAlsoIn(two, opens).map((x) => (x.sameAs || []).join()), ['b', 'a']);
 });
+
+test('Wikidata fills blanks for the same website and name, says so, and is taken off again', () => {
+  const { matchItems, applyWikidata, rowsOf } = require('../src/wikidata');
+  const { withoutLoans } = require('../src/twins');
+  const rows = rowsOf(`i,name,web,cc,born,li,cb
+http://www.wikidata.org/entity/Q1,"Acme, Inc.",https://www.acme.io/en,TR,2019-01-01T00:00:00Z,acme-io,acme
+http://www.wikidata.org/entity/Q1,"Acme, Inc.",https://www.acme.io/en,TR,2018-01-01T00:00:00Z,acme-io,acme
+http://www.wikidata.org/entity/Q2,Big Parent,https://acme.io,US,1950-01-01T00:00:00Z,,big
+http://www.wikidata.org/entity/Q3,Beta,https://beta.io,GB,2021-05-01T00:00:00Z,,
+`);
+  const list = [company({ id: 'a', name: 'Acme', website: 'https://acme.io', country: '' }), company({ id: 'b', name: 'Beta', website: 'https://beta.io', country: 'Germany', year: 2015 })];
+  const sites = matchItems(rows, list);
+  assert.deepEqual(sites, { 'acme.io': { q: 'Q1', name: 'Acme, Inc.', c: 'Turkey', li: 'acme-io', cb: 'acme' }, 'beta.io': { q: 'Q3', name: 'Beta', c: 'United Kingdom', y: 2021 } }, 'two founding years say nothing');
+  applyWikidata(list, sites);
+  assert.deepEqual([list[0].country, list[0].countryVia, list[0].wikidata, list[0].founded], ['Turkey', 'Wikidata', 'Q1', undefined]);
+  assert.equal(list[0].social.crunchbase, 'https://www.crunchbase.com/organization/acme');
+  assert.deepEqual([list[1].country, list[1].founded], ['Germany', undefined], 'the portfolio counts, and it joined years before');
+  assert.equal(list[1].wikidata, undefined, 'founded six years after it joined: another company');
+  assert.equal(withoutLoans(list[0]).country, '');
+});

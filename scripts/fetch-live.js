@@ -12,6 +12,7 @@ const { updateIndie } = require('../src/indie');
 const { updateGrants } = require('../src/grants');
 const { updateMilestones } = require('../src/milestones');
 const { updateEuProjects } = require('../src/eu');
+const { updateWikidata } = require('../src/wikidata');
 const { updateMovers } = require('../src/movers');
 const { writeLive } = require('../src/live');
 const { writeFunds } = require('../src/funds');
@@ -34,6 +35,7 @@ async function main() {
     updateGrants({ rootDir, companies }).catch((err) => console.log(`::warning::US grants were not updated: ${err.message}`)),
     updateMilestones({ rootDir, companies }).catch((err) => console.log(`::warning::FDA clearances and trials were not updated: ${err.message}`)),
     updateEuProjects({ rootDir, companies }).catch((err) => console.log(`::warning::EU projects were not updated: ${err.message}`)),
+    updateWikidata({ rootDir, companies }).catch((err) => console.log(`::warning::Wikidata was not read: ${err.message}`)),
     updateIndie({ rootDir, companies }).catch((err) => console.log(`::warning::Independent AI startups were not updated: ${err.message}`)),
   ]);
   // After the projects: both use GitHub's search, which counts its questions.
