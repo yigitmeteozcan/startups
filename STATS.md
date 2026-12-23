@@ -83,19 +83,19 @@ _Auto-generated from the dataset on 2026-12-23._
 ```
 
 ## Top countries
-1. **United States** — 12845
-2. **Japan** — 3126
-3. **United Kingdom** — 1566
-4. **Canada** — 1146
-5. **Germany** — 693
-6. **France** — 665
-7. **India** — 564
-8. **Singapore** — 526
-9. **Spain** — 449
-10. **Israel** — 381
+1. **United States** — 12849
+2. **Japan** — 3129
+3. **United Kingdom** — 1565
+4. **Canada** — 1150
+5. **Germany** — 694
+6. **France** — 669
+7. **India** — 567
+8. **Singapore** — 524
+9. **Spain** — 450
+10. **Israel** — 382
 11. **South Korea** — 370
-12. **Australia** — 331
-13. **Netherlands** — 315
+12. **Australia** — 332
+13. **Netherlands** — 316
 14. **Italy** — 307
 15. **Turkey** — 288
 

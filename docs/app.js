@@ -711,8 +711,8 @@
       c.stage && !/^(exit|exited)$/i.test(c.stage) && !(c.source === "yc" && c.stage === "Early") && h("span", { class: "chip", title: "Stage" }, c.stage),
       lastRound(c) && roundChip(c),
       money(c.totalRaised) && h("span", { class: "chip", title: "Total raised, as reported by the source" }, `${money(c.totalRaised)} raised`),
-      c.year && h("span", { class: "chip" }, String(c.year)),
-      c.program && c.program !== sourceLabel(c.source) && c.program !== SOURCE_SHORT[c.source] && h("span", { class: "chip wide" }, c.program),
+      c.year && h("span", { class: "chip" }, UI.joined(c)),
+      c.program && c.program !== `YC ${UI.joined(c)}` && c.program !== sourceLabel(c.source) && c.program !== SOURCE_SHORT[c.source] && h("span", { class: "chip wide" }, c.program),
       (c.tags || []).slice(0, 3).map((t, i) => h("span", { class: i ? "chip wide" : "chip" }, t)),
       socialLinks.length > 0 && h("span", { class: "social" }, socialLinks),
     );

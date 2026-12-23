@@ -5,7 +5,7 @@
 // while the inbox has focus, so they never get in the way of typing.
 
 window.Inbox = (() => {
-  const { h, marks, fmt, euros, safeUrl } = window.UI;
+  const { h, marks, fmt, euros, joined, safeUrl } = window.UI;
   const M = window.ThesisMatch;
   const STEP = 50; // rows drawn at a time, more as you scroll
   const FIT = { strong: "Strong fit", good: "Good fit", possible: "Possible fit" };
@@ -50,7 +50,7 @@ window.Inbox = (() => {
       const raised = last && [euros(last.amountEur) || last.stage || "Raised", fmt(last.date, { day: undefined })].join(", ");
       const b = h("button", { type: "button", class: `mail${saved ? " is-saved" : ""}`, "aria-current": c === current ? "true" : null, dataset: { id: c.id } },
         hooks.isNew(c) && !marks.has("opened", c.id) && h("span", { class: "mail-dot", title: "Just joined its accelerator" }),
-        h("span", { class: "mail-top" }, h("b", {}, c.name), h("span", raised ? { class: "mail-raised", title: "Its last known round" } : {}, saved && "★ ", raised || (c.year ? String(c.year) : ""))),
+        h("span", { class: "mail-top" }, h("b", {}, c.name), h("span", raised ? { class: "mail-raised", title: "Its last known round" } : {}, saved && "★ ", raised || joined(c))),
         h("span", { class: "mail-sub" }, [M.ACCELERATOR_NAMES[c.source] || c.source, c.country].filter(Boolean).join(" · ")),
         c.description && h("span", { class: "mail-text" }, c.description),
         tags.length > 0 && h("span", { class: "mail-tags" }, tags.join(" · ")));

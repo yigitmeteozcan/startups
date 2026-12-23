@@ -73,6 +73,9 @@ window.UI = (() => {
   const iso = (ms) => new Date(ms).toISOString().slice(0, 10);
   const fmt = (d, opts) => (Number.isNaN(at(d)) ? "" : new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC", ...opts }).format(at(d)));
 
+  // "Winter 2027" for a Y Combinator batch, which can lie ahead; else the year it joined.
+  const joined = (c) => (/^YC ((?:Winter|Spring|Summer|Fall) \d{4})$/.exec(c.program || "") || [])[1] || (c.year ? String(c.year) : "");
+
   function ago(d) {
     const n = -daysFromToday(d);
     if (n <= 0) return "today";
@@ -305,5 +308,5 @@ window.UI = (() => {
     el.replaceChildren(btn("← Prev", page - 1, page === 0), h("span", { class: "page-of" }, `Page ${page + 1} of ${pages.toLocaleString()}`), btn("Next →", page + 1, page >= pages - 1));
   }
 
-  return { $, h, safeUrl, extLink, getJson, euros, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, menu, shareMenu, SITE, DAY };
+  return { $, h, safeUrl, extLink, getJson, euros, joined, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, menu, shareMenu, SITE, DAY };
 })();

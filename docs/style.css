@@ -690,9 +690,9 @@ a.gp-co:hover { border-color: var(--ink); }
   .field { flex-basis: 42%; }
   .field-years { flex-basis: 100%; order: 1; }
   .toggles { order: 2; }
-  .toolbar { padding: 8px 10px; }
-  .toolbar-actions { width: 100%; }
-  .toolbar-actions .btn { flex: 1; padding: 9px 6px; font-size: 13px; white-space: nowrap; }
+  .toolbar { gap: 7px; padding: 0; border: 0; background: none; }
+  .toolbar-actions { width: 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .toolbar-actions .btn { flex: 1 0 auto; padding: 8px 10px; font-size: 13px; white-space: nowrap; }
   .view-row:has([data-tab="new"]) > .row-end { display: none; }
   /* The startups come first: one row to choose the view, the rest on request. */
   .bar .view-row { flex: 1 1 100%; flex-wrap: nowrap; }
@@ -976,6 +976,8 @@ textarea::placeholder { color: var(--quiet); }
   .event-act { width: 100%; padding-left: 70px; }
   .search-row { flex-wrap: wrap; }
   .search-row input { flex: 1 0 100%; }
+  .search-row:has(> .filters-btn) { flex-wrap: nowrap; }
+  .search-row:has(> .filters-btn) input { flex: 1 1 0; min-width: 0; }
   .place-select { flex: 1; max-width: none; }
   .investors { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -4px; }
   .investors > * { flex: none; }
@@ -1187,6 +1189,8 @@ body:has(.found:not([hidden])) { --strip: 56px; }
   .strip-acts { width: 100%; }
   .strip-acts .btn { flex: 1 1 auto; padding-inline: 8px; white-space: nowrap; }
   .p-head .logo { width: 46px; height: 46px; }
+  .p-head small { display: block; margin: 3px 0 0; line-height: 1.4; }
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; }
   .card .body { display: flex; flex-direction: column; }
   .card-acts { order: 1; float: none; margin: 9px 0 0; justify-content: space-between; padding-top: 8px; border-top: 1px solid var(--line); }
 }

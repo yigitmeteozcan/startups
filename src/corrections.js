@@ -54,7 +54,10 @@ function correct(companies) {
     for (const x of byId.get(c.id) || []) {
       const [social, k] = x.field.split('.'); // "social.linkedin"
       const at = k ? (c[social] = { ...c[social] }) : c, field = k || x.field;
-      if (x.was ? flat(at[field]).startsWith(x.was) : !at[field]) at[field] = x.now;
+      if (!(x.was ? flat(at[field]).startsWith(x.was) : !at[field])) continue;
+      at[field] = x.now;
+      // Some portfolios have only the country as the place: the same mistake twice.
+      if (field === 'country' && x.was && flat(c.location).toLowerCase() === x.was.toLowerCase()) c.location = x.now;
     }
     const sale = boughtBy.get(c.id);
     if (sale && (sale.source || c.isExit)) {
