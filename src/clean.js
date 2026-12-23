@@ -66,6 +66,7 @@ function cleanText(value) {
     .replace(/[ \t]{2,}/g, ' ')
     .replace(/ *\n */g, '\n')
     .replace(/\n{3,}/g, '\n\n')
+    .replace(/\s*To view the company one-page summary,? click here\s*[-:]?\s*https?:\/\/\S+\s*$/i, '')
     .trim();
 }
 
