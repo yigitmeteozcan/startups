@@ -4,7 +4,7 @@
 // in their browser (docs/follow.js).
 
 (() => {
-  const { $, h, extLink, load, euros, fmt, daysFromToday, marks, saveButton, email, emailButton, toast, logo } = window.UI;
+  const { $, h, extLink, load, euros, fmt, daysFromToday, marks, saveButton, email, emailButton, copy, toast, logo } = window.UI;
   const M = window.ThesisMatch;
   const Fo = window.Follow;
   const SITE = "https://yigitmeteozcan.github.io/startups/";
@@ -194,6 +194,22 @@
     if (lines.length < items.length) lines.push(`and ${(items.length - lines.length).toLocaleString()} more`);
     email({ subject: now.kind === "all" || now.kind === "you" ? "New startups and rounds" : `New: ${now.name}`, body: `${lines.join("\n")}\n\n${SITE}today.html` });
   });
+
+  // This week as a text, ready to post: read only by who opens it.
+  const post = $("post-box");
+  post.addEventListener("toggle", async () => {
+    if (!post.open || !$("copy").disabled) return;
+    try {
+      $("post").textContent = (await load("weekly.json")).week.post;
+      $("copy").disabled = false;
+    } catch (err) {
+      $("post").textContent = `Couldn’t load it: ${err.message}.`;
+    }
+  });
+  $("copy").addEventListener("click", async () => {
+    if (!(await copy($("copy"), $("post").textContent))) getSelection().selectAllChildren($("post"));
+  });
+  if (new URLSearchParams(location.search).get("post")) post.open = true;
 
   addEventListener("follow", draw);
   addEventListener("marks", (e) => { if (e.detail !== "opened") draw(); });

@@ -28,7 +28,7 @@
   <a href="https://yigitmeteozcan.github.io/startups/trends.html"><b>📈 Trends</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/movers.html"><b>🚀 Movers</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/play.html"><b>🎲 Would you have backed it?</b></a> ·
-    <a href="https://yigitmeteozcan.github.io/startups/week.html"><b>🗞️ This week</b></a><br>
+  <a href="https://yigitmeteozcan.github.io/startups/raise.html"><b>📡 Raise radar</b></a><br>
   <a href="#-quick-start">Quick start</a> ·
   <a href="#-apis">All endpoints</a> ·
   <a href="#-schema">Schema</a> ·
@@ -246,7 +246,7 @@ print(meta["collections"]["by-industry"][:3])
 - **Get them in Slack or a feed reader:** subscribe to [`funding.xml`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml) (in Slack with the RSS app: `/feed subscribe https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml`).
 - **Per investor:** the [investor pages](https://yigitmeteozcan.github.io/startups/investors.html) ([`funds.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funds.json)) count sectors, countries, stages, usual round size and co-investors for everyone with three or more rounds.
 - **Only what concerns you:** follow a thesis, investors or saved startups on [What’s new](https://yigitmeteozcan.github.io/startups/today.html) and see what came in since your last visit. No account; the list stays in your browser.
-- **As a weekly summary:** [This week](https://yigitmeteozcan.github.io/startups/week.html) has the biggest rounds, new startups and deadlines, with a text ready to post.
+- **As a weekly summary:** [What’s new](https://yigitmeteozcan.github.io/startups/today.html?post=1) has this week as a text ready to post: the biggest rounds, new startups and deadlines.
 - **Per company:** `rounds` in the JSON lists every known round, newest first.
 - **Coverage:** Europe, including Türkiye and the UK. Companies elsewhere have no `rounds`, which does not mean they never raised.
 - **In the US:** [3,548 grants to startups](https://yigitmeteozcan.github.io/startups/funding.html?in=us) from the National Science Foundation and the National Institutes of Health since 2024 ([`grants.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/grants.json)): who won, for building what, where and how much. The grant takes no shares.

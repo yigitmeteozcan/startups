@@ -91,7 +91,6 @@ window.Tips = (() => {
     "events.html": ["A hundred exhibitors, one afternoon?", "Forward the list to Paperfinch and it finds the ones worth meeting."],
     "trends.html": ["An associate has 40 hours a week.", "Paperfinch takes the reading, the checking and the notes, and shows the hours you got back."],
     "today.html": ["Too much to read?", "Forward a newsletter to Paperfinch and it answers with the rounds that fit your fund."],
-    "week.html": ["Too much to read?", "Forward a newsletter to Paperfinch and it answers with the rounds that fit your fund."],
   };
 
   // What the visitor is looking at: { startup, sector }. A card that names it is

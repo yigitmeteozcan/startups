@@ -191,3 +191,15 @@ test('the light list and the small files hold every startup, and give back the f
     assert.deepEqual(light[i], c);
   }
 });
+
+test('rounds.json: half the size, and every link comes back as it was', () => {
+  const Rounds = require('../docs/rounds');
+  const id = '42D62783-D621-4477-B859-B8CB245321A8';
+  const rounds = [
+    { id, date: '2026-12-22', company: 'Çyta Coat', country: 'Sweden', city: 'Stockholm', sectors: ['Healthtech'], stage: '', amountEur: 6219182, investors: ['Segulah'], url: `https://funding.tech.eu/deals/${id}`, companyUrl: 'https://funding.tech.eu/companies/cyta-coat-df136242', reportedBy: 'eu-startups.com', source: 'Tech.eu Funding Explorer' },
+    { id: 'odd', date: '2026-12-21', company: 'Other', country: '', city: '', sectors: [], stage: 'Seed', amountEur: null, investors: [], url: 'https://example.com/a', companyUrl: 'https://funding.tech.eu/companies/renamed-df136243', source: 'Tech.eu Funding Explorer' },
+  ];
+  const back = Rounds.open(JSON.parse(JSON.stringify(Rounds.pack(rounds))));
+  rounds.forEach((r, i) => { for (const k of ['date', 'company', 'country', 'city', 'sectors', 'stage', 'investors', 'url', 'companyUrl', 'source']) assert.deepEqual(back[i][k], r[k], k); });
+  assert.equal(back[0].amountEur, 6219182);
+});

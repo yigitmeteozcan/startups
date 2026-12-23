@@ -8,7 +8,7 @@ const { investorKey, isGeneric } = require('./funds');
 const { oneRoundEach } = require('./unique');
 const { euros, from } = require('./live');
 
-const PAGE = 'https://yigitmeteozcan.github.io/startups/week.html';
+const PAGE = 'https://yigitmeteozcan.github.io/startups/today.html';
 const day = (d) => new Date(d).toISOString().slice(0, 10);
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const short = (d) => `${Number(d.slice(8))} ${MONTHS[Number(d.slice(5, 7)) - 1]}`;

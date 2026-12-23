@@ -60,6 +60,7 @@
   let filtered = [];
   let page = 0;
   const selected = new Set();
+  const quiz = document.getElementById("quiz");
   const flags = { isUnicorn: false, isExit: false, isBCorp: false, hasFounders: false, isHiring: false, isNew: false, isFunded: false, isRaising: false };
   // "New" = just joined its accelerator and first listed within NEW_DAYS of the
   // data date. Old companies that were only listed late have no `newSince`.
@@ -569,7 +570,10 @@
     } else if (same && slice.length && slice.map((c) => c.__uid).join() === [...list.querySelectorAll(".card")].map((el) => el.dataset.key).join()) {
       // The full list has the same first page: leave what somebody is reading.
     } else if (slice.length) {
-      list.replaceChildren(...window.Tips.between(["more", "scout", "note", "sheet"], slice.map(card)));
+      const cards = window.Tips.between(["more", "scout", "note", "sheet"], slice.map(card));
+      // On a phone the daily question comes after three startups, not before them.
+      if (quiz && !quiz.hidden && page === 0 && !place && !selected.size && cards.length > 3 && matchMedia("(max-width: 640px)").matches) cards.splice(3, 0, quiz);
+      list.replaceChildren(...cards);
     } else {
       list.replaceChildren(h("div", { class: "loading" }, partial ? "One moment" : !state().q && "No matches.", emptyText()));
     }

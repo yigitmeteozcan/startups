@@ -312,6 +312,8 @@ input::placeholder { color: var(--quiet); }
 .next-list { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; height: 38px; overflow: hidden; }
 .next-list a { height: 38px; }
 .next i, .next span { flex: none; }
+/* On a phone the question stands among the startups, not above them. */
+@media (max-width: 640px) { .hero > .quiz.quiz { display: none; } .list > .quiz { margin: 0; } }
 @media (max-width: 640px) { .next { overflow-x: auto; scrollbar-width: none; } .next a { padding: 0 11px; } .next-list { flex: none; flex-wrap: nowrap; } }
 
 /* One question from the daily game, right on the home page */
@@ -936,18 +938,10 @@ textarea::placeholder { color: var(--quiet); }
 .fund-links .btn { justify-content: center; text-align: center; }
 
 /* ── This week ── */
-.wk-period { margin: 0 0 12px; }
-.wk-post { border: 1px solid var(--line2); background: var(--card); margin-bottom: 22px; }
+.wk-post { border: 1px solid var(--line2); background: var(--card); margin: 10px 0 22px; }
 .wk-post summary { cursor: pointer; padding: 13px 16px; font-weight: 500; font-size: 14.5px; }
 .wk-post pre { margin: 0 16px; padding: 14px; background: var(--wash); font: 13px/1.6 var(--sans); white-space: pre-wrap; overflow-wrap: anywhere; }
 .wk-post .btn { margin: 12px 16px 16px; }
-.wk-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 44px; margin-bottom: 20px; }
-.wk-col { display: grid; gap: 34px; align-content: start; min-width: 0; }
-.wk-list .wk-row { justify-content: space-between; align-items: baseline; }
-.wk-row small { white-space: nowrap; }
-.wk-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 9px; border-bottom: 1px solid var(--line2); }
-.wk-head h2 { font-size: 20px; font-weight: 500; letter-spacing: -0.03em; }
-.wk-head a { font-size: 13px; color: var(--accent-ink); white-space: nowrap; }
 .wk-list { list-style: none; }
 .wk-list li { display: flex; gap: 14px; padding: 10px 0; border-bottom: 1px solid var(--line); }
 .wk-list li > div { min-width: 0; }
@@ -955,10 +949,6 @@ textarea::placeholder { color: var(--quiet); }
 .wk-name { font-weight: 500; }
 .wk-name .badge { margin-left: 8px; }
 .wk-list small { display: block; font-size: 13px; color: var(--label); overflow-wrap: anywhere; }
-.wk-chips { display: flex; flex-wrap: wrap; gap: 5px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 12.5px; }
-.wk-chips .chip { text-decoration: none; }
-.wk-chips .chip:hover { background: var(--ink); color: var(--paper); }
-.wk-empty { padding: 12px 0; color: var(--label); font-size: 14px; }
 
 @media (max-width: 640px) {
   .live { height: 36px; font-size: 13px; }
@@ -1000,7 +990,6 @@ textarea::placeholder { color: var(--quiet); }
   .fund { grid-template-columns: minmax(0, 1fr); }
   .fund-side { grid-template-columns: 1fr 1fr; gap: 8px 18px; }
   .fund-links { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; }
-  .wk-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
 }
 
 /* ── Inbox ── */

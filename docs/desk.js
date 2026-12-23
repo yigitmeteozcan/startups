@@ -40,7 +40,6 @@
     "events.html": ["Events", "events", icon("M6 21V4", "M6 5h11.5l-2.6 4 2.6 4H6")],
     "play.html": ["Play", "play", icon("M5 5h14v14H5z", "m9 12.2 2.2 2.2L15.2 9.8")],
     "trends.html": ["Trends", "trends", icon("M4 4v16h16", "m7.5 15 3.8-4.8 3 2.8L20 6.5")],
-    "week.html": ["Week", "week", icon("M6 3h8.5L19 7.5V21H6z", "M14 3v5h5", "M9 13h7M9 16.5h5")],
   };
 
   // ── Dock ────────────────────────────────────────────────────────────────────
@@ -118,7 +117,7 @@
     ["US startups with a new grant", "funding.html?in=us", "us usa america grants sbir sttr nsf seed fund deep tech raised"],
     ["Hackathons, competitions and calls", "events.html", "hackathons events competitions grants calls deadlines apply"],
     ["Trends", "trends.html", "trends charts statistics numbers insights share"],
-    ["This week, ready to post", "week.html", "week digest newsletter linkedin post"],
+    ["This week, ready to post", "today.html?post=1", "week digest newsletter linkedin post"],
     ["The free API and downloads", `${GITHUB}#-apis`, "api json csv excel download data developers"],
     ["Connect Claude, Cursor or VS Code", `${GITHUB}/blob/main/integrations/README.md#ai-assistants`, "ai assistant mcp server claude cursor chatgpt agent connect"],
     ["Paperfinch, the full one: book a call", "https://cal.com/paperfinch/demo?utm_source=startup-portfolios&utm_medium=find", "full version pricing price call book demo talk contact sales paperfinch associate associates ai analyst agent due diligence notes demo"],

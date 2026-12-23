@@ -22,7 +22,7 @@ const { countStartups, once } = require('./unique');
 const { writeGame } = require('./game');
 const { writeLeads } = require('./leads');
 const { writeFirstScreen } = require('./first-screen');
-const { writeLean } = require('./lean');
+const { writeLean, writeRounds } = require('./lean');
 const { writeRaise } = require('./raise');
 const { writeCalendars } = require('./calendar');
 const { updateBriefs } = require('./brief');
@@ -522,6 +522,7 @@ function writeDataset(
 
   // The live bar's lines, from today's companies, rounds and events.
   const funding = readJson(path.join(base, 'funding.json'), []);
+  if (funding.length) writeRounds(base, funding);
   const events = readJson(path.join(base, 'events.json'), []);
   writeLive(base, { companies, rounds: funding, events, labels: SOURCE_LABELS });
   // What each investor has backed, counted from those rounds.

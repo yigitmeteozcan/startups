@@ -124,7 +124,7 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
   const quiz = five ? [{ type: 'play', date: today, country: '', count: 1, text: `${five[1].year}: “${five[1].text}.” Would you have backed it?`, url: 'play.html' }] : [];
 
   const sum = recent.reduce((n, r) => n + (r.amountEur || 0), 0);
-  const total = recent.length ? [{ type: 'total', date: today, country: '', count: recent.length, text: `${recent.length} rounds in Europe, ${euros(sum)} raised in seven days`, url: 'week.html' }] : [];
+  const total = recent.length ? [{ type: 'total', date: today, country: '', count: recent.length, text: `${recent.length} rounds in Europe, ${euros(sum)} raised in seven days`, url: 'funding.html?period=7&sort=amount' }] : [];
   const morning = [{ type: 'morning', date: today, country: '', count: 1, text: 'Have your own ChatGPT read this to you every morning', url: 'today.html?morning=all' }];
 
   // Take turns, so the bar doesn't read like one long list. What just happened

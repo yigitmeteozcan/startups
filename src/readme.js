@@ -119,7 +119,7 @@ function renderReadme(meta, stats) {
   <a href="${SITE}trends.html"><b>📈 Trends</b></a> ·
   ${nMovers ? `<a href="${SITE}movers.html"><b>🚀 Movers</b></a> ·
   ` : ''}${E.game ? `<a href="${SITE}play.html"><b>🎲 Would you have backed it?</b></a> ·
-  ` : ''}  <a href="${SITE}week.html"><b>🗞️ This week</b></a><br>
+  ` : ''}<a href="${SITE}raise.html"><b>📡 Raise radar</b></a><br>
   <a href="#-quick-start">Quick start</a> ·
   <a href="#-apis">All endpoints</a> ·
   <a href="#-schema">Schema</a> ·
@@ -271,7 +271,7 @@ ${nFunding ? `## 💶 Funding rounds
 - **Get them in Slack or a feed reader:** subscribe to [\`funding.xml\`](${E.funding.atom}) (in Slack with the RSS app: \`/feed subscribe ${E.funding.atom}\`).
 - **Per investor:** the [investor pages](${SITE}investors.html) ([\`funds.json\`](${(E.funds && E.funds.api) || `${B}/funds.json`})) count sectors, countries, stages, usual round size and co-investors for everyone with three or more rounds.
 - **Only what concerns you:** follow a thesis, investors or saved startups on [What’s new](${SITE}today.html) and see what came in since your last visit. No account; the list stays in your browser.
-- **As a weekly summary:** [This week](${SITE}week.html) has the biggest rounds, new startups and deadlines, with a text ready to post.
+- **As a weekly summary:** [What’s new](${SITE}today.html?post=1) has this week as a text ready to post: the biggest rounds, new startups and deadlines.
 - **Per company:** \`rounds\` in the JSON lists every known round, newest first.
 - **Coverage:** Europe, including Türkiye and the UK. Companies elsewhere have no \`rounds\`, which does not mean they never raised.
 ${nGrants ? `- **In the US:** [${n(nGrants)} grants to startups](${SITE}funding.html?in=us) from the National Science Foundation and the National Institutes of Health since 2024 ([\`grants.json\`](${E.grants.api})): who won, for building what, where and how much. The grant takes no shares.

@@ -22,6 +22,7 @@ const { createClient, toRound, country, LimitReached, CREDIT, LICENSE } = requir
 const { domainOf } = require('./data/unicorns');
 const { SHARED_HOSTS } = require('./finalize');
 const { namesOf } = require('./clean');
+const { writeRounds } = require('./lean');
 
 const START = '2024-01-01';
 const LOOKUPS = Number(process.env.FUNDING_LOOKUPS || 150);
@@ -333,6 +334,7 @@ function saveFunding(rootDir, { rounds, state }) {
   fs.mkdirSync(path.dirname(f.state), { recursive: true });
   fs.writeFileSync(f.rounds, toLines(rounds));
   fs.writeFileSync(f.csv, toFundingCsv(rounds));
+  writeRounds(path.join(rootDir, 'data'), rounds);
   const sorted = (o) => Object.fromEntries(Object.entries(o).sort((a, b) => (a[0] < b[0] ? -1 : 1)));
   const section = (o) => `{\n${Object.entries(sorted(o)).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(',\n')}\n}`;
   fs.writeFileSync(

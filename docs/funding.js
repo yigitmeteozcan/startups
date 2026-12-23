@@ -1,5 +1,5 @@
 "use strict";
-// Funding rounds page, two lists: every round in Europe (data/funding.json,
+// Funding rounds page, two lists: every round in Europe (data/rounds.json,
 // Tech.eu Funding Explorer, CC BY 4.0) and US startups that won a grant of the
 // National Science Foundation or the National Institutes of Health (data/grants.json). Companies in this dataset are
 // linked to their profile.
@@ -20,11 +20,11 @@
   // Sums are never mixed: one list is in euros, the other in dollars.
   const LISTS = {
     eu: {
-      file: "funding.json", tab: "Rounds in Europe", noun: ["round", "rounds"], place: (r) => r.country, placeName: ["Country", "All countries"], stages: STAGES,
+      get: () => getJson("rounds.json").then(window.Rounds.open).catch(() => getJson("funding.json")), tab: "Rounds in Europe", noun: ["round", "rounds"], place: (r) => r.country, placeName: ["Country", "All countries"], stages: STAGES,
       money: (n) => euros(n), sum: "disclosed", mid: "median round", find: "Search companies, investors, cities…", sourceTitle: (r) => `Tech.eu Funding Explorer${r.reportedBy ? `, reported by ${r.reportedBy}` : ""}`,
     },
     us: {
-      file: "grants.json", tab: "US startup grants", noun: ["grant", "grants"], place: (r) => r.state, placeName: ["State", "All states"], stages: ["SBIR Phase I", "SBIR Phase II", "STTR Phase I", "STTR Phase II", "SBIR Commercialization"],
+      get: () => getJson("grants.json"), tab: "US startup grants", noun: ["grant", "grants"], place: (r) => r.state, placeName: ["State", "All states"], stages: ["SBIR Phase I", "SBIR Phase II", "STTR Phase I", "STTR Phase II", "SBIR Commercialization"],
       money: (n) => euros(n, "$"), sum: "granted", mid: "typical grant", find: "Search companies, technologies, cities…", sourceTitle: (r) => `The award at the ${r.investors[0]}`,
     },
   };
@@ -173,7 +173,7 @@
     try {
       if (!loaded[which]) {
         $("results").replaceChildren(h("div", { class: "loading" }, `Loading ${L.noun[1]}…`));
-        const data = await getJson(L.file);
+        const data = await L.get();
         loaded[which] = data.filter((r) => r && r.company && !Number.isNaN(at(r.date))).map((r) => ({ ...r, amount: r.amountEur || r.amountUsd || 0 }));
       }
       if (list !== which) return; // another tab was clicked meanwhile

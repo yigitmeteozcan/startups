@@ -34,6 +34,7 @@
 <script src="tips.js" defer></script>
 <script src="morning.js" defer></script>
 <script src="live.js" defer></script>
+<script src="rounds.js" defer></script>
 <script src="funding.js" defer></script>
 </head>
 <body>
@@ -53,7 +54,6 @@
     <a href="events.html">Hackathons &amp; calls</a>
     <a href="play.html">Daily game</a>
     <a href="trends.html">Trends</a>
-    <a href="week.html">This week</a>
   </nav>
   <div class="mb-side">
     <a class="mb-link" href="https://github.com/yigitmeteozcan/startups#-quick-start">API</a>
@@ -112,7 +112,7 @@
   <div class="investors" id="investors" hidden></div>
   <div class="toolbar">
     <span class="count toolbar-left" id="count" role="status" aria-live="polite"></span>
-    <div class="toolbar-actions"><button type="button" class="btn btn-ink" data-morning="all" aria-haspopup="dialog" title="Your own ChatGPT or Claude reads the news to you">Get this every morning</button><a class="btn" data-in="eu" href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml" title="Subscribe in Slack or any feed reader">RSS feed</a><button type="button" class="btn" id="btn-csv" disabled>Download CSV</button></div>
+    <div class="toolbar-actions"><button type="button" class="btn btn-ink" data-morning="all" aria-haspopup="dialog" title="Your own ChatGPT or Claude reads the news to you">Get this every morning</button><button type="button" class="btn" id="btn-csv" disabled>Download CSV</button></div>
   </div>
   <div class="list" id="results" tabindex="-1"><div class="loading">Loading rounds…</div></div>
   <nav class="pager" id="pager" aria-label="Pagination" hidden></nav>
@@ -128,7 +128,7 @@
     Rounds in Europe: <a href="https://funding.tech.eu/">Tech.eu Funding Explorer</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Every round links to its page there.
     Amounts in euros at the ECB rate of the day; we added the accelerator links. Equity, debt and grants are counted together, and undisclosed amounts are left out of totals.
     Something wrong or missing? Tech.eu takes corrections at the address on its site. ·
-    <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.json">JSON</a> · <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.csv">CSV</a><br />
+    <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.json">JSON</a> · <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.csv">CSV</a> · <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml" title="Subscribe in Slack or any feed reader">RSS feed</a><br />
     Grants in the US: <a href="https://www.nsf.gov/awardsearch/">NSF Award Search</a> and <a href="https://reporter.nih.gov/">NIH RePORTER</a>, public data of the US government (SBIR and STTR, called America's Seed Fund). The NIH pays year by year, its sums are the first year's. What a startup builds is the title of its project; we added sectors and accelerator links. ·
     <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/grants.json">JSON</a>
   </p>
