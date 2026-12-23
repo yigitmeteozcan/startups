@@ -1,6 +1,6 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-23 23:27 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 23:45 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -38,8 +38,9 @@ Nothing new.
 
 - **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
 - **AICE** (France): grew from 2 to 10 people (about 1 in 504 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-aice)
+- **WAR on the Rocks Media** (United States): 17 points on Hacker News for ["Thirty Days, Not Years": Shortening Workforce Training Pipelines](https://news.ycombinator.com/item?id=50941186) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=sbir-war-on-the-rocks-media)
 - **Kairox Systems** (United States): started hiring on 2026-12-10, 2 open jobs. Autonomous drones that fly and swim [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-kairox-systems)
-- **Applied Electrodynamics, Inc.** (United States): started hiring on 2026-12-18, 1 open jobs. A new kind of camera that can see through walls. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-applied-electrodynamics-inc)
+- **Applied Electrodynamics** (United States): started hiring on 2026-12-18, 1 open jobs. A new kind of camera that can see through walls. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-applied-electrodynamics-inc)
 - **Probo** (United States): +5 GitHub stars in 1 days for [getprobo/probo](https://github.com/getprobo/probo): Open source solutions for SOC2, GDPR, and ISO27001 [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-probo)
 - **Quindar** (United States): grew from 57 to 91 people (about 1 in 175 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-quindar)
 - **Silmaril** (United States): started hiring on 2026-12-11, 1 open jobs. AI security that self-improves [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-silmaril)

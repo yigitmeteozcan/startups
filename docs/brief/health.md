@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-23 23:27 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 23:45 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -57,8 +57,8 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Parallel** (France): grew from 15 to 40 people (about 1 in 143 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
 - **Asteroid** (United States): +52 GitHub stars in 23 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
 - **Morphik** (United States): 27 points on Hacker News for [How we moved 80% of our AI workload to a 4B model](https://news.ycombinator.com/item?id=50955200) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-morphik)
-- **Forithmus** (Switzerland): #183 on Hugging Face’s trending datasets: [Forithmus/MR-RATE](https://huggingface.co/datasets/Forithmus/MR-RATE) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=pointnine-forithmus)
-- **Raidium** (France): #501 on Hugging Face’s trending datasets: [raidium/LesionLoc-BodyCT](https://huggingface.co/datasets/raidium/LesionLoc-BodyCT) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-raidium)
+- **Forithmus** (Switzerland): #184 on Hugging Face’s trending datasets: [Forithmus/MR-RATE](https://huggingface.co/datasets/Forithmus/MR-RATE) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=pointnine-forithmus)
+- **Raidium** (France): #497 on Hugging Face’s trending datasets: [raidium/LesionLoc-BodyCT](https://huggingface.co/datasets/raidium/LesionLoc-BodyCT) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-raidium)
 - **Rovi Health** (United States): grew from 3 to 10 people (about 1 in 315 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rovi-health)
 - **Prana** (United States): grew from 4 to 7 people (about 1 in 87 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
 - **Novelcare** (United States): grew from 5 to 12 people (about 1 in 121 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-novelcare)

@@ -1,6 +1,6 @@
 # Startup brief: Mobility
 
-Updated 2026-12-23 23:27 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 23:45 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -38,8 +38,8 @@ Nothing new.
 
 - **Inversion Space** (United States): grew from 28 to 100 people (about 1 in 858 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-inversion-space)
 - **Flexport** (United States): npm downloads up 110% in a week, to 19,513: [reflective-bind](https://www.npmjs.com/package/reflective-bind) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-flexport)
-- **EmbeDL** (Sweden): #382 on Hugging Face’s trending apps: [embedl/hfviewer](https://huggingface.co/spaces/embedl/hfviewer) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-embedl)
 - **Conduit** (United States): started hiring on 2026-12-18, 2 open jobs. The operating system for shipping and receiving. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-conduit-getconduit-ai)
+- **EmbeDL** (Sweden): #379 on Hugging Face’s trending apps: [embedl/hfviewer](https://huggingface.co/spaces/embedl/hfviewer) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-embedl)
 - **EasyPost** (United States): npm downloads up 17% in a week, to 160,340: [@easypost/api](https://www.npmjs.com/package/@easypost/api) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-easypost)
 - **Clickhouse**: 5 points on Hacker News for [Jolt for Postgres Managed Disks](https://news.ycombinator.com/item?id=50943021) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=khosla-clickhouse)
 
