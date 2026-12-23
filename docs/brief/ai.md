@@ -1,6 +1,6 @@
 # Startup brief: AI
 
-Updated 2026-12-23 14:18 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 14:38 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -10,6 +10,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-21: **Earendil** (Vienna, Austria, AI) raised €23M, Seed, from Accel, Union Square Ventures (USV), Balderton Capital. [source](https://funding.tech.eu/deals/3163B44D-53EF-4F69-ACBB-3F7A048066AB)
 - 2026-12-21: **Desert Ant Labs** (Amsterdam, Netherlands, AI) raised €21M, Seed, from Relentless, Plural. [source](https://funding.tech.eu/deals/6326E0A1-48B5-484F-9F7F-76C54001C5E0)
 - 2026-12-18: **Sablefell** (London, United Kingdom, Cybersecurity and Defence) raised €6.5M, Pre-Seed, from Seedcamp, Revent, Entrepreneurs First, Balderton Capital. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=seedcamp-sablefell) · [source](https://funding.tech.eu/deals/96D1E1D1-363A-495C-B484-796F2AD5CB20)
+- 2026-12-18: **City by the Sea** (Kópavogur, Iceland, AI) raised €75K, Grant, from Women TechEU. [source](https://funding.tech.eu/deals/FA509330-9ACB-4522-89AC-11A28AEFA982)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -25,7 +26,6 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## New startups in accelerators
 
-- 2026-12-23: **Recurvia** (London, United Kingdom, EIC Accelerator (EU)): Revolutionising Neural Network Training with Intelligent Hyperparameter Control [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-recurvia)
 - 2026-12-23: **SESA** (United States, Y Combinator): AI requirements management for construction [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-sesa) · [website](https://www.usesesa.com/)
 - 2026-12-23: **Satorus Group** (United Kingdom, Y Combinator): AI-powered intelligence investigations for risk and security [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-satorus-group) · [website](https://www.satorusgroup.com/)
 - 2026-12-20: **microsandbox** (Y Combinator): a computer for AI agents, wherever you need it. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-microsandbox) · [website](https://microsandbox.dev)

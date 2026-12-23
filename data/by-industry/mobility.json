@@ -5509,9 +5509,9 @@
     },
     "id": "founderinstitute-travelercar",
     "country": "France",
-    "alsoIn": [],
     "acquirer": "Groupe PSA",
     "acquiredYear": 2019,
+    "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -5808,7 +5808,6 @@
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-damon-motorcycles"
     ]
@@ -5849,7 +5848,6 @@
     "id": "cdl-inverted-ai",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@inverted.ai"
@@ -5890,7 +5888,6 @@
     "id": "cdl-microtraffic",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "miovision.com"
@@ -5931,7 +5928,6 @@
     "id": "cdl-railvision-analytics",
     "country": "Canada",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -5970,8 +5966,7 @@
     },
     "id": "cdl-red-leader",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": []
   },
   {
     "source": "cdl",
@@ -6007,8 +6002,7 @@
     },
     "id": "cdl-trainfo",
     "country": "Canada",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": []
   },
   {
     "source": "cdl",
@@ -6046,7 +6040,6 @@
     "id": "cdl-transify",
     "country": "Canada",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -6086,7 +6079,6 @@
     "id": "cdl-uride",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "uride.co"
@@ -7086,7 +7078,6 @@
     "id": "surge-beam-checkout",
     "country": "Thailand",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -7137,7 +7128,6 @@
     "id": "surge-otoklix",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -7324,85 +7314,6 @@
   },
   {
     "source": "platanus",
-    "name": "Runni",
-    "description": "Electrifying last-mile delivery: rents e-bikes with battery swap stations to couriers of platforms such as Rappi, Uber Eats or DiDi Food, who raise their income by up to 80%.",
-    "logo": "",
-    "website": "https://www.runni.co/",
-    "sourceUrl": "https://platan.us/startups/runni",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Energy",
-      "Mobility"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "id": "platanus-runni",
-    "country": "Colombia",
-    "descriptionOriginal": "En Runni estamos electrificando el delivery de última milla. Alquilamos e-bikes con estaciones de intercambio de batería a repartidores de plataformas como Rappi, UberEats o Didifood. Con nuestro servicio los repartidores logran aumentar sus ingresos hasta en un 80%.",
-    "alsoIn": [],
-    "tagsVia": "description"
-  },
-  {
-    "source": "platanus",
-    "name": "Partsflow",
-    "description": "Partsflow.ai automates parts sales with AI agents for dealers and retailers, improving the speed of response, management of quotes and conversion, without hiring more staff.",
-    "logo": "",
-    "website": "https://partsflow.ai",
-    "sourceUrl": "https://platan.us/startups/repartes",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Mobility"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-partsflow",
-    "country": "Chile",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Carvuk",
     "description": "Lets car owners take care of maintenance, insurance, inspection, crashes, washing and more, as easily as ordering food.",
     "logo": "",
@@ -7482,6 +7393,84 @@
   },
   {
     "source": "platanus",
+    "name": "Partsflow",
+    "description": "Partsflow.ai automates parts sales with AI agents for dealers and retailers, improving the speed of response, management of quotes and conversion, without hiring more staff.",
+    "logo": "",
+    "website": "https://partsflow.ai",
+    "sourceUrl": "https://platan.us/startups/repartes",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Mobility"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-partsflow",
+    "country": "Chile",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Runni",
+    "description": "En Runni estamos electrificando el delivery de última milla. Alquilamos e-bikes con estaciones de intercambio de batería repartidores de plataformas como Rappi, UberEats o Didifood. Con nuestro servicio los repartidores logran aumentar sus ingresos hasta en un 80%.",
+    "logo": "",
+    "website": "https://www.runni.co/",
+    "sourceUrl": "https://platan.us/startups/runni",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Mobility"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Colombia"
+    },
+    "id": "platanus-runni",
+    "country": "Colombia",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "source": "platanus",
     "name": "GOPA",
     "description": "Connects car sellers with financing so that they can keep buying more cars.",
     "logo": "",
@@ -7520,7 +7509,6 @@
     "tagsVia": "description"
   },
   {
-    "id": "aef-orcauboat",
     "source": "aef",
     "name": "Orcauboat",
     "description": "Orcauboat is an unmanned boat company founded in 2017 by a team of masters and doctors from Tsinghua University and Northwestern Polytechnical University, with 110 employees. Orcauboat specializes in the research and development of surface unmanned driving technology and the innovation and application of surface service robots. It is a member of the United Nations Global Partnership on Marine Litter.",
@@ -7539,7 +7527,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7570,9 +7557,10 @@
     "extra": {
       "country": "China"
     },
+    "founded": 2017,
+    "id": "aef-orcauboat",
     "country": "China",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -9644,7 +9632,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
+      "chance": 11,
       "times": 1.8
     }
   },

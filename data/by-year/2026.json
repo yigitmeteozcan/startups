@@ -63339,8 +63339,8 @@
     "region": "",
     "subregion": "",
     "tags": [
-      "Enterprise Software & SaaS",
-      "Continental Europe (Amsterdam/Berlin)"
+      "Continental Europe (Amsterdam/Berlin)",
+      "Enterprise Software & SaaS"
     ],
     "year": 2026,
     "program": "Antler",
@@ -63998,8 +63998,8 @@
     "region": "",
     "subregion": "",
     "tags": [
-      "Fintech",
-      "Continental Europe (Amsterdam/Berlin)"
+      "Continental Europe (Amsterdam/Berlin)",
+      "Fintech"
     ],
     "year": 2026,
     "program": "Antler",
@@ -78709,7 +78709,6 @@
     "alsoIn": []
   },
   {
-    "id": "aef-buzzy",
     "source": "aef",
     "name": "Buzzy",
     "description": "Creati AI (now “Buzzy”) is an AI-powered video creation and editing platform that helps creators, SMB merchants, and marketing teams produce high-quality short-form videos through natural language. The platform brings together video ideation, generation, editing, and iteration into a unified workflow, reducing the need for complex production tools or repetitive manual work. By making AI-driven video creation more accessible and mobile-first, Buzzy enables users to create and optimize content more efficiently for social media, e-commerce, and digital marketing use cases.",
@@ -78728,7 +78727,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -78749,13 +78747,14 @@
     "extra": {
       "country": ""
     },
+    "founded": 2021,
+    "id": "aef-buzzy",
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "aef-infinigence-ai",
     "source": "aef",
     "name": "Infinigence AI",
     "description": "Founded by Professor Wang Yu, Head of the Department of Electronic Engineering at Tsinghua University, the company is dedicated to building a full-stack computing infrastructure for Large Language Models (LLMs). The company’s core competitive advantage lies in its heterogeneous GPU scheduling and performance optimization—with a specific focus on domestic chipsets—enabling it to provide highly cost-effective AI computing solutions to a broad range of enterprise clients.",
@@ -78773,7 +78772,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -78804,6 +78802,8 @@
     "extra": {
       "country": "China"
     },
+    "founded": 2023,
+    "id": "aef-infinigence-ai",
     "country": "China",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -78811,7 +78811,6 @@
     "websiteMovedTo": "infinigence-ai.com"
   },
   {
-    "id": "aef-neolix",
     "source": "aef",
     "name": "Neolix",
     "description": "Neolix Technologies is a leading global developer, manufacturer, and service provider of Level 4 (L4) autonomous delivery vehicles, frequently referred to as RoboVans. Founded in 2018 by Yu Enyuan and headquartered in Beijing, China, the company bridges the gap between AI, robotics, and electric vehicles to build the smart logistics infrastructure for future cities. 30,000 driverless vehicles across more than 300 cities in 20 countries.",
@@ -78829,7 +78828,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -78850,6 +78848,8 @@
     "extra": {
       "country": "China"
     },
+    "founded": 2018,
+    "id": "aef-neolix",
     "country": "China",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -82496,7 +82496,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "eic-recurvia",
     "source": "eic",
     "name": "Recurvia",
     "description": "Revolutionising Neural Network Training with Intelligent Hyperparameter Control",
@@ -82542,8 +82541,10 @@
     ],
     "country": "United Kingdom",
     "alsoIn": [],
-    "firstSeen": "2026-12-23",
-    "newSince": "2026-12-23"
+    "listed": false,
+    "delistedAt": "2026-12-23",
+    "id": "eic-recurvia",
+    "firstSeen": "2026-12-23"
   },
   {
     "source": "eic",

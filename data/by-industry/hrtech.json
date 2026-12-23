@@ -17762,11 +17762,11 @@
     },
     "id": "founderinstitute-pathgather",
     "country": "United States",
+    "acquirer": "Degreed",
+    "acquiredYear": 2018,
     "alsoIn": [
       "techstars"
     ],
-    "acquirer": "Degreed",
-    "acquiredYear": 2018,
     "tagsVia": "description",
     "sameAs": [
       "techstars-pathgather"
@@ -17916,7 +17916,6 @@
     "alsoIn": [
       "startx"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "startx-alariss-global"
     ],
@@ -18021,7 +18020,6 @@
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-mayday"
     ],
@@ -19355,7 +19353,6 @@
     "id": "surge-kello",
     "country": "India",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -19406,7 +19403,6 @@
     "id": "surge-let-s-dive",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@letsdive.io"
@@ -19457,7 +19453,6 @@
     "id": "surge-manatal",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -19511,8 +19506,7 @@
     },
     "id": "surge-multiplier",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": []
   },
   {
     "source": "surge",
@@ -19565,7 +19559,6 @@
     "id": "surge-pagarbook",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -19620,8 +19613,7 @@
     },
     "id": "surge-round1-ai",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": []
   },
   {
     "source": "surge",
@@ -19672,7 +19664,6 @@
     "alsoIn": [
       "500"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "500-virtual-internship-partners"
     ],
@@ -19720,47 +19711,6 @@
   },
   {
     "source": "platanus",
-    "name": "Fiscoclic",
-    "description": "Runs payroll for small businesses in 40 seconds, without an HR department. Operating in Mexico.",
-    "logo": "",
-    "website": "https://www.fiscoclic.mx/",
-    "sourceUrl": "https://platan.us/startups/fiscoclic",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "HRtech",
-      "Fintech"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/fiscoclic",
-      "twitter": "https://x.com/fiscoclic",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-fiscoclic",
-    "country": "Mexico",
-    "descriptionOriginal": "FiscoClic gestiona la nómina de sueldos de los pequeños negocios en 40 segundos sin necesidad de un área de Recursos Humanos. Actualmente con operaciones en México.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Brolly",
     "description": "Connects to a company's HR software to offer its employees financial education and low-cost loans.",
     "logo": "",
@@ -19795,6 +19745,47 @@
     "id": "platanus-brolly",
     "country": "Chile",
     "descriptionOriginal": "Brolly se integra al software de RRHH de las empresas para ofrecer una plataforma de inclusión financiera, en la que sus colaboradores pueden acceder a educación financiera y créditos de bajo costo.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Fiscoclic",
+    "description": "Runs payroll for small businesses in 40 seconds, without an HR department. Operating in Mexico.",
+    "logo": "",
+    "website": "https://www.fiscoclic.mx/",
+    "sourceUrl": "https://platan.us/startups/fiscoclic",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HRtech",
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fiscoclic",
+      "twitter": "https://x.com/fiscoclic",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-fiscoclic",
+    "country": "Mexico",
+    "descriptionOriginal": "FiscoClic gestiona la nómina de sueldos de los pequeños negocios en 40 segundos sin necesidad de un área de Recursos Humanos. Actualmente con operaciones en México.",
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
@@ -19836,8 +19827,7 @@
     "status": "inactive",
     "id": "startupchile-minuta",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": []
   },
   {
     "source": "eic",

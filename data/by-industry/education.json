@@ -19185,9 +19185,9 @@
     },
     "id": "founderinstitute-voa-educacao",
     "country": "Brazil",
-    "alsoIn": [],
     "acquirer": "Vivadí",
     "acquiredYear": 2021,
+    "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -19320,11 +19320,11 @@
     },
     "id": "founderinstitute-pathgather",
     "country": "United States",
+    "acquirer": "Degreed",
+    "acquiredYear": 2018,
     "alsoIn": [
       "techstars"
     ],
-    "acquirer": "Degreed",
-    "acquiredYear": 2018,
     "tagsVia": "description",
     "sameAs": [
       "techstars-pathgather"
@@ -19446,7 +19446,6 @@
     "id": "cdl-rise-and-shine",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "risexshine.com"
@@ -19486,7 +19485,6 @@
     "id": "cdl-sesame",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -19525,8 +19523,7 @@
     },
     "id": "cdl-singspiel",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": []
   },
   {
     "source": "cdl",
@@ -19562,8 +19559,7 @@
     },
     "id": "cdl-zept",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": []
   },
   {
     "source": "startx",
@@ -22225,7 +22221,6 @@
     "id": "surge-10-minute-school",
     "country": "Bangladesh",
     "alsoIn": [],
-    "tagsVia": "description",
     "wikidata": "Q28478404",
     "countryVia": "Wikidata"
   },
@@ -22272,16 +22267,14 @@
     "extra": {
       "country": ""
     },
+    "founded": 2021,
     "id": "surge-adplist",
     "country": "United States",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q139266368",
-    "countryVia": "Wikidata",
-    "founded": 2021,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
     "source": "surge",
@@ -22335,7 +22328,6 @@
     "id": "surge-classplus",
     "country": "India",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -22385,7 +22377,6 @@
     "id": "surge-colearn",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@colearn.id"
@@ -22435,8 +22426,7 @@
     },
     "id": "surge-kyt",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": []
   },
   {
     "source": "surge",
@@ -22484,7 +22474,6 @@
     "id": "surge-scaler-academy",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -22530,7 +22519,6 @@
     "id": "surge-skillmatics",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -22575,7 +22563,6 @@
     "id": "surge-tigerhall",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -22628,7 +22615,6 @@
     "alsoIn": [
       "500"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "500-virtual-internship-partners"
     ],
@@ -22968,86 +22954,6 @@
   },
   {
     "source": "platanus",
-    "name": "LarnU",
-    "description": "A mobile and web app to learn programming in an easy, playful way, five minutes a day, plus a gamified bootcamp for students who want to be hired as full-stack developers.",
-    "logo": "",
-    "website": "https://www.larnu.com/",
-    "sourceUrl": "https://platan.us/startups/larnu",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Education"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-larnu",
-    "country": "Chile",
-    "descriptionOriginal": "LarnU es una aplicación móvil y web en la cual aprenderás a programar de forma fácil y divertida. Esto lo logramos con nuestra metodología gamificada y efectiva de tan solo 5 minutos al día. Además contamos con un Bootcamp gamificado para los estudiantes que quieran convertirse en full stack developers y ser contratados.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Konstruedu",
-    "description": "Online training in new technologies for engineering, construction and architecture professionals across Latin America.",
-    "logo": "",
-    "website": "https://konstruedu.com/es/",
-    "sourceUrl": "https://platan.us/startups/konstruedu-com",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Education"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/konstruedu",
-      "twitter": "https://x.com/konstruedu",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Peru"
-    },
-    "id": "platanus-konstruedu",
-    "country": "Peru",
-    "descriptionOriginal": "Konstruedu.com es una plataforma de educación online que forma a profesionales de la ingeniería, construcción y arquitectura de todo LATAM con las nuevas tecnologías del sector.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Salduu",
     "description": "profe.social is a social network for teachers: they share resources and experiences, get feedback on their own work and learn best practices from teachers around the world.",
     "logo": "",
@@ -23110,6 +23016,46 @@
   },
   {
     "source": "platanus",
+    "name": "Konstruedu",
+    "description": "Online training in new technologies for engineering, construction and architecture professionals across Latin America.",
+    "logo": "",
+    "website": "https://konstruedu.com/es/",
+    "sourceUrl": "https://platan.us/startups/konstruedu-com",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/konstruedu",
+      "twitter": "https://x.com/konstruedu",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Peru"
+    },
+    "id": "platanus-konstruedu",
+    "country": "Peru",
+    "descriptionOriginal": "Konstruedu.com es una plataforma de educación online que forma a profesionales de la ingeniería, construcción y arquitectura de todo LATAM con las nuevas tecnologías del sector.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
     "name": "Pulso Escolar",
     "description": "A platform with surveys and sociograms to measure and manage school climate, social-emotional learning, the learning experience and other key topics.",
     "logo": "",
@@ -23146,6 +23092,46 @@
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "LarnU",
+    "description": "A mobile and web app to learn programming in an easy, playful way, five minutes a day, plus a gamified bootcamp for students who want to be hired as full-stack developers.",
+    "logo": "",
+    "website": "https://www.larnu.com/",
+    "sourceUrl": "https://platan.us/startups/larnu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-larnu",
+    "country": "Chile",
+    "descriptionOriginal": "LarnU es una aplicación móvil y web en la cual aprenderás a programar de forma fácil y divertida. Esto lo logramos con nuestra metodología gamificada y efectiva de tan solo 5 minutos al día. Además contamos con un Bootcamp gamificado para los estudiantes que quieran convertirse en full stack developers y ser contratados.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
@@ -23295,12 +23281,10 @@
     "id": "startupchile-lab4u",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "aef-big-bang-academy",
     "source": "aef",
     "name": "Big Bang Academy",
     "description": "Big Bang Academy is an edtech media company revolutionaizing how children learn science. With their innovative hybrid learning technology, children of age 3-12 can learn STEAM in an effective and engaging way anytime, anywhere. Big Bang Academy produces in-house IP content combining with their award-winning curriculum, e-learning platform and hands-on science kit to deliver an all-in-one solution for schools and students around the globe.",
@@ -23318,7 +23302,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23344,11 +23327,12 @@
     "extra": {
       "country": "Hong Kong"
     },
+    "founded": 2020,
+    "id": "aef-big-bang-academy",
     "country": "Hong Kong",
     "alsoIn": []
   },
   {
-    "id": "aef-polygence",
     "source": "aef",
     "name": "Polygence",
     "description": "Polygence is a Stanford- and MIT-founded education technology company. We pair intellectually curious secondary students with PhD and Postdoctoral mentors to pursue tailor-made research projects online in the students' field of interest. Polygence's goal is to give motivated students around the world access and exposure to cutting edge research in their chosen areas of interest in both the humanities and STEM. Our mentors come from top research institutions such as Princeton, MIT, Harvard, Oxford, Stanford, Cambridge, UCLA, NYU and more.",
@@ -23392,6 +23376,7 @@
     "extra": {
       "country": ""
     },
+    "id": "aef-polygence",
     "country": "",
     "alsoIn": [
       "startx"
@@ -23403,7 +23388,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "aef-preface",
     "source": "aef",
     "name": "Preface",
     "description": "Preface is a global tech-enabling company. We create and deliver scalable, relevant, and customized technology education content and unique experiences through a Learning-On-Demand model. Through demystifying the latest technology knowledge and transforming it into bite-sized content, we empower learners worldwide to excel in the emerging Web 3.0 era. Preface is comprised of two business entities - Preface and Preface Coffee & Wine. As part of the larger Preface ecosystem, the two branches work complementarily to showcase how tech and learning can be infused into daily life and the community.",
@@ -23421,7 +23405,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23442,6 +23425,8 @@
     "extra": {
       "country": "Hong Kong"
     },
+    "founded": 2018,
+    "id": "aef-preface",
     "country": "Hong Kong",
     "alsoIn": [],
     "websiteStatus": "ok",

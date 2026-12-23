@@ -9764,11 +9764,11 @@
     },
     "id": "founderinstitute-gameface",
     "country": "Australia",
+    "acquirer": "Slinger",
+    "acquiredYear": 2021,
     "alsoIn": [
       "startmate"
     ],
-    "acquirer": "Slinger",
-    "acquiredYear": 2021,
     "tagsVia": "description",
     "sameAs": [
       "startmate-gameface"
@@ -10036,7 +10036,6 @@
     "id": "cdl-bionica",
     "country": "Australia",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -10076,7 +10075,6 @@
     "id": "cdl-brightspace",
     "country": "Australia",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -10157,7 +10155,6 @@
     "id": "cdl-ecohoist-economical-energy-pty-ltd",
     "country": "Australia",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -10196,7 +10193,6 @@
     "id": "cdl-ekion",
     "country": "Australia",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -10235,7 +10231,6 @@
     "id": "cdl-jupiter-ionics",
     "country": "Australia",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -10272,17 +10267,15 @@
     "extra": {
       "country": ""
     },
+    "founded": 2018,
     "id": "cdl-kaspr-datahaus",
     "country": "Australia",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
     "contactEmail": "info@kasprdata.com",
-    "wikidata": "Q142089083",
-    "founded": 2018,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q142089083"
   },
   {
     "source": "cdl",
@@ -10319,7 +10312,6 @@
     "id": "cdl-loop-hydrometallurgy-operations-pty-ltd",
     "country": "Australia",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -10359,7 +10351,6 @@
     "id": "cdl-onvol",
     "country": "Australia",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -10399,7 +10390,6 @@
     "id": "cdl-plasmashield-ltd",
     "country": "Australia",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@plasmashield.com.au"
@@ -10537,7 +10527,6 @@
     "id": "cdl-vensogrow",
     "country": "Australia",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -14528,7 +14517,6 @@
     "alsoIn": [
       "founderinstitute"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "founderinstitute-checkbox"
     ],
@@ -14588,7 +14576,6 @@
     "alsoIn": [
       "startmate"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "startmate-puralink"
     ],
@@ -14597,7 +14584,6 @@
     "websiteMovedTo": "puralink.com"
   },
   {
-    "id": "aef-airwallex",
     "source": "aef",
     "name": "Airwallex",
     "description": "Founded in 2015, Airwallex is a technology company that revolutionises the way businesses operate globally. Our financial infrastructure provides a modern technology stack for businesses to operate internationally, without the challenges of the current global financial system. Businesses use Airwallex as their end-to-end global financial services platform. Whether it’s making or receiving payments from customers, domestically or internationally, Airwallex saves businesses time and money by offering real-time, reliable and cost-effective financial solutions.",
@@ -14615,7 +14601,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2015,
     "isExit": false,
     "isUnicorn": true,
     "isBCorp": false,
@@ -14651,6 +14636,8 @@
     "extra": {
       "country": ""
     },
+    "founded": 2015,
+    "id": "aef-airwallex",
     "country": "Australia",
     "alsoIn": [
       "plugandplay"
