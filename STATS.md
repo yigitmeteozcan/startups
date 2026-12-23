@@ -93,7 +93,7 @@ _Auto-generated from the dataset on 2026-12-23._
 5. **Germany** — 696
 6. **France** — 669
 7. **India** — 567
-8. **Singapore** — 529
+8. **Singapore** — 530
 9. **Spain** — 451
 10. **Israel** — 383
 11. **South Korea** — 370

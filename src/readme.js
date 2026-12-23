@@ -324,7 +324,7 @@ ${E.game ? `- [Would you have backed it?](${SITE}play.html) ([\`game.json\`](${E
 
 ` : ''}${parks.count ? `## 🏢 Companies in Turkey's technoparks
 
-[${n(parks.count)} companies in ${parks.parks} technoparks](${SITE}parks.html), from the lists the parks publish: ODTÜ, İTÜ ARI, Yıldız, Bilişim Vadisi, Teknopark İstanbul, Teknopark İzmir, GOSB, Erciyes, Ankara, Entertech, Hacettepe, Antalya and Ulutek. Name, park, sector and website; year founded and team size where the park gives them. The young ones and those in a park's incubator come first.
+[${n(parks.count)} companies in ${parks.parks} technoparks](${SITE}parks.html), from the lists the parks publish: ODTÜ, İTÜ ARI, Yıldız, Bilişim Vadisi (four campuses, one of them in Baku), Teknopark İstanbul, Teknopark İzmir, GOSB, Erciyes, Ankara, Entertech, Hacettepe, Antalya and Ulutek. Name, park, sector and website; what the company does and its LinkedIn page where its own site says so; year founded and team size where the park gives them. The young ones and those in a park's incubator come first.
 
 **A list of its own.** A technopark rents offices with a tax break for R&D and picks nobody, so these companies are never mixed with the startups above or counted among them. Company facts only: no people, no e-mail addresses, no phone numbers. Data: [\`technoparks.json\`](${parks.api}).
 

@@ -474,7 +474,9 @@ function told(id, about, texts = TEXTS) {
   const note = texts[id];
   if (!note || !about.startsWith(note.was)) return about ? { description: about } : {};
   if (note.drop) return {};
-  return note.en ? { description: note.en, descriptionOriginal: about } : { description: about };
+  if (!note.en) return { description: about };
+  // `alone`: the page's own text names a person, so only our line is kept.
+  return { description: note.en, ...(note.alone ? {} : { descriptionOriginal: about }) };
 }
 function sectorToday(c, texts = TEXTS) {
   const read = texts[c.id] && texts[c.id].sector;

@@ -142,6 +142,7 @@ test('technoparks: a line in English for a Turkish page, nothing for an empty on
   assert.deepEqual(T.told('a', 'Yeni bir sayfa', texts), { description: 'Yeni bir sayfa' });
   assert.deepEqual(T.told('b', 'Welcome to our page', texts), {});
   assert.deepEqual(T.told('c', '', texts), {});
+  assert.deepEqual(T.told('d', 'Studio led by a person', { d: { was: 'Studio', en: 'Music studio.', alone: true } }), { description: 'Music studio.' });
   assert.deepEqual(T.sectorToday({ id: 'a', sector: 'Software', sectorFrom: 'park' }, texts), { sector: 'Food & Agriculture', sectorFrom: 'website' });
   assert.deepEqual(T.sectorToday({ id: 'x', sector: 'Defence', sectorFrom: 'park' }, texts), {});
   assert.deepEqual(T.sectorToday({ id: 'x', legalName: 'ACME SİBER GÜVENLİK A.Ş.', sector: 'Software', sectorFrom: 'name' }, texts), { sector: 'Cyber Security', sectorFrom: 'name' });
