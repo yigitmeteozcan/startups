@@ -6,7 +6,7 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const { isGeneric } = require('./funds');
+const { isGeneric, oneSpelling } = require('./funds');
 
 const DAYS = 30;
 const day = (d) => new Date(d).toISOString().slice(0, 10);
@@ -21,6 +21,8 @@ function buildFeed({ companies = [], rounds = [], events = [], news = [], previo
   const since = day(now.getTime() - (DAYS - 1) * 86400000);
   const recent = (d) => d >= since && d <= today;
   const byId = new Map(companies.map((c) => [c.id, c]));
+  // Somebody who follows "Point Nine" also gets the rounds of "Point Nine Capital".
+  const spelled = new Map(oneSpelling(rounds).map((r, i) => [rounds[i], r.investors || []]));
 
   const items = [
     ...companies.filter((c) => c.newSince && recent(c.newSince) && c.listed !== false).map((c) => slim({
@@ -29,7 +31,7 @@ function buildFeed({ companies = [], rounds = [], events = [], news = [], previo
     })),
     ...rounds.filter((r) => recent(r.date)).map((r) => slim({
       id: `r-${r.id}`, kind: 'round', date: r.date, title: r.company, startup: (r.portfolio || [])[0], sources: r.accelerators, country: r.country,
-      tags: (r.sectors || []).slice(0, 6), stage: r.stage, amountEur: r.amountEur, investors: (r.investors || []).filter((x) => !isGeneric(x)), url: r.url,
+      tags: (r.sectors || []).slice(0, 6), stage: r.stage, amountEur: r.amountEur, investors: spelled.get(r).filter((x) => !isGeneric(x)), alsoWritten: (r.investors || []).filter((x) => !isGeneric(x) && !spelled.get(r).includes(x)), url: r.url,
     })),
     ...news.filter((n) => recent(n.date)).map((n) => {
       const c = byId.get(n.startup) || {};

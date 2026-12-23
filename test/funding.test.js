@@ -278,3 +278,18 @@ test('investors: a name to look up, or only "existing shareholders", which is ke
   assert.deepEqual(all.flatMap((x) => x.investors).filter(isGeneric), []);
   assert.ok(all.filter((x) => (x.unnamedInvestors || []).length).length > 300, 'and nothing is lost');
 });
+
+test('one investor written in several ways is one investor, look-alikes stay apart', () => {
+  const { investorKey, oneSpelling, buildFunds } = require('../src/funds');
+  const same = (...l) => assert.equal(new Set(l.map(investorKey)).size, 1, l.join(' = '));
+  same('EIFO', 'Danish Export and Investment Fund (EIFO)', 'The Export and Investment Fund of Denmark (EIFO)', 'Danmarks Eksport- og Investeringsfond (EIFO)');
+  same('Point Nine', 'Point Nine Capital'); same('Earlybird', 'Earlybird VC', 'Earlybird Venture Capital'); same('GV', 'Google Ventures', 'GV (Google Ventures)');
+  same('Heartfelt', 'APX', 'Heartfelt (formerly APX)'); same('SPRIND', 'SPRIN-D', 'The German Federal Agency for Disruptive Innovation (SPRIND)'); same('Axon Partners Group', 'Axon Partners');
+  const apart = (a, b) => assert.notEqual(investorKey(a), investorKey(b), `${a} is not ${b}`);
+  apart('ACT Venture Partners', 'Act Venture Capital'); apart('Kindred Capital', 'Kindred Ventures'); apart('Foresight Group', 'Foresight Ventures'); apart('Triple Point', 'TriplePoint Capital');
+  apart('Founders Fund', 'Founders Capital'); apart('EQT', 'EQT Ventures'); apart('Bpifrance', 'Burda Principal Investments (BPI)'); apart('BGV (Benhamou Global Ventures)', 'BioGeneration Ventures'); apart('a16z', 'a16z Speedrun');
+  const r = (id, investors) => ({ id, company: id, date: '2026-01-01', sectors: [], investors });
+  const list = oneSpelling([r('a', ['Point Nine', 'Point Nine Capital']), r('b', ['Point Nine']), r('c', ['Point Nine Capital', 'Else'])]);
+  assert.deepEqual(list.map((x) => x.investors), [['Point Nine'], ['Point Nine'], ['Point Nine', 'Else']]);
+  assert.equal(buildFunds(list, { min: 1 })[0].rounds, 3);
+});

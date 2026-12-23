@@ -9,6 +9,8 @@ const path = require('path');
 const { fold, themesOf, STAGE_OF } = require('../docs/match');
 const { oneRoundEach } = require('./unique');
 
+const { SAME, KNOWN_AS } = require('./data/investors');
+
 const MIN_ROUNDS = 3;
 
 // "existing shareholders", "undisclosed investors", "family offices"…: any
@@ -34,13 +36,21 @@ const ALIAS = { eicfund: 'europeaninnovationcouncilfund', eic: 'europeaninnovati
 // One key per investor: "The British Business Bank" = "British Business Bank",
 // "NRW.Bank" = "NRW.BANK", "CDP Venture Capital Sgr" = "CDP Venture Capital".
 const investorKey = (name) => {
-  const key = fold(name)
+  const low = fold(name).trim();
+  const known = KNOWN_AS.find(([re]) => re.test(low));
+  if (known) return known[1];
+  const key = low
     .replace(/\([^)]*\)/g, ' ')
     .replace(/^\s*the\s+/, '')
     .replace(/&/g, 'and')
     .replace(/\b(sgr|s\.?p\.?a|ltd|llp|gmbh|limited|inc)\b\.?/g, ' ')
     .replace(/[^\p{L}\p{N}]+/gu, '');
-  return ALIAS[key] || key || fold(name).trim();
+  // "Point Nine Capital" is Point Nine: only for names somebody looked at.
+  let short = low.replace(/\([^)]*\)/g, ' ').replace(/&/g, 'and').replace(/^\s*the\s+/, '').trim();
+  for (let was = ''; was !== short;) { was = short; short = short.replace(/[\s.]+(?:ventures?|vc|capital|partners|fund|group|investments?|management|gmbh|ltd|limited|sgr|s\.?p\.?a)\.?$/, ''); }
+  short = short.replace(/[^\p{L}\p{N}]+/gu, '');
+  if (SAME.has(short)) return short;
+  return ALIAS[key] || key || low;
 };
 const isGeneric = (name) => {
   const words = fold(name).replace(/[^\p{L}\p{N}+]+/gu, ' ').trim();
@@ -127,4 +137,13 @@ function writeRaised(dataDir, rounds) {
   return rows.length;
 }
 
-module.exports = { buildFunds, writeFunds, writeRaised, investorKey, isGeneric, named };
+// The rounds with one spelling per investor, the one used most: what the rounds
+// page counts and searches. data/funding.json keeps the words of the source.
+function oneSpelling(rounds) {
+  const names = new Map();
+  for (const r of rounds) for (const n of r.investors || []) { const k = investorKey(n); if (!names.has(k)) names.set(k, new Map()); tally(names.get(k), n); }
+  const best = new Map([...names].map(([k, m]) => [k, top(m, 1)[0][0]]));
+  return rounds.map((r) => ((r.investors || []).length ? { ...r, investors: [...new Set(r.investors.map((n) => best.get(investorKey(n))))] } : r));
+}
+
+module.exports = { oneSpelling, buildFunds, writeFunds, writeRaised, investorKey, isGeneric, named };

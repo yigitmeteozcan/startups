@@ -9,6 +9,7 @@ const fs = require('fs');
 const path = require('path');
 const { shardOf, SHARDS, FIELDS } = require('../docs/whole');
 const { pack } = require('../docs/rounds');
+const { oneSpelling } = require('./funds');
 
 const empty = (v) => v == null || v === false || v === '' || v === 0 || (Array.isArray(v) && !v.length);
 
@@ -46,7 +47,7 @@ function writeLean(rootDir, companies) {
 }
 
 const writeRounds = (base, rounds) => {
-  const { fields, rows } = pack(rounds);
+  const { fields, rows } = pack(oneSpelling(rounds));
   save(path.join(base, 'rounds.json'), `{"fields":${JSON.stringify(fields)},"rows":[\n${rows.map((r) => JSON.stringify(r)).join(',\n')}\n]}\n`);
 };
 

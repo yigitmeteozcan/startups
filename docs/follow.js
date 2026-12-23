@@ -62,7 +62,7 @@
     }
     for (const name of state.investors) {
       const key = M.fold(name);
-      box(`i:${name}`, "investor", name, `${name} invested`, (i) => (i.investors || []).some((x) => M.fold(x) === key));
+      box(`i:${name}`, "investor", name, `${name} invested`, (i) => [...(i.investors || []), ...(i.alsoWritten || [])].some((x) => M.fold(x) === key));
     }
     const mine = new Set(saved);
     if (mine.size) box("saved", "saved", "Saved startups", "You saved it", (i) => i.kind !== "startup" && mine.has(i.startup));
