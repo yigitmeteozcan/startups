@@ -4,7 +4,7 @@
   <b>The free, open API for 29,549 startups funded by the world's top accelerators.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
   Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network · Start-Up Chile · Village Global · Founders Factory · Alibaba Entrepreneurs Fund · ZhenFund · MiraclePlus · EIC Accelerator<br>
-  JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. New startups and rounds every three hours. No sign-up, no key, no rate limits.
+  JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. New startups and rounds all through the day. No sign-up, no key, no rate limits.
 </p>
 
 <p align="center">
@@ -44,7 +44,7 @@
 
 ## ✨ Why this exists
 
-Accelerator portfolios are scattered across more than thirty websites, each with its own format, filters and gaps, and the databases that cover several of them usually ask for an account or a subscription. This project puts them into **one clean, consistent dataset**, looks for new startups every three hours and gives it all away: no sign-up, no key, every record as a file. So you can:
+Accelerator portfolios are scattered across more than thirty websites, each with its own format, filters and gaps, and the databases that cover several of them usually ask for an account or a subscription. This project puts them into **one clean, consistent dataset**, looks for new startups all through the day and gives it all away: no sign-up, no key, every record as a file. So you can:
 
 - **Build lead lists** — every YC, Techstars or Antler company in a country or industry, with founder names and LinkedIn profiles.
 - **Research markets and investors** — which accelerators back which sectors, how cohorts have shifted year by year, who exited.
@@ -2268,7 +2268,7 @@ See **[STATS.md](STATS.md)** for charts — companies per year, top countries an
 
 ## 🔄 How it stays fresh
 
-A scheduled job pulls each source — Techstars from its public search index, Y Combinator from its public company directory, 500 Global, Entrepreneur First, Alchemist, Plug and Play and SOSV from their public JSON endpoints, a16z speedrun, SparkLabs, Founder Institute and İTÜ Çekirdek from their public portfolio pages, Antler via a headless browser, eighteen more programs from Canada to China from their public lists (Astana Hub’s are kept by hand from its news articles, MiraclePlus’s from the alumni it names), and the EU’s EIC Accelerator from CORDIS — merges them into one dataset, rebuilds every JSON/CSV/XLSX file, regenerates the stats and this README, and commits the result. Between those daily builds, a small job looks for new startups, funding rounds, hackathons and calls every three hours.
+A scheduled job pulls each source — Techstars from its public search index, Y Combinator from its public company directory, 500 Global, Entrepreneur First, Alchemist, Plug and Play and SOSV from their public JSON endpoints, a16z speedrun, SparkLabs, Founder Institute and İTÜ Çekirdek from their public portfolio pages, Antler via a headless browser, eighteen more programs from Canada to China from their public lists (Astana Hub’s are kept by hand from its news articles, MiraclePlus’s from the alumni it names), and the EU’s EIC Accelerator from CORDIS — merges them into one dataset, rebuilds every JSON/CSV/XLSX file, regenerates the stats and this README, and commits the result. Between those daily builds, a small job looks for new startups, funding rounds, hackathons and calls several times a day.
 
 Guard rails keep a bad scrape from damaging the data:
 

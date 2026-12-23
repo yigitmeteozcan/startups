@@ -49,22 +49,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
           BRANCH: ${{ github.ref_name }}
+          JOIN: scripts/join-websites.js
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${REPO}.git"
-          git add data/_state/websites.json
-          if git diff --staged --quiet; then
-            echo "Nothing new."
-            exit 0
-          fi
-          git commit -m "chore: check startup websites ($(date -u +%Y-%m-%d))"
-          for attempt in 1 2 3 4 5; do
-            if git push origin "HEAD:${BRANCH}"; then
-              exit 0
-            fi
-            git pull --rebase origin "${BRANCH}" || exit 1
-            sleep $((attempt * 3))
-          done
-          echo "::error::Could not push after 5 attempts."
-          exit 1
+          .github/publish.sh "chore: check startup websites ($(date -u +%Y-%m-%d))" data/_state/websites.json

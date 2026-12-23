@@ -5,21 +5,58 @@ name: Update live feed
 # winners on GitHub and the live bar. Small JSON requests, no browser.
 on:
   schedule:
-    - cron: '47 0,3,9,12,15,18,21 * * *'
+    # GitHub starts timed jobs hours late and leaves many out. So this asks twice an
+    # hour, and `due` lets the work begin when the last update is old enough.
+    - cron: '13,43 * * * *'
   workflow_dispatch: {}
 
 permissions:
-  contents: write
-
-# Same group as the daily build: they write some of the same files.
-concurrency:
-  group: update-data
-  cancel-in-progress: false
+  contents: read
 
 jobs:
-  live:
+  due:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      go: ${{ steps.due.outputs.go }}
+    steps:
+      - name: Is it time?
+        id: due
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.ref_name }}
+          EVENT: ${{ github.event_name }}
+          ME: ${{ github.run_id }}
+        run: |
+          go=true
+          if [ "$EVENT" = schedule ]; then
+            last=$(gh api "repos/${REPO}/commits?sha=${BRANCH}&per_page=100" --jq '[.[] | select(.commit.message | startswith("chore: update funding rounds and events"))][0].commit.committer.date // empty' || true)
+            echo "Last update: ${last:-not known}"
+            if [ -n "$last" ] && [ $(( $(date +%s) - $(date -d "$last" +%s) )) -lt 9000 ]; then go=false; fi
+            # Never stand in line behind another data job: only one can wait there,
+            # and a newcomer would push the waiting one out.
+            busy=$(gh api "repos/${REPO}/actions/runs?per_page=50" --jq "[.workflow_runs[] | select(.status != \"completed\" and (.name == \"Update dataset\" or .name == \"Check websites\" or (.name == \"Update live feed\" and .id < ${ME})))] | length" || echo 0)
+            echo "Other data jobs under way: ${busy}"
+            if [ "$busy" != 0 ]; then go=false; fi
+          fi
+          echo "Start: ${go}"
+          echo "go=${go}" >> "$GITHUB_OUTPUT"
+
+  live:
+    needs: due
+    if: needs.due.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    # Same group as the daily build: they write some of the same files.
+    concurrency:
+      group: update-data
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -45,32 +82,42 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run fetch:live
 
-      - name: Commit
+      - name: Publish
+        id: publish
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
           BRANCH: ${{ github.ref_name }}
+          # live.json always carries a new time; that alone is not news.
+          QUIET: data/live.json
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${REPO}.git"
-          git add data docs/first.json docs/near.json docs/d docs/calendar docs/brief STATS.md README.md
-          # live.json always carries a new timestamp; that alone is not news.
-          if ! git diff --staged --name-only | grep -qv '^data/live\.json$'; then
-            echo "Nothing new."
-            exit 0
-          fi
-          git diff --staged --name-only > /tmp/changed.txt
-          git commit -m "chore: update funding rounds and events ($(date -u +'%Y-%m-%d %H:%M'))"
-          for attempt in 1 2 3 4 5; do
-            if git push origin "HEAD:${BRANCH}"; then
-              # Best effort: serve the new files from jsDelivr right away.
-              grep '^data/.*\.\(json\|csv\|xml\)$' /tmp/changed.txt | head -2000 |
-                xargs -P 8 -n 1 sh -c 'curl -fsS -m 30 -o /dev/null "https://purge.jsdelivr.net/gh/${REPO}@${BRANCH}/$1" 2>/dev/null || true' _
-              exit 0
-            fi
-            git pull --rebase origin "${BRANCH}" || exit 1
-            sleep $((attempt * 3))
-          done
-          echo "::error::Could not push after 5 attempts."
-          exit 1
+          .github/publish.sh "chore: update funding rounds and events ($(date -u +'%Y-%m-%d %H:%M'))" data docs/first.json docs/near.json docs/d docs/calendar docs/brief STATS.md README.md
+
+      - name: Somebody published meanwhile, so fetch again
+        if: steps.publish.outputs.again == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          npm run fetch:new || git checkout -- .
+          npm run fetch:live
+
+      - name: Publish the second try
+        id: second
+        if: steps.publish.outputs.again == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.ref_name }}
+          QUIET: data/live.json
+        run: |
+          .github/publish.sh "chore: update funding rounds and events ($(date -u +'%Y-%m-%d %H:%M'))" data docs/first.json docs/near.json docs/d docs/calendar docs/brief STATS.md README.md
+
+      # Best effort: serve the new files from jsDelivr right away.
+      - name: Refresh CDN cache
+        if: steps.publish.outputs.pushed == 'true' || steps.second.outputs.pushed == 'true'
+        env:
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git diff --name-only HEAD~1 HEAD -- data | grep '\.\(json\|csv\|xml\)$' | head -2000 |
+            xargs -P 8 -n 1 sh -c 'curl -fsS -m 30 -o /dev/null "https://purge.jsdelivr.net/gh/${REPO}@${BRANCH}/$1" 2>/dev/null || true' _

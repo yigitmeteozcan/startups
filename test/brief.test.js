@@ -52,7 +52,7 @@ test('briefs: the ones on the site exist for every field, and both jobs commit t
     assert.ok(llms.includes(`/startups/${Morning.file(f.id)})`), `llms.txt links ${f.id}`);
     for (const t of f.themes || []) assert.ok(M.THEMES.some((x) => x.id === t), t);
   }
-  for (const job of ['update-data.yml', 'update-live.yml']) assert.match(fs.readFileSync(path.join(root, '.github/workflows', job), 'utf8'), /git add data.*docs\/brief/);
+  for (const job of ['update-data.yml', 'update-live.yml']) assert.match(fs.readFileSync(path.join(root, '.github/workflows', job), 'utf8'), /publish\.sh ".*" data .*docs\/brief/);
 });
 
 test('every morning: the request names the page, the time and what to leave out, and fits in a link', () => {
