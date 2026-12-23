@@ -144,7 +144,7 @@
   const haystack = (i) => {
     const c = companies[i];
     if (haystacks[i]) return haystacks[i];
-    const said = [c.name, (c.formerNames || []).join(" "), StartupFind.siteOf(c.website), c.websiteMovedTo, ALSO_CALLED[c.country], c.description, (c.tags || []).join(" "), c.location, c.country, c.program,
+    const said = [c.name, c.nameOriginal, (c.formerNames || []).join(" "), StartupFind.siteOf(c.website), c.websiteMovedTo, ALSO_CALLED[c.country], c.description, (c.tags || []).join(" "), c.location, c.country, c.program,
       (c.founders || []).map((f) => f && f.name).join(" ")].filter(Boolean).join("\n");
     return (haystacks[i] = /[^\x00-\x7f]/.test(said) ? ThesisMatch.fold(said) : said.toLowerCase());
   };

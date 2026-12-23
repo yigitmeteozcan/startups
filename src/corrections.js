@@ -7,6 +7,10 @@
 //   data/translations.json   descriptions a source has only in another language,
 //                            the original text -> English. What the source wrote
 //                            stays on the record as `descriptionOriginal`.
+//   data/names.json          names a source has only in Japanese, Korean or Chinese
+//                            letters: how the company itself writes them in Latin
+//                            ones (its web address, its English text). The source's
+//                            name stays on the record as `nameOriginal`.
 //   data/acquisitions.json   startups whose address now leads to the company that
 //                            bought them, which the portfolio doesn't say. Each
 //                            one was looked up: buyer, year, and where it says so.
@@ -14,6 +18,7 @@
 //                            its own text or its address names the buyer.
 
 const CORRECTIONS = require('./data/corrections.json');
+const NAMES = require('./data/names.json');
 const TRANSLATIONS = new Map(Object.entries(require('./data/translations.json')).map(([k, v]) => [flat(k), v]));
 
 function flat(s) { return String(s || '').replace(/\s+/g, ' ').trim(); }
@@ -49,8 +54,20 @@ const boughtBy = new Map(BOUGHT.flatMap((x) => x.ids.map((id) => [id, x])));
 const byId = new Map();
 for (const x of CORRECTIONS) { if (!byId.has(x.id)) byId.set(x.id, []); byId.get(x.id).push(x); }
 
+function latinName(c, names = NAMES) {
+  const [original, name] = names[c.id] || [];
+  delete c.nameOriginal;
+  if (!name || (flat(c.name) !== original && c.name !== name)) return; // renamed at the source
+  c.name = name;
+  c.nameOriginal = original;
+  // The same name in two scripts is no former name.
+  if (c.formerNames) c.formerNames = c.formerNames.filter((n) => n !== name && flat(n) !== original);
+  if (c.formerNames && !c.formerNames.length) delete c.formerNames;
+}
+
 function correct(companies) {
   for (const c of companies) {
+    latinName(c);
     for (const x of byId.get(c.id) || []) {
       const [social, k] = x.field.split('.'); // "social.linkedin"
       const at = k ? (c[social] = { ...c[social] }) : c, field = k || x.field;
@@ -75,4 +92,4 @@ function correct(companies) {
 
 const isForeign = (text) => share(flat(text)) > 0.1;
 
-module.exports = { correct, toEnglish, englishHalf, isForeign, CORRECTIONS, BOUGHT };
+module.exports = { correct, latinName, toEnglish, englishHalf, isForeign, CORRECTIONS, BOUGHT };

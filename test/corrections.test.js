@@ -55,3 +55,21 @@ test('who bought a startup: with a source always, without one only where the por
   const all = new Set(JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'all.json'), 'utf8')).map((c) => c.id));
   assert.deepEqual(BOUGHT.flatMap((x) => x.ids).filter((id) => !all.has(id)), []);
 });
+
+test('a name in other letters is written the way the company writes it; its own stays beside it', () => {
+  const { latinName } = require('../src/corrections');
+  const names = { 'pnp-a': ['ココナラ', 'Coconala'] };
+  const read = (c) => { latinName(c, names); return c; };
+  assert.deepEqual(read({ id: 'pnp-a', name: 'ココナラ' }), { id: 'pnp-a', name: 'Coconala', nameOriginal: 'ココナラ' });
+  // Tomorrow's fetch: the source still says ココナラ, we knew it as Coconala.
+  assert.deepEqual(read({ id: 'pnp-a', name: 'ココナラ', formerNames: ['Coconala'] }), { id: 'pnp-a', name: 'Coconala', nameOriginal: 'ココナラ' });
+  assert.deepEqual(read({ id: 'pnp-a', name: 'Coconala', nameOriginal: 'ココナラ', formerNames: ['Skill Market'] }), { id: 'pnp-a', name: 'Coconala', nameOriginal: 'ココナラ', formerNames: ['Skill Market'] });
+  assert.deepEqual(read({ id: 'pnp-a', name: 'Coconala Holdings', nameOriginal: 'ココナラ' }), { id: 'pnp-a', name: 'Coconala Holdings' }, 'renamed at the source');
+  const list = require('../src/data/names.json');
+  const all = new Map(require('../data/all.json').map((c) => [c.id, c]));
+  for (const [id, [original, name]] of Object.entries(list)) {
+    assert.ok(all.has(id), id);
+    assert.match(original, /[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]/, id);
+    assert.doesNotMatch(name, /[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]/, id);
+  }
+});

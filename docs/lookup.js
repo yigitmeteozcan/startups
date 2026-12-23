@@ -146,6 +146,7 @@
       if (rec.websiteMovedTo) push(moved, rec.websiteMovedTo, c);
       push(names, key, c);
       for (const [n, map] of others(rec.name)) if (tight(n).length > 2 && tight(n) !== key) push(map === "name" ? names : old, tight(n), c);
+      if (rec.nameOriginal) push(names, tight(rec.nameOriginal), c);
       for (const n of rec.formerNames || []) push(old, tight(n), c);
       const k = core(rec.name);
       if (k.length > 2) push(cores, k, c);

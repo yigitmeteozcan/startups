@@ -60,7 +60,7 @@
     if (!t) return 0;
     const name = M.fold(c.name);
     if (tight(name) === t) return 4;
-    if ((c.formerNames || []).some((n) => tight(n) === t) || (t.length > 5 && (c.founders || []).some((f) => f && tight(f.name) === t))) return 3;
+    if ([c.nameOriginal, ...(c.formerNames || [])].some((n) => n && tight(n) === t) || (t.length > 5 && (c.founders || []).some((f) => f && tight(f.name) === t))) return 3;
     if (name.startsWith(q)) return 2;
     const words = name.split(/[^\p{L}\p{N}]+/u);
     return q.split(" ").every((w) => words.some((x) => x.startsWith(w))) ? 1 : 0;

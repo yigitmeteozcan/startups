@@ -12,6 +12,7 @@
 //   + teamNotes   lines of a team text that are not a person ("3 patents")
 //   + descriptionOriginal   what the source wrote, where we put it in English
 //   + foundersFrom   id of the startup's other record that lists its founders
+//   + nameOriginal   the name in its own letters, where we write it in Latin ones
 //   + websiteFrom    id of the startup's other record that names its website
 //   + websiteVia     who told us the website, when no portfolio does
 // Optional detail fields (status, teamSize, teamSizeRange, totalRaised, stage,

@@ -153,7 +153,7 @@ const TOOLS = [
         let score = (c.isUnicorn || c.topCompany ? 2 : 0) + (c.isHiring ? 1 : 0);
         if (terms.length) {
           const name = M.fold(c.name);
-          const rest = M.fold([c.description, (c.tags || []).join(' '), (c.founders || []).map((f) => f && f.name).join(' '), (c.formerNames || []).join(' ')].join(' '));
+          const rest = M.fold([c.description, (c.tags || []).join(' '), (c.founders || []).map((f) => f && f.name).join(' '), (c.formerNames || []).join(' '), c.nameOriginal].join(' '));
           if (!terms.every((w) => name.includes(w) || rest.includes(w))) continue;
           const q = terms.join(' ');
           score += name === q ? 100 : name.startsWith(q) ? 40 : terms.every((w) => name.includes(w)) ? 25 : terms.filter((w) => new RegExp(`(^|[^a-z0-9])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^a-z0-9]|$)`).test(rest)).length * 5;

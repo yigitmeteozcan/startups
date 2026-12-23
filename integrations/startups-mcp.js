@@ -672,7 +672,7 @@ modules["find.js"] = (module, exports, load) => {
     if (!t) return 0;
     const name = M.fold(c.name);
     if (tight(name) === t) return 4;
-    if ((c.formerNames || []).some((n) => tight(n) === t) || (t.length > 5 && (c.founders || []).some((f) => f && tight(f.name) === t))) return 3;
+    if ([c.nameOriginal, ...(c.formerNames || [])].some((n) => n && tight(n) === t) || (t.length > 5 && (c.founders || []).some((f) => f && tight(f.name) === t))) return 3;
     if (name.startsWith(q)) return 2;
     const words = name.split(/[^\p{L}\p{N}]+/u);
     return q.split(" ").every((w) => words.some((x) => x.startsWith(w))) ? 1 : 0;
@@ -1338,7 +1338,7 @@ const TOOLS = [
         let score = (c.isUnicorn || c.topCompany ? 2 : 0) + (c.isHiring ? 1 : 0);
         if (terms.length) {
           const name = M.fold(c.name);
-          const rest = M.fold([c.description, (c.tags || []).join(' '), (c.founders || []).map((f) => f && f.name).join(' '), (c.formerNames || []).join(' ')].join(' '));
+          const rest = M.fold([c.description, (c.tags || []).join(' '), (c.founders || []).map((f) => f && f.name).join(' '), (c.formerNames || []).join(' '), c.nameOriginal].join(' '));
           if (!terms.every((w) => name.includes(w) || rest.includes(w))) continue;
           const q = terms.join(' ');
           score += name === q ? 100 : name.startsWith(q) ? 40 : terms.every((w) => name.includes(w)) ? 25 : terms.filter((w) => new RegExp(`(^|[^a-z0-9])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^a-z0-9]|$)`).test(rest)).length * 5;
