@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:45:24.824Z",
+  "generatedAt": "2026-12-23T17:52:01.338Z",
   "sources": [
     {
       "name": "500",
@@ -342,7 +342,7 @@
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/news.json"
     },
     "funding": {
-      "count": 10819,
+      "count": 10820,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/funding.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.csv",
       "atom": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml",
@@ -354,7 +354,7 @@
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv"
     },
     "projects": {
-      "count": 782,
+      "count": 785,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/projects.json",
       "note": "Hackathon results as the teams state them on GitHub"
     },
@@ -378,7 +378,7 @@
       "note": "Horizon Europe and Horizon 2020 projects these startups take part in, with the money each one gets. Matched by us: by number for EIC startups, on name, country and field for all others"
     },
     "movers": {
-      "count": 303,
+      "count": 315,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/movers.json",
       "note": "Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, FDA clearances and new clinical studies; counted several times a day"
     },
@@ -388,7 +388,7 @@
       "note": "Would you have backed it? Five old startups a day, with the answers"
     },
     "indie": {
-      "count": 1941,
+      "count": 1943,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/indie.json",
       "note": "Independent AI startups from the open list awesome-ai-startups (CC0), newest first."
     },
@@ -408,13 +408,19 @@
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/funds.json",
       "credit": "Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu"
     },
+    "investors": {
+      "count": 135,
+      "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/investors.json",
+      "credit": "Counted from Tech.eu Funding Explorer rounds and exits (CC BY 4.0), https://funding.tech.eu; homes from Wikidata (CC0) or the investors’ own websites",
+      "note": "The investors whose record is complete, with all their rounds in Europe, exits and best funded startups"
+    },
     "raise": {
       "count": 1200,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise.json",
       "log": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-log.json",
       "model": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-model.json",
       "tested": {
-        "ranked": 8488,
+        "ranked": 8489,
         "months": 6,
         "days": 7,
         "top": 100,
@@ -422,7 +428,7 @@
         "usual": 5.2,
         "rateYear": 32,
         "usualYear": 9.8,
-        "learnedFrom": 52890
+        "learnedFrom": 52891
       },
       "note": "Our estimate of who raises next, with how earlier ones did. Not investment advice"
     },

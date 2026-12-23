@@ -1481,12 +1481,14 @@ const TOOLS = [
       const top = (pairs, name = (x) => x) => (pairs || []).slice(0, 5).map(([k, v]) => `${name(k)} ${v}`).join(', ');
       const theme = (id) => (M.THEMES.find((t) => t.id === id) || { label: id }).label;
       const full = (f) => [
-        `- **${f.name}**${f.home ? ` (${[f.home.city, f.home.country, f.home.since && `since ${f.home.since}`, f.home.website].filter(Boolean).join(', ')})` : ''}: ${f.rounds} rounds since 2024, ${f.lastYear} in the last 12 months (${f.yearBefore} the year before), last ${f.last}${f.medianEur ? `, typical round ${eur(f.medianEur)}` : ''}${f.sizesEur ? ` (half of them ${eur(f.sizesEur[0])} to ${eur(f.sizesEur[1])})` : ''}`,
+        `- **${f.name}**${f.home ? ` (${[f.home.city, f.home.country, f.home.since && `since ${f.home.since}`, f.home.website].filter(Boolean).join(', ')})` : ''}: ${f.all ? `${f.all.rounds} rounds in Europe since ${f.all.since} in ${f.all.startups} startups, ${f.all.exits} of them bought or public; ` : ''}${f.rounds} rounds since 2024, ${f.lastYear} in the last 12 months (${f.yearBefore} the year before), last ${f.last}${f.medianEur ? `, typical round ${eur(f.medianEur)}` : ''}${f.sizesEur ? ` (half of them ${eur(f.sizesEur[0])} to ${eur(f.sizesEur[1])})` : ''}`,
         `  Sectors: ${top(f.themes, theme) || 'not known'}`,
         `  Countries: ${top(f.countries)}`,
         (f.stages || []).length > 0 && `  Stages: ${top(f.stages, (s) => M.stageLabel(s) || s)}`,
         (f.with || []).length > 0 && `  Often with: ${f.with.slice(0, 4).map((x) => x[0]).join(', ')}`,
         f.raisedNext && `  ${f.raisedNext[0]} of the ${f.raisedNext[1]} startups it first backed over a year ago raised another round since; it came back for ${f.again} of its ${f.startups} startups`,
+        (f.biggest || []).length > 0 && `  Best funded startups: ${f.biggest.map((x) => x[0]).join(', ')}`,
+        (f.exits || []).length > 0 && `  Exits: ${f.exits.map(([n, y, by]) => `${n} (${by ? `${by}, ` : ''}${y})`).join(', ')}`,
         (f.recent || []).length > 0 && `  Recent: ${f.recent.slice(0, 4).map((x) => `${x.company} (${x.date.slice(0, 7)})`).join(', ')}`,
       ].filter(Boolean).join('\n');
       if (text(a.name)) {
@@ -1541,9 +1543,23 @@ const TOOLS = [
       if (!hits.length) return `Nobody on the radar matches. ${TECH_EU}`;
       const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
       const part = hits.slice(skip, skip + n);
-      return [shown(skip, part.length, hits.length), `How good it is: of the 100 best placed at ${d.test.days.length} dates in the past, ${d.test.rate}% did raise within six months; usually it is ${d.test.usual}%. The odds are the middle of a count and a small learned model (logistic regression).`, '',
-        ...part.map((x) => `- **${x.company}** (${[x.city, x.country].filter(Boolean).join(', ')}; ${x.sectors.join('/')}): ${x.chance}%, ${x.times} times the usual. ${x.why.join('; ')}.${x.id ? ` id: ${x.id}` : ''}`),
+      return [shown(skip, part.length, hits.length), `How good it is: of the 100 best placed at ${d.test.days.length} dates in the past, ${d.test.rate}% did raise within six months; usually it is ${d.test.usual}%. Within a year: ${d.test.long.rate}%, usually ${d.test.long.usual}%. The odds come from a machine learning model that learned from ${num(d.learned.rounds)} European rounds since the 1990s.`, '',
+        ...part.map((x) => `- **${x.company}** (${[x.city, x.country].filter(Boolean).join(', ')}; ${x.sectors.join('/')}): ${x.chance}% within six months, ${x.chance12}% within a year. ${x.why.join('; ')}.${x.id ? ` id: ${x.id}` : ''}`),
         '', TECH_EU, `See them: ${siteLink('raise.html', { country: places.size === 1 ? [...places][0] : '' })}`].join('\n');
+    },
+  },
+  {
+    name: 'growing_fast',
+    title: 'Growing fast, not famous yet',
+    description: 'Accelerator startups that are moving right now and are not well known yet: team growth, new jobs, GitHub stars, npm downloads, Hugging Face, Hacker News, each compared with startups of the same size. Unicorns and big teams are left out.',
+    input: { country: str('Country or region: "Turkey", "DACH", "United States"'), about: str('Words in what the startup does: "voice", "robot"'), limit: LIMIT, offset: OFFSET },
+    async run(a, load) {
+      const d = await load('movers.json'), places = placesOf(a.country), words = M.fold(text(a.about));
+      const hits = (d.rising || []).filter((x) => (!places.size || places.has(x.country)) && (!words || M.fold(`${x.company} ${x.about}`).includes(words)));
+      if (!hits.length) return 'Nobody on the list matches.';
+      const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0), part = hits.slice(skip, skip + n);
+      const say = (s) => `${({ team: () => `team ${s.from} to ${s.to} since ${s.since}`, jobs: () => `open jobs ${s.from ?? 0} to ${s.to}`, hiring: () => `started hiring, ${s.roles || 'some'} open jobs`, stars: () => `${num(s.gain)} new GitHub stars`, downloads: () => `${num(s.week)} npm downloads a week, usually ${num(s.usual)}`, talk: () => `${s.points ?? ''} points on Hacker News`.trim(), models: () => `trending on Hugging Face: ${s.item}`, health: () => 'news from the FDA or a clinical study' }[s.kind] || (() => s.kind))()} (1 in ${num(Math.round(s.oneIn))} of its size)`;
+      return [`${shown(skip, part.length, hits.length)} Updated ${d.updatedAt.slice(0, 10)}.`, '', ...part.map((x) => `- **${x.company}** (${[x.country, x.year].filter(Boolean).join(', ')}): ${x.about}. ${x.signals.map(say).join('; ')}. id: ${x.id}`), '', `See them: ${siteLink('movers.html', {})}`].join('\n');
     },
   },
   {

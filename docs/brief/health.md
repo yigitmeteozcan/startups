@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-23 17:45 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 17:52 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -51,10 +51,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Parallel** (France): started hiring on 2026-12-10, 11 open jobs. AI agents that run hospitals' hardest workflows [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
 - **Prana** (United States): started hiring on 2026-12-17, 5 open jobs. An AI primary care doctor in your pocket [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
 - **Morphik** (United States): 27 points on Hacker News for [How we moved 80% of our AI workload to a 4B model](https://news.ycombinator.com/item?id=50955200) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-morphik)
-- **Asteroid** (United States): +52 GitHub stars in 23 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
 - **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
 - **Parallel** (France): grew from 15 to 40 people (about 1 in 143 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
-- **Raidium** (France): #532 on Hugging Face’s trending datasets: [raidium/LesionLoc-BodyCT](https://huggingface.co/datasets/raidium/LesionLoc-BodyCT) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-raidium)
+- **Asteroid** (United States): +52 GitHub stars in 23 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
+- **Raidium** (France): #516 on Hugging Face’s trending datasets: [raidium/LesionLoc-BodyCT](https://huggingface.co/datasets/raidium/LesionLoc-BodyCT) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-raidium)
 - **Rovi Health** (United States): grew from 3 to 10 people (about 1 in 315 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rovi-health)
 - **Morphik** (United States): is on Hacker News, 27 points: How we moved 80% of our AI workload to a 4B model (about 1 in 312 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-morphik)
 - **Prana** (United States): grew from 4 to 7 people (about 1 in 87 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)

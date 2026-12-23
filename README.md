@@ -99,7 +99,7 @@ Raising instead? [Investors](https://yigitmeteozcan.github.io/startups/investors
 
 ### 📡 See who may raise next
 
-[Raise radar](https://yigitmeteozcan.github.io/startups/raise.html) ranks 8,488 European startups by the odds of a new round in the next 6 months. A machine learning model (boosted trees) learned them from 52,890 European rounds since the 1990s: the startup's own pace, the size and stage of the last round, how often other startups of its investors raised again, and how busy its sector and country are. We tested it on 7 days in the past, using only what was known that day: **20% of the top 100 raised within 6 months, against 5% of all; within a year 32%, against 10%**. The first list of every month is [kept unchanged](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-log.json), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [`raise.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise.json).
+[Raise radar](https://yigitmeteozcan.github.io/startups/raise.html) ranks 8,489 European startups by the odds of a new round in the next 6 months. A machine learning model (boosted trees) learned them from 52,891 European rounds since the 1990s: the startup's own pace, the size and stage of the last round, how often other startups of its investors raised again, and how busy its sector and country are. We tested it on 7 days in the past, using only what was known that day: **20% of the top 100 raised within 6 months, against 5% of all; within a year 32%, against 10%**. The first list of every month is [kept unchanged](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-log.json), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [`raise.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise.json).
 
 ### 📈 See what's changing
 
@@ -265,11 +265,12 @@ print(meta["collections"]["by-industry"][:3])
 
 ## 💶 Funding rounds
 
-**10,819 European funding rounds since 2024**, refreshed several times a day from the [Tech.eu Funding Explorer](https://funding.tech.eu/) (CC BY 4.0). Rounds of companies in this dataset are linked to them, so you can go from *who just raised* to *who founded it and which accelerator backed it*.
+**10,820 European funding rounds since 2024**, refreshed several times a day from the [Tech.eu Funding Explorer](https://funding.tech.eu/) (CC BY 4.0). Rounds of companies in this dataset are linked to them, so you can go from *who just raised* to *who founded it and which accelerator backed it*.
 
 - **Browse** them on the [funding page](https://yigitmeteozcan.github.io/startups/funding.html): search by investor, filter by country, sector, stage and size, and export what you need. *Make a post* turns a country or sector into a [picture and a text](https://yigitmeteozcan.github.io/startups/funding.html?recap=year) for LinkedIn.
 - **Get them in Slack or a feed reader:** subscribe to [`funding.xml`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml) (in Slack with the RSS app: `/feed subscribe https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml`).
-- **Per investor:** the [investor pages](https://yigitmeteozcan.github.io/startups/investors.html) ([`funds.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/funds.json)) count sectors, countries, stages, usual round size, co-investors, this year against last year, and how many of its startups raised another round, for everyone with three or more rounds. The best known ones come with home city, founding year and website (Wikidata, CC0).
+- **Per investor:** the [investor pages](https://yigitmeteozcan.github.io/startups/investors.html) ([`investors.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/investors.json)) show what an investor backs now, its usual round size, co-investors, all its rounds in Europe since the 1990s, its best funded startups and its exits. Only complete records are shown: ten rounds or more, and a home city and website from Wikidata (CC0) or confirmed by the investor's own site. Everybody else with three or more rounds is in [`funds.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/funds.json).
+- **Before 2024:** [`rounds-past.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/rounds-past.json) has the European rounds from the 1990s to 2023 and [`europe-exits.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/europe-exits.json) who was bought or went public (Tech.eu, CC BY 4.0).
 - **Only what concerns you:** follow a thesis, investors or saved startups on [What’s new](https://yigitmeteozcan.github.io/startups/today.html) and see what came in since your last visit. No account; the list stays in your browser.
 - **As a weekly summary:** [What’s new](https://yigitmeteozcan.github.io/startups/today.html?post=1) has this week as a text ready to post: the biggest rounds, new startups and deadlines.
 - **Per company:** `rounds` in the JSON lists every known round, newest first.
@@ -286,10 +287,10 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 ## 🚀 Movers and a daily quiz
 
 <p align="center">
-  <a href="https://yigitmeteozcan.github.io/startups/movers.html"><img src="docs/screenshot-movers.png" alt="Movers: lists of startups by new GitHub stars, points on Hacker News, FDA clearances and new clinical studies, trending models, downloads and new job openings" width="760"></a>
+  <a href="https://yigitmeteozcan.github.io/startups/movers.html"><img src="docs/screenshot-movers.png" alt="Movers: startups that grow fast and are not famous yet, each with what grew and how unusual that is for its size" width="760"></a>
 </p>
 
-- [Movers](https://yigitmeteozcan.github.io/startups/movers.html) ([`movers.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/movers.json)): startups on the move this week. New GitHub stars, npm downloads, models that trend on Hugging Face, stories on Hacker News, and who just started hiring, counted again several times a day. Attention, not quality.
+- [Movers](https://yigitmeteozcan.github.io/startups/movers.html) ([`movers.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/movers.json)): who is growing fast and not famous yet. Team growth, new jobs, GitHub stars, npm downloads, Hugging Face models and Hacker News, each measured against startups of the same size, so that ten new people at a team of ten count for more than a thousand stars at a famous project. Unicorns, big teams and well-known repositories are left out of the first list. Counted again several times a day.
 - **Medicine:** the board also shows who was just cleared by the FDA or registered a clinical study. All 596 since 2024 are in [`milestones.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/milestones.json) and on the startups themselves.
 - **EU money:** 1,338 of these startups take part in 3,492 EU research projects, each with its share of the money and the official page ([`eu-projects.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/eu-projects.json), from CORDIS).
 
@@ -297,7 +298,7 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 
 ## 🌱 Early projects: hackathon winners and new launches
 
-[782 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [112 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,941 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
+[785 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [112 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,943 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
 
 <p align="center">
   <a href="https://yigitmeteozcan.github.io/startups/projects.html"><img src="docs/screenshot-early.png" alt="Early projects: hackathon winners with what the team says it won, whether it is still being built, its website and its topics" width="760"></a>

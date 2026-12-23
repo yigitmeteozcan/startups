@@ -49,6 +49,7 @@ Nothing new.
 
 - **Scenar**: Winner — Best Use of AI at AppFusion. Android incident-reporting prototype with human-verified AI extraction and an offline-safe fallback. [website](https://ibrahimsalman.me/Projects/projects.html#scenar) · [project](https://github.com/Ibrahim2709-raaz/scenar)
 - **Promptwar**: 🏆 1st Prize, PromptWars 2026 (Google for Developers × H2S × VYOM NMIET). EcoPilot: a Google Gemini agent turns your lifestyle into a measurable CO₂-reduction plan. Numbers from tested code, never the LLM. [website](https://promptwar-opal.vercel.app/) · [project](https://github.com/chinmaymeshram1-wq/promptwar)
+- **Khet uz Zaman NASA Space Apps Challenge 2026 Global Nominee**: Built in under 48 hours, Khet-uz-Zaman is a Global Nominee of NASA's Space Apps Challenge 2026, its global hackathon. It helps farmers in Pakistan, India, Bangladesh and the USA plan smarter with crop plans, climate… [website](https://khet-uz-zaman.netlify.app/) · [project](https://github.com/muntahaaatir/Khet-uz-Zaman---NASA-Space-Apps-Challenge-2026-Global-Nominee)
 - **Datacenter Hackathon**: 🥉 3rd place, datacenter challenge @ STUHI x Tampere Hackathon (Oct 2026). A 3D interactive web game simulating datacenter energy management, built with React, Express & SQLite. [website](https://datacenter-hackathon.vercel.app/) · [project](https://github.com/sheharanayanananda/datacenter-hackathon)
 
 ## Deadlines and hackathons in the next three weeks

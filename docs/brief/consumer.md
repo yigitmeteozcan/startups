@@ -1,6 +1,6 @@
 # Startup brief: Consumer
 
-Updated 2026-12-23 17:45 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 17:52 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -23,7 +23,7 @@ Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **Perk (formerly TravelPerk)** (Barcelona, Spain): 24% chance of a new round within 6 months, 4.5 times the usual. Last: Series D+, €192M, 2025-01-28. [source](https://funding.tech.eu/deals/18F784E2-77AA-45CD-B2EA-5DF34A3ED2F6)
+- **Perk (formerly TravelPerk)** (Barcelona, Spain): 24% chance of a new round within 6 months, 4.6 times the usual. Last: Series D+, €192M, 2025-01-28. [source](https://funding.tech.eu/deals/18F784E2-77AA-45CD-B2EA-5DF34A3ED2F6)
 - **Mews** (Amsterdam, Netherlands): 23% chance of a new round within 6 months, 4.3 times the usual. Last: Series D+, €255M, 2026-01-23. [source](https://funding.tech.eu/deals/CBA622EF-8DE7-4278-9CBE-DDABE133C557)
 - **Flink** (Berlin, Germany): 19% chance of a new round within 6 months, 3.7 times the usual. Last: Growth/Late, €86M, 2026-03-03. [source](https://funding.tech.eu/deals/BA748925-C20F-46C5-B3C0-10A5B0D316DB)
 - **Fal.ai** (San Francisco, United States): 19% chance of a new round within 6 months, 3.6 times the usual. Last: Series D+, €1.2B, 2026-11-04. [source](https://funding.tech.eu/deals/0DF88807-4F92-4100-BA7E-080CE7CC4B53)
@@ -32,19 +32,19 @@ Nothing new.
 
 ## On the move this week (attention, not quality)
 
-- **ego** (United States): #96 on Hugging Face’s trending models: [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-ego)
-- **T3 Chat** (United States): +79 GitHub stars in 2 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
+- **ego** (United States): #103 on Hugging Face’s trending models: [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-ego)
+- **T3 Chat** (United States): +83 GitHub stars in 2 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
 - **Prana** (United States): started hiring on 2026-12-17, 5 open jobs. An AI primary care doctor in your pocket [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
 - **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
-- **fal**: #912 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
 - **Atomic** (United States): grew from 25 to 70 people (about 1 in 429 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-atomic)
-- **Martian** (United States): #873 on Hugging Face’s trending datasets: [withmartian/routerbench](https://huggingface.co/datasets/withmartian/routerbench) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-martian)
 - **Rovi Health** (United States): grew from 3 to 10 people (about 1 in 315 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rovi-health)
 - **Prana** (United States): grew from 4 to 7 people (about 1 in 87 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
+- **Freebuff** (United States): +28 GitHub stars in 1 days for [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff): Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freebuff)
 - **Jinko** (France): started hiring on 2026-12-16, 2 open jobs. Travel Search & Booking Infrastructure for AI agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-jinko)
-- **Freebuff** (United States): +16 GitHub stars in 1 days for [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff): Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freebuff)
 - **Rainbow** (United States): npm downloads up 8% in a week, to 230,068: [@rainbow-me/rainbowkit](https://www.npmjs.com/package/@rainbow-me/rainbowkit) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rainbow)
-- And 21 more: https://yigitmeteozcan.github.io/startups/movers.html
+- **ShapeScale** (United States): started hiring on 2026-12-19, 1 open jobs. 3D body scanner for clinics, med spas, and gyms. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-shapescale)
+- **T3 Chat** (United States): npm downloads up 6% in a week, to 309,873: [@uploadthing/mime-types](https://www.npmjs.com/package/@uploadthing/mime-types) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
+- And 20 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
