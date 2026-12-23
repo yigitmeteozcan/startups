@@ -151,13 +151,15 @@
   addEventListener("popstate", () => { if (data) { readUrl(); apply(true); } });
 
   getJson("alumni.json").then((d) => {
-    data = d;
+    // Only founders of whom the whole line is known, and companies that at least three left.
+    data = { ...d, people: d.people.filter((x) => !x.thin), places: d.places.filter((p) => p.founders >= 3) };
+    d = data;
     for (const p of d.places) placeOf.set(p.slug, p);
     $("lede").replaceChildren(h("span", {}, h("b", {}, n(d.people.length)), ` founders by where they worked before, each with the proof. `, h("a", { href: "#how" }, "How it is read")));
     const button = (s) => h("button", { type: "button", class: "toggle", "data-from": s, "aria-pressed": "false" }, `${brief(s)} `, h("small", {}, n(placeOf.get(s).founders)));
     $("picks").replaceChildren(h("b", {}, "Ex-"), ...PICKS.filter((s) => placeOf.has(s)).map(button));
     // Local names: first for a visitor from there, second for everybody else.
-    const lands = [...new Set(d.places.map((p) => p.country).filter(Boolean))], land = lands.includes(here) ? here : lands[0];
+    const lands = [...new Set(d.places.map((p) => p.country).filter(Boolean))], most = (c) => d.places.filter((p) => p.country === c).length, land = most(here) >= 2 ? here : lands.sort((a, b) => most(b) - most(a))[0];
     if (land) {
       $("local").replaceChildren(h("b", {}, land), ...d.places.filter((p) => p.country === land).slice(0, 8).map((p) => button(p.slug)));
       if (land === here) $("picks").before($("local"));

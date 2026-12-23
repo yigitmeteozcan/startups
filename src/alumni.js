@@ -109,10 +109,10 @@ const PLACES = [
   ['flexport', 'Flexport', 'Flexport'],
   ['yelp', 'Yelp', 'Yelp'],
   ['walmart', 'Walmart', 'Walmart'],
-  ['revolut', 'Revolut', 'Revolut'],
-  ['n26', 'N26', 'N26'],
+  ['revolut', 'Revolut', 'Revolut', 'United Kingdom'],
+  ['n26', 'N26', 'N26', 'Germany'],
   ['rappi', 'Rappi', 'Rappi'],
-  ['delivery-hero', 'Delivery Hero', 'Delivery Hero'],
+  ['delivery-hero', 'Delivery Hero', 'Delivery Hero', 'Germany'],
   ['cern', 'CERN', 'CERN'],
   ['lockheed-martin', 'Lockheed Martin', 'Lockheed(?: Martin)?'],
   ['zynga', 'Zynga', 'Zynga'],
@@ -136,6 +136,54 @@ const PLACES = [
   ['iyzico', 'iyzico', '[iI]yzico', 'Turkey'],
   ['bitaksi', 'BiTaksi', 'BiTaksi', 'Turkey'],
   ['udemy', 'Udemy', 'Udemy'],
+  ['klarna', 'Klarna', 'Klarna', 'Sweden'],
+  ['wise', 'Wise', 'Transfer[Ww]ise|Wise', 'United Kingdom'],
+  ['monzo', 'Monzo', 'Monzo', 'United Kingdom'],
+  ['deliveroo', 'Deliveroo', 'Deliveroo', 'United Kingdom'],
+  ['rocket-internet', 'Rocket Internet', 'Rocket Internet', 'Germany'],
+  ['deutsche-bank', 'Deutsche Bank', 'Deutsche Bank', 'Germany'],
+  ['sap', 'SAP', 'SAP', 'Germany'],
+  ['bosch', 'Bosch', 'Bosch', 'Germany'],
+  ['yandex', 'Yandex', 'Yandex'],
+  ['careem', 'Careem', 'Careem', 'United Arab Emirates'],
+  ['flipkart', 'Flipkart', 'Flipkart', 'India'],
+  ['swiggy', 'Swiggy', 'Swiggy', 'India'],
+  ['paytm', 'Paytm', 'Pay[Tt]m', 'India'],
+  ['gojek', 'Gojek', 'Go-?[Jj]ek', 'Indonesia'],
+  ['grab', 'Grab', 'Grab', 'Singapore'],
+  ['nubank', 'Nubank', 'Nubank', 'Brazil'],
+  ['alibaba', 'Alibaba', 'Alibaba'],
+  ['tencent', 'Tencent', 'Tencent'],
+  ['capital-one', 'Capital One', 'Capital One'],
+  ['bank-of-america', 'Bank of America', 'Bank of America|BofA'],
+  ['optiver', 'Optiver', 'Optiver'],
+  ['jump-trading', 'Jump Trading', 'Jump Trading'],
+  ['de-shaw', 'D. E. Shaw', 'D\\. ?E\\. ?Shaw|DE Shaw'],
+  ['oliver-wyman', 'Oliver Wyman', 'Oliver Wyman'],
+  ['duolingo', 'Duolingo', 'Duolingo'],
+  ['intercom', 'Intercom', 'Intercom'],
+  ['workday', 'Workday', 'Workday'],
+  ['wework', 'WeWork', 'WeWork'],
+  ['faire', 'Faire', 'Faire'],
+  ['wayfair', 'Wayfair', 'Wayfair'],
+  ['etsy', 'Etsy', 'Etsy'],
+  ['groupon', 'Groupon', 'Groupon'],
+  ['checkr', 'Checkr', 'Checkr'],
+  ['opendoor', 'Opendoor', 'Opendoor'],
+  ['carta', 'Carta', 'Carta'],
+  ['chime', 'Chime', 'Chime'],
+  ['quora', 'Quora', 'Quora'],
+  ['box', 'Box', 'Box'],
+  ['vercel', 'Vercel', 'Vercel'],
+  ['airtable', 'Airtable', 'Airtable'],
+  ['mixpanel', 'Mixpanel', 'Mixpanel'],
+  ['optimizely', 'Optimizely', 'Optimizely'],
+  ['disney', 'Disney', 'Disney'],
+  ['ford', 'Ford', 'Ford'],
+  ['ge', 'GE', 'GE|General Electric'],
+  ['rivian', 'Rivian', 'Rivian'],
+  ['nuro', 'Nuro', 'Nuro'],
+  ['blue-origin', 'Blue Origin', 'Blue Origin'],
 ].map(([slug, name, written, country]) => ({ slug, name, country, re: !written ? null : new RegExp(`(?<![\\w.&]|\\bNot )(?<!(?<!\\b[Ee][Xx])-)(?:${written})(?![\\w-]|\\.(?:com|org|io|ai)\\b|['’]s?\\s+(?:founders?|investors?|former|competitors?)|\\s(?:for|of)\\s(?!\\d))`, 'g') }));
 
 // Between "at" and the name stand only other names, places and joining words:
@@ -228,7 +276,7 @@ function fromNews(companies, funding, press) {
   for (const s of press.startups) {
     const c = s.id && byId.get(s.id);
     const rounds = c && c.rounds && c.rounds.length ? c.rounds : funding.filter((r) => fold(r.company) === fold(s.funding || s.startup) && (!r.country || r.country === s.country));
-    const row = { startup: c ? c.name : s.startup, ...(c ? { id: c.id } : {}), what: s.what, year: s.year || null, ...(s.country ? { country: s.country } : {}), ...(c && over(c) ? { over: over(c) } : {}) };
+    const row = { startup: c ? c.name : s.startup, ...(c ? { id: c.id } : {}), what: s.what, year: s.year || null, ...(s.country ? { country: s.country } : {}), ...((c && over(c)) || s.over ? { over: (c && over(c)) || s.over } : {}) };
     const more = { ...facts({ ...(c || {}), website: s.website || (c && c.website) }, rounds), by: { name: s.source, url: s.url } };
     const known = c ? c.founders || [] : [];
     const team = (Array.isArray(s.team) ? s.team : s.team ? known.map((f) => f.name) : []).map((name) => ({ name, team: true }));
@@ -239,6 +287,10 @@ function fromNews(companies, funding, press) {
   }
   return out;
 }
+
+// Enough to act on: what the startup does, since when, where, and a page about the
+// founder. The page shows only these; the others stay in the file, marked `thin`.
+const isFull = (p) => Boolean(p.what && p.year && p.country && (p.linkedin || p.by));
 
 // Everybody of whom it is known, newest startups first.
 function alumni(companies, { funding = [], press = { startups: [], places: {} } } = {}) {
@@ -258,7 +310,7 @@ function alumni(companies, { funding = [], press = { startups: [], places: {} } 
     }
   }
   found.sort((a, b) => (b.year || 0) - (a.year || 0) || (a.startup < b.startup ? -1 : a.startup > b.startup ? 1 : 0));
-  const people = onePerPerson(found);
+  const everybody = onePerPerson(found).map((p) => (isFull(p) ? p : { ...p, thin: true })), people = everybody.filter((p) => !p.thin);
   const places = PLACES.map(({ slug, name, country }) => {
     const from = (test) => people.filter((p) => p.at.some((x) => x.slug === slug && test(x)));
     const them = from((x) => !x.intern), startups = new Map(them.map((p) => [p.id || plain(p.startup), p]));
@@ -270,7 +322,7 @@ function alumni(companies, { funding = [], press = { startups: [], places: {} } 
       ...(said.about ? { about: said.about, source: said.source, url: said.url } : {}),
     };
   }).filter((p) => p.founders).sort((a, b) => b.founders - a.founders || (a.name < b.name ? -1 : 1));
-  return { read, places, people };
+  return { read, places, people: everybody };
 }
 
 function writeAlumni(dir, companies, funding = []) {

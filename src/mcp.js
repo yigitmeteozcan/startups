@@ -337,12 +337,12 @@ const TOOLS = [
     async run(a, load) {
       const d = await load('alumni.json');
       const q = M.fold(text(a.company));
-      const all = () => d.places.map((p) => `${p.name} ${p.founders}`).join(', ');
+      const all = () => d.places.filter((p) => p.founders >= 3).map((p) => `${p.name} ${p.founders}`).join(', ');
       if (!q) return `Founders per former employer, from ${num(d.read)} bios and startup news:\n${all()}`;
       const place = d.places.find((p) => M.fold(p.name) === q || p.slug === q) || d.places.find((p) => M.fold(p.name).includes(q)) || d.places.find((p) => q.startsWith(`${M.fold(p.name)} `)); // "Peak Games"
       if (!place) throw new ToolError(`No list for "${text(a.company)}". There is one for: ${all()}.`);
       const places = placesOf(a.country), words = M.fold(text(a.what)).split(' ').filter(Boolean), from = whole(a.year_from, 0, 2100, 0);
-      const hits = d.people.filter((p) => p.at.some((x) => x.slug === place.slug) && (!places.size || places.has(p.country)) && (!from || p.year >= from) && words.every((w) => M.fold(`${p.what} ${p.startup}`).includes(w)));
+      const hits = d.people.filter((p) => !p.thin && p.at.some((x) => x.slug === place.slug) && (!places.size || places.has(p.country)) && (!from || p.year >= from) && words.every((w) => M.fold(`${p.what} ${p.startup}`).includes(w)));
       if (!hits.length) return `No founder from ${place.name} matches.`;
       const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
       const part = hits.slice(skip, skip + n);

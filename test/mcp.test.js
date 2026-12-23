@@ -132,7 +132,7 @@ test('who may raise next, and founders by former employer', async () => {
   assert.match(await text('likely_to_raise', { stage: 'early', limit: 1 }), /\*\*/);
   const alumni = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/alumni.json'), 'utf8'));
   const stripe = alumni.places.find((p) => p.slug === 'stripe');
-  assert.match(await text('founders_from', { company: 'Stripe', limit: 2 }), new RegExp(`of ${alumni.people.filter((p) => p.at.some((x) => x.slug === 'stripe')).length}\\b`));
+  assert.match(await text('founders_from', { company: 'Stripe', limit: 2 }), new RegExp(`of ${alumni.people.filter((p) => !p.thin && p.at.some((x) => x.slug === 'stripe')).length}\\b`));
   assert.match(await text('founders_from', {}), new RegExp(`Stripe ${stripe.founders}`));
   const none = (await ask('tools/call', { name: 'founders_from', arguments: { company: 'Nobody Ever Inc' } })).result;
   assert.ok(none.isError && /No list for/.test(none.content[0].text));

@@ -36,7 +36,7 @@ test('where founders worked: only what says they worked there', () => {
 });
 
 test('founder mafias: each founder once, newest first, with what became of the startup', () => {
-  const co = (id, more) => ({ id, name: id, description: 'Does things', year: 2026, founders: [{ name: 'Ann', bio: 'ex-Stripe', linkedin: 'https://linkedin.com/in/ann' }], ...more });
+  const co = (id, more) => ({ id, name: id, description: 'Does things', year: 2026, country: 'United States', founders: [{ name: 'Ann', bio: 'ex-Stripe', linkedin: 'https://linkedin.com/in/ann' }], ...more });
   const d = alumni([co('old', { year: 2015, status: 'acquired' }), co('new', { founders: [{ name: 'Ann', bio: 'ex-Stripe', linkedin: 'https://linkedin.com/in/ann' }, { name: 'Di', bio: 'ex-Stripe', linkedin: 'https://www.linkedin.com/in/di/' }] }), co('Rippling', { year: 2017, founders: [{ name: 'Di D.', bio: 'Worked at Google.', linkedin: 'https://linkedin.com/in/di' }] }), co('copy', { sameAs: 'new' }), co('none', { founders: [{ name: 'Bo' }] }), co('intern', { year: 2020, founders: [{ name: 'Cy', bio: 'Interned at Stripe.' }] })]);
   assert.deepEqual(d.people.map((p) => p.id), ['new', 'new', 'intern'], 'one row for each person');
   assert.deepEqual(d.people[0].also, [{ id: 'old', startup: 'old', year: 2015 }]);
@@ -67,10 +67,10 @@ test('founders from the news: each with its article, matched with our records an
 test('the list from the news: every place is known, every startup has its article', () => {
   const press = require('../src/data/mafias.json');
   const slugs = new Set(PLACES.map((p) => p.slug));
-  const hosts = new Set(['webrazzi.com', 'egirisim.com', 'mobidictum.com', 'turkishtechnews.com']);
   for (const slug of Object.keys(press.places)) assert.ok(slugs.has(slug), slug);
   for (const s of press.startups) {
-    assert.ok(hosts.has(new URL(s.url).host), s.startup);
+    assert.match(s.url, /^https:\/\/[^/]+\/.{8}/, `${s.startup}: the article, not a front page`);
+    assert.ok(s.country, `${s.startup}: country`);
     assert.ok(s.what && s.source && (s.team || s.people.length), s.startup);
     for (const p of s.people || [{}]) {
       assert.ok((p.at || s.at).length && (p.at || s.at).every((x) => slugs.has(x)), `${s.startup}: ${p.name}`);
