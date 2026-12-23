@@ -344,7 +344,7 @@ modules["match.js"] = (module, exports, load) => {
     cdl: "creative destruction lab|cdl", startx: "startx", parallel18: "parallel ?18", era: "era nyc|entrepreneurs roundtable",
     seedcamp: "seedcamp", startmate: "startmate", startupwiseguys: "startup wise ?guys", jstartup: "j-startup|jstartup",
     iterative: "iterative(?: vc)", surge: "peak xv|surge accelerator", astanahub: "astana ?hub|silkway accelerator", platanus: "platanus",
-    baobab: "baobab", eic: "eic accelerator|european innovation council|sme instrument",
+    baobab: "baobab", startupchile: "start-?up chile", villageglobal: "village global", foundersfactory: "founders factory", eic: "eic accelerator|european innovation council|sme instrument",
   };
   const ACCELERATOR_NAMES = {
     yc: "Y Combinator", techstars: "Techstars", antler: "Antler", 500: "500 Global", ef: "Entrepreneur First", alchemist: "Alchemist", plugandplay: "Plug and Play",
@@ -352,7 +352,7 @@ modules["match.js"] = (module, exports, load) => {
     cdl: "Creative Destruction Lab", startx: "StartX", parallel18: "parallel18", era: "ERA",
     seedcamp: "Seedcamp", startmate: "Startmate", startupwiseguys: "Startup Wise Guys", jstartup: "J-Startup",
     iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
-    baobab: "Baobab Network", eic: "EIC Accelerator (EU)",
+    baobab: "Baobab Network", startupchile: "Start-Up Chile", villageglobal: "Village Global", foundersfactory: "Founders Factory", eic: "EIC Accelerator (EU)",
   };
   // Whatever comes in (a link, a form, the API), only known values come out.
   // What a startup's year means: these accelerators publish when it was founded,
@@ -807,7 +807,7 @@ modules["note.js"] = (module, exports, load) => {
     return m ? `${["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][m[2] - 1]} ${m[1]}` : "";
   }
   function place(c) {
-    const loc = String(c.location || "");
+    const loc = [...new Set(String(c.location || "").split(/,\s*/).filter(Boolean))].join(", "); // "Milan, Milan, Italy"
     return loc && (loc.includes(",") || !c.country || loc.includes(c.country)) ? loc : [loc, c.country].filter(Boolean).join(", ");
   }
   // "Raised €12M in a Series A, Nov 2026"
@@ -833,10 +833,12 @@ modules["note.js"] = (module, exports, load) => {
     const last = (c.rounds || [])[0];
     if (last && last.date >= since(365)) out.push({ kind: "round", text: roundText(last), url: http(last.url) });
     for (const m of c.moving || []) out.push({ kind: "move", text: m.text, url: http(m.url) });
-    const step = (c.milestones || []).find((x) => x.kind !== "grant" && x.date >= since(365));
+    const step = (c.milestones || []).find((x) => (x.kind === "fda" || x.kind === "trial") && x.date >= since(365));
     if (step) out.push({ kind: "step", text: step.kind === "fda" ? `${step.step.startsWith("De") ? "New kind of device granted" : "Device cleared"} by the FDA, ${month(step.date)}: ${cutTo(step.title, 60)}` : `New clinical study, ${month(step.date)}: ${cutTo(step.title, 60)}`, url: http(step.url) });
     const won = (c.milestones || []).find((x) => x.kind === "grant" && x.date >= since(365));
     if (won) out.push({ kind: "step", text: `Won $${short(won.amountUsd)} from the US government, ${month(won.date)}`, url: http(won.url) });
+    const eu = of(c, "eu").find((x) => x.amountEur && x.date >= since(365));
+    if (eu) out.push({ kind: "step", text: `Gets €${short(eu.amountEur)} from the EU, ${month(eu.date)}: ${cutTo(eu.title, 60)}`, url: http(eu.url) });
     if (c.raiseSoon) out.push({ kind: "soon", text: `May raise soon: ${c.raiseSoon.times}× the usual chance`, url: `${SITE}raise.html?${new URLSearchParams({ q: c.name })}` });
     const roles = Number(c.openRoles) || 0;
     if (c.isHiring || roles) out.push({ kind: "hiring", text: roles ? `Hiring for ${roles} ${roles === 1 ? "role" : "roles"}` : "Hiring now", url: roles && c.source === "yc" ? http(`${c.sourceUrl}/jobs`) : "" });
@@ -870,9 +872,10 @@ modules["note.js"] = (module, exports, load) => {
 
   // "FDA 510(k) cleared, Dec 2026" for a line of c.milestones
   function stepText(x) {
-    const what = x.kind === "fda" ? `FDA ${x.step}` : x.kind === "trial" ? `${x.step === "Study" ? "Clinical study" : `Clinical study, ${x.step.toLowerCase()}`}${x.status ? `, ${x.status}` : ""}` : `$${short(x.amountUsd)} grant, ${x.step}`;
+    const what = x.kind === "fda" ? `FDA ${x.step}` : x.kind === "trial" ? `${x.step === "Study" ? "Clinical study" : `Clinical study, ${x.step.toLowerCase()}`}${x.status ? `, ${x.status}` : ""}` : x.kind === "eu" ? `${x.amountEur ? `€${short(x.amountEur)} from the EU` : "EU project"}, ${x.step}` : `$${short(x.amountUsd)} grant, ${x.step}`;
     return `${what}, ${month(x.date)}`;
   }
+  const sumOf = (l) => { const n = l.reduce((sum, x) => sum + (x.amountEur || 0), 0); return n ? `€${short(n)} in ` : ""; };
   const of = (c, kind) => (c.milestones || []).filter((x) => x.kind === kind);
   // [label, value] pairs, only for what is known. `about` marks an estimate.
   function facts(c, { now = new Date() } = {}) {
@@ -888,6 +891,7 @@ modules["note.js"] = (module, exports, load) => {
       ["Team", c.teamSize ? `${Number(c.teamSize).toLocaleString("en-US")} ${Number(c.teamSize) === 1 ? "person" : "people"}` : c.teamSizeRange ? `${c.teamSizeRange} people` : ""],
       ["Raised", usd > 0 ? `$${short(usd)}, as reported by ${accelerator(c.source)}` : ""],
       ["EU grant", (c.grants || []).slice(0, 2).map((g) => `€${short(g.amountEur)} from the ${g.program}, ${String(g.date).slice(0, 4)}`).join("; ")],
+      ["EU projects", ((l) => (l.length ? `${sumOf(l)}${l.length === 1 ? "one project" : `${l.length} projects`}, the last from ${month(l[0].date)}` : ""))(of(c, "eu"))],
       ["US grants", ((l) => (l.length ? `$${short(l.reduce((n, x) => n + (x.amountUsd || 0), 0))} in ${l.length === 1 ? "one" : l.length} since 2024, the last in ${month(l[0].date)}` : ""))(of(c, "grant"))],
       ["FDA", ((l) => (l.length ? `${l.length === 1 ? "One device" : `${l.length} devices`} cleared since 2024, the last in ${month(l[0].date)}` : ""))(of(c, "fda"))],
       ["Studies", ((l) => (l.length ? `${l.length} registered since 2024, the last in ${month(l[0].date)}` : ""))(of(c, "trial"))],
@@ -993,7 +997,7 @@ modules["note.js"] = (module, exports, load) => {
       lines.push("", "## Known rounds", ...c.rounds.map((r) => `- ${roundText(r).replace(/^Raised /, "")}${(r.investors || []).length ? `, with ${r.investors.join(", ")}` : ""}`), "Rounds: Tech.eu Funding Explorer, CC BY 4.0");
     }
     const record = (c.milestones || []).slice(0, 8);
-    if (record.length) lines.push("", "## On record", ...record.map((x) => `- ${stepText(x)}${x.title ? `: ${x.title}` : ""}`), `From ${and([...new Set(record.map((x) => ({ fda: "openFDA", trial: "ClinicalTrials.gov", grant: "NSF and NIH award data" })[x.kind]))])}`);
+    if (record.length) lines.push("", "## On record", ...record.map((x) => `- ${stepText(x)}${x.title ? `: ${x.title}` : ""}`), `From ${and([...new Set(record.map((x) => ({ fda: "openFDA", trial: "ClinicalTrials.gov", grant: "NSF and NIH award data", eu: "CORDIS, © European Union, CC BY 4.0" })[x.kind]))])}`);
     if (similar.length) lines.push("", "## Similar startups", ...similar.map(({ row }) => `- ${row.name} (${[accelerator(row.source), row.country].filter(Boolean).join(", ")})${row.description ? `: ${row.description}` : ""}`));
     if (investors.length) lines.push("", "## Investors with deals like this in Europe", ...investors.map(({ fund }) => `- ${fund.name}, ${fund.rounds} rounds since 2024`));
     const q = questions(c, { similar, now });
@@ -1203,7 +1207,7 @@ const TOOLS = [
   {
     name: 'search_startups',
     title: 'Search startups',
-    description: 'Search over 31,000 startups backed by 26 accelerators worldwide, among them Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, SOSV, Alchemist, a16z speedrun, Creative Destruction Lab, StartX, Seedcamp, Startmate, SparkLabs, Astana Hub, Baobab Network and İTÜ Çekirdek. Combine words with filters. For "which startups fit this fund", use match_thesis instead.',
+    description: 'Search over 31,000 startups backed by 29 accelerators worldwide, among them Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, SOSV, Alchemist, a16z speedrun, Creative Destruction Lab, StartX, Seedcamp, Startmate, SparkLabs, Astana Hub, Baobab Network and İTÜ Çekirdek. Combine words with filters. For "which startups fit this fund", use match_thesis instead.',
     input: {
       query: str('Words that must appear in the name, description, tags or founders, e.g. "payroll" or "Collison"'),
       accelerator: str('One or more, comma-separated: "Y Combinator, Antler"'),

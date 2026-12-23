@@ -968,6 +968,24 @@
         ],
         "url": "https://funding.tech.eu/deals/A797AD66-3FA3-4777-9395-7E787325F074"
       }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2019-08-08",
+        "title": "Interactive and agile/responsive sharing mesh of storage, data and applications for EOSC",
+        "step": "Horizon 2020",
+        "amountEur": 107875,
+        "url": "https://cordis.europa.eu/project/id/863353"
+      },
+      {
+        "kind": "eu",
+        "date": "2018-05-09",
+        "title": "Cubbit. The first distributed data-center.",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/817089"
+      }
     ]
   },
   {
@@ -1857,7 +1875,31 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2012-10-01",
+        "stage": "Seed",
+        "amountEur": 1800000,
+        "investors": [
+          "Alive Ideas",
+          "Atlas Venture",
+          "Gilles Samoun",
+          "Polaris Partners",
+          "Walt Winshall"
+        ],
+        "url": "https://funding.tech.eu/deals/F30D9843-7A6B-4C5F-AC49-08D91092C887"
+      },
+      {
+        "date": "2012-01-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/B50A949B-D4B1-4EDF-AC4A-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-haekka",
@@ -5011,7 +5053,12 @@
       "country": "Chile"
     },
     "country": "Chile",
-    "alsoIn": []
+    "alsoIn": [
+      "startupchile"
+    ],
+    "sameAs": [
+      "startupchile-sharp-shark"
+    ]
   },
   {
     "id": "techstars-securemarking",
@@ -14212,7 +14259,33 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2023-09-28",
+        "title": "ResilMesh: Situation Aware enabled Cyber Resilience for Dispersed, Heterogenous Cyber Systems",
+        "step": "Horizon Europe",
+        "amountEur": 260750,
+        "url": "https://cordis.europa.eu/project/id/101119681"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-11-24",
+        "title": "Secure and Privacy-preserving Indoor Robotics for Healthcare Environments",
+        "step": "Horizon 2020",
+        "amountEur": 73600,
+        "url": "https://cordis.europa.eu/project/id/101007673"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-07-31",
+        "title": "Robot Immune System",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/877268"
+      }
+    ]
   },
   {
     "id": "eic-neuraltrust",
@@ -14331,7 +14404,41 @@
       }
     ],
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-09-04",
+        "title": "Quantum Internet Alliance - Phase2",
+        "step": "Horizon Europe",
+        "amountEur": 498750,
+        "url": "https://cordis.europa.eu/project/id/101297140"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-07-08",
+        "title": "Photonics for Quantum Pilot Line",
+        "step": "Horizon Europe",
+        "amountEur": 276250,
+        "url": "https://cordis.europa.eu/project/id/101291189"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-03-27",
+        "title": "Quantum Secure Networks Partnership",
+        "step": "Horizon Europe",
+        "amountEur": 303601,
+        "url": "https://cordis.europa.eu/project/id/101114043"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-11-17",
+        "title": "Quantum Internet Alliance - Phase1",
+        "step": "Horizon Europe",
+        "amountEur": 170500,
+        "url": "https://cordis.europa.eu/project/id/101102140"
+      }
+    ]
   },
   {
     "id": "eic-groove-quantum",
@@ -14380,7 +14487,24 @@
       }
     ],
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-10-15",
+        "title": "Semiconductor Pilot line for Industrial quantum NanoSystems",
+        "step": "Horizon Europe",
+        "amountEur": 1684000,
+        "url": "https://cordis.europa.eu/project/id/101288553"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-04-13",
+        "title": "Germanium quantum processors: more, robust, available",
+        "step": "European Innovation Council",
+        "url": "https://cordis.europa.eu/project/id/101113173"
+      }
+    ]
   },
   {
     "id": "eic-cyberridge",
@@ -14476,7 +14600,17 @@
       }
     ],
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2023-05-21",
+        "title": "Open source deep learning platform dedicated to Embedded hardware and Europe",
+        "step": "Horizon Europe",
+        "amountEur": 213303,
+        "url": "https://cordis.europa.eu/project/id/101112268"
+      }
+    ]
   },
   {
     "id": "eic-arima-software-design",
@@ -14666,7 +14800,17 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2017-04-07",
+        "title": "Tools for the Investigation of Transactions in Underground Markets",
+        "step": "Horizon 2020",
+        "amountEur": 243690,
+        "url": "https://cordis.europa.eu/project/id/740558"
+      }
+    ]
   },
   {
     "id": "eic-cyberus-labs",
@@ -14764,7 +14908,105 @@
       }
     ],
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-09-10",
+        "title": "Piloting Integrated Non-Technological Readiness for Academic Health Startups",
+        "step": "Horizon Europe",
+        "amountEur": 78438,
+        "url": "https://cordis.europa.eu/project/id/101334558"
+      },
+      {
+        "kind": "eu",
+        "date": "2025-05-16",
+        "title": "UNCAN-CONNECT: Decentralized Collaborative Network for Advancing Cancer Research and Innovation",
+        "step": "Horizon Europe",
+        "amountEur": 393500,
+        "url": "https://cordis.europa.eu/project/id/101215206"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-10-23",
+        "title": "Enabling Decentralised Digital Twin Era in existing Research Infrastructures for Predictive, Preventive, Personalised, and Participatory Health",
+        "step": "Horizon Europe",
+        "amountEur": 438000,
+        "url": "https://cordis.europa.eu/project/id/101188432"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-06-29",
+        "title": "Future Proofing Health- and Care Systems Safeguarding Health Care Workers in Hospital Settings",
+        "step": "Horizon Europe",
+        "amountEur": 278250,
+        "url": "https://cordis.europa.eu/project/id/101137244"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-12-11",
+        "title": "Comprehensive paediatric palliative care approach",
+        "step": "Horizon Europe",
+        "amountEur": 441438,
+        "url": "https://cordis.europa.eu/project/id/101137169"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-11-24",
+        "title": "Affordability and Sustainability improvements by using new pricing, Cost-Effectiveness and ReimbursemenT models to Appraise iNnovative health technologies",
+        "step": "Horizon Europe",
+        "amountEur": 282500,
+        "url": "https://cordis.europa.eu/project/id/101094938"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-06-07",
+        "title": "Comprehensive solutions of healthcare improvement based on the global Registry of Stroke Care Quality",
+        "step": "Horizon Europe",
+        "amountEur": 439125,
+        "url": "https://cordis.europa.eu/project/id/101057603"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-05-23",
+        "title": "Decision support for prediction and management of Long Covid Syndrome (LCS)",
+        "step": "Horizon Europe",
+        "amountEur": 469875,
+        "url": "https://cordis.europa.eu/project/id/101057553"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-12-15",
+        "title": "AI Accelerator – A Smart Hospital Care Pathway Engine",
+        "step": "Horizon 2020",
+        "amountEur": 223388,
+        "url": "https://cordis.europa.eu/project/id/101016902"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-12-08",
+        "title": "The service marketplace for European rural areas",
+        "step": "Horizon 2020",
+        "amountEur": 150511,
+        "url": "https://cordis.europa.eu/project/id/101017304"
+      },
+      {
+        "kind": "eu",
+        "date": "2017-02-26",
+        "title": "The Health Data Security Platform for EU Developers Enterprises",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/763240"
+      },
+      {
+        "kind": "eu",
+        "date": "2016-04-22",
+        "title": "Collaborative and Confidential Information Sharing and Analysis for Cyber Protection",
+        "step": "Horizon 2020",
+        "amountEur": 199413,
+        "url": "https://cordis.europa.eu/project/id/700294"
+      }
+    ]
   },
   {
     "id": "eic-smowltech",
@@ -14906,7 +15148,25 @@
       }
     ],
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2025-05-16",
+        "title": "Unmanned vehicles for civil security and surveillance missions",
+        "step": "Horizon Europe",
+        "amountEur": 260526,
+        "url": "https://cordis.europa.eu/project/id/101194239"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-05-19",
+        "title": "Challenging environments tolerant Smart systems for IoT and AI",
+        "step": "Horizon 2020",
+        "amountEur": 278685,
+        "url": "https://cordis.europa.eu/project/id/876362"
+      }
+    ]
   },
   {
     "id": "eic-guardtime",
@@ -14953,7 +15213,105 @@
       }
     ],
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2022-11-10",
+        "title": "Cyber-security Excellence Hub in Estonia and South Moravia",
+        "step": "Horizon Europe",
+        "amountEur": 166375,
+        "url": "https://cordis.europa.eu/project/id/101087529"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-10-17",
+        "title": "Trusted and Green traceability through EU Space Technologies",
+        "step": "Horizon Europe",
+        "amountEur": 337444,
+        "url": "https://cordis.europa.eu/project/id/101082630"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-08-29",
+        "title": "Reliability, Resilience and Defense technology for the griD",
+        "step": "Horizon Europe",
+        "amountEur": 495469,
+        "url": "https://cordis.europa.eu/project/id/101075714"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-06-20",
+        "title": "Data Process & Technological Bricks for expanding digital value creation in European Data Spaces",
+        "step": "Horizon Europe",
+        "amountEur": 157500,
+        "url": "https://cordis.europa.eu/project/id/101070069"
+      },
+      {
+        "kind": "eu",
+        "date": "2021-04-21",
+        "title": "CyberSEAS: Cyber Securing Energy dAta Services",
+        "step": "Horizon 2020",
+        "amountEur": 373489,
+        "url": "https://cordis.europa.eu/project/id/101020560"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-11-12",
+        "title": "Gravitate–Health: Empowering and Equipping Europeans with health information for Active Personal Health Management and Adherence to Treatment",
+        "step": "Horizon 2020",
+        "amountEur": 117656,
+        "url": "https://cordis.europa.eu/project/id/945334"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-11-05",
+        "title": "Intelligent, Interoperable, Integrative and deployable open source MARKETplace with trusted and secure software tools for incentivising the industry data economy",
+        "step": "Horizon 2020",
+        "amountEur": 262500,
+        "url": "https://cordis.europa.eu/project/id/871754"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-05-03",
+        "title": "A holistic water ecosystem for digitisation of urban water sector",
+        "step": "Horizon 2020",
+        "amountEur": 191356,
+        "url": "https://cordis.europa.eu/project/id/820985"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-04-29",
+        "title": "Securing The European Gas Network",
+        "step": "Horizon 2020",
+        "amountEur": 277419,
+        "url": "https://cordis.europa.eu/project/id/833017"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-04-29",
+        "title": "IOT- & Blockchain-Enabled Security Framework for New Generation Critical Cyber-Physical Systems In Finance Sector",
+        "step": "Horizon 2020",
+        "amountEur": 234397,
+        "url": "https://cordis.europa.eu/project/id/833326"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-02-28",
+        "title": "European network of Cybersecurity centres and competence Hub for innovation and Operations",
+        "step": "Horizon 2020",
+        "amountEur": 680719,
+        "url": "https://cordis.europa.eu/project/id/830943"
+      },
+      {
+        "kind": "eu",
+        "date": "2018-04-23",
+        "title": "RESIlience enhancement and risk control platform for communication infraSTructure Operators",
+        "step": "Horizon 2020",
+        "amountEur": 339995,
+        "url": "https://cordis.europa.eu/project/id/786409"
+      }
+    ]
   },
   {
     "id": "eic-illusive-networks",

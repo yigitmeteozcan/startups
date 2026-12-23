@@ -700,7 +700,30 @@
       "date": "2023-01-21"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2013-01-01",
+        "stage": "Seed",
+        "amountEur": 409277,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/451515D3-9A26-4223-9FF1-08D91092C887"
+      },
+      {
+        "date": "1999-10-01",
+        "stage": "Series A",
+        "amountEur": 3861004,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/63FFCDE2-0DD1-4AD7-9FF0-08D91092C887"
+      },
+      {
+        "date": "1998-01-01",
+        "stage": "Seed",
+        "amountEur": 840000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/E45540E9-A952-4AAD-9FEF-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-mixrank",
@@ -2402,7 +2425,16 @@
       "title": "Exclusive: Google Cloud And Ginkgo Bioworks Partner To Launch New Protein LLM and API",
       "url": "https://www.forbes.com/sites/saibala/2024/09/17/exclusive-google-cloud--ginkgo-bioworks-partner-to-launch-new-protein-llm-and-api/",
       "date": "2024-09-17"
-    }
+    },
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2018-09-27",
+        "title": "Fostering Synthetic Biology standardisation through international collaboration",
+        "step": "Horizon 2020",
+        "url": "https://cordis.europa.eu/project/id/820699"
+      }
+    ]
   },
   {
     "id": "yc-notable-labs",
@@ -17747,9 +17779,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "villageglobal"
+    ],
     "founded": 2019,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "villageglobal-vori"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "This $1.5 Trillion Industry Still Runs on Paper and Fax Machines",
@@ -20146,9 +20183,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "villageglobal"
+    ],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "villageglobal-pave"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Pave: Compensation Startup Raises $100m at $1.6bn Valuation From Index",
@@ -27553,9 +27595,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "villageglobal"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "villageglobal-epsilon3"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Epsilon3’s space industry OS powers more than launches as it brings in $15M in new funding – TechCrunch",

@@ -232,7 +232,25 @@
     "country": "Bulgaria",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-05-26",
+        "title": "Cognitive Computing Continuum for Large-Scale Distributed GenAI Agents",
+        "step": "Horizon Europe",
+        "amountEur": 334250,
+        "url": "https://cordis.europa.eu/project/id/101297191"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-05-22",
+        "title": "A Smart, Automated, and Trustworthy Data Ecosystem",
+        "step": "Horizon Europe",
+        "amountEur": 259394,
+        "url": "https://cordis.europa.eu/project/id/101298664"
+      }
+    ]
   },
   {
     "id": "sosv-pneuma",
@@ -288,6 +306,116 @@
     "alsoIn": []
   },
   {
+    "id": "foundersfactory-dronamics",
+    "source": "foundersfactory",
+    "name": "Dronamics",
+    "description": "Developer and operator of ultra-efficient, long distance cargo drones, including the 'Black Swan' drone",
+    "logo": "",
+    "website": "https://www.dronamics.com",
+    "sourceUrl": "https://foundersfactory.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Deep Tech"
+    ],
+    "year": "",
+    "program": "Founders Factory",
+    "programSlugs": [
+      "foundersfactory"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Bulgaria",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-dronamics"
+    ],
+    "rounds": [
+      {
+        "date": "2025-06-13",
+        "stage": "",
+        "amountEur": 30000000,
+        "investors": [
+          "EIC STEP"
+        ],
+        "url": "https://funding.tech.eu/deals/E09EC49E-1E73-4520-A87D-E519BB4EBE69"
+      },
+      {
+        "date": "2024-03-19",
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [
+          "European Innovation Council (EIC)"
+        ],
+        "url": "https://funding.tech.eu/deals/AC389739-4E1C-4244-88FD-DBC23D4F0D01"
+      },
+      {
+        "date": "2023-07-18",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "SeedBlink"
+        ],
+        "url": "https://funding.tech.eu/deals/0B2827B6-093E-4995-BE71-76E8C3BCC52E"
+      },
+      {
+        "date": "2023-02-17",
+        "stage": "Seed",
+        "amountEur": 37647059,
+        "investors": [
+          "Angel Investors",
+          "Eleven Capital",
+          "Founders Factory",
+          "Speedinvest",
+          "Strategic Development Fund (SDF)"
+        ],
+        "url": "https://funding.tech.eu/deals/F6C7491E-F8D9-4B50-9952-89B92E41C54C"
+      },
+      {
+        "date": "2022-11-24",
+        "stage": "Grant",
+        "amountEur": 2500000,
+        "investors": [
+          "European Innovation Council (EIC)"
+        ],
+        "url": "https://funding.tech.eu/deals/DD203852-DAB9-4F89-AF5B-3D869860AB17"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-05-07",
+        "title": "Integration of RPAS In the EuropeaN Airspace",
+        "step": "Horizon Europe",
+        "amountEur": 697337,
+        "url": "https://cordis.europa.eu/project/id/101287470"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-04-29",
+        "title": "Piloting european green air mobility and services for urban societal readiness",
+        "step": "Horizon Europe",
+        "amountEur": 396729,
+        "url": "https://cordis.europa.eu/project/id/101270568"
+      }
+    ]
+  },
+  {
     "id": "eic-lam-on",
     "source": "eic",
     "name": "LAM ON",
@@ -338,7 +466,7 @@
     "name": "Dronamics",
     "description": "Dronamics will enable international same-day deliveries for €5 or less with 40-70% lower CO2 emissions.",
     "logo": "",
-    "website": "",
+    "website": "https://www.dronamics.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/190132011",
     "location": "Sofia, Bulgaria",
     "region": "",
@@ -379,7 +507,81 @@
       }
     ],
     "country": "Bulgaria",
-    "alsoIn": []
+    "alsoIn": [
+      "foundersfactory"
+    ],
+    "sameAs": [
+      "foundersfactory-dronamics"
+    ],
+    "rounds": [
+      {
+        "date": "2025-06-13",
+        "stage": "",
+        "amountEur": 30000000,
+        "investors": [
+          "EIC STEP"
+        ],
+        "url": "https://funding.tech.eu/deals/E09EC49E-1E73-4520-A87D-E519BB4EBE69"
+      },
+      {
+        "date": "2024-03-19",
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [
+          "European Innovation Council (EIC)"
+        ],
+        "url": "https://funding.tech.eu/deals/AC389739-4E1C-4244-88FD-DBC23D4F0D01"
+      },
+      {
+        "date": "2023-07-18",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "SeedBlink"
+        ],
+        "url": "https://funding.tech.eu/deals/0B2827B6-093E-4995-BE71-76E8C3BCC52E"
+      },
+      {
+        "date": "2023-02-17",
+        "stage": "Seed",
+        "amountEur": 37647059,
+        "investors": [
+          "Angel Investors",
+          "Eleven Capital",
+          "Founders Factory",
+          "Speedinvest",
+          "Strategic Development Fund (SDF)"
+        ],
+        "url": "https://funding.tech.eu/deals/F6C7491E-F8D9-4B50-9952-89B92E41C54C"
+      },
+      {
+        "date": "2022-11-24",
+        "stage": "Grant",
+        "amountEur": 2500000,
+        "investors": [
+          "European Innovation Council (EIC)"
+        ],
+        "url": "https://funding.tech.eu/deals/DD203852-DAB9-4F89-AF5B-3D869860AB17"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-05-07",
+        "title": "Integration of RPAS In the EuropeaN Airspace",
+        "step": "Horizon Europe",
+        "amountEur": 697337,
+        "url": "https://cordis.europa.eu/project/id/101287470"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-04-29",
+        "title": "Piloting european green air mobility and services for urban societal readiness",
+        "step": "Horizon Europe",
+        "amountEur": 396729,
+        "url": "https://cordis.europa.eu/project/id/101270568"
+      }
+    ]
   },
   {
     "id": "eic-tamponeni-inovatsii",
@@ -571,7 +773,88 @@
       }
     ],
     "country": "Bulgaria",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-06-12",
+        "title": "Circular Economy for Space",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101311999"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-05-25",
+        "title": "Advanced space telescope, gpu‑based on‑board processing hardware & ai processing for climate-change mitigation eo services",
+        "step": "Horizon Europe",
+        "amountEur": 1568613,
+        "url": "https://cordis.europa.eu/project/id/101296318"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-05-22",
+        "title": "Orbital resource interoperability and orchestration network",
+        "step": "Horizon Europe",
+        "amountEur": 680313,
+        "url": "https://cordis.europa.eu/project/id/101295766"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-06-04",
+        "title": "Solar for Ice to Thrust",
+        "step": "European Innovation Council",
+        "amountEur": 720500,
+        "url": "https://cordis.europa.eu/project/id/101161690"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-11-28",
+        "title": "INdium PHOsphide-based advanced Monolithically integrated photonic building-blocks at near and mid-InfraRed wavelengths",
+        "step": "Horizon Europe",
+        "amountEur": 161000,
+        "url": "https://cordis.europa.eu/project/id/101135749"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-11-20",
+        "title": "Modular pulsed propulsion system",
+        "step": "Horizon Europe",
+        "amountEur": 175000,
+        "url": "https://cordis.europa.eu/project/id/101135440"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-11-07",
+        "title": "Unleashing AI potential to foster space accessibility and novel Earth Observation services creation.",
+        "step": "Horizon Europe",
+        "amountEur": 514651,
+        "url": "https://cordis.europa.eu/project/id/101135358"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-10-31",
+        "title": "iFACT - Iodine Fed Advanced Cusp field Thruster",
+        "step": "Horizon 2020",
+        "amountEur": 110000,
+        "url": "https://cordis.europa.eu/project/id/870336"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-09-24",
+        "title": "Space Data Gateway",
+        "step": "Horizon 2020",
+        "amountEur": 1075813,
+        "url": "https://cordis.europa.eu/project/id/878955"
+      },
+      {
+        "kind": "eu",
+        "date": "2017-10-18",
+        "title": "Enhanced Navigation in Space",
+        "step": "Horizon 2020",
+        "amountEur": 61250,
+        "url": "https://cordis.europa.eu/project/id/776405"
+      }
+    ]
   },
   {
     "id": "eic-transmetrics-ad",
@@ -618,6 +901,24 @@
       }
     ],
     "country": "Bulgaria",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2022-06-20",
+        "title": "Five pillars to DECARBOnize the last MILE logistics",
+        "step": "Horizon Europe",
+        "amountEur": 433257,
+        "url": "https://cordis.europa.eu/project/id/101069806"
+      },
+      {
+        "kind": "eu",
+        "date": "2018-05-09",
+        "title": "Optimizing Container Load for Parcel and Pallet Transport Networks",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/815919"
+      }
+    ]
   }
 ]

@@ -94,3 +94,20 @@ test('a link in the wrong field moves to the right one; a link everybody has is 
   dropSharedSocial(few);
   assert.ok(few.every((x) => x.social.linkedin));
 });
+
+test('Start-Up Chile, Village Global, Founders Factory', () => {
+  const chile = W.parseChilePage(`<h1 class="hero-tertiary__title title-1">Loken </h1> <a class="hero-tertiary__link link" href="https://www.loken.cl/" target="_blank">x</a>
+    <div class="hero-tertiary__mail"> <p>Founded by: Carlos Lucero, Pedro Lira and Daniel Godoy</p> </div>
+    <div class="hero-tertiary__tag tag-text"> Build </div><div class="hero-tertiary__tag tag-text"> Developer and IT Tools </div><div class="hero-tertiary__tag tag-text"> Q.E.P.D </div>
+    <div class="hero-tertiary__paragraph paragraph"><span>Orders between shops.</span> </div> <div class="hero-tertiary__stripe">`);
+  assert.deepEqual([chile.website, chile.description, chile.program, chile.tags, chile.status], ['https://www.loken.cl/', 'Orders between shops.', 'Start-Up Chile Build', ['Developer and IT Tools'], 'inactive']);
+  assert.deepEqual(chile.founders.map((f) => f.name), ['Carlos Lucero', 'Pedro Lira', 'Daniel Godoy']);
+
+  const card = (name, what, tag, more = '') => `<div class="portfolio-card-logo-wrapper">${more}</div><div class="label text-color-secondary">${tag}</div><a href="https://${name}.ai" class="portfolio-card-link"><div class="h">${name}</div><div class="t">${what}</div></a>`;
+  const village = W.parseVillage(`${card('fal', 'Media models', 'AI/ML')}<div class="label text-color-secondary">Founders</div><div class="text-regular font-weight-semibold">Burkay Gur</div>${card('airbase', 'Spend', 'Fintech', '<div>EXIT</div>')}${card('zora', 'Media', 'Consumer')}`);
+  assert.deepEqual(village.map((c) => [c.name, c.website, c.status, c.tags, c.founders.map((f) => f.name)]), [['fal', 'https://fal.ai', '', ['AI/ML'], ['Burkay Gur']], ['airbase', 'https://airbase.ai', 'acquired', ['Fintech'], []], ['zora', 'https://zora.ai', '', ['Consumer'], []]]);
+
+  const box = (name, text) => `<div><p class="tag">SaaS &amp; Enterprise</p></div><h3 class="n">${name}</h3><div><p>${text}</p></div><div><a href="https:///www.${name}.com/" title="${name}"><p class="v">Visit site</p></a></div>`;
+  const factory = W.parseFactory(box('land', '(Acquired by Infinite Reality) 3D worlds') + box('fund', 'Europe’s leading university VC fund'));
+  assert.deepEqual(factory.map((c) => [c.name, c.website, c.description, c.status, c.tags]), [['land', 'https://www.land.com/', '3D worlds', 'acquired', ['SaaS', 'Enterprise']]]);
+});

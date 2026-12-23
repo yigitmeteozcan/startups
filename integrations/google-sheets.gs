@@ -18,7 +18,7 @@ var CONFIG = {
   source: '',             // e.g. 'yc, techstars' (yc, techstars, antler, 500, ef, alchemist,
                           //   plugandplay, sosv, speedrun, itucekirdek, sparklabs, founderinstitute, cdl,
                           //   startx, parallel18, era, seedcamp, startmate, startupwiseguys, jstartup,
-                          //   iterative, surge, astanahub, platanus, baobab, eic)
+                          //   iterative, surge, astanahub, platanus, baobab, startupchile, villageglobal, foundersfactory, eic)
   industry: '',           // e.g. 'Fintech'
   status: '',             // e.g. 'active' (active, acquired, public, inactive)
   search: '',             // words in the name, description, founders, ...
@@ -38,7 +38,8 @@ var SOURCE_LABELS = {
   cdl: 'Creative Destruction Lab', startx: 'StartX', parallel18: 'parallel18', era: 'ERA',
   seedcamp: 'Seedcamp', startmate: 'Startmate', startupwiseguys: 'Startup Wise Guys', jstartup: 'J-Startup',
   iterative: 'Iterative', surge: 'Surge (Peak XV)', astanahub: 'Astana Hub', platanus: 'Platanus',
-  baobab: 'Baobab Network', eic: 'EIC Accelerator (EU)'
+  baobab: 'Baobab Network',
+  startupchile: 'Start-Up Chile', villageglobal: 'Village Global', foundersfactory: 'Founders Factory', eic: 'EIC Accelerator (EU)'
 };
 var STATUS_LABELS = { active: 'Active', inactive: 'Inactive', acquired: 'Acquired', public: 'Public' };
 

@@ -101,7 +101,7 @@ The columns it needs are added next to the ones you have; your own columns (incl
 | Option | Meaning |
 |---|---|
 | `--search=`, `--country=`, `--region=`, `--industry=` | Same as in the explorer. Commas mean "or": `--country=Turkey,Germany` |
-| `--source=` | `yc`, `techstars`, `antler`, `500`, `ef`, `alchemist`, `plugandplay`, `sosv`, `speedrun`, `itucekirdek`, `sparklabs`, `founderinstitute`, `cdl`, `startx`, `parallel18`, `era`, `seedcamp`, `startmate`, `startupwiseguys`, `jstartup`, `iterative`, `surge`, `astanahub`, `platanus`, `baobab`, `eic` |
+| `--source=` | `yc`, `techstars`, `antler`, `500`, `ef`, `alchemist`, `plugandplay`, `sosv`, `speedrun`, `itucekirdek`, `sparklabs`, `founderinstitute`, `cdl`, `startx`, `parallel18`, `era`, `seedcamp`, `startmate`, `startupwiseguys`, `jstartup`, `iterative`, `surge`, `astanahub`, `platanus`, `baobab`, `startupchile`, `villageglobal`, `foundersfactory`, `eic` |
 | `--status=` | `active`, `acquired`, `public`, `inactive` (where the source says) |
 | `--year-from=`, `--year-to=`, `--since=2026-12-01` | Year range; first seen in a portfolio on or after a date |
 | `--new-since=2026-12-01` | Recently joined an accelerator and first listed on or after a date; older companies that were listed late are left out |

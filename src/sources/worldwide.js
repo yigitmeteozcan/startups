@@ -1,7 +1,7 @@
-// Thirteen accelerators and startup programs that publish their startups as an
+// Sixteen accelerators and startup programs that publish their startups as an
 // open list: Creative Destruction Lab, StartX, ERA, parallel18, Seedcamp,
 // Startup Wise Guys, Startmate, J-Startup, Iterative, Surge, Baobab Network,
-// Platanus and Astana Hub.
+// Platanus, Astana Hub, Start-Up Chile, Village Global and Founders Factory.
 //
 // Each has a parser (page -> facts, tested on saved snippets) and a fetcher
 // (which pages to read). What a list does not say is left empty: a program's
@@ -42,6 +42,8 @@ const TAG_NAMES = {
   'Real Estate & Housing': ['Real Estate'], 'Proptech/Real Estate': ['Real Estate'], 'IoT device & ICT': ['IoT'], Robot: ['Robotics'],
   'Cyber Security': ['Cybersecurity'], 'Cyber & Data': ['Cybersecurity', 'Data'], Defence: ['Defense'], Marketplaces: ['Marketplace'],
   'XR/AR/VR': ['AR/VR'], 'Connectivity and Transporation': ['Transportation'], 'Cleantech and waste managment': ['Cleantech'],
+  'Retail, Wholesales and Consumer products': ['Retail', 'Consumer'], 'Developer and IT Tools': ['Developer Tools'], 'Health and Biotech': ['Healthcare', 'Biotech'],
+  'Education and Learning': ['Education'], 'AI/ML': ['AI'], 'Aerospace/Defense': ['Aerospace', 'Defense'], 'Media/Telco': ['Media', 'Telecom'],
 };
 const named = (tag) => (Object.hasOwn(TAG_NAMES, tag) ? TAG_NAMES[tag] : [tag]);
 
@@ -628,6 +630,79 @@ async function fetchPlatanus({ fetchFn = fetchWithTimeout } = {}) {
   return parsePlatanus(await page(PLATANUS, fetchFn)).map((c) => record('platanus', c));
 }
 
+// --- Start-Up Chile ----------------------------------------------------------------------------------
+
+const CHILE = 'https://startupchile.org/cms/wp-admin/admin-ajax.php?action=startups&ppp=12&page=';
+// The page writes the names of its best-known startups in capitals.
+const CHILE_NAMES = { NOTCO: 'NotCo', LAB4U: 'Lab4U', SIMPLIROUTE: 'SimpliRoute' };
+
+function parseChilePage(html) {
+  const s = first(clean(html), /hero-tertiary__title([\s\S]*?)hero-tertiary__stripe/);
+  const tags = [...s.matchAll(/hero-tertiary__tag [^>]*>([\s\S]*?)<\/div>/g)].map((m) => htmlText(m[1]));
+  const STAGE = /^(build|ignite|growth|tsf|scale|seed)\b/i;
+  const stage = tags.find((t) => STAGE.test(t));
+  const gone = /^q\.?e\.?p\.?d/i; // "rest in peace": how the page marks those that closed
+  const people = htmlText(first(s, /hero-tertiary__mail">([\s\S]*?)<\/div>/)).replace(/^[^:]*:/, '');
+  return {
+    website: decodeHtml(first(s, /hero-tertiary__link[^>]*href="(https?:\/\/[^"]+)"/)),
+    description: htmlText(first(s, /hero-tertiary__paragraph[^>]*>([\s\S]*?)<\/div>/)),
+    tags: tags.filter((t) => !STAGE.test(t) && !gone.test(t) && !/founder/i.test(t)),
+    status: tags.some((t) => gone.test(t)) ? 'inactive' : '',
+    program: stage ? `Start-Up Chile ${/^tsf/i.test(stage) ? 'The S Factory' : stage}` : '',
+    founders: people.split(/,|\s(?:and|y|&)\s/).map((n) => ({ name: collapseSpaces(n), role: 'Founder' })).filter((p) => /^\p{Lu}[\p{L}.'’ -]+$/u.test(p.name)),
+  };
+}
+
+async function fetchChile({ fetchFn = fetchWithTimeout, known } = {}) {
+  const items = [];
+  for (let n = 1; n <= 40; n++) {
+    const { posts = [], pages = 0 } = JSON.parse(await page(CHILE + n, fetchFn));
+    for (const p of posts) items.push({ name: CHILE_NAMES[p.title] || htmlText(p.title), description: htmlText(p.paragraph), sourceUrl: p.link, logo: p.brand_image || '', program: 'Start-Up Chile' });
+    if (!posts.length || n >= pages) break;
+  }
+  return withPages('startupchile', items, parseChilePage, { fetchFn, known });
+}
+
+// --- Village Global (US and worldwide) and Founders Factory (London and worldwide) -------------------
+// Both show a choice of their startups on one page.
+
+const VILLAGE = 'https://www.villageglobal.com/portfolio';
+function parseVillage(html) {
+  const s = clean(html);
+  const cards = [...s.matchAll(/<a [^>]*href="([^"]+)"[^>]*class="portfolio-card-link[^"]*"[^>]*>([\s\S]*?)<\/a>/g)];
+  return cards.map((m, i) => {
+    const before = s.slice(i ? cards[i - 1].index + cards[i - 1][0].length : 0, m.index);
+    const after = s.slice(m.index + m[0].length, i + 1 < cards.length ? cards[i + 1].index : m.index + m[0].length);
+    const [name, description] = [...m[2].matchAll(/<div[^>]*>([\s\S]*?)<\/div>/g)].map((x) => htmlText(x[1]));
+    const own = before.slice(before.lastIndexOf('portfolio-card-logo-wrapper'));
+    return {
+      name, description, website: decodeHtml(m[1]), sourceUrl: VILLAGE, program: 'Village Global',
+      tags: [...own.matchAll(/class="label text-color-secondary">([^<]+)</g)].map((x) => htmlText(x[1])).filter((t) => t !== 'Founders'),
+      status: />\s*EXIT\s*</.test(own) ? 'acquired' : '',
+      founders: />\s*Founders\s*</.test(after) ? [...first(after, />\s*Founders\s*<([\s\S]*?)(?=portfolio-card-logo-wrapper|$)/).matchAll(/font-weight-semibold">([^<]+)</g)].map((x) => ({ name: htmlText(x[1]), role: 'Founder' })) : [],
+    };
+  }).filter((c) => c.name);
+}
+async function fetchVillage({ fetchFn = fetchWithTimeout } = {}) {
+  return mergeDoubles(parseVillage(await page(VILLAGE, fetchFn))).map((c) => record('villageglobal', c));
+}
+
+const FACTORY = 'https://foundersfactory.com/portfolio/';
+function parseFactory(html) {
+  return [...clean(html).matchAll(/<p[^>]*>([^<]{2,40})<\/p>\s*<\/div>\s*<h3[^>]*>([\s\S]*?)<\/h3>\s*<div[^>]*>([\s\S]*?)<\/div>\s*<div[^>]*>\s*<a[^>]*href="([^"]+)"[^>]*>\s*<p[^>]*>\s*Visit site/g)]
+    .map((m) => {
+      const text = htmlText(m[3]);
+      const sold = /^\(Acquired by [^)]+\)\s*/i;
+      return {
+        name: htmlText(m[2]), description: text.replace(sold, ''), website: decodeHtml(m[4]).replace(/^(https?:)\/{3,}/, '$1//'), tags: htmlText(m[1]).split(/\s*&\s*/),
+        status: sold.test(text) ? 'acquired' : '', sourceUrl: FACTORY, program: 'Founders Factory',
+      };
+    }).filter((c) => !/\bVC fund\b/.test(c.description)); // a fund they built, not a startup
+}
+async function fetchFactory({ fetchFn = fetchWithTimeout } = {}) {
+  return mergeDoubles(parseFactory(await page(FACTORY, fetchFn))).map((c) => record('foundersfactory', c));
+}
+
 // --- Astana Hub (Kazakhstan and Central Asia) ------------------------------------------------------------
 
 // Astana Hub names its finalists in news articles, not in a list a program can
@@ -651,10 +726,16 @@ const WORLDWIDE = {
   astanahub: fetchAstanaHub,
   platanus: fetchPlatanus,
   baobab: fetchBaobab,
+  startupchile: fetchChile,
+  villageglobal: fetchVillage,
+  foundersfactory: fetchFactory,
 };
 
 module.exports = {
   WORLDWIDE,
+  parseChilePage,
+  parseVillage,
+  parseFactory,
   record,
   shorten,
   withPages,

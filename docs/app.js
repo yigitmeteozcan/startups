@@ -17,7 +17,7 @@
     cdl: "Creative Destruction Lab", startx: "StartX", parallel18: "parallel18", era: "ERA",
     seedcamp: "Seedcamp", startmate: "Startmate", startupwiseguys: "Startup Wise Guys", jstartup: "J-Startup",
     iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
-    baobab: "Baobab Network", eic: "EIC Accelerator (EU)",
+    baobab: "Baobab Network", startupchile: "Start-Up Chile", villageglobal: "Village Global", foundersfactory: "Founders Factory", eic: "EIC Accelerator (EU)",
   };
   const SOURCE_SHORT = {
     techstars: "Techstars", yc: "YC", antler: "Antler", 500: "500",
@@ -26,7 +26,7 @@
     sparklabs: "SparkLabs", founderinstitute: "FI",
     cdl: "CDL", startx: "StartX", parallel18: "parallel18", era: "ERA", seedcamp: "Seedcamp", startmate: "Startmate",
     startupwiseguys: "SWG", jstartup: "J-Startup", iterative: "Iterative", surge: "Surge", astanahub: "Astana Hub", platanus: "Platanus",
-    baobab: "Baobab", eic: "EIC",
+    baobab: "Baobab", startupchile: "Chile", villageglobal: "Village", foundersfactory: "F. Factory", eic: "EIC",
   };
   // 1500000 -> "$1.5M"
   const money = (n) => {
@@ -621,7 +621,7 @@
     ].filter(Boolean);
 
     // Locations like "San Francisco, CA, USA" already name the country.
-    const loc = String(c.location || "");
+    const loc = [...new Set(String(c.location || "").split(/,\s*/).filter(Boolean))].join(", ");
     const place = loc && (loc.includes(",") || !c.country || loc.includes(c.country)) ? loc : [loc, c.country].filter(Boolean).join(", ");
     const meta = h("div", { class: "meta" },
       c.source && h("span", { class: "chip chip-src", title: sourceLabel(c.source) }, SOURCE_SHORT[c.source] || c.source),

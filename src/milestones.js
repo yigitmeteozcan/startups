@@ -184,14 +184,15 @@ async function updateMilestones({ rootDir, companies, now = Date.now(), fetchFn 
   return all;
 }
 
-// On the startups themselves, newest first: clearances, studies and the US
-// grants of data/grants.json. What is known about one accelerator's entry also
+// On the startups themselves, newest first: clearances, studies, the US grants
+// of data/grants.json and the EU projects of data/eu-projects.json. What is known about one accelerator's entry also
 // stands on the other entries of the same startup.
-function applyMilestones(companies, list, grants = []) {
+function applyMilestones(companies, list, grants = [], eu = []) {
   const by = new Map();
   const put = (id, x) => { if (!by.has(id)) by.set(id, []); by.get(id).push(x); };
   for (const x of list) put(x.startup, x);
   for (const g of grants) for (const id of g.portfolio || []) put(id, { kind: 'grant', date: g.date, title: g.summary, step: `${g.stage}, ${g.source === 'NIH RePORTER' ? 'NIH' : 'NSF'}`, amountUsd: g.amountUsd, url: g.url });
+  for (const x of eu) put(x.startup, { kind: 'eu', date: x.date, title: x.title, step: x.programme, amountEur: x.amountEur, url: x.url });
   let n = 0;
   for (const c of companies) {
     delete c.milestones;
@@ -200,7 +201,7 @@ function applyMilestones(companies, list, grants = []) {
     // The register knows where the maker sits; many accelerators don't say.
     const land = (mine.find((x) => x.kind === 'fda' && x.country) || {}).country;
     if (!c.country && land) c.country = land;
-    c.milestones = mine.sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 12).map(({ kind, date, title, step, status, amountUsd, url }) => ({ kind, date, title, step, ...(status ? { status } : {}), ...(amountUsd ? { amountUsd } : {}), url }));
+    c.milestones = mine.sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 12).map(({ kind, date, title, step, status, amountUsd, amountEur, url }) => ({ kind, date, title, step, ...(status ? { status } : {}), ...(amountUsd ? { amountUsd } : {}), ...(amountEur ? { amountEur } : {}), url }));
     n++;
   }
   return n;

@@ -4,12 +4,12 @@ _Auto-generated from the dataset on 2026-12-23._
 
 | Metric | Count |
 |---|---|
-| Startups | **29,542** |
-| Portfolio entries (a startup in two accelerators has two) | **31,163** |
-| 🦄 Unicorns ($1B+) | **233** |
-| 💰 Exits | **3161** |
+| Startups | **29,632** |
+| Portfolio entries (a startup in two accelerators has two) | **31,266** |
+| 🦄 Unicorns ($1B+) | **234** |
+| 💰 Exits | **3164** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **23,604** |
+| 👤 Founder profiles | **23,636** |
 | Current session | **0** |
 
 ## By source
@@ -42,6 +42,9 @@ _Auto-generated from the dataset on 2026-12-23._
 | founderinstitute | 101 |
 | platanus | 93 |
 | baobab | 62 |
+| villageglobal | 54 |
+| foundersfactory | 29 |
+| startupchile | 20 |
 
 ## Companies by first session year
 
@@ -80,17 +83,17 @@ _Auto-generated from the dataset on 2026-12-23._
 ```
 
 ## Top countries
-1. **United States** — 12535
+1. **United States** — 12540
 2. **Japan** — 3123
-3. **United Kingdom** — 1501
-4. **Canada** — 1044
-5. **Germany** — 675
+3. **United Kingdom** — 1510
+4. **Canada** — 1045
+5. **Germany** — 676
 6. **France** — 648
 7. **India** — 533
 8. **Singapore** — 513
-9. **Spain** — 444
+9. **Spain** — 445
 10. **Israel** — 377
-11. **South Korea** — 368
+11. **South Korea** — 369
 12. **Netherlands** — 311
 13. **Italy** — 306
 14. **Australia** — 298
@@ -131,16 +134,16 @@ _Auto-generated from the dataset on 2026-12-23._
 15. **Techstars New York City Accelerator** — 279
 
 ## Top industries
-1. **Fintech** — 3181
-2. **AI** — 2698
-3. **SaaS** — 2028
+1. **Fintech** — 3199
+2. **AI** — 2712
+3. **SaaS** — 2036
 4. **Artificial intelligence and machine learning** — 1685
-5. **Healthcare** — 1492
-6. **Consumer** — 1293
+5. **Healthcare** — 1495
+6. **Consumer** — 1309
 7. **Mobile** — 1165
-8. **Climate** — 919
-9. **Health** — 893
-10. **Developer Tools** — 795
+8. **Climate** — 920
+9. **Health** — 907
+10. **Developer Tools** — 797
 11. **Infrastructure** — 787
 12. **Manufacturing** — 765
 13. **Industrials** — 721

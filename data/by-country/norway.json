@@ -558,7 +558,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "fieldmade.com"
+    "websiteMovedTo": "fieldmade.com",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2023-12-05",
+        "title": "DIgital LAser PROduction: Digital Twins of Laser Processing for Multi-Capability Manufacturing of Complex Components and Certification",
+        "step": "Horizon Europe",
+        "amountEur": 406500,
+        "url": "https://cordis.europa.eu/project/id/101138859"
+      }
+    ]
   },
   {
     "id": "techstars-goscore",
@@ -1536,7 +1546,17 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@aiba.ai"
+    "contactEmail": "contact@aiba.ai",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2023-05-31",
+        "title": "Tool to ensure safe digital lives for kids and teenagers",
+        "step": "Horizon Europe",
+        "amountEur": 75000,
+        "url": "https://cordis.europa.eu/project/id/101114178"
+      }
+    ]
   },
   {
     "id": "antler-airdodge",
@@ -2152,7 +2172,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@mitigrate.com"
+    "contactEmail": "contact@mitigrate.com",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2023-05-17",
+        "title": "SOlutions TEsting for Regions through Insurance for climate Adaptation",
+        "step": "Horizon Europe",
+        "amountEur": 185000,
+        "url": "https://cordis.europa.eu/project/id/101112867"
+      }
+    ]
   },
   {
     "id": "antler-novem",
@@ -3316,9 +3346,11 @@
     },
     "country": "Norway",
     "alsoIn": [
-      "eic"
+      "eic",
+      "foundersfactory"
     ],
     "sameAs": [
+      "foundersfactory-iris-ai",
       "eic-iris-ai"
     ],
     "websiteStatus": "ok",
@@ -3369,6 +3401,16 @@
         "amountEur": 350000,
         "investors": [],
         "url": "https://funding.tech.eu/deals/768149D5-D348-45B1-C98B-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2018-12-03",
+        "title": "IRIS.AI: The Artificial Intelligence-powered R&D assistant",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/836238"
       }
     ]
   },
@@ -3855,7 +3897,17 @@
     },
     "id": "plugandplay-mofapps",
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2015-10-15",
+        "title": "Production, control and Demonstration of structured hybrid nanoporous materials for Industrial adsorption Applications",
+        "step": "Horizon 2020",
+        "amountEur": 232663,
+        "url": "https://cordis.europa.eu/project/id/685727"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -3987,7 +4039,17 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@aiba.ai"
+    "contactEmail": "contact@aiba.ai",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2023-05-31",
+        "title": "Tool to ensure safe digital lives for kids and teenagers",
+        "step": "Horizon Europe",
+        "amountEur": 75000,
+        "url": "https://cordis.europa.eu/project/id/101114178"
+      }
+    ]
   },
   {
     "id": "cdl-ansur",
@@ -4276,6 +4338,131 @@
     "alsoIn": []
   },
   {
+    "id": "foundersfactory-iris-ai",
+    "source": "foundersfactory",
+    "name": "Iris AI",
+    "description": "AI engine for scientific text understanding, for literature reviews, data extraction, post-market surveillance, etc.",
+    "logo": "",
+    "website": "https://iris.ai/",
+    "sourceUrl": "https://foundersfactory.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": "",
+    "program": "Founders Factory",
+    "programSlugs": [
+      "foundersfactory"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Anita Schjøll Abildgaard",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Maria Ritola",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Victor Botev",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jacobo Elosua",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/iris-ai",
+      "twitter": "https://x.com/theirisai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Norway",
+    "alsoIn": [
+      "500",
+      "eic"
+    ],
+    "sameAs": [
+      "500-iris-ai",
+      "eic-iris-ai"
+    ],
+    "foundersFrom": "500-iris-ai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-05-29",
+        "stage": "",
+        "amountEur": 7640000,
+        "investors": [
+          "Silverline Capital",
+          "The European Innovation Council (EIC) Accelerator Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/D8F76900-250D-48B3-9AC1-7270515A13E7"
+      },
+      {
+        "date": "2023-01-11",
+        "stage": "",
+        "amountEur": 14400000,
+        "investors": [
+          "EIC Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/065F1FC9-3B4F-43EC-972B-ED40CB3E672C"
+      },
+      {
+        "date": "2017-04-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Founders Factory"
+        ],
+        "url": "https://funding.tech.eu/deals/FDE362E7-10EF-4B40-C033-08D91092C887"
+      },
+      {
+        "date": "2017-04-01",
+        "stage": "Seed",
+        "amountEur": 1870732,
+        "investors": [
+          "Bakken & Baeck Invest",
+          "INDEX: Design to improve life",
+          "Nordic Impact"
+        ],
+        "url": "https://funding.tech.eu/deals/A5AC6FC4-4AD3-4175-C98C-08D91092C887"
+      },
+      {
+        "date": "2016-07-01",
+        "stage": "Seed",
+        "amountEur": 350000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/768149D5-D348-45B1-C98B-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2018-12-03",
+        "title": "IRIS.AI: The Artificial Intelligence-powered R&D assistant",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/836238"
+      }
+    ]
+  },
+  {
     "id": "eic-celerway-communication",
     "source": "eic",
     "name": "Celerway Communication",
@@ -4320,7 +4507,32 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2018-06-28",
+        "title": "5th Generation End-to-end Network, Experimentation, System Integration, and Showcasing",
+        "step": "Horizon 2020",
+        "url": "https://cordis.europa.eu/project/id/815178"
+      },
+      {
+        "kind": "eu",
+        "date": "2014-12-17",
+        "title": "A New, Evolutive API and Transport-Layer Architecture for the Internet",
+        "step": "Horizon 2020",
+        "amountEur": 600468,
+        "url": "https://cordis.europa.eu/project/id/644334"
+      },
+      {
+        "kind": "eu",
+        "date": "2014-12-11",
+        "title": "Measuring Mobile Broadband Networks in Europe",
+        "step": "Horizon 2020",
+        "amountEur": 310988,
+        "url": "https://cordis.europa.eu/project/id/644399"
+      }
+    ]
   },
   {
     "id": "eic-cageeye",
@@ -4583,7 +4795,17 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2020-08-28",
+        "title": "Chemical synthesis of a new drug family to treat glioblastoma multiforme (GBM), the highest global unmet need in oncology",
+        "step": "Horizon 2020",
+        "amountEur": 119035,
+        "url": "https://cordis.europa.eu/project/id/101000160"
+      }
+    ]
   },
   {
     "id": "eic-glucoset",
@@ -4646,7 +4868,25 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2016-11-24",
+        "title": "Transcribing the processes of life: Visual Genetics",
+        "step": "Horizon 2020",
+        "amountEur": 4500,
+        "url": "https://cordis.europa.eu/project/id/734862"
+      },
+      {
+        "kind": "eu",
+        "date": "2016-05-21",
+        "title": "Boronic acid hydrogel sensor for intravascular (arterial) blood glucose monitoring",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/729375"
+      }
+    ]
   },
   {
     "id": "eic-oivi",
@@ -4694,7 +4934,17 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2019-12-03",
+        "title": "Automated retinal scans for early detection of diabetic eye diseases through use of artificial intelligence",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/889652"
+      }
+    ]
   },
   {
     "id": "eic-iris-ai",
@@ -4763,10 +5013,12 @@
     ],
     "country": "Norway",
     "alsoIn": [
-      "500"
+      "500",
+      "foundersfactory"
     ],
     "sameAs": [
-      "500-iris-ai"
+      "500-iris-ai",
+      "foundersfactory-iris-ai"
     ],
     "foundersFrom": "500-iris-ai",
     "websiteStatus": "ok",
@@ -4817,6 +5069,16 @@
         "amountEur": 350000,
         "investors": [],
         "url": "https://funding.tech.eu/deals/768149D5-D348-45B1-C98B-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2018-12-03",
+        "title": "IRIS.AI: The Artificial Intelligence-powered R&D assistant",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/836238"
       }
     ]
   },
@@ -4889,6 +5151,14 @@
         "step": "Study",
         "status": "unknown",
         "url": "https://clinicaltrials.gov/study/NCT06329843"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-01-30",
+        "title": "A remote and price efficient tool for jaundice screening",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/854926"
       }
     ]
   },
@@ -5140,7 +5410,32 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2024-07-05",
+        "title": "NEXT generation of over 25MW offshore wind Turbine rotor design",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101168855"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-06-28",
+        "title": "Airborne Wind Energy TRAining for Industrialization Network",
+        "step": "Horizon Europe",
+        "amountEur": 297749,
+        "url": "https://cordis.europa.eu/project/id/101168734"
+      },
+      {
+        "kind": "eu",
+        "date": "2017-05-12",
+        "title": "Harvesting airborne wind energy using rigid kites.",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/774974"
+      }
+    ]
   },
   {
     "id": "eic-nadeno-nanoscience",
@@ -5376,7 +5671,25 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-05-11",
+        "title": "Diversifying aquaculture for the future: inclusion of low-trophic species for sustainable, innovative, healthy and circular food systems",
+        "step": "Horizon Europe",
+        "amountEur": 119963,
+        "url": "https://cordis.europa.eu/project/id/101286791"
+      },
+      {
+        "kind": "eu",
+        "date": "2014-10-06",
+        "title": "A replacement of the sub-optimal live feeds used at hatcheries today with a new cryopreserved live diet for the improved and efficient production of juveniles in marine aquaculture",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/651800"
+      }
+    ]
   },
   {
     "id": "eic-biovotec",
@@ -5424,7 +5737,25 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2019-09-30",
+        "title": "Clinical validation and production upscaling of a novel product for healing of Pressure Ulcers, Leg Ulcers and Diabetic Foot Ulcers.",
+        "step": "Horizon 2020",
+        "amountEur": 886000,
+        "url": "https://cordis.europa.eu/project/id/869943"
+      },
+      {
+        "kind": "eu",
+        "date": "2015-02-11",
+        "title": "Novel Biomaterial for Improved and Cost-efficient Wound Healing",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/663509"
+      }
+    ]
   },
   {
     "id": "eic-abyssus",
@@ -5659,7 +5990,17 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2015-04-27",
+        "title": "OPTILIFT offshore lifting and logistics",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/674094"
+      }
+    ]
   },
   {
     "id": "eic-codeit",
@@ -5760,7 +6101,25 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2022-12-13",
+        "title": "A European Network of Research Infrastructures for CO2 Transport and Injection",
+        "step": "Horizon Europe",
+        "amountEur": 269687,
+        "url": "https://cordis.europa.eu/project/id/101094664"
+      },
+      {
+        "kind": "eu",
+        "date": "2016-03-30",
+        "title": "Centric Recipocating Compressor",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/712659"
+      }
+    ]
   },
   {
     "id": "eic-aquafarm-equipment",
@@ -5807,7 +6166,17 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2016-06-01",
+        "title": "Novel closed-cage system for high-value marine aquaculture",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/728996"
+      }
+    ]
   },
   {
     "id": "eic-respinor",
@@ -5854,7 +6223,17 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2016-02-12",
+        "title": "Continuous Diaphragm Monitoring for mechanically ventilated patients",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/718938"
+      }
+    ]
   },
   {
     "id": "eic-norhard",
@@ -5946,7 +6325,17 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2017-02-04",
+        "title": "First stabilisation device to enable rotation-free and rotation-controlled lifting and loading of cargo and goods by cranes or helicopters to make transportation more efficient, reliable and safe",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/762392"
+      }
+    ]
   },
   {
     "id": "eic-dacon",
@@ -6038,7 +6427,17 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2016-09-15",
+        "title": "Trusted online service for identity assurance",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/736454"
+      }
+    ]
   },
   {
     "id": "eic-piql",
@@ -6083,7 +6482,25 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2018-09-26",
+        "title": "Scale-up and demonstrate the production of a novel High Resolution piqlFilm for Ultra-secure data storage and long-term preservation of digital and analogue data",
+        "step": "Horizon 2020",
+        "amountEur": 645137,
+        "url": "https://cordis.europa.eu/project/id/820525"
+      },
+      {
+        "kind": "eu",
+        "date": "2015-05-13",
+        "title": "Reshaping Digital Preservation",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/674422"
+      }
+    ]
   },
   {
     "id": "eic-tocircle-power-systems",
@@ -6177,7 +6594,25 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2020-10-28",
+        "title": "Innovative user-centred solution to transform upper limb amputees’ treatment",
+        "step": "Horizon 2020",
+        "amountEur": 661448,
+        "url": "https://cordis.europa.eu/project/id/965731"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-09-15",
+        "title": "Digitalization of prosthetic socket personalization workflows trough artificial intelligence",
+        "step": "Horizon 2020",
+        "amountEur": 118099,
+        "url": "https://cordis.europa.eu/project/id/955862"
+      }
+    ]
   },
   {
     "id": "eic-tag-sensors",
@@ -6224,7 +6659,25 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2021-01-17",
+        "title": "Improving cold chain logistics with a temperature monitoring label",
+        "step": "Horizon 2020",
+        "amountEur": 667167,
+        "url": "https://cordis.europa.eu/project/id/965598"
+      },
+      {
+        "kind": "eu",
+        "date": "2016-07-19",
+        "title": "RFID Temperature Logger Label",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/735374"
+      }
+    ]
   },
   {
     "id": "eic-alginor",
@@ -6278,7 +6731,57 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2025-05-12",
+        "title": "Crop Protection Strategies for the Transition to Environmentally-Friendly Agriculture",
+        "step": "Horizon Europe",
+        "amountEur": 350000,
+        "url": "https://cordis.europa.eu/project/id/101209410"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-04-19",
+        "title": "kelP side stReam valOrisaTion to dEvelop new biobased valUe chainS",
+        "step": "Horizon Europe",
+        "amountEur": 6624887,
+        "url": "https://cordis.europa.eu/project/id/101156960"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-04-17",
+        "title": "iCulture: A digital bio-platform and co-culture bioprocess to prospect and utilize macroalgae responsibly and sustainably.",
+        "step": "Horizon Europe",
+        "amountEur": 85489,
+        "url": "https://cordis.europa.eu/project/id/101082010"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-06-02",
+        "title": "CIRCular valorisation of industrial ALGAE waste streams into high-value products to foster future sustainable blue biorefineries in Europe",
+        "step": "Horizon Europe",
+        "amountEur": 524562,
+        "url": "https://cordis.europa.eu/project/id/101060607"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-04-24",
+        "title": "Biorefineries for the valorisation of macroalgal residual biomass and legume processing by-products to obtain new protein value chains for high-value food and feed applications",
+        "step": "Horizon 2020",
+        "amountEur": 481766,
+        "url": "https://cordis.europa.eu/project/id/887259"
+      },
+      {
+        "kind": "eu",
+        "date": "2017-01-22",
+        "title": "Alginor`s Ocean Refining Total utilizing technology",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/761743"
+      }
+    ]
   },
   {
     "id": "eic-retyre",
@@ -6323,7 +6826,17 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2016-06-03",
+        "title": "A disruptive innovation removing the need for tyre change on bicycles",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/729922"
+      }
+    ]
   },
   {
     "id": "eic-adigo-mekatronikk",
@@ -6371,7 +6884,25 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-04-29",
+        "title": "Towards transparent and sustainable European fisheries through digital innovation in monitoring, control and surveillance",
+        "step": "Horizon Europe",
+        "amountEur": 112298,
+        "url": "https://cordis.europa.eu/project/id/101289878"
+      },
+      {
+        "kind": "eu",
+        "date": "2016-07-29",
+        "title": "Robot shoots herbicide only on weeds, reducing usage by more than 90%",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/736354"
+      }
+    ]
   },
   {
     "id": "eic-airthings",
@@ -6604,7 +7135,17 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2017-05-02",
+        "title": "Commercialising Innovative and Market Disruptive Pin Technology for Improving Heavy Machine Operations in Port, Mining and Construction Industries. Phase 1.",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/774553"
+      }
+    ]
   },
   {
     "id": "eic-elliptic-laboratories",
@@ -6651,7 +7192,25 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2022-11-27",
+        "title": "Acoustic sensor solutions integrated with digital technologies as key enablers for emerging applications fostering society 5.0",
+        "step": "Horizon Europe",
+        "amountEur": 205695,
+        "url": "https://cordis.europa.eu/project/id/101096884"
+      },
+      {
+        "kind": "eu",
+        "date": "2017-05-19",
+        "title": "(Ultra)Sound Interfaces and Low Energy iNtegrated SEnsors",
+        "step": "Horizon 2020",
+        "amountEur": 243750,
+        "url": "https://cordis.europa.eu/project/id/737487"
+      }
+    ]
   },
   {
     "id": "eic-seaweed-solutions",
@@ -6698,7 +7257,25 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-05-22",
+        "title": "Integrated and People-Centred Waterfront Restoration for a Resilient European Blue Economy",
+        "step": "Horizon Europe",
+        "amountEur": 174388,
+        "url": "https://cordis.europa.eu/project/id/101295884"
+      },
+      {
+        "kind": "eu",
+        "date": "2016-10-13",
+        "title": "GENetic diversity exploitation for Innovative macro-ALGal biorefinery",
+        "step": "Horizon 2020",
+        "amountEur": 592419,
+        "url": "https://cordis.europa.eu/project/id/727892"
+      }
+    ]
   },
   {
     "id": "eic-greenbird-integration-technology",
@@ -6839,7 +7416,32 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2024-11-29",
+        "title": "A novel test trio to detect peptide biomarkers in saliva and blood for enhanced diagnosis and management of Alzheimer's Disease",
+        "step": "Horizon Europe",
+        "amountEur": 2919313,
+        "url": "https://cordis.europa.eu/project/id/101155955"
+      },
+      {
+        "kind": "eu",
+        "date": "2021-01-18",
+        "title": "Intelligent digital tools for screening of brain connectivity and dementia risk estimation in people affected by mild cognitive impairment.",
+        "step": "Horizon 2020",
+        "url": "https://cordis.europa.eu/project/id/964220"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-09-02",
+        "title": "Secretion, Autophagy and their role in Neurodegeneration",
+        "step": "Horizon 2020",
+        "amountEur": 292342,
+        "url": "https://cordis.europa.eu/project/id/860035"
+      }
+    ]
   },
   {
     "id": "eic-nec-oncoimmunity",
@@ -6886,7 +7488,33 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-05-15",
+        "title": "PREParedness using Artificial Intelligence for Rapid VACcine design",
+        "step": "Horizon Europe",
+        "amountEur": 1604775,
+        "url": "https://cordis.europa.eu/project/id/101289538"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-10-09",
+        "title": "CorrelAtes of Protective immuniTy-driven Investigation of malaria VAccine combinaTion stratEgies",
+        "step": "Horizon Europe",
+        "amountEur": 80000,
+        "url": "https://cordis.europa.eu/project/id/101081028"
+      },
+      {
+        "kind": "eu",
+        "date": "2017-05-06",
+        "title": "Machine learning software to design personalized neoantigen vaccines tailored to specific vaccine delivery systems",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/775611"
+      }
+    ]
   },
   {
     "id": "eic-epiguard",
@@ -7027,7 +7655,17 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2016-11-26",
+        "title": "Scaling MazeMap to a global provider of indoor maps",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/745040"
+      }
+    ]
   },
   {
     "id": "eic-future-technology",
@@ -7169,7 +7807,17 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2016-10-30",
+        "title": "Reducing carbon footprint by thermal energy storage",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/744940"
+      }
+    ]
   },
   {
     "id": "eic-green-sealice-solutions",
@@ -7359,7 +8007,25 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2018-11-23",
+        "title": "The world’s highest Signal-to-Noise ratio MEMS microphone",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/835355"
+      },
+      {
+        "kind": "eu",
+        "date": "2018-02-20",
+        "title": "Solutions for voice interaction towards natural crew assistant",
+        "step": "Horizon 2020",
+        "amountEur": 148750,
+        "url": "https://cordis.europa.eu/project/id/785401"
+      }
+    ]
   },
   {
     "id": "eic-onio",
@@ -7408,7 +8074,25 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2024-08-21",
+        "title": "ENLIGHTENED: dEmonstratioN of integrated roll-to-roll assembly of LIGHT ENergy harvester and flexible hybrid Electronics to produce IoT Devices",
+        "step": "Horizon Europe",
+        "amountEur": 126000,
+        "url": "https://cordis.europa.eu/project/id/101172797"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-09-15",
+        "title": "The next generation of Antenna Structures Suited for Energy harvesting and signal Transmission in miniaturized chips for use in medical devices",
+        "step": "Horizon 2020",
+        "amountEur": 116699,
+        "url": "https://cordis.europa.eu/project/id/956584"
+      }
+    ]
   },
   {
     "id": "eic-sensocure",
@@ -7456,7 +8140,17 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2015-04-15",
+        "title": "Clinical validation of pCO2 sensor system for ischemia detection",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/672444"
+      }
+    ]
   },
   {
     "id": "eic-evoy",
@@ -7648,7 +8342,25 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2024-10-22",
+        "title": "Nutrient balance and Resource Optimization in Regional Ecosystems through holistic, sustainable, and zero-pollution solution",
+        "step": "Horizon Europe",
+        "amountEur": 4156,
+        "url": "https://cordis.europa.eu/project/id/101181712"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-11-26",
+        "title": "Fertiliser from air by plasma treatment",
+        "step": "Horizon 2020",
+        "amountEur": 290500,
+        "url": "https://cordis.europa.eu/project/id/965546"
+      }
+    ]
   },
   {
     "id": "eic-mode-sensors",
@@ -7712,6 +8424,14 @@
         "title": "Re:Balans",
         "step": "510(k) cleared",
         "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243727"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-12-08",
+        "title": "NEw MEdical CYbersecurity assessment and design Solutions",
+        "step": "Horizon Europe",
+        "amountEur": 243750,
+        "url": "https://cordis.europa.eu/project/id/101094323"
       }
     ]
   },
@@ -7760,6 +8480,38 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2020-10-28",
+        "title": "Graphene Flagship 2D Experimental Pilot Line",
+        "step": "Horizon 2020",
+        "url": "https://cordis.europa.eu/project/id/952792"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-02-12",
+        "title": "Graphene Flagship Core Project 3",
+        "step": "Horizon 2020",
+        "amountEur": 130000,
+        "url": "https://cordis.europa.eu/project/id/881603"
+      },
+      {
+        "kind": "eu",
+        "date": "2018-04-03",
+        "title": "Graphene Flagship Core Project 2",
+        "step": "Horizon 2020",
+        "amountEur": 100000,
+        "url": "https://cordis.europa.eu/project/id/785219"
+      },
+      {
+        "kind": "eu",
+        "date": "2016-03-03",
+        "title": "Graphene-based disruptive technologies",
+        "step": "Horizon 2020",
+        "url": "https://cordis.europa.eu/project/id/696656"
+      }
+    ]
   }
 ]

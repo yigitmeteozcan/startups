@@ -1737,7 +1737,30 @@
       "date": "2023-01-21"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2013-01-01",
+        "stage": "Seed",
+        "amountEur": 409277,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/451515D3-9A26-4223-9FF1-08D91092C887"
+      },
+      {
+        "date": "1999-10-01",
+        "stage": "Series A",
+        "amountEur": 3861004,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/63FFCDE2-0DD1-4AD7-9FF0-08D91092C887"
+      },
+      {
+        "date": "1998-01-01",
+        "stage": "Seed",
+        "amountEur": 840000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/E45540E9-A952-4AAD-9FEF-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-goat-group",
@@ -3528,7 +3551,16 @@
       "title": "Exclusive: Google Cloud And Ginkgo Bioworks Partner To Launch New Protein LLM and API",
       "url": "https://www.forbes.com/sites/saibala/2024/09/17/exclusive-google-cloud--ginkgo-bioworks-partner-to-launch-new-protein-llm-and-api/",
       "date": "2024-09-17"
-    }
+    },
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2018-09-27",
+        "title": "Fostering Synthetic Biology standardisation through international collaboration",
+        "step": "Horizon 2020",
+        "url": "https://cordis.europa.eu/project/id/820699"
+      }
+    ]
   },
   {
     "id": "yc-helion-energy",
@@ -8272,9 +8304,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "villageglobal"
+    ],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "villageglobal-pave"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Pave: Compensation Startup Raises $100m at $1.6bn Valuation From Index",
@@ -11216,6 +11253,16 @@
         "url": "https://funding.tech.eu/deals/38DE8556-30B9-45FA-EF38-08D91092C887"
       }
     ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2020-05-06",
+        "title": "Enhanced Physical Internet-Compatible Earth-frieNdly freight Transportation answER",
+        "step": "Horizon 2020",
+        "amountEur": 272500,
+        "url": "https://cordis.europa.eu/project/id/861584"
+      }
+    ],
     "raiseSoon": {
       "months": 6,
       "chance": 13,
@@ -12681,7 +12728,30 @@
     ],
     "foundersFrom": "yc-sift",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2013-01-01",
+        "stage": "Seed",
+        "amountEur": 409277,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/451515D3-9A26-4223-9FF1-08D91092C887"
+      },
+      {
+        "date": "1999-10-01",
+        "stage": "Series A",
+        "amountEur": 3861004,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/63FFCDE2-0DD1-4AD7-9FF0-08D91092C887"
+      },
+      {
+        "date": "1998-01-01",
+        "stage": "Seed",
+        "amountEur": 840000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/E45540E9-A952-4AAD-9FEF-08D91092C887"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -14820,5 +14890,56 @@
       "antler-airalo",
       "plugandplay-airalo"
     ]
+  },
+  {
+    "id": "villageglobal-pave",
+    "source": "villageglobal",
+    "name": "Pave",
+    "description": "Real-time compensation management and market data platform",
+    "logo": "",
+    "website": "https://pave.com",
+    "sourceUrl": "https://www.villageglobal.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Enterprise"
+    ],
+    "year": "",
+    "program": "Village Global",
+    "programSlugs": [
+      "villageglobal"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Matt Schulman",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/matthew-schulman-15911861/",
+        "twitter": "https://twitter.com/Matthewschulman",
+        "bio": "--Founder and CEO of Pave (https://pave.com) --Formerly a software engineer at Facebook --Engineering degree from Penn and business degree from Wharton (M&T)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c4b2ada336ca2bd795b55a5d4389818b94f225c1.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/pave-comp",
+      "twitter": "https://x.com/pavecomp",
+      "facebook": "https://www.facebook.com/pavecomp",
+      "crunchbase": "https://www.crunchbase.com/organization/pave-56e7"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-pave-pave-com"
+    ],
+    "foundersFrom": "yc-pave-pave-com"
   }
 ]

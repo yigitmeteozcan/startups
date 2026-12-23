@@ -389,7 +389,7 @@ function complete(companies, rootDir = '.') {
     for (const c of out) if (!c.country && land.has(c.id)) c.country = land.get(c.id);
   }
   const file = (name) => readJson(path.join(rootDir, 'data', name), []);
-  applyMilestones(out, file('milestones.json'), file('grants.json'));
+  applyMilestones(out, file('milestones.json'), file('grants.json'), file('eu-projects.json'));
   return markNew(out);
 }
 
@@ -543,6 +543,7 @@ function writeDataset(
     grants: readJson(path.join(base, 'grants.json'), []).length,
     movers: Object.values(readJson(path.join(base, 'movers.json'), {})).filter(Array.isArray).reduce((n, l) => n + l.length, 0),
     milestones: readJson(path.join(base, 'milestones.json'), []).length,
+    euProjects: ((l) => ({ count: l.length, startups: new Set(l.map((x) => x.startup)).size }))(readJson(path.join(base, 'eu-projects.json'), [])),
     game: Object.keys(game.days).length,
     startups: stats.startups,
   };
@@ -613,6 +614,9 @@ const SOURCE_SITES = {
   astanahub: 'https://astanahub.com/en/',
   platanus: 'https://platan.us/portafolio',
   baobab: 'https://thebaobabnetwork.com/portfolio',
+  startupchile: 'https://startupchile.org/en/portfolio/',
+  villageglobal: 'https://www.villageglobal.com/portfolio',
+  foundersfactory: 'https://foundersfactory.com/portfolio/',
   eic: 'https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en',
 };
 
@@ -642,6 +646,9 @@ const SOURCE_LABELS = {
   astanahub: 'Astana Hub',
   platanus: 'Platanus',
   baobab: 'Baobab Network',
+  startupchile: 'Start-Up Chile',
+  villageglobal: 'Village Global',
+  foundersfactory: 'Founders Factory',
   eic: 'EIC Accelerator (EU)',
 };
 
@@ -695,6 +702,7 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.projects ? { projects: { count: counts.projects, api: url('projects.json'), note: 'Hackathon results as the teams state them on GitHub' } } : {}),
       ...(counts.grants ? { grants: { count: counts.grants, api: url('grants.json'), credit: 'NSF Award Search and NIH RePORTER, public data of the US government', note: 'US startups that won an SBIR or STTR grant of the National Science Foundation or the National Institutes of Health since 2024, newest first.' } } : {}),
       ...(counts.milestones ? { milestones: { count: counts.milestones, api: url('milestones.json'), credit: 'openFDA (CC0) and ClinicalTrials.gov, U.S. National Library of Medicine', note: 'Medical devices of these startups that the FDA cleared, and clinical studies they registered, since 2024. Matched by us on name, field and country' } } : {}),
+      ...(counts.euProjects && counts.euProjects.count ? { euProjects: { ...counts.euProjects, api: url('eu-projects.json'), credit: 'CORDIS, © European Union (CC BY 4.0)', note: 'Horizon Europe and Horizon 2020 projects these startups take part in, with the money each one gets. Matched by us: by number for EIC startups, on name, country and field for all others' } } : {}),
       ...(counts.movers ? { movers: { count: counts.movers, api: url('movers.json'), note: 'Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, FDA clearances and new clinical studies; counted several times a day' } } : {}),
       ...(counts.game ? { game: { count: counts.game, api: url('game.json'), note: 'Would you have backed it? Five old startups a day, with the answers' } } : {}),
       ...(counts.indie ? { indie: { count: counts.indie, api: url('indie.json'), note: 'Independent AI startups from the open list awesome-ai-startups (CC0), newest first.' } } : {}),
