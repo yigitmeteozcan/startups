@@ -133,30 +133,30 @@ Founder names and LinkedIn links come from the accelerators' public pages. If yo
 
 ## AI assistants
 
-[`startups-mcp.js`](startups-mcp.js) lets an AI assistant search the dataset. It is an [MCP](https://modelcontextprotocol.io) server in one file: Node 18 or newer, no key, no dependencies. It works in apps that can start a local MCP server, such as Claude Code, Claude Desktop, Cursor and VS Code. It doesn't work on claude.ai in a browser.
+Ask Claude, Cursor or VS Code about this data in your own words. It is an [MCP](https://modelcontextprotocol.io) server in one file: no key, no dependencies. The [Connect Claude](https://yigitmeteozcan.github.io/startups/connect.html) page has the same steps with buttons to copy.
 
-Download it to a folder where it can stay:
+### Claude on a computer
 
-```bash
-curl -O https://raw.githubusercontent.com/yigitmeteozcan/startups/main/integrations/startups-mcp.js
-```
+1. Download [`startups.mcpb`](https://yigitmeteozcan.github.io/startups/startups.mcpb).
+2. In the Claude app: **Settings → Desktop app → Manage** next to Extensions (in older versions **Settings → Extensions**).
+3. **Advanced settings → Extension Developer → Install Extension…** and choose the file.
 
 ### Claude Code
 
 ```bash
-claude mcp add startups -- node "$PWD/startups-mcp.js"
+claude mcp add startups -- npx -y https://yigitmeteozcan.github.io/startups/mcp.tgz
 ```
 
-### Claude Desktop and Cursor
+### Cursor and other apps
 
-Add this to `claude_desktop_config.json` (**Settings → Developer → Edit Config**) or to `~/.cursor/mcp.json`, with the full path to the file, and restart the app:
+Add this to `~/.cursor/mcp.json`, or to the MCP settings of your app, and restart it (Node 18 or newer):
 
 ```json
 {
   "mcpServers": {
     "startups": {
-      "command": "node",
-      "args": ["/full/path/to/startups-mcp.js"]
+      "command": "npx",
+      "args": ["-y", "https://yigitmeteozcan.github.io/startups/mcp.tgz"]
     }
   }
 }
@@ -171,12 +171,22 @@ Add this to `.vscode/mcp.json` in your project:
   "servers": {
     "startups": {
       "type": "stdio",
-      "command": "node",
-      "args": ["/full/path/to/startups-mcp.js"]
+      "command": "npx",
+      "args": ["-y", "https://yigitmeteozcan.github.io/startups/mcp.tgz"]
     }
   }
 }
 ```
+
+### claude.ai in a browser or on a phone
+
+These can only use a server that is online all the time, and there is no public one yet. To host your own copy, run the same file with `--http` anywhere that gives you an https address (Node 18, about 250 MB of memory):
+
+```bash
+PORT=3333 node startups-mcp.js --http
+```
+
+Then add `https://your-address/mcp` as a custom connector in Claude's settings, without sign-in. It is read-only and keeps no data about anyone.
 
 ### What it can do
 
@@ -187,10 +197,12 @@ Add this to `.vscode/mcp.json` in your project:
 | `match_thesis` | Startups that fit a fund thesis in plain words, with the reasons |
 | `find_investors` | Who backs a sector, country or stage in Europe, or the record of one investor |
 | `funding_rounds` | European rounds since 2024 by company, investor, country, sector, stage or size |
+| `likely_to_raise` | European startups by the odds of a new round in six months, with the reasons |
+| `founders_from` | Founders who say they worked at Google, Stripe, Palantir and 60 others |
 | `whats_new` | The last 7 or 30 days |
 | `open_calls` | Upcoming hackathons and funding calls |
 | `trends` | How sectors, countries and round sizes are changing |
 
-It only reads. The first question downloads the data (up to 27 MB) and keeps it in memory for three hours. Your questions go to your assistant and nowhere else: the server only downloads public files from GitHub, or from jsDelivr if GitHub doesn't answer. To work offline, clone the repository and add `"--data=/full/path/to/startups/data"` after the file name.
+It only reads. The first question downloads the data (up to 27 MB) and keeps it in memory for three hours. Your questions go to your assistant and nowhere else: the server only downloads public files from GitHub, or from jsDelivr if GitHub doesn't answer. To work offline, clone the repository and run `node integrations/startups-mcp.js --data=/full/path/to/startups/data`.
 
-Working on the server itself? Edit [`src/mcp.js`](../src/mcp.js), then run `npm run build:mcp`.
+Working on the server itself? Edit [`src/mcp.js`](../src/mcp.js), then run `npm run build:mcp`: it writes [`startups-mcp.js`](startups-mcp.js) and the two files to install.

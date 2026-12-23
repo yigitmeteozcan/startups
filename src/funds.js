@@ -108,6 +108,8 @@ function writeFunds(dataDir, rounds) {
   if (!(rounds || []).length) return [];
   const funds = buildFunds(oneRoundEach(rounds));
   fs.writeFileSync(path.join(dataDir, 'funds.json'), `[\n${funds.map((f) => JSON.stringify(f)).join(',\n')}\n]\n`);
+  // Only the names, for the search on the home page: [name, rounds, last date, other spellings].
+  fs.writeFileSync(path.join(dataDir, 'fund-names.json'), `[\n${funds.map((f) => JSON.stringify([f.name, f.rounds, f.last, ...(f.alsoWritten ? [f.alsoWritten] : [])])).join(',\n')}\n]\n`);
   return funds;
 }
 

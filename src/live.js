@@ -154,6 +154,9 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
     items.splice(2, 0, ...quiz);
     items.splice(5, 0, ...total);
     items.splice(8, 0, ...morning);
+    // In January people still look back at the year that is over.
+    const [y, m] = [Number(today.slice(0, 4)), today.slice(5, 7)];
+    items.splice(13, 0, { type: 'card', date: today, country: '', count: 1, text: `Your market in ${m === '01' ? y - 1 : y}, as a picture for your next post`, url: `funding.html?recap=${m === '01' ? 'last' : 'year'}` });
     items.splice(18, 0, { type: 'card', date: today, country: '', count: 1, text: 'What kind of fund are you? Get your card: rank, type and who you back', url: 'investors.html?card=' });
   }
 

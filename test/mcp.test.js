@@ -121,3 +121,57 @@ test('the file runs on its own over stdin and stdout', async () => {
   assert.deepEqual(lines.map((l) => l.id).sort(), [1, 2, null].sort());
   assert.match(lines.find((l) => l.id === 2).result.content[0].text, /Funding in Europe/);
 });
+
+test('who may raise next, and founders by former employer', async () => {
+  const raise = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/raise.json'), 'utf8'));
+  const turkey = raise.startups.filter((x) => x.country === 'Turkey');
+  const said = await text('likely_to_raise', { country: 'Turkey', limit: 3 });
+  assert.match(said, new RegExp(`of ${turkey.length}\\b`));
+  assert.ok(said.includes(turkey[0].company) && said.includes(`${turkey[0].chance}%`));
+  assert.match(said, /usually it is/, 'says how good the estimate is');
+  assert.match(await text('likely_to_raise', { stage: 'early', limit: 1 }), /\*\*/);
+  const alumni = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/alumni.json'), 'utf8'));
+  const stripe = alumni.places.find((p) => p.slug === 'stripe');
+  assert.match(await text('founders_from', { company: 'Stripe', limit: 2 }), new RegExp(`of ${alumni.people.filter((p) => p.at.some((x) => x.slug === 'stripe')).length}\\b`));
+  assert.match(await text('founders_from', {}), new RegExp(`Stripe ${stripe.founders}`));
+  const none = (await ask('tools/call', { name: 'founders_from', arguments: { company: 'Nobody Ever Inc' } })).result;
+  assert.ok(none.isError && /No list for/.test(none.content[0].text));
+});
+
+test('the files people install are built from the current code', () => {
+  const zlib = require('zlib');
+  const B = require('../scripts/build-mcp');
+  const f = B.files();
+  const mcpb = fs.readFileSync(B.MCPB);
+  for (const [name, body] of Object.entries(f.mcpb)) { // stored as they are, so they can be found as they are
+    const at = mcpb.indexOf(Buffer.concat([Buffer.from(name), Buffer.from(body)]));
+    assert.ok(at > 0, `${name}: run \`npm run build:mcp\``);
+  }
+  const tar = zlib.gunzipSync(fs.readFileSync(B.TGZ));
+  for (const [name, body] of Object.entries(f.tgz)) assert.ok(tar.indexOf(Buffer.from(body)) > 0, `${name}: run \`npm run build:mcp\``);
+  assert.deepEqual(B.manifest().tools.map((t) => t.name), TOOLS.map((t) => t.name));
+  const page = fs.readFileSync(path.join(__dirname, '../docs/connect.html'), 'utf8');
+  assert.ok(page.includes('href="startups.mcpb"') && page.includes('claude mcp add startups -- npx -y https://yigitmeteozcan.github.io/startups/mcp.tgz'));
+});
+
+test('over HTTP: one answer per message, nothing else', async () => {
+  const { serve } = require('../src/mcp');
+  const server = serve(handle).listen(0, '127.0.0.1');
+  await new Promise((r) => server.once('listening', r));
+  const at = `http://127.0.0.1:${server.address().port}`;
+  const post = (body) => fetch(`${at}/mcp`, { method: 'POST', headers: { 'content-type': 'application/json', accept: 'application/json, text/event-stream' }, body });
+  try {
+    const hello = await post(JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18' } }));
+    assert.equal(hello.status, 200);
+    assert.match(hello.headers.get('content-type'), /application\/json/);
+    assert.equal((await hello.json()).result.protocolVersion, '2025-06-18');
+    const note = await post(JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' }));
+    assert.deepEqual([note.status, await note.text()], [202, '']);
+    assert.equal((await (await post(JSON.stringify({ jsonrpc: '2.0', id: 2, method: 'tools/list' }))).json()).result.tools.length, TOOLS.length);
+    assert.equal((await post('{oops')).status, 400);
+    assert.equal((await post(`"${'x'.repeat(300 * 1024)}"`)).status, 413);
+    assert.equal((await fetch(`${at}/mcp`)).status, 405);
+    assert.equal((await fetch(`${at}/elsewhere`)).status, 404);
+    assert.equal((await fetch(at)).status, 200);
+  } finally { server.close(); }
+});

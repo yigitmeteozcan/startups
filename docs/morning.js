@@ -106,7 +106,7 @@
         h("div", { class: "mo-go" }, gpt, cl, other), after,
         h("details", { class: "mo-more" }, h("summary", {}, "What will be sent"), says,
           h("p", {}, "The chat opens with this filled in, and you press send. It becomes a scheduled task in your own account. ", read, ".")),
-        h("p", { class: "mo-dev" }, "Have an agent of your own? Point it at ", h("a", { href: "llms.txt" }, "llms.txt"), " or ", h("a", { href: "https://github.com/yigitmeteozcan/startups/blob/main/integrations/README.md#ai-assistants", target: "_blank", rel: "noopener" }, "the MCP server"), "."));
+        h("p", { class: "mo-dev" }, "Have an agent of your own? Point it at ", h("a", { href: "llms.txt" }, "llms.txt"), " or ", h("a", { href: "connect.html", target: "_blank", rel: "noopener" }, "the MCP server"), "."));
       box.addEventListener("click", (e) => { if (e.target === box) box.close(); }); // beside the box
       document.body.append(box);
       return draw;

@@ -60,5 +60,13 @@
     return [...out, ...far];
   }
 
-  return { lines, rings, isRegion, isPlace, KINDS, PICKS, WORLD, short: (p) => (p === WORLD ? "" : SHORT[p] || p) };
+  // The name on the bar: the place, or the region around it while the place itself
+  // has no news ("MENA" over Turkish news, not "UAE").
+  function told(places, place) {
+    if (place === WORLD || isRegion(place)) return place;
+    const has = (list) => places.some((x) => list.includes(x.country) && x.type !== "total");
+    return has([place]) ? place : RINGS.find((r) => M.REGIONS[r].includes(place) && has(M.REGIONS[r])) || WORLD;
+  }
+
+  return { lines, told, rings, isRegion, isPlace, KINDS, PICKS, WORLD, short: (p) => (p === WORLD ? "" : SHORT[p] || p) };
 });

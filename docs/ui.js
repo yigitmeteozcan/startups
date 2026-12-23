@@ -370,5 +370,23 @@ window.UI = (() => {
     el.replaceChildren(btn("← Prev", page - 1, page === 0), h("span", { class: "page-of" }, `Page ${page + 1} of ${pages.toLocaleString("en")}`), btn("Next →", page + 1, page >= pages - 1));
   }
 
+  // Back from a startup, the list is where it was. The lists are drawn after their
+  // data is here, too late for the browser's own memory of the place.
+  (() => {
+    const key = `startups:at:${location.pathname}${location.search}`;
+    addEventListener("pagehide", () => { try { sessionStorage.setItem(`startups:at:${location.pathname}${location.search}`, String(Math.round(scrollY))); } catch (_) { /* then from the top */ } });
+    const nav = performance.getEntriesByType("navigation")[0];
+    let to = 0;
+    try { to = nav && nav.type === "back_forward" ? Number(sessionStorage.getItem(key)) || 0 : 0; } catch (_) { /* no memory */ }
+    if (to < 200) return;
+    const stop = () => { clearInterval(timer); for (const e of ["wheel", "touchstart", "keydown", "mousedown"]) removeEventListener(e, stop); };
+    let tries = 0;
+    const timer = setInterval(() => {
+      if (document.documentElement.scrollHeight - innerHeight >= to) { if (Math.abs(scrollY - to) > 4) scrollTo(0, to); else if (tries > 6) stop(); }
+      if (++tries > 40) stop();
+    }, 100);
+    for (const e of ["wheel", "touchstart", "keydown", "mousedown"]) addEventListener(e, stop, { passive: true });
+  })();
+
   return { $, h, safeUrl, extLink, getJson, euros, joined, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, menu, shareMenu, here, nearButton, picked, clock, pickCountry, everywhere, near, SITE, DAY };
 })();

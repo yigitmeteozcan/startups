@@ -173,6 +173,15 @@
     links: [["Only the company names", (r) => [r.company]]],
   });
 
+  // The market as a post: starts with what is chosen here, or with the visitor's country.
+  const recap = (start) => window.Recap.open(window.UI, loaded.eu, start);
+  $("btn-recap").addEventListener("click", () => {
+    if (!loaded.eu) return;
+    const p = $("period").value, chosen = $("country").value || $("sector").value;
+    recap({ ...(chosen ? { country: $("country").value, sector: $("sector").value } : {}), period: { ytd: "year", 7: "7", 30: "30", 90: "90" }[p] });
+  });
+  const asked = new URLSearchParams(location.search);
+
   const listOf = () => (new URLSearchParams(location.search).get("in") === "us" ? "us" : "eu");
 
   // Show one of the two lists: from the address, or empty filters after a click.
@@ -210,5 +219,7 @@
       $("results").replaceChildren(h("div", { class: "loading" }, `Couldn't load the ${L.noun[1]}.`, h("small", {}, `${err.message}. Check your connection and refresh the page.`)));
     }
   }
-  show(listOf(), true);
+  show(listOf(), true).then(() => {
+    if (asked.has("recap") && loaded.eu) recap({ country: asked.get("country") ?? undefined, sector: asked.get("sector") || "", period: asked.get("recap") });
+  });
 })();

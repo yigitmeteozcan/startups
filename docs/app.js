@@ -164,7 +164,7 @@
   const haystack = (i) => {
     const c = companies[i];
     if (haystacks[i]) return haystacks[i];
-    const said = [c.name, c.nameOriginal, (c.formerNames || []).join(" "), StartupFind.siteOf(c.website), c.websiteMovedTo, ALSO_CALLED[c.country], c.description, (c.tags || []).join(" "), c.location, c.country, c.program,
+    const said = [c.name, c.nameOriginal, (c.formerNames || []).join(" "), StartupFind.siteOf(c.website), c.websiteMovedTo, ALSO_CALLED[c.country], c.description, (c.tags || []).join(" "), c.location, c.country, c.program, c.year, SOURCE_SHORT[c.source], StartupFind.batch(c.program),
       (c.founders || []).map((f) => f && f.name).join(" ")].filter(Boolean).join("\n");
     return (haystacks[i] = /[^\x00-\x7f]/.test(said) ? ThesisMatch.fold(said) : said.toLowerCase());
   };
@@ -172,7 +172,7 @@
   function termsOf(q) {
     const site = StartupFind.siteOf(q);
     if (site) return [companies.some((_, i) => haystack(i).includes(site)) ? site : site.split(".")[0]];
-    return ThesisMatch.fold(q).split(/\s+/).filter(Boolean);
+    return StartupFind.wanted(q);
   }
   // Lets the page answer a tap or a scroll between two pieces of work.
   const breathe = () => new Promise((r) => { setTimeout(r); });
@@ -350,7 +350,7 @@
     onlyTicked = ticked && selected.size > 0;
     const s = state();
     let hidden = 0;
-    const terms = termsOf(s.q);
+    const terms = termsOf(s.q), tests = terms.map(StartupFind.holds);
     const from = parseInt(s.yearFrom, 10);
     const to = parseInt(s.yearTo, 10);
     const brief = ThesisMatch.fromParam(thesis);
@@ -360,7 +360,7 @@
     filtered = onlyTicked ? companies.filter((c) => selected.has(c.__uid)) : companies.filter((c, i) => {
       if (ids && !ids.has(c.id)) return false;
       if (mine && !UI.marks.has(mine, c.id)) return false;
-      if (terms.length && !terms.every((t) => haystack(i).includes(t))) return false;
+      if (terms.length && !tests.every((has) => has(haystack(i)))) return false;
       if (s.source && c.source !== s.source) return false;
       if (s.country && c.country !== s.country) return false;
       if (s.region && c.region !== s.region) return false;
@@ -433,31 +433,43 @@
   // ── Not found, or found somewhere else ──────────────────────────────────────
   const btn = (text, run, cls = "chip") => { const b = h("button", { type: "button", class: cls }, text); b.addEventListener("click", run); return b; };
   const search = (q) => { $("q").value = q; apply(); writeUrl(true); };
-  const raisedLine = (r) => h("p", { class: "also" }, h("b", {}, r.name), ` is not in these portfolios. It ${r.amountEur ? `raised ${UI.euros(r.amountEur)}` : "raised a round"} in ${UI.fmt(r.date, { day: undefined })}. `,
+  const raisedLine = (r) => h("p", { class: "also" }, h("b", {}, r.name), `${r.country ? ` (${r.country})` : ""} is not in these portfolios. It ${r.amountEur ? `raised ${UI.euros(r.amountEur)}` : "raised a round"} in ${UI.fmt(r.date, { day: undefined })}. `,
     h("a", { href: `funding.html?${new URLSearchParams({ q: r.name })}` }, "See its rounds →"));
+  // "pre-seed fintech" is a question about startups, not four letters in a text:
+  // offer it as a filter, when that finds more.
+  function asFilter(q) {
+    const t = ThesisMatch.parseThesis(q).thesis, says = ThesisMatch.describe(t);
+    if (!t.themes.length || !(t.places.length || t.stages.length || t.accelerators.length || !filtered.length)) return null;
+    const p = ThesisMatch.toParam(t), fit = ThesisMatch.matcher(ThesisMatch.fromParam(p));
+    const n = StartupFind.once(companies.filter((c) => fit(c))).length;
+    return n > filtered.length ? h("p", { class: "also" }, `${n.toLocaleString("en")} startups fit `, h("b", {}, says), ". ", h("a", { href: `./?${new URLSearchParams({ thesis: p })}` }, "Show them →")) : null;
+  }
+  const backerLine = (r) => h("p", { class: "also" }, h("b", {}, r.name), ` is an investor: ${r.rounds.toLocaleString("en")} rounds in Europe since 2024, the last in ${UI.fmt(r.last, { day: undefined })}. `,
+    h("a", { href: `investors.html?${new URLSearchParams({ q: r.name })}` }, "See what they back →"));
   // Typed a name nobody here has: the European rounds may know it.
   let asking = 0;
   function alsoRaised(q) {
     const mineAsk = ++asking;
-    const show = (rows, meant = []) => {
-      $("also").replaceChildren(...rows.map(raisedLine), ...(meant.length ? [h("div", { class: "also nothing-row" }, h("span", {}, "Did you mean"), meant.map((c) => btn(c.name, () => search(c.name))))] : []));
-      $("also").hidden = !rows.length && !meant.length;
+    const show = (rows, meant = [], backers = []) => {
+      const filter = rows.length || meant.length || backers.length || filtered.length > 10 || partial || mine || ids || q.length < 3 ? null : asFilter(q);
+      $("also").replaceChildren(...[filter].filter(Boolean), ...backers.map(backerLine), ...rows.map(raisedLine), ...(meant.length ? [h("div", { class: "also nothing-row" }, h("span", {}, "Did you mean"), meant.map((c) => btn(c.name, () => search(c.name))))] : []));
+      $("also").hidden = !$("also").children.length;
     };
     const near = filtered[0] ? StartupFind.closeness(filtered[0], q) : 0;
     if (partial || mine || ids || q.length < 3 || near > 2) { show([]); return; }
     setTimeout(async () => {
       if (mineAsk !== asking) return;
-      const rows = await UI.load("raised.json").catch(() => []);
+      const [rows, funds] = await Promise.all([UI.load("raised.json").catch(() => []), UI.load("fund-names.json").catch(() => [])]);
       if (mineAsk !== asking) return;
       const raised = StartupFind.raisedAs(rows, q);
       // A few that only mention the word: perhaps a name with a letter wrong.
-      show(raised, !raised.length && !near && filtered.length > 0 && filtered.length <= 10 ? StartupFind.meant(companies, q) : []);
+      show(raised, !raised.length && !near && filtered.length > 0 && filtered.length <= 10 ? StartupFind.meant(companies, q) : [], StartupFind.backersAs(funds, q));
     }, 350);
   }
   // Instead of a dead end: what was probably meant, and a wider search.
   function nothing(s) {
     const words = s.q.split(/\s+/).filter(Boolean);
-    const count = (terms) => StartupFind.once(companies.filter((_, i) => terms.every((t) => haystack(i).includes(t)))).length;
+    const count = (terms) => { const tests = terms.map(StartupFind.holds); return StartupFind.once(companies.filter((_, i) => tests.every((has) => has(haystack(i))))).length; };
     const meant = StartupFind.meant(companies, s.q);
     const wider = words.length < 2 || words.length > 6 ? [] : words.map((_, i) => words.filter((__, k) => k !== i).join(" "))
       .map((q) => [q, count(termsOf(q))]).filter(([, n]) => n).sort((a, b) => a[1] - b[1]).slice(0, 3);
@@ -791,6 +803,13 @@
     const a = e.target.closest(".card a[href^='startup.html']");
     const c = a && companies.find((x) => x.__uid === a.closest(".card").dataset.key);
     if (c && !c.lean) keepForPage(c);
+  });
+  // A tap anywhere on a card opens the startup, like its name does. Not while
+  // text is being marked, and not on the card's own links and buttons.
+  $("results").addEventListener("click", (e) => {
+    const card = e.target.closest(".card[data-key]"), a = card && card.querySelector("a[href^='startup.html']");
+    if (!a || e.target.closest("a, button, input, label, select, summary, details") || String(getSelection()).trim()) return;
+    if (e.ctrlKey || e.metaKey) open(a.href, "_blank", "noopener"); else a.click();
   });
   // What "this page" is: a page of the list, or the top of the inbox.
   const shownNow = () => (view === "list" ? pageSlice() : filtered.slice(0, PER_PAGE));

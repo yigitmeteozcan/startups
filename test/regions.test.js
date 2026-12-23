@@ -65,3 +65,12 @@ test('the published news of each country: known countries, pages of this site', 
   assert.ok(items.length > 50);
   for (const x of items) { assert.ok(R.isPlace(x.country), x.country); assert.match(x.url, inSite); }
 });
+
+test('the bar is named after the region while the country itself has no news', () => {
+  const at = (...l) => l.map((country) => ({ type: 'round', country, text: country, date: '2026-12-20' }));
+  assert.equal(R.told(at('Turkey', 'Germany'), 'Turkey'), 'Turkey');
+  assert.equal(R.told(at('Turkey', 'Germany'), 'United Arab Emirates'), 'MENA');
+  assert.equal(R.told(at('Germany'), 'Austria'), 'DACH');
+  assert.equal(R.told(at('Germany'), 'Brazil'), 'world');
+  assert.equal(R.told([], 'Europe'), 'Europe');
+});

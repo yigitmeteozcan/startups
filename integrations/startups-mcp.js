@@ -717,6 +717,43 @@ modules["find.js"] = (module, exports, load) => {
     return out.sort((a, b) => a[0] - b[0]).filter(([, , k]) => !seen.has(k) && seen.add(k)).slice(0, limit).map((x) => x[1]);
   }
 
+  // "robotics startups in New York" asks for robotics and New York. Only words
+  // that say nothing alone go, and never all of them ("The Company").
+  const FILLER = new Set("startup startups company companies in from based that which find show me with the of and for a an who are is girisim girisimler girisimleri sirket sirketler sirketleri startuplar startuplari icin".split(" "));
+  // The data is in English; the first visitors also type Turkish. Without accents.
+  const TURKISH = [["yapay zeka", "ai"], ["saglik", "health"], ["oyun", "gaming"], ["yazilim", "software"], ["egitim", "education"], ["enerji", "energy"], ["savunma", "defen"], ["tarim", "agri"], ["siber guvenlik", "cyber"], ["lojistik", "logistics"], ["finans", "financ"], ["odeme", "payment"], ["perakende", "retail"], ["iklim", "climate"], ["almanya", "germany"], ["ingiltere", "united kingdom"], ["fransa", "france"], ["hollanda", "netherlands"], ["amerika", "united states"], ["ispanya", "spain"], ["cin", "china"]]
+    .map(([tr, en]) => [new RegExp(`(?<![\\p{L}\\p{N}])${tr}(?![\\p{L}\\p{N}])`, "gu"), en]);
+  function wanted(query) {
+    let q = M.fold(query);
+    for (const [tr, en] of TURKISH) q = q.replace(tr, en);
+    const terms = q.split(/\s+/).filter(Boolean), l = terms.filter((t) => !FILLER.has(t));
+    return l.length ? l : terms;
+  }
+  // Is the word there? Short ones only where a word starts, and "ai" as a word of
+  // its own: "paid" and "retail" hold those letters too, half of all startups do.
+  const WHOLE = new Set(["ai", "ar", "vr", "xr", "hr", "it", "us", "uk", "eu"]);
+  function holds(term) {
+    if (!/^[a-z0-9]{1,3}$/.test(term)) return (text) => text.includes(term);
+    const re = new RegExp(`(?<![\\p{L}\\p{N}])${term}${WHOLE.has(term) ? "(?![\\p{L}\\p{N}])" : ""}${term === "ai" ? "|artificial intelligence" : ""}`, "u");
+    return (text) => re.test(text);
+  }
+  // "YC Winter 2026" is W26 to everybody there; spring batches are X25.
+  function batch(program) {
+    const m = /^YC (Winter|Spring|Summer|Fall) 20(\d\d)$/.exec(program || "");
+    return m ? `${{ Winter: "W", Spring: "X", Summer: "S", Fall: "F" }[m[1]]}${m[2]}` : "";
+  }
+
+  // data/fund-names.json: who invests, [name, rounds in Europe, last date, other
+  // spellings]. Somebody who types "Atomico" looks for the investor.
+  function backersAs(rows, query, limit = 2) {
+    const q = M.fold(query).replace(/\s+/g, " ").trim(), t = tight(q);
+    if (t.length < 3) return [];
+    const names = (r) => [r[0], ...(r[3] || [])];
+    const same = rows.filter((r) => names(r).some((n) => tight(n) === t));
+    const begins = same.length ? [] : rows.filter((r) => names(r).some((n) => M.fold(n).startsWith(`${q} `)));
+    return [...same, ...(begins.length <= 3 ? begins : [])].slice(0, limit).map(([name, rounds, last]) => ({ name, rounds, last }));
+  }
+
   // data/raised.json: startups with a known round that are in none of the
   // portfolios, [name, date of the last round, euros, stage, country]. "mistral"
   // finds Mistral AI: the whole name, or its first word.
@@ -860,7 +897,7 @@ modules["find.js"] = (module, exports, load) => {
     return Object.keys(M.ACCELERATOR_NAMES).filter((s) => String(id).startsWith(`${s}-`)).sort((a, b) => b.length - a.length)[0] || "";
   }
 
-  return { build, open, cut, words, sourceOf, siteOf, apart, closeness, namedFirst, meant, raisedAs, freshest, fitting, once, PICKS, FIELDS };
+  return { build, open, cut, words, sourceOf, siteOf, apart, closeness, namedFirst, meant, wanted, holds, batch, backersAs, raisedAs, freshest, fitting, once, PICKS, FIELDS };
 });
 };
 
@@ -1206,7 +1243,7 @@ const M = load("match.js");
 const F = load("find.js");
 const N = load("note.js");
 
-const VERSION = '1.0.0';
+const VERSION = '1.1.0';
 const PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const REPO = 'yigitmeteozcan/startups';
 const SITE = 'https://yigitmeteozcan.github.io/startups/';
@@ -1490,6 +1527,44 @@ const TOOLS = [
     },
   },
   {
+    name: 'likely_to_raise',
+    title: 'Who may raise next',
+    description: 'European startups ranked by the odds of announcing a new round in the next six months, estimated from their past rounds, with the reasons. An estimate, not inside knowledge.',
+    input: { country: str('Country or region: "Turkey", "DACH", "Nordics"'), sector: str('Sector as Tech.eu names it: "Fintech", "Healthtech", "AI", "Cleantech"'), stage: { type: 'string', enum: ['early', 'series-a', 'later'], description: 'Where they are now: early (pre-seed and seed), series-a, or later' }, limit: LIMIT, offset: OFFSET },
+    async run(a, load) {
+      const d = await load('raise.json');
+      const places = placesOf(a.country), sector = M.fold(text(a.sector));
+      const hits = d.startups.filter((x) => (!places.size || places.has(x.country)) && (!sector || x.sectors.some((s) => M.fold(s).includes(sector))) && (!a.stage || ({ early: 'early', a: 'series-a', later: 'later' }[x.phase]) === a.stage));
+      if (!hits.length) return `Nobody on the radar matches. ${TECH_EU}`;
+      const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
+      const part = hits.slice(skip, skip + n);
+      return [shown(skip, part.length, hits.length), `How good it is: of the 100 best placed at five dates in the past, ${d.test.rate}% did raise within six months; usually it is ${d.test.usual}%.`, '',
+        ...part.map((x) => `- **${x.company}** (${[x.city, x.country].filter(Boolean).join(', ')}; ${x.sectors.join('/')}): ${x.chance}%, ${x.times} times the usual. ${x.why.join('; ')}.${x.id ? ` id: ${x.id}` : ''}`),
+        '', TECH_EU, `See them: ${siteLink('raise.html', { country: places.size === 1 ? [...places][0] : '' })}`].join('\n');
+    },
+  },
+  {
+    name: 'founders_from',
+    title: 'Founders by former employer',
+    description: 'Founders who say in their public bio that they worked at a company before ("ex-Stripe founders in fintech"), with the startup they run and their own words. Leave company out for the list of companies.',
+    input: { company: str('Former employer: "Google", "Stripe", "Palantir"'), country: str('Country or region of the startup'), what: str('Words in what the startup does: "fintech", "robots"'), year_from: int('Accelerator year from', 2005, 2100), limit: LIMIT, offset: OFFSET },
+    async run(a, load) {
+      const d = await load('alumni.json');
+      const q = M.fold(text(a.company));
+      const all = () => d.places.slice(0, 63).map((p) => `${p.name} ${p.founders}`).join(', ');
+      if (!q) return `Founders per former employer, from ${num(d.read)} bios:\n${all()}`;
+      const place = d.places.find((p) => M.fold(p.name) === q || p.slug === q) || d.places.find((p) => M.fold(p.name).includes(q));
+      if (!place) throw new ToolError(`No list for "${text(a.company)}". There is one for: ${all()}.`);
+      const places = placesOf(a.country), words = M.fold(text(a.what)).split(' ').filter(Boolean), from = whole(a.year_from, 0, 2100, 0);
+      const hits = d.people.filter((p) => p.at.some((x) => x.slug === place.slug) && (!places.size || places.has(p.country)) && (!from || p.year >= from) && words.every((w) => M.fold(`${p.what} ${p.startup}`).includes(w)));
+      if (!hits.length) return `No founder from ${place.name} matches.`;
+      const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
+      const part = hits.slice(skip, skip + n);
+      return [shown(skip, part.length, hits.length), '', ...part.map((p) => `- **${p.name}**, ${p.startup} (id: ${p.id}; ${[p.country, p.year].filter(Boolean).join(', ')}): ${p.what}\n  In their bio: "${p.at.find((x) => x.slug === place.slug).said}"${p.linkedin ? `\n  ${p.linkedin}` : ''}`),
+        '', 'From bios the founders or their accelerators published. Only those who say so are counted.', `See them: ${siteLink('alumni.html', { from: place.slug })}`].join('\n');
+    },
+  },
+  {
     name: 'whats_new',
     title: 'What happened lately',
     description: 'The last 7 or 30 days: biggest European rounds, most active investors, startups that just joined an accelerator portfolio and deadlines coming up.',
@@ -1630,13 +1705,41 @@ Your assistant starts this file itself. To add it to Claude Code:
   claude mcp add startups -- node ${typeof __filename === 'string' ? __filename : 'startups-mcp.js'}
 
 Options: --data=DIR  read the data files from a local folder instead of downloading them
+         --http      serve it at /mcp on PORT (3333), so that it can be hosted for claude.ai in the browser
 More: https://github.com/${REPO}/blob/main/integrations/README.md`;
+
+// The same over HTTP (MCP "streamable HTTP", one answer per request, no sessions):
+// what a hosted copy needs so that claude.ai and its phone apps can connect to it.
+// Everything here is public and read-only, so any website may call it.
+function serve(handle, { max = 256 * 1024 } = {}) {
+  return require('http').createServer((req, res) => {
+    const say = (status, body, more = {}) => { res.writeHead(status, { 'access-control-allow-origin': '*', 'access-control-allow-headers': 'content-type, accept, mcp-protocol-version, mcp-session-id', 'access-control-allow-methods': 'POST, OPTIONS', 'x-content-type-options': 'nosniff', ...(body ? { 'content-type': 'application/json' } : {}), ...more }); res.end(body ? JSON.stringify(body) : ''); };
+    const at = String(req.url).split('?')[0].replace(/\/+$/, '');
+    if (req.method === 'OPTIONS') return say(204);
+    if (at === '' && req.method === 'GET') return say(200, { name: 'startup-portfolios', version: VERSION, mcp: '/mcp', about: SITE });
+    if (at !== '/mcp') return say(404, { error: 'The MCP server is at /mcp' });
+    if (req.method !== 'POST') return say(405, { error: 'Send MCP messages with POST' }, { allow: 'POST, OPTIONS' });
+    let size = 0;
+    const parts = [];
+    const wrong = (status, code, message) => say(status, { jsonrpc: '2.0', id: null, error: { code, message } });
+    req.on('data', (c) => { size += c.length; if (size <= max) parts.push(c); });
+    req.on('error', () => res.destroy());
+    req.on('end', async () => {
+      if (size > max) return wrong(413, -32600, 'Message too large');
+      let msg;
+      try { msg = JSON.parse(Buffer.concat(parts).toString('utf8')); } catch (_) { return wrong(400, -32700, 'Parse error'); }
+      const out = await handle(msg);
+      return out ? say(out.id === null ? 400 : 200, out) : say(202);
+    });
+  });
+}
 
 function main(argv = process.argv.slice(2)) {
   if (argv.includes('--help') || argv.includes('-h')) { console.log(HELP); return; }
   if (argv.includes('--version')) { console.log(VERSION); return; }
   const dir = (argv.find((x) => x.startsWith('--data=')) || '').slice(7);
   const handle = createServer({ load: createStore({ dir }) });
+  if (argv.includes('--http')) { const port = Number(process.env.PORT) || 3333; serve(handle).listen(port, () => process.stderr.write(`MCP server on http://localhost:${port}/mcp\n`)); return; }
   const send = (m) => { if (m) process.stdout.write(`${JSON.stringify(m)}\n`); };
   if (process.stdin.isTTY) process.stderr.write(`${HELP}\n\nWaiting for an assistant to connect. Press Ctrl+C to stop.\n`);
   let rest = '';
@@ -1658,7 +1761,7 @@ function main(argv = process.argv.slice(2)) {
   process.stdin.on('end', () => { ended = true; done(); });
 }
 
-module.exports = { createServer, createStore, TOOLS, VERSION, main };
+module.exports = { createServer, createStore, serve, TOOLS, VERSION, main };
 if (require.main === module) main();
 };
 

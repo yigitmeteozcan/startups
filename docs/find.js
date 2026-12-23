@@ -105,6 +105,43 @@
     return out.sort((a, b) => a[0] - b[0]).filter(([, , k]) => !seen.has(k) && seen.add(k)).slice(0, limit).map((x) => x[1]);
   }
 
+  // "robotics startups in New York" asks for robotics and New York. Only words
+  // that say nothing alone go, and never all of them ("The Company").
+  const FILLER = new Set("startup startups company companies in from based that which find show me with the of and for a an who are is girisim girisimler girisimleri sirket sirketler sirketleri startuplar startuplari icin".split(" "));
+  // The data is in English; the first visitors also type Turkish. Without accents.
+  const TURKISH = [["yapay zeka", "ai"], ["saglik", "health"], ["oyun", "gaming"], ["yazilim", "software"], ["egitim", "education"], ["enerji", "energy"], ["savunma", "defen"], ["tarim", "agri"], ["siber guvenlik", "cyber"], ["lojistik", "logistics"], ["finans", "financ"], ["odeme", "payment"], ["perakende", "retail"], ["iklim", "climate"], ["almanya", "germany"], ["ingiltere", "united kingdom"], ["fransa", "france"], ["hollanda", "netherlands"], ["amerika", "united states"], ["ispanya", "spain"], ["cin", "china"]]
+    .map(([tr, en]) => [new RegExp(`(?<![\\p{L}\\p{N}])${tr}(?![\\p{L}\\p{N}])`, "gu"), en]);
+  function wanted(query) {
+    let q = M.fold(query);
+    for (const [tr, en] of TURKISH) q = q.replace(tr, en);
+    const terms = q.split(/\s+/).filter(Boolean), l = terms.filter((t) => !FILLER.has(t));
+    return l.length ? l : terms;
+  }
+  // Is the word there? Short ones only where a word starts, and "ai" as a word of
+  // its own: "paid" and "retail" hold those letters too, half of all startups do.
+  const WHOLE = new Set(["ai", "ar", "vr", "xr", "hr", "it", "us", "uk", "eu"]);
+  function holds(term) {
+    if (!/^[a-z0-9]{1,3}$/.test(term)) return (text) => text.includes(term);
+    const re = new RegExp(`(?<![\\p{L}\\p{N}])${term}${WHOLE.has(term) ? "(?![\\p{L}\\p{N}])" : ""}${term === "ai" ? "|artificial intelligence" : ""}`, "u");
+    return (text) => re.test(text);
+  }
+  // "YC Winter 2026" is W26 to everybody there; spring batches are X25.
+  function batch(program) {
+    const m = /^YC (Winter|Spring|Summer|Fall) 20(\d\d)$/.exec(program || "");
+    return m ? `${{ Winter: "W", Spring: "X", Summer: "S", Fall: "F" }[m[1]]}${m[2]}` : "";
+  }
+
+  // data/fund-names.json: who invests, [name, rounds in Europe, last date, other
+  // spellings]. Somebody who types "Atomico" looks for the investor.
+  function backersAs(rows, query, limit = 2) {
+    const q = M.fold(query).replace(/\s+/g, " ").trim(), t = tight(q);
+    if (t.length < 3) return [];
+    const names = (r) => [r[0], ...(r[3] || [])];
+    const same = rows.filter((r) => names(r).some((n) => tight(n) === t));
+    const begins = same.length ? [] : rows.filter((r) => names(r).some((n) => M.fold(n).startsWith(`${q} `)));
+    return [...same, ...(begins.length <= 3 ? begins : [])].slice(0, limit).map(([name, rounds, last]) => ({ name, rounds, last }));
+  }
+
   // data/raised.json: startups with a known round that are in none of the
   // portfolios, [name, date of the last round, euros, stage, country]. "mistral"
   // finds Mistral AI: the whole name, or its first word.
@@ -248,5 +285,5 @@
     return Object.keys(M.ACCELERATOR_NAMES).filter((s) => String(id).startsWith(`${s}-`)).sort((a, b) => b.length - a.length)[0] || "";
   }
 
-  return { build, open, cut, words, sourceOf, siteOf, apart, closeness, namedFirst, meant, raisedAs, freshest, fitting, once, PICKS, FIELDS };
+  return { build, open, cut, words, sourceOf, siteOf, apart, closeness, namedFirst, meant, wanted, holds, batch, backersAs, raisedAs, freshest, fitting, once, PICKS, FIELDS };
 });

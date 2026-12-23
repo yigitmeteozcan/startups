@@ -66,7 +66,7 @@
   const view = h("div", { class: "live-view" }, track);
   const where = h("span", { class: "live-where" });
   const tag = h("button", { type: "button", class: "live-tag", "aria-haspopup": "dialog", title: "Choose the region and the kinds of news" }, h("i", { "aria-hidden": "true" }), "Live", where);
-  const name = () => { const p = R.short(place()); where.textContent = p || "World"; tag.setAttribute("aria-label", `Live news, ${p ? `${place()} first` : "the whole world"}. Choose region and kinds`); };
+  const name = () => { const p = R.short(places.length ? R.told(places, place()) : place()); where.textContent = p || "World"; tag.setAttribute("aria-label", `Live news, ${p ? `${place()} first` : "the whole world"}. Choose region and kinds`); };
   const pause = h("button", { type: "button", class: "live-btn live-pause" });
   const close = h("button", { type: "button", class: "live-btn", "aria-label": "Hide this bar for a day, the news stays under the bell", title: "Hide for a day" }, "✕");
   let next = 0;

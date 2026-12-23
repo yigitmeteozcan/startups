@@ -102,6 +102,7 @@
   const PLACES = [
     ["Today: what is new for you", "today.html", "today new feed following follow news unread inbox alerts"],
     ["Independent AI startups", "projects.html?list=indie", "indie independent ai startups bootstrapped pre-seed list new products solo founder"],
+    ["Make a post about your market: picture and text", "funding.html?recap=year", "post linkedin twitter x share picture recap year review market report country newsletter"],
     ["Fund card: what kind of fund are you?", "investors.html?card=", "fund card share picture my fund rank wrapped type"],
     ["Every morning: your ChatGPT or Claude reads you the news", "today.html?morning=all", "every morning daily automation automate schedule task agent chatgpt gpt claude ai brief news digest email"],
     ["Your saved startups", "./?list=saved", "saved shortlist list starred favourites mine"],
@@ -133,10 +134,10 @@
     ["Trends", "trends.html", "trends charts statistics numbers insights share"],
     ["This week, ready to post", "today.html?post=1", "week digest newsletter linkedin post"],
     ["The free API and downloads", `${GITHUB}#-apis`, "api json csv excel download data developers"],
-    ["Connect Claude, Cursor or VS Code", `${GITHUB}/blob/main/integrations/README.md#ai-assistants`, "ai assistant mcp server claude cursor chatgpt agent connect"],
+    ["Connect Claude, Cursor or VS Code", "connect.html", "ai assistant mcp server claude cursor chatgpt agent connect"],
     ["Paperfinch, the full one: book a call", "https://cal.com/paperfinch/demo?utm_source=startup-portfolios&utm_medium=find", "full version pricing price call book demo talk contact sales paperfinch associate associates ai analyst agent due diligence notes demo"],
     ["Star it on GitHub", GITHUB, "star github source code repository"],
-  ].filter(([, url]) => url.includes("?") || /^http/.test(url) || APPS[url] && links.some((a) => a.getAttribute("href") === url));
+  ].filter(([, url]) => url.includes("?") || /^(http|connect)/.test(url) || APPS[url] && links.some((a) => a.getAttribute("href") === url));
   const TRY = [
     ["Seed fintech in Turkey", "thesis"], ["Who backs climate startups in Germany?", "investors"],
     ["Your saved startups", "saved"], ["New startups this month", "new"], ["Startups on a globe", "globe"],

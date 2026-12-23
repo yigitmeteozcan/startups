@@ -206,3 +206,32 @@ test('a supporter on the list is no startup, and a new address finds the startup
   assert.deepEqual(F.once(list).map((c) => c.id), ['yc-oldname', 'yc-other']);
   assert.ok(F.closeness(list[1], 'newname.ai') > F.closeness(list[2], 'newname.ai'));
 });
+
+test('a question in plain words finds what its words ask for', () => {
+  assert.deepEqual(F.wanted('robotics startups in New York'), ['robotics', 'new', 'york']);
+  assert.deepEqual(F.wanted('companies based in Turkey'), ['turkey']);
+  assert.deepEqual(F.wanted('The Company'), ['the', 'company'], 'a name of nothing but such words stays');
+  assert.deepEqual(F.wanted('İstanbul yapay zeka girişimleri'), ['istanbul', 'ai']);
+  assert.deepEqual(F.wanted('Sağlık'), ['health']);
+  assert.deepEqual(F.wanted('medicine'), ['medicine'], '"cin" inside a word is not China');
+});
+
+test('short words count only as words', () => {
+  const ai = F.holds('ai');
+  assert.ok(ai('ai for lawyers') && ai('character.ai') && ai('artificial intelligence'));
+  assert.ok(!ai('paid retail email') && !ai('aircraft'));
+  assert.ok(F.holds('uk')('uk britain') && !F.holds('uk')('ukraine'));
+  assert.ok(F.holds('app')('a mobile app') && F.holds('app')('apps') && !F.holds('app')('happy'));
+  assert.ok(F.holds('robot')('microrobots'), 'longer ones are found anywhere');
+  assert.ok(F.holds('w26')('yc winter 2026\nw26'));
+  assert.deepEqual(['YC Winter 2026', 'YC Spring 2025', 'YC Fall 2024', 'YC Summer 2012', 'Startmate Summer 2025', ''].map(F.batch), ['W26', 'X25', 'F24', 'S12', '', '']);
+});
+
+test('an investor typed into the search is told apart from a startup', () => {
+  const rows = [['Atomico', 60, '2026-12-01'], ['High-Tech Gründerfonds (HTGF)', 152, '2026-12-16', ['HTGF']], ['Seed One', 3, '2026-01-01'], ['Seed Two', 3, '2026-01-01'], ['Seed A', 3, '2026-01-01'], ['Seed B', 3, '2026-01-01'], ['Earlybird Venture Capital', 40, '2026-11-01']];
+  assert.deepEqual(F.backersAs(rows, 'atomico'), [{ name: 'Atomico', rounds: 60, last: '2026-12-01' }]);
+  assert.equal(F.backersAs(rows, 'htgf')[0].name, 'High-Tech Gründerfonds (HTGF)');
+  assert.equal(F.backersAs(rows, 'Earlybird')[0].name, 'Earlybird Venture Capital');
+  assert.deepEqual(F.backersAs(rows, 'seed'), [], 'a word that starts many names is a topic');
+  assert.deepEqual(F.backersAs(rows, 'AI'), []);
+});

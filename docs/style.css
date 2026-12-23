@@ -618,6 +618,7 @@ article.selected:not(.card) { border-color: var(--accent); background: #fbfbff; 
   content: ""; position: absolute; top: -1px; right: -1px; width: 0; height: 0;
   background: linear-gradient(225deg, var(--paper) 50%, var(--accent) 50%); transition: width .25s var(--ease), height .25s var(--ease);
 }
+.card[data-key] { cursor: pointer; }
 .card:hover { border-color: var(--line2); box-shadow: 0 6px 24px rgba(17, 19, 24, .06); }
 .card:hover::after, .card.selected::after { width: 14px; height: 14px; }
 .card.selected { border-color: var(--accent); background: #fbfbff; }
@@ -1707,6 +1708,23 @@ textarea.needs { border-color: var(--crit-t); }
 .fc-acts { display: flex; gap: 8px; margin-top: 14px; }
 .fc-acts > * { flex: 1; justify-content: center; }
 
+/* ── The market as a post ── */
+.recap { width: min(940px, calc(100vw - 24px)); }
+.rc-pick { display: flex; flex-wrap: wrap; gap: 8px; }
+.rc-pick select { flex: 1 1 130px; min-width: 0; }
+.rc-pick input { flex: 2 1 270px; min-width: 0; }
+.rc-made { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 14px; }
+.rc-made[hidden] { display: none; }
+.rc-made canvas { display: block; width: 100%; height: auto; }
+.rc-side { display: flex; flex-direction: column; }
+.rc-side textarea { flex: 1; width: 100%; padding: 12px; border: 1px solid var(--line2); border-radius: 0; background: var(--paper); color: inherit; font: 14px/1.5 inherit; font-family: inherit; resize: vertical; }
+@media (max-width: 700px) {
+  .toolbar-actions:has(#btn-recap) { flex-wrap: wrap; overflow: visible; }
+  .toolbar-actions:has(#btn-recap) .btn { flex: 1 1 auto; justify-content: center; }
+  .rc-made { grid-template-columns: minmax(0, 1fr); }
+  .rc-side textarea { min-height: 170px; }
+}
+
 /* ── Every morning: a scheduled task in the reader's own AI ── */
 .morning { width: min(640px, calc(100vw - 24px)); }
 .mo-row { display: grid; gap: 8px; margin-top: 16px; }
@@ -1786,3 +1804,25 @@ table.ck { width: 100%; border-collapse: collapse; background: var(--card); bord
   .ck-act { text-align: left; }
 }
 .ck-safe { font-size: 13.5px; color: var(--text2); margin-left: 6px; }
+
+/* Connect Claude (connect.html) */
+.cn > section { max-width: 800px; }
+.cn > section:first-child h2 { margin-top: 4px; }
+.cn h2 { margin: 26px 0 10px; font-size: 17px; font-weight: 600; letter-spacing: -.01em; }
+.cn-asks ul { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.cn-asks li { display: flex; align-items: center; gap: 10px; padding: 9px 8px 9px 14px; background: var(--card); border: 1px solid var(--line); font-size: 14.5px; }
+.cn-asks q { flex: 1; }
+.cn-asks .btn { flex: none; padding: 5px 8px; font-size: 13px; }
+.cn-apps { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.cn-apps .seg { flex: none; white-space: nowrap; }
+.cn-how { margin-top: 10px; padding: 16px 20px; background: var(--card); border: 1px solid var(--line); font-size: 15px; }
+.cn-how ol { display: grid; gap: 13px; margin: 0; padding-left: 20px; }
+.cn-how p { margin: 0 0 12px; }
+.cn-how p:last-child { margin: 0; }
+.cn-how small, .cn-note { color: var(--label); font-size: 13px; }
+.cn-how code { font: 13px/1.5 var(--mono); }
+.cn-line { display: flex; align-items: center; gap: 10px; margin-top: 8px; padding: 8px 8px 8px 13px; background: var(--ink); color: var(--paper); }
+.cn-line code { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.cn-line .btn { flex: none; padding: 6px 12px; }
+.cn-note { margin: 10px 0 0; }
+.cn-raw p { margin: 0; color: var(--text2); font-size: 14.5px; }

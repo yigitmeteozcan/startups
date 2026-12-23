@@ -4,6 +4,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const zlib = require('zlib');
 
 const root = path.join(__dirname, '..');
 const OUT = path.join(root, 'integrations', 'startups-mcp.js');
@@ -45,9 +46,71 @@ if (require.main === module) module.exports.main();
 `;
 }
 
+// ── Two ways to install it without touching a config file ─────────────────────
+// docs/startups.mcpb: Claude Desktop opens it (an MCPB file is a zip with a manifest).
+// docs/mcp.tgz: an npm package on our own site, so that one line starts it anywhere:
+//   npx -y https://yigitmeteozcan.github.io/startups/mcp.tgz
+const ICON = 'icon.png';
+const SITE = 'https://yigitmeteozcan.github.io/startups/';
+const REPO = 'https://github.com/yigitmeteozcan/startups';
+const DESCRIPTION = 'Search startups, funding rounds and investors, and see who may raise next, from your assistant. Open data, updated daily, no key.';
+
+function manifest() {
+  const { TOOLS, VERSION } = require('../src/mcp');
+  return {
+    manifest_version: '0.3', name: 'startup-portfolios', display_name: 'Startup Portfolios', version: VERSION, description: DESCRIPTION,
+    author: { name: 'startups contributors', url: REPO }, homepage: `${SITE}connect.html`, documentation: `${SITE}connect.html`, support: `${REPO}/issues`, icon: 'icon.png', license: 'MIT',
+    keywords: ['startups', 'venture capital', 'funding', 'accelerators'],
+    server: { type: 'node', entry_point: 'server/index.js', mcp_config: { command: 'node', args: ['${__dirname}/server/index.js'], env: {} } },
+    tools: TOOLS.map((t) => ({ name: t.name, description: t.description })),
+    compatibility: { platforms: ['darwin', 'win32', 'linux'], runtimes: { node: '>=18.0.0' } },
+  };
+}
+const npmPackage = () => ({ name: 'startup-portfolios-mcp', version: manifest().version, description: DESCRIPTION, license: 'MIT', homepage: `${SITE}connect.html`, repository: { type: 'git', url: `git+${REPO}.git` }, bin: { 'startup-portfolios-mcp': 'index.js' }, files: ['index.js'], engines: { node: '>=18' } });
+const files = () => ({
+  mcpb: { 'manifest.json': JSON.stringify(manifest(), null, 2), 'icon.png': fs.readFileSync(path.join(root, 'docs', ICON)), 'server/index.js': bundle() },
+  tgz: { 'package/package.json': JSON.stringify(npmPackage(), null, 2), 'package/index.js': bundle() },
+});
+
+// Written by hand, so the same content is the same file on every machine: a zip
+// whose files are stored as they are, all from 1 January 1980.
+function zip(entries) {
+  const parts = [], index = [];
+  let at = 0;
+  for (const [name, body] of Object.entries(entries)) {
+    const data = Buffer.from(body), label = Buffer.from(name);
+    const head = Buffer.alloc(26);
+    head.writeUInt16LE(20, 0); head.writeUInt16LE(0x21, 8); // version needed, date
+    head.writeUInt32LE(zlib.crc32(data), 10); head.writeUInt32LE(data.length, 14); head.writeUInt32LE(data.length, 18); head.writeUInt16LE(label.length, 22);
+    const tail = Buffer.alloc(14);
+    tail.writeUInt32LE(0o100644 * 65536, 6); tail.writeUInt32LE(at, 10);
+    parts.push(Buffer.from('PK\x03\x04'), head, label, data);
+    index.push(Buffer.from('PK\x01\x02'), Buffer.from([20, 3]), head, tail, label);
+    at += 30 + label.length + data.length;
+  }
+  const list = Buffer.concat(index), end = Buffer.alloc(18), n = Object.keys(entries).length;
+  end.writeUInt16LE(n, 4); end.writeUInt16LE(n, 6); end.writeUInt32LE(list.length, 8); end.writeUInt32LE(at, 12);
+  return Buffer.concat([...parts, list, Buffer.from('PK\x05\x06'), end]);
+}
+function tar(entries) {
+  const parts = [];
+  for (const [name, body] of Object.entries(entries)) {
+    const data = Buffer.from(body), head = Buffer.alloc(512), oct = (n, size) => `${n.toString(8).padStart(size - 1, '0')}\0`;
+    for (const [at, text] of [[0, name], [100, oct(0o755, 8)], [108, oct(0, 8)], [116, oct(0, 8)], [124, oct(data.length, 12)], [136, oct(0, 12)], [148, ' '.repeat(8)], [156, '0'], [257, 'ustar\0'], [263, '00']]) head.write(text, at, 'latin1');
+    head.write(`${head.reduce((n, b) => n + b, 0).toString(8).padStart(6, '0')}\0 `, 148, 'latin1');
+    parts.push(head, data, Buffer.alloc((512 - (data.length % 512)) % 512));
+  }
+  return zlib.gzipSync(Buffer.concat([...parts, Buffer.alloc(1024)]), { level: 9 });
+}
+const MCPB = path.join(root, 'docs', 'startups.mcpb'), TGZ = path.join(root, 'docs', 'mcp.tgz');
+
 if (require.main === module) {
   fs.writeFileSync(OUT, bundle());
+  const f = files();
+  fs.writeFileSync(MCPB, zip(f.mcpb));
+  fs.writeFileSync(TGZ, tar(f.tgz));
+  for (const x of [MCPB, TGZ]) console.log(`✅ ${path.relative(root, x)}: ${Math.round(fs.statSync(x).size / 1024)} KB`);
   console.log(`✅ ${path.relative(root, OUT)}: ${Math.round(fs.statSync(OUT).size / 1024)} KB`);
 }
 
-module.exports = { bundle, OUT };
+module.exports = { bundle, files, manifest, OUT, MCPB, TGZ };
