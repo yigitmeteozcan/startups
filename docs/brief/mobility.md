@@ -1,11 +1,11 @@
 # Startup brief: Mobility
 
-Updated 2026-12-23 07:55 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 10:05 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
-Nothing new.
+- 2026-12-23: **Einride** (Stockholm, Sweden, Transportation) raised €19M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-einride) · [source](https://funding.tech.eu/deals/E3F6F69D-5A60-4E77-8806-4CFC5E1650FD)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -30,8 +30,8 @@ Nothing new.
 
 ## On the move this week (attention, not quality)
 
-- **EmbeDL** (Sweden): #402 on Hugging Face’s trending apps: [embedl/hfviewer](https://huggingface.co/spaces/embedl/hfviewer) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-embedl)
 - **Flexport** (United States): npm downloads up 110% in a week, to 19,513: [reflective-bind](https://www.npmjs.com/package/reflective-bind) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-flexport)
+- **EmbeDL** (Sweden): #400 on Hugging Face’s trending apps: [embedl/hfviewer](https://huggingface.co/spaces/embedl/hfviewer) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-embedl)
 - **Conduit** (United States): started hiring on 2026-12-18, 2 open jobs. The operating system for shipping and receiving. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-conduit-getconduit-ai)
 - **EasyPost** (United States): npm downloads up 17% in a week, to 160,340: [@easypost/api](https://www.npmjs.com/package/@easypost/api) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-easypost)
 

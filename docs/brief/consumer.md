@@ -1,6 +1,6 @@
 # Startup brief: Consumer
 
-Updated 2026-12-23 07:55 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 10:05 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -32,19 +32,19 @@ Nothing new.
 
 ## On the move this week (attention, not quality)
 
-- **ego** (United States): #87 on Hugging Face’s trending models: [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-ego)
-- **T3 Chat** (United States): +77 GitHub stars in 2 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
+- **ego** (United States): #90 on Hugging Face’s trending models: [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-ego)
+- **T3 Chat** (United States): +78 GitHub stars in 2 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
 - **Prana** (United States): started hiring on 2026-12-17, 5 open jobs. An AI primary care doctor in your pocket [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
-- **fal**: #688 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
 - **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
-- **Martian** (United States): #882 on Hugging Face’s trending datasets: [withmartian/routerbench](https://huggingface.co/datasets/withmartian/routerbench) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-martian)
+- **fal**: #913 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
+- **Martian** (United States): #877 on Hugging Face’s trending datasets: [withmartian/routerbench](https://huggingface.co/datasets/withmartian/routerbench) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-martian)
 - **Jinko** (France): started hiring on 2026-12-16, 2 open jobs. Travel Search & Booking Infrastructure for AI agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-jinko)
+- **Freebuff** (United States): +15 GitHub stars in 1 days for [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff): Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freebuff)
 - **Rainbow** (United States): npm downloads up 8% in a week, to 230,068: [@rainbow-me/rainbowkit](https://www.npmjs.com/package/@rainbow-me/rainbowkit) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rainbow)
 - **ShapeScale** (United States): started hiring on 2026-12-19, 1 open jobs. 3D body scanner for clinics, med spas, and gyms. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-shapescale)
-- **Simplify** (United States): +3 GitHub stars in 1 days for [SimplifyJobs/New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions): A collection of full time roles in SWE, Quant, and PM for new grads. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-simplify)
 - **T3 Chat** (United States): npm downloads up 6% in a week, to 309,873: [@uploadthing/mime-types](https://www.npmjs.com/package/@uploadthing/mime-types) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
 - **Photoroom** (France): npm downloads up 32% in a week, to 12,943: [@photoroom/ui](https://www.npmjs.com/package/@photoroom/ui) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-photoroom)
-- And 9 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 12 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
@@ -55,10 +55,10 @@ Nothing new.
 - **Omniaudit**: Adobe University Hackathon 2026 Round 3 Winner: OmniAudit-GEO Agent Skill Marketplace (agentskills.io spec) for Website AI Discoverability & On-Site Engagement [website](https://omniaudit.streamlit.app/) · [project](https://github.com/SH20RAJ/omniaudit)
 - **NoSlop**: NoSlop, winner of the Lovable × GRYT AI hackathon: story-led marketing skill and local review dashboard for any brand. Research, Trial Reels and TikTok workflows, exact approvals, publishing, measurement and recycling. [website](https://noslop-marketing.lovable.app/) · [project](https://github.com/MTADTA/media-engine)
 - **Claus For Alarm**: Claus for Alarm - a Connecticut College hackathon 1st place, "Best Game," for a winter-sports tower defense made in Godot 4.7. [project](https://github.com/quentin-drucker/claus-for-alarm)
+- **Spike**: AI-powered nutrition intelligence that estimates blood glucose spikes from meals, helping users make more informed dietary decisions. 🏆 1st Place at the Mixpanel × Replit Hackathon. [project](https://github.com/srodrift/Spike)
 - **Aldo Rematch**: Agent that routes inspected shoe returns to resale buyers under Python business rules, plus a resell / liquidate / donate break-even model. 2nd of 10 finalist teams, McGill Bensadoun Retail Gen AI Hackathon with ALDO… [website](https://doraaadorable.github.io/aldo-case-study.html) · [project](https://github.com/Doraaadorable/aldo-rematch)
-- **Hot Shelf**: AI vision agent that scores fresh produce displays from store cameras and flags restocking. 1st place, AI @Retail Hackathon (SONAE × 42 Porto) [project](https://github.com/ThiagoCh1/hot-shelf)
-- **Corner Bench**: Does a support bot put the answer on the first screen? A code-graded LLM eval in a real 380x600 chat widget. Consumer AI Safety track winner, Frontier AI Evals Hackathon at Cornell. [project](https://github.com/alexanderjoos/corner-bench)
-- And 1 more: https://yigitmeteozcan.github.io/startups/projects.html
+- **Ai Fitness Ultra**: AI Fitness Ultra — BMI-based fitness, nutrition modeling, workout planner, and progress tracking platform (HITAM First-Year Hackathon Winner). [website](https://vimalpandey2303-pixel.github.io/ai-fitness-ultra/) · [project](https://github.com/vimalpandey2303-pixel/ai-fitness-ultra)
+- And 3 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 

@@ -1,6 +1,6 @@
 # Startup brief: Climate & energy
 
-Updated 2026-12-23 09:36 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 10:05 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -38,6 +38,7 @@ Nothing new.
 ## On the move this week (attention, not quality)
 
 - **Talos** (United States): started hiring on 2026-12-22, 2 open jobs. Predictive maintenance for critical grid infrastructure. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-talos)
+- **Verno** (United States): started hiring on 2026-12-23. AI that executes engineering for chip fabs, energy, and power plants [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-verno)
 
 ## Launched on Hacker News
 

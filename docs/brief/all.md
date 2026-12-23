@@ -1,15 +1,17 @@
 # Startup brief: Everything
 
-Updated 2026-12-23 09:36 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 10:05 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
+- 2026-12-23: **Einride** (Stockholm, Sweden, Transportation) raised €19M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-einride) · [source](https://funding.tech.eu/deals/E3F6F69D-5A60-4E77-8806-4CFC5E1650FD)
 - 2026-12-23: **Ultimate Hockey** (Rotkreuz, Switzerland, Sports) raised an undisclosed amount, from Joachim Hilke. [source](https://funding.tech.eu/deals/62C6A8E1-F00B-4E09-B971-12A676633894)
 - 2026-12-22: **Bionit Labs** (Lecce, Italy, Healthtech) raised €6.7M, Debt, from RIF-T, Fondo per la Ricerca e l’Innovazione and Fondazione Tech and Biomedical, Sefea Impact SGR, SIMEST. [source](https://funding.tech.eu/deals/ECBEA2AB-4F49-453E-89F8-18131CFE5FFC)
 - 2026-12-22: **CytaCoat** (Stockholm, Sweden, Healthtech) raised €6.2M, from Segulah Medical, new investors. [source](https://funding.tech.eu/deals/42D62783-D621-4477-B859-B8CB245321A8)
 - 2026-12-22: **OASYS NOW** (Delft, Netherlands, Legaltech) raised €3M, Seed, from Egas Holding, TenNine.vc, Carmen van Vilsteren, AtVenture. [source](https://funding.tech.eu/deals/5F03BC99-2162-4B6E-AF52-EA7F4DEF67A6)
 - 2026-12-22: **Petrichor** (Belgrade, Serbia, AI) raised €2.6M, Pre-Seed, from Day One Capital, Launchub. [source](https://funding.tech.eu/deals/4537D1DB-CDA3-43E2-9BB0-A8F72F75398D)
+- 2026-12-22: **PropsMadness** (Zagreb, Croatia, Software) raised €1.5M, Seed, from South Central Ventures (SCV), Fil Rouge Capital (FRC). [source](https://funding.tech.eu/deals/4EA0F8F2-19D9-44AD-A08C-E17402126FC0)
 - 2026-12-22: **Quantum Systems** (Germany, Robotics) raised an undisclosed amount, Series D+, from new investors, existing shareholders. [source](https://funding.tech.eu/deals/21DFB3E2-8F5A-435D-B922-BE84796AEB20)
 - 2026-12-22: **Friday** (Berlin, Germany, Fintech) raised an undisclosed amount, from KMSD Holding. [source](https://funding.tech.eu/deals/4BA5855E-4E7E-4883-AE86-2DC2DB7871A2)
 - 2026-12-22: **Dunetrace** (Berlin, Germany, AI) raised an undisclosed amount, Pre-Seed, from IBB Ventures. [source](https://funding.tech.eu/deals/8C8419AF-0C47-46BF-8B81-AA190CF78C41)
@@ -23,19 +25,17 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-18: **XIOS/3** (Linköping, Sweden, Software) raised €12M, from Family Offices. [source](https://funding.tech.eu/deals/253D79B6-526B-473B-8DC8-B5686D50292E)
 - 2026-12-18: **Solar Materials** (Braunschweig, Germany, Cleantech) raised €10M, from EIC Fund, Crédit Mutuel Impact. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-solar-materials) · [source](https://funding.tech.eu/deals/35B1775E-7BDE-4402-8BBC-762D2C1B8F56)
 - 2026-12-18: **Food Brewer** (Horgen , Switzerland, Agritech) raised €9.7M, from new investors. [source](https://funding.tech.eu/deals/52A0F455-A5F0-489C-995E-C45E4EC94B93)
-- 2026-12-18: **Sablefell** (London, United Kingdom, Cybersecurity and Defence) raised €6.5M, Pre-Seed, from Seedcamp, Revent, Entrepreneurs First, Balderton Capital. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=seedcamp-sablefell) · [source](https://funding.tech.eu/deals/96D1E1D1-363A-495C-B484-796F2AD5CB20)
-- 2026-12-18: **Turnleaf Analytics** (London, United Kingdom, Fintech) raised €4.8M, Seed, from BrightCap Ventures, Fuel Ventures. [source](https://funding.tech.eu/deals/C1B603D6-0E5D-40F9-B478-DD373A8F6ABB)
-- And 23 more: https://yigitmeteozcan.github.io/startups/funding.html
+- And 25 more: https://yigitmeteozcan.github.io/startups/funding.html
 
 ## US startups that won a government grant (last 30 days)
 
+- 2026-12-22: **Haptych** (San Carlos, California) won $305K (SBIR Phase I) for: Rendering Tactile Primitives to Reverse Engineer Touch. [website](https://haptych.com) · [source](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2634495)
 - 2026-12-21: **Underlying Pathos** (Sacramento, California) won $293K (SBIR Phase I) for: Closed-Loop Neuro-Linguistic Modeling for Real-Time Error Detection and Decision-Support Under Extreme Pressure. [website](https://underlyingpathos.com) · [source](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2638005)
 - 2026-12-18: **SonoVoice** (Raleigh, North Carolina) won $354K (STTR Phase I) for: Improving access to voice disorder care by developing a remote-enabled vocal assessment device. [source](https://reporter.nih.gov/project-details/11350125)
 - 2026-12-18: **Captura Biopharma** (Little Rock, Arkansas) won $1000K (SBIR Phase II) for: An orally administered decorporation agent to address internal contamination with heavy metal radionuclides. [source](https://reporter.nih.gov/project-details/11314026)
 - 2026-12-17: **Backyard Brains** (Ann Arbor, Michigan) won $347K (SBIR Phase I) for: Spiker:bit: A teacher-ready neuroengineering kit for K-12 coding using students' own body signals. [source](https://reporter.nih.gov/project-details/11410147)
 - 2026-12-16: **Halomine** (Ithaca, New York) won $999K (SBIR Phase II) for: Novel bio-compatible treatment to decontaminate Candida auris. [source](https://reporter.nih.gov/project-details/11408169)
-- 2026-12-16: **Prodigy Biotech** (West Chester, Pennsylvania) won $343K (STTR Phase I) for: Development of a nanoparticle-based formulation for oral delivery of antibodies for the treatment of alcohol associated hepatitis. [source](https://reporter.nih.gov/project-details/11408095)
-- And 8 more: https://yigitmeteozcan.github.io/startups/funding.html?in=us
+- And 9 more: https://yigitmeteozcan.github.io/startups/funding.html?in=us
 
 ## Cleared by the FDA, or a new clinical study (last 60 days)
 
@@ -69,19 +69,19 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## On the move this week (attention, not quality)
 
-- **OpenCode** (Canada): +4,050 GitHub stars in 11 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
+- **OpenCode** (Canada): +5,223 GitHub stars in 11 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **OpenCode** (Canada): 1074 points on Hacker News for [Goodbye Electron: Native desktop and web on Rune](https://news.ycombinator.com/item?id=50936753) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
-- **Unsloth AI** (United States): #9 on Hugging Face’s trending models: [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-unsloth-ai)
+- **Unsloth AI** (United States): #8 on Hugging Face’s trending models: [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-unsloth-ai)
 - **Dexto** (United States): npm downloads up 1515% in a week, to 40,363: [@dexto/agent-management](https://www.npmjs.com/package/@dexto/agent-management) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-dexto)
 - **Parallel** (France): started hiring on 2026-12-10, 11 open jobs. AI agents that run hospitals' hardest workflows [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
-- **PostHog** (United States): +746 GitHub stars in 14 days for [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-posthog)
+- **PostHog** (United States): +758 GitHub stars in 14 days for [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-posthog)
 - **GitLab** (United States): 329 points on Hacker News for [Gitlab.com now supports post-quantum SSH keys](https://news.ycombinator.com/item?id=50961089) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-gitlab)
-- **ego** (United States): #87 on Hugging Face’s trending models: [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-ego)
+- **ego** (United States): #90 on Hugging Face’s trending models: [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-ego)
 - **RevenueCat** (United States): npm downloads up 27% in a week, to 2,290,923: [@revenuecat/purchases-js](https://www.npmjs.com/package/@revenuecat/purchases-js) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-revenuecat)
 - **Swif.ai UEM** (United States): started hiring on 2026-12-16, 9 open jobs. Manage every device. Govern every AI agent. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-swif-ai-uem)
 - **Firecrawl** (United States): +700 GitHub stars in 26 days for [firecrawl/yoji](https://github.com/firecrawl/yoji): yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-firecrawl)
-- **Andon Labs** (United States): 225 points on Hacker News for [Vending-Bench 3](https://news.ycombinator.com/item?id=50960488) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-andon-labs)
-- And 174 more: https://yigitmeteozcan.github.io/startups/movers.html
+- **Andon Labs** (United States): 228 points on Hacker News for [Vending-Bench 3](https://news.ycombinator.com/item?id=50960488) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-andon-labs)
+- And 197 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
@@ -101,7 +101,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **CapacityBench**: CapacityBench evaluates whether agents can understand engineering tradeoffs, which matters for finding optimal config to cut idle GPU time and compute cost. Winner of Systems Track at 2026 Frontier AI Evals Hackathon [website](https://capacitybench.vercel.app/) · [project](https://github.com/leojqian/CapacityBench)
 - **Maverick**: Hands-free, camera-checked step guidance on smart glasses. 1st place, Worn hackathon. [project](https://github.com/jordanmahmood/Maverick)
 - **Scenar**: Winner — Best Use of AI at AppFusion. Android incident-reporting prototype with human-verified AI extraction and an offline-safe fallback. [website](https://ibrahimsalman.me/Projects/projects.html#scenar) · [project](https://github.com/Ibrahim2709-raaz/scenar)
-- And 135 more: https://yigitmeteozcan.github.io/startups/projects.html
+- And 141 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 
