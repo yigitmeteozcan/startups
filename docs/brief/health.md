@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-23 10:06 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 10:48 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -9,6 +9,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-22: **CytaCoat** (Stockholm, Sweden, Healthtech) raised €6.2M, from Segulah Medical, new investors. [source](https://funding.tech.eu/deals/42D62783-D621-4477-B859-B8CB245321A8)
 - 2026-12-18: **One100** (Vienna, Austria, Healthtech) raised €2M, Pre-Seed, from Ibrahim Imam, Hansmann Family Office, Sander van de Rijdt, Peter Windischhofer. [source](https://funding.tech.eu/deals/0BDC0F7E-CB67-454A-9392-5A659985DAE5)
 - 2026-12-17: **Sencure** (Enschede, Netherlands, Healthtech) raised €8.5M, Series B, from Cottonwood Technology Fund, Waves Capital Partners. [source](https://funding.tech.eu/deals/B4566439-62E3-4345-B13F-F8B658B0EA63)
+- 2026-12-17: **Case45** (London, United Kingdom, Healthtech) raised €7.5M, from MBX Capital, Verve Ventures, Modi Ventures. [source](https://funding.tech.eu/deals/846ED24F-BA35-4975-87F3-91DCBE5C9886)
 - 2026-12-17: **Kylys Aesthetics** (Geneva, Switzerland, Healthtech) raised €430K, from FIF Growth. [source](https://funding.tech.eu/deals/7D3404F6-8DA8-4292-94C9-C687C5223617)
 - 2026-12-17: **Anorit Medical** (Espergærde, Denmark, Healthtech) raised €161K, from Gitte Stausholm, Gudrid Mohr Bisgaard, Dorte Iben Toftegaard, Marie-Louise Bjerg. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-anorit-medical) · [source](https://funding.tech.eu/deals/FD9C16FB-F300-4FFC-8E4B-725EBD885985)
 
@@ -50,9 +51,9 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Parallel** (France): started hiring on 2026-12-10, 11 open jobs. AI agents that run hospitals' hardest workflows [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
 - **Prana** (United States): started hiring on 2026-12-17, 5 open jobs. An AI primary care doctor in your pocket [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
 - **Morphik** (United States): 27 points on Hacker News for [How we moved 80% of our AI workload to a 4B model](https://news.ycombinator.com/item?id=50955200) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-morphik)
-- **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
 - **Asteroid** (United States): +52 GitHub stars in 23 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
-- **Raidium** (France): #534 on Hugging Face’s trending datasets: [raidium/LesionLoc-BodyCT](https://huggingface.co/datasets/raidium/LesionLoc-BodyCT) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-raidium)
+- **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
+- **Raidium** (France): #532 on Hugging Face’s trending datasets: [raidium/LesionLoc-BodyCT](https://huggingface.co/datasets/raidium/LesionLoc-BodyCT) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-raidium)
 - **Exin Therapeutics** (United States): started hiring on 2026-12-22, 1 open jobs. Agentic platform for predictive neuro drug discovery [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-exin-therapeutics)
 - **ShapeScale** (United States): started hiring on 2026-12-19, 1 open jobs. 3D body scanner for clinics, med spas, and gyms. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-shapescale)
 - **Novelcare** (United States): started hiring on 2026-12-16, 1 open jobs. Empowering every doctor and every patient to participate in research [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-novelcare)
