@@ -265,7 +265,7 @@ kbd { font: 500 11px/1.5 var(--mono); color: var(--text2); background: rgba(255,
   .hero { padding-top: 12px; }
   .hero > .next { min-height: 32px; margin-bottom: 7px; } .hero > .next .next-list, .hero > .next .next-list a { height: 32px; }
   .hero > .search-one > * { padding-top: 7px; padding-bottom: 7px; min-height: 0; }
-  .hero > .picks { margin-bottom: 7px; }
+  .hero > .picks { min-height: 32px; margin-bottom: 7px; }
   .hero > .picks .toggle { padding-top: 5px; padding-bottom: 5px; }
   .mail.mail { padding-top: 7px; padding-bottom: 8px; }
   .mail.mail > .mail-text { -webkit-line-clamp: 1; }
@@ -464,7 +464,7 @@ body:has(.quiz:not([hidden])) { --ask: 51px; }
   .pl-pf { flex-wrap: wrap; }
   .pl-pf .btn { width: 100%; justify-content: center; }
 }
-.picks { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 10px; }
+.picks { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-height: 35px; margin: 0 0 10px; }
 .picks > b { margin-right: 5px; font-size: 14px; font-weight: 500; }
 .picks .toggle { background: var(--card); border-color: var(--line2); }
 .picks .toggle[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
@@ -645,6 +645,13 @@ a.b-hiring:hover { background: var(--accent); color: #fff; }
 .page-of input { width: 72px; padding: 7px 8px; text-align: center; }
 
 .loading { text-align: center; color: var(--label); padding: 60px 0; font-size: 15px; }
+/* Before the first startups are here: the place they will take, so that nothing jumps. */
+.is-early #results { min-height: 80vh; }
+@media (min-width: 1000px) {
+  .is-early #loading { display: grid; place-items: center; box-sizing: border-box; height: clamp(var(--least, 320px), calc(100vh - var(--above, 464px) - var(--ask, 0px)), 1000px); margin-bottom: 8px; padding: 0; border: 1px solid var(--line2); border-radius: 12px; background: linear-gradient(#f1f0ec, #f1f0ec) 0 0 / 178px 100% no-repeat, linear-gradient(#f1f0ec, #f1f0ec) 0 0 / 100% 40px no-repeat, var(--card); box-shadow: 0 18px 50px rgba(17, 19, 24, .13); }
+  .is-early #view-inbox { background: var(--ink); color: var(--paper); }
+  .is-early #view-list { background: none; color: var(--text2); }
+}
 .loading small { display: block; margin-top: 6px; color: var(--quiet); }
 .loading p { margin-top: 6px; font-size: 14px; color: var(--quiet); }
 .nothing { max-width: 520px; margin: 0 auto; display: grid; gap: 14px; justify-items: center; color: var(--ink); font-size: 15px; }

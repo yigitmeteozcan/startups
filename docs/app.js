@@ -247,6 +247,7 @@
         if (filtered.length) $("btn-pipe").click();
       }
     } catch (err) {
+      document.documentElement.classList.remove("is-early");
       const problem = `${err.message}. Check your connection and refresh the page.`;
       if (partial) { UI.toast("Only the newest startups are here", `The full list didn’t load: ${problem}`); return; }
       $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the dataset.", h("small", {}, problem)));
@@ -1525,6 +1526,7 @@
   function showView(v) {
     const was = view;
     view = VIEWS.includes(v) ? v : "list";
+    document.documentElement.classList.remove("is-early");
     for (const x of VIEWS) $(`view-${x}`).setAttribute("aria-pressed", String(view === x));
     $("globe-view").hidden = view !== "globe";
     $("results").hidden = view !== "list";
