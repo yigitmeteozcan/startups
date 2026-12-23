@@ -11,7 +11,7 @@
 })(typeof self !== "undefined" ? self : this, (root) => {
   const SHARDS = 1024;
   const FIELDS = ["id", "name", "source", "description", "tags", "country", "location", "region", "year", "website", "program", "founders", "status", "stage", "teamSize", "teamSizeRange", "isHiring", "isUnicorn", "isExit", "isBCorp",
-    "alsoIn", "sameAs", "formerNames", "websiteStatus", "websiteMovedTo", "newSince", "topCompany", "totalRaised", "rounds", "raiseSoon", "notStartup", "delistedAt", "delisted"];
+    "alsoIn", "sameAs", "formerNames", "websiteStatus", "websiteMovedTo", "newSince", "topCompany", "totalRaised", "rounds", "raiseSoon", "notStartup", "delistedAt", "delisted", "acquirer", "acquiredYear"];
   const MANY = 90; // more than this at once: the full dataset is quicker
 
   // Which small file a startup is in: FNV-1a of its id.

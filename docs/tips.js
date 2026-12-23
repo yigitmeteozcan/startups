@@ -32,7 +32,7 @@ window.Tips = (() => {
   const TIPS = {
     note: { title: (c) => (c.startup ? `Want a better note on ${c.startup}?` : "Want a better note than this one?"), text: (c) => `This one only knows public data. Forward ${c.startup ? "their" : "a founder’s"} pitch to Paperfinch and get a note written to your fund’s own rules.`, on: "[data-tip=note]" },
     pipeline: { title: "Skip the copy and paste", text: "In Paperfinch you reply “push” to a note and the startup is in your pipeline. Messy sheet? Forward it, and it comes back clean.", on: "[data-tip=pipeline], #btn-pipe" },
-    sheet: { title: "Where does this sheet go next?", text: "Forward a messy sheet to Paperfinch and it comes back clean. Reply “push” to a note and the startup is in your pipeline.", on: "#btn-csv, #btn-xl" },
+    sheet: { title: "Where does this sheet go next?", text: "Forward a messy sheet to Paperfinch and it comes back clean. Reply “push” to a note and the startup is in your pipeline.", on: "#btn-csv, #btn-xl, #btn-copy" },
     follow: { title: "And when one of them writes to you?", text: "Forward the pitch to Paperfinch. The analyst note comes back by email, written to your fund’s own rules.", on: ".follow-btn" },
     picks: { title: "Would you have backed them early?", text: "Raise a $50M fund, read the pitches and pick ten companies in VC Simulator.", cta: "Play the game", url: GAME, on: "[data-box=isUnicorn], [data-box=isExit], [data-flag=isUnicorn], [data-flag=isExit]" },
     mail: { title: "Your analysts can answer by email too", text: "Forward a pitch to Paperfinch and you get the analyst note. Reply “push” and it is in your pipeline.", on: ".mail-btn, #btn-mail" },
@@ -73,6 +73,7 @@ window.Tips = (() => {
     "events.html": ["event", "hours", "lite", "call"],
     "thesis.html": ["scout", "note", "lite", "call"],
     "scout.html": ["engine", "early", "call"],
+    "check.html": ["sheet", "pipeline", "lite", "call"],
     "movers.html": ["watching", "early", "lite", "hours", "call"],
     "play.html": ["note", "founder", "lite", "call"],
   };
@@ -85,6 +86,7 @@ window.Tips = (() => {
     "projects.html": ["Want these found for you?", "Paperfinch’s scout looks for founders who match your fund’s own rules, before any round."],
     "thesis.html": ["This matches public data.", "Paperfinch works from your fund’s own rules, on the pitches in your inbox."],
     "investors.html": ["Raising a fund yourself?", "Paperfinch’s LP agent finds and qualifies the investors who could back it."],
+    "check.html": ["This checks a list once.", "In Paperfinch your pipeline lives: reply “push” to a note and the startup is in it. A messy sheet comes back clean."],
     "movers.html": ["Something moved. Who writes the note?", "Paperfinch does, before your meeting: the deck, the founders, the market, against your fund’s own rules."],
     "raise.html": ["A round is coming. Will you hear of it first?", "Paperfinch’s scout looks for founders who match your fund’s own rules, before any round."],
     "funding.html": ["Read the news with an analyst.", "Select a founder’s name in an article and Paperfinch shows who it is."],

@@ -73,7 +73,7 @@ function cleanText(value) {
 // ── Company names ─────────────────────────────────────────────────────────────
 // "Quo (fka OpenPhone)" -> { name: "Quo", former: ["OpenPhone"] }
 // "Swifty (acq. by Revolut)" -> { name: "Swifty", acquired: true, acquirer: "Revolut" }
-const FORMER = '(?:formerly(?: known as)?|f\\.?\\/?k\\.?\\/?a\\.?|previously(?: known as)?|prev\\.?|prior|former|fmr\\.?|was|ex(?=[- ]))';
+const FORMER = '(?:formerly(?: known as)?|f\\.?\\/?[km]\\.?\\/?a\\.?|p\\.?k\\.?a\\.?|previously(?: known as)?|prev\\.?|prior|former|fmr\\.?|was|ex(?=[-. :]))\\.?';
 const RE_FORMER = new RegExp(`^(.+?)\\s*\\(\\s*${FORMER}(?![a-z])\\s*[:\\-]?\\s*([^()]+)\\)$`, 'i');
 const RE_FORMER_BARE = /^(.+?)\s+(?:fka|f\/k\/a|f\.k\.a\.?|formerly(?: known as)?)\s+(\S.*)$/i;
 const RE_ACQUIRED = /^(.+?)\s*\(\s*(?:acquired|acq(?:\.|[’']d)?)(?![a-z])(?:\s+by)?\s*:?\s*([^()]*)\)$/i;

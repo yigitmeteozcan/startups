@@ -248,5 +248,5 @@
     return Object.keys(M.ACCELERATOR_NAMES).filter((s) => String(id).startsWith(`${s}-`)).sort((a, b) => b.length - a.length)[0] || "";
   }
 
-  return { build, open, cut, words, sourceOf, siteOf, closeness, namedFirst, meant, raisedAs, freshest, fitting, once, PICKS, FIELDS };
+  return { build, open, cut, words, sourceOf, siteOf, apart, closeness, namedFirst, meant, raisedAs, freshest, fitting, once, PICKS, FIELDS };
 });

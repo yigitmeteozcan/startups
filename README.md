@@ -19,6 +19,7 @@
 <p align="center">
   <a href="https://yigitmeteozcan.github.io/startups/"><b>🔎 Open the live explorer</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/today.html"><b>📬 What’s new for you</b></a> ·
+  <a href="https://yigitmeteozcan.github.io/startups/check.html"><b>📋 Check your list</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/thesis.html"><b>🎯 Match your thesis</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/investors.html"><b>🏦 Investors</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/funding.html"><b>💶 Funding rounds</b></a><br>
@@ -60,6 +61,18 @@ Accelerator portfolios are scattered across a dozen different websites, each wit
 - **A page for every startup.** Signals, facts, founders, known rounds, similar startups and the investors with deals like it, on a link you can send: [Stripe](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-stripe).
 - **Analyst note.** One click writes it all up as text for an email, Notion or your CRM, with the questions the data can't answer. Fixed rules, no AI.
 - **Shortlists.** Saved startups stay on your device. Share them as a link, or [push them into your pipeline](#-push-startups-into-your-pipeline).
+
+### 📋 Check your own list
+
+[Paste your pipeline](https://yigitmeteozcan.github.io/startups/check.html), a demo day list or last year's passes, and see who raised, who was bought, who closed and who is hiring.
+
+- **Names, websites or rows of a sheet.** Up to 2,000 lines, or a CSV file. Your own columns come back first in the download, with ours behind them.
+- **It asks instead of guessing.** A website is a sure match. A name that several startups share is a question, and every match says how it was found.
+- **Your list stays with you.** The [matching](docs/lookup.js) runs in your browser and nothing is sent. Come back later and it shows what changed since.
+
+<p align="center">
+  <a href="https://yigitmeteozcan.github.io/startups/check.html"><img src="docs/screenshot-check.png" alt="Check a list: a box to paste names or websites, and below it each startup with what is known: raised, may raise soon, hiring, bought or closed, and the last round" width="760"></a>
+</p>
 
 ### 🎯 Match a fund thesis
 

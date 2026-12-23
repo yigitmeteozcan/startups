@@ -30,6 +30,7 @@
   const APPS = {
     "today.html": ["Today", "today", calendar],
     "./": ["Startups", "startups", icon("M3.5 13.5 6.6 5h10.8l3.1 8.5V19h-17z", "M3.5 13.5h5l1.4 2.4h4.2l1.4-2.4h5")],
+    "check.html": ["Check", "check", icon("M9.5 6h11M9.5 12h11M9.5 18h11", "m3.2 6 1.3 1.3L7 4.8", "m3.2 12 1.3 1.3L7 10.8", "m3.2 18 1.3 1.3L7 16.8")],
     "raise.html": ["Radar", "raise", icon("M12 20.5a8.5 8.5 0 1 1 8.5-8.5", "M12 16a4 4 0 1 1 4-4", "M12 12 19 5")],
     "movers.html": ["Movers", "movers", icon("M4 17.5 10 11l3.6 3.6L20 7.5", "M14.8 7H20.5v5.7")],
     "projects.html": ["Early", "early", icon("M12 20.5v-9", "M12 13.5c0-3.6-2.4-5.8-7-6 .1 4.2 2.7 6.2 7 6z", "M12 11c0-4 2.5-6.6 7.2-7 .1 4.8-2.6 7.2-7.2 7z")],
@@ -106,6 +107,7 @@
     ["New startups this month", "./?isNew=1", "new latest recent added month"],
     ["Movers: stars, downloads, Hacker News, FDA, hiring", "movers.html", "movers moving trending hot github stars npm downloads hugging face models hacker news hiring jobs fda clearance clinical trials momentum growth signals traction"],
     ["Would you have backed it? Five startups a day", "play.html", "play game quiz daily five backed pass unicorn guess streak fun"],
+    ["Check a list: who raised, who closed", "check.html", "check paste list pipeline portfolio csv sheet excel upload import bulk names websites enrich compare moved raised closed acquired demo day"],
     ["Raise radar: who raises next", "raise.html", "raise radar next round soon fundraising predict likely"],
     ["Just out of an accelerator, no round yet", "raise.html?tab=new", "demo day batch graduates new cohort yc raising now"],
     ["Startups that are hiring", "./?isHiring=1", "hiring jobs roles work careers"],
@@ -257,6 +259,15 @@
     input.focus();
   }
   open.addEventListener("click", ask);
+  // A whole list pasted into a search box: that is a job for "Check a list".
+  document.addEventListener("paste", (e) => {
+    if (!e.target.matches || !e.target.matches(".ask-input, #q") || !e.clipboardData) return;
+    const text = e.clipboardData.getData("text/plain");
+    if (text.split("\n").filter((l) => l.trim()).length < 3) return;
+    try { sessionStorage.setItem("startups:pasted", text.slice(0, 400000)); } catch (_) { return; }
+    e.preventDefault();
+    location.assign("check.html");
+  });
   addEventListener("keydown", (e) => {
     const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName || "") || e.target.isContentEditable;
     const combo = (e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === "k";

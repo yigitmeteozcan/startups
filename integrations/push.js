@@ -157,6 +157,7 @@ function filterStartups(companies, a) {
   const fits = a.thesis ? thesisFilter(a.thesis).fits : () => true;
   const found = companies.filter((c) => {
     if (f.ids.length && !f.ids.includes(String(c.id).toLowerCase())) return false;
+    if (c.notStartup && !f.ids.length) return false; // a bank that supports the accelerator, a venture fund
     if (terms.length) {
       const hay = [
         c.name, (c.formerNames || []).join(" "), c.description, (c.tags || []).join(" "), c.location, c.country,
