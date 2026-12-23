@@ -44,12 +44,16 @@ test('two different LinkedIn pages, or only personal mail, tell us nothing', asy
   assert.deepEqual(r, { s: 'ok' });
 });
 
+const titled = (title) => html('x').replace('<title>Acme</title>', `<title>${title}</title>`);
 test('moved, renamed, parked, closed, blocked and missing websites', async () => {
   assert.deepEqual(await look({ 'https://acme.io/': { status: 301, to: 'https://www.bigco.com/acme' }, 'https://www.bigco.com/acme': html('hi') }), { s: 'moved', to: 'bigco.com' });
   assert.deepEqual(await look({ 'https://acme.io/': { status: 302, to: 'https://acme.com/' }, 'https://acme.com/': html('hi') }), { s: 'ok', to: 'acme.com' });
   assert.deepEqual(await look({ 'https://acme.io/': { status: 302, to: '/en' }, 'https://acme.io/en': html('hi') }), { s: 'ok' });
   assert.equal((await look({ 'https://acme.io/': html('This domain is for sale!') })).s, 'parked');
   assert.equal((await look({ 'https://acme.io/': html('', '<meta name="description" content="Situs slot gacor hari ini">') })).s, 'parked');
+  for (const taken of ['Eurogrand Casino – Das beste Online-Casino in Österreich', 'Real Money Pokies Online Australia 2026', 'Domain Intercepted by 301Domains', 'NameBright - Coming Soon', 'Top 8 Spy Apps']) assert.equal((await look({ 'https://acme.io/': titled(taken) })).s, 'parked', taken);
+  for (const blank of ['Hello World', 'My Blog – My WordPress Blog']) assert.equal((await look({ 'https://acme.io/': titled(blank) })).s, 'down', blank);
+  for (const fine of ['Acme: fraud checks for casinos and banks', 'Hello World Coffee, a roaster', 'Acme Casino Nights: games for your event']) assert.equal((await look({ 'https://acme.io/': titled(fine) })).s, 'ok', fine);
   assert.equal((await look({ 'https://acme.io/': { status: 302, to: 'https://www.hugedomains.com/x' }, 'https://www.hugedomains.com/x': html('x') })).s, 'parked');
   // A long page that only mentions the words is a real company.
   assert.equal((await look({ 'https://acme.io/': html(`Find out if a domain is for sale. ${'word '.repeat(12000)}`) })).s, 'ok');

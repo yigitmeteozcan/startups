@@ -601,11 +601,15 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
   const raised = matchRounds(data.companies, rounds);
   data.companies = data.companies.map(({ description, descriptionOriginal, linkedin, twitter, contactEmail, websiteStatus, kind, raised: _, ...c }) => {
     const [last] = raised.get(c.id) || [];
-    const s = said.get(c.id) || {};
+    // The park's link leads to somebody else by now (`site: "other"`): nothing from there.
+    const gone = (TEXTS[c.id] || {}).site === 'other';
+    if (gone) c.website = '';
+    const s = (!gone && said.get(c.id)) || {};
     // The year its own site gives, where the park gives none.
     if (c.foundedFrom) { c.founded = null; delete c.foundedFrom; }
-    // A year that is another body's, read by hand: `founded: 0` in the texts file.
-    const f = !c.founded && !['parked', 'moved'].includes(s.websiteStatus) && (TEXTS[c.id] || {}).founded !== 0 && (websites[domainOf(c.website)] || {}).f;
+    // Read by hand: the year it gives in its own words, or 0 for a year that is another body's.
+    const read = (TEXTS[c.id] || {}).founded;
+    const f = !c.founded && (read || (read !== 0 && !['parked', 'moved'].includes(s.websiteStatus) && (websites[domainOf(c.website)] || {}).f));
     if (f) Object.assign(c, { founded: f, foundedFrom: 'website' });
     const twin = byDomain.get(domainOf(c.website));
     const about = aboutText((twin && twin.description) || s.description, c.id);

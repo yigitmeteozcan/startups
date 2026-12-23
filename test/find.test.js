@@ -159,6 +159,16 @@ test('founded after it joined: said, not left as a riddle', () => {
   assert.deepEqual([founded(2011, 2015), founded(2011, 2009), founded(2011, 2011), founded(null, 2015)], ['2015, after joining', '2009', undefined, '2015']);
 });
 
+test('an address that is somebody else’s by now leads to the archive, not to them', () => {
+  const Note = require('../docs/note.js');
+  const c = { id: 'yc-a', name: 'A', website: 'http://a.com', year: 2016, websiteStatus: 'parked' };
+  assert.equal(Note.site(c).url, 'https://web.archive.org/web/20161231/http://a.com');
+  assert.equal(Note.site(c).label, 'Old website');
+  assert.ok(Note.note(c).includes('Old website: https://web.archive.org/') && !Note.mailList([c]).body.includes(' http://a.com'));
+  assert.deepEqual(Note.site({ ...c, websiteStatus: 'ok' }), { url: 'http://a.com', label: 'Website', about: '' });
+  assert.equal(Note.site({ name: 'B', websiteStatus: 'parked' }).url, '');
+});
+
 test('looking for one startup: the name first, by address, with a letter wrong', () => {
   const co = (name, more = {}) => ({ id: `yc-${name}`, name, source: 'yc', description: '', tags: [], ...more });
   const list = [co('Goldbridge', { description: 'Ramp for real estate' }), co('Ramp Chair'), co('Ramp', { website: 'https://ramp.com' }), co('Andon Labs', { formerNames: ['Vectorview'], website: 'https://www.andonlabs.com/', founders: [{ name: 'Lukas Petersson' }] }), co('Rippling', { isUnicorn: true })];

@@ -1,7 +1,7 @@
 <h1 align="center">Startup Portfolios API</h1>
 
 <p align="center">
-  <b>The free, open API for 29,548 startups funded by the world's top accelerators.</b><br>
+  <b>The free, open API for 29,549 startups funded by the world's top accelerators.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
   Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network · Start-Up Chile · Village Global · Founders Factory · Alibaba Entrepreneurs Fund · ZhenFund · MiraclePlus · EIC Accelerator<br>
   JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. New startups and rounds all through the day. No sign-up, no key.
@@ -157,7 +157,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 
 > Last updated: **2026-12-23**
 
-- **29,548** startups across **32** portfolio sources, in 31,397 records: a startup that went through two accelerators has one for each, linked by `sameAs`
+- **29,549** startups across **32** portfolio sources, in 31,397 records: a startup that went through two accelerators has one for each, linked by `sameAs`
 - **691** accelerator programs / cohorts
 - **709** industry verticals
 - **126** countries · **104** world regions, across **31** cohort years
@@ -1339,17 +1339,17 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 
 | Country | Companies | API |
 |---|---|---|
-| United States | 12980 | [`by-country/united-states.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json) |
-| Japan | 3129 | [`by-country/japan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/japan.json) |
+| United States | 12974 | [`by-country/united-states.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json) |
+| Japan | 3132 | [`by-country/japan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/japan.json) |
 | United Kingdom | 1584 | [`by-country/united-kingdom.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-kingdom.json) |
 | Canada | 1202 | [`by-country/canada.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/canada.json) |
 | Germany | 703 | [`by-country/germany.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/germany.json) |
 | France | 673 | [`by-country/france.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/france.json) |
 | India | 571 | [`by-country/india.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/india.json) |
-| Singapore | 523 | [`by-country/singapore.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/singapore.json) |
+| Singapore | 522 | [`by-country/singapore.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/singapore.json) |
 | Spain | 451 | [`by-country/spain.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/spain.json) |
 | Israel | 383 | [`by-country/israel.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/israel.json) |
-| South Korea | 370 | [`by-country/south-korea.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/south-korea.json) |
+| South Korea | 371 | [`by-country/south-korea.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/south-korea.json) |
 | Australia | 340 | [`by-country/australia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/australia.json) |
 | Netherlands | 316 | [`by-country/netherlands.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/netherlands.json) |
 | Italy | 307 | [`by-country/italy.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/italy.json) |
@@ -1364,9 +1364,9 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Nigeria | 157 | [`by-country/nigeria.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/nigeria.json) |
 | China | 154 | [`by-country/china.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/china.json) |
 | Estonia | 144 | [`by-country/estonia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/estonia.json) |
-| Indonesia | 137 | [`by-country/indonesia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/indonesia.json) |
+| Indonesia | 139 | [`by-country/indonesia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/indonesia.json) |
 | Switzerland | 136 | [`by-country/switzerland.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/switzerland.json) |
-| Brazil | 134 | [`by-country/brazil.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/brazil.json) |
+| Brazil | 135 | [`by-country/brazil.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/brazil.json) |
 | Hong Kong | 115 | [`by-country/hong-kong.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/hong-kong.json) |
 | Saudi Arabia | 110 | [`by-country/saudi-arabia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/saudi-arabia.json) |
 | Chile | 107 | [`by-country/chile.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/chile.json) |
@@ -1385,7 +1385,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Taiwan | 49 | [`by-country/taiwan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/taiwan.json) |
 | Pakistan | 44 | [`by-country/pakistan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/pakistan.json) |
 | Puerto Rico | 42 | [`by-country/puerto-rico.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/puerto-rico.json) |
-| Vietnam | 41 | [`by-country/vietnam.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/vietnam.json) |
+| Vietnam | 40 | [`by-country/vietnam.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/vietnam.json) |
 | Hungary | 33 | [`by-country/hungary.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/hungary.json) |
 | South Africa | 30 | [`by-country/south-africa.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/south-africa.json) |
 | Peru | 30 | [`by-country/peru.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/peru.json) |

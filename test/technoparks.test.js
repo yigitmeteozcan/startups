@@ -176,7 +176,9 @@ test('technoparks: the lines written by hand are complete and carry no contact d
   assert.ok(sectors.size < 20, [...sectors].join(', '));
   for (const [id, t] of Object.entries(texts)) {
     // Without `was` a line stands while the site says nothing; hiding a text always needs the text.
-    assert.ok(t.was ? t.en || t.drop || t.sector || t.founded === 0 : !t.drop && (t.en || t.sector || t.name || t.founded === 0), id);
+    assert.ok(t.was ? t.en || t.drop || t.sector || t.founded === 0 : !t.drop && (t.en || t.sector || t.name || t.founded === 0 || t.site), id);
+    assert.ok(t.founded === undefined || t.founded === 0 || (Number.isInteger(t.founded) && t.founded > 1950 && t.founded <= 2026), id);
+    assert.ok(!t.site || t.site === 'other', id);
     assert.ok(!t.kind || ['institution', 'service'].includes(t.kind), id);
     if (t.en) assert.match(t.en, /^[^@]{5,170}[.!]$/, id);
     assert.doesNotMatch(t.en || '', /\+90|\b0\d{3} \d{3}/, id);

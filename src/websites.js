@@ -153,12 +153,12 @@ const PARKING_HOSTS = /(^|\.)(sedo|sedoparking|hugedomains|dan|afternic|bodis|pa
 // is often a sales partner's or a branch's.
 const weakPlace = (r) => (r.cf === 'reg' && r.c === 'Singapore') || Boolean(r.q && r.cf === 'tel');
 
-const PARKED = /domain (name )?(is|may be|might be) (available )?for (sale|purchase)|buy this domain|this domain (is|has been) (parked|registered at)|parked free,? courtesy of|this (web ?page|domain) is parked|inquire about this domain|make an offer on this domain|future home of something quite cool|location\.href\s*=\s*["']\/lander|sedoparking|parkingcrew|domain for sale|domain name has been registered|domain name registration and reservation|currently parked by/i;
+const PARKED = /domain (name )?(is|may be|might be) (available )?for (sale|purchase)|buy this domain|this domain (is|has been) (parked|registered at)|parked free,? courtesy of|this (web ?page|domain) is parked|inquire about this domain|make an offer on this domain|future home of something quite cool|location\.href\s*=\s*["']\/lander|sedoparking|parkingcrew|domain for sale|domain name has been registered|domain name registration and reservation|currently parked by|domain intercepted by|namebright - coming soon|registered (?:&|&amp;|and) protected by markmonitor|hosted by doteasy|build a free website - network solutions/i;
 // An old domain that a betting site or a domain seller has picked up since.
-const TAKEN_PAGE = /slot gacor|situs (slot|judi|toto|togel|resmi)|\btogel\b|nhà cái|nha cai|bahis site|deneme bonusu|xoilac|soi kèo|judi (online|bola)|trực tiếp bóng đá|link vào \S+ mới nhất|taraftarium|selçuksports|canlı bahis|bahis siteleri|online casinos?\b|casino bonus|sportsbooks accepting|betting (?:sites|tips)|\bgacor\b|\bmaxwin\b|main game online|anti (?:down|rungkad)|\bRTP (?:live|slot)|คาสิโน|สล็อต|บาคาร่า|หวย|แทงบอล|เว็บตรง|伟德|victor ?1946|彩票|体彩|福彩|飞艇|博彩|棋牌|娱乐城|百家乐|казино|букмекер|(?:wow|diablo 4|warcraft) (?:guides|and (?:world|diablo))|boost(?:ing)? guides?.{0,60}(?:achievements|leveling)|cryptocurrency analytics.{0,60}informed decisions/i;
+const TAKEN_PAGE = /slot gacor|slot online|online[ -]casinos?\b|\bcasinos? (?:apps for|game:|in canada|uk - login)|real money (?:casino|pokies)|no deposit (?:bonus|offers)|pokies online|poker trực tuyến|spy apps\b|소액결제 현금화|slots · fishing|\bSIAP\d\d|\bKOKO\d{3}|situs (slot|judi|toto|togel|resmi)|\btogel\b|nhà cái|nha cai|bahis site|deneme bonusu|xoilac|soi kèo|judi (online|bola)|trực tiếp bóng đá|link vào \S+ mới nhất|taraftarium|selçuksports|canlı bahis|bahis siteleri|casino bonus|sportsbooks accepting|betting (?:sites|tips)|\bgacor\b|\bmaxwin\b|main game online|anti (?:down|rungkad)|\bRTP (?:live|slot)|คาสิโน|สล็อต|บาคาร่า|หวย|แทงบอล|เว็บตรง|伟德|victor ?1946|彩票|体彩|福彩|飞艇|博彩|棋牌|娱乐城|百家乐|казино|букмекер|(?:wow|diablo 4|warcraft) (?:guides|and (?:world|diablo))|boost(?:ing)? guides?.{0,60}(?:achievements|leveling)|cryptocurrency analytics.{0,60}informed decisions/i;
 // Read one by one: the page is about another subject than the startup (games,
 // bets, coins), or the address now leads to an unrelated shop or club.
-const TAKEN_SITES = new Set(['sleektext.com', 'omlet.me', 'nightingaleapp.com', 'everybodydancenow.org', 'vocate.me', 'neptuneffs.com', 'gumusdeposu.com', 'decorworld.com.tw', 'lantermancoalition.org']);
+const TAKEN_SITES = new Set(['sleektext.com', 'omlet.me', 'nightingaleapp.com', 'everybodydancenow.org', 'vocate.me', 'neptuneffs.com', 'gumusdeposu.com', 'decorworld.com.tw', 'lantermancoalition.org', 'uplette.com', 'littleeye.co', 'yacob.com', 'zenneatech.com', 'kyunano.jp', 'moquality.com', 'mentio.ca', 'vetsoncall.pet', 'checkgoodsapp.com']);
 // Not clear whose words these are: the address stays, the text is not taken over.
 const UNSURE_SITES = new Set(['solarunion.com', 'modewalk.com']);
 // Says nothing about the company.
@@ -169,7 +169,7 @@ const TAKEN_HOST = /togel|nhacai|xoilac|^situs|bahis|casino|xbet|\d{2,}bet|bet\d
 // A page on a service everybody uses says nothing about who owns the startup.
 const ANYBODY = /^(google|accounts\.google|github|linkedin|messenger|facebook|instagram|wellfound|ycombinator|apps\.apple|play\.google|startengine|storymaps\.arcgis|app\.youform|mysharetribe)\.com$|(^|\.)(my\.canva\.site|imweb\.me|cloudflareaccess\.com|godaddysites\.com|azure-api\.net|vercel\.app|netlify\.app|webflow\.io|framer\.website|pages\.dev|website\.builders)$/i;
 // The page a web server shows before anybody has put a site there.
-const BLANK = /^(welcome to nginx|apache2? (debian|ubuntu|centos)|domain default page|default (web site )?page|test page for|iis windows|it works!|index of \/|sorry, the website has been stopped)/i;
+const BLANK = /^(welcome to nginx|apache2? (debian|ubuntu|centos)|domain default page|default (web site )?page|test page for|iis windows|it works!|index of \/|sorry, the website has been stopped|hello world!?$|my blog\b.{0,5}my wordpress blog|nexcess$|under construction - awesome site in the making)/i;
 const CLOSED = /account (has been )?suspended|this site has been suspended|website (is )?no longer available|this shop is unavailable|site not found|there isn.t a github pages site here|project not found|no such app|domain not claimed|page isn.t (connected|available)|store is unavailable/i;
 const CHALLENGE = /just a moment|attention required|checking your browser|verify you are (a )?human|access denied|captcha/i;
 
@@ -218,12 +218,17 @@ const FOUNDED = [
   new RegExp(`(?:^|[^\\d])${YEAR}\\s?['’‘]?\\s?(?:de|da|te|ta)(?=\\s)([^.!?]{0,40}?)\\skurul(?:an|du|muş|mus|duğu)`, 'giu'),
   new RegExp(`kuruluş(?: yılı| tarihi)?\\s*:\\s*(?:[\\d.]{2,6}\\.)?${YEAR}()(?!\\d)`, 'giu'),
   new RegExp(`\\b(?:founded|established) (?:in|on) (?:\\p{L}{3,9} )?${YEAR}()(?!\\d)`, 'giu'),
+  new RegExp(`\\b(?:founded|established) (?:in|at) ([^.!?\\d]{3,70}?) in (?:\\p{L}{3,9} )?${YEAR}(?!\\d)`, 'giu'), // "founded in Ankara in 2019"
+  new RegExp(`(?:^|[^\\d])${YEAR}\\s+\\p{L}{4,7} ayında ([^.!?\\d]{0,60}?)kurul(?:an|du|muş|mus)`, 'giu'), // "2020 Haziran ayında kurulan"
 ];
 const SOMEBODY = /derneğ|vakf|üniversite|fakülte|n[ıiuü]n\s|\bholding|\bgrub/iu; // another body was founded
 function founding(html, now = Date.now()) {
   const text = cleanText(html.replace(/<(script|style|noscript|svg|template)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ');
   const years = new Map();
-  for (const re of FOUNDED) for (const m of text.matchAll(re)) if (!SOMEBODY.test(m[2] || '') && Number(m[1]) <= new Date(now).getUTCFullYear() && !years.has(Number(m[1]))) years.set(Number(m[1]), text.slice(Math.max(0, m.index - 60), m.index + m[0].length + 30));
+  for (const re of FOUNDED) for (const m of text.matchAll(re)) {
+    const [year, between] = /^\d{4}$/.test(m[1]) ? [Number(m[1]), m[2]] : [Number(m[2]), ''];
+    if (!SOMEBODY.test(between || '') && year <= new Date(now).getUTCFullYear() && !years.has(year)) years.set(year, text.slice(Math.max(0, m.index - 60), m.index + m[0].length + 30));
+  }
   if (years.size !== 1) return { year: 0, said: '' };
   const [[year, said]] = years;
   return { year, said };
@@ -502,7 +507,7 @@ function applyWebsites(companies, state) {
     for (const k of ['websiteStatus', 'websiteCheckedAt', 'websiteMovedTo', 'contactEmail']) delete c[k];
     const r = own.has(c) && state[own.get(c)];
     if (!r || !['ok', 'moved', 'parked', 'down'].includes(r.s)) continue;
-    let status = TAKEN_SITES.has(own.get(c)) || TAKEN_SITES.has(r.to) || TAKEN_PAGE.test(`${r.t || ''} ${r.d || ''}`) || PARKED.test(r.d || '') ? 'parked' : BLANK.test(r.t || '') ? 'down' : r.s;
+    let status = TAKEN_SITES.has(own.get(c)) || TAKEN_SITES.has(r.to) || TAKEN_PAGE.test(`${r.t || ''} ${r.d || ''} ${r.p || ''}`) || PARKED.test(r.t || '') || PARKED.test(r.d || '') ? 'parked' : BLANK.test(r.t || '') ? 'down' : r.s;
     if (status === 'moved') {
       if (sameStartup(r.to, c)) status = 'ok';
       else if (TAKEN_HOST.test(r.to)) status = 'parked';

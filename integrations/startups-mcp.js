@@ -909,6 +909,15 @@ modules["note.js"] = (module, exports, load) => {
     return text ? `${text}, ${Number(String(c.websiteCheckedAt).slice(8))} ${month(c.websiteCheckedAt)}` : "";
   }
 
+  // Where "Website" leads. An address that somebody else has by now (a casino, a domain
+  // seller) is no place to send anybody: the Internet Archive's copy from its own time.
+  function site(c) {
+    const url = http(c.website);
+    if (!url || c.websiteStatus !== "parked") return { url, label: "Website", about: "" };
+    const year = Number(c.year) || 2018;
+    return { url: `https://web.archive.org/web/${year}1231/${url}`, label: "Old website", about: `The address is no longer theirs. This is the Internet Archive’s copy from around ${year}` };
+  }
+
   // Reasons to look now, strongest first. Every line is a fact from the data.
   function signals(c, { now = new Date() } = {}) {
     const out = [];
@@ -1071,7 +1080,7 @@ modules["note.js"] = (module, exports, load) => {
     const lines = [`# ${c.name}`];
     if (c.description) lines.push("", c.description.trim());
     lines.push("", ...facts(c, { now }).map(([k, v]) => `${k}: ${v}`));
-    if (http(c.website)) lines.push(`Website: ${c.website}`);
+    if (http(c.website)) lines.push(`${site(c).label}: ${site(c).url}`);
     if (http((c.social || {}).linkedin)) lines.push(`LinkedIn: ${c.social.linkedin}`);
     const s = signals(c, { now });
     if (s.length) lines.push("", "## Signals", ...s.map((x) => `- ${x.text}`));
@@ -1107,7 +1116,7 @@ modules["note.js"] = (module, exports, load) => {
     const news = signals(c, { now }).slice(0, 3).map((s) => s.text);
     const lines = [c.name, cut(c.description, 260), ""];
     for (const [k, v] of facts(c, { now })) if (!["Website check", "YC partner"].includes(k)) lines.push(`${k}: ${cut(v, 90)}`);
-    if (http(c.website)) lines.push(`Website: ${c.website}`);
+    if (http(c.website)) lines.push(`${site(c).label}: ${site(c).url}`);
     if (news.length) lines.push(`Signals: ${cut(news.join("; "), 220)}`);
     if (people.length) lines.push("", "Founders:", ...people.map((f) => `- ${[f.name, cut(f.role, 40)].filter(Boolean).join(", ")}${http(f.linkedin) ? `: ${f.linkedin}` : ""}`));
     lines.push("", `Full profile: ${page(c)}`);
@@ -1129,7 +1138,7 @@ modules["note.js"] = (module, exports, load) => {
     const lines = [];
     let size = 0;
     for (const c of list) {
-      const line = `- ${c.name}${c.description ? `: ${cut(c.description, 70)}` : ""}${http(c.website) ? ` ${c.website}` : ""}`;
+      const line = `- ${c.name}${c.description ? `: ${cut(c.description, 70)}` : ""}${http(c.website) ? ` ${site(c).url}` : ""}`;
       if (size + line.length > 1000 || lines.length === 15) break;
       size += line.length;
       lines.push(line);
@@ -1178,7 +1187,7 @@ modules["note.js"] = (module, exports, load) => {
     return out;
   }
 
-  return { signals, moving, stepText, today, formerNames, facts, team, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
+  return { signals, moving, stepText, today, formerNames, facts, team, questions, note, mail, hello, mailList, mailto, site, siteCheck, backers, roundText, place, accelerator, and, month, short };
 });
 };
 

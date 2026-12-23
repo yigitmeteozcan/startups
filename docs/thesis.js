@@ -159,7 +159,7 @@
     const people = (team.sure ? team.people : []).filter((f) => f.active !== false).slice(0, 4).flatMap((f, i) => [i ? ", " : "", extLink(f.linkedin, f.name, { title: `${f.name} on LinkedIn` }) || f.name]);
     const src = [c.source, ...(c.alsoIn || [])].map((s) => M.ACCELERATOR_NAMES[s] || s).join(", ");
     return h("article", { class: "match" },
-      h("div", { class: "name" }, pick.box({ company: c }, c.name), extLink(c.website, c.name) || h("span", {}, c.name), h("span", { class: `badge fit fit-${fit}` }, FIT[fit])),
+      h("div", { class: "name" }, pick.box({ company: c }, c.name), extLink(window.StartupNote.site(c).url, c.name) || h("span", {}, c.name), h("span", { class: `badge fit fit-${fit}` }, FIT[fit])),
       c.description && h("div", { class: "desc" }, c.description),
       fitReasons(reasons),
       h("div", { class: "meta" },

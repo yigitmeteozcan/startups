@@ -707,7 +707,7 @@
 
     // The name opens the startup here, with founders, rounds and startups like it.
     const named = window.StartupNote.today(c) || "(unnamed)";
-    const title = c.id ? h("a", { href: Profile.url(c.id) }, named) : extLink(c.website, named) || h("span", {}, named);
+    const title = c.id ? h("a", { href: Profile.url(c.id) }, named) : extLink(StartupNote.site(c).url, named) || h("span", {}, named);
     const badges = [
       c.isUnicorn && h("span", { class: "badge b-uni" }, "Unicorn"),
       isNew(c) && h("span", { class: "badge b-new", title: `Just joined ${sourceLabel(c.source)}, listed since ${c.newSince}` }, "New"),
@@ -747,7 +747,7 @@
     const former = StartupNote.formerNames(c);
     const soc = c.social || {};
     const socialLinks = [
-      extLink(c.website, "Website", `${c.name}: website`),
+      extLink(StartupNote.site(c).url, StartupNote.site(c).label, StartupNote.site(c).about || `${c.name}: website`),
       extLink(soc.linkedin, /\/in\//.test(soc.linkedin) ? "LinkedIn (a person)" : "LinkedIn", `${c.name} on LinkedIn`),
       extLink(soc.twitter, "X", `${c.name} on X (Twitter)`),
       extLink(soc.crunchbase, "Crunchbase", `${c.name} on Crunchbase`),
@@ -1504,7 +1504,7 @@
     $("gp-places").replaceChildren(back);
     $("gp-list").replaceChildren(
       ...here.slice(0, 40).map((c) => {
-        const href = safeUrl(c.website);
+        const href = safeUrl(StartupNote.site(c).url);
         const body = [c.name, h("small", {}, [SOURCE_SHORT[c.source] || c.source, c.year, c.description].filter(Boolean).join(" · "))];
         return href
           ? h("a", { class: "gp-co", href, target: "_blank", rel: "noopener noreferrer" }, ...body)
