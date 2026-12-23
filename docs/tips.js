@@ -52,8 +52,8 @@ window.Tips = (() => {
     hours: { title: "An associate has 40 hours a week", text: "How many go to reading pitches, checking founders and typing notes? Paperfinch does that part, and its dashboard shows the hours you got back.", page: "trends.html today.html", stay: 25000 },
     more: { title: "Who on your team reads all of these?", text: "Paperfinch is like three more associates: it reads the pitches, checks the founders and writes the notes.", on: "#pager button, .more-btn", page: "index.html funding.html raise.html projects.html investors.html" },
     morning: { title: "Your chat reads the news. Who reads your inbox?", text: "Paperfinch reads every pitch you forward, like three more associates, and answers with a note written to your fund’s own rules.", on: "[data-mo-open], [data-mo-copy]", wait: 2500 },
-    // The makers' own figure, from their own simulations: the card says so.
-    bench: { title: "About 14× better than scouting with GPT yourself", text: "We ran hundreds of simulations against a person scouting with GPT. Paperfinch cost less, took less time and was more accurate.", on: "#open-chatgpt, #open-claude, #copy-all, [data-mo-open], [data-mo-copy]", wait: 2500 },
+    // What the makers say about their own work: how it was tested, no result in numbers.
+    bench: { lab: "Simulation / ML / Finance", title: "Scouting, run like a research lab", text: "We test Paperfinch in simulation: hundreds of scouting runs, scored on cost, time and accuracy, with methods from machine learning, finance and academic research.", on: "#open-chatgpt, #open-claude, #copy-all, [data-mo-open], [data-mo-copy]", wait: 2500 },
     card: { title: "Now you know your type", text: "Give it to Paperfinch: it reads every pitch by your fund’s own rules, like three more associates.", on: "#btn-card, .fc-acts button", page: "investors.html", wait: 6000 },
     filter: { title: "Filters find what is already listed", text: "Paperfinch’s scout looks for founders who match your fund’s own rules before they are on any list.", on: "#filters-btn, #filters .toggle", wait: 18000 },
     week: { title: "Monday’s homework, done before Monday", text: "Read the pitches, check the founders, write the notes, fill the pipeline: Paperfinch does an associate’s week from your inbox.", page: "week.html startup.html", stay: 40000 },
@@ -140,9 +140,9 @@ window.Tips = (() => {
     const t = TIPS[id];
     const x = h("button", { type: "button", class: "nudge-x", "aria-label": "Close" }, "×");
     const fewer = h("button", { type: "button", class: "nudge-less" }, "Show less");
-    const el = h("aside", { class: `nudge ${cls}`, "aria-label": "From the makers of this site", dataset: { id } },
+    const el = h("aside", { class: `nudge ${cls}${t.lab ? " nudge-lab" : ""}`, "aria-label": "From the makers of this site", dataset: { id } },
       h("div", { class: "nudge-from" }, h("span", { class: "pf-mark", "aria-hidden": "true" }), h("b", {}, "Paperfinch"), h("span", {}, "the full one")), x,
-      h("b", { class: "nudge-title" }, say(t.title)), h("p", {}, say(t.text)),
+      t.lab && h("span", { class: "lab-tag" }, t.lab), h("b", { class: "nudge-title" }, say(t.title)), h("p", {}, say(t.text)),
       h("div", { class: "nudge-acts" }, t.press ? h("button", { type: "button", class: "btn btn-sm btn-ink nudge-go" }, t.cta) : h("a", { class: "btn btn-sm btn-ink nudge-go", href: link(id), target: "_blank", rel: "noopener" }, t.cta || "See the full one"),
         !t.press && !t.url && h("a", { class: "nudge-demo", href: window.Full.demo("tip", id), target: "_blank", rel: "noopener" }, "Demo"), fewer));
     el.querySelector(".nudge-go").addEventListener("click", () => { onClose(false); if (t.press) document.querySelector(t.press).click(); });

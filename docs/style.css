@@ -204,6 +204,11 @@ kbd { font: 500 11px/1.5 var(--mono); color: var(--text2); background: rgba(255,
 .nudge-acts { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; margin-top: 11px; }
 .nudge-acts .btn { border-radius: 7px; }
 .nudge-demo { color: var(--accent-ink); font-size: 12.5px; }
+.lab-tag { display: block; margin-top: 11px; font: 500 10.5px/1.2 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--accent-ink); }
+.lab-tag + .nudge-title { margin-top: 5px; }
+/* A drawing of simulated paths, not a chart of results. */
+.lab-tag::before { content: ""; display: block; height: 68px; margin: 0 0 10px; background: url(lab.svg) left center / contain no-repeat; }
+@media (min-width: 760px) { .nudge-lab.nudge-in { padding-right: 330px; } .nudge-in .lab-tag::before { position: absolute; right: 44px; top: 50%; width: 260px; height: 84px; margin: -42px 0 0; background-position: right center; } }
 .nudge-less { padding: 4px 0; border: 0; background: none; color: var(--label); font: inherit; font-size: 12.5px; cursor: pointer; }
 .nudge-less:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .nudge-x { position: absolute; top: 5px; right: 6px; width: 32px; height: 32px; border: 0; background: none; color: var(--label); font: 400 20px/1 var(--sans); cursor: pointer; }
