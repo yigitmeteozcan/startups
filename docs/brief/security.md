@@ -1,6 +1,6 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-23 07:55 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 10:06 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -24,8 +24,8 @@ Nothing new.
 ## May raise next (our estimate, not news)
 
 - **Stark** (Berlin, Germany): 30% chance of a new round within 6 months, 5.1 times the usual. Last: a round, €500M, 2026-06-23. [source](https://funding.tech.eu/deals/D6B7D52B-A9F9-46DF-B2F3-053DA1142570)
-- **Filigran** (Paris, France): 26% chance of a new round within 6 months, 4.4 times the usual. Last: Series C, €50M, 2025-10-07. [source](https://funding.tech.eu/deals/630927D6-D4E5-40BD-94B7-13B67391B07A)
-- **Frankenburg Technologies** (Tallinn, Estonia): 24% chance of a new round within 6 months, 4.2 times the usual. Last: Series A, €30M, 2026-02-24. [source](https://funding.tech.eu/deals/E335A8F9-E58A-409A-8373-9465821E04DF)
+- **Filigran** (Paris, France): 26% chance of a new round within 6 months, 4.3 times the usual. Last: Series C, €50M, 2025-10-07. [source](https://funding.tech.eu/deals/630927D6-D4E5-40BD-94B7-13B67391B07A)
+- **Frankenburg Technologies** (Tallinn, Estonia): 25% chance of a new round within 6 months, 4.2 times the usual. Last: Series A, €30M, 2026-02-24. [source](https://funding.tech.eu/deals/E335A8F9-E58A-409A-8373-9465821E04DF)
 - **EXEIN** (Rome, Italy): 22% chance of a new round within 6 months, 3.8 times the usual. Last: a round, €234M, 2026-09-15. [source](https://funding.tech.eu/deals/F80996F7-AD22-4028-BBFD-55A23340596A)
 - **Blockbrain** (Stuttgart, Germany): 19% chance of a new round within 6 months, 3.3 times the usual. Last: Series A, €18M, 2026-02-13. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-blockbrain) · [source](https://funding.tech.eu/deals/ACA02018-2DDB-455C-B32F-E0E3B9AD0D3B)
 - And 21 more: https://yigitmeteozcan.github.io/startups/raise.html

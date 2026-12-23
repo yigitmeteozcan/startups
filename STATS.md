@@ -90,7 +90,7 @@ _Auto-generated from the dataset on 2026-12-23._
 2. **Japan** — 3129
 3. **United Kingdom** — 1569
 4. **Canada** — 1171
-5. **Germany** — 695
+5. **Germany** — 696
 6. **France** — 669
 7. **India** — 567
 8. **Singapore** — 529

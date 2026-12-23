@@ -1,6 +1,6 @@
 # Startup brief: Fintech
 
-Updated 2026-12-23 07:55 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 10:06 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -25,28 +25,28 @@ Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **Pennylane** (Paris, France): 24% chance of a new round within 6 months, 4.1 times the usual. Last: Series D+, €171M, 2026-01-20. [source](https://funding.tech.eu/deals/9B56FC26-5187-47D9-9BFB-FCE839576D31)
-- **Finom** (Amsterdam, Netherlands): 20% chance of a new round within 6 months, 3.5 times the usual. Last: Series C, €115M, 2025-06-23. [source](https://funding.tech.eu/deals/AAFA6522-A67D-47CE-8FB7-5202B993B655)
-- **Midas** (Berlin, Germany): 19% chance of a new round within 6 months, 3.3 times the usual. Last: Series A, €44M, 2026-03-30. [source](https://funding.tech.eu/deals/E8899B0B-4DE0-40D5-BC7E-AB24186BD977)
-- **9fin** (London, United Kingdom): 19% chance of a new round within 6 months, 3.3 times the usual. Last: Series C, €148M, 2026-03-31. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=500-9fin) · [source](https://funding.tech.eu/deals/E81B41D3-BE4A-40FE-A456-30BB2E6295B7)
-- **Morpho** (Paris, France): 19% chance of a new round within 6 months, 3.3 times the usual. Last: a round, €151M, 2026-06-09. [source](https://funding.tech.eu/deals/164C122E-5A98-4A0C-AE01-4C233B39D1FD)
+- **Pennylane** (Paris, France): 24% chance of a new round within 6 months, 4 times the usual. Last: Series D+, €171M, 2026-01-20. [source](https://funding.tech.eu/deals/9B56FC26-5187-47D9-9BFB-FCE839576D31)
+- **Finom** (Amsterdam, Netherlands): 20% chance of a new round within 6 months, 3.4 times the usual. Last: Series C, €115M, 2025-06-23. [source](https://funding.tech.eu/deals/AAFA6522-A67D-47CE-8FB7-5202B993B655)
+- **Midas** (Berlin, Germany): 19% chance of a new round within 6 months, 3.2 times the usual. Last: Series A, €44M, 2026-03-30. [source](https://funding.tech.eu/deals/E8899B0B-4DE0-40D5-BC7E-AB24186BD977)
+- **9fin** (London, United Kingdom): 19% chance of a new round within 6 months, 3.2 times the usual. Last: Series C, €148M, 2026-03-31. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=500-9fin) · [source](https://funding.tech.eu/deals/E81B41D3-BE4A-40FE-A456-30BB2E6295B7)
+- **Morpho** (Paris, France): 19% chance of a new round within 6 months, 3.2 times the usual. Last: a round, €151M, 2026-06-09. [source](https://funding.tech.eu/deals/164C122E-5A98-4A0C-AE01-4C233B39D1FD)
 - And 40 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 
-- **Freya** (Turkey): #330 on Hugging Face’s trending models: [freyavoice/miskal-en](https://huggingface.co/freyavoice/miskal-en) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freya)
+- **Freya** (Turkey): #300 on Hugging Face’s trending models: [freyavoice/miskal-en](https://huggingface.co/freyavoice/miskal-en) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freya)
 - **Routable** (United States): npm downloads up 61% in a week, to 144,817: [jest-scss-transform](https://www.npmjs.com/package/jest-scss-transform) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-routable)
-- **fal**: #688 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
+- **fal**: #913 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
 - **Finku** (Indonesia): started hiring on 2026-12-16, 3 open jobs. AI powered personal finance app for Indonesia [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-finku)
 - **Fernstone** (United States): started hiring on 2026-12-19, 2 open jobs. AI-native insurance brokerage. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-fernstone)
 - **Metal** (United States): npm downloads up 49% in a week, to 10,537: [@getmetal/metal-sdk](https://www.npmjs.com/package/@getmetal/metal-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-metal-metal-ai)
 - **Rainbow** (United States): npm downloads up 8% in a week, to 230,068: [@rainbow-me/rainbowkit](https://www.npmjs.com/package/@rainbow-me/rainbowkit) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rainbow)
+- **Alpaca** (United States): +3 GitHub stars in 1 days for [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server): Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-alpaca)
 - **Avout** (United States): started hiring on 2026-12-11, 1 open jobs. Financing the physical buildout of the American frontier [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-avout)
+- **Florin** (United States): started hiring on 2026-12-23. Florin is an AI-native insurance company that runs autonomously [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-florin)
 - **Notte** (United States): npm downloads up 24% in a week, to 10,964: [notte-sdk](https://www.npmjs.com/package/notte-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-notte)
 - **Gusto** (United States): npm downloads up 18% in a week, to 15,520: [@gusto/embedded-react-sdk](https://www.npmjs.com/package/@gusto/embedded-react-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-gusto)
-- **OpenSea** (United States): npm downloads up 8% in a week, to 19,610: [@opensea/seaport-js](https://www.npmjs.com/package/@opensea/seaport-js) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opensea)
-- **Jerry** (United States): npm downloads up 11% in a week, to 8,953: [nest-casl](https://www.npmjs.com/package/nest-casl) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-jerry)
-- And 1 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 3 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-23 07:55 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 10:06 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -38,10 +38,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## May raise next (our estimate, not news)
 
-- **Biorce** (Barcelona, Spain): 20% chance of a new round within 6 months, 3.5 times the usual. Last: Series A, €44M, 2026-02-02. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-biorce) · [source](https://funding.tech.eu/deals/72625961-31CD-4C3C-BE64-485EF971374B)
+- **Biorce** (Barcelona, Spain): 20% chance of a new round within 6 months, 3.4 times the usual. Last: Series A, €44M, 2026-02-02. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-biorce) · [source](https://funding.tech.eu/deals/72625961-31CD-4C3C-BE64-485EF971374B)
 - **Vitestro** (Utrecht, Netherlands): 18% chance of a new round within 6 months, 3 times the usual. Last: Series B, €60M, 2026-03-10. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-vitestro) · [source](https://funding.tech.eu/deals/C8465AC2-820F-46BF-8236-C9B45D403461)
-- **Basecamp Research** (London, United Kingdom): 17% chance of a new round within 6 months, 3 times the usual. Last: Series C, €123M, 2026-09-23. [source](https://funding.tech.eu/deals/D01E5DE7-E725-430E-A08F-0AEAD777D627)
-- **NUCLIDIUM** (Zurich, Switzerland): 16% chance of a new round within 6 months, 2.8 times the usual. Last: Series B, €29M, 2026-05-29. [source](https://funding.tech.eu/deals/90011673-D293-4C16-8F46-1A60C7369BD9)
+- **Basecamp Research** (London, United Kingdom): 17% chance of a new round within 6 months, 2.9 times the usual. Last: Series C, €123M, 2026-09-23. [source](https://funding.tech.eu/deals/D01E5DE7-E725-430E-A08F-0AEAD777D627)
+- **NUCLIDIUM** (Zurich, Switzerland): 16% chance of a new round within 6 months, 2.7 times the usual. Last: Series B, €29M, 2026-05-29. [source](https://funding.tech.eu/deals/90011673-D293-4C16-8F46-1A60C7369BD9)
 - **Leyden Labs** (Amsterdam, Netherlands): 14% chance of a new round within 6 months, 2.4 times the usual. Last: a round, €40M, 2026-06-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-leyden-labs) · [source](https://funding.tech.eu/deals/CC72927E-DAAF-4B58-B4B4-C9CBBF776FE1)
 - And 12 more: https://yigitmeteozcan.github.io/startups/raise.html
 
@@ -50,15 +50,16 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Parallel** (France): started hiring on 2026-12-10, 11 open jobs. AI agents that run hospitals' hardest workflows [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
 - **Prana** (United States): started hiring on 2026-12-17, 5 open jobs. An AI primary care doctor in your pocket [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
 - **Morphik** (United States): 27 points on Hacker News for [How we moved 80% of our AI workload to a 4B model](https://news.ycombinator.com/item?id=50955200) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-morphik)
-- **Asteroid** (United States): +52 GitHub stars in 23 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
 - **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
+- **Asteroid** (United States): +52 GitHub stars in 23 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
+- **Raidium** (France): #534 on Hugging Face’s trending datasets: [raidium/LesionLoc-BodyCT](https://huggingface.co/datasets/raidium/LesionLoc-BodyCT) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-raidium)
 - **Exin Therapeutics** (United States): started hiring on 2026-12-22, 1 open jobs. Agentic platform for predictive neuro drug discovery [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-exin-therapeutics)
 - **ShapeScale** (United States): started hiring on 2026-12-19, 1 open jobs. 3D body scanner for clinics, med spas, and gyms. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-shapescale)
 - **Novelcare** (United States): started hiring on 2026-12-16, 1 open jobs. Empowering every doctor and every patient to participate in research [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-novelcare)
 - **Before Health** (United States): started hiring on 2026-12-12, 1 open jobs. Building the last wearable. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-before-health)
 - **Substrate** (United States): started hiring on 2026-12-10, 1 open jobs. Artificial Intelligence for your medical billing team [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-substrate-substrate-cc)
 - **Gusto** (United States): npm downloads up 18% in a week, to 15,520: [@gusto/embedded-react-sdk](https://www.npmjs.com/package/@gusto/embedded-react-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-gusto)
-- **Opentrons** (United States): npm downloads up 52% in a week, to 1,501: [@opentrons/shared-data](https://www.npmjs.com/package/@opentrons/shared-data) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opentrons)
+- And 1 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

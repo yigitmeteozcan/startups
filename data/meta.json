@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:03:32.795Z",
+  "generatedAt": "2026-12-23T10:06:38.585Z",
   "sources": [
     {
       "name": "500",
@@ -342,7 +342,7 @@
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/news.json"
     },
     "funding": {
-      "count": 10811,
+      "count": 10813,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.csv",
       "atom": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml",
@@ -354,12 +354,12 @@
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv"
     },
     "projects": {
-      "count": 777,
+      "count": 781,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/projects.json",
       "note": "Hackathon results as the teams state them on GitHub"
     },
     "grants": {
-      "count": 3548,
+      "count": 3549,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/grants.json",
       "credit": "NSF Award Search and NIH RePORTER, public data of the US government",
       "note": "US startups that won an SBIR or STTR grant of the National Science Foundation or the National Institutes of Health since 2024, newest first."
@@ -378,7 +378,7 @@
       "note": "Horizon Europe and Horizon 2020 projects these startups take part in, with the money each one gets. Matched by us: by number for EIC startups, on name, country and field for all others"
     },
     "movers": {
-      "count": 210,
+      "count": 236,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/movers.json",
       "note": "Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, FDA clearances and new clinical studies; counted several times a day"
     },
@@ -413,12 +413,12 @@
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/raise.json",
       "log": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/raise-log.json",
       "tested": {
-        "ranked": 8605,
+        "ranked": 8606,
         "months": 6,
         "days": 5,
         "top": 100,
         "rate": 19.4,
-        "usual": 5.8
+        "usual": 5.9
       },
       "note": "Our estimate of who raises next, with how earlier ones did. Not investment advice"
     },
@@ -5634,7 +5634,7 @@
       {
         "name": "Germany",
         "slug": "germany",
-        "count": 695,
+        "count": 696,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/germany.json"
       },
       {
