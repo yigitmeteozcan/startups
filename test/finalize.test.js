@@ -63,6 +63,15 @@ test('Alchemist double-spaced names become two founders', () => {
   assert.deepEqual(out.map((f) => f.name), ['Edith Harbaugh', 'John Kodumal']);
 });
 
+test('a logo link that has run out, or a placeholder, is no logo', () => {
+  const logo = (url) => repairCompany(base({ source: 'plugandplay', logo: url })).logo;
+  const soon = Math.round(Date.now() / 1000) + 3600;
+  assert.equal(logo('https://cdn.a.test/x.png?Expires=1724756748&Signature=abc'), '');
+  assert.equal(logo('https://cdn.a.test/media/startup-no-logo-placeholder.png'), '');
+  assert.equal(logo(`https://cdn.a.test/x.png?Expires=${soon}&Signature=abc`), `https://cdn.a.test/x.png?Expires=${soon}&Signature=abc`);
+  assert.equal(logo('https://cdn.a.test/x.png'), 'https://cdn.a.test/x.png');
+});
+
 test('YC relative placeholder logo becomes absolute', () => {
   assert.equal(repairCompany(base({ logo: '/company/thumb/missing.png' })).logo, 'https://www.ycombinator.com/company/thumb/missing.png');
 });

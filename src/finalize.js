@@ -64,6 +64,9 @@ function fixLogo(logo, source) {
   // Antler's address names the build of its website, which changes every few
   // days, and a random size: one address for good, in the smallest size.
   if (/^https:\/\/www\.antler\.co\/_vercel\/image\?/.test(l)) return l.replace(/&dpl=[^&]*/, '').replace(/&w=\d+/, '&w=640');
+  // Plug and Play signs its pictures for a few weeks and then keeps handing out
+  // the same dead address; a startup without one gets a grey placeholder.
+  if (/no-logo-placeholder/.test(l) || Number((/[?&]Expires=(\d+)/.exec(l) || [])[1] || Infinity) * 1000 < Date.now()) return '';
   if (/^https?:/i.test(l)) return addHttps(l);
   return l;
 }

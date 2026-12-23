@@ -2181,7 +2181,7 @@ Each company is an object with the following fields:
 | `name` | string | Company name |
 | `description` | string | Short description |
 | `website` | string | Company website URL |
-| `logo` | string | Logo image URL |
+| `logo` | string | Logo image URL; empty when the source has none or its link has run out |
 | `location` | string | `City, State, Country` |
 | `country` | string | Normalized country name (e.g. `USA` → `United States`) |
 | `region` | string | World region (e.g. Americas) |
