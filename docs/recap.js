@@ -26,13 +26,21 @@
   }
 
   // Two reports of one round count once, as in src/unique.js.
+  function sameRound(o, r) {
+    const near = (by) => Math.abs(o.amountEur - r.amountEur) <= by * Math.max(o.amountEur, r.amountEur), both = o.amountEur && r.amountEur;
+    if (Math.abs(Date.parse(o.date) - Date.parse(r.date)) > 21 * DAY || (both && !near(0.1))) return false;
+    const first = (x) => String(x).toLowerCase().replace(/^the /, "").split(/[^\p{L}\p{N}]+/u)[0];
+    const together = (o.investors || []).some((x) => (r.investors || []).some((y) => first(x) === first(y)));
+    if ((o.investors || []).length && (r.investors || []).length && !together) return false; // two prizes in one month
+    if ((o.stage || "") === (r.stage || "")) return true;
+    return !(o.stage && r.stage) && !NOT_EQUITY.has(o.stage) && !NOT_EQUITY.has(r.stage) && ((both && near(0.02)) || together);
+  }
   function once(rounds) {
     const by = new Map(), out = new Set();
     for (const r of rounds) {
       const key = same(r.company);
-      const twin = (by.get(key) || []).find((o) => (o.stage || "") === (r.stage || "") && Math.abs(Date.parse(o.date) - Date.parse(r.date)) <= 21 * DAY &&
-        (!o.amountEur || !r.amountEur || Math.abs(o.amountEur - r.amountEur) <= 0.1 * Math.max(o.amountEur, r.amountEur)));
-      if (twin && !(r.amountEur && !twin.amountEur)) continue;
+      const twin = (by.get(key) || []).find((o) => sameRound(o, r));
+      if (twin && !(r.amountEur && !twin.amountEur) && !(r.stage && !twin.stage && r.amountEur)) continue;
       if (twin) out.delete(twin);
       by.set(key, [...(by.get(key) || []).filter((o) => o !== twin), r]);
       out.add(r);

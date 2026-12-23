@@ -24,6 +24,15 @@ test('two reports of one round are one round; a second round is not', () => {
   assert.equal(oneRoundEach([r('2026-03-01', 1e6), r('2026-03-12', 3e6)]).length, 2);
   assert.equal(oneRoundEach([r('2026-03-01', 1e6), r('2026-06-12', 1e6)]).length, 2);
   assert.equal(oneRoundEach([r('2026-03-01', 1e6), r('2026-03-02', 1e6, { stage: 'Series A' })]).length, 2);
+  // Only one paper says the stage: the same sum, or an investor in both, makes it one round.
+  assert.deepEqual(oneRoundEach([r('2026-03-01', 1e6, { stage: '' }), r('2026-03-05', 1e6, { stage: 'Seed' })]).map((x) => x.stage), ['Seed']);
+  assert.equal(oneRoundEach([r('2026-03-01', null, { stage: '', investors: ['A', 'B'] }), r('2026-03-05', null, { stage: 'Seed', investors: ['B'] })]).length, 1);
+  assert.equal(oneRoundEach([r('2026-03-01', null, { stage: '', investors: ['A'] }), r('2026-03-05', null, { stage: 'Seed', investors: ['B'] })]).length, 2);
+  assert.equal(oneRoundEach([r('2026-03-01', 1e6, { stage: '' }), r('2026-03-05', 1e6, { stage: 'Debt' })]).length, 2, 'a loan beside a round');
+  assert.equal(oneRoundEach([r('2026-03-13', 166e3, { stage: 'Grant', investors: ['InnoBooster'] }), r('2026-03-31', 163e3, { stage: 'Grant', investors: ['Venture Kick'] })]).length, 2, 'two prizes in one month');
+  // One firm with two entries at the source; two firms with one name.
+  assert.equal(oneRoundEach([r('2026-03-01', 3e6, { companyId: '1', investors: ['A'] }), r('2026-03-02', 3e6, { companyId: '2', investors: ['A'] })]).length, 1);
+  assert.equal(oneRoundEach([r('2026-03-01', 3e6, { companyId: '1', investors: ['A'] }), r('2026-03-02', 3e6, { companyId: '2', investors: ['B'] })]).length, 2);
   assert.equal(oneRoundEach([r('2026-03-01', 1e6, { company: '' }), r('2026-03-02', 1e6, { company: '' })]).length, 2, 'without a name nobody knows');
 });
 

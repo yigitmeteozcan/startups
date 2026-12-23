@@ -67,3 +67,11 @@ test('the same name in Turkey and the US stays two companies, with rounds of the
   assert.deepEqual(data.parks.map((p) => [p.id, p.country]), [['odtu', 'Turkey'], ['us-illinois', 'United States']]);
   fs.rmSync(rootDir, { recursive: true });
 });
+
+test('a park that links to somebody else gives no website, and a misspelt name is put right', () => {
+  const page = (title, site) => `<title>${title} - Cummings Research Park</title><a href="${site}">Visit Website</a>`;
+  assert.equal(parse.cummingsPage(page('Pro V&amp;V', 'https://www.capstoneresearchcorp.com/')).site, '');
+  assert.equal(parse.cummingsPage(page('Capstone Research', 'https://www.capstoneresearchcorp.com/')).site, 'https://www.capstoneresearchcorp.com/');
+  const [t] = parse.cummings(JSON.stringify([{ title: { rendered: 'Sonanalysts' }, link: 'x', tenant_category: [1] }]), new Map([[1, 'Technology/R&amp;D']]));
+  assert.deepEqual([t.legal, t.sector], ['Sonalysts', '']);
+});

@@ -3,6 +3,7 @@
 // their browser works out from its clock (UI.here in docs/ui.js); this file is the
 // same for everybody. Where nobody raised lately, the newest startups stand there.
 
+const { oneRoundEach } = require('./unique');
 const fs = require('fs');
 const path = require('path');
 const F = require('../docs/find.js');
@@ -21,7 +22,7 @@ function nearby(companies, rounds, now = Date.now()) {
     there.get(c.country).push(c);
   }
   const by = new Map();
-  for (const r of rounds) if (r.country) by.set(r.country, [...(by.get(r.country) || []), r]);
+  for (const r of oneRoundEach(rounds)) if (r.country) by.set(r.country, [...(by.get(r.country) || []), r]);
   const out = {};
   const countries = [...new Set([...by.keys(), ...there.keys()])].filter((c) => c && !SEATS.has(c)).sort();
   for (const country of countries) {

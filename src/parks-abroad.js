@@ -6,20 +6,23 @@
 
 const { decodeHtml } = require('./html');
 
-const clean = (s) => decodeHtml(String(s ?? '').replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
+const clean = (s) => decodeHtml(String(s ?? '').replace(/<[^>]*>/g, ' ')).replace(/[\s\u200b-\u200f]+/g, ' ').trim();
 const all = (re, html) => [...String(html).matchAll(re)];
 
 // The park's word for a field → ours. The first one it names counts.
 const FIELD = {
   AgTech: 'Food & Agriculture', 'BioTech and Healthcare': 'Health & Biotech', Sustainability: 'Energy & Climate', FinTech: 'Fintech & Insurance', 'Electronics and Hardware': 'Telecom & Hardware',
   'Materials Technology': 'Materials & Chemistry', 'Business Solutions': 'Consulting & Agencies', 'Software, AI and Analytics': 'Software',
-  'Aerospace/Defense': 'Defence', 'Biotech/Health': 'Health & Biotech', Finance: 'Fintech & Insurance', Manufacturing: 'Machines & Engineering', 'Technology/R&D': 'Research',
+  'Aerospace/Defense': 'Defence', 'Biotech/Health': 'Health & Biotech', Finance: 'Fintech & Insurance', Manufacturing: 'Machines & Engineering', // "Technology/R&D" says nothing: a freight broker has it too
 };
 const NOT_A_COMPANY = /^(hospitality\/living|education|real estate\/property management|employment\/staffing|non-profit)$/i;
 // In the incubator building too, but no startup.
-const BIG = /^(viasat|accenture)/i;
+const BIG = /^(viasat|accenture|illinois ventures|university wafer)/i;
 // The park links to the page of somebody else.
-const NOT_THEIRS = /greentownlabs\.com|ischool\.illinois\.edu|instagram|facebook/i;
+const NOT_THEIRS = /greentownlabs\.com|ischool\.illinois\.edu|instagram|facebook|burlgranola\.com|isolab\.de/i;
+const theirs = (site, title = '') => (NOT_THEIRS.test(site || '') || (/capstone/i.test(site || '') && !/capstone/i.test(title)) ? '' : site);
+// Misspelt in the park's list.
+const SPELT = { FortemTechnologies: 'Fortem Technologies', Sonanalysts: 'Sonalysts' };
 const PUBLIC_OFFICE = /internal revenue|department of|weather (service|forecast)|council of governments|\bauthority\b|university|college|credit union|law firm|therapy|counseling|clinic\b|society\b|foundation\b|\bcent(re|er) for\b|sport & spine|edward jones/i;
 
 const parse = {
@@ -27,7 +30,7 @@ const parse = {
   illinois: (html) => all(/<tr data-id="\d+">([\s\S]*?)<\/tr>/g, html).map((m) => {
     const [legal, type, field, , site] = all(/<td[^>]*>([\s\S]*?)<\/td>/g, m[1]).map((x) => clean(x[1]));
     if (!legal || !type || (/University Affiliates/.test(type) && !/Incubator/.test(type)) || PUBLIC_OFFICE.test(legal)) return null;
-    return { legal, site: NOT_THEIRS.test(site) ? '' : site, sector: Object.keys(FIELD).filter((k) => field.includes(k)).sort((a, b) => field.indexOf(a) - field.indexOf(b)).map((k) => FIELD[k])[0] || '', incubator: /Incubator/.test(type), startup: /Startup/.test(type), corporate: /Corporate/.test(type) };
+    return { legal, site: theirs(site, legal), sector: Object.keys(FIELD).filter((k) => field.includes(k)).sort((a, b) => field.indexOf(a) - field.indexOf(b)).map((k) => FIELD[k])[0] || '', incubator: /Incubator/.test(type) && !BIG.test(legal), startup: /Startup/.test(type), corporate: /Corporate/.test(type) };
   }).filter(Boolean),
   // The names and fields come from the open interface of the site, the website from the company's page there.
   cummings: (json, fields) => JSON.parse(json).map((t) => {
@@ -35,11 +38,11 @@ const parse = {
     const legal = clean(t.title && t.title.rendered);
     if (!legal || of.some((x) => NOT_A_COMPANY.test(x)) || PUBLIC_OFFICE.test(legal)) return null;
     const field = of.includes('Cybersecurity/IT') ? (/cyber|secur|protex|\bcode\b/i.test(legal) ? 'Cyber Security' : 'Software') : of.includes('Aerospace/Defense') && /aero|aviation|flying|space|orbit|origin/i.test(legal) ? 'Aerospace' : of.includes('Environmental') && /environ/i.test(legal) ? 'Energy & Climate' : of.map((x) => FIELD[x]).find(Boolean) || '';
-    return { legal: legal.replace(/: no limits$/i, ''), page: t.link, sector: field, incubator: of.some((x) => /^I²C/.test(x)) && !BIG.test(legal) };
+    return { legal: SPELT[legal] || legal.replace(/: no limits$/i, ''), page: t.link, sector: field, incubator: of.some((x) => /^I²C/.test(x)) && !BIG.test(legal) };
   }).filter(Boolean),
-  cummingsPage: (html) => ({ site: (String(html).match(/href="([^"]+)"[^>]*>\s*Visit Website/) || [])[1] }),
+  cummingsPage: (html) => ({ site: theirs((String(html).match(/href="([^"]+)"[^>]*>\s*Visit Website/) || [])[1], (String(html).match(/<title>([^<]*)/) || [])[1] || 'Capstone') }),
   // Global Ventures, the incubator of the park.
-  fau: (html) => all(/<a\s+class="fl-module fl-module-box[^"]*"[^>]*href="([^"]+)"(?:(?!<\/a>)[\s\S])*?uabb-infobox-title">([\s\S]*?)<\/h3>/g, html).map((m) => ({ site: m[1], legal: clean(m[2]).replace(/^\p{Lu}{5,}$/u, (w) => w[0] + w.slice(1).toLowerCase()), sector: '', incubator: true })),
+  fau: (html) => all(/<a\s+class="fl-module fl-module-box[^"]*"[^>]*href="([^"]+)"(?:(?!<\/a>)[\s\S])*?uabb-infobox-title">([\s\S]*?)<\/h3>/g, html).map((m) => ({ site: theirs(m[1], clean(m[2])), legal: clean(m[2]).replace(/^\p{Lu}{5,}$/u, (w) => w[0] + w.slice(1).toLowerCase()), sector: '', incubator: !BIG.test(clean(m[2])) })),
 };
 
 // "OASYS, Inc." → "OASYS"; "Cahaba Federal Solutions (CFS)" → without the short form.

@@ -195,7 +195,8 @@
       if (!loaded[which]) {
         $("results").replaceChildren(h("div", { class: "loading" }, `Loading ${L.noun[1]}…`));
         const data = await L.get();
-        loaded[which] = data.filter((r) => r && r.company && !Number.isNaN(at(r.date))).map((r) => ({ ...r, amount: r.amountEur || r.amountUsd || 0 }));
+        // Two papers on one round: one line.
+        loaded[which] = (which === "eu" ? window.Recap.once(data) : data).filter((r) => r && r.company && !Number.isNaN(at(r.date))).map((r) => ({ ...r, amount: r.amountEur || r.amountUsd || 0 }));
       }
       if (list !== which) return; // another tab was clicked meanwhile
       rounds = loaded[which];
