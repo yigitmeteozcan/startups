@@ -122,6 +122,7 @@
     show();
   }
 
+  let drawing = 0;
   function show() {
     if (!companies) return;
     const n = { strong: 0, good: 0, possible: 0 };
@@ -142,6 +143,13 @@
     $("results").replaceChildren(...(slice.length ? window.Tips.between(["scout", "note", "founder"], slice.map(row)) : [M.isEmpty(t)
       ? h("div", { class: "loading" }, "Write what you back above, or pick a sector, place or stage.", h("small", {}, `${companies.length.toLocaleString()} startups are ready to be matched.`))
       : h("div", { class: "loading" }, "No startup here fits all of that.", h("small", {}, "Remove a filter, or widen the stage or the places."))]));
+    // The founders' and company pages of the rows on screen, a moment later.
+    const turn = ++drawing;
+    window.Whole.whole(slice.map((x) => x.company)).then((more) => {
+      if (!more || turn !== drawing) return;
+      const old = $("results").querySelectorAll(".match");
+      slice.forEach((x, i) => { if (!x.company.lean && old[i] && !old[i].contains(document.activeElement)) old[i].replaceWith(row(x)); });
+    });
     pager($("pager"), page, pages, (p) => { page = p; show(); writeUrl(true); $("results").scrollIntoView({ block: "start" }); });
     writeUrl();
   }
@@ -255,14 +263,22 @@
     try { await navigator.clipboard.writeText(location.href); b.textContent = "Copied"; } catch (_) { b.textContent = "Copy it from the address bar"; }
     setTimeout(() => { b.textContent = "Copy link"; }, 2500);
   });
-  $("btn-csv").addEventListener("click", () => download(`thesis-match-${iso(today())}.csv`, "text/csv;charset=utf-8", "\ufeff", csv([
+  $("btn-csv").addEventListener("click", async () => {
+    const b = $("btn-csv"), label = b.textContent;
+    b.disabled = true;
+    b.textContent = "Preparing…";
+    try { await window.Whole.whole(shown.map((x) => x.company)); save(); } catch (err) { note([`Couldn’t prepare the file: ${err.message}. Try again in a moment`]); }
+    b.textContent = label;
+    b.disabled = false;
+  });
+  const save = () => download(`thesis-match-${iso(today())}.csv`, "text/csv;charset=utf-8", "\ufeff", csv([
     ["Fit", "Company", "Why", "Not known", "Website", "Description", "Country", "Accelerator", "Year", "Founders", "Founder LinkedIn", "Company LinkedIn", "Startup ID"],
     ...shown.map(({ company: c, fit, reasons }) => [
       FIT[fit], c.name, reasons.filter((r) => r.state !== "unknown").map((r) => r.text).join("; "), reasons.filter((r) => r.state === "unknown").map((r) => r.text).join("; "),
       c.website, c.description, c.country, M.ACCELERATOR_NAMES[c.source] || c.source, c.year,
       (c.founders || []).map((f) => f && f.name).filter(Boolean).join("; "), (c.founders || []).map((f) => f && f.linkedin).filter(Boolean).join(" "), (c.social || {}).linkedin, c.id,
     ]),
-  ])));
+  ]));
 
   const year = new Date().getFullYear();
   $("since").append(...[0, 1, 2, 3, 5, 10].map((n) => h("option", { value: String(year - n) }, `Joined ${year - n} or later`)));
@@ -282,8 +298,8 @@
       else note([`No investor called “${p.get("fund").slice(0, 80)}” has three or more public European rounds here`]);
     }).catch(() => note(["Couldn’t load the fund profiles. Try again in a moment"]));
   }
-  getJson("all.json").then((all) => {
-    companies = all;
+  getJson("list.json").then((all) => {
+    companies = window.Whole.open(all);
     apply({ keepPage: true });
   }).catch((err) => $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the startups.", h("small", {}, `${err.message}. Check your connection and refresh the page.`))));
 })();

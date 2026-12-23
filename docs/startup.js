@@ -1,6 +1,6 @@
 "use strict";
 // startup.html?id=yc-stripe: one startup on its own page, to share or bookmark.
-// Reads only the file of its accelerator, not the whole dataset.
+// Reads one small file (whole.js), not the whole dataset.
 
 (() => {
   const { $, h, load, marks, visit } = window.UI;
@@ -20,7 +20,7 @@
     try { c = JSON.parse(sessionStorage.getItem("startups:open")); } catch (_) { /* private window or broken value */ }
     if (!c || c.id !== id) c = null;
     try {
-      c ||= (await load(`by-source/${source}.json`)).find((x) => x.id === id);
+      c ||= await window.Whole.one(id).catch(async () => (await load(`by-source/${source}.json`)).find((x) => x.id === id));
     } catch (err) {
       say("Couldn’t load the startup", `${err.message}. Check your connection and refresh the page.`);
       return;

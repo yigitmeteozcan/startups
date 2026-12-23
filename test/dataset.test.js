@@ -172,3 +172,22 @@ test('scoreboard, founder directory and the new-companies Atom feed', () => {
   assert.match(readme, /## 🏆 Accelerator scoreboard/);
   assert.match(readme, /\| \[Y Combinator\]\([^)]*\) \| 2 \| 1 \| 50\.0% \|/);
 });
+
+test('the light list and the small files hold every startup, and give back the full record', () => {
+  const { leanList, shardsOf } = require('../src/lean');
+  const Whole = require('../docs/whole');
+  const full = [
+    { id: 'yc-acme', source: 'yc', name: 'Acme', description: 'Robots', tags: ['AI'], country: 'Turkey', year: 2025, website: 'https://acme.io', logo: 'https://x/y.png', social: { linkedin: 'https://l/acme' }, founders: [{ name: 'Ada', role: 'CEO', linkedin: 'https://l/ada' }, { name: 'Bob', active: false }], listed: false, isExit: false, rounds: [{ date: '2025-01-01' }] },
+    { id: 'antler-çay', source: 'antler', name: 'Çay', founders: [], tags: [] },
+  ];
+  const light = Whole.open(JSON.parse(JSON.stringify(leanList(full))));
+  assert.equal(light.length, 2);
+  assert.deepEqual([light[0].name, light[0].country, light[0].listed, light[0].logo, light[0].isExit], ['Acme', 'Turkey', false, undefined, undefined]);
+  assert.deepEqual(light[0].founders, [{ name: 'Ada', role: 'CEO' }, { name: 'Bob', active: false }]);
+  const files = shardsOf(full);
+  assert.equal(files.length, Whole.SHARDS);
+  for (const [i, c] of full.entries()) {
+    Whole.fill(light[i], files[Whole.shardOf(c.id)].find((x) => x.id === c.id));
+    assert.deepEqual(light[i], c);
+  }
+});

@@ -80,8 +80,19 @@ window.Inbox = (() => {
       if (byHand) marks.set("opened", c.id, true);
       const b = button(c);
       if (b) { b.setAttribute("aria-current", "true"); const dot = b.querySelector(".mail-dot"); if (byHand && dot) dot.remove(); }
-      pane.replaceChildren(window.Profile.render(c, { until: hooks.until && hooks.until(), fit: hooks.fitOf(c), onPipe: hooks.onPipe, onPass: () => { if (narrow()) close(); }, onOpen: (id) => { const x = hooks.byId(id); if (x) { open(x, true); pane.scrollTop = 0; } return !!x; } }));
+      const draw = () => pane.replaceChildren(window.Profile.render(c, { until: hooks.until && hooks.until(), fit: hooks.fitOf(c), onPipe: hooks.onPipe, onPass: () => { if (narrow()) close(); }, onOpen: (id) => { const x = hooks.byId(id); if (x) { open(x, true); pane.scrollTop = 0; } return !!x; } }));
+      draw();
       pane.scrollTop = 0;
+      // Links, founders' pages and records follow in a moment; the next two too, so flicking through is smooth.
+      if (c.lean) window.Whole.whole([c]).then(() => {
+        if (current !== c || c.lean) return;
+        const top = pane.scrollTop, held = pane.contains(document.activeElement), note = pane.querySelector(".note:not([hidden])");
+        draw();
+        if (note) pane.querySelector(".strip-acts .btn-ink").click();
+        pane.scrollTop = top;
+        if (held && button(c)) button(c).focus({ preventScroll: true });
+      });
+      if (byHand) { const i = items.indexOf(c); window.Whole.whole(items.slice(i + 1, i + 3)); }
       if (byHand) root.classList.add("is-reading"); // on a phone the pane covers the list
       hooks.onOpen(c, byHand);
     }

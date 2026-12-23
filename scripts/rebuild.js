@@ -1,9 +1,10 @@
 #!/usr/bin/env node
-// `npm run rebuild` — re-render every derived file (slices, CSV, XLSX, stats,
-// meta, README) from the committed data/all.json without touching the network.
+// `npm run rebuild` — re-render every derived file (slices, CSV, stats, meta,
+// README; the XLSX with `-- --xlsx`) from the committed data/all.json without touching the network.
 // Use it after changing normalization / output code. Nothing is fetched and no
 // company is added or removed.
 
+const fs = require('fs');
 const path = require('path');
 const { gatherAll, DEFAULT_SOURCES } = require('../src/sources');
 const { writeDataset, writeXlsx } = require('../src/dataset');
@@ -16,7 +17,10 @@ async function main() {
   // sourceStatus omitted: each source's status / lastLiveFetch carries over
   // unchanged from the existing meta.json.
   const stats = writeDataset(companies, { rootDir: root });
-  await writeXlsx(companies, path.join(root, 'data', 'all.xlsx'));
+  // 7 MB that git can't make smaller, a third of the repository's history: the
+  // daily build writes it on Mondays, this one only when asked to.
+  const xlsx = path.join(root, 'data', 'all.xlsx');
+  if (process.argv.includes('--xlsx') || !fs.existsSync(xlsx)) await writeXlsx(companies, xlsx);
   console.log(`✅ Rebuilt data/ from committed data (${stats.total} companies, no network).`);
   for (const w of stats.warnings) console.log(`⚠️  ${w}`);
   for (const n of stats.notes || []) console.log(`ℹ️  ${n}`);

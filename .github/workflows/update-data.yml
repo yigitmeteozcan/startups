@@ -61,7 +61,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${REPO}.git"
-          git add data docs/first.json docs/calendar docs/brief STATS.md README.md
+          git add data docs/first.json docs/d docs/calendar docs/brief STATS.md README.md
           if git diff --staged --quiet; then
             echo "No changes to commit."
             exit 0

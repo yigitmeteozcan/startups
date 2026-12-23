@@ -225,3 +225,16 @@ http://www.wikidata.org/entity/Q3,Beta,https://beta.io,GB,2021-05-01T00:00:00Z,,
   assert.equal(list[1].wikidata, undefined, 'founded six years after it joined: another company');
   assert.equal(withoutLoans(list[0]).country, '');
 });
+
+test('the same answer again keeps the published day for four weeks', () => {
+  const { remember, pickSites } = require('../src/websites');
+  const d = (s) => Date.parse(`${s}T00:00:00Z`);
+  const first = remember(null, { s: 'ok', d: 'Text' }, d('2026-12-01'));
+  const again = remember(first, { s: 'ok' }, d('2026-12-15'));
+  assert.deepEqual([again.at, again.n, again.d], ['2026-12-01', '2026-12-15', 'Text']);
+  assert.equal(remember(again, { s: 'moved', to: 'x.io' }, d('2026-12-16')).at, '2026-12-16', 'something new');
+  assert.equal(remember(again, { s: 'ok' }, d('2027-01-05')).at, '2027-01-05');
+  assert.equal(remember(again, { s: 'ok' }, d('2027-01-05')).n, undefined);
+  const list = [company({ id: 'a', website: 'https://acme.io', country: 'Turkey', description: 'Text' })];
+  assert.equal(pickSites(list, { 'acme.io': { ...again, c: 'Turkey' } }, { now: d('2026-12-20'), refreshDays: 14 }).length, 0, 'counted from the last look');
+});

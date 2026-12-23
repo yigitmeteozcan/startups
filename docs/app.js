@@ -154,8 +154,9 @@
   // Lets the page answer a tap or a scroll between two pieces of work.
   const breathe = () => new Promise((r) => { setTimeout(r); });
 
-  // The full list is 7 MB: ten seconds on a phone, and few people wait for
-  // that. first.json comes with the page and holds the first screen and a dozen
+  // The list of everything is 3 MB, seconds on a phone, and few people wait for
+  // that. What it leaves out comes with whole.js, for the startups on screen.
+  // first.json comes with the page and holds the first screen and a dozen
   // startups for each "What do you back?" button. The full list takes over when
   // it is here. Not for links that ask for something: they need all of it.
   const ASKS = ["q", ...SELECTS, ...FLAGS, "place", "thesis", "list", "ids", "open", "page", "pipe"];
@@ -190,11 +191,14 @@
       }
       // A link to one startup or a search shows the odds too.
       if (!odds) fetch("first.json").then((r) => r.json()).then((first) => { if (!odds) takeOdds(first); }).catch(() => { $("odds").hidden = !odds; });
-      const [all, stats] = await Promise.all([getJson("all.json"), getJson("stats.json").catch(() => null)]);
-      if (!Array.isArray(all)) throw new Error("Unexpected data format");
+      const [all, stats] = await Promise.all([getJson("list.json"), getJson("stats.json").catch(() => null)]);
+      if (!all || !Array.isArray(all.rows)) throw new Error("Unexpected data format");
       const early = partial;
       await breathe();
-      const order = StartupFind.freshest(all, stats && stats.generatedAt);
+      const listed = Whole.open(all);
+      if (early) { const had = new Map(early.companies.map((c) => [c.id, c])); for (const c of listed) Whole.fill(c, had.get(c.id)); }
+      await breathe();
+      const order = StartupFind.freshest(listed, stats && stats.generatedAt);
       await breathe();
       partial = null;
       take(order);
@@ -546,6 +550,16 @@
     const pick = thesis && !otherThanThesis() && onlyPicks(ThesisMatch.fromParam(thesis)) && themes.length === 1 && partial.picks.find((p) => p.id === themes[0]);
     return pick ? pick.count : null;
   }
+  // The links, pictures and founders' pages of the cards on screen.
+  let drawing = 0;
+  async function complete(slice) {
+    const turn = ++drawing;
+    if (view !== "list" || !(await Whole.whole(slice)) || turn !== drawing) return;
+    for (const el of $("results").querySelectorAll(".card")) {
+      const c = slice.find((x) => x.__uid === el.dataset.key);
+      if (c && !c.lean && !el.contains(document.activeElement)) el.replaceWith(card(c));
+    }
+  }
   function render(same) {
     const slice = pageSlice();
     const list = $("results");
@@ -559,6 +573,7 @@
     } else {
       list.replaceChildren(h("div", { class: "loading" }, partial ? "One moment" : !state().q && "No matches.", emptyText()));
     }
+    complete(slice);
     renderPager();
     syncPageCheckbox();
     updateToolbar();
@@ -720,7 +735,7 @@
   $("results").addEventListener("click", (e) => {
     const a = e.target.closest(".card a[href^='startup.html']");
     const c = a && companies.find((x) => x.__uid === a.closest(".card").dataset.key);
-    if (c) keepForPage(c);
+    if (c && !c.lean) keepForPage(c);
   });
   // One delegated listener for every card checkbox.
   $("results").addEventListener("change", (e) => {
@@ -879,14 +894,30 @@
     return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
   }
 
-  $("btn-csv").addEventListener("click", () => {
-    const rows = toRows(exportData());
-    if (!rows.length) return;
+  // An export has everything in it, also what the list leaves out.
+  async function prepared(btn, run) {
+    const data = exportData();
+    if (!data.length) return;
+    const original = [...btn.childNodes].map((n) => n.cloneNode(true));
+    btn.disabled = true;
+    btn.textContent = "Preparing…";
+    try {
+      await Whole.whole(data);
+      await run(toRows(data));
+    } catch (err) {
+      alert(`${err.message}. ${btn.id === "btn-xl" ? "You can still export as CSV." : "Check your connection and try again."}`);
+    } finally {
+      btn.replaceChildren(...original);
+      updateToolbar();
+    }
+  }
+
+  $("btn-csv").addEventListener("click", () => prepared($("btn-csv"), (rows) => {
     const cols = Object.keys(rows[0]);
     const csv = [cols.join(","), ...rows.map((r) => cols.map((c) => csvCell(r[c])).join(","))].join("\r\n");
     // BOM so Excel opens UTF-8 (accents, CJK names) correctly.
     download(new Blob(["\ufeff", csv], { type: "text/csv;charset=utf-8" }), `startups-${fileLabel()}.csv`);
-  });
+  }));
 
   let sheetJsPromise = null;
   function loadSheetJs() {
@@ -905,27 +936,14 @@
     return sheetJsPromise;
   }
 
-  $("btn-xl").addEventListener("click", async () => {
-    const btn = $("btn-xl");
-    const rows = toRows(exportData());
-    if (!rows.length) return;
-    const original = [...btn.childNodes].map((n) => n.cloneNode(true));
-    btn.disabled = true;
-    btn.textContent = "Preparing…";
-    try {
-      const XLSX = await loadSheetJs();
-      const wb = XLSX.utils.book_new();
-      const ws = XLSX.utils.json_to_sheet(rows);
-      ws["!cols"] = [14, 30, 60, 30, 30, 18, 15, 18, 40, 8, 40, 50, 50, 40, 40, 40, 25, 8, 10, 8, 15, 35, 35, 35, 35, 35, 18, 20, 14, 10, 8, 9, 12, 12, 14, 28].map((w) => ({ wch: w }));
-      XLSX.utils.book_append_sheet(wb, ws, "Startups");
-      XLSX.writeFile(wb, `startups-${fileLabel()}.xlsx`);
-    } catch (err) {
-      alert(`${err.message}. You can still export as CSV.`);
-    } finally {
-      btn.replaceChildren(...original);
-      updateToolbar();
-    }
-  });
+  $("btn-xl").addEventListener("click", () => prepared($("btn-xl"), async (rows) => {
+    const XLSX = await loadSheetJs();
+    const wb = XLSX.utils.book_new();
+    const ws = XLSX.utils.json_to_sheet(rows);
+    ws["!cols"] = [14, 30, 60, 30, 30, 18, 15, 18, 40, 8, 40, 50, 50, 40, 40, 40, 25, 8, 10, 8, 15, 35, 35, 35, 35, 35, 18, 20, 14, 10, 8, 9, 12, 12, 14, 28].map((w) => ({ wch: w }));
+    XLSX.utils.book_append_sheet(wb, ws, "Startups");
+    XLSX.writeFile(wb, `startups-${fileLabel()}.xlsx`);
+  }));
 
   function fileLabel() {
     const s = state();
@@ -1098,6 +1116,7 @@
   $("btn-pipe").addEventListener("click", () => {
     resetPipe();
     $("pipe").showModal();
+    Whole.whole(exportData()).catch(() => {}); // ready by the time a tool is picked
   });
   $("pipe-close").addEventListener("click", () => $("pipe").close());
   // A click on the backdrop lands on the dialog element itself.
@@ -1108,6 +1127,7 @@
     if (!data.length) return;
     document.querySelectorAll(".pipe-tool").forEach((b) => { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); b.disabled = true; });
     try {
+      await Whole.whole(data);
       const result = (await tool.run(data)) || {};
       const warning = tool.warn && tool.warn(data.length);
       $("pipe-steps").replaceChildren(

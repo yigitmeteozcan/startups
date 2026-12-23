@@ -3,19 +3,38 @@
    and a periwinkle folded corner. Tokens match paperfinch.io. Paper is square;
    what belongs to the desk (menu bar, dock, windows, notices) is rounded. */
 
+/* The basic letters, and the rest only on pages that need them. */
 @font-face {
   font-family: "Geist";
-  src: url("vendor/fonts/Geist-Variable.woff2") format("woff2");
-  font-weight: 100 900;
+  src: url("vendor/fonts/Geist-latin.woff2") format("woff2");
+  font-weight: 400 700;
   font-style: normal;
   font-display: swap;
+  unicode-range: U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2000-206F,U+20AC,U+2122,U+2190-2199,U+2212,U+2318,U+2605-2606,U+25CF,U+2713,U+2715;
+}
+@font-face {
+  font-family: "Geist";
+  src: url("vendor/fonts/Geist-more.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+100-130,U+132-151,U+154-2C5,U+2C7-2D9,U+2DB,U+2DD-1FFF,U+2070-20AB,U+20AD-2121,U+2123-218F,U+219A-2211,U+2213-2317,U+2319-24FF,U+2500-25CE,U+25D0-2604,U+2639-263A,U+2776-277E,U+3003,U+301C,U+A78B-A78C,U+FB01-FB02;
 }
 @font-face {
   font-family: "Geist Mono";
-  src: url("vendor/fonts/GeistMono-Variable.woff2") format("woff2");
-  font-weight: 100 900;
+  src: url("vendor/fonts/GeistMono-latin.woff2") format("woff2");
+  font-weight: 400 700;
   font-style: normal;
   font-display: swap;
+  unicode-range: U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2000-206F,U+20AC,U+2122,U+2190-2199,U+2212,U+2318,U+2605-2606,U+25CF,U+2713,U+2715;
+}
+@font-face {
+  font-family: "Geist Mono";
+  src: url("vendor/fonts/GeistMono-more.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+100-130,U+132-151,U+154-2C5,U+2C7-2D9,U+2DB,U+2DD-1FFF,U+2070-20AB,U+20AD-2121,U+2123-218F,U+219A-2211,U+2213-2317,U+2319-24FF,U+2500-25CE,U+25D0-2604,U+2639-263A,U+2776-277E,U+3003,U+301C,U+A78B-A78C,U+FB01-FB02;
 }
 
 :root {

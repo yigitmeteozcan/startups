@@ -502,7 +502,7 @@ Each company is an object with the following fields:
 | \`partner\` | string | Its YC group partner |
 | \`acquirer\` | string | Who bought it, where the source says |
 | \`acquiredYear\`, \`acquiredSource\` | number, string | When it was bought and the page that says so, for sales the portfolio doesn't mention |
-| \`websiteStatus\` | string | What the last visit to its website found: \`ok\`, \`moved\` (leads to another company, see \`websiteMovedTo\`), \`parked\` (for sale, unused or taken over by somebody else), \`down\` (failed twice, days apart) or \`unknown\`; \`websiteCheckedAt\` has the date |
+| \`websiteStatus\` | string | What the last visit to its website found: \`ok\`, \`moved\` (leads to another company, see \`websiteMovedTo\`), \`parked\` (for sale, unused or taken over by somebody else), \`down\` (failed twice, days apart) or \`unknown\`; \`websiteCheckedAt\` is a day it was seen that way, at most four weeks before the last visit |
 | \`contactEmail\` | string | General address (\`info@\`, \`hello@\` …) the company links on its own homepage. Never a person’s address |
 | \`descriptionOriginal\` | string | What the source wrote, where the description is our translation or only its English half |
 | \`foundersFrom\` | string | Id of the startup’s other record that lists its founders; they are repeated here and counted once |

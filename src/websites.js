@@ -36,6 +36,7 @@ const UA = 'open-dataset-sync/1.0';
 const HEADERS = { 'User-Agent': UA, Accept: 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.5', 'Accept-Language': 'en;q=0.9,*;q=0.5' };
 const MAX_BYTES = 600 * 1024;
 const REFRESH_DAYS = 14;
+const KEEP_DAYS = 28; // the same answer again: the published day of the check moves on after this
 const RETRY_DAYS = 2; // a failing site is looked at again after this
 const day = (d) => new Date(d).toISOString().slice(0, 10);
 
@@ -280,7 +281,7 @@ function sitesOf(companies) {
 const spread = (s) => [...s].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) % 1000003, 7);
 
 function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDays = REFRESH_DAYS } = {}) {
-  const age = (d) => (now - Date.parse(state[d].at)) / 86400000;
+  const age = (d) => (now - Date.parse(state[d].n || state[d].at)) / 86400000;
   const sites = sitesOf(companies);
   // Startups we know next to nothing about first: their page describes them.
   const never = sites.filter((s) => !state[s.domain]).sort((a, b) => Number(b.want.description) - Number(a.want.description));
@@ -308,6 +309,9 @@ function remember(prev, result, now = Date.now()) {
   // Links seen before stay when the page shows none today.
   if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd']) if (!next[k] && prev[k]) next[k] = prev[k];
   if (result.s === 'ok' && prev && prev.c && !next.c) Object.assign(next, { c: prev.c, cf: prev.cf });
+  // Seen again with the same answer: noted here (`n`), without a new day in
+  // every file the startup is in. That day is then at most four weeks old.
+  if (prev && !prev.bad && prev.s === next.s && prev.to === next.to && now - Date.parse(prev.at) < KEEP_DAYS * 86400000 && prev.at !== at) Object.assign(next, { at: prev.at, n: at });
   return next;
 }
 

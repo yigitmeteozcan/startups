@@ -164,14 +164,23 @@ window.Profile = (() => {
         h("p", { class: "p-fix" }, "Is it yours, or is something wrong? ", extLink(`https://github.com/yigitmeteozcan/startups/issues/new?${new URLSearchParams({ template: "data-issue.md", title: `Correct: ${c.name}`, body: `**Startup**\n${c.name} (\`${c.id}\`)\n${SITE}${url(c.id)}\n\n**What should change**\n\n\n**A link that shows it**\n\n` })}`, "Correct it →")),
         ask, M.investable(c) && beyond(c, team), more));
 
-    // The rest needs two more files; wait a moment so flicking through is free.
+    // The rest needs more files: a small one after a moment, so flicking through
+    // is free, and two big ones when somebody gets that far or opens the note.
+    let near;
+    const wanted = new Promise((resolve) => { near = resolve; });
+    noteBtn.addEventListener("click", near);
     setTimeout(async () => {
       await until;
       if (!el.isConnected) return;
-      const [ix, all, movers] = await Promise.all([index().catch(() => null), funds().catch(() => []), load("movers.json").catch(() => null)]);
-      if (!el.isConnected) return;
+      const eye = new IntersectionObserver((seen) => { if (seen.some((x) => x.isIntersecting)) { eye.disconnect(); near(); } }, { rootMargin: "400px" });
+      for (const x of [similar, el.querySelector(".p-fix")]) eye.observe(x); // or somebody who jumps to the end misses it
+      const movers = await load("movers.json").catch(() => null);
       c.moving = N.moving(c, movers);
       if (c.moving.length) drawNews();
+      await wanted;
+      if (!el.isConnected) return;
+      const [ix, all] = await Promise.all([index().catch(() => null), funds().catch(() => [])]);
+      if (!el.isConnected) return;
       if (ix) {
         found.similar = ix.similar(c, 6);
         if (found.similar.length) {

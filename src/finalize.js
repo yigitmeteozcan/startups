@@ -61,6 +61,9 @@ function fixLogo(logo, source) {
   if (!l) return '';
   if (l.startsWith('//')) return `https:${l}`;
   if (l.startsWith('/')) return source === 'yc' ? `https://www.ycombinator.com${l}` : l;
+  // Antler's address names the build of its website, which changes every few
+  // days, and a random size: one address for good, in the smallest size.
+  if (/^https:\/\/www\.antler\.co\/_vercel\/image\?/.test(l)) return l.replace(/&dpl=[^&]*/, '').replace(/&w=\d+/, '&w=640');
   if (/^https?:/i.test(l)) return addHttps(l);
   return l;
 }

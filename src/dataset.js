@@ -22,6 +22,7 @@ const { countStartups, once } = require('./unique');
 const { writeGame } = require('./game');
 const { writeLeads } = require('./leads');
 const { writeFirstScreen } = require('./first-screen');
+const { writeLean } = require('./lean');
 const { writeRaise } = require('./raise');
 const { writeCalendars } = require('./calendar');
 const { updateBriefs } = require('./brief');
@@ -427,6 +428,7 @@ function writeDataset(
 
   // Full dataset (JSON + CSV; XLSX is written separately).
   writeJson(path.join(base, 'all.json'), companies, { compact: true });
+  writeLean(path.resolve(rootDir), companies);
   fs.writeFileSync(path.join(base, 'all.csv'), toCsv(companies));
 
   // Boolean slices.
