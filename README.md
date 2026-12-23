@@ -152,7 +152,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 | Source | Companies | Status | Last live fetch |
 |---|---|---|---|
 | [Y Combinator](https://www.ycombinator.com/companies) | 6,467 | ✅ live | 2026-12-23 |
-| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ⚠️ cached | 2026-12-23 |
+| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ✅ live | 2026-12-23 |
 | [Techstars](https://www.techstars.com/portfolio) | 5,208 | ✅ live | 2026-12-23 |
 | [500 Global](https://500.co/portfolio) | 2,244 | ✅ live | 2026-12-23 |
 | [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | 2,213 | ✅ live | 2026-12-23 |
@@ -170,7 +170,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 | [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | ✅ live | 2026-12-23 |
 | [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | ✅ live | 2026-12-23 |
 | [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | ✅ live | 2026-12-23 |
-| [Iterative](https://www.iterative.vc/companies) | 199 | ⚠️ cached | 2026-12-23 |
+| [Iterative](https://www.iterative.vc/companies) | 199 | ✅ live | 2026-12-23 |
 | [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | ✅ live | 2026-12-23 |
 | [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | ✅ live | 2026-12-23 |
 | [Astana Hub](https://astanahub.com/en/) | 122 | ✅ live | 2026-12-23 |
@@ -495,10 +495,10 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Robotics | 602 | [`by-industry/robotics.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/robotics.json) |
 | E-commerce | 583 | [`by-industry/e-commerce.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/e-commerce.json) |
 | Healthtech | 563 | [`by-industry/healthtech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/healthtech.json) |
-| Insurtech | 557 | [`by-industry/insurtech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/insurtech.json) |
+| Insurtech | 558 | [`by-industry/insurtech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/insurtech.json) |
 | Enterprise | 547 | [`by-industry/enterprise.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/enterprise.json) |
 | Climate tech | 540 | [`by-industry/climate-tech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/climate-tech.json) |
-| Deeptech | 493 | [`by-industry/deeptech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/deeptech.json) |
+| Deeptech | 500 | [`by-industry/deeptech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/deeptech.json) |
 | Biotech | 489 | [`by-industry/biotech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/biotech.json) |
 | Gaming | 472 | [`by-industry/gaming.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/gaming.json) |
 | Supply Chain | 470 | [`by-industry/supply-chain.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/supply-chain.json) |

@@ -1018,6 +1018,7 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 .mail > .mail-top { display: flex; justify-content: space-between; gap: 10px; }
 .mail-top b { font-weight: 600; font-size: 14px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .mail-top span { flex: none; font-size: 12px; color: var(--label); }
+.mail-top .mail-raised { color: var(--accent-ink); }
 .mail-sub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .mail > .mail-text { color: var(--label); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .mail-tags { margin-top: 3px; font-size: 12px; color: var(--accent-ink); }

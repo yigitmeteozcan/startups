@@ -110,6 +110,22 @@ function cleanWebsite(value) {
   return s;
 }
 
+// A text cut out of a longer one starts in the middle: "To take advantage of
+// this opportunity, Solar Materials has developed …" -> "Solar Materials has …".
+// Only what stands before the startup's own name (or "we") goes.
+const RE_LEAD = /^(?:(?:to|in|at|by|with|within|for|as|thanks to|due to|given|based on|using|through|that is why|this is why|for this reason|therefore|now|today|currently|here|finally|since|after|during|from|unlike|building on|leveraging|drawing on|informed by|focus(?:ed|ing) on)\b[^,;:.]{0,160}|in response),\s+/i;
+function intro(text, name) {
+  const s = String(text || '');
+  const own = String(name || '').toLowerCase();
+  const m = RE_LEAD.exec(s) || /^(?:at|in)\s+[^,;:.]{2,40}?\s+(?=we\s)/i.exec(s);
+  if (!m || !own) return s;
+  const rest = s.slice(m[0].length);
+  const low = rest.toLowerCase();
+  // What stands in front may say more than the rest.
+  if (rest.length < 55 || m[0].length > rest.length * 1.5 || !(low.startsWith(own) || /^(?:we|our company)\s/.test(low))) return s;
+  return rest[0].toUpperCase() + rest.slice(1);
+}
+
 // Every name a startup goes by: "Luciq (formerly Instabug)" is Luciq and
 // Instabug, "Fermyon (dba ShoppinPal)" is also ShoppinPal.
 function namesOf(c) {
@@ -199,4 +215,4 @@ function readFounder(rawName, rawRole = '') {
   return { name: nameCase(name), role };
 }
 
-module.exports = { namesOf, cleanText, realText, decodeEntities, readName, cleanWebsite, readFounder, splitPeople, nameCase };
+module.exports = { namesOf, intro, cleanText, realText, decodeEntities, readName, cleanWebsite, readFounder, splitPeople, nameCase };

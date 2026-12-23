@@ -153,7 +153,7 @@ _Auto-generated from the dataset on 2026-12-23._
 17. **Robotics** — 602
 18. **E-commerce** — 583
 19. **Healthtech** — 563
-20. **Insurtech** — 557
+20. **Insurtech** — 558
 
 ## By region
 1. **Americas** — 5697

@@ -138,3 +138,11 @@ test('X links lead to an account or are left out', () => {
     ['https://x.com/acme', 'https://x.com/acme'], ['https://x.com/acme/status/12', 'https://x.com/acme/status/12'], ['https://twitter.com/acme?s=20', 'https://twitter.com/acme?s=20'],
   ]) assert.equal(x(from) || '', to, from);
 });
+
+test('a text cut out of a longer one starts with the startup', () => {
+  const { intro } = require('../src/clean');
+  const rest = 'has developed a patented recycling process for solar modules.';
+  assert.equal(intro(`To take advantage of this opportunity, SOLAR MATERIALS ${rest}`, 'Solar Materials'), `SOLAR MATERIALS ${rest}`);
+  assert.equal(intro('At CrannMed we are developing resorbable embolic microspheres to unlock its potential.', 'CrannMed'), 'We are developing resorbable embolic microspheres to unlock its potential.');
+  for (const [text, name] of [['With a scalable solution that produces carbon-free hydrogen on demand, Sakowin is at the forefront.', 'Sakowin'], ['For teams that ship, a robot that packs boxes and moves them to the truck at night.', 'Acme'], ['In Ovo is a company that develops products for the poultry industry, and we like it.', 'In Ovo']]) assert.equal(intro(text, name), text);
+});

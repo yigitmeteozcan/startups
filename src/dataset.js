@@ -361,8 +361,10 @@ function buildSourceStatus(bySource, sourceStatus, prevMeta, generatedAt) {
   const prev = new Map(((prevMeta && prevMeta.sources) || []).map((s) => [s.name, s]));
   const out = {};
   for (const name of Object.keys(bySource)) {
-    const st = (sourceStatus && sourceStatus[name]) || null;
     const p = prev.get(name) || {};
+    let st = (sourceStatus && sourceStatus[name]) || null;
+    // A run for a few sources only (SOURCES=…) says nothing about the others.
+    if (st && st.reason === 'not fetched in this run' && p.status) st = null;
     const live = st && st.status === 'live';
     out[name] = {
       status: st ? st.status : p.status || 'cached',
