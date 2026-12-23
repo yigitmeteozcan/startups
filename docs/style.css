@@ -1467,8 +1467,6 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 .t-grid > .loading { grid-column: 1 / -1; }
 .t-card { position: relative; display: flex; flex-direction: column; min-width: 0; padding: 20px 22px 14px; background: var(--card); border: 1px solid var(--line2); clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%); }
 .t-wide { grid-column: 1 / -1; }
-#europe { grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); }
-#europe .t-wide { grid-column: auto; }
 .t-card h3 { font-size: 17px; font-weight: 600; letter-spacing: -0.02em; padding-right: 20px; }
 .t-sub { margin: 3px 0 14px; font-size: 14px; line-height: 1.45; color: var(--text2); }
 .t-note { margin-top: 12px; font-size: 12.5px; line-height: 1.45; color: var(--label); }
@@ -1542,7 +1540,32 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 .tip span { display: block; }
 .tip b { color: #fff; font-size: 14px; font-weight: 600; }
 .tip .key { height: 3px; margin-right: 7px; vertical-align: middle; }
-@media (max-width: 900px) { .t-grid, #europe { grid-template-columns: minmax(0, 1fr); } }
+/* a deal against the rounds like it */
+.deal { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+.deal label { display: grid; gap: 5px; font-size: 12.5px; color: var(--label); }
+.deal select { height: 46px; min-width: 150px; }
+.deal-in { display: flex; align-items: center; gap: 6px; height: 46px; padding: 0 13px; background: var(--card); border: 1.5px solid var(--ink); color: var(--ink); }
+.deal-in:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px var(--tint2); }
+.deal-in b { font-size: 18px; font-weight: 500; color: var(--label); }
+.deal-in input { width: 74px; height: 100%; padding: 0; border: 0; background: none; font-size: 21px; font-weight: 500; letter-spacing: -0.02em; text-align: right; box-shadow: none; outline: 0; appearance: textfield; }
+.deal-in input::-webkit-outer-spin-button, .deal-in input::-webkit-inner-spin-button { appearance: none; margin: 0; }
+.deal-card .t-fluid { min-height: 190px; }
+.t-card .deal-say { margin-bottom: 8px; font-size: 21px; font-weight: 400; line-height: 1.35; letter-spacing: -0.025em; }
+.deal-word { font-weight: 600; }
+.deal-word.is-mid { color: var(--good-t); }
+.deal-word.is-low, .deal-word.is-high { color: #a14f00; }
+.d-half { fill: var(--tint2); }
+.d-mark { stroke: var(--ink); stroke-width: 1.5; }
+.d-label { font: 600 14px var(--sans); fill: var(--ink); }
+.deal-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.deal-facts div { display: grid; gap: 1px; align-content: start; }
+.deal-facts span, .deal-facts small { font-size: 13px; color: var(--label); }
+.deal-facts b { font-size: 24px; font-weight: 500; letter-spacing: -0.035em; }
+.deal-go { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 6px; }
+.t-reports th:first-child { white-space: normal; min-width: 210px; }
+.t-reports td b { font-weight: 600; }
+.t-tiles + .t-grid { margin-top: 12px; }
+@media (max-width: 900px) { .t-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) {
   .t-tiles { grid-template-columns: 1fr 1fr; }
   .t-tile { padding: 13px 14px; }
@@ -1552,6 +1575,14 @@ body:has(.found:not([hidden])) { --strip: 56px; }
   .t-small { grid-template-columns: 1fr 1fr; gap: 16px 14px; }
   .t-value small { font-size: 11.5px; white-space: normal; line-height: 1.25; }
   .t-pick select { max-width: 190px; }
+  .t-reports th:first-child { min-width: 118px; }
+  .t-reports th, .t-reports td { padding-right: 9px; font-size: 12.5px; }
+  .deal { display: grid; grid-template-columns: 1fr 1fr; }
+  .deal select, .deal-in { width: 100%; min-width: 0; }
+  .deal-in input { flex: 1; min-width: 0; }
+  .t-card .deal-say { font-size: 18px; }
+  .deal-facts b { font-size: 20px; }
+  .deal-facts span, .deal-facts small { font-size: 12px; }
   .t-panel .m-text { font-size: 14px; }
   .t-name { display: flex; align-items: flex-end; min-height: 2.5em; white-space: normal; line-height: 1.25; }
 }

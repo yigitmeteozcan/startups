@@ -37,13 +37,15 @@ test('where founders worked: only what says they worked there', () => {
 
 test('founder mafias: each founder once, newest first, with what became of the startup', () => {
   const co = (id, more) => ({ id, name: id, description: 'Does things', year: 2026, country: 'United States', founders: [{ name: 'Ann', bio: 'ex-Stripe', linkedin: 'https://linkedin.com/in/ann' }], ...more });
-  const d = alumni([co('old', { year: 2015, status: 'acquired' }), co('new', { founders: [{ name: 'Ann', bio: 'ex-Stripe', linkedin: 'https://linkedin.com/in/ann' }, { name: 'Di', bio: 'ex-Stripe', linkedin: 'https://www.linkedin.com/in/di/' }] }), co('Rippling', { year: 2017, founders: [{ name: 'Di D.', bio: 'Worked at Google.', linkedin: 'https://linkedin.com/in/di' }] }), co('copy', { sameAs: 'new' }), co('none', { founders: [{ name: 'Bo' }] }), co('intern', { year: 2020, founders: [{ name: 'Cy', bio: 'Interned at Stripe.' }] })]);
+  const d = alumni([co('old', { year: 2015, status: 'acquired' }), co('new', { founders: [{ name: 'Ann', bio: 'ex-Stripe', linkedin: 'https://linkedin.com/in/ann' }, { name: 'Di', bio: 'ex-Stripe', linkedin: 'https://www.linkedin.com/in/di/' }] }), co('Rippling', { year: 2017, founders: [{ name: 'Di D.', bio: 'Worked at Google.', linkedin: 'https://linkedin.com/in/di' }] }), co('copy', { sameAs: 'new' }), co('none', { founders: [{ name: 'Bo' }] }), co('intern', { year: 2020, founders: [{ name: 'Cy', bio: 'Interned at Stripe.', linkedin: 'https://linkedin.com/in/cy' }] })]);
   assert.deepEqual(d.people.map((p) => p.id), ['new', 'new', 'intern'], 'one row for each person');
   assert.deepEqual(d.people[0].also, [{ id: 'old', startup: 'old', year: 2015 }]);
   assert.deepEqual(d.people[1].at.map((a) => a.slug), ['stripe', 'google']);
   assert.deepEqual(d.places, [{ slug: 'stripe', name: 'Stripe', founders: 2, startups: 1, interns: 1, hiring: 0, over: 0 }, { slug: 'google', name: 'Google', founders: 1, startups: 1, interns: 0, hiring: 0, over: 0 }]);
   assert.equal(alumni([co('sold', { status: 'acquired' })]).people[0].over, 'Acquired');
   assert.equal(d.read, 5);
+  const half = alumni([co('nowhere', { country: '' })]);
+  assert.deepEqual([half.people[0].thin, half.places], [true, []], 'kept in the file, but not counted and not on the page');
   assert.equal(new Set(PLACES.map((p) => p.slug)).size, PLACES.length);
 });
 

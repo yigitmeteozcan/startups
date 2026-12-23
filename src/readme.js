@@ -192,12 +192,12 @@ ${E.alumni ? `### 🕴️ Find founders by where they worked before
 
 [Raise radar](${SITE}raise.html) ranks ${n(raise.tested.ranked)} European startups by the odds of a new round in the next ${raise.tested.months} months. A machine learning model (boosted trees) learned them from ${n(raise.tested.learnedFrom)} European rounds since the 1990s: the startup's own pace, the size and stage of the last round, how often other startups of its investors raised again, and how busy its sector and country are. We tested it on ${raise.tested.days} days in the past, using only what was known that day: **${Math.round(raise.tested.rate)}% of the top ${raise.tested.top} raised within ${raise.tested.months} months, against ${Math.round(raise.tested.usual)}% of all; within a year ${Math.round(raise.tested.rateYear)}%, against ${Math.round(raise.tested.usualYear)}%**. The first list of every month is [kept unchanged](${raise.log}), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [\`raise.json\`](${raise.api}).
 
-` : ''}### 📈 See what's changing
+` : ''}### 📈 Is this round normal?
 
-[Trends](${SITE}trends.html) turns the dataset into charts you can filter and link to: which sectors each accelerator picks, where new startups come from, what became of every Y Combinator cohort, and how much is raised in Europe each month and at each stage. Every chart has its numbers as a table, and all of them are in [\`trends.json\`](${(E.trends && E.trends.api) || `${B}/trends.json`}).
+[Type a deal](${SITE}trends.html): an amount, a stage, a sector, a country. You see where it stands among the European rounds of the last 12 months, with the middle round and the quarters around it, how sizes changed since 2019, and how many startups raise again after that stage. The page shows the same numbers from PitchBook, Carta and Antler next to ours, so you can judge them yourself. Below it: money in Europe per month, what each accelerator picks, where new startups come from and what became of every Y Combinator cohort. All of it is in [\`benchmarks.json\`](${(E.benchmarks && E.benchmarks.api) || `${B}/benchmarks.json`}) and [\`trends.json\`](${(E.trends && E.trends.api) || `${B}/trends.json`}).
 
 <p align="center">
-  <a href="${SITE}trends.html"><img src="docs/screenshot-trends.png" alt="Trends: headline numbers, and one small chart per sector showing its share of accelerator startups since 2012" width="760"></a>
+  <a href="${SITE}trends.html"><img src="docs/screenshot-trends.png" alt="Is this round normal? A €4M seed round among the seed rounds of the last 12 months in Europe, with the middle round and the quarters around it" width="760"></a>
 </p>
 
 ### 🌍 See where they are
@@ -417,6 +417,7 @@ ${parks.count ? `| Companies in technoparks in Turkey and the US | [\`technopark
 | What changed in the last 7 days, as shown in the live bar | [\`live.json\`](${(E.live && E.live.api) || `${B}/live.json`}) |
 | Founder directory — every founder profile with company, role and links | [\`founders.json\`](${(E.founders && E.founders.api) || `${B}/founders.json`}) |
 | Accelerator scoreboard (exits, unicorns, countries per accelerator) | [\`leaderboard.json\`](${(E.leaderboard && E.leaderboard.api) || `${B}/leaderboard.json`}) |
+| Benchmarks: European round sizes by stage, sector and country, the middle round per year, how many startups raise again | [\`benchmarks.json\`](${(E.benchmarks && E.benchmarks.api) || `${B}/benchmarks.json`}) |
 | Trend numbers: sectors and countries per cohort, Y Combinator outcomes, European rounds per month and stage | [\`trends.json\`](${(E.trends && E.trends.api) || `${B}/trends.json`}) |
 | Small search index: id, name, accelerator, country, year, themes and one line for every startup | [\`search.json\`](${(E.search && E.search.api) || `${B}/search.json`}) |
 | Aggregate stats | [\`stats.json\`](${B}/stats.json) |

@@ -9,13 +9,13 @@
 <meta name="author" content="Paperfinch" />
 <meta name="color-scheme" content="light" />
 <meta name="theme-color" content="#1827aa" />
-<title>Startup trends: sectors, countries, rounds and exits | Paperfinch Lite</title>
-<meta name="description" content="What accelerators pick, where new startups come from, what became of them and how much is raised in Europe. Interactive charts from open data, counted again every day." />
+<title>Is this round normal? European round sizes by stage, sector and country | Paperfinch Lite</title>
+<meta name="description" content="Type an amount, a stage, a sector and a country and see how the deal compares with the European rounds of the last 12 months. Plus how many startups reach the next round, checked against published reports." />
 <link rel="canonical" href="https://yigitmeteozcan.github.io/startups/trends.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Paperfinch Lite" />
-<meta property="og:title" content="What’s changing in startups" />
-<meta property="og:description" content="What accelerators pick, where new startups come from, what became of them and how much is raised in Europe. Interactive charts from open data, counted again every day." />
+<meta property="og:title" content="Is this round normal?" />
+<meta property="og:description" content="Type an amount, a stage, a sector and a country and see how the deal compares with the European rounds of the last 12 months. Plus how many startups reach the next round, checked against published reports." />
 <meta property="og:url" content="https://yigitmeteozcan.github.io/startups/trends.html" />
 <meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-trends.png" />
 <meta property="og:image:width" content="1280" />
@@ -34,10 +34,11 @@
 <script src="morning.js" defer></script>
 <script src="regions.js" defer></script>
 <script src="live.js" defer></script>
+<script src="bench.js" defer></script>
 <script src="trends.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#cohorts">Skip to results</a>
+<a class="skip" href="#bench">Skip to results</a>
 <div class="menubar" id="menubar">
   <a class="mb-brand" href="./" title="Paperfinch Lite: free and open startup data"><span class="pf-mark" aria-hidden="true"></span><b>Paperfinch <i>Lite</i></b></a>
   <nav class="mb-nav" aria-label="Sections">
@@ -67,18 +68,19 @@
 <div class="sheet">
 <span class="fold" aria-hidden="true"></span>
 <header class="wrap hero hero-sm">
-  <h1>What’s changing in <span class="u">startups.</span></h1>
-  <p class="lede"><span>What accelerators pick, where founders build and how much they raise, counted again every day.</span></p>
-  <div class="t-tiles" id="stats" aria-label="Headline numbers"></div>
+  <h1>Is this <span class="u">round</span> normal?</h1>
+  <p class="lede" id="lede"><span>Type a deal and see how it compares with the European rounds of the last 12 months.</span></p>
+  <form class="deal" id="deal">
+    <label class="deal-amount">Amount <span class="deal-in"><b>€</b><input type="number" id="amount" inputmode="decimal" min="0.05" max="5000" step="any" value="4" autocomplete="off" /><b>M</b></span></label>
+    <label>Stage <select id="stage"><option value="">Any stage</option></select></label>
+    <label>Sector <select id="sector"><option value="">Any sector</option></select></label>
+    <label>Country <select id="land"><option value="">All of Europe</option></select></label>
+  </form>
 </header>
 
 <main class="wrap t-page">
-  <section aria-labelledby="t-cohorts">
-    <div class="t-head">
-      <h2 id="t-cohorts">Accelerator startups</h2>
-      <label class="t-pick">Accelerator <select id="source"><option value="all">All accelerators</option></select></label>
-    </div>
-    <div class="t-grid" id="cohorts" tabindex="-1"><div class="loading">Loading the trends…</div></div>
+  <section id="check" aria-label="How the deal compares">
+    <div class="t-grid" id="bench" tabindex="-1"><div class="loading">Loading the rounds…</div></div>
   </section>
 
   <section id="eu" aria-labelledby="t-europe">
@@ -91,6 +93,15 @@
       <label class="t-pick">Country <select id="country"><option value="all">All of Europe</option></select></label>
     </div>
     <div class="t-grid" id="europe"></div>
+  </section>
+
+  <section aria-labelledby="t-cohorts">
+    <div class="t-head">
+      <h2 id="t-cohorts">What accelerators pick</h2>
+      <label class="t-pick">Accelerator <select id="source"><option value="all">All accelerators</option></select></label>
+    </div>
+    <div class="t-tiles" id="stats" aria-label="Headline numbers"></div>
+    <div class="t-grid" id="cohorts"><div class="loading">Loading the trends…</div></div>
   </section>
 
   <section id="side" aria-labelledby="t-board">
@@ -107,8 +118,8 @@
     <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
   </div>
   <p>
-    Startups are counted from the accelerators’ own portfolio pages, rounds from the <a href="https://funding.tech.eu/">Tech.eu Funding Explorer</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), Europe since 2024.
-    Every number is in <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/trends.json">trends.json</a>, free to reuse.
+    Startups are counted from the accelerators’ own portfolio pages, rounds from the <a href="https://funding.tech.eu/">Tech.eu Funding Explorer</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).
+    Every number is in <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/benchmarks.json">benchmarks.json</a> and <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/trends.json">trends.json</a>, free to reuse.
   </p>
 </footer>
 </div>

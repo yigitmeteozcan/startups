@@ -8,7 +8,7 @@ const zlib = require('zlib');
 
 const root = path.join(__dirname, '..');
 const OUT = path.join(root, 'integrations', 'startups-mcp.js');
-const MODULES = ['docs/match.js', 'docs/find.js', 'docs/note.js', 'src/mcp.js'];
+const MODULES = ['docs/match.js', 'docs/find.js', 'docs/note.js', 'docs/bench.js', 'src/mcp.js'];
 
 function bundle() {
   const names = new Set(MODULES.map((m) => path.basename(m)));

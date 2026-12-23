@@ -199,9 +199,10 @@ Then add `https://your-address/mcp` as a custom connector in Claude's settings, 
 | `funding_rounds` | European rounds since 2024 by company, investor, country, sector, stage or size |
 | `likely_to_raise` | European startups by the odds of a new round in six months, with the reasons |
 | `growing_fast` | Startups that grow fast and are not famous yet, each signal compared with startups of the same size |
-| `founders_from` | Founders who say they worked at Google, Stripe, Palantir and 60 others |
+| `founders_from` | Founders who say they worked at Google, Stripe, Palantir, Klarna, Peak and 150 others |
 | `whats_new` | The last 7 or 30 days |
 | `open_calls` | Upcoming hackathons and funding calls |
+| `typical_round` | Is this round normal? The middle round and the quarters around it by stage, sector and country, and how many startups raise again |
 | `trends` | How sectors, countries and round sizes are changing |
 
 It only reads. The first question downloads the data (up to 27 MB) and keeps it in memory for three hours. Your questions go to your assistant and nowhere else: the server only downloads public files from GitHub, or from jsDelivr if GitHub doesn't answer. To work offline, clone the repository and run `node integrations/startups-mcp.js --data=/full/path/to/startups/data`.

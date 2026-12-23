@@ -61,6 +61,7 @@ async function main() {
     ...(meta.endpoints.alumni ? [['alumni.json', meta.endpoints.alumni.api]] : []),
     ...(meta.endpoints.weekly ? [['weekly.json', meta.endpoints.weekly.api]] : []),
     ...(meta.endpoints.trends ? [['trends.json', meta.endpoints.trends.api]] : []),
+    ...(meta.endpoints.benchmarks ? [['benchmarks.json', meta.endpoints.benchmarks.api]] : []),
     ...(meta.endpoints.search ? [['search.json', meta.endpoints.search.api]] : []),
     ...(meta.endpoints.live ? [['live.json', meta.endpoints.live.api]] : []),
     ...(meta.endpoints.founders ? [['founders.json', meta.endpoints.founders.api, meta.endpoints.founders.count]] : []),

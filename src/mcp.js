@@ -11,6 +11,7 @@
 const M = require('../docs/match.js');
 const F = require('../docs/find.js');
 const N = require('../docs/note.js');
+const B = require('../docs/bench.js');
 
 const VERSION = '1.1.0';
 const PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
@@ -381,6 +382,38 @@ const TOOLS = [
       const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
       const part = hits.slice(skip, skip + n);
       return [shown(skip, part.length, hits.length), '', ...part.map((e) => `- **${e.name}** (${e.type}): ${[e.deadline && `apply by ${e.deadline}`, e.start && `${e.start}${e.end && e.end !== e.start ? ` to ${e.end}` : ''}`, e.mode === 'online' ? 'online' : [e.city, e.country].filter(Boolean).join(', '), e.budgetEur && `budget ${eur(e.budgetEur)}`, e.audience].filter(Boolean).join('; ')}. ${e.url}${e.summary ? `\n  ${F.cut(e.summary, 200)}` : ''}`)].join('\n');
+    },
+  },
+  {
+    name: 'typical_round',
+    title: 'Is this round normal?',
+    description: 'Benchmarks for European rounds of the last 12 months: the middle round and the quarter above and below it, by stage, sector and country, where a given amount stands ("is a €4M seed in fintech big?"), and how many startups raise again after that stage.',
+    input: { stage: str('"Pre-Seed", "Seed", "Series A" … "Series D+"; leave out for all'), sector: str('Sector, like "Fintech" or "Healthtech"'), country: str('One European country'), amount_eur: { type: 'number', description: 'An amount in EUR to compare' } },
+    async run(a, load) {
+      const d = await load('benchmarks.json');
+      const one = (list, said, what) => {
+        const q = M.fold(text(said));
+        if (!q) return '';
+        const hit = list.find((x) => M.fold(x) === q) || list.find((x) => M.fold(x).startsWith(q));
+        if (!hit) throw new ToolError(`No ${what} "${text(said)}". There is: ${list.join(', ')}.`);
+        return hit;
+      };
+      const want = { stage: one(d.stages, a.stage, 'stage'), sector: one(d.sectors, a.sector, 'sector'), country: one(d.countries, [...placesOf(a.country)][0] || a.country, 'country') };
+      const f = B.like(d, want);
+      if (!f) throw new ToolError('Too few rounds like this one to say what is normal.');
+      const name = [f.used.stage || 'All stages', f.used.sector, f.used.country || 'Europe'].filter(Boolean).join(', ');
+      const amount = Number(a.amount_eur) > 0 ? Number(a.amount_eur) : 0, share = amount && B.standing(f.list, amount);
+      const next = d.next.filter((x) => x.stage === want.stage).pop(), up = want.stage && d.stages[d.stages.indexOf(want.stage) + 1], gap = up && d.gaps[up];
+      return [
+        `## ${name}: ${num(f.count)} rounds in the 12 months to ${d.asOf}`,
+        f.dropped.length ? `(${f.asked ? `Only ${f.asked}` : 'No round'} fit everything you asked for, so this is without the ${f.dropped.join(' and the ')}.)` : '',
+        amount ? `- ${eur(amount)} is ${B.verdict(share)}: bigger than ${share}% of them` : '',
+        `- Middle round: ${eur(f.mid)}${f.before ? ` (${eur(f.before)} the year before)` : ''}`, `- A quarter is below ${eur(f.low)}, a quarter above ${eur(f.high)}`,
+        next ? `- Of the startups with a first ${want.stage} round in ${next.year}, ${next.again24}% raised again within 24 months` : '',
+        gap ? `- Startups that raised a ${up} in the last 12 months had waited ${gap.months} months since their ${want.stage} round (median)` : '',
+        '', 'Rounds with a public amount, without loans and grants. Small rounds make the news less often, so the real middle is a little lower.', TECH_EU,
+        `Try another amount: ${siteLink('trends.html', { stage: want.stage, sector: want.sector, land: want.country, eur: amount ? amount / 1e6 : '' })}`,
+      ].filter((x, i, l) => x || l[i - 1]).join('\n');
     },
   },
   {

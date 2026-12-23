@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:52:01.338Z",
+  "generatedAt": "2026-12-23T18:03:45.482Z",
   "sources": [
     {
       "name": "500",
@@ -409,7 +409,7 @@
       "credit": "Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu"
     },
     "investors": {
-      "count": 135,
+      "count": 454,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/investors.json",
       "credit": "Counted from Tech.eu Funding Explorer rounds and exits (CC BY 4.0), https://funding.tech.eu; homes from Wikidata (CC0) or the investors’ own websites",
       "note": "The investors whose record is complete, with all their rounds in Europe, exits and best funded startups"
@@ -433,11 +433,11 @@
       "note": "Our estimate of who raises next, with how earlier ones did. Not investment advice"
     },
     "alumni": {
-      "count": 1972,
-      "places": 114,
+      "count": 2048,
+      "places": 159,
       "read": 9026,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json",
-      "note": "Founders who worked at companies like Palantir, Stripe or Google, read from what they write about themselves on their accelerator’s page, with the words it was read from; for Turkish companies like Peak also from startup news, with the article (`by`)"
+      "note": "Founders who worked at companies like Palantir, Stripe or Google, read from what they write about themselves on their accelerator’s page, with the words it was read from; for companies outside the US, like Peak, Careem or Klarna, also from startup news, with the article (`by`); `thin` marks founders of whom the startup’s text, year, country or profile is not known, they are not counted"
     },
     "feed": {
       "days": 30,
@@ -448,6 +448,10 @@
     },
     "trends": {
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/trends.json"
+    },
+    "benchmarks": {
+      "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/benchmarks.json",
+      "note": "European rounds of the last 24 months by stage, sector and country, the middle round per year, and how many startups raise again, next to what published reports say"
     },
     "search": {
       "count": 31397,

@@ -19,6 +19,8 @@ const { applyYcPages, jobsAndNews, loadPages } = require('./sources/yc-pages');
 const { applyWebsites, loadWebsites, opensAt } = require('./websites');
 const { applyWikidata, loadWikidata } = require('./wikidata');
 const { writeTrends } = require('./trends');
+const { writeBenchmarks } = require('./benchmarks');
+const { readPast } = require('./past-rounds');
 const { countStartups, once } = require('./unique');
 const { writeGame } = require('./game');
 const { writeLeads } = require('./leads');
@@ -541,6 +543,7 @@ function writeDataset(
   writeFeed(base, { companies, rounds: funding, events, news });
   writeSearchIndex(base, companies);
   writeTrends(base, { companies, rounds: funding });
+  writeBenchmarks(base, { rounds: funding, past: readPast(path.dirname(base)) });
   writeLeads(base);
   const alumni = writeAlumni(base, companies, funding);
   // Only for the dataset the site reads, not for one written elsewhere.
@@ -757,6 +760,7 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       feed: { days: 30, api: url('feed.json') },
       weekly: { api: url('weekly.json') },
       trends: { api: url('trends.json') },
+      benchmarks: { api: url('benchmarks.json'), note: 'European rounds of the last 24 months by stage, sector and country, the middle round per year, and how many startups raise again, next to what published reports say' },
       search: { count: counts.all, api: url('search.json') },
       live: { api: url('live.json') },
       leaderboard: { api: url('leaderboard.json') },

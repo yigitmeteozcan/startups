@@ -42,7 +42,7 @@
     "events.html": ["Events", "events", icon("M6 21V4", "M6 5h11.5l-2.6 4 2.6 4H6"), "Dates and deadlines, one click to your calendar"],
     "parks.html": ["Parks", "parks", icon("M5 20.5V7l7-3.5V20.5", "M12 9h7v11.5", "M3 20.5h18", "M8 10.5h1M8 14h1M15 12.5h1M15 16h1"), "Companies inside technoparks in Turkey and the US"],
     "play.html": ["Play", "play", icon("M5 5h14v14H5z", "m9 12.2 2.2 2.2L15.2 9.8"), "Five startups a day: would you have backed them?"],
-    "trends.html": ["Trends", "trends", icon("M4 4v16h16", "m7.5 15 3.8-4.8 3 2.8L20 6.5"), "Which fields grow and which shrink"],
+    "trends.html": ["Trends", "trends", icon("M4 4v16h16", "m7.5 15 3.8-4.8 3 2.8L20 6.5"), "Is this round normal? Sizes, next rounds, sectors"],
   };
 
   // ── Dock ────────────────────────────────────────────────────────────────────
@@ -164,7 +164,7 @@
     ["Companies in technoparks", "parks.html", "technoparks teknopark teknokent technopark turkey turkish companies odtü itü arı yıldız bilişim vadisi gosb erciyes izmir r&d"],
     ["Research parks in the US", "parks.html?country=United+States", "technoparks usa america illinois cummings huntsville florida research park incubator companies"],
     ["Young companies in Turkey’s technoparks", "parks.html?country=Turkey&young=1", "teknopark teknokent incubator kuluçka young startups turkey"],
-    ["Trends", "trends.html", "trends charts statistics numbers insights share"],
+    ["Trends", "trends.html", "trends benchmark benchmarks median round size normal valuation compare deal charts statistics numbers insights share"],
     ["This week, ready to post", "today.html?post=1", "week digest newsletter linkedin post"],
     ["The free API and downloads", `${GITHUB}#-apis`, "api json csv excel download data developers"],
     ["Connect Claude, Cursor or VS Code", "connect.html", "ai assistant mcp server claude cursor chatgpt agent connect"],
