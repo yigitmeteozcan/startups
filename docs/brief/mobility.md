@@ -1,11 +1,12 @@
 # Startup brief: Mobility
 
-Updated 2026-12-23 10:06 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 14:05 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
 - 2026-12-23: **Einride** (Stockholm, Sweden, Transportation) raised €19M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-einride) · [source](https://funding.tech.eu/deals/E3F6F69D-5A60-4E77-8806-4CFC5E1650FD)
+- 2026-12-23: **Elvo Technology** (Bucharest, Romania, Transportation) raised €450K, from Vest Ventures. [source](https://funding.tech.eu/deals/77897C97-59F2-4A1C-932F-AA9813F807CD)
 
 ## US startups that won a government grant (last 30 days)
 

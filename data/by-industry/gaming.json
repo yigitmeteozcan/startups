@@ -9735,11 +9735,11 @@
       "500",
       "founderinstitute"
     ],
-    "founded": 2014,
     "sameAs": [
       "500-hykso",
       "founderinstitute-fightcamp"
     ],
+    "founded": 2014,
     "latestNews": {
       "title": "FightCamp punches its way to a $90M round – TechCrunch",
       "url": "https://techcrunch.com/2021/06/30/fightcamp-punches-its-way-to-a-90m-round/?tpcc=ECTW2020",
@@ -10757,10 +10757,10 @@
     "alsoIn": [
       "speedrun"
     ],
-    "founded": 2018,
     "sameAs": [
       "speedrun-windwalk"
     ],
+    "founded": 2018,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "windwalk.games"
@@ -11160,10 +11160,10 @@
     "alsoIn": [
       "speedrun"
     ],
-    "founded": 2019,
     "sameAs": [
       "speedrun-rosebud-ai"
     ],
+    "founded": 2019,
     "latestNews": {
       "title": "Launch HN: Rosebud (YC S19) – Turn game descriptions into browser games | Hacker News",
       "url": "https://news.ycombinator.com/item?id=38868185",
@@ -12856,11 +12856,11 @@
       "500",
       "plugandplay"
     ],
-    "founded": 2021,
     "sameAs": [
       "500-poko",
       "plugandplay-shoppa"
     ],
+    "founded": 2021,
     "latestNews": {
       "title": "Poko raises $4.5m to reduce Web3 payments friction",
       "url": "https://www.techinasia.com/poko-raises-4-5m-to-reduce-web3-payments-friction",
@@ -13435,10 +13435,10 @@
     "alsoIn": [
       "speedrun"
     ],
-    "founded": 2022,
     "sameAs": [
       "speedrun-nunu-ai"
     ],
+    "founded": 2022,
     "latestNews": {
       "title": "nunu.ai secures $6m to scale AI Agents for game QA",
       "url": "https://www.pocketgamer.biz/nunuai-secures-6m-to-scale-ai-agents-for-game-qa/",
@@ -14704,9 +14704,9 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Brad Flora",
-    "newSince": "2026-12-03",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "newSince": "2026-12-03"
   },
   {
     "source": "500",
@@ -21398,8 +21398,8 @@
     },
     "id": "founderinstitute-gameconomy",
     "country": "Malaysia",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "founderinstitute",
@@ -21441,10 +21441,10 @@
     },
     "id": "founderinstitute-capsl-entertainment",
     "country": "Hong Kong",
-    "alsoIn": [],
     "acquirer": "Coda Payments",
     "acquiredYear": 2021,
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "cdl",
@@ -21482,7 +21482,6 @@
     "id": "cdl-brink-bionics",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -21522,7 +21521,6 @@
     "id": "cdl-revlo",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -21560,8 +21558,7 @@
     },
     "id": "cdl-turboplay",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": []
   },
   {
     "source": "startx",
@@ -21618,10 +21615,10 @@
     },
     "id": "startx-game-closure",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "500-weeby"
     ],
@@ -21675,10 +21672,10 @@
     },
     "id": "startx-motion-math",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "500-motion-math"
     ],
@@ -21718,8 +21715,8 @@
     },
     "id": "startx-signalrgb",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -22100,7 +22097,6 @@
     "id": "surge-mod-io",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -22177,7 +22173,6 @@
     "alsoIn": []
   },
   {
-    "id": "aef-animoca-brands",
     "source": "aef",
     "name": "Animoca Brands",
     "description": "Animoca Brands, a Deloitte Tech Fast winner and ranked in the Financial Times list of High Growth Companies Asia-Pacific 2021, is a leader in digital entertainment, blockchain, and gamification that is working to advance digital property rights and contribute to the establishment of the open metaverse.",
@@ -22195,7 +22190,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2014,
     "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22221,6 +22215,8 @@
     "extra": {
       "country": "Hong Kong"
     },
+    "founded": 2014,
+    "id": "aef-animoca-brands",
     "country": "Hong Kong",
     "alsoIn": [
       "500",
@@ -22233,7 +22229,6 @@
     "wikidata": "Q4765195"
   },
   {
-    "id": "aef-area-28",
     "source": "aef",
     "name": "Area 28",
     "description": "Area28 is a game technology company that develops a collaborative Google-Docs-like platform for game developers. The platform enables developers to design, develop and distribute entertainment more effectively in today's global, multi-platform environment. Area28's Content Development Suite (CDS) is the first and only cloud-based game engine that combines service-oriented architecture with a high performance runtime engine. GDS sets itself apart by enabling real-time collaborative development for game developers working on the same project.",
@@ -22251,7 +22246,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22272,11 +22266,12 @@
     "extra": {
       "country": ""
     },
+    "founded": 2017,
+    "id": "aef-area-28",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "aef-qooapp",
     "source": "aef",
     "name": "QooApp",
     "description": "QooApp is a professional platform specializing in anime games and otaku cultures. Our goals are to create a virtual haven for all ACG lovers to discover new games and series and share the things that they love with kindred spirits around the world. QooApp is not only a game store but also a media platform, a game publisher, an offline event organizer, and most of all, an active online community that evolves according to gamers’ needs, creating new dimensions breaking gaming experiences for gamers across the world.",
@@ -22294,7 +22289,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2014,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22320,13 +22314,14 @@
     "extra": {
       "country": "Hong Kong"
     },
+    "founded": 2014,
+    "id": "aef-qooapp",
     "country": "Hong Kong",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "aef-realeague",
     "source": "aef",
     "name": "Realeague",
     "description": "Realeague, founded in 2023 in Hong Kong, is an innovative sports entertainment brand dedicated to the next generation of basketball fans in Asia. It plans to launch a brand-new East Asia regional professional basketball competition with participating teams from Greater China, Japan and Korea.",
@@ -22344,7 +22339,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22365,6 +22359,8 @@
     "extra": {
       "country": "Hong Kong"
     },
+    "founded": 2023,
+    "id": "aef-realeague",
     "country": "Hong Kong",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -22372,7 +22368,6 @@
     "websiteMovedTo": "therealeague.com"
   },
   {
-    "id": "aef-sandbox-vr",
     "source": "aef",
     "name": "Sandbox VR",
     "description": "Sandbox VR’s mission is to bring the holodeck from Star Trek (or the Matrix, or Ready Player One) to every neighbourhood in the world. The holodeck represents an entirely new medium that we believe to be the future of entertainment, media, and esports. We believe that at scale, the holodeck platform will be the next major platform in computing. Though a combination of proprietary technology, exclusive content, upscale retail locations, and beautiful online services, we’ve built the closest thing to the holodeck that exists in the world.",
@@ -22390,7 +22385,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22411,13 +22405,14 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2016,
+    "id": "aef-sandbox-vr",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "aef-nex",
     "source": "aef",
     "name": "NEX",
     "description": "NEX Team Inc. is a mobile artificial intelligence company started by a team of second-time entrepreneurs and former Apple, Google, and Facebook engineers and employees. NEX Team combines cutting edge mobile, AI, and computer vision technologies with deep community engagement experiences to create utility and joy for athletes and sports communities worldwide. HomeCourt is used by players in over 170 countries around the world and has been featured in the Wall Street Journal, CNBC, CNET, ABC, and Sports Illustrated.",
@@ -22436,7 +22431,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22467,13 +22461,14 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2017,
+    "id": "aef-nex",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "zhenfund-habby",
     "source": "zhenfund",
     "name": "Habby",
     "description": "Habby is a mobile game publisher and developer focused on creating happiness through games. They publish iOS and Android titles globally, aiming to bring fun and interaction to players.",
@@ -22505,6 +22500,7 @@
     "extra": {
       "country": "Singapore"
     },
+    "id": "zhenfund-habby",
     "country": "Singapore",
     "alsoIn": [],
     "websiteStatus": "ok",

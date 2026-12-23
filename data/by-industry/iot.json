@@ -57,10 +57,10 @@
     "alsoIn": [
       "cdl"
     ],
-    "founded": 2005,
     "sameAs": [
       "cdl-per-vices"
     ],
+    "founded": 2005,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1044,10 +1044,10 @@
     "alsoIn": [
       "startx"
     ],
-    "founded": 2014,
     "sameAs": [
       "startx-garten-formerly-oh-my-green"
     ],
+    "founded": 2014,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1102,10 +1102,10 @@
     "alsoIn": [
       "cdl"
     ],
-    "founded": 2015,
     "sameAs": [
       "cdl-validere"
     ],
+    "founded": 2015,
     "latestNews": {
       "title": "Validere Raises $43MM to Scale Its All-in-One Commodity Management Platform | Business Wire",
       "url": "https://www.businesswire.com/news/home/20220315005349/en/Validere-Raises-43MM-to-Scale-Its-All-in-One-Commodity-Management-Platform/",
@@ -1284,10 +1284,10 @@
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2010,
     "sameAs": [
       "plugandplay-sinovia-technologies"
     ],
+    "founded": 2010,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@sinoviatech.com"
@@ -1356,10 +1356,10 @@
     "alsoIn": [
       "cdl"
     ],
-    "founded": 2016,
     "sameAs": [
       "cdl-arylla"
-    ]
+    ],
+    "founded": 2016
   },
   {
     "source": "yc",
@@ -2121,11 +2121,11 @@
     "alsoIn": [
       "antler"
     ],
-    "founded": 2020,
-    "partner": "Gustaf Alstromer",
     "sameAs": [
       "antler-powerx"
     ],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4844,7 +4844,6 @@
     "websiteMovedTo": "revcomm.com"
   },
   {
-    "id": "aef-avaron-technologies",
     "source": "aef",
     "name": "Avaron Technologies",
     "description": "Avaron offers AI-powered turnkey product solutions for Smart Building and Smart Mobility applications. Utilizing green technologies and a proprietary Smart Neural Optical Sensing Network, the solutions measure a wide range of parameters with enhanced sensitivity to accomplish effective predictive monitoring of mission-critical components used in elevators, escalators, air-conditioners and fire detection.",
@@ -4889,13 +4888,13 @@
     "extra": {
       "country": "Hong Kong"
     },
+    "id": "aef-avaron-technologies",
     "country": "Hong Kong",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "aef-my-joy-plus-technology",
     "source": "aef",
     "name": "My Joy Plus Technology",
     "description": "“My Joy +” is a smart home system specially designed for the elderly. With different sensors and own developed AI, the system analyzes user's living habit and helps user detect early symptoms of diseases such as dementia, stroke, depression for timely follow-up and treatment.",
@@ -4949,11 +4948,11 @@
     "extra": {
       "country": ""
     },
+    "id": "aef-my-joy-plus-technology",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "aef-origami-labs",
     "source": "aef",
     "name": "Origami Labs",
     "description": "Origami Labs was the maker OFLO System, a communication device designed to connect frontline and back office, increasing team’s efficiency and guest experience for all businesses in need. The idea began with Kevin's (our CEO) father. Kevin grew up with his visually-impaired father and watched him use screen-free alternatives to interact with technology. Inspired by the principles of inclusive design, the team experimented with ways to make interacting with phones screen-free.",
@@ -4971,8 +4970,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2015,
-    "status": "inactive",
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -5003,13 +5000,15 @@
     "extra": {
       "country": "Hong Kong"
     },
+    "founded": 2015,
+    "status": "inactive",
+    "id": "aef-origami-labs",
     "country": "Hong Kong",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "miracleplus-reexen-technology",
     "source": "miracleplus",
     "name": "Reexen Technology",
     "description": "Low-power chips that sense and compute in one place. In Chinese: 九天睿芯.",
@@ -5042,6 +5041,7 @@
     "extra": {
       "country": "China"
     },
+    "id": "miracleplus-reexen-technology",
     "country": "China",
     "alsoIn": []
   }

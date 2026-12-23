@@ -86,12 +86,12 @@ _Auto-generated from the dataset on 2026-12-23._
 ```
 
 ## Top countries
-1. **United States** — 12974
+1. **United States** — 12975
 2. **Japan** — 3132
 3. **United Kingdom** — 1584
 4. **Canada** — 1202
 5. **Germany** — 703
-6. **France** — 673
+6. **France** — 672
 7. **India** — 571
 8. **Singapore** — 522
 9. **Spain** — 451
@@ -108,7 +108,7 @@ _Auto-generated from the dataset on 2026-12-23._
 3. **New York City** — 410
 4. **London** — 348
 5. **San Francisco** — 184
-6. **Paris** — 174
+6. **Paris** — 173
 7. **Los Angeles** — 139
 8. **Boston** — 123
 9. **Seattle** — 120
@@ -139,15 +139,15 @@ _Auto-generated from the dataset on 2026-12-23._
 ## Top industries
 1. **Fintech** — 3404
 2. **AI** — 3314
-3. **SaaS** — 2146
+3. **SaaS** — 2147
 4. **Healthcare** — 1867
-5. **Artificial intelligence and machine learning** — 1685
+5. **Artificial intelligence and machine learning** — 1686
 6. **Consumer** — 1342
 7. **Mobile** — 1165
 8. **Climate** — 1018
 9. **Developer Tools** — 924
 10. **Health** — 907
-11. **Industrials** — 864
+11. **Industrials** — 865
 12. **Infrastructure** — 790
 13. **Manufacturing** — 768
 14. **Energy** — 724
@@ -159,10 +159,10 @@ _Auto-generated from the dataset on 2026-12-23._
 20. **Insurtech** — 577
 
 ## By region
-1. **Americas** — 5697
+1. **Americas** — 5698
 2. **United States of America** — 4831
 3. **Asia** — 3112
-4. **Europe** — 1027
+4. **Europe** — 1026
 5. **North America** — 902
 6. **EMEA** — 824
 7. **Middle East & Africa** — 284

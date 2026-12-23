@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-23 10:48 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 14:05 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -42,7 +42,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Biorce** (Barcelona, Spain): 20% chance of a new round within 6 months, 3.4 times the usual. Last: Series A, €44M, 2026-02-02. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-biorce) · [source](https://funding.tech.eu/deals/72625961-31CD-4C3C-BE64-485EF971374B)
 - **Vitestro** (Utrecht, Netherlands): 18% chance of a new round within 6 months, 3 times the usual. Last: Series B, €60M, 2026-03-10. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-vitestro) · [source](https://funding.tech.eu/deals/C8465AC2-820F-46BF-8236-C9B45D403461)
 - **Basecamp Research** (London, United Kingdom): 17% chance of a new round within 6 months, 2.9 times the usual. Last: Series C, €123M, 2026-09-23. [source](https://funding.tech.eu/deals/D01E5DE7-E725-430E-A08F-0AEAD777D627)
-- **NUCLIDIUM** (Zurich, Switzerland): 16% chance of a new round within 6 months, 2.7 times the usual. Last: Series B, €29M, 2026-05-29. [source](https://funding.tech.eu/deals/90011673-D293-4C16-8F46-1A60C7369BD9)
+- **NUCLIDIUM** (Zurich, Switzerland): 16% chance of a new round within 6 months, 2.8 times the usual. Last: Series B, €29M, 2026-05-29. [source](https://funding.tech.eu/deals/90011673-D293-4C16-8F46-1A60C7369BD9)
 - **Leyden Labs** (Amsterdam, Netherlands): 14% chance of a new round within 6 months, 2.4 times the usual. Last: a round, €40M, 2026-06-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-leyden-labs) · [source](https://funding.tech.eu/deals/CC72927E-DAAF-4B58-B4B4-C9CBBF776FE1)
 - And 12 more: https://yigitmeteozcan.github.io/startups/raise.html
 

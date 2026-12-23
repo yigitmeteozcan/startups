@@ -897,9 +897,9 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Andrew Miklas",
-    "newSince": "2026-11-26",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "newSince": "2026-11-26"
   },
   {
     "source": "yc",
@@ -2144,8 +2144,8 @@
     },
     "id": "sosv-topologiq-topologiq-ai",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "sameAs": [
       "sosv-topologiq-topologiq-ai-2",
       "sosv-topologiq-topologiq-ai-3"
@@ -2188,8 +2188,8 @@
     },
     "id": "sosv-topologiq-topologiq-ai-2",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "sameAs": [
       "sosv-topologiq-topologiq-ai",
       "sosv-topologiq-topologiq-ai-3"
@@ -2232,8 +2232,8 @@
     },
     "id": "sosv-topologiq-topologiq-ai-3",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "sameAs": [
       "sosv-topologiq-topologiq-ai",
       "sosv-topologiq-topologiq-ai-2"
@@ -2276,8 +2276,8 @@
     },
     "id": "sosv-halltech-b-v",
     "country": "Netherlands",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "halltech.com",
@@ -2319,10 +2319,10 @@
     },
     "id": "sosv-vision-iv",
     "country": "Japan",
+    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "plugandplay-vision-iv"
     ],
@@ -2366,8 +2366,8 @@
     },
     "id": "sosv-tessellate2d",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -2405,8 +2405,7 @@
     },
     "id": "cdl-inchfab",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": []
   },
   {
     "source": "surge",
@@ -2464,7 +2463,6 @@
     "id": "surge-incore-semiconductors",
     "country": "India",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -2515,7 +2513,6 @@
     "id": "surge-mindgrove",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -2568,7 +2565,6 @@
     "alsoIn": [
       "ef"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "ef-sixsense"
     ],
@@ -2576,7 +2572,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "aef-atom-semiconductor",
     "source": "aef",
     "name": "Atom Semiconductor",
     "description": "Atom Semiconductor is an IC design company specialising in analog signal-chain integrated chips originated from HKUST and with headquarters in Hong Kong Science Park. Currently, Atom has established itself both in Hong Kong and in Shenzhen, where they have highly technical teams to address customers’ demands. After years of cutting-edge research at HKUST, Atom has accumulated a wide range of tools, technologies and patents that allows them to design ICs that meet the highest international standards.",
@@ -2594,7 +2589,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -2615,6 +2609,8 @@
     "extra": {
       "country": "Hong Kong"
     },
+    "founded": 2020,
+    "id": "aef-atom-semiconductor",
     "country": "Hong Kong",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2622,7 +2618,6 @@
     "contactEmail": "sales@atom-semiconductor.com"
   },
   {
-    "id": "aef-efinix",
     "source": "aef",
     "name": "Efinix",
     "description": "Sammy Cheung and Tony Ngai, two seasoned FPGA industry practitioners, both with 25+ experience in Silicon Valley and originating from Hong Kong, founded Efinix in 2012 to build a new, unique and flexible FPGA architecture. The resulting Quantum Fabric uses a proprietary routing technology to deliver significant price, power and density improvements over traditional FPGA technologies. Powered by the Quantum Fabric, Efinix Trion FPGAs deliver a 4X Power-Performance-Area advantage and are driving the future in emerging markets such as edge compute.",
@@ -2640,7 +2635,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2012,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -2666,13 +2660,14 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2012,
+    "id": "aef-efinix",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "zhenfund-horizon-robotics",
     "source": "zhenfund",
     "name": "Horizon Robotics",
     "description": "Horizon Robotics is a leading provider of Smart Driving solutions for passenger vehicles, empowered by its proprietary software and hardware technologies. The company develops artificial intelligence (AI) chips used in self-driving cars and advanced driver assistance systems (ADAS).",
@@ -2708,13 +2703,13 @@
     "extra": {
       "country": "China"
     },
+    "id": "zhenfund-horizon-robotics",
     "country": "China",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "zhenfund-metax",
     "source": "zhenfund",
     "name": "MetaX",
     "description": "MetaX is an early project invested by ZhenFund in 2020, and the company is committed to providing high-performance GPU chips and solutions for heterogeneous computing. MetaX has established close cooperative relations with mainstream artificial intelligence enterprises, server OEM manufacturers, big data centers, scientific computing centers, Internet operators, institutions of higher learning and other target customers, deeply integrating the research and development of GPU core technology with the domestic application market, and fully promoting the construction of upstream and downstream…",
@@ -2747,13 +2742,13 @@
     "extra": {
       "country": "China"
     },
+    "id": "zhenfund-metax",
     "country": "China",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "zhenfund-lightelligence",
     "source": "zhenfund",
     "name": "Lightelligence",
     "description": "Lightelligence is an angel project invested by ZhenFund in 2017. It is the world's first artificial intelligence chip company with light computing as its core. The team is currently fully developing technologies related to optical chips, including chip design, core algorithms, transmission, and peripherals. In April 2019, Lightelligence officially released the world's first photonic chip prototype board, successfully integrating the entire photonic computing system, which occupied half of the laboratory at the time, into a conventional-sized board.",
@@ -2786,13 +2781,13 @@
     "extra": {
       "country": "China"
     },
+    "id": "zhenfund-lightelligence",
     "country": "China",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "zhenfund-enflame",
     "source": "zhenfund",
     "name": "Enflame",
     "description": "Founded in 2018, Enflame Technology is a leading Chinese AI chip company specializing in the development and commercialization of cloud-based AI training and inference chips. The company has developed four generations of proprietary chip architectures and five AI chips, building a comprehensive product portfolio spanning AI chips, accelerator cards, intelligent computing systems and clusters, as well as software platforms. Its products have been deployed at scale in major internet and AI applications, providing computing infrastructure for large model training, inference, and AI data centers.",
@@ -2825,11 +2820,11 @@
     "extra": {
       "country": "China"
     },
+    "id": "zhenfund-enflame",
     "country": "China",
     "alsoIn": []
   },
   {
-    "id": "miracleplus-gravityxr",
     "source": "miracleplus",
     "name": "GravityXR",
     "description": "Chips for AR, VR and mixed-reality headsets. In Chinese: 万有引力.",
@@ -2862,11 +2857,11 @@
     "extra": {
       "country": "China"
     },
+    "id": "miracleplus-gravityxr",
     "country": "China",
     "alsoIn": []
   },
   {
-    "id": "miracleplus-xingyun-integrated-circuit",
     "source": "miracleplus",
     "name": "Xingyun Integrated Circuit",
     "description": "GPUs for running large AI models. In Chinese: 行云.",
@@ -2899,11 +2894,11 @@
     "extra": {
       "country": "China"
     },
+    "id": "miracleplus-xingyun-integrated-circuit",
     "country": "China",
     "alsoIn": []
   },
   {
-    "id": "miracleplus-reexen-technology",
     "source": "miracleplus",
     "name": "Reexen Technology",
     "description": "Low-power chips that sense and compute in one place. In Chinese: 九天睿芯.",
@@ -2936,6 +2931,7 @@
     "extra": {
       "country": "China"
     },
+    "id": "miracleplus-reexen-technology",
     "country": "China",
     "alsoIn": []
   },
@@ -3305,7 +3301,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 23,
-      "times": 3.8
+      "times": 3.9
     }
   },
   {
@@ -6498,7 +6494,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 10,
       "times": 1.6
     }
   },

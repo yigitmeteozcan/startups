@@ -623,8 +623,8 @@
     },
     "id": "founderinstitute-appota-corp",
     "country": "Vietnam",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q28449546",
@@ -666,7 +666,6 @@
     "id": "cdl-arfront-technologies-inc",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -706,7 +705,6 @@
     "id": "cdl-electric-puppets",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -745,7 +743,6 @@
     "id": "cdl-kognitiv-spark",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -785,7 +782,6 @@
     "id": "cdl-llamazoo-interactive-ltd",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -824,8 +820,8 @@
     },
     "id": "cdl-omnivor",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -865,7 +861,6 @@
     "id": "cdl-resvr",
     "country": "Canada",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -906,7 +901,6 @@
     "id": "cdl-retinalogik-inc",
     "country": "Canada",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "retinalogik.com"
@@ -946,7 +940,6 @@
     "id": "cdl-vizworx",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -986,7 +979,6 @@
     "id": "cdl-xander",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "xanderglasses.com"
@@ -1634,11 +1626,11 @@
       "country": "Norway"
     },
     "id": "startupwiseguys-simlogic-ex-skillup",
-    "country": "Norway",
-    "alsoIn": [],
     "formerNames": [
       "Skillup"
     ],
+    "country": "Norway",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@simlogic.se"
@@ -1797,7 +1789,6 @@
     "id": "surge-gamestock",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -1874,7 +1865,6 @@
     "alsoIn": []
   },
   {
-    "id": "aef-nika-optics",
     "source": "aef",
     "name": "Nika Optics",
     "description": "Founded in July 2022, Nika Optics focuses on AR Volume Holographic Waveguide optical display devices. Based on Volume Holographic Waveguide technology, it is committed to continuously developing high-quality, consumer-grade AR optical products. Its main products include near-eye display waveguide devices and core automotive AR-HUD optical devices. The company has a professional R&D team.",
@@ -1892,7 +1882,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -1913,11 +1902,12 @@
     "extra": {
       "country": "China"
     },
+    "founded": 2022,
+    "id": "aef-nika-optics",
     "country": "China",
     "alsoIn": []
   },
   {
-    "id": "miracleplus-gravityxr",
     "source": "miracleplus",
     "name": "GravityXR",
     "description": "Chips for AR, VR and mixed-reality headsets. In Chinese: 万有引力.",
@@ -1950,6 +1940,7 @@
     "extra": {
       "country": "China"
     },
+    "id": "miracleplus-gravityxr",
     "country": "China",
     "alsoIn": []
   },

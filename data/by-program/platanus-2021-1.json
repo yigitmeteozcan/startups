@@ -1,67 +1,6 @@
 [
   {
     "source": "platanus",
-    "name": "Examedi",
-    "description": "SuperApp for all healthcare solutions at home, starting with Lab Testing.",
-    "logo": "",
-    "website": "https://examedi.cl",
-    "sourceUrl": "https://platan.us/startups/examedi",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthcare"
-    ],
-    "year": 2021,
-    "program": "Platanus 2021-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Andres Kemeny",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/andres-kemeny/",
-        "bio": "Software Engineer from Santiago, Chile. Started programming when I was 14. Worked at two startups that went through a local accelerator powered by the Chilean government. Gave up a scholarship and dropped out from Civil Engineering to focus 100% on Examedi.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1255d3596d1b34c55ce930214f7dd8e36a0e576d.jpg"
-      },
-      {
-        "name": "Juan Pablo Zepeda",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/juan-pablo-zepeda-nu%C3%B1ez-38423570/",
-        "bio": "Industrial engineer from Santiago, Chile. Dropped out of my M Sc, in Optimization to build the logistics infrastructure at Houm (YC W21), where I managed ~150 freelancers in Chile, Mexico, and Colombia—on average showing 1 real-estate property every 6 minutes. Now I'm at Examedi, using logistics to uberize the Healthcare industry.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/61e711e27ce95bf9fadcf378d43bd1cb7bd1cc80.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/examedi",
-      "twitter": "https://x.com/examedicl",
-      "facebook": "",
-      "crunchbase": "",
-      "github": "https://github.com/Examedi"
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-examedi",
-    "country": "Chile",
-    "alsoIn": [
-      "yc"
-    ],
-    "tagsVia": "description",
-    "sameAs": [
-      "yc-examedi"
-    ],
-    "foundersFrom": "yc-examedi",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "platanus",
     "name": "Toku",
     "description": "Toku provides payments for subscription companies in Latin America. When an entrepreneur connects Stripe, he has a monthly 20% rejection rate so we retry with multiple payment processors cutting involuntary churn by 96%. We are doubling revenue every 3 months with a NDR above 150%.",
     "logo": "",
@@ -117,10 +56,10 @@
     },
     "id": "platanus-toku",
     "country": "Chile",
+    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "yc-toku"
     ],
@@ -130,16 +69,16 @@
   },
   {
     "source": "platanus",
-    "name": "TuShop",
-    "description": "E-commerce for shops on Instagram.",
+    "name": "Examedi",
+    "description": "SuperApp for all healthcare solutions at home, starting with Lab Testing.",
     "logo": "",
-    "website": "https://tushop.cl",
-    "sourceUrl": "https://platan.us/startups/tushop",
+    "website": "https://examedi.cl",
+    "sourceUrl": "https://platan.us/startups/examedi",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "E-commerce"
+      "Healthcare"
     ],
     "year": 2021,
     "program": "Platanus 2021-1",
@@ -150,21 +89,44 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andres Kemeny",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/andres-kemeny/",
+        "bio": "Software Engineer from Santiago, Chile. Started programming when I was 14. Worked at two startups that went through a local accelerator powered by the Chilean government. Gave up a scholarship and dropped out from Civil Engineering to focus 100% on Examedi.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1255d3596d1b34c55ce930214f7dd8e36a0e576d.jpg"
+      },
+      {
+        "name": "Juan Pablo Zepeda",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/juan-pablo-zepeda-nu%C3%B1ez-38423570/",
+        "bio": "Industrial engineer from Santiago, Chile. Dropped out of my M Sc, in Optimization to build the logistics infrastructure at Houm (YC W21), where I managed ~150 freelancers in Chile, Mexico, and Colombia—on average showing 1 real-estate property every 6 minutes. Now I'm at Examedi, using logistics to uberize the Healthcare industry.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/61e711e27ce95bf9fadcf378d43bd1cb7bd1cc80.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/examedi",
+      "twitter": "https://x.com/examedicl",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/Examedi"
     },
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-tushop",
+    "id": "platanus-examedi",
     "country": "Chile",
-    "descriptionOriginal": "E-commerce para tiendas de Instagram.",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-examedi"
+    ],
+    "foundersFrom": "yc-examedi",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "platanus",
@@ -200,8 +162,8 @@
     },
     "id": "platanus-cacttus",
     "country": "Chile",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -240,7 +202,45 @@
     "id": "platanus-con-yappa",
     "country": "Chile",
     "descriptionOriginal": "Cuenta de ahorro con la que puedes ganar premios sorteados al azar. Mientras más ahorras, más probabilidades de ganar.",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "TuShop",
+    "description": "E-commerce for shops on Instagram.",
+    "logo": "",
+    "website": "https://tushop.cl",
+    "sourceUrl": "https://platan.us/startups/tushop",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-tushop",
+    "country": "Chile",
+    "descriptionOriginal": "E-commerce para tiendas de Instagram.",
+    "tagsVia": "description",
+    "alsoIn": []
   }
 ]
