@@ -220,11 +220,20 @@ const FOUNDED = [
   new RegExp(`\\b(?:founded|established) (?:in|on) (?:\\p{L}{3,9} )?${YEAR}()(?!\\d)`, 'giu'),
 ];
 const SOMEBODY = /derneğ|vakf|üniversite|fakülte|n[ıiuü]n\s|\bholding|\bgrub/iu; // another body was founded
-function foundedIn(html, now = Date.now()) {
+function founding(html, now = Date.now()) {
   const text = cleanText(html.replace(/<(script|style|noscript|svg|template)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ');
-  const years = new Set();
-  for (const re of FOUNDED) for (const m of text.matchAll(re)) if (!SOMEBODY.test(m[2] || '') && Number(m[1]) <= new Date(now).getUTCFullYear()) years.add(Number(m[1]));
-  return years.size === 1 ? [...years][0] : 0;
+  const years = new Map();
+  for (const re of FOUNDED) for (const m of text.matchAll(re)) if (!SOMEBODY.test(m[2] || '') && Number(m[1]) <= new Date(now).getUTCFullYear() && !years.has(Number(m[1]))) years.set(Number(m[1]), text.slice(Math.max(0, m.index - 60), m.index + m[0].length + 30));
+  if (years.size !== 1) return { year: 0, said: '' };
+  const [[year, said]] = years;
+  return { year, said };
+}
+const foundedIn = (html, now) => founding(html, now).year;
+// The words the year came from are kept as proof, but never who founded it: every
+// name that is not the company's own becomes "…".
+const MONTH = /^(ocak|şubat|mart|nisan|mayıs|haziran|temmuz|ağustos|eylül|ekim|kasım|aralık|january|february|march|april|may|june|july|august|september|october|november|december|founded|established|kurulu\S*|kurul\S*|şirket\S*|firma\S*|vakf\S*|üniversite\S*|holding\S*|teknokent\S*|teknopark\S*)$/iu;
+function withoutNames(said, names) {
+  return said.replace(/[\p{L}\p{M}'’.&-]+/gu, (w) => (/^\p{Lu}/u.test(w) && !MONTH.test(w) && !names.some((n) => letters(w).length > 1 && (n.includes(letters(w)) || letters(w).includes(n))) ? '…' : w)).replace(/(…[\s,]*)+/g, '… ').trim();
 }
 
 const MAILBOX = ['info', 'hello', 'contact', 'hi', 'team', 'contactus', 'office', 'hey', 'enquiries', 'inquiries', 'enquiry', 'general', 'mail', 'founders', 'sales', 'business', 'partnerships', 'bilgi', 'iletisim', 'merhaba', 'ofis', 'satis'];
@@ -323,12 +332,13 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
     if (place) Object.assign(out, place);
     else if (want.place) out.c = '';
     if (want.founded && out.s === 'ok') {
-      out.f = foundedIn(html);
+      const note = ({ year, said: words }) => { out.f = year; if (year) out.fs = withoutNames(words, want.names || []); };
+      note(founding(html));
       const about = !out.f && addressPage(html, url, [2]);
       if (about && robotsAllow(rules, new URL(about).pathname)) {
         try {
           const page = await visit(about, opts);
-          if (page.res.ok && baseDomain(new URL(page.url).hostname) === baseDomain(host) && /html|^$/i.test(page.res.headers.get('content-type') || '')) out.f = foundedIn(await readText(page.res));
+          if (page.res.ok && baseDomain(new URL(page.url).hostname) === baseDomain(host) && /html|^$/i.test(page.res.headers.get('content-type') || '')) note(founding(await readText(page.res)));
           else if (page.res.body) page.res.body.cancel().catch(() => {});
         } catch (_) { /* then nothing is known */ }
       }
@@ -398,7 +408,7 @@ function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDa
   const failing = sites.filter((s) => state[s.domain] && state[s.domain].bad && state[s.domain].s !== 'down' && age(s.domain) >= RETRY_DAYS);
   const old = sites.filter((s) => state[s.domain] && !failing.includes(s) && age(s.domain) >= refreshDays).sort((a, b) => age(b.domain) - age(a.domain));
   // Read before we also looked at titles, or before we also tried https.
-  const again = sites.filter((s) => { const r = state[s.domain]; return r && !failing.includes(s) && ((r.s === 'ok' && s.want.description && r.d === undefined && r.h === undefined) || (r.s === 'ok' && s.want.founded && r.f === undefined) || (r.s === 'unknown' && r.why === '23')); })
+  const again = sites.filter((s) => { const r = state[s.domain]; return r && !failing.includes(s) && ((r.s === 'ok' && s.want.description && r.d === undefined && r.h === undefined) || (r.s === 'ok' && s.want.founded && (r.f === undefined || (r.f && !r.fs))) || (r.s === 'unknown' && r.why === '23')); })
     .sort((a, b) => Number(state[a.domain].why === '23') - Number(state[b.domain].why === '23') || Number(/^https/i.test(a.url)) - Number(/^https/i.test(b.url)));
   // Startups of which nobody says the country, and as a test of what we read a
   // number of those whose country is known.
@@ -418,13 +428,13 @@ function remember(prev, result, now = Date.now()) {
   if (result.s === 'down') {
     const since = prev && prev.bad ? prev.bad : at;
     const sure = now - Date.parse(since) >= RETRY_DAYS * 86400000;
-    return sure ? { at, s: 'down', bad: since, why: result.why, ...(prev && prev.f ? { f: prev.f } : {}) } : { ...(prev || { s: 'unknown' }), at, bad: since, why: result.why };
+    return sure ? { at, s: 'down', bad: since, why: result.why, ...(prev && prev.f ? { f: prev.f, fs: prev.fs } : {}) } : { ...(prev || { s: 'unknown' }), at, bad: since, why: result.why };
   }
   if (result.s === 'unknown' && prev && prev.s !== 'unknown') return { ...prev, at, why: result.why }; // blocked today: keep what we knew
   const next = { at, ...result };
   // Links seen before stay when the page shows none today.
   if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd', 'h', 'p']) if (!next[k] && prev[k]) next[k] = prev[k];
-  if (result.s === 'ok' && prev && prev.f && !next.f) next.f = prev.f;
+  if (result.s === 'ok' && prev && prev.f && prev.fs && !next.f) Object.assign(next, { f: prev.f, fs: prev.fs });
   if (result.s === 'ok' && prev && prev.c && !next.c) Object.assign(next, { c: prev.c, cf: prev.cf, ...(prev.q ? { q: 1 } : {}) });
   // Seen again with the same answer: noted here (`n`), without a new day in
   // every file the startup is in. That day is then at most four weeks old.
@@ -534,4 +544,4 @@ function saveWebsites(rootDir, state) {
 
 const isTaken = (text) => PARKED.test(text) || TAKEN_PAGE.test(text) || CLOSED.test(text.slice(0, 400)) || BLANK.test(text);
 
-module.exports = { visit, readText, isTaken, foundedIn, MAILBOX, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
+module.exports = { visit, readText, isTaken, foundedIn, withoutNames, MAILBOX, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };

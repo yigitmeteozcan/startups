@@ -30,7 +30,10 @@ const words = (s) => fold(s).split(/[^a-z0-9]+/).filter(Boolean);
 
 // Words that say what kind of company it is, not which one.
 const KIND = /^(yazilim\w*|teknoloj\w*|technolog\w*|tech|bilisim|bilgi|bilgisayar|muhendisli\w*|arge|ar|ge|arastirma|gelistirme|danismanli\w*|sistem\w*|elektroni\w*|elektrik|hizmet\w*|cozum\w*|otomasyon\w*|enerji|saglik|savunma|makin\w*|iletisim|egitim\w*|medikal|medya|proje|tasarim\w*|oyun|yapim|insaat|tarim|gida|kimya|biyoteknoloji\w*|biyo|inovasyon|inovatif|dijital|digital|internet|telekom\w*|havacilik|uzay|endustri\w*|uretim|pazarlama|reklam\w*|ticaret|sanayi|grup|group|global|software|games?|labs?|merkez\w*|urun\w*|akademi|lojistik|otomotiv|turizm|yatirim|holding|bilimsel|guvenlik|siber|robotik|simulasyon|malzeme\w*|cevre|laboratuvar\w*|ve|and|san|tic|ltd|sti|as|a|s|limited|anonim|sirketi)$/;
-const FORM = /^(san|sanayi\w*|tic|ticaret|ltd|limited|sti|sirketi|sirket|anonim|as|inc|co|corp|llc|gmbh)$/;
+// A legal form, and trade words that often stand where one is ("... San. ve Tic."): those alone prove little.
+const LEGAL = /^(ltd|limited|sti|sirketi|sirket|anonim|as|inc|corp|llc)$/;
+const TURKISH = /^(sti|sirketi|sirket|anonim|as)$/;
+const TRADE = /^(san|sanayi\w*|tic|ticaret|co)$/;
 const JOIN = /^(ve|and|v)$/;
 const PLACES = /^(istanbul|ankara|izmir|turkiye|turkey)$/; // too many companies are there
 
@@ -70,8 +73,9 @@ function registered(all, page) {
     }
     // "A.Ş." comes as two letters.
     const rest = page.slice(at, at + 8);
-    const form = rest.some((w, k) => FORM.test(w) || (w === 'a' && rest[k + 1] === 's'));
-    if (form && (!best || n > best.n)) best = { n, said: page.slice(i, at + 5).join(' ') };
+    const as = rest.some((w, k) => w === 'a' && rest[k + 1] === 's');
+    const form = as || rest.some((w) => TURKISH.test(w)) ? 3 : rest.some((w) => LEGAL.test(w)) ? 2 : rest.some((w) => TRADE.test(w)) ? 1 : 0;
+    if (form && (!best || n > best.n || (n === best.n && form > best.form))) best = { n, form, said: page.slice(i, at + 5).join(' ') };
   }
   return best;
 }
@@ -80,6 +84,7 @@ const PARK_WORDS = {
   entertech: /entertech|avcilar/, hacettepe: /hacettepe|beytepe/, antalya: /antalya teknokent|akdeniz universitesi|antalya/, ulutek: /ulutek|uludag/, mersin: /mersin|technoscope/, 'bilisim-kocaeli': /bilisim vadisi|muallimkoy|gebze/, 'bilisim-izmir': /bilisim vadisi/, 'bilisim-istanbul': /bilisim vadisi/,
 };
 const ANY_PARK = /teknopark|teknokent|technopark|teknoloji gelistirme bolgesi|\btgb\b|bilisim vadisi|cyberpark/;
+const HERE = /\bturkiye\b|\bturkey\b|\bistanbul\b|\bankara\b|\bizmir\b/;
 function whose(c, parks, html, title) {
   const { all, own } = namesOf(c);
   if (!own.length) return null;
@@ -90,7 +95,10 @@ function whose(c, parks, html, title) {
   if (reg && (reg.n === all.length || reg.n >= 3) && reg.n >= own.length) {
     // No two firms in the country may carry the same full trade name.
     const strong = (own.join('').length >= 8 && all.length >= 2) || (reg.n === all.length && all.length >= 3);
-    if (strong || ((inPark || town || ANY_PARK.test(flat)) && own.join('').length >= 2)) return { by: 'name', said: reg.said.slice(0, 120) };
+    const near = inPark || town || ANY_PARK.test(flat);
+    // "Positive Design Co Ltd" can be anywhere; "Türk Havacılık ve Uzay Sanayii" also stands on pages about it.
+    const here = reg.form === 3 || (reg.form === 2 ? near || HERE.test(flat) : inPark && ANY_PARK.test(flat));
+    if (here && (strong || (near && own.join('').length >= 2))) return { by: 'name', said: reg.said.slice(0, 120) };
   }
   const brand = own.join('');
   if (brand.length >= 5 && ANY_PARK.test(flat) && inPark && words(title).join('').includes(brand)) return { by: 'park', said: words(title).join(' ').slice(0, 120) };

@@ -6,8 +6,8 @@ const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
 const { addresses, whose, findSite, findSites } = require('../src/find-sites');
-const { withFound, updateTechnoparks, completeTechnoparks, asSites } = require('../src/technoparks');
-const { foundedIn, checkSite, applyWebsites, belongs } = require('../src/websites');
+const { withFound, updateTechnoparks, completeTechnoparks, asSites, joinSame } = require('../src/technoparks');
+const { foundedIn, withoutNames, checkSite, pickSites, applyWebsites, belongs } = require('../src/websites');
 
 const PARKS = new Map([['mersin', { id: 'mersin', name: 'Mersin Technoscope', city: 'Mersin' }], ['ankara', { id: 'ankara', name: 'Teknopark Ankara', city: 'Ankara' }], ['odtu', { id: 'odtu', name: 'ODTÜ Teknokent', city: 'Ankara' }]]);
 const firm = (legalName, name, parks = ['mersin']) => ({ id: 'tp-x', name, legalName, parks });
@@ -37,6 +37,25 @@ test('find sites: a short or common name needs the park or the city too', () => 
   assert.equal(is('Toros Yazılım Ltd. Şti. Çiftlikköy, Mersin'), 'name');
   assert.equal(is('Toros Yazılım Ltd. Şti. Ankara', firm(c.legalName, c.name, ['ankara'])), undefined, 'half the country is in Ankara');
   assert.equal(is('Toros Yazılım Ltd. Şti. Teknopark Ankara', firm(c.legalName, c.name, ['ankara'])), 'name');
+});
+
+test('find sites: a foreign form or a trade word next to the name is not enough', () => {
+  const is = (c, title, body) => (whose(c, PARKS, page(title, body), title) || {}).by;
+  const design = firm('Posıtıve Desıgn', 'Positive Design', ['ulutek']);
+  assert.equal(is(design, 'Positive Design', 'Positive Design Co., Ltd. 2F Innovative Building, Seoul'), undefined);
+  assert.equal(is(design, 'Positive Design', 'Positive Design Ltd., Ulutek Teknopark, Bursa'), 'name');
+  const tusas = firm('TÜRK HAVACILIK VE UZAY SANAYİ ANONİM ŞİRKETİ', 'Türk Havacılık', ['antalya']);
+  assert.equal(is(tusas, 'Aviation blog', 'Türk Havacılık ve Uzay Sanayii TUSAŞ tarafından geliştirilen uçak'), undefined, 'a page about it');
+});
+
+test('two lines that are one firm are joined at every rebuild, the old id shows the new one', () => {
+  const line = (id, legalName, parks, website = '') => ({ id, name: legalName, legalName, parks, website, founded: null, team: null, sector: '', sectorFrom: '', incubator: false });
+  const data = joinSame({ parks: [{ id: 'bilkent' }, { id: 'istanbul' }], companies: [line('tp-obss', 'OBSS', ['istanbul']), line('tp-obss-b', 'OBSS BİLİŞİM BİLGİSAYAR HİZMETLERİ DAN. SAN. VE TİC. A.Ş.', ['bilkent'], 'https://obss.com.tr'), line('tp-orka', 'Orka', ['istanbul']), line('tp-orka-b', 'Orka Bilgisayar', ['bilkent'])] });
+  const by = Object.fromEntries(data.companies.map((c) => [c.id, c]));
+  assert.equal(by['tp-obss'].mergedInto, 'tp-obss-b');
+  assert.deepEqual(by['tp-obss-b'].parks, ['bilkent', 'istanbul']);
+  assert.equal(by['tp-orka'].mergedInto || by['tp-orka-b'].mergedInto, undefined, 'a common word stays two');
+  assert.deepEqual(data.parks.map((p) => p.companies), [2, 2]);
 });
 
 test('find sites: brand in the title and its own park on the page', () => {
@@ -98,6 +117,7 @@ test('technopark companies: founding year from the about page, contact address a
   const fetchFn = async (u) => new Response(web[u] ? web[u][0] : '', { status: web[u] ? 200 : 404, headers: { 'content-type': web[u] ? web[u][1] : 'text/html' } });
   const r = await checkSite('https://daka.com.tr/', { want: { founded: true, names: ['daka'] }, fetchFn, lookup: async () => ['93.184.216.34'] });
   assert.deepEqual([r.s, r.f, r.mail], ['ok', 2021, 'info@daka.com.tr']);
+  assert.match(r.fs, /2021/, 'with the words it came from');
 
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'parks-'));
   fs.mkdirSync(path.join(root, 'data'));
@@ -107,6 +127,14 @@ test('technopark companies: founding year from the about page, contact address a
   assert.deepEqual([c.founded, c.foundedFrom, c.young, c.contactEmail, c.linkedin], [2021, 'website', true, 'info@daka.com.tr', 'https://www.linkedin.com/company/daka-otomasyon']);
   const [again] = completeTechnoparks(root, [], { 'daka.com.tr': { at: '2026-12-23', s: 'ok', f: 0 } }).companies;
   assert.deepEqual([again.founded, again.foundedFrom, again.young, again.contactEmail], [null, undefined, false, undefined], 'what the site no longer says is not kept');
+});
+
+test('the words a founding year came from are kept without the names of people', () => {
+  assert.equal(withoutNames('Daka 2014 yılında Ahmet Yılmaz ve Ayşe Kaya tarafından kurulan bir firmadır', ['daka']), 'Daka 2014 yılında … ve … tarafından kurulan bir firmadır');
+  assert.equal(withoutNames('Founded in March 2019 by Jane Doe, Daka builds', ['daka']), 'Founded in March 2019 by … Daka builds');
+  const site = [{ id: '1', name: 'Daka', website: 'https://daka.com', country: 'Turkey', description: 'x y z', atPark: true, social: {} }];
+  const again = (r) => pickSites(site, { 'daka.com': { at: '2026-12-22', s: 'ok', d: 'x', ...r } }, { now: Date.parse('2026-12-23') }).length;
+  assert.deepEqual([again({ f: 2014 }), again({ f: 2014, fs: 'x' }), again({ f: 0 })], [1, 0, 0], 'a year without its words is read once more');
 });
 
 test('a server without a site is not an open website', async () => {

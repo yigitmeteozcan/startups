@@ -335,7 +335,7 @@ function entry(parkId, raw, seenAt) {
   return { name, legalName, sector: sector || sectorFromName(legalName), sectorFrom: sector ? 'park' : 'name', website, founded: raw.founded || null, team: raw.team || null, incubator: Boolean(raw.incubator), parks: [parkId], addedAt: seenAt };
 }
 // One firm, written in ways no rule would join.
-const SAME_FIRM = { tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon' };
+const SAME_FIRM = { tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon' };
 const longKey = (c) => { const k = bare(withoutForm(c.legalName)); return SAME_FIRM[k] || (/^softtechyazilimteknolojileri/.test(k) ? 'softtechyazilimteknolojileri' : k); };
 const firstWord = (c) => bare(c.name.split(' ')[0]);
 function finder(list) {
@@ -500,6 +500,26 @@ function withFound(data, found) {
   return data;
 }
 
+// Two lines that a rule now knows to be one firm: joined at once, not at the next
+// park read. The old id stays and says where the company is now.
+function joinSame(data) {
+  const active = data.companies.filter((c) => !c.mergedInto && !c.leftAt);
+  const same = new Map();
+  for (const c of active) same.set(longKey(c), [...(same.get(longKey(c)) || []), c]);
+  for (const [key, group] of same) {
+    if (group.length < 2) continue;
+    const own = (c) => (bare(withoutForm(c.legalName)) === key ? 1 : 0);
+    const [main, ...rest] = group.sort((a, b) => (b.website && !b.websiteFrom ? 1 : 0) - (a.website && !a.websiteFrom ? 1 : 0) || b.parks.length - a.parks.length || own(b) - own(a));
+    for (const c of rest) {
+      merge(main, c.websiteFrom ? { ...c, website: '' } : c);
+      c.mergedInto = main.id;
+      for (const old of data.companies) if (old.mergedInto === c.id) old.mergedInto = main.id;
+    }
+  }
+  for (const p of data.parks) p.companies = data.companies.filter((c) => !c.mergedInto && !c.leftAt && c.parks.includes(p.id)).length;
+  return data;
+}
+
 // The newest funding round of a company: a round in Turkey under the same name.
 // "Apollo" is not "Apollo IOT", and a short name with a generic word cut off
 // ("Turan Teknoloji") could be anybody, so those stay unmatched.
@@ -570,7 +590,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
   const file = path.join(rootDir, 'data', 'technoparks.json');
   const data = readJson(file, null);
   if (!data || !data.companies) return null;
-  withFound(data, found);
+  withFound(joinSame(data), found);
   const byDomain = new Map();
   for (const c of companies) { const d = domainOf(c.website); if (d && !SHARED_HOSTS.has(d) && !byDomain.has(d)) byDomain.set(d, c); }
   const sites = asSites(data);
@@ -582,7 +602,8 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
     const s = said.get(c.id) || {};
     // The year its own site gives, where the park gives none.
     if (c.foundedFrom) { c.founded = null; delete c.foundedFrom; }
-    const f = !c.founded && !['parked', 'moved'].includes(s.websiteStatus) && (websites[domainOf(c.website)] || {}).f;
+    // A year that is another body's, read by hand: `founded: 0` in the texts file.
+    const f = !c.founded && !['parked', 'moved'].includes(s.websiteStatus) && (TEXTS[c.id] || {}).founded !== 0 && (websites[domainOf(c.website)] || {}).f;
     if (f) Object.assign(c, { founded: f, foundedFrom: 'website' });
     const twin = byDomain.get(domainOf(c.website));
     const about = aboutText((twin && twin.description) || s.description, c.id);
@@ -609,4 +630,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { told, sectorToday, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
+module.exports = { told, sectorToday, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
