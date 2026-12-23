@@ -12075,7 +12075,7 @@
     "id": "yc-archbee",
     "source": "yc",
     "name": "Archbee",
-    "description": "TURN STATIC DOCS INTO INSTANT ANSWERS",
+    "description": "Turn static docs into instant answers",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2cf36cda1250013ea4989cc2ddc2f8e08f26a04d.png",
     "website": "https://www.archbee.com",
     "sourceUrl": "https://www.ycombinator.com/companies/archbee",
@@ -14729,8 +14729,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/groundmail",
+      "twitter": "https://x.com/groundmail",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14740,6 +14740,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Brad Flora",
+    "sameAs": [
+      "yc-groundmail"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@groundbox.dev"
@@ -26180,6 +26183,9 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "yc-wordware"
+    ],
     "openRoles": 11,
     "latestNews": {
       "title": "Wordware raises $30 million to make AI development as easy as writing a document | VentureBeat",
@@ -26296,7 +26302,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/saffron-sh",
-      "twitter": "",
+      "twitter": "https://x.com/stardrift_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -26306,6 +26312,9 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "yc-stardrift"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -26913,6 +26922,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
+    "sameAs": [
+      "yc-opslane"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -34303,7 +34315,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sensor-dev",
-      "twitter": "",
+      "twitter": "https://x.com/archal_labs",
       "facebook": "",
       "crunchbase": ""
     },
@@ -34313,7 +34325,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Ankit Gupta",
-    "newSince": "2026-12-08",
+    "sameAs": [
+      "yc-archal"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@sensor.dev"
@@ -35175,8 +35189,8 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Aaron Epstein",
-    "newSince": "2026-12-04",
     "sameAs": [
+      "yc-folsom-ai",
       "yc-reason-machines"
     ],
     "openRoles": 4,
@@ -38692,6 +38706,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Pete Koomen",
+    "sameAs": [
+      "yc-wondersearch"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -39054,16 +39071,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/macboxai",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/opslane"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-16",
+    "sameAs": [
+      "yc-macbox"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -39120,13 +39141,16 @@
       "linkedin": "https://www.linkedin.com/company/wordware",
       "twitter": "https://x.com/wordware",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/wordware-6b65"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-08",
+    "sameAs": [
+      "yc-sauna"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -39184,6 +39208,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-08",
+    "sameAs": [
+      "yc-sensor-dev"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -39241,8 +39268,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/reasonmachines",
+      "twitter": "https://x.com/reasonmachines",
       "facebook": "",
       "crunchbase": ""
     },
@@ -39252,6 +39279,10 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-04",
+    "sameAs": [
+      "yc-reason",
+      "yc-reason-machines"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "reason.bot"
@@ -39320,7 +39351,8 @@
     "listed": false,
     "delistedAt": "2026-12-03",
     "sameAs": [
-      "yc-reason"
+      "yc-reason",
+      "yc-folsom-ai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -39353,8 +39385,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/flashdriveai",
+      "twitter": "https://x.com/flashdrive_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -39363,6 +39395,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-11-18",
+    "sameAs": [
+      "yc-flashdrive"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "wondersearch.ai"

@@ -112,3 +112,19 @@ test('a name that says it was acquired beats a status nobody updated', () => {
   const [c] = finalizeCompanies([{ source: 'yc', name: 'Tarjimly (Acquired)', status: 'active', tags: [], founders: [], social: {}, extra: {} }]);
   assert.deepEqual([c.id, c.status, c.isExit], ['yc-tarjimly-acquired', 'acquired', true]);
 });
+
+test('a text in capitals is written like any other', () => {
+  const say = (description, name = 'Acme') => finalizeCompanies([{ source: 'yc', name, website: 'https://acme.com', description, tags: [], founders: [] }])[0].description;
+  assert.equal(say('AC3D IS THE DEVELOPER OF CONSTRUCTION ROBOTICS\nFASTER, CHEAPER, WITH AI', 'AC3D Robotics'), 'AC3D is the developer of construction Robotics\nFaster, cheaper, with AI');
+  assert.equal(say('AI FOR HR'), 'AI FOR HR');
+  assert.equal(say('CRM and ERP for SMEs'), 'CRM and ERP for SMEs');
+});
+
+test('founder lines with rests of the text around them', () => {
+  const notes = [];
+  const names = (list, source = 'alchemist') => repairFounders(list.map((name) => ({ name })), source, notes).map((f) => f.name + (f.role ? ` (${f.role})` : ''));
+  assert.deepEqual(names(['and Peter Lee', 'Raymond Hong & Jake Kyung', 'CCO: Chris Thorup', 'Technical background', 'Broadcom/Beceem', 'Robert "RSnake" Hansen']),
+    ['Peter Lee', 'Raymond Hong', 'Jake Kyung', 'Chris Thorup (CCO)', 'Robert "RSnake" Hansen']);
+  assert.deepEqual(names(['Sal Luz123y', 'Prime Choi 2', 'Anand Rao', 'Sandy Anderson', 'Owen Phillips, PhD'], '500'), ['Sal Luz', 'Prime Choi', 'Anand Rao', 'Sandy Anderson', 'Owen Phillips, PhD']);
+  assert.deepEqual(notes, ['Technical background', 'Broadcom/Beceem']);
+});

@@ -106,6 +106,39 @@ function findTwins(companies, groups = []) {
   return [...out.values()].filter((g) => g.length > 1);
 }
 
+// A startup that took a new name and a new website at once looks like one that
+// left its accelerator and one that joined. It is one startup when the accelerator
+// names the old name, when the whole team is the same, or the very same text.
+// Returns pairs [the record it had, the record it has now].
+function renames(companies) {
+  const listed = new Map();
+  for (const c of companies) {
+    if (c.listed === false) continue;
+    if (!listed.has(c.source)) listed.set(c.source, []);
+    listed.get(c.source).push(c);
+  }
+  const team = (c) => [...new Set(people(c))].sort();
+  const out = [];
+  for (const old of companies) {
+    if (old.listed !== false) continue;
+    const mine = team(old);
+    let best = 0, found = [];
+    for (const c of listed.get(old.source) || []) {
+      if (Boolean(old.year) !== Boolean(c.year) || Math.abs(Number(old.year) - Number(c.year)) > 1) continue;
+      const theirs = team(c);
+      if (mine.length && theirs.length && !mine.some((n) => theirs.includes(n))) continue;
+      let sure = 0;
+      if (mine.length > 1 && mine.join() === theirs.join()) sure += 2;
+      if (Number(old.year) === Number(c.year) && (c.formerNames || []).some((n) => plain({ name: n }) === plain(old))) sure += 2;
+      if (text(old).length > 30 && text(old) === text(c) && old.program === c.program) sure += 2;
+      if (sure && Number(old.year) === Number(c.year)) sure += 1;
+      if (sure > best) { best = sure; found = [c]; } else if (sure && sure === best) found.push(c);
+    }
+    if (found.length === 1) out.push([old, found[0]]);
+  }
+  return out;
+}
+
 // What another record of the same startup lent to this one, taken off again:
 // before the records are read, so that a loan never turns into a fact.
 function withoutLoans(c) {
@@ -116,4 +149,4 @@ function withoutLoans(c) {
   return own;
 }
 
-module.exports = { findTwins, sameStartup, weigher, withoutLoans, plain };
+module.exports = { findTwins, renames, sameStartup, weigher, withoutLoans, plain };

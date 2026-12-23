@@ -133,6 +133,7 @@ function vetLiveResult(name, fetched, prior, { minRatio = MIN_RATIO } = {}) {
 //   1. same name and same website (or both without a website)
 //   2. same website, different name   -> a rename
 //   3. same name, different website   -> a website change
+//   4. the source names the old name, same year -> a new name and website
 // One-to-one matters: sources list some companies twice (Plug and Play has
 // two "folio" entries), and duplicates must not borrow each other's data.
 const norm = (name) => cleanName(name).toLowerCase();
@@ -172,6 +173,16 @@ function matchPrior(prior, live) {
       pairs[li] = prior[i];
     });
   }
+  const byName = index((p) => (p.year ? `${norm(p.name)}|${p.year}` : ''));
+  live.forEach((c, li) => {
+    for (const old of (!pairs[li] && c.year && c.formerNames) || []) {
+      const free = (byName.get(`${norm(old)}|${c.year}`) || []).filter((j) => !used.has(j));
+      if (free.length !== 1) continue;
+      used.add(free[0]);
+      pairs[li] = prior[free[0]];
+      return;
+    }
+  });
   return { pairs, unmatched: prior.filter((_, i) => !used.has(i)) };
 }
 

@@ -35,7 +35,17 @@ function realText(value, name = '') {
   if (COUNTRY_CODES[bare] && bare.toLowerCase() !== String(name).toLowerCase()) return '';
   // Half of it unreadable: another alphabet, lost on the way.
   if ((s.match(/\ufffd/g) || []).length > s.length / 6) return '';
-  return s;
+  return calm(s, name);
+}
+
+// "TURN STATIC DOCS INTO INSTANT ANSWERS" -> "Turn static docs into instant
+// answers". Names, short forms and words with a number stay as they are.
+const SHORT = new Map(['AI', 'ML', 'API', 'HR', 'DNA', 'RNA', 'VR', 'AR', 'XR', 'IoT', 'SaaS', 'B2B', 'B2C', 'US', 'USA', 'UK', 'EU', 'ESG', 'CRM', 'ERP', 'LLM', 'GPU', 'EV', 'NFT', 'SME', 'POS', 'UV', 'LED', 'CO2'].map((w) => [w.toUpperCase(), w]));
+function calm(s, name) {
+  if (/\p{Ll}/u.test(s) || s.length < 15 || (s.match(/\p{Lu}{2,}/gu) || []).length < 3) return s;
+  const own = new Map(String(name).split(/\s+/).filter((w) => w.length > 1).map((w) => [w.toUpperCase(), w]));
+  return s.replace(/[\p{L}\p{N}]+(?:['’]\p{L}+)?/gu, (w) => SHORT.get(w) || own.get(w) || (/\d/.test(w) ? w : w.toLowerCase()))
+    .replace(/(^|[.!?]\s+|\n\s*)(\p{Ll})/gu, (_, before, c) => before + c.toUpperCase());
 }
 
 // "R&amp;D&nbsp;<b>tools</b>" -> "R&D tools". Line breaks stay.
@@ -90,7 +100,7 @@ function cleanWebsite(value) {
 }
 
 // ── Founders ──────────────────────────────────────────────────────────────────
-const TITLE = '(?:co-?\\s?founders?|founders?(?: (?:and|&) c[a-z]o)?|c[eotpfmbirsd]o|chairman|president|advis[oe]rs?|investors?|team|head of [\\w &]+|director(?: of [\\w &]+)?|vp(?: of)? [\\w &]+)';
+const TITLE = '(?:co-?\\s?founders?|founders?(?: (?:and|&) c[a-z]o)?|c[eotpfmbirsd]o|cco|chairman|president|advis[oe]rs?|investors?|team|head of [\\w &]+|director(?: of [\\w &]+)?|vp(?: of)? [\\w &]+)';
 const RE_TITLE_FIRST = new RegExp(`^(${TITLE}|ex-[\\w&.]+)\\s*:\\s*(.+)$`, 'i');
 const RE_ONLY_TITLE = new RegExp(`^(${TITLE}|school|finally|bios?)\\.?$`, 'i');
 const PERSON = "\\p{Lu}[\\p{L}'’.-]*(?:\\s+(?:de|da|di|del|van|von|der|la|le|bin|al|el|\\p{Lu}[\\p{L}'’.-]*)){1,4}";
@@ -114,6 +124,8 @@ const NOT_A_NAME = [
   /^(?:principal |senior |lead |software |systems |infra )*engineer$/i,
   /^technical ceo\.?$/i,
   /\s(?:inc|llc|ltd|gmbh)\.?$|\sIR$/i,
+  /\bbackground$|^pioneered\b|^\+\s|^\p{L}+\/\p{L}+$/iu,
+  /^(?:(?:MD|MBA|PhD|MSc|JD)[\s,&]*)+$/i,
 ];
 const isNotPerson = (s) => NOT_A_PERSON.test(s) || NOT_A_NAME.some((re) => re.test(s));
 // "Co-CEO and Co-Founder Grigori Dzekon", "Himza — Founder", "Atul Sharma- CTO"
@@ -126,7 +138,7 @@ const RE_OPEN_PAREN = /^([^()]+?)\s*\(([^()]+)$/;
 // "Kim Yong-jae, David Joo" -> two people. "Owen Phillips, PhD" stays one.
 const FULL_NAME = /^(?:\p{Lu}[\p{L}'’.-]*(?:\s+[\p{L}][\p{L}'’.-]*){1,3}|\p{Script=Hangul}{2,4})(?:\s*\([^()]*\))?$/u;
 function splitPeople(value) {
-  const parts = String(value || '').split(/\s*,\s*/).filter(Boolean);
+  const parts = String(value || '').split(/\s*,\s*|\s+(?:&|and)\s+/).filter(Boolean);
   const people = parts.length > 1 && parts.every((x) => FULL_NAME.test(x) && !isNotPerson(x) && !new RegExp(`\\b${TITLE}\\b`, 'i').test(x.replace(/\([^()]*\)$/, '')));
   return people ? parts : [value];
 }
@@ -145,7 +157,7 @@ function nameCase(name) {
 
 // One founder as listed -> { name, role } or { note } when it isn't a person.
 function readFounder(rawName, rawRole = '') {
-  let name = cleanText(rawName).replace(/^_+|_+(?=:|$)/g, '').replace(/\*\*/g, '').replace(/^\[([^\][]+)\]$/, '$1').replace(/\s+/g, ' ').replace(/\s+\.$/, '').replace(/[\s,]+$/, '').trim();
+  let name = cleanText(rawName).replace(/^_+|_+(?=:|$)/g, '').replace(/\*\*/g, '').replace(/^\[([^\][]+)\]$/, '$1').replace(/\s+/g, ' ').replace(/\s+\.$/, '').replace(/[\s,]+$/, '').replace(/^and\s+(?=\p{Lu})/u, '').replace(/(?<=\p{Ll})\s?\d+\p{Ll}?$/u, '').trim();
   let role = String(rawRole || '').trim();
   if (!name) return { name: '', role };
   let m;

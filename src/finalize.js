@@ -22,7 +22,7 @@ const { deriveCountry } = require('./data/countries');
 const { isKnownUnicorn, domainOf } = require('./data/unicorns');
 const { realText, cleanText, cleanWebsite, readFounder, splitPeople, readName } = require('./clean');
 const { SHARED_HOSTS } = require('./shared-hosts');
-const { findTwins, withoutLoans } = require('./twins');
+const { findTwins, renames, withoutLoans, plain: nameKey } = require('./twins');
 const { correct } = require('./corrections');
 const M = require('../docs/match.js');
 
@@ -94,7 +94,7 @@ function repairFounders(founders, source, notes = []) {
   for (const f of Array.isArray(founders) ? founders : []) {
     if (!f) continue;
     const base = typeof f === 'string' ? { name: f } : f;
-    const names = source === 'alchemist' ? splitFounderNames(base.name) : splitPeople(collapseSpaces(base.name));
+    const names = (source === 'alchemist' ? splitFounderNames(base.name) : [base.name]).flatMap((n) => splitPeople(collapseSpaces(n)));
     for (const listed of names) {
       const { name, role, note } = readFounder(listed, (names.length > 1 && readFounder(listed).role) || collapseSpaces(base.role));
       if (note && !notes.includes(note)) notes.push(note);
@@ -375,7 +375,10 @@ function assignAlsoIn(companies) {
   }
   // And those that share no website: see src/twins.js.
   const byId = new Map(companies.map((c) => [c.id, c]));
-  for (const group of findTwins(companies, [...sameAs].map(([c, ids]) => [c, ...ids.map((id) => byId.get(id))]))) {
+  const moved = renames(companies);
+  const before = new Map(); // startup -> the names it had
+  for (const [old, now] of moved) if (plain(old) !== plain(now)) before.set(now, [...(before.get(now) || []), old.name]);
+  for (const group of findTwins(companies, [...[...sameAs].map(([c, ids]) => [c, ...ids.map((id) => byId.get(id))]), ...moved])) {
     for (const c of group) {
       if (group.some((o) => o.isUnicorn)) unicorns.add(c);
       alsoIn.set(c, [...new Set([...(alsoIn.get(c) || []), ...group.map((o) => o.source)])].filter((s) => s !== c.source).sort());
@@ -384,7 +387,8 @@ function assignAlsoIn(companies) {
   }
   return companies.map(({ sameAs: _, ...c0 }, i) => {
     const c = companies[i];
-    return { ...c0, isUnicorn: !!c.isUnicorn || unicorns.has(c), alsoIn: alsoIn.get(c) || [], ...(sameAs.has(c) ? { sameAs: sameAs.get(c) } : {}) };
+    const names = (before.get(c) || []).filter((n) => !(c.formerNames || []).some((x) => plain({ name: x }) === plain({ name: n })));
+    return { ...c0, ...(names.length ? { formerNames: [...(c.formerNames || []), ...names] } : {}), isUnicorn: !!c.isUnicorn || unicorns.has(c), alsoIn: alsoIn.get(c) || [], ...(sameAs.has(c) ? { sameAs: sameAs.get(c) } : {}) };
   });
 }
 
@@ -416,8 +420,12 @@ function shareFacts(companies) {
     const exit = list.find((c) => c.isExit && c.status) || list.find((c) => c.isExit);
     // Best told by a record with the same website.
     const placeOf = (c) => (list.find((o) => o.country && c.website && domainOf(o.website) === domainOf(c.website)) || list.find((o) => o.country) || {}).country;
-    const said = list.filter((c) => c.description).sort((a, b) => b.description.length - a.description.length)[0];
-    const site = list.find((c) => c.website && !SHARED_HOSTS.has(domainOf(c.website)) && !readSocial(c.website));
+    // A startup that left the page under one name and is there under another
+    // often does something else now: the old text and site are not its own.
+    const lends = (o, c) => nameKey(o) === nameKey(c) || (o.listed !== false && c.listed !== false);
+    const lender = (c, all) => all.find((o) => nameKey(o) === nameKey(c)) || all.find((o) => lends(o, c));
+    const texts = list.filter((c) => c.description).sort((a, b) => b.description.length - a.description.length);
+    const sites = list.filter((c) => c.website && !SHARED_HOSTS.has(domainOf(c.website)) && !readSocial(c.website));
     const team = list.filter((c) => (c.founders || []).length).sort((a, b) => b.founders.length - a.founders.length)[0];
     for (const c of list) {
       if (exit && !c.isExit && !c.status) {
@@ -426,8 +434,10 @@ function shareFacts(companies) {
         if (exit.acquirer) c.acquirer = exit.acquirer;
       }
       if (!c.country && placeOf(c)) c.country = placeOf(c);
-      if (said && !c.description) c.description = said.description;
-      if (site && !c.website) { c.website = site.website; c.websiteFrom = site.id; }
+      const said = !c.description && lender(c, texts);
+      if (said) c.description = said.description;
+      const site = !c.website && lender(c, sites);
+      if (site) { c.website = site.website; c.websiteFrom = site.id; }
       // Y Combinator's own pages are read for founders, so its records wait for them.
       if (team && !(c.founders || []).length && c.source !== 'yc') { c.founders = team.founders.map((f) => ({ ...f })); c.foundersFrom = team.id; }
       for (const other of list) {

@@ -6222,6 +6222,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
+    "sameAs": [
+      "yc-stratify"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6505,6 +6508,10 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "yc-eden-edenhq-com",
+      "yc-quotain"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@jevonian.com"
@@ -6820,6 +6827,9 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jon Xu",
+    "sameAs": [
+      "yc-agentmart"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -8187,16 +8197,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/macboxai",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/opslane"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-16",
+    "sameAs": [
+      "yc-macbox"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -8250,10 +8264,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/jevonian",
+      "twitter": "https://x.com/jevonianai",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/eden-9680"
     },
     "extra": {},
     "firstSeen": "2026-12-13",
@@ -8261,6 +8275,10 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-16",
+    "sameAs": [
+      "yc-jevonian",
+      "yc-quotain"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "jevonian.com"
@@ -8309,8 +8327,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lumier-ai",
+      "twitter": "https://x.com/LumierAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8319,6 +8337,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-08",
+    "sameAs": [
+      "yc-lumier"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -20609,11 +20630,6 @@
         "linkedin": ""
       },
       {
-        "name": "MD MBA",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "John Roesch",
         "role": "",
         "linkedin": ""
@@ -20634,7 +20650,10 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "MD MBA"
+    ]
   },
   {
     "id": "era-super-producer-ai",

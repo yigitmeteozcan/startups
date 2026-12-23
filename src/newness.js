@@ -27,10 +27,14 @@ function isNewcomer(c) {
   return year > 0 && year >= new Date(seen - YEAR_DAYS * DAY).getUTCFullYear();
 }
 
-// Changes `companies` in place.
+// Changes `companies` in place. A startup that was already on this portfolio's
+// page, under another name, is as new as that record: "" when it was always there.
 function markNew(companies) {
+  const byId = new Map(companies.map((c) => [c.id, c]));
   for (const c of companies) {
-    if (isNewcomer(c)) c.newSince = c.firstSeen;
+    const before = (c.sameAs || []).map((id) => byId.get(id)).filter((o) => o && o.source === c.source).map((o) => o.firstSeen || '');
+    const since = [c.firstSeen || '', ...before].sort()[0];
+    if (isNewcomer({ ...c, firstSeen: since })) c.newSince = since;
     else delete c.newSince;
   }
   return companies;

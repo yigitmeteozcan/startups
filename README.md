@@ -1,7 +1,7 @@
 <h1 align="center">Startup Portfolios API</h1>
 
 <p align="center">
-  <b>The free, open API for 29,632 startups funded by the world's top accelerators.</b><br>
+  <b>The free, open API for 29,591 startups funded by the world's top accelerators.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
   Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network · Start-Up Chile · Village Global · Founders Factory · EIC Accelerator<br>
   JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. Refreshed daily. No key, no rate limits.
@@ -107,7 +107,7 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [Y Combinator](https://www.ycombinator.com/companies) | 6,467 | 897 | 13.9% | 117 | 85 | United States | 2005–2027 | 12,222 |
 | [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | 561 | 9.9% | 51 | 76 | Japan | — | 0 |
 | [Techstars](https://www.techstars.com/portfolio) | 5,208 | 658 | 12.6% | 27 | 83 | United States | 2007–2026 | 0 |
-| [500 Global](https://500.co/portfolio) | 2,244 | 695 | 31.0% | 19 | 77 | United States | 2009–2026 | 5,221 |
+| [500 Global](https://500.co/portfolio) | 2,244 | 695 | 31.0% | 19 | 77 | United States | 2009–2026 | 5,220 |
 | [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | 2,213 | 2 | 0.1% | 0 | 35 | Spain | 2015–2026 | 0 |
 | [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | 23 | 1.2% | 2 | 33 | Canada | 2012–2025 | 0 |
 | [Antler](https://www.antler.co/portfolio) | 1,119 | 3 | 0.3% | 2 | 26 | United States | 2018–2026 | 0 |
@@ -115,8 +115,8 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | 44 | 5.5% | 5 | 51 | United States | 1990–2026 | 1,632 |
 | [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | 6 | 1.1% | 0 | 8 | United Kingdom | 2014–2026 | 1,049 |
 | [parallel18](https://parallel18.com/startup-directory/) | 527 | 5 | 0.9% | 0 | 14 | United States | — | 0 |
-| [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | 74 | 14.4% | 2 | 34 | United States | 2012–2026 | 1,020 |
-| [ERA](https://www.eranyc.com/companies/) | 384 | 49 | 12.8% | 0 | 5 | United States | 2011–2026 | 775 |
+| [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | 74 | 14.4% | 2 | 34 | United States | 2012–2026 | 1,014 |
+| [ERA](https://www.eranyc.com/companies/) | 384 | 49 | 12.8% | 0 | 5 | United States | 2011–2026 | 774 |
 | [Seedcamp](https://seedcamp.com/our-companies/) | 326 | 7 | 2.1% | 2 | 13 | United Kingdom | 2007–2026 | 0 |
 | [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | 0 | 0.0% | 0 | 12 | United States | 2018–2026 | 656 |
 | [Startmate](https://www.startmate.com/portfolio) | 317 | 7 | 2.2% | 0 | 5 | Australia | 2017–2026 | 387 |
@@ -140,11 +140,11 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 
 > Last updated: **2026-12-23**
 
-- **29,632** startups across **29** portfolio sources, in 31,266 records: a startup that went through two accelerators has one for each, linked by `sameAs`
+- **29,591** startups across **29** portfolio sources, in 31,266 records: a startup that went through two accelerators has one for each, linked by `sameAs`
 - **688** accelerator programs / cohorts
 - **709** industry verticals
 - **125** countries · **104** world regions, across **31** cohort years
-- 🦄 **201** unicorns · 💰 **2,940** exits · 🌱 **29** B Corps · 👤 **23,636** founder profiles
+- 🦄 **201** unicorns · 💰 **2,940** exits · 🌱 **29** B Corps · 👤 **23,628** founder profiles
 - 📦 **191** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
 
 ### Source freshness
@@ -2287,7 +2287,7 @@ Spotted a wrong or missing company? [Open a data issue](https://github.com/yigit
 
 ## 🔍 How the data is kept right
 
-- **Each startup once.** One that went through two accelerators has two records, linked by `sameAs`. Totals, trends and lists count it once. Records are linked by website, or by name when a founder, the text or the country and trade fit too ([`twins.json`](src/data/twins.json) lists the ones we looked up).
+- **Each startup once.** One that went through two accelerators has two records, linked by `sameAs`. Totals, trends and lists count it once. Records are linked by website, or by name when a founder, the text or the country and trade fit too, and a startup that took a new name keeps its old record and is not called new ([`twins.json`](src/data/twins.json) lists the ones we looked up).
 - **Ids never change.** A startup keeps its `id` when it is renamed or a namesake joins, so what you saved keeps working.
 - **Wrong at the source, right here.** Portfolio pages carry mistakes too, such as the text of another company. What we found is in [`corrections.json`](src/data/corrections.json), each with its reason; when the source repairs its page, the source counts again.
 - **In English.** Texts a source has only in another language are translated ([`translations.json`](src/data/translations.json)); the original stays in `descriptionOriginal`.

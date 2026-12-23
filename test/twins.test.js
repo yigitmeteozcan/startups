@@ -73,3 +73,26 @@ test('a source that answers with nothing is asked once more, one that refuses is
   assert.deepEqual(calls, { shy: 2, shut: 1 });
   assert.deepEqual([out.statuses.shy.status, out.companies.length], ['live', 1]);
 });
+
+test('a startup with a new name and a new website is still that startup', () => {
+  const { finalizeCompanies } = require('../src/finalize');
+  const { markNew } = require('../src/newness');
+  const { mergeLiveWithCommitted } = require('../src/sources');
+  const co = (id, name, more = {}) => ({ id, source: 'yc', name, website: `https://${id}.com`, description: `What ${name} does for its customers`, tags: [], founders: [], year: 2026, program: 'YC Summer 2026', ...more });
+  const team = [{ name: 'Adi Singh' }, { name: 'Sven Myhre' }];
+  const list = [
+    co('yc-reason', 'Reason', { founders: team, firstSeen: '2026-12-04' }), co('yc-folsom', 'Folsom', { founders: team, listed: false }),
+    co('yc-bento', 'Bento', { formerNames: ['Hatchways'] }), co('yc-hatchways', 'Hatchways', { listed: false }),
+    co('yc-flash', 'Flash', { formerNames: ['Mantle'], founders: [{ name: 'Somebody Else' }] }), co('yc-mantle', 'Mantle', { listed: false, founders: [{ name: 'Kieran White' }] }),
+    co('yc-second', 'Second try', { founders: [{ name: 'Dillon Erb' }, { name: 'Daniel Kobran' }] }), co('yc-first', 'First try', { founders: [{ name: 'Dillon Erb' }, { name: 'Daniel Kobran' }], year: 2015 }),
+    co('yc-fresh', 'Fresh', { firstSeen: '2026-12-04' })];
+  const out = new Map(markNew(finalizeCompanies(list)).map((c) => [c.id, c]));
+  assert.deepEqual([...out.values()].map((c) => (c.sameAs || []).join()), ['yc-folsom', 'yc-reason', 'yc-hatchways', 'yc-bento', '', '', '', '', '']);
+  assert.deepEqual(out.get('yc-reason').formerNames, ['Folsom']);
+  const bare = new Map(finalizeCompanies(list.map((c) => (c.id === 'yc-bento' ? { ...c, website: '', description: '' } : c))).map((c) => [c.id, c])).get('yc-bento');
+  assert.deepEqual([bare.website, bare.description], ['', ''], 'the old site and text are not lent to the new name');
+  assert.deepEqual([out.get('yc-reason').newSince, out.get('yc-fresh').newSince], [undefined, '2026-12-04'], 'a new name is not a new startup');
+
+  const { companies, added, delisted } = mergeLiveWithCommitted([co('yc-old', 'Old Name')], [{ ...co('x', 'New Name'), id: undefined, formerNames: ['Old Name'] }]);
+  assert.deepEqual([companies.length, companies[0].id, companies[0].name, added, delisted], [1, 'yc-old', 'New Name', 0, 0]);
+});
