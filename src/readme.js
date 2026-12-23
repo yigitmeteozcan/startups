@@ -287,7 +287,7 @@ ${nFunding ? `## 💶 Funding rounds
 
 **${n(nFunding)} European funding rounds since 2024**, refreshed several times a day from the [Tech.eu Funding Explorer](https://funding.tech.eu/) (CC BY 4.0). Rounds of companies in this dataset are linked to them, so you can go from *who just raised* to *who founded it and which accelerator backed it*.
 
-- **Browse** them on the [funding page](${SITE}funding.html): search by investor, filter by country, sector, stage and size, and export what you need.
+- **Browse** them on the [funding page](${SITE}funding.html): search by investor, filter by country, sector, stage and size, and export what you need. *Make a post* turns a country or sector into a [picture and a text](${SITE}funding.html?recap=year) for LinkedIn.
 - **Get them in Slack or a feed reader:** subscribe to [\`funding.xml\`](${E.funding.atom}) (in Slack with the RSS app: \`/feed subscribe ${E.funding.atom}\`).
 - **Per investor:** the [investor pages](${SITE}investors.html) ([\`funds.json\`](${(E.funds && E.funds.api) || `${B}/funds.json`})) count sectors, countries, stages, usual round size and co-investors for everyone with three or more rounds.
 - **Only what concerns you:** follow a thesis, investors or saved startups on [What’s new](${SITE}today.html) and see what came in since your last visit. No account; the list stays in your browser.
@@ -371,14 +371,10 @@ Send any filtered list to **Google Sheets, Airtable, Notion or monday.com**, wit
 
 ## 🤖 Ask your AI assistant
 
-Let Claude, Cursor or VS Code search the dataset for you. The connector ([MCP server](integrations/README.md#ai-assistants)) is one file: Node 18+, no key, no dependencies.
+Let Claude, Cursor or VS Code search the dataset for you. Free, no key. [**Connect Claude**](${SITE}connect.html) shows how for each app; for the Claude desktop app it is one file to open.
 
 \`\`\`bash
-curl -O https://raw.githubusercontent.com/yigitmeteozcan/startups/main/integrations/startups-mcp.js
-\`\`\`
-
-\`\`\`bash
-claude mcp add startups -- node "$PWD/startups-mcp.js"
+claude mcp add startups -- npx -y https://yigitmeteozcan.github.io/startups/mcp.tgz
 \`\`\`
 
 Then ask in your own words:
@@ -389,7 +385,7 @@ Then ask in your own words:
 >
 > *Write me a one-page brief on Stripe's closest competitors in Y Combinator.*
 
-[Setup for Claude Desktop, Cursor and VS Code →](integrations/README.md#ai-assistants)
+[Claude Desktop, Cursor and VS Code →](${SITE}connect.html) · [the MCP server, and how to host it](integrations/README.md#ai-assistants)
 
 **Or have it read to you.** [Every morning](${SITE}today.html?morning=all) writes the request for a scheduled task: pick a field and a time, and your own ChatGPT or Claude opens with it filled in. Each day it reads one short page ([the AI one](${SITE}brief/ai.md), for example) and tells you what is new.
 

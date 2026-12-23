@@ -82,18 +82,28 @@ function fixLogo(logo, source) {
 // The LinkedIn field is typed in by hand at the source. Typos of the address
 // ("linkedin/in/ada", "htttp://www.linkedin.com/in/ada", a Google redirect) are
 // put right; a GitHub, X or personal link moves to the field it belongs in.
+// Their own feed or settings page, LinkedIn's front page and the accelerator's
+// page (SOSV shows it under every founder without a link) lead to nobody.
+const NOBODY = /^https?:\/\/(?:[a-z0-9-]+\.)*linkedin\.com\/*(?:$|\?|in\/*$|(?:feed|hp|home|messaging|mynetwork|na|jobs|company\/sosv|mwlite\/me|public-profile\/settings|profile\/(?:preview|public-profile-settings))(?:[/?]|$))/i;
+const GITHUB_IN = /^(https?:\/\/github\.com\/)in\//i; // GitHub has no "in"
 function repairFounderLinks(f) {
-  const url = String(f.linkedin || '');
+  const url = String(f.linkedin || '').replace(/^(https?:\/\/)www\.([a-z]{2}\.linkedin\.com)/i, '$1$2');
+  if (NOBODY.test(url)) return { ...f, linkedin: '' };
+  // The address of the phone site, the settings or a search result, or the name without "in".
+  const own = /^https?:\/\/(?:[a-z0-9-]+\.)*linkedin\.com(?:\/mwlite(?:\/profile)?\/in\/|\/public-profile\/in\/|\s*›\s*|\/(?!(?:in|pub|profile|company|school|showcase|posts|sales|mwlite|public-profile)(?:[/?]|$)))([\p{L}\p{N}%_.-]{4,})\/?(?:\?.*)?$/iu.exec(url);
+  if (own) return { ...f, linkedin: `https://www.linkedin.com/in/${own[1]}` };
+  if (url !== (f.linkedin || '')) return { ...f, linkedin: url };
   if (!url || /^https?:\/\/([a-z0-9-]+\.)*(linkedin\.com|lnkd\.in)(\/|$)/i.test(url)) return f;
   let text = url;
   try { text = decodeURIComponent(url); } catch (_) { /* keep as typed */ }
-  const typo = /(?:linkedin|linkdin|linked)(?:\.com|\.in)?\/(in|pub)\/([^\s?&#]+)/i.exec(text);
-  if (typo) return { ...f, linkedin: `https://www.linkedin.com/${typo[1].toLowerCase()}/${typo[2]}` };
-  if (/^https?:\/\/(null|none|undefined|n\/a|-)\/?$/i.test(url)) return { ...f, linkedin: '' };
+  const typo = /(?:linkedin|linkdin|linked)(?:\.com|\.in)?\/(in|pub)\/([^\s?&#]+)/i.exec(text) || /^https?:\/\/(?:www\.)?linked\.com\/()([\w-]{4,})\/?$/i.exec(text);
+  if (typo) return { ...f, linkedin: `https://www.linkedin.com/${typo[1].toLowerCase() || 'in'}/${typo[2]}` };
+  if (/^https?:\/\/((null|none|undefined|n\/a|-)\/?|[^\s/]+\s.*)$/i.test(url)) return { ...f, linkedin: '' };
   const host = (/^https?:\/\/([a-z0-9-]+(?:\.[a-z0-9-]+)+)(?:[/?#]|$)/i.exec(url) || [])[1];
-  if (!host || /linked|google/i.test(host.replace(/^scholar\.google/, 'scholar'))) return f; // can't tell: leave it
+  if (!host || /linked|(?<!scholar\.)google/i.test(host)) return f; // can't tell: leave it
   const field = /(^|\.)github\.com$/i.test(host) ? 'github' : /(^|\.)(x|twitter)\.com$/i.test(host) ? 'twitter' : 'website';
-  return f[field] ? f : { ...f, linkedin: '', [field]: url };
+  const link = url.replace(GITHUB_IN, '$1');
+  return f[field] && f[field] !== url && f[field] !== link ? f : { ...f, linkedin: '', [field]: link };
 }
 
 // `notes`, when given, collects lines that turned out not to be a person.
@@ -115,6 +125,7 @@ function repairFounders(founders, source, notes = []) {
         linkedin: names.length === 1 ? addHttps(base.linkedin) : '',
       });
       if (entry.twitter) entry.twitter = xLink(entry.twitter);
+      if (entry.github) entry.github = entry.github.replace(GITHUB_IN, '$1');
       if (entry.avatar) entry.avatar = stripUrlSignature(entry.avatar);
       if (entry.bio) entry.bio = cleanText(entry.bio);
       const prev = byName.get(name.toLowerCase());
@@ -246,6 +257,11 @@ function repairCompany(c) {
     out.description = c.location;
     out.location = '';
   }
+
+  // "External" and "Other" say nothing, a postcode hides the country before it.
+  if (out.location) out.location = /^(external|other|n\/a)$/i.test(out.location.trim()) ? '' : out.location.replace(/^"?virgin islands; british"?$/i, 'British Virgin Islands').replace(/,\s*\d{4,6}$/, '');
+  // Nothing but the name again is no description.
+  if (out.description && idSlug(out.description) === idSlug(out.name)) out.description = '';
 
   // Same scrape: the tagline also lands in `location`, and scheme-less links
   // ("www.buildas.io") were resolved against Antler's own page, giving

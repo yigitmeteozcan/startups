@@ -47,7 +47,7 @@ test('founder links: address typos fixed, other links moved to their own field, 
   assert.deepEqual(fix('https://x.com/ada'), ['', 'https://x.com/ada']);
   assert.deepEqual(fix('https://ada.dev'), ['', 'https://ada.dev']);
   assert.deepEqual(fix('https://null'), ['', '']);
-  for (const ok of ['https://linkedin.com/in/ada', 'https://pk.linkedin.com/in/ada', 'http://lnkd.in/k69', 'https://Paul Alan']) assert.equal(fix(ok)[0], ok);
+  for (const ok of ['https://linkedin.com/in/ada', 'https://pk.linkedin.com/in/ada', 'http://lnkd.in/k69']) assert.equal(fix(ok)[0], ok);
   assert.equal(repairFounders([{ name: 'Ada', linkedin: 'https://ada.dev', website: 'https://ada.org' }], 'yc')[0].linkedin, 'https://ada.dev', 'never overwrites a link');
 });
 
@@ -164,4 +164,16 @@ test('a text cut out of a longer one starts with the startup', () => {
   assert.equal(intro(`To take advantage of this opportunity, SOLAR MATERIALS ${rest}`, 'Solar Materials'), `SOLAR MATERIALS ${rest}`);
   assert.equal(intro('At CrannMed we are developing resorbable embolic microspheres to unlock its potential.', 'CrannMed'), 'We are developing resorbable embolic microspheres to unlock its potential.');
   for (const [text, name] of [['With a scalable solution that produces carbon-free hydrogen on demand, Sakowin is at the forefront.', 'Sakowin'], ['For teams that ship, a robot that packs boxes and moves them to the truck at night.', 'Acme'], ['In Ovo is a company that develops products for the poultry industry, and we like it.', 'In Ovo']]) assert.equal(intro(text, name), text);
+});
+
+test('founder links that lead to nobody go, addresses without "in" are put right', () => {
+  const fix = (linkedin, more = {}) => { const [f] = repairFounders([{ name: 'Ada', role: '', linkedin, ...more }], 'yc'); return f; };
+  for (const url of ['https://www.linkedin.com/feed/', 'https://www.linkedin.com/company/sosv', 'https://www.linkedin.com/', 'https://www.linkedin.com/in//', 'https://www.linkedin.com/NA',
+    'https://www.linkedin.com/profile/public-profile-settings?trk=x', 'https://www.linkedin.com/messaging/thread/60', 'https://www.linkedin.com/mwlite/me', 'https://Ada Lovelace']) assert.equal(fix(url).linkedin, '', url);
+  assert.equal(fix('https://linkedin.com/adalovelace').linkedin, 'https://www.linkedin.com/in/adalovelace');
+  assert.equal(fix('https://www.linkedin.com/mwlite/in/ada-lovelace-1').linkedin, 'https://www.linkedin.com/in/ada-lovelace-1');
+  assert.equal(fix('https://pk.linkedin.com › ada-lovelace-1').linkedin, 'https://www.linkedin.com/in/ada-lovelace-1');
+  for (const url of ['https://www.linkedin.com/in/ada', 'https://uk.linkedin.com/in/ada', 'https://www.linkedin.com/profile/view?id=38400550', 'https://www.linkedin.com/company/ada-lovelace', 'https://www.linkedin.com/pub/ada/1/2/3']) assert.equal(fix(url).linkedin, url, 'stays as it is');
+  const g = fix('https://github.com/in/ada', { github: 'https://github.com/in/ada' });
+  assert.deepEqual([g.linkedin, g.github], ['', 'https://github.com/ada']);
 });

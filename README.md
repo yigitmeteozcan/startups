@@ -134,12 +134,12 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | 47 | 5.9% | 5 | 51 | United States | 1990–2026 | 1,632 |
 | [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | 6 | 1.1% | 0 | 8 | United Kingdom | 2014–2026 | 1,049 |
 | [parallel18](https://parallel18.com/startup-directory/) | 527 | 7 | 1.3% | 0 | 17 | Puerto Rico | — | 0 |
-| [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | 74 | 14.4% | 2 | 34 | United States | 2012–2026 | 1,014 |
+| [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | 74 | 14.4% | 2 | 35 | United States | 2012–2026 | 1,014 |
 | [ERA](https://www.eranyc.com/companies/) | 384 | 50 | 13.0% | 0 | 4 | United States | 2011–2026 | 774 |
 | [Seedcamp](https://seedcamp.com/our-companies/) | 326 | 10 | 3.1% | 2 | 19 | United Kingdom | 2007–2026 | 0 |
 | [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | 1 | 0.3% | 0 | 12 | United States | 2018–2026 | 656 |
 | [Startmate](https://www.startmate.com/portfolio) | 317 | 7 | 2.2% | 0 | 5 | Australia | 2017–2026 | 394 |
-| [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | 27 | 8.9% | 1 | 39 | Estonia | 2012–2023 | 0 |
+| [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | 27 | 8.9% | 1 | 40 | Estonia | 2012–2023 | 0 |
 | [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | 25 | 9.4% | 0 | 1 | Japan | — | 29 |
 | [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | 0 | 0.0% | 0 | 2 | Turkey | — | 0 |
 | [Iterative](https://www.iterative.vc/companies) | 199 | 2 | 1.0% | 1 | 12 | Singapore | 2020–2026 | 0 |
@@ -1400,9 +1400,9 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Uzbekistan | 27 | [`by-country/uzbekistan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/uzbekistan.json) |
 | New Zealand | 24 | [`by-country/new-zealand.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/new-zealand.json) |
 | Greece | 22 | [`by-country/greece.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/greece.json) |
+| Ukraine | 21 | [`by-country/ukraine.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/ukraine.json) |
 | Latvia | 21 | [`by-country/latvia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/latvia.json) |
 | Iceland | 20 | [`by-country/iceland.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/iceland.json) |
-| Ukraine | 20 | [`by-country/ukraine.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/ukraine.json) |
 | Ghana | 19 | [`by-country/ghana.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/ghana.json) |
 | Jordan | 18 | [`by-country/jordan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/jordan.json) |
 | Czechia | 17 | [`by-country/czechia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/czechia.json) |
@@ -1431,11 +1431,11 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Lebanon | 5 | [`by-country/lebanon.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/lebanon.json) |
 | Ethiopia | 5 | [`by-country/ethiopia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/ethiopia.json) |
 | Senegal | 5 | [`by-country/senegal.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/senegal.json) |
+| British Virgin Islands | 5 | [`by-country/british-virgin-islands.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/british-virgin-islands.json) |
 | Jamaica | 4 | [`by-country/jamaica.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/jamaica.json) |
 | Russia | 4 | [`by-country/russia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/russia.json) |
 | Ivory Coast | 4 | [`by-country/ivory-coast.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/ivory-coast.json) |
 | Serbia | 4 | [`by-country/serbia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/serbia.json) |
-| British Virgin Islands | 4 | [`by-country/british-virgin-islands.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/british-virgin-islands.json) |
 | Costa Rica | 3 | [`by-country/costa-rica.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/costa-rica.json) |
 | Qatar | 3 | [`by-country/qatar.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/qatar.json) |
 | Tunisia | 3 | [`by-country/tunisia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/tunisia.json) |
