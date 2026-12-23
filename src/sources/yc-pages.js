@@ -10,10 +10,15 @@
 const fs = require('fs');
 const path = require('path');
 const { collapseSpaces, withoutTracking } = require('../normalize');
+const { cleanText } = require('../clean');
 
 const ORIGIN = 'https://www.ycombinator.com';
 const FILE = path.join('data', '_state', 'yc-pages.json');
 const JOB_DAYS = 21; // a job not seen on its page for this long is not listed
+
+// "Launch HN: PeerDB â\u0080\u0093 Fast ETL | Hacker News": readable letters. A page that only
+// says "X" has no headline.
+const headline = (title) => { const s = cleanText(title).replace(/[\u0080-\u009f]/g, '').trim(); return /^(x|twitter|linkedin|youtube|instagram|facebook)$/i.test(s) ? '' : s; };
 
 const slugOf = (c) => {
   const m = String(c.sourceUrl || '').match(/ycombinator\.com\/companies\/([^/?#]+)/i);
@@ -136,7 +141,7 @@ function applyYcPages(companies, pages, { now = new Date() } = {}) {
     delete c.latestNews;
     const gone = c.listed === false || c.status === 'inactive';
     if (!gone && p.jobs && p.checkedAt >= jobsSince) c.openRoles = p.jobs.length;
-    if (p.news) c.latestNews = { ...p.news[0], url: withoutTracking(p.news[0].url) };
+    if (p.news) c.latestNews = { ...p.news[0], title: headline(p.news[0].title), url: withoutTracking(p.news[0].url) };
   }
   return companies;
 }
@@ -151,7 +156,7 @@ function jobsAndNews(companies, pages, { now = new Date() } = {}) {
     if (!p) continue;
     const who = { startup: c.id, company: c.name };
     if (c.openRoles && p.checkedAt >= jobsSince) for (const j of p.jobs || []) jobs.push({ ...who, ...j, checked: p.checkedAt });
-    for (const n of p.news || []) news.push({ ...who, ...n, url: withoutTracking(n.url) });
+    for (const n of p.news || []) news.push({ ...who, ...n, title: headline(n.title) || `${c.name} in the news`, url: withoutTracking(n.url) });
   }
   news.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.url < b.url ? -1 : 1));
   jobs.sort((a, b) => (a.checked < b.checked ? 1 : a.checked > b.checked ? -1 : a.company.localeCompare(b.company) || (a.url < b.url ? -1 : 1)));

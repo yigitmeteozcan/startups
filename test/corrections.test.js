@@ -74,6 +74,18 @@ test('a name in other letters is written the way the company writes it; its own 
   }
 });
 
+test('a startup listed under an old name is shown under the one it uses, with the old one beside it', () => {
+  const [c] = correct([{ id: '500-lready', name: 'Lready', tags: [] }]);
+  assert.equal(c.name, 'Life360');
+  assert.equal(c.nameOriginal, 'Lready');
+  const all = new Map(require('../data/all.json').map((x) => [x.id, x]));
+  for (const [id, [original, name]] of Object.entries(require('../src/data/own-names.json'))) {
+    assert.ok(all.has(id) && original && name && original !== name, id);
+    assert.equal(all.get(id).name, name, id);
+    assert.equal(all.get(id).nameOriginal, original, id);
+  }
+});
+
 test('a misspelled town gets its name, a programme in the place of a sector moves aside', () => {
   const [a, b, c] = correct([
     { id: 'x-1', name: 'A', location: 'Okmoes, Michigan, United States', tags: ['Climate tech'] },

@@ -11,6 +11,10 @@
 //                            letters: how the company itself writes them in Latin
 //                            ones (its web address, its English text). The source's
 //                            name stays on the record as `nameOriginal`.
+//   data/own-names.json      startups a portfolio lists under an old name, the name on
+//                            the papers or a typing error ("Lready"), while their own
+//                            website and other portfolios say how they are known
+//                            ("Life360"). Here too the source's name stays beside it.
 //   data/acquisitions.json   startups whose address now leads to the company that
 //                            bought them, which the portfolio doesn't say. Each
 //                            one was looked up: buyer, year, and where it says so.
@@ -18,7 +22,7 @@
 //                            its own text or its address names the buyer.
 
 const CORRECTIONS = require('./data/corrections.json');
-const NAMES = require('./data/names.json');
+const NAMES = { ...require('./data/names.json'), ...require('./data/own-names.json') };
 const TRANSLATIONS = new Map(Object.entries(require('./data/translations.json')).map(([k, v]) => [flat(k), v]));
 
 function flat(s) { return String(s || '').replace(/\s+/g, ' ').trim(); }

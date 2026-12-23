@@ -173,3 +173,15 @@ test('a park read again: what we found ourselves stays, still marked as found', 
   const c = (await go('2027-01-03')).find((x) => x.id === 'tp-daka-m-hendislik');
   assert.deepEqual([c.website, c.websiteFrom, c.founded, c.foundedFrom], ['https://daka.com', undefined, 2014, undefined], 'the park says it now');
 });
+
+test('the name a company uses on its own site is kept when the portfolio has another', () => {
+  const { ownName } = require('../src/websites');
+  const page = (title, meta = '') => ownName(`${meta}<title>${title}</title>`, title, 'www.life360.com', ['lready']);
+  assert.equal(page('Family Locator | Life360'), 'Life360');
+  assert.equal(page('Family app', '<meta property="og:site_name" content="Life360">'), 'Life360');
+  assert.equal(page('Life360, once Lready'), '', 'the page knows our name');
+  assert.equal(page('A family app'), '', 'no name, no guess');
+  const [one] = pickSites([{ id: 'a', name: 'Lready', source: '500', website: 'https://life360.com', description: 'A family locator app.', country: 'United States' }], { 'life360.com': { at: '2026-12-20', s: 'ok' } }, { now: Date.parse('2026-12-23') });
+  assert.deepEqual(one.want.called, ['lready']);
+  assert.equal(pickSites([{ id: 'a', name: 'Life360', source: '500', website: 'https://life360.com', description: 'A family locator app.', country: 'United States' }], { 'life360.com': { at: '2026-12-20', s: 'ok', c: '' } }, { now: Date.parse('2026-12-23') }).length, 0);
+});

@@ -255,6 +255,28 @@ function mailbox(html, hosts) {
   return [...found].sort((a, b) => MAILBOX.indexOf(a.split('@')[0]) - MAILBOX.indexOf(b.split('@')[0]))[0] || '';
 }
 
+// What a company calls itself, when its portfolio lists it under another name
+// ("Lready", life360.com): the words of the page's title that are also its address,
+// as the company writes them ("Life360"). Nothing when the page knows our name.
+function ownName(html, title, host, called) {
+  const meta = new Map();
+  for (const [tag] of html.matchAll(/<meta\b[^>]*>/gi)) {
+    const k = (attr(tag, 'name') || attr(tag, 'property')).toLowerCase();
+    if (/^(og:site_name|application-name|apple-mobile-web-app-title|og:title)$/.test(k) && !meta.has(k)) meta.set(k, cleanText(attr(tag, 'content')));
+  }
+  const texts = [...['og:site_name', 'application-name', 'apple-mobile-web-app-title'].map((k) => meta.get(k)), title, meta.get('og:title'), metaDescription(html)].filter(Boolean);
+  if (texts.some((t) => called.some((n) => letters(t).includes(n)))) return '';
+  const address = new Set([letters(brand(host)), plain(brand(host))]);
+  for (const text of texts) {
+    const words = text.split(/[\s|–—:·•,]+/).filter(Boolean);
+    for (let n = 1; n <= 4; n++) for (let i = 0; i + n <= words.length; i++) {
+      const said = words.slice(i, i + n).join(' ').replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '');
+      if (address.has(letters(said))) return said.slice(0, 60);
+    }
+  }
+  return '';
+}
+
 // The one profile a page links to; two different ones tell us nothing.
 function onlyProfile(html, kind) {
   const found = new Map();
@@ -317,6 +339,7 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
     const out = { s: 'ok' };
     // The page names somebody else: kept, to be able to look into it.
     if (title && (want.names || []).length && !want.names.some((n) => letters(said).includes(n))) out.t = title.slice(0, 90);
+    if (title && want.called) out.nm = ownName(html, title, host, want.called);
     if (baseDomain(host) !== baseDomain(from)) {
       out.to = host.replace(/^www\./, '');
       if (brand(host) !== brand(from)) out.s = 'moved';
@@ -383,6 +406,15 @@ async function checkEither(url, opts) {
 const cutOff = (s) => /(\.\.\.|…)$/.test(String(s || '').trim());
 const wantsText = (c) => !c.description || cutOff(c.description) || c.description.trim().toLowerCase() === c.name.trim().toLowerCase();
 
+// "Clara (joinansel.com)" and "Ansel Health, Inc." without what isn't the name.
+const bare = (name) => letters(String(name).replace(/\s*\(.*?\)|,?\s+(inc|ltd|llc|gmbh|corp|limited|co)\.?$/gi, ''));
+// Is a word of the name, or its first letters, in the address? Then it is its own.
+function likeAddress(c, domain) {
+  const d = letters(brand(domain)), whole = letters(domain), n = bare(c.name);
+  const words = String(c.name).split(/[^\p{L}\p{N}]+/u).filter(Boolean), first = letters(words.map((w) => w[0]).join(''));
+  return n.length < 3 || d.length < 4 || whole.includes(n) || n.includes(d) || words.some((w) => w.length > 2 && d.includes(letters(w))) || (first.length > 2 && d.includes(first));
+}
+
 // Every site once: { domain, url, want }. Hosts many startups share are left out.
 function sitesOf(companies) {
   const by = new Map();
@@ -397,7 +429,7 @@ function sitesOf(companies) {
     if (new Set(list.map((c) => c.name.toLowerCase())).size > 3) continue;
     const url = list.map((c) => c.website).sort((a, b) => a.length - b.length)[0];
     const names = [...new Set([...list.flatMap((c) => c.name.split(/\s+/).slice(0, 1).concat(c.name).map(letters)), letters(brand(domain))])].filter((n) => n.length > 2);
-    out.push({ domain, url, want: { description: list.some(wantsText), place: list.some((c) => !c.country || c.countryVia), names, ...(list.some((c) => c.atPark) ? { founded: true } : {}) }, list });
+    out.push({ domain, url, want: { description: list.some(wantsText), place: list.some((c) => !c.country || c.countryVia), names, ...(list.some((c) => c.atPark) ? { founded: true } : {}), ...(list.some((c) => c.atPark || c.nameOriginal || likeAddress(c, domain)) ? {} : { called: list.map((c) => bare(c.name)) }) }, list });
   }
   return out;
 }
@@ -413,7 +445,7 @@ function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDa
   const failing = sites.filter((s) => state[s.domain] && state[s.domain].bad && state[s.domain].s !== 'down' && age(s.domain) >= RETRY_DAYS);
   const old = sites.filter((s) => state[s.domain] && !failing.includes(s) && age(s.domain) >= refreshDays).sort((a, b) => age(b.domain) - age(a.domain));
   // Read before we also looked at titles, or before we also tried https.
-  const again = sites.filter((s) => { const r = state[s.domain]; return r && !failing.includes(s) && ((r.s === 'ok' && s.want.description && r.d === undefined && r.h === undefined) || (r.s === 'ok' && s.want.founded && (r.f === undefined || (r.f && !r.fs))) || (r.s === 'unknown' && r.why === '23')); })
+  const again = sites.filter((s) => { const r = state[s.domain]; return r && !failing.includes(s) && ((r.s === 'ok' && ((s.want.description && r.d === undefined && r.h === undefined) || (s.want.called && r.nm === undefined))) || (r.s === 'ok' && s.want.founded && (r.f === undefined || (r.f && !r.fs))) || (r.s === 'unknown' && r.why === '23')); })
     .sort((a, b) => Number(state[a.domain].why === '23') - Number(state[b.domain].why === '23') || Number(/^https/i.test(a.url)) - Number(/^https/i.test(b.url)));
   // Startups of which nobody says the country, and as a test of what we read a
   // number of those whose country is known.
@@ -438,7 +470,7 @@ function remember(prev, result, now = Date.now()) {
   if (result.s === 'unknown' && prev && prev.s !== 'unknown') return { ...prev, at, why: result.why }; // blocked today: keep what we knew
   const next = { at, ...result };
   // Links seen before stay when the page shows none today.
-  if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd', 'h', 'p']) if (!next[k] && prev[k]) next[k] = prev[k];
+  if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd', 'h', 'p', 'nm']) if (!next[k] && prev[k]) next[k] = prev[k];
   if (result.s === 'ok' && prev && prev.f && prev.fs && !next.f) Object.assign(next, { f: prev.f, fs: prev.fs });
   if (result.s === 'ok' && prev && prev.c && !next.c) Object.assign(next, { c: prev.c, cf: prev.cf, ...(prev.q ? { q: 1 } : {}) });
   // Seen again with the same answer: noted here (`n`), without a new day in
@@ -549,4 +581,4 @@ function saveWebsites(rootDir, state) {
 
 const isTaken = (text) => PARKED.test(text) || TAKEN_PAGE.test(text) || CLOSED.test(text.slice(0, 400)) || BLANK.test(text);
 
-module.exports = { visit, readText, isTaken, foundedIn, withoutNames, MAILBOX, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
+module.exports = { ownName, visit, readText, isTaken, foundedIn, withoutNames, MAILBOX, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };

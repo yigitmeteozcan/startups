@@ -16,7 +16,7 @@ function decodeEntities(s) {
 
 // "GarcÃ­a" -> "García": UTF-8 that was once read as Latin-1.
 function fixAccents(s) {
-  return s.replace(/[\u00c3-\u00c5\u00e2][\u0080-\u00bf]{1,2}/g, (part) => {
+  return s.replace(/\u00c2[\u0080-\u00bf]|[\u00c3-\u00c5\u00e2][\u0080-\u00bf]{1,2}/g, (part) => {
     const text = Buffer.from(part, 'latin1').toString('utf8');
     return text.includes('\ufffd') ? part : text;
   });
