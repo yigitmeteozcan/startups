@@ -21,3 +21,10 @@ test('nothing new, or nothing known: the number stands still', () => {
   assert.equal(paced({ startups: 100 }, after(1)), 100);
   assert.equal(paced({ startups: 100, added: 5, at: 'no date' }, after(1)), 100);
 });
+
+test('a press link keeps the article, not the pass of the person who shared it', () => {
+  const { finalizeCompanies } = require('../src/finalize');
+  const make = (url) => finalizeCompanies([{ source: 'yc', name: 'Hype', description: 'x', website: 'https://hype.test', latestNews: { title: 'T', url }, founders: [], social: {}, tags: [] }])[0].latestNews.url;
+  assert.equal(make('https://news.test/a?accessToken=abc.def&id=3&utm_source=x'), 'https://news.test/a?id=3');
+  assert.equal(make('https://news.test/a?story=5'), 'https://news.test/a?story=5');
+});

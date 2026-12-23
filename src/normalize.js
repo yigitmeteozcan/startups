@@ -196,6 +196,17 @@ function normalizeCompany(raw, source = 'techstars') {
   };
 }
 
+// A link without the tags of the person who shared it, or the pass they shared it with.
+function withoutTracking(url) {
+  try {
+    const u = new URL(url);
+    const drop = [...u.searchParams.keys()].filter((k) => /^(?:utm_\w+|access_?token|fbclid|gclid|mc_[ce]id|leadSource|sharetype|smid|unlocked_article_code)$/i.test(k));
+    if (!drop.length) return url;
+    for (const k of drop) u.searchParams.delete(k);
+    return u.href;
+  } catch (_) { return url; }
+}
+
 module.exports = {
   toArray,
   addHttps,
@@ -205,4 +216,5 @@ module.exports = {
   collapseSpaces,
   splitFounderNames,
   stripUrlSignature,
+  withoutTracking,
 };

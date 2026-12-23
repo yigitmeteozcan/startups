@@ -18,7 +18,7 @@
 // topCompany, nonprofit, formerNames) are
 // dropped when empty / false so they only appear where a source provides them.
 
-const { addHttps, cleanTags, collapseSpaces, splitFounderNames, stripUrlSignature } = require('./normalize');
+const { addHttps, cleanTags, collapseSpaces, splitFounderNames, stripUrlSignature, withoutTracking } = require('./normalize');
 const { deriveCountry } = require('./data/countries');
 const { isKnownUnicorn, domainOf } = require('./data/unicorns');
 const { realText, cleanText, intro, cleanWebsite, readFounder, splitPeople, readName } = require('./clean');
@@ -269,6 +269,8 @@ function repairCompany(c) {
   }
   // Left the portfolio or closed: an old "hiring" flag says nothing any more.
   if (out.isHiring && (out.listed === false || out.status === 'inactive')) out.isHiring = false;
+  // A press link keeps the article, not who shared it or the pass they shared it with.
+  if (out.latestNews && out.latestNews.url) out.latestNews = { ...out.latestNews, url: withoutTracking(out.latestNews.url) };
   out.extra = slimExtra(c.extra);
   out.tags = cleanTags(c.tags);
   // Optional detail fields are only kept when they say something.
