@@ -75,7 +75,7 @@ test('technoparks: never among the startups, and no contact details', () => {
   assert.ok(!all.some((c) => c.id.startsWith('tp-')));
   for (const c of data.companies) {
     assert.ok(!c.companyId || ids.has(c.companyId), c.id);
-    assert.doesNotMatch(`${c.name} ${c.legalName} ${c.website}`, /@|\+90/);
+    assert.doesNotMatch(`${c.name} ${c.legalName} ${c.website} ${c.description || ''}`, /\w@\w|\+90/);
   }
 });
 
@@ -87,6 +87,13 @@ test('near: the biggest rounds of the last two months, per country', () => {
   assert.equal(near.Turkey.rounds, 4);
   assert.equal(near.Turkey.newest, '2026-12-21');
   assert.equal(near.Malta, undefined);
+});
+
+test('technoparks: a home page text without contact details', () => {
+  assert.equal(T.aboutText('Yazılım Şirketi İstanbul +90 (212) 555 00 11 info@example.com.tr'), 'Yazılım Şirketi İstanbul');
+  assert.equal(T.aboutText('0212 555 00 11 Acme'), 'Acme');
+  assert.equal(T.aboutText('Web sitemiz yapım aşamasındadır.'), '');
+  assert.equal(T.aboutText('35 yılı aşkın deneyim, 2024 yılında 500 müşteri'), '35 yılı aşkın deneyim, 2024 yılında 500 müşteri');
 });
 
 test('technoparks: a funding round only goes on the company with the same name', () => {

@@ -359,6 +359,14 @@ function matchRounds(companies, rounds) {
   return out;
 }
 
+// What a company's home page says about it, without contact details, and nothing
+// at all when the page is still the template it was made from.
+const EMPTY_PAGE = /yapım aşama|under construction|coming soon|wordpress theme|lorem ipsum|just another wordpress/i;
+function aboutText(text) {
+  if (EMPTY_PAGE.test(text || '')) return '';
+  return String(text || '').replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '').replace(/(\+90|\b0)[\s(]*[2-58]\d\d[\s)]*\d{3}[\s-]*\d{2}[\s-]*\d{2}\b/g, '').replace(/\s+/g, ' ').trim();
+}
+
 // Puts on what is known today: the startup here with the same website, how old the
 // company is by now, and what its own home page says about it.
 function completeTechnoparks(rootDir, companies, websites, rounds = []) {
@@ -375,13 +383,14 @@ function completeTechnoparks(rootDir, companies, websites, rounds = []) {
     const [last] = raised.get(c.id) || [];
     const s = said.get(c.id) || {};
     const twin = byDomain.get(domainOf(c.website));
+    const about = aboutText((twin && twin.description) || s.description);
     return {
       ...c,
       // The portfolio writes the same name better than capitals do.
       name: twin && bare(twin.name) === bare(c.name) && twin.name !== twin.name.toUpperCase() ? twin.name : c.name,
       companyId: twin ? twin.id : '',
       young: Boolean(isYoung(c, data.checkedAt)),
-      ...((twin && twin.description) || s.description ? { description: (twin && twin.description) || s.description } : {}),
+      ...(about ? { description: about } : {}),
       ...(last ? { raised: { date: last.date, amountEur: last.amountEur || null, stage: last.stage || '', url: last.url, rounds: raised.get(c.id).length } } : {}),
       ...(s.social && s.social.linkedin ? { linkedin: s.social.linkedin } : {}),
       ...(s.websiteStatus && s.websiteStatus !== 'ok' ? { websiteStatus: s.websiteStatus } : {}),
@@ -396,4 +405,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { matchRounds, updateTechnoparks, completeTechnoparks, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, entry, PARKS };
+module.exports = { aboutText, matchRounds, updateTechnoparks, completeTechnoparks, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, entry, PARKS };
