@@ -233,7 +233,8 @@ kbd { font: 500 11px/1.5 var(--mono); color: var(--text2); background: rgba(255,
 .rr { display: grid; grid-template-columns: 96px minmax(0, 1fr) auto; gap: 4px 18px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); }
 .rr-new { grid-template-columns: minmax(0, 1fr); }
 .rr-chance b { display: block; font-size: 27px; font-weight: 500; letter-spacing: -0.04em; line-height: 1.15; font-variant-numeric: tabular-nums; }
-.rr-chance span { font-size: 12.5px; color: var(--accent-ink); }
+.rr-chance span { display: block; font-size: 12.5px; color: var(--accent-ink); }
+.rr-chance .rr-long { color: var(--quiet); }
 .rr .name { font-size: 16.5px; }
 .rr .name a { text-decoration: none; }
 .rr .name a:hover { text-decoration: underline; }
@@ -432,6 +433,18 @@ body:has(.quiz:not([hidden])) { --ask: 51px; }
 }
 
 /* ── Movers ─────────────────────────────────────────────────────────────── */
+.mv-rise ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.rise { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 14px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); }
+.rise .mv-name { font-size: 16.5px; }
+.rise-main > p { margin: 2px 0 8px; font-size: 13.5px; line-height: 1.45; color: var(--text2); display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+.rise-why { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: 13px; }
+.rise-why li { max-width: 100%; padding: 4px 9px; background: var(--tint2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rise-why b { font-weight: 500; }
+.rise-why span { color: var(--quiet); }
+.mv-rise .mv-more { margin: 12px 0 0; }
+.mv-second { margin-top: 34px; }
+.mv-second h2 { margin: 0; font-size: 20px; font-weight: 500; letter-spacing: -0.02em; }
+.mv-second .btn { margin-left: auto; }
 .mv { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
 .mv > .loading { grid-column: 1 / -1; }
 .mv-board { padding: 16px 0 6px; background: var(--card); border: 1px solid var(--line); }
@@ -457,7 +470,7 @@ body:has(.quiz:not([hidden])) { --ask: 51px; }
 .mv-board { scroll-margin-top: 90px; }
 .mv-jump { display: none; }
 @media (max-width: 1000px) {
-  .mv { grid-template-columns: minmax(0, 1fr); }
+  .mv, .mv-rise ol { grid-template-columns: minmax(0, 1fr); }
   .mv-jump { display: flex; gap: 6px; margin: 0 0 12px; overflow-x: auto; scrollbar-width: none; }
   .mv-jump .chip { flex: none; padding: 8px 12px; text-decoration: none; }
 }
@@ -1120,7 +1133,7 @@ textarea::placeholder { color: var(--quiet); }
 .fund-main { display: grid; gap: 7px; align-content: start; min-width: 0; }
 .fund .name { font-weight: 500; }
 .fund-line { display: flex; gap: 14px; font-size: 13.5px; color: var(--text2); }
-.fund-label { width: 66px; flex: none; color: var(--label); }
+.fund-label { width: 80px; flex: none; color: var(--label); }
 .fund-text { flex: 1; min-width: 0; }
 .shares { display: flex; flex-wrap: wrap; gap: 3px 14px; }
 .share b { font: 400 12px/1 var(--mono); color: var(--label); margin-left: 5px; }

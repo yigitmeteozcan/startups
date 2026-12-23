@@ -9,6 +9,9 @@
 //   models     what of theirs trends on Hugging Face (src/adoption.js)
 //   health     cleared by the FDA, or a new clinical study (src/milestones.js)
 //
+//   rising     the ones above whose move is unusual for their size, without the
+//              famous ones, and whose team grew (src/rising.js): the first list
+//
 // GitHub tells how many stars a repository has, not how many are new, so the
 // first count of every day is kept for a week in data/_state/movers.json. A
 // repository of the last weeks counts from its first day until a week is known.
@@ -22,12 +25,13 @@ const { domainOf } = require('./data/unicorns');
 const { SHARED_HOSTS } = require('./shared-hosts');
 const { updateDownloads, readModels } = require('./adoption');
 const { healthRows } = require('./milestones');
+const { rising, keepTeams } = require('./rising');
 const { once } = require('../docs/find.js');
 
 const GITHUB = 'https://api.github.com/search/repositories';
 const HN = 'https://hn.algolia.com/api/v1/search_by_date';
 const DAY = 86400000;
-const STARS_DAYS = 7, HIRING_DAYS = 14, TALK_DAYS = 7;
+const STARS_DAYS = 7, HIRING_DAYS = 14, TALK_DAYS = 7, STARS_KEPT = 30;
 const YOUNG = 30; // days
 const MIN_STARS = 40, MIN_GAIN = 3, MIN_POINTS = 5;
 const MOST = 150; // rows per list
@@ -133,9 +137,9 @@ function starRows(repos, kept, owners, now) {
   return [...best.values()].sort((a, b) => b.score - a.score || b.gain - a.gain).slice(0, MOST).map(({ score, ...x }) => x);
 }
 
-// The first count of each day, for a week; one line per repository.
+// The first count of each day, for a month; one line per repository.
 function keepStars(repos, kept, now) {
-  const today = day(now), from = day(now - (STARS_DAYS + 1) * DAY);
+  const today = day(now), from = day(now - STARS_KEPT * DAY);
   const out = {};
   for (const name of new Set([...Object.keys(kept), ...repos.keys()])) {
     const days = (kept[name] || []).filter(([d]) => d >= from);
@@ -196,13 +200,24 @@ function hiringRows(companies, kept, now) {
 
 const toState = (o) => `{\n${Object.keys(o).sort().map((k) => `${JSON.stringify(k)}:${JSON.stringify(o[k])}`).join(',\n')}\n}`;
 
+function writeMovers(rootDir, data, { stars, hiring, teams }) {
+  const file = path.join(rootDir, 'data', 'movers.json'), stateFile = path.join(rootDir, 'data', '_state', 'movers.json');
+  const LISTS = ['rising', 'stars', 'talk', 'hiring', 'downloads', 'models', 'health'];
+  const lists = LISTS.map((k) => `${JSON.stringify(k)}: [\n${data[k].map((x) => JSON.stringify(x)).join(',\n')}\n]`);
+  const head = Object.fromEntries(Object.entries(data).filter(([k]) => !LISTS.includes(k)));
+  fs.writeFileSync(file, `{\n${Object.entries(head).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n')},\n${lists.join(',\n')}\n}\n`);
+  fs.mkdirSync(path.dirname(stateFile), { recursive: true });
+  fs.writeFileSync(stateFile, `{"stars":${toState(stars)},\n"hiring":${toState(hiring)},\n"teams":${toState(teams)}}\n`);
+}
+
 async function updateMovers({ rootDir, companies, now = Date.now(), fetchFn = fetchWithTimeout, token = process.env.GITHUB_TOKEN || '', wait = token ? 2200 : 6500, log = console.log } = {}) {
   const file = path.join(rootDir, 'data', 'movers.json');
   const stateFile = path.join(rootDir, 'data', '_state', 'movers.json');
   const before = readJson(file, {});
   const today = day(now);
-  const state = { stars: {}, hiring: {}, ...readJson(stateFile, {}) };
+  const state = { stars: {}, hiring: {}, teams: {}, ...readJson(stateFile, {}) };
   const listed = companies.filter((c) => c.listed !== false);
+  const byId = new Map(listed.map((c) => [c.id, c]));
   const owners = githubNames(listed);
   // One that doesn't answer keeps its last list; the others go on.
   const sites = websites(listed);
@@ -219,7 +234,7 @@ async function updateMovers({ rootDir, companies, now = Date.now(), fetchFn = fe
   const data = {
     updatedAt: new Date(now).toISOString(),
     days: { stars: STARS_DAYS, talk: TALK_DAYS, hiring: HIRING_DAYS },
-    watched: { repositories: Object.keys(stars).length, startups: owners.size, hiring: Object.keys(hiring).length, packages: npm ? npm.watched : (before.watched || {}).packages || 0 },
+    watched: { repositories: Object.keys(stars).length, startups: owners.size, hiring: Object.keys(hiring).length, packages: npm ? npm.watched : (before.watched || {}).packages || 0, teams: listed.filter((c) => c.source === 'yc' && c.teamSize).length },
     stars: repos ? starRows(repos, stars, owners, now) : before.stars || [],
     talk: talk || before.talk || [],
     hiring: hiringRows(listed, hiring, now),
@@ -228,14 +243,11 @@ async function updateMovers({ rootDir, companies, now = Date.now(), fetchFn = fe
     models: models || before.models || [],
     health: healthRows(readJson(path.join(rootDir, 'data', 'milestones.json'), []), listed, facts, now),
   };
-  const LISTS = ['stars', 'talk', 'hiring', 'downloads', 'models', 'health'];
-  const lists = LISTS.map((k) => `${JSON.stringify(k)}: [\n${data[k].map((x) => JSON.stringify(x)).join(',\n')}\n]`);
-  const head = Object.fromEntries(Object.entries(data).filter(([k]) => !LISTS.includes(k)));
-  fs.writeFileSync(file, `{\n${Object.entries(head).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n')},\n${lists.join(',\n')}\n}\n`);
-  fs.mkdirSync(path.dirname(stateFile), { recursive: true });
-  fs.writeFileSync(stateFile, `{"stars":${toState(stars)},\n"hiring":${toState(hiring)}}\n`);
-  log(`   Movers: ${data.stars.length} on GitHub (${data.watched.repositories} repositories watched), ${data.talk.length} on Hacker News, ${data.hiring.length} started hiring, ${data.downloads.length} on npm, ${data.models.length} on Hugging Face, ${data.health.length} in medicine.`);
+  const teams = keepTeams(listed.filter((c) => c.source === 'yc'), state.teams, now);
+  data.rising = rising({ companies: listed, lists: data, teams, stars, owners, watched: data.watched, now }).map((r) => ({ ...facts(byId.get(r.id)), team: Number(byId.get(r.id).teamSize) || null, ...r }));
+  writeMovers(rootDir, data, { stars, hiring, teams });
+  log(`   Movers: ${data.rising.length} rising, ${data.stars.length} on GitHub (${data.watched.repositories} repositories watched), ${data.talk.length} on Hacker News, ${data.hiring.length} started hiring, ${data.downloads.length} on npm, ${data.models.length} on Hugging Face, ${data.health.length} in medicine.`);
   return data;
 }
 
-module.exports = { updateMovers, facts, websites, questions, starRows, keepStars, hiringRows, keepHiring, githubNames };
+module.exports = { writeMovers, updateMovers, facts, websites, questions, starRows, keepStars, hiringRows, keepHiring, githubNames };

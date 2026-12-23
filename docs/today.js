@@ -189,10 +189,10 @@
   $("starters").append(...STARTERS.map((t) => { const b = h("button", { type: "button", class: "chip" }, t); b.addEventListener("click", () => followThesis(t)); return b; }));
 
   let names = null;
-  const funds = () => load("funds.json").then((all) => {
+  const funds = () => load("fund-names.json").then((all) => {
     if (names) return names;
-    names = new Map(all.map((f) => [M.fold(f.name), f.name]));
-    $("funds").append(...all.slice(0, 1500).map((f) => h("option", { value: f.name })));
+    names = new Map(all.map(([name]) => [M.fold(name), name]));
+    $("funds").append(...all.slice(0, 1500).map(([name]) => h("option", { value: name })));
     return names;
   });
   $("investor").addEventListener("focus", () => funds().catch(() => {}), { once: true });

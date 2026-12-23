@@ -24,7 +24,7 @@ test('stars: only what was counted is new; a young repository counts from its fi
   const rows = starRows(repos, { 'acme/tool': [['2026-12-15', 1000], ['2026-12-20', 1200]] }, owners, now);
   assert.deepEqual(rows.map((x) => [x.id, x.gain, x.days]), [['yc-a', 300, 7], ['yc-b', 90, 10]], 'seen for the first time is not new');
   assert.equal(rows[0].code, 'A tool');
-  const kept = keepStars(repos, { 'acme/tool': [['2026-12-01', 1], ['2026-12-22', 1290]] }, now);
+  const kept = keepStars(repos, { 'acme/tool': [['2026-10-01', 1], ['2026-12-22', 1290]] }, now);
   assert.deepEqual(kept['acme/tool'], [['2026-12-22', 1290]], 'the first count of a day stays, old days go');
   assert.deepEqual(kept['gamma/old'], [['2026-12-22', 5000]]);
 });
@@ -66,4 +66,30 @@ test('the file on the site: every startup is in the dataset, every link is safe'
   const ids = new Set(require('../data/all.json').map((x) => x.id));
   for (const x of [...d.stars, ...d.talk, ...d.hiring]) assert.ok(ids.has(x.id), x.id);
   for (const u of [...d.stars.map((x) => x.repoUrl), ...d.talk.flatMap((x) => x.stories.map((s) => s.url)), ...d.hiring.map((x) => x.jobsUrl).filter(Boolean)]) assert.match(u, /^https:\/\//);
+});
+
+test('rising: unusual for its size, and not what everybody knows', () => {
+  const { rising, keepTeams } = require('../src/rising');
+  const day0 = Date.parse('2026-11-01T12:00:00Z'), now = Date.parse('2026-12-10T12:00:00Z');
+  const co = (id, teamSize, more = {}) => ({ id, name: id, source: 'yc', year: 2025, teamSize, ...more });
+  const small = Array.from({ length: 200 }, (_, i) => co(`yc-s${i}`, 5));
+  const then = [...small, co('yc-up', 5), co('yc-famous', 5, { isUnicorn: true }), co('yc-old', 5, { year: 2011 }), co('yc-stale', 5)];
+  const today = then.map((c) => ({ ...c, teamSize: { 'yc-up': 15, 'yc-famous': 20, 'yc-old': 20, 'yc-stale': 60, 'yc-s1': 6 }[c.id] || c.teamSize }));
+  let teams = keepTeams(then, {}, day0);
+  teams = keepTeams(today, teams, now);
+  assert.deepEqual(teams['yc-up'], [['2026-11-01', 5, 0], ['2026-12-10', 15, 0]]);
+  assert.equal(teams['yc-s0'].length, 1, 'a day without news is no line');
+  const lists = { downloads: [{ id: 'yc-s2', package: 'a', packageUrl: 'https://www.npmjs.com/package/a', week: 40000, line: [21000, 23000, 18000, 2500, 40000] }, { id: 'yc-s3', package: 'b', packageUrl: 'https://www.npmjs.com/package/b', week: 5000, line: [900, 5200, 800, 5100, 5000] }] };
+  const list = rising({ companies: today, lists, teams, now });
+  const up = list.find((x) => x.id === 'yc-up').signals[0];
+  assert.deepEqual([up.kind, up.from, up.to], ['team', 5, 15]);
+  const ids = list.map((x) => x.id);
+  assert.ok(!ids.includes('yc-famous') && !ids.includes('yc-old'), 'a unicorn and an old one are no news');
+  assert.ok(!ids.includes('yc-s1'), 'one more person is nothing unusual');
+  assert.ok(ids.includes('yc-s2') && !ids.includes('yc-s3'), 'downloads against its usual week, not against one bad one');
+  assert.ok(list.find((x) => x.id === 'yc-stale').signals[0].oneIn <= 40, 'from 5 to 60 at once: the old number was old');
+  // Hiring, but nobody read how many jobs: that is not "none".
+  const jobs = keepTeams([co('yc-j', 8, { openRoles: 9, isHiring: true })], keepTeams([co('yc-j', 8, { isHiring: true })], {}, day0), now);
+  assert.deepEqual(jobs['yc-j'][0], ['2026-11-01', 8, null]);
+  assert.deepEqual(rising({ companies: [co('yc-j', 8, { openRoles: 9, isHiring: true })], lists: {}, teams: jobs, now }), []);
 });

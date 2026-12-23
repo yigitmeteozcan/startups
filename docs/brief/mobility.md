@@ -1,6 +1,6 @@
 # Startup brief: Mobility
 
-Updated 2026-12-23 16:31 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 17:45 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -23,13 +23,16 @@ Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **finn** (Munich, Germany): 26% chance of a new round within 6 months, 4.4 times the usual. Last: Series D+, €140M, 2026-06-24. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-finn) · [source](https://funding.tech.eu/deals/EBD7C85E-26D2-49BE-AA05-A8BB80CF005D)
-- **Wayve** (Cambridge, United Kingdom): 16% chance of a new round within 6 months, 2.7 times the usual. Last: Series D+, €51M, 2026-04-16. [source](https://funding.tech.eu/deals/FEDF19D5-C0A6-4DC4-9F9B-75C61B94724C)
-- **Dexory** (London, United Kingdom): 14% chance of a new round within 6 months, 2.5 times the usual. Last: Series C, €9.8M, 2026-03-26. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-dexory) · [source](https://funding.tech.eu/deals/9C2FB325-530C-41F7-8191-A6AE6D6DFDF6)
-- **Qargo** (Ghent, Belgium): 14% chance of a new round within 6 months, 2.3 times the usual. Last: Series B, €28M, 2025-12-11. [source](https://funding.tech.eu/deals/D5C59820-F869-483C-98DD-F5A8646DBA03)
+- **Vay** (Berlin, Germany): 21% chance of a new round within 6 months, 4 times the usual. Last: a round, €52M, 2025-11-11. [source](https://funding.tech.eu/deals/672F9FFC-4EB8-4949-9283-6AED4DEACC90)
+- **Dexory** (London, United Kingdom): 20% chance of a new round within 6 months, 3.9 times the usual. Last: Series C, €9.8M, 2026-03-26. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-dexory) · [source](https://funding.tech.eu/deals/9C2FB325-530C-41F7-8191-A6AE6D6DFDF6)
+- **Wayve** (Cambridge, United Kingdom): 19% chance of a new round within 6 months, 3.7 times the usual. Last: Series D+, €51M, 2026-04-16. [source](https://funding.tech.eu/deals/FEDF19D5-C0A6-4DC4-9F9B-75C61B94724C)
+- **finn** (Munich, Germany): 16% chance of a new round within 6 months, 3 times the usual. Last: Series D+, €140M, 2026-06-24. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-finn) · [source](https://funding.tech.eu/deals/EBD7C85E-26D2-49BE-AA05-A8BB80CF005D)
+- **1Komma5°** (Hamburg, Germany): 15% chance of a new round within 6 months, 2.9 times the usual. Last: a round, an undisclosed amount, 2026-10-12. [source](https://funding.tech.eu/deals/BD6E004D-5E9F-4CE9-A0E9-363C027A7BE7)
+- And 9 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 
+- **Inversion Space** (United States): grew from 28 to 100 people (about 1 in 858 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-inversion-space)
 - **Flexport** (United States): npm downloads up 110% in a week, to 19,513: [reflective-bind](https://www.npmjs.com/package/reflective-bind) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-flexport)
 - **EmbeDL** (Sweden): #400 on Hugging Face’s trending apps: [embedl/hfviewer](https://huggingface.co/spaces/embedl/hfviewer) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-embedl)
 - **Conduit** (United States): started hiring on 2026-12-18, 2 open jobs. The operating system for shipping and receiving. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-conduit-getconduit-ai)

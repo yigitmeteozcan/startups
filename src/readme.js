@@ -190,7 +190,7 @@ ${E.alumni ? `### 🕴️ Find founders by where they worked before
 
 ` : ''}${raise.api ? `### 📡 See who may raise next
 
-[Raise radar](${SITE}raise.html) ranks ${n(raise.tested.ranked)} European startups by the odds of a new round in the next ${raise.tested.months} months, from the date, size and stage of the last one, the sector and the investors. We tested it on ${raise.tested.days} days in the past, using only what was known that day: **${Math.round(raise.tested.rate)}% of the top ${raise.tested.top} raised within ${raise.tested.months} months, against ${Math.round(raise.tested.usual)}% of all**. The first list of every month is [kept unchanged](${raise.log}), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [\`raise.json\`](${raise.api}).
+[Raise radar](${SITE}raise.html) ranks ${n(raise.tested.ranked)} European startups by the odds of a new round in the next ${raise.tested.months} months. A machine learning model (boosted trees) learned them from ${n(raise.tested.learnedFrom)} European rounds since the 1990s: the startup's own pace, the size and stage of the last round, how often other startups of its investors raised again, and how busy its sector and country are. We tested it on ${raise.tested.days} days in the past, using only what was known that day: **${Math.round(raise.tested.rate)}% of the top ${raise.tested.top} raised within ${raise.tested.months} months, against ${Math.round(raise.tested.usual)}% of all; within a year ${Math.round(raise.tested.rateYear)}%, against ${Math.round(raise.tested.usualYear)}%**. The first list of every month is [kept unchanged](${raise.log}), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [\`raise.json\`](${raise.api}).
 
 ` : ''}### 📈 See what's changing
 
@@ -289,7 +289,8 @@ ${nFunding ? `## 💶 Funding rounds
 
 - **Browse** them on the [funding page](${SITE}funding.html): search by investor, filter by country, sector, stage and size, and export what you need. *Make a post* turns a country or sector into a [picture and a text](${SITE}funding.html?recap=year) for LinkedIn.
 - **Get them in Slack or a feed reader:** subscribe to [\`funding.xml\`](${E.funding.atom}) (in Slack with the RSS app: \`/feed subscribe ${E.funding.atom}\`).
-- **Per investor:** the [investor pages](${SITE}investors.html) ([\`funds.json\`](${(E.funds && E.funds.api) || `${B}/funds.json`})) count sectors, countries, stages, usual round size, co-investors, this year against last year, and how many of its startups raised another round, for everyone with three or more rounds. The best known ones come with home city, founding year and website (Wikidata, CC0).
+- **Per investor:** the [investor pages](${SITE}investors.html) ([\`investors.json\`](${(E.investors && E.investors.api) || `${B}/investors.json`})) show what an investor backs now, its usual round size, co-investors, all its rounds in Europe since the 1990s, its best funded startups and its exits. Only complete records are shown: ten rounds or more, and a home city and website from Wikidata (CC0) or confirmed by the investor's own site. Everybody else with three or more rounds is in [\`funds.json\`](${(E.funds && E.funds.api) || `${B}/funds.json`}).
+- **Before 2024:** [\`rounds-past.json\`](${B}/rounds-past.json) has the European rounds from the 1990s to 2023 and [\`europe-exits.json\`](${B}/europe-exits.json) who was bought or went public (Tech.eu, CC BY 4.0).
 - **Only what concerns you:** follow a thesis, investors or saved startups on [What’s new](${SITE}today.html) and see what came in since your last visit. No account; the list stays in your browser.
 - **As a weekly summary:** [What’s new](${SITE}today.html?post=1) has this week as a text ready to post: the biggest rounds, new startups and deadlines.
 - **Per company:** \`rounds\` in the JSON lists every known round, newest first.
@@ -306,10 +307,10 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 ` : ''}${nMovers ? `## 🚀 Movers and a daily quiz
 
 <p align="center">
-  <a href="${SITE}movers.html"><img src="docs/screenshot-movers.png" alt="Movers: lists of startups by new GitHub stars, points on Hacker News, FDA clearances and new clinical studies, trending models, downloads and new job openings" width="760"></a>
+  <a href="${SITE}movers.html"><img src="docs/screenshot-movers.png" alt="Movers: startups that grow fast and are not famous yet, each with what grew and how unusual that is for its size" width="760"></a>
 </p>
 
-- [Movers](${SITE}movers.html) ([\`movers.json\`](${E.movers.api})): startups on the move this week. New GitHub stars, npm downloads, models that trend on Hugging Face, stories on Hacker News, and who just started hiring, counted again several times a day. Attention, not quality.
+- [Movers](${SITE}movers.html) ([\`movers.json\`](${E.movers.api})): who is growing fast and not famous yet. Team growth, new jobs, GitHub stars, npm downloads, Hugging Face models and Hacker News, each measured against startups of the same size, so that ten new people at a team of ten count for more than a thousand stars at a famous project. Unicorns, big teams and well-known repositories are left out of the first list. Counted again several times a day.
 ${E.milestones ? `- **Medicine:** the board also shows who was just cleared by the FDA or registered a clinical study. All ${n(E.milestones.count)} since 2024 are in [\`milestones.json\`](${E.milestones.api}) and on the startups themselves.
 ` : ''}${E.euProjects ? `- **EU money:** ${n(E.euProjects.startups)} of these startups take part in ${n(E.euProjects.count)} EU research projects, each with its share of the money and the official page ([\`eu-projects.json\`](${E.euProjects.api}), from CORDIS).
 ` : ''}

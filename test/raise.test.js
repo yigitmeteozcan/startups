@@ -20,26 +20,64 @@ function market(until = 1080) {
   return out;
 }
 
+const F = require('../src/forecast');
+const { investorKey } = require('../src/funds');
+const SMALL = { trees: 40, rate: 0.1, least: 20, ridge: 2, rows: 0.8, facts: 1, lines: 300 }; // a small market, a small model
+const small = { how: SMALL, top: 30 };
+const line = (all) => F.timeline({ companies: R.group(all), all, investorKey, named: R.named });
+
 test('a list made for a day in the past does not know what came later', () => {
-  const now = Date.parse(`${day(700)}T00:00:00Z`);
-  const all = R.ranked(R.learn(R.group(market()), now)).map((s) => [s.key, s.chance]);
-  const then = R.ranked(R.learn(R.group(market(700)), now)).map((s) => [s.key, s.chance]);
+  const now = Date.parse(`${day(800)}T00:00:00Z`);
+  const list = (all) => { const tl = line(all); return F.rank(tl, F.learn(tl, now, SMALL), now).map((s) => [s.key, s.chance]); };
+  const all = list(market());
   assert.ok(all.length > 100);
-  assert.deepEqual(all, then);
+  assert.deepEqual(all, list(market(800)));
+});
+
+test('who was bought is no longer on the list, from that day on', () => {
+  const all = market(), now = Date.parse(`${day(1000)}T00:00:00Z`);
+  const keys = (exits) => F.snapshot(F.timeline({ companies: R.group(all), all, exits, investorKey, named: R.named }), now).who.map((w) => w.c.key);
+  assert.ok(keys([]).includes('c1'));
+  assert.ok(!keys([{ companyId: 'c1', date: day(900) }]).includes('c1'));
+  assert.ok(keys([{ companyId: 'c1', date: day(1001) }]).includes('c1'), 'nobody knew that yet');
 });
 
 test('the order of the file changes nothing', () => {
   const funding = market();
   const now = new Date(`${day(1080)}T06:00:00Z`);
-  const a = R.buildRaise({ funding, now }).data, b = R.buildRaise({ funding: [...funding].reverse(), now }).data;
+  const a = R.buildRaise({ funding, now, ...small }).data, b = R.buildRaise({ funding: [...funding].reverse(), now, ...small }).data;
   assert.deepEqual(a.startups.map((x) => x.company), b.startups.map((x) => x.company));
   assert.deepEqual(a.test, b.test);
 });
 
 test('it finds the sector that comes back, and the test counts it', () => {
-  const { data } = R.buildRaise({ funding: market(), now: new Date(`${day(1080)}T06:00:00Z`) });
+  const { data } = R.buildRaise({ funding: market(), now: new Date(`${day(1080)}T06:00:00Z`), ...small });
   assert.ok(data.startups.slice(0, 20).every((x) => x.sectors[0] === 'Space'));
   assert.ok(data.test.rate > 1.5 * data.test.usual, `${data.test.rate} vs ${data.test.usual}`);
+  assert.ok(data.test.calls.list.some > data.test.calls.any.some);
+  assert.ok(data.startups.every((x) => x.chance12 >= x.chance), 'a year is longer than half a year');
+});
+
+test('the model is used for a week, then learned again; its test for a month', () => {
+  const funding = market(), at = (n) => ({ funding: funding.filter((r) => r.date < day(n)), now: new Date(`${day(n)}T06:00:00Z`), ...small });
+  const { model } = R.buildRaise(at(1060));
+  assert.equal(R.buildRaise({ ...at(1064), model }).model, model);
+  const next = R.buildRaise({ ...at(1072), model }).model;
+  assert.notEqual(next.learned, model.learned);
+  assert.deepEqual([next.tested, next.test], [model.tested, model.test]);
+});
+
+test('trees: what is not known has its own place, and the same rows give the same trees', () => {
+  const T = require('../src/trees');
+  const n = 3000, a = new Float32Array(n), b = new Float32Array(n), y = new Uint8Array(n);
+  for (let i = 0; i < n; i++) { a[i] = i % 4 ? (i * 37) % 100 : NaN; b[i] = (i * 17) % 53; y[i] = (Number.isNaN(a[i]) || a[i] > 70) && i % 7 ? 1 : 0; }
+  const go = () => T.train([a, b], y, new Float64Array(n).fill(1), { trees: 60, rate: 0.2, least: 50, ridge: 1, facts: 1 });
+  const m = go(), p = (...row) => T.chance(T.predict(m, row));
+  assert.ok(p(NaN, 10) > 0.65 && p(90, 10) > 0.65 && p(20, 10) < 0.1, `${p(NaN, 10)} ${p(90, 10)} ${p(20, 10)}`);
+  assert.deepEqual(m, go());
+  const why = [0, 0];
+  const z = T.predict(m, [90, 10], why);
+  assert.ok(why[0] > Math.abs(why[1]) && Number.isFinite(z));
 });
 
 test('grants, loans and reports of the same round are not new rounds', () => {
@@ -51,18 +89,18 @@ test('grants, loans and reports of the same round are not new rounds', () => {
 test('the first list of a month is never written again, and flags that are over go', () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'raise-'));
   const funding = market();
-  const hot = R.buildRaise({ funding, now: new Date(`${day(1080)}T06:00:00Z`) }).data.startups[0];
+  const hot = R.buildRaise({ funding, now: new Date(`${day(1080)}T06:00:00Z`), ...small }).data.startups[0];
   for (const r of funding) if (r.company === hot.company) r.portfolio = ['yc-hot'];
   const over = { ...funding.find((r) => r.company !== hot.company && r.sectors[0] === 'Space' && r.stage === 'Seed'), companyId: 'gone', company: 'Gone', date: day(1000), portfolio: ['yc-gone'] };
   funding.push(over);
   const companies = [{ id: 'yc-hot', name: hot.company }, { id: 'yc-gone', name: 'Gone', status: 'acquired' }, { id: 'yc-old', name: 'Old', raiseSoon: { chance: 90 } }];
-  const data = R.writeRaise(dir, companies, { funding, now: new Date(`${day(1080)}T06:00:00Z`) });
+  const data = R.writeRaise(dir, companies, { funding, now: new Date(`${day(1080)}T06:00:00Z`), ...small });
   assert.ok(companies[0].raiseSoon.times >= 1.5);
   assert.equal(companies[1].raiseSoon, undefined);
   assert.equal(companies[2].raiseSoon, undefined);
   assert.ok(!data.startups.some((x) => x.company === 'Gone'));
   const log = fs.readFileSync(path.join(dir, 'raise-log.json'), 'utf8');
-  R.writeRaise(dir, companies, { funding: funding.slice(50), now: new Date(`${day(1081)}T06:00:00Z`) });
+  R.writeRaise(dir, companies, { funding: funding.slice(50), now: new Date(`${day(1081)}T06:00:00Z`), ...small });
   assert.equal(fs.readFileSync(path.join(dir, 'raise-log.json'), 'utf8'), log);
   fs.rmSync(dir, { recursive: true });
 });
@@ -84,15 +122,4 @@ test('a round that is reported again months later is one round', () => {
   assert.deepEqual(dates(r('2026-05-18', 7500000, ['xdeck', 'Motive Partners', 'Ralph Müller']), r('2026-09-10', 7500000, ['xdeck', 'Motive Partners', 'SIVentures'])), ['2026-05-18']);
   assert.deepEqual(dates(r('2025-01-15', 174757282, ['NEA']), r('2025-10-30', 173160173, ['Google Ventures'])), ['2025-01-15', '2025-10-30']); // other investors: a new one
   assert.deepEqual(dates(r('2025-01-15', 1e6, ['NEA']), r('2025-10-30', 5e6, ['NEA'])), ['2025-01-15', '2025-10-30']);
-});
-
-test('the learned model: a startup is not part of the averages it is judged by', () => {
-  const { model } = require('../src/odds');
-  const by = R.group(market());
-  const m = model(by, Date.parse(`${day(1080)}T00:00:00Z`));
-  assert.ok(m.share('sector', 'Space', -1) > 0.3 && m.share('sector', 'Fintech', -1) < -0.3);
-  // Only this startup is in its city, and it did raise again: that must not count for itself.
-  const own = market().map((r) => (r.company === 'Co 0' ? { ...r, city: 'Alone' } : r));
-  const s = model(R.group(own), Date.parse(`${day(1080)}T00:00:00Z`));
-  assert.equal(s.share('city', 'Alone, France', s.spells.find((x) => x.key === 'c0').fold), 0);
 });

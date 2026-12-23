@@ -102,22 +102,17 @@ test('live bar: every kind of news takes its turn, and nothing else fills an emp
   assert.doesNotMatch('https://evil.example/', inSite);
 });
 
-test('fund card: the type follows from the counts, the rank counts ties once', () => {
-  const f = (o) => ({ name: 'F', rounds: 10, themes: [['saas', 2]], countries: [['Germany', 3], ['France', 3]], stages: [], accelerated: 0, with: [], ...o });
-  const type = (o) => Card.kind(f(o), Date.UTC(2026, 11, 22))[0];
-  assert.equal(type({ rounds: 100 }), 'The marathon runner');
-  assert.match(Card.kind(f({ rounds: 100 }), Date.UTC(2026, 11, 22))[1], /one every 11 days/);
+test('fund card: the type follows from the counts', () => {
+  const f = (o) => ({ name: 'F', rounds: 10, lastYear: 4, yearBefore: 3, rank: 12, all: { rounds: 20, startups: 18, since: 2012, exits: 1 }, themes: [['saas', 2]], countries: [['Germany', 3], ['France', 3]], stages: [], accelerated: 0, with: [], ...o });
+  const type = (o) => Card.kind(f(o))[0];
+  assert.equal(type({ lastYear: 34 }), 'The marathon runner');
+  assert.match(Card.kind(f({ lastYear: 34 }))[1], /one every 11 days/);
+  assert.equal(type({ all: { rounds: 90, startups: 60, since: 2010, exits: 12 } }), 'The exit artist');
   assert.equal(type({ accelerated: 5 }), 'The accelerator’s friend');
   assert.equal(type({ stages: [['series-b', 4], ['seed', 1]] }), 'The heavyweight');
   assert.equal(type({ themes: [['health', 8]] }), 'The specialist');
   assert.equal(type({ stages: [['seed', 5]] }), 'The early bird');
   assert.equal(type({ countries: [['Germany', 9]] }), 'The local hero');
   assert.equal(type({}), 'The all-rounder');
-  const funds = [f({ rounds: 9 }), f({ rounds: 9 }), f({ rounds: 5 })];
-  assert.deepEqual(funds.map((x) => Card.rank(x, funds)), [1, 1, 3]);
-  for (const x of require('../data/funds.json')) {
-    const [name, why] = Card.kind(x);
-    assert.ok(name && !/undefined|NaN|Infinity/.test(why), `${x.name}: ${why}`);
-    assert.ok(Card.post(x, funds).length < 420);
-  }
+  for (const x of require('../data/investors.json')) assert.ok(Card.post(x).length < 420, x.name);
 });

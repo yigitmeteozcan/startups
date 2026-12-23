@@ -1,6 +1,7 @@
 "use strict";
-// Investors page: data/funds.json, counted from the rounds in data/funding.json
-// (Tech.eu Funding Explorer, CC BY 4.0). With a sector, country or stage chosen,
+// Investors page: data/investors.json, counted from the rounds in the Tech.eu
+// Funding Explorer (CC BY 4.0). Only investors whose record is complete are here;
+// data/funds.json has all of them, and the page says so when one is looked for. With a sector, country or stage chosen,
 // investors are ranked by how much of what they back looks like that.
 
 (() => {
@@ -33,7 +34,7 @@
     const filtering = t.themes.length || t.places.length || t.stages.length;
     shown = filtering ? M.rankFunds(list, t) : list.map((fund) => ({ fund, hits: [] }));
     const sort = $("sort").value;
-    if (sort === "rounds") shown.sort((a, b) => b.fund.rounds - a.fund.rounds);
+    if (sort === "rounds") shown.sort((a, b) => b.fund.all.rounds - a.fund.all.rounds);
     if (sort === "active") shown.sort((a, b) => b.fund.lastYear - a.fund.lastYear);
     // From 10 startups on, so that two lucky ones don't make a winner.
     if (sort === "next") { shown = shown.filter(({ fund: f }) => f.raisedNext && f.raisedNext[1] >= 10); shown.sort((a, b) => next(b.fund) - next(a.fund)); }
@@ -50,11 +51,26 @@
     page = Math.min(Math.max(0, page), pages - 1);
     $("count").textContent = `${shown.length.toLocaleString("en")} ${shown.length === 1 ? "investor" : "investors"}`;
     const slice = shown.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
-    $("results").replaceChildren(...(slice.length ? window.Tips.between(["lp", "scout"], slice.map((x) => row(x, t))) : [h("div", { class: "loading" }, "No investor matches.", h("small", {}, "Only investors with three or more public European rounds since 2024 are listed."))]));
+    $("results").replaceChildren(...(slice.length ? window.Tips.between(["lp", "scout"], slice.map((x) => row(x, t))) : [nobody()]));
     pager($("pager"), page, pages, (p) => { page = p; render(t); writeUrl(true); $("results").scrollIntoView({ block: "start" }); });
     pick.sync();
     if (near) near.sync();
     writeUrl();
+  }
+
+  // Somebody we know too little about: no half record, but where its rounds are.
+  let others = null;
+  function nobody() {
+    const box = h("div", { class: "loading" }, "No investor matches.", h("small", {}, "Try another sector, country or stage."));
+    const q = fold($("q").value.trim());
+    if (q.length > 1) {
+      others ||= getJson("fund-names.json").catch(() => []);
+      others.then((list) => {
+        const x = q === fold($("q").value.trim()) && (list.find((n) => fold(n[0]) === q) || list.find((n) => fold(n[0]).startsWith(q)) || list.find((n) => [n[0], ...(n[3] || [])].some((s) => fold(s).includes(q))));
+        if (x) box.replaceChildren(`${x[0]} is not on this list.`, h("small", {}, `We only show investors we know well enough: home, website and ten rounds. There ${x[1] === 1 ? "is one round" : `are ${x[1]} rounds`} since 2024 to look at.`), h("a", { class: "btn btn-sm", href: `funding.html?${new URLSearchParams({ q: x[0] })}` }, "Show its rounds"));
+      });
+    }
+    return box;
   }
 
   // "Fintech 41%": the share of the fund's deals, wanted ones first and marked.
@@ -68,12 +84,11 @@
   const next = (f) => f.raisedNext[0] / f.raisedNext[1];
   const pct = (x) => `${Math.round(x * 100)}%`;
 
-  // "Bonn, Germany · since 2005 · htgf.de"
+  // "Bonn, Germany · founded 2005 · htgf.de"
   function home(f) {
     const x = f.home;
-    if (!x) return null;
     const place = [...new Set([x.city, x.country])].filter(Boolean).join(", ");
-    const bits = [place, x.since && `since ${x.since}`, x.website && extLink(x.website, new URL(x.website).host.replace(/^www\./, ""))].filter(Boolean);
+    const bits = [place, x.since && `founded ${x.since}`, x.website && extLink(x.website, new URL(x.website).host.replace(/^www\./, ""))].filter(Boolean);
     return h("p", { class: "fund-home" }, bits.flatMap((b, i) => (i ? [" · ", b] : [b])));
   }
 
@@ -85,6 +100,11 @@
     if (!bits.length) return null;
     return h("div", { class: "fund-line" }, h("span", { class: "fund-label" }, "Since then"), h("span", { class: "fund-text" }, bits.flatMap((b, i) => (i ? [", ", b] : [b]))));
   }
+
+  // The startups that raised the most, and who bought which.
+  const list = (names) => h("span", { class: "fund-text" }, names.flatMap((b, i) => (i ? [", ", b] : [b])));
+  const best = (f) => f.biggest && h("div", { class: "fund-line" }, h("span", { class: "fund-label" }, "Best funded"), list(f.biggest.slice(0, 4).map(([n, eur]) => h("span", { title: `${euros(eur)} raised in all, as far as announced` }, n))));
+  const exits = (f) => f.exits && h("div", { class: "fund-line" }, h("span", { class: "fund-label" }, "Exits"), list([...f.exits.slice(0, 3).map(([n, year, by]) => `${n} (${by ? `${by}, ` : ""}${year})`), ...(f.all.exits > 3 ? [`${f.all.exits - Math.min(3, f.exits.length)} more`] : [])]));
 
   // More or fewer rounds than in the year before, only when the change is clear.
   function pace(f) {
@@ -117,9 +137,9 @@
           h("span", { class: "fund-text" }, f.recent.flatMap((r, i) => [i ? ", " : "", extLink(r.url, r.company, { title: `${fmt(r.date)}, Tech.eu Funding Explorer` }) || r.company]))),
         f.with.length > 0 && h("div", { class: "fund-line" }, h("span", { class: "fund-label" }, "Often with"),
           h("span", { class: "fund-text" }, f.with.flatMap(([name], i) => [i ? ", " : "", fill(name)]))),
-        after(f)),
+        best(f), exits(f), after(f)),
       h("div", { class: "fund-side" },
-        h("div", {}, h("b", {}, f.rounds.toLocaleString("en")), h("span", {}, "rounds since 2024")),
+        h("div", { title: `In ${f.all.startups} startups. ${f.rounds} of the rounds since 2024.` }, h("b", {}, f.all.rounds.toLocaleString("en")), h("span", {}, `rounds since ${f.all.since}`)),
         pace(f),
         f.medianEur && h("div", {}, h("b", {}, euros(f.medianEur)), h("span", {}, "usual round", f.sizesEur && euros(f.sizesEur[0]) !== euros(f.sizesEur[1]) && h("i", { title: "The middle half of its rounds" }, ` ${euros(f.sizesEur[0])} to ${euros(f.sizesEur[1])}`))),
         h("div", { class: "fund-links" },
@@ -161,20 +181,20 @@
   const names = (pairs) => pairs.map((x) => x[0]).join("; ");
   const pick = window.Export.list({
     page: "investors", noun: ["investor", "investors"], file: () => `investors-${iso(today())}`, key: (x) => x.fund.name,
-    card: ({ fund: f }) => ({ name: f.name, website: f.home && f.home.website, about: `${f.rounds} rounds since 2024, most in ${(f.countries[0] || ["Europe"])[0]}, latest: ${f.recent.slice(0, 3).map((r) => r.company).join(", ")}`, sector: f.themes.slice(0, 3).map(([k]) => themeLabel(k)), raised: f.last, from: "Tech.eu Funding Explorer (CC BY 4.0)", link: `${UI.SITE}investors.html?${new URLSearchParams({ q: f.name })}` }),
+    card: ({ fund: f }) => ({ name: f.name, website: f.home && f.home.website, about: `${f.all.rounds} rounds in Europe since ${f.all.since}, lately most in ${f.countries[0][0]}, latest: ${f.recent.slice(0, 3).map((r) => r.company).join(", ")}`, sector: f.themes.slice(0, 3).map(([k]) => themeLabel(k)), raised: f.last, from: "Tech.eu Funding Explorer (CC BY 4.0)", link: `${UI.SITE}investors.html?${new URLSearchParams({ q: f.name })}` }),
     list: () => shown, all: () => funds.map((fund) => ({ fund, hits: [] })).filter((x) => !shown.some((y) => y.fund === x.fund)), shown: () => shown.slice(page * PER_PAGE, (page + 1) * PER_PAGE),
     columns: [
-      ["Investor", ({ fund: f }) => f.name], ["Rounds since 2024", ({ fund: f }) => f.rounds], ["Latest round", ({ fund: f }) => f.last], ["Median round (EUR)", ({ fund: f }) => f.medianEur],
+      ["Investor", ({ fund: f }) => f.name], ["Rounds in Europe", ({ fund: f }) => f.all.rounds], ["First known round", ({ fund: f }) => f.all.since], ["Startups backed in Europe", ({ fund: f }) => f.all.startups], ["Exits", ({ fund: f }) => f.all.exits], ["Known exits", ({ fund: f }) => (f.exits || []).map(([n, y, by]) => `${n} (${by ? `${by}, ` : ""}${y})`).join("; ")], ["Best funded startups", ({ fund: f }) => (f.biggest || []).map((x) => x[0]).join("; ")], ["Rounds since 2024", ({ fund: f }) => f.rounds], ["Latest round", ({ fund: f }) => f.last], ["Median round (EUR)", ({ fund: f }) => f.medianEur],
       ["Home", ({ fund: f }) => (f.home ? [...new Set([f.home.city, f.home.country])].filter(Boolean).join(", ") : "")], ["Founded", ({ fund: f }) => (f.home && f.home.since) || ""], ["Website", ({ fund: f }) => (f.home && f.home.website) || ""],
-      ["Rounds, last 12 months", ({ fund: f }) => f.lastYear], ["Rounds, 12 months before", ({ fund: f }) => f.yearBefore], ["Startups backed", ({ fund: f }) => f.startups], ["Backed again", ({ fund: f }) => f.again], ["Raised another round", ({ fund: f }) => (f.raisedNext ? `${f.raisedNext[0]} of ${f.raisedNext[1]}` : "")],
+      ["Rounds, last 12 months", ({ fund: f }) => f.lastYear], ["Rounds, 12 months before", ({ fund: f }) => f.yearBefore], ["Startups backed since 2024", ({ fund: f }) => f.startups], ["Backed again", ({ fund: f }) => f.again], ["Raised another round", ({ fund: f }) => (f.raisedNext ? `${f.raisedNext[0]} of ${f.raisedNext[1]}` : "")],
       ["Sectors", ({ fund: f }) => top(f.themes, themeLabel)], ["Countries", ({ fund: f }) => top(f.countries, (k) => k)], ["Stages", ({ fund: f }) => top(f.stages, M.stageLabel)], ["Often with", ({ fund: f }) => names(f.with)],
       ["Latest companies", ({ fund: f }) => f.recent.map((r) => r.company).join("; ")], ["Accelerator-backed rounds", ({ fund: f }) => f.accelerated], ["Source", () => "Counted from Tech.eu Funding Explorer (CC BY 4.0)"],
     ],
-    line: ({ fund: f }) => `${f.name}: ${f.rounds} rounds since 2024, ${names(f.themes.slice(0, 3).map(([k]) => [themeLabel(k)])).replace(/; /g, ", ")}`,
+    line: ({ fund: f }) => `${f.name} (${f.home.city}): ${f.all.rounds} rounds in Europe since ${f.all.since}, ${names(f.themes.slice(0, 3).map(([k]) => [themeLabel(k)])).replace(/; /g, ", ")}`,
     links: [["Only the names", ({ fund: f }) => [f.name]]],
   });
 
-  getJson("funds.json").then((data) => {
+  getJson("investors.json").then((data) => {
     funds = data;
     const count = (key) => {
       const m = new Map();

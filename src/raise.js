@@ -1,41 +1,41 @@
 // Who may raise next -> data/raise.json (and `raiseSoon` on portfolio startups).
 //
-// A guess from the past: of all companies in data/funding.json that were at the
-// same point after a round, how many announced another one in the next months?
-// Then more or less often for what is known about them: how many rounds before,
-// the size of the last one, the sector, how many investors and how active those
-// are. No other facts go in. A learned model (odds.js) looks at the same rounds,
-// and at the country, the city and how soon other startups of the same investors
-// came back. The guess is the middle of the two: tested on 13 days in the past it
-// sorted startups better than counting alone on all of them.
+// The odds that a startup announces a new equity round in the next months, from
+// a model (src/forecast.js) that learned from every European round since the
+// 1990s: how long ago the last one was and how that compares with the startup's
+// own pace, its size, who paid and how often their other startups raised again,
+// how busy the sector and the country are.
 //
-// The guess is tested the way it would have been used: on seven days in the past
+// The model is tested the way it would have been used: on seven days in the past
 // it may only know what was known that day, and what happened next is counted.
-// From now on the first list of every month is also kept in
+// The model and its test are in data/raise-model.json: learned again once a week,
+// tested again once a month. The first list of every month is also kept in
 // data/raise-log.json and never changed, so anybody can see how it did.
 
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const { model: learned, named } = require('./odds');
+const F = require('./forecast');
+const { investorKey, oneSpelling } = require('./funds');
+const { readPast, readExits } = require('./past-rounds');
 
 const DAY = 86400000;
-const MONTH = DAY * 30.44;
+const MONTH = F.MONTH;
 const MONTHS = 6; // how far ahead it looks
-const STEP = 3; // months in one step of the curve
-const STEPS = 13;
+const LONG = 12; // and the second answer
 const SAME_ROUND = 45 * DAY; // reports this close together are one round
 const ACTIVE = 25; // rounds that make an investor an active one
-const DAMP = 0.7; // the facts overlap: a large round often has many investors
 const TOP = 100;
 const PER_PHASE = 400; // startups listed for each phase
 const TEST_DAYS_BACK = [18, 16, 14, 12, 10, 8, 6]; // months before the newest round
+const LEARN_AGAIN = 7, TEST_AGAIN = 30; // days
+const TREES = { trees: 140, rate: 0.045, rows: 0.5, facts: 0.5 };
 const NOT_EQUITY = new Set(['Grant', 'Debt', 'Crowdfunding']);
-const LATE = 36; // months: older than that says nothing any more
 
 const at = (day) => Date.parse(`${day}T00:00:00Z`);
 const iso = (ms) => new Date(ms).toISOString().slice(0, 10);
 const pct = (a, b) => (b ? Math.round((1000 * a) / b) / 10 : 0);
+const named = (r) => (r.investors || []).filter((x) => !/investors?$|angels?$|undisclosed/i.test(x));
 
 function group(rounds) {
   const by = new Map();
@@ -62,100 +62,21 @@ function reportedAgain(first, r) {
 
 // Where a company stands after its last round: by the name of the round, or by
 // its size when nobody gave it a name.
-function phase(r) {
-  if (/^(pre-)?seed$|^early vc$/i.test(r.stage || '')) return 'early';
-  if (/^series a$/i.test(r.stage || '')) return 'a';
-  if (/^series [b-z]|growth|late/i.test(r.stage || '')) return 'later';
-  return (r.amountEur || 0) < 5e6 ? 'early' : r.amountEur < 2e7 ? 'a' : 'later';
+// How far a startup is: the furthest stage it has reached, and never "early" with
+// a lot of money behind it (a seed round can be €900M, a later one can be unnamed).
+const STEPS = ['early', 'a', 'later'];
+function phase(rounds) {
+  const list = [].concat(rounds);
+  const step = (r) => (/^series a$/i.test(r.stage || '') ? 1 : /^series [b-z]|growth|late/i.test(r.stage || '') ? 2 : 0);
+  const total = list.reduce((n, r) => n + (r.amountEur || 0), 0);
+  return STEPS[Math.max(...list.map(step), total >= 5e7 ? 2 : total >= 1.5e7 ? 1 : 0)];
 }
+const phaseOf = (s) => phase(s.c.rounds.slice(0, s.i + 1));
 
-const size = (eur) => (!eur ? 'unknown' : eur < 5e5 ? '<0.5M' : eur < 1.5e6 ? '<1.5M' : eur < 5e6 ? '<5M' : eur < 2e7 ? '<20M' : '20M+');
-
-// What a guess may look at, for the n-th round of a company.
-function facts(round, n, active) {
-  const backers = named(round).length;
-  return [
-    `rounds ${Math.min(n, 3)}`,
-    `size ${size(round.amountEur)}`,
-    `sector ${(round.sectors || [])[0] || ''}`,
-    `backers ${backers === 0 ? 0 : backers < 3 ? 1 : backers < 6 ? 3 : 6}`,
-    `active ${named(round).some((x) => active.has(x))}`,
-  ];
-}
-
-// Every round and what came after it, as far as it was known on `day`.
-function learn(companies, day) {
-  const seen = new Map();
-  for (const list of companies.values()) for (const r of list) if (at(r.date) < day) for (const x of named(r)) seen.set(x, (seen.get(x) || 0) + 1);
-  const active = new Set([...seen].filter(([, n]) => n >= ACTIVE).map(([x]) => x));
-
-  const spells = [];
-  for (const [key, list] of companies) {
-    const known = list.filter((r) => at(r.date) < day);
-    known.forEach((round, i) => {
-      const next = known[i + 1];
-      spells.push({ key, round, n: i + 1, facts: facts(round, i + 1, active), age: ((next ? at(next.date) : day) - at(round.date)) / MONTH, again: Boolean(next) });
-    });
-  }
-  const step = (age) => Math.min(STEPS - 1, Math.floor(age / STEP));
-  const curve = Array.from({ length: STEPS }, () => [0, 0]); // [time at risk, new rounds]
-  for (const s of spells) {
-    const last = step(s.age);
-    for (let i = 0; i < last; i++) curve[i][0] += 1;
-    curve[last][0] += 0.5;
-    if (s.again) curve[last][1] += 1;
-  }
-  const base = curve.map(([time, n]) => (time ? n / time : 0));
-
-  // How often each fact went with a new round, against what its age alone says.
-  const tally = new Map();
-  for (const s of spells) {
-    const last = step(s.age);
-    let expected = 0;
-    for (let i = 0; i <= last; i++) expected += (i < last ? 1 : 0.5) * base[i];
-    for (const f of s.facts) {
-      const t = tally.get(f) || [0, 0];
-      t[0] += s.again ? 1 : 0;
-      t[1] += expected;
-      tally.set(f, t);
-    }
-  }
-  const factor = (f) => {
-    const [n, expected] = tally.get(f) || [0, 0];
-    return (n + 6) / (expected + 6);
-  };
-  const counted = (s, months = MONTHS) => {
-    const k = s.facts.reduce((x, f) => x * factor(f) ** DAMP, 1);
-    let none = 1;
-    for (let m = 0; m < months; m += STEP) none *= 1 - Math.min(0.8, base[step(s.age + m)] * k);
-    return 1 - none;
-  };
-  // The middle of what counting says and what the model has learned.
-  const odds = learned(companies, day);
-  spells.forEach((s, i) => { s.x = odds.spells[i].x; });
-  const inside = (p) => Math.log(Math.min(1 - 1e-4, Math.max(1e-4, p)) / (1 - Math.min(1 - 1e-4, Math.max(1e-4, p))));
-  const chance = (s, months = MONTHS) => (odds.weights ? 1 / (1 + Math.exp(-(inside(counted(s, months)) + inside(odds.chance(s, months))) / 2)) : counted(s, months));
-  // The last round of every company, still waiting for the next one.
-  const open = spells.filter((s) => !s.again && s.age < LATE);
-  return { base, factor, chance, counted, share: odds.share, open, spells, active };
-}
-
-// Equal chances are ordered by a fixed shuffle. The order of the file would
-// give the future away: companies that raised lately are at its top.
-const shuffle = (key) => crypto.createHash('md5').update(String(key)).digest('hex');
-const ranked = (model) => model.open
-  .map((s) => ({ ...s, chance: model.chance(s), tie: shuffle(s.key) }))
-  .sort((a, b) => b.chance - a.chance || (a.tie < b.tie ? -1 : 1));
 
 function raisedAfter(companies, key, day, months = MONTHS) {
   return (companies.get(key) || []).find((r) => at(r.date) >= day && at(r.date) < day + months * MONTH) || null;
 }
-
-// The lists as they would have been on the days of the test.
-const pastLists = (companies, newest) => TEST_DAYS_BACK.map((back) => {
-  const day = at(iso(newest - back * MONTH)), model = learn(companies, day);
-  return { day, list: ranked(model), simple: ranked({ open: model.open, chance: model.counted }) };
-});
 
 // Of one startup that raised and one that didn't: how often is the right one higher up?
 function pairs(list, hit) {
@@ -164,47 +85,114 @@ function pairs(list, hit) {
   return yes && no ? right / (yes * no) : 0;
 }
 
-function backtest(companies, newest, only, past = pastLists(companies, newest)) {
-  const rows = past.map(({ day, list: whole, simple }) => {
-    const mine = (s) => !only || phase(s.round) === only;
-    const list = whole.filter(mine);
-    const hit = (s) => raisedAfter(companies, s.key, day);
-    const top = list.slice(0, TOP);
-    return {
-      pairs: pairs(list, hit),
-      counting: pairs(simple.filter(mine), hit),
-      countingHits: simple.filter(mine).slice(0, TOP).filter(hit).length,
-      date: iso(day),
-      top: top.length,
-      hits: top.filter(hit).length,
-      said: top.reduce((n, s) => n + s.chance, 0),
-      all: list.length,
-      allHits: list.filter(hit).length,
-    };
-  }).filter((r) => r.top === TOP);
-  const sum = (k) => rows.reduce((n, r) => n + r[k], 0);
+// Someone calls ten startups on each of the test days: from the top of the list,
+// or any ten. How often did at least one of the ten raise in the months after?
+function calls(days, tries = 2000, picks = 10) {
+  let seed = 7;
+  const rnd = () => { seed = (seed * 48271) % 2147483647; return seed / 2147483647; };
+  const share = (key) => {
+    let some = 0, sum = 0;
+    for (let i = 0; i < tries; i++) {
+      const hits = days[i % days.length][key], left = new Set();
+      while (left.size < Math.min(picks, hits.length)) left.add(Math.floor(rnd() * hits.length));
+      const n = [...left].filter((k) => hits[k]).length;
+      sum += n; if (n) some++;
+    }
+    return { some: pct(some, tries), each: Math.round((10 * sum) / tries) / 10 };
+  };
+  return { picks, list: share('top'), any: share('all') };
+}
+
+// The top of a list always looks a bit better than it is: of everybody the model
+// liked, those it liked too much come first. So what it says is brought down to
+// how often it came true, for each phase: `shrink` is the part of the lead over
+// the usual rate that was real, `year` what a point of it is worth in a year.
+function scaleOf(days, top) {
+  return Object.fromEntries(STEPS.map((step) => {
+    const sum = { n: 0, hits: 0, said: 0, all: 0, allHits: 0, ln: 0, long: 0, lall: 0, lallHits: 0 };
+    for (const d of days) {
+      const list = d.list.filter((x) => x.step === step), first = list.slice(0, top);
+      sum.n += first.length; sum.all += list.length;
+      for (const x of first) { sum.said += x.chance; sum.hits += x.hit; }
+      for (const x of list) sum.allHits += x.hit;
+      if (d.back >= LONG) { sum.ln += first.length; sum.lall += list.length; for (const x of first) sum.long += x.long; for (const x of list) sum.lallHits += x.long; }
+    }
+    if (!sum.n || !sum.ln) return [step, null];
+    const usual = sum.allHits / sum.all, usualYear = sum.lallHits / sum.lall, real = sum.hits / sum.n - usual;
+    return [step, {
+      usual, usualYear,
+      shrink: Math.min(1, Math.max(0.2, real / Math.max(0.001, sum.said / sum.n - usual))),
+      year: Math.max(1, (sum.long / sum.ln - usualYear) / Math.max(0.001, real)),
+    }];
+  }));
+}
+function fair(chance, scale) {
+  if (!scale) return { chance, year: null };
+  const { usual, usualYear, shrink, year } = scale;
+  if (chance <= usual) return { chance, year: (chance / usual) * usualYear };
+  const now = usual + (chance - usual) * shrink;
+  return { chance: now, year: usualYear + (now - usual) * year };
+}
+
+// The lists as they would have been on the days of the test, against what came
+// next. Each day is brought down (`scaleOf`) by the other days only.
+function backtest(tl, companies, newest, { how = TREES, shots, top = TOP } = {}) {
+  const days = TEST_DAYS_BACK.map((back) => {
+    const day = at(iso(newest - back * MONTH)), model = F.learn(tl, day, { months: MONTHS, shots, ...how });
+    return model && { day, back, list: F.rank(tl, model, day).map((s) => ({ key: s.key, chance: s.chance, step: phaseOf(s), hit: raisedAfter(companies, s.key, day) ? 1 : 0, long: raisedAfter(companies, s.key, day, LONG) ? 1 : 0 })) };
+  }).filter(Boolean);
+  if (!days.length) return null;
+  const said = days.map((d) => {
+    const scale = scaleOf(days.filter((x) => x !== d), top);
+    return { ...d, list: d.list.map((x) => ({ ...x, ...(({ chance, year }) => ({ chance, year }))(fair(x.chance, scale[x.step])) })).sort((a, b) => b.chance - a.chance) };
+  });
+  const measure = (only) => {
+    const rows = said.map(({ day, back, list: whole }) => {
+      const list = whole.filter((x) => !only || x.step === only), first = list.slice(0, top), sum = (l, k) => l.reduce((n, x) => n + x[k], 0);
+      return {
+        date: iso(day), top: first.length, all: list.length, hits: sum(first, 'hit'), allHits: sum(list, 'hit'), said: sum(first, 'chance'), pairs: pairs(list, (x) => x.hit),
+        ...(back >= LONG ? { longTop: first.length, longHits: sum(first, 'long'), longSaid: sum(first, 'year'), longAll: list.length, longAllHits: sum(list, 'long') } : {}),
+        draw: { top: first.map((x) => x.hit), all: list.map((x) => x.hit) },
+      };
+    }).filter((r) => r.top === top);
+    const sum = (k) => rows.reduce((n, r) => n + (r[k] || 0), 0);
+    return { rows, months: MONTHS, top, rate: pct(sum('hits'), sum('top')), said: pct(sum('said'), sum('top')), usual: pct(sum('allHits'), sum('all')), pairs: pct(sum('pairs'), rows.length), long: { months: LONG, rate: pct(sum('longHits'), sum('longTop')), said: pct(sum('longSaid'), sum('longTop')), usual: pct(sum('longAllHits'), sum('longAll')) } };
+  };
+  const { rows, ...whole } = measure('');
+  if (!rows.length) return null;
   return {
-    months: MONTHS,
-    top: TOP,
-    rate: pct(sum('hits'), sum('top')),
-    said: pct(sum('said'), sum('top')),
-    usual: pct(sum('allHits'), sum('all')),
-    pairs: pct(sum('pairs'), rows.length), // a coin would get 50
-    counting: { rate: pct(sum('countingHits'), sum('top')), pairs: pct(sum('counting'), rows.length) }, // without the learned model
+    ...whole, // pairs: a coin would get 50
+    calls: calls(rows.map((r) => r.draw)),
     days: rows.map((r) => ({ date: r.date, hits: r.hits, of: r.top, usual: pct(r.allHits, r.all) })),
+    byPhase: Object.fromEntries(STEPS.map((x) => [x, (({ rate, said, usual, long }) => ({ rate, said, usual, long }))(measure(x))])),
+    scale: scaleOf(days, top),
   };
 }
 
-// Share of rounds followed by another one within 18 months, by sector. Rounds
-// whose 18 months aren't over count for the time they had (Kaplan-Meier).
-function bySector(spells) {
+// The stored model while it is fresh, else a new one from everything known by `day`.
+function modelFor(tl, companies, day, stored, { how = TREES, top = TOP } = {}) {
+  const age = (k) => (stored && stored[k] ? (day - at(stored[k])) / DAY : Infinity);
+  const same = stored && JSON.stringify(stored.facts) === JSON.stringify(F.FACTS);
+  if (same && age('learned') <= LEARN_AGAIN && age('tested') <= TEST_AGAIN) return stored;
+  const shots = new Map();
+  const next = same && age('learned') <= LEARN_AGAIN ? stored : { model: F.learn(tl, day, { months: MONTHS, shots, ...how }), learned: iso(day) };
+  if (!next.model) return null;
+  const keep = same && age('tested') <= TEST_AGAIN;
+  return { note: 'Boosted trees, made by src/raise.js and src/forecast.js: each node is [fact, limit, unknown goes left, left, right, value].', facts: F.FACTS, learned: next.learned, tested: keep ? stored.tested : iso(day), test: keep ? stored.test : backtest(tl, companies, day, { how, shots, top }), model: next.model };
+}
+
+// Share of rounds followed by another one within 18 months, by sector, over the
+// last six years. Rounds whose 18 months aren't over count for the time they had
+// (Kaplan-Meier).
+function bySector(companies, day) {
   const groups = new Map();
-  for (const s of spells) {
-    const k = (s.round.sectors || [])[0];
-    if (!k) continue;
+  for (const list of companies.values()) list.forEach((r, i) => {
+    const k = (r.sectors || [])[0], t = at(r.date);
+    if (!k || t >= day || t < day - 72 * MONTH) return;
+    const next = list[i + 1] && at(list[i + 1].date) < day ? list[i + 1] : null;
     if (!groups.has(k)) groups.set(k, []);
-    groups.get(k).push(s);
-  }
+    groups.get(k).push({ age: ((next ? at(next.date) : day) - t) / MONTH, again: !!next });
+  });
   const rows = [];
   for (const [sector, list] of groups) {
     if (list.length < 120) continue;
@@ -220,21 +208,35 @@ function bySector(spells) {
 }
 
 const monthsAgo = (age) => (age < 1.5 ? 'a month ago' : age < 23.5 ? `${Math.round(age)} months ago` : age < 26 ? 'two years ago' : `${(age / 12).toFixed(1).replace('.0', '')} years ago`);
+const euros = (n) => (n >= 1e9 ? `€${(n / 1e9).toFixed(1)}B` : n >= 1e6 ? `€${(n / 1e6).toFixed(n < 1e7 ? 1 : 0).replace('.0', '')}M` : `€${Math.round(n / 1e3)}K`);
+const more = (z) => Math.round((Math.exp(z) - 1) * 100); // 0.3 -> 35 (% more)
 
-// Why, in words a person can check. Facts first, what they usually mean second.
-function reasons(s, model) {
-  const r = s.round;
-  const out = [`Last raised ${monthsAgo(s.age)}`];
-  if (s.n > 1) out.push(`${s.n} rounds since 2024`);
-  const known = named(r).filter((x) => model.active.has(x));
-  // An investor whose startups came back clearly sooner than the time alone says.
-  const quick = named(r).map((x) => [x, model.share('investor', x, -1)]).filter(([x, v]) => v >= 0.35 && model.active.has(x)).sort((a, b) => b[1] - a[1])[0];
-  if (quick) out.push(`backed by ${quick[0]}, whose startups often raise again soon${known.length > 1 ? `, and by ${known.find((x) => x !== quick[0])}` : ''}`);
-  else if (known.length) out.push(`backed by ${known.slice(0, 2).join(' and ')}`);
+// Why, in words a person can check: what is true of this startup, and only when
+// it moved the odds up.
+function reasons(s, tl, snap) {
+  const r = s.round, x = Object.fromEntries(F.FACTS.map((k, i) => [k, s.x[i]])), up = Object.fromEntries(F.FACTS.map((k, i) => [k, s.moved[i]]));
+  const out = [`Last raised ${monthsAgo(s.age)}`], lift = (...k) => k.reduce((n, a) => n + up[a], 0);
+  if (s.n > 1) {
+    const sum = s.c.rounds.slice(0, s.i + 1).reduce((n, q) => n + (q.amountEur || 0), 0);
+    out.push(`${s.n} rounds so far${sum ? `, ${euros(sum)} in all` : ''}`);
+    if (x.gap >= 3 && x.gap <= 36 && x.pace >= 0.6 && lift('gap', 'pace') > 0.1) out.push(`the last time it took ${Math.round(x.gap)} months to the next one`);
+  }
+  // An investor whose startups raise again clearly more often than others.
+  const k = (n) => tl.inv(n), backers = named(r).filter((n) => snap.year[k(n)] >= 3);
+  const quick = backers.map((n) => [n, snap.follow(k(n), 6)]).filter((q) => q[1] >= 0.3).sort((a, b) => b[1] - a[1])[0];
+  if (quick) out.push(`backed by ${quick[0]}, whose startups raise again ${more(quick[1])}% more often than usual`);
+  else { const busy = backers.map((n) => [n, snap.year[k(n)]]).filter((q) => q[1] >= 10).sort((a, b) => b[1] - a[1])[0]; if (busy) out.push(`backed by ${busy[0]}, ${busy[1]} rounds in the last year`); }
   const sector = (r.sectors || [])[0];
-  if (sector && model.factor(`sector ${sector}`) >= 1.25) out.push(`${sector === 'Semiconductors' ? 'Chip' : sector} startups come back sooner than most`);
+  if (sector && lift('sector', 'sectorHeat') > 0.05) {
+    const hot = tl.investors.get(`s${sector}`), heat = snap.heat(hot), often = snap.follow(hot, 30);
+    if (heat >= 0.15) out.push(`${sector} rounds are up ${more(heat)}% in the last half year`);
+    else if (often >= 0.12) out.push(`${sector} startups raise again ${more(often)}% more often than usual`);
+  }
+  if (Number.isFinite(x.support) && x.support < 18 && up.support > 0.03) out.push(`got a grant, a loan or crowdfunding ${monthsAgo(x.support)}`);
   return out;
 }
+
+const shuffle = (key) => crypto.createHash('md5').update(String(key)).digest('hex');
 
 // Startups of the newest cohorts without a round we know of: they usually
 // raise right after the programme, before any database has them.
@@ -263,19 +265,23 @@ const readJson = (file, fallback) => {
 // Closed, sold and listed companies don't raise like this any more.
 const over = (c) => c.isExit || c.listed === false || /inactive|acquired|public|closed/i.test(c.status || '') || c.websiteStatus === 'gone';
 
-function buildRaise({ funding, companies = [], log = [], now = new Date() }) {
-  const by = group(funding);
+function buildRaise({ funding, past = [], exits = [], companies = [], log = [], model: stored = null, now = new Date(), how = TREES, top = TOP }) {
+  const had = new Set(funding.map((r) => r.id).filter(Boolean)), all = oneSpelling([...past.filter((r) => !had.has(r.id)), ...funding]);
+  const by = group(all);
   const newest = Math.max(...[...by.values()].map((l) => at(l[l.length - 1].date)));
   if (!Number.isFinite(newest)) return null;
   const day = newest + DAY;
-  const model = learn(by, day);
-  const past = pastLists(by, day);
-  const test = backtest(by, day, '', past);
-  const byPhase = Object.fromEntries(['early', 'a', 'later'].map((x) => [x, (({ rate, said, usual }) => ({ rate, said, usual }))(backtest(by, day, x, past))]));
+  const tl = F.timeline({ companies: by, all, exits, investorKey, named });
+  const model = modelFor(tl, by, day, stored, { how, top });
+  if (!model || !model.test) return null;
+  const test = model.test;
   const ours = new Map(companies.map((c) => [c.id, c]));
 
-  const list = ranked(model).filter((s) => !(s.round.portfolio || []).some((id) => ours.has(id) && over(ours.get(id))));
-  const usual = test.usual / 100 || list.reduce((n, s) => n + s.chance, 0) / (list.length || 1);
+  const whole = F.rank(tl, model.model, day, { why: true }), snap = whole.snap;
+  const list = whole.filter((s) => !(s.round.portfolio || []).some((id) => ours.has(id) && over(ours.get(id))));
+  const usual = test.usual / 100;
+  for (const s of list) Object.assign(s, fair(s.chance, test.scale[phaseOf(s)]));
+  list.sort((a, b) => b.chance - a.chance || (a.key < b.key ? -1 : 1));
   const row = (s) => {
     const r = s.round;
     return {
@@ -285,11 +291,12 @@ function buildRaise({ funding, companies = [], log = [], now = new Date() }) {
       city: r.city || '',
       sectors: r.sectors || [],
       chance: Math.round(100 * s.chance),
+      ...(s.year ? { chance12: Math.round(100 * s.year) } : {}),
       times: Math.round((10 * s.chance) / usual) / 10,
       last: { date: r.date, stage: r.stage || '', amountEur: r.amountEur || null, investors: (r.investors || []).slice(0, 6), url: r.url },
       rounds: s.n,
-      phase: phase(r),
-      why: reasons(s, model),
+      phase: phaseOf(s),
+      why: reasons(s, tl, snap),
       url: r.companyUrl || r.url,
     };
   };
@@ -314,30 +321,34 @@ function buildRaise({ funding, companies = [], log = [], now = new Date() }) {
   return {
     data: {
       generatedAt: now.toISOString(),
-      source: 'Our estimate, from the rounds in the Tech.eu Funding Explorer (CC BY 4.0). Announced equity rounds in Europe since 2024 only. Not investment advice.',
+      source: 'Our estimate, learned from the rounds in the Tech.eu Funding Explorer (CC BY 4.0). Announced equity rounds in Europe only. Not investment advice.',
       months: MONTHS,
       companies: list.length,
-      test: { ...test, byPhase },
+      test,
+      learned: { on: model.learned, rounds: all.length, tested: model.tested },
       record,
-      sectors: bySector(model.spells),
-      startups: list.filter((s) => left[phase(s.round)]-- > 0).map(row),
+      sectors: bySector(by, day),
+      startups: list.filter((s) => left[phaseOf(s)]-- > 0).map(row),
       justFinished: justFinished(companies, now.getTime()),
     },
     log: kept,
     soon,
+    model,
   };
 }
 
 // Writes the files and puts `raiseSoon` on the startups it is true for.
-function writeRaise(base, companies, { funding, now = new Date() } = {}) {
-  const logFile = path.join(base, 'raise-log.json');
-  const built = buildRaise({ funding, companies, log: readJson(logFile, []), now });
+function writeRaise(base, companies, { funding, now = new Date(), root = path.dirname(base), how, top } = {}) {
+  const logFile = path.join(base, 'raise-log.json'), modelFile = path.join(base, 'raise-model.json');
+  const stored = readJson(modelFile, null);
+  const built = buildRaise({ funding, past: readPast(root), exits: readExits(root), companies, log: readJson(logFile, []), model: stored, now, how, top });
   for (const c of companies) delete c.raiseSoon;
   if (!built) return null;
   for (const c of companies) if (built.soon.has(c.id)) c.raiseSoon = built.soon.get(c.id);
   fs.writeFileSync(path.join(base, 'raise.json'), JSON.stringify(built.data));
   fs.writeFileSync(logFile, `${JSON.stringify(built.log)}\n`);
+  if (built.model !== stored) fs.writeFileSync(modelFile, `{${Object.entries(built.model).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(',\n')}}\n`);
   return built.data;
 }
 
-module.exports = { phase, MONTHS, TOP, group, learn, ranked, backtest, bySector, justFinished, buildRaise, writeRaise };
+module.exports = { phase, MONTHS, TOP, group, named, backtest, calls, bySector, justFinished, buildRaise, writeRaise };

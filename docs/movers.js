@@ -1,6 +1,8 @@
 "use strict";
-// Movers: data/movers.json, made by src/movers.js several times a day. Boards
-// side by side: who is starred, installed, tried, talked about, hiring, cleared.
+// Movers: data/movers.json, made by src/movers.js several times a day. First the
+// startups whose move is unusual for their size and that few know yet
+// (src/rising.js), then boards side by side: who is starred, installed, tried,
+// talked about, hiring, cleared.
 
 (() => {
   const { $, h, extLink, getJson, fmt, safeUrl, shareMenu, SITE } = window.UI;
@@ -9,7 +11,37 @@
   const days = (d) => (d < 1 ? "today" : d === 1 ? "since yesterday" : `in ${d} days`);
   const open = new Set();
   let data = null;
-  let small = false; // without the ones everybody knows
+  let small = true; // without the ones everybody knows
+  let more = false; // all of the first list
+
+  // What it did, in words, each with where to check it.
+  const DID = {
+    team: (s) => [`Team ${n(s.from)} → ${n(s.to)}`, `seen ${fmt(s.since, { year: undefined })}`],
+    jobs: (s) => [`${n(s.to)} open jobs`, s.from ? `${n(s.from)} a month ago` : "none a month ago"],
+    hiring: (s) => ["Began to hire", [s.roles > 0 && `${n(s.roles)} ${s.roles === 1 ? "job" : "jobs"}`, fmt(s.since, { year: undefined })].filter(Boolean).join(", "), s.url],
+    stars: (s) => [`+${n(s.gain)} GitHub stars`, days(s.days), s.url],
+    downloads: (s) => [`${n(s.week)} npm downloads a week`, `usually ${n(s.usual)}`, s.url],
+    talk: (s) => [`${n(s.points)} points on Hacker News`, s.title, s.url],
+    models: (s) => [`#${n(s.rank)} on Hugging Face`, `trending ${s.what}`, s.url],
+    health: (s) => [s.step === "fda" ? "Cleared by the FDA" : "New clinical study", fmt(s.date, { year: undefined }), s.url],
+  };
+  function riser(x) {
+    const best = Math.max(...x.signals.map((s) => s.oneIn));
+    return h("li", { class: "rise" },
+      h("div", { class: "rise-main" },
+        h("div", { class: "mv-name" }, h("a", { href: `startup.html?${new URLSearchParams({ id: x.id })}` }, x.company), h("small", {}, [x.country, x.year].filter(Boolean).join(" · "))),
+        h("p", {}, x.about),
+        h("ul", { class: "rise-why" }, x.signals.slice(0, 3).map((s) => { const [what, how, url] = DID[s.kind](s); return h("li", { class: `is-${s.kind}` }, h("b", {}, safeUrl(url) ? extLink(url, what) : what), " ", h("span", {}, how)); }))),
+      h("div", { class: "mv-up", title: `Among the startups of its size that we watch, about 1 in ${n(best)} did as much` }, h("b", {}, `1 in ${n(best)}`), h("span", {}, "its size did this")));
+  }
+  function renderRising() {
+    const list = data.rising || [], shown = more ? list : list.slice(0, FIRST === 4 ? 6 : 12);
+    $("rising").hidden = !list.length;
+    if (!list.length) return;
+    const btn = list.length > shown.length && h("button", { type: "button", class: "btn mv-more" }, `All ${n(list.length)}`);
+    if (btn) btn.addEventListener("click", () => { more = true; renderRising(); });
+    $("rising").replaceChildren(h("ol", {}, shown.map(riser)), btn || "");
+  }
 
   function since(t) {
     const min = Math.max(0, Math.round((Date.now() - Date.parse(t)) / 60000));
@@ -91,19 +123,20 @@
   }
 
   $("btn-share").addEventListener("click", () => {
-    const top = (list, f) => (list || []).slice(0, 3).map(f).join("\n");
+    const top = (list, f) => (list || []).slice(0, 5).map(f).join("\n");
     shareMenu($("btn-share"), {
       url: `${SITE}movers.html`,
-      text: `Startups on the move this week\n\nGitHub\n${top(data.stars, (x) => `▲ ${x.company} +${n(x.gain)} stars`)}\n\nHacker News\n${top(data.talk, (x) => `▲ ${x.company} ${n(x.points)} points`)}\n\nStarted hiring\n${top(data.hiring, (x) => `▲ ${x.company}${x.roles ? `, ${x.roles} jobs` : ""}`)}`,
+      text: `Startups on the move that few know yet\n\n${top(data.rising, (x) => { const [what, how] = DID[x.signals[0].kind](x.signals[0]); return `▲ ${x.company}: ${what}, ${how}`; })}\n\nEach one unusual for its size. Which one did you know?`,
     });
   });
 
-  $("btn-small").addEventListener("click", (e) => { small = !small; e.currentTarget.setAttribute("aria-pressed", String(small)); render(); });
+  $("btn-small").addEventListener("click", (e) => { small = !small; e.currentTarget.setAttribute("aria-pressed", String(!small)); render(); });
 
   const get = () => getJson("movers.json").then((d) => {
     data = d;
-    $("count").textContent = `Counted ${since(d.updatedAt)}, ${n(d.watched.repositories)} GitHub projects${d.watched.packages ? ` and ${n(d.watched.packages)} packages` : ""} watched`;
+    $("count").textContent = `Counted ${since(d.updatedAt)}${d.watched.teams ? `: ${n(d.watched.teams)} teams` : ""}, ${n(d.watched.repositories)} GitHub projects${d.watched.packages ? ` and ${n(d.watched.packages)} packages` : ""} watched`;
     $("btn-share").disabled = $("btn-small").disabled = false;
+    renderRising();
     render();
   });
   get().then(() => { const at = location.hash && document.getElementById(location.hash.slice(1)); if (at) at.scrollIntoView(); }).then(() => setInterval(() => { if (!document.hidden) get().catch(() => {}); }, 15 * 60000))

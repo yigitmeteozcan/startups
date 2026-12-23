@@ -6,6 +6,9 @@
 // Before that it looks for the websites of technopark companies whose park gives
 // none (src/find-sites.js, data/_state/park-sites.json).
 //
+// And it asks the websites of the most active investors whether they are where
+// we think they are (src/investor-homes.js, data/_state/investor-sites.json).
+//
 // Env: SITES_BATCH (default 1700), SITES_CONCURRENCY (40), SITES_BUDGET_MIN (40),
 // PARKS_BATCH (1700, 0: don't look).
 
@@ -14,6 +17,7 @@ const path = require('path');
 const { checkWebsites, loadWebsites, saveWebsites } = require('../src/websites');
 const { asSites, withFound } = require('../src/technoparks');
 const { findSites, loadParkSites, saveParkSites } = require('../src/find-sites');
+const { checkInvestors, loadInvestorSites, saveInvestorSites } = require('../src/investor-homes');
 
 async function main() {
   const rootDir = path.resolve(__dirname, '..');
@@ -31,6 +35,14 @@ async function main() {
       if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n\n`);
     }
     companies.push(...asSites(withFound(data, found)));
+  }
+  const homes = loadInvestorSites(rootDir);
+  const asked = await checkInvestors(homes);
+  if (asked.checked && (asked.ok || asked.no)) {
+    saveInvestorSites(rootDir, homes);
+    const line = `Investors: ${asked.checked} websites read, ${asked.ok} name the city we have, ${asked.no} don't, ${asked.closed} didn't open; ${asked.known} confirmed in all.`;
+    console.log(`✅ ${line}`);
+    if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n\n`);
   }
   const state = loadWebsites(rootDir);
   const stats = await checkWebsites(companies, state, {

@@ -1,6 +1,6 @@
 # Startup brief: Software
 
-Updated 2026-12-23 16:31 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 17:45 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -24,28 +24,28 @@ Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **Lawhive** (London, United Kingdom): 28% chance of a new round within 6 months, 4.8 times the usual. Last: Series B, €51M, 2026-02-05. [source](https://funding.tech.eu/deals/09E634C3-0B90-496D-ACAD-10AF25C3EB9D)
-- **Lexroom.ai** (Milan, Italy): 26% chance of a new round within 6 months, 4.5 times the usual. Last: Series B, €43M, 2026-05-19. [source](https://funding.tech.eu/deals/7EC621C4-0226-4E98-B158-EBC766CC72E8)
-- **Legora** (Stockholm, Sweden): 24% chance of a new round within 6 months, 4.1 times the usual. Last: Series D+, €490M, 2026-10-21. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-legora) · [source](https://funding.tech.eu/deals/2DD2FAFF-29DB-474B-A673-291EB43E7700)
-- **Definely** (London, United Kingdom): 23% chance of a new round within 6 months, 3.9 times the usual. Last: Series B, €26M, 2025-06-09. [source](https://funding.tech.eu/deals/7EE5CDBD-AF86-4968-82D7-F6BF2C1AE193)
-- **Factorial** (Barcelona, Spain): 23% chance of a new round within 6 months, 3.9 times the usual. Last: Series D+, €129M, 2026-06-03. [source](https://funding.tech.eu/deals/A4C02E3D-880E-4E02-A8B8-309453C33CAF)
-- And 15 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **Legora** (Stockholm, Sweden): 25% chance of a new round within 6 months, 4.8 times the usual. Last: Series D+, €490M, 2026-10-21. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-legora) · [source](https://funding.tech.eu/deals/2DD2FAFF-29DB-474B-A673-291EB43E7700)
+- **Lawhive** (London, United Kingdom): 20% chance of a new round within 6 months, 3.8 times the usual. Last: Series B, €51M, 2026-02-05. [source](https://funding.tech.eu/deals/09E634C3-0B90-496D-ACAD-10AF25C3EB9D)
+- **Lexroom.ai** (Milan, Italy): 18% chance of a new round within 6 months, 3.5 times the usual. Last: Series B, €43M, 2026-05-19. [source](https://funding.tech.eu/deals/7EC621C4-0226-4E98-B158-EBC766CC72E8)
+- **Definely** (London, United Kingdom): 17% chance of a new round within 6 months, 3.2 times the usual. Last: Series B, €26M, 2025-06-09. [source](https://funding.tech.eu/deals/7EE5CDBD-AF86-4968-82D7-F6BF2C1AE193)
+- **Robin AI** (London, United Kingdom): 15% chance of a new round within 6 months, 2.8 times the usual. Last: a round, €24M, 2024-11-13. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=cdl-robin-ai) · [source](https://funding.tech.eu/deals/36E557A8-0C43-432C-9BFB-CD3CB398D502)
+- And 6 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 
+- **Coval** (United States): grew from 10 to 25 people (about 1 in 395 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-coval)
 - **OpenCode** (Canada): +5,336 GitHub stars in 11 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **OpenCode** (Canada): 1074 points on Hacker News for [Goodbye Electron: Native desktop and web on Rune](https://news.ycombinator.com/item?id=50936753) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **Unsloth AI** (United States): #8 on Hugging Face’s trending models: [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-unsloth-ai)
 - **Dexto** (United States): npm downloads up 1515% in a week, to 40,363: [@dexto/agent-management](https://www.npmjs.com/package/@dexto/agent-management) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-dexto)
+- **Paper Instruments** (United States): grew from 3 to 5 people (about 1 in 65 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-paper-instruments)
 - **PostHog** (United States): +759 GitHub stars in 14 days for [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-posthog)
 - **GitLab** (United States): 329 points on Hacker News for [Gitlab.com now supports post-quantum SSH keys](https://news.ycombinator.com/item?id=50961089) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-gitlab)
 - **RevenueCat** (United States): npm downloads up 27% in a week, to 2,290,923: [@revenuecat/purchases-js](https://www.npmjs.com/package/@revenuecat/purchases-js) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-revenuecat)
 - **Swif.ai UEM** (United States): started hiring on 2026-12-16, 9 open jobs. Manage every device. Govern every AI agent. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-swif-ai-uem)
 - **Firecrawl** (United States): +700 GitHub stars in 26 days for [firecrawl/yoji](https://github.com/firecrawl/yoji): yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-firecrawl)
 - **Magnitude** (United States): #137 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
-- **Windmill** (France): npm downloads up 26% in a week, to 1,347,663: [windmill-client](https://www.npmjs.com/package/windmill-client) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-windmill)
-- **T3 Chat** (United States): +79 GitHub stars in 2 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
-- And 142 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 173 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

@@ -61,6 +61,18 @@ const forSchool = (e) => /high school/i.test(e.audience || '');
 const starred = (x) => ({ id: x.id, country: x.country, text: `${x.company}’s “${x.repo.split('/')[1]}” got ${n(x.gain)} GitHub stars ${x.days < 1 ? 'today' : `in ${x.days} ${x.days === 1 ? 'day' : 'days'}`}` });
 const talkedOf = (x) => ({ id: x.id, country: x.country, text: line(`${x.company} on Hacker News, ${n(x.points)} points: ${x.stories[0].title}`) });
 const hires = (x) => ({ id: x.id, country: x.country, text: `${x.company}${x.country ? ` from ${from(x.country)}` : ''} started hiring: ${n(x.roles)} open jobs` });
+// The unusual move of a startup few know (src/rising.js), in one line.
+const RISE = {
+  team: (s) => `grew from ${n(s.from)} to ${n(s.to)} people`,
+  jobs: (s) => `has ${n(s.to)} open jobs, ${s.from ? n(s.from) : 'none'} a month ago`,
+  hiring: (s) => (s.roles ? `began to hire: ${n(s.roles)} open ${s.roles === 1 ? 'job' : 'jobs'}` : 'began to hire'),
+  stars: (s) => `got ${n(s.gain)} GitHub stars ${s.days < 1 ? 'today' : `in ${s.days} ${s.days === 1 ? 'day' : 'days'}`}`,
+  downloads: (s) => `is installed ${n(s.week)} times a week on npm, usually ${n(s.usual)}`,
+  talk: (s) => `is on Hacker News, ${n(s.points)} points: ${s.title}`,
+  models: (s) => `is #${s.rank} on Hugging Face’s trending ${s.what}s`,
+  health: (s) => (s.step === 'fda' ? 'got the FDA’s yes' : 'began a clinical study'),
+};
+const rises = (x) => ({ id: x.id, country: x.country, text: line(`${x.company}${x.country ? ` from ${from(x.country)}` : ''} ${RISE[x.signals[0].kind](x.signals[0])}`) });
 const mover = (today) => (x) => ({ type: 'mover', date: today, country: '', count: 1, text: x.text, url: `startup.html?id=${encodeURIComponent(x.id)}` });
 
 function buildLive({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, movers = null, game = null, growth = null, labels = {}, now = new Date() }) {
@@ -128,13 +140,14 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
   const M = movers || {};
   const turns = (...lists) => Array.from({ length: Math.max(0, ...lists.map((l) => l.length)) }, (_, i) => lists.map((l) => l[i]).filter(Boolean)).flat();
   const health = (M.health || []).filter((x) => x.date > day(now.getTime() - 30 * 86400000)).slice(0, 5).map(LINE.health);
-  const moving = turns(
+  const few = (M.rising || []).slice(0, 12).map(rises);
+  const moving = (few.length ? few : turns(
     (M.stars || []).filter((x) => x.gain >= 50).slice(0, 4).map(starred),
     (M.talk || []).filter((x) => x.points >= 40).slice(0, 4).map(talkedOf),
     (M.models || []).slice(0, 3).map((x) => ({ id: x.id, text: line(`${x.company} is #${x.rank} on Hugging Face’s trending ${x.what}s with ${x.item.split('/')[1]}`) })),
     (M.downloads || []).filter((x) => x.percent >= 20 && x.week >= 2000).slice(0, 3).map((x) => ({ id: x.id, text: line(`${x.company}’s “${x.package}” is installed ${x.percent}% more this week on npm`) })),
     (M.hiring || []).filter((x) => x.roles >= 3).slice(0, 4).map(hires),
-  ).map(mover(today));
+  )).map(mover(today));
   const five = game && game.days && game.days[today];
   const quiz = five ? [{ type: 'play', date: today, country: '', count: 1, text: `${five[1].year}: “${five[1].text}.” Would you have backed it?`, url: 'play.html' }] : [];
 
@@ -215,7 +228,7 @@ function buildPlaces({ companies = [], rounds = [], events = [], grants = [], ra
     ...few(newest(grants.filter((g) => g.date > ago(30) && g.date <= today && g.amountUsd).map((g) => ({ ...g, country: 'United States' })), 'date'), 4, LINE.grant),
     ...few(events.filter((e) => e.name.length <= 70 && !forSchool(e) && (e.deadline || e.start) >= today && (e.deadline || e.start) <= soon).sort((a, b) => (lastDay(a) < lastDay(b) ? -1 : 1)), 3, LINE.event),
     ...few((M.health || []).filter((x) => x.date > ago(60)), 3, LINE.health),
-    ...few([...(M.stars || []).filter((x) => x.gain >= 50).map(starred), ...(M.talk || []).filter((x) => x.points >= 40).map(talkedOf), ...(M.hiring || []).filter((x) => x.roles >= 3).map(hires)], 3, (x) => ({ ...mover(today)(x), country: x.country })),
+    ...few([...(M.rising || []).map(rises), ...(M.stars || []).filter((x) => x.gain >= 50).map(starred), ...(M.talk || []).filter((x) => x.points >= 40).map(talkedOf), ...(M.hiring || []).filter((x) => x.roles >= 3).map(hires)], 3, (x) => ({ ...mover(today)(x), country: x.country })),
   ];
   return { days: PLACE_DAYS, items };
 }
@@ -277,4 +290,4 @@ function writeLive(dataDir, input) {
   return live;
 }
 
-module.exports = { buildLive, buildPlaces, writeLive, toFundingFeed, euros, from };
+module.exports = { buildLive, buildPlaces, writeLive, toFundingFeed, euros, from, RISE };

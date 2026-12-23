@@ -7,6 +7,7 @@ const fs = require('fs');
 const path = require('path');
 const M = require('../docs/match.js');
 const { FIELDS, file } = require('../docs/morning.js');
+const { RISE } = require('./live');
 
 const SITE = 'https://yigitmeteozcan.github.io/startups/';
 const DAY = 86400000;
@@ -83,6 +84,7 @@ function sections({ companies = [], rounds = [], events = [], launches = [], pro
       id: 'movers', title: 'On the move this week (attention, not quality)', more: 'movers.html',
       // One of each kind in turn: starred, talked about, started hiring.
       list: Array.from({ length: 150 }, (_, i) => [
+        [(movers || {}).rising, (x) => `${RISE[x.signals[0].kind](x.signals[0])} (about 1 in ${x.signals[0].oneIn} startups of its size did as much)`],
         [(movers || {}).stars, (x) => `+${x.gain.toLocaleString('en-US')} GitHub stars ${x.days < 1 ? 'today' : `in ${x.days} days`} for ${link(x.repo, x.repoUrl)}${x.code ? `: ${flat(x.code)}` : ''}`],
         [(movers || {}).talk, (x) => `${x.points} points on Hacker News for ${link(x.stories[0].title, x.stories[0].url)}`],
         [(movers || {}).models, (x) => `#${x.rank} on Hugging Face’s trending ${x.what}s: ${link(x.item, x.itemUrl)}`],

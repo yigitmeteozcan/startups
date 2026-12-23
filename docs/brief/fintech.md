@@ -1,6 +1,6 @@
 # Startup brief: Fintech
 
-Updated 2026-12-23 16:31 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 17:45 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -26,28 +26,28 @@ Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **Finom** (Amsterdam, Netherlands): 27% chance of a new round within 6 months, 4.6 times the usual. Last: Series C, €115M, 2025-06-23. [source](https://funding.tech.eu/deals/AAFA6522-A67D-47CE-8FB7-5202B993B655)
-- **Pennylane** (Paris, France): 25% chance of a new round within 6 months, 4.4 times the usual. Last: Series D+, €171M, 2026-01-20. [source](https://funding.tech.eu/deals/9B56FC26-5187-47D9-9BFB-FCE839576D31)
-- **Alan** (Paris, France): 23% chance of a new round within 6 months, 4 times the usual. Last: Series D+, €480M, 2026-06-25. [source](https://funding.tech.eu/deals/2F88D89E-5550-4566-AC97-47CF20F53F40)
-- **Upvest** (Berlin, Germany): 22% chance of a new round within 6 months, 3.7 times the usual. Last: a round, €108M, 2026-03-17. [source](https://funding.tech.eu/deals/B009C61F-F530-43ED-9A1F-7AF98AC3C86E)
-- **Midas** (Berlin, Germany): 21% chance of a new round within 6 months, 3.6 times the usual. Last: Series A, €44M, 2026-03-30. [source](https://funding.tech.eu/deals/E8899B0B-4DE0-40D5-BC7E-AB24186BD977)
-- And 47 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **Thought Machine** (London, United Kingdom): 22% chance of a new round within 6 months, 4.2 times the usual. Last: a round, €36M, 2026-07-06. [source](https://funding.tech.eu/deals/B57AE382-4E50-4A6C-9E14-BB2337346EC6)
+- **SolarisBank** (Berlin, Germany): 22% chance of a new round within 6 months, 4.2 times the usual. Last: Series D+, €140M, 2025-02-03. [source](https://funding.tech.eu/deals/842848C1-CE9D-4A06-8131-F43FF26BC8FA)
+- **Zopa** (London, United Kingdom): 20% chance of a new round within 6 months, 3.8 times the usual. Last: a round, €95M, 2025-05-14. [source](https://funding.tech.eu/deals/8AA67DF9-3EC0-47BC-9360-6BFC2C455689)
+- **Upvest** (Berlin, Germany): 20% chance of a new round within 6 months, 3.8 times the usual. Last: a round, €108M, 2026-03-17. [source](https://funding.tech.eu/deals/B009C61F-F530-43ED-9A1F-7AF98AC3C86E)
+- **Cloover** (Berlin, Germany): 19% chance of a new round within 6 months, 3.7 times the usual. Last: Series A, €19M, 2026-01-21. [source](https://funding.tech.eu/deals/0121B0B4-2DCE-45ED-8E57-0E2316245C8B)
+- And 50 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 
 - **Freya** (Turkey): #301 on Hugging Face’s trending models: [freyavoice/miskal-en](https://huggingface.co/freyavoice/miskal-en) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freya)
+- **Salient** (United States): grew from 40 to 90 people (about 1 in 698 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-salient)
 - **Routable** (United States): npm downloads up 61% in a week, to 144,817: [jest-scss-transform](https://www.npmjs.com/package/jest-scss-transform) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-routable)
 - **fal**: #912 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
+- **Atomic** (United States): grew from 25 to 70 people (about 1 in 429 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-atomic)
 - **Finku** (Indonesia): started hiring on 2026-12-16, 3 open jobs. AI powered personal finance app for Indonesia [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-finku)
 - **Fernstone** (United States): started hiring on 2026-12-19, 2 open jobs. AI-native insurance brokerage. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-fernstone)
+- **Fintoc** (Chile): grew from 60 to 120 people (about 1 in 349 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-fintoc)
+- **Rovi Health** (United States): grew from 3 to 10 people (about 1 in 315 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rovi-health)
+- **Healia** (United States): grew from 15 to 50 people (about 1 in 286 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-healia)
 - **Metal** (United States): npm downloads up 49% in a week, to 10,537: [@getmetal/metal-sdk](https://www.npmjs.com/package/@getmetal/metal-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-metal-metal-ai)
-- **Rainbow** (United States): npm downloads up 8% in a week, to 230,068: [@rainbow-me/rainbowkit](https://www.npmjs.com/package/@rainbow-me/rainbowkit) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rainbow)
-- **Alpaca** (United States): +3 GitHub stars in 1 days for [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server): Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-alpaca)
-- **Avout** (United States): started hiring on 2026-12-11, 1 open jobs. Financing the physical buildout of the American frontier [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-avout)
-- **Florin** (United States): started hiring on 2026-12-23. Florin is an AI-native insurance company that runs autonomously [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-florin)
-- **Notte** (United States): npm downloads up 24% in a week, to 10,964: [notte-sdk](https://www.npmjs.com/package/notte-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-notte)
-- **Gusto** (United States): npm downloads up 18% in a week, to 15,520: [@gusto/embedded-react-sdk](https://www.npmjs.com/package/@gusto/embedded-react-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-gusto)
-- And 3 more: https://yigitmeteozcan.github.io/startups/movers.html
+- **Domu Technology Inc.** (United States): grew from 50 to 95 people (about 1 in 233 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-domu-technology-inc)
+- And 17 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

@@ -62,6 +62,10 @@ function createClient({ fetchFn = fetchWithTimeout, sleep = (ms) => new Promise(
     // Rounds added or removed since `since`, oldest first, from a stored cursor.
     // (`since` is required by the API even when a cursor is given.)
     changes: (since, after) => pages(`/changes?type=rounds&limit=100&since=${encodeURIComponent(since)}`, after),
+    // Every round dated from..the day before `until`, newest first.
+    roundsBefore: (from, until) => pages(`/rounds?limit=100&from=${from}&to=${new Date(Date.parse(until) - 864e5).toISOString().slice(0, 10)}`),
+    // Who was bought or went public, newest first.
+    exits: () => pages('/exits?limit=100'),
     company: (id) => get(`/companies/${encodeURIComponent(id)}`),
     used: () => used,
   };
@@ -93,6 +97,7 @@ function toRound(r) {
     companyUrl: httpUrl(c.pageUrl),
     reportedBy: (r.source && r.source.domain) || '',
     source: CREDIT,
+    ...(c.founded > 1900 ? { founded: Number(c.founded) } : {}),
   };
 }
 

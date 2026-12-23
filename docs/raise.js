@@ -43,7 +43,7 @@
     const l = x.last;
     const name = x.id ? h("a", { href: `startup.html?${new URLSearchParams({ id: x.id })}` }, x.company) : extLink(x.url, x.company);
     return h("article", { class: "rr" },
-      h("div", { class: "rr-chance" }, h("b", {}, `${x.chance}%`), h("span", {}, `${x.times}× usual`)),
+      h("div", { class: "rr-chance" }, h("b", {}, `${x.chance}%`), h("span", {}, `${x.times}× usual`), x.chance12 && h("span", { class: "rr-long", title: "The chance of a new round within twelve months" }, `${x.chance12}% in a year`)),
       h("div", { class: "rr-main" },
         h("div", { class: "name" }, pick.box(x, x.company), h("span", { class: "rr-n" }, `${page * PER_PAGE + i + 1}`), name),
         h("div", { class: "meta" }, h("span", {}, [x.city, x.country].filter(Boolean).join(", ")), x.sectors.map((s) => h("span", { class: "chip" }, s))),
@@ -70,7 +70,7 @@
     const t = data.test.byPhase[phase];
     $("proof").hidden = isNext && !t; // the headline says it for the whole list
     $("proof").replaceChildren(...(isNext
-      ? [t && h("b", {}, `Tested on the past: ${Math.round(t.rate)}%`), t && ` of the top ${data.test.top} here raised within six months. Usual: ${Math.round(t.usual)}%.`].filter(Boolean)
+      ? [t && h("b", {}, `Tested on the past: ${Math.round(t.rate)}%`), t && ` of the top ${data.test.top} here raised within six months, ${Math.round(t.long.rate)}% within a year. Usual: ${Math.round(t.usual)}% and ${Math.round(t.long.usual)}%.`].filter(Boolean)
       : [h("b", {}, "No guess here, only a fact: "), "their programme just ended and no round is known yet. This is when most of them raise."]));
     $("count").textContent = `${list.length.toLocaleString("en")} ${list.length === 1 ? "startup" : "startups"}`;
     $("btn-share").disabled = !list.length;
@@ -99,7 +99,9 @@
   function how() {
     const t = data.test;
     bars($("test"), [...t.days.map((d) => [fmt(d.date, { day: undefined }), d.hits, `${d.hits} of ${d.of}`]), ["All startups", t.usual, `${t.usual} of 100`, true]], Math.max(...t.days.map((d) => d.hits)));
-    $("pairs").textContent = t.pairs ? `Take one startup that raised and one that did not: the list has the right one higher up ${Math.round(t.pairs)} times out of 100. A coin gets 50. So it is a hint where to look first, not a promise.` : "";
+    $("pairs").textContent = t.pairs ? `Take one startup that raised and one that did not: the list has the right one higher up ${Math.round(t.pairs)} times out of 100. A coin gets 50. Four of five on the list don’t raise in time, so it is a hint where to look first, not a promise.` : "";
+    const C = t.calls;
+    $("calls").textContent = `Say you call ten startups on such a day. We tried it 2,000 times: from the list, at least one of the ten raised within six months in ${Math.round(C.list.some)}% of the tries (${C.list.each} of ten on average). Any ten startups: ${Math.round(C.any.some)}% (${C.any.each} of ten).`;
     bars($("sectors"), data.sectors.slice(0, 12).map((s) => [s.sector, s.within18Months, `${Math.round(s.within18Months)}%`]), data.sectors[0].within18Months);
     const rec = data.record.at(-1);
     const hits = data.record.flatMap((x) => x.hits);
@@ -114,7 +116,7 @@
     const p = new URLSearchParams(location.search);
     $("q").value = p.get("q") || "";
     sector = data.startups.some((x) => x.sectors.includes(p.get("sector"))) ? p.get("sector") : "";
-    phase = p.get("phase") in PHASES ? p.get("phase") : "";
+    phase = p.get("phase") === "all" ? "" : p.get("phase") in PHASES && p.has("phase") ? p.get("phase") : p.size ? "" : "early"; // the young ones first: the rest everybody knows
     tab = p.get("tab") === "new" ? "new" : "next";
     const c = p.get("country") || "";
     $("country").value = [...$("country").options].some((o) => o.value === c) ? c : "";
@@ -126,6 +128,7 @@
     if ($("q").value.trim()) p.set("q", $("q").value.trim());
     if (sector && tab === "next") p.set("sector", sector);
     if (phase && tab === "next") p.set("phase", phase);
+    else if (tab === "next" && !p.size && !$("country").value) p.set("phase", "all");
     if ($("country").value) p.set("country", $("country").value);
     return p;
   }
@@ -150,8 +153,8 @@
   const page_ = (x) => (x.id ? `${SITE}startup.html?id=${encodeURIComponent(x.id)}` : "");
   const NEXT = [
     ["Company", (x) => x.company, "Company"], ["Country", (x) => x.country, "Company"], ["City", (x) => x.city, "Company"], ["Sectors", (x) => x.sectors.join(", "), "Company"],
-    ["Chance in 6 months (%)", (x) => x.chance, "Estimate"], ["Times the usual", (x) => x.times, "Estimate"], ["Last round", (x) => x.last.date, "Last round"], ["Stage", (x) => x.last.stage, "Last round"],
-    ["Amount (EUR)", (x) => x.last.amountEur, "Last round"], ["Investors", (x) => x.last.investors.join(", "), "Last round"], ["Why", (x) => x.why.join("; "), "Estimate"], ["Link", (x) => x.url, "Last round"], ["Profile", page_, "Company"],
+    ["Chance in 6 months (%)", (x) => x.chance, "Estimate"], ["Chance in 12 months (%)", (x) => x.chance12 || "", "Estimate"], ["Times the usual", (x) => x.times, "Estimate"], ["Last round", (x) => x.last.date, "Last round"], ["Stage", (x) => x.last.stage, "Last round"],
+    ["Amount (EUR)", (x) => x.last.amountEur, "Last round"], ["Investors", (x) => x.last.investors.join(", "), "Last round"], ["Rounds so far", (x) => x.rounds, "Last round"], ["Why", (x) => x.why.join("; "), "Estimate"], ["Link", (x) => x.url, "Last round"], ["Profile", page_, "Company"],
   ];
   const NEWEST = [["Company", (x) => x.name], ["Description", (x) => x.description], ["Program", (x) => x.program], ["Country", (x) => x.country], ["Sectors", (x) => x.themes.join(", ")], ["Link", page_]];
   const pick = window.Export.list({
@@ -177,7 +180,9 @@
   getJson("raise.json").then((d) => {
     data = d;
     const T = d.test;
-    $("lede").replaceChildren(h("span", {}, "European startups, ranked by the odds of a new round in six months. ", h("b", {}, `One in ${number(oneIn(T.rate))}`), ` of our top ${T.top} did it, usually it is one in ${number(oneIn(T.usual))}. `, h("a", { href: "#how" }, "See the test")));
+const C = T.calls;
+    $("lede").replaceChildren(h("span", {}, "European startups by their odds of a new round in six months, from a model that learned from ", h("b", {}, `${Math.round(d.learned.rounds / 1000)},000 rounds`), ". "),
+      h("span", {}, `Call ten from the list, and in ${Math.round(C.list.some)} of 100 tries at least one raises. Any ten: ${Math.round(C.any.some)} of 100. `, h("a", { href: "#how" }, "How we tested it")));
     $("picks").replaceChildren(h("b", {}, "What do you back?"), ...PICKS.map((s) => h("button", { type: "button", class: "toggle", "data-sector": s, "aria-pressed": "false" }, s)));
     $("phases").replaceChildren(...Object.entries(PHASES).map(([k, v]) => h("button", { type: "button", class: "seg", "data-phase": k, "aria-pressed": "false" }, v)));
     const n = new Map();

@@ -198,6 +198,7 @@ Then add `https://your-address/mcp` as a custom connector in Claude's settings, 
 | `find_investors` | Who backs a sector, country or stage in Europe, or the record of one investor |
 | `funding_rounds` | European rounds since 2024 by company, investor, country, sector, stage or size |
 | `likely_to_raise` | European startups by the odds of a new round in six months, with the reasons |
+| `growing_fast` | Startups that grow fast and are not famous yet, each signal compared with startups of the same size |
 | `founders_from` | Founders who say they worked at Google, Stripe, Palantir and 60 others |
 | `whats_new` | The last 7 or 30 days |
 | `open_calls` | Upcoming hackathons and funding calls |

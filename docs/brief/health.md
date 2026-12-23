@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-23 16:31 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 17:45 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -39,12 +39,12 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## May raise next (our estimate, not news)
 
-- **Biorce** (Barcelona, Spain): 21% chance of a new round within 6 months, 3.6 times the usual. Last: Series A, €44M, 2026-02-02. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-biorce) · [source](https://funding.tech.eu/deals/72625961-31CD-4C3C-BE64-485EF971374B)
-- **Isomorphic Labs** (London, United Kingdom): 20% chance of a new round within 6 months, 3.4 times the usual. Last: Series C, €4.6B, 2026-11-17. [source](https://funding.tech.eu/deals/3937DF6E-16CF-402E-A4C6-BF2B3B35A60E)
-- **Neko Health** (Stockholm, Sweden): 20% chance of a new round within 6 months, 3.4 times the usual. Last: Series C, €614M, 2026-07-15. [source](https://funding.tech.eu/deals/524ACCA2-21E7-4C23-81B0-FBCCF5DACFEC)
-- **Basecamp Research** (London, United Kingdom): 18% chance of a new round within 6 months, 3 times the usual. Last: Series C, €123M, 2026-09-23. [source](https://funding.tech.eu/deals/D01E5DE7-E725-430E-A08F-0AEAD777D627)
-- **Leyden Labs** (Amsterdam, Netherlands): 15% chance of a new round within 6 months, 2.7 times the usual. Last: a round, €40M, 2026-06-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-leyden-labs) · [source](https://funding.tech.eu/deals/CC72927E-DAAF-4B58-B4B4-C9CBBF776FE1)
-- And 14 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **Leyden Labs** (Amsterdam, Netherlands): 21% chance of a new round within 6 months, 4 times the usual. Last: a round, €40M, 2026-06-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-leyden-labs) · [source](https://funding.tech.eu/deals/CC72927E-DAAF-4B58-B4B4-C9CBBF776FE1)
+- **Biorce** (Barcelona, Spain): 19% chance of a new round within 6 months, 3.7 times the usual. Last: Series A, €44M, 2026-02-02. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-biorce) · [source](https://funding.tech.eu/deals/72625961-31CD-4C3C-BE64-485EF971374B)
+- **Isomorphic Labs** (London, United Kingdom): 18% chance of a new round within 6 months, 3.4 times the usual. Last: Series C, €4.6B, 2026-11-17. [source](https://funding.tech.eu/deals/3937DF6E-16CF-402E-A4C6-BF2B3B35A60E)
+- **Aerska** (Dublin, Ireland): 17% chance of a new round within 6 months, 3.2 times the usual. Last: Series A, €33M, 2026-02-09. [source](https://funding.tech.eu/deals/DAEC5C0B-68C7-447E-A8A5-E6C16DE4E60C)
+- **DistalMotion** (Lausanne, Switzerland): 16% chance of a new round within 6 months, 3 times the usual. Last: Growth/Late, an undisclosed amount, 2026-01-14. [source](https://funding.tech.eu/deals/F111E70E-1314-4E7A-B93E-EEAB224813A4)
+- And 13 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 
@@ -53,14 +53,14 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Morphik** (United States): 27 points on Hacker News for [How we moved 80% of our AI workload to a 4B model](https://news.ycombinator.com/item?id=50955200) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-morphik)
 - **Asteroid** (United States): +52 GitHub stars in 23 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
 - **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
+- **Parallel** (France): grew from 15 to 40 people (about 1 in 143 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
 - **Raidium** (France): #532 on Hugging Face’s trending datasets: [raidium/LesionLoc-BodyCT](https://huggingface.co/datasets/raidium/LesionLoc-BodyCT) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-raidium)
-- **Exin Therapeutics** (United States): started hiring on 2026-12-22, 1 open jobs. Agentic platform for predictive neuro drug discovery [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-exin-therapeutics)
-- **ShapeScale** (United States): started hiring on 2026-12-19, 1 open jobs. 3D body scanner for clinics, med spas, and gyms. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-shapescale)
-- **Novelcare** (United States): started hiring on 2026-12-16, 1 open jobs. Empowering every doctor and every patient to participate in research [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-novelcare)
-- **Before Health** (United States): started hiring on 2026-12-12, 1 open jobs. Building the last wearable. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-before-health)
-- **Substrate** (United States): started hiring on 2026-12-10, 1 open jobs. Artificial Intelligence for your medical billing team [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-substrate-substrate-cc)
-- **Gusto** (United States): npm downloads up 18% in a week, to 15,520: [@gusto/embedded-react-sdk](https://www.npmjs.com/package/@gusto/embedded-react-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-gusto)
-- And 1 more: https://yigitmeteozcan.github.io/startups/movers.html
+- **Rovi Health** (United States): grew from 3 to 10 people (about 1 in 315 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rovi-health)
+- **Morphik** (United States): is on Hacker News, 27 points: How we moved 80% of our AI workload to a 4B model (about 1 in 312 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-morphik)
+- **Prana** (United States): grew from 4 to 7 people (about 1 in 87 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
+- **Novelcare** (United States): grew from 5 to 12 people (about 1 in 121 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-novelcare)
+- **Healia** (United States): grew from 15 to 50 people (about 1 in 286 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-healia)
+- And 13 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

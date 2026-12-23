@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:00:03.169Z",
+  "generatedAt": "2026-12-23T17:45:24.824Z",
   "sources": [
     {
       "name": "500",
@@ -378,7 +378,7 @@
       "note": "Horizon Europe and Horizon 2020 projects these startups take part in, with the money each one gets. Matched by us: by number for EIC startups, on name, country and field for all others"
     },
     "movers": {
-      "count": 243,
+      "count": 303,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/movers.json",
       "note": "Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, FDA clearances and new clinical studies; counted several times a day"
     },
@@ -393,8 +393,8 @@
       "note": "Independent AI startups from the open list awesome-ai-startups (CC0), newest first."
     },
     "technoparks": {
-      "count": 4236,
-      "parks": 18,
+      "count": 4556,
+      "parks": 21,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/technoparks.json",
       "note": "Companies with an office in technoparks in Turkey and the US, from the parks’ own lists (`parks[].country`). Not startups of an accelerator, and not counted among them. `raised` is the newest funding round under the same name in the same country (Tech.eu Funding Explorer, CC BY 4.0)"
     },
@@ -412,13 +412,17 @@
       "count": 1200,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise.json",
       "log": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-log.json",
+      "model": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-model.json",
       "tested": {
-        "ranked": 8608,
+        "ranked": 8488,
         "months": 6,
         "days": 7,
         "top": 100,
-        "rate": 19.3,
-        "usual": 5.8
+        "rate": 20,
+        "usual": 5.2,
+        "rateYear": 32,
+        "usualYear": 9.8,
+        "learnedFrom": 52890
       },
       "note": "Our estimate of who raises next, with how earlier ones did. Not investment advice"
     },

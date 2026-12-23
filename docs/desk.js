@@ -177,6 +177,7 @@
   ];
 
   let box, input, list, options = [], active = -1, turn = 0;
+  let loading = false, go = false; // Enter before the names are there: it waits for them
   const thesisUrl = (page, t) => `${page}?${new URLSearchParams({ thesis: M.toParam(t) })}`;
   const startupUrl = (id) => `startup.html?${new URLSearchParams({ id })}`;
   const where = (r) => [M.ACCELERATOR_NAMES[r.source] || r.source, r.country, r.year].filter(Boolean).join(" · ");
@@ -191,14 +192,14 @@
     document.body.append(box);
     box.querySelector(".ask-x").addEventListener("click", () => box.close());
     box.addEventListener("click", (e) => { if (e.target === box) box.close(); });
-    input.addEventListener("input", draw);
+    input.addEventListener("input", () => { go = false; draw(); });
     input.addEventListener("keydown", (e) => {
       if (e.key === "ArrowDown" || e.key === "ArrowUp") {
         e.preventDefault();
         if (options.length) pick((active + (e.key === "ArrowDown" ? 1 : -1) + options.length) % options.length);
       } else if (e.key === "Enter" && options[active]) {
         e.preventDefault();
-        options[active].click();
+        if (loading && active === 0) go = true; else options[active].click();
       }
     });
   }
@@ -251,6 +252,8 @@
   async function draw() {
     const mine = ++turn;
     const q = input.value.trim();
+    loading = !!q;
+    const ready = () => { loading = false; if (go && options[0]) { go = false; options[0].click(); } };
     if (!q) {
       const items = TRY.map(([text, what]) => {
         if (what === "thesis" || what === "investors") { const t = M.parseThesis(text).thesis; return item(text, "", thesisUrl(`${what}.html`, t)); }
@@ -274,7 +277,7 @@
     try {
       [index, funds] = await Promise.all([load("search.json", F.open), load("funds.json").catch(() => [])]);
     } catch (_) {
-      if (mine === turn) show([...theses, ...places, all], "Couldn’t load the names. Check your connection.");
+      if (mine === turn) { show([...theses, ...places, all], "Couldn’t load the names. Check your connection."); ready(); }
       return;
     }
     if (mine !== turn) return;
@@ -287,6 +290,7 @@
     const funders = key.length < 2 ? [] : funds.filter((f) => names(f).some((n) => n.startsWith(key) || n.includes(` ${key}`))).slice(0, 3)
       .map((f) => item(f.name, `${f.rounds} rounds in Europe since 2024`, `investors.html?${new URLSearchParams({ q: f.name })}`, "Investor"));
     show(named ? [...rows, ...funders, ...theses, ...places, all] : [...theses, ...funders, ...places, ...rows, all]);
+    ready();
   }
 
   function ask() {

@@ -17,6 +17,7 @@
 // Env: FUNDING=0 to skip, FUNDING_LOOKUPS (candidates checked per run).
 
 const { named } = require('./funds');
+const { syncExits } = require('./past-rounds');
 const fs = require('fs');
 const path = require('path');
 const { createClient, toRound, country, LimitReached, CREDIT, LICENSE } = require('./sources/techeu');
@@ -385,6 +386,7 @@ async function updateFunding(companies, { rootDir, ...opts } = {}) {
   try {
     const next = await syncFunding(companies, { ...prev, ...opts });
     saveFunding(rootDir, next);
+    await syncExits(rootDir).then(({ added, total }) => total && console.log(`   Exits in Europe: ${total} (+${added})`)).catch((err) => console.log(`::warning::Exits were not updated: ${err.message}`));
     return next;
   } catch (err) {
     console.log(`::warning::Funding rounds were not updated: ${err.message}`);
@@ -395,4 +397,4 @@ async function updateFunding(companies, { rootDir, ...opts } = {}) {
 // Startup id -> the website found with its funding round.
 const loadSites = (rootDir) => loadFunding(rootDir).state.sites || {};
 
-module.exports = { looseKey, telling, sameWork, loadSites, detailRounds, syncFunding, applyFunding, updateFunding, loadFunding, saveFunding, toFundingCsv, indexPortfolio, confirm, nameKey, toLines, readJson, START };
+module.exports = { looseKey, telling, sameWork, loadSites, detailRounds, syncFunding, applyFunding, updateFunding, loadFunding, saveFunding, toFundingCsv, indexPortfolio, confirm, nameKey, toLines, readJson, START, seated };

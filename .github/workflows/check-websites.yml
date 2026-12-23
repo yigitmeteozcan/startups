@@ -51,4 +51,4 @@ jobs:
           BRANCH: ${{ github.ref_name }}
           JOIN: scripts/join-websites.js
         run: |
-          .github/publish.sh "chore: check startup websites ($(date -u +%Y-%m-%d))" data/_state/websites.json data/_state/park-sites.json
+          .github/publish.sh "chore: check startup websites ($(date -u +%Y-%m-%d))" data/_state/websites.json data/_state/park-sites.json data/_state/investor-sites.json

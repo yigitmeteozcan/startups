@@ -11,7 +11,7 @@ window.Profile = (() => {
   const SITE = "https://yigitmeteozcan.github.io/startups/";
 
   const index = () => load("search.json", F.open);
-  const funds = () => load("funds.json");
+  const funds = () => load("investors.json");
   const url = (id) => `startup.html?${new URLSearchParams({ id })}`;
 
   function section(title, more, ...body) {

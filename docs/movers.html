@@ -67,15 +67,17 @@
 <div class="sheet">
 <span class="fold" aria-hidden="true"></span>
 <header class="wrap hero hero-sm">
-  <h1>On the move <span class="u">right now.</span></h1>
-  <p class="lede"><span>Startups that people star, install, try and talk about, that began to hire or just got the FDA’s yes. Counted again several times a day.</span></p>
+  <h1>Moving fast, <span class="u">not famous yet.</span></h1>
+  <p class="lede"><span>Startups that did something unusual for their size: the team doubled, downloads tripled, a story took off.</span> <span class="quiet">Unicorns, exits and big teams are left out.</span></p>
 </header>
 
 <main class="wrap">
   <div class="view-row">
     <span class="count" id="count" role="status" aria-live="polite"></span>
-    <div class="toolbar-actions mv-tools"><button type="button" class="btn" id="btn-small" aria-pressed="false" disabled title="Hides unicorns and startups that exited">Skip the giants</button><button type="button" class="btn" data-morning="all" aria-haspopup="dialog" title="Your own ChatGPT or Claude reads the news to you">Every morning</button><button type="button" class="btn btn-ink" id="btn-share" aria-haspopup="menu" disabled>Share</button></div>
+    <div class="toolbar-actions mv-tools"><button type="button" class="btn" data-morning="all" aria-haspopup="dialog" title="Your own ChatGPT or Claude reads the news to you">Every morning</button><button type="button" class="btn btn-ink" id="btn-share" aria-haspopup="menu" disabled>Share</button></div>
   </div>
+  <section class="mv-rise" id="rising" aria-label="Moving fast, not famous yet" hidden></section>
+  <div class="view-row mv-second"><h2>Signal by signal</h2><button type="button" class="btn" id="btn-small" aria-pressed="false" disabled title="Unicorns and startups that exited">With the famous ones</button></div>
   <nav class="mv-jump" id="jump" aria-label="Boards"></nav>
   <div class="mv" id="results" tabindex="-1"><div class="loading">Loading the board…</div></div>
 </main>
@@ -90,6 +92,7 @@
     Stars: GitHub. Stories: <a href="https://news.ycombinator.com/">Hacker News</a> through its open search. Hiring: the day the startup’s accelerator page first said so; the number of jobs is the newest one we saw.
     Downloads: <a href="https://www.npmjs.com/">npm</a>, which also counts build servers. Models: the trending lists of <a href="https://huggingface.co/">Hugging Face</a>.
     Clearances: <a href="https://open.fda.gov/">openFDA</a>. Studies: <a href="https://clinicaltrials.gov/">ClinicalTrials.gov</a>, U.S. National Library of Medicine, read once a day; we matched the makers with our startups by name, field and country and shortened the titles. A clearance is not medical advice.
+    “1 in 395” compares a startup with all those we watch that are about as big. Team sizes and jobs are what a company writes on its Y Combinator page, so growth can be older than the day it was written down; other accelerators don’t publish them.
     Stars, points and downloads show attention, not quality. ·
     <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/movers.json">JSON</a> · <a href="https://github.com/yigitmeteozcan/startups/blob/main/src/movers.js">How it is counted</a>
   </p>

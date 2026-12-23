@@ -67,14 +67,16 @@ function named(r) {
 const tally = (m, k) => m.set(k, (m.get(k) || 0) + 1);
 const top = (m, n) => [...m].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).slice(0, n);
 
-// Home, founding year and website, for those Wikidata knows.
+// Home, founding year and website: from Wikidata, or from the investor's own site
+// (src/investor-homes.js: only what that site confirmed).
 const HOME = new Map(require('./data/investor-facts.json').investors.map((x) => [investorKey(x.name), x]));
-const factsOf = (keys) => {
-  const x = keys.map((k) => HOME.get(k)).find(Boolean);
-  if (!x) return {};
-  const { name, ...rest } = x;
-  return { home: rest };
-};
+const SAME_CITY = { 'New York City': 'New York' };
+function homeOf(key, homes) {
+  const { name, ...known } = HOME.get(key) || {}, own = homes.get(key) || {};
+  const x = { ...known, ...own, ...Object.fromEntries(Object.entries(known).filter(([, v]) => v)) };
+  if (x.city) x.city = SAME_CITY[x.city] || x.city;
+  return Object.keys(x).length ? { home: x } : {};
+}
 
 const daysBefore = (day, n) => new Date(Date.parse(day) - n * 864e5).toISOString().slice(0, 10);
 const part = (sorted, q) => sorted[Math.floor((sorted.length - 1) * q)];
@@ -100,8 +102,45 @@ function habits(rounds, later, day) {
 }
 const whose = (r) => r.companyId || `${fold(r.company)}|${r.country || ''}`;
 
-function buildFunds(rounds, { min = MIN_ROUNDS } = {}) {
+// All it ever did, also before 2024: rounds, startups, first year, which of them
+// were bought or went public after it came in, and which raised the most.
+function wholeStory(all, exits) {
+  const out = new Map(), sums = new Map(), names = new Map();
+  for (const r of all) {
+    const k = whose(r);
+    names.set(k, r.company);
+    if (!/^(Debt|Grant)$/.test(r.stage || '')) sums.set(k, (sums.get(k) || 0) + (r.amountEur || 0));
+    for (const i of new Set((r.investors || []).filter((n) => !isGeneric(n)).map(investorKey))) {
+      if (!out.has(i)) out.set(i, { rounds: 0, first: r.date, in: new Map() });
+      const f = out.get(i);
+      f.rounds++;
+      if (r.date < f.first) f.first = r.date;
+      if (!(f.in.get(k) < r.date)) f.in.set(k, r.date);
+    }
+  }
+  const sold = new Map();
+  for (const x of exits) if (x.companyId && !(sold.get(x.companyId) || {}).date) sold.set(x.companyId, x);
+  return (key) => {
+    const f = out.get(key);
+    if (!f) return {};
+    const gone = [...f.in].map(([k, d]) => [sold.get(k), d]).filter(([x, d]) => x && x.date > d).map(([x]) => x);
+    const big = [...f.in.keys()].filter((k) => sums.get(k) >= 2e7).sort((a, b) => sums.get(b) - sums.get(a) || (a < b ? -1 : 1));
+    return {
+      all: { rounds: f.rounds, startups: f.in.size, since: Number(f.first.slice(0, 4)), exits: gone.length },
+      ...(big.length ? { biggest: big.slice(0, 5).map((k) => [names.get(k), sums.get(k)]) } : {}),
+      ...(gone.length ? { exits: gone.sort((a, b) => (b.type === 'ipo') - (a.type === 'ipo') || (b.valueEur || 0) - (a.valueEur || 0) || (a.date < b.date ? 1 : -1)).slice(0, 5).map((x) => [x.company, x.date.slice(0, 4), x.by || (x.type === 'ipo' ? 'IPO' : '')]) } : {}),
+    };
+  };
+}
+
+// Only a record without holes is shown on the site: at home somewhere, its own
+// website, ten rounds or more and one in the last two years.
+const isFull = (f, day) => !!(f.home && f.home.city && f.home.country && f.home.website && f.all && f.all.rounds >= 10 && f.last > daysBefore(day, 730) && f.themes.length && f.countries.length && f.stages.length && f.recent.length);
+
+// past: rounds before these (src/past-rounds.js). homes: src/investor-homes.js.
+function buildFunds(rounds, { min = MIN_ROUNDS, past = [], exits = [], homes = new Map() } = {}) {
   const funds = new Map();
+  const story = wholeStory([...past, ...rounds], exits);
   const day = rounds.reduce((d, r) => (r.date > d ? r.date : d), '');
   const later = new Map(); // the last round of each startup, whoever paid
   for (const r of rounds) if (!(later.get(whose(r)) > r.date)) later.set(whose(r), r.date);
@@ -133,10 +172,11 @@ function buildFunds(rounds, { min = MIN_ROUNDS } = {}) {
     const sizes = f.rounds.map((r) => r.amountEur).filter((x) => x > 0).sort((a, b) => a - b);
     const names = top(f.names, 20).map((x) => x[0]);
     const newest = [...f.rounds].sort((a, b) => (a.date < b.date ? 1 : -1));
-    out.push({
+    const one = {
       name: names[0],
       ...(names.length > 1 ? { alsoWritten: names.slice(1) } : {}),
-      ...factsOf([key]),
+      ...homeOf(key, homes),
+      ...story(key),
       rounds: f.rounds.length,
       ...habits(f.rounds, later, day),
       last: newest[0].date,
@@ -147,15 +187,22 @@ function buildFunds(rounds, { min = MIN_ROUNDS } = {}) {
       accelerated: f.rounds.filter((r) => (r.portfolio || []).length).length,
       with: top(others, 40).filter((x) => x[1] > 1).slice(0, 5).map(([k, n]) => [nameOf(k), n]),
       recent: newest.slice(0, 3).map((r) => ({ company: r.company, date: r.date, url: r.url })),
-    });
+    };
+    out.push(isFull(one, day) ? { ...one, full: true } : one);
   }
   return out.sort((a, b) => b.rounds - a.rounds || (a.name < b.name ? -1 : 1));
 }
 
 function writeFunds(dataDir, rounds) {
   if (!(rounds || []).length) return [];
-  const funds = buildFunds(oneRoundEach(rounds));
+  const root = path.dirname(dataDir), { readPast, readExits } = require('./past-rounds'), { confirmed, loadInvestorSites } = require('./investor-homes');
+  const now = oneRoundEach(rounds), had = new Set(now.map((r) => r.id));
+  const past = oneRoundEach(readPast(root).filter((r) => !had.has(r.id)));
+  const funds = buildFunds(now, { past, exits: readExits(root), homes: confirmed(loadInvestorSites(root)) });
   fs.writeFileSync(path.join(dataDir, 'funds.json'), `[\n${funds.map((f) => JSON.stringify(f)).join(',\n')}\n]\n`);
+  // The complete ones, for the investor page and its cards, with their place among all.
+  const full = funds.filter((f) => f.full).map(({ full: _, ...f }) => ({ ...f, rank: 1 + funds.filter((x) => x.rounds > f.rounds).length }));
+  fs.writeFileSync(path.join(dataDir, 'investors.json'), `[\n${full.map((f) => JSON.stringify(f)).join(',\n')}\n]\n`);
   // Only the names, for the search on the home page: [name, rounds, last date, other spellings].
   fs.writeFileSync(path.join(dataDir, 'fund-names.json'), `[\n${funds.map((f) => JSON.stringify([f.name, f.rounds, f.last, ...(f.alsoWritten ? [f.alsoWritten] : [])])).join(',\n')}\n]\n`);
   return funds;

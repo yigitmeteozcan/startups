@@ -1,6 +1,6 @@
 # Startup brief: Deep tech
 
-Updated 2026-12-23 16:31 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 17:45 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -29,28 +29,28 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## May raise next (our estimate, not news)
 
-- **Iceye** (Espoo, Finland): 43% chance of a new round within 6 months, 7.5 times the usual. Last: Series D+, €450M, 2026-06-09. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-iceye) · [source](https://funding.tech.eu/deals/2602D1CD-61FA-4B72-B7B1-82EC292BC19F)
-- **Axelera AI** (Eindhoven, Netherlands): 33% chance of a new round within 6 months, 5.7 times the usual. Last: a round, €212M, 2026-02-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-axelera-ai) · [source](https://funding.tech.eu/deals/82527A87-A11C-4E10-8280-75A102A745DD)
-- **Isar Aerospace** (Munich, Germany): 32% chance of a new round within 6 months, 5.6 times the usual. Last: Series D+, €270M, 2026-06-09. [source](https://funding.tech.eu/deals/E392A5CA-6DB4-4E54-97C5-90D5C04CC1D4)
-- **THEKER** (Barcelona, Spain): 30% chance of a new round within 6 months, 5.1 times the usual. Last: Series A, €74M, 2026-06-11. [source](https://funding.tech.eu/deals/11CF0383-EF52-4743-B583-5CEF8A50EE4C)
-- **D-Orbit** (Milano, Italy): 27% chance of a new round within 6 months, 4.7 times the usual. Last: a round, €110M, 2026-01-22. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-d-orbit) · [source](https://funding.tech.eu/deals/D43DAB5B-D27E-464D-B42D-B996160F9BED)
-- And 78 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **Iceye** (Espoo, Finland): 29% chance of a new round within 6 months, 5.6 times the usual. Last: Series D+, €450M, 2026-06-09. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-iceye) · [source](https://funding.tech.eu/deals/2602D1CD-61FA-4B72-B7B1-82EC292BC19F)
+- **Axelera AI** (Eindhoven, Netherlands): 25% chance of a new round within 6 months, 4.9 times the usual. Last: a round, €212M, 2026-02-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-axelera-ai) · [source](https://funding.tech.eu/deals/82527A87-A11C-4E10-8280-75A102A745DD)
+- **EnduroSat** (Sofia, Bulgaria): 25% chance of a new round within 6 months, 4.8 times the usual. Last: a round, €178M, 2026-09-16. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-endurosat) · [source](https://funding.tech.eu/deals/BBF5C484-DFCD-4A25-989D-69B9503C9752)
+- **Olix** (London, United Kingdom): 24% chance of a new round within 6 months, 4.6 times the usual. Last: Series B, €270M, 2026-08-03. [source](https://funding.tech.eu/deals/A40004B8-64E0-4CCC-953C-E335926B02F0)
+- **RobCo** (Gilching, Germany): 24% chance of a new round within 6 months, 4.6 times the usual. Last: a round, an undisclosed amount, 2026-10-05. [source](https://funding.tech.eu/deals/9851F85D-B9FB-4D38-A20E-094BD537475E)
+- And 59 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 
+- **RMFG** (United States): grew from 9 to 25 people (about 1 in 526 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rmfg)
 - **Magnitude** (United States): #137 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
 - **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
+- **Inversion Space** (United States): grew from 28 to 100 people (about 1 in 858 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-inversion-space)
 - **Cactus Compute** (United States): #331 on Hugging Face’s trending models: [Cactus-Compute/mirage](https://huggingface.co/Cactus-Compute/mirage) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-cactus-compute)
 - **Constellation Space** (United States): started hiring on 2026-12-12, 4 open jobs. Physics-grounded autonomy for satellite link forecasts and fleet ops. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-constellation-space)
 - **Percepta Labs** (United States): 8 points on Hacker News for [Solving the New York Subway Challenge: How Percepta Broke a World Record](https://news.ycombinator.com/item?id=50921304) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=techstars-percepta-labs)
+- **AICE** (France): grew from 2 to 10 people (about 1 in 504 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-aice)
 - **Asteroid** (United States): +52 GitHub stars in 23 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
 - **Magnitude** (United States): +187 GitHub stars in 1 days for [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude): Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
 - **Callosum** (United Kingdom): 5 points on Hacker News for [Arbor: an Intelligent Orchestration System for Inference](https://news.ycombinator.com/item?id=50922750) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=ef-callosum)
 - **SE3 Labs** (United States): #541 on Hugging Face’s trending datasets: [se3labs/real-robodojo-eval-gpt-6-3-astra-zeroshot](https://huggingface.co/datasets/se3labs/real-robodojo-eval-gpt-6-3-astra-zeroshot) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-se3-labs)
-- **EmbeDL** (Sweden): #400 on Hugging Face’s trending apps: [embedl/hfviewer](https://huggingface.co/spaces/embedl/hfviewer) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-embedl)
-- **Talos** (United States): started hiring on 2026-12-22, 2 open jobs. Predictive maintenance for critical grid infrastructure. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-talos)
-- **RMFG** (United States): started hiring on 2026-12-12, 2 open jobs. Advanced Contract MFG for fast moving hardware companies [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rmfg)
-- And 14 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 23 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
