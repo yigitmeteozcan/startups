@@ -9,7 +9,7 @@ _Auto-generated from the dataset on 2026-12-23._
 | 🦄 Unicorns ($1B+) | **234** |
 | 💰 Exits | **3164** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **23,628** |
+| 👤 Founder profiles | **23,938** |
 | Current session | **0** |
 
 ## By source

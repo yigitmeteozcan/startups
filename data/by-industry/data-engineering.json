@@ -1,6 +1,5 @@
 [
   {
-    "id": "yc-insight-data-science",
     "source": "yc",
     "name": "Insight Data Science",
     "description": "Turning PhDs & engineers into data scientists & data engineers",
@@ -43,11 +42,11 @@
       "crunchbase": "https://www.crunchbase.com/organization/insight-data-science"
     },
     "extra": {},
+    "id": "yc-insight-data-science",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "yc-backtype",
     "source": "yc",
     "name": "BackType",
     "description": "BackType was an analytics company acquired by Twitter in 2011",
@@ -101,17 +100,17 @@
       "crunchbase": "https://www.crunchbase.com/organization/backtype"
     },
     "extra": {},
+    "id": "yc-backtype",
     "country": "United States",
     "alsoIn": [
       "500"
     ],
-    "founded": 2008,
     "sameAs": [
       "500-backtype"
-    ]
+    ],
+    "founded": 2008
   },
   {
-    "id": "yc-scuba",
     "source": "yc",
     "name": "Scuba",
     "description": "Analytics for impatient people.",
@@ -166,12 +165,12 @@
       "crunchbase": "https://www.crunchbase.com/organization/interana"
     },
     "extra": {},
+    "id": "yc-scuba",
     "country": "",
     "alsoIn": [],
     "founded": 2013
   },
   {
-    "id": "yc-fivetran",
     "source": "yc",
     "name": "Fivetran",
     "description": "The leader in automated data movement",
@@ -223,6 +222,7 @@
       "github": "https://github.com/fivetran"
     },
     "extra": {},
+    "id": "yc-fivetran",
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
@@ -233,7 +233,6 @@
     }
   },
   {
-    "id": "yc-etleap",
     "source": "yc",
     "name": "Etleap",
     "description": "Etleap is an ETL solution for creating perfect data pipelines.",
@@ -275,6 +274,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/etleap"
     },
     "extra": {},
+    "id": "yc-etleap",
     "country": "United States",
     "alsoIn": [],
     "openRoles": 4,
@@ -282,7 +282,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-mezmo",
     "source": "yc",
     "name": "Mezmo",
     "description": "Observability platform to control all of your log data",
@@ -341,6 +340,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/logdna"
     },
     "extra": {},
+    "id": "yc-mezmo",
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
@@ -351,7 +351,6 @@
     }
   },
   {
-    "id": "yc-yhat",
     "source": "yc",
     "name": "Yhat",
     "description": "End-to-end data science lifecycle management platform.",
@@ -406,12 +405,12 @@
       "crunchbase": "https://www.crunchbase.com/organization/yhat"
     },
     "extra": {},
+    "id": "yc-yhat",
     "country": "United States",
     "alsoIn": [],
     "founded": 2013
   },
   {
-    "id": "yc-tetrascience",
     "source": "yc",
     "name": "TetraScience",
     "description": "The only R&D data cloud for life sciences",
@@ -456,13 +455,13 @@
       "github": "https://github.com/tetrascience"
     },
     "extra": {},
+    "id": "yc-tetrascience",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-gecko-robotics",
     "source": "yc",
     "name": "Gecko Robotics",
     "description": "AI + Robotics for the Built World",
@@ -517,6 +516,7 @@
       "github": "https://github.com/GeckoRobotics"
     },
     "extra": {},
+    "id": "yc-gecko-robotics",
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
@@ -532,7 +532,6 @@
     "contactEmail": "info@geckorobotics.com"
   },
   {
-    "id": "yc-sourceress",
     "source": "yc",
     "name": "Sourceress",
     "description": "Sourceress is an AI recruiter that is reinventing how people find jobs. With tailor-made machine learning models, we rigorously define what a company is looking for in a role, identify great candidates, and engage candidates with highly personalized introductions. Our process creates a stream of interested candidates that hiring managers are excited about more than 85% of the time.",
@@ -592,6 +591,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-sourceress",
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
@@ -602,7 +602,6 @@
     }
   },
   {
-    "id": "yc-labelflow",
     "source": "yc",
     "name": "LabelFlow",
     "description": "GitHub for visual data",
@@ -666,12 +665,12 @@
       "crunchbase": "https://www.crunchbase.com/organization/labelflow"
     },
     "extra": {},
+    "id": "yc-labelflow",
     "country": "France",
     "alsoIn": [],
     "founded": 2018
   },
   {
-    "id": "yc-devflight",
     "source": "yc",
     "name": "DevFlight",
     "description": "Managed equipment data pipelines for manufacturers",
@@ -723,12 +722,12 @@
       "github": "https://github.com/DevFlight"
     },
     "extra": {},
+    "id": "yc-devflight",
     "country": "United States",
     "alsoIn": [],
     "founded": 2018
   },
   {
-    "id": "yc-datamode",
     "source": "yc",
     "name": "Datamode",
     "description": "Datamode (datamode.com) is a tool for engineers to instantly diagnose…",
@@ -771,11 +770,11 @@
       "crunchbase": "https://www.crunchbase.com/organization/datamode"
     },
     "extra": {},
+    "id": "yc-datamode",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "yc-symplex",
     "source": "yc",
     "name": "Symplex",
     "description": "Applied Reinforcement Learning Research Laboratory",
@@ -836,11 +835,11 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-symplex",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "yc-narrator",
     "source": "yc",
     "name": "Narrator",
     "description": "The only platform that can prep data to answer EVERY question you…",
@@ -909,6 +908,7 @@
       "github": "https://github.com/narratorai"
     },
     "extra": {},
+    "id": "yc-narrator",
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
@@ -919,7 +919,6 @@
     }
   },
   {
-    "id": "yc-trm-labs",
     "source": "yc",
     "name": "TRM Labs",
     "description": "TRM is building a safer world for billions of people.",
@@ -973,6 +972,7 @@
       "github": "https://github.com/trmlabs"
     },
     "extra": {},
+    "id": "yc-trm-labs",
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
@@ -986,7 +986,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-embrace",
     "source": "yc",
     "name": "Embrace",
     "description": "Modern user-focused observability built on OpenTelemetry",
@@ -1039,6 +1038,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/embrace-io"
     },
     "extra": {},
+    "id": "yc-embrace",
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
@@ -1051,7 +1051,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-data-mechanics",
     "source": "yc",
     "name": "Data Mechanics",
     "description": "Spark-on-Kubernetes Data Engineering Platform",
@@ -1103,13 +1102,13 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-data-mechanics",
     "country": "France",
     "alsoIn": [],
     "founded": 2019,
     "partner": "Gustaf Alstromer"
   },
   {
-    "id": "yc-chaos-genius",
     "source": "yc",
     "name": "Chaos Genius",
     "description": "DataOps Observability Platform for Snowflake",
@@ -1158,6 +1157,7 @@
       "github": "https://github.com/chaos-genius"
     },
     "extra": {},
+    "id": "yc-chaos-genius",
     "country": "India",
     "alsoIn": [],
     "founded": 2021,
@@ -1171,7 +1171,6 @@
     "websiteMovedTo": "flexera.com"
   },
   {
-    "id": "yc-polytomic",
     "source": "yc",
     "name": "Polytomic",
     "description": "No-code data syncing between your systems",
@@ -1223,6 +1222,7 @@
       "github": "https://github.com/polytomic"
     },
     "extra": {},
+    "id": "yc-polytomic",
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
@@ -1230,7 +1230,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-operator-io",
     "source": "yc",
     "name": "Operator.io",
     "description": "Operator.io is OpenClaw that just works",
@@ -1288,13 +1287,13 @@
       "github": "https://github.com/operatorlabs"
     },
     "extra": {},
+    "id": "yc-operator-io",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-logarithm-labs",
     "source": "yc",
     "name": "Logarithm Labs",
     "description": "Easy button to use data for your daily operations",
@@ -1344,6 +1343,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-logarithm-labs",
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
@@ -1352,7 +1352,6 @@
     "contactEmail": "info@logarithmlabs.com"
   },
   {
-    "id": "yc-metaplane",
     "source": "yc",
     "name": "Metaplane",
     "description": "Data observability for modern data teams",
@@ -1408,6 +1407,7 @@
       "github": "https://github.com/metaplane"
     },
     "extra": {},
+    "id": "yc-metaplane",
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
@@ -1422,7 +1422,6 @@
     "contactEmail": "team@metaplane.dev"
   },
   {
-    "id": "yc-zumo-labs",
     "source": "yc",
     "name": "Zumo Labs",
     "description": "We generate synthetic data for computer vision models.",
@@ -1485,12 +1484,12 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-zumo-labs",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020
   },
   {
-    "id": "yc-airbyte",
     "source": "yc",
     "name": "Airbyte",
     "description": "The open standard in data connectivity for AI and analytics.",
@@ -1549,6 +1548,7 @@
       "github": "https://github.com/airbytehq"
     },
     "extra": {},
+    "id": "yc-airbyte",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -1562,7 +1562,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-jitsu",
     "source": "yc",
     "name": "Jitsu",
     "description": "Open-Source CDP (acquired by Helium Ventures)",
@@ -1612,6 +1611,7 @@
       "github": "https://github.com/jitsucom"
     },
     "extra": {},
+    "id": "yc-jitsu",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -1619,7 +1619,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-datafold",
     "source": "yc",
     "name": "Datafold",
     "description": "Automating manual and repetitive data engineering tasks with AI",
@@ -1671,6 +1670,7 @@
       "github": "https://github.com/datafold"
     },
     "extra": {},
+    "id": "yc-datafold",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -1685,7 +1685,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-monosi",
     "source": "yc",
     "name": "Monosi",
     "description": "Open Source Data Observability",
@@ -1744,12 +1743,12 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-monosi",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020
   },
   {
-    "id": "yc-streamdal",
     "source": "yc",
     "name": "Streamdal",
     "description": "Data Quality & Playback Platform",
@@ -1808,6 +1807,7 @@
       "github": "https://github.com/streamdal"
     },
     "extra": {},
+    "id": "yc-streamdal",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -1820,7 +1820,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-dataland",
     "source": "yc",
     "name": "Dataland",
     "description": "AI agents for customer support.",
@@ -1877,6 +1876,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-dataland",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -1886,7 +1886,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-supabase",
     "source": "yc",
     "name": "Supabase",
     "description": "Build in a weekend. Scale to millions.",
@@ -1943,6 +1942,7 @@
       "github": "https://github.com/supabase"
     },
     "extra": {},
+    "id": "yc-supabase",
     "country": "Singapore",
     "alsoIn": [],
     "founded": 2020,
@@ -1956,7 +1956,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-mozart-data",
     "source": "yc",
     "name": "Mozart Data",
     "description": "The easiest way to set up a modern data stack",
@@ -2012,6 +2011,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-mozart-data",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -2024,7 +2024,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-authzed",
     "source": "yc",
     "name": "authzed",
     "description": "Authorization Infrastructure securing AI at OpenAI, Zoom, & more",
@@ -2090,6 +2089,7 @@
       "github": "https://github.com/authzed"
     },
     "extra": {},
+    "id": "yc-authzed",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -2104,7 +2104,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-sbx-robotics",
     "source": "yc",
     "name": "SBX Robotics",
     "description": "Synthetic data for better vision.",
@@ -2171,12 +2170,12 @@
       "github": "https://github.com/sbxrobotics"
     },
     "extra": {},
+    "id": "yc-sbx-robotics",
     "country": "Canada",
     "alsoIn": [],
     "founded": 2020
   },
   {
-    "id": "yc-avenue",
     "source": "yc",
     "name": "Avenue",
     "description": "Observability platform for operations teams",
@@ -2235,6 +2234,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-avenue",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -2247,7 +2247,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-prequel",
     "source": "yc",
     "name": "Prequel",
     "description": "Helping B2B co's sync data to their customers",
@@ -2299,6 +2298,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-prequel",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -2307,7 +2307,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-platypus",
     "source": "yc",
     "name": "Platypus",
     "description": "The Distributed Data Operating System",
@@ -2364,12 +2363,12 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-platypus",
     "country": "United States",
     "alsoIn": [],
     "founded": 2019
   },
   {
-    "id": "yc-clear-getclearapp-com",
     "source": "yc",
     "name": "Clear",
     "description": "The unbiased AI and data layer for skin health.",
@@ -2421,6 +2420,7 @@
       "github": "https://github.com/Haut-Technologies"
     },
     "extra": {},
+    "id": "yc-clear-getclearapp-com",
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2021,
@@ -2433,7 +2433,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-pipekit",
     "source": "yc",
     "name": "Pipekit",
     "description": "Pipekit scales data & AI pipelines for enterprises",
@@ -2489,6 +2488,7 @@
       "github": "https://github.com/pipekit"
     },
     "extra": {},
+    "id": "yc-pipekit",
     "country": "",
     "alsoIn": [],
     "founded": 2020,
@@ -2497,7 +2497,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-lariat-data",
     "source": "yc",
     "name": "Lariat Data",
     "description": "Observability for Data Engineering Teams",
@@ -2544,6 +2543,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-lariat-data",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -2551,7 +2551,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-patterns",
     "source": "yc",
     "name": "Patterns",
     "description": "Next-Gen Financial Analysis and Reporting with AI Agents",
@@ -2609,6 +2608,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-patterns",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -2619,7 +2619,6 @@
     }
   },
   {
-    "id": "yc-secoda",
     "source": "yc",
     "name": "Secoda",
     "description": "Secoda is the AI layer for your Analytics",
@@ -2666,6 +2665,7 @@
       "github": "https://github.com/secoda"
     },
     "extra": {},
+    "id": "yc-secoda",
     "country": "Canada",
     "alsoIn": [],
     "founded": 2021,
@@ -2679,7 +2679,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-tarsal",
     "source": "yc",
     "name": "Tarsal",
     "description": "Data pipeline for your security data lake.",
@@ -2729,6 +2728,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-tarsal",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -2742,7 +2742,6 @@
     "websiteMovedTo": "monad.com"
   },
   {
-    "id": "yc-whalesync",
     "source": "yc",
     "name": "Whalesync",
     "description": "Two-way sync for your CRM, spreadsheets, database, and website",
@@ -2794,6 +2793,7 @@
       "github": "https://github.com/whalesync"
     },
     "extra": {},
+    "id": "yc-whalesync",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -2809,7 +2809,6 @@
     "contactEmail": "hello@whalesync.com"
   },
   {
-    "id": "yc-whaly",
     "source": "yc",
     "name": "Whaly",
     "description": "Whaly is building a self-service analytics platform",
@@ -2868,6 +2867,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/whaly"
     },
     "extra": {},
+    "id": "yc-whaly",
     "country": "France",
     "alsoIn": [],
     "founded": 2021,
@@ -2894,7 +2894,6 @@
     ]
   },
   {
-    "id": "yc-evidence",
     "source": "yc",
     "name": "Evidence",
     "description": "Business intelligence as code",
@@ -2952,6 +2951,7 @@
       "github": "https://github.com/evidence-dev"
     },
     "extra": {},
+    "id": "yc-evidence",
     "country": "Canada",
     "alsoIn": [],
     "founded": 2021,
@@ -2966,7 +2966,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-satsuma",
     "source": "yc",
     "name": "Satsuma",
     "description": "Reliable blockchain indexing & querying for web3 engineering teams.",
@@ -3022,6 +3021,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/satsuma"
     },
     "extra": {},
+    "id": "yc-satsuma",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -3032,7 +3032,6 @@
     }
   },
   {
-    "id": "yc-sieve-sievedata-com",
     "source": "yc",
     "name": "Sieve",
     "description": "The multimodal data lab",
@@ -3088,6 +3087,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-sieve-sievedata-com",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -3103,7 +3103,6 @@
     "websiteMovedTo": "sieve.ai"
   },
   {
-    "id": "yc-flowdeploy",
     "source": "yc",
     "name": "FlowDeploy",
     "description": "Bioinformatics pipelines in the cloud",
@@ -3161,12 +3160,12 @@
       "github": "https://github.com/trytoolchest"
     },
     "extra": {},
+    "id": "yc-flowdeploy",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021
   },
   {
-    "id": "yc-sarus",
     "source": "yc",
     "name": "Sarus",
     "description": "Use personal data for analytics and ML, safely and seamlessly",
@@ -3227,14 +3226,15 @@
       "crunchbase": "https://www.crunchbase.com/organization/sarus-1f2d"
     },
     "extra": {},
+    "id": "yc-sarus",
     "country": "France",
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2020,
     "sameAs": [
       "plugandplay-sarus"
     ],
+    "founded": 2020,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -3248,7 +3248,6 @@
     ]
   },
   {
-    "id": "yc-homeroom",
     "source": "yc",
     "name": "HomeRoom",
     "description": "We Rent Your Property by the Room. You earn 50% more Rent.",
@@ -3311,13 +3310,13 @@
       "crunchbase": "https://www.crunchbase.com/organization/homeroom-eecb"
     },
     "extra": {},
+    "id": "yc-homeroom",
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
     "partner": "Brad Flora"
   },
   {
-    "id": "yc-dynamo-ai",
     "source": "yc",
     "name": "Dynamo AI",
     "description": "Compliant-Ready AI for the Enterprise",
@@ -3371,6 +3370,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/dynamofl"
     },
     "extra": {},
+    "id": "yc-dynamo-ai",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -3384,7 +3384,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-versable",
     "source": "yc",
     "name": "Versable",
     "description": "AI powered product description enhancement for the auto parts industry",
@@ -3433,6 +3432,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-versable",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -3447,7 +3447,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-elementary",
     "source": "yc",
     "name": "Elementary",
     "description": "Open-source data observability for data teams",
@@ -3502,6 +3501,7 @@
       "github": "https://github.com/elementary-data"
     },
     "extra": {},
+    "id": "yc-elementary",
     "country": "Israel",
     "alsoIn": [],
     "founded": 2021,
@@ -3516,7 +3516,6 @@
     "contactEmail": "contactus@elementary-data.com"
   },
   {
-    "id": "yc-lancedb",
     "source": "yc",
     "name": "LanceDB",
     "description": "Open-source, serverless vectordb for production-scale generative AI",
@@ -3568,6 +3567,7 @@
       "github": "https://github.com/lancedb"
     },
     "extra": {},
+    "id": "yc-lancedb",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -3581,7 +3581,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-stackshine",
     "source": "yc",
     "name": "Stackshine",
     "description": "Automating all IT operations",
@@ -3629,6 +3628,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/stackshine"
     },
     "extra": {},
+    "id": "yc-stackshine",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -3636,7 +3636,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-hydra",
     "source": "yc",
     "name": "Hydra",
     "description": "Serverless Analytics on Postgres",
@@ -3684,6 +3683,7 @@
       "github": "https://github.com/HydrasDB"
     },
     "extra": {},
+    "id": "yc-hydra",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -3697,7 +3697,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-trackingplan",
     "source": "yc",
     "name": "Trackingplan",
     "description": "The AI agent for Digital Analytics & Performance",
@@ -3768,6 +3767,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-trackingplan",
     "country": "Spain",
     "alsoIn": [],
     "founded": 2021,
@@ -3775,7 +3775,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-bracket",
     "source": "yc",
     "name": "Bracket",
     "description": "Two-way syncs between business tools and your database",
@@ -3842,12 +3841,12 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-bracket",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021
   },
   {
-    "id": "yc-ilumadata",
     "source": "yc",
     "name": "ilumadata",
     "description": "Confidently ship analytics code faster with fewer errors",
@@ -3893,12 +3892,12 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-ilumadata",
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2022
   },
   {
-    "id": "yc-numind",
     "source": "yc",
     "name": "NuMind",
     "description": "The LLM provider for Document Extraction",
@@ -3953,6 +3952,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/numind"
     },
     "extra": {},
+    "id": "yc-numind",
     "country": "France",
     "alsoIn": [],
     "founded": 2022,
@@ -3983,7 +3983,6 @@
     ]
   },
   {
-    "id": "yc-midplane",
     "source": "yc",
     "name": "Midplane",
     "description": "Every AI agent gets trusted answers from your databases.",
@@ -4037,6 +4036,7 @@
       "github": "https://github.com/midplaneai"
     },
     "extra": {},
+    "id": "yc-midplane",
     "country": "Germany",
     "alsoIn": [],
     "founded": 2022,
@@ -4044,7 +4044,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-grai",
     "source": "yc",
     "name": "Grai",
     "description": "Open source version control for metadata",
@@ -4093,12 +4092,12 @@
       "github": "https://github.com/grai-io"
     },
     "extra": {},
+    "id": "yc-grai",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021
   },
   {
-    "id": "yc-lamin",
     "source": "yc",
     "name": "Lamin",
     "description": "Open data platform for traceable, multimodal AI",
@@ -4157,6 +4156,7 @@
       "github": "https://github.com/laminlabs"
     },
     "extra": {},
+    "id": "yc-lamin",
     "country": "Germany",
     "alsoIn": [],
     "founded": 2022,
@@ -4164,7 +4164,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-sanifu",
     "source": "yc",
     "name": "Sanifu",
     "description": "Automate the repetitive work spreadsheets are used for",
@@ -4223,6 +4222,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-sanifu",
     "country": "Kenya",
     "alsoIn": [],
     "founded": 2021,
@@ -4230,7 +4230,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-sunpia",
     "source": "yc",
     "name": "Sunpia",
     "description": "Deploy serverless without rewriting code",
@@ -4292,6 +4291,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-sunpia",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -4300,7 +4300,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-movinglake",
     "source": "yc",
     "name": "MovingLake",
     "description": "Realtime Data Connectors",
@@ -4360,6 +4359,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-movinglake",
     "country": "Mexico",
     "alsoIn": [],
     "founded": 2022,
@@ -4368,7 +4368,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-versori",
     "source": "yc",
     "name": "Versori",
     "description": "Agentic integrations & automations for enterprise",
@@ -4421,6 +4420,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-versori",
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2022,
@@ -4465,7 +4465,6 @@
     ]
   },
   {
-    "id": "yc-lume-lume-ai",
     "source": "yc",
     "name": "Lume",
     "description": "Speed up customer implementation with AI",
@@ -4530,6 +4529,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/lume-ee1a"
     },
     "extra": {},
+    "id": "yc-lume-lume-ai",
     "country": "",
     "alsoIn": [],
     "founded": 2022,
@@ -4541,7 +4541,6 @@
     }
   },
   {
-    "id": "yc-ohm-ohm-ai",
     "source": "yc",
     "name": "Ohm",
     "description": "Ohm helps engineering teams accelerate hardware development & testing.",
@@ -4590,6 +4589,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-ohm-ohm-ai",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -4604,7 +4604,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-outerbase",
     "source": "yc",
     "name": "Outerbase",
     "description": "The interface for your database",
@@ -4660,12 +4659,12 @@
       "crunchbase": "https://www.crunchbase.com/organization/outerbase"
     },
     "extra": {},
+    "id": "yc-outerbase",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022
   },
   {
-    "id": "yc-tableflow",
     "source": "yc",
     "name": "TableFlow",
     "description": "AI Teammates for Data Tasks",
@@ -4724,6 +4723,7 @@
       "github": "https://github.com/tableflowhq"
     },
     "extra": {},
+    "id": "yc-tableflow",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -4732,7 +4732,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-honeydew",
     "source": "yc",
     "name": "Honeydew",
     "description": "The home for shared data logic",
@@ -4791,6 +4790,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/honeydew"
     },
     "extra": {},
+    "id": "yc-honeydew",
     "country": "Israel",
     "alsoIn": [],
     "founded": 2022,
@@ -4803,7 +4803,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-artie",
     "source": "yc",
     "name": "Artie",
     "description": "Software that streams data from databases to warehouses in real-time",
@@ -4861,6 +4860,7 @@
       "github": "https://github.com/artie-labs"
     },
     "extra": {},
+    "id": "yc-artie",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -4875,7 +4875,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-peerdb",
     "source": "yc",
     "name": "PeerDB",
     "description": "Fast, native ETL for Postgres 🐘 🚀",
@@ -4934,6 +4933,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-peerdb",
     "country": "",
     "alsoIn": [],
     "founded": 2023,
@@ -4947,7 +4947,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-datashare",
     "source": "yc",
     "name": "DataShare",
     "description": "Embed charts, dashboards and exports in your app",
@@ -4993,13 +4992,13 @@
       "github": "https://github.com/datashare-public"
     },
     "extra": {},
+    "id": "yc-datashare",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
     "partner": "Harj Taggar"
   },
   {
-    "id": "yc-briefer",
     "source": "yc",
     "name": "Briefer",
     "description": "The collaborative data platform.",
@@ -5060,13 +5059,13 @@
       "github": "https://github.com/briefercloud"
     },
     "extra": {},
+    "id": "yc-briefer",
     "country": "Brazil",
     "alsoIn": [],
     "founded": 2022,
     "partner": "Aaron Epstein"
   },
   {
-    "id": "yc-cedalio",
     "source": "yc",
     "name": "Cedalio",
     "description": "AI agents that automate AP, procurement, and finance",
@@ -5129,6 +5128,7 @@
       "github": "https://github.com/cedalio"
     },
     "extra": {},
+    "id": "yc-cedalio",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -5137,7 +5137,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-reducto",
     "source": "yc",
     "name": "Reducto",
     "description": "The complete agentic document platform",
@@ -5197,6 +5196,7 @@
       "github": "https://github.com/reductoai"
     },
     "extra": {},
+    "id": "yc-reducto",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -5211,7 +5211,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-quary",
     "source": "yc",
     "name": "Quary",
     "description": "The first in-browser analytics engineering platform",
@@ -5268,13 +5267,13 @@
       "github": "https://github.com/quarylabs"
     },
     "extra": {},
+    "id": "yc-quary",
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2023,
     "partner": "Brad Flora"
   },
   {
-    "id": "yc-trellis-ai",
     "source": "yc",
     "name": "Trellis AI",
     "description": "Accelerate Medication Access with AI",
@@ -5330,6 +5329,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-trellis-ai",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -5340,7 +5340,6 @@
     "contactEmail": "founders@runtrellis.com"
   },
   {
-    "id": "yc-ocular-ai",
     "source": "yc",
     "name": "Ocular AI",
     "description": "Applied AI Data Research Lab Encoding Human Expertise into Machines…",
@@ -5399,6 +5398,7 @@
       "github": "https://github.com/OcularEngineering"
     },
     "extra": {},
+    "id": "yc-ocular-ai",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -5408,7 +5408,6 @@
     "contactEmail": "sales@useocular.com"
   },
   {
-    "id": "yc-kater-ai",
     "source": "yc",
     "name": "kater.ai",
     "description": "Deliver complete data analysis from a single question",
@@ -5459,6 +5458,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-kater-ai",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -5467,7 +5467,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-overstand-labs",
     "source": "yc",
     "name": "Overstand Labs",
     "description": "Navigate any set of data - no matter how large - in minutes.",
@@ -5525,6 +5524,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-overstand-labs",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -5533,7 +5533,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-sharpe",
     "source": "yc",
     "name": "Sharpe",
     "description": "Agents for quantitative research and financial data science.",
@@ -5599,6 +5598,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-sharpe",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -5606,7 +5606,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-zeit-ai",
     "source": "yc",
     "name": "Zeit AI",
     "description": "The autonomous data engineer for the mid-market",
@@ -5661,6 +5660,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/zeit-ai"
     },
     "extra": {},
+    "id": "yc-zeit-ai",
     "country": "Germany",
     "alsoIn": [],
     "founded": 2024,
@@ -5686,7 +5686,6 @@
     ]
   },
   {
-    "id": "yc-sensei",
     "source": "yc",
     "name": "Sensei",
     "description": "Robotic Training Data at Scale",
@@ -5744,6 +5743,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-sensei",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -5752,7 +5752,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-kilvin",
     "source": "yc",
     "name": "Kilvin",
     "description": "Custom software for your business",
@@ -5814,6 +5813,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/kilvin"
     },
     "extra": {},
+    "id": "yc-kilvin",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -5821,7 +5821,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-melder",
     "source": "yc",
     "name": "Melder",
     "description": "AI formulas and document support for Microsoft Excel",
@@ -5877,13 +5876,13 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-melder",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
     "partner": "Diana Hu"
   },
   {
-    "id": "yc-nitrode",
     "source": "yc",
     "name": "Nitrode",
     "description": "Frontier AI research to advance game development",
@@ -5948,6 +5947,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-nitrode",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -5961,7 +5961,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-linewise",
     "source": "yc",
     "name": "Linewise",
     "description": "Industrial data layer for physical RSI",
@@ -6027,6 +6026,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-linewise",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -6041,7 +6041,6 @@
     "contactEmail": "info@linewise.io"
   },
   {
-    "id": "yc-sieve-usesieve-com",
     "source": "yc",
     "name": "sieve",
     "description": "AI + human review to solve data cleaning - accessible via API or Excel",
@@ -6086,6 +6085,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-sieve-usesieve-com",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -6095,7 +6095,6 @@
     "contactEmail": "hello@usesieve.com"
   },
   {
-    "id": "yc-meteor-labs",
     "source": "yc",
     "name": "Meteor Labs",
     "description": "We provide hedge funds with information they can trade on",
@@ -6143,6 +6142,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-meteor-labs",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -6152,7 +6152,6 @@
     "contactEmail": "contact@meteorlabs.ai"
   },
   {
-    "id": "yc-deepaware-ai-robotics-center-of-silicon-valley",
     "source": "yc",
     "name": "DeepAware AI (Robotics Center of Silicon Valley)",
     "description": "Robots, parts & RL envs & evals - delivered in 48 hrs / pickup in SF.",
@@ -6212,6 +6211,7 @@
       "github": "https://github.com/roboticscenter"
     },
     "extra": {},
+    "id": "yc-deepaware-ai-robotics-center-of-silicon-valley",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -6222,7 +6222,6 @@
     "contactEmail": "contact@roboticscenter.ai"
   },
   {
-    "id": "yc-hyperspell",
     "source": "yc",
     "name": "Hyperspell",
     "description": "Your Company Brain",
@@ -6278,6 +6277,7 @@
       "github": "https://github.com/hyperspell"
     },
     "extra": {},
+    "id": "yc-hyperspell",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -6287,7 +6287,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-velum-labs",
     "source": "yc",
     "name": "Velum Labs",
     "description": "Ultra-fast AI inference in your own cloud.",
@@ -6340,13 +6339,13 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-velum-labs",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
     "partner": "Aaron Epstein"
   },
   {
-    "id": "yc-captain",
     "source": "yc",
     "name": "Captain",
     "description": "Agent Infra for File Search",
@@ -6400,6 +6399,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/captain-technologies"
     },
     "extra": {},
+    "id": "yc-captain",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -6408,7 +6408,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-velvet",
     "source": "yc",
     "name": "Velvet",
     "description": "Expressive conversational AI",
@@ -6465,6 +6464,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-velvet",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -6473,7 +6473,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-corvera",
     "source": "yc",
     "name": "Corvera",
     "description": "The AI sales agent for CPG brands",
@@ -6531,6 +6530,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-corvera",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -6556,7 +6556,6 @@
     ]
   },
   {
-    "id": "yc-ashr",
     "source": "yc",
     "name": "Ashr",
     "description": "Ashr is the Coding Agent for Machine Learning",
@@ -6609,6 +6608,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-ashr",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -6617,7 +6617,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-litmus",
     "source": "yc",
     "name": "Litmus",
     "description": "Evals for humans",
@@ -6673,6 +6672,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-litmus",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -6683,7 +6683,6 @@
     "contactEmail": "founders@litmushiring.com"
   },
   {
-    "id": "yc-databuddy",
     "source": "yc",
     "name": "Databuddy",
     "description": "AI Data Analyst for fast-growing teams",
@@ -6729,6 +6728,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/databuddy"
     },
     "extra": {},
+    "id": "yc-databuddy",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -6737,7 +6737,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-olam-labs",
     "source": "yc",
     "name": "Olam Labs",
     "description": "Crafting simulations for frontier lab model training",
@@ -6786,6 +6785,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-olam-labs",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
@@ -6794,7 +6794,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-alkera-ai",
     "source": "yc",
     "name": "Alkera AI",
     "description": "AI platform for enterprise data teams",
@@ -6858,6 +6857,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-alkera-ai",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
@@ -6867,7 +6867,6 @@
     "contactEmail": "contact@alkera.ai"
   },
   {
-    "id": "yc-markov",
     "source": "yc",
     "name": "Markov",
     "description": "The data lab for engineering and computer-use AI.",
@@ -6921,6 +6920,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-markov",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
@@ -6930,7 +6930,6 @@
     "contactEmail": "founders@markovstudios.com"
   },
   {
-    "id": "yc-hebbian-robotics",
     "source": "yc",
     "name": "Hebbian Robotics",
     "description": "Foundational infrastructure for Physical AI",
@@ -6991,6 +6990,7 @@
       "github": "https://github.com/Hebbian-Robotics"
     },
     "extra": {},
+    "id": "yc-hebbian-robotics",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
@@ -6999,7 +6999,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-petrarch",
     "source": "yc",
     "name": "Petrarch",
     "description": "Advancing model capabilities for critical infrastructure",
@@ -7058,6 +7057,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/petrarch-e3b1"
     },
     "extra": {},
+    "id": "yc-petrarch",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
@@ -7067,7 +7067,6 @@
     "contactEmail": "founders@petrarch.co"
   },
   {
-    "id": "yc-cuebench",
     "source": "yc",
     "name": "CueBench",
     "description": "RL post-training for science reasoning and performance engineering",
@@ -7129,6 +7128,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-cuebench",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
@@ -7137,7 +7137,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-osseus",
     "source": "yc",
     "name": "Osseus",
     "description": "Data research lab for aligned health and biological AI",
@@ -7191,6 +7190,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-osseus",
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2026,
@@ -7200,7 +7200,6 @@
     "contactEmail": "hello@osseus.ai"
   },
   {
-    "id": "yc-magma",
     "source": "yc",
     "name": "Magma",
     "description": "Monetize your agent's traces.",
@@ -7246,6 +7245,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-magma",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
@@ -7254,7 +7254,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-acyclic-labs",
     "source": "yc",
     "name": "Acyclic Labs",
     "description": "Benchmarks, RL envs and infra for scaling agent swarms",
@@ -7309,6 +7308,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-acyclic-labs",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,

@@ -1,6 +1,5 @@
 [
   {
-    "id": "cdl-isentroniq",
     "source": "cdl",
     "name": "Isentroniq",
     "description": "Isentroniq is developing advanced cryogenic wiring solutions that enable scalable quantum computing. Current wiring architectures generate heat and bulk that make large-scale quantum computers 100 times too expensive and impractical. By enabling a 1000× increase in qubit density within a cryostat, the plug-and-play modular design removes a critical bottleneck to building commercially viable quantum processors.",
@@ -32,6 +31,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-isentroniq",
     "country": "France",
     "alsoIn": [],
     "rounds": [
@@ -60,7 +60,6 @@
     }
   },
   {
-    "id": "cdl-linq-photonics",
     "source": "cdl",
     "name": "Linq Photonics",
     "description": "Linq Photonics develops photonic integrated circuits (PICs) and modules that replace complex free-space optics and enable scalable, stable optical control across communications, sensing, computing, and other photonics-driven markets. As our initial beachhead, we focus on PIC-based optical control stacks for quantum computing platforms, providing integrated solutions for precise modulation, routing, and delivery of light to qubit systems.",
@@ -92,11 +91,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-linq-photonics",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-lumisync",
     "source": "cdl",
     "name": "LumiSync",
     "description": "LumiSync develops photonic oscillators that enable fast and energy-efficient data synchronization for industries like telecom, aerospace, and defense. It’s based on integrated photonic technology which removes physical limitations allowing data to be synchronized 1000x faster with an energy consumption reduced by 1000x compared to traditional electronic solutions.",
@@ -128,11 +127,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-lumisync",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-moon-photonics",
     "source": "cdl",
     "name": "Moon Photonics",
     "description": "Moon Photonics develops next-generation infrared photodetectors for quantum photonics applications including QKD, quantum sensing, and quantum computing. Current InGaAs-based detectors face fundamental limits in sensitivity, cooling, and integration, blocking compact and scalable quantum systems. Built on 18 years of CEA research and protected by eight patents, Moon Photonics’ technology enables true single-photon detection at 80 K with a 1000× reduction in size and power consumption.",
@@ -164,11 +163,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-moon-photonics",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-neurobus-neurobus-space",
     "source": "cdl",
     "name": "Neurobus",
     "description": "Neurobus is an Edge AI technology for space and defense applications. The neuromorphic hardware mimics the brain's neural structures, enabling machine learning with 10x lower latency and power consumption that is reduced by 10 to potentially 1000 times in space applications. The technology allows onboard data processing, offering solutions that enhance satellite autonomy and efficiency.",
@@ -200,11 +199,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-neurobus-neurobus-space",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-neuronova",
     "source": "cdl",
     "name": "Neuronova",
     "description": "Neuronova develops ultra-low-power analog AI processors that run neural networks directly at the sensor level. Current cloud and digital-based AI infrastructures consume excessive energy, introduce latency, and are unsuited for battery-powered embedded devices where compute and energy are highly constrained. By computing in the analog domain with standard CMOS manufacturing, the chips process temporal signals with over 1000× lower power than digital or neuromorphic alternatives, enabling real-time, scalable, and energy-efficient intelligence in smart devices, wearables, and biosensors.",
@@ -236,11 +235,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-neuronova",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-prospectral",
     "source": "cdl",
     "name": "Prospectral",
     "description": "Prospectral is developing chip-integrated spectral imaging sensors for material-aware computer vision. Current spectral cameras are bulky, fragile, and prohibitively expensive (£10k–£300k), limiting adoption in industries such as agriculture, mining, and recycling. By embedding optical metasurfaces directly onto standard camera chips, the technology reduces costs by 10–100×, enables miniaturization, and delivers robust, video-rate imaging in real-world conditions.",
@@ -272,6 +271,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-prospectral",
     "country": "United Kingdom",
     "alsoIn": [
       "plugandplay"
@@ -283,7 +283,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "cdl-quantamap",
     "source": "cdl",
     "name": "QuantaMap",
     "description": "QuantaMap develops diagnostic tools for quantum computer chip inspection, using quantum sensors and cryogenic scanning technology to detect performance issues. Its quantum sensors ensure non-invasive, precise diagnostics while preserving chip integrity. Its key differentiation is the ability to identify defects at the nanoscale without damaging or disturbing the chips, which addresses a major challenge in quantum chip production.",
@@ -315,6 +314,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-quantamap",
     "country": "Netherlands",
     "alsoIn": [
       "eic"
@@ -324,7 +324,6 @@
     ]
   },
   {
-    "id": "cdl-quantistry",
     "source": "cdl",
     "name": "Quantistry",
     "description": "Quantistry provides a cloud-based simulation platform for enterprises in the chemical and materials sectors, integrating atomistic simulations and AI into their R&D processes. Their solution allows customers to easily perform complex molecular and materials simulations, eliminating the need for costly high-performance computing systems, multiple software packages, and specialized teams. Additionally, it reduces the need for physical lab experiments, accelerating development by up to 100x and reducing costs by up to 100x.",
@@ -356,6 +355,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-quantistry",
     "country": "Germany",
     "alsoIn": [],
     "rounds": [
@@ -371,7 +371,6 @@
     ]
   },
   {
-    "id": "cdl-zerothird-gmbh",
     "source": "cdl",
     "name": "zerothird GmbH",
     "description": "zerothird is developing a pan-European physical infrastructure for quantum key distribution using entanglement-based QKD. Today’s cryptographic keys are distributed over classical channels that can be intercepted, stored, and later decrypted once quantum computers mature, while conventional QKD systems are limited to about 100 km and require dense chains of trusted nodes. zerothird’s approach enables secure key delivery over distances up to 350 km per segment with far fewer nodes, offered through a managed key-as-a-service platform that integrates with existing encryption systems.",
@@ -403,6 +402,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-zerothird-gmbh",
     "country": "",
     "alsoIn": []
   }

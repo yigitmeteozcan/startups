@@ -1,12 +1,11 @@
 [
   {
-    "id": "platanus-esponsor",
     "source": "platanus",
-    "name": "eSponsor",
-    "description": "Permite a creadores de contenido y talentos comenzar su ecommerce.",
+    "name": "Crecy",
+    "description": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
     "logo": "",
-    "website": "https://esponsor.com",
-    "sourceUrl": "https://platan.us/startups/esponsor",
+    "website": "https://www.crecy.io",
+    "sourceUrl": "https://platan.us/startups/crecy",
     "location": "",
     "region": "",
     "subregion": "",
@@ -28,18 +27,13 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Mexico"
     },
-    "country": "Chile",
-    "alsoIn": [
-      "parallel18"
-    ],
-    "sameAs": [
-      "parallel18-esponsor"
-    ]
+    "id": "platanus-crecy",
+    "country": "Mexico",
+    "alsoIn": []
   },
   {
-    "id": "platanus-unifyr",
     "source": "platanus",
     "name": "Unifyr",
     "description": "Data platform that connects all of a company’s tools and builds dashboards in a few clicks with AI, with benchmarks against the market.",
@@ -69,12 +63,12 @@
     "extra": {
       "country": "Argentina"
     },
+    "id": "platanus-unifyr",
     "country": "Argentina",
-    "alsoIn": [],
-    "descriptionOriginal": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más."
+    "descriptionOriginal": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más.",
+    "alsoIn": []
   },
   {
-    "id": "platanus-plutto",
     "source": "platanus",
     "name": "Plutto",
     "description": "Plutto es una fintech que permite a instituciones realizar proceos de debida diligencia sobre clientes y proveedores, automatizar sus procesos de onboarding y mantenerse en cumplimiento con regulaciones locales",
@@ -127,6 +121,7 @@
     "extra": {
       "country": "Chile"
     },
+    "id": "platanus-plutto",
     "country": "Chile",
     "alsoIn": [
       "yc"
@@ -139,7 +134,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "platanus-salduu",
     "source": "platanus",
     "name": "Salduu",
     "description": "profe.social es una red social para profesores que buscan enriquecer su experiencia educativa a través de la colaboración con otros profesores. Comparte recursos y experiencias educativas para inspirar y ayudar a otros profesores de la comunidad, pero también para poder recibir feedback sobre tu propio trabajo. Conecta con profesores de todo el mundo para conocer mejores prácticas y llevarlas a tu sala de clases.",
@@ -185,6 +179,7 @@
     "extra": {
       "country": "Chile"
     },
+    "id": "platanus-salduu",
     "country": "Chile",
     "alsoIn": [
       "500"
@@ -195,13 +190,12 @@
     "foundersFrom": "500-salduu-profe-social"
   },
   {
-    "id": "platanus-crecy",
     "source": "platanus",
-    "name": "Crecy",
-    "description": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
+    "name": "eSponsor",
+    "description": "Permite a creadores de contenido y talentos comenzar su ecommerce.",
     "logo": "",
-    "website": "https://www.crecy.io",
-    "sourceUrl": "https://platan.us/startups/crecy",
+    "website": "https://esponsor.com",
+    "sourceUrl": "https://platan.us/startups/esponsor",
     "location": "",
     "region": "",
     "subregion": "",
@@ -223,9 +217,15 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Mexico"
+      "country": "Chile"
     },
-    "country": "Mexico",
-    "alsoIn": []
+    "id": "platanus-esponsor",
+    "country": "Chile",
+    "alsoIn": [
+      "parallel18"
+    ],
+    "sameAs": [
+      "parallel18-esponsor"
+    ]
   }
 ]

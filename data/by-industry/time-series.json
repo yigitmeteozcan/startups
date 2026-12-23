@@ -1,6 +1,5 @@
 [
   {
-    "id": "yc-influxdata",
     "source": "yc",
     "name": "InfluxData",
     "description": "The platform for building and operating time series applications.",
@@ -48,6 +47,7 @@
       "github": "https://github.com/influxdata"
     },
     "extra": {},
+    "id": "yc-influxdata",
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
@@ -58,7 +58,6 @@
     }
   },
   {
-    "id": "yc-pipelinedb",
     "source": "yc",
     "name": "PipelineDB",
     "description": "Open-source time-series data analytics extension for PostgreSQL",
@@ -104,11 +103,11 @@
       "crunchbase": "https://www.crunchbase.com/organization/pipelinedb"
     },
     "extra": {},
+    "id": "yc-pipelinedb",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "yc-questdb",
     "source": "yc",
     "name": "QuestDB",
     "description": "Data platform for mission-critical real-time workloads",
@@ -174,15 +173,16 @@
       "github": "https://github.com/questdb"
     },
     "extra": {},
+    "id": "yc-questdb",
     "country": "United Kingdom",
     "alsoIn": [
       "seedcamp"
     ],
-    "founded": 2019,
-    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "seedcamp-questdb"
     ],
+    "founded": 2019,
+    "partner": "Nicolas Dessaigne",
     "openRoles": 2,
     "latestNews": {
       "title": "QuestDB snares $12M Series A with hosted version coming soon – TechCrunch",
