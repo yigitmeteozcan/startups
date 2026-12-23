@@ -62,10 +62,10 @@
     "alsoIn": [
       "500"
     ],
-    "founded": 2011,
     "sameAs": [
       "500-42-floors"
-    ]
+    ],
+    "founded": 2011
   },
   {
     "source": "yc",
@@ -126,10 +126,10 @@
     "extra": {},
     "id": "yc-plangrid",
     "country": "United States",
+    "acquirer": "Autodesk",
     "alsoIn": [
       "500"
     ],
-    "acquirer": "Autodesk",
     "sameAs": [
       "500-loupe"
     ],
@@ -206,9 +206,9 @@
     "extra": {},
     "id": "yc-myvr",
     "country": "United States",
+    "acquirer": "Guesty",
     "alsoIn": [],
     "founded": 2012,
-    "acquirer": "Guesty",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "guesty.com"
@@ -2603,9 +2603,9 @@
     "extra": {},
     "id": "yc-disclosures-io",
     "country": "United States",
+    "acquirer": "HomeLight",
     "alsoIn": [],
     "founded": 2016,
-    "acquirer": "HomeLight",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "homelight.com"
@@ -2725,10 +2725,10 @@
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2017,
     "sameAs": [
       "plugandplay-mighty-buildings"
     ],
+    "founded": 2017,
     "latestNews": {
       "title": "Mighty Buildings raises $52M to build 3D-printed prefab homes | TechCrunch",
       "url": "https://techcrunch.com/2023/09/12/mighty-buildings-raises-52m-to-build-3d-printed-prefab-homes/",
@@ -3444,9 +3444,9 @@
     "extra": {},
     "id": "yc-zerodown",
     "country": "United States",
+    "acquirer": "Flyhomes",
     "alsoIn": [],
     "founded": 2018,
-    "acquirer": "Flyhomes",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "flyhomes.com"
@@ -3820,10 +3820,10 @@
     "alsoIn": [
       "techstars"
     ],
-    "founded": 2017,
     "sameAs": [
       "techstars-green-canopy-node"
     ],
+    "founded": 2017,
     "latestNews": {
       "title": "Green Canopy NODE Showcases Mass Timber Model Home, Revolutionizing Construction and Advancing Sustainable Building Practices — Green Canopy NODE",
       "url": "https://www.greencanopynode.com/blog/green-canopy-node-showcases-mass-timber-model-home",
@@ -4708,7 +4708,7 @@
     "status": "active",
     "teamSize": 75,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "Inspectify (formerly Home Inspections App)"
     ],
@@ -4815,11 +4815,11 @@
     "alsoIn": [
       "500"
     ],
-    "founded": 2019,
-    "partner": "Gustaf Alstromer",
     "sameAs": [
       "500-flat"
     ],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
     "latestNews": {
       "title": "Flat.mx raises $20M from VCs, proptech unicorn founders to fix Mexico’s ‘broken’ real estate market – TechCrunch",
       "url": "https://techcrunch.com/2021/09/01/flat-mx-raises-20m-from-vcs-proptech-unicorn-founders-to-fix-mexicos-broken-real-estate-market/",
@@ -6092,10 +6092,10 @@
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2021,
     "sameAs": [
       "plugandplay-castia"
     ],
+    "founded": 2021,
     "latestNews": {
       "title": "Colombian Proptech Acasa Raises US$38M To Expand In Mexico | Contxto",
       "url": "https://contxto.com/en/mexico/the-proptech-acasa-raises-us38-million-to-grow-its-expansion-in-mexico/",
@@ -7055,11 +7055,11 @@
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2022,
-    "partner": "Jared Friedman",
     "sameAs": [
       "plugandplay-homli"
     ],
+    "founded": 2022,
+    "partner": "Jared Friedman",
     "openRoles": 1
   },
   {
@@ -9583,11 +9583,11 @@
     "firstSeen": "2026-12-19",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2025,
-    "partner": "Jared Friedman",
     "sameAs": [
       "yc-sparkles"
     ],
+    "founded": 2025,
+    "partner": "Jared Friedman",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10024,11 +10024,11 @@
     "alsoIn": [
       "startmate"
     ],
-    "founded": 2026,
-    "partner": "Gustaf Alstromer",
     "sameAs": [
       "startmate-alloovium"
     ],
+    "founded": 2026,
+    "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10475,6 +10475,83 @@
     "partner": "Nicolas Dessaigne",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "yc-sesa",
+    "source": "yc",
+    "name": "SESA",
+    "description": "AI requirements management for construction",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6f163f215f13e2563c7980e456044decdfb58e75.png",
+    "website": "https://www.usesesa.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/sesa",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Real Estate and Construction",
+      "Construction",
+      "GovTech",
+      "Infrastructure",
+      "AI"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Kaushik Kaja",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/kaushikskaja/",
+        "bio": "CEO of SESA. Previously systems engineering and applied AI at Kiewit, engineering solutions to design and build complex infrastructure.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9b9caa17504b6f20a11406254b678bd8d018374b.jpg"
+      },
+      {
+        "name": "Justin Kunimoto",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/justin-kunimoto",
+        "twitter": "https://x.com/justinkunimoto",
+        "bio": "COO of SESA. Previously ran GTM & marketing on both sides of construction (Owner + GC). Launched and scaled multiple DTC brands.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/db98234ea307231f0278e3d9fdef43c256956a7c.jpg"
+      },
+      {
+        "name": "Charlie Robison",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/charlie-robison/",
+        "twitter": "https://x.com/ChaRobison",
+        "bio": "CTO of SESA. Previously shipped an AI and ML powered Transportation Management System with autonomous routing and scheduling, used for food distribution across all the Hawaiian Islands.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/597c31bcd24e21ffbf92842291f1bc0fc56b314e.jpg"
+      },
+      {
+        "name": "Burzin Tampal",
+        "role": "Founder/CPO",
+        "linkedin": "https://www.linkedin.com/in/burzin-tampal/",
+        "bio": "CPO of SESA. Previously Senior Requirements Manager at KMJV and Kiewit. Systems engineering specialist, primarily focused on infrastructure development, with more than $50 billion in project value supported.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/900075ad65488b742c81224650553683b6eda898.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/usesesa",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-23",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Jared Friedman",
+    "newSince": "2026-12-23"
   },
   {
     "id": "yc-bidflow",

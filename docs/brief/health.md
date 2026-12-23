@@ -1,10 +1,11 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-23 04:58 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 07:55 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
+- 2026-12-22: **Bionit Labs** (Lecce, Italy, Healthtech) raised €6.7M, Debt, from RIF-T, Fondo per la Ricerca e l’Innovazione and Fondazione Tech and Biomedical, Sefea Impact SGR, SIMEST. [source](https://funding.tech.eu/deals/ECBEA2AB-4F49-453E-89F8-18131CFE5FFC)
 - 2026-12-22: **CytaCoat** (Stockholm, Sweden, Healthtech) raised €6.2M, from Segulah Medical, new investors. [source](https://funding.tech.eu/deals/42D62783-D621-4477-B859-B8CB245321A8)
 - 2026-12-18: **One100** (Vienna, Austria, Healthtech) raised €2M, Pre-Seed, from Ibrahim Imam, Hansmann Family Office, Sander van de Rijdt, Peter Windischhofer. [source](https://funding.tech.eu/deals/0BDC0F7E-CB67-454A-9392-5A659985DAE5)
 - 2026-12-17: **Sencure** (Enschede, Netherlands, Healthtech) raised €8.5M, Series B, from Cottonwood Technology Fund, Waves Capital Partners. [source](https://funding.tech.eu/deals/B4566439-62E3-4345-B13F-F8B658B0EA63)
@@ -37,12 +38,12 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## May raise next (our estimate, not news)
 
-- **Biorce** (Barcelona, Spain): 20% chance of a new round within 6 months, 3.4 times the usual. Last: Series A, €44M, 2026-02-02. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-biorce) · [source](https://funding.tech.eu/deals/72625961-31CD-4C3C-BE64-485EF971374B)
-- **Vitestro** (Utrecht, Netherlands): 18% chance of a new round within 6 months, 3.1 times the usual. Last: Series B, €60M, 2026-03-10. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-vitestro) · [source](https://funding.tech.eu/deals/C8465AC2-820F-46BF-8236-C9B45D403461)
+- **Biorce** (Barcelona, Spain): 20% chance of a new round within 6 months, 3.5 times the usual. Last: Series A, €44M, 2026-02-02. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-biorce) · [source](https://funding.tech.eu/deals/72625961-31CD-4C3C-BE64-485EF971374B)
+- **Vitestro** (Utrecht, Netherlands): 18% chance of a new round within 6 months, 3 times the usual. Last: Series B, €60M, 2026-03-10. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-vitestro) · [source](https://funding.tech.eu/deals/C8465AC2-820F-46BF-8236-C9B45D403461)
+- **Basecamp Research** (London, United Kingdom): 17% chance of a new round within 6 months, 3 times the usual. Last: Series C, €123M, 2026-09-23. [source](https://funding.tech.eu/deals/D01E5DE7-E725-430E-A08F-0AEAD777D627)
 - **NUCLIDIUM** (Zurich, Switzerland): 16% chance of a new round within 6 months, 2.8 times the usual. Last: Series B, €29M, 2026-05-29. [source](https://funding.tech.eu/deals/90011673-D293-4C16-8F46-1A60C7369BD9)
 - **Leyden Labs** (Amsterdam, Netherlands): 14% chance of a new round within 6 months, 2.4 times the usual. Last: a round, €40M, 2026-06-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-leyden-labs) · [source](https://funding.tech.eu/deals/CC72927E-DAAF-4B58-B4B4-C9CBBF776FE1)
-- **Jutro Medical** (Warsaw, Poland): 13% chance of a new round within 6 months, 2.3 times the usual. Last: Series A, €24M, 2025-12-16. [source](https://funding.tech.eu/deals/D0B68958-5029-47C7-AB62-203644F398F9)
-- And 11 more: https://yigitmeteozcan.github.io/startups/raise.html
+- And 12 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

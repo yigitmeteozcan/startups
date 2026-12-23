@@ -1,10 +1,11 @@
 # Startup brief: Consumer
 
-Updated 2026-12-23 01:56 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 07:55 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
+- 2026-12-23: **Ultimate Hockey** (Rotkreuz, Switzerland, Sports) raised an undisclosed amount, from Joachim Hilke. [source](https://funding.tech.eu/deals/62C6A8E1-F00B-4E09-B971-12A676633894)
 - 2026-12-18: **MR. ALPS** (Zurich, Switzerland, Travel) raised an undisclosed amount, from Loyal VC. [source](https://funding.tech.eu/deals/8B1C80DC-6D75-48EC-A45B-7261DBB63513)
 
 ## US startups that won a government grant (last 30 days)
@@ -25,7 +26,7 @@ Nothing new.
 - **Mews** (Amsterdam, Netherlands): 24% chance of a new round within 6 months, 4.2 times the usual. Last: Series D+, €255M, 2026-01-23. [source](https://funding.tech.eu/deals/CBA622EF-8DE7-4278-9CBE-DDABE133C557)
 - **Standing Ovation** (Paris, France): 20% chance of a new round within 6 months, 3.5 times the usual. Last: Series B, €30M, 2026-03-31. [source](https://funding.tech.eu/deals/79BD340B-A2B5-4658-848D-4C56C4073724)
 - **Naboo** (Paris, France): 20% chance of a new round within 6 months, 3.4 times the usual. Last: Series B, €59M, 2026-02-10. [source](https://funding.tech.eu/deals/D7119E8D-3978-4339-ACC3-07B6367DDB3B)
-- **Reduced** (Copenhagen, Denmark): 15% chance of a new round within 6 months, 2.6 times the usual. Last: Series A, €4M, 2026-02-20. [source](https://funding.tech.eu/deals/56FC83F2-3268-4582-909C-CB3CD7C8D631)
+- **Reduced** (Copenhagen, Denmark): 15% chance of a new round within 6 months, 2.7 times the usual. Last: Series A, €4M, 2026-02-20. [source](https://funding.tech.eu/deals/56FC83F2-3268-4582-909C-CB3CD7C8D631)
 - **Planet A Foods** (Munich, Germany): 15% chance of a new round within 6 months, 2.6 times the usual. Last: Series B, €28M, 2024-12-06. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-planet-a-foods) · [source](https://funding.tech.eu/deals/C0A5DEAD-8C71-4C67-B4A5-BE62106F9459)
 - And 12 more: https://yigitmeteozcan.github.io/startups/raise.html
 

@@ -49,12 +49,12 @@
       "country": "United States"
     },
     "id": "techstars-sendgrid",
+    "status": "acquired",
     "country": "United States",
+    "acquirer": "Twilio",
     "alsoIn": [
       "500"
     ],
-    "status": "acquired",
-    "acquirer": "Twilio",
     "sameAs": [
       "500-sendgrid"
     ],
@@ -583,6 +583,43 @@
   },
   {
     "source": "techstars",
+    "name": "AmpIdea",
+    "description": "Web-enabled baby monitors",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/5361/3edb/b776/10db/7000/0012/original/ampidea.jpg",
+    "website": "",
+    "location": "Boston, Massachusetts, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2009,
+    "program": "Techstars Boston Accelerator",
+    "programSlugs": [
+      "boston"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://twitter.com/ampidea",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/ampidea"
+    },
+    "extra": {
+      "city": "Boston",
+      "state_province": "Massachusetts",
+      "country": "United States"
+    },
+    "id": "techstars-ampidea",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
     "name": "TempMine",
     "description": "Software for temporary staffing",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5361/3fc1/a6e7/4b70/e600/000d/original/Tempmine.jpg",
@@ -768,43 +805,6 @@
     "alsoIn": []
   },
   {
-    "source": "techstars",
-    "name": "AmpIdea",
-    "description": "Web-enabled baby monitors",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/5361/3edb/b776/10db/7000/0012/original/ampidea.jpg",
-    "website": "",
-    "location": "Boston, Massachusetts, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Healthtech"
-    ],
-    "year": 2009,
-    "program": "Techstars Boston Accelerator",
-    "programSlugs": [
-      "boston"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "https://twitter.com/ampidea",
-      "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/ampidea"
-    },
-    "extra": {
-      "city": "Boston",
-      "state_province": "Massachusetts",
-      "country": "United States"
-    },
-    "id": "techstars-ampidea",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "source": "yc",
     "name": "Listia",
     "description": "Mobile marketplace for trading used goods.",
@@ -915,10 +915,10 @@
     "alsoIn": [
       "500"
     ],
-    "founded": 2009,
     "sameAs": [
       "500-stripe"
     ],
+    "founded": 2009,
     "openRoles": 3,
     "latestNews": {
       "title": "Stripe's Valuation Set to Top $200 Billion in Latest Investor Talks",
@@ -1148,10 +1148,10 @@
     "alsoIn": [
       "500"
     ],
-    "founded": 2008,
     "sameAs": [
       "500-wepay"
     ],
+    "founded": 2008,
     "latestNews": {
       "title": "Chase closes WePay acquisition, a deal valued up to $400M • TechCrunch",
       "url": "https://techcrunch.com/2017/12/04/chase-closes-wepay-acquisition-a-deal-valued-up-to-400m/",
@@ -2469,7 +2469,7 @@
     "status": "acquired",
     "teamSize": 11,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Immad Akhund",

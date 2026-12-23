@@ -775,10 +775,10 @@
       "country": "United States"
     },
     "id": "techstars-crowdtwist",
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Oracle",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "oracle.com"
@@ -834,12 +834,12 @@
       "country": "United States"
     },
     "id": "techstars-cloudability",
+    "status": "acquired",
     "country": "United States",
+    "acquirer": "Apptio",
     "alsoIn": [
       "500"
     ],
-    "status": "acquired",
-    "acquirer": "Apptio",
     "sameAs": [
       "500-cloudability"
     ],
@@ -2476,10 +2476,10 @@
       "country": "United States"
     },
     "id": "techstars-stylesage",
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Centric Software",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "centricsoftware.com"
@@ -5175,12 +5175,12 @@
       "country": "United States"
     },
     "id": "techstars-vidrovr",
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "country": "United States",
     "acquirer": "CesiumAstro",
     "acquiredYear": 2026,
     "acquiredSource": "https://www.cesiumastro.com/press-release/announcing-acquisition-of-vidrovr",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "cesiumastro.com"
@@ -12609,6 +12609,160 @@
   },
   {
     "source": "techstars",
+    "name": "CrowdSense",
+    "description": "NLP-based Intelligence as a Service Platform, that detects breaking events, risks, and trends in real-time for risk management and business intelligence",
+    "logo": "https://apimg.techstars.com/profiles/1666280035490_260501.png",
+    "website": "",
+    "location": "Tel Aviv, Israel",
+    "region": "Middle East",
+    "subregion": "Middle East",
+    "tags": [
+      "Artificial intelligence and machine learning",
+      "Big Data",
+      "Cybersecurity",
+      "Fintech"
+    ],
+    "year": 2019,
+    "program": "Barclays Accelerator, Powered by Techstars - Tel Aviv",
+    "programSlugs": [],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/crowdsenseai",
+      "twitter": "https://twitter.com/Crowdsenseai",
+      "facebook": "https://facebook.com/Crowdsenseai-2070664129695666/",
+      "crunchbase": "https://crunchbase.com/organization/crowdsense-crowdsense-ai"
+    },
+    "extra": {
+      "city": "Tel Aviv",
+      "country": "Israel"
+    },
+    "id": "techstars-crowdsense",
+    "country": "Israel",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "Civin",
+    "description": "The analytics platform for local government (coming soon).",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_f6bbe2c70199534798dfa9feb.png",
+    "website": "",
+    "location": "East Boston, Massachusetts, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Big Data",
+      "Impact investing",
+      "Infrastructure",
+      "Legal tech",
+      "Technology, media and telecommunications"
+    ],
+    "year": 2023,
+    "program": "Techstars Anywhere Accelerator",
+    "programSlugs": [
+      "anywhere"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/civin",
+      "twitter": "https://twitter.com/civin_co",
+      "facebook": "https://facebook.com/civindotco",
+      "crunchbase": "https://crunchbase.com/organization/civin"
+    },
+    "extra": {
+      "city": "East Boston",
+      "state_province": "Massachusetts",
+      "country": "United States"
+    },
+    "id": "techstars-civin",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "BlazingDB",
+    "description": "A super-fast data science platform running on graphics cards (GPUs).",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/55a01e91808320e91a00001d/original/f0vLLG-I.png",
+    "website": "",
+    "location": "Houston, Texas, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Big Data"
+    ],
+    "year": 2015,
+    "program": "Techstars Boulder Accelerator",
+    "programSlugs": [
+      "boulder"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/blazing",
+      "twitter": "https://twitter.com/blazingdb",
+      "facebook": "https://facebook.com/blazingdb/",
+      "crunchbase": "https://crunchbase.com/organization/blazing-db"
+    },
+    "extra": {
+      "city": "Houston",
+      "state_province": "Texas",
+      "country": "United States"
+    },
+    "id": "techstars-blazingdb",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "Aradon",
+    "description": "Aradon makes biotech robot labs easy to install and operate for scientists. Removing the manual work bottleneck from biotech will enable new medical solutions and enhance healthcare globally.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_a2b74de909571b8d4ee7e1e1a.png",
+    "website": "",
+    "location": "Leiden, Netherlands",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "tags": [
+      "Big Data",
+      "Healthtech",
+      "Oncology",
+      "Robotics and Drones"
+    ],
+    "year": 2024,
+    "program": "Techstars Berlin Accelerator",
+    "programSlugs": [
+      "berlin"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/aradon-bio",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Leiden",
+      "country": "Netherlands"
+    },
+    "id": "techstars-aradon",
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
     "name": "Xapix.io",
     "description": "Xapix, the \"Github of APIs\" makes it easy for developers to discover, combine and integrate data/services.",
     "logo": "https://apimg.techstars.com/profiles/1662412381290_202236.png",
@@ -13646,160 +13800,6 @@
     },
     "id": "techstars-eunimart",
     "country": "India",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "CrowdSense",
-    "description": "NLP-based Intelligence as a Service Platform, that detects breaking events, risks, and trends in real-time for risk management and business intelligence",
-    "logo": "https://apimg.techstars.com/profiles/1666280035490_260501.png",
-    "website": "",
-    "location": "Tel Aviv, Israel",
-    "region": "Middle East",
-    "subregion": "Middle East",
-    "tags": [
-      "Artificial intelligence and machine learning",
-      "Big Data",
-      "Cybersecurity",
-      "Fintech"
-    ],
-    "year": 2019,
-    "program": "Barclays Accelerator, Powered by Techstars - Tel Aviv",
-    "programSlugs": [],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/crowdsenseai",
-      "twitter": "https://twitter.com/Crowdsenseai",
-      "facebook": "https://facebook.com/Crowdsenseai-2070664129695666/",
-      "crunchbase": "https://crunchbase.com/organization/crowdsense-crowdsense-ai"
-    },
-    "extra": {
-      "city": "Tel Aviv",
-      "country": "Israel"
-    },
-    "id": "techstars-crowdsense",
-    "country": "Israel",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "Civin",
-    "description": "The analytics platform for local government (coming soon).",
-    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_f6bbe2c70199534798dfa9feb.png",
-    "website": "",
-    "location": "East Boston, Massachusetts, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Big Data",
-      "Impact investing",
-      "Infrastructure",
-      "Legal tech",
-      "Technology, media and telecommunications"
-    ],
-    "year": 2023,
-    "program": "Techstars Anywhere Accelerator",
-    "programSlugs": [
-      "anywhere"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/civin",
-      "twitter": "https://twitter.com/civin_co",
-      "facebook": "https://facebook.com/civindotco",
-      "crunchbase": "https://crunchbase.com/organization/civin"
-    },
-    "extra": {
-      "city": "East Boston",
-      "state_province": "Massachusetts",
-      "country": "United States"
-    },
-    "id": "techstars-civin",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "BlazingDB",
-    "description": "A super-fast data science platform running on graphics cards (GPUs).",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/55a01e91808320e91a00001d/original/f0vLLG-I.png",
-    "website": "",
-    "location": "Houston, Texas, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Big Data"
-    ],
-    "year": 2015,
-    "program": "Techstars Boulder Accelerator",
-    "programSlugs": [
-      "boulder"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/blazing",
-      "twitter": "https://twitter.com/blazingdb",
-      "facebook": "https://facebook.com/blazingdb/",
-      "crunchbase": "https://crunchbase.com/organization/blazing-db"
-    },
-    "extra": {
-      "city": "Houston",
-      "state_province": "Texas",
-      "country": "United States"
-    },
-    "id": "techstars-blazingdb",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "Aradon",
-    "description": "Aradon makes biotech robot labs easy to install and operate for scientists. Removing the manual work bottleneck from biotech will enable new medical solutions and enhance healthcare globally.",
-    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_a2b74de909571b8d4ee7e1e1a.png",
-    "website": "",
-    "location": "Leiden, Netherlands",
-    "region": "Europe",
-    "subregion": "Western Europe",
-    "tags": [
-      "Big Data",
-      "Healthtech",
-      "Oncology",
-      "Robotics and Drones"
-    ],
-    "year": 2024,
-    "program": "Techstars Berlin Accelerator",
-    "programSlugs": [
-      "berlin"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/aradon-bio",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "city": "Leiden",
-      "country": "Netherlands"
-    },
-    "id": "techstars-aradon",
-    "country": "Netherlands",
     "alsoIn": []
   },
   {

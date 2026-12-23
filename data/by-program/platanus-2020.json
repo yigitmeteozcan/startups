@@ -1,11 +1,11 @@
 [
   {
     "source": "platanus",
-    "name": "Fintoc",
-    "description": "Bank-to-bank payments in real time.",
+    "name": "Reversso",
+    "description": "Software for e-commerce exchanges and returns. It connects shop platforms, reverse logistics and payments so that the process is self-service and automatic.",
     "logo": "",
-    "website": "https://fintoc.com",
-    "sourceUrl": "https://platan.us/startups/fintoc",
+    "website": "https://reversso.com",
+    "sourceUrl": "https://platan.us/startups/reversso",
     "location": "",
     "region": "",
     "subregion": "",
@@ -19,47 +19,55 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Cristóbal Griffero",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/griffero/",
-        "twitter": "https://twitter.com/cgriffero",
-        "bio": "CS Engineer from Chile 🇨🇱.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5d273dc88c27c075cc3da2e20bac71e16dc77294.jpg"
-      },
-      {
-        "name": "Lukas Zorich",
-        "role": "Founder",
-        "linkedin": "https://linkedin.com/in/lezorich/",
-        "bio": "Software engineer from Chile. In one of my previous startups, I spent a lot of time manually verifying bank transfer payments. Frustrated by the fact that we couldn't write a program that could simply tell me how much money I have in my bank account, we decided to build a banking API ourselves.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3728155e68dc2103d279add8e8ec66f71209a7af.jpg"
-      }
-    ],
+    "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/fintoc",
-      "twitter": "https://x.com/usefintoc",
+      "linkedin": "",
+      "twitter": "",
       "facebook": "",
-      "crunchbase": "https://www.crunchbase.com/organization/fintoc",
-      "github": "https://github.com/fintoc-com"
+      "crunchbase": ""
     },
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-fintoc",
+    "id": "platanus-reversso",
     "country": "Chile",
-    "alsoIn": [
-      "plugandplay",
-      "yc"
+    "descriptionOriginal": "Software para cambios y devoluciones de ecommerce. Integramos plataformas de ecommerce, logística inversa y medios de pago para que el proceso sea auto-atendido y automatizado.",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Milla",
+    "description": "Simple management of your team’s travel.",
+    "logo": "",
+    "website": "https://www.milla.travel",
+    "sourceUrl": "https://platan.us/startups/milla",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2020,
+    "program": "Platanus 2020",
+    "programSlugs": [
+      "platanus"
     ],
-    "descriptionOriginal": "Pagos de banco a banco en tiempo real.",
-    "sameAs": [
-      "yc-fintoc",
-      "plugandplay-fintoc"
-    ],
-    "foundersFrom": "yc-fintoc",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-milla",
+    "country": "Chile",
+    "descriptionOriginal": "Gestiona los viajes de tu equipo de forma simple.",
+    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -121,11 +129,11 @@
   },
   {
     "source": "platanus",
-    "name": "Reversso",
-    "description": "Software for e-commerce exchanges and returns. It connects shop platforms, reverse logistics and payments so that the process is self-service and automatic.",
+    "name": "Fintoc",
+    "description": "Bank-to-bank payments in real time.",
     "logo": "",
-    "website": "https://reversso.com",
-    "sourceUrl": "https://platan.us/startups/reversso",
+    "website": "https://fintoc.com",
+    "sourceUrl": "https://platan.us/startups/fintoc",
     "location": "",
     "region": "",
     "subregion": "",
@@ -139,54 +147,46 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-reversso",
-    "country": "Chile",
-    "alsoIn": [],
-    "descriptionOriginal": "Software para cambios y devoluciones de ecommerce. Integramos plataformas de ecommerce, logística inversa y medios de pago para que el proceso sea auto-atendido y automatizado."
-  },
-  {
-    "source": "platanus",
-    "name": "Milla",
-    "description": "Simple management of your team’s travel.",
-    "logo": "",
-    "website": "https://www.milla.travel",
-    "sourceUrl": "https://platan.us/startups/milla",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2020,
-    "program": "Platanus 2020",
-    "programSlugs": [
-      "platanus"
+    "founders": [
+      {
+        "name": "Cristóbal Griffero",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/griffero/",
+        "twitter": "https://twitter.com/cgriffero",
+        "bio": "CS Engineer from Chile 🇨🇱.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5d273dc88c27c075cc3da2e20bac71e16dc77294.jpg"
+      },
+      {
+        "name": "Lukas Zorich",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/lezorich/",
+        "bio": "Software engineer from Chile. In one of my previous startups, I spent a lot of time manually verifying bank transfer payments. Frustrated by the fact that we couldn't write a program that could simply tell me how much money I have in my bank account, we decided to build a banking API ourselves.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3728155e68dc2103d279add8e8ec66f71209a7af.jpg"
+      }
     ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/fintoc",
+      "twitter": "https://x.com/usefintoc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/fintoc",
+      "github": "https://github.com/fintoc-com"
     },
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-milla",
+    "id": "platanus-fintoc",
     "country": "Chile",
-    "alsoIn": [],
-    "descriptionOriginal": "Gestiona los viajes de tu equipo de forma simple."
+    "descriptionOriginal": "Pagos de banco a banco en tiempo real.",
+    "alsoIn": [
+      "plugandplay",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-fintoc",
+      "plugandplay-fintoc"
+    ],
+    "foundersFrom": "yc-fintoc",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

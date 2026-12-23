@@ -1,12 +1,16 @@
 # Startup brief: Everything
 
-Updated 2026-12-23 04:58 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 07:55 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
+- 2026-12-23: **Ultimate Hockey** (Rotkreuz, Switzerland, Sports) raised an undisclosed amount, from Joachim Hilke. [source](https://funding.tech.eu/deals/62C6A8E1-F00B-4E09-B971-12A676633894)
+- 2026-12-22: **Bionit Labs** (Lecce, Italy, Healthtech) raised €6.7M, Debt, from RIF-T, Fondo per la Ricerca e l’Innovazione and Fondazione Tech and Biomedical, Sefea Impact SGR, SIMEST. [source](https://funding.tech.eu/deals/ECBEA2AB-4F49-453E-89F8-18131CFE5FFC)
 - 2026-12-22: **CytaCoat** (Stockholm, Sweden, Healthtech) raised €6.2M, from Segulah Medical, new investors. [source](https://funding.tech.eu/deals/42D62783-D621-4477-B859-B8CB245321A8)
 - 2026-12-22: **OASYS NOW** (Delft, Netherlands, Legaltech) raised €3M, Seed, from Egas Holding, TenNine.vc, Carmen van Vilsteren, AtVenture. [source](https://funding.tech.eu/deals/5F03BC99-2162-4B6E-AF52-EA7F4DEF67A6)
+- 2026-12-22: **Petrichor** (Belgrade, Serbia, AI) raised €2.6M, Pre-Seed, from Day One Capital, Launchub. [source](https://funding.tech.eu/deals/4537D1DB-CDA3-43E2-9BB0-A8F72F75398D)
+- 2026-12-22: **Quantum Systems** (Germany, Robotics) raised an undisclosed amount, Series D+, from new investors, existing shareholders. [source](https://funding.tech.eu/deals/21DFB3E2-8F5A-435D-B922-BE84796AEB20)
 - 2026-12-22: **Friday** (Berlin, Germany, Fintech) raised an undisclosed amount, from KMSD Holding. [source](https://funding.tech.eu/deals/4BA5855E-4E7E-4883-AE86-2DC2DB7871A2)
 - 2026-12-22: **Dunetrace** (Berlin, Germany, AI) raised an undisclosed amount, Pre-Seed, from IBB Ventures. [source](https://funding.tech.eu/deals/8C8419AF-0C47-46BF-8B81-AA190CF78C41)
 - 2026-12-21: **Earendil** (Vienna, Austria, AI) raised €23M, Seed, from Accel, Union Square Ventures (USV), Balderton Capital. [source](https://funding.tech.eu/deals/3163B44D-53EF-4F69-ACBB-3F7A048066AB)
@@ -21,11 +25,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-18: **Food Brewer** (Horgen , Switzerland, Agritech) raised €9.7M, from new investors. [source](https://funding.tech.eu/deals/52A0F455-A5F0-489C-995E-C45E4EC94B93)
 - 2026-12-18: **Sablefell** (London, United Kingdom, Cybersecurity and Defence) raised €6.5M, Pre-Seed, from Seedcamp, Revent, Entrepreneurs First, Balderton Capital. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=seedcamp-sablefell) · [source](https://funding.tech.eu/deals/96D1E1D1-363A-495C-B484-796F2AD5CB20)
 - 2026-12-18: **Turnleaf Analytics** (London, United Kingdom, Fintech) raised €4.8M, Seed, from BrightCap Ventures, Fuel Ventures. [source](https://funding.tech.eu/deals/C1B603D6-0E5D-40F9-B478-DD373A8F6ABB)
-- 2026-12-18: **PuriFire Energy** (Cambridge, United Kingdom, Energy) raised €3.5M, Grant, from UK Government. [source](https://funding.tech.eu/deals/7E0AC095-99EA-4C51-8055-90578F39D26B)
-- 2026-12-18: **One100** (Vienna, Austria, Healthtech) raised €2M, Pre-Seed, from Ibrahim Imam, Hansmann Family Office, Sander van de Rijdt, Peter Windischhofer. [source](https://funding.tech.eu/deals/0BDC0F7E-CB67-454A-9392-5A659985DAE5)
-- 2026-12-18: **Selma Finance** (Helsinki, Switzerland, Fintech) raised €1.3M, from Republic Europe. [source](https://funding.tech.eu/deals/A109FBC4-AE2E-48FC-92E8-03C68FEFD692)
-- 2026-12-18: **Lyyli AI** (Mikkeli, Finland, Software) raised €160K, Pre-Seed, from Gorilla Capital, South Savo Growth Fund, Expion Oy. [source](https://funding.tech.eu/deals/47EEB11E-0059-434D-A22A-DAE75C5BBC3A)
-- And 19 more: https://yigitmeteozcan.github.io/startups/funding.html
+- And 23 more: https://yigitmeteozcan.github.io/startups/funding.html
 
 ## US startups that won a government grant (last 30 days)
 
@@ -49,6 +49,8 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## New startups in accelerators
 
+- 2026-12-23: **SESA** (United States, Y Combinator): AI requirements management for construction [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-sesa) · [website](https://www.usesesa.com/)
+- 2026-12-23: **Satorus Group** (United Kingdom, Y Combinator): AI-powered intelligence investigations for risk and security [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-satorus-group) · [website](https://www.satorusgroup.com/)
 - 2026-12-20: **microsandbox** (Y Combinator): a computer for AI agents, wherever you need it. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-microsandbox) · [website](https://microsandbox.dev)
 - 2026-12-19: **Brookset** (United States, Y Combinator): Infrastructure for Business Hedging on Regulated Exchanges [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-brookset) · [website](https://brookset.com)
 - 2026-12-18: **Pancake** (United States, Y Combinator): The GTM data warehouse for agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-pancake) · [website](https://pancake.ai)
@@ -57,11 +59,11 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## May raise next (our estimate, not news)
 
-- **Iceye** (Espoo, Finland): 40% chance of a new round within 6 months, 6.8 times the usual. Last: Series D+, €450M, 2026-06-09. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-iceye) · [source](https://funding.tech.eu/deals/2602D1CD-61FA-4B72-B7B1-82EC292BC19F)
+- **Iceye** (Espoo, Finland): 40% chance of a new round within 6 months, 6.9 times the usual. Last: Series D+, €450M, 2026-06-09. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-iceye) · [source](https://funding.tech.eu/deals/2602D1CD-61FA-4B72-B7B1-82EC292BC19F)
 - **Lexroom.ai** (Milan, Italy): 34% chance of a new round within 6 months, 5.9 times the usual. Last: Series B, €43M, 2026-05-19. [source](https://funding.tech.eu/deals/7EC621C4-0226-4E98-B158-EBC766CC72E8)
-- **THEKER** (Barcelona, Spain): 33% chance of a new round within 6 months, 5.7 times the usual. Last: Series A, €74M, 2026-06-11. [source](https://funding.tech.eu/deals/11CF0383-EF52-4743-B583-5CEF8A50EE4C)
-- **Axelera AI** (Eindhoven, Netherlands): 32% chance of a new round within 6 months, 5.5 times the usual. Last: a round, €212M, 2026-02-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-axelera-ai) · [source](https://funding.tech.eu/deals/82527A87-A11C-4E10-8280-75A102A745DD)
-- **Definely** (London, United Kingdom): 31% chance of a new round within 6 months, 5.4 times the usual. Last: Series B, €26M, 2025-06-09. [source](https://funding.tech.eu/deals/7EE5CDBD-AF86-4968-82D7-F6BF2C1AE193)
+- **THEKER** (Barcelona, Spain): 34% chance of a new round within 6 months, 5.8 times the usual. Last: Series A, €74M, 2026-06-11. [source](https://funding.tech.eu/deals/11CF0383-EF52-4743-B583-5CEF8A50EE4C)
+- **Axelera AI** (Eindhoven, Netherlands): 32% chance of a new round within 6 months, 5.6 times the usual. Last: a round, €212M, 2026-02-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-axelera-ai) · [source](https://funding.tech.eu/deals/82527A87-A11C-4E10-8280-75A102A745DD)
+- **Definely** (London, United Kingdom): 32% chance of a new round within 6 months, 5.5 times the usual. Last: Series B, €26M, 2025-06-09. [source](https://funding.tech.eu/deals/7EE5CDBD-AF86-4968-82D7-F6BF2C1AE193)
 - And 395 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
