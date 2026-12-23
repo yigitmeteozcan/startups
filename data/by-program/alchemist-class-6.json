@@ -61,7 +61,9 @@
     "location": "San Francisco, CA, USA",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Marketing"
+    ],
     "year": 2013,
     "program": "Alchemist Class 6",
     "programSlugs": [
@@ -97,7 +99,8 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "id": "alchemist-domos-labs",
@@ -152,7 +155,9 @@
     "location": "San Jose, CA, USA",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "SaaS"
+    ],
     "year": 2013,
     "program": "Alchemist Class 6",
     "programSlugs": [
@@ -203,7 +208,8 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "id": "alchemist-badgermaps",
@@ -255,7 +261,9 @@
     "location": "",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Marketing"
+    ],
     "year": 2013,
     "program": "Alchemist Class 6",
     "programSlugs": [
@@ -287,6 +295,7 @@
     "alsoIn": [
       "era"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "era-eventable"
     ]

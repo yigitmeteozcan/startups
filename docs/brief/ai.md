@@ -1,6 +1,6 @@
 # Startup brief: AI
 
-Updated 2026-12-23 10:48 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 12:16 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -19,6 +19,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 ## Cleared by the FDA, or a new clinical study (last 60 days)
 
 - 2026-12-02: **Idoven 1903** (Madrid, Spain): registered a clinical study: Post-market Study to Evaluate Willem AI Platform Arrhythmia Detection From Implantable Cardiac Monitor ECGs in a Multicenter, Real-world Setting. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-idoven-1903) · [source](https://clinicaltrials.gov/study/NCT07971028)
+- 2026-11-23: **Mediwhale Inc.** (South Korea): FDA 510(k) cleared: Dr. Noon CVD. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=startx-mediwhale-inc) · [source](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262958)
 - 2026-11-12: **Bunkerhill Health** (United States): FDA 510(k) cleared: Bunkerhill NCCT Carotid. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-bunkerhill-health) · [source](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261206)
 - 2026-11-04: **Peek Health** (Braga, Portugal): FDA 510(k) cleared: PeekMed® web. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-peek-health) · [source](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262667)
 

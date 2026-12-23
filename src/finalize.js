@@ -25,6 +25,7 @@ const { isKnownUnicorn, domainOf } = require('./data/unicorns');
 const { realText, cleanText, intro, cleanWebsite, readFounder, splitPeople, readName } = require('./clean');
 const { SHARED_HOSTS } = require('./shared-hosts');
 const { apart, findTwins, renames, withoutLoans, plain: nameKey } = require('./twins');
+const INDUSTRIES = require('./data/industries.json');
 const { correct } = require('./corrections');
 const M = require('../docs/match.js');
 
@@ -514,6 +515,8 @@ function finalizeCompanies(companies, { sites = {}, opens } = {}) {
     isUnicorn: !!c.isUnicorn || isKnownUnicorn(c.website),
   }));
   out = correct(assignIds(out));
+  // Portfolios that name no industry: read from the description, by hand.
+  for (const c of out) if (!(c.tags || []).length && c.description && INDUSTRIES[c.id]) { c.tags = [...INDUSTRIES[c.id]]; c.tagsVia = 'description'; }
   for (const c of out) if (!c.website && sites[c.id]) { c.website = cleanWebsite(addHttps(sites[c.id])); if (c.website) c.websiteVia = 'Tech.eu'; }
   return shareFacts(assignAlsoIn(borrowSites(out), opens));
 }

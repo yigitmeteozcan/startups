@@ -5227,7 +5227,9 @@
     "location": "",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Education"
+    ],
     "year": 2019,
     "program": "Creative Destruction Lab Vancouver",
     "programSlugs": [
@@ -5249,7 +5251,8 @@
     },
     "id": "cdl-blabla",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "id": "aef-base-therapeutics",
@@ -5556,7 +5559,10 @@
     "location": "",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Mobility",
+      "Robotics"
+    ],
     "year": 2024,
     "program": "Alibaba Hong Kong Entrepreneurs Fund",
     "programSlugs": [
@@ -5595,6 +5601,7 @@
     },
     "country": "China",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },

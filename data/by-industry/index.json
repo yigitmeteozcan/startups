@@ -31,7 +31,7 @@
   },
   "Fintech": {
     "slug": "fintech",
-    "count": 3216,
+    "count": 3404,
     "file": "by-industry/fintech.json"
   },
   "Lifestyles of Health and Sustainability and wellness": {
@@ -51,7 +51,7 @@
   },
   "SaaS": {
     "slug": "saas",
-    "count": 2048,
+    "count": 2146,
     "file": "by-industry/saas.json"
   },
   "Marketing tech": {
@@ -66,12 +66,12 @@
   },
   "E-commerce": {
     "slug": "e-commerce",
-    "count": 590,
+    "count": 710,
     "file": "by-industry/e-commerce.json"
   },
   "Industrials": {
     "slug": "industrials",
-    "count": 721,
+    "count": 864,
     "file": "by-industry/industrials.json"
   },
   "Internet of Things": {
@@ -91,7 +91,7 @@
   },
   "Cybersecurity": {
     "slug": "cybersecurity",
-    "count": 314,
+    "count": 405,
     "file": "by-industry/cybersecurity.json"
   },
   "Edtech": {
@@ -101,7 +101,7 @@
   },
   "HRtech": {
     "slug": "hrtech",
-    "count": 363,
+    "count": 477,
     "file": "by-industry/hrtech.json"
   },
   "Digital health": {
@@ -126,12 +126,12 @@
   },
   "Beauty": {
     "slug": "beauty",
-    "count": 68,
+    "count": 81,
     "file": "by-industry/beauty.json"
   },
   "Insurtech": {
     "slug": "insurtech",
-    "count": 558,
+    "count": 577,
     "file": "by-industry/insurtech.json"
   },
   "Infrastructure": {
@@ -141,12 +141,12 @@
   },
   "Space tech": {
     "slug": "space-tech",
-    "count": 97,
+    "count": 115,
     "file": "by-industry/space-tech.json"
   },
   "Foodtech": {
     "slug": "foodtech",
-    "count": 329,
+    "count": 402,
     "file": "by-industry/foodtech.json"
   },
   "Agtech": {
@@ -161,7 +161,7 @@
   },
   "Legal tech": {
     "slug": "legal-tech",
-    "count": 94,
+    "count": 122,
     "file": "by-industry/legal-tech.json"
   },
   "Oil and gas": {
@@ -206,7 +206,7 @@
   },
   "Gaming": {
     "slug": "gaming",
-    "count": 479,
+    "count": 492,
     "file": "by-industry/gaming.json"
   },
   "Audiotech": {
@@ -244,6 +244,21 @@
     "count": 27,
     "file": "by-industry/esports.json"
   },
+  "Logistics": {
+    "slug": "logistics",
+    "count": 364,
+    "file": "by-industry/logistics.json"
+  },
+  "Education": {
+    "slug": "education",
+    "count": 457,
+    "file": "by-industry/education.json"
+  },
+  "Marketplace": {
+    "slug": "marketplace",
+    "count": 501,
+    "file": "by-industry/marketplace.json"
+  },
   "Carsharing": {
     "slug": "carsharing",
     "count": 5,
@@ -253,6 +268,21 @@
     "slug": "autonomous-cars",
     "count": 2,
     "file": "by-industry/autonomous-cars.json"
+  },
+  "Sports Tech": {
+    "slug": "sports-tech",
+    "count": 48,
+    "file": "by-industry/sports-tech.json"
+  },
+  "Marketing": {
+    "slug": "marketing",
+    "count": 375,
+    "file": "by-industry/marketing.json"
+  },
+  "Media": {
+    "slug": "media",
+    "count": 216,
+    "file": "by-industry/media.json"
   },
   "Life sciences": {
     "slug": "life-sciences",
@@ -264,6 +294,11 @@
     "count": 6,
     "file": "by-industry/construction-technology.json"
   },
+  "Blockchain": {
+    "slug": "blockchain",
+    "count": 151,
+    "file": "by-industry/blockchain.json"
+  },
   "Restaurant Tech": {
     "slug": "restaurant-tech",
     "count": 18,
@@ -271,8 +306,13 @@
   },
   "Energy": {
     "slug": "energy",
-    "count": 618,
+    "count": 724,
     "file": "by-industry/energy.json"
+  },
+  "Analytics": {
+    "slug": "analytics",
+    "count": 356,
+    "file": "by-industry/analytics.json"
   },
   "B2B payments": {
     "slug": "b2b-payments",
@@ -289,6 +329,21 @@
     "count": 45,
     "file": "by-industry/future-of-work.json"
   },
+  "Travel": {
+    "slug": "travel",
+    "count": 118,
+    "file": "by-industry/travel.json"
+  },
+  "Real Estate": {
+    "slug": "real-estate",
+    "count": 306,
+    "file": "by-industry/real-estate.json"
+  },
+  "AI": {
+    "slug": "ai",
+    "count": 3314,
+    "file": "by-industry/ai.json"
+  },
   "Mortgage tech": {
     "slug": "mortgage-tech",
     "count": 1,
@@ -296,8 +351,38 @@
   },
   "Robotics": {
     "slug": "robotics",
-    "count": 616,
+    "count": 672,
     "file": "by-industry/robotics.json"
+  },
+  "Developer Tools": {
+    "slug": "developer-tools",
+    "count": 924,
+    "file": "by-industry/developer-tools.json"
+  },
+  "Fashion": {
+    "slug": "fashion",
+    "count": 137,
+    "file": "by-industry/fashion.json"
+  },
+  "Healthcare": {
+    "slug": "healthcare",
+    "count": 1867,
+    "file": "by-industry/healthcare.json"
+  },
+  "Hardware": {
+    "slug": "hardware",
+    "count": 333,
+    "file": "by-industry/hardware.json"
+  },
+  "Social Impact": {
+    "slug": "social-impact",
+    "count": 116,
+    "file": "by-industry/social-impact.json"
+  },
+  "Mobility": {
+    "slug": "mobility",
+    "count": 389,
+    "file": "by-industry/mobility.json"
   },
   "Web 3.0/Crypto/Blockchain": {
     "slug": "web-3-0-crypto-blockchain",
@@ -314,11 +399,6 @@
     "count": 257,
     "file": "by-industry/hard-tech.json"
   },
-  "Hardware": {
-    "slug": "hardware",
-    "count": 251,
-    "file": "by-industry/hardware.json"
-  },
   "Automation": {
     "slug": "automation",
     "count": 107,
@@ -326,7 +406,7 @@
   },
   "Consumer": {
     "slug": "consumer",
-    "count": 1314,
+    "count": 1342,
     "file": "by-industry/consumer.json"
   },
   "Home and Personal": {
@@ -343,11 +423,6 @@
     "slug": "housing-and-real-estate",
     "count": 87,
     "file": "by-industry/housing-and-real-estate.json"
-  },
-  "Real Estate": {
-    "slug": "real-estate",
-    "count": 218,
-    "file": "by-industry/real-estate.json"
   },
   "Proptech": {
     "slug": "proptech",
@@ -379,11 +454,6 @@
     "count": 79,
     "file": "by-industry/recruiting-and-talent.json"
   },
-  "Marketplace": {
-    "slug": "marketplace",
-    "count": 452,
-    "file": "by-industry/marketplace.json"
-  },
   "Recruiting": {
     "slug": "recruiting",
     "count": 73,
@@ -409,25 +479,10 @@
     "count": 26,
     "file": "by-industry/customer-service.json"
   },
-  "Travel": {
-    "slug": "travel",
-    "count": 85,
-    "file": "by-industry/travel.json"
-  },
   "HR Tech": {
     "slug": "hr-tech",
     "count": 209,
     "file": "by-industry/hr-tech.json"
-  },
-  "Analytics": {
-    "slug": "analytics",
-    "count": 252,
-    "file": "by-industry/analytics.json"
-  },
-  "Healthcare": {
-    "slug": "healthcare",
-    "count": 1505,
-    "file": "by-industry/healthcare.json"
   },
   "Healthcare IT": {
     "slug": "healthcare-it",
@@ -469,16 +524,6 @@
     "count": 153,
     "file": "by-industry/api.json"
   },
-  "Education": {
-    "slug": "education",
-    "count": 356,
-    "file": "by-industry/education.json"
-  },
-  "Marketing": {
-    "slug": "marketing",
-    "count": 276,
-    "file": "by-industry/marketing.json"
-  },
   "Retail": {
     "slug": "retail",
     "count": 242,
@@ -509,11 +554,6 @@
     "count": 21,
     "file": "by-industry/social-network.json"
   },
-  "Developer Tools": {
-    "slug": "developer-tools",
-    "count": 797,
-    "file": "by-industry/developer-tools.json"
-  },
   "Machine Learning": {
     "slug": "machine-learning",
     "count": 265,
@@ -539,11 +579,6 @@
     "count": 49,
     "file": "by-industry/apparel-and-cosmetics.json"
   },
-  "Fashion": {
-    "slug": "fashion",
-    "count": 116,
-    "file": "by-industry/fashion.json"
-  },
   "Coding Bootcamps": {
     "slug": "coding-bootcamps",
     "count": 2,
@@ -556,7 +591,7 @@
   },
   "Sales": {
     "slug": "sales",
-    "count": 203,
+    "count": 252,
     "file": "by-industry/sales.json"
   },
   "Food and Beverage": {
@@ -606,7 +641,7 @@
   },
   "Agriculture": {
     "slug": "agriculture",
-    "count": 232,
+    "count": 282,
     "file": "by-industry/agriculture.json"
   },
   "Women's Health": {
@@ -621,12 +656,12 @@
   },
   "Telecommunications": {
     "slug": "telecommunications",
-    "count": 40,
+    "count": 66,
     "file": "by-industry/telecommunications.json"
   },
   "Defense": {
     "slug": "defense",
-    "count": 86,
+    "count": 104,
     "file": "by-industry/defense.json"
   },
   "Content": {
@@ -638,11 +673,6 @@
     "slug": "video",
     "count": 94,
     "file": "by-industry/video.json"
-  },
-  "Media": {
-    "slug": "media",
-    "count": 115,
-    "file": "by-industry/media.json"
   },
   "Privacy": {
     "slug": "privacy",
@@ -711,7 +741,7 @@
   },
   "Biotech": {
     "slug": "biotech",
-    "count": 492,
+    "count": 610,
     "file": "by-industry/biotech.json"
   },
   "CRM": {
@@ -763,11 +793,6 @@
     "slug": "transportation",
     "count": 76,
     "file": "by-industry/transportation.json"
-  },
-  "AI": {
-    "slug": "ai",
-    "count": 2766,
-    "file": "by-industry/ai.json"
   },
   "Delivery": {
     "slug": "delivery",
@@ -966,7 +991,7 @@
   },
   "Climate": {
     "slug": "climate",
-    "count": 921,
+    "count": 1018,
     "file": "by-industry/climate.json"
   },
   "ML": {
@@ -1049,11 +1074,6 @@
     "count": 8,
     "file": "by-industry/talent-acquisition.json"
   },
-  "Logistics": {
-    "slug": "logistics",
-    "count": 299,
-    "file": "by-industry/logistics.json"
-  },
   "Supply Chain": {
     "slug": "supply-chain",
     "count": 470,
@@ -1068,11 +1088,6 @@
     "slug": "banking-and-exchange",
     "count": 74,
     "file": "by-industry/banking-and-exchange.json"
-  },
-  "Mobility": {
-    "slug": "mobility",
-    "count": 307,
-    "file": "by-industry/mobility.json"
   },
   "Apparel": {
     "slug": "apparel",
@@ -1246,7 +1261,7 @@
   },
   "Compliance": {
     "slug": "compliance",
-    "count": 80,
+    "count": 94,
     "file": "by-industry/compliance.json"
   },
   "Air Taxis": {
@@ -1439,11 +1454,6 @@
     "count": 144,
     "file": "by-industry/therapeutics.json"
   },
-  "Blockchain": {
-    "slug": "blockchain",
-    "count": 115,
-    "file": "by-industry/blockchain.json"
-  },
   "Cloud Gaming": {
     "slug": "cloud-gaming",
     "count": 2,
@@ -1498,11 +1508,6 @@
     "slug": "unmanned-vehicle",
     "count": 5,
     "file": "by-industry/unmanned-vehicle.json"
-  },
-  "Sports Tech": {
-    "slug": "sports-tech",
-    "count": 26,
-    "file": "by-industry/sports-tech.json"
   },
   "Smart Clothing": {
     "slug": "smart-clothing",
@@ -1576,7 +1581,7 @@
   },
   "Customer Support": {
     "slug": "customer-support",
-    "count": 32,
+    "count": 45,
     "file": "by-industry/customer-support.json"
   },
   "Assistive Tech": {
@@ -1856,7 +1861,7 @@
   },
   "Semiconductors": {
     "slug": "semiconductors",
-    "count": 113,
+    "count": 135,
     "file": "by-industry/semiconductors.json"
   },
   "Psychedelics": {
@@ -1991,7 +1996,7 @@
   },
   "Deeptech": {
     "slug": "deeptech",
-    "count": 500,
+    "count": 529,
     "file": "by-industry/deeptech.json"
   },
   "Real Estate & PropTech": {
@@ -2038,11 +2043,6 @@
     "slug": "entertainment-media",
     "count": 53,
     "file": "by-industry/entertainment-media.json"
-  },
-  "Social Impact": {
-    "slug": "social-impact",
-    "count": 99,
-    "file": "by-industry/social-impact.json"
   },
   "App": {
     "slug": "app",
@@ -2354,6 +2354,16 @@
     "count": 149,
     "file": "by-industry/travel-hospitality.json"
   },
+  "Quantum": {
+    "slug": "quantum",
+    "count": 102,
+    "file": "by-industry/quantum.json"
+  },
+  "AR/VR": {
+    "slug": "ar-vr",
+    "count": 47,
+    "file": "by-industry/ar-vr.json"
+  },
   "Media & Advertising": {
     "slug": "media-advertising",
     "count": 327,
@@ -2553,11 +2563,6 @@
     "slug": "food-software",
     "count": 5,
     "file": "by-industry/food-software.json"
-  },
-  "AR/VR": {
-    "slug": "ar-vr",
-    "count": 29,
-    "file": "by-industry/ar-vr.json"
   },
   "AI Models / Research": {
     "slug": "ai-models-research",
@@ -3143,11 +3148,6 @@
     "slug": "recovery",
     "count": 16,
     "file": "by-industry/recovery.json"
-  },
-  "Quantum": {
-    "slug": "quantum",
-    "count": 75,
-    "file": "by-industry/quantum.json"
   },
   "Risk": {
     "slug": "risk",

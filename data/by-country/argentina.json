@@ -2609,7 +2609,9 @@
     "location": "Buenos Aires, Argentina",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Agriculture"
+    ],
     "year": 2025,
     "program": "Alchemist Class 40",
     "programSlugs": [
@@ -2655,7 +2657,8 @@
       "country": "Argentina"
     },
     "country": "Argentina",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "id": "alchemist-sourced",
@@ -2667,7 +2670,10 @@
     "location": "Buenos Aires, Argentina",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "AI",
+      "Logistics"
+    ],
     "year": 2021,
     "program": "Alchemist Class 30",
     "programSlugs": [
@@ -2703,7 +2709,8 @@
       "country": "Argentina"
     },
     "country": "Argentina",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "plugandplay",
@@ -3886,7 +3893,10 @@
     "location": "Cordoba, Argentina",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Blockchain",
+      "Fintech"
+    ],
     "year": "",
     "program": "Founder Institute",
     "programSlugs": [
@@ -3920,6 +3930,7 @@
     "id": "founderinstitute-xcapit",
     "country": "Argentina",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -3932,7 +3943,9 @@
     "location": "Buenos Aires, Argentina",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Media"
+    ],
     "year": "",
     "program": "Founder Institute",
     "programSlugs": [
@@ -3965,7 +3978,8 @@
     },
     "id": "founderinstitute-klouser",
     "country": "Argentina",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "cdl",
@@ -4578,7 +4592,9 @@
     "location": "",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Fintech"
+    ],
     "year": "",
     "program": "parallel18",
     "programSlugs": [
@@ -4601,6 +4617,7 @@
     "id": "parallel18-zenrise",
     "country": "Argentina",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -4615,7 +4632,9 @@
     "location": "",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Space tech"
+    ],
     "year": 2020,
     "program": "Iterative Summer 2020",
     "programSlugs": [
@@ -4647,6 +4666,7 @@
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-epic-aerospace"
     ],
@@ -4665,7 +4685,10 @@
     "location": "",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Foodtech",
+      "Marketplace"
+    ],
     "year": 2023,
     "program": "Platanus 2023-2",
     "programSlugs": [
@@ -4689,6 +4712,7 @@
     "country": "Argentina",
     "descriptionOriginal": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida.",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -4702,7 +4726,10 @@
     "location": "",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Mobility",
+      "Marketplace"
+    ],
     "year": 2024,
     "program": "Platanus 2024-2",
     "programSlugs": [
@@ -4725,7 +4752,8 @@
     "id": "platanus-elcerokm",
     "country": "Argentina",
     "descriptionOriginal": "El Cero Km es un marketplace de autos nuevos que conecta a compradores con concesionarios oficiales en LATAM. Digitalizamos la experiencia de compra de autos para el comprador de hoy, abordando la transparencia de precios y stock, reduciendo costos para los concesionarios y empoderando a los compradores.",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "platanus",
@@ -4737,7 +4765,9 @@
     "location": "",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Analytics"
+    ],
     "year": 2021,
     "program": "Platanus 2021-2",
     "programSlugs": [
@@ -4761,6 +4791,7 @@
     "country": "Argentina",
     "descriptionOriginal": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más.",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "unifyr.com"
@@ -4775,7 +4806,9 @@
     "location": "",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Consumer"
+    ],
     "year": 2023,
     "program": "Platanus 2023-1",
     "programSlugs": [
@@ -4798,7 +4831,8 @@
     "id": "platanus-tu-mejor-amigo",
     "country": "Argentina",
     "descriptionOriginal": "Tu Mejor Amigo es una suscripción de servicios para mascotas. Empezando con paseos para perros, nuestra visión es incorporar nuevas soluciones para todos los servicios en la industria.",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "platanus",
@@ -4810,7 +4844,10 @@
     "location": "",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "AI",
+      "Sales"
+    ],
     "year": 2022,
     "program": "Platanus 2022-2",
     "programSlugs": [
@@ -4834,6 +4871,7 @@
     "country": "Argentina",
     "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "founders@bircle.ai"
@@ -4848,7 +4886,10 @@
     "location": "",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "AI",
+      "Sales"
+    ],
     "year": 2023,
     "program": "Platanus 2023-2",
     "programSlugs": [
@@ -4871,6 +4912,7 @@
     "id": "platanus-sendmage",
     "country": "Argentina",
     "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   }
 ]

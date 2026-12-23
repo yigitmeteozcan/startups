@@ -524,7 +524,7 @@ body:has(.quiz:not([hidden])) { --ask: 51px; }
 .bar .view-row { margin: 0; }
 .row-end { margin-left: auto; font-size: 13px; color: var(--quiet); }
 .bar .toolbar { flex: 1; margin: 0; padding: 0; border: 0; background: none; }
-.bar .toolbar-left { min-width: 0; }
+.bar .toolbar-left { min-width: max-content; }
 .bar .toolbar-actions { margin-left: auto; }
 .bar .btn, .bar .seg { padding-top: 7px; padding-bottom: 7px; font-size: 13px; }
 .bar .btn { padding-left: 12px; padding-right: 12px; }

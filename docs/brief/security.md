@@ -1,6 +1,6 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-23 10:06 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 12:16 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -35,6 +35,7 @@ Nothing new.
 - **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
 - **Kairox Systems** (United States): started hiring on 2026-12-10, 2 open jobs. Autonomous drones that fly and swim [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-kairox-systems)
 - **Applied Electrodynamics, Inc.** (United States): started hiring on 2026-12-18, 1 open jobs. A new kind of camera that can see through walls. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-applied-electrodynamics-inc)
+- **Silmaril** (United States): started hiring on 2026-12-11, 1 open jobs. AI security that self-improves [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-silmaril)
 
 ## Launched on Hacker News
 

@@ -1,6 +1,6 @@
 # Startup brief: Software
 
-Updated 2026-12-23 10:48 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 12:16 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -45,7 +45,7 @@ Nothing new.
 - **Magnitude** (United States): #137 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
 - **Windmill** (France): npm downloads up 26% in a week, to 1,347,663: [windmill-client](https://www.npmjs.com/package/windmill-client) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-windmill)
 - **T3 Chat** (United States): +79 GitHub stars in 2 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
-- And 140 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 142 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

@@ -834,7 +834,9 @@
     "location": "Amman, Jordan",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Logistics"
+    ],
     "year": "",
     "program": "Founder Institute",
     "programSlugs": [
@@ -862,7 +864,8 @@
     },
     "id": "founderinstitute-padash",
     "country": "Jordan",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "founderinstitute",
@@ -873,7 +876,10 @@
     "location": "Amman, Jordan",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "E-commerce",
+      "Fashion"
+    ],
     "year": "",
     "program": "Founder Institute",
     "programSlugs": [
@@ -902,6 +908,7 @@
     "id": "founderinstitute-bloomcart",
     "country": "Jordan",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   }

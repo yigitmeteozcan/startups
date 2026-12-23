@@ -1,5 +1,476 @@
 [
   {
+    "id": "alchemist-rigetti-quantum-computing",
+    "source": "alchemist",
+    "name": "Rigetti Quantum Computing",
+    "description": "General-Purpose, Commercial Quantum Supercomputing Systems.",
+    "logo": "",
+    "website": "",
+    "location": "Berkeley, CA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2014,
+    "program": "Alchemist Class 9",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "stage": "Series C",
+    "teamSizeRange": "1-10",
+    "totalRaised": 199000000,
+    "founders": [
+      {
+        "name": "Chad Rigetti",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "id": "alchemist-bosonq-psi-bqp",
+    "source": "alchemist",
+    "name": "BosonQ Psi (BQP)",
+    "description": "Exponentially compressing product cycles by years to save $Bn for heavy-industry manufacturers by making simulations 10X faster, more accurate, & cost-effective, using quantum algorithms",
+    "logo": "",
+    "website": "https://www.bosonqpsi.com",
+    "location": "New York, NY, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2023,
+    "program": "Alchemist Class 34",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "stage": "Seed",
+    "teamSizeRange": "11-50",
+    "totalRaised": 10650000,
+    "founders": [
+      {
+        "name": "Abhishek Chopra",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rut Lineswala",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jash Minocha",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bosonq-psi",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "plugandplay-bosonq-psi"
+    ],
+    "websiteFrom": "plugandplay-bosonq-psi",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "bqpsim.com",
+    "wikidata": "Q130286900"
+  },
+  {
+    "id": "alchemist-entropica-labs",
+    "source": "alchemist",
+    "name": "Entropica Labs",
+    "description": "Software infrastructure that turns quantum hardware into programmable computers.",
+    "logo": "",
+    "website": "",
+    "location": "Singapore",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum",
+      "Developer Tools"
+    ],
+    "year": 2025,
+    "program": "Alchemist Class 41",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "stage": "Series A",
+    "teamSizeRange": "11-50",
+    "totalRaised": 9150000,
+    "founders": [
+      {
+        "name": "Tommaso Demarie",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ewan Munro",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jing Hao Chai",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Singapore"
+    },
+    "country": "Singapore",
+    "alsoIn": [
+      "ef"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "ef-entropica-labs"
+    ]
+  },
+  {
+    "id": "alchemist-qodex-quantum",
+    "source": "alchemist",
+    "name": "QodeX Quantum",
+    "description": "QodeX Quantum builds a platform to train and deploy quantum-native AI models for research and engineering companies - faster, cheaper, and beyond classical limits.",
+    "logo": "",
+    "website": "",
+    "location": "Chicago, IL, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Alchemist Class 41",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "stage": "Pre-Seed",
+    "teamSizeRange": "1-10",
+    "totalRaised": 1495000,
+    "founders": [
+      {
+        "name": "Stuart Pino",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dr. Ethan Evans",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dr. Jeffrey Dale",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dr. Zachary Bradshaw",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Josselin Milloz",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Brian Fritton",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Together",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "id": "alchemist-qoro-quantum",
+    "source": "alchemist",
+    "name": "Qoro Quantum",
+    "description": "We are the Anyscale for quantum computing.",
+    "logo": "",
+    "website": "https://qoroquantum.net/",
+    "location": "London, UK",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2025,
+    "program": "Alchemist Class 41",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "stage": "Pre-Seed",
+    "teamSizeRange": "1-10",
+    "totalRaised": 750000,
+    "founders": [
+      {
+        "name": "Dan Holme",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Stephen DiAdamo",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "UK"
+    },
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-04-09",
+        "stage": "Pre-Seed",
+        "amountEur": 641849,
+        "investors": [
+          "Ada Ventures",
+          "Polsky Center for Entrepreneurship and Innovation",
+          "Superangels Venture Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/E608BFBF-F078-473F-9945-3153E5CC3239"
+      }
+    ]
+  },
+  {
+    "id": "alchemist-sqk-inc",
+    "source": "alchemist",
+    "name": "SQK Inc.",
+    "description": "Hallucination free Medical Imaging Reconstruction and Refinement by Quantum AI",
+    "logo": "",
+    "website": "",
+    "location": "Seattle, WA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare",
+      "Quantum"
+    ],
+    "year": 2025,
+    "program": "Alchemist Class 41",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "stage": "Pre-Seed",
+    "teamSizeRange": "11-50",
+    "totalRaised": 200000,
+    "founders": [
+      {
+        "name": "Brandon Kim",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lucas Son",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "id": "alchemist-bluequbit",
+    "source": "alchemist",
+    "name": "BlueQubit",
+    "description": "Building First-in-Class Quantum Software and Accelerating Quantum Revolution",
+    "logo": "",
+    "website": "https://www.bluequbit.io/",
+    "location": "Palo Alto, CA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2022,
+    "program": "Alchemist Class 32",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "stage": "Pre-Seed",
+    "teamSizeRange": "11-50",
+    "founders": [
+      {
+        "name": "Hrant Gharibyan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Hayk Tepanyan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/bluequbit"
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "cdl"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "cdl-bluequbit"
+    ],
+    "websiteFrom": "cdl-bluequbit",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q136674530"
+  },
+  {
+    "source": "plugandplay",
+    "name": "Quantaglion",
+    "description": "Quantaglion is a venture company to manufacture quantum random number chips using nuclear collapse.",
+    "logo": "",
+    "website": "https://www.quantaglion.com/",
+    "location": "Japan",
+    "region": "Asia",
+    "subregion": "",
+    "tags": [
+      "Quantum",
+      "Semiconductors"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tokyo",
+      "state_province": "Japan",
+      "country": "Japan"
+    },
+    "id": "plugandplay-quantaglion",
+    "country": "Japan",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
     "source": "cdl",
     "name": "Adaptive Finance",
     "description": "Adaptive Finance is building a machine learning-based hedge fund that will predict equity prices. Their algorithms benefit from the use of quantum classifiers and the overall investment strategy will be set by co-founders with more than a decade’s worth of combined experience on Bay Street.",
@@ -388,6 +859,46 @@
   },
   {
     "source": "cdl",
+    "name": "Artiste-qb Net",
+    "description": "Artiste-qb Net offers a turnkey solution for Quantum Computing and Quantum Machine Learning development, as well as quantum ready business-to-business (B2B) solutions and consulting services to tackle the new quantum frontier of information technology.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2018/10/ArtisteQB-Logo.png",
+    "website": "https://artiste-qb.net",
+    "sourceUrl": "https://creativedestructionlab.com/companies/artiste-qb/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum",
+      "AI"
+    ],
+    "year": "",
+    "program": "Creative Destruction Lab",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-artiste-qb-net",
+    "country": "",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "cdl",
     "name": "Beit",
     "description": "Beit provides optimization solutions for complex industrial and commercial processes. Its initial focus will be on travelling salesman and bin packing–type problems as applied to robotized warehouses and the ecommerce industry.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2019/06/Beittech.png",
@@ -422,6 +933,45 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "cdl",
+    "name": "Black Brane Systems, Inc.",
+    "description": "Vendor-agnostic Automatic Quantum Programming, and Quantum Virtualization tools for domain-driven synthesis and assembly of robust adaptive dynamic quantum programs.",
+    "logo": "https://creativedestructionlab.com/wp-content/themes/cdl%20%282023-03-10%29/assets/img/logo-placeholder.png",
+    "website": "https://blackbrane.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/black-brane-systems-inc/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": "",
+    "program": "Creative Destruction Lab",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-black-brane-systems-inc",
+    "country": "",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
@@ -726,6 +1276,50 @@
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q117406816",
     "countryVia": "Wikidata"
+  },
+  {
+    "source": "cdl",
+    "name": "Dotphoton",
+    "description": "Dotphoton is quantum-based software for reliable image-data compression and optimization for AI and critical applications in health care, earth observation, and automotive markets.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2020/06/Dotphoton_Alumni.png",
+    "website": "https://dotphoton.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/dotphoton/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2019,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/dotphoton",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-dotphoton",
+    "country": "Switzerland",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "plugandplay-dotphoton"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "cdl",
@@ -1772,6 +2366,45 @@
       "chance": 12,
       "times": 2
     }
+  },
+  {
+    "source": "cdl",
+    "name": "Nano-Lit Technologies BC",
+    "description": "Nano-Lit is a quantum dot technology company that delivers next generation lighting solutions. Their Smart Lights enables improved color purity, higher energy efficiency, flexibility and lower costs.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2018/07/nano-lit.jpg",
+    "website": "https://www.nano-lit.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/nano-lit-technologies-bc/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2017,
+    "program": "Creative Destruction Lab Vancouver",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-nano-lit-technologies-bc",
+    "country": "",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -3337,6 +3970,43 @@
   },
   {
     "source": "cdl",
+    "name": "QuWare",
+    "description": "QuWare creates quantum light – entangled twin photons – generated from self-contained, mass-producible chips. The light source facilitates detailed 3D deep-tissue imaging of live cells within the body.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2017/07/Quware.png",
+    "website": "https://www.quware.ca/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/quware/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2016,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-quware",
+    "country": "Canada",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "source": "cdl",
     "name": "Red Blue Quantum",
     "description": "Red Blue Quantum Inc. (RBQ) is developing an integrated stack of services for superconducting chips, including design, fabrication, and experimental characterization. Unlike competitors offering fragmented solutions, RBQ provides a one-stop shop with a 6-month turnaround time from design to experimental characterization. This integrated approach removes inefficiencies, reduces costs, and accelerates development cycles for quantum and classical computing applications.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/01/Red-Blue-Quantum-CDL.jpg",
@@ -3372,6 +4042,64 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "cdl",
+    "name": "Rigetti",
+    "description": "Quantum coherent supercomputing.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2018/12/Rigetti.png",
+    "website": "https://www.rigetti.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/rigetti/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": "",
+    "program": "Creative Destruction Lab",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Chad Rigetti",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/chad-rigetti-9891562",
+        "twitter": "https://twitter.com/ChadRigetti",
+        "bio": "I build quantum computers. Founder of Rigetti Computing (YC S14, NASDAQ: RGTI). ex-IBM. Yale Ph.D.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9e4ac4daf1a3a94aea2e758ffff39833656fd3bf.jpg",
+        "active": false
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rigetti-computing",
+      "twitter": "https://x.com/rigetti",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/rigetti-computing"
+    },
+    "extra": {
+      "country": ""
+    },
+    "status": "public",
+    "id": "cdl-rigetti",
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "yc-rigetti-computing"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q38819634",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -3871,5 +4599,1680 @@
       "chance": 10,
       "times": 1.7
     }
+  },
+  {
+    "source": "eic",
+    "name": "Sparrow Quantum",
+    "description": "Sparrow Quantum (SQ) is a Danish quantum technology SME dedicated to advancing the frontier of light-matter interfaces, with a successful history in developing deterministic single-photon sources (SPS).",
+    "logo": "",
+    "website": "https://sparrowquantum.com/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101296899",
+    "location": "Frederiksberg, Denmark",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/sparrow-quantum",
+      "twitter": "https://x.com/sparrow_quantum",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Frederiksberg",
+      "country": "Denmark",
+      "eicId": "918748402"
+    },
+    "grants": [
+      {
+        "date": "2026-05-28",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "QPAIR",
+        "url": "https://cordis.europa.eu/project/id/101296899"
+      },
+      {
+        "date": "2022-06-20",
+        "amountEur": 2490743,
+        "program": "EIC Accelerator",
+        "project": "QTOOL",
+        "url": "https://cordis.europa.eu/project/id/190120340"
+      }
+    ],
+    "country": "Denmark",
+    "alsoIn": [],
+    "id": "eic-sparrow-quantum",
+    "tagsVia": "description",
+    "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-04-10",
+        "stage": "Series A",
+        "amountEur": 21500000,
+        "investors": [
+          "2xN",
+          "EIFO",
+          "European Innovation Council (EIC)",
+          "LIFTT",
+          "Novo Holdings",
+          "PensionDanmark"
+        ],
+        "url": "https://funding.tech.eu/deals/175518EB-6AD1-468C-9BF8-C6F903452479"
+      },
+      {
+        "date": "2023-05-11",
+        "stage": "Seed",
+        "amountEur": 4100000,
+        "investors": [
+          "2xN",
+          "European Innovation Council (EIC)",
+          "LIFTT"
+        ],
+        "url": "https://funding.tech.eu/deals/FCD9240C-7723-4BBB-A7C8-D8133F30DF3B"
+      }
+    ],
+    "wikidata": "Q131439282",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-09-04",
+        "title": "Quantum Internet Alliance - Phase2",
+        "step": "Horizon Europe",
+        "amountEur": 71250,
+        "url": "https://cordis.europa.eu/project/id/101297140"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-07-08",
+        "title": "Photonics for Quantum Pilot Line",
+        "step": "Horizon Europe",
+        "amountEur": 2000000,
+        "url": "https://cordis.europa.eu/project/id/101291189"
+      },
+      {
+        "kind": "eu",
+        "date": "2016-07-26",
+        "title": "Commercialization of Single-Photon Light Sources",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/736112"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 13,
+      "times": 2.2
+    }
+  },
+  {
+    "source": "eic",
+    "name": "Alice & Bob",
+    "description": "Building universal quantum computers with self-correcting cat-qubit technology",
+    "logo": "",
+    "website": "https://alice-bob.com/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190110172",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/alice-bob",
+      "twitter": "https://x.com/Alice__Bob",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/alice-bob"
+    },
+    "extra": {
+      "city": "Paris",
+      "country": "France",
+      "eicId": "891144142"
+    },
+    "grants": [
+      {
+        "date": "2022-07-28",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "CatQubit",
+        "url": "https://cordis.europa.eu/project/id/190110172"
+      }
+    ],
+    "country": "France",
+    "alsoIn": [],
+    "id": "eic-alice-bob",
+    "tagsVia": "description",
+    "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-05-22",
+        "stage": "Series B",
+        "amountEur": null,
+        "investors": [
+          "NVentures"
+        ],
+        "url": "https://funding.tech.eu/deals/541CDD2D-614E-4078-B531-1D3B6E503968"
+      },
+      {
+        "date": "2026-04-01",
+        "stage": "Grant",
+        "amountEur": 3360620,
+        "investors": [
+          "U.S. Department of Energy’s Advanced Research Projects Agency-Energy (ARPA-E) Quantum Computing for Computational Chemistry (QC 3) programme"
+        ],
+        "url": "https://funding.tech.eu/deals/B0EC3019-ACAB-4E49-B6DB-F4D6A0638560"
+      },
+      {
+        "date": "2025-01-28",
+        "stage": "Series B",
+        "amountEur": 100000000,
+        "investors": [
+          "Axa Venture Partners (AVP)",
+          "Bpifrance",
+          "Future French Champions"
+        ],
+        "url": "https://funding.tech.eu/deals/2619C88D-1359-417C-AB57-3A63AB500899"
+      },
+      {
+        "date": "2024-03-26",
+        "stage": "Grant",
+        "amountEur": 16500000,
+        "investors": [
+          "France 2030"
+        ],
+        "url": "https://funding.tech.eu/deals/67DF69A7-6314-4CA1-8861-1FADD34CCDCA"
+      },
+      {
+        "date": "2022-03-10",
+        "stage": "Series A",
+        "amountEur": 27000000,
+        "investors": [
+          "Bpifrance’s Digital Venture fund",
+          "Breega",
+          "Elaia",
+          "Supernova Invest"
+        ],
+        "url": "https://funding.tech.eu/deals/E36F68AE-4A94-4BBA-A1EC-7791E8C44207"
+      },
+      {
+        "date": "2020-05-26",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/5FFE1483-50DE-414C-E336-08D91092C887"
+      }
+    ],
+    "wikidata": "Q111452775",
+    "founded": 2020,
+    "foundedVia": "Wikidata",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-07-22",
+        "title": "Universal European Quantum Software Stack",
+        "step": "Horizon Europe",
+        "amountEur": 217500,
+        "url": "https://cordis.europa.eu/project/id/101297083"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-07-08",
+        "title": "Bridging Quantum and Classical Error Correction for Scalable Fault-tolerant Quantum Computing",
+        "step": "Horizon Europe",
+        "amountEur": 314669,
+        "url": "https://cordis.europa.eu/project/id/101312335"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-04-29",
+        "title": "Superconducting european quantum pilot line",
+        "step": "Horizon Europe",
+        "amountEur": 150000,
+        "url": "https://cordis.europa.eu/project/id/101286304"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-06-11",
+        "title": "Advanced Research on Cryogenic Technologies for Innovative Computing",
+        "step": "Horizon Europe",
+        "amountEur": 88813,
+        "url": "https://cordis.europa.eu/project/id/101139908"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-04-19",
+        "title": "Qu-Test",
+        "step": "Horizon Europe",
+        "amountEur": 67500,
+        "url": "https://cordis.europa.eu/project/id/101113901"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-04-03",
+        "title": "Open Superconducting Quantum Computers (OpenSuperQPlus)",
+        "step": "Horizon Europe",
+        "amountEur": 487000,
+        "url": "https://cordis.europa.eu/project/id/101113946"
+      }
+    ]
+  },
+  {
+    "source": "eic",
+    "name": "QphoX",
+    "description": "Developing the world’s first quantum modem",
+    "logo": "",
+    "website": "https://qphox.eu/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190109269",
+    "location": "Delft, Netherlands",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Delft",
+      "country": "Netherlands",
+      "eicId": "890638966"
+    },
+    "grants": [
+      {
+        "date": "2022-09-02",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "QModem",
+        "url": "https://cordis.europa.eu/project/id/190109269"
+      }
+    ],
+    "country": "Netherlands",
+    "alsoIn": [
+      "cdl"
+    ],
+    "id": "eic-qphox",
+    "tagsVia": "description",
+    "sameAs": [
+      "cdl-qphox"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-12-16",
+        "stage": "Series A",
+        "amountEur": 25000000,
+        "investors": [
+          "European Innovation Council (EIC)",
+          "Ground State Ventures",
+          "High-Tech Gründerfonds",
+          "imec.xpand",
+          "Paeonia Capital",
+          "QAI Ventures",
+          "Quantonation",
+          "Santander Climate Fund",
+          "Speedinvest",
+          "Waves Capital",
+          "Wind Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/3B89E4E9-7D5B-4E25-AFB1-999C634C7AFA"
+      },
+      {
+        "date": "2024-01-17",
+        "stage": "",
+        "amountEur": 8000000,
+        "investors": [
+          "Delft Enterprises",
+          "EIC Fund",
+          "High-Tech Gründerfonds",
+          "QDNL Participations",
+          "Quantonation",
+          "Speedinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/F13D23AC-FAF6-498C-BA14-FEC6E2009226"
+      },
+      {
+        "date": "2021-05-12",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "High-Tech Gründerfonds (HTGF)",
+          "Quantonation",
+          "Speedinvest",
+          "TU Delft"
+        ],
+        "url": "https://funding.tech.eu/deals/D3111E48-150C-4EDD-A2EC-3857F6819B9C"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-07-08",
+        "title": "Photonics for Quantum Pilot Line",
+        "step": "Horizon Europe",
+        "amountEur": 625000,
+        "url": "https://cordis.europa.eu/project/id/101291189"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-04-29",
+        "title": "Superconducting european quantum pilot line",
+        "step": "Horizon Europe",
+        "amountEur": 399940,
+        "url": "https://cordis.europa.eu/project/id/101286304"
+      },
+      {
+        "kind": "eu",
+        "date": "2025-12-17",
+        "title": "Remote Entanglement Between a Superconducting and a Spin Qubit",
+        "step": "European Innovation Council",
+        "amountEur": 1321250,
+        "url": "https://cordis.europa.eu/project/id/101257526"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
+  },
+  {
+    "source": "eic",
+    "name": "Multiverse Computing",
+    "description": "SINGULARITY: The first quantum software toolbox for finance",
+    "logo": "",
+    "website": "https://www.multiversecomputing.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190145380",
+    "location": "San Sebastian, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum",
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/multiversecomputing",
+      "twitter": "https://x.com/multiversecompu",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/multiverse-computing"
+    },
+    "extra": {
+      "city": "San Sebastian",
+      "country": "Spain",
+      "eicId": "891294395"
+    },
+    "grants": [
+      {
+        "date": "2022-10-13",
+        "amountEur": 1773750,
+        "program": "EIC Accelerator",
+        "project": "SINGULARITY",
+        "url": "https://cordis.europa.eu/project/id/190145380"
+      }
+    ],
+    "country": "Spain",
+    "alsoIn": [
+      "cdl",
+      "plugandplay"
+    ],
+    "id": "eic-multiverse-computing",
+    "tagsVia": "description",
+    "sameAs": [
+      "plugandplay-multiverse-computing",
+      "cdl-multiverse-computing"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-07-27",
+        "stage": "Series C",
+        "amountEur": null,
+        "investors": [
+          "BNPP SIVF",
+          "Bullhound Capital",
+          "Forgepoint Capital International",
+          "Orange Ventures",
+          "Santander Alternative Investments",
+          "Scania Invest",
+          "Tikehau Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/BC92F8F7-AACD-4649-A525-D6A31855EC60"
+      },
+      {
+        "date": "2025-06-12",
+        "stage": "Series B",
+        "amountEur": 189000000,
+        "investors": [
+          "Bullhound Capital",
+          "Capital Riesgo de Euskadi - Grupo SPRI",
+          "CDP Venture Capital",
+          "Forgepoint Capital International",
+          "HP Tech Ventures",
+          "Santander Climate VC",
+          "SETT",
+          "Toshiba"
+        ],
+        "url": "https://funding.tech.eu/deals/C5E98AFD-A7FA-45B9-B8EB-25D5AA2DA6DE"
+      },
+      {
+        "date": "2025-03-05",
+        "stage": "",
+        "amountEur": 67000000,
+        "investors": [
+          "Spanish Society for Technological Transformation"
+        ],
+        "url": "https://funding.tech.eu/deals/35F1697F-FCF7-4FF2-8973-50E9A171F296"
+      },
+      {
+        "date": "2024-12-06",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "CDP Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/8B3D84E3-EB44-475F-83E6-78CCDEAD77F6"
+      },
+      {
+        "date": "2024-03-05",
+        "stage": "",
+        "amountEur": 25000000,
+        "investors": [
+          "Columbus Venture Partners",
+          "European Innovation Council Fund",
+          "Indi Partners",
+          "Quantonation Ventures",
+          "Redstone QAI Quantum Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/304D65AB-E8E2-4FCD-A2EA-1BA4E5F55BB2"
+      },
+      {
+        "date": "2021-12-20",
+        "stage": "",
+        "amountEur": 12500000,
+        "investors": [
+          "European Innovation Council (EIC)"
+        ],
+        "url": "https://funding.tech.eu/deals/3FAC54A7-577B-4961-8431-BCECD9DF5F12"
+      },
+      {
+        "date": "2021-10-21",
+        "stage": "Seed",
+        "amountEur": 10000000,
+        "investors": [
+          "Clave Capital",
+          "Easo Ventures",
+          "Ezten Venture Capital Fund",
+          "Ikerlan",
+          "Inveready",
+          "JME Ventures",
+          "LKS",
+          "Penja Strategy",
+          "Quantonation",
+          "SEED GIPUZKOA"
+        ],
+        "url": "https://funding.tech.eu/deals/A2ABFBBC-F3AE-45CA-943A-A84DE74D01A2"
+      }
+    ],
+    "wikidata": "Q77976802",
+    "founded": 2019,
+    "foundedVia": "Wikidata",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-10-23",
+        "title": "Building a trustworthy generative ai agents ecosystem for european cyber-resilience and compliance",
+        "step": "Horizon Europe",
+        "amountEur": 487500,
+        "url": "https://cordis.europa.eu/project/id/101309075"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-05-28",
+        "title": "EUROpean 3C Networks for Secure Telco-Cloud-Edge",
+        "step": "Horizon Europe",
+        "amountEur": 358750,
+        "url": "https://cordis.europa.eu/project/id/101297599"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-05-22",
+        "title": "Optimising Performance and Trust for Integrity-driven Modular genAI Software Engineering",
+        "step": "Horizon Europe",
+        "amountEur": 217656,
+        "url": "https://cordis.europa.eu/project/id/101296742"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-05-20",
+        "title": "Quantum Virtual Ecosystem for a unified Runtime for agnostic Software Engineering",
+        "step": "Horizon Europe",
+        "amountEur": 440625,
+        "url": "https://cordis.europa.eu/project/id/101293734"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-05-13",
+        "title": "Generative Robotics & AI for EU Industrial Leadership",
+        "step": "Horizon Europe",
+        "amountEur": 801625,
+        "url": "https://cordis.europa.eu/project/id/101298421"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-03-25",
+        "title": "Cardio-Oncology Multidisciplinary Patient ASsistance Solution",
+        "step": "Horizon Europe",
+        "amountEur": 225150,
+        "url": "https://cordis.europa.eu/project/id/101253264"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-05-15",
+        "title": "Arrowhead Flexible Production Value Networks",
+        "step": "Horizon Europe",
+        "amountEur": 179625,
+        "url": "https://cordis.europa.eu/project/id/101111977"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-05-10",
+        "title": "Artificial Intelligence in Manufacturing leading to Sustainability and Industry5.0",
+        "step": "Horizon Europe",
+        "amountEur": 162750,
+        "url": "https://cordis.europa.eu/project/id/101112089"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-06-22",
+        "title": "Integrated GermaNIum quanTum tEchnology",
+        "step": "Horizon Europe",
+        "amountEur": 210625,
+        "url": "https://cordis.europa.eu/project/id/101069515"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 12,
+      "times": 2
+    }
+  },
+  {
+    "source": "eic",
+    "name": "Quandela",
+    "description": "Scalable Entangled-Photon based Optical Quantum Computers",
+    "logo": "",
+    "website": "http://quandela.com/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190188855",
+    "location": "Massy, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/quandela",
+      "twitter": "https://x.com/Quandela_off",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/quandela"
+    },
+    "extra": {
+      "city": "Massy",
+      "country": "France",
+      "eicId": "910878695"
+    },
+    "grants": [
+      {
+        "date": "2022-12-19",
+        "amountEur": 2499000,
+        "program": "EIC Accelerator",
+        "project": "sepoqc",
+        "url": "https://cordis.europa.eu/project/id/190188855"
+      }
+    ],
+    "country": "France",
+    "alsoIn": [],
+    "id": "eic-quandela",
+    "tagsVia": "description",
+    "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-12-01",
+        "stage": "",
+        "amountEur": 130000000,
+        "investors": [
+          "574 Invest",
+          "ALC Capital",
+          "Equans",
+          "Existing investors",
+          "Firgun Ventures",
+          "Habert Dassault Finance",
+          "King William Street"
+        ],
+        "url": "https://funding.tech.eu/deals/6DD2B68D-5C11-444B-8EB8-7C2D2DDAD187"
+      },
+      {
+        "date": "2023-11-07",
+        "stage": "",
+        "amountEur": 50000000,
+        "investors": [
+          "Bpifrance",
+          "Crédit Mutuel Innovation",
+          "European Innovation Council",
+          "Omnes Capital",
+          "Quantonation",
+          "Serena"
+        ],
+        "url": "https://funding.tech.eu/deals/2CB62EC7-5101-4259-9878-390C40379A3A"
+      },
+      {
+        "date": "2021-11-16",
+        "stage": "",
+        "amountEur": 15000000,
+        "investors": [
+          "Defense Innovation Fund",
+          "Omnes Venture Capital",
+          "Quantonation"
+        ],
+        "url": "https://funding.tech.eu/deals/AA11B8EB-781D-4E3F-887A-D46ABDAF755A"
+      }
+    ],
+    "wikidata": "Q97065382",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-07-22",
+        "title": "Universal European Quantum Software Stack",
+        "step": "Horizon Europe",
+        "amountEur": 37500,
+        "url": "https://cordis.europa.eu/project/id/101297083"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-07-08",
+        "title": "Photonics for Quantum Pilot Line",
+        "step": "Horizon Europe",
+        "amountEur": 500000,
+        "url": "https://cordis.europa.eu/project/id/101291189"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-07-08",
+        "title": "Bridging Quantum and Classical Error Correction for Scalable Fault-tolerant Quantum Computing",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101312335"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-06-30",
+        "title": "A Photonic Quantum Computer",
+        "step": "Horizon Europe",
+        "amountEur": 314669,
+        "url": "https://cordis.europa.eu/project/id/101312868"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-02-23",
+        "title": "Quantum Grenoble 2",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101261699"
+      },
+      {
+        "kind": "eu",
+        "date": "2025-05-28",
+        "title": "Université Paris-Saclay Scientific Training And Research programme for the next generation of Physicists",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101216532"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-07-15",
+        "title": "Quantum Computing and its Calculi",
+        "step": "Horizon Europe",
+        "amountEur": 9200,
+        "url": "https://cordis.europa.eu/project/id/101182520"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-11-15",
+        "title": "European Photonic Quantum Computer",
+        "step": "Horizon Europe",
+        "amountEur": 850000,
+        "url": "https://cordis.europa.eu/project/id/101135288"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-10-27",
+        "title": "QUantum reservoir cOmputing based on eNgineered DEfect NetworkS in trAnsition meTal dichalcogEnides",
+        "step": "European Innovation Council",
+        "amountEur": 243763,
+        "url": "https://cordis.europa.eu/project/id/101130384"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-07-05",
+        "title": "Tensor modEliNg, geOmetRy and optimiSation",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101120296"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-04-19",
+        "title": "Qu-Test",
+        "step": "Horizon Europe",
+        "amountEur": 109158,
+        "url": "https://cordis.europa.eu/project/id/101113901"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-04-19",
+        "title": "Experimental production capabilities for quantum technologies in Europe",
+        "step": "Horizon Europe",
+        "amountEur": 82475,
+        "url": "https://cordis.europa.eu/project/id/101113983"
+      }
+    ]
+  },
+  {
+    "source": "eic",
+    "name": "Alpine Quantum Technologies",
+    "description": "Quantum Computers for Data Centers",
+    "logo": "",
+    "website": "https://www.aqt.eu",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190118992",
+    "location": "Innsbruck, Austria",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/alpine-quantum-technologies-gmbh",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/alpine-quantum-technologies-gmbh"
+    },
+    "extra": {
+      "city": "Innsbruck",
+      "country": "Austria",
+      "eicId": "902939924"
+    },
+    "grants": [
+      {
+        "date": "2023-03-29",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "QCDC",
+        "url": "https://cordis.europa.eu/project/id/190118992"
+      }
+    ],
+    "country": "Austria",
+    "alsoIn": [
+      "cdl"
+    ],
+    "id": "eic-alpine-quantum-technologies",
+    "tagsVia": "description",
+    "sameAs": [
+      "cdl-alpine-quantum-technologies"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q103462962",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-09-04",
+        "title": "Quantum Internet Alliance - Phase2",
+        "step": "Horizon Europe",
+        "amountEur": 1154830,
+        "url": "https://cordis.europa.eu/project/id/101297140"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-07-22",
+        "title": "Universal European Quantum Software Stack",
+        "step": "Horizon Europe",
+        "amountEur": 537375,
+        "url": "https://cordis.europa.eu/project/id/101297083"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-07-08",
+        "title": "Photonics for Quantum Pilot Line",
+        "step": "Horizon Europe",
+        "amountEur": 374787,
+        "url": "https://cordis.europa.eu/project/id/101291189"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-03-02",
+        "title": "Championing a european advanced manufacturing pilot line of ion-traps, specific grant agreement 1",
+        "step": "Horizon Europe",
+        "amountEur": 999882,
+        "url": "https://cordis.europa.eu/project/id/101288915"
+      },
+      {
+        "kind": "eu",
+        "date": "2025-05-12",
+        "title": "2d-ion crystals for quantum computing and near-term quantum applications",
+        "step": "Horizon Europe",
+        "amountEur": 15000,
+        "url": "https://cordis.europa.eu/project/id/101213371"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-03-31",
+        "title": "Modular Industrial Large-scaLE quaNtum computing with trapped IONs, phase 1",
+        "step": "Horizon Europe",
+        "amountEur": 3949614,
+        "url": "https://cordis.europa.eu/project/id/101114305"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-03-27",
+        "title": "Programmable Atomic Large-scale Quantum Simulation 2 - SGA1",
+        "step": "Horizon Europe",
+        "amountEur": 181250,
+        "url": "https://cordis.europa.eu/project/id/101113690"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-11-17",
+        "title": "Quantum Internet Alliance - Phase1",
+        "step": "Horizon Europe",
+        "amountEur": 373500,
+        "url": "https://cordis.europa.eu/project/id/101102140"
+      }
+    ]
+  },
+  {
+    "source": "eic",
+    "name": "Kiutra",
+    "description": "Democratizing Cryogenic Measurements for the Quantum Ecosystem",
+    "logo": "",
+    "website": "https://kiutra.com/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101188707",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Munich",
+      "country": "Germany",
+      "eicId": "899789946"
+    },
+    "grants": [
+      {
+        "date": "2024-11-20",
+        "amountEur": 2499963,
+        "program": "EIC Accelerator",
+        "project": "CRYOFAST",
+        "url": "https://cordis.europa.eu/project/id/101188707"
+      },
+      {
+        "date": "2020-08-10",
+        "amountEur": 1517863,
+        "program": "EIC Accelerator pilot",
+        "project": "CADR",
+        "url": "https://cordis.europa.eu/project/id/960217"
+      }
+    ],
+    "country": "Germany",
+    "alsoIn": [],
+    "id": "eic-kiutra",
+    "tagsVia": "description",
+    "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@kiutra.com",
+    "rounds": [
+      {
+        "date": "2025-10-03",
+        "stage": "",
+        "amountEur": 13000000,
+        "investors": [
+          "55 North",
+          "existing backers",
+          "High-Tech Gründerfonds",
+          "NovaCapital"
+        ],
+        "url": "https://funding.tech.eu/deals/06A83F0F-48DF-4700-A4FF-33DE6BEAEFFD"
+      },
+      {
+        "date": "2021-11-24",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "APEX Ventures",
+          "High-Tech Gründerfonds (HTGF)",
+          "Initiative for Industrial Innovators",
+          "Trumpf Venture",
+          "Verve Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/824E255C-2F08-41A4-A9E2-9F876B4D4988"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-02-23",
+        "title": "Quantum Grenoble 2",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101261699"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-06-13",
+        "title": "Large-scale magnetic cooling",
+        "step": "European Innovation Council",
+        "amountEur": 3968750,
+        "url": "https://cordis.europa.eu/project/id/101161522"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-03-31",
+        "title": "Modular Industrial Large-scaLE quaNtum computing with trapped IONs, phase 1",
+        "step": "Horizon Europe",
+        "amountEur": 1034231,
+        "url": "https://cordis.europa.eu/project/id/101114305"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-10-13",
+        "title": "Quantum Grenoble Doctoral Programme",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101081458"
+      },
+      {
+        "kind": "eu",
+        "date": "2021-05-12",
+        "title": "Materials for Quantum Computing",
+        "step": "Horizon 2020",
+        "amountEur": 255922,
+        "url": "https://cordis.europa.eu/project/id/101007322"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-07-22",
+        "title": "Novel cooling system for the cryogen-free, continuous, and fully-automatic generation of very low temperatures near absolute zero.",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/878074"
+      }
+    ]
+  },
+  {
+    "source": "eic",
+    "name": "Quantum Transistors Technology",
+    "description": "A Million Qubit Quantum Computer - Highly Scalable Solid State Quantum Computing Platform With Native Optical Networking",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101188457",
+    "location": "Binyamina, Israel",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Binyamina",
+      "country": "Israel",
+      "eicId": "881290591"
+    },
+    "grants": [
+      {
+        "date": "2024-11-20",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "QUANTITATIVE",
+        "url": "https://cordis.europa.eu/project/id/101188457"
+      }
+    ],
+    "country": "Israel",
+    "alsoIn": [],
+    "id": "eic-quantum-transistors-technology",
+    "tagsVia": "description",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-09-04",
+        "title": "Diamond for Industry REady Quantum Technologies",
+        "step": "Horizon Europe",
+        "amountEur": 1700000,
+        "url": "https://cordis.europa.eu/project/id/101291215"
+      }
+    ]
+  },
+  {
+    "source": "eic",
+    "name": "Welinq",
+    "description": "Welinq will make the interconnection of QPUs a reality and secure Europe’s quantum industry leadership.",
+    "logo": "",
+    "website": "https://www.welinq.fr/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101188682",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/welinqquantum",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Paris",
+      "country": "France",
+      "eicId": "887983203"
+    },
+    "grants": [
+      {
+        "date": "2024-12-05",
+        "amountEur": 2486313,
+        "program": "EIC Accelerator",
+        "project": "SQOUT",
+        "url": "https://cordis.europa.eu/project/id/101188682"
+      }
+    ],
+    "country": "France",
+    "alsoIn": [
+      "cdl"
+    ],
+    "id": "eic-welinq",
+    "tagsVia": "description",
+    "sameAs": [
+      "cdl-welinq"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@welinq.fr",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-09-18",
+        "title": "Quantum Pilot Line for production of Advanced chips for Neutral atom European Technologies - Specific Agreement 1",
+        "step": "Horizon Europe",
+        "amountEur": 220000,
+        "url": "https://cordis.europa.eu/project/id/101291743"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-09-04",
+        "title": "Quantum Internet Alliance - Phase2",
+        "step": "Horizon Europe",
+        "amountEur": 3176625,
+        "url": "https://cordis.europa.eu/project/id/101297140"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-06-30",
+        "title": "A Photonic Quantum Computer",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101312868"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-03-15",
+        "title": "Industry-grade Quantum Memory Links enabling the Quantum Internet",
+        "step": "European Innovation Council",
+        "amountEur": 2499375,
+        "url": "https://cordis.europa.eu/project/id/101159159"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-11-17",
+        "title": "Quantum Internet Alliance - Phase1",
+        "step": "Horizon Europe",
+        "amountEur": 649500,
+        "url": "https://cordis.europa.eu/project/id/101102140"
+      }
+    ]
+  },
+  {
+    "source": "eic",
+    "name": "eleQtron",
+    "description": "All-integrated on-chip ion trap towards fault-tolerant quantum computing",
+    "logo": "",
+    "website": "https://eleqtron.com/en/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101218305",
+    "location": "Siegen, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/eleqtron-qc",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Siegen",
+      "country": "Germany",
+      "eicId": "890574849"
+    },
+    "grants": [
+      {
+        "date": "2025-06-24",
+        "amountEur": 2495325,
+        "program": "EIC Accelerator",
+        "project": "MAGICAL",
+        "url": "https://cordis.europa.eu/project/id/101218305"
+      }
+    ],
+    "country": "Germany",
+    "alsoIn": [],
+    "id": "eic-eleqtron",
+    "tagsVia": "description",
+    "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-05-05",
+        "stage": "Series A",
+        "amountEur": 57000000,
+        "investors": [
+          "Schwarz Digits",
+          "European Innovation Council Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/6339475E-A0DF-4505-BCE4-FF321D106AB9"
+      },
+      {
+        "date": "2022-11-10",
+        "stage": "",
+        "amountEur": 6000000,
+        "investors": [
+          "Earlybird"
+        ],
+        "url": "https://funding.tech.eu/deals/40F56C72-9687-4B45-86AB-9091351CAB00"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-03-02",
+        "title": "Championing a european advanced manufacturing pilot line of ion-traps, specific grant agreement 1",
+        "step": "Horizon Europe",
+        "amountEur": 570450,
+        "url": "https://cordis.europa.eu/project/id/101288915"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.5
+    }
+  },
+  {
+    "source": "eic",
+    "name": "Qdevil",
+    "description": "Optimised auxiliary electronics system for quantum computing research",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/946372",
+    "location": "Copenhagen, Denmark",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "eicId": "907446059"
+    },
+    "grants": [
+      {
+        "date": "2020-02-19",
+        "amountEur": 977180,
+        "program": "EIC Accelerator pilot",
+        "project": "QCAUX",
+        "url": "https://cordis.europa.eu/project/id/946372"
+      }
+    ],
+    "country": "Denmark",
+    "alsoIn": [],
+    "id": "eic-qdevil",
+    "tagsVia": "description",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2022-06-22",
+        "title": "Integrated GermaNIum quanTum tEchnology",
+        "step": "Horizon Europe",
+        "amountEur": 375000,
+        "url": "https://cordis.europa.eu/project/id/101069515"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-04-26",
+        "title": "Optimized auxiliary electronics system for Quantum Computing (QC) research",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/868058"
+      }
+    ]
+  },
+  {
+    "source": "eic",
+    "name": "Qblox",
+    "description": "Qblox is a spin-out from Delft-based QuTech, one of Europe’s leading quantum technology hubs.",
+    "logo": "",
+    "website": "https://www.qblox.com/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/969201",
+    "location": "Delft, Netherlands",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2021,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/qblox",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Delft",
+      "country": "Netherlands",
+      "eicId": "893203258"
+    },
+    "grants": [
+      {
+        "date": "2021-02-18",
+        "amountEur": 2481938,
+        "program": "EIC Accelerator pilot",
+        "project": "Qblox",
+        "url": "https://cordis.europa.eu/project/id/969201"
+      }
+    ],
+    "country": "Netherlands",
+    "alsoIn": [],
+    "id": "eic-qblox",
+    "tagsVia": "description",
+    "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-06-20",
+        "stage": "Series A",
+        "amountEur": 24255994,
+        "investors": [
+          "European Innovation Council (EIC)",
+          "QDNL",
+          "Quantonation",
+          "The Invest-NL Deep Tech Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/45DA0C5C-1E3A-4000-B6AB-CA9C284B53E3"
+      }
+    ],
+    "wikidata": "Q124542271",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-09-04",
+        "title": "Quantum Internet Alliance - Phase2",
+        "step": "Horizon Europe",
+        "amountEur": 1638514,
+        "url": "https://cordis.europa.eu/project/id/101297140"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-07-05",
+        "title": "Initiative for european Semiconductor-based Large-scale Quantum computer",
+        "step": "Horizon Europe",
+        "amountEur": 791000,
+        "url": "https://cordis.europa.eu/project/id/101174557"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-06-11",
+        "title": "Advanced Research on Cryogenic Technologies for Innovative Computing",
+        "step": "Horizon Europe",
+        "amountEur": 591500,
+        "url": "https://cordis.europa.eu/project/id/101139908"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-09-07",
+        "title": "Scalable Hardware for Large-Scale Quantum Computing",
+        "step": "European Innovation Council",
+        "amountEur": 600125,
+        "url": "https://cordis.europa.eu/project/id/101136793"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-07-31",
+        "title": "Ferrotransmons and Ferrogatemons for Scalable Superconducting Quantum Computers",
+        "step": "European Innovation Council",
+        "amountEur": 763750,
+        "url": "https://cordis.europa.eu/project/id/101115548"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-11-17",
+        "title": "Quantum Internet Alliance - Phase1",
+        "step": "Horizon Europe",
+        "amountEur": 2290000,
+        "url": "https://cordis.europa.eu/project/id/101102140"
+      }
+    ]
+  },
+  {
+    "source": "eic",
+    "name": "Pasqal",
+    "description": "Pasqal is a spin-out from Institut d’Optique in Palaiseau, one of the leading quantum research centres in the world.",
+    "logo": "",
+    "website": "https://pasqal.io/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/968614",
+    "location": "Palaiseau, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2021,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Palaiseau",
+      "country": "France",
+      "eicId": "893652853"
+    },
+    "grants": [
+      {
+        "date": "2021-03-01",
+        "amountEur": 2495063,
+        "program": "EIC Accelerator pilot",
+        "project": "FRESNEL",
+        "url": "https://cordis.europa.eu/project/id/968614"
+      }
+    ],
+    "country": "France",
+    "alsoIn": [],
+    "id": "eic-pasqal",
+    "tagsVia": "description",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-11-06",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "LG Electronics"
+        ],
+        "url": "https://funding.tech.eu/deals/BD10167B-2356-4259-AC78-D951F6568EF2"
+      },
+      {
+        "date": "2023-01-24",
+        "stage": "Series B",
+        "amountEur": 100000000,
+        "investors": [
+          "Bpifrance",
+          "Daphni",
+          "Eni Next",
+          "European Innovation Council (EIC) Fund",
+          "Quantonation",
+          "Temasek",
+          "the Defense Innovation Fund",
+          "Wa’ed Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/91D378FB-3D1B-4933-8BBB-634A4703D44D"
+      },
+      {
+        "date": "2021-06-09",
+        "stage": "Series A",
+        "amountEur": 25000000,
+        "investors": [
+          "Daphni",
+          "Defense Innovation Fund",
+          "Eni Next",
+          "European Innovation Council (EIC)",
+          "Quantonation",
+          "Runa Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/91FA696D-D39B-425B-B991-0FD01993B77A"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-09-18",
+        "title": "Quantum Pilot Line for production of Advanced chips for Neutral atom European Technologies - Specific Agreement 1",
+        "step": "Horizon Europe",
+        "amountEur": 2401819,
+        "url": "https://cordis.europa.eu/project/id/101291743"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-09-04",
+        "title": "Quantum Internet Alliance - Phase2",
+        "step": "Horizon Europe",
+        "amountEur": 569000,
+        "url": "https://cordis.europa.eu/project/id/101297140"
+      },
+      {
+        "kind": "eu",
+        "date": "2026-07-08",
+        "title": "Bridging Quantum and Classical Error Correction for Scalable Fault-tolerant Quantum Computing",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101312335"
+      },
+      {
+        "kind": "eu",
+        "date": "2025-05-28",
+        "title": "Université Paris-Saclay Scientific Training And Research programme for the next generation of Physicists",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101216532"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-06-21",
+        "title": "Photon-Atom Non-linearities and Deterministic Applications via arrays",
+        "step": "European Innovation Council",
+        "amountEur": 1876816,
+        "url": "https://cordis.europa.eu/project/id/101115420"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-03-27",
+        "title": "Programmable Atomic Large-scale Quantum Simulation 2 - SGA1",
+        "step": "Horizon Europe",
+        "amountEur": 218225,
+        "url": "https://cordis.europa.eu/project/id/101113690"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-11-17",
+        "title": "Quantum Internet Alliance - Phase1",
+        "step": "Horizon Europe",
+        "amountEur": 757000,
+        "url": "https://cordis.europa.eu/project/id/101102140"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-08-19",
+        "title": "European infrastructure for Rydberg Quantum Computing",
+        "step": "Horizon Europe",
+        "amountEur": 602500,
+        "url": "https://cordis.europa.eu/project/id/101070144"
+      },
+      {
+        "kind": "eu",
+        "date": "2018-10-15",
+        "title": "Programmable Atomic Large-Scale Quantum Simulation",
+        "step": "Horizon 2020",
+        "url": "https://cordis.europa.eu/project/id/817482"
+      }
+    ]
   }
 ]

@@ -137,26 +137,26 @@ _Auto-generated from the dataset on 2026-12-23._
 15. **Techstars New York City Accelerator** — 279
 
 ## Top industries
-1. **Fintech** — 3216
-2. **AI** — 2766
-3. **SaaS** — 2048
-4. **Artificial intelligence and machine learning** — 1685
-5. **Healthcare** — 1505
-6. **Consumer** — 1314
+1. **Fintech** — 3404
+2. **AI** — 3314
+3. **SaaS** — 2146
+4. **Healthcare** — 1867
+5. **Artificial intelligence and machine learning** — 1685
+6. **Consumer** — 1342
 7. **Mobile** — 1165
-8. **Climate** — 921
-9. **Health** — 907
-10. **Developer Tools** — 797
-11. **Infrastructure** — 790
-12. **Manufacturing** — 768
-13. **Industrials** — 721
-14. **Health & Longevity** — 660
-15. **Engineering, Product and Design** — 641
-16. **Energy** — 618
-17. **Robotics** — 616
-18. **E-commerce** — 590
-19. **Healthtech** — 563
-20. **Insurtech** — 558
+8. **Climate** — 1018
+9. **Developer Tools** — 924
+10. **Health** — 907
+11. **Industrials** — 864
+12. **Infrastructure** — 790
+13. **Manufacturing** — 768
+14. **Energy** — 724
+15. **E-commerce** — 710
+16. **Robotics** — 672
+17. **Health & Longevity** — 660
+18. **Engineering, Product and Design** — 641
+19. **Biotech** — 610
+20. **Insurtech** — 577
 
 ## By region
 1. **Americas** — 5697

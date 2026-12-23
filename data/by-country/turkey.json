@@ -1157,7 +1157,9 @@
     "location": "Turkey",
     "region": "Middle East & Africa",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "HRtech"
+    ],
     "year": 2016,
     "program": "500 Global",
     "programSlugs": [
@@ -1202,6 +1204,7 @@
     "id": "500-kolayik",
     "country": "Turkey",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -1587,7 +1590,11 @@
     "location": "Gebze, Kocaeli, Türkiye",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "AI",
+      "Biotech",
+      "Healthcare"
+    ],
     "year": 2023,
     "program": "Alchemist Class 37",
     "programSlugs": [
@@ -1629,6 +1636,7 @@
     },
     "country": "Turkey",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -1721,7 +1729,9 @@
     "location": "Istanbul, Turkey",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "AI"
+    ],
     "year": 2024,
     "program": "Alchemist Class 37",
     "programSlugs": [
@@ -1762,7 +1772,8 @@
       "country": "Turkey"
     },
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "id": "alchemist-bugbounter",
@@ -1774,7 +1785,9 @@
     "location": "Istanbul, Turkey",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Cybersecurity"
+    ],
     "year": 2023,
     "program": "Alchemist Class 34",
     "programSlugs": [
@@ -1815,7 +1828,8 @@
       "country": "Turkey"
     },
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "plugandplay",
@@ -11917,7 +11931,10 @@
     "location": "Ankara, Turkey",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "AI",
+      "E-commerce"
+    ],
     "year": "",
     "program": "Founder Institute",
     "programSlugs": [
@@ -11946,6 +11963,7 @@
     "id": "founderinstitute-quin-ai",
     "country": "Turkey",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -12350,7 +12368,9 @@
     "location": "Istanbul, Turkey",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Logistics"
+    ],
     "year": 2015,
     "program": "SME Instrument Phase 2",
     "programSlugs": [
@@ -12383,7 +12403,8 @@
     ],
     "country": "Turkey",
     "alsoIn": [],
-    "id": "eic-promatek"
+    "id": "eic-promatek",
+    "tagsVia": "description"
   },
   {
     "source": "eic",
@@ -12395,7 +12416,9 @@
     "location": "Istanbul, Turkey",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Mobility"
+    ],
     "year": 2015,
     "program": "SME Instrument Phase 2",
     "programSlugs": [
@@ -12429,6 +12452,7 @@
     "country": "Turkey",
     "alsoIn": [],
     "id": "eic-lojika",
+    "tagsVia": "description",
     "milestones": [
       {
         "kind": "eu",
@@ -12508,7 +12532,10 @@
     "location": "Cankaya Ankara, Turkey",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "AI",
+      "Hardware"
+    ],
     "year": 2017,
     "program": "SME Instrument Phase 2",
     "programSlugs": [
@@ -12541,7 +12568,8 @@
     ],
     "country": "Turkey",
     "alsoIn": [],
-    "id": "eic-mobilus-yazilim-bilgisayar"
+    "id": "eic-mobilus-yazilim-bilgisayar",
+    "tagsVia": "description"
   },
   {
     "source": "eic",
@@ -12714,7 +12742,9 @@
     "location": "Izmir, Turkey",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Healthcare"
+    ],
     "year": 2020,
     "program": "EIC Accelerator pilot",
     "programSlugs": [
@@ -12747,6 +12777,7 @@
     ],
     "country": "Turkey",
     "alsoIn": [],
-    "id": "eic-soranus-arge-ve-danismanlik"
+    "id": "eic-soranus-arge-ve-danismanlik",
+    "tagsVia": "description"
   }
 ]
