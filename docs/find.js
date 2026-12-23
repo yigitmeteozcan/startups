@@ -43,6 +43,83 @@
   const stem = (w) => (w.length > 4 ? w.replace(/ies$/, "y").replace(/(?<!s)s$/, "") : w);
   const words = (s) => [...new Set((M.fold(s).match(/[\p{L}\p{N}]{3,}/gu) || []).filter((w) => !STOP.has(w)).map(stem))];
 
+  // ── Looking for one startup ─────────────────────────────────────────────────
+  const tight = (s) => M.fold(s).replace(/[^\p{L}\p{N}]/gu, "");
+  // "https://www.lovable.dev/pricing" -> "lovable.dev"; "" when it is no address.
+  function siteOf(text) {
+    const m = /^(?:https?:\/\/)?(?:www\.)?((?:[\p{L}\p{N}-]+\.)+\p{L}{2,})(?:[/?#:].*)?$/iu.exec(String(text || "").trim());
+    return m ? m[1].toLowerCase() : "";
+  }
+  // How well a name fits what was typed. 4: this one. 3: its old name or a founder.
+  // 2: the name starts with it. 1: each word starts a word of the name. 0: not the name.
+  function closeness(c, query) {
+    const site = siteOf(query);
+    if (site && siteOf(c.website) === site) return 4;
+    const q = M.fold(query).replace(/\s+/g, " ").trim(), t = tight(query);
+    if (!t) return 0;
+    const name = M.fold(c.name);
+    if (tight(name) === t) return 4;
+    if ((c.formerNames || []).some((n) => tight(n) === t) || (t.length > 5 && (c.founders || []).some((f) => f && tight(f.name) === t))) return 3;
+    if (name.startsWith(q)) return 2;
+    const words = name.split(/[^\p{L}\p{N}]+/u);
+    return q.split(" ").every((w) => words.some((x) => x.startsWith(w))) ? 1 : 0;
+  }
+  // Somebody who types a name wants that startup on top. A word that starts many
+  // names ("solar") is a topic: then only the startup called exactly that goes up.
+  const MANY = 12;
+  function namedFirst(list, query) {
+    const near = new Map();
+    for (const c of list) { const n = closeness(c, query); if (n) near.set(c, n); }
+    const topic = [...near.values()].filter((n) => n < 3).length > MANY;
+    const rank = (c) => { const n = near.get(c) || 0; return topic && n < 3 ? 0 : n && n * 2 + (c.isUnicorn || c.topCompany || c.status === "public" ? 1 : 0); };
+    return near.size ? list.map((c, i) => [rank(c), i, c]).sort((a, b) => b[0] - a[0] || a[1] - b[1]).map((x) => x[2]) : list;
+  }
+  // Letters to change, add, drop or swap to get from a to b; more than `max` is max + 1.
+  function apart(a, b, max) {
+    let two = [], one = Array.from({ length: b.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) {
+      const row = [i];
+      for (let j = 1; j <= b.length; j++) {
+        row[j] = Math.min(one[j] + 1, row[j - 1] + 1, one[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) row[j] = Math.min(row[j], two[j - 2] + 1);
+      }
+      if (Math.min(...row) > max) return max + 1;
+      [two, one] = [one, row];
+    }
+    return one[b.length];
+  }
+  // "antropic" -> Anthropic: names one letter off, two in longer ones.
+  function meant(list, query, limit = 3) {
+    const q = tight(query);
+    if (q.length < 4) return [];
+    const out = [];
+    for (const c of list) {
+      if (Math.abs(String(c.name || "").length - q.length) > 8) continue;
+      const k = tight(c.name), max = q.length < 7 || k[0] !== q[0] ? 1 : 2;
+      if (Math.abs(k.length - q.length) > max) continue;
+      const n = apart(q, k, max);
+      if (n <= max) out.push([n - (c.known || c.isUnicorn || c.topCompany ? 0.5 : 0), c, k]);
+    }
+    const seen = new Set();
+    return out.sort((a, b) => a[0] - b[0]).filter(([, , k]) => !seen.has(k) && seen.add(k)).slice(0, limit).map((x) => x[1]);
+  }
+
+  // data/raised.json: startups with a known round that are in none of the
+  // portfolios, [name, date of the last round, euros, stage, country]. "mistral"
+  // finds Mistral AI: the whole name, or its first word.
+  function raisedAs(rows, query, limit = 2) {
+    const site = siteOf(query);
+    const q = M.fold(site ? site.split(".")[0] : query).replace(/\s+/g, " ").trim(), t = tight(q);
+    if (t.length < 3) return [];
+    const same = [], begins = [];
+    for (const [name, date, amountEur, stage, country] of rows) {
+      const r = { name, date, amountEur, stage, country };
+      if (tight(name) === t) same.push(r); else if (M.fold(name).startsWith(`${q} `)) begins.push(r);
+    }
+    const newest = (a, b) => (a.date < b.date ? 1 : -1);
+    return [...same.sort(newest), ...(begins.length <= 3 ? begins.sort(newest) : [])].slice(0, limit);
+  }
+
   function open(raw) {
     const rows = raw.startups.map(([id, name, s, c, year, themes, known, description]) => ({
       id, name, key: M.fold(name), source: raw.sources[s], country: raw.countries[c], year: year || "", themes: themes.map((t) => raw.themes[t]), known: known === 1, description,
@@ -50,14 +127,18 @@
 
     // Best name matches first; then startups that mention every word.
     function find(query, limit = 6) {
-      const q = M.fold(query).replace(/\s+/g, " ").trim();
+      const site = siteOf(query); // the index has no addresses: "lovable.dev" is looked up as a name, then as "lovable"
+      const whole = M.fold(query).replace(/\s+/g, " ").trim();
+      const q = site && !rows.some((r) => r.key === site) ? site.split(".")[0] : whole;
       if (!q) return [];
       const terms = q.split(" ");
+      const t = tight(q);
       const out = [];
       for (const r of rows) {
         const k = r.key;
         let score = 0;
         if (k === q) score = 100;
+        else if (t.length > 3 && k.length < t.length + 6 && tight(k) === t) score = 95;
         else if (k.startsWith(q)) score = 80;
         else if (k.includes(` ${q}`)) score = 60;
         else if (q.length > 2 && k.includes(q)) score = 45;
@@ -69,6 +150,7 @@
       }
       // The same company in two portfolios: where it went first comes first.
       const by = (a, b) => (a.row.key === b.row.key ? (a.row.year || 9999) - (b.row.year || 9999) : a.row.key < b.row.key ? -1 : 1);
+      if (!out.length) return meant(rows, q, Math.min(limit, 3)).map((row) => ({ row, score: 5, meant: true }));
       return out.sort((a, b) => b.score - a.score || by(a, b)).slice(0, limit);
     }
 
@@ -164,5 +246,5 @@
     return Object.keys(M.ACCELERATOR_NAMES).filter((s) => String(id).startsWith(`${s}-`)).sort((a, b) => b.length - a.length)[0] || "";
   }
 
-  return { build, open, cut, words, sourceOf, freshest, fitting, once, PICKS, FIELDS };
+  return { build, open, cut, words, sourceOf, siteOf, closeness, namedFirst, meant, raisedAs, freshest, fitting, once, PICKS, FIELDS };
 });

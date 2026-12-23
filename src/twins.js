@@ -42,6 +42,7 @@ function weigher(companies) {
 }
 const ENOUGH = 11.5;
 
+const alike = (a, b) => plain(a) === plain(b);
 const agree = (a, b) => !a || !b || a === b;
 
 // How sure: 2 = a fact fits (founder, text), 1 = name, place and trade fit.
@@ -50,7 +51,8 @@ function sameStartup(a, b, shared) {
   if (people(a).some((n) => theirs.includes(n))) return 2;
   if (text(a).length > 25 && text(a) === text(b)) return 2;
   const { words, bits } = shared(a, b);
-  if (page(a) && page(a) === page(b) && words) return 2;
+  // One LinkedIn page under one name, and no other founders: pivots and all.
+  if (page(a) && page(a) === page(b) && (words || (alike(a, b) && !(people(a).length && theirs.length)))) return 2;
   if (!agree(a.country, b.country) || plain(a).length < 5) return 0;
   // Two addresses: at least the country has to be known to be the same.
   if (domainOf(a.website) && domainOf(b.website) && (!a.country || a.country !== b.country)) return 0;
@@ -69,20 +71,24 @@ function findTwins(companies, groups = []) {
   const apart = new Set(LOOKED_UP.filter((x) => x.different).map((x) => [...x.ids].sort().join(' ')));
   const byName = new Map();
   for (const c of companies) {
-    const k = plain(c);
-    if (k.length < 2) continue;
-    if (!byName.has(k)) byName.set(k, []);
-    byName.get(k).push(c);
+    // Under its old names too: PeopleCQ was NowPay, and still is in 500's list.
+    for (const k of new Set([plain(c), ...(c.formerNames || []).map((name) => plain({ name }))])) {
+      if (k.length < 2) continue;
+      if (!byName.has(k)) byName.set(k, []);
+      byName.get(k).push(c);
+    }
   }
   for (const list of byName.values()) {
     if (list.length < 2 || list.length > 12) continue;
     const weak = new Map();
     for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
       const [a, b] = [list[i], list[j]];
-      const sure = apart.has([a.id, b.id].sort().join(' ')) ? 0 : sameStartup(a, b, shared);
+      // Sendwave and Wave, once Sendwave: two in one portfolio are two startups.
+      const no = apart.has([a.id, b.id].sort().join(' ')) || (a.source === b.source && !alike(a, b));
+      const sure = no ? 0 : sameStartup(a, b, shared);
       if (sure === 2) join(a, b);
       // Two of one portfolio are two startups unless a fact says otherwise.
-      else if (sure === 1 && a.source !== b.source) for (const [x, y] of [[a, b], [b, a]]) weak.set(x, [...(weak.get(x) || []), y]);
+      else if (sure === 1 && a.source !== b.source && alike(a, b)) for (const [x, y] of [[a, b], [b, a]]) weak.set(x, [...(weak.get(x) || []), y]);
     }
     // It could be either of two startups with this name: then it is neither.
     const one = (c) => new Set(weak.get(c).map(root)).size === 1;

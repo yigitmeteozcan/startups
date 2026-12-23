@@ -128,3 +128,13 @@ test('founder lines with rests of the text around them', () => {
   assert.deepEqual(names(['Sal Luz123y', 'Prime Choi 2', 'Anand Rao', 'Sandy Anderson', 'Owen Phillips, PhD'], '500'), ['Sal Luz', 'Prime Choi', 'Anand Rao', 'Sandy Anderson', 'Owen Phillips, PhD']);
   assert.deepEqual(notes, ['Technical background', 'Broadcom/Beceem']);
 });
+
+test('X links lead to an account or are left out', () => {
+  const x = (twitter) => finalizeCompanies([{ source: 'techstars', name: 'Acme', website: 'https://acme.com', description: 'Makes things', tags: [], founders: [], social: { twitter } }])[0].social.twitter;
+  for (const [from, to] of [
+    ['https://twitter.com/@acme', 'https://twitter.com/acme'], ['https://twitter.com/ acme_hq', 'https://twitter.com/acme_hq'], ['https://twitter.com/acme_ (same on Instagram)', 'https://twitter.com/acme_'],
+    ['https://twitter.com/1295476419212918784', 'https://twitter.com/i/user/1295476419212918784'], ['https://twitter.com/i/flow/login?redirect_after_login=%2Facme', 'https://twitter.com/acme'],
+    ['https://twitter.com/We don\'t have a website.', ''], ['https://twitter.com/acme.com', ''], ['https://x.com/not-available', ''],
+    ['https://x.com/acme', 'https://x.com/acme'], ['https://x.com/acme/status/12', 'https://x.com/acme/status/12'], ['https://twitter.com/acme?s=20', 'https://twitter.com/acme?s=20'],
+  ]) assert.equal(x(from) || '', to, from);
+});

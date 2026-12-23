@@ -43,7 +43,11 @@ for (const x of CORRECTIONS) { if (!byId.has(x.id)) byId.set(x.id, []); byId.get
 
 function correct(companies) {
   for (const c of companies) {
-    for (const x of byId.get(c.id) || []) if (x.was ? flat(c[x.field]).startsWith(x.was) : !c[x.field]) c[x.field] = x.now;
+    for (const x of byId.get(c.id) || []) {
+      const [social, k] = x.field.split('.'); // "social.linkedin"
+      const at = k ? (c[social] = { ...c[social] }) : c, field = k || x.field;
+      if (x.was ? flat(at[field]).startsWith(x.was) : !at[field]) at[field] = x.now;
+    }
     const english = toEnglish(c.description);
     if (english) { c.descriptionOriginal = c.description; c.description = english; }
   }

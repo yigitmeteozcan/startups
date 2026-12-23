@@ -135,12 +135,22 @@
     haystacks = [];
     companies.forEach((c, i) => { c.__uid = uid(c, i); });
   }
-  // What a search looks through, written down at the first search.
+  const ALSO_CALLED = { Turkey: "Türkiye", "United Kingdom": "UK Britain", "United States": "USA America", "United Arab Emirates": "UAE", Netherlands: "Holland", "South Korea": "Korea", Czechia: "Czech Republic", Germany: "Deutschland" };
+  // What a search looks through, written down at the first search. Without
+  // accents: "istanbul" finds İstanbul. With the address of the website.
   const haystack = (i) => {
     const c = companies[i];
-    return (haystacks[i] ??= [c.name, (c.formerNames || []).join(" "), c.description, (c.tags || []).join(" "), c.location, c.country, c.program,
-      (c.founders || []).map((f) => f && f.name).join(" ")].filter(Boolean).join("\n").toLowerCase());
+    if (haystacks[i]) return haystacks[i];
+    const said = [c.name, (c.formerNames || []).join(" "), StartupFind.siteOf(c.website), ALSO_CALLED[c.country], c.description, (c.tags || []).join(" "), c.location, c.country, c.program,
+      (c.founders || []).map((f) => f && f.name).join(" ")].filter(Boolean).join("\n");
+    return (haystacks[i] = /[^\x00-\x7f]/.test(said) ? ThesisMatch.fold(said) : said.toLowerCase());
   };
+  // The words of a search. An address nobody here has is looked up by its name.
+  function termsOf(q) {
+    const site = StartupFind.siteOf(q);
+    if (site) return [companies.some((_, i) => haystack(i).includes(site)) ? site : site.split(".")[0]];
+    return ThesisMatch.fold(q).split(/\s+/).filter(Boolean);
+  }
   // Lets the page answer a tap or a scroll between two pieces of work.
   const breathe = () => new Promise((r) => { setTimeout(r); });
 
@@ -157,13 +167,16 @@
     partial = first;
     take(first.companies);
     renderStats(first);
-    odds = { "": first.next, ...Object.fromEntries(first.picks.map((p) => [p.id, p.next])) };
-    renderNext();
+    takeOdds(first);
     boxCounts = first.boxes;
     readUrl();
     ready = true;
     apply({ keepPage: true });
     showView(view);
+  }
+  function takeOdds(first) {
+    odds = { "": first.next, ...Object.fromEntries(first.picks.map((p) => [p.id, p.next])) };
+    renderNext();
   }
   let arrived;
   const everything = new Promise((resolve) => { arrived = resolve; });
@@ -175,6 +188,8 @@
         const first = await Promise.race([fetch("first.json").then((r) => (r.ok ? r.json() : null)).catch(() => null), new Promise((r) => { setTimeout(r, 4000); })]);
         if (first && Array.isArray(first.companies) && first.companies.length) openFirst(first);
       }
+      // A link to one startup or a search shows the odds too.
+      if (!odds) fetch("first.json").then((r) => r.json()).then((first) => { if (!odds) takeOdds(first); }).catch(() => { $("odds").hidden = !odds; });
       const [all, stats] = await Promise.all([getJson("all.json"), getJson("stats.json").catch(() => null)]);
       if (!Array.isArray(all)) throw new Error("Unexpected data format");
       const early = partial;
@@ -217,7 +232,7 @@
     const some = picked.some((id) => (odds[id] || []).length); // no such sector in the rounds: the list for all
     const list = some ? picked.flatMap((id) => odds[id] || []).sort((a, b) => b.chance - a.chance).filter((x, i, all) => all.findIndex((y) => y.company === x.company) === i).slice(0, 5) : odds[""];
     const label = one && some && PICKS.find(([id]) => id === one);
-    $("next").replaceChildren(
+    $("odds").replaceChildren(
       h("a", { class: "next-ask", href: "raise.html?phase=early", title: "Our estimate for startups after a pre-seed or seed round, tested on the past" }, label ? `Next in ${label[1]}? ` : "Who raises next? ", h("small", {}, "6-month odds")),
       h("div", { class: "next-list" }, (list || []).map((x) => {
         const bar = h("i");
@@ -226,7 +241,7 @@
           h("b", {}, x.company), h("i", { "aria-hidden": "true" }, bar), h("span", {}, `${x.chance}%`));
       })),
       h("a", { class: "next-all", href: `raise.html?${new URLSearchParams({ phase: "early", ...(SECTOR[one] ? { sector: SECTOR[one] } : {}) })}` }, "See all →"));
-    $("next").hidden = !list || !list.length;
+    $("odds").hidden = !list || !list.length;
   }
 
   function renderStats(s) {
@@ -296,7 +311,7 @@
     if (!companies.length) return;
     const s = state();
     let hidden = 0;
-    const terms = s.q.toLowerCase().split(/\s+/).filter(Boolean);
+    const terms = termsOf(s.q);
     const from = parseInt(s.yearFrom, 10);
     const to = parseInt(s.yearTo, 10);
     const brief = ThesisMatch.fromParam(thesis);
@@ -350,7 +365,11 @@
     $("mine-saved").textContent = `Saved (${UI.marks.count("saved").toLocaleString()})`;
     if (fit && !s.sort) filtered.sort((a, b) => fits.get(b).score - fits.get(a).score);
     else if (flags.isNew && !s.sort) filtered.sort((a, b) => (a.newSince < b.newSince ? 1 : a.newSince > b.newSince ? -1 : 0));
+    if (terms.length && !s.sort) filtered = StartupFind.namedFirst(filtered, s.q);
+    $("sort").options[0].textContent = terms.length ? "Sort: best match" : "Sort: fresh first";
     sortFiltered(s.sort);
+    typed = s.q !== lastQ && terms.length > 0;
+    lastQ = s.q;
     $("thesis-pill").hidden = !thesis || onlyPicks(brief);
     $("thesis-text").textContent = thesis ? `Thesis: ${ThesisMatch.describe(brief)}` : "";
     $("thesis-text").href = `thesis.html?${new URLSearchParams({ thesis })}`;
@@ -366,7 +385,51 @@
     pill.textContent = pt ? pt.place : "";
     drawPicks(brief);
     render(same);
+    typed = false;
+    alsoRaised(s.q);
     if (view === "globe") updateGlobe();
+  }
+  let lastQ = "", typed = false;
+
+  // ── Not found, or found somewhere else ──────────────────────────────────────
+  const btn = (text, run, cls = "chip") => { const b = h("button", { type: "button", class: cls }, text); b.addEventListener("click", run); return b; };
+  const search = (q) => { $("q").value = q; apply(); writeUrl(true); };
+  const raisedLine = (r) => h("p", { class: "also" }, h("b", {}, r.name), ` is not in these portfolios. It ${r.amountEur ? `raised ${UI.euros(r.amountEur)}` : "raised a round"} in ${UI.fmt(r.date, { day: undefined })}. `,
+    h("a", { href: `funding.html?${new URLSearchParams({ q: r.name })}` }, "See its rounds →"));
+  // Typed a name nobody here has: the European rounds may know it.
+  let asking = 0;
+  function alsoRaised(q) {
+    const mineAsk = ++asking;
+    const show = (rows, meant = []) => {
+      $("also").replaceChildren(...rows.map(raisedLine), ...(meant.length ? [h("div", { class: "also nothing-row" }, h("span", {}, "Did you mean"), meant.map((c) => btn(c.name, () => search(c.name))))] : []));
+      $("also").hidden = !rows.length && !meant.length;
+    };
+    const near = filtered[0] ? StartupFind.closeness(filtered[0], q) : 0;
+    if (partial || mine || ids || q.length < 3 || near > 2) { show([]); return; }
+    setTimeout(async () => {
+      if (mineAsk !== asking) return;
+      const rows = await UI.load("raised.json").catch(() => []);
+      if (mineAsk !== asking) return;
+      const raised = StartupFind.raisedAs(rows, q);
+      // A few that only mention the word: perhaps a name with a letter wrong.
+      show(raised, !raised.length && !near && filtered.length > 0 && filtered.length <= 10 ? StartupFind.meant(companies, q) : []);
+    }, 350);
+  }
+  // Instead of a dead end: what was probably meant, and a wider search.
+  function nothing(s) {
+    const words = s.q.split(/\s+/).filter(Boolean);
+    const count = (terms) => StartupFind.once(companies.filter((_, i) => terms.every((t) => haystack(i).includes(t)))).length;
+    const meant = StartupFind.meant(companies, s.q);
+    const wider = words.length < 2 || words.length > 6 ? [] : words.map((_, i) => words.filter((__, k) => k !== i).join(" "))
+      .map((q) => [q, count(termsOf(q))]).filter(([, n]) => n).sort((a, b) => a[1] - b[1]).slice(0, 3);
+    const all = activeFilterCount() ? count(termsOf(s.q)) : 0;
+    const missing = `https://github.com/yigitmeteozcan/startups/issues/new?${new URLSearchParams({ template: "data-issue.md", title: `Missing: ${s.q}` })}`;
+    return h("div", { class: "nothing" },
+      h("p", {}, h("b", {}, `Nothing for “${s.q}”${activeFilterCount() ? " in this selection" : ""}.`)),
+      all > 0 && h("p", {}, btn(`Look in all startups (${all.toLocaleString()})`, () => { const q = s.q; $("reset").click(); search(q); }, "btn")),
+      meant.length > 0 && h("div", { class: "nothing-row" }, h("span", {}, "Did you mean"), meant.map((c) => btn(c.name, () => search(c.name)))),
+      wider.length > 0 && h("div", { class: "nothing-row" }, h("span", {}, "One word less"), wider.map(([q, n]) => btn(`${q} (${n.toLocaleString()})`, () => search(q)))),
+      h("small", {}, `Here are the startups of ${new Set(companies.map((c) => c.source)).size} accelerators. `, h("a", { href: missing, target: "_blank", rel: "noopener" }, "One is missing?"), " Or look in ", h("a", { href: "projects.html" }, "early projects"), "."));
   }
 
   // Someone who prefers the list gets the list next time; phones start with it.
@@ -474,7 +537,7 @@
     return filtered.slice(start, start + PER_PAGE);
   }
 
-  const emptyText = () => (partial ? `Getting all ${partial.startups.toLocaleString()} startups…` : mine === "saved" ? "Nothing saved yet. Open a startup and press Save." : mine === "passed" ? "Nothing here. Startups you pass on end up in this list." : "Try removing a filter or searching for something else.");
+  const emptyText = () => (!partial && !mine && !ids && state().q ? nothing(state()) : h("p", {}, partial ? `Getting all ${partial.startups.toLocaleString()} startups…` : mine === "saved" ? "Nothing saved yet. Open a startup and press Save." : mine === "passed" ? "Nothing here. Startups you pass on end up in this list." : "Try removing a filter or searching for something else."));
   // While the full list is on its way, the totals come from first.json. Null: not known yet.
   function total() {
     if (!partial) return filtered.length;
@@ -494,7 +557,7 @@
     } else if (slice.length) {
       list.replaceChildren(...window.Tips.between(["more", "scout", "note", "sheet"], slice.map(card)));
     } else {
-      list.replaceChildren(h("div", { class: "loading" }, partial ? "One moment" : "No matches.", h("small", {}, emptyText())));
+      list.replaceChildren(h("div", { class: "loading" }, partial ? "One moment" : !state().q && "No matches.", emptyText()));
     }
     renderPager();
     syncPageCheckbox();
@@ -542,7 +605,7 @@
     if (!openId && pushed) { pushed = false; inbox.close(); }
     $("inbox").hidden = false;
     const n = total();
-    inbox.show(filtered, n === null ? box : `${box} · ${n.toLocaleString()}`, openId && (!inbox.current || inbox.current.id !== openId) ? openId : "");
+    inbox.show(filtered, n === null ? box : `${box} · ${n.toLocaleString()}`, openId && !typed && (!inbox.current || inbox.current.id !== openId) ? openId : "", typed);
   }
 
   // YC lists open roles at <company page>/jobs.

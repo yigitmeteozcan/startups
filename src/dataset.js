@@ -8,7 +8,7 @@ const { toCsv: toPipelineCsv } = require('../docs/pipeline');
 const { applyFunding, loadFunding, readJson } = require('./funding');
 const { applyMilestones } = require('./milestones');
 const { writeLive } = require('./live');
-const { writeFunds } = require('./funds');
+const { writeFunds, writeRaised } = require('./funds');
 const { writeDigest } = require('./digest');
 const { writeSearchIndex } = require('./search-index');
 const { writeFeed } = require('./feed');
@@ -509,6 +509,7 @@ function writeDataset(
   writeLive(base, { companies, rounds: funding, events, labels: SOURCE_LABELS });
   // What each investor has backed, counted from those rounds.
   const funds = writeFunds(base, funding);
+  writeRaised(base, funding);
   writeDigest(base, { companies, rounds: funding, events });
   writeFeed(base, { companies, rounds: funding, events, news });
   writeSearchIndex(base, companies);

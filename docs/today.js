@@ -99,7 +99,7 @@
     const n = view.you.unread;
     document.title = `${n ? `(${n}) ` : ""}Today in startups: what is new for you`;
     $("lede").textContent = !view.list.length ? "Follow what you back and this page becomes yours: new startups that fit, rounds by the investors you watch, news about the ones you saved."
-      : n ? `${n.toLocaleString()} new for you${Fo.get().since ? ` since ${fmt(Fo.get().since.slice(0, 10), { year: undefined })}` : " in the last seven days"}.` : "Nothing new since you last looked. It is checked several times a day.";
+      : n ? `${n.toLocaleString()} new for you${Fo.get().since ? ` since ${fmt(Fo.get().since.slice(0, 10), { year: undefined })}` : " in the last seven days"}.` : "Nothing new for you since you last looked. What is new for everyone is below.";
     const count = (k) => now.items.filter((i) => i.kind === k).length;
     if (kind && !count(kind)) kind = "";
     $("kinds").replaceChildren(...[["", "All", now.items.length], ...Object.keys(KINDS).map((k) => [k, KINDS[k][1], count(k)])].map(([k, label, c]) => {
@@ -124,6 +124,17 @@
       const more = h("button", { type: "button", class: "btn td-more" }, `Show ${Math.min(STEP, items.length - shown)} more`);
       more.addEventListener("click", () => { shown += STEP; draw(); });
       out.push(more);
+    }
+    // Somebody who follows one startup has a quiet page: the rest of the news keeps it worth a visit.
+    if (now.id === "you" && !kind && items.length < 8) {
+      const mine = new Set(items.map((i) => i.id));
+      const rest = everything();
+      const others = rest.items.filter((i) => !mine.has(i.id)).slice(0, 10);
+      if (others.length) {
+        const all = h("button", { type: "button", class: "btn td-more" }, `See all ${rest.items.length.toLocaleString()} of the last 30 days`);
+        all.addEventListener("click", () => { box = "all"; shown = STEP; draw(); scrollTo({ top: 0 }); });
+        out.push(h("h2", { class: "td-day" }, "New for everyone"), ...others.map(row), all);
+      }
     }
     $("results").replaceChildren(...window.Tips.between(["week", "scout", "news", "mail"], out, 9));
   }

@@ -158,3 +158,31 @@ test('founded after it joined: said, not left as a riddle', () => {
   const founded = (year, f) => (Note.facts({ id: 'yc-acme', name: 'Acme', source: 'yc', year, founded: f }).find(([k]) => k === 'Founded') || [])[1];
   assert.deepEqual([founded(2011, 2015), founded(2011, 2009), founded(2011, 2011), founded(null, 2015)], ['2015, after joining', '2009', undefined, '2015']);
 });
+
+test('looking for one startup: the name first, by address, with a letter wrong', () => {
+  const co = (name, more = {}) => ({ id: `yc-${name}`, name, source: 'yc', description: '', tags: [], ...more });
+  const list = [co('Goldbridge', { description: 'Ramp for real estate' }), co('Ramp Chair'), co('Ramp', { website: 'https://ramp.com' }), co('Andon Labs', { formerNames: ['Vectorview'], website: 'https://www.andonlabs.com/', founders: [{ name: 'Lukas Petersson' }] }), co('Rippling', { isUnicorn: true })];
+  assert.deepEqual(F.namedFirst(list, 'ramp').map((c) => c.name).slice(0, 3), ['Ramp', 'Ramp Chair', 'Goldbridge']);
+  const near = (q) => F.closeness(list[3], q);
+  assert.deepEqual(['andonlabs', 'https://andonlabs.com/about', 'vectorview', 'Lukas Petersson', 'andon', 'labs', 'retail'].map(near), [4, 4, 3, 3, 2, 1, 0]);
+  const many = [co('First'), ...Array.from({ length: 20 }, (_, i) => co(`Solar ${i}`)), co('Solar')];
+  assert.deepEqual(F.namedFirst(many, 'solar').map((c) => c.name).slice(0, 2), ['Solar', 'First'], 'a topic keeps its order');
+  assert.deepEqual(['ripling', 'Rippilng', 'riplling', 'ramp'].map((q) => F.meant(list, q).map((c) => c.name).join()), ['Rippling', 'Rippling', 'Rippling', 'Ramp']);
+  assert.deepEqual(F.meant(list, 'xyz'), []);
+  assert.deepEqual(['lovable.dev', 'https://www.lovable.dev/x?y', 'AI for law', 'v1.5', 'a.b'].map(F.siteOf), ['lovable.dev', 'lovable.dev', '', '', '']);
+  const ix = F.open(JSON.parse(JSON.stringify(F.build(list))));
+  assert.equal(ix.find('andonlabs.com')[0].row.name, 'Andon Labs');
+  assert.deepEqual(ix.find('ripplign').map((x) => [x.row.name, x.meant]), [['Rippling', true]]);
+});
+
+test('startups with a round that are in no portfolio', () => {
+  const rows = [['Mistral AI', '2026-12-15', 229e6, '', 'France'], ['Mistral Wind', '2025-01-01', 0, '', 'Spain'], ['Midas', '2026-03-30', 4e7, '', 'Germany']];
+  assert.deepEqual(F.raisedAs(rows, 'mistral').map((r) => r.name), ['Mistral AI', 'Mistral Wind']);
+  assert.deepEqual(F.raisedAs(rows, 'midas.app').map((r) => r.name), ['Midas']);
+  assert.deepEqual(F.raisedAs(rows, 'mi'), []);
+  const { writeRaised } = require('../src/funds');
+  const fs = require('fs'), dir = fs.mkdtempSync(require('path').join(require('os').tmpdir(), 'raised-'));
+  const r = (company, date, more = {}) => ({ id: company + date, company, companyId: company, date, amountEur: 1e6, investors: ['A'], ...more });
+  assert.equal(writeRaised(dir, [r('One', '2026-01-01'), r('One', '2026-05-01', { amountEur: 5e6 }), r('Two', '2026-02-01', { portfolio: ['yc-two'] })]), 1);
+  assert.deepEqual(JSON.parse(fs.readFileSync(`${dir}/raised.json`)), [['One', '2026-05-01', 5000000, '', '']]);
+});

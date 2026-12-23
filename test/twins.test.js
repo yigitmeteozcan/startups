@@ -96,3 +96,13 @@ test('a startup with a new name and a new website is still that startup', () => 
   const { companies, added, delisted } = mergeLiveWithCommitted([co('yc-old', 'Old Name')], [{ ...co('x', 'New Name'), id: undefined, formerNames: ['Old Name'] }]);
   assert.deepEqual([companies.length, companies[0].id, companies[0].name, added, delisted], [1, 'yc-old', 'New Name', 0, 0]);
 });
+
+test('one LinkedIn page under one name, and a name it had before', () => {
+  const { findTwins } = require('../src/twins');
+  const co = (id, name, linkedin, more = {}) => ({ id, source: id.split('-')[0], name, website: '', description: '', tags: [], founders: [], social: { linkedin: linkedin && `https://www.linkedin.com/company/${linkedin}` }, ...more });
+  const pairs = (list) => findTwins(list).map((g) => g.map((c) => c.id).join('+'));
+  assert.deepEqual(pairs([co('yc-airbyte', 'Airbyte', 'airbytehq', { founders: [{ name: 'Michel Tricot' }], description: 'The open standard' }), co('plugandplay-airbyte', 'Airbyte', 'airbytehq', { description: 'Syncs data' })]), ['yc-airbyte+plugandplay-airbyte']);
+  assert.deepEqual(pairs([co('techstars-pana', 'Pana', 'panaapp', { founders: [{ name: 'Devon Tivona' }] }), co('yc-pana', 'Pana', 'panaapp', { founders: [{ name: 'Luis Pena' }] })]), [], 'other founders: another startup');
+  assert.deepEqual(pairs([co('yc-peoplecq', 'PeopleCQ', '', { formerNames: ['NowPay'], founders: [{ name: 'Mostafa Ashour' }] }), co('500-nowpay', 'NowPay', '', { founders: [{ name: 'Mostafa Ashour' }] })]), ['yc-peoplecq+500-nowpay']);
+  assert.deepEqual(pairs([co('yc-new', 'New Name', '', { formerNames: ['Circle'] }), co('500-circle', 'Circle', '')]), [], 'the old name alone says nothing');
+});

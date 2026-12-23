@@ -538,6 +538,24 @@ a.b-hiring:hover { background: var(--accent); color: #fff; }
 
 .loading { text-align: center; color: var(--label); padding: 60px 0; font-size: 15px; }
 .loading small { display: block; margin-top: 6px; color: var(--quiet); }
+.loading p { margin-top: 6px; font-size: 14px; color: var(--quiet); }
+.nothing { max-width: 520px; margin: 0 auto; display: grid; gap: 14px; justify-items: center; color: var(--ink); font-size: 15px; }
+.nothing p { margin: 0; color: inherit; font-size: inherit; }
+.nothing b { font-weight: 600; }
+.nothing-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; }
+.nothing-row span { font-size: 13.5px; color: var(--label); }
+.nothing-row .chip { border: 1px solid var(--line2); background: var(--card); color: var(--ink); padding: 7px 11px; font: inherit; font-size: 13.5px; cursor: pointer; }
+.nothing-row .chip:hover { border-color: var(--accent); color: var(--accent-ink); }
+.pane-none:has(.nothing) { place-items: start center; padding-top: 34px; }
+.mail-none { display: none; }
+.nothing small { color: var(--label); font-size: 13px; line-height: 1.5; margin: 0; }
+.nothing a, .also a, .p-fix a { color: var(--accent-ink); }
+.also-row { margin: 0 0 10px; display: grid; gap: 6px; }
+.also-row[hidden] { display: none; }
+.also { padding: 9px 12px; background: var(--tint2); font-size: 14px; }
+.also b { font-weight: 600; }
+.also.nothing-row { justify-content: flex-start; }
+.p-fix { font-size: 13.5px; color: var(--label); margin-top: 26px; }
 footer.wrap { color: var(--label); font-size: 12.5px; padding-top: 36px; padding-bottom: 32px; }
 .about { max-width: 86ch; padding-bottom: 22px; font-size: 14px; color: var(--text2); }
 footer .about p { border: 0; padding: 0 0 4px; }
@@ -1008,6 +1026,7 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 .mail[aria-current] .mail-dot { background: #fff; }
 .mails-more { height: 40px; }
 .pane { overflow-y: auto; min-width: 0; container-type: inline-size; }
+.pane-none p { color: inherit; }
 .pane-none { display: grid; place-items: center; height: 100%; padding: 30px; text-align: center; color: var(--label); }
 
 /* ── A startup in full ── */
@@ -1114,6 +1133,7 @@ body:has(.found:not([hidden])) { --strip: 56px; }
   .win-btn:not(.win-back) { display: none; }
   .window.is-reading { position: fixed; z-index: 25; inset: 44px 0 0; height: auto; border: 0; border-radius: 0; margin: 0; }
   .is-reading .win-back { display: block; }
+  .mail-none { display: block; padding: 34px 16px; }
   .is-reading .boxes, .is-reading .mails { display: none; }
   .is-reading .pane { display: block; flex: 1; padding-bottom: 96px; }
   .keys { display: none; }

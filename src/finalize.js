@@ -105,6 +105,7 @@ function repairFounders(founders, source, notes = []) {
         role,
         linkedin: names.length === 1 ? addHttps(base.linkedin) : '',
       });
+      if (entry.twitter) entry.twitter = xLink(entry.twitter);
       if (entry.avatar) entry.avatar = stripUrlSignature(entry.avatar);
       if (entry.bio) entry.bio = cleanText(entry.bio);
       const prev = byName.get(name.toLowerCase());
@@ -150,6 +151,21 @@ function readSocial(url) {
   }
 }
 
+// "https://twitter.com/@acme", "/ acme" and "/acme (same on Instagram)" are all
+// @acme; a sentence, a website or "not-available" is nobody. An account's number
+// has an address of its own.
+function xLink(url) {
+  let path;
+  try { path = decodeURIComponent(new URL(url).pathname + new URL(url).search); } catch (_) { return ''; }
+  const login = /redirect_after_login=\/([^&/]+)/.exec(path);
+  const s = (login ? login[1] : path.replace(/^\/+/, '').replace(/[?#].*$/, '')).trim();
+  if (/^\d{12,}$/.test(s)) return `https://twitter.com/i/user/${s}`;
+  if (/^(?:i|in|not|dont_use\w*)(?:\/|-|$)/i.test(s)) return /^i\/user\/\d+$/.test(s) ? url : '';
+  const m = /^@?(\w{1,25})\.?(?:\s*\([^)]*\))?(\/.*)?$/.exec(s);
+  if (!m) return '';
+  return path.replace(/^\/+/, '').startsWith(m[1]) && !login && !/\s/.test(s) ? url : `https://twitter.com/${m[1]}`;
+}
+
 function repairSocial(social, website) {
   const out = { ...social, linkedin: '', twitter: '', facebook: '', crunchbase: '' };
   const links = Object.keys(NETWORKS).map((k) => [k, addHttps(social[k])]).filter(([, v]) => v);
@@ -158,6 +174,7 @@ function repairSocial(social, website) {
     const network = readSocial(v);
     if (network && !out[network]) out[network] = v;
   }
+  if (out.twitter) out.twitter = xLink(out.twitter);
   return out;
 }
 

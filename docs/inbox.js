@@ -73,7 +73,7 @@ window.Inbox = (() => {
       if (before) before.removeAttribute("aria-current");
       current = c;
       if (!c) {
-        pane.replaceChildren(h("div", { class: "pane-none" }, h("p", {}, hooks.emptyText())));
+        pane.replaceChildren(h("div", { class: "pane-none" }, hooks.emptyText()));
         root.classList.remove("is-reading");
         hooks.onOpen(null, byHand);
         return;
@@ -96,7 +96,8 @@ window.Inbox = (() => {
 
     // The list changed (a filter, a save, a pass). Keeps the open startup when
     // it is still there; after a pass, the next one opens.
-    function show(newItems, label, wanted) {
+    // first: somebody just typed something, so the best match opens.
+    function show(newItems, label, wanted, first) {
       const at = items.indexOf(current);
       // The same startup can come back as a new record, when the full list replaces the first one.
       if (current && !newItems.includes(current)) current = newItems.find((c) => c.id === current.id) || current;
@@ -110,11 +111,12 @@ window.Inbox = (() => {
       const keep = drawn;
       drawn = 0;
       list.replaceChildren();
-      let next = wanted ? items.find((c) => c.id === wanted) || hooks.byId(wanted) : items.includes(current) ? current : at >= 0 ? items[Math.min(at, items.length - 1)] : items[0];
+      let next = wanted ? items.find((c) => c.id === wanted) || hooks.byId(wanted) : first ? items[0] : items.includes(current) ? current : at >= 0 ? items[Math.min(at, items.length - 1)] : items[0];
       if (!next) next = items[0] || null;
       draw(Math.max(STEP, Math.min(keep, 400), items.indexOf(next) < 400 ? items.indexOf(next) + 10 : 0));
-      list.scrollTop = kept || items.includes(current) ? top : 0;
-      if (next !== current || !pane.firstChild) {
+      if (!items.length) list.append(h("div", { class: "mail-none" }, hooks.emptyText())); // phones: the pane is not in view
+      list.scrollTop = !first && (kept || items.includes(current)) ? top : 0;
+      if (next !== current || !next || !pane.firstChild) {
         open(next, false);
         const b = button(next);
         if (held && b) b.focus({ preventScroll: true });

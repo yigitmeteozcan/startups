@@ -95,4 +95,18 @@ function writeFunds(dataDir, rounds) {
   return funds;
 }
 
-module.exports = { buildFunds, writeFunds, investorKey, isGeneric };
+// data/raised.json: who raised but is in none of the portfolios, with the last
+// round of each. The search says so instead of "nothing found".
+function writeRaised(dataDir, rounds) {
+  const last = new Map();
+  for (const r of oneRoundEach(rounds || [])) {
+    if ((r.portfolio || []).length || !r.company) continue;
+    const k = r.companyId || r.company.toLowerCase();
+    if (!last.has(k) || last.get(k)[1] < r.date) last.set(k, [r.company, r.date, r.amountEur || 0, r.stage || '', r.country || '']);
+  }
+  const rows = [...last.values()].sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] < b[1] ? 1 : -1));
+  if (rows.length) fs.writeFileSync(path.join(dataDir, 'raised.json'), `[\n${rows.map((r) => JSON.stringify(r)).join(',\n')}\n]\n`);
+  return rows.length;
+}
+
+module.exports = { buildFunds, writeFunds, writeRaised, investorKey, isGeneric };
