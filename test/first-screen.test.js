@@ -20,6 +20,32 @@ test('what just happened comes first, then the newest cohorts, closed ones last'
   assert.deepEqual(F.freshest(list, NOW).map((c) => c.name), ['Joined', 'Raised', 'Cohort', 'Old round', 'Famous', 'Undated', 'Sold']);
 });
 
+test('before they raise: new, growing and likely ones take turns, ahead of who just raised', () => {
+  const soon = { chance: 13, times: 2.5, phase: 'early' };
+  const list = [
+    co({ name: 'Raised', year: 2026, rounds: [{ date: '2026-12-20' }] }), co({ name: 'Likely', year: 2025, raiseSoon: soon }), co({ name: 'Grows', year: 2024, rise: { t: 'Team 10 → 25', n: 1 } }),
+    co({ name: 'New', year: 2026, newSince: '2026-12-20' }), co({ name: 'New too', year: 2026, newSince: '2026-12-10' }), co({ name: 'Grows less', year: 2024, rise: { t: 'Team 3 → 5', n: 2 } }),
+    co({ name: 'Grew, then raised', year: 2026, rise: { t: 'Team 3 → 9', n: 3 }, rounds: [{ date: '2026-12-19' }] }), co({ name: 'Late stage', year: 2015, raiseSoon: { ...soon, phase: 'later' } }), co({ name: 'Sold', year: 2024, isExit: true, rise: { t: 'x', n: 4 } }),
+  ];
+  assert.deepEqual(F.freshest(list, NOW).map((c) => c.name), ['New', 'Grows', 'Likely', 'New too', 'Grows less', 'Raised', 'Grew, then raised', 'Late stage', 'Sold']);
+  assert.equal(F.reason(list[1]).text, '3× likelier to raise');
+  assert.equal(F.reason(list[2]).text, 'Team 10 → 25');
+  assert.equal(F.reason(list[7]), null, 'a Series D is no secret');
+  assert.equal(F.reason(list[0]), null);
+});
+
+test('startups with facts missing stand behind the complete ones', () => {
+  const list = [co({ name: 'No site', year: 2026, website: '' }), co({ name: 'No country', year: 2026 }), co({ name: 'Complete', year: 2019, country: 'Spain' })];
+  assert.deepEqual(F.freshest(list, NOW).map((c) => c.name), ['Complete', 'No country', 'No site']);
+});
+
+test('the reason comes from the strongest signal of Movers', () => {
+  const { risesOf } = require('../src/rising');
+  const out = risesOf([{ id: 'a', signals: [{ kind: 'team', from: 10, to: 1250 }, { kind: 'stars', gain: 5 }] }, { id: 'b', signals: [{ kind: 'nobody knows' }] }, { id: 'c', signals: [{ kind: 'health', step: 'fda' }] }]);
+  assert.deepEqual([...out], [['a', { t: 'Team 10 → 1,250', n: 1 }], ['c', { t: 'FDA clearance', n: 2 }]]);
+  assert.equal(risesOf().size, 0);
+});
+
 test('accelerators take turns, and nothing is lost', () => {
   const list = [...Array.from({ length: 5 }, () => co({ source: 'yc', year: 2026 })), ...Array.from({ length: 2 }, () => co({ source: 'era', year: 2026 }))];
   const out = F.freshest(list, NOW);

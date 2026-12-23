@@ -334,18 +334,20 @@ window.UI = (() => {
       if (e.key === "Escape") { closeMenu(); button.focus(); }
       else if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); all[(i + (e.key === "ArrowDown" ? 1 : all.length - 1)) % all.length].focus(); }
     };
+    // A row of buttons that is still settling after a swipe must not close the menu: only a button that moved away does.
+    const moved = () => { const now = button.getBoundingClientRect(); if (Math.abs(now.top - r.top) > 24 || Math.abs(now.left - r.left) > 24) closeMenu(); };
     closeMenu = () => {
       el.remove();
       button.setAttribute("aria-expanded", "false");
       document.removeEventListener("pointerdown", outside, true);
       document.removeEventListener("keydown", keys, true);
-      removeEventListener("scroll", closeMenu, true);
+      removeEventListener("scroll", moved, true);
       closeMenu = null;
     };
     closeMenu.button = button;
     document.addEventListener("pointerdown", outside, true);
     document.addEventListener("keydown", keys, true);
-    addEventListener("scroll", closeMenu, true);
+    addEventListener("scroll", moved, true);
     el.firstChild.focus({ preventScroll: true });
   }
 

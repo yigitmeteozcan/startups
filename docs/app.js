@@ -265,12 +265,12 @@
     const list = some ? picked.flatMap((id) => odds[id] || []).sort((a, b) => b.chance - a.chance).filter((x, i, all) => all.findIndex((y) => y.company === x.company) === i).slice(0, 5) : odds[""];
     const label = one && some && PICKS.find(([id]) => id === one);
     $("odds").replaceChildren(
-      h("a", { class: "next-ask", href: "raise.html?phase=early", title: "Our estimate for startups after a pre-seed or seed round, tested on the past" }, label ? `Next in ${label[1]}? ` : "Who raises next? ", h("small", {}, "6-month odds")),
+      h("a", { class: "next-ask", href: "raise.html?phase=early", title: "Our estimate for startups after a pre-seed or seed round, tested on the past" }, label ? `Next in ${label[1]}?` : "Who raises next?"),
       h("div", { class: "next-list" }, (list || []).map((x) => {
         const bar = h("i");
         bar.style.width = `${Math.min(100, x.chance * 3)}%`;
         return h("a", { href: `raise.html?q=${encodeURIComponent(x.company)}`, title: `${x.company}${x.country ? `, ${x.country}` : ""}: ${x.chance}% chance of a new round within six months, ${x.times} times the usual. Our estimate` },
-          h("b", {}, x.company), h("i", { "aria-hidden": "true" }, bar), h("span", {}, `${x.chance}%`));
+          h("b", {}, x.company), h("i", { "aria-hidden": "true" }, bar), h("span", {}, `${x.times}× odds`));
       })),
       h("a", { class: "next-all", href: `raise.html?${new URLSearchParams({ phase: "early", ...(SECTOR[one] ? { sector: SECTOR[one] } : {}) })}` }, "See all →"));
     $("odds").hidden = !list || !list.length;
@@ -671,6 +671,7 @@
       onBox: setBox,
       fitOf: (c) => showFit && fits.get(c),
       isNew,
+      recent: () => UI.iso(new Date(UI.today() - 90 * UI.DAY)),
       byId,
       emptyText,
       until: () => (partial ? everything : null),
@@ -730,6 +731,7 @@
     const badges = [
       c.isUnicorn && h("span", { class: "badge b-uni" }, "Unicorn"),
       isNew(c) && h("span", { class: "badge b-new", title: `Just joined ${sourceLabel(c.source)}, listed since ${c.newSince}` }, "New"),
+      !c.isExit && StartupFind.reason(c) && h("span", { class: "badge b-why", title: StartupFind.reason(c).title }, StartupFind.reason(c).text),
       c.isExit && h("span", { class: "badge b-exit" }, c.status === "public" ? "Public" : c.status === "acquired" ? "Acquired" : "Exit"),
       c.status === "inactive" && h("span", { class: "badge b-delisted", title: `${sourceLabel(c.source)} lists this company as inactive` }, "Inactive"),
       c.isHiring && hiringBadge(c),

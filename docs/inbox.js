@@ -87,9 +87,11 @@ window.Inbox = (() => {
       const tags = [fit && FIT[fit.fit], c.isHiring && "Hiring"].filter(Boolean);
       // The last round says more than the year of its accelerator.
       const raised = last && [euros(last.amountEur) || last.stage || "Raised", fmt(last.date, { day: undefined })].join(", ");
+      const why = last && last.date >= hooks.recent() ? null : window.StartupFind.reason(c); // a round of these weeks says more
+      const when = why ? why.text : raised || (hooks.isNew(c) ? `New, ${joined(c)}` : joined(c));
       const b = h("button", { type: "button", class: `mail${saved ? " is-saved" : ""}`, "aria-current": c === current ? "true" : null, dataset: { id: c.id } },
         hooks.isNew(c) && !marks.has("opened", c.id) && h("span", { class: "mail-dot", title: "Just joined its accelerator" }),
-        h("span", { class: "mail-top" }, h("b", {}, window.StartupNote.today(c)), h("span", raised ? { class: "mail-raised", title: "Its last known round" } : {}, saved && "★ ", raised || joined(c))),
+        h("span", { class: "mail-top" }, h("b", {}, window.StartupNote.today(c)), h("span", why || raised || hooks.isNew(c) ? { class: "mail-raised", title: why ? why.title : raised ? "Its last known round" : `Listed since ${c.newSince}` } : {}, saved && "★ ", when)),
         h("span", { class: "mail-sub" }, [M.ACCELERATOR_NAMES[c.source] || c.source, c.country].filter(Boolean).join(" · ")),
         c.description && h("span", { class: "mail-text" }, c.description),
         tags.length > 0 && h("span", { class: "mail-tags" }, tags.join(" · ")));

@@ -13,12 +13,12 @@ const { oneSpelling } = require('./funds');
 
 const empty = (v) => v == null || v === false || v === '' || v === 0 || (Array.isArray(v) && !v.length);
 
-function leanList(companies) {
+function leanList(companies, rises = new Map()) {
   return {
     fields: FIELDS,
     rows: companies.map((c) => {
       const row = FIELDS.map((k) => {
-        const v = k === 'delisted' ? c.listed === false && 1 : c[k];
+        const v = k === 'delisted' ? c.listed === false && 1 : k === 'rise' ? rises.get(c.id) : c[k];
         if (empty(v)) return 0;
         if (k === 'founders') return v.filter((f) => f && f.name).map((f) => (f.role || f.active === false ? [f.name, f.role || 0, ...(f.active === false ? [1] : [])] : f.name));
         return v;
@@ -37,8 +37,8 @@ function shardsOf(companies) {
 
 const save = (file, text) => { if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== text) fs.writeFileSync(file, text); };
 
-function writeLean(rootDir, companies) {
-  const { fields, rows } = leanList(companies);
+function writeLean(rootDir, companies, rises) {
+  const { fields, rows } = leanList(companies, rises);
   save(path.join(rootDir, 'data', 'list.json'), `{"fields":${JSON.stringify(fields)},"rows":[\n${rows.map((r) => JSON.stringify(r)).join(',\n')}\n]}\n`);
   if (!fs.existsSync(path.join(rootDir, 'docs'))) return; // a dataset written elsewhere, as in the tests
   const dir = path.join(rootDir, 'docs', 'd');

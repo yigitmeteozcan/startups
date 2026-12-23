@@ -845,11 +845,22 @@ modules["find.js"] = (module, exports, load) => {
   }
 
   // ── What somebody sees first ────────────────────────────────────────────────
-  // Not the famous ones from 2012: first the startups that just joined an
-  // accelerator or just raised, then the newest cohorts, one accelerator after
-  // the other so that no single one fills the screen. Closed, sold and delisted
-  // ones come last. Nothing is left out.
+  // Not the famous ones from 2012: first those with a reason to call now, before
+  // a round is announced: it just joined an accelerator, it grows fast for its
+  // size, or its odds of raising are well above the usual. One of each in turn.
+  // Then who just raised, then the newest cohorts, one accelerator after the
+  // other so that no single one fills the screen. Startups we
+  // know too little about stand behind the complete ones; closed, sold and
+  // delisted ones come last. Nothing is left out.
   const FRESH = 90; // days
+  const LIKELY = 1.8; // times the usual odds
+  const soon = (c) => Boolean(c.raiseSoon && c.raiseSoon.phase === "early" && c.raiseSoon.times >= LIKELY);
+  const NAMED = [
+    ["rise", (c) => c.rise && { kind: "rise", text: c.rise.t, title: "Unusual for a startup of its size, see Movers" }],
+    ["soon", (c) => soon(c) && { kind: "soon", text: `${Math.round(c.raiseSoon.times)}× likelier to raise`, title: `${c.raiseSoon.chance}% chance of a new round within six months, ${c.raiseSoon.times} times the usual. Our estimate` }],
+  ];
+  // Why a startup stands where it stands, in a few words; null when there is nothing special.
+  const reason = (c) => NAMED.map(([, f]) => f(c)).find(Boolean) || null;
   const OVER = new Set(["inactive", "acquired", "public"]);
   function freshest(companies, asOf) {
     const now = new Date(asOf || Date.now());
@@ -861,9 +872,13 @@ modules["find.js"] = (module, exports, load) => {
       const told = Boolean(c.description && c.website);
       const round = (c.rounds || [])[0];
       const since = over || !told ? "" : [c.newSince || "", round && year >= young ? round.date : ""].sort().pop();
-      return { c, since: since >= cut ? since : "", group: since >= cut ? 1e6 : (over ? -1e5 : 0) + year * 2 + (told ? 1 : 0), turn: 0 };
+      const raised = Boolean(round && round.date >= cut);
+      const why = over || !told || raised ? "" : c.newSince >= cut ? "new" : c.rise ? "rise" : soon(c) ? "soon" : "";
+      return { c, why, since: since >= cut ? since : "", group: since >= cut ? 1e6 : (over ? -1e5 : 0) + (told && c.country ? 1e4 : told ? 5e3 : 0) + year, turn: 0 };
     });
     rows.sort((a, b) => b.group - a.group || (a.since < b.since ? 1 : a.since > b.since ? -1 : 0));
+    const line = { new: rows.filter((r) => r.why === "new"), rise: rows.filter((r) => r.why === "rise").sort((a, b) => a.c.rise.n - b.c.rise.n), soon: rows.filter((r) => r.why === "soon").sort((a, b) => b.c.raiseSoon.times - a.c.raiseSoon.times) };
+    Object.values(line).forEach((list, k) => list.forEach((r, i) => { r.group = 2e6 - i * 3 - k; }));
     const turns = new Map();
     for (const r of rows) {
       const key = `${r.group}|${r.c.source}`;
@@ -897,7 +912,7 @@ modules["find.js"] = (module, exports, load) => {
     return Object.keys(M.ACCELERATOR_NAMES).filter((s) => String(id).startsWith(`${s}-`)).sort((a, b) => b.length - a.length)[0] || "";
   }
 
-  return { build, open, cut, words, sourceOf, siteOf, apart, closeness, namedFirst, meant, wanted, holds, batch, backersAs, raisedAs, freshest, fitting, once, PICKS, FIELDS };
+  return { build, open, cut, words, sourceOf, siteOf, apart, closeness, namedFirst, meant, wanted, holds, batch, backersAs, raisedAs, freshest, reason, fitting, once, PICKS, FIELDS };
 });
 };
 

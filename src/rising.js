@@ -145,4 +145,18 @@ function rising({ companies, lists, teams, stars = {}, owners = new Map(), watch
     .map((r) => ({ ...r, score: Math.round(r.score * 10) / 10 }));
 }
 
-module.exports = { rising, keepTeams, famous, oneIn };
+// The strongest signal in two or three words, for the lists: id -> { t: text, n: place }.
+const num = (x) => Number(x).toLocaleString('en-US');
+const SAID = {
+  team: (s) => `Team ${num(s.from)} → ${num(s.to)}`,
+  jobs: (s) => `${num(s.to)} open jobs`,
+  hiring: () => 'Began to hire',
+  stars: (s) => `+${num(s.gain)} GitHub stars`,
+  downloads: (s) => `Downloads ${num(s.usual)} → ${num(s.week)}`,
+  talk: (s) => `${num(s.points)} points on HN`,
+  models: (s) => `#${num(s.rank)} on Hugging Face`,
+  health: (s) => (s.step === 'fda' ? 'FDA clearance' : 'New clinical study'),
+};
+const risesOf = (list) => new Map((list || []).filter((x) => x.signals && x.signals[0] && SAID[x.signals[0].kind]).map((x, i) => [x.id, { t: SAID[x.signals[0].kind](x.signals[0]), n: i + 1 }]));
+
+module.exports = { rising, keepTeams, famous, oneIn, risesOf };

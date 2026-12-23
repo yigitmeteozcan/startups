@@ -43,7 +43,7 @@
     const l = x.last;
     const name = x.id ? h("a", { href: `startup.html?${new URLSearchParams({ id: x.id })}` }, x.company) : extLink(x.url, x.company);
     return h("article", { class: "rr" },
-      h("div", { class: "rr-chance" }, h("b", {}, `${x.chance}%`), h("span", {}, `${x.times}× usual`), x.chance12 && h("span", { class: "rr-long", title: "The chance of a new round within twelve months" }, `${x.chance12}% in a year`)),
+      h("div", { class: "rr-chance" }, h("b", {}, `${x.times}×`), h("span", {}, "the usual odds"), h("span", { class: "rr-long", title: "The chance of a new round within six and within twelve months" }, `${x.chance}% in 6 months`, x.chance12 ? `, ${x.chance12}% in a year` : "")),
       h("div", { class: "rr-main" },
         h("div", { class: "name" }, pick.box(x, x.company), h("span", { class: "rr-n" }, `${page * PER_PAGE + i + 1}`), name),
         h("div", { class: "meta" }, h("span", {}, [x.city, x.country].filter(Boolean).join(", ")), x.sectors.map((s) => h("span", { class: "chip" }, s))),
@@ -181,7 +181,7 @@
     data = d;
     const T = d.test;
 const C = T.calls;
-    $("lede").replaceChildren(h("span", {}, "European startups by their odds of a new round in six months, from a model that learned from ", h("b", {}, `${Math.round(d.learned.rounds / 1000)},000 rounds`), ". "),
+    $("lede").replaceChildren(h("span", {}, "European startups by their odds of a new round", h("span", { class: "lede-more" }, " in six months"), ", from a model that learned from ", h("b", {}, `${Math.round(d.learned.rounds / 1000)},000 rounds`), ". "),
       h("span", {}, `Call ten from the list, and in ${Math.round(C.list.some)} of 100 tries at least one raises. Any ten: ${Math.round(C.any.some)} of 100. `, h("a", { href: "#how" }, "How we tested it")));
     $("picks").replaceChildren(h("b", {}, "What do you back?"), ...PICKS.map((s) => h("button", { type: "button", class: "toggle", "data-sector": s, "aria-pressed": "false" }, s)));
     $("phases").replaceChildren(...Object.entries(PHASES).map(([k, v]) => h("button", { type: "button", class: "seg", "data-phase": k, "aria-pressed": "false" }, v)));

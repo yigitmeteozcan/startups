@@ -315,7 +315,7 @@ function buildRaise({ funding, past = [], exits = [], companies = [], log = [], 
   const soon = new Map(); // portfolio id -> the guess
   for (const s of list) {
     if (s.chance < 1.5 * usual) break;
-    for (const id of s.round.portfolio || []) if (!soon.has(id)) soon.set(id, { months: MONTHS, chance: Math.round(100 * s.chance), times: Math.round((10 * s.chance) / usual) / 10 });
+    for (const id of s.round.portfolio || []) if (!soon.has(id)) soon.set(id, { months: MONTHS, chance: Math.round(100 * s.chance), times: Math.round((10 * s.chance) / usual) / 10, phase: phaseOf(s) });
   }
   const left = { early: PER_PHASE, a: PER_PHASE, later: PER_PHASE };
   return {

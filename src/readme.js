@@ -514,7 +514,7 @@ Each company is an object with the following fields:
 | \`rounds\` | object[] | Known funding rounds, newest first: \`date\`, \`stage\`, \`amountEur\`, \`investors\`, \`url\` (European companies, from Tech.eu; only present when known) |
 | \`grants\` | object[] | EU grants it won in the EIC Accelerator or the SME Instrument before it, newest first: \`date\`, \`amountEur\`, \`program\`, \`project\`, \`url\` (from CORDIS) |
 | \`milestones\` | object[] | On record with the authorities, newest first, up to 12: \`kind\` (\`fda\`, \`trial\`, \`grant\` since 2024, \`eu\` since 2014), \`date\`, \`title\`, \`step\`, \`url\`, for money \`amountUsd\` or \`amountEur\` (openFDA, ClinicalTrials.gov, NSF, NIH, CORDIS) |
-| \`raiseSoon\` | object | European startups that may raise soon: \`months\` since the last round, \`chance\` of a new round within six months in percent, \`times\` the usual chance. An estimate, see \`raise.json\` |
+| \`raiseSoon\` | object | European startups that may raise soon: \`months\` since the last round, \`chance\` of a new round within six months in percent, \`times\` the usual chance, \`phase\` of the last round (\`early\`, \`a\` or \`later\`). An estimate, see \`raise.json\` |
 | \`isHiring\` | boolean | Hiring right now; open roles are at \`sourceUrl\` + \`/jobs\` (YC) |
 | \`stage\` | string | Stage as the source labels it: \`Early\` / \`Growth\` (YC); \`Pre-Seed\`, \`Seed\`, \`Series A\` … (500, SOSV, Alchemist) |
 | \`topCompany\` | boolean | On YC's top companies list (only present when \`true\`) |

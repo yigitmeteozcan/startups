@@ -30,6 +30,7 @@ const { completeTechnoparks } = require('./technoparks');
 const { loadParkSites } = require('./find-sites');
 const { writeLean, writeRounds } = require('./lean');
 const { writeRaise } = require('./raise');
+const { risesOf } = require('./rising');
 const { writeAlumni } = require('./alumni');
 const { writeCalendars } = require('./calendar');
 const { updateBriefs } = require('./brief');
@@ -438,7 +439,8 @@ function writeDataset(
 
   // Full dataset (JSON + CSV; XLSX is written separately).
   writeJson(path.join(base, 'all.json'), companies, { compact: true });
-  writeLean(path.resolve(rootDir), companies);
+  const rises = risesOf(readJson(path.join(base, 'movers.json'), {}).rising); // why some come first on the site
+  writeLean(path.resolve(rootDir), companies, rises);
   fs.writeFileSync(path.join(base, 'all.csv'), toCsv(companies));
 
   // Boolean slices.
@@ -548,7 +550,7 @@ function writeDataset(
   const alumni = writeAlumni(base, companies, funding);
   // Only for the dataset the site reads, not for one written elsewhere.
   if (base === path.resolve(rootDir, 'data')) {
-    writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt, raise, lastly);
+    writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt, raise, lastly, rises);
     writeNear(path.resolve(rootDir), companies, funding);
     completeTechnoparks(path.resolve(rootDir), companies, loadWebsites(rootDir), funding, loadParkSites(rootDir));
     writeCalendars(path.resolve(rootDir), events, stats.generatedAt);

@@ -15,7 +15,8 @@ const iso = (ms) => new Date(ms).toISOString().slice(0, 10);
 
 const NEXT = 5; // startups in the "Who raises next?" line, for everybody and for each button
 
-function firstScreen(companies, generatedAt, raise) {
+function firstScreen(all, generatedAt, raise, rises = new Map()) {
+  const companies = all.map((c) => (rises.has(c.id) ? { ...c, rise: rises.get(c.id) } : c));
   const now = new Date(generatedAt);
   const order = F.freshest(companies, generatedAt);
   // The same limits as in docs/app.js.
@@ -55,10 +56,10 @@ function firstScreen(companies, generatedAt, raise) {
   };
 }
 
-function writeFirstScreen(rootDir, companies, generatedAt, raise, growth) {
+function writeFirstScreen(rootDir, companies, generatedAt, raise, growth, rises) {
   const dir = path.join(rootDir, 'docs');
   if (!fs.existsSync(dir)) return null; // a dataset written elsewhere, as in the tests
-  const first = { ...firstScreen(companies, generatedAt, raise), growth };
+  const first = { ...firstScreen(companies, generatedAt, raise, rises), growth };
   fs.writeFileSync(path.join(dir, 'first.json'), `${JSON.stringify(first)}\n`);
   return first;
 }
