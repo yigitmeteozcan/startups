@@ -19,6 +19,7 @@
 // it gives as its own (c, cf: see src/place.js; an empty c: looked, not there).
 // Where nobody knows the country and the home page doesn't say, one more page is
 // opened, the one with the address: contact, imprint or about (q: 1, looked there).
+// For technopark companies: the year it was founded, where it says so (f, 0: it doesn't).
 //
 // One request for robots.txt and one for the page, per site. Sites that don't
 // want visits from programs are left alone.
@@ -167,6 +168,8 @@ const NEWS_PAGE = /^https?:\/\/(?:newsroom|news|press|blog)\.|\/(?:newsroom|news
 const TAKEN_HOST = /togel|nhacai|xoilac|^situs|bahis|casino|xbet|\d{2,}bet|bet\d{2,}|(jun|ee|new|kl)\d{2,}|\d{2,}phut|soikeo|sunwin|\d{3}batman|fortunerabbit|(^|\.)(dropcatch|namebrokers|expireddomains|dan|sedo|afternic|hugedomains)\.com$|^forsale\./i;
 // A page on a service everybody uses says nothing about who owns the startup.
 const ANYBODY = /^(google|accounts\.google|github|linkedin|messenger|facebook|instagram|wellfound|ycombinator|apps\.apple|play\.google|startengine|storymaps\.arcgis|app\.youform|mysharetribe)\.com$|(^|\.)(my\.canva\.site|imweb\.me|cloudflareaccess\.com|godaddysites\.com|azure-api\.net|vercel\.app|netlify\.app|webflow\.io|framer\.website|pages\.dev|website\.builders)$/i;
+// The page a web server shows before anybody has put a site there.
+const BLANK = /^(welcome to nginx|apache2? (debian|ubuntu|centos)|domain default page|default (web site )?page|test page for|iis windows|it works!|index of \/|sorry, the website has been stopped)/i;
 const CLOSED = /account (has been )?suspended|this site has been suspended|website (is )?no longer available|this shop is unavailable|site not found|there isn.t a github pages site here|project not found|no such app|domain not claimed|page isn.t (connected|available)|store is unavailable/i;
 const CHALLENGE = /just a moment|attention required|checking your browser|verify you are (a )?human|access denied|captcha/i;
 
@@ -207,6 +210,23 @@ function firstWords(html) {
   return '';
 }
 
+// "2014 yılında kurulan ...", "founded in 2014": the year a company gives itself. Not
+// "since 2014" (a product, a certificate), and nothing where a page has several.
+const YEAR = '(19[5-9]\\d|20[0-4]\\d)';
+const FOUNDED = [
+  new RegExp(`(?:^|[^\\d])${YEAR}\\s+(?:yılında|yilinda|senesinde|yılının \\S+ ayında)(?=\\s)([^.!?]{0,60}?)\\skurul(?:an|du|muş|mus|duğu)`, 'giu'),
+  new RegExp(`(?:^|[^\\d])${YEAR}\\s?['’‘]?\\s?(?:de|da|te|ta)(?=\\s)([^.!?]{0,40}?)\\skurul(?:an|du|muş|mus|duğu)`, 'giu'),
+  new RegExp(`kuruluş(?: yılı| tarihi)?\\s*:\\s*(?:[\\d.]{2,6}\\.)?${YEAR}()(?!\\d)`, 'giu'),
+  new RegExp(`\\b(?:founded|established) (?:in|on) (?:\\p{L}{3,9} )?${YEAR}()(?!\\d)`, 'giu'),
+];
+const SOMEBODY = /derneğ|vakf|üniversite|fakülte|n[ıiuü]n\s|\bholding|\bgrub/iu; // another body was founded
+function foundedIn(html, now = Date.now()) {
+  const text = cleanText(html.replace(/<(script|style|noscript|svg|template)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ');
+  const years = new Set();
+  for (const re of FOUNDED) for (const m of text.matchAll(re)) if (!SOMEBODY.test(m[2] || '') && Number(m[1]) <= new Date(now).getUTCFullYear()) years.add(Number(m[1]));
+  return years.size === 1 ? [...years][0] : 0;
+}
+
 const MAILBOX = ['info', 'hello', 'contact', 'hi', 'team', 'contactus', 'office', 'hey', 'enquiries', 'inquiries', 'enquiry', 'general', 'mail', 'founders', 'sales', 'business', 'partnerships'];
 // A general address of the company, on its own domain. Never a person's.
 function mailbox(html, hosts) {
@@ -239,14 +259,14 @@ const ADDRESS_PAGES = [
   /^(impressum|imprint|legal[-_]notice|mentions[-_]legales|aviso[-_]legal)$/,
   /^(about|about[-_]?us|company|our[-_](company|story)|who[-_]we[-_]are|hakkimizda|ueber[-_]uns|uber[-_]uns|quienes[-_]somos|nosotros|a[-_]propos|sobre([-_]nos)?|chi[-_]siamo|om[-_]os)$/,
 ];
-function addressPage(html, home) {
+function addressPage(html, home, order = [0, 1, 2]) {
   let best = null;
   for (const m of html.matchAll(/<a\b[^>]*?\shref\s*=\s*["']([^"'#?]+)/gi)) {
     let u;
     try { u = new URL(m[1].replace(/&amp;/g, '&'), home); } catch (_) { continue; }
     if (!/^https?:$/.test(u.protocol) || baseDomain(u.hostname) !== baseDomain(new URL(home).hostname)) continue;
     const last = decodeURIComponentSafe(u.pathname).toLowerCase().replace(/\/+$/, '').split('/').pop().replace(/\.(html?|php|aspx?)$/, '');
-    const rank = ADDRESS_PAGES.findIndex((re) => re.test(last));
+    const rank = order.findIndex((i) => ADDRESS_PAGES[i].test(last));
     if (rank >= 0 && (!best || rank < best.rank)) best = { rank, url: u.href };
   }
   return best ? best.url : '';
@@ -278,6 +298,7 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
     if (!res.ok || CHALLENGE.test(title)) return { s: 'unknown', why: String(res.status) };
     const said = `${title} ${metaDescription(html)}`;
     if (PARKED.test(small) || TAKEN_PAGE.test(said)) return { s: 'parked' };
+    if (BLANK.test(title)) return { s: 'down', why: 'blank' };
     if (CLOSED.test(title) || (html.length < 12000 && CLOSED.test(html))) return { s: 'down', why: 'closed' };
     const out = { s: 'ok' };
     // The page names somebody else: kept, to be able to look into it.
@@ -301,6 +322,17 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
     }
     if (place) Object.assign(out, place);
     else if (want.place) out.c = '';
+    if (want.founded && out.s === 'ok') {
+      out.f = foundedIn(html);
+      const about = !out.f && addressPage(html, url, [2]);
+      if (about && robotsAllow(rules, new URL(about).pathname)) {
+        try {
+          const page = await visit(about, opts);
+          if (page.res.ok && baseDomain(new URL(page.url).hostname) === baseDomain(host) && /html|^$/i.test(page.res.headers.get('content-type') || '')) out.f = foundedIn(await readText(page.res));
+          else if (page.res.body) page.res.body.cancel().catch(() => {});
+        } catch (_) { /* then nothing is known */ }
+      }
+    }
     // Kept for a site that moved too: it may be the same startup under a new name.
     const li = onlyProfile(html, 'linkedin');
     const x = onlyProfile(html, 'twitter');
@@ -350,7 +382,7 @@ function sitesOf(companies) {
     if (new Set(list.map((c) => c.name.toLowerCase())).size > 3) continue;
     const url = list.map((c) => c.website).sort((a, b) => a.length - b.length)[0];
     const names = [...new Set([...list.flatMap((c) => c.name.split(/\s+/).slice(0, 1).concat(c.name).map(letters)), letters(brand(domain))])].filter((n) => n.length > 2);
-    out.push({ domain, url, want: { description: list.some(wantsText), place: list.some((c) => !c.country || c.countryVia), names }, list });
+    out.push({ domain, url, want: { description: list.some(wantsText), place: list.some((c) => !c.country || c.countryVia), names, ...(list.some((c) => c.atPark) ? { founded: true } : {}) }, list });
   }
   return out;
 }
@@ -366,7 +398,7 @@ function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDa
   const failing = sites.filter((s) => state[s.domain] && state[s.domain].bad && state[s.domain].s !== 'down' && age(s.domain) >= RETRY_DAYS);
   const old = sites.filter((s) => state[s.domain] && !failing.includes(s) && age(s.domain) >= refreshDays).sort((a, b) => age(b.domain) - age(a.domain));
   // Read before we also looked at titles, or before we also tried https.
-  const again = sites.filter((s) => { const r = state[s.domain]; return r && !failing.includes(s) && ((r.s === 'ok' && s.want.description && r.d === undefined && r.h === undefined) || (r.s === 'unknown' && r.why === '23')); })
+  const again = sites.filter((s) => { const r = state[s.domain]; return r && !failing.includes(s) && ((r.s === 'ok' && s.want.description && r.d === undefined && r.h === undefined) || (r.s === 'ok' && s.want.founded && r.f === undefined) || (r.s === 'unknown' && r.why === '23')); })
     .sort((a, b) => Number(state[a.domain].why === '23') - Number(state[b.domain].why === '23') || Number(/^https/i.test(a.url)) - Number(/^https/i.test(b.url)));
   // Startups of which nobody says the country, and as a test of what we read a
   // number of those whose country is known.
@@ -392,6 +424,7 @@ function remember(prev, result, now = Date.now()) {
   const next = { at, ...result };
   // Links seen before stay when the page shows none today.
   if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd', 'h', 'p']) if (!next[k] && prev[k]) next[k] = prev[k];
+  if (result.s === 'ok' && prev && prev.f && !next.f) next.f = prev.f;
   if (result.s === 'ok' && prev && prev.c && !next.c) Object.assign(next, { c: prev.c, cf: prev.cf, ...(prev.q ? { q: 1 } : {}) });
   // Seen again with the same answer: noted here (`n`), without a new day in
   // every file the startup is in. That day is then at most four weeks old.
@@ -426,6 +459,8 @@ async function checkWebsites(companies, state, { batch, concurrency = 40, budget
 function belongs(url, c) {
   const slug = letters(decodeURIComponentSafe(url.split('/').pop()));
   if (slug.length < 2) return false;
+  // "Daka Mühendislik": linkedin.com/company/daka-otomasyon starts with the same word.
+  if (c.core && c.core.length > 2 && letters(decodeURIComponentSafe(url.split('/').pop()).split(/[-_]/)[0]) === c.core) return true;
   return [letters(c.name), letters(brand(domainOf(c.website)))].some((n) => n.length > 1 && (n === slug || (Math.min(n.length, slug.length) >= 4 && (n.includes(slug) || slug.includes(n) || n.slice(0, 5) === slug.slice(0, 5))) || (n.length >= 3 && slug.startsWith(n))));
 }
 function decodeURIComponentSafe(s) { try { return decodeURIComponent(s); } catch (_) { return s; } }
@@ -457,7 +492,7 @@ function applyWebsites(companies, state) {
     for (const k of ['websiteStatus', 'websiteCheckedAt', 'websiteMovedTo', 'contactEmail']) delete c[k];
     const r = own.has(c) && state[own.get(c)];
     if (!r || !['ok', 'moved', 'parked', 'down'].includes(r.s)) continue;
-    let status = TAKEN_SITES.has(own.get(c)) || TAKEN_SITES.has(r.to) || TAKEN_PAGE.test(`${r.t || ''} ${r.d || ''}`) || PARKED.test(r.d || '') ? 'parked' : r.s;
+    let status = TAKEN_SITES.has(own.get(c)) || TAKEN_SITES.has(r.to) || TAKEN_PAGE.test(`${r.t || ''} ${r.d || ''}`) || PARKED.test(r.d || '') ? 'parked' : BLANK.test(r.t || '') ? 'down' : r.s;
     if (status === 'moved') {
       if (sameStartup(r.to, c)) status = 'ok';
       else if (TAKEN_HOST.test(r.to)) status = 'parked';
@@ -497,4 +532,6 @@ function saveWebsites(rootDir, state) {
   fs.writeFileSync(file, `{\n${Object.keys(state).sort().map((k) => `${JSON.stringify(k)}:${JSON.stringify(state[k])}`).join(',\n')}\n}\n`);
 }
 
-module.exports = { opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
+const isTaken = (text) => PARKED.test(text) || TAKEN_PAGE.test(text) || CLOSED.test(text.slice(0, 400)) || BLANK.test(text);
+
+module.exports = { visit, readText, isTaken, foundedIn, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };

@@ -43,6 +43,8 @@
       `Found on ${location.origin}${location.pathname}?${new URLSearchParams({ q: c.name })}`,
     ].filter((l) => l !== null && l !== undefined && l !== false && l !== 0).join("\n") };
   }
+  // A first mail to the company itself.
+  const hello = (c) => ({ to: c.contactEmail, subject: `Hello from an investor, about ${c.name}`, body: `Hi ${c.name} team,\n\nI came across ${c.name}${c.parks.length ? ` at ${parkNames(c).join(" and ")}` : ""} and would like to learn more.\n\nDo you have 20 minutes in the next days?\n\nBest,\n` });
   function saveBtn(c) {
     const b = h("button", { type: "button", class: "btn btn-sm" });
     const draw = () => {
@@ -59,13 +61,15 @@
     const site = TESTS.site(c) && c.website;
     const other = c.companyId && NAMES[c.companyId.split("-")[0]];
     return h("article", { class: "event proj park" }, pick.box(c, c.name),
-      h("div", { class: "logo ph", "aria-hidden": "true" }, c.name.slice(0, 2).toLocaleUpperCase("tr")),
+      h("div", { class: "logo ph", "aria-hidden": "true" }, c.name.slice(0, 2).toLocaleUpperCase(/[çğıöşü]/i.test(c.name) ? "tr" : "en")),
       h("div", { class: "body" },
         h("div", { class: "name" }, (site && extLink(site, c.name)) || c.name, c.raised && extLink(c.raised.url, raisedText(c.raised), { class: "badge b-raised", title: `${c.raised.stage ? `${c.raised.stage}. ` : ""}The round on Tech.eu, under the same name` }), badge(c)),
         c.description ? h("div", { class: "desc", title: c.descriptionOriginal ? `In their words: ${c.descriptionOriginal}` : null }, c.description) : c.legalName !== c.name && h("div", { class: "said" }, c.legalName),
         h("div", { class: "meta" },
-          site ? extLink(site, host(site), { class: "chip" }) : extLink(`https://www.google.com/search?${new URLSearchParams({ q: `"${c.name}" ${parkNames(c)[0] || ""}` })}`, "Look it up", { class: "chip", title: "The park gives no website. Opens a web search" }),
+          site ? extLink(site, host(site), { class: "chip", title: c.websiteFrom ? "Not from the park: we found it, and the page names this company" : null }) : extLink(`https://www.google.com/search?${new URLSearchParams({ q: `"${c.name}" ${parkNames(c)[0] || ""}` })}`, "Look it up", { class: "chip", title: "The park gives no website. Opens a web search" }),
           extLink(c.linkedin, "LinkedIn", { class: "chip" }),
+          extLink(c.twitter, "X", { class: "chip" }),
+          c.contactEmail && emailButton(`Write to ${c.contactEmail}`, () => hello(c), "chip chip-mail", { title: "The general address on its own website" }),
           c.sector && h("span", { class: "chip chip-src" }, c.sector),
           c.companyId && h("a", { class: "chip chip-uni", href: `startup.html?${new URLSearchParams({ id: c.companyId })}` }, `Also in ${other || "a portfolio"} →`),
           h("span", {}, [parkNames(c).join(" and "), !c.incubator && c.young ? "" : c.founded && `since ${c.founded}`, c.team && `${c.team.toLocaleString("en")} ${c.team === 1 ? "person" : "people"}`, c.leftAt && "no longer listed"].filter(Boolean).join(" · ")))),
@@ -113,7 +117,7 @@
       ["Name", (c) => c.name, "Company"], ["Registered name", (c) => c.legalName, "Company"], ["Park", (c) => parkNames(c).join("; "), "Park"], ["City", cities, "Park"],
       ["Sector", (c) => c.sector, "Company"], ["Website", (c) => c.website, "Links"], ["Founded", (c) => c.founded, "Company"], ["Team", (c) => c.team, "Company"],
       ["In the incubator", (c) => (c.incubator ? "yes" : ""), "Park"], ["Last raised", (c) => c.raised && c.raised.date, "Money"], ["Amount (EUR)", (c) => c.raised && c.raised.amountEur, "Money"],
-      ["Rounds since 2024", (c) => c.raised && c.raised.rounds, "Money"], ["LinkedIn", (c) => c.linkedin, "Links"], ["Description", (c) => c.description, "Company"], ["In their words", (c) => c.descriptionOriginal, "Company"],
+      ["Rounds since 2024", (c) => c.raised && c.raised.rounds, "Money"], ["LinkedIn", (c) => c.linkedin, "Links"], ["X", (c) => c.twitter, "Links"], ["Description", (c) => c.description, "Company"], ["In their words", (c) => c.descriptionOriginal, "Company"],
       ["Accelerator", (c) => c.companyId && (NAMES[c.companyId.split("-")[0]] || ""), "Park"], ["ID", (c) => c.id, "Company"],
     ],
     presets: [["short", "Short list", ["Name", "Description", "Sector", "Website", "City", "Founded", "LinkedIn"]], ["money", "Money", ["Name", "Website", "Sector", "Founded", "Team", "Last raised", "Amount (EUR)", "Rounds since 2024"]]],

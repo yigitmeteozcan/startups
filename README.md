@@ -305,9 +305,9 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 
 ## 🏢 Companies in Turkey's technoparks
 
-[4,244 companies in 18 technoparks](https://yigitmeteozcan.github.io/startups/parks.html), from the lists the parks publish: ODTÜ, Bilkent CYBERPARK, İTÜ ARI, Yıldız, Bilişim Vadisi (four campuses, one of them in Baku), Teknopark İstanbul, Teknopark İzmir, GOSB, Erciyes, Ankara, Entertech, Hacettepe, Antalya, Ulutek and Mersin. Name, park, sector and website; what the company does and its LinkedIn page where its own site says so; year founded and team size where the park gives them. The young ones and those in a park's incubator come first.
+[4,244 companies in 18 technoparks](https://yigitmeteozcan.github.io/startups/parks.html), from the lists the parks publish: ODTÜ, Bilkent CYBERPARK, İTÜ ARI, Yıldız, Bilişim Vadisi (four campuses, one of them in Baku), Teknopark İstanbul, Teknopark İzmir, GOSB, Erciyes, Ankara, Entertech, Hacettepe, Antalya, Ulutek and Mersin. Name, park, sector and website; what the company does, its LinkedIn and X pages and the year it was founded where its own site says so; team size where the park gives it. The young ones and those in a park's incubator come first.
 
-**A list of its own.** A technopark rents offices with a tax break for R&D and picks nobody, so these companies are never mixed with the startups above or counted among them. Company facts only: no people, no e-mail addresses, no phone numbers. Data: [`technoparks.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/technoparks.json).
+**A list of its own.** A technopark rents offices with a tax break for R&D and picks nobody, so these companies are never mixed with the startups above or counted among them. Company facts only: no people and no phone numbers, and the only e-mail address is a general one (info@) that the company links on its own site. Where a park gives no website, we look for it, and take one only if the page shows the registered company name (`websiteFrom: "search"`). Data: [`technoparks.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/technoparks.json).
 
 ## 🧭 Scouting Engine: find them with your own AI
 

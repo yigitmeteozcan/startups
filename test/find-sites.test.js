@@ -1,0 +1,126 @@
+'use strict';
+
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const { addresses, whose, findSite, findSites } = require('../src/find-sites');
+const { withFound, completeTechnoparks, asSites } = require('../src/technoparks');
+const { foundedIn, checkSite, applyWebsites, belongs } = require('../src/websites');
+
+const PARKS = new Map([['mersin', { id: 'mersin', name: 'Mersin Technoscope', city: 'Mersin' }], ['ankara', { id: 'ankara', name: 'Teknopark Ankara', city: 'Ankara' }], ['odtu', { id: 'odtu', name: 'ODTÜ Teknokent', city: 'Ankara' }]]);
+const firm = (legalName, name, parks = ['mersin']) => ({ id: 'tp-x', name, legalName, parks });
+const page = (title, body) => `<html><head><title>${title}</title><script>var x = "Zıpzıp Yazılım Ltd. Şti."</script></head><body>${body}</body></html>`;
+
+test('find sites: the addresses a name could have, the likely ones first', () => {
+  const list = addresses(firm('AYTECH İNOVASYON BİLİŞİM TEKNOLOJİLERİ SAN. VE TİC. LTD. ŞTİ.', 'Aytech İnovasyon'));
+  assert.deepEqual(list.slice(0, 4), ['aytechinovasyon.com.tr', 'aytechinovasyon.com', 'aytech.com.tr', 'aytech.com']);
+  assert.ok(list.includes('aytechbilisim.com.tr') && list.includes('aytechteknoloji.com') && list.length < 40);
+  assert.deepEqual(addresses(firm('Bilişim Bilgisayar Ltd. Şti.', 'Bilişim Bilgisayar')), [], 'nothing of its own in the name');
+});
+
+test('find sites: the registered name on the page is the proof', () => {
+  const c = firm('AYTECH İNOVASYON BİLİŞİM TEKNOLOJİLERİ SAN. VE TİC. LTD. ŞTİ.', 'Aytech İnovasyon');
+  const is = (body, title = 'Aytech', x = c) => (whose(x, PARKS, page(title, body), title) || {}).by;
+  assert.equal(is('<footer>© 2026 Aytech İnovasyon Bilişim Teknolojileri San. Tic. Ltd. Şti.</footer>'), 'name');
+  assert.equal(is('AYTECH &#304;NOVASYON B&#304;L. TEK. A.Ş.'), 'name', 'shortened words and character codes');
+  assert.equal(is('Aytech İnovasyon Bilişim Teknolojileri ile tanışın'), undefined, 'no legal form, so just a phrase');
+  assert.equal(is('Aytech GmbH, Berlin'), undefined, 'another firm of that name');
+  assert.equal(is('<!-- Aytech İnovasyon Bilişim Ltd. Şti. -->'), undefined, 'what nobody sees does not count');
+});
+
+test('find sites: a short or common name needs the park or the city too', () => {
+  const c = firm('TOROS YAZILIM LTD. ŞTİ.', 'Toros Yazılım');
+  const is = (body, x = c) => (whose(x, PARKS, page('Toros Yazılım', body), 'Toros Yazılım') || {}).by;
+  assert.equal(is('Toros Yazılım Ltd. Şti. Adana'), undefined);
+  assert.equal(is('Toros Yazılım Ltd. Şti. Çiftlikköy, Mersin'), 'name');
+  assert.equal(is('Toros Yazılım Ltd. Şti. Ankara', firm(c.legalName, c.name, ['ankara'])), undefined, 'half the country is in Ankara');
+  assert.equal(is('Toros Yazılım Ltd. Şti. Teknopark Ankara', firm(c.legalName, c.name, ['ankara'])), 'name');
+});
+
+test('find sites: brand in the title and its own park on the page', () => {
+  const c = firm('CREAMOBILE', 'Creamobile', ['odtu']);
+  assert.equal(whose(c, PARKS, page('Creamobile | Apps', 'ODTÜ Teknokent, Ankara'), 'Creamobile | Apps').by, 'park');
+  assert.equal(whose(c, PARKS, page('Creamobile | Apps', 'Bilkent Cyberpark'), 'Creamobile | Apps'), null, 'another park');
+  assert.equal(whose(c, PARKS, page('Ice cream', 'ODTÜ Teknokent'), 'Ice cream'), null);
+});
+
+test('find sites: opens the contact page when only the name is on the first, skips sites for sale', async () => {
+  const c = firm('GALERKİN MÜHENDİSLİK YAZILIM LTD. ŞTİ.', 'Galerkin Mühendislik');
+  const site = {
+    'https://galerkinmuhendislik.com.tr/': page('This domain is for sale', 'Galerkin Mühendislik Yazılım Ltd. Şti.'),
+    'https://galerkin.com.tr/': page('Galerkin', 'Galerkin <a href="/iletisim">İletişim</a>'),
+    'https://galerkin.com.tr/iletisim': page('Galerkin', 'Galerkin Mühendislik Yazılım Limited Şirketi'),
+  };
+  const asked = [];
+  const opened = async (u) => { asked.push(u); return site[u] ? { url: u, html: site[u], rules: '' } : null; };
+  const exists = async (h) => (Object.keys(site).some((u) => new URL(u).hostname === h) ? h : '');
+  const hit = await findSite(c, PARKS, { exists, opened });
+  assert.deepEqual([hit.url, hit.by], ['https://galerkin.com.tr/', 'name']);
+  assert.equal(asked.length, 3);
+  assert.equal(await findSite(c, PARKS, { exists, opened: async (u) => (/iletisim/.test(u) ? null : opened(u)) }), null, 'no proof, no website');
+});
+
+test('find sites: asks once, remembers a no, and asks again after three months', async () => {
+  const data = { parks: [...PARKS.values()], companies: [{ ...firm('A B', 'A'), id: '1' }, { ...firm('C D', 'C'), id: '2', website: 'https://c.com' }, { ...firm('E F', 'E'), id: '3', mergedInto: '1' }] };
+  const state = {};
+  const now = Date.parse('2026-12-23');
+  assert.deepEqual(await findSites(data, state, { now, find: async () => null }), { looked: 1, found: 0, left: 0 });
+  assert.deepEqual(state, { 1: { at: '2026-12-23' } });
+  assert.equal((await findSites(data, state, { now: now + 30 * 86400000, find: async () => ({ url: 'x' }) })).looked, 0);
+  assert.equal((await findSites(data, state, { now: now + 91 * 86400000, find: async () => ({ url: 'https://a.com/', by: 'name', said: 'a b ltd' }) })).found, 1);
+  assert.equal(state[1].url, 'https://a.com/');
+});
+
+test('found websites are filled in, marked, and taken back when the proof is gone', () => {
+  const data = { companies: [{ id: '1', name: 'Aytech İnovasyon', legalName: 'Aytech İnovasyon Ltd. Şti.', parks: ['mersin'], website: '' }, { id: '2', name: 'C', legalName: 'C', parks: ['mersin'], website: 'https://c.com' }] };
+  withFound(data, { 1: { url: 'https://aytech.com.tr/' }, 2: { url: 'https://other.com/' } });
+  assert.deepEqual([data.companies[0].website, data.companies[0].websiteFrom, data.companies[0].name], ['https://aytech.com.tr/', 'search', 'Aytech']);
+  assert.deepEqual([data.companies[1].website, data.companies[1].websiteFrom], ['https://c.com', undefined], 'the park knows better');
+  withFound(data, {});
+  assert.deepEqual([data.companies[0].website, data.companies[0].websiteFrom], ['', undefined]);
+});
+
+test('the year a company says it was founded in', () => {
+  for (const [text, year] of [
+    ['2014 yılında kurulan CnrSoft', 2014], ['Crs Soft was founded in October 2010 by engineers', 2010], ['2021 yılında Yıldız Teknopark’ta kurulmuştur', 2021], ['Kuruluş Yılı: 2012', 2012], ['Şirketimiz 2019’da kuruldu.', 2019],
+    ['1998’den bu yana savunma için', 0], ['accredited partner since 2005', 0], ['1981 yılında Avkan Eczanesi’nin kurulmasıyla', 0], ['2015 yılında kuruldu. 2018 yılında kurulan ikinci şirket', 0], ['1998 yılında Hacettepe Üniversitesi bünyesinde kurulan', 0], ['Founded in 2099', 0],
+  ]) assert.equal(foundedIn(`<p>${text}</p>`), year, text);
+});
+
+test('technopark companies: founding year from the about page, contact address and profiles from the home page', async () => {
+  const web = {
+    'https://daka.com.tr/robots.txt': ['', 'text/plain'],
+    'https://daka.com.tr/': ['<title>Daka</title><a href="/hakkimizda">x</a><a href="mailto:info@daka.com.tr">x</a><a href="mailto:ali.veli@daka.com.tr">x</a><a href="https://www.linkedin.com/company/daka-otomasyon">x</a><p>Daka makine üretir.</p>', 'text/html'],
+    'https://daka.com.tr/hakkimizda': ['<p>2021 yılında kurulan Daka</p>', 'text/html'],
+  };
+  const fetchFn = async (u) => new Response(web[u] ? web[u][0] : '', { status: web[u] ? 200 : 404, headers: { 'content-type': web[u] ? web[u][1] : 'text/html' } });
+  const r = await checkSite('https://daka.com.tr/', { want: { founded: true, names: ['daka'] }, fetchFn, lookup: async () => ['93.184.216.34'] });
+  assert.deepEqual([r.s, r.f, r.mail], ['ok', 2021, 'info@daka.com.tr']);
+
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'parks-'));
+  fs.mkdirSync(path.join(root, 'data'));
+  const line = { id: 'tp-daka', name: 'Daka Mühendislik', legalName: 'Daka Mühendislik Ltd. Şti.', parks: ['mersin'], sector: '', sectorFrom: '', website: 'https://daka.com.tr', founded: null, team: null, incubator: false, young: false, companyId: '', addedAt: '2026-12-20' };
+  fs.writeFileSync(path.join(root, 'data', 'technoparks.json'), JSON.stringify({ checkedAt: '2026-12-23', parks: [...PARKS.values()], companies: [line] }));
+  const [c] = completeTechnoparks(root, [], { 'daka.com.tr': { at: '2026-12-23', ...r } }).companies;
+  assert.deepEqual([c.founded, c.foundedFrom, c.young, c.contactEmail, c.linkedin], [2021, 'website', true, 'info@daka.com.tr', 'https://www.linkedin.com/company/daka-otomasyon']);
+  const [again] = completeTechnoparks(root, [], { 'daka.com.tr': { at: '2026-12-23', s: 'ok', f: 0 } }).companies;
+  assert.deepEqual([again.founded, again.foundedFrom, again.young, again.contactEmail], [null, undefined, false, undefined], 'what the site no longer says is not kept');
+});
+
+test('a server without a site is not an open website', async () => {
+  const fetchFn = async (u) => new Response(/robots/.test(u) ? '' : '<title>Welcome to nginx!</title>', { headers: { 'content-type': /robots/.test(u) ? 'text/plain' : 'text/html' } });
+  assert.deepEqual(await checkSite('https://a.com/', { fetchFn, lookup: async () => ['93.184.216.34'] }), { s: 'down', why: 'blank' });
+  const list = [{ id: '1', name: 'A', website: 'https://a.com', social: {} }];
+  applyWebsites(list, { 'a.com': { at: '2026-12-23', s: 'ok', t: 'Welcome to nginx!' } });
+  assert.equal(list[0].websiteStatus, 'down', 'also for answers from before');
+});
+
+test('a LinkedIn page that starts with the one word that is the name', () => {
+  const [c] = asSites({ companies: [{ id: '1', name: 'Hal Yazılım', website: 'https://halsoft.com' }] });
+  assert.equal(c.core, 'hal');
+  assert.equal(belongs('https://www.linkedin.com/company/hal-bilgi', c), true);
+  assert.equal(belongs('https://www.linkedin.com/company/halil-usta', { ...c, website: 'https://x.com' }), true === false);
+  assert.equal(asSites({ companies: [{ id: '1', name: 'Dijital Varlıklar', website: 'https://a.com' }] })[0].core, '', 'a common word is no name');
+});

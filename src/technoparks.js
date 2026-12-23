@@ -461,6 +461,9 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
     // The same letters: how the company itself writes them (AirTies) was found out before.
     const out = { id, name: was && bare(was.name) === bare(e.name) && !/\p{Lu}{5}/u.test(was.name) ? was.name : e.name, legalName: e.legalName, parks: e.parks, sector: e.sector, sectorFrom: e.sector ? e.sectorFrom : '', website: e.website || (was && was.website) || '', founded: e.founded || (was && was.founded) || null, team: e.team || (was && was.team) || null, incubator: e.incubator, young: false, companyId, addedAt: (was && was.addedAt) || today };
     out.young = Boolean(isYoung(out, now));
+    // Found out by ourselves before, and the park still doesn't say.
+    if (was && was.websiteFrom && !e.website) out.websiteFrom = was.websiteFrom;
+    if (was && was.foundedFrom && !e.founded) out.foundedFrom = was.foundedFrom;
     return out;
   });
   // Not gone: two lines that turned out to be one firm. The old id says where it is now.
@@ -483,7 +486,20 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
 
 // For src/websites.js: the same kind of record as a startup, so that the nightly
 // check opens these websites too.
-const asSites = (data) => data.companies.filter((c) => c.website && !c.mergedInto).map((c) => ({ id: c.id, name: c.name, website: c.website, description: '', country: 'Turkey', social: {} }));
+const KIND = /^(yazilim|teknoloji|bilisim|bilgi|muhendislik|arge|danismanlik|sistem|elektronik|bilgisayar|otomasyon|enerji|saglik|savunma|makin|medya|oyun|dijital|digital|biyo)/;
+const coreOf = (c) => { const [a, b] = plain(c.name).split(/[^a-z0-9]+/).filter(Boolean); return a && !KIND.test(a) && (!b || KIND.test(b)) ? a : ''; };
+const asSites = (data) => data.companies.filter((c) => c.website && !c.mergedInto).map((c) => ({ id: c.id, name: c.name, core: coreOf(c), website: c.website, description: '', country: 'Turkey', atPark: true, social: {} }));
+
+// Websites the parks don't give, found by the name and proven on the page
+// (src/find-sites.js). A park's own answer always comes first.
+function withFound(data, found) {
+  for (const c of data.companies) {
+    const hit = found[c.id];
+    if (c.websiteFrom && !(hit && hit.url)) { c.website = ''; delete c.websiteFrom; } // taken back
+    if (!c.website && hit && hit.url && !c.mergedInto) Object.assign(c, { website: hit.url, websiteFrom: 'search', name: shortName(c.legalName, hit.url) });
+  }
+  return data;
+}
 
 // The newest funding round of a company: a round in Turkey under the same name.
 // "Apollo" is not "Apollo IOT", and a short name with a generic word cut off
@@ -551,19 +567,24 @@ function sectorToday(c, texts = TEXTS) {
 
 // Puts on what is known today: the startup here with the same website, how old the
 // company is by now, and what its own home page says about it.
-function completeTechnoparks(rootDir, companies, websites, rounds = []) {
+function completeTechnoparks(rootDir, companies, websites, rounds = [], found = {}) {
   const file = path.join(rootDir, 'data', 'technoparks.json');
   const data = readJson(file, null);
   if (!data || !data.companies) return null;
+  withFound(data, found);
   const byDomain = new Map();
   for (const c of companies) { const d = domainOf(c.website); if (d && !SHARED_HOSTS.has(d) && !byDomain.has(d)) byDomain.set(d, c); }
   const sites = asSites(data);
   applyWebsites(sites, websites);
   const said = new Map(sites.map((c) => [c.id, c]));
   const raised = matchRounds(data.companies, rounds);
-  data.companies = data.companies.map(({ description, descriptionOriginal, linkedin, websiteStatus, raised: _, ...c }) => {
+  data.companies = data.companies.map(({ description, descriptionOriginal, linkedin, twitter, contactEmail, websiteStatus, raised: _, ...c }) => {
     const [last] = raised.get(c.id) || [];
     const s = said.get(c.id) || {};
+    // The year its own site gives, where the park gives none.
+    if (c.foundedFrom) { c.founded = null; delete c.foundedFrom; }
+    const f = !c.founded && s.websiteStatus === 'ok' && (websites[domainOf(c.website)] || {}).f;
+    if (f) Object.assign(c, { founded: f, foundedFrom: 'website' });
     const twin = byDomain.get(domainOf(c.website));
     const about = aboutText((twin && twin.description) || s.description, c.id);
     return {
@@ -575,6 +596,8 @@ function completeTechnoparks(rootDir, companies, websites, rounds = []) {
       ...told(c.id, about),
       ...(last ? { raised: { date: last.date, amountEur: last.amountEur || null, stage: last.stage || '', url: last.url, rounds: raised.get(c.id).length } } : {}),
       ...(s.social && s.social.linkedin ? { linkedin: s.social.linkedin } : {}),
+      ...(s.social && s.social.twitter ? { twitter: s.social.twitter } : {}),
+      ...(s.contactEmail ? { contactEmail: s.contactEmail } : {}),
       ...(s.websiteStatus && s.websiteStatus !== 'ok' ? { websiteStatus: s.websiteStatus } : {}),
     };
   });
@@ -587,4 +610,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { told, sectorToday, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
+module.exports = { told, sectorToday, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };

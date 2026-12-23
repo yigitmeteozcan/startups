@@ -3,18 +3,35 @@
 // is (see src/websites.js) and writes data/_state/websites.json. The daily build
 // puts the answers on the companies.
 //
-// Env: SITES_BATCH (default 1700), SITES_CONCURRENCY (40), SITES_BUDGET_MIN (40).
+// Before that it looks for the websites of technopark companies whose park gives
+// none (src/find-sites.js, data/_state/park-sites.json).
+//
+// Env: SITES_BATCH (default 1700), SITES_CONCURRENCY (40), SITES_BUDGET_MIN (40),
+// PARKS_BATCH (1700, 0: don't look).
 
 const fs = require('fs');
 const path = require('path');
 const { checkWebsites, loadWebsites, saveWebsites } = require('../src/websites');
-const { asSites } = require('../src/technoparks');
+const { asSites, withFound } = require('../src/technoparks');
+const { findSites, loadParkSites, saveParkSites } = require('../src/find-sites');
 
 async function main() {
   const rootDir = path.resolve(__dirname, '..');
   const companies = JSON.parse(fs.readFileSync(path.join(rootDir, 'data', 'all.json'), 'utf8'));
   const parks = path.join(rootDir, 'data', 'technoparks.json');
-  if (fs.existsSync(parks)) companies.push(...asSites(JSON.parse(fs.readFileSync(parks, 'utf8'))));
+  if (fs.existsSync(parks)) {
+    const data = JSON.parse(fs.readFileSync(parks, 'utf8'));
+    const found = loadParkSites(rootDir);
+    const batch = Number(process.env.PARKS_BATCH ?? 1700);
+    const looked = batch ? await findSites(data, found, { batch }) : { looked: 0, found: 0 };
+    if (looked.looked) {
+      saveParkSites(rootDir, found);
+      const line = `Technopark companies without a website: ${looked.looked.toLocaleString()} looked up, ${looked.found.toLocaleString()} found, ${looked.left.toLocaleString()} left for next time.`;
+      console.log(`✅ ${line}`);
+      if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n\n`);
+    }
+    companies.push(...asSites(withFound(data, found)));
+  }
   const state = loadWebsites(rootDir);
   const stats = await checkWebsites(companies, state, {
     batch: Number(process.env.SITES_BATCH) || 1700,

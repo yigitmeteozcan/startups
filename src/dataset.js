@@ -25,6 +25,7 @@ const { writeLeads } = require('./leads');
 const { writeFirstScreen } = require('./first-screen');
 const { writeNear } = require('./near');
 const { completeTechnoparks } = require('./technoparks');
+const { loadParkSites } = require('./find-sites');
 const { writeLean, writeRounds } = require('./lean');
 const { writeRaise } = require('./raise');
 const { writeCalendars } = require('./calendar');
@@ -542,7 +543,7 @@ function writeDataset(
   if (base === path.resolve(rootDir, 'data')) {
     writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt, raise, lastly);
     writeNear(path.resolve(rootDir), companies, funding);
-    completeTechnoparks(path.resolve(rootDir), companies, loadWebsites(rootDir), funding);
+    completeTechnoparks(path.resolve(rootDir), companies, loadWebsites(rootDir), funding, loadParkSites(rootDir));
     writeCalendars(path.resolve(rootDir), events, stats.generatedAt);
     updateBriefs(path.resolve(rootDir), { companies, labels: SOURCE_LABELS });
   }

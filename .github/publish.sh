@@ -3,7 +3,7 @@
 #
 # Somebody may publish while a job runs. Git joins the two when it can. When it
 # can't, what is already published stays as it is, and either
-#   - JOIN (a script) puts this job's own changes on top of it, or
+#   - JOIN (a script) puts this job's own changes on top of it, file by file, or
 #   - the step says again=true: the workflow fetches once more on the newest data.
 # QUIET names one file that is no news when it is the only one that changed.
 set -euo pipefail
@@ -46,10 +46,19 @@ for attempt in 1 2 3 4 5 6; do
     exit 0
   fi
   echo "Joining this job's changes with what was published meanwhile."
-  git show "HEAD~1:$1" > "$work/before"
-  cp "$1" "$work/after"
+  i=0
+  for f in "$@"; do
+    i=$((i + 1))
+    git show "HEAD~1:$f" > "$work/before$i" 2>/dev/null || echo '{}' > "$work/before$i"
+    cp "$f" "$work/after$i" 2>/dev/null || cp "$work/before$i" "$work/after$i"
+  done
   git reset -q --hard FETCH_HEAD
-  node "$JOIN" "$work/before" "$work/after" "$1"
+  i=0
+  for f in "$@"; do
+    i=$((i + 1))
+    [ -e "$f" ] || echo '{}' > "$f"
+    node "$JOIN" "$work/before$i" "$work/after$i" "$f"
+  done
   save "$@"
 done
 echo "::error::Could not publish after 6 attempts."
