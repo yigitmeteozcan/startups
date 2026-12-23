@@ -159,7 +159,7 @@ window.Profile = (() => {
           : h("p", { class: "p-note" }, `${team.people.length} names, without saying who founded it: ${team.people.map((f) => f.name).join(", ")}.`)),
         (c.rounds || []).length > 0 && section("Known rounds", extLink("https://funding.tech.eu/", "Tech.eu, CC BY 4.0"), h("ul", { class: "wk-list" }, c.rounds.map(round))),
         (c.milestones || []).length > 0 && section("On record", h("span", {}, "FDA, clinical studies, US grants, EU projects"), h("ul", { class: "wk-list" }, c.milestones.map((x) => h("li", {}, h("div", {}, extLink(x.url, x.title) || x.title, h("small", {}, N.stepText(x))))))),
-        window.Tips && window.Tips.sometimes(["note", "week", "founder", "mail", "pipeline"]),
+        window.Tips && window.Tips.sometimes(["note", "byhand", "week", "founder", "mail", "pipeline"]),
         similar, investors,
         h("p", { class: "p-fix" }, "Is it yours, or is something wrong? ", extLink(`https://github.com/yigitmeteozcan/startups/issues/new?${new URLSearchParams({ template: "data-issue.md", title: `Correct: ${c.name}`, body: `**Startup**\n${c.name} (\`${c.id}\`)\n${SITE}${url(c.id)}\n\n**What should change**\n\n\n**A link that shows it**\n\n` })}`, "Correct it →")),
         ask, M.investable(c) && beyond(c, team), more));

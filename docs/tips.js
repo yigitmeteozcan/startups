@@ -31,6 +31,7 @@ window.Tips = (() => {
   // a page has to be read. press: a button of the page to press instead of a link.
   const TIPS = {
     note: { title: (c) => (c.startup ? `Want a better note on ${c.startup}?` : "Want a better note than this one?"), text: (c) => `This one only knows public data. Forward ${c.startup ? "their" : "a founder’s"} pitch to Paperfinch and get a note written to your fund’s own rules.`, on: "[data-tip=note]" },
+    byhand: { title: "Still filling your pipeline by hand?", text: "Adding startups, filling in columns, chasing the blanks: it eats your week. Paperfinch does it in minutes, and it lives on your own server.", on: "#btn-pipe, [data-tip=pipeline], #btn-csv, #btn-xl" },
     pipeline: { title: "Skip the copy and paste", text: "In Paperfinch you reply “push” to a note and the startup is in your pipeline. Messy sheet? Forward it, and it comes back clean.", on: "[data-tip=pipeline], #btn-pipe" },
     sheet: { title: "Where does this sheet go next?", text: "Forward a messy sheet to Paperfinch and it comes back clean. Reply “push” to a note and the startup is in your pipeline.", on: "#btn-csv, #btn-xl, #btn-copy" },
     follow: { title: "And when one of them writes to you?", text: "Forward the pitch to Paperfinch. The analyst note comes back by email, written to your fund’s own rules.", on: ".follow-btn" },
@@ -40,6 +41,7 @@ window.Tips = (() => {
     raise: { title: (c) => (c.sector ? `Everyone can see who raises next in ${c.sector}` : "Everyone can see who raises next"), text: "This list knows announced rounds. Paperfinch’s scout looks for founders who match your fund’s own rules, before the first one.", on: "[data-sector], [data-phase], [data-tab]", wait: 9000, page: "raise.html" },
     scout: { title: "Find them before they raise", text: "Everyone can see the startups on this page. Paperfinch’s scout looks for founders who match your fund before any round.", on: "#go, #tries button, #btn-link", page: "thesis.html" },
     early: { title: "Want these found for you?", text: "Paperfinch’s scout looks for founders who match your fund’s own rules, before any round.", on: ".proj .name a, .proj .event-act button" },
+    before: { title: "Find founders before they’re founders", text: "Paperfinch picks up early signals, from Hacker News and beyond, and shows you who to meet before there is a company to list.", on: "#lists button, .proj .name a, .mv-name a", page: "projects.html movers.html" },
     engine: { title: "How were the names?", text: "That was Lite, one text file. The full Scouting Engine knows your fund’s own rules and sends founders to your inbox, before any round.", cta: "Compare the two", press: "[data-lite]", on: "#open-chatgpt, #open-claude, #copy-all", page: "scout.html" },
     picked: { title: (c) => (c.sector ? `Every fund can see this ${c.sector} list` : "Every fund can see this list"), text: (c) => `Paperfinch’s scout looks for ${c.sector ? `${c.sector} ` : ""}founders who match your fund’s own rules, before any round and before any list.`, on: "[data-pick]", wait: 14000, page: "index.html" },
     globe: { title: "Only back certain countries?", text: "Tell Paperfinch once. Its scout keeps to your fund’s regions, sectors and stages.", on: "#view-globe, #gp-show", wait: 20000, page: "index.html" },
@@ -50,6 +52,8 @@ window.Tips = (() => {
     hours: { title: "An associate has 40 hours a week", text: "How many go to reading pitches, checking founders and typing notes? Paperfinch does that part, and its dashboard shows the hours you got back.", page: "trends.html today.html", stay: 25000 },
     more: { title: "Who on your team reads all of these?", text: "Paperfinch is like three more associates: it reads the pitches, checks the founders and writes the notes.", on: "#pager button, .more-btn", page: "index.html funding.html raise.html projects.html investors.html" },
     morning: { title: "Your chat reads the news. Who reads your inbox?", text: "Paperfinch reads every pitch you forward, like three more associates, and answers with a note written to your fund’s own rules.", on: "[data-mo-open], [data-mo-copy]", wait: 2500 },
+    // The makers' own figure and their own benchmark, so the card says whose it is.
+    bench: { title: "14× more efficient than prompting GPT", text: "That is our own benchmark, against GPT-6.2 Sol at high effort. No prompt to write: Paperfinch works from your fund’s own rules.", on: "#open-chatgpt, #open-claude, #copy-all, [data-mo-open], [data-mo-copy]", wait: 2500 },
     card: { title: "Now you know your type", text: "Give it to Paperfinch: it reads every pitch by your fund’s own rules, like three more associates.", on: "#btn-card, .fc-acts button", page: "investors.html", wait: 6000 },
     filter: { title: "Filters find what is already listed", text: "Paperfinch’s scout looks for founders who match your fund’s own rules before they are on any list.", on: "#filters-btn, #filters .toggle", wait: 18000 },
     week: { title: "Monday’s homework, done before Monday", text: "Read the pitches, check the founders, write the notes, fill the pipeline: Paperfinch does an associate’s week from your inbox.", page: "week.html startup.html", stay: 40000 },
@@ -64,20 +68,20 @@ window.Tips = (() => {
 
   // For somebody busy on a page: what fits there, whatever they clicked.
   const POOLS = {
-    "index.html": ["screen", "lite", "hours", "more", "note", "call", "filter", "pipeline"],
-    "startup.html": ["note", "founder", "lite", "week", "call", "pipeline"],
-    "funding.html": ["news", "more", "hours", "lite", "call", "sheet"],
-    "raise.html": ["raise", "watching", "lite", "more", "call", "scout"],
-    "projects.html": ["early", "more", "lite", "hours", "call"],
+    "index.html": ["screen", "byhand", "before", "bench", "lite", "hours", "more", "note", "call", "filter", "pipeline"],
+    "startup.html": ["note", "byhand", "founder", "before", "lite", "week", "call", "pipeline"],
+    "funding.html": ["news", "before", "byhand", "more", "hours", "lite", "call", "sheet"],
+    "raise.html": ["raise", "before", "watching", "lite", "more", "call", "scout"],
+    "projects.html": ["before", "early", "more", "lite", "hours", "call"],
     "investors.html": ["lp", "more", "lite", "call", "card"],
     "events.html": ["event", "hours", "lite", "call"],
-    "thesis.html": ["scout", "note", "lite", "call"],
-    "scout.html": ["engine", "early", "call"],
-    "check.html": ["sheet", "pipeline", "lite", "call"],
-    "movers.html": ["watching", "early", "lite", "hours", "call"],
+    "thesis.html": ["scout", "bench", "note", "lite", "call"],
+    "scout.html": ["engine", "bench", "before", "early", "call"],
+    "check.html": ["byhand", "sheet", "pipeline", "lite", "call"],
+    "movers.html": ["before", "watching", "early", "lite", "hours", "call"],
     "play.html": ["note", "founder", "lite", "call"],
   };
-  const POOL = ["hours", "lite", "more", "week", "call"];
+  const POOL = ["hours", "byhand", "before", "lite", "more", "week", "call"];
 
   // One quiet line at the end of a page, above the footer.
   const ENDS = {
@@ -188,7 +192,8 @@ window.Tips = (() => {
   // ── What sets them off ──────────────────────────────────────────────────────
   document.addEventListener("click", (e) => {
     if (!(e.target instanceof Element) || e.target.closest(".nudge")) return;
-    const id = Object.keys(TIPS).find((k) => TIPS[k].on && fits(TIPS[k]) && e.target.closest(TIPS[k].on));
+    // Several fit one click: the one shown longest ago.
+    const id = Object.keys(TIPS).filter((k) => TIPS[k].on && fits(TIPS[k]) && e.target.closest(TIPS[k].on)).sort((a, b) => (state.seen[a] || 0) - (state.seen[b] || 0))[0];
     if (id) { give(); soon(id, TIPS[id].wait); }
     if (e.target.closest("button, a, summary, [role=button], .mail") && !e.target.closest(".live, [data-full]")) act(undefined, Boolean(id));
   }, true);

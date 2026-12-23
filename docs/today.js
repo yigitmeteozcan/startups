@@ -137,7 +137,7 @@
         out.push(h("h2", { class: "td-day" }, "New for everyone"), ...others.map(row), all);
       }
     }
-    $("results").replaceChildren(...window.Tips.between(["week", "scout", "news", "mail"], out, 9));
+    $("results").replaceChildren(...window.Tips.between(["before", "week", "byhand", "scout", "news", "mail"], out, 9));
   }
 
   // ── Following something new ─────────────────────────────────────────────────

@@ -582,7 +582,7 @@
     } else if (same && slice.length && slice.map((c) => c.__uid).join() === [...list.querySelectorAll(".card")].map((el) => el.dataset.key).join()) {
       // The full list has the same first page: leave what somebody is reading.
     } else if (slice.length) {
-      const cards = window.Tips.between(["more", "scout", "note", "sheet"], slice.map(card));
+      const cards = window.Tips.between(["byhand", "more", "before", "bench", "scout", "note", "sheet"], slice.map(card));
       // On a phone the visitor's market and the daily question come after some
       // startups, not before them.
       if (page === 0 && !place && !selected.size && matchMedia("(max-width: 640px)").matches) {

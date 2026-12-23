@@ -74,7 +74,7 @@
     $("btn-csv").disabled = $("btn-share").disabled = !list.length;
     const slice = list.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     $("results").replaceChildren(...(slice.length
-      ? window.Tips.between(["watching", "raise", "early"], slice.map(isNext ? row : newRow), 8)
+      ? window.Tips.between(["before", "watching", "raise", "early"], slice.map(isNext ? row : newRow), 8)
       : [h("div", { class: "loading" }, "Nobody matches.", h("small", {}, "Try another sector or country."))]));
     pager($("pager"), page, pages, (p) => { page = p; render(pages); writeUrl(true); $("results").scrollIntoView({ block: "start" }); });
   }

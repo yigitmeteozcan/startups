@@ -64,7 +64,7 @@
     for (const k of Object.keys(on)) $(k).setAttribute("aria-pressed", String(on[k]));
     const slice = filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     const none = on.saved && !marks.count("early");
-    $("results").replaceChildren(...(slice.length ? window.Tips.between(["early", "screen"], slice.map(L.card)) : [h("div", { class: "loading" }, none ? "Nothing saved yet." : `No ${L.noun[0]} matches.`, h("small", {}, none ? "Press Save on a project to keep it here, on this device." : "Try fewer words or another topic."))]));
+    $("results").replaceChildren(...(slice.length ? window.Tips.between(["before", "early", "screen"], slice.map(L.card)) : [h("div", { class: "loading" }, none ? "Nothing saved yet." : `No ${L.noun[0]} matches.`, h("small", {}, none ? "Press Save on a project to keep it here, on this device." : "Try fewer words or another topic."))]));
     pager($("pager"), page, pages, (p) => { page = p; apply(true); $("results").scrollIntoView({ block: "start" }); });
     writeUrl();
   }
