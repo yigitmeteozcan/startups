@@ -1,6 +1,6 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-22 23:32 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 01:42 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -35,8 +35,6 @@ Nothing new.
 - **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
 - **Kairox Systems** (United States): started hiring on 2026-12-10, 2 open jobs. Autonomous drones that fly and swim [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-kairox-systems)
 - **Applied Electrodynamics, Inc.** (United States): started hiring on 2026-12-18, 1 open jobs. A new kind of camera that can see through walls. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-applied-electrodynamics-inc)
-- **Probo** (United States): npm downloads up 18% in a week, to 22,017: [@probo/cookie-banner](https://www.npmjs.com/package/@probo/cookie-banner) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-probo)
-- **DemocracyOS** (Argentina): npm downloads up 14% in a week, to 4,799: [democracyos-config](https://www.npmjs.com/package/democracyos-config) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-democracyos)
 
 ## Launched on Hacker News
 

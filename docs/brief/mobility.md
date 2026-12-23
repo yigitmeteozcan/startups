@@ -1,6 +1,6 @@
 # Startup brief: Mobility
 
-Updated 2026-12-23 00:46 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 01:42 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -30,10 +30,10 @@ Nothing new.
 
 ## On the move this week (attention, not quality)
 
-- **Flexport** (United States): npm downloads up 128% in a week, to 19,761: [reflective-bind](https://www.npmjs.com/package/reflective-bind) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-flexport)
-- **EasyPost** (United States): npm downloads up 26% in a week, to 164,473: [@easypost/api](https://www.npmjs.com/package/@easypost/api) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-easypost)
-- **EmbeDL** (Sweden): #404 on Hugging Face’s trending apps: [embedl/hfviewer](https://huggingface.co/spaces/embedl/hfviewer) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-embedl)
+- **EmbeDL** (Sweden): #403 on Hugging Face’s trending apps: [embedl/hfviewer](https://huggingface.co/spaces/embedl/hfviewer) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-embedl)
+- **Flexport** (United States): npm downloads up 110% in a week, to 19,513: [reflective-bind](https://www.npmjs.com/package/reflective-bind) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-flexport)
 - **Conduit** (United States): started hiring on 2026-12-18, 2 open jobs. The operating system for shipping and receiving. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-conduit-getconduit-ai)
+- **EasyPost** (United States): npm downloads up 17% in a week, to 160,340: [@easypost/api](https://www.npmjs.com/package/@easypost/api) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-easypost)
 
 ## Launched on Hacker News
 
