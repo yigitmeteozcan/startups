@@ -191,6 +191,8 @@ test('that country fills a blank, is marked, and goes again when the page no lon
   const run = (o) => { const c = company(o); applyWebsites([c], state); return c; };
   const c = run({ country: '' });
   assert.deepEqual([c.country, c.countryVia], ['Canada', 'website']);
+  const say = (more) => { const s = { source: 'x', id: 'x-b', name: 'B', website: 'https://b.io', country: '' }; applyWebsites([s], { 'b.io': { at: '2026-12-20', s: 'ok', ...more } }); return s.country || ''; };
+  assert.deepEqual([say({ c: 'Singapore', cf: 'reg' }), say({ c: 'Singapore', cf: 'addr' }), say({ c: 'Japan', cf: 'tel', q: 1 }), say({ c: 'Japan', cf: 'tel' }), say({ c: 'Germany', cf: 'reg', q: 1 })], ['', 'Singapore', '', 'Japan', 'Germany'], 'registered in Singapore, or a phone number of the contact page: no proof');
   assert.deepEqual([run({ country: 'Turkey' }).country, run({ country: 'Turkey' }).countryVia], ['Turkey', undefined], 'the portfolio says it');
   assert.deepEqual([withoutLoans(c).country, withoutLoans(c).countryVia], ['', undefined]);
   assert.equal(remember(state['acme.io'], { s: 'ok', c: '' }, NOW).c, 'Canada', 'seen before stays');

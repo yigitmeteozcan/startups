@@ -147,6 +147,11 @@ function robotsAllow(text, pathname = '/') {
 
 // ── What a page says ──────────────────────────────────────────────────────────
 const PARKING_HOSTS = /(^|\.)(sedo|sedoparking|hugedomains|dan|afternic|bodis|parkingcrew|above|undeveloped|atom|squadhelp|brandbucket|domainmarket|buydomains|namebright|domains\.godaddy|perfectdomain|parklogic|efty|dynadot|spaceship|markmonitor|hostinger|gandi|networksolutions)\.(com|net|io)$/i;
+// Measured on startups whose country is known: "Pte. Ltd." says where a startup is
+// registered, not where it works (3 of 8), and the phone number on a contact page
+// is often a sales partner's or a branch's.
+const weakPlace = (r) => (r.cf === 'reg' && r.c === 'Singapore') || Boolean(r.q && r.cf === 'tel');
+
 const PARKED = /domain (name )?(is|may be|might be) (available )?for (sale|purchase)|buy this domain|this domain (is|has been) (parked|registered at)|parked free,? courtesy of|this (web ?page|domain) is parked|inquire about this domain|make an offer on this domain|future home of something quite cool|location\.href\s*=\s*["']\/lander|sedoparking|parkingcrew|domain for sale|domain name has been registered|domain name registration and reservation|currently parked by/i;
 // An old domain that a betting site or a domain seller has picked up since.
 const TAKEN_PAGE = /slot gacor|situs (slot|judi|toto|togel|resmi)|\btogel\b|nhà cái|nha cai|bahis site|deneme bonusu|xoilac|soi kèo|judi (online|bola)|trực tiếp bóng đá|link vào \S+ mới nhất|taraftarium|selçuksports|canlı bahis|bahis siteleri|online casinos?\b|casino bonus|sportsbooks accepting|betting (?:sites|tips)|\bgacor\b|\bmaxwin\b|main game online|anti (?:down|rungkad)|\bRTP (?:live|slot)|คาสิโน|สล็อต|บาคาร่า|หวย|แทงบอล|เว็บตรง|伟德|victor ?1946|彩票|体彩|福彩|飞艇|博彩|棋牌|娱乐城|百家乐|казино|букмекер|(?:wow|diablo 4|warcraft) (?:guides|and (?:world|diablo))|boost(?:ing)? guides?.{0,60}(?:achievements|leveling)|cryptocurrency analytics.{0,60}informed decisions/i;
@@ -463,7 +468,7 @@ function applyWebsites(companies, state) {
     count.status++;
     if (r.to && status !== 'parked') c.websiteMovedTo = r.to;
     if (status !== 'ok') continue;
-    if (!c.country && r.c) { c.country = r.c; c.countryVia = 'website'; count.country++; }
+    if (!c.country && r.c && !weakPlace(r)) { c.country = r.c; c.countryVia = 'website'; count.country++; }
     c.social = c.social || {};
     // A person's profile in its place moves over.
     const person = /linkedin\.com\/(in|pub)\//i.test(c.social.linkedin || '');
