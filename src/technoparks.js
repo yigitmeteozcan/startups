@@ -24,6 +24,7 @@ const { domainOf } = require('./data/unicorns');
 const { SHARED_HOSTS } = require('./shared-hosts');
 const { applyWebsites } = require('./websites');
 const { PARKS_ABROAD, abroad, shortEnglish } = require('./parks-abroad');
+const { oneRoundEach } = require('./unique');
 
 const HEADERS = { 'User-Agent': 'open-dataset-sync/1.0', Accept: 'text/html,application/json;q=0.9,*/*;q=0.5' };
 const DAYS = 6; // the lists change slowly
@@ -612,6 +613,19 @@ function told(id, about, texts = TEXTS) {
   // `alone`: the page's own text names a person, so only our line is kept.
   return { description: note.en, ...(note.alone ? {} : { descriptionOriginal: about }) };
 }
+// What it sells, read by hand on 23 December 2026 from what each company says about
+// itself: its own product, services, or part of a large company. One that says too
+// little to tell stands under "unclear" and gets no label, like a new one.
+const BUSINESS = new Map(Object.entries(require('./data/technopark-business.json')).filter(([k]) => k !== 'unclear').flatMap(([k, ids]) => ids.map((id) => [id, k])));
+// Rounds of two years in Turkey per sector of the parks, for the note on a company.
+function marketOf(rounds, now) {
+  const since = new Date(new Date(now) - 730 * 86400000).toISOString().slice(0, 10), out = {};
+  for (const r of oneRoundEach(rounds.filter((x) => x.country === 'Turkey' && x.date >= since && !/debt|grant|ico/i.test(x.stage || '')))) for (const s of new Set((r.sectors || []).map((x) => ROUND_SECTOR[x]).filter(Boolean))) (out[s] ||= []).push(r);
+  return Object.fromEntries(Object.entries(out).filter(([, l]) => l.length >= 3).map(([s, l]) => {
+    const paid = l.map((r) => r.amountEur).filter(Boolean).sort((a, b) => a - b), k = paid.length;
+    return [s, { rounds: l.length, mid: k >= 3 ? Math.round((paid[Math.floor((k - 1) / 2)] + paid[Math.ceil((k - 1) / 2)]) / 2) : 0, latest: l.sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 4).map((r) => ({ company: r.company, eur: r.amountEur || 0, date: r.date, url: r.url })) }];
+  }));
+}
 // "Software" or nothing from the park, but the funding record says what for.
 const ROUND_SECTOR = { Fintech: 'Fintech & Insurance', Healthtech: 'Health & Biotech', Biotech: 'Health & Biotech', Gaming: 'Games & Media', Cleantech: 'Energy & Climate', Energy: 'Energy & Climate', Cybersecurity: 'Cyber Security', 'E-commerce': 'Retail', Edtech: 'Education', Agritech: 'Food & Agriculture', Software: 'Software', AI: 'Software' };
 function sectorOfRound(now, c, round) {
@@ -641,7 +655,8 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
   applyWebsites(sites, websites);
   const said = new Map(sites.map((c) => [c.id, c]));
   const raised = matchRounds(data.companies, rounds);
-  data.companies = data.companies.map(({ description, descriptionOriginal, linkedin, twitter, contactEmail, websiteStatus, kind, raised: _, ...c }) => {
+  data.market = marketOf(rounds, data.checkedAt);
+  data.companies = data.companies.map(({ description, descriptionOriginal, linkedin, twitter, contactEmail, websiteStatus, kind, business, raised: _, ...c }) => {
     const [last] = raised.get(c.id) || [];
     // The park's link leads to somebody else by now (`site: "other"`): nothing from there.
     const gone = (TEXTS[c.id] || {}).site === 'other';
@@ -661,6 +676,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
       name: (TEXTS[c.id] || {}).name || (abroad(c) && c.name) || spelled(shout(withoutForm(c.legalName)) ? c.name.split(' ').map((w) => (KNOWN.has(bare(w)) && w === w.toUpperCase() ? KNOWN.get(bare(w)) : latin(w))).join(' ') : c.name, [twin && twin.name, s.description, last && last.company]),
       // A university, an association, a café: in the park's list, but no company to back.
       ...((TEXTS[c.id] || {}).kind ? { kind: TEXTS[c.id].kind } : {}),
+      ...(BUSINESS.has(c.id) ? { business: BUSINESS.get(c.id) } : {}),
       companyId: twin ? twin.id : '',
       young: Boolean(isYoung(c, data.checkedAt)),
       ...(abroad(c) && !(TEXTS[c.id] || {}).sector ? {} : sectorToday({ ...c, described: Boolean(about) })),
@@ -678,8 +694,8 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
 }
 
 function saveTechnoparks(rootDir, data) {
-  const text = `{"checkedAt":${JSON.stringify(data.checkedAt)},\n"parks":${toLines(data.parks).trim()},\n"companies":${toLines(data.companies).trim()}}\n`;
+  const text = `{"checkedAt":${JSON.stringify(data.checkedAt)},\n"market":${JSON.stringify(data.market || {})},\n"parks":${toLines(data.parks).trim()},\n"companies":${toLines(data.companies).trim()}}\n`;
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { told, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
+module.exports = { marketOf, told, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };

@@ -274,7 +274,7 @@ const cleanName = (name) => collapseSpaces(cleanText(name)).replace(/\s+[-–]$/
 function repairCompany(c) {
   const out = { ...c };
   out.name = cleanName(c.name);
-  out.description = realText(cleanText(c.description), out.name);
+  out.description = realText(cleanText(c.description), out.name).replace(/^Devloper\b/, 'Developer');
   if (c.source === 'eic') out.description = intro(out.description, out.name);
   // The portfolio's name stays as it is ("Quo (fka OpenPhone)"), and the id with
   // it; what it says is also put in the field where people look for it.

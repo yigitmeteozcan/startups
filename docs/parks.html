@@ -38,6 +38,7 @@
 <script src="regions.js" defer></script>
 <script src="live.js" defer></script>
 <script src="note.js" defer></script>
+<script src="parknote.js" defer></script>
 <script src="parks.js" defer></script>
 </head>
 <body>
@@ -72,7 +73,7 @@
 <span class="fold" aria-hidden="true"></span>
 <header class="wrap hero hero-sm">
   <h1>Inside <span id="where">the</span> <span class="u" id="noun">technoparks.</span></h1>
-  <p class="lede">Companies with an office in a technopark, big firms too, from the parks’ own lists. A park rents offices, it does not pick or fund anybody. Young and funded ones first.</p>
+  <p class="lede">Companies with an office in a technopark, each with what it does, its website and an analyst note. Young and funded ones with their own product first.</p>
   <div class="picks" id="lands" role="group" aria-label="Country of the park"></div>
   <div class="stats" id="stats" aria-label="Technoparks"></div>
   <div class="search-row">
@@ -89,9 +90,9 @@
 
 <main class="wrap">
   <div class="view-row parks-row">
+    <button type="button" class="toggle" id="product" aria-pressed="false" title="Sells a product of its own, not only services">Own product</button>
     <button type="button" class="toggle" id="young" aria-pressed="false" title="In a park’s incubator, or founded in the last six years">Young companies</button>
     <button type="button" class="toggle" id="raised" aria-pressed="false" title="A funding round since 2024 under the same name">Raised money</button>
-    <button type="button" class="toggle" id="site" aria-pressed="false">Has a website</button>
     <button type="button" class="toggle" id="known" aria-pressed="false" title="Also in the portfolio of an accelerator on this site">Also in an accelerator</button>
     <button type="button" class="toggle" id="saved" aria-pressed="false">Saved</button>
     <span class="count row-end" id="count" role="status" aria-live="polite"></span>
@@ -100,6 +101,7 @@
   </div>
   <div class="list" id="results" tabindex="-1"><div class="loading">Loading companies…</div></div>
   <nav class="pager" id="pager" aria-label="Pagination" hidden></nav>
+  <button type="button" class="btn-more gaps" id="gaps" hidden></button>
 </main>
 
 <footer class="wrap">
@@ -116,7 +118,7 @@
     <a href="https://gosbteknopark.com/firmalar">GOSB Teknopark</a>, <a href="https://erciyesteknopark.com/firmalarimiz/">Erciyes Teknopark</a>,
     <a href="https://www.ankarateknokent.com/firmalar">Ankara Üniversitesi Teknokent</a>, <a href="https://entertech.com.tr/firmalarimiz/">Entertech</a>, <a href="https://www.hacettepeteknokent.com.tr/tr/firma_rehberi">Hacettepe Teknokent</a>,
     <a href="https://www.antalyateknokent.com.tr/tr/firmalar">Antalya Teknokent</a> and <a href="https://ulutekpartnerim.com/firmalar">Ulutek Teknopark</a>. Teknopark İstanbul’s was read once, on 23 December 2026. In the US: <a href="https://researchpark.illinois.edu/tenant-directory/">University of Illinois Research Park</a>, <a href="https://cummingsresearchpark.com/directory/">Cummings Research Park</a> and the incubator of the <a href="https://researchparkfau.com/global-ventures/global-ventures-companies/">Research Park at Florida Atlantic</a>, without the hotels, schools and public offices there. Other parks are not here yet, or don’t allow their list to be read.
-    Names are shortened by fixed rules, with the registered name in the file. Only İTÜ ARI and Entertech give the year a company was founded, only İTÜ ARI its team size.
+    A park rents offices, it does not pick or fund anybody. What a company sells (its own product, services, or part of a large company) was read by hand from what it says about itself, on 23 December 2026. Names are shortened by fixed rules, with the registered name in the file. Only İTÜ ARI and Entertech give the year a company was founded, only İTÜ ARI its team size.
     Descriptions come from the companies’ own websites. Rounds: <a href="https://funding.tech.eu">Tech.eu Funding Explorer</a> (CC BY 4.0), matched by name. Company facts only: no people, no e-mail addresses, no phone numbers.
     Something wrong? <a href="https://github.com/yigitmeteozcan/startups/issues">Tell us</a>. ·
     <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/technoparks.json">Free JSON</a>

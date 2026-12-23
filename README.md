@@ -101,12 +101,12 @@ Raising instead? [Investors](https://yigitmeteozcan.github.io/startups/investors
 
 [Raise radar](https://yigitmeteozcan.github.io/startups/raise.html) ranks 8,489 European startups by the odds of a new round in the next 6 months. A machine learning model (boosted trees) learned them from 52,891 European rounds since the 1990s: the startup's own pace, the size and stage of the last round, how often other startups of its investors raised again, and how busy its sector and country are. We tested it on 7 days in the past, using only what was known that day: **20% of the top 100 raised within 6 months, against 5% of all; within a year 32%, against 10%**. The first list of every month is [kept unchanged](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-log.json), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [`raise.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise.json).
 
-### 📈 See what's changing
+### 📈 Is this round normal?
 
-[Trends](https://yigitmeteozcan.github.io/startups/trends.html) turns the dataset into charts you can filter and link to: which sectors each accelerator picks, where new startups come from, what became of every Y Combinator cohort, and how much is raised in Europe each month and at each stage. Every chart has its numbers as a table, and all of them are in [`trends.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/trends.json).
+[Type a deal](https://yigitmeteozcan.github.io/startups/trends.html): an amount, a stage, a sector, a country. You see where it stands among the European rounds of the last 12 months, with the middle round and the quarters around it, how sizes changed since 2019, and how many startups raise again after that stage. The page shows the same numbers from PitchBook, Carta and Antler next to ours, so you can judge them yourself. Below it: money in Europe per month, what each accelerator picks, where new startups come from and what became of every Y Combinator cohort. All of it is in [`benchmarks.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/benchmarks.json) and [`trends.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/trends.json).
 
 <p align="center">
-  <a href="https://yigitmeteozcan.github.io/startups/trends.html"><img src="docs/screenshot-trends.png" alt="Trends: headline numbers, and one small chart per sector showing its share of accelerator startups since 2012" width="760"></a>
+  <a href="https://yigitmeteozcan.github.io/startups/trends.html"><img src="docs/screenshot-trends.png" alt="Is this round normal? A €4M seed round among the seed rounds of the last 12 months in Europe, with the middle round and the quarters around it" width="760"></a>
 </p>
 
 ### 🌍 See where they are
@@ -413,6 +413,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | What changed in the last 7 days, as shown in the live bar | [`live.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/live.json) |
 | Founder directory — every founder profile with company, role and links | [`founders.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/founders.json) |
 | Accelerator scoreboard (exits, unicorns, countries per accelerator) | [`leaderboard.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/leaderboard.json) |
+| Benchmarks: European round sizes by stage, sector and country, the middle round per year, how many startups raise again | [`benchmarks.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/benchmarks.json) |
 | Trend numbers: sectors and countries per cohort, Y Combinator outcomes, European rounds per month and stage | [`trends.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/trends.json) |
 | Small search index: id, name, accelerator, country, year, themes and one line for every startup | [`search.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/search.json) |
 | Aggregate stats | [`stats.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/stats.json) |

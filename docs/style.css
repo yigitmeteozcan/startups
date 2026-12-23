@@ -1540,6 +1540,18 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 .tip span { display: block; }
 .tip b { color: #fff; font-size: 14px; font-weight: 600; }
 .tip .key { height: 3px; margin-right: 7px; vertical-align: middle; }
+/* the note on a park company */
+.park:has(.pn) { flex-wrap: wrap; }
+.park:has(.pn) .body { flex: 1 1 0; min-width: 0; }
+.pn { flex: 1 0 100%; min-width: 0; margin-top: 12px; padding: 14px 16px; background: var(--side); font-size: 14px; line-height: 1.5; }
+.pn dl { display: grid; gap: 8px; margin: 0 0 10px; }
+.pn dl > div { display: grid; grid-template-columns: 82px minmax(0, 1fr); gap: 12px; }
+.pn dt { color: var(--label); }
+.pn dd { margin: 0; }
+.pn ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.btn-more.gaps { display: block; margin: 22px auto 0; }
+.btn-more.gaps[hidden] { display: none; }
+@media (max-width: 640px) { .pn dl > div { grid-template-columns: minmax(0, 1fr); gap: 1px; } }
 /* a deal against the rounds like it */
 .deal { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
 .deal label { display: grid; gap: 5px; font-size: 12.5px; color: var(--label); }

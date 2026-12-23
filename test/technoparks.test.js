@@ -265,3 +265,33 @@ test('technoparks: an old firm in the incubator is not young, sales lines go, th
   assert.deepEqual(T.sectorOfRound({ sector: 'Aerospace', sectorFrom: 'website' }, {}, { sectors: ['Cleantech'] }), {});
   assert.deepEqual(T.sectorOfRound({}, { sector: 'Software', sectorFrom: 'website' }, { sectors: ['Fintech'] }), {});
 });
+
+test('the note on a park company: known facts, its field, and the question of its line of work', () => {
+  const P = require('../docs/parknote');
+  const c = { name: 'Cowbell', sector: 'Food & Agriculture', business: 'product', website: 'https://cowbell.example', description: 'Sensors that tell when dairy cows are ill.', founded: 2023, raised: { amountEur: 250000, date: '2026-03-02', stage: 'Seed' }, incubator: true };
+  const market = { 'Food & Agriculture': { rounds: 7, mid: 900000, latest: [{ company: 'Cowbell', eur: 250000, date: '2026-03-02' }, { company: 'Farmco', eur: 2e6, date: '2026-01-02', url: 'https://x.example' }] } };
+  const n = P.note(c, { parks: ['A', 'B'], market });
+  assert.deepEqual(n.why, ['Raised €250K (Seed) in Mar 2026', 'Founded in 2023', 'In the park’s incubator', 'Offices in 2 parks: A and B']);
+  assert.match(n.ask[0], /farmer pay every season/);
+  assert.equal(n.ask.length, 1, 'the year is known');
+  assert.deepEqual(n.field.latest.map((r) => r.company), ['Farmco'], 'not its own round');
+  assert.match(n.text, /Market: 7 rounds in Food & Agriculture in Turkey in two years, the middle one €900K\. Last ones: Farmco €2M \(Jan 2026\)\./);
+  assert.ok(!/undefined|null|NaN/.test(n.text));
+  // Words inside other words: "design" is no signature, "machine learning" no school.
+  const ask = (description, sector = 'Software', turkey = true) => P.ask({ description, sector, business: 'product', founded: 2020 }, turkey)[0];
+  assert.doesNotMatch(ask('Designs software for ships.'), /certificates/);
+  assert.doesNotMatch(ask('Machine learning for factories.'), /parent/);
+  assert.match(ask('E-invoicing for shops.'), /tax office/);
+  assert.doesNotMatch(ask('E-invoicing for shops.', 'Software', false), /tax office|TR:/);
+  assert.deepEqual(P.ask({ business: 'large', description: 'Bank software.' }), []);
+  assert.equal(P.full(c), true);
+  for (const gap of ['website', 'description', 'sector']) assert.equal(P.full({ ...c, [gap]: '' }), false);
+  assert.equal(P.full({ ...c, websiteStatus: 'down' }), false);
+});
+
+test('what a park company sells was read by hand: each one once, and all of them exist', () => {
+  const lists = require('../src/data/technopark-business.json'), all = Object.values(lists).flat();
+  assert.equal(new Set(all).size, all.length);
+  const have = new Set(require('../data/technoparks.json').companies.map((c) => c.id));
+  assert.deepEqual(all.filter((id) => !have.has(id)), []);
+});
