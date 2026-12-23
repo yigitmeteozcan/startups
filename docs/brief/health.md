@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-23 04:48 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 04:58 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -25,11 +25,11 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 - 2026-12-21: **Tasso** (Seattle, United States): registered a clinical study: Clinical Use Testing of the Tasso Mini Lancet for HCP and Lay Caregiver Collections in Pediatric Patients. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=techstars-tasso) · [source](https://clinicaltrials.gov/study/NCT08006518)
 - 2026-12-21: **NeuroBionics** (United States): registered a clinical study: Feasibility Study of the evStim System for Vagus Nerve Stimulation. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=cdl-neurobionics) · [source](https://clinicaltrials.gov/study/NCT08005647)
+- 2026-12-18: **Noah Labs** (Germany): registered a clinical study: Speech-based Prediction for Early Avoidance at Kaiser of Worsening Heart Failure. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=ef-noah-labs) · [source](https://clinicaltrials.gov/study/NCT08003034)
 - 2026-12-17: **Acorai** (Sweden): registered a clinical study: SAVE-CATH Hemodynamic Validation Study. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=cdl-acorai) · [source](https://clinicaltrials.gov/study/NCT08000941)
 - 2026-12-17: **ElastiMed** (Misgav IP, Israel): registered a clinical study: MyoSleeve Compression Device for Lymphedema. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-elastimed) · [source](https://clinicaltrials.gov/study/NCT07999173)
 - 2026-12-15: **Massive Bio** (United States): registered a clinical study: Reticulum Nexus Oncology Access and Outcomes Registry. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=500-massive-bio) · [source](https://clinicaltrials.gov/study/NCT07995195)
-- 2026-12-07: **Hydrumedical** (Guimaraes, Portugal): FDA 510(k) cleared: Precision MR®. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-hydrumedical) · [source](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260829)
-- And 20 more: https://yigitmeteozcan.github.io/startups/movers.html#health
+- And 22 more: https://yigitmeteozcan.github.io/startups/movers.html#health
 
 ## New startups in accelerators
 

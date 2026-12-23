@@ -69,7 +69,9 @@ function ownersOf(companies) {
     const key = nameKey(bare(name));
     const land = countryOf(code);
     const form = land ? null : (FORMS.find(([re]) => re.test(collapseSpaces(name).replace(/[\s.,]+$/, ''))) || [])[1];
-    const list = (by.get(key) || []).filter((c) => (c.country ? (!land || c.country === land) && (!form || form.includes(c.country)) : key.length >= 6));
+    // A startup abroad can apply through its US company; with a long name that is no namesake.
+    const near = (c) => !land || c.country === land || (land === 'United States' && key.length >= 12);
+    const list = (by.get(key) || []).filter((c) => (c.country && c.countryVia !== 'fda' ? near(c) && (!form || form.includes(c.country)) : key.length >= 6));
     // Two startups of one name: nobody can say which one it is.
     return new Set(list.map((c) => domainOf(c.website) || c.id)).size === 1 ? list[0] : null;
   };

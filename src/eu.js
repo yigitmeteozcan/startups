@@ -16,7 +16,7 @@ const zlib = require('zlib');
 const { fetchWithTimeout } = require('./http');
 const { collapseSpaces } = require('./normalize');
 const { domainOf } = require('./data/unicorns');
-const { readJson, toLines, nameKey } = require('./funding');
+const { readJson, toLines, looseKey, nameKey } = require('./funding');
 const { namesOf } = require('./clean');
 const { bare, countryOf } = require('./milestones');
 const { weigher } = require('./twins');
@@ -102,11 +102,12 @@ function matchOrganisations(orgs, projects, companies) {
     // One that is in the EIC Accelerator too has its projects from there.
     if ((c.extra || {}).eicId || !c.country || (c.sameAs || []).some((id) => id.startsWith('eic-'))) continue;
     for (const n of namesOf(c)) {
-      const k = nameKey(bare(n));
-      if (k.length < 4) continue;
-      const key = `${k}|${c.country}`;
-      if (!byName.has(key)) byName.set(key, new Set());
-      byName.get(key).add(c);
+      for (const k of new Set([nameKey(bare(n)), looseKey(bare(n))])) {
+        if (k.length < 4) continue;
+        const key = `${k}|${c.country}`;
+        if (!byName.has(key)) byName.set(key, new Set());
+        byName.get(key).add(c);
+      }
     }
   }
   const share = weigher(companies);
@@ -115,12 +116,17 @@ function matchOrganisations(orgs, projects, companies) {
     if (byNumber.has(number)) { found.set(number, byNumber.get(number)); continue; }
     const land = landOf(rows[0].country);
     const keys = new Set(rows.flatMap((r) => [r.name, r.shortName]).map((n) => nameKey(bare(n))).filter(Boolean));
-    const list = [...new Set([...keys].flatMap((k) => [...(byName.get(`${k}|${land}`) || [])]))];
+    const at = (list) => [...new Set(list.flatMap((k) => [...(byName.get(`${k}|${land}`) || [])]))];
+    let list = at([...keys]).filter((c) => namesOf(c).some((n) => keys.has(nameKey(bare(n)))));
+    // "Acme" is registered as "Acme Technologies": then the work has to agree more.
+    const loose = !list.length;
+    if (loose) list = at(rows.map((r) => looseKey(bare(r.name))));
     if (!list.length || new Set(list.map((c) => domainOf(c.website) || c.id)).size > 1) continue;
     const fits = rows.some((r) => {
       const p = projects.get(r.projectID);
       if (!p) return false;
       const { words, bits } = share(list[0], { description: `${p.title} ${p.objective.slice(0, 1500)}` });
+      if (loose) return words >= 3 && bits >= 14;
       return (words >= 2 && bits >= 11) || (words === 1 && bits >= 6 && nameKey(bare(list[0].name)).length >= 7);
     });
     if (fits) found.set(number, list[0]);

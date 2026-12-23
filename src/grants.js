@@ -167,7 +167,7 @@ function matcher(companies) {
       const medical = x.source === 'NIH RePORTER' && inMedicine(c);
       // A rare name, "Cellular Vehicles", when the portfolio says nothing else about it.
       const rare = key.length >= 10 && /\S[\s-]+\S{2}/.test(bare(c.name));
-      if (c.country && !c.countryVia) return x.source !== 'NIH RePORTER' || medical || (shared > 0 && key.length >= 5);
+      if (c.country && !['grant', 'fda'].includes(c.countryVia)) return x.source !== 'NIH RePORTER' || medical || (shared > 0 && key.length >= 5);
       // Nobody says the country: then what it does has to agree as well.
       return c.description ? shared > (key.length >= 7 ? 0 : 1) : rare;
     });

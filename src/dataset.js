@@ -398,7 +398,9 @@ function complete(companies, rootDir = '.') {
   const won = new Map(file('grants.json').flatMap((g) => (g.portfolio || []).map((id) => [id, g.state === 'Puerto Rico' ? 'Puerto Rico' : 'United States'])));
   for (const c of out) if (!c.country && won.has(c.id)) { c.country = won.get(c.id); c.countryVia = 'grant'; }
   // Or the address on its device's clearance.
-  const cleared = new Map(file('milestones.json').flatMap((m) => (m.kind === 'fda' && m.country ? [[m.startup, m.country]] : [])));
+  // (one abroad can also have applied through its US company).
+  const cleared = new Map();
+  for (const m of file('milestones.json')) if (m.kind === 'fda' && m.country && (!cleared.has(m.startup) || cleared.get(m.startup) === 'United States')) cleared.set(m.startup, m.country);
   for (const c of out) if (!c.country && cleared.has(c.id)) { c.country = cleared.get(c.id); c.countryVia = 'fda'; }
   applyMilestones(out, file('milestones.json'), file('grants.json'), file('eu-projects.json'));
   return markNew(out);

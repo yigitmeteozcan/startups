@@ -4383,7 +4383,7 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
+    "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@afineur.com"
   },
   {
@@ -18913,7 +18913,16 @@
     "id": "yc-kenota-formerly-exvivo-labs",
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-05-31",
+        "title": "Kenota 1 Total IgE; Kenota 1 (instrument)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231151"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -28784,7 +28793,7 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
+    "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@popsa.com",
     "rounds": [
       {
@@ -43601,10 +43610,11 @@
       "country": ""
     },
     "id": "cdl-fredsense",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -43673,10 +43683,11 @@
       "country": ""
     },
     "id": "cdl-fundmetric",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "contactEmail": "info@fundmetric.com"
   },
   {

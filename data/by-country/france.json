@@ -7414,7 +7414,7 @@
       "date": "2023-03-31"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2023-03-30",
@@ -18110,7 +18110,7 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2022-10-12",
@@ -22664,6 +22664,64 @@
   },
   {
     "source": "cdl",
+    "name": "Weeroc",
+    "description": "Weeroc, a spin-off from France’s CNRS , is a fabless semiconductor manufacturer that designs front-end microelectronics for photodetection, medical imaging, homeland security, and the space industry. Weeroc has developed the novel capability to build precision-analog, radiation-hardened, Application-Specific Integrated Circuits (ASICs).",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/07/weeroc.jpg",
+    "website": "https://www.weeroc.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/weeroc/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Space"
+    ],
+    "year": 2023,
+    "program": "Creative Destruction Lab",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-weeroc",
+    "country": "France",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "contact@weeroc.com",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2022-12-12",
+        "title": "Real time molecular imager with unsurpassed resolution",
+        "step": "European Innovation Council",
+        "amountEur": 379650,
+        "url": "https://cordis.europa.eu/project/id/101099096"
+      },
+      {
+        "kind": "eu",
+        "date": "2021-03-15",
+        "title": "Advancement and Innovation for Detectors at Accelerators",
+        "step": "Horizon 2020",
+        "amountEur": 62500,
+        "url": "https://cordis.europa.eu/project/id/101004761"
+      }
+    ]
+  },
+  {
+    "source": "cdl",
     "name": "WeLinQ",
     "description": "WeLinQ is developing a full-stack memory system to link quantum processors for quantum computing (QC) companies. QCs require interconnects to scale up as many architectures are hitting fundamental limits on how many qubits they can have without adding tremendous cost, noise, and engineering challenges. This quantum memory uses a cold atom cloud to store and synchronize photonic qubits emitted by the processors, where the software is used to distribute the computing resources accordingly.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/Welinq-Logo.png",
@@ -22790,6 +22848,52 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@yamacarbon.com"
+  },
+  {
+    "source": "startx",
+    "name": "hinlab Inc",
+    "description": "FDA-cleared wearables for kids 28 days–12 years: a 3-night at-home sleep test with your own doctor in the loop, plus a pediatric pulse oximeter.",
+    "logo": "https://startx.com/system/companies/logos/000/001/496/medium/logo_h_b.png?1743684891",
+    "website": "https://www.hinlab.com/",
+    "sourceUrl": "https://startx.com/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "StartX",
+    "programSlugs": [
+      "startx"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hinlab",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "startx-hinlab-inc",
+    "country": "France",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "fda",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-11-14",
+        "title": "Hinscope",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241397"
+      }
+    ]
   },
   {
     "source": "seedcamp",

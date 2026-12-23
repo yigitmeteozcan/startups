@@ -83,3 +83,12 @@ test('the committed milestones belong to startups of this dataset', () => {
   assert.equal(new Set(all.map((x) => x.id)).size, all.length);
   for (const x of all) assert.ok(ids.has(x.startup) && x.title && /^https:\/\/(www\.accessdata\.fda\.gov|clinicaltrials\.gov)\//.test(x.url) && /^\d{4}-\d\d-\d\d$/.test(x.date), x.id);
 });
+
+test('a startup abroad that applies through its US company', () => {
+  const { ownersOf } = require('../src/milestones');
+  const co = (id, name, country) => ({ id, name, country, website: `https://${id}.com`, description: 'Medical device for the heart', tags: ['Healthcare'] });
+  const owner = ownersOf([co('a', 'Powerful Medical', 'Slovakia'), co('b', 'Lumen', 'Slovakia')]);
+  assert.equal((owner('POWERFUL MEDICAL INC.', 'US') || {}).id, 'a');
+  assert.equal(owner('Powerful Medical', 'DE'), null, 'another country is another company');
+  assert.equal(owner('Lumen Inc.', 'US'), null, 'a short name is shared by many');
+});
