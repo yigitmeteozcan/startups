@@ -120,12 +120,17 @@
   const find = side.querySelector(".mb-find");
   if (find) find.before(bell); else side.prepend(bell);
 
+  // Somebody here for the first time gets a dot: a red "36" says nothing yet.
+  // After that the number counts what came since.
   function count() {
-    const n = unseen().length;
-    badge.textContent = n > 99 ? "99+" : String(n);
-    badge.hidden = !n;
+    if (!before && !state.start && news().length) { state.start = news().map(keyOf); keep(); }
+    const old = new Set(state.start || []);
+    const all = unseen(), n = all.filter((x) => !old.has(keyOf(x))).length;
+    badge.textContent = n > 99 ? "99+" : n ? String(n) : "";
+    badge.classList.toggle("is-dot", !n);
+    badge.hidden = !all.length;
     bell.hidden = !news().length;
-    bell.setAttribute("aria-label", n ? `What’s new: ${n} not seen yet` : "What’s new");
+    bell.setAttribute("aria-label", n ? `What’s new: ${n} not seen yet` : all.length ? "What’s new this week" : "What’s new");
   }
 
   let box = null;
@@ -185,6 +190,7 @@
     count();
     if (came.length) toast("Just in", words(came[0]), { label: "See it", run: () => visit(inSite(came[0].url)) });
   }
+  const grew = (live) => { if (live && live.totals && live.totals.growth) dispatchEvent(new CustomEvent("growth", { detail: live.totals.growth })); }; // docs/count.js
   Promise.all([load("live.json"), window.UI.near()]).then(([live, near]) => { // shared with the menu bar and the home page
     const { here, euros } = window.UI;
     local = ((near && near.latest) || []).map((r) => ({ type: "round", label: `In ${here}`, country: here, date: r.date, text: `${r.company} raised ${r.eur > 0 ? euros(r.eur) : "a new round"}`, url: `funding.html?q=${encodeURIComponent(r.company)}` }));
@@ -192,6 +198,6 @@
     const n = unseen().length;
     // Back after some hours: how much happened, one tap away.
     if (firstPage && before && Date.now() - before > 4 * 3600000 && n) setTimeout(() => toast(`${n} new since ${daysSince(before)}`, words(unseen()[0]), { label: "Show me", run: () => { if (!box) open(); } }), 900);
-    setInterval(() => { if (!document.hidden) getJson("live.json").then(put).catch(() => {}); }, REFRESH);
+    setInterval(() => { if (!document.hidden) getJson("live.json").then((l) => { put(l); grew(l); }).catch(() => {}); }, REFRESH);
   }).catch(() => { bar.hidden = true; });
 })();

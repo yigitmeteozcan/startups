@@ -151,6 +151,24 @@
     box = `t:${p}`;
     draw();
   }
+  // Every country with startups or rounds in the data, their own first.
+  window.UI.everywhere().then((all) => {
+    const names = Object.keys(all);
+    const option = (c) => h("option", { value: c }, `${c} (${all[c].startups.toLocaleString("en")})`);
+    $("country").append(...(all[here] ? [option(here)] : []), ...names.filter((c) => c !== here).map(option));
+    $("f-country").hidden = !names.length;
+  });
+  $("f-country").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const c = $("country").value;
+    if (!c) { $("country").focus(); return; }
+    const p = M.toParam(M.fromParam(`in.${c}`));
+    $("country").value = "";
+    Fo.set("thesis", p, true);
+    box = `t:${p}`;
+    draw();
+    toast(`Following ${c}`, "New startups and rounds from there show up on this page.");
+  });
   $("f-thesis").addEventListener("submit", (e) => { e.preventDefault(); followThesis($("thesis").value); });
   $("starters").append(...STARTERS.map((t) => { const b = h("button", { type: "button", class: "chip" }, t); b.addEventListener("click", () => followThesis(t)); return b; }));
 

@@ -45,6 +45,7 @@ src/
 scripts/
   fetch-direct.js   npm run fetch:data / build:data — full live build
   fetch-live.js     npm run fetch:live — funding, investors, events, digest and live bar
+  fetch-new.js      npm run fetch:new — new startups between two daily builds
   rebuild.js        npm run rebuild — re-render data/ offline
   restore-source.js npm run restore -- <source> <commit>
   build-readme.js   npm run build:readme

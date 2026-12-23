@@ -25,7 +25,7 @@ const { applyWebsites } = require('./websites');
 
 const HEADERS = { 'User-Agent': 'open-dataset-sync/1.0', Accept: 'text/html,application/json;q=0.9,*/*;q=0.5' };
 const DAYS = 6; // the lists change slowly
-const DETAILS = 400; // pages of single companies per run
+const DETAILS = 600; // pages of single companies per run
 const clean = (s) => decodeHtml(String(s ?? '').replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
 const day = (v) => new Date(v).toISOString().slice(0, 10);
 
@@ -53,14 +53,33 @@ const isForm = (w) => FORM.has(bare(w)) || /^(a\.?s|san|tic|ltd|sti|ve)(\.(tic|v
 
 // Capitals only: "I" may stand for ı or i. A word is only written small where that
 // is clear: no I in it, or a letter that shows Turkish spelling, or a known word.
-const KNOWN = new Map([...WORKS, ...'Yapı Altyapı Bakım Basım Yapım Yıldız Işık Akım Ayrıntı Bakır Kalıp Altın Yakıt Yanı Katı Atık Isı Tıp Kayıt Yalın Aydınlı Çınar Pınar Sarıyer Ankara'.split(' ').map((w) => [bare(w), w])]);
+const KNOWN = new Map([...WORKS, ...`Yapı Altyapı Bakım Basım Yapım Yıldız Işık Akım Ayrıntı Bakır Kalıp Altın Yakıt Yanı Katı Atık Isı Tıp Kayıt Yalın Aydınlı Çınar Pınar Sarıyer Ankara
+Baskı İzleme Ajansı Arıtım Aydınlatma Acıbadem Fonksiyonel Ayakkabı Arşivleme Tanı Tanıma Varlıklar Tarımsal Sayısal Dayanıklı Kalkınma Hazır Uluslararası Akılcı Algı Altınay Altınok Aydın Boyacı Halıcı Kısayol Kıvırcık Kıymet Sarıtay
+Sınırsız Sıfır Yıldırım Kapı Halı Sınır
+Investment Analytics Studio Studios Design Engineering Rituals Entertainment Brain Imaging Pipeline Services Trading Hybrid Capital Consulting Prediction Thing Direct Solution Solutions Innovation Genomics Coatings Certify Media Dynamics
+Interactive Mind Robotics Division Informatics Section Advice United Insight Magic Terminal Intelligence Wizard Bioscience Digital Fire High Life Time Vision Wide Quick Prime Main Massive Mountain International Audio Binary Bigger Begin
+Circle Curiosity Meridian Icon Positive Fruit Inovation Aviation Logistics Marketing Creative Medical Scientific Siemens Ericsson Fujifilm Telesis Technologies Aesthetics Nutrition Mobility Origintec Emobino Avitek Avionic Inside Cosulting Saintadviser Wise Aşı Yapısoft To Of For And The In Kök Ses`.split(/\s+/).map((w) => [bare(w), w])]);
+// "COILTECH", "DEEPWISE": an English or made-up name, so its I is an i. It shows by
+// letters Turkish does not have, or by an E beside the I, where a Turkish ı never
+// stands. Any other is left as it is written: ALTAI, IOLOGY.
+function latin(w) {
+  if (!/^[A-Z]{5,}$/.test(w)) return w;
+  const foreign = /[QWX]|CK|TH|PH|SH|CH|OO|EE|TT|SOFT|TECH/.test(w);
+  const vowels = w.replace(/[^AEIOU]/g, '');
+  const sure = [...vowels].every((v, i) => v !== 'I' || /[EI]/.test(vowels[i - 1] || '') || /[EI]/.test(vowels[i + 1] || '')) && /E/.test(vowels);
+  return foreign || sure ? w[0] + w.slice(1).toLowerCase() : w;
+}
+const shout = (s) => s === s.toLocaleUpperCase('tr-TR') && /\p{L}{4}/u.test(s);
+// "Dallmeıer", "Rıstech": the same the other way round, an ı typed into a foreign name.
+const dotted = (w) => (/ı/.test(w) && !/[çğşöüİ]/i.test(w) && w !== low(w) ? (KNOWN.has(bare(w)) ? KNOWN.get(bare(w)) : latin(w.replace(/ı/g, 'i').toUpperCase()) !== w.replace(/ı/g, 'i').toUpperCase() ? w.replace(/ı/g, 'i') : w) : w);
 function readable(name) {
-  const shouts = name === name.toLocaleUpperCase('tr-TR') && /\p{L}{4}/u.test(name);
-  return name.split(' ').map((w, i) => {
+  const shouts = shout(name);
+  return name.split(' ').map(dotted).map((w, i) => {
     if (w !== w.toLocaleUpperCase('tr-TR')) return i && /^ve$/i.test(w) ? 've' : w;
     if (/^ve$/i.test(w) && i) return 've';
     if (KNOWN.has(bare(w)) && !/[./]/.test(w)) return KNOWN.get(bare(w));
-    if (!shouts || /[\d.&]/.test(w) || w.length < 4 || (/I/.test(w) && !/[İŞĞÇÖÜ]/.test(w))) return w;
+    if (!shouts || /[\d.&]/.test(w) || w.length < 4) return w;
+    if (/I/.test(w) && !/[İŞĞÇÖÜ]/.test(w)) return latin(w);
     return w.split('-').map((p) => up(low(p))).join('-');
   }).join(' ');
 }
@@ -74,12 +93,14 @@ function withoutForm(legal) {
   while (words.length > 1 && isForm(words.at(-1))) words.pop();
   return words.join(' ').replace(/[\s,.&/-]+$/, '') || clean(legal);
 }
+// Words that say nothing alone, even where they are the whole web address.
+const PLAIN = new Set('game kod true feel hesap performans sistematik parola grup modulo analitik proven monitor tiramisu parenting botas forte porto'.split(' '));
 function shortName(legal, website = '') {
   const full = withoutForm(legal);
   const words = full.split(' ');
   const does = (w) => WORKS.has(bare(w)) || /^\p{L}{2,6}\.$/u.test(w) || isForm(w);
-  const site = bare(domainOf(website).split('.')[0]);
-  if (site.length >= 3) for (let n = 1; n <= Math.min(5, words.length); n++) if (bare(words.slice(0, n).join('')) === site && !(n === 1 && does(words[0]))) return readable(words.slice(0, n).join(' '));
+  const site = /\.edu\./.test(domainOf(website)) ? '' : bare(domainOf(website).split('.')[0]); // a university's page is not the firm's name
+  if (site.length >= 3) for (let n = 1; n <= Math.min(5, words.length); n++) if (bare(words.slice(0, n).join('')) === site && !(n === 1 && (does(words[0]) || PLAIN.has(site)))) return readable(words.slice(0, n).join(' '));
   let n = words.findIndex((w, i) => i && does(w));
   if (n < 0 || n > 4) return readable(words.length > 5 ? words.slice(0, 4).join(' ') : full);
   if (does(words[0]) && words.length <= 4) n = words.length;
@@ -90,18 +111,23 @@ function shortName(legal, website = '') {
 
 // Sole traders are listed under their own name. A line that is only a person is left
 // out, and a person's name in front of or behind a company's is taken off.
-const FIRST_NAMES = new Set(`abdullah abdulsamet adem ahmet akin alev ali alper arda arif asli atakan ayhan ayse aysegul aytac baris batuhan berk berkay betul beyza bilal bora bugra bulent burak burcu
+const FIRST_NAMES = new Set(`abdullah abdulsamet adem ahmet akin alev ali alper arda arif asli atakan ayhan ayse aysegul aytac baris batuhan berk berkay betul cuneyt davut erokan faik ganime hamide handan merdan sahap seyfettin beyza bilal bora bugra bulent burak burcu
 busra cagatay cagri can caner cem cemal cengiz cihan deniz derya dilek dogan duygu ebru eda elif emin emine emrah emre ender engin enes ercan erdal erdem eren ergin erhan erkan erol ersin ertugrul esra
 evren eyup fatih fatma ferhat feyza fikret furkan gizem gokce gokhan gul gulsah gurkan guven hakan hakki halil halit haluk hamza hande harun hasan hatice huseyin ibrahim ihsan ilhan ilker irem irfan ismail kaan kadir
 kamil kazim kemal kerem koray kubra kursat levent lutfiye mahmut mehmet melih melike melis meltem mert merve mesut metin moise mose muhammed muhammet muharrem muhittin murat murtaza musa mustafa mutlu necati
 nihat nilay nur nuri oguz oguzhan okan omer onur orhan osman ozan ozge ozgur ozlem ramazan recep saffet salih samet sedat seda selcuk selediye selim selin sema semih sena serdar serhat serkan sevgi sevil sibel sinan suat
 suleyman sukru sumeyra sumeyye tamer taner tarik tayfun tolga tugay tugba tugce tuncay turgay turgut ubeyd ufuk ugur umit umut utku veysel volkan yakup yasemin yasin yavuz yigit yilmaz yunus yusuf zafer zehra zeki zeynep`.split(/\s+/));
+const NO_FIRM = /^t\.?c\.? |eczanesi$|^kamu /; // a ministry's office, the campus pharmacy
 const OWNERS = /kolekti?f|kollekti?f|adi ortakli|ve ortag/;
 function withoutPeople(legal) {
-  const text = clean(legal);
+  let text = clean(legal).replace(/^[\s/–-]+/, '');
+  // "İnelso - Mehmet Sevimler", "3 MASH A.Ş. / Mesut Kaya"
+  const tail = text.match(/^(.{3,}?)\s*[-–/]\s*(\p{L}+(?:\s+\p{L}+){1,2})$/u);
+  if (tail && FIRST_NAMES.has(bare(tail[2].split(' ')[0])) && !tail[2].split(' ').some((w) => WORKS.has(bare(w)) || isForm(w))) text = tail[1];
+  if (NO_FIRM.test(plain(text))) return '';
   const dash = text.match(/^((?:\p{L}+\.?\s+){1,3}\p{L}+)\s*[-–]\s*(\p{L}{3}.*)$/u);
   const isName = (w) => FIRST_NAMES.has(bare(w));
-  if (dash && isName(dash[1].split(' ')[0]) && !dash[1].split(' ').some((w) => WORKS.has(bare(w)))) return dash[2];
+  if (dash && (isName(dash[1].split(' ')[0]) || /^firat /.test(plain(dash[1]))) && !dash[1].split(' ').some((w) => WORKS.has(bare(w)))) return dash[2];
   let words = text.split(' ');
   const owner = isName(words[0]);
   if (words.length <= 4 && isName(words[0]) && !words.some((w, i) => i && (WORKS.has(bare(w)) || isForm(w) || /cili|lik/.test(bare(w).slice(-6))))) return words.length > 1 ? '' : text;
@@ -120,16 +146,29 @@ function withoutPeople(legal) {
 
 // Not taken over: "Industrial Design", as Teknopark İstanbul calls firms like Accenture.
 const SECTORS = [
+  ['Cyber Security', /siber|cyber/], ['Education', /eğitim|education/],
   ['Health & Biotech', /sağlık|medikal|tıbbi|biyo|ilaç|farma|health/], ['Defence', /savunma|defen[cs]e/], ['Aerospace', /havacılık|uzay|aviation|space/],
-  ['Fintech & Insurance', /finans|bankacılık|sigorta|ödeme|fintech/], ['Food & Agriculture', /tarım|gıda|hayvancılık/], ['Energy', /enerji|energy/],
+  ['Fintech & Insurance', /finans|bankacılık|sigorta|ödeme|fintech/], ['Food & Agriculture', /tarım|gıda|hayvancılık/], ['Energy & Climate', /enerji|energy/],
   ['Games & Media', /oyun|medya|games?$|animasyon/], ['Telecom & Hardware', /telekom|donanım|elektr|electronic|haberleşme/], ['Machines & Engineering', /makin[ea]|mühendisli|machinery|inşaat|otomotiv|robotik|otomasyon|mekatronik/],
   ['Materials & Chemistry', /malzeme|kimya|materials|chemistry|geri dönüşüm/], ['Marine', /marine|deniz/], ['Transport & Logistics', /ulaştırma|ulaşım|lojistik/],
-  ['Retail', /perakende/], ['Research', /araştırma/], ['Software', /yazılım|software|bilgisayar|bilişim|bilgi |veri|siber|yapay/],
+  ['Retail', /perakende/], ['Research', /araştırma/], ['Software', /yazılım|software|bilgisayar|bilişim|bilgi |veri|yapay/],
 ];
 const sectorOf = (text) => (SECTORS.find(([, word]) => word.test(`${low(text || '')} ${String(text || '').toLowerCase()}`)) || [''])[0];
 // Where the park gives none: the first line of business in the registered name.
+// "Training and consulting" at the end of a name is what every firm writes.
+const WORDS = [
+  ['Games & Media', /^games? $|^oyun|prodüksiyon/], ['Machines & Engineering', /^robot|metalürji/], ['Health & Biotech', /^dental|^diş|^medi(c|kal)|^nükleer tıp|^biolab|^nutri/],
+  ['Education', /^akademi|^kolej|^üniversite/], ['Telecom & Hardware', /^mikrodalga|^rf $|^trafo|^lazer/], ['Aerospace', /^aviyonik/], ['Materials & Chemistry', /^kompozit|^kozmetik|^plastik|^çimento|^nano|^holografi/],
+  ['Transport & Logistics', /^raylı|^mobilite|^ulasim/], ['Consulting & Agencies', /^pazarlama|^reklam/], ['Software', /^soft $|^bulut|^programlama|^görüntü|^ağ $/],
+];
 function sectorFromName(legal) {
-  const hits = withoutForm(legal).split(' ').slice(1).map((w) => SECTORS.find(([name, re]) => name !== 'Research' && re.test(low(`${w} `)))).filter(Boolean).map(([name]) => name);
+  const words = withoutForm(legal).split(' ').slice(1);
+  const at = (i) => low(words[i] || '');
+  const hits = words.map((w, i) => {
+    if (/^(eğitim|egitim)$/.test(at(i)) && [i - 1, i + 1, i + 2].some((k) => /^(danışman|mühendis|ithalat)/.test(at(k)))) return null;
+    const text = low(`${w} `);
+    return SECTORS.find(([name, re]) => name !== 'Research' && re.test(text)) || WORDS.find(([name, re]) => re.test(text) && (i < 2 || name !== 'Consulting & Agencies'));
+  }).filter(Boolean).map(([name]) => name);
   return new Set(hits).size < 4 ? hits[0] || '' : ''; // "software, medical, food, construction" says nothing
 }
 
@@ -172,7 +211,39 @@ const parse = {
     const team = at('Çalışan Sayısı');
     return { founded, team: /^\d{1,5}$/.test(team) && Number(team) ? Number(team) : null };
   },
+  // "Engineering and biotechnology" is one heading there: the name says which.
+  ankara: (html) => all(/<a class="company-card" href="(\/firma\/[^"]+)"[^>]*>[\s\S]*?<h3>([\s\S]*?)<\/h3><p>([\s\S]*?)<\/p>/g, html).map((m) => ({
+    page: `https://www.ankarateknokent.com${m[1]}`, legal: m[2], sector: { 'Mühendislik ve biyoteknoloji': '', 'Ziraat ve veterinerlik': 'tarım' }[clean(m[3])] ?? m[3],
+  })),
+  ankaraPage: (html) => ({ site: (html.match(/<dt>Web sitesi<\/dt><dd><a href="([^"]*)"/) || [])[1] }),
+  entertech: (html) => all(/class="firmalar-popup" data-id="(\d+)">\s*<img[^>]*alt="([^"]*)"/g, html).map((m) => ({ page: m[1], legal: m[2] })),
+  // An e-mail address and a phone number stand there too: only these three are read.
+  entertechPage: (html) => {
+    const at = (label) => (html.match(new RegExp(`<strong>${label}:</strong>([\\s\\S]*?)</p>`)) || [])[1] || '';
+    const field = clean(at('Faaliyet Alanı')).split(',')[0];
+    return {
+      site: clean(at('Web Sitesi')), founded: Number((clean(at('Kuruluş Yılı')).match(/\b(?:19|20)\d\d\b/) || [])[0]) || null,
+      sector: /^Dijital Güvenlik/.test(field) ? 'siber' : /^İş Süreci|^Yapay|^Bilişim/.test(field) ? 'yazılım' : /^Sürdür/.test(field) ? 'enerji' : field,
+    };
+  },
+  hacettepe: (html) => all(/class="firma_adi"><a href="(\/tr\/firma\/[^"]+)">([\s\S]*?)<\/a>/g, html).map((m) => ({ page: `https://www.hacettepeteknokent.com.tr${m[1]}`, legal: m[2] })),
+  hacettepePage: (html) => ({ site: clean((html.match(/fa-arrow-pointer"><\/i>([^<]*)/) || [])[1]) }),
+  antalya: (html) => all(/<h3 class="title">([\s\S]*?)<\/h3>\s*<p><a class="button" href="([^"]+)"/g, html).map((m) => ({ legal: m[1], page: m[2] })),
+  antalyaPage: (html) => ({ site: (String(html).split('discus-content')[1] || '').split('discus-photogallery')[0].match(/href="(https?:\/\/[^"]+)"/)?.[1] }),
+  ulutek: (html) => all(/firma-unvan"><a href="(\/firma\/[^"]+)">([\s\S]*?)<\/a>/g, html).map((m) => ({ page: `https://ulutekpartnerim.com${m[1]}`, legal: m[2] })),
+  ulutekPage: (html) => ({ site: (html.match(/<a href="(https?:\/\/[^"]+)"[^>]*><i class="bi bi-globe"/) || [])[1] }),
 };
+// The fields of Hacettepe's directory. A firm stands under several: the one that
+// says most comes first.
+const HACETTEPE = [['saglik_ilac_medikal-26', 'sağlık'], ['savunma_sanayi_havacilik-27', 'savunma'], ['gida_sanayi-20', 'gıda'], ['enerji-19', 'enerji'], ['kimya_kozmetik_temizlik-22', 'kimya'], ['telekomunikasyon-28', 'telekom'],
+  ['elektronik-17', 'elektronik'], ['otomotiv_makine-25', 'makine'], ['medya_iletisim-24', 'medya'], ['insaat_muhendislik_mimarlik-21', 'mühendislik'], ['madencilik-23', ''], ['yazilim-29', 'yazılım'], ['bilgisayar_ve_iletisim_teknolojileri-16', 'yazılım'], ['danismanlik-18', ''], ['diger-30', '']];
+const ANTALYA = ['ar-ge-1-binasi', 'ar-ge-2-ulugbey-binasi', 'ar-ge-3-binasi', 'ar-ge-4-binasi', 'ar-ge-5-binasi', 'ar-ge-6-binasi', 'ar-ge-7-binasi', 'ar-ge-8-binasi', 'ar-ge-9-binasi', 'ar-ge-12-binasi', 'go-girisim-ofisi', 'girisimcilik-ve-kulucka-merkezi1', 'girisimcilik-ve-kulucka-merkezi'];
+// Several pages with a list each; a firm that stands on two of them counts once.
+async function lists(urls, get, read) {
+  const byPage = new Map();
+  for (const [url, more] of urls) for (const c of read(await get(url))) if (!byPage.has(c.page)) byPage.set(c.page, { ...c, ...more });
+  return [...byPage.values()];
+}
 
 const PARKS = [
   { id: 'odtu', name: 'ODTÜ Teknokent', city: 'Ankara', url: 'https://odtuteknokent.com.tr/tr/firmalar/tum-firmalar.php', read: async (get) => parse.odtu(await get('https://odtuteknokent.com.tr/assets/data/companies.json')) },
@@ -187,6 +258,12 @@ const PARKS = [
   { id: 'izmir', name: 'Teknopark İzmir', city: 'Izmir', url: 'https://www.teknoparkizmir.com.tr/en/companies', read: async (get) => parse.izmir(await get('https://www.teknoparkizmir.com.tr/en/companies')) },
   { id: 'ari', name: 'İTÜ ARI Teknokent', city: 'Istanbul', url: 'https://firmalar.ariteknokent.com.tr/', read: (get) => pages(get, (n) => `https://firmalar.ariteknokent.com.tr/${n ? `?page=${n + 1}` : ''}`, parse.ari), page: (c) => c.page, detail: parse.ariPage },
   { id: 'gosb', name: 'GOSB Teknopark', city: 'Kocaeli', url: 'https://gosbteknopark.com/firmalar', read: (get) => pages(get, (n) => `https://gosbteknopark.com/firmalar${n ? `?page=${n}` : ''}`, parse.gosb), page: (c) => new URL(c.page, 'https://gosbteknopark.com').href, detail: parse.gosbPage },
+  { id: 'ankara', name: 'Ankara Üniversitesi Teknokent', city: 'Ankara', url: 'https://www.ankarateknokent.com/firmalar', read: async (get) => parse.ankara(await get('https://www.ankarateknokent.com/firmalar')), page: (c) => c.page, detail: parse.ankaraPage },
+  { id: 'entertech', name: 'Entertech İstanbul Teknokent', city: 'Istanbul', url: 'https://entertech.com.tr/firmalarimiz/', read: async (get) => parse.entertech(await get('https://entertech.com.tr/firmalarimiz/')), page: () => 'https://entertech.com.tr/wp-admin/admin-ajax.php', form: (c) => ({ action: 'get_firm_details', post_id: c.page }), detail: parse.entertechPage },
+  { id: 'hacettepe', name: 'Hacettepe Teknokent', city: 'Ankara', url: 'https://www.hacettepeteknokent.com.tr/tr/firma_rehberi', read: (get) => lists(HACETTEPE.map(([at, sector]) => [`https://www.hacettepeteknokent.com.tr/tr/firma_rehberi/${at}`, { sector }]), get, parse.hacettepe), page: (c) => c.page, detail: parse.hacettepePage },
+  { id: 'antalya', name: 'Antalya Teknokent', city: 'Antalya', url: 'https://www.antalyateknokent.com.tr/tr/firmalar', read: (get) => lists(ANTALYA.map((at) => [`https://www.antalyateknokent.com.tr/tr/${at}`, { incubator: /kulucka|girisim-ofisi/.test(at) }]), get, parse.antalya), page: (c) => c.page, detail: parse.antalyaPage },
+  // robots.txt asks to leave out two of its companies.
+  { id: 'ulutek', name: 'Ulutek Teknopark', city: 'Bursa', url: 'https://ulutekpartnerim.com/firmalar', read: async (get) => (await pages(get, (n) => `https://ulutekpartnerim.com/firmalar${n ? `?page=${n + 1}` : ''}`, parse.ulutek)).filter((c) => !/\/firma\/(butad-teknoloji|teknosab-lojistik)/.test(c.page)), page: (c) => c.page, detail: parse.ulutekPage },
 ];
 
 // Page after page until one brings nothing new.
@@ -253,6 +330,15 @@ function together(entries) {
   return out;
 }
 
+// Two firms of one group come out as the same short name: those keep the longer one,
+// "Drampa Görsel" beside "Drampa AI".
+function apart(list) {
+  const same = new Map();
+  for (const c of list) same.set(bare(c.name), [...(same.get(bare(c.name)) || []), c]);
+  for (const group of same.values()) if (group.length > 1) for (const c of group) c.name = shortName(c.legalName);
+  return list;
+}
+
 const YOUNG_YEARS = 6;
 const isYoung = (c, now) => c.incubator || (c.founded && c.founded >= new Date(now).getUTCFullYear() - YOUNG_YEARS);
 
@@ -266,8 +352,8 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
   const old = new Map(before.companies.map((c) => [c.id, c]));
   const earlier = finder(before.companies);
   const pause = () => new Promise((r) => setTimeout(r, wait));
-  const get = async (url) => {
-    const res = await fetchFn(url, { headers: HEADERS });
+  const get = async (url, form) => {
+    const res = await fetchFn(url, form ? { method: 'POST', body: new URLSearchParams(form), headers: HEADERS } : { headers: HEADERS });
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${new URL(url).pathname}`);
     const text = await res.text();
     await pause();
@@ -287,9 +373,13 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
         if (!e) continue;
         const known = earlier.find(e);
         if (park.detail && known) merge(e, { ...known, parks: [], incubator: false });
-        else if (park.detail && left-- > 0) {
-          const more = await get(park.page(raw)).then(park.detail).catch(() => ({}));
-          Object.assign(e, { website: e.website || siteOf(more.site), founded: more.founded || null, team: more.team || null });
+        // One page a company, once: new ones, and those another park gave no website for.
+        if (park.detail && (!known || (!known.website && !known.parks.includes(park.id))) && left-- > 0) {
+          const more = await get(park.page(raw), park.form && park.form(raw)).then(park.detail).catch(() => ({}));
+          Object.assign(e, { website: e.website || siteOf(more.site), founded: e.founded || more.founded || null, team: e.team || more.team || null });
+          if (!raw.short) e.name = shortName(e.legalName, e.website); // now that the website is known
+          const field = sectorOf(clean(more.sector));
+          if (field) Object.assign(e, { sector: field, sectorFrom: 'park' });
         }
         entries.push(e);
       }
@@ -305,7 +395,7 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
   const byDomain = new Map();
   for (const c of companies) { const d = domainOf(c.website); if (d && !SHARED_HOSTS.has(d) && !byDomain.has(d)) byDomain.set(d, c.id); }
   const taken = new Set();
-  const list = together(read.flat()).map((e) => {
+  const list = apart(together(read.flat())).map((e) => {
     let was = earlier.find(e);
     if (was && taken.has(was.id)) was = null;
     let id = was ? was.id : `tp-${slugify(e.name) || slugify(domainOf(e.website))}`;
@@ -376,6 +466,23 @@ function spelled(name, texts) {
   return name;
 }
 
+// Read by hand on each company's home page (src/data/technopark-texts.json): a line in
+// English for a page in Turkish, the sector it works in, and texts that say nothing
+// or are somebody else's. A line counts as long as the page still begins the same way.
+const TEXTS = require('./data/technopark-texts.json');
+function told(id, about, texts = TEXTS) {
+  const note = texts[id];
+  if (!note || !about.startsWith(note.was)) return about ? { description: about } : {};
+  if (note.drop) return {};
+  return note.en ? { description: note.en, descriptionOriginal: about } : { description: about };
+}
+function sectorToday(c, texts = TEXTS) {
+  const read = texts[c.id] && texts[c.id].sector;
+  if (read) return { sector: read, sectorFrom: 'website' };
+  if (c.sectorFrom === 'name' || !c.sector) { const sector = sectorFromName(c.legalName); return { sector, sectorFrom: sector && 'name' }; }
+  return c.sector === 'Energy' ? { sector: 'Energy & Climate' } : {};
+}
+
 // Puts on what is known today: the startup here with the same website, how old the
 // company is by now, and what its own home page says about it.
 function completeTechnoparks(rootDir, companies, websites, rounds = []) {
@@ -388,17 +495,18 @@ function completeTechnoparks(rootDir, companies, websites, rounds = []) {
   applyWebsites(sites, websites);
   const said = new Map(sites.map((c) => [c.id, c]));
   const raised = matchRounds(data.companies, rounds);
-  data.companies = data.companies.map(({ description, linkedin, websiteStatus, raised: _, ...c }) => {
+  data.companies = data.companies.map(({ description, descriptionOriginal, linkedin, websiteStatus, raised: _, ...c }) => {
     const [last] = raised.get(c.id) || [];
     const s = said.get(c.id) || {};
     const twin = byDomain.get(domainOf(c.website));
     const about = aboutText((twin && twin.description) || s.description);
     return {
       ...c,
-      name: spelled(c.name, [twin && twin.name, s.description, last && last.company]),
+      name: spelled(shout(withoutForm(c.legalName)) ? c.name.split(' ').map((w) => (KNOWN.has(bare(w)) && w === w.toUpperCase() ? KNOWN.get(bare(w)) : latin(w))).join(' ') : c.name, [twin && twin.name, s.description, last && last.company]),
       companyId: twin ? twin.id : '',
       young: Boolean(isYoung(c, data.checkedAt)),
-      ...(about ? { description: about } : {}),
+      ...sectorToday(c),
+      ...told(c.id, about),
       ...(last ? { raised: { date: last.date, amountEur: last.amountEur || null, stage: last.stage || '', url: last.url, rounds: raised.get(c.id).length } } : {}),
       ...(s.social && s.social.linkedin ? { linkedin: s.social.linkedin } : {}),
       ...(s.websiteStatus && s.websiteStatus !== 'ok' ? { websiteStatus: s.websiteStatus } : {}),
@@ -413,4 +521,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, entry, PARKS };
+module.exports = { told, sectorToday, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };

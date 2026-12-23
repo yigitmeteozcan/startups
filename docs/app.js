@@ -17,7 +17,8 @@
     cdl: "Creative Destruction Lab", startx: "StartX", parallel18: "parallel18", era: "ERA",
     seedcamp: "Seedcamp", startmate: "Startmate", startupwiseguys: "Startup Wise Guys", jstartup: "J-Startup",
     iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
-    baobab: "Baobab Network", startupchile: "Start-Up Chile", villageglobal: "Village Global", foundersfactory: "Founders Factory", eic: "EIC Accelerator (EU)",
+    baobab: "Baobab Network", startupchile: "Start-Up Chile", villageglobal: "Village Global", foundersfactory: "Founders Factory",
+    aef: "Alibaba Entrepreneurs Fund (HK)", zhenfund: "ZhenFund", miracleplus: "MiraclePlus", eic: "EIC Accelerator (EU)",
   };
   const SOURCE_SHORT = {
     techstars: "Techstars", yc: "YC", antler: "Antler", 500: "500",
@@ -26,7 +27,8 @@
     sparklabs: "SparkLabs", founderinstitute: "FI",
     cdl: "CDL", startx: "StartX", parallel18: "parallel18", era: "ERA", seedcamp: "Seedcamp", startmate: "Startmate",
     startupwiseguys: "SWG", jstartup: "J-Startup", iterative: "Iterative", surge: "Surge", astanahub: "Astana Hub", platanus: "Platanus",
-    baobab: "Baobab", startupchile: "Chile", villageglobal: "Village", foundersfactory: "F. Factory", eic: "EIC",
+    baobab: "Baobab", startupchile: "Chile", villageglobal: "Village", foundersfactory: "F. Factory",
+    aef: "Alibaba HK", zhenfund: "ZhenFund", miracleplus: "MiraclePlus", eic: "EIC",
   };
   // 1500000 -> "$1.5M"
   const money = (n) => {
@@ -177,9 +179,12 @@
     showView(view);
   }
   function takeOdds(first) {
+    if (counter) counter.grow(first.growth);
+    else growth = first.growth;
     odds = { "": first.next, ...Object.fromEntries(first.picks.map((p) => [p.id, p.next])) };
     renderNext();
   }
+  let growth = null; // of the number of startups, when it is here before the number
   let arrived;
   const everything = new Promise((resolve) => { arrived = resolve; });
 
@@ -205,6 +210,7 @@
       take(order);
       UI.provide("search.json", () => StartupFind.open(StartupFind.build(companies)));
       renderStats(stats);
+      if (growth) { counter.grow(growth); growth = null; }
       await buildFilters();
       await breathe();
       boxCounts = Object.fromEntries([["isNew", isNew], ["isFunded", isFunded], ["isRaising", (c) => c.raiseSoon], ["isHiring", (c) => c.isHiring], ["isUnicorn", (c) => c.isUnicorn], ["isExit", (c) => c.isExit], ["", () => true]].map(([k, f]) => [k, StartupFind.once(companies.filter(f)).length]));
@@ -249,16 +255,20 @@
     $("odds").hidden = !list || !list.length;
   }
 
+  let counter = null; // docs/count.js: the number that moves
   function renderStats(s) {
+    const startups = s?.startups ?? StartupFind.once(companies).length;
+    if (counter) counter.total(startups); else counter = window.StartupCount.make(h, startups);
     const stat = (val, label) => h("div", { class: "stat" }, h("b", {}, Number(val || 0).toLocaleString("en")), h("span", {}, label));
     const count = (f) => StartupFind.once(companies.filter(f)).length;
     $("stats").replaceChildren(
-      stat(s?.startups ?? StartupFind.once(companies).length, "startups"),
+      counter.box,
       stat(s?.unique?.unicorns ?? s?.unicorns ?? count((c) => c.isUnicorn), "unicorns"),
       stat(s?.unique?.exits ?? s?.exits ?? count((c) => c.isExit), "exits"),
       stat(s?.founders ?? companies.reduce((n, c) => n + (c.foundersFrom ? 0 : (c.founders || []).length), 0), "founder profiles"),
       stat(s?.accelerators || Object.keys(s?.bySource || {}).length || new Set(companies.map((c) => c.source)).size, "accelerators"),
     );
+    $("what-n").textContent = Math.max(1, (s?.accelerators || Object.keys(s?.bySource || {}).length || 29) - 2);
     if (s?.generatedAt) $("updated").textContent = `Updated ${s.generatedAt.slice(0, 10)} · `;
     const asOf = Date.parse(s?.generatedAt || "") || Date.now();
     newCutoff = new Date(asOf - NEW_DAYS * 86400000).toISOString().slice(0, 10);
@@ -656,7 +666,8 @@
 
 
     // The name opens the startup here, with founders, rounds and startups like it.
-    const title = c.id ? h("a", { href: Profile.url(c.id) }, c.name || "(unnamed)") : extLink(c.website, c.name || "(unnamed)") || h("span", {}, c.name || "(unnamed)");
+    const named = window.StartupNote.today(c) || "(unnamed)";
+    const title = c.id ? h("a", { href: Profile.url(c.id) }, named) : extLink(c.website, named) || h("span", {}, named);
     const badges = [
       c.isUnicorn && h("span", { class: "badge b-uni" }, "Unicorn"),
       isNew(c) && h("span", { class: "badge b-new", title: `Just joined ${sourceLabel(c.source)}, listed since ${c.newSince}` }, "New"),

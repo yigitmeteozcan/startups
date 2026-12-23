@@ -6,6 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const { oneRoundEach } = require('./unique');
 const { lastDay } = require('./events');
+const { lately } = require('./growth');
 const { xmlEscape } = require('./xml');
 
 const DAYS = 7;
@@ -23,7 +24,7 @@ function euros(n) {
 // "Turkey" reads fine after "from"; these need "the".
 const from = (c) => (/^(United|Netherlands|Philippines|Bahamas|Czech Republic|Dominican Republic)/.test(c) ? `the ${c}` : c);
 
-function buildLive({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, movers = null, game = null, labels = {}, now = new Date() }) {
+function buildLive({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, movers = null, game = null, growth = null, labels = {}, now = new Date() }) {
   const today = day(now);
   const since = day(now.getTime() - DAYS * 86400000);
   const label = (s) => labels[s] || s;
@@ -147,6 +148,7 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
     days: DAYS,
     totals: {
       companies: companies.length,
+      ...(growth ? { growth } : {}), // for the number on the home page
       companiesAdded: fresh.length,
       rounds: recent.length,
       raisedEur: recent.reduce((n, r) => n + (r.amountEur || 0), 0),
@@ -202,6 +204,8 @@ function toFundingFeed(rounds, { labels = {}, now = new Date() } = {}) {
 
 function writeLive(dataDir, input) {
   const read = (name, fallback) => { try { return JSON.parse(fs.readFileSync(path.join(dataDir, name), 'utf8')); } catch (_) { return fallback; } };
+  const stats = input.growth ? null : read('stats.json', null); // between two builds
+  if (stats && stats.growth) input = { ...input, growth: lately(stats.growth, stats.startups) };
   const live = buildLive({ launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), raise: read('raise.json', null), movers: read('movers.json', null), game: read('game.json', null), ...input });
   if ((input.rounds || []).length) fs.writeFileSync(path.join(dataDir, 'funding.xml'), toFundingFeed(input.rounds, input));
   fs.writeFileSync(path.join(dataDir, 'live.json'), `${JSON.stringify(live, null, 1)}\n`);

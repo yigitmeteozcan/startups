@@ -9,6 +9,7 @@ const { toCsv: toPipelineCsv } = require('../docs/pipeline');
 const { applyFunding, loadFunding, loadSites, readJson } = require('./funding');
 const { applyMilestones } = require('./milestones');
 const { writeLive } = require('./live');
+const { growthOf, lately } = require('./growth');
 const { writeFunds, writeRaised } = require('./funds');
 const { writeDigest } = require('./digest');
 const { writeSearchIndex } = require('./search-index');
@@ -425,6 +426,7 @@ function writeDataset(
   const prevMeta = readJsonIfExists(path.join(base, 'meta.json'));
 
   companies = complete(companies, rootDir);
+  const growth = growthOf(companies, readJson(path.join(base, 'all.json'), []), (readJsonIfExists(path.join(base, 'stats.json')) || {}).growth);
   // Who may raise next, guessed from the rounds; also noted on the startups.
   const raise = writeRaise(base, companies, { funding: readJson(path.join(base, 'funding.json'), []) });
 
@@ -510,7 +512,8 @@ function writeDataset(
   groupWrite('by-industry', (c) => c.tags);
 
   // Stats (JSON + Markdown).
-  const stats = computeStats(companies);
+  const stats = { ...computeStats(companies), growth };
+  const lastly = lately(growth, stats.startups);
 
   // Places for the globe view (skipped if the geocoding data isn't installed).
   const geo = buildGeo(companies, { generatedAt: stats.generatedAt });
@@ -526,7 +529,7 @@ function writeDataset(
   const funding = readJson(path.join(base, 'funding.json'), []);
   if (funding.length) writeRounds(base, funding);
   const events = readJson(path.join(base, 'events.json'), []);
-  writeLive(base, { companies, rounds: funding, events, labels: SOURCE_LABELS });
+  writeLive(base, { companies, rounds: funding, events, labels: SOURCE_LABELS, growth: lastly });
   // What each investor has backed, counted from those rounds.
   const funds = writeFunds(base, funding);
   writeRaised(base, funding);
@@ -537,7 +540,7 @@ function writeDataset(
   writeLeads(base);
   // Only for the dataset the site reads, not for one written elsewhere.
   if (base === path.resolve(rootDir, 'data')) {
-    writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt, raise);
+    writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt, raise, lastly);
     writeNear(path.resolve(rootDir), companies, funding);
     completeTechnoparks(path.resolve(rootDir), companies, loadWebsites(rootDir), funding);
     writeCalendars(path.resolve(rootDir), events, stats.generatedAt);
@@ -641,6 +644,9 @@ const SOURCE_SITES = {
   startupchile: 'https://startupchile.org/en/portfolio/',
   villageglobal: 'https://www.villageglobal.com/portfolio',
   foundersfactory: 'https://foundersfactory.com/portfolio/',
+  aef: 'https://www.ent-fund.org/en/portfolio/hk',
+  zhenfund: 'https://www.zhenfund.com/en/company',
+  miracleplus: 'https://www.miracleplus.com/en/companies',
   eic: 'https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en',
 };
 
@@ -673,6 +679,9 @@ const SOURCE_LABELS = {
   startupchile: 'Start-Up Chile',
   villageglobal: 'Village Global',
   foundersfactory: 'Founders Factory',
+  aef: 'Alibaba Entrepreneurs Fund (HK)',
+  zhenfund: 'ZhenFund',
+  miracleplus: 'MiraclePlus',
   eic: 'EIC Accelerator (EU)',
 };
 

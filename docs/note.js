@@ -287,10 +287,16 @@
 
   // The names it had before, each once: "Presto (E la Carte)" and "E la Carte"
   // are one old name, and the current name is none.
+  const BEFORE = /^(.{2,}?)\s*\((?:formerly|previously|former|prev|fka|f\.?\s?\/?k\.?\s?\/?a|was|ex)\b[^)]*\)\s*$/i;
+  // "Luciq (formerly Instabug)" is shown as Luciq, with the old name beside it.
+  function today(c) {
+    const m = (c.formerNames || []).length ? BEFORE.exec(c.name) : null;
+    return m ? m[1] : c.name;
+  }
   function formerNames(c) {
     // "XGenomes Corp." is not what XGenomes was called before.
     const key = (s) => M.fold(s).replace(/[\s,]+(?:inc|corp|corporation|co|ltd|llc|limited|gmbh|company)\.?$/i, "").replace(/[^\p{L}\p{N}]+/gu, "");
-    const seen = new Set([key(c.name), ""]);
+    const seen = new Set([key(c.name), key(today(c)), ""]);
     const out = [];
     for (const n of c.formerNames || []) {
       const [, before, inside] = /^([^(]*)(?:\(([^)]*)\)?)?/.exec(n);
@@ -304,5 +310,5 @@
     return out;
   }
 
-  return { signals, moving, stepText, formerNames, facts, team, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
+  return { signals, moving, stepText, today, formerNames, facts, team, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
 });

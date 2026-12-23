@@ -34,6 +34,10 @@ test('technoparks: sector from the park, else from the registered name; only a s
   assert.equal(T.sectorFromName('LEAN YAZILIM VE BİLİŞİM GIDA TARIM LTD. ŞTİ.'), 'Software');
   assert.equal(T.sectorFromName('KALLİ FİLM İNŞAAT SAĞLIK YAZILIM GIDA LTD. ŞTİ.'), '');
   assert.equal(T.sectorFromName('AVİXA İLAÇ SANAYİ A.Ş.'), 'Health & Biotech');
+  assert.equal(T.sectorFromName('Bad Badger Games'), 'Games & Media');
+  assert.equal(T.sectorFromName('YÖNPARK EĞİTİM DANIŞMANLIK YAZILIM LTD. ŞTİ.'), 'Software', '"training and consulting" is what every firm writes');
+  assert.equal(T.sectorFromName('KROW Eğitim Teknolojileri'), 'Education');
+  assert.equal(T.sectorFromName('LCW DİJİTAL TEKNOLOJİ GELİŞTİRME ARGE VE PAZARLAMA A.Ş.'), '');
   assert.equal(T.siteOf('http://https://www.fev.com/en/'), 'https://www.fev.com/en/');
   for (const x of ['', 'yok', 'info@acme.com', 'https://www.linkedin.com/company/acme', 'https://odtuteknokent.com.tr']) assert.equal(T.siteOf(x), '', x);
 });
@@ -88,6 +92,11 @@ test('near: the biggest rounds of the last two months, per country', () => {
   assert.equal(near.Turkey.rounds, 4);
   assert.equal(near.Turkey.newest, '2026-12-21');
   assert.equal(near.Malta, undefined);
+  // Nobody raised there lately: the newest startups stand in, so any country can be picked.
+  const co = (n, year, more) => ({ id: `cn-${n}`, name: `C${n}`, country: 'China', year, website: `https://c${n}.cn`, description: 'x', ...more });
+  const china = nearby([co(1, 2020), co(2, 2025), co(3, 2024, { status: 'inactive' }), co(4, 2023), co(5, 2022), co(6, 2021), { ...co(7, 2026), country: 'Cayman Islands' }], [], now).China;
+  assert.deepEqual([china.rounds, china.startups, china.latest.length], [0, 6, 0]);
+  assert.deepEqual(china.young.map((c) => c.id), ['cn-2', 'cn-4', 'cn-5', 'cn-6']);
 });
 
 test('technoparks: the company writes its own name best', () => {
@@ -125,4 +134,60 @@ test('funding: a company sits where it says, and what the feed said stays', () =
   assert.equal(c.country, 'Turkey');
   assert.deepEqual([north.country, north.listedCountry, south.country, other.country], ['United Kingdom', 'Ireland', 'Ireland', 'Netherlands']);
   for (const s of require('../src/data/round-seats.json')) assert.ok(s.reason.length > 30, s.company);
+});
+
+test('technoparks: a line in English for a Turkish page, nothing for an empty one, only while the page says the same', () => {
+  const texts = { a: { was: 'Yapay zekâ ile', en: 'AI for farms.', sector: 'Food & Agriculture' }, b: { was: 'Welcome', drop: true } };
+  assert.deepEqual(T.told('a', 'Yapay zekâ ile tarım', texts), { description: 'AI for farms.', descriptionOriginal: 'Yapay zekâ ile tarım' });
+  assert.deepEqual(T.told('a', 'Yeni bir sayfa', texts), { description: 'Yeni bir sayfa' });
+  assert.deepEqual(T.told('b', 'Welcome to our page', texts), {});
+  assert.deepEqual(T.told('c', '', texts), {});
+  assert.deepEqual(T.sectorToday({ id: 'a', sector: 'Software', sectorFrom: 'park' }, texts), { sector: 'Food & Agriculture', sectorFrom: 'website' });
+  assert.deepEqual(T.sectorToday({ id: 'x', sector: 'Defence', sectorFrom: 'park' }, texts), {});
+  assert.deepEqual(T.sectorToday({ id: 'x', legalName: 'ACME SİBER GÜVENLİK A.Ş.', sector: 'Software', sectorFrom: 'name' }, texts), { sector: 'Cyber Security', sectorFrom: 'name' });
+});
+
+test('technoparks: the lines written by hand are complete and carry no contact details', () => {
+  const texts = require('../src/data/technopark-texts.json');
+  const sectors = new Set(Object.values(texts).map((t) => t.sector).filter(Boolean));
+  assert.ok(sectors.size < 20, [...sectors].join(', '));
+  for (const [id, t] of Object.entries(texts)) {
+    assert.ok(t.was && (t.en || t.drop || t.sector), id);
+    if (t.en) assert.match(t.en, /^[^@]{5,170}[.!]$/, id);
+    assert.doesNotMatch(t.en || '', /\+90|\b0\d{3} \d{3}/, id);
+  }
+});
+
+test('technoparks: the five parks with a page for each company', () => {
+  const P = T.parse;
+  assert.deepEqual(P.ankara('<a class="company-card" href="/firma/deneme"><span></span><h3>DENEME YAZILIM</h3><p>Yazılım</p></a><a class="company-card" href="/firma/bio"><h3>BİO</h3><p>Mühendislik ve biyoteknoloji</p></a>'),
+    [{ page: 'https://www.ankarateknokent.com/firma/deneme', legal: 'DENEME YAZILIM', sector: 'Yazılım' }, { page: 'https://www.ankarateknokent.com/firma/bio', legal: 'BİO', sector: '' }]);
+  assert.equal(P.ankaraPage('<dt>Web sitesi</dt><dd><a href="http://www.deneme.com.tr">x</a></dd>').site, 'http://www.deneme.com.tr');
+  assert.deepEqual(P.entertech('<a class="firmalar-popup" data-id="42"> <img src="x.png" alt="DENEME A.Ş."></a>'), [{ page: '42', legal: 'DENEME A.Ş.' }]);
+  // The e-mail address and the phone number on that page are not read.
+  assert.deepEqual(P.entertechPage('<p><strong>Kuruluş Yılı:</strong> 2021</p><p><strong>Faaliyet Alanı:</strong> Yapay Zeka, IoT</p><p><strong>Web Sitesi:</strong> <a>www.deneme.com</a></p><p><strong>E-posta:</strong> a@example.com</p>'),
+    { site: 'www.deneme.com', founded: 2021, sector: 'yazılım' });
+  assert.deepEqual(P.hacettepe('<div class="firma_adi"><a href="/tr/firma/deneme-1">DENEME</a></div>'), [{ page: 'https://www.hacettepeteknokent.com.tr/tr/firma/deneme-1', legal: 'DENEME' }]);
+  assert.equal(P.hacettepePage('<i class="fa-arrow-pointer"></i> www.deneme.com</p>').site, 'www.deneme.com');
+  assert.deepEqual(P.antalya('<h3 class="title">DENEME</h3> <p><a class="button" href="https://x.test/deneme">+</a></p>'), [{ legal: 'DENEME', page: 'https://x.test/deneme' }]);
+  assert.equal(P.antalyaPage('<a href="https://park.test">park</a><div class="discus-content"><a href="https://deneme.com">x</a></div><div class="discus-photogallery"><a href="https://foto.test">').site, 'https://deneme.com');
+  assert.equal(P.antalyaPage('<p>nothing</p>').site, undefined);
+  assert.deepEqual(P.ulutek('<h5 class="firma-unvan"><a href="/firma/deneme">Deneme</a></h5>'), [{ page: 'https://ulutekpartnerim.com/firma/deneme', legal: 'Deneme' }]);
+  assert.equal(P.ulutekPage('<a href="https://www.deneme.com" target="_blank"><i class="bi bi-globe"></i></a>').site, 'https://www.deneme.com');
+});
+
+test('technoparks: names in capitals, managers behind a dash, two firms of one group', () => {
+  const short = (legal, site) => T.entry('x', { legal, site }, '').name;
+  assert.equal(short('COILTECH'), 'Coiltech');
+  assert.equal(short('ALTAI'), 'ALTAI', 'could be Altaı');
+  assert.equal(short('TALEWORLDS ENTERTAINMENT'), 'Taleworlds Entertainment');
+  assert.equal(short('Dallmeıer'), 'Dallmeier');
+  assert.equal(short('Işık Yazılım'), 'Işık Yazılım');
+  assert.equal(short('HACETTEPE BİLİM MERKEZİ', 'http://www.hacettepe.edu.tr'), 'Hacettepe Bilim Merkezi');
+  assert.equal(T.withoutPeople('3 DENEME TEKNOLOJİ A.Ş. / Mesut Örnek'), '3 DENEME TEKNOLOJİ A.Ş.');
+  assert.equal(T.withoutPeople('Deneme - Mehmet Örnek'), 'Deneme');
+  assert.equal(T.withoutPeople('- Rh Yazılım'), 'Rh Yazılım');
+  assert.equal(T.withoutPeople('T.C. Deneme Kurumu'), '');
+  const two = T.apart([{ name: 'Drampa', legalName: 'DRAMPA AI' }, { name: 'Drampa', legalName: 'DRAMPA GÖRSEL ANONİM ŞİRKETİ' }]);
+  assert.deepEqual(two.map((c) => c.name), ['Drampa AI', 'Drampa Görsel']);
 });

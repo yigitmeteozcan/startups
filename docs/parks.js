@@ -62,7 +62,7 @@
       h("div", { class: "logo ph", "aria-hidden": "true" }, c.name.slice(0, 2).toLocaleUpperCase("tr")),
       h("div", { class: "body" },
         h("div", { class: "name" }, (site && extLink(site, c.name)) || c.name, c.raised && extLink(c.raised.url, raisedText(c.raised), { class: "badge b-raised", title: `${c.raised.stage ? `${c.raised.stage}. ` : ""}The round on Tech.eu, under the same name` }), badge(c)),
-        c.description ? h("div", { class: "desc" }, c.description) : c.legalName !== c.name && h("div", { class: "said" }, c.legalName),
+        c.description ? h("div", { class: "desc", title: c.descriptionOriginal ? `In their words: ${c.descriptionOriginal}` : null }, c.description) : c.legalName !== c.name && h("div", { class: "said" }, c.legalName),
         h("div", { class: "meta" },
           site ? extLink(site, host(site), { class: "chip" }) : extLink(`https://www.google.com/search?${new URLSearchParams({ q: `"${c.name}" ${parkNames(c)[0] || ""}` })}`, "Look it up", { class: "chip", title: "The park gives no website. Opens a web search" }),
           extLink(c.linkedin, "LinkedIn", { class: "chip" }),
@@ -91,7 +91,7 @@
   function readUrl() {
     const p = new URLSearchParams(location.search);
     $("q").value = p.get("q") || "";
-    for (const k of KEYS) $(k).value = [...$(k).options].some((o) => o.value === p.get(k)) ? p.get(k) : "";
+    for (const k of KEYS) $(k).value = ([...$(k).options].find((o) => p.get(k) && (o.value === p.get(k) || o.value.startsWith(`${p.get(k)} & `))) || { value: "" }).value;
     for (const k of Object.keys(on)) on[k] = p.get(k) === "1";
     page = Math.max(0, (parseInt(p.get("page"), 10) || 1) - 1);
   }
@@ -106,8 +106,8 @@
   }
 
   $("btn-csv").addEventListener("click", () => {
-    const rows = [["Name", "Registered name", "Park", "City", "Sector", "Website", "Founded", "Team", "In the incubator", "Last raised", "Amount (EUR)", "Rounds since 2024", "LinkedIn", "Description"],
-      ...filtered.map((c) => [c.name, c.legalName, parkNames(c).join("; "), cities(c), c.sector, c.website, c.founded || "", c.team || "", c.incubator ? "yes" : "", c.raised ? c.raised.date : "", (c.raised && c.raised.amountEur) || "", c.raised ? c.raised.rounds : "", c.linkedin || "", c.description || ""])];
+    const rows = [["Name", "Registered name", "Park", "City", "Sector", "Website", "Founded", "Team", "In the incubator", "Last raised", "Amount (EUR)", "Rounds since 2024", "LinkedIn", "Description", "In their words"],
+      ...filtered.map((c) => [c.name, c.legalName, parkNames(c).join("; "), cities(c), c.sector, c.website, c.founded || "", c.team || "", c.incubator ? "yes" : "", c.raised ? c.raised.date : "", (c.raised && c.raised.amountEur) || "", c.raised ? c.raised.rounds : "", c.linkedin || "", c.description || "", c.descriptionOriginal || ""])];
     download("technoparks.csv", "text/csv;charset=utf-8", "\ufeff", csv(rows));
     toast("Downloaded", `${filtered.length.toLocaleString("en")} companies as CSV.`);
   });
@@ -118,7 +118,7 @@
 
   load("technoparks.json").then((data) => {
     parks = new Map(data.parks.map((p) => [p.id, p]));
-    all = data.companies.map((c) => ({ ...c, hay: fold([c.name, c.legalName, c.sector, c.description, host(c.website), ...c.parks.flatMap((p) => { const x = parks.get(p); return x ? [x.name, x.city] : []; })].join("\n")) }));
+    all = data.companies.map((c) => ({ ...c, hay: fold([c.name, c.legalName, c.sector, c.description, c.descriptionOriginal, host(c.website), ...c.parks.flatMap((p) => { const x = parks.get(p); return x ? [x.name, x.city] : []; })].join("\n")) }));
     const n = (f) => all.filter(f).length;
     const sectors = [...new Set(all.map((c) => c.sector).filter(Boolean))].map((s) => [s, n((c) => c.sector === s)]).sort((a, b) => b[1] - a[1]);
     $("park").append(...data.parks.map((p) => h("option", { value: p.id }, `${p.name} (${n((c) => c.parks.includes(p.id)).toLocaleString("en")})`)));

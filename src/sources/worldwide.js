@@ -66,6 +66,7 @@ function record(source, f) {
     year: year >= 1990 && year <= 2100 ? year : '',
     program: f.program || '',
     programSlugs: [source],
+    ...(f.founded ? { founded: f.founded } : {}),
     ...(status ? { status } : {}),
     isExit: status === 'acquired' || status === 'public' || f.isExit === true,
     isUnicorn: false,
@@ -138,7 +139,7 @@ function knownPages(source, dir = BY_SOURCE) {
   }
 }
 
-const KEEP = ['description', 'logo', 'website', 'tags', 'year', 'program', 'status', 'isExit', 'founders', 'social', 'location', 'extra'];
+const KEEP = ['description', 'logo', 'website', 'tags', 'year', 'founded', 'program', 'status', 'isExit', 'founders', 'social', 'location', 'extra'];
 
 // Add to each item what its own page says. New startups are always read; the
 // others take turns, so a daily run reads a small part of the pages. An item
@@ -738,6 +739,8 @@ module.exports = {
   parseFactory,
   record,
   shorten,
+  page,
+  knownPages,
   withPages,
   parseCdlList,
   parseCdlPage,

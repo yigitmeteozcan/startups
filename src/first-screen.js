@@ -55,10 +55,10 @@ function firstScreen(companies, generatedAt, raise) {
   };
 }
 
-function writeFirstScreen(rootDir, companies, generatedAt, raise) {
+function writeFirstScreen(rootDir, companies, generatedAt, raise, growth) {
   const dir = path.join(rootDir, 'docs');
   if (!fs.existsSync(dir)) return null; // a dataset written elsewhere, as in the tests
-  const first = firstScreen(companies, generatedAt, raise);
+  const first = { ...firstScreen(companies, generatedAt, raise), growth };
   fs.writeFileSync(path.join(dir, 'first.json'), `${JSON.stringify(first)}\n`);
   return first;
 }

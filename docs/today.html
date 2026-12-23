@@ -74,7 +74,12 @@
   <aside class="td-side" aria-label="What you follow">
     <nav class="td-lists" id="lists" aria-label="Lists"></nav>
     <details class="td-add" id="add" open>
-    <summary>Follow a thesis or an investor</summary>
+    <summary>Follow a country, a thesis or an investor</summary>
+    <form class="td-form" id="f-country">
+      <label for="country">Follow a country</label>
+      <div><select id="country"><option value="">Pick a country</option></select><button type="submit" class="btn btn-ink">Follow</button></div>
+      <small class="td-hint">As many as you like, one by one.</small>
+    </form>
     <form class="td-form" id="f-thesis">
       <label for="thesis">Follow a thesis</label>
       <div><input type="text" id="thesis" placeholder="seed fintech in Turkey" autocomplete="off" aria-describedby="thesis-note" /><button type="submit" class="btn btn-ink">Follow</button></div>

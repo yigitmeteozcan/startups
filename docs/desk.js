@@ -48,7 +48,7 @@
   const links = [...bar.querySelectorAll(".mb-nav a")];
   // The technoparks are in Turkey: near the front for people there, further back for others.
   const parks = links.findIndex((a) => a.getAttribute("href") === "parks.html");
-  if (parks > 2 && window.UI.here === "Turkey") links.splice(2, 0, ...links.splice(parks, 1));
+  if (parks > 2 && window.UI.clock === "Turkey") links.splice(2, 0, ...links.splice(parks, 1));
   const dock = h("nav", { class: "dock", "aria-label": "Sections, as icons" }, links.map((a) => {
     const [label, cls, pic] = APPS[a.getAttribute("href")] || [a.textContent, "week", icon()];
     return h("a", { href: a.getAttribute("href"), class: "app", "aria-current": a.getAttribute("aria-current"), title: a.textContent }, h("span", { class: `tile tile-${cls}` }, pic), h("span", { class: "app-name" }, label));

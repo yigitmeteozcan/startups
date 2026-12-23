@@ -124,7 +124,7 @@
     const next = left > 0 && h("button", { type: "button", class: "btn" }, `Show ${Math.min(left, 200).toLocaleString("en")} more`);
     if (next) next.addEventListener("click", () => { shown += 200; draw(); });
     const lost = rows.filter((r) => r.state === "none" && !r.round && !r.park).length;
-    $("rest").replaceChildren(...[next, lost > 0 && !example && h("p", { class: "ck-lost" }, `${lost.toLocaleString("en")} ${lost === 1 ? "name is" : "names are"} not in here. This page knows 29 accelerators and rounds in Europe, not every startup. `,
+    $("rest").replaceChildren(...[next, lost > 0 && !example && h("p", { class: "ck-lost" }, `${lost.toLocaleString("en")} ${lost === 1 ? "name is" : "names are"} not in here. This page knows 32 accelerators and rounds in Europe, not every startup. `,
       h("a", { "data-full": "", href: "https://cal.com/paperfinch/demo?utm_source=startup-portfolios&utm_medium=check", target: "_blank", rel: "noopener", "aria-haspopup": "dialog" }, "The full Paperfinch works from your own inbox and pipeline →"))].filter(Boolean));
   }
 

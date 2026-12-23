@@ -135,7 +135,7 @@ window.Profile = (() => {
       extLink(c.sourceUrl, `${N.accelerator(c.source)} page`), share, pipe || h("a", { href: `./?${new URLSearchParams({ ids: c.id, pipe: 1 })}` }, "Add to pipeline"),
     ].filter(Boolean);
     const head = h("header", { class: "p-head" }, logo(c), h("div", {},
-      h(heading, {}, c.name, former.length > 0 && h("small", {}, `formerly ${former.join(", ")}`)),
+      h(heading, {}, N.today(c), former.length > 0 && h("small", {}, `formerly ${former.join(", ")}`)),
       h("div", { class: "p-badges" }, badges(c)),
       c.description && h("p", { class: "p-desc" }, c.description),
       h("div", { class: "p-links" }, links)));
