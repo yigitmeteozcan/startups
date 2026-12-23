@@ -17,6 +17,8 @@
 // X profiles, a general contact address it links to (info@, hello@, never a
 // person's), its own description when ours is missing or cut off, and the country
 // it gives as its own (c, cf: see src/place.js; an empty c: looked, not there).
+// Where nobody knows the country and the home page doesn't say, one more page is
+// opened, the one with the address: contact, imprint or about (q: 1, looked there).
 //
 // One request for robots.txt and one for the page, per site. Sites that don't
 // want visits from programs are left alone.
@@ -226,15 +228,36 @@ function onlyProfile(html, kind) {
   return found.size === 1 ? [...found.values()][0] : '';
 }
 
+// The page of a site that is likely to carry its address, linked from the home page.
+const ADDRESS_PAGES = [
+  /^(contact|contacts|contact[-_]?us|get[-_]in[-_]touch|kontakt|contacto|contactanos|contato|contatti|nous-contacter|iletisim)$/,
+  /^(impressum|imprint|legal[-_]notice|mentions[-_]legales|aviso[-_]legal)$/,
+  /^(about|about[-_]?us|company|our[-_](company|story)|who[-_]we[-_]are|hakkimizda|ueber[-_]uns|uber[-_]uns|quienes[-_]somos|nosotros|a[-_]propos|sobre([-_]nos)?|chi[-_]siamo|om[-_]os)$/,
+];
+function addressPage(html, home) {
+  let best = null;
+  for (const m of html.matchAll(/<a\b[^>]*?\shref\s*=\s*["']([^"'#?]+)/gi)) {
+    let u;
+    try { u = new URL(m[1].replace(/&amp;/g, '&'), home); } catch (_) { continue; }
+    if (!/^https?:$/.test(u.protocol) || baseDomain(u.hostname) !== baseDomain(new URL(home).hostname)) continue;
+    const last = decodeURIComponentSafe(u.pathname).toLowerCase().replace(/\/+$/, '').split('/').pop().replace(/\.(html?|php|aspx?)$/, '');
+    const rank = ADDRESS_PAGES.findIndex((re) => re.test(last));
+    if (rank >= 0 && (!best || rank < best.rank)) best = { rank, url: u.href };
+  }
+  return best ? best.url : '';
+}
+
 // Looks at one website. `want.description`: also keep the page's description.
 async function checkSite(start, { want = {}, ...opts } = {}) {
   const from = new URL(start).hostname;
+  let rules = '';
   try {
     // Its rules for programs first. No answer means no rules.
     try {
       const { res } = await visit(new URL('/robots.txt', start).href, { ...opts, timeoutMs: 8000 });
       if (res.ok && /text\/plain/i.test(res.headers.get('content-type') || 'text/plain')) {
-        if (!robotsAllow(await readText(res, 60000), new URL(start).pathname)) return { s: 'unknown', why: 'robots' };
+        rules = await readText(res, 60000);
+        if (!robotsAllow(rules, new URL(start).pathname)) return { s: 'unknown', why: 'robots' };
       } else if (res.body) res.body.cancel().catch(() => {});
     } catch (err) {
       if (err.kind === 'down') throw err;
@@ -258,7 +281,19 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
       out.to = host.replace(/^www\./, '');
       if (brand(host) !== brand(from)) out.s = 'moved';
     }
-    const place = placeOf(html, host);
+    let place = placeOf(html, host);
+    if (!place && want.place && out.s === 'ok' && res.ok) {
+      const next = addressPage(html, url);
+      out.q = 1;
+      if (next && robotsAllow(rules, new URL(next).pathname)) {
+        try {
+          const page = await visit(next, opts);
+          const there = new URL(page.url).hostname;
+          if (page.res.ok && baseDomain(there) === baseDomain(host) && /html|^$/i.test(page.res.headers.get('content-type') || '')) place = placeOf(await readText(page.res), there);
+          else if (page.res.body) page.res.body.cancel().catch(() => {});
+        } catch (_) { /* then the home page is all we have */ }
+      }
+    }
     if (place) Object.assign(out, place);
     else if (want.place) out.c = '';
     // Kept for a site that moved too: it may be the same startup under a new name.
@@ -332,8 +367,11 @@ function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDa
   // number of those whose country is known.
   const unread = sites.filter((s) => state[s.domain] && ['ok', 'moved'].includes(state[s.domain].s) && state[s.domain].c === undefined && !failing.includes(s) && !old.includes(s));
   const placeless = unread.filter((s) => s.want.place);
-  const proof = unread.filter((s) => !s.want.place).sort((a, b) => spread(a.domain) - spread(b.domain)).slice(0, placeless.length ? Math.min(400, Math.ceil(batch / 10)) : 0);
-  return [...new Set([...failing, ...never, ...again, ...proof, ...placeless, ...old])].slice(0, batch);
+  // Looked at before we also opened the page with the address.
+  const half = sites.filter((s) => s.want.place && state[s.domain] && state[s.domain].s === 'ok' && state[s.domain].c === '' && !state[s.domain].q && !failing.includes(s) && !old.includes(s));
+  const proof = unread.filter((s) => !s.want.place).sort((a, b) => spread(a.domain) - spread(b.domain)).slice(0, placeless.length + half.length ? Math.min(400, Math.ceil(batch / 10)) : 0)
+    .map((s) => ({ ...s, want: { ...s.want, place: true } }));
+  return [...new Set([...failing, ...never, ...again, ...proof, ...placeless, ...half, ...old])].slice(0, batch);
 }
 
 // One failed visit can be bad luck. A site is down after failing twice, at
@@ -349,7 +387,7 @@ function remember(prev, result, now = Date.now()) {
   const next = { at, ...result };
   // Links seen before stay when the page shows none today.
   if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd', 'h', 'p']) if (!next[k] && prev[k]) next[k] = prev[k];
-  if (result.s === 'ok' && prev && prev.c && !next.c) Object.assign(next, { c: prev.c, cf: prev.cf });
+  if (result.s === 'ok' && prev && prev.c && !next.c) Object.assign(next, { c: prev.c, cf: prev.cf, ...(prev.q ? { q: 1 } : {}) });
   // Seen again with the same answer: noted here (`n`), without a new day in
   // every file the startup is in. That day is then at most four weeks old.
   if (prev && !prev.bad && prev.s === next.s && prev.to === next.to && now - Date.parse(prev.at) < KEEP_DAYS * 86400000 && prev.at !== at) Object.assign(next, { at: prev.at, n: at });
@@ -454,4 +492,4 @@ function saveWebsites(rootDir, state) {
   fs.writeFileSync(file, `{\n${Object.keys(state).sort().map((k) => `${JSON.stringify(k)}:${JSON.stringify(state[k])}`).join(',\n')}\n}\n`);
 }
 
-module.exports = { opensAt, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
+module.exports = { opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };

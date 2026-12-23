@@ -101,7 +101,7 @@ test('failing sites first, then never checked, then the oldest', async () => {
   list.push(company({ id: 'li', website: 'https://www.linkedin.com/company/x' }), company({ id: 'none', website: '' }));
   const state = { 'a.io': { at: '2026-12-01', s: 'ok' }, 'b.io': { at: '2026-11-20', s: 'ok' }, 'c.io': { at: '2026-12-19', s: 'ok', bad: '2026-12-19' }, 'd.io': { at: '2026-12-20', s: 'ok' } };
   assert.deepEqual(pickSites(list, state, { now: NOW }).map((s) => s.domain), ['c.io', 'e.io', 'd.io', 'b.io', 'a.io'], 'd.io: open, its country not read yet');
-  const read = Object.fromEntries(Object.entries(state).map(([k, v]) => [k, { ...v, c: '' }]));
+  const read = Object.fromEntries(Object.entries(state).map(([k, v]) => [k, { ...v, c: '', q: 1 }]));
   assert.deepEqual(pickSites(list, read, { now: NOW }).map((s) => s.domain), ['c.io', 'e.io', 'b.io', 'a.io']);
   const stats = await checkWebsites(list, state, { now: NOW, batch: 2, check: async () => ({ s: 'ok' }), log: () => {} });
   assert.equal(stats.checked, 2);
@@ -264,8 +264,36 @@ test('a page without a description: its title and first paragraph are kept', asy
   for (const t of ['Acme', 'Ana Sayfa - Helo Teknoloji Girişim A.Ş.', 'Home', 'Welcome to nginx', 'Acme Robots']) assert.equal(headline('', t, ['acme', 'helo']), '', t);
   assert.equal(firstWords('<header><p>Call us today and one of our friendly people will help you out with everything</p></header><p>We use cookies to give you the best experience on our website, please accept them.</p><p>Write to ada@acme.io or call +90 212 555 44 33 and we will answer you as soon as we can.</p><p>Acme builds <b>small robots</b> that pull weeds on organic farms in Turkey and Spain.</p>'),
     'Acme builds small robots that pull weeds on organic farms in Turkey and Spain.');
-  const site = (s, more = {}) => ({ at: '2026-12-20', c: '', ...s, ...more });
+  const site = (s, more = {}) => ({ at: '2026-12-20', c: '', q: 1, ...s, ...more });
   const list = ['a', 'b', 'c', 'd'].map((x) => company({ id: x, name: x, website: `https://${x}.io`, description: '' }));
   const state = { 'a.io': site({ s: 'ok' }), 'b.io': site({ s: 'ok', h: '' }), 'c.io': site({ s: 'unknown', why: '23' }), 'd.io': site({ s: 'unknown', why: 'timeout' }) };
   assert.deepEqual(pickSites(list, state, { now: Date.parse('2026-12-23') }).map((s) => s.domain), ['a.io', 'c.io'], 'looked at again once');
+});
+
+test('where the home page names no place, the page with the address is opened: once, same site, and only if it may be', async () => {
+  const { addressPage } = require('../src/websites');
+  const home = html('<a href="/about">About</a><a class="x" href="/en/contact/">Write to us</a><a href="https://agency.com/contact">by Agency</a><a href="#contact">x</a>');
+  assert.equal(addressPage(home, 'https://acme.io/'), 'https://acme.io/en/contact/');
+  assert.equal(addressPage(html('<a href="https://www.acme.io/impressum.html">I</a><a href="/blog/contact-lenses">L</a>'), 'https://acme.io/'), 'https://www.acme.io/impressum.html');
+  assert.equal(addressPage(html('<a href="/privacy">P</a><a href="mailto:contact@acme.io">M</a>'), 'https://acme.io/'), '');
+
+  const contact = html('<p>548 Market St, San Francisco, CA 94104</p>');
+  const pages = { 'https://acme.io/': home, 'https://acme.io/en/contact/': contact };
+  assert.deepEqual(await look(pages, undefined, { place: true }), { s: 'ok', q: 1, c: 'United States', cf: 'addr' });
+  // Not wanted, not opened.
+  const w = web(pages);
+  assert.deepEqual(await checkSite('https://acme.io/', w), { s: 'ok' });
+  assert.deepEqual(w.seen, ['https://acme.io/robots.txt', 'https://acme.io/']);
+  // Closed to programs, gone, or two countries: nothing is known.
+  assert.deepEqual(await look({ ...pages, 'https://acme.io/robots.txt': 'User-agent: *\nDisallow: /en/' }, undefined, { place: true }), { s: 'ok', q: 1, c: '' });
+  assert.deepEqual(await look({ 'https://acme.io/': home }, undefined, { place: true }), { s: 'ok', q: 1, c: '' });
+  assert.deepEqual(await look({ ...pages, 'https://acme.io/en/contact/': html('<p>548 Market St, San Francisco, CA 94104</p><p>1 High St, London, UK</p>') }, undefined, { place: true }), { s: 'ok', q: 1, c: '' });
+});
+
+test('websites without a country are looked at once more, with the address page', () => {
+  const c = (d, o) => company({ id: d, name: d, website: `https://${d}`, description: 'Makes things for people', ...o });
+  const at = '2026-12-20';
+  const state = { 'a.io': { at, s: 'ok', c: '' }, 'b.io': { at, s: 'ok', c: '', q: 1 }, 'c.io': { at, s: 'ok' }, 'd.io': { at, s: 'moved', c: '', to: 'x.com' } };
+  const picked = pickSites([c('a.io'), c('b.io'), c('c.io', { country: 'Turkey' }), c('d.io')], state, { batch: 100, now: NOW });
+  assert.deepEqual(picked.map((s) => [s.domain, s.want.place]), [['c.io', true], ['a.io', true]], 'c.io: country known, a test of what we read');
 });
