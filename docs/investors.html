@@ -31,6 +31,7 @@
 <script src="follow.js" defer></script>
 <script src="desk.js" defer></script>
 <script src="tips.js" defer></script>
+<script src="export.js" defer></script>
 <script src="morning.js" defer></script>
 <script src="live.js" defer></script>
 <script src="fundcard.js" defer></script>
@@ -96,8 +97,8 @@
 <main class="wrap">
   <div class="view-row" id="brief-row" hidden><button type="button" class="place-pill" id="brief-pill" aria-label="Clear thesis"></button></div>
   <div class="toolbar">
-    <span class="count toolbar-left" id="count" role="status" aria-live="polite"></span>
-    <div class="toolbar-actions"><button type="button" class="btn btn-ink" id="btn-card" aria-haspopup="dialog" disabled>Get your fund’s card</button><button type="button" class="btn" id="btn-csv" disabled>Download CSV</button></div>
+    <div class="toolbar-left"><span class="count" id="count" role="status" aria-live="polite"></span><button type="button" class="btn-more" id="btn-select" aria-haspopup="menu" aria-expanded="false" disabled>Select</button></div>
+    <div class="toolbar-actions"><button type="button" class="btn btn-ink" id="btn-card" aria-haspopup="dialog" disabled>Get your fund’s card</button><button type="button" class="btn" id="btn-export" disabled aria-haspopup="dialog" title="Excel, CSV, JSON or copy, with the columns you want">Export</button></div>
   </div>
   <div class="list" id="results" tabindex="-1"><div class="loading">Loading investors…</div></div>
   <nav class="pager" id="pager" aria-label="Pagination" hidden></nav>

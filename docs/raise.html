@@ -31,6 +31,7 @@
 <script src="follow.js" defer></script>
 <script src="desk.js" defer></script>
 <script src="tips.js" defer></script>
+<script src="export.js" defer></script>
 <script src="morning.js" defer></script>
 <script src="live.js" defer></script>
 <script src="raise.js" defer></script>
@@ -83,7 +84,8 @@
       <button type="button" class="seg" data-tab="new" aria-pressed="false">Just out of an accelerator</button>
     </div>
     <span class="count row-end" id="count" role="status" aria-live="polite"></span>
-    <div class="toolbar-actions"><button type="button" class="btn" data-morning="all" aria-haspopup="dialog" title="Your own ChatGPT or Claude reads the news to you">Every morning</button><button type="button" class="btn btn-ink" id="btn-share" aria-haspopup="menu" disabled>Share</button><button type="button" class="btn" id="btn-csv" disabled>Download CSV</button></div>
+    <button type="button" class="btn-more" id="btn-select" aria-haspopup="menu" aria-expanded="false" disabled>Select</button>
+    <div class="toolbar-actions"><button type="button" class="btn" data-morning="all" aria-haspopup="dialog" title="Your own ChatGPT or Claude reads the news to you">Every morning</button><button type="button" class="btn btn-ink" id="btn-share" aria-haspopup="menu" disabled>Share</button><button type="button" class="btn" id="btn-export" disabled aria-haspopup="dialog" title="Excel, CSV, JSON or copy, with the columns you want">Export</button></div>
   </div>
   <div class="view-switch rr-phases" id="phases" role="group" aria-label="Last round"></div>
   <p class="rr-proof" id="proof"></p>

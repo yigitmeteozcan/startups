@@ -4,7 +4,7 @@
 // investors are ranked by how much of what they back looks like that.
 
 (() => {
-  const { $, h, extLink, getJson, euros, iso, fmt, today, download, csv, fold, pager, DAY } = window.UI;
+  const { $, h, extLink, getJson, euros, iso, fmt, today, fold, pager, DAY } = window.UI;
   const M = window.ThesisMatch;
   const PER_PAGE = 30;
   const SELECTS = ["sector", "country", "stage", "active", "sort"];
@@ -44,10 +44,10 @@
     const pages = Math.max(1, Math.ceil(shown.length / PER_PAGE));
     page = Math.min(Math.max(0, page), pages - 1);
     $("count").textContent = `${shown.length.toLocaleString("en")} ${shown.length === 1 ? "investor" : "investors"}`;
-    $("btn-csv").disabled = !shown.length;
     const slice = shown.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     $("results").replaceChildren(...(slice.length ? window.Tips.between(["lp", "scout"], slice.map((x) => row(x, t))) : [h("div", { class: "loading" }, "No investor matches.", h("small", {}, "Only investors with three or more public European rounds since 2024 are listed."))]));
     pager($("pager"), page, pages, (p) => { page = p; render(t); writeUrl(true); $("results").scrollIntoView({ block: "start" }); });
+    pick.sync();
     writeUrl();
   }
 
@@ -74,7 +74,7 @@
     };
     return h("article", { class: "fund" },
       h("div", { class: "fund-main" },
-        h("div", { class: "name" }, h("span", {}, f.name)),
+        h("div", { class: "name" }, pick.box({ fund: f }, f.name), h("span", {}, f.name)),
         shares("Sectors", f.themes, f.rounds, themeLabel, (k) => t.themes.includes(k)),
         shares("Countries", f.countries, f.rounds, (k) => k, (k) => places.has(k)),
         f.stages.length > 0 && shares("Stages", f.stages, total(f.stages), M.stageLabel, (k) => t.stages.includes(k)),
@@ -121,10 +121,18 @@
   $("filters-btn").addEventListener("click", () => $("filters-btn").setAttribute("aria-expanded", String($("filters").classList.toggle("open"))));
   addEventListener("popstate", () => { readUrl(); apply(true); });
   const top = (pairs, name) => pairs.slice(0, 5).map(([k, n]) => `${name(k)} (${n})`).join("; ");
-  $("btn-csv").addEventListener("click", () => download(`investors-${iso(today())}.csv`, "text/csv;charset=utf-8", "\ufeff", csv([
-    ["Investor", "Rounds since 2024", "Latest round", "Median round (EUR)", "Sectors", "Countries", "Stages", "Often with", "Accelerator-backed rounds", "Source"],
-    ...shown.map(({ fund: f }) => [f.name, f.rounds, f.last, f.medianEur || "", top(f.themes, themeLabel), top(f.countries, (k) => k), top(f.stages, M.stageLabel), f.with.map((x) => x[0]).join("; "), f.accelerated, "Counted from Tech.eu Funding Explorer (CC BY 4.0)"]),
-  ])));
+  const names = (pairs) => pairs.map((x) => x[0]).join("; ");
+  const pick = window.Export.list({
+    page: "investors", noun: ["investor", "investors"], file: () => `investors-${iso(today())}`, key: (x) => x.fund.name,
+    list: () => shown, all: () => funds.map((fund) => ({ fund, hits: [] })).filter((x) => !shown.some((y) => y.fund === x.fund)), shown: () => shown.slice(page * PER_PAGE, (page + 1) * PER_PAGE),
+    columns: [
+      ["Investor", ({ fund: f }) => f.name], ["Rounds since 2024", ({ fund: f }) => f.rounds], ["Latest round", ({ fund: f }) => f.last], ["Median round (EUR)", ({ fund: f }) => f.medianEur],
+      ["Sectors", ({ fund: f }) => top(f.themes, themeLabel)], ["Countries", ({ fund: f }) => top(f.countries, (k) => k)], ["Stages", ({ fund: f }) => top(f.stages, M.stageLabel)], ["Often with", ({ fund: f }) => names(f.with)],
+      ["Latest companies", ({ fund: f }) => f.recent.map((r) => r.company).join("; ")], ["Accelerator-backed rounds", ({ fund: f }) => f.accelerated], ["Source", () => "Counted from Tech.eu Funding Explorer (CC BY 4.0)"],
+    ],
+    line: ({ fund: f }) => `${f.name}: ${f.rounds} rounds since 2024, ${names(f.themes.slice(0, 3).map(([k]) => [themeLabel(k)])).replace(/; /g, ", ")}`,
+    links: [["Only the names", ({ fund: f }) => [f.name]]],
+  });
 
   getJson("funds.json").then((data) => {
     funds = data;

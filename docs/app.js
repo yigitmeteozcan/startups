@@ -6,7 +6,6 @@
 (() => {
   const RAW = "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data";
   const CDN = "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data";
-  const SHEETJS = "https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js";
   const PER_PAGE = 30;
 
   const SOURCE_LABELS = {
@@ -61,7 +60,29 @@
   let passedHidden = 0;
   let filtered = [];
   let page = 0;
-  const selected = new Set();
+  const $ = (id) => document.getElementById(id);
+  let onlyTicked = false; // the list shows just what is ticked
+  // Ticked startups, with the bar at the bottom.
+  const pick = window.Export.picker({
+    page: "startups", results: [$("results"), $("inbox")], key: (c) => c.__uid,
+    list: () => filtered, shown: () => shownNow(), shownAs: () => (view === "list" ? "This page" : `The first ${PER_PAGE}`), waiting: () => Boolean(partial), said: (n) => amount(n, passedHidden),
+    changed: () => { syncPageCheckbox(); updateToolbar(); if (onlyTicked && !selected.size) apply(); },
+    actions: [
+      { label: "Save", run: () => markAll("saved") },
+      { label: "Add to pipeline", run: () => $("btn-pipe").click() },
+      { label: "Export", cls: "btn-ink", run: () => $("btn-export").click() },
+    ],
+    more: () => {
+      const list = exportData();
+      return [
+        onlyTicked ? { label: "Show the whole list again", run: () => apply() } : { label: "Show only these", note: "To check them before you export", run: () => apply({ ticked: true }) },
+        ...(list.length <= SHARE_MAX ? [{ label: "Copy a link to them", note: "Whoever opens it sees this list", run: () => navigator.clipboard.writeText(linkTo(list)).then(() => UI.toast("Link copied", "Anyone with the link sees these startups."), () => UI.toast("Couldn’t copy", "Your browser didn’t allow it.")) }] : []),
+        { label: "Email them", note: "Opens your own mail app", run: () => mailThem(list) },
+        { label: "Pass on all of them", note: "They leave your lists. You can undo it", run: () => markAll("passed") },
+      ];
+    },
+  });
+  const selected = pick.set;
   const quiz = document.getElementById("quiz"), near = document.getElementById("near");
   const flags = { isUnicorn: false, isExit: false, isBCorp: false, hasFounders: false, isHiring: false, isNew: false, isFunded: false, isRaising: false };
   // "New" = just joined its accelerator and first listed within NEW_DAYS of the
@@ -75,7 +96,6 @@
   const isFunded = (c) => !!lastRound(c) && lastRound(c).date >= fundedCutoff;
   const STATUS_LABELS = { active: "Active", acquired: "Acquired", public: "Public (IPO)", inactive: "Inactive" };
 
-  const $ = (id) => document.getElementById(id);
   const plural = (n, one, many) => `${n.toLocaleString("en")} ${n === 1 ? one : many}`;
   const sourceLabel = (s) => SOURCE_LABELS[s] || s;
 
@@ -323,8 +343,9 @@
     return SELECTS.filter((id) => id !== "sort" && s[id]).length + FLAGS.filter((f) => s[f]).length + (place ? 1 : 0) + (mine ? 1 : 0);
   }
 
-  function apply({ keepPage = false, same = false } = {}) {
+  function apply({ keepPage = false, same = false, ticked = keepPage && onlyTicked } = {}) {
     if (!companies.length) return;
+    onlyTicked = ticked && selected.size > 0;
     const s = state();
     let hidden = 0;
     const terms = termsOf(s.q);
@@ -334,7 +355,7 @@
     const fit = thesis ? ThesisMatch.matcher(brief) : null;
     fits = fit ? new Map() : null;
     showFit = Boolean(fit) && !onlyPicks(brief); // "AI" fits "AI": nothing to explain
-    filtered = companies.filter((c, i) => {
+    filtered = onlyTicked ? companies.filter((c) => selected.has(c.__uid)) : companies.filter((c, i) => {
       if (ids && !ids.has(c.id)) return false;
       if (mine && !UI.marks.has(mine, c.id)) return false;
       if (terms.length && !terms.every((t) => haystack(i).includes(t))) return false;
@@ -370,16 +391,16 @@
       if (!mine && !ids && [c.id, ...(c.sameAs || [])].some((id) => UI.marks.has("passed", id))) { hidden++; return false; }
       return true;
     });
-    if (!mine && !ids) filtered = StartupFind.once(filtered);
+    if (!mine && !ids && !onlyTicked) filtered = StartupFind.once(filtered);
     passedHidden = hidden;
-    if (partial && !asked()) filtered = filtered.slice(0, PER_PAGE); // the others are there for the buttons
+    if (partial && !asked() && !onlyTicked) filtered = filtered.slice(0, PER_PAGE); // the others are there for the buttons
     $("ids-pill").hidden = !ids;
     if (ids) $("ids-text").textContent = `Shared list: ${plural(filtered.length, "startup", "startups")}`;
     $("ids-save").hidden = !ids || filtered.every((c) => UI.marks.has("saved", c.id));
     $("mine-saved").hidden = !UI.marks.count("saved") && mine !== "saved";
     $("mine-saved").setAttribute("aria-pressed", String(mine === "saved"));
     $("mine-saved").textContent = `Saved (${UI.marks.count("saved").toLocaleString("en")})`;
-    if (fit && !s.sort) filtered.sort((a, b) => fits.get(b).score - fits.get(a).score);
+    if (fit && !s.sort && !onlyTicked) filtered.sort((a, b) => fits.get(b).score - fits.get(a).score);
     else if (flags.isNew && !s.sort) filtered.sort((a, b) => (a.newSince < b.newSince ? 1 : a.newSince > b.newSince ? -1 : 0));
     if (terms.length && !s.sort) filtered = StartupFind.namedFirst(filtered, s.q);
     $("sort").options[0].textContent = terms.length ? "Sort: best match" : "Sort: fresh first";
@@ -526,18 +547,24 @@
   $("mine-saved").addEventListener("click", () => { mine = mine === "saved" ? "" : "saved"; ids = null; apply(); writeUrl(true); });
   $("ids-clear").addEventListener("click", () => { ids = null; apply(); writeUrl(true); });
   $("ids-save").addEventListener("click", () => {
-    for (const c of filtered) if (!UI.marks.has("saved", c.id)) UI.marks.set("saved", c.id, true);
+    UI.marks.setMany("saved", filtered.map((c) => c.id), true);
     UI.toast("Saved", `${plural(filtered.length, "startup is", "startups are")} in your list, on this device only.`);
   });
   $("btn-share").addEventListener("click", () => {
-    const p = new URLSearchParams({ ids: filtered.map((c) => c.id).join(",") });
-    UI.copy($("btn-share"), `${location.origin}${location.pathname}?${p}`, "Link copied");
+    UI.copy($("btn-share"), linkTo(filtered), "Link copied");
   });
-  $("btn-mail").addEventListener("click", () => {
-    const list = exportData();
-    const p = new URLSearchParams({ ids: list.map((c) => c.id).join(",") });
-    UI.email(window.StartupNote.mailList(list, { url: list.length <= SHARE_MAX ? `${location.origin}${location.pathname}?${p}` : "" }));
-  });
+  const linkTo = (list) => `${location.origin}${location.pathname}?${new URLSearchParams({ ids: list.map((c) => c.id).join(",") })}`;
+  const mailThem = (list) => UI.email(window.StartupNote.mailList(list, { url: list.length <= SHARE_MAX ? linkTo(list) : "" }));
+  $("btn-mail").addEventListener("click", () => mailThem(exportData()));
+  // Saves, or passes on, everything that is ticked.
+  function markAll(kind) {
+    const list = exportData().map((c) => c.id), before = new Map(["saved", "passed"].map((k) => [k, list.filter((id) => UI.marks.has(k, id))]));
+    if (kind === "passed") selected.clear();
+    UI.marks.setMany(kind, list, true);
+    pick.sync();
+    updateToolbar();
+    UI.toast(kind === "saved" ? "Saved" : "Passed", `${plural(list.length, "startup", "startups")}, on this device only.`, { label: "Undo", run: () => { UI.marks.setMany(kind, list, false); for (const [k, was] of before) if (was.length) UI.marks.setMany(k, was, true); } });
+  }
   addEventListener("marks", (e) => { if (!ready || e.detail === "opened") return; apply({ keepPage: true }); writeUrl(false); });
 
   $("thesis-clear").addEventListener("click", () => { thesis = ""; apply(); writeUrl(true); });
@@ -595,6 +622,7 @@
     complete(slice);
     renderPager();
     syncPageCheckbox();
+    pick.sync();
     updateToolbar();
   }
 
@@ -625,7 +653,9 @@
       byId,
       emptyText,
       until: () => (partial ? everything : null),
-      onPipe: (c) => { selected.clear(); selected.add(c.__uid); updateToolbar(); $("btn-pipe").click(); $("pipe").addEventListener("close", () => { selected.clear(); updateToolbar(); }, { once: true }); },
+      onPipe: (c) => { justOne = c; $("btn-pipe").disabled = false; $("btn-pipe").click(); $("pipe").addEventListener("close", () => { justOne = null; updateToolbar(); }, { once: true }); },
+      box: (c) => pick.box(c, c.name),
+      onTick: (c) => pick.toggle(c),
       amount,
       onOpen: (c, byHand) => {
         if (byHand || openId) openId = c ? c.id : "";
@@ -666,9 +696,7 @@
   function card(c) {
     const key = c.__uid;
     const isSel = selected.has(key);
-    const cb = h("input", { type: "checkbox", class: "cb", "aria-label": `Select ${c.name || "company"}` });
-    cb.checked = isSel;
-    cb.dataset.key = key;
+    const cb = pick.box(c, c.name);
 
 
     // The name opens the startup here, with founders, rounds and startups like it.
@@ -758,19 +786,10 @@
     const c = a && companies.find((x) => x.__uid === a.closest(".card").dataset.key);
     if (c && !c.lean) keepForPage(c);
   });
-  // One delegated listener for every card checkbox.
-  $("results").addEventListener("change", (e) => {
-    const cb = e.target.closest(".card .cb");
-    if (!cb) return;
-    const key = cb.dataset.key;
-    if (cb.checked) selected.add(key); else selected.delete(key);
-    cb.closest(".card").classList.toggle("selected", cb.checked);
-    syncPageCheckbox();
-    updateToolbar();
-  });
-
+  // What "this page" is: a page of the list, or the top of the inbox.
+  const shownNow = () => (view === "list" ? pageSlice() : filtered.slice(0, PER_PAGE));
   function syncPageCheckbox() {
-    const slice = pageSlice();
+    const slice = shownNow();
     const all = slice.length > 0 && slice.every((c) => selected.has(c.__uid));
     const some = slice.some((c) => selected.has(c.__uid));
     const cb = $("cb-all");
@@ -778,40 +797,32 @@
     cb.indeterminate = some && !all;
   }
 
-  $("cb-all").addEventListener("change", (e) => {
-    for (const c of pageSlice()) {
-      if (e.target.checked) selected.add(c.__uid); else selected.delete(c.__uid);
-    }
-    render();
-  });
+  $("cb-all").addEventListener("change", (e) => pick.add(shownNow(), e.target.checked));
+  pick.chooser($("btn-select"));
 
   // ── Toolbar ───────────────────────────────────────────────────────────────────
   function updateToolbar() {
     const n = selected.size;
     const label = $("sel-label");
-    if (n > 0) label.replaceChildren(h("b", {}, n.toLocaleString("en")), ` ${n === 1 ? "company" : "companies"} selected`);
-    else label.textContent = "Select all on page";
+    if (n > 0) label.replaceChildren(h("b", {}, n.toLocaleString("en")), " selected");
+    else label.textContent = view === "list" ? "Select this page" : `Select the first ${Math.min(PER_PAGE, filtered.length) || PER_PAGE}`;
+    $("btn-select").disabled = Boolean(partial) || !filtered.length;
     const all = total();
     $("count").replaceChildren(...(all === null ? [`Searching ${partial.startups.toLocaleString("en")} startups…`] : [amount(all, passedHidden), ` ${all === 1 ? "startup" : "startups"}${passedHidden ? `, ${passedHidden.toLocaleString("en")} you passed on hidden` : ""}`]));
     $("cb-all").disabled = Boolean(partial);
     $("bar").classList.toggle("is-asked", asked() && $("found").hidden);
-    if (n > 0) showTools(true);
     $("btn-share").hidden = mine !== "saved" || !filtered.length;
     $("btn-share").disabled = filtered.length > SHARE_MAX;
-    $("btn-mail").hidden = !(n > 0 || (mine === "saved" && filtered.length));
+    $("btn-mail").hidden = !(mine === "saved" && filtered.length);
     $("btn-share").title = filtered.length > SHARE_MAX ? `A link holds up to ${SHARE_MAX} startups` : "Anyone with the link sees these startups";
     const hasData = !partial && (n > 0 || filtered.length > 0);
     $("btn-pipe").disabled = !hasData;
-    $("btn-csv").disabled = !hasData;
-    $("btn-xl").disabled = !hasData;
-    $("btn-clear").disabled = n === 0;
+    $("btn-export").disabled = !hasData;
     const scope = n > 0 ? `${n.toLocaleString("en")} selected` : `all ${filtered.length.toLocaleString("en")} shown`;
     $("btn-pipe").title = `Send ${scope} to Google Sheets, Airtable, Notion or monday.com`;
-    $("btn-csv").title = `Download ${scope} as CSV`;
-    $("btn-xl").title = `Download ${scope} as Excel`;
+    $("btn-export").title = `Excel, CSV, JSON or copy: ${scope}, with the columns you want`;
   }
 
-  $("btn-clear").addEventListener("click", () => { selected.clear(); render(); });
   // On a phone the downloads wait behind one button, so the startups come first.
   function showTools(open) { $("bar").classList.toggle("tools-open", open); $("btn-tools").setAttribute("aria-expanded", String(open)); }
   $("btn-tools").addEventListener("click", () => showTools(!$("bar").classList.contains("tools-open")));
@@ -859,111 +870,75 @@
   }
 
   // ── Export ────────────────────────────────────────────────────────────────────
+  let justOne = null; // "Add to pipeline" on an open startup is about that one only
+  // Ticked ones in the order of the list, then those the list doesn't show now.
   function exportData() {
-    return selected.size > 0 ? companies.filter((c) => selected.has(c.__uid)) : filtered;
+    if (justOne) return [justOne];
+    if (!selected.size) return filtered;
+    const here = filtered.filter((c) => selected.has(c.__uid)), shown = new Set(here);
+    return [...here, ...companies.filter((c) => selected.has(c.__uid) && !shown.has(c))];
   }
 
-  function toRows(data) {
-    return data.map((c) => {
-      const founders = (c.founders || []).filter((f) => f && f.name);
-      return {
-        Source: sourceLabel(c.source || ""),
-        Name: c.name || "",
-        Description: c.description || "",
-        Website: c.website || "",
-        Location: c.location || "",
-        Country: c.country || "",
-        Region: c.region || "",
-        Subregion: c.subregion || "",
-        Industries: (c.tags || []).join("; "),
-        Year: c.year || "",
-        Program: c.program || "",
-        Founders: founders.map((f) => (f.role ? `${f.name} (${f.role})` : f.name)).join("; "),
-        "Founder LinkedIn": founders.map((f) => f.linkedin).filter(Boolean).join("; "),
-        "Founder X": founders.map((f) => f.twitter).filter(Boolean).join("; "),
-        "Founder GitHub": founders.map((f) => f.github).filter(Boolean).join("; "),
-        "Founder Websites": founders.map((f) => f.website).filter(Boolean).join("; "),
-        "Investor / Acquirer": c.extra?.investor || "",
-        IsExit: c.isExit ? "Yes" : "No",
-        IsUnicorn: c.isUnicorn ? "Yes" : "No",
-        IsBCorp: c.isBCorp ? "Yes" : "No",
-        IsCurrentSession: c.isCurrentSession ? "Yes" : "No",
-        LinkedIn: c.social?.linkedin || "",
-        Twitter: c.social?.twitter || "",
-        Facebook: c.social?.facebook || "",
-        Crunchbase: c.social?.crunchbase || "",
-        Logo: c.logo || "",
-        "Also In": (c.alsoIn || []).map(sourceLabel).join("; "),
-        "Still Listed": c.listed === false ? `No (since ${c.delistedAt || "?"})` : "Yes",
-        Status: STATUS_LABELS[c.status] || "",
-        "Team Size": c.teamSize || "",
-        Hiring: c.isHiring == null ? "" : c.isHiring ? "Yes" : "No",
-        Stage: c.stage || "",
-        "First Seen": c.firstSeen || "",
-        "Team Size Range": c.teamSizeRange || "",
-        "Total Raised (USD)": c.totalRaised || "",
-        ID: c.id || "",
-      };
-    });
-  }
-
-  // Cells starting with = + - @ are run as formulas by spreadsheet apps; the
-  // data is scraped from third-party sites, so neutralize them.
-  function csvCell(v) {
-    let s = v == null ? "" : String(v);
-    if (/^[=+\-@\t\r]/.test(s) && !/^-+$/.test(s.trim())) s = `'${s}`;
-    return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
-  }
-
-  // An export has everything in it, also what the list leaves out.
-  async function prepared(btn, run) {
-    const data = exportData();
-    if (!data.length) return;
-    const original = [...btn.childNodes].map((n) => n.cloneNode(true));
-    btn.disabled = true;
-    btn.textContent = "Preparing…";
-    try {
-      await Whole.whole(data);
-      await run(toRows(data));
-    } catch (err) {
-      alert(`${err.message}. ${btn.id === "btn-xl" ? "You can still export as CSV." : "Check your connection and try again."}`);
-    } finally {
-      btn.replaceChildren(...original);
-      updateToolbar();
-    }
-  }
-
-  $("btn-csv").addEventListener("click", () => prepared($("btn-csv"), (rows) => {
-    const cols = Object.keys(rows[0]);
-    const csv = [cols.join(","), ...rows.map((r) => cols.map((c) => csvCell(r[c])).join(","))].join("\r\n");
-    // BOM so Excel opens UTF-8 (accents, CJK names) correctly.
-    download(new Blob(["\ufeff", csv], { type: "text/csv;charset=utf-8" }), `startups-${fileLabel()}.csv`);
-  }));
-
-  let sheetJsPromise = null;
-  function loadSheetJs() {
-    if (window.XLSX) return Promise.resolve(window.XLSX);
-    if (!sheetJsPromise) {
-      sheetJsPromise = new Promise((resolve, reject) => {
-        const s = document.createElement("script");
-        s.src = SHEETJS;
-        s.crossOrigin = "anonymous";
-        s.referrerPolicy = "no-referrer";
-        s.onload = () => (window.XLSX ? resolve(window.XLSX) : reject(new Error("SheetJS failed to initialise")));
-        s.onerror = () => { sheetJsPromise = null; reject(new Error("Could not load the Excel library")); };
-        document.head.append(s);
-      });
-    }
-    return sheetJsPromise;
-  }
-
-  $("btn-xl").addEventListener("click", () => prepared($("btn-xl"), async (rows) => {
-    const XLSX = await loadSheetJs();
-    const wb = XLSX.utils.book_new();
-    const ws = XLSX.utils.json_to_sheet(rows);
-    ws["!cols"] = [14, 30, 60, 30, 30, 18, 15, 18, 40, 8, 40, 50, 50, 40, 40, 40, 25, 8, 10, 8, 15, 35, 35, 35, 35, 35, 18, 20, 14, 10, 8, 9, 12, 12, 14, 28].map((w) => ({ wch: w }));
-    XLSX.utils.book_append_sheet(wb, ws, "Startups");
-    XLSX.writeFile(wb, `startups-${fileLabel()}.xlsx`);
+  const yes = (v) => (v ? "Yes" : "No");
+  const people = (c) => (c.founders || []).filter((f) => f && f.name);
+  // One founder's value on their own row, everybody's on the startup's row.
+  const ofPeople = (get) => (c, p) => (p ? get(p) || "" : people(c).map(get).filter(Boolean).join("; "));
+  const roundOf = (c) => lastRound(c) || {};
+  const COLUMNS = [
+    ["Source", (c) => sourceLabel(c.source || ""), "Accelerator"],
+    ["Name", (c) => c.name, "Startup"],
+    ["Description", (c) => c.description, "Startup"],
+    ["Website", (c) => c.website, "Links"],
+    ["Location", (c) => c.location, "Startup"],
+    ["Country", (c) => c.country, "Startup"],
+    ["Region", (c) => c.region, "Startup"],
+    ["Subregion", (c) => c.subregion, "Startup"],
+    ["Industries", (c) => (c.tags || []).join("; "), "Startup"],
+    ["Year", (c) => Number(c.year) || c.year || "", "Accelerator"],
+    ["Program", (c) => c.program, "Accelerator"],
+    ["Founders", (c, p) => (p ? p.name : people(c).map((f) => (f.role ? `${f.name} (${f.role})` : f.name)).join("; ")), "Founders"],
+    ["Founder Role", ofPeople((f) => f.role), "Founders", true],
+    ["Founder LinkedIn", ofPeople((f) => f.linkedin), "Founders"],
+    ["Founder X", ofPeople((f) => f.twitter), "Founders"],
+    ["Founder GitHub", ofPeople((f) => f.github), "Founders"],
+    ["Founder Websites", ofPeople((f) => f.website), "Founders"],
+    ["Investor / Acquirer", (c) => c.extra?.investor, "Money"],
+    ["IsExit", (c) => yes(c.isExit), "Status"],
+    ["IsUnicorn", (c) => yes(c.isUnicorn), "Status"],
+    ["IsBCorp", (c) => yes(c.isBCorp), "Status"],
+    ["IsCurrentSession", (c) => yes(c.isCurrentSession), "Status"],
+    ["LinkedIn", (c) => c.social?.linkedin, "Links"],
+    ["Twitter", (c) => c.social?.twitter, "Links"],
+    ["Facebook", (c) => c.social?.facebook, "Links"],
+    ["Crunchbase", (c) => c.social?.crunchbase, "Links"],
+    ["Logo", (c) => c.logo, "Links"],
+    ["Also In", (c) => (c.alsoIn || []).map(sourceLabel).join("; "), "Accelerator"],
+    ["Still Listed", (c) => (c.listed === false ? `No (since ${c.delistedAt || "?"})` : "Yes"), "Status"],
+    ["Status", (c) => STATUS_LABELS[c.status], "Status"],
+    ["Team Size", (c) => Number(c.teamSize) || c.teamSize || "", "Startup"],
+    ["Hiring", (c) => (c.isHiring == null ? "" : yes(c.isHiring)), "Status"],
+    ["Stage", (c) => c.stage, "Money"],
+    ["First Seen", (c) => c.firstSeen, "Status"],
+    ["Team Size Range", (c) => c.teamSizeRange, "Startup"],
+    ["Total Raised (USD)", (c) => Number(c.totalRaised) || "", "Money"],
+    ["Last Round", (c) => roundOf(c).stage, "Money"],
+    ["Last Round Date", (c) => roundOf(c).date, "Money"],
+    ["Last Round (EUR)", (c) => Number(roundOf(c).amountEur) || "", "Money"],
+    ["Round Investors", (c) => (roundOf(c).investors || []).join("; "), "Money"],
+    ["Profile", (c) => c.id && `${UI.SITE}startup.html?id=${encodeURIComponent(c.id)}`, "Links"],
+    ["ID", (c) => c.id, "Startup"],
+  ];
+  const PRESETS = [
+    ["short", "Short list", ["Name", "Description", "Website", "Country", "Industries", "Year", "Source", "LinkedIn"]],
+    ["founders", "Founders", ["Name", "Website", "Country", "Founders", "Founder Role", "Founder LinkedIn", "Founder X", "LinkedIn"]],
+    ["money", "Money", ["Name", "Website", "Country", "Stage", "Last Round", "Last Round Date", "Last Round (EUR)", "Round Investors", "Total Raised (USD)", "Team Size", "Status"]],
+  ];
+  const firstLine = (s) => { const t = String(s || "").replace(/\s+/g, " ").trim(), m = /^.{20,160}?[.!?](?=\s|$)/.exec(t); return m ? m[0] : t.length > 160 ? `${t.slice(0, 157).replace(/\s+\S*$/, "")}…` : t; };
+  $("btn-export").addEventListener("click", () => window.Export.open({
+    page: "startups", file: `startups-${fileLabel()}`, columns: COLUMNS, presets: PRESETS, people, ready: Whole.whole,
+    picked: selected.size ? exportData() : null, all: filtered,
+    line: (c) => [`${c.name}${c.country ? ` (${c.country})` : ""}`, [firstLine(c.description), c.website].filter(Boolean).join(" ")].filter(Boolean).join(": "),
+    links: [["Only the websites", (c) => [c.website]], ["Only the founders’ LinkedIn pages", (c) => people(c).map((f) => f.linkedin)], ["Only the companies’ LinkedIn pages", (c) => [c.social?.linkedin]]],
   }));
 
   function fileLabel() {
@@ -1001,19 +976,14 @@
     download(new Blob([StartupPipeline.toCsv(data, sourceLabel)], { type: "text/csv;charset=utf-8" }), pipeFile("csv"));
   }
   async function downloadPipelineXlsx(data) {
-    const XLSX = await loadSheetJs();
-    const wb = XLSX.utils.book_new();
-    const ws = XLSX.utils.json_to_sheet(StartupPipeline.toObjects(data, sourceLabel), { header: StartupPipeline.HEADERS });
-    ws["!cols"] = StartupPipeline.HEADERS.map((x) => ({ wch: x === "Description" ? 60 : /Industries|Founder|Website|LinkedIn/.test(x) ? 32 : 18 }));
-    XLSX.utils.book_append_sheet(wb, ws, "Startups");
-    XLSX.writeFile(wb, pipeFile("xlsx"));
+    download(await window.Export.xlsx({ head: StartupPipeline.HEADERS, rows: data.map((c) => StartupPipeline.toCells(c, sourceLabel)) }), pipeFile("xlsx"));
   }
 
   // The push.js options for what is on screen, or null when they can't say it
   // (a place picked on the globe, or a very long hand-made selection).
   function pushOptions(data) {
     const quote = (v) => `'${String(v).replace(/'/g, "'\\''")}'`;
-    if (selected.size || mine || ids) return data.length <= 60 && data.every((c) => c.id) ? [`--ids=${quote(data.map((c) => c.id).join(","))}`] : null;
+    if (justOne || onlyTicked || selected.size || mine || ids) return data.length <= 60 && data.every((c) => c.id) ? [`--ids=${quote(data.map((c) => c.id).join(","))}`] : null;
     if (place) return null;
     const s = state();
     const out = [];
@@ -1101,7 +1071,7 @@
 
   function resetPipe() {
     const n = exportData().length;
-    $("pipe-sub").textContent = selected.size
+    $("pipe-sub").textContent = justOne ? `${justOne.name}, one row, with a “Pipeline stage” column to work from.` : selected.size
       ? `${plural(n, "selected startup", "selected startups")}, one row each, with a “Pipeline stage” column to work from.`
       : `${plural(n, "startup", "startups")} matching your filters, one row each, with a “Pipeline stage” column to work from. Tick cards first to send only those.`;
     $("pipe-steps").replaceChildren();
@@ -1157,7 +1127,7 @@
         ...(warning ? [h("p", { class: "pipe-warn" }, warning)] : []),
         commandBlock(tool, data));
     } catch (err) {
-      $("pipe-steps").replaceChildren(h("p", { class: "pipe-warn" }, `That didn't work: ${err.message}. You can still use the CSV button.`));
+      $("pipe-steps").replaceChildren(h("p", { class: "pipe-warn" }, `That didn't work: ${err.message}. You can still use Export.`));
     } finally {
       document.querySelectorAll(".pipe-tool").forEach((b) => { b.disabled = false; });
     }
@@ -1538,7 +1508,7 @@
     $("globe-view").hidden = view !== "globe";
     $("results").hidden = view !== "list";
     $("inbox").hidden = view !== "inbox";
-    $("list-tools").hidden = view !== "list";
+    $("list-tools").hidden = view === "globe";
     if (view !== "inbox" && inbox) inbox.leave();
     if (view !== was) render(); else renderPager();
     if (view === "globe") {

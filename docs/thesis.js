@@ -3,7 +3,7 @@
 // typed thesis into filters people can check and change, and lists what fits.
 
 (() => {
-  const { $, h, extLink, getJson, fmt, iso, today, download, csv, fold, pager, fitReasons, saveButton, emailButton } = window.UI;
+  const { $, h, extLink, getJson, fmt, iso, today, fold, pager, marks, fitReasons, saveButton, emailButton } = window.UI;
   const M = window.ThesisMatch;
   const PER_PAGE = 30;
   const FIT = { strong: "Strong fit", good: "Good fit", possible: "Possible fit" };
@@ -138,7 +138,6 @@
       return b;
     }));
     $("count").textContent = ranked.length ? `${shown.length.toLocaleString("en")} ${shown.length === 1 ? "startup" : "startups"}` : "";
-    $("btn-csv").disabled = !shown.length;
     const slice = shown.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     $("results").replaceChildren(...(slice.length ? window.Tips.between(["scout", "note", "founder"], slice.map(row)) : [M.isEmpty(t)
       ? h("div", { class: "loading" }, "Write what you back above, or pick a sector, place or stage.", h("small", {}, `${companies.length.toLocaleString("en")} startups are ready to be matched.`))
@@ -151,6 +150,7 @@
       slice.forEach((x, i) => { if (!x.company.lean && old[i] && !old[i].contains(document.activeElement)) old[i].replaceWith(row(x)); });
     });
     pager($("pager"), page, pages, (p) => { page = p; show(); writeUrl(true); $("results").scrollIntoView({ block: "start" }); });
+    pick.sync();
     writeUrl();
   }
 
@@ -159,7 +159,7 @@
     const people = (team.sure ? team.people : []).filter((f) => f.active !== false).slice(0, 4).flatMap((f, i) => [i ? ", " : "", extLink(f.linkedin, f.name, { title: `${f.name} on LinkedIn` }) || f.name]);
     const src = [c.source, ...(c.alsoIn || [])].map((s) => M.ACCELERATOR_NAMES[s] || s).join(", ");
     return h("article", { class: "match" },
-      h("div", { class: "name" }, extLink(c.website, c.name) || h("span", {}, c.name), h("span", { class: `badge fit fit-${fit}` }, FIT[fit])),
+      h("div", { class: "name" }, pick.box({ company: c }, c.name), extLink(c.website, c.name) || h("span", {}, c.name), h("span", { class: `badge fit fit-${fit}` }, FIT[fit])),
       c.description && h("div", { class: "desc" }, c.description),
       fitReasons(reasons),
       h("div", { class: "meta" },
@@ -263,22 +263,21 @@
     try { await navigator.clipboard.writeText(location.href); b.textContent = "Copied"; } catch (_) { b.textContent = "Copy it from the address bar"; }
     setTimeout(() => { b.textContent = "Copy link"; }, 2500);
   });
-  $("btn-csv").addEventListener("click", async () => {
-    const b = $("btn-csv"), label = b.textContent;
-    b.disabled = true;
-    b.textContent = "Preparing…";
-    try { await window.Whole.whole(shown.map((x) => x.company)); save(); } catch (err) { note([`Couldn’t prepare the file: ${err.message}. Try again in a moment`]); }
-    b.textContent = label;
-    b.disabled = false;
+  const people = ({ company: c }) => (c.founders || []).filter((f) => f && f.name);
+  const pick = window.Export.list({
+    page: "thesis", file: () => `thesis-match-${iso(today())}`, key: (x) => x.company.id || x.company.name,
+    list: () => shown, all: () => ranked, shown: () => shown.slice(page * PER_PAGE, (page + 1) * PER_PAGE), ready: (items) => window.Whole.whole(items.map((x) => x.company)), people,
+    save: (items) => { marks.setMany("saved", items.map((x) => x.company.id), true); show(); return items.length; },
+    columns: [
+      ["Fit", (x) => FIT[x.fit], "Fit"], ["Company", (x) => x.company.name, "Startup"], ["Why", (x) => x.reasons.filter((r) => r.state !== "unknown").map((r) => r.text).join("; "), "Fit"], ["Not known", (x) => x.reasons.filter((r) => r.state === "unknown").map((r) => r.text).join("; "), "Fit"],
+      ["Website", (x) => x.company.website, "Links"], ["Description", (x) => x.company.description, "Startup"], ["Country", (x) => x.company.country, "Startup"], ["Accelerator", (x) => M.ACCELERATOR_NAMES[x.company.source] || x.company.source, "Startup"], ["Year", (x) => Number(x.company.year) || x.company.year, "Startup"],
+      ["Founders", (x, p) => (p ? p.name : people(x).map((f) => f.name).join("; ")), "Founders"], ["Founder LinkedIn", (x, p) => (p ? p.linkedin : people(x).map((f) => f.linkedin).filter(Boolean).join(" ")), "Founders"],
+      ["Company LinkedIn", (x) => (x.company.social || {}).linkedin, "Links"], ["Startup ID", (x) => x.company.id, "Startup"],
+    ],
+    presets: [["short", "Short list", ["Fit", "Company", "Description", "Website", "Country", "Accelerator"]], ["founders", "Founders", ["Company", "Fit", "Website", "Founders", "Founder LinkedIn"]]],
+    line: ({ company: c }) => [c.name, [c.description, c.website].filter(Boolean).join(" ")].filter(Boolean).join(": "),
+    links: [["Only the websites", (x) => [x.company.website]], ["Only the founders’ LinkedIn pages", (x) => people(x).map((f) => f.linkedin)]],
   });
-  const save = () => download(`thesis-match-${iso(today())}.csv`, "text/csv;charset=utf-8", "\ufeff", csv([
-    ["Fit", "Company", "Why", "Not known", "Website", "Description", "Country", "Accelerator", "Year", "Founders", "Founder LinkedIn", "Company LinkedIn", "Startup ID"],
-    ...shown.map(({ company: c, fit, reasons }) => [
-      FIT[fit], c.name, reasons.filter((r) => r.state !== "unknown").map((r) => r.text).join("; "), reasons.filter((r) => r.state === "unknown").map((r) => r.text).join("; "),
-      c.website, c.description, c.country, M.ACCELERATOR_NAMES[c.source] || c.source, c.year,
-      (c.founders || []).map((f) => f && f.name).filter(Boolean).join("; "), (c.founders || []).map((f) => f && f.linkedin).filter(Boolean).join(" "), (c.social || {}).linkedin, c.id,
-    ]),
-  ]));
 
   const year = new Date().getFullYear();
   $("since").append(...[0, 1, 2, 3, 5, 10].map((n) => h("option", { value: String(year - n) }, `Joined ${year - n} or later`)));

@@ -32,6 +32,7 @@
 <script src="follow.js" defer></script>
 <script src="desk.js" defer></script>
 <script src="tips.js" defer></script>
+<script src="export.js" defer></script>
 <script src="morning.js" defer></script>
 <script src="live.js" defer></script>
 <script src="note.js" defer></script>
@@ -122,12 +123,12 @@
     <a class="fit-funds" id="to-funds" href="investors.html" hidden>Who backs startups like these? →</a>
   </div>
   <div class="toolbar">
-    <span class="count toolbar-left" id="count" role="status" aria-live="polite"></span>
+    <div class="toolbar-left"><span class="count" id="count" role="status" aria-live="polite"></span><button type="button" class="btn-more" id="btn-select" aria-haspopup="menu" aria-expanded="false" disabled>Select</button></div>
     <div class="toolbar-actions">
       <a class="btn btn-ink" id="to-explorer" href="./" title="Open these startups in the explorer to send them to Sheets, Airtable, Notion or monday.com"><span class="hide-sm">Add to</span><span class="cap">pipeline</span></a>
       <span id="follow-here"></span>
       <button type="button" class="btn" id="btn-link" disabled>Copy link</button>
-      <button type="button" class="btn" id="btn-csv" disabled><span class="hide-sm">Download</span>CSV</button>
+      <button type="button" class="btn" id="btn-export" disabled aria-haspopup="dialog" title="Excel, CSV, JSON or copy, with the columns you want">Export</button>
     </div>
   </div>
   <div class="list" id="results" tabindex="-1"><div class="loading">Loading startups…</div></div>

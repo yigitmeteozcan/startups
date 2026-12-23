@@ -4,7 +4,7 @@
 // nothing here is counted or shown among the startups.
 
 (() => {
-  const { $, h, extLink, load, download, csv, fold, pager, marks, emailButton, toast, euros } = window.UI;
+  const { $, h, extLink, load, fold, pager, marks, emailButton, euros } = window.UI;
   const PER_PAGE = 30;
   const NAMES = window.ThesisMatch.ACCELERATOR_NAMES;
   const TESTS = {
@@ -58,7 +58,7 @@
   function card(c) {
     const site = TESTS.site(c) && c.website;
     const other = c.companyId && NAMES[c.companyId.split("-")[0]];
-    return h("article", { class: "event proj park" },
+    return h("article", { class: "event proj park" }, pick.box(c, c.name),
       h("div", { class: "logo ph", "aria-hidden": "true" }, c.name.slice(0, 2).toLocaleUpperCase("tr")),
       h("div", { class: "body" },
         h("div", { class: "name" }, (site && extLink(site, c.name)) || c.name, c.raised && extLink(c.raised.url, raisedText(c.raised), { class: "badge b-raised", title: `${c.raised.stage ? `${c.raised.stage}. ` : ""}The round on Tech.eu, under the same name` }), badge(c)),
@@ -80,11 +80,11 @@
     page = keep ? Math.min(page, pages - 1) : 0;
     $("count").textContent = `${filtered.length.toLocaleString("en")} ${filtered.length === 1 ? "company" : "companies"}`;
     for (const k of Object.keys(on)) $(k).setAttribute("aria-pressed", String(on[k]));
-    $("btn-csv").disabled = !filtered.length;
     const slice = filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     const none = on.saved && !marks.count("parks");
     $("results").replaceChildren(...(slice.length ? window.Tips.between(["screen"], slice.map(card)) : [h("div", { class: "loading" }, none ? "Nothing saved yet." : "No company matches.", h("small", {}, none ? "Press Save on a company to keep it here, on this device." : "Try fewer words or another park."))]));
     pager($("pager"), page, pages, (p) => { page = p; apply(true); $("results").scrollIntoView({ block: "start" }); });
+    pick.sync();
     writeUrl();
   }
 
@@ -105,11 +105,20 @@
     if (url !== `${location.pathname}${location.search}`) history.replaceState(null, "", url);
   }
 
-  $("btn-csv").addEventListener("click", () => {
-    const rows = [["Name", "Registered name", "Park", "City", "Sector", "Website", "Founded", "Team", "In the incubator", "Last raised", "Amount (EUR)", "Rounds since 2024", "LinkedIn", "Description", "In their words"],
-      ...filtered.map((c) => [c.name, c.legalName, parkNames(c).join("; "), cities(c), c.sector, c.website, c.founded || "", c.team || "", c.incubator ? "yes" : "", c.raised ? c.raised.date : "", (c.raised && c.raised.amountEur) || "", c.raised ? c.raised.rounds : "", c.linkedin || "", c.description || "", c.descriptionOriginal || ""])];
-    download("technoparks.csv", "text/csv;charset=utf-8", "\ufeff", csv(rows));
-    toast("Downloaded", `${filtered.length.toLocaleString("en")} companies as CSV.`);
+  const pick = window.Export.list({
+    page: "parks", noun: ["company", "companies"], file: () => "technoparks",
+    list: () => filtered, all: () => all, shown: () => filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE),
+    save: (items) => { marks.setMany("parks", items.map((c) => c.id), true); apply(true); return items.length; },
+    columns: [
+      ["Name", (c) => c.name, "Company"], ["Registered name", (c) => c.legalName, "Company"], ["Park", (c) => parkNames(c).join("; "), "Park"], ["City", cities, "Park"],
+      ["Sector", (c) => c.sector, "Company"], ["Website", (c) => c.website, "Links"], ["Founded", (c) => c.founded, "Company"], ["Team", (c) => c.team, "Company"],
+      ["In the incubator", (c) => (c.incubator ? "yes" : ""), "Park"], ["Last raised", (c) => c.raised && c.raised.date, "Money"], ["Amount (EUR)", (c) => c.raised && c.raised.amountEur, "Money"],
+      ["Rounds since 2024", (c) => c.raised && c.raised.rounds, "Money"], ["LinkedIn", (c) => c.linkedin, "Links"], ["Description", (c) => c.description, "Company"], ["In their words", (c) => c.descriptionOriginal, "Company"],
+      ["Accelerator", (c) => c.companyId && (NAMES[c.companyId.split("-")[0]] || ""), "Park"], ["ID", (c) => c.id, "Company"],
+    ],
+    presets: [["short", "Short list", ["Name", "Description", "Sector", "Website", "City", "Founded", "LinkedIn"]], ["money", "Money", ["Name", "Website", "Sector", "Founded", "Team", "Last raised", "Amount (EUR)", "Rounds since 2024"]]],
+    line: (c) => [c.name, [c.description || c.sector, c.website].filter(Boolean).join(" ")].filter(Boolean).join(": "),
+    links: [["Only the websites", (c) => [c.website]], ["Only the LinkedIn pages", (c) => [c.linkedin]]],
   });
   let t;
   $("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(apply, 150); });

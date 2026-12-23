@@ -147,6 +147,17 @@ window.UI = (() => {
         while (sets.opened.size > 500) sets.opened.delete(sets.opened.values().next().value);
         write(kind);
       },
+      // Many at once: written down and told once.
+      setMany(kind, ids, on) {
+        const s = all(kind), other = { saved: "passed", passed: "saved" }[kind];
+        for (const id of ids) {
+          if (!id) continue;
+          if (!on) { s.delete(id); continue; }
+          s.add(id);
+          if (other) all(other).delete(id);
+        }
+        write(kind);
+      },
     };
   })();
 

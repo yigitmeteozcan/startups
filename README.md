@@ -60,6 +60,7 @@ Accelerator portfolios are scattered across more than thirty websites, each with
 - **Fast.** Arrow keys or <kbd>J</kbd> <kbd>K</kbd> to move, <kbd>S</kbd> to save, <kbd>E</kbd> to pass. <kbd>Ctrl</kbd> <kbd>K</kbd> (or <kbd>⌘</kbd> <kbd>K</kbd>) finds any startup, investor or thesis from any page.
 - **A page for every startup.** Signals, facts, founders, known rounds, similar startups and the investors with deals like it, on a link you can send: [Stripe](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-stripe).
 - **Analyst note.** One click writes it all up as text for an email, Notion or your CRM, with the questions the data can't answer. Fixed rules, no AI.
+- **Take a list with you.** Tick the ones you want, or all of them, and pick your columns: one row per startup or per founder, as Excel, CSV or JSON, or copied into Sheets, a mail or a chat. Works on every list of the site.
 - **Shortlists.** Saved startups stay on your device. Share them as a link, or [push them into your pipeline](#-push-startups-into-your-pipeline).
 
 ### 📋 Check your own list
@@ -261,7 +262,7 @@ print(meta["collections"]["by-industry"][:3])
 
 **10,816 European funding rounds since 2024**, refreshed several times a day from the [Tech.eu Funding Explorer](https://funding.tech.eu/) (CC BY 4.0). Rounds of companies in this dataset are linked to them, so you can go from *who just raised* to *who founded it and which accelerator backed it*.
 
-- **Browse** them on the [funding page](https://yigitmeteozcan.github.io/startups/funding.html): search by investor, filter by country, sector, stage and size, download the CSV.
+- **Browse** them on the [funding page](https://yigitmeteozcan.github.io/startups/funding.html): search by investor, filter by country, sector, stage and size, and export what you need.
 - **Get them in Slack or a feed reader:** subscribe to [`funding.xml`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml) (in Slack with the RSS app: `/feed subscribe https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml`).
 - **Per investor:** the [investor pages](https://yigitmeteozcan.github.io/startups/investors.html) ([`funds.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funds.json)) count sectors, countries, stages, usual round size and co-investors for everyone with three or more rounds.
 - **Only what concerns you:** follow a thesis, investors or saved startups on [What’s new](https://yigitmeteozcan.github.io/startups/today.html) and see what came in since your last visit. No account; the list stays in your browser.
@@ -304,7 +305,7 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 
 ## 🏢 Companies in Turkey's technoparks
 
-[4,169 companies in 17 technoparks](https://yigitmeteozcan.github.io/startups/parks.html), from the lists the parks publish: ODTÜ, Bilkent CYBERPARK, İTÜ ARI, Yıldız, Bilişim Vadisi (four campuses, one of them in Baku), Teknopark İstanbul, Teknopark İzmir, GOSB, Erciyes, Ankara, Entertech, Hacettepe, Antalya and Ulutek. Name, park, sector and website; what the company does and its LinkedIn page where its own site says so; year founded and team size where the park gives them. The young ones and those in a park's incubator come first.
+[4,244 companies in 18 technoparks](https://yigitmeteozcan.github.io/startups/parks.html), from the lists the parks publish: ODTÜ, Bilkent CYBERPARK, İTÜ ARI, Yıldız, Bilişim Vadisi (four campuses, one of them in Baku), Teknopark İstanbul, Teknopark İzmir, GOSB, Erciyes, Ankara, Entertech, Hacettepe, Antalya, Ulutek and Mersin. Name, park, sector and website; what the company does and its LinkedIn page where its own site says so; year founded and team size where the park gives them. The young ones and those in a park's incubator come first.
 
 **A list of its own.** A technopark rents offices with a tax break for R&D and picks nobody, so these companies are never mixed with the startups above or counted among them. Company facts only: no people, no e-mail addresses, no phone numbers. Data: [`technoparks.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/technoparks.json).
 

@@ -4,7 +4,7 @@
 // the reason and how good earlier guesses were.
 
 (() => {
-  const { $, h, extLink, getJson, euros, iso, fmt, today, download, csv, fold, pager, shareMenu, SITE } = window.UI;
+  const { $, h, extLink, getJson, euros, iso, fmt, today, fold, pager, shareMenu, marks, SITE } = window.UI;
   const PER_PAGE = 25;
   const PHASES = { "": "All", early: "Pre-seed & seed", a: "Series A", later: "Series B and later" };
   const PICKS = ["AI", "Fintech", "Healthtech", "Energy", "Cybersecurity", "Robotics", "Space", "Software", "Cleantech"];
@@ -43,7 +43,7 @@
     return h("article", { class: "rr" },
       h("div", { class: "rr-chance" }, h("b", {}, `${x.chance}%`), h("span", {}, `${x.times}× usual`)),
       h("div", { class: "rr-main" },
-        h("div", { class: "name" }, h("span", { class: "rr-n" }, `${page * PER_PAGE + i + 1}`), name),
+        h("div", { class: "name" }, pick.box(x, x.company), h("span", { class: "rr-n" }, `${page * PER_PAGE + i + 1}`), name),
         h("div", { class: "meta" }, h("span", {}, [x.city, x.country].filter(Boolean).join(", ")), x.sectors.map((s) => h("span", { class: "chip" }, s))),
         h("p", { class: "rr-why" }, x.why.join(" · "))),
       h("div", { class: "round-side" },
@@ -54,7 +54,7 @@
   function newRow(x) {
     return h("article", { class: "rr rr-new" },
       h("div", { class: "rr-main" },
-        h("div", { class: "name" }, h("a", { href: `startup.html?${new URLSearchParams({ id: x.id })}` }, x.name)),
+        h("div", { class: "name" }, pick.box(x, x.name), h("a", { href: `startup.html?${new URLSearchParams({ id: x.id })}` }, x.name)),
         h("p", { class: "desc" }, x.description),
         h("div", { class: "meta" }, h("span", { class: "chip chip-src" }, x.program), x.country && h("span", {}, x.country), x.themes.slice(0, 3).map((s) => h("span", { class: "chip" }, s)))));
   }
@@ -71,12 +71,13 @@
       ? [t && h("b", {}, `Tested on the past: ${Math.round(t.rate)}%`), t && ` of the top ${data.test.top} here raised within six months. Usual: ${Math.round(t.usual)}%.`].filter(Boolean)
       : [h("b", {}, "No guess here, only a fact: "), "their programme just ended and no round is known yet. This is when most of them raise."]));
     $("count").textContent = `${list.length.toLocaleString("en")} ${list.length === 1 ? "startup" : "startups"}`;
-    $("btn-csv").disabled = $("btn-share").disabled = !list.length;
+    $("btn-share").disabled = !list.length;
     const slice = list.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     $("results").replaceChildren(...(slice.length
       ? window.Tips.between(["before", "watching", "raise", "early"], slice.map(isNext ? row : newRow), 8)
       : [h("div", { class: "loading" }, "Nobody matches.", h("small", {}, "Try another sector or country."))]));
     pager($("pager"), page, pages, (p) => { page = p; render(pages); writeUrl(true); $("results").scrollIntoView({ block: "start" }); });
+    pick.sync();
   }
 
   // ── How good is it? ─────────────────────────────────────────────────────────
@@ -143,18 +144,26 @@
         : `Just out of the accelerator, no round announced yet${w ? ` (${w})` : ""}:\n\n${names}`,
     });
   });
-  $("btn-csv").addEventListener("click", () => download(`raise-radar-${iso(today())}.csv`, "text/csv;charset=utf-8", "\ufeff", csv(tab === "next"
-    ? [["Company", "Country", "City", "Sectors", "Chance in 6 months (%)", "Times the usual", "Last round", "Stage", "Amount (EUR)", "Investors", "Why", "Link"],
-      ...list.map((x) => [x.company, x.country, x.city, x.sectors.join(", "), x.chance, x.times, x.last.date, x.last.stage, x.last.amountEur || "", x.last.investors.join(", "), x.why.join("; "), x.url])]
-    : [["Company", "Description", "Program", "Country", "Link"], ...list.map((x) => [x.name, x.description, x.program, x.country, `${SITE}startup.html?id=${encodeURIComponent(x.id)}`])])));
-
+  const page_ = (x) => (x.id ? `${SITE}startup.html?id=${encodeURIComponent(x.id)}` : "");
+  const NEXT = [
+    ["Company", (x) => x.company, "Company"], ["Country", (x) => x.country, "Company"], ["City", (x) => x.city, "Company"], ["Sectors", (x) => x.sectors.join(", "), "Company"],
+    ["Chance in 6 months (%)", (x) => x.chance, "Estimate"], ["Times the usual", (x) => x.times, "Estimate"], ["Last round", (x) => x.last.date, "Last round"], ["Stage", (x) => x.last.stage, "Last round"],
+    ["Amount (EUR)", (x) => x.last.amountEur, "Last round"], ["Investors", (x) => x.last.investors.join(", "), "Last round"], ["Why", (x) => x.why.join("; "), "Estimate"], ["Link", (x) => x.url, "Last round"], ["Profile", page_, "Company"],
+  ];
+  const NEWEST = [["Company", (x) => x.name], ["Description", (x) => x.description], ["Program", (x) => x.program], ["Country", (x) => x.country], ["Sectors", (x) => x.themes.join(", ")], ["Link", page_]];
+  const pick = window.Export.list({
+    page: "raise", file: () => `raise-radar-${iso(today())}`, key: (x) => x.id || x.company,
+    list: () => list, shown: () => list.slice(page * PER_PAGE, (page + 1) * PER_PAGE), columns: () => (tab === "next" ? NEXT : NEWEST),
+    save: (items) => { const ids = items.map((x) => x.id).filter(Boolean); marks.setMany("saved", ids, true); return ids.length; },
+    line: (x) => (x.company ? `${x.company}${x.country ? ` (${x.country})` : ""}: ${x.chance}% chance of a new round within six months` : `${x.name}: ${x.description}`),
+  });
   let t;
   $("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(apply, 150); });
   $("country").addEventListener("change", () => apply());
   document.addEventListener("click", (e) => {
     const b = e.target instanceof Element && e.target.closest("[data-tab], [data-sector], [data-phase]");
     if (!b || !data) return;
-    if ("tab" in b.dataset) tab = b.dataset.tab;
+    if ("tab" in b.dataset) { if (tab !== b.dataset.tab) pick.clear(); tab = b.dataset.tab; }
     else if ("sector" in b.dataset) sector = sector === b.dataset.sector ? "" : b.dataset.sector;
     else phase = b.dataset.phase;
     apply();

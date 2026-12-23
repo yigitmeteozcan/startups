@@ -161,7 +161,7 @@ const TAKEN_SITES = new Set(['sleektext.com', 'omlet.me', 'nightingaleapp.com', 
 // Not clear whose words these are: the address stays, the text is not taken over.
 const UNSURE_SITES = new Set(['solarunion.com', 'modewalk.com']);
 // Says nothing about the company.
-const EMPTY_TEXT = /^(?:https?:\/\/\S+|.{0,40}\blanding page|welcome to (?:the official (?:corporate )?website|our (?:website|site))\b.{0,60}|now onboarding by invitation only|sign ?up (?:for|to) .{0,40}newsletter.*|there is always a chance to win\.?|(?:home|index|untitled|coming soon|just another wordpress site)\W*)$/i;
+const EMPTY_TEXT = /\{\{|\bwordpress [\w ]*theme\b|^bluehost\b|^(?:https?:\/\/\S+|.{0,60}\bresm[iîİ] web ?sitesi\W*|.{0,40}\blanding page|welcome to (?:the official (?:corporate )?website|our (?:website|site))\b.{0,60}|now onboarding by invitation only|sign ?up (?:for|to) .{0,40}newsletter.*|there is always a chance to win\.?|(?:home|index|untitled|coming soon|just another wordpress site)\W*)$/i;
 // A press article or another company's news page, given as the website.
 const NEWS_PAGE = /^https?:\/\/(?:newsroom|news|press|blog)\.|\/(?:newsroom|news|press(?:-releases?)?|blog|articles?|20[12]\d)\//i;
 const TAKEN_HOST = /togel|nhacai|xoilac|^situs|bahis|casino|xbet|\d{2,}bet|bet\d{2,}|(jun|ee|new|kl)\d{2,}|\d{2,}phut|soikeo|sunwin|\d{3}batman|fortunerabbit|(^|\.)(dropcatch|namebrokers|expireddomains|dan|sedo|afternic|hugedomains)\.com$|^forsale\./i;

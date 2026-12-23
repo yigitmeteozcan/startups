@@ -1,0 +1,332 @@
+"use strict";
+// Take a list with you. One window for every list on the site: which rows, which
+// columns, which format. And the bar that stays in view while something is ticked.
+// Everything happens in the browser: nothing is sent anywhere.
+//
+// A column is [name, value(item, person), group]. A list may have a second row per
+// founder: `people(item)` gives them, and `person` is the one the row is about.
+
+(function (root, factory) {
+  const api = factory(root);
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else root.Export = api;
+})(typeof self !== "undefined" ? self : this, (root) => {
+  const nf = (n) => n.toLocaleString("en");
+
+  // ── Tables ──────────────────────────────────────────────────────────────────
+  const flat = (v) => (typeof v === "number" ? v : String(v ?? "").replace(/\s+/g, " ").trim());
+  // Cells starting with = + - @ are run as formulas by spreadsheet apps; the data
+  // comes from other people's sites, so neutralize them.
+  const safe = (v) => (typeof v === "string" && /^[=+\-@]/.test(v) && !/^-+$/.test(v) ? `'${v}` : String(v));
+  const table = (columns, rows) => ({ head: columns.map((c) => c[0]), rows: rows.map(([item, person]) => columns.map((c) => flat(c[1](item, person)))) });
+  const csv = ({ head, rows }) => [head, ...rows].map((r) => r.map((v) => { const s = safe(v); return /[",]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; }).join(",")).join("\r\n");
+  const tsv = ({ head, rows }) => [head, ...rows].map((r) => r.map(safe).join("\t")).join("\n");
+  const json = ({ head, rows }) => JSON.stringify(rows.map((r) => Object.fromEntries(head.map((k, i) => [k, r[i]]))), null, 1);
+  const markdown = ({ head, rows }) => [head, head.map(() => "---"), ...rows].map((r) => `| ${r.map((v) => String(v).replace(/\|/g, "\\|")).join(" | ")} |`).join("\n");
+
+  // ── Excel ───────────────────────────────────────────────────────────────────
+  // An .xlsx file is a zip with a few XML files in it. Written here, so that no
+  // script from anywhere else is needed.
+  const CRC = Array.from({ length: 256 }, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xedb88320 ^ (n >>> 1) : n >>> 1; return n >>> 0; });
+  const crc32 = (bytes) => { let c = 0xffffffff; for (let i = 0; i < bytes.length; i++) c = CRC[(c ^ bytes[i]) & 255] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
+  async function deflate(bytes) {
+    if (typeof CompressionStream !== "function") return null;
+    try { return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new CompressionStream("deflate-raw"))).arrayBuffer()); } catch (_) { return null; } // an older browser: stored as it is
+  }
+  async function zip(files) {
+    const text = new TextEncoder(), parts = [], index = [];
+    let at = 0;
+    const head = (sig, fields) => {
+      const v = new DataView(new ArrayBuffer(4 + fields.reduce((n, [size]) => n + size, 0)));
+      v.setUint32(0, sig, true);
+      let i = 4;
+      for (const [size, n] of fields) { if (size === 2) v.setUint16(i, n, true); else v.setUint32(i, n, true); i += size; }
+      return new Uint8Array(v.buffer);
+    };
+    for (const [name, content] of files) {
+      const id = text.encode(name), raw = text.encode(content), small = await deflate(raw), data = small || raw;
+      const same = [[2, 20], [2, 0x800], [2, small ? 8 : 0], [2, 0], [2, 0x5a21], [4, crc32(raw)], [4, data.length], [4, raw.length], [2, id.length], [2, 0]];
+      const local = head(0x04034b50, same);
+      index.push(head(0x02014b50, [[2, 20], ...same, [2, 0], [2, 0], [2, 0], [4, 0], [4, at]]), id);
+      parts.push(local, id, data);
+      at += local.length + id.length + data.length;
+    }
+    const size = index.reduce((n, x) => n + x.length, 0);
+    return new Blob([...parts, ...index, head(0x06054b50, [[2, 0], [2, 0], [2, files.length], [2, files.length], [4, size], [4, at], [2, 0]])], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" });
+  }
+  const letter = (i) => (i < 26 ? "" : letter(Math.floor(i / 26) - 1)) + String.fromCharCode(65 + (i % 26));
+  // eslint-disable-next-line no-control-regex
+  const xml = (s) => String(s).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\ufffe\uffff]|[\ud800-\udbff](?![\udc00-\udfff])|(?<![\ud800-\udbff])[\udc00-\udfff]/g, "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const linkOf = (v) => {
+    if (typeof v !== "string" || v.length > 2000 || !/^https?:\/\/\S+$/i.test(v)) return null;
+    try { const u = new URL(v).href; return u.split("#").length > 2 ? null : u; } catch (_) { return null; }
+  };
+  const LINKS = 60000; // Excel opens no more than 65,530 on a sheet
+  async function xlsx({ head, rows }, sheet = "Startups") {
+    const widths = head.map((x, i) => Math.min(60, Math.max(8, x.length + 2, ...rows.slice(0, 200).map((r) => Math.min(60, String(r[i]).length + 1)))));
+    const links = [];
+    const cell = (v, ref, style) => {
+      if (v === "") return "";
+      if (typeof v === "number" && Number.isFinite(v)) return `<c r="${ref}"><v>${v}</v></c>`;
+      const link = !style && links.length < LINKS && linkOf(v);
+      if (link) links.push([ref, link]);
+      return `<c r="${ref}" t="inlineStr"${style || link ? ` s="${style || 2}"` : ""}><is><t xml:space="preserve">${xml(String(v).slice(0, 32000))}</t></is></c>`;
+    };
+    const lines = [head, ...rows].map((r, y) => `<row r="${y + 1}">${r.map((v, x) => cell(v, letter(x) + (y + 1), y ? 0 : 1)).join("")}</row>`).join("");
+    const X = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n', NS = "http://schemas.openxmlformats.org", M = `${NS}/spreadsheetml/2006/main`, R = `${NS}/officeDocument/2006/relationships`, P = `${NS}/package/2006`;
+    const range = `A1:${letter(head.length - 1)}${rows.length + 1}`;
+    return zip([
+      ["[Content_Types].xml", `${X}<Types xmlns="${P}/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>`],
+      ["_rels/.rels", `${X}<Relationships xmlns="${P}/relationships"><Relationship Id="rId1" Type="${R}/officeDocument" Target="xl/workbook.xml"/></Relationships>`],
+      ["xl/workbook.xml", `${X}<workbook xmlns="${M}" xmlns:r="${R}"><sheets><sheet name="${xml(sheet.replace(/[\\/?*[\]:]/g, " ").slice(0, 31))}" sheetId="1" r:id="rId1"/></sheets></workbook>`],
+      ["xl/_rels/workbook.xml.rels", `${X}<Relationships xmlns="${P}/relationships"><Relationship Id="rId1" Type="${R}/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="${R}/styles" Target="styles.xml"/></Relationships>`],
+      ["xl/styles.xml", `${X}<styleSheet xmlns="${M}"><fonts count="3"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font><font><u/><sz val="11"/><color rgb="FF3646EA"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="3"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/><xf numFmtId="0" fontId="2" fillId="0" borderId="0" xfId="0" applyFont="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`],
+      ["xl/worksheets/sheet1.xml", `${X}<worksheet xmlns="${M}" xmlns:r="${R}"><dimension ref="${range}"/><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>${widths.map((w, i) => `<col min="${i + 1}" max="${i + 1}" width="${w}" customWidth="1"/>`).join("")}</cols><sheetData>${lines}</sheetData><autoFilter ref="${range}"/>${links.length ? `<hyperlinks>${links.map(([ref], i) => `<hyperlink ref="${ref}" r:id="rId${i + 1}"/>`).join("")}</hyperlinks>` : ""}</worksheet>`],
+      ...(links.length ? [["xl/worksheets/_rels/sheet1.xml.rels", `${X}<Relationships xmlns="${P}/relationships">${links.map(([, u], i) => `<Relationship Id="rId${i + 1}" Type="${R}/hyperlink" Target="${xml(u)}" TargetMode="External"/>`).join("")}</Relationships>`]] : []),
+    ]);
+  }
+
+  // ── The window ──────────────────────────────────────────────────────────────
+  const KEEP = "startups:export";
+  const COPY_MAX = 5000;
+  const FIRST = [25, 50, 100, 250, 500, 1000];
+  const kept = () => { try { return JSON.parse(localStorage.getItem(KEEP)) || {}; } catch (_) { return {}; } };
+  const keep = (page, value) => { try { localStorage.setItem(KEEP, JSON.stringify({ ...kept(), [page]: value })); } catch (_) { /* private window */ } };
+  const everyone = (items, people) => items.flatMap((x) => { const list = people(x); return list.length ? list.map((p) => [x, p]) : [[x, null]]; });
+
+  // open({ page, file, noun, picked, all, columns, presets, people, ready, line, links })
+  function open(o) {
+    const { h, download, menu } = root.UI;
+    const [one, many] = o.noun || ["startup", "startups"];
+    const count = (n, a = one, b = many) => `${nf(n)} ${n === 1 ? a : b}`;
+    const last = kept()[o.page] || {};
+    const presets = [["all", "Everything", o.columns.map((c) => c[0])], ...(o.presets || [])];
+    const names = o.columns.map((c) => c[0]);
+    let which = o.picked && o.picked.length ? "picked" : "all";
+    let first = 0;
+    let preset = last.preset === "own" || presets.some(([id]) => id === last.preset) ? last.preset : "all";
+    let own = new Set((last.own || []).filter((x) => names.includes(x)));
+    if (preset === "own" && !own.size) preset = "all";
+    let perPerson = Boolean(o.people && last.perPerson);
+
+    const chosen = () => { const on = preset === "own" ? own : new Set(presets.find(([id]) => id === preset)[2]); return o.columns.filter(([name, , , only]) => on.has(name) && (perPerson || !only)); };
+    const items = () => { const list = which === "picked" ? o.picked : o.all; return which === "all" && first ? list.slice(0, first) : list; };
+    const rows = (list) => (perPerson ? everyone(list, o.people) : list.map((x) => [x, null]));
+
+    const press = (b, on) => b.setAttribute("aria-pressed", String(on));
+    const button = (label, cls, run, attrs) => { const b = h("button", { type: "button", class: cls, ...attrs }, label); b.addEventListener("click", () => run(b)); return b; };
+    const seg = (id, label) => button(label, "seg", () => { which = id; draw(); }, { dataset: { which: id } });
+    const some = h("select", { class: "place-select", "aria-label": "How many" }, h("option", { value: "0" }, "All of them"), FIRST.filter((n) => n < o.all.length).map((n) => h("option", { value: String(n) }, `Only the first ${nf(n)}`)));
+    some.addEventListener("change", () => { first = Number(some.value); draw(); });
+    const chips = [...presets.map(([id, label]) => button(label, "toggle", () => { preset = id; draw(); }, { dataset: { preset: id } })), button("My own", "toggle", () => { if (!own.size) own = new Set(chosen().map((c) => c[0])); preset = "own"; cols.open = true; draw(); }, { dataset: { preset: "own" } })];
+    const boxes = new Map(o.columns.map(([name]) => {
+      const b = h("input", { type: "checkbox", class: "cb" });
+      b.addEventListener("change", () => { if (preset !== "own") own = new Set(chosen().map((c) => c[0])); if (b.checked) own.add(name); else own.delete(name); preset = "own"; draw(); });
+      return [name, b];
+    }));
+    const groups = [...new Set(o.columns.map((c) => c[2] || "Columns"))];
+    const summary = h("summary", {});
+    const cols = h("details", { class: "exp-cols" }, summary,
+      h("div", { class: "exp-groups" }, groups.map((g) => h("fieldset", {}, h("legend", {}, g), o.columns.filter((c) => (c[2] || "Columns") === g).map(([name, , , only]) => h("label", only ? { dataset: { only: "1" } } : {}, boxes.get(name), name))))),
+      button("Untick all", "link-btn", () => { own = new Set(); preset = "own"; draw(); }));
+    const each = h("input", { type: "checkbox", class: "cb" });
+    each.addEventListener("change", () => { perPerson = each.checked; draw(); });
+    const look = h("div", { class: "exp-look", tabindex: "0", "aria-label": "First rows" });
+    const said = h("p", { class: "exp-said", role: "status" });
+    const sub = h("p", { class: "pipe-sub" });
+
+    const make = [
+      ["xlsx", "Excel", "Numbers too"], ["csv", "CSV", "For any tool"], ["copy", "Copy", "Paste it anywhere"], ["json", "JSON", "For code"],
+    ].map(([id, label, note]) => {
+      const b = h("button", { type: "button", class: "pipe-tool", dataset: { as: id } }, h("b", {}, label), h("span", {}, note));
+      b.addEventListener("click", () => (id === "copy" ? copyMenu(b) : run(b, () => file(id))));
+      return b;
+    });
+
+    async function run(b, act) {
+      const label = b.firstChild.textContent;
+      make.forEach((x) => { x.disabled = true; });
+      b.firstChild.textContent = "One moment…";
+      try { said.textContent = await act(); said.className = "exp-said is-done"; } catch (err) { said.textContent = `That didn’t work: ${err.message}. Check your connection and try again.`; said.className = "exp-said is-bad"; }
+      b.firstChild.textContent = label;
+      draw(true);
+    }
+    async function full() {
+      const list = items();
+      if (o.ready) await o.ready(list);
+      return table(chosen(), rows(list));
+    }
+    async function file(as) {
+      const t = await full(), name = `${o.file}.${as}`;
+      if (as === "xlsx") download(name, "", await xlsx(t, many[0].toUpperCase() + many.slice(1)));
+      else download(name, as === "csv" ? "text/csv;charset=utf-8" : "application/json", as === "csv" ? "\ufeff" : "", as === "csv" ? csv(t) : json(t)); // BOM: Excel reads accents right
+      return `${name} is in your downloads: ${count(t.rows.length, "row", "rows")}, ${count(t.head.length, "column", "columns")}.`;
+    }
+    const put = async (b, text, what) => { await navigator.clipboard.writeText(text); return `Copied ${what}. Paste it where you need it.`; };
+    function copyMenu(b) {
+      const list = () => items().slice(0, COPY_MAX);
+      const cut = items().length > COPY_MAX ? ` The first ${nf(COPY_MAX)}, the rest needs a file.` : "";
+      const as = (label, note, act) => ({ label, note, run: () => run(b, act) });
+      const ready = async () => { const l = list(); if (o.ready) await o.ready(l); return l; };
+      const lines = (get) => async () => { const l = (await ready()).flatMap(get).filter(Boolean); if (!l.length) throw new Error("there is nothing like that in this list"); return put(b, [...new Set(l)].join("\n"), `${count(new Set(l).size, "line", "lines")}.${cut}`.replace(/\.$/, "")); };
+      menu(b, [
+        as("As a table", "For Sheets, Excel, Notion or Airtable", async () => put(b, tsv(table(chosen(), rows(await ready()))), `a table with ${count(rows(list()).length, "row", "rows")}${cut}`)),
+        ...(o.line ? [as("As a list", "For a mail or a chat", lines((x) => [o.line(x)]))] : []),
+        as("As Markdown", "For ChatGPT, Claude, Notion or GitHub", async () => put(b, markdown(table(chosen(), rows(await ready()))), `${count(rows(list()).length, "row", "rows")} as Markdown${cut}`)),
+        ...(o.links || []).map(([label, get]) => as(label, "One per line", lines(get))),
+      ]);
+    }
+
+    let turn = 0;
+    async function preview() {
+      const mine = ++turn, list = items().slice(0, 3), c = chosen();
+      const show = () => { if (mine !== turn) return; const t = table(c, rows(list).slice(0, 3)); look.replaceChildren(h("table", {}, h("thead", {}, h("tr", {}, t.head.map((x) => h("th", {}, x)))), h("tbody", {}, t.rows.map((r) => h("tr", {}, r.map((v) => h("td", {}, String(v).length > 60 ? `${String(v).slice(0, 58)}…` : String(v)))))))); };
+      look.hidden = !c.length || !list.length;
+      show();
+      if (o.ready) await o.ready(list).then(show, () => {});
+    }
+    function draw(quiet) {
+      const list = items(), c = chosen(), r = rows(list).length;
+      dialog.querySelectorAll("[data-which]").forEach((b) => press(b, b.dataset.which === which));
+      dialog.querySelectorAll("[data-preset]").forEach((b) => press(b, b.dataset.preset === preset));
+      some.parentElement.hidden = which !== "all" || some.options.length < 2;
+      const on = new Set(c.map((x) => x[0]));
+      for (const [name, b] of boxes) b.checked = on.has(name);
+      cols.querySelectorAll("[data-only]").forEach((l) => { l.hidden = !perPerson; });
+      each.checked = perPerson;
+      summary.replaceChildren("Choose the columns ", h("span", {}, `${c.length} of ${o.columns.filter((x) => perPerson || !x[3]).length}`));
+      sub.textContent = c.length ? `${count(list.length)}${r !== list.length ? `, ${count(r, "row", "rows")}` : ""}, ${count(c.length, "column", "columns")}.` : "Tick at least one column.";
+      make.forEach((b) => { b.disabled = !c.length || !list.length; });
+      if (!quiet) { said.textContent = ""; said.className = "exp-said"; }
+      keep(o.page, { preset, own: [...own], perPerson });
+      preview();
+    }
+
+    const dialog = h("dialog", { class: "pipe exp", "aria-labelledby": "exp-title" },
+      button("✕", "pipe-x", () => dialog.close(), { "aria-label": "Close" }),
+      h("h2", { id: "exp-title" }, "Export"), sub,
+      h("div", { class: "exp-row" },
+        o.picked && o.picked.length ? h("div", { class: "view-switch", role: "group", "aria-label": "Which" }, seg("picked", `${nf(o.picked.length)} selected`), seg("all", `All ${nf(o.all.length)} in this list`)) : null,
+        h("label", { class: "exp-some" }, some)),
+      h("div", { class: "exp-row", role: "group", "aria-label": "Columns" }, chips),
+      cols,
+      o.people && h("label", { class: "exp-each" }, each, h("span", {}, "One row per founder", h("small", {}, "for a mail merge"))),
+      look,
+      h("div", { class: "pipe-tools", role: "group", "aria-label": "Format" }, make),
+      said);
+    dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
+    dialog.addEventListener("close", () => dialog.remove());
+    document.body.append(dialog);
+    draw();
+    dialog.showModal();
+    return dialog;
+  }
+
+  // ── Ticking ─────────────────────────────────────────────────────────────────
+  // Boxes on the cards of a list, and a bar at the bottom while something is ticked.
+  // picker({ page, results, list, shown, shownAs, key, noun, actions, more, changed, waiting })
+  const ROW = "article, .mail-row";
+  function picker(o) {
+    const { h, menu } = root.UI;
+    const names = () => (typeof o.noun === "function" ? o.noun() : o.noun) || ["startup", "startups"];
+    const KEY = `startups:ticked:${o.page}`;
+    const keyOf = o.key || ((x) => x.id);
+    let set = new Set();
+    try { set = new Set(JSON.parse(sessionStorage.getItem(KEY)) || []); } catch (_) { /* private window */ }
+    let from = ""; // the box ticked last: Shift and a click take everything in between
+    let bar = null;
+    const places = [].concat(o.results);
+    const said = o.said || nf; // how the page writes the length of the list
+
+    function box(item, name) {
+      const key = keyOf(item);
+      const b = h("input", { type: "checkbox", class: "cb", "aria-label": `Select ${name || names()[0]}`, dataset: { key } });
+      b.checked = set.has(key);
+      return b;
+    }
+    function paint() {
+      for (const place of places) for (const b of place.querySelectorAll(".cb[data-key]")) {
+        b.checked = set.has(b.dataset.key);
+        b.closest(ROW).classList.toggle("selected", b.checked);
+      }
+    }
+    function sync() {
+      paint();
+      try { if (set.size) sessionStorage.setItem(KEY, JSON.stringify([...set])); else sessionStorage.removeItem(KEY); } catch (_) { /* full or private: lasts for this page */ }
+      drawBar();
+    }
+    const changed = () => { sync(); if (o.changed) o.changed(set.size); };
+    const add = (items, on = true) => { for (const x of items) if (on) set.add(keyOf(x)); else set.delete(keyOf(x)); changed(); };
+    const clear = () => { set.clear(); from = ""; changed(); };
+    const toggle = (item) => add([item], !set.has(keyOf(item)));
+
+    for (const place of places) place.addEventListener("click", (e) => {
+      const card = e.target.closest(ROW);
+      const b = card && card.querySelector(".cb[data-key]");
+      if (!b) return;
+      if (e.target !== b) {
+        // Once something is ticked, the whole card is the box.
+        if (!set.size || e.target.closest("a, button, input, label, summary, select") || String(getSelection())) return;
+        b.checked = !b.checked;
+      }
+      const key = b.dataset.key;
+      const list = e.shiftKey && from && from !== key ? o.list().map(keyOf) : null;
+      const a = list ? list.indexOf(from) : -1, z = list ? list.indexOf(key) : -1;
+      for (const k of a >= 0 && z >= 0 ? list.slice(Math.min(a, z), Math.max(a, z) + 1) : [key]) if (b.checked) set.add(k); else set.delete(k);
+      from = key;
+      changed();
+    });
+    for (const place of places) place.addEventListener("mousedown", (e) => { if (e.shiftKey && set.size && e.target.closest(ROW)) e.preventDefault(); }); // no blue text
+
+    const count = (n) => `${nf(n)} ${names()[n === 1 ? 0 : 1]}`;
+    // The ticked ones in the order of the list, then those the list does not show now.
+    function picked() {
+      const here = o.list().filter((x) => set.has(keyOf(x))), seen = new Set(here);
+      return [...here, ...(o.all ? o.all() : []).filter((x) => set.has(keyOf(x)) && !seen.has(x))];
+    }
+    function choices() {
+      const list = o.list(), page = o.shown();
+      return [
+        { label: o.shownAs ? o.shownAs() : "This page", note: count(page.length), run: () => add(page) },
+        ...[100, 500].filter((n) => n < list.length && n > page.length).map((n) => ({ label: `The first ${n}`, note: "In the order you see", run: () => add(list.slice(0, n)) })),
+        ...(list.length > page.length ? [{ label: "Everything in this list", note: count(list.length), run: () => add(list) }] : []),
+        ...(set.size ? [{ label: "The others instead", note: "Swaps what is ticked and what is not", run: () => { const others = list.filter((x) => !set.has(keyOf(x))); add(list, false); add(others); } }, { label: "Nothing", run: clear }] : []),
+        ...(set.size ? [] : [{ label: "Tip: hold Shift", note: "Tick one, then another with Shift: all between are ticked", run: () => {} }]),
+      ];
+    }
+    const chooser = (b) => b.addEventListener("click", () => menu(b, choices()));
+
+    function drawBar() {
+      document.documentElement.classList.toggle("has-tray", set.size > 0);
+      if (!set.size || (o.waiting && o.waiting())) { if (bar) bar.remove(); bar = null; return; }
+      const rest = o.list().filter((x) => !set.has(keyOf(x))).length;
+      const act = ({ label, run, cls }) => { const b = h("button", { type: "button", class: `btn btn-sm ${cls || ""}`, dataset: { act: label } }, label); b.addEventListener("click", () => run(b)); return b; };
+      const away = set.size - o.list().filter((x) => set.has(keyOf(x))).length;
+      const next = h("div", { class: "tray", role: "region", "aria-label": "Selected" },
+        h("p", { role: "status" }, h("b", {}, nf(set.size)), " selected", away > 0 && h("small", {}, `${nf(away)} not in this list`)),
+        rest > 0 && h("span", { class: "tray-all" }, act({ label: `Select all ${said(o.list().length)}`, cls: "btn-link", run: () => add(o.list()) })),
+        h("div", { class: "tray-acts" }, (o.actions || []).map(act), o.more && act({ label: "More", run: (b) => menu(b, o.more()) }), act({ label: "✕", cls: "tray-x", run: clear })));
+      next.querySelector(".tray-x").setAttribute("aria-label", "Clear the selection");
+      if (bar) bar.replaceWith(next); else document.body.append(next);
+      bar = next;
+    }
+    return { set, box, sync, add, clear, toggle, choices, chooser, keyOf, picked };
+  }
+
+  // A page with one list: its tick boxes, "Select" and "Export".
+  // list({ page, results, list, all, shown, key, noun, file, columns, ready, line, save, ... })
+  function list(o) {
+    const { $, toast } = root.UI;
+    const go = () => open({ ...o, noun: typeof o.noun === "function" ? o.noun() : o.noun, file: o.file(), columns: typeof o.columns === "function" ? o.columns() : o.columns, picked: pick.set.size ? pick.picked() : null, all: o.list() });
+    const pick = picker({ ...o, results: $("results"), actions: [
+      ...(o.save ? [{ label: "Save", run: () => { const n = o.save(pick.picked()); toast("Saved", `${nf(n)} on this device.`); } }] : []),
+      { label: "Export", cls: "btn-ink", run: go },
+    ] });
+    $("btn-export").addEventListener("click", go);
+    if ($("btn-select")) pick.chooser($("btn-select"));
+    const sync = pick.sync;
+    return { ...pick, sync() { for (const id of ["btn-export", "btn-select"]) if ($(id)) $(id).disabled = !o.list().length && !pick.set.size; sync(); } };
+  }
+
+  return { table, csv, tsv, json, markdown, xlsx, everyone, open, picker, list };
+});

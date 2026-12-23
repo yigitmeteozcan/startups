@@ -1,7 +1,7 @@
 "use strict";
 // The explorer's inbox: lists on the left, startups in the middle, the open
 // one on the right. Built for going through many quickly: arrow keys or J / K
-// to move, S to save, E to pass, M to email, O to open the website. The keys only work
+// to move, S to save, E to pass, X to tick, M to email, O to open the website. The keys only work
 // while the inbox has focus, so they never get in the way of typing.
 
 window.Inbox = (() => {
@@ -11,7 +11,8 @@ window.Inbox = (() => {
   const FIT = { strong: "Strong fit", good: "Good fit", possible: "Possible fit" };
 
   // hooks: boxes() -> [{ id, label, count, on, group }], onBox(id), fitOf(c),
-  // isNew(c), onOpen(c | null, byHand), onPipe(c), onBack(), byId(id), emptyText()
+  // isNew(c), onOpen(c | null, byHand), onPipe(c), onBack(), byId(id), emptyText(),
+  // box(c) -> a tick box, onTick(c)
   return function inbox(root, hooks) {
     const boxes = h("nav", { class: "boxes", "aria-label": "Lists" });
     const list = h("div", { class: "mails", role: "group", "aria-label": "Startups" });
@@ -20,7 +21,7 @@ window.Inbox = (() => {
     const full = h("button", { type: "button", class: "win-btn", "aria-pressed": "false" }, "Full window");
     const back = h("button", { type: "button", class: "win-btn win-back" }, "← Back");
     const key = (k) => h("kbd", {}, k);
-    const keys = h("div", { class: "keys" }, key("J"), key("K"), " move ", key("S"), " save ", key("E"), " pass ", key("M"), " email ", key("O"), " site");
+    const keys = h("div", { class: "keys" }, key("J"), key("K"), " move ", key("S"), " save ", key("E"), " pass ", key("X"), " tick ", key("M"), " email ", key("O"), " site");
     root.append(h("div", { class: "win-bar" }, back, keys, title, full), h("div", { class: "win-body" }, boxes, list, pane));
     const more = h("div", { class: "mails-more", "aria-hidden": "true" });
 
@@ -55,7 +56,8 @@ window.Inbox = (() => {
         c.description && h("span", { class: "mail-text" }, c.description),
         tags.length > 0 && h("span", { class: "mail-tags" }, tags.join(" · ")));
       b.addEventListener("click", () => open(c, true));
-      return b;
+      const tick = hooks.box(c);
+      return h("div", { class: `mail-row${tick.checked ? " selected" : ""}` }, tick, b);
     }
 
     function draw(until) {
@@ -65,7 +67,7 @@ window.Inbox = (() => {
       drawn += next.length;
       if (drawn < items.length) list.append(more);
     }
-    const button = (c) => [...list.children].find((b) => b.dataset.id === (c && c.id));
+    const button = (c) => [...list.querySelectorAll(".mail")].find((b) => b.dataset.id === (c && c.id));
 
     function open(c, byHand) {
       const before = button(current);
@@ -150,13 +152,14 @@ window.Inbox = (() => {
 
     list.addEventListener("scroll", () => { if (drawn < items.length && list.scrollTop + list.clientHeight > list.scrollHeight - 900) draw(drawn + STEP); }, { passive: true });
     root.addEventListener("keydown", (e) => {
-      if (e.metaKey || e.ctrlKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+      if (e.metaKey || e.ctrlKey || e.altKey || e.target.matches("input:not([type=checkbox]), textarea, select")) return;
       const inList = list.contains(e.target);
       const k = e.key.toLowerCase();
       if ((inList && k === "arrowdown") || k === "j") move(1);
       else if ((inList && k === "arrowup") || k === "k") move(-1);
       else if (k === "s" && current) pane.querySelector(".save-btn").click();
       else if (k === "e" && current) pane.querySelector(".strip-acts .btn:nth-child(2)").click();
+      else if (k === "x" && current) hooks.onTick(current);
       else if (k === "m" && current) pane.querySelector(".strip-acts .mail-btn").click();
       else if (k === "o" && current && safeUrl(current.website)) window.open(safeUrl(current.website), "_blank", "noopener");
       else if (k === "escape" && root.classList.contains("is-full")) setFull(false);

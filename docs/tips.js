@@ -33,7 +33,7 @@ window.Tips = (() => {
     note: { title: (c) => (c.startup ? `Want a better note on ${c.startup}?` : "Want a better note than this one?"), text: (c) => `This one only knows public data. Forward ${c.startup ? "their" : "a founder’s"} pitch to Paperfinch and get a note written to your fund’s own rules.`, on: "[data-tip=note]" },
     byhand: { title: "Still filling your pipeline by hand?", text: "Adding startups, filling in columns, chasing the blanks: it eats your week. Paperfinch does it in minutes, and it lives on your own server.", on: "#btn-pipe, [data-tip=pipeline], #btn-csv, #btn-xl" },
     pipeline: { title: "Skip the copy and paste", text: "In Paperfinch you reply “push” to a note and the startup is in your pipeline. Messy sheet? Forward it, and it comes back clean.", on: "[data-tip=pipeline], #btn-pipe" },
-    sheet: { title: "Where does this sheet go next?", text: "Forward a messy sheet to Paperfinch and it comes back clean. Reply “push” to a note and the startup is in your pipeline.", on: "#btn-csv, #btn-xl, #btn-copy" },
+    sheet: { title: "Where does this sheet go next?", text: "Forward a messy sheet to Paperfinch and it comes back clean. Reply “push” to a note and the startup is in your pipeline.", on: ".exp [data-as], #btn-copy" },
     follow: { title: "And when one of them writes to you?", text: "Forward the pitch to Paperfinch. The analyst note comes back by email, written to your fund’s own rules.", on: ".follow-btn" },
     picks: { title: "Would you have backed them early?", text: "Raise a $50M fund, read the pitches and pick ten companies in VC Simulator.", cta: "Play the game", url: GAME, on: "[data-box=isUnicorn], [data-box=isExit], [data-flag=isUnicorn], [data-flag=isExit]" },
     mail: { title: "Your analysts can answer by email too", text: "Forward a pitch to Paperfinch and you get the analyst note. Reply “push” and it is in your pipeline.", on: ".mail-btn, #btn-mail" },
@@ -184,7 +184,7 @@ window.Tips = (() => {
     due = Math.min(due, Date.now() + wait);
     timer = setTimeout(() => {
       due = Infinity;
-      if (document.hidden || document.querySelector("dialog[open]")) soon(id, 1200);
+      if (document.hidden || document.querySelector("dialog[open]") || (document.querySelector(".tray") && matchMedia("(max-width: 640px)").matches)) soon(id, 1200);
       else pop(id);
     }, Math.max(900, due - Date.now()));
   }

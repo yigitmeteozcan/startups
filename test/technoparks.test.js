@@ -28,6 +28,10 @@ test('technoparks: people are left out', () => {
   assert.equal(T.withoutPeople('Uğur Yazılım'), 'Uğur Yazılım');
   assert.equal(T.withoutPeople('CAN ÖRNEK YAZILIM'), '', 'trades under their own name');
   assert.equal(T.withoutPeople('CAN ÖRNEK YAZILIM A.Ş.'), 'CAN ÖRNEK YAZILIM A.Ş.');
+  // Registered under a person's name: the brand of the site is the name, unless that is the person again.
+  assert.deepEqual([T.entry('x', { legal: 'AHMET ÖRNEK', site: 'http://www.kendoplay.com' }, '').name, T.entry('x', { legal: 'AHMET ÖRNEK', site: 'http://www.kendoplay.com' }, '').legalName], ['Kendoplay', 'Kendoplay']);
+  assert.equal(T.entry('x', { legal: 'AHMET ÖRNEK', site: 'http://ornek.com' }, ''), null);
+  assert.equal(T.entry('x', { legal: 'AHMET ÖRNEK' }, ''), null);
   assert.equal(T.withoutPeople('CAN TEKNOLOJİ A.Ş.'), 'CAN TEKNOLOJİ A.Ş.');
   const page = '<p class="font-semibold">Kuruluş Tarihi:</p> <p>27.03.2021</p><p>Çalışan Sayısı:</p> <p>9</p><p>Yönetici Adı Soyadı:</p> <p>Ahmet Örnek</p><p>Şirket Mail Adresi:</p><p>a@example.com</p>';
   assert.deepEqual(T.parse.ariPage(page), { founded: 2021, team: 9 });
@@ -48,6 +52,12 @@ test('technoparks: sector from the park, else from the registered name; only a s
 });
 
 test('technoparks: the lists as the parks write them', () => {
+  const row = (u, n) => `<h4 class="blog__title blog__title2"><a href="https://www.technoscope.com.tr/${u}/" title="${n}">${n}</a></h4>`;
+  assert.deepEqual(T.parse.mersin(row('acme', 'Acme A.Ş.')), [{ page: 'https://www.technoscope.com.tr/acme/', legal: 'Acme A.Ş.' }]);
+  const page = (links) => `<title>Acme Siber A.Ş.\n</title><a href="https://facebook.com/x">x</a><!-- /.page-title --><a href="https://www.technoscope.com.tr/b/">b</a>${links}<footer id="footer"><a href="https://agency.example.com">a</a>`;
+  assert.equal(T.parse.mersinPage(page('<a href="http://www.acme.com.tr/">site</a>')).site, 'https://acme.com.tr');
+  assert.equal(T.parse.mersinPage(page('<a href="http://www.acme.com.tr/">site</a><a href="http://customer.com/">c</a>')).site, undefined);
+  assert.equal(T.parse.mersinPage(page('<a href="http://customer.com/">c</a>')).site, undefined);
   assert.deepEqual(T.parse.bilisim(`<div class="ndr-grid-item" title='Acme'> <a class="firma_link" href="https://acme.com"> <h3>Acme</h3> </a> </div><div class="ndr-grid-item" title='Solo'> <div><h3>Solo</h3></div></div>`), [{ legal: 'Acme', site: 'https://acme.com' }, { legal: 'Solo', site: undefined }]);
   assert.deepEqual(T.parse.istanbul('<div class="item hideme kulucka nm_a"><div class="text"> <span>Acme</span> <i>Health Sciences Technologies</i></div></div>'), [{ legal: 'Acme', sector: 'Health Sciences Technologies', incubator: true }]);
   assert.deepEqual(T.parse.gosb('<a href="/firmalar/acme" class="company-list__card company-list__card--girisim-ofisi" ><h2>Acme</h2></a>'), [{ legal: 'Acme', page: '/firmalar/acme', incubator: true }]);
@@ -208,13 +218,15 @@ test('technoparks: a second reading keeps what is known, and one firm found unde
   fs.writeFileSync(file, JSON.stringify({ checkedAt: '2026-12-01', parks: [], companies: [
     line('tp-airties', 'AirTies', 'AIRTIES KABLOSUZ İLETİŞİM SANAYİ VE DIŞ TİCARET A.Ş.', 'a', 'https://airties.com'),
     line('tp-ornekan', 'Örnekan', 'ÖRNEKAN', 'b'), line('tp-ornekan-savunma', 'Örnekan Savunma', 'ÖRNEKAN SAVUNMA SANAYİ A.Ş.', 'a', 'https://ornekan.com'),
+    line('tp-can', 'Can Örnek Zıpla Yazılım', 'CAN ÖRNEK ZIPLA YAZILIM', 'a'),
     line('tp-orka', 'Orka', 'ORKA', 'b'), line('tp-orka-bilgisayar', 'Orka Bilgisayar', 'ORKA BİLGİSAYAR A.Ş.', 'a', 'https://orka.com')] }));
   const park = (id, list) => ({ id, name: id, city: 'Ankara', url: 'https://park.example/', read: async () => list.concat(['Aaa', 'Bbb', 'Ccc', 'Ddd', 'Eee'].map((n) => `${n} ${id}`)).map((legal) => ({ legal })) });
-  const parks = [park('a', ['AIRTIES KABLOSUZ İLETİŞİM SANAYİ VE DIŞ TİCARET A.Ş.', 'ÖRNEKAN SAVUNMA SANAYİ A.Ş.', 'ORKA BİLGİSAYAR A.Ş.']), park('b', ['ÖRNEKAN', 'ORKA'])];
+  const parks = [park('a', ['CAN ÖRNEK ZIPLA YAZILIM', 'AIRTIES KABLOSUZ İLETİŞİM SANAYİ VE DIŞ TİCARET A.Ş.', 'ÖRNEKAN SAVUNMA SANAYİ A.Ş.', 'ORKA BİLGİSAYAR A.Ş.']), park('b', ['ÖRNEKAN', 'ORKA'])];
   for (const now of ['2026-12-10', '2026-12-20']) {
     const { companies } = await T.updateTechnoparks({ rootDir, parks, wait: 0, log: () => {}, now: new Date(now) });
     const at = (id) => companies.find((c) => c.id === id);
     assert.equal(at('tp-airties').name, 'AirTies');
+    assert.deepEqual([at('tp-can').leftAt, /örnek/i.test(JSON.stringify(at('tp-can').legalName + at('tp-can').name))], [undefined, false], 'the same line, without the name of the owner');
     assert.equal(at('tp-airties').website, 'https://airties.com');
     assert.deepEqual([at('tp-ornekan').mergedInto, at('tp-ornekan').leftAt], ['tp-ornekan-savunma', undefined]);
     assert.deepEqual(at('tp-ornekan-savunma').parks, ['a', 'b']);

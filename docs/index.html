@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <!--
   Strict CSP: only our own script/styles run; data is fetched from GitHub /
-  jsDelivr; SheetJS is the only third-party script and is loaded on demand
-  when someone clicks "Export Excel". Scraped data can never inject script.
+  jsDelivr; nothing else is loaded, Excel files are made in export.js. Scraped
+  data can never inject script.
   The four style hashes are the exact <style> blocks the self-hosted globe.gl
   injects (tooltip / container CSS); nothing else inline is allowed.
 -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.sheetjs.com; style-src 'self' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-GRFgt45UbKYCV14/Fqy6H9EB3zlAwSnH4xbsYt03Q6M=' 'sha256-9xjtvxMT1ApHlgn9ohbh2FNfvK5Tqtzy94BjfXBeMSY=' 'sha256-yfc2FhpkFR0EAy3T+zDsaAFGXSP9B3ELNvaJKDzNhkk='; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://cdn.jsdelivr.net; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-GRFgt45UbKYCV14/Fqy6H9EB3zlAwSnH4xbsYt03Q6M=' 'sha256-9xjtvxMT1ApHlgn9ohbh2FNfvK5Tqtzy94BjfXBeMSY=' 'sha256-yfc2FhpkFR0EAy3T+zDsaAFGXSP9B3ELNvaJKDzNhkk='; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://cdn.jsdelivr.net; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <meta name="author" content="Paperfinch" />
 <meta name="color-scheme" content="light" />
@@ -49,6 +49,7 @@
 <script src="count.js" defer></script>
 <script src="near.js" defer></script>
 <script src="pipeline.js" defer></script>
+<script src="export.js" defer></script>
 <script src="note.js" defer></script>
 <script src="profile.js" defer></script>
 <script src="inbox.js" defer></script>
@@ -174,22 +175,21 @@
       <button type="button" id="ids-clear" aria-label="Leave this shared list">✕</button>
     </div>
     <button type="button" class="btn btn-sm" id="ids-save" hidden>Save all</button>
-    <button type="button" class="btn btn-sm btn-tools" id="btn-tools" aria-expanded="false" aria-controls="tools">Export</button>
+    <button type="button" class="btn btn-sm btn-tools" id="btn-tools" aria-expanded="false" aria-controls="tools">Select, export</button>
   </div>
 
   <div class="toolbar" id="tools">
     <div class="toolbar-left" id="list-tools">
       <input type="checkbox" class="cb" id="cb-all" />
-      <label class="sel-label" id="sel-label" for="cb-all">Select all on page</label>
+      <label class="sel-label" id="sel-label" for="cb-all">Select this page</label>
+      <button type="button" class="btn-more" id="btn-select" aria-haspopup="menu" aria-expanded="false" disabled>or more</button>
     </div>
     <span class="count" id="count" role="status" aria-live="polite"></span>
     <div class="toolbar-actions">
       <button type="button" class="btn" id="btn-share" hidden>Copy link to this list</button>
       <button type="button" class="btn" id="btn-mail" hidden title="Opens your own mail app with the list filled in">Email list</button>
       <button type="button" class="btn btn-ink" id="btn-pipe" disabled aria-haspopup="dialog"><span class="hide-sm">Add to</span><span class="cap">pipeline</span></button>
-      <button type="button" class="btn btn-csv" id="btn-csv" disabled><span class="hide-sm">Download</span>CSV</button>
-      <button type="button" class="btn btn-xl" id="btn-xl" disabled><span class="hide-sm">Download</span>Excel</button>
-      <button type="button" class="btn" id="btn-clear" disabled>✕ Clear<span class="hide-sm">selection</span></button>
+      <button type="button" class="btn" id="btn-export" disabled aria-haspopup="dialog" title="Excel, CSV, JSON or copy, with the columns you want">Export</button>
     </div>
   </div>
   </div>

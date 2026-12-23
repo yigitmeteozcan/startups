@@ -40,7 +40,7 @@ test('committed slices: every index entry points at a file with the right count'
 test('explorer: scripts parse and the CSP allows exactly what the page uses', () => {
   const html = fs.readFileSync(path.resolve(__dirname, '..', 'docs', 'index.html'), 'utf8');
   assert.match(html, /Content-Security-Policy/);
-  assert.match(html, /script-src 'self' https:\/\/cdn\.sheetjs\.com;/);
+  assert.match(html, /script-src 'self';/);
   assert.ok(!/<script>[^<]/.test(html), 'no inline scripts');
   assert.ok(!/\son[a-z]+=/i.test(html), 'no inline event handlers');
   const app = fs.readFileSync(path.resolve(__dirname, '..', 'docs', 'app.js'), 'utf8');

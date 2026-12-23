@@ -5,7 +5,7 @@
 // the same files every other page loads, and no request says what was in it.
 
 (() => {
-  const { $, h, load, download, csv, copy, toast, marks, saveButton, euros, fmt, joined, at, iso, DAY } = window.UI;
+  const { $, h, load, copy, toast, marks, saveButton, euros, fmt, joined, at, iso, DAY } = window.UI;
   const L = window.Lookup;
   const NAMES = window.ThesisMatch.ACCELERATOR_NAMES;
   const KEY = "startups:check"; // the last list, in this browser only
@@ -171,7 +171,11 @@
         round ? round.stage || "" : "", (round && round.amountEur) || "", round ? round.date : "", round ? (round.investors || []).join("; ") : "", (c && (c.teamSize || c.teamSizeRange)) || "", c ? (c.founders || []).map((f) => f.name).join("; ") : "", (c && c.website) || r.site || "", c ? new URL(page(c), location.href).href : ""];
     })];
   }
-  $("btn-csv").addEventListener("click", () => { download("checked-list.csv", "text/csv;charset=utf-8", "\ufeff", csv(table())); toast("Downloaded", "Your own columns come first, then what we know."); });
+  $("btn-export").addEventListener("click", () => {
+    const [head, ...lines] = table(), own = head.length - 15, used = new Map();
+    const name = (x) => { const n = (used.get(x) || 0) + 1; used.set(x, n); return n > 1 ? `${x} ${n}` : x; };
+    window.Export.open({ page: "check", file: "checked-list", noun: ["row", "rows"], all: lines, columns: head.map((x, i) => [name(x || `Your column ${i + 1}`), (r) => r[i], i < own ? "Yours" : "What we know"]) });
+  });
   const flat = (v) => { const s = String(v ?? "").replace(/\s+/g, " ").trim(); return /^[=+\-@]/.test(s) ? `'${s}` : s; };
   $("btn-copy").addEventListener("click", (e) => copy(e.currentTarget, table().map((r) => r.map(flat).join("\t")).join("\n"), "Copied, paste it in a sheet"));
   $("btn-save").addEventListener("click", () => {
