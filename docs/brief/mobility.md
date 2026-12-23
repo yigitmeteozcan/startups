@@ -1,6 +1,6 @@
 # Startup brief: Mobility
 
-Updated 2026-12-23 01:56 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 07:55 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -22,11 +22,11 @@ Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **finn** (Munich, Germany): 16% chance of a new round within 6 months, 2.7 times the usual. Last: Series D+, €140M, 2026-06-24. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-finn) · [source](https://funding.tech.eu/deals/EBD7C85E-26D2-49BE-AA05-A8BB80CF005D)
+- **finn** (Munich, Germany): 22% chance of a new round within 6 months, 3.7 times the usual. Last: Series D+, €140M, 2026-06-24. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-finn) · [source](https://funding.tech.eu/deals/EBD7C85E-26D2-49BE-AA05-A8BB80CF005D)
 - **Wayve** (Cambridge, United Kingdom): 14% chance of a new round within 6 months, 2.4 times the usual. Last: Series D+, €51M, 2026-04-16. [source](https://funding.tech.eu/deals/FEDF19D5-C0A6-4DC4-9F9B-75C61B94724C)
 - **Einride** (Stockholm, Sweden): 13% chance of a new round within 6 months, 2.2 times the usual. Last: a round, €96M, 2026-02-26. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-einride) · [source](https://funding.tech.eu/deals/6810CE99-E587-4078-83E2-952D0AB2A7F6)
 - **Dexory** (London, United Kingdom): 13% chance of a new round within 6 months, 2.2 times the usual. Last: Series C, €9.8M, 2026-03-26. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-dexory) · [source](https://funding.tech.eu/deals/9C2FB325-530C-41F7-8191-A6AE6D6DFDF6)
-- **Qargo** (Ghent, Belgium): 12% chance of a new round within 6 months, 2.2 times the usual. Last: Series B, €28M, 2025-12-11. [source](https://funding.tech.eu/deals/D5C59820-F869-483C-98DD-F5A8646DBA03)
+- **Qargo** (Ghent, Belgium): 12% chance of a new round within 6 months, 2.1 times the usual. Last: Series B, €28M, 2025-12-11. [source](https://funding.tech.eu/deals/D5C59820-F869-483C-98DD-F5A8646DBA03)
 
 ## On the move this week (attention, not quality)
 

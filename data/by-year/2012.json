@@ -219,12 +219,12 @@
       "country": "United States"
     },
     "id": "techstars-cloudability",
+    "status": "acquired",
     "country": "United States",
+    "acquirer": "Apptio",
     "alsoIn": [
       "500"
     ],
-    "status": "acquired",
-    "acquirer": "Apptio",
     "sameAs": [
       "500-cloudability"
     ],
@@ -387,10 +387,10 @@
       "country": "United States"
     },
     "id": "techstars-leanplum",
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "country": "United States",
     "acquirer": "CleverTap",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "clevertap.com"
@@ -432,10 +432,10 @@
       "country": "United States"
     },
     "id": "techstars-cobalt",
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "country": "United States",
     "acquirer": "FactSet",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "factset.com"
@@ -511,10 +511,10 @@
       "country": "United States"
     },
     "id": "techstars-bizible-marketing-analytics",
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Marketo (Adobe)",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "business.adobe.com"
@@ -2556,6 +2556,304 @@
   },
   {
     "source": "techstars",
+    "name": "Dashbell",
+    "description": "OpenTable for independent hotels",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/5359/54f6/a9f4/89dc/2400/0004/original/logoBMSquare_bigger.jpg",
+    "website": "",
+    "location": "Cambridge, Massachusetts, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Real estate tech",
+      "Technology, media and telecommunications"
+    ],
+    "year": 2012,
+    "program": "Techstars Boston Accelerator",
+    "programSlugs": [
+      "boston"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/dashbell",
+      "twitter": "https://twitter.com/dashbell",
+      "facebook": "https://facebook.com/dashbelltravel",
+      "crunchbase": "https://crunchbase.com/organization/bookingmarkets-dashbell"
+    },
+    "extra": {
+      "city": "Cambridge",
+      "state_province": "Massachusetts",
+      "country": "United States"
+    },
+    "id": "techstars-dashbell",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "Condition One",
+    "description": "Immersive video technology",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/56c1fb29808320a7e400000f/original/condition_one_black.png",
+    "website": "",
+    "location": "Palo Alto, California, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Mobile",
+      "Virtual reality"
+    ],
+    "year": 2012,
+    "program": "Techstars New York City Accelerator",
+    "programSlugs": [
+      "nyc"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/condition-one",
+      "twitter": "https://twitter.com/ConditionOne",
+      "facebook": "https://facebook.com/ConditionOne1",
+      "crunchbase": "https://crunchbase.com/organization/condition-one"
+    },
+    "extra": {
+      "city": "Palo Alto",
+      "state_province": "California",
+      "country": "United States"
+    },
+    "id": "techstars-condition-one",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "Cloudsnap",
+    "description": "Integration as a service",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/535f/f4f4/a996/3e6c/ee00/0003/original/CloudSnap.jpg",
+    "website": "",
+    "location": "Reno, Nevada, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Fintech",
+      "Infrastructure",
+      "SaaS"
+    ],
+    "year": 2012,
+    "program": "Techstars Cloud",
+    "programSlugs": [],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/cloudsnapconnect",
+      "twitter": "https://twitter.com/cloudsnap",
+      "facebook": "https://facebook.com/cloudsnap",
+      "crunchbase": "https://crunchbase.com/organization/cloudsnap"
+    },
+    "extra": {
+      "city": "Reno",
+      "state_province": "Nevada",
+      "country": "United States"
+    },
+    "id": "techstars-cloudsnap",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "Campfire",
+    "description": "Anyone Can Animate!",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/5361/3587/a6e7/4bae/2600/0002/original/freak'n_genius.jpg",
+    "website": "",
+    "location": "Seattle, Washington, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Mobile"
+    ],
+    "year": 2012,
+    "program": "Microsoft Accelerator for Kinect, powered by Techstars",
+    "programSlugs": [],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/7804336",
+      "twitter": "https://twitter.com/FreakGenius",
+      "facebook": "https://facebook.com/campfirenyc",
+      "crunchbase": "https://crunchbase.com/organization/freakn-genius"
+    },
+    "extra": {
+      "city": "Seattle",
+      "state_province": "Washington",
+      "country": "United States"
+    },
+    "id": "techstars-campfire",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "Bondsy",
+    "description": "The easiest way to put things back into the world",
+    "logo": "https://pbs.twimg.com/profile_images/378800000052001713/cf6fbd92aa6c131d585319ed823589d8_bigger.jpeg",
+    "website": "",
+    "location": "Brooklyn, New York, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "E-commerce",
+      "Fintech",
+      "Mobile"
+    ],
+    "year": 2012,
+    "program": "Techstars New York City Accelerator",
+    "programSlugs": [
+      "nyc"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/bondsy",
+      "twitter": "https://twitter.com/bondsy",
+      "facebook": "https://facebook.com/pages/Bondsy/102522099835042",
+      "crunchbase": "https://crunchbase.com/organization/bondsy"
+    },
+    "extra": {
+      "city": "Brooklyn",
+      "state_province": "New York",
+      "country": "United States"
+    },
+    "id": "techstars-bondsy",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "BirdBox",
+    "description": "Group photo albums",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/52b8/b018/39ad/492d/5800/0003/original/birdbox.jpg",
+    "website": "",
+    "location": "Boulder, Colorado, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Fintech",
+      "Mobile",
+      "SaaS"
+    ],
+    "year": 2012,
+    "program": "Techstars Boulder Accelerator",
+    "programSlugs": [
+      "boulder"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://twitter.com/birdbox",
+      "facebook": "https://facebook.com/birdboxcom",
+      "crunchbase": "https://crunchbase.com/organization/birdbox"
+    },
+    "extra": {
+      "city": "Boulder",
+      "state_province": "Colorado",
+      "country": "United States"
+    },
+    "id": "techstars-birdbox",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "Bench",
+    "description": "America's largest cloud-based bookkeeping solution for business owners.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_bc112d2b3a671aa91a466227f.jpg",
+    "website": "",
+    "location": "Vancouver, British Columbia, Canada",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2012,
+    "program": "Techstars New York City Accelerator",
+    "programSlugs": [
+      "nyc"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/benchaccounting",
+      "twitter": "https://twitter.com/Bench",
+      "facebook": "https://facebook.com/BenchAccounting",
+      "crunchbase": "https://crunchbase.com/organization/bench-2"
+    },
+    "extra": {
+      "city": "Vancouver",
+      "state_province": "British Columbia",
+      "country": "Canada"
+    },
+    "id": "techstars-bench",
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "BagsUp",
+    "description": "BagsUp connects you to the experiences your social networks are sharing to help you find great places for a night out or next trip",
+    "logo": "https://fbcdn-profile-a.akamaihd.net/hprofile-ak-snc7/c14.14.173.173/s160x160/575287_253603341415125_213060437_n.jpg",
+    "website": "",
+    "location": "Redmond, Washington, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Mobile"
+    ],
+    "year": 2012,
+    "program": "Microsoft Accelerator for Windows Azure, powered by Techstars",
+    "programSlugs": [],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/bagsup",
+      "twitter": "https://twitter.com/BagsUp",
+      "facebook": "https://facebook.com/bagsup",
+      "crunchbase": "https://crunchbase.com/organization/bagsup"
+    },
+    "extra": {
+      "city": "Redmond",
+      "state_province": "Washington",
+      "country": "United States"
+    },
+    "id": "techstars-bagsup",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
     "name": "StockTouch",
     "description": "Beautiful data visualization for finance",
     "logo": "http://s3.amazonaws.com/techstars-uploads/images/image_files/5361/399a/b776/1035/b600/0008/original/StockTouch.jpg",
@@ -3341,304 +3639,6 @@
     "alsoIn": []
   },
   {
-    "source": "techstars",
-    "name": "Dashbell",
-    "description": "OpenTable for independent hotels",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/5359/54f6/a9f4/89dc/2400/0004/original/logoBMSquare_bigger.jpg",
-    "website": "",
-    "location": "Cambridge, Massachusetts, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Real estate tech",
-      "Technology, media and telecommunications"
-    ],
-    "year": 2012,
-    "program": "Techstars Boston Accelerator",
-    "programSlugs": [
-      "boston"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/dashbell",
-      "twitter": "https://twitter.com/dashbell",
-      "facebook": "https://facebook.com/dashbelltravel",
-      "crunchbase": "https://crunchbase.com/organization/bookingmarkets-dashbell"
-    },
-    "extra": {
-      "city": "Cambridge",
-      "state_province": "Massachusetts",
-      "country": "United States"
-    },
-    "id": "techstars-dashbell",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "Condition One",
-    "description": "Immersive video technology",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/56c1fb29808320a7e400000f/original/condition_one_black.png",
-    "website": "",
-    "location": "Palo Alto, California, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Mobile",
-      "Virtual reality"
-    ],
-    "year": 2012,
-    "program": "Techstars New York City Accelerator",
-    "programSlugs": [
-      "nyc"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/condition-one",
-      "twitter": "https://twitter.com/ConditionOne",
-      "facebook": "https://facebook.com/ConditionOne1",
-      "crunchbase": "https://crunchbase.com/organization/condition-one"
-    },
-    "extra": {
-      "city": "Palo Alto",
-      "state_province": "California",
-      "country": "United States"
-    },
-    "id": "techstars-condition-one",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "Cloudsnap",
-    "description": "Integration as a service",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/535f/f4f4/a996/3e6c/ee00/0003/original/CloudSnap.jpg",
-    "website": "",
-    "location": "Reno, Nevada, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Fintech",
-      "Infrastructure",
-      "SaaS"
-    ],
-    "year": 2012,
-    "program": "Techstars Cloud",
-    "programSlugs": [],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/cloudsnapconnect",
-      "twitter": "https://twitter.com/cloudsnap",
-      "facebook": "https://facebook.com/cloudsnap",
-      "crunchbase": "https://crunchbase.com/organization/cloudsnap"
-    },
-    "extra": {
-      "city": "Reno",
-      "state_province": "Nevada",
-      "country": "United States"
-    },
-    "id": "techstars-cloudsnap",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "Campfire",
-    "description": "Anyone Can Animate!",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/5361/3587/a6e7/4bae/2600/0002/original/freak'n_genius.jpg",
-    "website": "",
-    "location": "Seattle, Washington, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Mobile"
-    ],
-    "year": 2012,
-    "program": "Microsoft Accelerator for Kinect, powered by Techstars",
-    "programSlugs": [],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/7804336",
-      "twitter": "https://twitter.com/FreakGenius",
-      "facebook": "https://facebook.com/campfirenyc",
-      "crunchbase": "https://crunchbase.com/organization/freakn-genius"
-    },
-    "extra": {
-      "city": "Seattle",
-      "state_province": "Washington",
-      "country": "United States"
-    },
-    "id": "techstars-campfire",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "Bondsy",
-    "description": "The easiest way to put things back into the world",
-    "logo": "https://pbs.twimg.com/profile_images/378800000052001713/cf6fbd92aa6c131d585319ed823589d8_bigger.jpeg",
-    "website": "",
-    "location": "Brooklyn, New York, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "E-commerce",
-      "Fintech",
-      "Mobile"
-    ],
-    "year": 2012,
-    "program": "Techstars New York City Accelerator",
-    "programSlugs": [
-      "nyc"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/bondsy",
-      "twitter": "https://twitter.com/bondsy",
-      "facebook": "https://facebook.com/pages/Bondsy/102522099835042",
-      "crunchbase": "https://crunchbase.com/organization/bondsy"
-    },
-    "extra": {
-      "city": "Brooklyn",
-      "state_province": "New York",
-      "country": "United States"
-    },
-    "id": "techstars-bondsy",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "BirdBox",
-    "description": "Group photo albums",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/52b8/b018/39ad/492d/5800/0003/original/birdbox.jpg",
-    "website": "",
-    "location": "Boulder, Colorado, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Fintech",
-      "Mobile",
-      "SaaS"
-    ],
-    "year": 2012,
-    "program": "Techstars Boulder Accelerator",
-    "programSlugs": [
-      "boulder"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "https://twitter.com/birdbox",
-      "facebook": "https://facebook.com/birdboxcom",
-      "crunchbase": "https://crunchbase.com/organization/birdbox"
-    },
-    "extra": {
-      "city": "Boulder",
-      "state_province": "Colorado",
-      "country": "United States"
-    },
-    "id": "techstars-birdbox",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "Bench",
-    "description": "America's largest cloud-based bookkeeping solution for business owners.",
-    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_bc112d2b3a671aa91a466227f.jpg",
-    "website": "",
-    "location": "Vancouver, British Columbia, Canada",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2012,
-    "program": "Techstars New York City Accelerator",
-    "programSlugs": [
-      "nyc"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/benchaccounting",
-      "twitter": "https://twitter.com/Bench",
-      "facebook": "https://facebook.com/BenchAccounting",
-      "crunchbase": "https://crunchbase.com/organization/bench-2"
-    },
-    "extra": {
-      "city": "Vancouver",
-      "state_province": "British Columbia",
-      "country": "Canada"
-    },
-    "id": "techstars-bench",
-    "country": "Canada",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "BagsUp",
-    "description": "BagsUp connects you to the experiences your social networks are sharing to help you find great places for a night out or next trip",
-    "logo": "https://fbcdn-profile-a.akamaihd.net/hprofile-ak-snc7/c14.14.173.173/s160x160/575287_253603341415125_213060437_n.jpg",
-    "website": "",
-    "location": "Redmond, Washington, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Mobile"
-    ],
-    "year": 2012,
-    "program": "Microsoft Accelerator for Windows Azure, powered by Techstars",
-    "programSlugs": [],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/bagsup",
-      "twitter": "https://twitter.com/BagsUp",
-      "facebook": "https://facebook.com/bagsup",
-      "crunchbase": "https://crunchbase.com/organization/bagsup"
-    },
-    "extra": {
-      "city": "Redmond",
-      "state_province": "Washington",
-      "country": "United States"
-    },
-    "id": "techstars-bagsup",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "source": "yc",
     "name": "CircuitHub",
     "description": "On-Demand Electronics Manufacturing",
@@ -3880,10 +3880,10 @@
     "extra": {},
     "id": "yc-plangrid",
     "country": "United States",
+    "acquirer": "Autodesk",
     "alsoIn": [
       "500"
     ],
-    "acquirer": "Autodesk",
     "sameAs": [
       "500-loupe"
     ],
@@ -4183,9 +4183,9 @@
     "extra": {},
     "id": "yc-myvr",
     "country": "United States",
+    "acquirer": "Guesty",
     "alsoIn": [],
     "founded": 2012,
-    "acquirer": "Guesty",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "guesty.com"
@@ -5745,8 +5745,8 @@
     "extra": {},
     "id": "yc-exec",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Handy",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "handy.com",
@@ -6266,9 +6266,9 @@
     "extra": {},
     "id": "yc-farmlogs",
     "country": "United States",
+    "acquirer": "Bushel",
     "alsoIn": [],
     "founded": 2011,
-    "acquirer": "Bushel",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "bushelpowered.com"
@@ -7353,8 +7353,8 @@
     "extra": {},
     "id": "yc-shopular",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Rakuten",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "rakuten.com"
@@ -15883,6 +15883,7 @@
     ],
     "isExit": true,
     "stage": "Exited",
+    "status": "acquired",
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -15914,11 +15915,10 @@
     },
     "id": "500-cloudability",
     "country": "United States",
+    "acquirer": "Apptio",
     "alsoIn": [
       "techstars"
     ],
-    "status": "acquired",
-    "acquirer": "Apptio",
     "sameAs": [
       "techstars-cloudability"
     ],
@@ -17003,6 +17003,7 @@
     ],
     "isExit": true,
     "stage": "Exited",
+    "status": "acquired",
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -17039,11 +17040,10 @@
     },
     "id": "500-loupe",
     "country": "United States",
+    "acquirer": "Autodesk",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
-    "acquirer": "Autodesk",
     "sameAs": [
       "yc-plangrid"
     ],
@@ -20045,7 +20045,6 @@
     "sameAs": [
       "yc-numerion-labs"
     ],
-    "foundersFrom": "yc-numerion-labs",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "numerionlabs.ai"

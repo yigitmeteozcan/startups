@@ -1,6 +1,6 @@
 # Startup brief: Software
 
-Updated 2026-12-23 01:56 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 07:55 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -17,6 +17,7 @@ Nothing new.
 
 ## New startups in accelerators
 
+- 2026-12-23: **Satorus Group** (United Kingdom, Y Combinator): AI-powered intelligence investigations for risk and security [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-satorus-group) · [website](https://www.satorusgroup.com/)
 - 2026-12-20: **microsandbox** (Y Combinator): a computer for AI agents, wherever you need it. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-microsandbox) · [website](https://microsandbox.dev)
 - 2026-12-19: **Brookset** (United States, Y Combinator): Infrastructure for Business Hedging on Regulated Exchanges [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-brookset) · [website](https://brookset.com)
 - 2026-12-18: **Pancake** (United States, Y Combinator): The GTM data warehouse for agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-pancake) · [website](https://pancake.ai)
@@ -24,7 +25,7 @@ Nothing new.
 ## May raise next (our estimate, not news)
 
 - **Lexroom.ai** (Milan, Italy): 34% chance of a new round within 6 months, 5.9 times the usual. Last: Series B, €43M, 2026-05-19. [source](https://funding.tech.eu/deals/7EC621C4-0226-4E98-B158-EBC766CC72E8)
-- **Definely** (London, United Kingdom): 31% chance of a new round within 6 months, 5.4 times the usual. Last: Series B, €26M, 2025-06-09. [source](https://funding.tech.eu/deals/7EE5CDBD-AF86-4968-82D7-F6BF2C1AE193)
+- **Definely** (London, United Kingdom): 32% chance of a new round within 6 months, 5.5 times the usual. Last: Series B, €26M, 2025-06-09. [source](https://funding.tech.eu/deals/7EE5CDBD-AF86-4968-82D7-F6BF2C1AE193)
 - **Lawhive** (London, United Kingdom): 31% chance of a new round within 6 months, 5.3 times the usual. Last: Series B, €51M, 2026-02-05. [source](https://funding.tech.eu/deals/09E634C3-0B90-496D-ACAD-10AF25C3EB9D)
 - **Jupus** (Steffeln, Germany): 21% chance of a new round within 6 months, 3.6 times the usual. Last: Series A, €13M, 2026-06-23. [source](https://funding.tech.eu/deals/3B5DF1C5-8C61-411E-A73E-E2209D635FD6)
 - **Solidroad** (Dublin, Ireland): 17% chance of a new round within 6 months, 2.9 times the usual. Last: Series A, €21M, 2026-04-15. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-solidroad) · [source](https://funding.tech.eu/deals/21D80E4E-7904-4D8B-86F2-7A67CC002B10)

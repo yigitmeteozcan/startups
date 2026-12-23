@@ -1,6 +1,6 @@
 # Startup brief: Fintech
 
-Updated 2026-12-23 01:56 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 07:55 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -25,12 +25,12 @@ Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **Pennylane** (Paris, France): 23% chance of a new round within 6 months, 4 times the usual. Last: Series D+, €171M, 2026-01-20. [source](https://funding.tech.eu/deals/9B56FC26-5187-47D9-9BFB-FCE839576D31)
+- **Pennylane** (Paris, France): 24% chance of a new round within 6 months, 4.1 times the usual. Last: Series D+, €171M, 2026-01-20. [source](https://funding.tech.eu/deals/9B56FC26-5187-47D9-9BFB-FCE839576D31)
 - **Finom** (Amsterdam, Netherlands): 20% chance of a new round within 6 months, 3.5 times the usual. Last: Series C, €115M, 2025-06-23. [source](https://funding.tech.eu/deals/AAFA6522-A67D-47CE-8FB7-5202B993B655)
 - **Midas** (Berlin, Germany): 19% chance of a new round within 6 months, 3.3 times the usual. Last: Series A, €44M, 2026-03-30. [source](https://funding.tech.eu/deals/E8899B0B-4DE0-40D5-BC7E-AB24186BD977)
 - **9fin** (London, United Kingdom): 19% chance of a new round within 6 months, 3.3 times the usual. Last: Series C, €148M, 2026-03-31. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=500-9fin) · [source](https://funding.tech.eu/deals/E81B41D3-BE4A-40FE-A456-30BB2E6295B7)
 - **Morpho** (Paris, France): 19% chance of a new round within 6 months, 3.3 times the usual. Last: a round, €151M, 2026-06-09. [source](https://funding.tech.eu/deals/164C122E-5A98-4A0C-AE01-4C233B39D1FD)
-- And 41 more: https://yigitmeteozcan.github.io/startups/raise.html
+- And 40 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

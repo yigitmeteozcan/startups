@@ -1247,6 +1247,7 @@
     ],
     "isExit": true,
     "stage": "Exited",
+    "status": "acquired",
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -1273,9 +1274,8 @@
     },
     "id": "500-kondukto",
     "country": "Turkey",
-    "alsoIn": [],
-    "status": "acquired",
     "acquirer": "Invicti",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "invicti.com"
@@ -1697,7 +1697,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.6
+      "times": 1.7
     }
   },
   {
@@ -2507,7 +2507,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 11,
-      "times": 2
+      "times": 1.9
     }
   },
   {
@@ -4206,7 +4206,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.7
+      "times": 1.8
     }
   },
   {

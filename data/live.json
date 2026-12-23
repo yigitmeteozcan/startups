@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-23T07:48:49.037Z",
+ "generatedAt": "2026-12-23T07:59:45.469Z",
  "days": 7,
  "totals": {
-  "companies": 31266,
-  "companiesAdded": 5,
-  "rounds": 39,
-  "raisedEur": 326016461,
+  "companies": 31268,
+  "companiesAdded": 7,
+  "rounds": 43,
+  "raisedEur": 335316461,
   "upcomingEvents": 103
  },
  "items": [
@@ -18,12 +18,12 @@
    "url": "startup.html?id=yc-opencode"
   },
   {
-   "type": "grant",
-   "date": "2026-12-21",
-   "country": "United States",
+   "type": "added",
+   "date": "2026-12-23",
+   "country": "United Kingdom",
    "count": 1,
-   "text": "Underlying Pathos from California won $293K from the US government",
-   "url": "funding.html?in=us&q=Underlying%20Pathos"
+   "text": "Satorus Group from the United Kingdom added via Y Combinator",
+   "url": "./?country=United%20Kingdom&isNew=1"
   },
   {
    "type": "play",
@@ -34,6 +34,14 @@
    "url": "play.html"
   },
   {
+   "type": "grant",
+   "date": "2026-12-21",
+   "country": "United States",
+   "count": 1,
+   "text": "Underlying Pathos from California won $293K from the US government",
+   "url": "funding.html?in=us&q=Underlying%20Pathos"
+  },
+  {
    "type": "health",
    "date": "2026-12-21",
    "country": "United States",
@@ -42,28 +50,20 @@
    "url": "startup.html?id=techstars-tasso"
   },
   {
+   "type": "total",
+   "date": "2026-12-23",
+   "country": "",
+   "count": 43,
+   "text": "43 rounds in Europe, €335M raised in seven days",
+   "url": "funding.html?period=7&sort=amount"
+  },
+  {
    "type": "launch",
    "date": "2026-12-20",
    "country": "",
    "count": 1,
    "text": "lilt.work: Self-hosted alternative to Muse and Claude Cowork",
    "url": "projects.html?list=launches&q=lilt.work"
-  },
-  {
-   "type": "total",
-   "date": "2026-12-23",
-   "country": "",
-   "count": 39,
-   "text": "39 rounds in Europe, €326M raised in seven days",
-   "url": "funding.html?period=7&sort=amount"
-  },
-  {
-   "type": "added",
-   "date": "2026-12-19",
-   "country": "United States",
-   "count": 1,
-   "text": "Brookset from the United States added via Y Combinator",
-   "url": "./?country=United%20States&isNew=1"
   },
   {
    "type": "round",
@@ -114,6 +114,14 @@
    "url": "startup.html?id=yc-opencode"
   },
   {
+   "type": "added",
+   "date": "2026-12-23",
+   "country": "United States",
+   "count": 1,
+   "text": "SESA from the United States added via Y Combinator",
+   "url": "./?country=United%20States&isNew=1"
+  },
+  {
    "type": "grant",
    "date": "2026-12-18",
    "country": "United States",
@@ -136,14 +144,6 @@
    "count": 1,
    "text": "arcglass.io: Your Website Through a Buyer's Eyes",
    "url": "projects.html?list=launches&q=arcglass.io"
-  },
-  {
-   "type": "added",
-   "date": "2026-12-18",
-   "country": "United States",
-   "count": 2,
-   "text": "2 startups from the United States added via Y Combinator",
-   "url": "./?country=United%20States&isNew=1"
   },
   {
    "type": "round",
@@ -194,6 +194,14 @@
    "url": "startup.html?id=yc-unsloth-ai"
   },
   {
+   "type": "added",
+   "date": "2026-12-19",
+   "country": "United States",
+   "count": 1,
+   "text": "Brookset from the United States added via Y Combinator",
+   "url": "./?country=United%20States&isNew=1"
+  },
+  {
    "type": "grant",
    "date": "2026-12-18",
    "country": "United States",
@@ -218,14 +226,6 @@
    "url": "projects.html?list=launches&q=Agentsplit.net"
   },
   {
-   "type": "added",
-   "date": "2026-12-17",
-   "country": "Switzerland",
-   "count": 1,
-   "text": "calmea from Switzerland added via Y Combinator",
-   "url": "./?country=Switzerland&isNew=1"
-  },
-  {
    "type": "round",
    "date": "2026-12-18",
    "country": "United Kingdom",
@@ -238,7 +238,7 @@
    "date": "2026-12-23",
    "country": "Germany",
    "count": 1,
-   "text": "HyImpulse from Germany may raise soon: 3.7 times the usual chance",
+   "text": "HyImpulse from Germany may raise soon: 3.6 times the usual chance",
    "url": "raise.html?q=HyImpulse"
   },
   {
@@ -264,6 +264,14 @@
    "count": 1,
    "text": "Dexto’s “@dexto/agent-management” is installed 1515% more this week on npm",
    "url": "startup.html?id=yc-dexto"
+  },
+  {
+   "type": "added",
+   "date": "2026-12-18",
+   "country": "United States",
+   "count": 2,
+   "text": "2 startups from the United States added via Y Combinator",
+   "url": "./?country=United%20States&isNew=1"
   },
   {
    "type": "grant",
@@ -302,7 +310,7 @@
    "date": "2026-12-23",
    "country": "Spain",
    "count": 1,
-   "text": "Biorce from Spain may raise soon: 3.4 times the usual chance",
+   "text": "Biorce from Spain may raise soon: 3.5 times the usual chance",
    "url": "raise.html?q=Biorce"
   },
   {
@@ -320,14 +328,6 @@
    "count": 1,
    "text": "CapacityBench, a winner of 2026 Frontier AI Evals Hackathon, is still building",
    "url": "projects.html?q=CapacityBench"
-  },
-  {
-   "type": "mover",
-   "date": "2026-12-23",
-   "country": "",
-   "count": 1,
-   "text": "Parallel from France started hiring: 11 open jobs",
-   "url": "startup.html?id=yc-parallel"
   }
  ]
 }

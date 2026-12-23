@@ -318,7 +318,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 10,
       "times": 1.6
     }
   },
@@ -1041,13 +1041,13 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "id": "cdl-enosemi",
     "country": "",
-    "alsoIn": [],
-    "status": "acquired",
     "acquirer": "AMD",
     "acquiredYear": 2025,
     "acquiredSource": "https://www.amd.com/en/blogs/2025/amd-acquires-enosemi-to-accelerate-co-packaged-optics-innovation.html",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "amd.com"
@@ -1954,7 +1954,6 @@
     "sameAs": [
       "ef-phantasma-labs"
     ],
-    "foundersFrom": "ef-phantasma-labs",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [

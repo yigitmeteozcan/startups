@@ -11890,7 +11890,7 @@
   {
     "source": "yc",
     "name": "Cumulus Labs",
-    "description": "GPU cloud with SOTA inference SLAs",
+    "description": "GPU cloud for inference and rentals, from rack to token",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a985c19aae7a6332fcfc82b7724dd2f4276053d2.png",
     "website": "https://cumuluslabs.io",
     "sourceUrl": "https://www.ycombinator.com/companies/cumulus-labs",
@@ -19574,69 +19574,6 @@
   },
   {
     "source": "yc",
-    "name": "Talking Computers",
-    "description": "Real-time interaction models for voice agents",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/128accc2541817ad412100385d460be4311cfcf8.png",
-    "website": "https://talkingcomputers.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/talking-computers",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "AI"
-    ],
-    "year": 2026,
-    "program": "YC Winter 2026",
-    "programSlugs": [
-      "yc-winter-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 2,
-    "isHiring": false,
-    "stage": "Early",
-    "formerNames": [
-      "Standard Agent Labs",
-      "Analytical Engine",
-      "Speedtrain",
-      "Also"
-    ],
-    "founders": [
-      {
-        "name": "Zayaan Mulla",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/zayaan-mulla-95412b1b1/",
-        "twitter": "https://x.com/zayaanmulla",
-        "bio": "Making computers talk. Prev CS @ Waterloo, Inference @ Modular",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b18e9afefc56ab1e07542f46167146eaee32db4f.jpg"
-      },
-      {
-        "name": "Parsa Bahraminejad",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/parsa-bahrami/",
-        "twitter": "https://x.com/prsabahrami",
-        "bio": "Making computers talk. Previously CS & CO @ UWaterloo, Eng @ TextQL.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0531cd5f531bd64a76381754617bfd3424ed295d.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "id": "yc-talking-computers",
-    "country": "United States",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "yc",
     "name": "Veriad",
     "description": "Agents that map enterprise processes and automate them",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/956abe89871cd9b5c4716a597beff29cfd23d9f1.png",
@@ -25769,7 +25706,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 6,
+    "teamSize": 7,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -28242,7 +28179,7 @@
     "source": "yc",
     "name": "tday.com",
     "description": "AI-recorded Screen Studio style editable demos",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/526569185d97f8e5f3beb4c6a38299198a40a0f6.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c9319e7ac5194ae6d0d4ff1a5fc910864ee76597.png",
     "website": "https://tday.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tdaycom",
     "location": "San Francisco, CA, USA",
@@ -43804,7 +43741,7 @@
   {
     "source": "yc",
     "name": "Hubble",
-    "description": "AI-native retrieval engine for medical records",
+    "description": "Medical record retrieval made easy",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8d58ef930283a4163ee9544b3936abd1327a463a.png",
     "website": "https://hubble.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/hubble-ai",
@@ -43825,7 +43762,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 4,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -44755,7 +44692,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Bolten AI"
@@ -52978,7 +52915,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -59871,6 +59808,71 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
+    "source": "yc",
+    "name": "Talking Computers",
+    "description": "Real-time interaction models for voice agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/128accc2541817ad412100385d460be4311cfcf8.png",
+    "website": "https://talkingcomputers.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/talking-computers",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Winter 2026",
+    "programSlugs": [
+      "yc-winter-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Standard Agent Labs",
+      "Analytical Engine",
+      "Speedtrain",
+      "Also"
+    ],
+    "founders": [
+      {
+        "name": "Zayaan Mulla",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/zayaan-mulla-95412b1b1/",
+        "twitter": "https://x.com/zayaanmulla",
+        "bio": "Making computers talk. Prev CS @ Waterloo, Inference @ Modular",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b18e9afefc56ab1e07542f46167146eaee32db4f.jpg"
+      },
+      {
+        "name": "Parsa Bahraminejad",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/parsa-bahrami/",
+        "twitter": "https://x.com/prsabahrami",
+        "bio": "Making computers talk. Previously CS & CO @ UWaterloo, Eng @ TextQL.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0531cd5f531bd64a76381754617bfd3424ed295d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "id": "yc-talking-computers",
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-23",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
     "id": "yc-sparkles",
     "source": "yc",
     "name": "Sparkles",
@@ -65694,7 +65696,6 @@
     "id": "500-optimal",
     "country": "United States",
     "alsoIn": [],
-    "descriptionOriginal": "Optimal Preventivo: tu chequeo anual explicado por médicos y guardado en tu historia clínica.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

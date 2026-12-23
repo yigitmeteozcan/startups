@@ -1,10 +1,11 @@
 # Startup brief: AI
 
-Updated 2026-12-23 01:56 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 07:55 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
+- 2026-12-22: **Petrichor** (Belgrade, Serbia, AI) raised €2.6M, Pre-Seed, from Day One Capital, Launchub. [source](https://funding.tech.eu/deals/4537D1DB-CDA3-43E2-9BB0-A8F72F75398D)
 - 2026-12-22: **Dunetrace** (Berlin, Germany, AI) raised an undisclosed amount, Pre-Seed, from IBB Ventures. [source](https://funding.tech.eu/deals/8C8419AF-0C47-46BF-8B81-AA190CF78C41)
 - 2026-12-21: **Earendil** (Vienna, Austria, AI) raised €23M, Seed, from Accel, Union Square Ventures (USV), Balderton Capital. [source](https://funding.tech.eu/deals/3163B44D-53EF-4F69-ACBB-3F7A048066AB)
 - 2026-12-21: **Desert Ant Labs** (Amsterdam, Netherlands, AI) raised €21M, Seed, from Relentless, Plural. [source](https://funding.tech.eu/deals/6326E0A1-48B5-484F-9F7F-76C54001C5E0)
@@ -23,14 +24,16 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## New startups in accelerators
 
+- 2026-12-23: **SESA** (United States, Y Combinator): AI requirements management for construction [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-sesa) · [website](https://www.usesesa.com/)
+- 2026-12-23: **Satorus Group** (United Kingdom, Y Combinator): AI-powered intelligence investigations for risk and security [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-satorus-group) · [website](https://www.satorusgroup.com/)
 - 2026-12-20: **microsandbox** (Y Combinator): a computer for AI agents, wherever you need it. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-microsandbox) · [website](https://microsandbox.dev)
 - 2026-12-18: **Pancake** (United States, Y Combinator): The GTM data warehouse for agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-pancake) · [website](https://pancake.ai)
 
 ## May raise next (our estimate, not news)
 
 - **PhysicsX** (London, United Kingdom): 31% chance of a new round within 6 months, 5.4 times the usual. Last: a round, €260M, 2026-06-08. [source](https://funding.tech.eu/deals/F0A2BBE3-F199-4B03-A07D-D1FFB8800BF5)
-- **Mistral AI** (paris, France): 23% chance of a new round within 6 months, 4 times the usual. Last: Series D+, €3B, 2026-09-08. [source](https://funding.tech.eu/deals/B2577001-7D87-4B7F-AB31-FF4FE7C48E1A)
-- **Helsing** (Munich, Germany): 23% chance of a new round within 6 months, 4 times the usual. Last: Series D+, €1.6B, 2026-07-13. [source](https://funding.tech.eu/deals/BB783C67-AEE0-43A1-8333-CFFD8A64C701)
+- **Mistral AI** (paris, France): 24% chance of a new round within 6 months, 4.1 times the usual. Last: Series D+, €3B, 2026-09-08. [source](https://funding.tech.eu/deals/B2577001-7D87-4B7F-AB31-FF4FE7C48E1A)
+- **Helsing** (Munich, Germany): 24% chance of a new round within 6 months, 4.1 times the usual. Last: Series D+, €1.6B, 2026-07-13. [source](https://funding.tech.eu/deals/BB783C67-AEE0-43A1-8333-CFFD8A64C701)
 - **Black Forest Labs** (Freiburg, Germany): 23% chance of a new round within 6 months, 4 times the usual. Last: Series B, €258M, 2025-12-01. [source](https://funding.tech.eu/deals/1C4E2603-83CD-4537-AC9F-6A602A329056)
 - **Runware** (London, United Kingdom): 23% chance of a new round within 6 months, 4 times the usual. Last: Series A, €43M, 2025-12-11. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=speedrun-runware) · [source](https://funding.tech.eu/deals/45DDC5CC-5A3E-498F-B468-1AC354868A87)
 - And 59 more: https://yigitmeteozcan.github.io/startups/raise.html

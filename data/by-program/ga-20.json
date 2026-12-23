@@ -1118,6 +1118,7 @@
     ],
     "isExit": true,
     "stage": "Exited",
+    "status": "acquired",
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -1149,11 +1150,10 @@
     },
     "id": "500-yaypay",
     "country": "United States",
+    "acquirer": "Quadient",
     "alsoIn": [
       "techstars"
     ],
-    "status": "acquired",
-    "acquirer": "Quadient",
     "sameAs": [
       "techstars-yaypay"
     ],

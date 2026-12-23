@@ -4,19 +4,19 @@ _Auto-generated from the dataset on 2026-12-23._
 
 | Metric | Count |
 |---|---|
-| Startups | **29,454** |
-| Portfolio entries (a startup in two accelerators has two) | **31,266** |
+| Startups | **29,456** |
+| Portfolio entries (a startup in two accelerators has two) | **31,268** |
 | 🦄 Unicorns ($1B+) | **239** |
 | 💰 Exits | **3208** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **23,938** |
+| 👤 Founder profiles | **23,975** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,467 |
+| yc | 6,469 |
 | plugandplay | 5,668 |
 | techstars | 5,208 |
 | 500 | 2,244 |
@@ -79,13 +79,13 @@ _Auto-generated from the dataset on 2026-12-23._
 2024  ████████████████████████████ 2389
 2025  ██████████████████████░░░░░░ 1898
 2026  █████████████████░░░░░░░░░░░ 1469
-2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 37
+2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 39
 ```
 
 ## Top countries
-1. **United States** — 12851
+1. **United States** — 12853
 2. **Japan** — 3129
-3. **United Kingdom** — 1565
+3. **United Kingdom** — 1566
 4. **Canada** — 1150
 5. **Germany** — 694
 6. **France** — 669
@@ -135,8 +135,8 @@ _Auto-generated from the dataset on 2026-12-23._
 
 ## Top industries
 1. **Fintech** — 3199
-2. **AI** — 2712
-3. **SaaS** — 2036
+2. **AI** — 2713
+3. **SaaS** — 2037
 4. **Artificial intelligence and machine learning** — 1685
 5. **Healthcare** — 1495
 6. **Consumer** — 1309
@@ -144,7 +144,7 @@ _Auto-generated from the dataset on 2026-12-23._
 8. **Climate** — 920
 9. **Health** — 907
 10. **Developer Tools** — 797
-11. **Infrastructure** — 787
+11. **Infrastructure** — 788
 12. **Manufacturing** — 765
 13. **Industrials** — 721
 14. **Health & Longevity** — 660
@@ -157,19 +157,19 @@ _Auto-generated from the dataset on 2026-12-23._
 
 ## By region
 1. **Americas** — 5697
-2. **United States of America** — 4829
+2. **United States of America** — 4831
 3. **Asia** — 3112
 4. **Europe** — 1027
 5. **North America** — 902
 6. **EMEA** — 824
 7. **Middle East & Africa** — 284
 8. **South Asia** — 264
-9. **United Kingdom** — 227
+9. **United Kingdom** — 228
 10. **Canada** — 218
 11. **India** — 218
 12. **Latin America** — 163
 13. **Middle East** — 157
-14. **Unspecified** — 118
+14. **Unspecified** — 117
 15. **North Asia** — 110
 16. **Africa** — 107
 17. **Southeast Asia** — 93

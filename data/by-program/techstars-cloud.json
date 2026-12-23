@@ -140,12 +140,12 @@
       "country": "United States"
     },
     "id": "techstars-cloudability",
+    "status": "acquired",
     "country": "United States",
+    "acquirer": "Apptio",
     "alsoIn": [
       "500"
     ],
-    "status": "acquired",
-    "acquirer": "Apptio",
     "sameAs": [
       "500-cloudability"
     ],
@@ -338,10 +338,10 @@
       "country": "United States"
     },
     "id": "techstars-tenfold",
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "country": "United States",
     "acquirer": "LivePerson",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "liveperson.com"
@@ -1190,6 +1190,43 @@
   },
   {
     "source": "techstars",
+    "name": "Cloudsnap",
+    "description": "Integration as a service",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/535f/f4f4/a996/3e6c/ee00/0003/original/CloudSnap.jpg",
+    "website": "",
+    "location": "Reno, Nevada, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Fintech",
+      "Infrastructure",
+      "SaaS"
+    ],
+    "year": 2012,
+    "program": "Techstars Cloud",
+    "programSlugs": [],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/cloudsnapconnect",
+      "twitter": "https://twitter.com/cloudsnap",
+      "facebook": "https://facebook.com/cloudsnap",
+      "crunchbase": "https://crunchbase.com/organization/cloudsnap"
+    },
+    "extra": {
+      "city": "Reno",
+      "state_province": "Nevada",
+      "country": "United States"
+    },
+    "id": "techstars-cloudsnap",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
     "name": "Ziptask",
     "description": "Fully-managed outsourcing",
     "logo": "https://apimg.techstars.com/connect/images/image_files/595416db9c66a9549e000004/original/ziptask-85011208.jpg",
@@ -1647,43 +1684,6 @@
     },
     "id": "techstars-elasticode",
     "country": "Israel",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "Cloudsnap",
-    "description": "Integration as a service",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/535f/f4f4/a996/3e6c/ee00/0003/original/CloudSnap.jpg",
-    "website": "",
-    "location": "Reno, Nevada, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Fintech",
-      "Infrastructure",
-      "SaaS"
-    ],
-    "year": 2012,
-    "program": "Techstars Cloud",
-    "programSlugs": [],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/cloudsnapconnect",
-      "twitter": "https://twitter.com/cloudsnap",
-      "facebook": "https://facebook.com/cloudsnap",
-      "crunchbase": "https://crunchbase.com/organization/cloudsnap"
-    },
-    "extra": {
-      "city": "Reno",
-      "state_province": "Nevada",
-      "country": "United States"
-    },
-    "id": "techstars-cloudsnap",
-    "country": "United States",
     "alsoIn": []
   }
 ]
