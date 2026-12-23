@@ -12432,7 +12432,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-movel-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -12569,7 +12574,7 @@
     "name": "Neptune Robotics",
     "description": "Robotic cleaning for the shipping industry.",
     "logo": "",
-    "website": "",
+    "website": "https://neptune-robotics.com/",
     "location": "Hong Kong",
     "region": "",
     "subregion": "",
@@ -12599,7 +12604,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/neptunerobotics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12609,7 +12614,13 @@
       "investor": "Granite Asia"
     },
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-neptune-robotics"
+    ],
+    "websiteFrom": "sosv-neptune-robotics"
   },
   {
     "id": "ef-unbox-robotics",
@@ -12617,7 +12628,7 @@
     "name": "Unbox Robotics",
     "description": "Vertical sortation robots for e-fulfillment.",
     "logo": "",
-    "website": "",
+    "website": "http://unboxrobotics.com",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -12647,17 +12658,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unboxrobotics/",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/unboxrobotics-labs"
     },
     "extra": {
       "country": "India",
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-unboxrobotics"
+    ],
+    "websiteFrom": "sosv-unboxrobotics"
   },
   {
     "id": "ef-sensmore",
@@ -12665,7 +12682,7 @@
     "name": "sensmore",
     "description": "Building human-like intelligence for the world’s largest machines.",
     "logo": "",
-    "website": "",
+    "website": "https://www.sensmore.ai",
     "location": "Berlin",
     "region": "",
     "subregion": "",
@@ -12705,7 +12722,28 @@
       "investor": ""
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-sensmore"
+    ],
+    "websiteFrom": "cdl-sensmore",
+    "rounds": [
+      {
+        "date": "2025-05-20",
+        "stage": "",
+        "amountEur": 6494084,
+        "investors": [
+          "Acequia Capital",
+          "Entrepreneur First",
+          "Point Nine Capital",
+          "Prototype Capital",
+          "Tiny Supercomputers"
+        ],
+        "url": "https://funding.tech.eu/deals/85AF1354-5B23-49E4-B1CC-6F1B062416CD"
+      }
+    ]
   },
   {
     "id": "ef-upside-robotics",
@@ -12905,7 +12943,7 @@
     "name": "Reach Industries",
     "description": "Lab workflow automation for research teams.",
     "logo": "",
-    "website": "",
+    "website": "https://www.reach.industries/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -12935,7 +12973,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/reachindustries",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12945,7 +12983,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-reach-industries"
+    ],
+    "websiteFrom": "sosv-reach-industries"
   },
   {
     "id": "ef-eyepick",
@@ -13813,7 +13857,12 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-reach-industries"
+    ]
   },
   {
     "id": "sosv-amatec",
@@ -14377,7 +14426,12 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-rightbot"
+    ]
   },
   {
     "id": "sosv-r-zero",
@@ -15477,7 +15531,12 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-unbox-robotics"
+    ]
   },
   {
     "id": "sosv-xrobotics",
@@ -15916,8 +15975,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Hong Kong",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-neptune-robotics"
+    ]
   },
   {
     "id": "sosv-simbe-robotics",
@@ -16641,7 +16705,12 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "antler"
+    ],
+    "sameAs": [
+      "antler-dispatcher"
+    ]
   },
   {
     "id": "speedrun-ursa-mining",
@@ -17212,7 +17281,6 @@
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-academicsight",
     "source": "itucekirdek",
     "name": "AcademicSight",
     "description": "It is an innovative product that transforms human observation-based quality control processes on production lines into an AI-powered autonomous system.",
@@ -17243,6 +17311,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-academicsight",
     "country": "Turkey",
     "alsoIn": [],
     "rounds": [
@@ -17258,7 +17327,6 @@
     ]
   },
   {
-    "id": "itucekirdek-acrome",
     "source": "itucekirdek",
     "name": "Acrome",
     "description": "The ACROME team set out with the goal of making industrial robot technology more accessible and easier to use.",
@@ -17289,11 +17357,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-acrome",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-nct-robotik",
     "source": "itucekirdek",
     "name": "NCT Robotik",
     "description": "Technology startup that develops AI-powered autonomous service robots for the hospitality, healthcare, and education sectors.",
@@ -17324,11 +17392,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-nct-robotik",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-onna-robotics",
     "source": "itucekirdek",
     "name": "Onna Robotics",
     "description": "Provide technological solutions utilizing autonomous robots and AI-powered software to inspect the internal structure of wind turbine blades, thereby eliminating operational risk and maximizing efficiency.",
@@ -17359,6 +17427,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-onna-robotics",
     "country": "Turkey",
     "alsoIn": []
   },
@@ -17964,9 +18033,9 @@
       "500-connected-robotics",
       "plugandplay-connected-robotics"
     ],
+    "foundersFrom": "500-connected-robotics",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-connected-robotics"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "jstartup-cyberdyne-inc",
@@ -18447,6 +18516,26 @@
     ],
     "sameAs": [
       "plugandplay-rapyuta-robotics"
+    ],
+    "rounds": [
+      {
+        "date": "2016-09-01",
+        "stage": "Series A",
+        "amountEur": 9100000,
+        "investors": [
+          "SBI Cap"
+        ],
+        "url": "https://funding.tech.eu/deals/E2DE9299-5269-4604-BAFB-08D91092C887"
+      },
+      {
+        "date": "2015-01-01",
+        "stage": "Seed",
+        "amountEur": 2470966,
+        "investors": [
+          "SBI Cap"
+        ],
+        "url": "https://funding.tech.eu/deals/6AD4FB3A-4305-4F57-BAFC-08D91092C887"
+      }
     ]
   },
   {
@@ -20060,6 +20149,24 @@
     ],
     "sameAs": [
       "plugandplay-codasip"
+    ],
+    "rounds": [
+      {
+        "date": "2018-12-04",
+        "stage": "Series A",
+        "amountEur": 8824568,
+        "investors": [
+          "Shenzhen Capital Group"
+        ],
+        "url": "https://funding.tech.eu/deals/B7042C21-603A-4BB7-D54D-08D91092C887"
+      },
+      {
+        "date": "2014-04-01",
+        "stage": "Series A",
+        "amountEur": 2030751,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/D5DB5C2A-BCC2-4138-D54C-08D91092C887"
+      }
     ]
   },
   {
@@ -21201,7 +21308,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dr. Ryan Guterman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dr. Alexey Yakushenko",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -21223,7 +21341,13 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-faradaic-sensors"
+    ],
+    "foundersFrom": "alchemist-faradaic-sensors"
   },
   {
     "id": "eic-dimenco",
@@ -29173,9 +29297,9 @@
     "sameAs": [
       "yc-anasen"
     ],
+    "foundersFrom": "yc-anasen",
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-anasen"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "eic-olfactomics",
@@ -31209,7 +31333,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shahram Mossayebi",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/mossayebi/"
+      },
+      {
+        "name": "Patrick Camilleri",
+        "role": "Cofounder",
+        "linkedin": "https://www.linkedin.com/in/patrikcamilleri/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -31231,7 +31366,13 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-crypto-quantique"
+    ],
+    "foundersFrom": "ef-crypto-quantique"
   },
   {
     "id": "eic-rbt",

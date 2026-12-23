@@ -50,4 +50,6 @@ function correct(companies) {
   return companies;
 }
 
-module.exports = { correct, toEnglish, englishHalf, CORRECTIONS };
+const isForeign = (text) => share(flat(text)) > 0.1;
+
+module.exports = { correct, toEnglish, englishHalf, isForeign, CORRECTIONS };

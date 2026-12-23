@@ -1,6 +1,5 @@
 [
   {
-    "id": "iterative-cata",
     "source": "iterative",
     "name": "Cata",
     "description": "Empowering offline retailers with digital superpowers",
@@ -30,16 +29,16 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-cata",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-cavos",
     "source": "iterative",
     "name": "Cavos",
     "description": "Next-generation contact centers with voice AI",
     "logo": "https://cdn.prod.website-files.com/60b1bd0542d31f694712f8ec/68b6a0fbe74cfc8d6ac31c10_Cavos.png",
-    "website": "",
+    "website": "https://cavos.io/",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -56,7 +55,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cavos-io",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -64,11 +63,19 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-cavos",
+    "country": "Indonesia",
+    "alsoIn": [
+      "antler"
+    ],
+    "sameAs": [
+      "antler-cavos"
+    ],
+    "websiteFrom": "antler-cavos",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "iterative-linemate",
     "source": "iterative",
     "name": "Linemate",
     "description": "HR operating system for deskless teams",
@@ -98,11 +105,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-linemate",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-nexacore",
     "source": "iterative",
     "name": "Nexacore",
     "description": "Empowering insurers to deliver seamless device protection claims",
@@ -132,11 +139,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-nexacore",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-paradyse",
     "source": "iterative",
     "name": "Paradyse",
     "description": "Co-own luxury holiday homes at 1/8th the price",
@@ -166,11 +173,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-paradyse",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-superagent",
     "source": "iterative",
     "name": "Superagent",
     "description": "Full-stack AI real estate brokerage",
@@ -200,11 +207,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-superagent",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-systemearth",
     "source": "iterative",
     "name": "SystemEarth",
     "description": "AI and satellite intelligence to automate trade and sustainability compliance",
@@ -234,11 +241,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-systemearth",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-yobo",
     "source": "iterative",
     "name": "Yobo",
     "description": "Helps offline businesses increase sales through personalised WhatsApp marketing",
@@ -268,6 +275,7 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-yobo",
     "country": "",
     "alsoIn": []
   }

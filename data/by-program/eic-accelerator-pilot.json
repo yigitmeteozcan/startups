@@ -3541,7 +3541,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shahram Mossayebi",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/mossayebi/"
+      },
+      {
+        "name": "Patrick Camilleri",
+        "role": "Cofounder",
+        "linkedin": "https://www.linkedin.com/in/patrikcamilleri/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -3563,7 +3574,13 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-crypto-quantique"
+    ],
+    "foundersFrom": "ef-crypto-quantique"
   },
   {
     "id": "eic-ophiomics",
@@ -9076,7 +9093,7 @@
     "name": "Orthox",
     "description": "FibroFix™ Cartilage is a well characterised, regenerative orthopaedic repair product to address the unmet and pressing clinical need of large and/or osteoarthritic articular cartilage lesions in the knee, developed by Orthox.",
     "logo": "",
-    "website": "",
+    "website": "https://orthox.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/947454",
     "location": "Abingdon, United Kingdom",
     "region": "",
@@ -9113,7 +9130,26 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-orthox-ltd"
+    ],
+    "websiteFrom": "plugandplay-orthox-ltd",
+    "rounds": [
+      {
+        "date": "2022-02-09",
+        "stage": "Series A",
+        "amountEur": 10931351,
+        "investors": [
+          "Oxford Technology and Innovations EIS Fund (OTIF)",
+          "Parkwalk",
+          "Perivoli Innovations"
+        ],
+        "url": "https://funding.tech.eu/deals/ACDD6B77-89F4-407E-968A-A97B3B27E94F"
+      }
+    ]
   },
   {
     "id": "eic-glasport-bio",

@@ -457,7 +457,12 @@
     },
     "extra": {},
     "country": "Argentina",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative"
+    ],
+    "sameAs": [
+      "iterative-epic-aerospace"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2667,7 +2672,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-kresko-rnatech",
     "source": "plugandplay",
     "name": "Kresko RNAtech",
     "description": "Kresko RNAtech pioneers bioactive RNA functional ingredients for use in supplements, beauty, and functional food & beverages.",
@@ -2721,6 +2725,7 @@
       "state_province": "",
       "country": "Argentina"
     },
+    "id": "plugandplay-kresko-rnatech",
     "country": "Argentina",
     "alsoIn": [
       "parallel18",
@@ -2730,12 +2735,11 @@
       "sosv-kresko-rnatech",
       "parallel18-kresko-rnatech"
     ],
+    "foundersFrom": "sosv-kresko-rnatech",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-kresko-rnatech"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ucrop-it",
     "source": "plugandplay",
     "name": "ucrop.it",
     "description": "ucrop.it operates as a blockchain farming and crop traceability platform that delivers certainty across crop cycles.",
@@ -2768,6 +2772,7 @@
       "state_province": "California",
       "country": "Argentina"
     },
+    "id": "plugandplay-ucrop-it",
     "country": "Argentina",
     "alsoIn": [
       "cdl"
@@ -2779,7 +2784,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-nilus-nilus-org",
     "source": "plugandplay",
     "name": "Nilus",
     "description": "Technology to rescue healthy food at risk of being wasted, and distribute it at discounted prices in low income neighborhoods",
@@ -2812,11 +2816,11 @@
       "state_province": "Brazil",
       "country": "Argentina"
     },
+    "id": "plugandplay-nilus-nilus-org",
     "country": "Argentina",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-tapi",
     "source": "plugandplay",
     "name": "Tapi",
     "description": "Tapi is a fintech firm that helps and supports companies provide simple and regional payment solutions.",
@@ -2849,13 +2853,13 @@
       "state_province": "",
       "country": "Argentina"
     },
+    "id": "plugandplay-tapi",
     "country": "Argentina",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-nilus-nilus-co",
     "source": "plugandplay",
     "name": "Nilus",
     "description": "Nilus lowers the cost of access to food & groceries for low-income people by organizing community group buying networks.",
@@ -2888,6 +2892,7 @@
       "state_province": "California",
       "country": "Argentina"
     },
+    "id": "plugandplay-nilus-nilus-co",
     "country": "Argentina",
     "alsoIn": [
       "parallel18"
@@ -2897,7 +2902,6 @@
     ]
   },
   {
-    "id": "plugandplay-m4life",
     "source": "plugandplay",
     "name": "M4Life",
     "description": "M4Life is a young biotechnological startup offering microbiological solutions relevant to agriculture and the environment.",
@@ -2930,13 +2934,13 @@
       "state_province": "California",
       "country": "Argentina"
     },
+    "id": "plugandplay-m4life",
     "country": "Argentina",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-algaebio",
     "source": "plugandplay",
     "name": "Algaebio+",
     "description": "We create beneficial compounds for human and animal health through microalgae.",
@@ -2969,6 +2973,7 @@
       "state_province": "",
       "country": "Argentina"
     },
+    "id": "plugandplay-algaebio",
     "country": "Argentina",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3146,7 +3151,12 @@
       "country": "Argentina"
     },
     "country": "Argentina",
-    "alsoIn": []
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-unibaio"
+    ]
   },
   {
     "id": "sosv-bioeutectics",
@@ -4099,9 +4109,9 @@
       "plugandplay-kresko-rnatech",
       "sosv-kresko-rnatech"
     ],
+    "foundersFrom": "sosv-kresko-rnatech",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-kresko-rnatech"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-nilus",
@@ -4197,9 +4207,9 @@
     "sameAs": [
       "500-nuevo-metodo"
     ],
+    "foundersFrom": "500-nuevo-metodo",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-nuevo-metodo"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-wallbit",
@@ -4274,9 +4284,9 @@
     "sameAs": [
       "yc-wallbit"
     ],
+    "foundersFrom": "yc-wallbit",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-wallbit"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-woowup",
@@ -4330,9 +4340,59 @@
     "sameAs": [
       "500-woowup"
     ],
+    "foundersFrom": "500-woowup",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-woowup"
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "iterative",
+    "name": "Epic Aerospace",
+    "description": "Last-mile delivery for satellites.",
+    "logo": "",
+    "website": "http://epic-aerospace.com",
+    "sourceUrl": "https://www.iterative.vc/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2020,
+    "program": "Iterative Summer 2020",
+    "programSlugs": [
+      "iterative"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ignacio Belieres Montero",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ignacio-b%C3%A9li%C3%A8res-montero-14b457b6/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/795061887da9544770b0779674959587fe78b843.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/epic-aerospace",
+      "twitter": "https://x.com/epicaerospace",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "iterative-epic-aerospace",
+    "country": "Argentina",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-epic-aerospace"
+    ],
+    "websiteFrom": "yc-epic-aerospace",
+    "foundersFrom": "yc-epic-aerospace",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "platanus-sendmage",

@@ -1,6 +1,5 @@
 [
   {
-    "id": "plugandplay-n-robotics",
     "source": "plugandplay",
     "name": "N Robotics",
     "description": "N Robotics is a robotics company that provides academic institutions and industry partners with tailored robotic solutions.",
@@ -33,11 +32,11 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-n-robotics",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-bookingpal-mybookingpal-com",
     "source": "plugandplay",
     "name": "BookingPal",
     "description": "BookingPal is a distribution platform for vacation rental properties, resorts, campgrounds, and park owners.",
@@ -70,14 +69,17 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-bookingpal-mybookingpal-com",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-bookingpal-bookingpal-com"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "bookingpal.com"
   },
   {
-    "id": "plugandplay-yellowbird",
     "source": "plugandplay",
     "name": "YellowBird",
     "description": "On-Demand Risk Management and Environmental, Health, and Safety Professionals",
@@ -110,13 +112,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-yellowbird",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-plunk",
     "source": "plugandplay",
     "name": "Plunk",
     "description": "Plunk’s advanced analytics revolutionize the way homeowners, home experts, and investors value and invest in residential real estate—through the power of AI, Machine Learning and image analysis.",
@@ -149,13 +151,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-plunk",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-speedlegal",
     "source": "plugandplay",
     "name": "SpeedLegal",
     "description": "SpeedLegal helps C-suite execs, GCs and busy professionals verify that their contract terms comply with market standards. Our users close deals 5-10x faster and save millions when reviewing contracts. Think Grammarly for contracts.",
@@ -188,6 +190,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-speedlegal",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -195,7 +198,6 @@
     "contactEmail": "hello@speedlegal.io"
   },
   {
-    "id": "plugandplay-richr",
     "source": "plugandplay",
     "name": "Richr",
     "description": "Richr gives home sellers the power and tools to transact with buyers freely.",
@@ -228,11 +230,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-richr",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-june-homes",
     "source": "plugandplay",
     "name": "June Homes",
     "description": "Fully furnished rentals. Flexible duration. No fees.",
@@ -265,13 +267,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-june-homes",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-idnow-idnow-io",
     "source": "plugandplay",
     "name": "IDnow",
     "description": "IDnow provides advanced machine-learning technology for its Identity Verification-as-a-Service platform.",
@@ -304,11 +306,11 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-idnow-idnow-io",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-huspy",
     "source": "plugandplay",
     "name": "Huspy",
     "description": "Huspy is a digital mortgage broker platform",
@@ -341,13 +343,13 @@
       "state_province": "United Arab Emirates",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-huspy",
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-rundoo",
     "source": "plugandplay",
     "name": "Rundoo",
     "description": "Rundoo has developed a platform that allows to order materials, schedule pickup and delivery, and track everything with your crew all in one app.",
@@ -380,11 +382,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-rundoo",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-nawy",
     "source": "plugandplay",
     "name": "Nawy",
     "description": "Nawy is a real estate end-to-end website that allows users to browse hundreds of properties and buy houses in gated communities.",
@@ -417,11 +419,11 @@
       "state_province": "",
       "country": "Egypt"
     },
+    "id": "plugandplay-nawy",
     "country": "Egypt",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-bump",
     "source": "plugandplay",
     "name": "Bump",
     "description": "Provider of wearable device for workplace safety",
@@ -454,6 +456,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-bump",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -461,7 +464,6 @@
     "websiteMovedTo": "tharsus.com"
   },
   {
-    "id": "plugandplay-homli",
     "source": "plugandplay",
     "name": "HOMLI",
     "description": "Homli is an artificial intelligence-powered real estate firm that brings clarity to an industry that hasn't changed in decades.",
@@ -517,6 +519,7 @@
       "state_province": "California",
       "country": "Greece"
     },
+    "id": "plugandplay-homli",
     "country": "Greece",
     "alsoIn": [
       "yc"
@@ -527,7 +530,6 @@
     "foundersFrom": "yc-homli"
   },
   {
-    "id": "plugandplay-release",
     "source": "plugandplay",
     "name": "ReLease",
     "description": "ReLease is a fintech platform that makes leases more flexible for tenants while ensuring stable cash flow for landlords.",
@@ -560,13 +562,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-release",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-frontline",
     "source": "plugandplay",
     "name": "Frontline",
     "description": "Construction resources & Schedule Optimization",
@@ -599,11 +601,11 @@
       "state_province": "California",
       "country": "Singapore"
     },
+    "id": "plugandplay-frontline",
     "country": "Singapore",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ontik",
     "source": "plugandplay",
     "name": "Ontik",
     "description": "Trade Credit Platform for construction",
@@ -636,6 +638,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-ontik",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -660,7 +663,6 @@
     ]
   },
   {
-    "id": "plugandplay-enfund",
     "source": "plugandplay",
     "name": "Enfund",
     "description": "Enabling Funding",
@@ -693,11 +695,11 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-enfund",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-shogun-enterprises",
     "source": "plugandplay",
     "name": "Shogun Enterprises",
     "description": "Financial Technology for built for the Home Improvement industry",
@@ -730,13 +732,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-shogun-enterprises",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-fixed-construction",
     "source": "plugandplay",
     "name": "Fixed Construction",
     "description": "Fixed Construction is a verticalized recruitment marketplace for construction workers and companies.",
@@ -769,6 +771,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-fixed-construction",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -776,7 +779,6 @@
     "websiteMovedTo": "fixedconstruction.co.uk"
   },
   {
-    "id": "plugandplay-perisphere",
     "source": "plugandplay",
     "name": "Perisphere",
     "description": "End-to-end AI valuation platform for real estate agents.",
@@ -809,6 +811,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-perisphere",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -816,7 +819,6 @@
     "websiteMovedTo": "relm.ai"
   },
   {
-    "id": "plugandplay-particula",
     "source": "plugandplay",
     "name": "Particula",
     "description": "Particula provides extensive quality assessments and analytics of tokenized real-world assets, empowering investors for confident decision-making in the digital asset space.",
@@ -849,6 +851,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-particula",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -890,7 +893,6 @@
     ]
   },
   {
-    "id": "plugandplay-synaps",
     "source": "plugandplay",
     "name": "Synaps",
     "description": "Synaps is a browser-based, real-time collaborative and hyper-intuitive design platform for next-gen architects.",
@@ -923,6 +925,7 @@
       "state_province": "Texas",
       "country": "Austria"
     },
+    "id": "plugandplay-synaps",
     "country": "Austria",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -952,7 +955,6 @@
     ]
   },
   {
-    "id": "plugandplay-displaid",
     "source": "plugandplay",
     "name": "Displaid",
     "description": "Bridge monitoring, made scalable.",
@@ -985,6 +987,7 @@
       "state_province": "Italy",
       "country": "Italy"
     },
+    "id": "plugandplay-displaid",
     "country": "Italy",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1009,7 +1012,6 @@
     ]
   },
   {
-    "id": "plugandplay-buildhop",
     "source": "plugandplay",
     "name": "Buildhop",
     "description": "Buildhop is an online platform that offers online construction materials services.",
@@ -1042,11 +1044,11 @@
       "state_province": "California",
       "country": "Cyprus"
     },
+    "id": "plugandplay-buildhop",
     "country": "Cyprus",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-wayfarer",
     "source": "plugandplay",
     "name": "Wayfarer",
     "description": "Wayfarer Hotels brings curated local services & experiences to travelers",
@@ -1079,11 +1081,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-wayfarer",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-tomorobo-lab",
     "source": "plugandplay",
     "name": "Tomorobo Lab",
     "description": "A rebar binding robot that works with people.",
@@ -1116,11 +1118,11 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-tomorobo-lab",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-wonder-future",
     "source": "plugandplay",
     "name": "Wonder Future",
     "description": "Wonder Future is a 3D resin touch panel development and development support, IH spot reflow equipment sales and support.",
@@ -1153,11 +1155,11 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-wonder-future",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-polyuse",
     "source": "plugandplay",
     "name": "Polyuse",
     "description": "Polyuse develops technology centered 3D printers for the construction and civil engineering industries.",
@@ -1190,6 +1192,7 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-polyuse",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -1199,7 +1202,6 @@
     ]
   },
   {
-    "id": "plugandplay-kekkai-kekkai-io",
     "source": "plugandplay",
     "name": "KEKKAI",
     "description": "KEKKAI offers the security of cryptocurrency transactions, reduces asset risks, and obtains risk judgement information.",
@@ -1232,6 +1234,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-kekkai-kekkai-io",
     "country": "Japan",
     "alsoIn": [],
     "sameAs": [
@@ -1239,7 +1242,6 @@
     ]
   },
   {
-    "id": "plugandplay-holder-co-ltd",
     "source": "plugandplay",
     "name": "HOLDER Co., Ltd",
     "description": "HOLDER Co., Ltd. is a start-up company and its service in Planning and operation.",
@@ -1272,11 +1274,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-holder-co-ltd",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-non-brokers",
     "source": "plugandplay",
     "name": "Non Brokers",
     "description": "Non Brokers is a provision of existing housing distribution activation service using the Internet.",
@@ -1309,11 +1311,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-non-brokers",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-craftbank",
     "source": "plugandplay",
     "name": "CraftBank",
     "description": "CraftBank is specializing in help construction industry digital. (MBO in Apr.2021)",
@@ -1346,11 +1348,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-craftbank",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sun-frontier-fudousan",
     "source": "plugandplay",
     "name": "Sun Frontier Fudousan",
     "description": "Sun Frontier Fudousan provides property management and real estate solutions.",
@@ -1383,11 +1385,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-sun-frontier-fudousan",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-housecom",
     "source": "plugandplay",
     "name": "Housecom",
     "description": "Housecom is a real estate brokerage service company.",
@@ -1420,11 +1422,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-housecom",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-haptic",
     "source": "plugandplay",
     "name": "HAPTIC",
     "description": "HAPTIC is a Manufacture and construction company",
@@ -1457,11 +1459,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-haptic",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-renoveru-renoveru-co-jp",
     "source": "plugandplay",
     "name": "Renoveru",
     "description": "Renoveru provides housing and building renovation services.",
@@ -1494,11 +1496,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-renoveru-renoveru-co-jp",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-wadakohsan",
     "source": "plugandplay",
     "name": "Wadakohsan",
     "description": "Wadakohsan is a real estate company that plans and builds condominiums.",
@@ -1531,11 +1533,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-wadakohsan",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-japan-living-warranty",
     "source": "plugandplay",
     "name": "Japan Living Warranty",
     "description": "Japan Living Warranty offers building maintenance services.",
@@ -1568,11 +1570,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-japan-living-warranty",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ippo",
     "source": "plugandplay",
     "name": "IPPO",
     "description": "IPPO is a real estate consulting company.",
@@ -1605,11 +1607,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ippo",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-group",
     "source": "plugandplay",
     "name": "いえらぶGROUP",
     "description": "IeloveGroup s a supporting member of the National Real Estate Association.",
@@ -1642,11 +1644,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-group",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ad",
     "source": "plugandplay",
     "name": "AD",
     "description": "AD Works is a real estate consulting and property management company.",
@@ -1679,11 +1681,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ad",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-clear-vision",
     "source": "plugandplay",
     "name": "Clear Vision",
     "description": "Clear Vision provides real estate brokerage and consulting & also provides office relocation support services.",
@@ -1716,11 +1718,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-clear-vision",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-thirty-four",
     "source": "plugandplay",
     "name": "Thirty Four",
     "description": "Thirty Four offers custom-built housing, high-quality built-for-sale housing, apartment condominium construction & business land services.",
@@ -1753,11 +1755,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-thirty-four",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-jsb",
     "source": "plugandplay",
     "name": "JSB",
     "description": "JSB engages in the planning, development, and leasing of real estate properties for students and the elderly.",
@@ -1790,11 +1792,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-jsb",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-style-port",
     "source": "plugandplay",
     "name": "Style Port",
     "description": "Style Port is an internet VR platform that helps real estate agents to advertise and enables users to visualize the interior of a property.",
@@ -1827,11 +1829,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-style-port",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-nafias",
     "source": "plugandplay",
     "name": "NafiaS",
     "description": "NafiaS is a real estate start up.",
@@ -1864,11 +1866,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-nafias",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-future-spirits",
     "source": "plugandplay",
     "name": "Future Spirits",
     "description": "Future Spirits is a Marketing company",
@@ -1901,11 +1903,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-future-spirits",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-mullion",
     "source": "plugandplay",
     "name": "Mullion",
     "description": "Mullion provides real estate rental related services for comfortable living through real estate.",
@@ -1938,11 +1940,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-mullion",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-it",
     "source": "plugandplay",
     "name": "It",
     "description": "It is a system development company specializing in real estate.",
@@ -1975,11 +1977,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-it",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-world-park",
     "source": "plugandplay",
     "name": "WORLD PARK",
     "description": "WORLD PARK is a development company that brings out the value of land and are.",
@@ -2012,11 +2014,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-world-park",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-kekkai-kekkai-io-2",
     "source": "plugandplay",
     "name": "KEKKAI",
     "description": "Web3 security that simulates transactions before they are signed.",
@@ -2033,7 +2035,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -2049,15 +2051,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-kekkai-kekkai-io-2",
     "country": "Japan",
-    "alsoIn": [],
     "descriptionOriginal": "トランザクションのシュミレーション分析によるWeb3セキュリティサービスを提供",
+    "alsoIn": [],
     "sameAs": [
       "plugandplay-kekkai-kekkai-io"
     ]
   },
   {
-    "id": "plugandplay-nowvision",
     "source": "plugandplay",
     "name": "Nowvision",
     "description": "AI-powered SaaS platform that automates real-time monitoring, inspection, and compliance verification for construction sites.",
@@ -2090,6 +2092,7 @@
       "state_province": "Italy",
       "country": "Italy"
     },
+    "id": "plugandplay-nowvision",
     "country": "Italy",
     "alsoIn": [],
     "rounds": [
@@ -2108,7 +2111,6 @@
     ]
   },
   {
-    "id": "plugandplay-tailorbird",
     "source": "plugandplay",
     "name": "Tailorbird",
     "description": "Tailorbird is a construction management software package that enables fast, accurate renovation cost estimates and project workflows",
@@ -2141,6 +2143,7 @@
       "state_province": "New Jersey",
       "country": "United States"
     },
+    "id": "plugandplay-tailorbird",
     "country": "United States",
     "alsoIn": []
   }

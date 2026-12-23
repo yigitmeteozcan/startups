@@ -5758,8 +5758,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "alchemist-clear-genetics"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "invitae.com"
@@ -6621,6 +6626,17 @@
           "Y Combinator"
         ],
         "url": "https://funding.tech.eu/deals/1F65ACC2-518D-49EA-96E6-5EC5E06B3846"
+      },
+      {
+        "date": "2018-12-05",
+        "stage": "Seed",
+        "amountEur": 3944255,
+        "investors": [
+          "AME Cloud Ventures",
+          "Ariel Poler",
+          "Real Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/30302E7A-7684-4B94-D54F-08D91092C887"
       }
     ]
   },
@@ -8876,8 +8892,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2016
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "founded": 2016,
+    "sameAs": [
+      "plugandplay-aesculatech"
+    ]
   },
   {
     "id": "yc-dear-brightly",
@@ -11538,11 +11559,13 @@
     "extra": {},
     "country": "Puerto Rico",
     "alsoIn": [
+      "alchemist",
       "parallel18"
     ],
     "founded": 2017,
     "partner": "Gustaf Alstromer",
     "sameAs": [
+      "alchemist-brainhi",
       "parallel18-brainhi"
     ],
     "websiteStatus": "ok",
@@ -13400,10 +13423,12 @@
     "extra": {},
     "country": "Singapore",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "founded": 2018,
     "sameAs": [
+      "ef-shiok-meats",
       "cdl-shiok-meats"
     ],
     "websiteStatus": "ok",
@@ -14219,8 +14244,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2018
+    "alsoIn": [
+      "cdl"
+    ],
+    "founded": 2018,
+    "sameAs": [
+      "cdl-voyage-biomedical"
+    ]
   },
   {
     "id": "yc-pair-team",
@@ -15176,7 +15206,12 @@
     },
     "extra": {},
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative"
+    ],
+    "sameAs": [
+      "iterative-digi-prex"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -15235,8 +15270,13 @@
     },
     "extra": {},
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "iterative-loop-health"
+    ],
     "latestNews": {
       "title": "Healthtech Startup Loop Health Secures $25 Mn To Drive Sales",
       "url": "https://inc42.com/buzz/healthtech-startup-loop-health-secures-25-mn-to-drive-sales-acquire-talent/",
@@ -17955,8 +17995,13 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "ef-ochre-bio"
+    ],
     "latestNews": {
       "title": "Boehringer signs $1.3B MASH collab with RNA biotech Ochre",
       "url": "https://www.fiercebiotech.com/biotech/boehringer-signs-13b-deal-rna-biotech-ochre-bio-team-tackle-mash",
@@ -32247,8 +32292,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2022
+    "alsoIn": [
+      "cdl"
+    ],
+    "founded": 2022,
+    "sameAs": [
+      "cdl-guardian-bio"
+    ]
   },
   {
     "id": "yc-morf-health",
@@ -35131,8 +35181,13 @@
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
     "founded": 2022,
+    "sameAs": [
+      "cdl-lifestylerx"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -42714,6 +42769,9 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jon Xu",
+    "sameAs": [
+      "yc-avelis-health"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -48778,6 +48836,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-09",
+    "sameAs": [
+      "yc-avelian-health"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "avelianhealth.com"
@@ -53529,7 +53590,7 @@
     "name": "Ochre Bio",
     "description": "Genomic medicine for transplanted livers.",
     "logo": "",
-    "website": "",
+    "website": "https://www.ochre-bio.com/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -53559,8 +53620,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ochre-bio",
+      "twitter": "https://x.com/OchreBio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -53569,7 +53630,16 @@
       "investor": "Khosla Ventures"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-ochre-bio"
+    ],
+    "websiteFrom": "yc-ochre-bio",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@ochre-bio.com"
   },
   {
     "id": "ef-scarlet",
@@ -53864,7 +53934,7 @@
     "name": "Core Biogenesis",
     "description": "Plant biofactories for recombinant proteins.",
     "logo": "",
-    "website": "",
+    "website": "http://corebiogenesis.com",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -53894,7 +53964,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/core-biogenesis",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -53904,7 +53974,43 @@
       "investor": ""
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "eic",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-core-biogenesis",
+      "eic-core-biogenesis"
+    ],
+    "websiteFrom": "plugandplay-core-biogenesis",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-07-29",
+        "stage": "Series A",
+        "amountEur": 10296136,
+        "investors": [
+          "Blue Horizon Ventures",
+          "Thia Ventures",
+          "XAnge"
+        ],
+        "url": "https://funding.tech.eu/deals/03C63C24-74B9-4922-82F0-8DD417743760"
+      },
+      {
+        "date": "2022-03-29",
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [
+          "Angel Investors",
+          "Blue Horizon Ventures",
+          "Entrepreneur First",
+          "Thia Ventures",
+          "XAnge"
+        ],
+        "url": "https://funding.tech.eu/deals/EBBD53CB-4B64-4C38-9486-FB25B305CE5D"
+      }
+    ]
   },
   {
     "id": "ef-miist-therapeutics",
@@ -54525,7 +54631,7 @@
     "name": "DeepSpin",
     "description": "Bringing MRI-scanners into the era of AI.",
     "logo": "",
-    "website": "",
+    "website": "http://deepspin.io",
     "location": "Berlin",
     "region": "",
     "subregion": "",
@@ -54554,7 +54660,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/deepspin",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -54564,7 +54670,26 @@
       "investor": ""
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-deepspin",
+      "cdl-deepspin"
+    ],
+    "websiteFrom": "sosv-deepspin",
+    "rounds": [
+      {
+        "date": "2020-06-30",
+        "stage": "Seed",
+        "amountEur": 600000,
+        "investors": [
+          "APEX Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/C1F6C687-6848-4E0D-E544-08D91092C887"
+      }
+    ]
   },
   {
     "id": "ef-assuric",
@@ -54709,7 +54834,7 @@
     "name": "Nostos Genomics",
     "description": "AI variant interpretation for genetic diagnostics.",
     "logo": "",
-    "website": "",
+    "website": "https://nostos-genomics.com",
     "location": "Berlin",
     "region": "",
     "subregion": "",
@@ -54749,7 +54874,13 @@
       "investor": ""
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-nostos-genomics"
+    ],
+    "websiteFrom": "cdl-nostos-genomics"
   },
   {
     "id": "ef-squaremind",
@@ -55146,7 +55277,7 @@
     "name": "Noah Labs",
     "description": "Voice-based heart failure monitoring.",
     "logo": "",
-    "website": "",
+    "website": "https://www.noah-labs.com/",
     "location": "Berlin",
     "region": "",
     "subregion": "",
@@ -55185,7 +55316,39 @@
       "investor": ""
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "eic"
+    ],
+    "sameAs": [
+      "cdl-noah-labs",
+      "eic-noah-labs"
+    ],
+    "websiteFrom": "cdl-noah-labs",
+    "rounds": [
+      {
+        "date": "2025-02-20",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "Brandenburg Investment Bank's ProFIT Brandenburg",
+          "Nina Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/671B7FD5-C294-4975-AE9F-F8A66E068924"
+      },
+      {
+        "date": "2024-09-20",
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "​​adesso ventures",
+          "Business Angels",
+          "German Heart Center Berlin Foundation",
+          "Nina Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/C26C6AEF-07E4-4683-A7E9-34EA02847E26"
+      }
+    ]
   },
   {
     "id": "ef-mirantus",
@@ -55619,7 +55782,7 @@
     "name": "Untap",
     "description": "Wastewater pathogen monitoring for public health.",
     "logo": "",
-    "website": "",
+    "website": "http://untaphealth.com",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -55648,7 +55811,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/untaphealth",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -55658,7 +55821,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-untap"
+    ],
+    "websiteFrom": "sosv-untap"
   },
   {
     "id": "ef-niostem",
@@ -55860,7 +56029,7 @@
     "name": "Kinexcs",
     "description": "AI wearables for musculoskeletal rehabilitation.",
     "logo": "",
-    "website": "",
+    "website": "http://www.kinexcs.com",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -55884,7 +56053,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kinexcs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -55894,7 +56063,13 @@
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-kinexcs"
+    ],
+    "websiteFrom": "sosv-kinexcs"
   },
   {
     "id": "ef-uncovr",
@@ -55949,7 +56124,7 @@
     "name": "Exogene",
     "description": "AI for T-cell receptor discovery in oncology.",
     "logo": "",
-    "website": "",
+    "website": "https://exogene.co.uk/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -55989,7 +56164,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-exogene"
+    ],
+    "websiteFrom": "cdl-exogene"
   },
   {
     "id": "ef-heba",
@@ -56196,7 +56377,7 @@
     "name": "LightHearted AI",
     "description": "Noninvasive cardiac screening via wearables.",
     "logo": "",
-    "website": "",
+    "website": "http://lighthearted.ai",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -56225,7 +56406,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/lightheartedai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -56235,7 +56416,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-lighthearted-ai"
+    ],
+    "websiteFrom": "sosv-lighthearted-ai"
   },
   {
     "id": "ef-neurobit",
@@ -56951,7 +57138,7 @@
     "name": "ChronosDx",
     "description": "Implantable ultra-sensitive biosensing on a chip.",
     "logo": "",
-    "website": "",
+    "website": "http://chronosdx.co.uk",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -56980,7 +57167,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/chronosdx",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -56990,7 +57177,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-chronos-dx"
+    ],
+    "websiteFrom": "sosv-chronos-dx"
   },
   {
     "id": "ef-avie",
@@ -57093,7 +57286,7 @@
     "name": "Blazar",
     "description": "ML for predicting immunotherapy response in cancer patients.",
     "logo": "",
-    "website": "",
+    "website": "http://blazar.ai",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -57132,7 +57325,15 @@
       "investor": ""
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-blazar"
+    ],
+    "websiteFrom": "plugandplay-blazar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-elixir-ai",
@@ -57393,7 +57594,21 @@
     "stage": "Series A(+)",
     "teamSizeRange": "51-200",
     "totalRaised": 285000,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Todd Haedrich",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/thaedrich/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1684520487/quajrmawwx8hvwacfxcn.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Ryan Maharaj",
+        "role": "Head of Finance",
+        "linkedin": "https://linkedin.com/in/ryanmaharaj",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1714073049/hrocjpcedjrx24p8jvck.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/arthurhealth",
       "twitter": "https://twitter.com/pillsyapp",
@@ -57407,7 +57622,8 @@
     "alsoIn": [],
     "sameAs": [
       "sosv-optimize-health-optimize-health-2"
-    ]
+    ],
+    "foundersFrom": "sosv-optimize-health-optimize-health-2"
   },
   {
     "id": "sosv-sharper-sense",
@@ -58019,7 +58235,12 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-chronosdx"
+    ]
   },
   {
     "id": "sosv-metabolic-psychiatry-labs",
@@ -58215,7 +58436,12 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-lighthearted-ai"
+    ]
   },
   {
     "id": "sosv-aurasense",
@@ -58833,7 +59059,12 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-untap"
+    ]
   },
   {
     "id": "sosv-synthex",
@@ -59227,7 +59458,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-kinexcs"
+    ]
   },
   {
     "id": "sosv-japet-medical",
@@ -59868,7 +60104,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-allozymes"
+    ]
   },
   {
     "id": "sosv-nuada",
@@ -60316,7 +60557,14 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "ef"
+    ],
+    "sameAs": [
+      "ef-kolibri",
+      "cdl-kolibri"
+    ]
   },
   {
     "id": "sosv-flow-neuroscience",
@@ -60913,9 +61161,11 @@
     },
     "country": "Germany",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-deepspin",
       "cdl-deepspin"
     ],
     "rounds": [
@@ -62960,16 +63210,18 @@
     },
     "country": "France",
     "alsoIn": [
+      "alchemist",
       "era",
       "techstars"
     ],
     "sameAs": [
       "techstars-sensegrass",
+      "alchemist-sensegrass-inc",
       "era-sensegrass"
     ],
+    "foundersFrom": "alchemist-sensegrass-inc",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "era-sensegrass"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "startupwiseguys-s-lab",
@@ -63035,7 +63287,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vlasis Tsezos",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Panos Tsakanikas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Nychas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Skrimpas",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -63047,11 +63320,14 @@
     },
     "country": "Greece",
     "alsoIn": [
+      "alchemist",
       "cdl"
     ],
     "sameAs": [
+      "alchemist-agritrack",
       "cdl-agritrack"
-    ]
+    ],
+    "foundersFrom": "alchemist-agritrack"
   },
   {
     "id": "startupwiseguys-map-my-crop",
@@ -66962,7 +67238,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alexandre Reeber",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/alexandre-reeber/"
+      },
+      {
+        "name": "Chouaib Meziadi",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/chouaib-meziadi-884076150/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/core-biogenesis",
       "twitter": "",
@@ -66985,11 +67272,14 @@
     ],
     "country": "France",
     "alsoIn": [
+      "ef",
       "plugandplay"
     ],
     "sameAs": [
+      "ef-core-biogenesis",
       "plugandplay-core-biogenesis"
     ],
+    "foundersFrom": "ef-core-biogenesis",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -68220,7 +68510,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dr. Ryan Guterman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dr. Alexey Yakushenko",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -68242,7 +68543,13 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-faradaic-sensors"
+    ],
+    "foundersFrom": "alchemist-faradaic-sensors"
   },
   {
     "id": "eic-carmat",
@@ -72840,7 +73147,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Oliver Piepenstock",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/oliver-piepenstock/"
+      },
+      {
+        "name": "Marcus Hott",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/marcus-hott-082227151/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -72863,11 +73181,14 @@
     ],
     "country": "Germany",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-noah-labs",
       "cdl-noah-labs"
     ],
+    "foundersFrom": "ef-noah-labs",
     "rounds": [
       {
         "date": "2025-02-20",

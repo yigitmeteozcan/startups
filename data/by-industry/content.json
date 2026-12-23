@@ -1640,14 +1640,19 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/reddit-com",
       "twitter": "https://x.com/reddit",
       "facebook": "https://www.facebook.com/reddit",
       "crunchbase": "https://www.crunchbase.com/organization/reddit"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-reddit"
+    ],
     "latestNews": {
       "title": "Reddit’s I.P.O. Is a Content Moderation Success Story - The New York Times",
       "url": "https://www.nytimes.com/2024/03/21/technology/reddit-ipo-public-content-moderation.html",
@@ -2398,7 +2403,21 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "replika.com"
+    "websiteMovedTo": "replika.com",
+    "rounds": [
+      {
+        "date": "2017-04-01",
+        "stage": "",
+        "amountEur": 6079880,
+        "investors": [
+          "Khosla Ventures",
+          "Phil Libin",
+          "Richard Socker",
+          "Sherpa Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/CADE3676-5020-4A01-C947-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-posthaven",
@@ -7818,7 +7837,21 @@
       "techstars-app-samurai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-07-06",
+        "stage": "Seed",
+        "amountEur": 882690,
+        "investors": [
+          "500 Istanbul",
+          "ACT Venture partners",
+          "Erdem Yurdanur",
+          "Tarkan Onar"
+        ],
+        "url": "https://funding.tech.eu/deals/C675CD0B-7698-4FD3-C611-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-atomx",
@@ -9978,9 +10011,11 @@
     },
     "country": "United States",
     "alsoIn": [
+      "alchemist",
       "startx"
     ],
     "sameAs": [
+      "alchemist-mall-iq",
       "startx-mall-iq-inc"
     ],
     "websiteStatus": "ok",
@@ -13640,7 +13675,18 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 893735,
+        "investors": [
+          "500 Startups"
+        ],
+        "url": "https://funding.tech.eu/deals/1FAD8371-46CA-4750-BA66-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-famebit",
@@ -15849,7 +15895,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "itucekirdek-moblobi-com",
     "source": "itucekirdek",
     "name": "Moblobi.com",
     "description": "It is a technology content social network that aims to make technology and the digital world more \"understandable\" for everyone.",
@@ -15880,6 +15925,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-moblobi-com",
     "country": "Turkey",
     "alsoIn": []
   }

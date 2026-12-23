@@ -722,7 +722,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-heartkinetics",
     "source": "plugandplay",
     "name": "HeartKinetics",
     "description": "HeartKinetics provides AI solutions empowering tiny ECG holter patches and motion sensors for the fast detection and monitoring of heart failure and cardiotoxicity.",
@@ -756,11 +755,11 @@
       "state_province": "California",
       "country": "Belgium"
     },
+    "id": "plugandplay-heartkinetics",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-venly",
     "source": "plugandplay",
     "name": "Venly",
     "description": "Venly is like Stripe but for web3 infrastructure instead of payments. It is a blockchain technology provider helping businesses integrate Web3 technology and onboard users seamlessly.",
@@ -793,6 +792,7 @@
       "state_province": "California",
       "country": "Belgium"
     },
+    "id": "plugandplay-venly",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -828,7 +828,6 @@
     ]
   },
   {
-    "id": "plugandplay-novali",
     "source": "plugandplay",
     "name": "Novali",
     "description": "Novali aims to become the leading manufacturer of next-generation batteries for the automotive and stationary energy storage markets.",
@@ -861,6 +860,7 @@
       "state_province": "Belgium",
       "country": "Belgium"
     },
+    "id": "plugandplay-novali",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -868,7 +868,6 @@
     "contactEmail": "info@novali.energy"
   },
   {
-    "id": "plugandplay-dotocean",
     "source": "plugandplay",
     "name": "dotOcean",
     "description": "dotOcean provides cloud based AI navigation systems and profiling systems to optimize navigation and maritime monitoring",
@@ -901,13 +900,13 @@
       "state_province": "",
       "country": "Belgium"
     },
+    "id": "plugandplay-dotocean",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ventory",
     "source": "plugandplay",
     "name": "Ventory",
     "description": "Providing visibility and control of your field inventory!",
@@ -940,6 +939,7 @@
       "state_province": "Belgium",
       "country": "Belgium"
     },
+    "id": "plugandplay-ventory",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -970,7 +970,6 @@
     ]
   },
   {
-    "id": "plugandplay-wishbone",
     "source": "plugandplay",
     "name": "Wishbone",
     "description": "Wishbone biomaterial is the avant-garde bone substitute for dental implants.",
@@ -1003,6 +1002,7 @@
       "state_province": "Japan",
       "country": "Belgium"
     },
+    "id": "plugandplay-wishbone",
     "country": "Belgium",
     "alsoIn": [],
     "milestones": [
@@ -1024,7 +1024,6 @@
     ]
   },
   {
-    "id": "plugandplay-swave-b-v",
     "source": "plugandplay",
     "name": "Swave B.V.",
     "description": "Chips for spatial computing that use holographic displays.",
@@ -1057,12 +1056,12 @@
       "state_province": "Arizona",
       "country": "Belgium"
     },
+    "id": "plugandplay-swave-b-v",
     "country": "Belgium",
-    "alsoIn": [],
-    "descriptionOriginal": "ホログラフィック表示技術を用いた空間コンピューティング向けチップを開発"
+    "descriptionOriginal": "ホログラフィック表示技術を用いた空間コンピューティング向けチップを開発",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-swave-photonics",
     "source": "plugandplay",
     "name": "Swave Photonics",
     "description": "Swave develops holographic chips based on proprietary diffractive photonics technology, eliminating today’s AR/VR/XR challenges of focal depth and eye tracking",
@@ -1095,6 +1094,7 @@
       "state_province": "Arizona",
       "country": "Belgium"
     },
+    "id": "plugandplay-swave-photonics",
     "firstSeen": "2026-12-04",
     "country": "Belgium",
     "alsoIn": []
@@ -3274,9 +3274,9 @@
     "sameAs": [
       "yc-spott"
     ],
+    "foundersFrom": "yc-spott",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-spott",
     "rounds": [
       {
         "date": "2026-09-22",

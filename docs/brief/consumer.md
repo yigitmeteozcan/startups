@@ -1,13 +1,11 @@
 # Startup brief: Consumer
 
-Updated 2026-12-22 23:44 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 00:46 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
 - 2026-12-18: **MR. ALPS** (Zurich, Switzerland, Travel) raised an undisclosed amount, from Loyal VC. [source](https://funding.tech.eu/deals/8B1C80DC-6D75-48EC-A45B-7261DBB63513)
-- 2026-12-16: **Cumbaya** (Leuven, Belgium, Travel) raised €1.5M, from Allusion, VLAIO. [source](https://funding.tech.eu/deals/B82CB939-4593-4BD3-A3E4-5B3BAE2ECC31)
-- 2026-12-16: **Nocla** (Amsterdam, Denmark, Foodtech) raised €1M, from Medley, Export and Investment Fund of Denmark (EIFO). [source](https://funding.tech.eu/deals/96D67A29-20F0-499E-B5C7-98AF58FC9B79)
 
 ## US startups that won a government grant (last 30 days)
 

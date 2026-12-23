@@ -3064,7 +3064,12 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-permutive"
+    ],
     "latestNews": {
       "title": "Permutive Raised $75 Million From SoftBank",
       "url": "https://www.businessinsider.com/permutive-softbank-75-million-series-c-fundraise-2021-11",
@@ -4029,7 +4034,20 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "rounds": [
+      {
+        "date": "2017-01-01",
+        "stage": "Seed",
+        "amountEur": 900000,
+        "investors": [
+          "Ace Capital",
+          "Chon Tang",
+          "Studio VC"
+        ],
+        "url": "https://funding.tech.eu/deals/B8E23B72-36D7-4220-BE7F-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-revl",
@@ -9199,9 +9217,14 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2021,
-    "partner": "Harj Taggar"
+    "partner": "Harj Taggar",
+    "sameAs": [
+      "ef-kular"
+    ]
   },
   {
     "id": "yc-vessel",
@@ -14049,9 +14072,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
     "founded": 2025,
     "partner": "Andrew Miklas",
+    "sameAs": [
+      "alchemist-instaagent"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

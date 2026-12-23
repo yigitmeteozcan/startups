@@ -791,9 +791,9 @@
     "sameAs": [
       "surge-auquan"
     ],
+    "foundersFrom": "surge-auquan",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "surge-auquan",
     "rounds": [
       {
         "date": "2024-10-29",
@@ -2476,9 +2476,9 @@
     "sameAs": [
       "500-playcanvas"
     ],
+    "foundersFrom": "500-playcanvas",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-playcanvas",
     "rounds": [
       {
         "date": "2014-11-01",
@@ -3939,7 +3939,28 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "Series A",
+        "amountEur": 4471622,
+        "investors": [
+          "Pentech Ventures",
+          "Propel Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/34FD6310-BCB7-468C-D738-08D91092C887"
+      },
+      {
+        "date": "2017-10-18",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Sistema VC"
+        ],
+        "url": "https://funding.tech.eu/deals/34F038EF-982F-4155-D737-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-taptrip-co",
@@ -9741,9 +9762,9 @@
     "sameAs": [
       "yc-axiom-ai"
     ],
+    "foundersFrom": "yc-axiom-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-axiom-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-cashew-fintech",
@@ -11605,7 +11626,25 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@teskalabs.com"
+    "contactEmail": "info@teskalabs.com",
+    "rounds": [
+      {
+        "date": "2015-08-01",
+        "stage": "Seed",
+        "amountEur": 337000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/88706EE8-9171-4102-A9A9-08D91092C887"
+      },
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 105461,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/348C42D4-3306-4209-A9AA-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-halotrade",
@@ -15067,7 +15106,7 @@
     "name": "Dapio",
     "description": "Pioneering Frontline Payments. Dapio mobile app transforms ordinary smartphones into payment terminals in line with the latest contactless payments standards",
     "logo": "https://apimg.techstars.com/connect/images/image_files/6246c8f4f01b4e14f48b35f6/original/Dapio_blue_coral_Tap_To_Pay-03.png",
-    "website": "",
+    "website": "https://paymobtech.com",
     "location": "London, United Kingdom",
     "region": "Europe",
     "subregion": "Western Europe",
@@ -15094,7 +15133,13 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-dapio-previously-paymob"
+    ],
+    "websiteFrom": "cdl-dapio-previously-paymob"
   },
   {
     "id": "techstars-curie-london",
@@ -16851,7 +16896,12 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-permutive"
+    ],
     "latestNews": {
       "title": "Permutive Raised $75 Million From SoftBank",
       "url": "https://www.businessinsider.com/permutive-softbank-75-million-series-c-fundraise-2021-11",
@@ -17212,7 +17262,7 @@
     ],
     "founded": 2015,
     "sameAs": [
-      "500-paro"
+      "500-qubiqle"
     ],
     "latestNews": {
       "title": "FTV Capital Invests $160 Million in Plate IQ",
@@ -19507,8 +19557,13 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "ef-zeroheight"
+    ],
     "latestNews": {
       "title": "zeroheight raises $10M round led by Tribe Capital to scale DesignOps for UX teams – TechCrunch",
       "url": "https://techcrunch.com/2021/08/06/zeroheight-raises-10m-round-led-by-tribe-capital-to-scale-designops-for-ux-teams/",
@@ -19969,8 +20024,13 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "ef-ochre-bio"
+    ],
     "latestNews": {
       "title": "Boehringer signs $1.3B MASH collab with RNA biotech Ochre",
       "url": "https://www.fiercebiotech.com/biotech/boehringer-signs-13b-deal-rna-biotech-ochre-bio-team-tackle-mash",
@@ -20350,9 +20410,14 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2019,
     "partner": "Harj Taggar",
+    "sameAs": [
+      "ef-seal"
+    ],
     "openRoles": 4,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -23690,9 +23755,16 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl",
+      "plugandplay"
+    ],
     "founded": 2019,
     "partner": "Brad Flora",
+    "sameAs": [
+      "plugandplay-curacel",
+      "cdl-curacel"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Nigeria’s Curacel raises funding to power insurance offerings and expand into North Africa • TechCrunch",
@@ -23988,9 +24060,14 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2021,
-    "partner": "Harj Taggar"
+    "partner": "Harj Taggar",
+    "sameAs": [
+      "ef-kular"
+    ]
   },
   {
     "id": "yc-yhangry",
@@ -26576,7 +26653,7 @@
     "id": "yc-stitch-technologies",
     "source": "yc",
     "name": "Stitch Technologies",
-    "description": "-",
+    "description": "",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9a179ac34a5ab0366ecb80a5a4abbd3ccc101dbe.png",
     "website": "https://www.stitch.tech",
     "sourceUrl": "https://www.ycombinator.com/companies/stitch-technologies",
@@ -34637,9 +34714,9 @@
     "sameAs": [
       "yc-sammy-labs"
     ],
+    "foundersFrom": "yc-sammy-labs",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-sammy-labs"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "antler-scribe",
@@ -37186,9 +37263,11 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
+      "ef",
       "seedcamp"
     ],
     "sameAs": [
+      "ef-hubble",
       "seedcamp-hubble"
     ],
     "websiteStatus": "ok",
@@ -39386,7 +39465,19 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2019-07-01",
+        "stage": "Seed",
+        "amountEur": 2500000,
+        "investors": [
+          "Acadian Ventures",
+          "InReach Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/FBE34301-226F-4151-DDEF-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-geckoboard",
@@ -39987,7 +40078,7 @@
     "name": "Permutive",
     "description": "Rebuilding data in advertising to protect privacy.",
     "logo": "",
-    "website": "",
+    "website": "https://permutive.com",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -40016,17 +40107,49 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/permutive",
+      "twitter": "https://x.com/permutive",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/permutive",
+      "github": "https://github.com/permutive"
     },
     "extra": {
       "country": "United Kingdom",
       "investor": "Softbank Vision Fund"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-permutive"
+    ],
+    "websiteFrom": "yc-permutive",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-11-03",
+        "stage": "Series C",
+        "amountEur": 64778027,
+        "investors": [
+          "ACE & Company",
+          "EQT Ventures",
+          "Octopus Ventures",
+          "SoftBank Vision Fund 2"
+        ],
+        "url": "https://funding.tech.eu/deals/21AA1B8A-1499-4830-924C-2EE9717F69D5"
+      },
+      {
+        "date": "2020-07-08",
+        "stage": "Series B",
+        "amountEur": 16386182,
+        "investors": [
+          "Octopus Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/DDC2CA0A-E135-4721-EBED-08D91092C887"
+      }
+    ]
   },
   {
     "id": "ef-ochre-bio",
@@ -40034,7 +40157,7 @@
     "name": "Ochre Bio",
     "description": "Genomic medicine for transplanted livers.",
     "logo": "",
-    "website": "",
+    "website": "https://www.ochre-bio.com/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -40064,8 +40187,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ochre-bio",
+      "twitter": "https://x.com/OchreBio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -40074,7 +40197,16 @@
       "investor": "Khosla Ventures"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-ochre-bio"
+    ],
+    "websiteFrom": "yc-ochre-bio",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@ochre-bio.com"
   },
   {
     "id": "ef-open-cosmos",
@@ -40745,7 +40877,7 @@
     "name": "Kular",
     "description": "AI lead generation for small teams.",
     "logo": "",
-    "website": "",
+    "website": "https://www.kular.ai",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -40775,7 +40907,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/joinkular",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40785,7 +40917,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-kular"
+    ],
+    "websiteFrom": "yc-kular"
   },
   {
     "id": "ef-magdrive",
@@ -40888,7 +41026,7 @@
     "name": "zeroheight",
     "description": "DesignOps workspace for cross-functional teams.",
     "logo": "",
-    "website": "",
+    "website": "https://zeroheight.com",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -40918,17 +41056,45 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/9494935",
+      "twitter": "https://x.com/zeroheight",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/zeroheight",
+      "github": "https://github.com/zeroheight"
     },
     "extra": {
       "country": "United Kingdom",
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-zeroheight"
+    ],
+    "websiteFrom": "yc-zeroheight",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-08-09",
+        "stage": "Series A",
+        "amountEur": 8502678,
+        "investors": [
+          "Adobe Ventures",
+          "Bradley Horowitz",
+          "Expa",
+          "FundersClub",
+          "Irene Au",
+          "Nick Caldwell",
+          "Tom Preston-Werner",
+          "Tribe Capital",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/6D0C095B-E135-488F-993C-B5BAD41ACCCF"
+      }
+    ]
   },
   {
     "id": "ef-chattermill",
@@ -41957,7 +42123,7 @@
     "name": "Connect Earth",
     "description": "Portfolio carbon analytics for financial firms.",
     "logo": "",
-    "website": "",
+    "website": "http://connect.earth",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -41997,7 +42163,47 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-connect-earth",
+      "cdl-connect-earth"
+    ],
+    "websiteFrom": "plugandplay-connect-earth",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2023-03-28",
+        "stage": "",
+        "amountEur": 5165575,
+        "investors": [
+          "Global Brain Corporation",
+          "Gresham House Ventures",
+          "Love Ventures",
+          "Portfolio Ventures",
+          "Super Capital VC"
+        ],
+        "url": "https://funding.tech.eu/deals/4B222DB2-2579-404A-8BB8-5A9814DFA0C3"
+      },
+      {
+        "date": "2022-03-29",
+        "stage": "",
+        "amountEur": 1600000,
+        "investors": [
+          "Angel Investors",
+          "D2 Digital Venture",
+          "Entrepreneur First",
+          "Market One Capital",
+          "Mustard Seed Maze",
+          "Plug and Play",
+          "Venista Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/861CA07E-A740-405C-90CD-916F65AE7674"
+      }
+    ]
   },
   {
     "id": "ef-spotted-zebra",
@@ -42138,7 +42344,12 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-crypto-quantique"
+    ]
   },
   {
     "id": "ef-catapult",
@@ -44189,7 +44400,7 @@
     "name": "Arda Biomaterials",
     "description": "Circular biomaterials from waste feedstocks.",
     "logo": "",
-    "website": "",
+    "website": "https://www.arda.bio",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -44219,7 +44430,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/arda-biomaterials",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -44229,7 +44440,44 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-arda-biomaterials",
+      "cdl-arda-biomaterials"
+    ],
+    "websiteFrom": "plugandplay-arda-biomaterials",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-04-29",
+        "stage": "",
+        "amountEur": 4616196,
+        "investors": [
+          "Clean Growth Fund",
+          "Green Angel Ventures",
+          "Kadmos Capital",
+          "Oyster Bay Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/4D488B36-D8D6-479C-8F05-5F1190170C91"
+      },
+      {
+        "date": "2023-06-12",
+        "stage": "Pre-Seed",
+        "amountEur": 1283877,
+        "investors": [
+          "Angel Investors",
+          "Clean Growth Fund",
+          "Plug and Play",
+          "Satgana",
+          "Serpentine Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3DA4F459-AD03-44DC-A845-9E40290C68E3"
+      }
+    ]
   },
   {
     "id": "ef-engine",
@@ -44610,7 +44858,7 @@
     "name": "Asteroid",
     "description": "Runtime supervision for AI agents.",
     "logo": "",
-    "website": "",
+    "website": "https://asteroid.ai",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -44640,17 +44888,26 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/asteroidai",
+      "twitter": "https://x.com/asteroid_inc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/asteroid-9e1c",
+      "github": "https://github.com/asteroidai"
     },
     "extra": {
       "country": "United Kingdom",
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-asteroid"
+    ],
+    "websiteFrom": "yc-asteroid",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-wisent",
@@ -44795,7 +45052,7 @@
     "name": "Synthera AI",
     "description": "AI-generated market simulations for investor strategy testing.",
     "logo": "",
-    "website": "",
+    "website": "https://www.synthera.ai/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -44835,7 +45092,17 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-synthera-ai",
+      "cdl-synthera-ai"
+    ],
+    "websiteFrom": "plugandplay-synthera-ai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-8x",
@@ -45112,7 +45379,12 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-material-difference"
+    ]
   },
   {
     "id": "ef-paracosmic",
@@ -45633,7 +45905,7 @@
     "name": "Lumi Space",
     "description": "Precision satellite tracking for operators.",
     "logo": "",
-    "website": "",
+    "website": "https://lumi.space/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -45667,7 +45939,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-lumi-space"
+    ],
+    "websiteFrom": "cdl-lumi-space"
   },
   {
     "id": "ef-reach-industries",
@@ -45675,7 +45953,7 @@
     "name": "Reach Industries",
     "description": "Lab workflow automation for research teams.",
     "logo": "",
-    "website": "",
+    "website": "https://www.reach.industries/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -45705,7 +45983,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/reachindustries",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -45715,7 +45993,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-reach-industries"
+    ],
+    "websiteFrom": "sosv-reach-industries"
   },
   {
     "id": "ef-pentabind",
@@ -46009,7 +46293,7 @@
     "name": "Seal",
     "description": "AI-powered cloud for adaptive bioprocess development.",
     "logo": "",
-    "website": "",
+    "website": "https://seal.run",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -46038,7 +46322,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/seal-run",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -46048,7 +46332,16 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-seal"
+    ],
+    "websiteFrom": "yc-seal",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@seal.run"
   },
   {
     "id": "ef-syndi-health",
@@ -46198,7 +46491,7 @@
     "name": "FLOWBIO",
     "description": "Real-time hydration insights for athletes.",
     "logo": "",
-    "website": "",
+    "website": "http://flowbio.com",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -46237,7 +46530,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-flowbio"
+    ],
+    "websiteFrom": "sosv-flowbio"
   },
   {
     "id": "ef-round",
@@ -46768,7 +47067,7 @@
     "name": "Untap",
     "description": "Wastewater pathogen monitoring for public health.",
     "logo": "",
-    "website": "",
+    "website": "http://untaphealth.com",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -46797,7 +47096,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/untaphealth",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -46807,7 +47106,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-untap"
+    ],
+    "websiteFrom": "sosv-untap"
   },
   {
     "id": "ef-sense-street",
@@ -47577,7 +47882,7 @@
     "name": "Exogene",
     "description": "AI for T-cell receptor discovery in oncology.",
     "logo": "",
-    "website": "",
+    "website": "https://exogene.co.uk/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -47617,7 +47922,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-exogene"
+    ],
+    "websiteFrom": "cdl-exogene"
   },
   {
     "id": "ef-heba",
@@ -47815,7 +48126,7 @@
     "name": "LightHearted AI",
     "description": "Noninvasive cardiac screening via wearables.",
     "logo": "",
-    "website": "",
+    "website": "http://lighthearted.ai",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -47844,7 +48155,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/lightheartedai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -47854,7 +48165,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-lighthearted-ai"
+    ],
+    "websiteFrom": "sosv-lighthearted-ai"
   },
   {
     "id": "ef-wild-ai",
@@ -49124,7 +49441,7 @@
     "name": "ChronosDx",
     "description": "Implantable ultra-sensitive biosensing on a chip.",
     "logo": "",
-    "website": "",
+    "website": "http://chronosdx.co.uk",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -49153,7 +49470,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/chronosdx",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -49163,7 +49480,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-chronos-dx"
+    ],
+    "websiteFrom": "sosv-chronos-dx"
   },
   {
     "id": "ef-fit-collective",
@@ -49581,7 +49904,7 @@
     "name": "Hubble",
     "description": "Flexible office rentals for startups.",
     "logo": "",
-    "website": "",
+    "website": "https://hubblehq.com",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -49593,7 +49916,7 @@
     "programSlugs": [
       "ef"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -49610,7 +49933,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hubblehq",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -49620,7 +49943,17 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "500",
+      "seedcamp"
+    ],
+    "sameAs": [
+      "500-hubble",
+      "seedcamp-hubble"
+    ],
+    "websiteFrom": "500-hubble",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-avocarrot",
@@ -50508,7 +50841,7 @@
     "name": "Syntonym",
     "description": "Lossless anonymization technology for camera-powered products. Protecting identities while maximizing data utility for vision and perception.",
     "logo": "",
-    "website": "",
+    "website": "https://www.syntonym.com/",
     "location": "London, UK",
     "region": "",
     "subregion": "",
@@ -50537,7 +50870,53 @@
       "country": "UK"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-syntonym",
+      "cdl-syntonym"
+    ],
+    "websiteFrom": "itucekirdek-syntonym",
+    "rounds": [
+      {
+        "date": "2025-01-16",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Teknoloji ve İnovasyon Fonu"
+        ],
+        "url": "https://funding.tech.eu/deals/4D7B80A4-4F7C-4C57-B43F-D3FFBA71CCA2"
+      },
+      {
+        "date": "2023-08-23",
+        "stage": "Seed",
+        "amountEur": 832948,
+        "investors": [
+          "Alchemy VC",
+          "APY Ventures",
+          "INVEST 101",
+          "Simya VC",
+          "TT Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/BC39449A-E26A-4D51-96EA-3CDBD8BAAAFC"
+      },
+      {
+        "date": "2021-08-16",
+        "stage": "Seed",
+        "amountEur": 331295,
+        "investors": [
+          "Albaraka Portfolio Management",
+          "Bilişim Vadisi Venture Capital Investment Fund",
+          "Duran Cesur",
+          "Lima Ventures",
+          "Onur Yaşamtepe",
+          "TT Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/536CEED2-E873-4651-85EB-871FE2337DAF"
+      }
+    ]
   },
   {
     "id": "alchemist-ecosync",
@@ -50991,7 +51370,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-apian",
     "source": "plugandplay",
     "name": "Apian",
     "description": "Apian is an API that integrates drones into the healthcare ecosystem in a simple, scalable and sustainable way.",
@@ -51024,6 +51402,7 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-apian",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -51032,7 +51411,6 @@
     "contactEmail": "hello@apian.health"
   },
   {
-    "id": "plugandplay-nayaone",
     "source": "plugandplay",
     "name": "NayaOne",
     "description": "The infrastructure behind how enterprises discover, test, and deliver with third-party vendors.",
@@ -51065,6 +51443,7 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-nayaone",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -51084,7 +51463,6 @@
     ]
   },
   {
-    "id": "plugandplay-biotwin-biotwin-co-uk",
     "source": "plugandplay",
     "name": "BioTwin",
     "description": "Designing and developing low carbon construction materials.",
@@ -51117,11 +51495,11 @@
       "state_province": "France",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-biotwin-biotwin-co-uk",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-causalens",
     "source": "plugandplay",
     "name": "causaLens",
     "description": "Leading Causal AI and Time-Series Research - Autonomously discover value in data.",
@@ -51154,6 +51532,7 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-causalens",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -51175,7 +51554,6 @@
     ]
   },
   {
-    "id": "plugandplay-connect-earth",
     "source": "plugandplay",
     "name": "Connect Earth",
     "description": "Carbon Intelligence for Financial Products",
@@ -51196,7 +51574,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alex Lempka",
+        "role": "CEO",
+        "linkedin": "http://linkedin.com/in/alexander-lempka-67494b109"
+      },
+      {
+        "name": "Nick Carmont",
+        "role": "Founding CTO",
+        "linkedin": "https://www.linkedin.com/in/ncarmont/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -51208,13 +51597,17 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-connect-earth",
     "country": "United Kingdom",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-connect-earth",
       "cdl-connect-earth"
     ],
+    "foundersFrom": "ef-connect-earth",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -51249,7 +51642,6 @@
     ]
   },
   {
-    "id": "plugandplay-dexory",
     "source": "plugandplay",
     "name": "Dexory",
     "description": "Dexory captures real-time insights of warehouse operations using fully autonomous robots and Artificial Intelligence.",
@@ -51282,6 +51674,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-dexory",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -51353,7 +51746,6 @@
     }
   },
   {
-    "id": "plugandplay-planet-sustainable-technologies",
     "source": "plugandplay",
     "name": "Planet Sustainable Technologies",
     "description": "At Planet Sustainable Technologies, we develop sustainable technologies to reduce the carbon footprint of plastic and fully biodegrade plastic waste leaving behind no toxins or microplastics.",
@@ -51386,6 +51778,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-planet-sustainable-technologies",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -51394,7 +51787,6 @@
     "contactEmail": "info@planetpolymers.co"
   },
   {
-    "id": "plugandplay-didimi",
     "source": "plugandplay",
     "name": "Didimi",
     "description": "Didimi is a developer of a digital twins and information management platform designed for the construction industry.",
@@ -51427,6 +51819,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-didimi",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -51444,7 +51837,6 @@
     ]
   },
   {
-    "id": "plugandplay-immerse",
     "source": "plugandplay",
     "name": "Immerse",
     "description": "Leading the immersive ecosystem for enterprise. The content aggregation, distribution and reporting platform.",
@@ -51477,6 +51869,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-immerse",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -51495,7 +51888,6 @@
     ]
   },
   {
-    "id": "plugandplay-xwatts",
     "source": "plugandplay",
     "name": "xWatts",
     "description": "xWatts is an intelligent energy management system that helps commercial buildings reduce costs and emissions.",
@@ -51528,6 +51920,7 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-xwatts",
     "country": "United Kingdom",
     "alsoIn": [
       "antler"
@@ -51571,7 +51964,6 @@
     }
   },
   {
-    "id": "plugandplay-miicare",
     "source": "plugandplay",
     "name": "MiiCare",
     "description": "The OS of preventative care powered by Monica, the gen-AI wellness coach, who empowers older adults to self-care at home.",
@@ -51605,6 +51997,7 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-miicare",
     "country": "United Kingdom",
     "alsoIn": [
       "startx"
@@ -51617,7 +52010,6 @@
     "contactEmail": "hello@miicare.com"
   },
   {
-    "id": "plugandplay-fintech-insights",
     "source": "plugandplay",
     "name": "FinTech Insights",
     "description": "FinTech Insights is the first and only AI-Powered competitive analysis tool for banks, credit unions and fintechs.",
@@ -51650,13 +52042,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-fintech-insights",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-firefly-green-fuels",
     "source": "plugandplay",
     "name": "Firefly Green Fuels",
     "description": "Firefly Green Fuels engages in converting sewage sludge, a low-sludge waste product produced into SAF.",
@@ -51689,13 +52081,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-firefly-green-fuels",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-about-energy",
     "source": "plugandplay",
     "name": "about:energy",
     "description": "About:Energy provides the tools that enable electrification",
@@ -51728,6 +52120,7 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-about-energy",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -51750,7 +52143,6 @@
     ]
   },
   {
-    "id": "plugandplay-mapana",
     "source": "plugandplay",
     "name": "Mapana",
     "description": "Proprietary elemental analysis sensing technology used to analyze plant systems for fertilizer and mineral intake with an AI enabled data and analysis tool for input recommendations and soil health tracking",
@@ -51783,13 +52175,13 @@
       "state_province": "Kansas",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-mapana",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-tickle",
     "source": "plugandplay",
     "name": "Tickle",
     "description": "Instantly 20X your ad engagement and first-party data with the World's first consumer-led ad network. No cookies, no fraud, just results.",
@@ -51822,13 +52214,13 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-tickle",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-flock",
     "source": "plugandplay",
     "name": "Flock",
     "description": "Flock is a London-based, VC- and government-backed insurtech company building a Big Data driven risk intelligence platform for drones.",
@@ -51861,6 +52253,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-flock",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -51903,7 +52296,6 @@
     ]
   },
   {
-    "id": "plugandplay-what3words",
     "source": "plugandplay",
     "name": "what3words",
     "description": "what3words is a global, multi-lingual, precise and human-friendly way to communicate location.",
@@ -51936,6 +52328,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-what3words",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -52032,7 +52425,6 @@
     ]
   },
   {
-    "id": "plugandplay-second-nature",
     "source": "plugandplay",
     "name": "Second Nature",
     "description": "Second Nature helps people lose weight and change their habits - sustainably - for good.",
@@ -52076,6 +52468,7 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-second-nature",
     "country": "United Kingdom",
     "alsoIn": [
       "500"
@@ -52083,10 +52476,10 @@
     "sameAs": [
       "500-second-nature"
     ],
+    "foundersFrom": "500-second-nature",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@secondnature.io",
-    "foundersFrom": "500-second-nature",
     "rounds": [
       {
         "date": "2020-02-19",
@@ -52100,7 +52493,6 @@
     ]
   },
   {
-    "id": "plugandplay-mercaux",
     "source": "plugandplay",
     "name": "Mercaux",
     "description": "Enabling in-store digital transformation.",
@@ -52133,6 +52525,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-mercaux",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -52150,7 +52543,6 @@
     ]
   },
   {
-    "id": "plugandplay-akinova-limited",
     "source": "plugandplay",
     "name": "AKINOVA Limited",
     "description": "AkinovA has built an independent and regulated electronic marketplace for the transfer and trading of (re)insurance risks.",
@@ -52183,13 +52575,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-akinova-limited",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-testcard",
     "source": "plugandplay",
     "name": "TestCard",
     "description": "TestCard enables an individual to take ownership of their health, making laboratory level information accessible and painless and thus enfranchising the individual and ultimately democratising healthcare.",
@@ -52223,6 +52615,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-testcard",
     "country": "United Kingdom",
     "alsoIn": [
       "cdl"
@@ -52252,7 +52645,6 @@
     ]
   },
   {
-    "id": "plugandplay-audiomob",
     "source": "plugandplay",
     "name": "AudioMob",
     "description": "Enabling brands to reach mobile gamers non-intrusively using audio ads.",
@@ -52285,6 +52677,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-audiomob",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -52303,7 +52696,6 @@
     ]
   },
   {
-    "id": "plugandplay-epoch",
     "source": "plugandplay",
     "name": "Epoch",
     "description": "We're building a synthetic biology platform to enable us to make biology fundamental to every industry in earth - we've started by developing an enzyme to break down every kind of plastic.",
@@ -52336,13 +52728,13 @@
       "state_province": "France",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-epoch",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-thrust-carbon",
     "source": "plugandplay",
     "name": "Thrust Carbon",
     "description": "We’re on a mission to make travel effortlessly green.",
@@ -52375,6 +52767,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-thrust-carbon",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -52382,7 +52775,6 @@
     "contactEmail": "hello@thrustcarbon.com"
   },
   {
-    "id": "plugandplay-icustoms",
     "source": "plugandplay",
     "name": "icustoms",
     "description": "ClearCustoms use AI & ML to reduce 200m new annual customs declarations time",
@@ -52415,6 +52807,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-icustoms",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -52437,7 +52830,6 @@
     ]
   },
   {
-    "id": "plugandplay-scan-com",
     "source": "plugandplay",
     "name": "Scan.com",
     "description": "Scan.com is a diagnostic imaging platform.",
@@ -52471,13 +52863,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-scan-com",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-tractable-tractable-ai",
     "source": "plugandplay",
     "name": "Tractable",
     "description": "We apply AI to assess, repair and protect cars and homes.",
@@ -52511,6 +52903,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-tractable-tractable-ai",
     "country": "United Kingdom",
     "alsoIn": [],
     "sameAs": [
@@ -52576,7 +52969,6 @@
     ]
   },
   {
-    "id": "plugandplay-provenance",
     "source": "plugandplay",
     "name": "Provenance",
     "description": "Provenance empowers brands to make the sourcing and impact behind their products transparent, through software and consultancy.",
@@ -52609,6 +53001,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-provenance",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -52656,7 +53049,6 @@
     ]
   },
   {
-    "id": "plugandplay-thirdeye",
     "source": "plugandplay",
     "name": "ThirdEye",
     "description": "Intelligent computer vision software for your staff that understands every single physical interaction and tracks every inch of your store.",
@@ -52689,13 +53081,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-thirdeye",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-zigzag-global",
     "source": "plugandplay",
     "name": "ZigZag Global",
     "description": "ZigZag helps retailers manage their returns globally.",
@@ -52728,13 +53120,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-zigzag-global",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-personify-xp",
     "source": "plugandplay",
     "name": "Personify XP",
     "description": "Personify XP automates digital experiences for anonymous digital shoppers driving an average increase of 10% in revenue.",
@@ -52767,6 +53159,7 @@
       "state_province": "Spain",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-personify-xp",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -52783,7 +53176,6 @@
     ]
   },
   {
-    "id": "plugandplay-circulor",
     "source": "plugandplay",
     "name": "Circulor",
     "description": "Traceability for complex industrial supply chains. Particular focus on battery materials and circularity",
@@ -52816,6 +53208,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-circulor",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -52872,7 +53265,6 @@
     ]
   },
   {
-    "id": "plugandplay-greyparrot",
     "source": "plugandplay",
     "name": "Greyparrot",
     "description": "Greyparrot is using AI waste analytics to unlock a new understanding of discarded resources that we call waste intelligence.",
@@ -52905,6 +53297,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-greyparrot",
     "country": "United Kingdom",
     "alsoIn": [
       "cdl"
@@ -52962,7 +53355,6 @@
     }
   },
   {
-    "id": "plugandplay-repurpose-global",
     "source": "plugandplay",
     "name": "rePurpose Global",
     "description": "A global movement of conscious consumers and businesses going Plastic Neutral. As the world's first Plastic Credit Platform, we make environmental action simple for companies of all sizes by removing and recycling as much nature-bound plastic waste as they use in their packaging & operations.",
@@ -52995,13 +53387,13 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-repurpose-global",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-minimum",
     "source": "plugandplay",
     "name": "Minimum",
     "description": "Minimum's software provides environmental data management at scale for large, complex Enterprises — enabling robust reporting and effective decarbonization.",
@@ -53034,6 +53426,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-minimum",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -53053,7 +53446,6 @@
     ]
   },
   {
-    "id": "plugandplay-togggle",
     "source": "plugandplay",
     "name": "Togggle",
     "description": "Togggle provides decentralized KYC and one click verification services.",
@@ -53086,11 +53478,11 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-togggle",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ohmspace",
     "source": "plugandplay",
     "name": "OhmSpace",
     "description": "Our mission is to revolutionize the space industry by providing a breakthrough in satellite propulsion technology.",
@@ -53123,13 +53515,13 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-ohmspace",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-onfido",
     "source": "plugandplay",
     "name": "Onfido",
     "description": "Onfido builds trust in an online world by helping businesses digitally verify people’s identities.",
@@ -53162,6 +53554,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-onfido",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -53254,7 +53647,6 @@
     ]
   },
   {
-    "id": "plugandplay-giraffe360",
     "source": "plugandplay",
     "name": "Giraffe360",
     "description": "End to end real estate capture and presentation technology enabling virtual property experience.",
@@ -53287,6 +53679,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-giraffe360",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -53343,7 +53736,6 @@
     ]
   },
   {
-    "id": "plugandplay-askporter",
     "source": "plugandplay",
     "name": "askporter",
     "description": "askporter is an AI assistant & management platform for real world assets.",
@@ -53376,6 +53768,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-askporter",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -53400,7 +53793,6 @@
     ]
   },
   {
-    "id": "plugandplay-veratrak",
     "source": "plugandplay",
     "name": "Veratrak",
     "description": "Veratrak is a SaaS workflow collaboration and master data management platform that allows pharmaceutical supply chain companies to share critical information with greater efficiency, security, and auditability.",
@@ -53434,6 +53826,7 @@
       "state_province": "France",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-veratrak",
     "country": "United Kingdom",
     "alsoIn": [
       "seedcamp"
@@ -53454,7 +53847,6 @@
     ]
   },
   {
-    "id": "plugandplay-senseye-senseye-io",
     "source": "plugandplay",
     "name": "Senseye",
     "description": "Senseye offer scalable predictive maintenance solutions for your business. It uses machine learning to perform condition monitoring and prognostics analysis, without requiring a team of expert data analysts.",
@@ -53487,6 +53879,7 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-senseye-senseye-io",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -53521,7 +53914,6 @@
     ]
   },
   {
-    "id": "plugandplay-paysend",
     "source": "plugandplay",
     "name": "PaySend",
     "description": "PaySend is a fintech company that solves the universal problem to securely enable any bank card to send and receive money worldwide.",
@@ -53554,6 +53946,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-paysend",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -53621,7 +54014,6 @@
     ]
   },
   {
-    "id": "plugandplay-edbridg",
     "source": "plugandplay",
     "name": "Edbridg",
     "description": "The most flexible and affordable financing for schools and students, through Income Share Agreements.",
@@ -53654,6 +54046,7 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-edbridg",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -53661,7 +54054,6 @@
     "contactEmail": "contact@edbridg.com"
   },
   {
-    "id": "plugandplay-hausbots",
     "source": "plugandplay",
     "name": "HausBots",
     "description": "HausBots develops robots and sensors to inspect critical infrastructure in industries like Chemicals, Pulp and Paper, Power Generation, and Transport, providing vital integrity data to extend the lifespan of assets like bridges, storage tanks, and pipelines.",
@@ -53708,6 +54100,7 @@
       "state_province": "Belgium",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-hausbots",
     "country": "United Kingdom",
     "alsoIn": [
       "sosv"
@@ -53715,13 +54108,12 @@
     "sameAs": [
       "sosv-hausbots"
     ],
+    "foundersFrom": "sosv-hausbots",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@hausbots.com",
-    "foundersFrom": "sosv-hausbots"
+    "contactEmail": "info@hausbots.com"
   },
   {
-    "id": "plugandplay-satoshipay",
     "source": "plugandplay",
     "name": "SatoshiPay",
     "description": "SatoshiPay offers a platform for instant global payments.",
@@ -53754,13 +54146,40 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-satoshipay",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2020-05-28",
+        "stage": "Growth/Late",
+        "amountEur": 550000,
+        "investors": [
+          "Stellar Development Foundation"
+        ],
+        "url": "https://funding.tech.eu/deals/4B75B805-8002-4C69-E9A8-08D91092C887"
+      },
+      {
+        "date": "2017-01-01",
+        "stage": "Early VC",
+        "amountEur": 800000,
+        "investors": [
+          "Blue Star Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/EC5F9806-E316-4090-E9A7-08D91092C887"
+      },
+      {
+        "date": "2015-09-01",
+        "stage": "Seed",
+        "amountEur": 160000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/2A0596F7-ECAB-4AA4-E9A6-08D91092C887"
+      }
+    ]
   },
   {
-    "id": "plugandplay-penfold",
     "source": "plugandplay",
     "name": "Penfold",
     "description": "Pensions made easy.",
@@ -53793,6 +54212,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-penfold",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -53836,7 +54256,6 @@
     ]
   },
   {
-    "id": "plugandplay-novoic",
     "source": "plugandplay",
     "name": "Novoic",
     "description": "Digital biomarkers to enable targeted treatments and preventative health for neurological diseases",
@@ -53869,6 +54288,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-novoic",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -53876,7 +54296,6 @@
     "contactEmail": "contact@novoic.com"
   },
   {
-    "id": "plugandplay-symmetrical-ai",
     "source": "plugandplay",
     "name": "Symmetrical.ai",
     "description": "Credit Cloud powered by financial service-as-a-code architecture.",
@@ -53909,6 +54328,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-symmetrical-ai",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -53949,7 +54369,6 @@
     ]
   },
   {
-    "id": "plugandplay-aza-group",
     "source": "plugandplay",
     "name": "AZA Group",
     "description": "A currency trading solution startup.",
@@ -53982,13 +54401,13 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-aza-group",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-wollit",
     "source": "plugandplay",
     "name": "Wollit",
     "description": "Wollit's mission is to make responsible credit available to everyone.",
@@ -54021,6 +54440,7 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-wollit",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -54036,7 +54456,6 @@
     ]
   },
   {
-    "id": "plugandplay-sylvera",
     "source": "plugandplay",
     "name": "Sylvera",
     "description": "Sylvera is a carbon intelligence platform that delivers comprehensive and accessible carbon ratings and insights.",
@@ -54069,6 +54488,7 @@
       "state_province": "France",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-sylvera",
     "country": "United Kingdom",
     "alsoIn": [
       "seedcamp"
@@ -54126,7 +54546,6 @@
     ]
   },
   {
-    "id": "plugandplay-dormapp",
     "source": "plugandplay",
     "name": "DormApp",
     "description": "Dorm is a hypercasual learning app.",
@@ -54159,6 +54578,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-dormapp",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -54166,7 +54586,6 @@
     "websiteMovedTo": "oneday.org"
   },
   {
-    "id": "plugandplay-arbolus",
     "source": "plugandplay",
     "name": "Arbolus",
     "description": "Expert relationship software",
@@ -54199,6 +54618,7 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-arbolus",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -54236,7 +54656,6 @@
     ]
   },
   {
-    "id": "plugandplay-edge-edge-gg",
     "source": "plugandplay",
     "name": "Edge",
     "description": "Web3 influencer marketing platform.",
@@ -54269,13 +54688,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-edge-edge-gg",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-triple",
     "source": "plugandplay",
     "name": "Triple",
     "description": "We are building a better loyalty solution that is universal, seamless and offers real value to the users",
@@ -54308,6 +54727,7 @@
       "state_province": "Spain",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-triple",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -54331,7 +54751,6 @@
     ]
   },
   {
-    "id": "plugandplay-holly-health",
     "source": "plugandplay",
     "name": "Holly Health",
     "description": "Personalised & compassionate digital coach for physical and mental health behaviour change",
@@ -54364,6 +54783,7 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-holly-health",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -54398,7 +54818,6 @@
     ]
   },
   {
-    "id": "plugandplay-neumind",
     "source": "plugandplay",
     "name": "Neumind",
     "description": "Neumind innovated an intuitive mobile app, called \"Alfred\" that is delivering life-changing digital therapeutics. This can compensate cognitive abilities, support caregivers, deliver quality rehab",
@@ -54432,6 +54851,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-neumind",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -54439,7 +54859,6 @@
     "websiteMovedTo": "neumind.io"
   },
   {
-    "id": "plugandplay-okko",
     "source": "plugandplay",
     "name": "Okko",
     "description": "Digital Health SAAS Smartphone Eye Health Monitoring.",
@@ -54473,6 +54892,7 @@
       "state_province": "Italy",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-okko",
     "country": "United Kingdom",
     "alsoIn": [
       "cdl"
@@ -54485,7 +54905,6 @@
     "contactEmail": "hello@okkohealth.com"
   },
   {
-    "id": "plugandplay-dyad",
     "source": "plugandplay",
     "name": "Dyad",
     "description": "Dyad uses AI to convert unstructured clinical data into structured codes and insights for healthcare.",
@@ -54519,6 +54938,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-dyad",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -54526,7 +54946,6 @@
     "websiteMovedTo": "dyad.ai"
   },
   {
-    "id": "plugandplay-privasee",
     "source": "plugandplay",
     "name": "Privasee",
     "description": "GDPR on Auto-pilot. Update documentation as the law changes, without being an expert.",
@@ -54559,6 +54978,7 @@
       "state_province": "Spain",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-privasee",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -54566,7 +54986,6 @@
     "websiteMovedTo": "getvera.ai"
   },
   {
-    "id": "plugandplay-primadollar",
     "source": "plugandplay",
     "name": "PrimaDollar",
     "description": "PrimaDollar is an enterprise SaaS platform for international supply chains.",
@@ -54599,6 +55018,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-primadollar",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -54606,7 +55026,6 @@
     "websiteMovedTo": "prima.trade"
   },
   {
-    "id": "plugandplay-ctrl",
     "source": "plugandplay",
     "name": "Ctrl",
     "description": "One actionable workspace that easily syncs with your apps. Focus, simplify & enjoy the way you work.",
@@ -54639,6 +55058,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-ctrl",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -54657,7 +55077,6 @@
     ]
   },
   {
-    "id": "plugandplay-route-konnect",
     "source": "plugandplay",
     "name": "Route Konnect",
     "description": "The Google Analytics of Physical Spaces",
@@ -54690,6 +55109,7 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-route-konnect",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -54708,7 +55128,6 @@
     ]
   },
   {
-    "id": "plugandplay-syndi-health",
     "source": "plugandplay",
     "name": "Syndi Health",
     "description": "Syndi is the Netflix of Digital Health - Seamlessly and intelligently connect the care, data, and money of all digital health stakeholders through an integrated aggregation and recommendation platform.",
@@ -54742,6 +55161,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-syndi-health",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -54772,7 +55192,6 @@
     ]
   },
   {
-    "id": "plugandplay-roleshare",
     "source": "plugandplay",
     "name": "Roleshare",
     "description": "The smart matching site for shared roles.",
@@ -54805,6 +55224,7 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-roleshare",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "parked",
@@ -54861,7 +55281,6 @@
     ]
   },
   {
-    "id": "plugandplay-upsurance",
     "source": "plugandplay",
     "name": "Upsurance",
     "description": "Upsurance is a digital B2B commercial insurance marketplace operating between underwriters and retail brokers",
@@ -54894,13 +55313,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-upsurance",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-built-ai",
     "source": "plugandplay",
     "name": "Built AI",
     "description": "Intelligent screening and prospecting for commercial real estate",
@@ -54933,6 +55352,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-built-ai",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -54969,7 +55389,6 @@
     ]
   },
   {
-    "id": "plugandplay-lollipop",
     "source": "plugandplay",
     "name": "Lollipop",
     "description": "Lollipop is creating a smart shopping assistant that reducing the time it takes to buy groceries online by providing the highest personalisation possible.",
@@ -55002,6 +55421,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-lollipop",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -55025,7 +55445,6 @@
     ]
   },
   {
-    "id": "plugandplay-wave-photonics",
     "source": "plugandplay",
     "name": "Wave Photonics",
     "description": "Wave Photonics utilizes computational techniques to accelerate integrated photonics product designs.",
@@ -55058,6 +55477,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-wave-photonics",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -55080,7 +55500,6 @@
     ]
   },
   {
-    "id": "plugandplay-bump",
     "source": "plugandplay",
     "name": "Bump",
     "description": "Provider of wearable device for workplace safety",
@@ -55113,6 +55532,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-bump",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -55120,7 +55540,6 @@
     "websiteMovedTo": "tharsus.com"
   },
   {
-    "id": "plugandplay-breez",
     "source": "plugandplay",
     "name": "Breez",
     "description": "Breez is the world's first smartwatch-centric auto insurer and technology provider. We use smartwatches as a way to acquire customers, measure and influence risk, provide claims efficiencies & other services. Our customers earn a smartwatch at no additional cost when they drive well.",
@@ -55153,11 +55572,11 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-breez",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-mosaic",
     "source": "plugandplay",
     "name": "Mosaic",
     "description": "Health plans for modern teams.",
@@ -55190,11 +55609,11 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-mosaic",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-switch-ev",
     "source": "plugandplay",
     "name": "Switch EV",
     "description": "Operating system and next generation CMS based on ISO15 118 and OCCP 2.0.1",
@@ -55227,11 +55646,11 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-switch-ev",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-kennek-solutions-ltd",
     "source": "plugandplay",
     "name": "Kennek Solutions Ltd",
     "description": "Vertical SaaS for lenders / originators; a plug n play lending infrastructure",
@@ -55264,6 +55683,7 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-kennek-solutions-ltd",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -55272,7 +55692,6 @@
     "contactEmail": "hello@kennek.io"
   },
   {
-    "id": "plugandplay-ambr",
     "source": "plugandplay",
     "name": "Ambr",
     "description": "Prevent workplace burnout.",
@@ -55305,6 +55724,7 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-ambr",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -55330,7 +55750,6 @@
     ]
   },
   {
-    "id": "plugandplay-smart-kiwi",
     "source": "plugandplay",
     "name": "Smart Kiwi",
     "description": "Smart Kiwi helps mobility companies optimize their fleet distribution to increase ridership and optimize their costs.",
@@ -55363,6 +55782,7 @@
       "state_province": "Türkiye",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-smart-kiwi",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -55383,7 +55803,6 @@
     ]
   },
   {
-    "id": "plugandplay-ontik",
     "source": "plugandplay",
     "name": "Ontik",
     "description": "Trade Credit Platform for construction",
@@ -55416,6 +55835,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-ontik",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -55440,7 +55860,6 @@
     ]
   },
   {
-    "id": "plugandplay-climaview",
     "source": "plugandplay",
     "name": "Climaview",
     "description": "Helping lenders track and assess the impact of green loans",
@@ -55473,11 +55892,11 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-climaview",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sun-bear-bioworks",
     "source": "plugandplay",
     "name": "Sun Bear Bioworks",
     "description": "Sun Bear Bioworks develops solutions to produce sustainable everyday essentials like food, medicine, cosmetics and fuel.",
@@ -55510,6 +55929,7 @@
       "state_province": "Italy",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-sun-bear-bioworks",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -55518,7 +55938,6 @@
     "contactEmail": "info@sunbearbiofuture.com"
   },
   {
-    "id": "plugandplay-radiant-ai-getradiant-ai",
     "source": "plugandplay",
     "name": "Radiant AI",
     "description": "Assess and Track the impact of Sustainable Lending",
@@ -55551,13 +55970,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-radiant-ai-getradiant-ai",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-enfund",
     "source": "plugandplay",
     "name": "Enfund",
     "description": "Enabling Funding",
@@ -55590,11 +56009,11 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-enfund",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-apoha",
     "source": "plugandplay",
     "name": "Apoha",
     "description": "Developing Sensory Intelligence to seamlessly anchor machines into physical reality",
@@ -55627,6 +56046,7 @@
       "state_province": "Italy",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-apoha",
     "country": "United Kingdom",
     "alsoIn": [
       "seedcamp"
@@ -55659,7 +56079,6 @@
     }
   },
   {
-    "id": "plugandplay-arda-biomaterials",
     "source": "plugandplay",
     "name": "Arda Biomaterials",
     "description": "Arda Biomaterials transforms waste feedstocks into smarter, circular biomaterials for fashion, home goods, automotive and more.",
@@ -55680,7 +56099,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Brett Cotten",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/brett-a-cotten"
+      },
+      {
+        "name": "Edward TJ Mitchell",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/edward-j-mitchell/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/arda-biomaterials",
       "twitter": "",
@@ -55692,8 +56122,17 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-arda-biomaterials",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl",
+      "ef"
+    ],
+    "sameAs": [
+      "ef-arda-biomaterials",
+      "cdl-arda-biomaterials"
+    ],
+    "foundersFrom": "ef-arda-biomaterials",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -55725,7 +56164,6 @@
     ]
   },
   {
-    "id": "plugandplay-anathem",
     "source": "plugandplay",
     "name": "Anathem",
     "description": "Automating the administrative burden of mental health clinicians through AI",
@@ -55759,13 +56197,13 @@
       "state_province": "France",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-anathem",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-hirundo",
     "source": "plugandplay",
     "name": "Hirundo",
     "description": "AI Optimization & Machine Unlearning - automatically increase the accuracy and safety of your AI models, in any modality and domain",
@@ -55798,13 +56236,13 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-hirundo",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-fixed-construction",
     "source": "plugandplay",
     "name": "Fixed Construction",
     "description": "Fixed Construction is a verticalized recruitment marketplace for construction workers and companies.",
@@ -55837,6 +56275,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-fixed-construction",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -55844,7 +56283,6 @@
     "websiteMovedTo": "fixedconstruction.co.uk"
   },
   {
-    "id": "plugandplay-trudenty",
     "source": "plugandplay",
     "name": "Trudenty",
     "description": "The Trudenty Trust Network is a machine-learning powered blockchain that provides merchants, acquirers and issuers with 360 consumer fraud risk intelligence to prevent friendly fraud by enabling the identification and differentiation between trusted consumers and friendly fraudsters.",
@@ -55877,6 +56315,7 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-trudenty",
     "country": "United Kingdom",
     "alsoIn": [
       "techstars"
@@ -55900,7 +56339,6 @@
     ]
   },
   {
-    "id": "plugandplay-inspeq-ai",
     "source": "plugandplay",
     "name": "Inspeq AI",
     "description": "Inspeq AI is building a testing and evaluation framework for LLMs to let enterprises and developers to build reliable applications.",
@@ -55933,11 +56371,11 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-inspeq-ai",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-claimit",
     "source": "plugandplay",
     "name": "claimit",
     "description": "Claimit uncovers every hidden cost and error in your shipping invoice.so you can minimise spend.",
@@ -55970,13 +56408,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-claimit",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-meta-futura-aerospace",
     "source": "plugandplay",
     "name": "Meta Futura Aerospace",
     "description": "Meta Futura Aerospace, based in Southampton, UK, is a pioneering aerospace company established in September 2023 with a clear mission to revolutionize Attitude and Orbit Control for small satellites.",
@@ -56009,6 +56447,7 @@
       "state_province": "Italy",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-meta-futura-aerospace",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -56016,7 +56455,6 @@
     "contactEmail": "info@metafuturaaerospace.com"
   },
   {
-    "id": "plugandplay-r-grid",
     "source": "plugandplay",
     "name": "R.grid",
     "description": "R.grid has built machine learning-based software for medical research to increase efficiency.",
@@ -56050,6 +56488,7 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-r-grid",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -56057,7 +56496,6 @@
     "contactEmail": "sales@rgrid.tech"
   },
   {
-    "id": "plugandplay-grakn-ai",
     "source": "plugandplay",
     "name": "grakn.ai",
     "description": "Grakn.ai is a database for artificial intelligence. Intelligent systems consume data that is too complex for current databases. To know more, intelligent systems need to collect and make sense of more information from the real world.",
@@ -56090,11 +56528,11 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-grakn-ai",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-pattern-project",
     "source": "plugandplay",
     "name": "Pattern Project",
     "description": "Pattern Project is an AI-powered production flow planner, enabling fashion brands and factories to leverage on-demand production to match supply with demand while avoiding overproduction & boosting profits.",
@@ -56127,11 +56565,11 @@
       "state_province": "Italy",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-pattern-project",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-oxford-cancer-analytics",
     "source": "plugandplay",
     "name": "Oxford Cancer Analytics",
     "description": "Enabling Curative Cancer Treatment Through Early Detection- Focused on Lung Cancer",
@@ -56165,6 +56603,7 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-oxford-cancer-analytics",
     "country": "United Kingdom",
     "alsoIn": [
       "cdl"
@@ -56176,7 +56615,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-earthena",
     "source": "plugandplay",
     "name": "Earthena",
     "description": "Pioneering Climate Value Analytics\nArchitecting Resilient Value in the Climate Economy",
@@ -56209,13 +56647,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-earthena",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-avioxx",
     "source": "plugandplay",
     "name": "Avioxx",
     "description": "Transforming waste hydrocarbons, destined for incineration or landfill, into high grade sustainable aviation fuel.",
@@ -56248,13 +56686,13 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-avioxx",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-isometric",
     "source": "plugandplay",
     "name": "Isometric",
     "description": "Isometric is a registry for high quality science-backed carbon removal credits.",
@@ -56287,6 +56725,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-isometric",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -56345,7 +56784,6 @@
     }
   },
   {
-    "id": "plugandplay-amygda",
     "source": "plugandplay",
     "name": "Amygda",
     "description": "Leveraging AI and Large Language Models to enable disruption-free maintenance operations, increasing operational efficiency & reducing maintenance cost.",
@@ -56378,13 +56816,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-amygda",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-airware",
     "source": "plugandplay",
     "name": "Airware",
     "description": "Two mobile apps to run all above the wing operations",
@@ -56417,13 +56855,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-airware",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-arcube",
     "source": "plugandplay",
     "name": "Arcube",
     "description": "Building the Future of Travel Extras and Ancillaries.",
@@ -56456,6 +56894,7 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-arcube",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -56473,7 +56912,6 @@
     ]
   },
   {
-    "id": "plugandplay-t-1",
     "source": "plugandplay",
     "name": "t+1",
     "description": "The next gen actuarial modelling platform for life and annuity products. Uniquely cloud native, GPU powered and no code.",
@@ -56506,11 +56944,11 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-t-1",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-innerworks-me",
     "source": "plugandplay",
     "name": "innerworks.me",
     "description": "Innerworks is a B2B2C SaaS company helping businesses leverage their customers behavioral data, while allowing for full ownership from end users.",
@@ -56543,13 +56981,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-innerworks-me",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-synthera-ai",
     "source": "plugandplay",
     "name": "Synthera.ai",
     "description": "AI Generated Financial Market Simulations and Analysis.",
@@ -56570,7 +57008,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mariana Barona",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/mariana-barona-09973b168/"
+      },
+      {
+        "name": "Lukas Schreiner",
+        "role": "CTO",
+        "linkedin": "http://www.linkedin.com/in/lukas-schreiner"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -56582,18 +57031,21 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-synthera-ai",
     "country": "United Kingdom",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-synthera-ai",
       "cdl-synthera-ai"
     ],
+    "foundersFrom": "ef-synthera-ai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-circuit-mind",
     "source": "plugandplay",
     "name": "Circuit Mind",
     "description": "AI that can automatically generate and optimize electronic circuit designs.",
@@ -56626,6 +57078,7 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-circuit-mind",
     "country": "United Kingdom",
     "alsoIn": [
       "cdl"
@@ -56652,7 +57105,6 @@
     ]
   },
   {
-    "id": "plugandplay-cardiatec-biosciences",
     "source": "plugandplay",
     "name": "CardiaTec Biosciences",
     "description": "CardiaTec is a digital biotechnology venture combining the power of AI and expert talent to redesign cardiovascular drug discovery.",
@@ -56686,6 +57138,7 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-cardiatec-biosciences",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -56693,7 +57146,6 @@
     "contactEmail": "info@cardiatec.ai"
   },
   {
-    "id": "plugandplay-artifact-ai",
     "source": "plugandplay",
     "name": "Artifact AI",
     "description": "AI Agent to manage accounting processes",
@@ -56726,11 +57178,11 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-artifact-ai",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-mintneuro",
     "source": "plugandplay",
     "name": "mintneuro",
     "description": "Chip design for neural implants",
@@ -56763,6 +57215,7 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-mintneuro",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -56800,7 +57253,6 @@
     ]
   },
   {
-    "id": "plugandplay-worldover",
     "source": "plugandplay",
     "name": "WorldOver",
     "description": "WorldOver makes physical product compliance so easy that any business can sell any product in any market.",
@@ -56833,6 +57285,7 @@
       "state_province": "Italy",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-worldover",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -56853,7 +57306,6 @@
     ]
   },
   {
-    "id": "plugandplay-sunswitch",
     "source": "plugandplay",
     "name": "SunSwitch",
     "description": "SunSwitch is a subscription-based solar and battery storage business.",
@@ -56886,11 +57338,11 @@
       "state_province": "France",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-sunswitch",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-clara",
     "source": "plugandplay",
     "name": "Clara",
     "description": "Your legal command centre: execute agreements, manage your stakeholders, and make more informed decisions, all from a single platform.",
@@ -56929,6 +57381,7 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-clara",
     "country": "United Kingdom",
     "alsoIn": [
       "500",
@@ -56938,9 +57391,9 @@
       "techstars-clara",
       "500-clara-clara-co"
     ],
+    "foundersFrom": "500-clara-clara-co",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-clara-clara-co",
     "rounds": [
       {
         "date": "2022-04-12",
@@ -56965,7 +57418,6 @@
     ]
   },
   {
-    "id": "plugandplay-axiom-therapeutics",
     "source": "plugandplay",
     "name": "Axiom Therapeutics",
     "description": "AI-powered covalent drug discovery for untreatable cancers",
@@ -56999,6 +57451,7 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-axiom-therapeutics",
     "country": "United Kingdom",
     "alsoIn": [
       "cdl"
@@ -57010,7 +57463,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-forg3d",
     "source": "plugandplay",
     "name": "Forg3D",
     "description": "Large-scale metal additive manufacturing",
@@ -57043,13 +57495,13 @@
       "state_province": "Spain",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-forg3d",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ai-gpr",
     "source": "plugandplay",
     "name": "AI GPR",
     "description": "UAV sensors with Artificial intelligence built in.\nGround Penetrating Radar",
@@ -57082,11 +57534,11 @@
       "state_province": "Italy",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-ai-gpr",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-zelim",
     "source": "plugandplay",
     "name": "Zelim",
     "description": "Zelim is a technology company that specializes in unmanned search, rescue and recover people with the help of technology.",
@@ -57119,6 +57571,7 @@
       "state_province": "Italy",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-zelim",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -57126,7 +57579,6 @@
     "websiteMovedTo": "zelim.com"
   },
   {
-    "id": "plugandplay-immaterial",
     "source": "plugandplay",
     "name": "Immaterial",
     "description": "Immaterial commercialises a technology to develop monolithic metallic organic frameworks (MOFs), a class of super-adsorbent nanomaterials with multiple applications in industry.",
@@ -57159,6 +57611,7 @@
       "state_province": "Italy",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-immaterial",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -57197,7 +57650,6 @@
     ]
   },
   {
-    "id": "plugandplay-prospectral",
     "source": "plugandplay",
     "name": "Prospectral",
     "description": "Prospectral provides material analytics for a range of industries by deploying hyperspectral capabilities on a chip.",
@@ -57230,6 +57682,7 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-prospectral",
     "country": "United Kingdom",
     "alsoIn": [
       "cdl"
@@ -57241,7 +57694,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-suji-bfr",
     "source": "plugandplay",
     "name": "Suji BFR",
     "description": "Smart compression training to reduce pain and improve performance",
@@ -57275,13 +57727,13 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-suji-bfr",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ai-io",
     "source": "plugandplay",
     "name": "ai.io",
     "description": "Headquartered in London with offices in the US, ai.io is an award-winning technology company that develops technology solutions to generate & analyze amateur & professional sports data, providing real-time analysis & reporting, creating valuable insights & outcomes.",
@@ -57314,13 +57766,13 @@
       "state_province": "Texas",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-ai-io",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-wild-ai",
     "source": "plugandplay",
     "name": "WILD.AI",
     "description": "WILD.AI is building a knowledge base of female datasets, across all ages, life stages, and ethnicity.",
@@ -57353,13 +57805,13 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-wild-ai",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-obvlo",
     "source": "plugandplay",
     "name": "Obvlo",
     "description": "Obvlo is an InfoTech firm that allows visitors to discover local restaurants, tourism sites, and events through apps or web-based platforms.",
@@ -57392,13 +57844,13 @@
       "state_province": "Austria",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-obvlo",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-monavate",
     "source": "plugandplay",
     "name": "Monavate",
     "description": "Transforming payments from a cost center into a revenue driver with fast, flexible, and scalable solutions tailored for global businesses.",
@@ -57431,6 +57883,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-monavate",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -57447,7 +57900,6 @@
     ]
   },
   {
-    "id": "plugandplay-gyre",
     "source": "plugandplay",
     "name": "Gyre",
     "description": "Gyre Energy is a cooling platform technology that cuts costs for cooling intensive operators.",
@@ -57480,13 +57932,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-gyre",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-intelligent-core",
     "source": "plugandplay",
     "name": "INTELLIGENT CORE",
     "description": "Automate your industry with artificial intelligence\nPowered by predictive & agentic AI, our CORE™ solutions autonomously optimize operations, reduce costs by up to 80%, & enhance efficiency. Our focus is on delivering sustainable growth across a wide range of industries.",
@@ -57519,6 +57971,7 @@
       "state_province": "France",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-intelligent-core",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -57537,7 +57990,6 @@
     ]
   },
   {
-    "id": "plugandplay-hypercritical",
     "source": "plugandplay",
     "name": "Hypercritical",
     "description": "Specialist AI engineers to automate control software delivery",
@@ -57570,6 +58022,7 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-hypercritical",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -57577,7 +58030,6 @@
     "websiteMovedTo": "hyperpilot.ai"
   },
   {
-    "id": "plugandplay-high-temperature-material-systems",
     "source": "plugandplay",
     "name": "High Temperature Material Systems",
     "description": "High Temperature Material Systems develops and manufactures high temperature advanced composite materials for thermal management.",
@@ -57610,11 +58062,11 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-high-temperature-material-systems",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sax-ai",
     "source": "plugandplay",
     "name": "Sax AI",
     "description": "Sax AI provides AI-agent-driven KYC onboarding and review services for financial institutions at a fraction of the time and cost of traditional outsourcing.",
@@ -57647,11 +58099,11 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-sax-ai",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-tg0-material-sensing",
     "source": "plugandplay",
     "name": "TG0 - Material Sensing",
     "description": "One material sensing touch, gesture, pressure and deformation without any additional electronic components.",
@@ -57684,11 +58136,11 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-tg0-material-sensing",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-accelerated-materials",
     "source": "plugandplay",
     "name": "Accelerated Materials",
     "description": "Nanomaterials development; nanomaterials synthesis scaleup",
@@ -57721,11 +58173,11 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-accelerated-materials",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-space-solar",
     "source": "plugandplay",
     "name": "Space Solar",
     "description": "Delivering a revolutionary vision to enable Net Zero and global energy security with Space-Based Solar Power.",
@@ -57758,11 +58210,11 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-space-solar",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-spaceflux",
     "source": "plugandplay",
     "name": "Spaceflux",
     "description": "Space Safety Services for a Sustainable Space Environment",
@@ -57795,6 +58247,7 @@
       "state_province": "Italy",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-spaceflux",
     "country": "United Kingdom",
     "alsoIn": [
       "cdl"
@@ -57837,7 +58290,6 @@
     }
   },
   {
-    "id": "plugandplay-chimera-energy",
     "source": "plugandplay",
     "name": "Chimera Energy",
     "description": "Portable energy storage for extreme cold environments",
@@ -57870,11 +58322,11 @@
       "state_province": "France",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-chimera-energy",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-amorphous",
     "source": "plugandplay",
     "name": "Amorphous",
     "description": "Turning unstructured clinical data into standardized, queryable intelligence.",
@@ -57907,6 +58359,7 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-amorphous",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -57923,7 +58376,6 @@
     ]
   },
   {
-    "id": "plugandplay-khott-biotech",
     "source": "plugandplay",
     "name": "KHOTT BIOTECH",
     "description": "KHOTT BIOTECH offers an innovative, antibiotic-free and light-powered solution for chronic wound infections through its self-contained, portable PDT patch.",
@@ -57956,11 +58408,11 @@
       "state_province": "Indiana",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-khott-biotech",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-syntheticgestalt",
     "source": "plugandplay",
     "name": "SyntheticGestalt",
     "description": "SyntheticGestalt develops machine learning models for drug discovery and software for facilitating and automating research.",
@@ -57994,6 +58446,7 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-syntheticgestalt",
     "country": "United Kingdom",
     "alsoIn": [
       "jstartup"
@@ -58003,7 +58456,6 @@
     ]
   },
   {
-    "id": "plugandplay-cdo2",
     "source": "plugandplay",
     "name": "CDO2",
     "description": "CDO2 develops new techniques for understanding and monitoring electric vehicle (EV) batteries.",
@@ -58036,11 +58488,11 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-cdo2",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-naturemetrics",
     "source": "plugandplay",
     "name": "NatureMetrics",
     "description": "NatureMetrics converts the complexities of nature into actionable insights to inform the best decisions for nature, powered by eDNA.",
@@ -58073,6 +58525,7 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-naturemetrics",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -58099,7 +58552,6 @@
     ]
   },
   {
-    "id": "plugandplay-syd",
     "source": "plugandplay",
     "name": "SYD",
     "description": "The AI mentor for people & organizations | Empower your people and increase their happiness, productivity & retention",
@@ -58133,11 +58585,11 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-syd",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-silveray",
     "source": "plugandplay",
     "name": "Silveray",
     "description": "Silveray develop affordable large-area direct conversion detectors for the X-ray imaging market.",
@@ -58171,6 +58623,7 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-silveray",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -58221,7 +58674,6 @@
     }
   },
   {
-    "id": "plugandplay-automata",
     "source": "plugandplay",
     "name": "Automata",
     "description": "Automata is a global biotech company providing robotic automation solutions to the life sciences industry.",
@@ -58255,11 +58707,11 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-automata",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ambienttechnologies",
     "source": "plugandplay",
     "name": "ambienttechnologies",
     "description": "Decentralized sensor network",
@@ -58292,11 +58744,11 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-ambienttechnologies",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-geotechnical-observations",
     "source": "plugandplay",
     "name": "Geotechnical Observations",
     "description": "Geotechnical Observations provides structural and geotechnical instrumentation and monitoring services for civil engineering projects.",
@@ -58329,11 +58781,11 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-geotechnical-observations",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-transdermal-diagnostics-ltd",
     "source": "plugandplay",
     "name": "Transdermal Diagnostics Ltd",
     "description": "Transdermal Diagnostics is a technology platform to improve the prevention, diagnosis, and management of chronic conditions with diabetes.",
@@ -58366,11 +58818,11 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-transdermal-diagnostics-ltd",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-planets-water",
     "source": "plugandplay",
     "name": "Planets Water",
     "description": "Our continued strive to create global recognition, technical advancement and high quality low priced goods at manufacturer’s wholesale prices enable a substantial profit to distributor’s worldwide.",
@@ -58403,11 +58855,11 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-planets-water",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-acua-ocean",
     "source": "plugandplay",
     "name": "Acua Ocean",
     "description": "ACUA Ocean is a maritime cleantech startup. We design, develop and deploy unmanned surface vessels (H-USV), for open ocean monitoring and data collection.",
@@ -58440,11 +58892,11 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-acua-ocean",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-nuspec-oil-ltd",
     "source": "plugandplay",
     "name": "Nuspec Oil Ltd",
     "description": "Nuspec Oil produce biodegradable and thermo-stable base oils for lubricants.",
@@ -58477,11 +58929,11 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-nuspec-oil-ltd",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-orthox-ltd",
     "source": "plugandplay",
     "name": "Orthox Ltd.",
     "description": "Orthox develops tissue regenerative implants that address large injuries to cartilage tissues in which early osteoarthritis may be present.",
@@ -58514,8 +58966,14 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-orthox-ltd",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-orthox"
+    ],
     "rounds": [
       {
         "date": "2022-02-09",
@@ -58531,7 +58989,6 @@
     ]
   },
   {
-    "id": "plugandplay-industrial-phycology",
     "source": "plugandplay",
     "name": "Industrial Phycology",
     "description": "Industrial Phycology has designed and patented a system to harness the power of algae to remove nutrients.",
@@ -58564,6 +59021,7 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-industrial-phycology",
     "country": "United Kingdom",
     "alsoIn": [
       "eic"
@@ -58584,7 +59042,6 @@
     ]
   },
   {
-    "id": "plugandplay-sensor-coating-systems",
     "source": "plugandplay",
     "name": "Sensor Coating Systems",
     "description": "Sensor Coating System offers temperature measurement services.",
@@ -58617,11 +59074,11 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-sensor-coating-systems",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-tractable-tractable-ai-2",
     "source": "plugandplay",
     "name": "Tractable",
     "description": "We apply AI to assess, repair and protect cars and homes.",
@@ -58655,6 +59112,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-tractable-tractable-ai-2",
     "country": "United Kingdom",
     "alsoIn": [],
     "sameAs": [
@@ -58720,7 +59178,6 @@
     ]
   },
   {
-    "id": "plugandplay-beam",
     "source": "plugandplay",
     "name": "BEAM",
     "description": "In-cloud agentic AI Financial Personalization Engine: turns data silos into VIP service for every client, scaling revenue, loyalty and efficiency.",
@@ -58753,11 +59210,11 @@
       "state_province": "France",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-beam",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-gradient-labs-ai",
     "source": "plugandplay",
     "name": "Gradient Labs AI",
     "description": "Gradient Labs automates customer operations in financial services with AI agents.",
@@ -58790,11 +59247,11 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-gradient-labs-ai",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-travlr-id",
     "source": "plugandplay",
     "name": "Travlr ID",
     "description": "Travlr ID is a decentralized digital identity platform that enables seamless, portable travel profiles across the entire global travel supply chain.",
@@ -58827,11 +59284,11 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-travlr-id",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-swiipr-technologies",
     "source": "plugandplay",
     "name": "Swiipr Technologies",
     "description": "Swiipr Technologies delivers a superior customer experience while being contactless.",
@@ -58864,11 +59321,11 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-swiipr-technologies",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-hydrologiq",
     "source": "plugandplay",
     "name": "Hydrologiq",
     "description": "Hydrologiq turns a complex hydrogen supply chain into easily-deployable solutions. Unlocking and accelerating the transition to Net Zero.",
@@ -58901,6 +59358,7 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-hydrologiq",
     "country": "United Kingdom",
     "alsoIn": [
       "antler"
@@ -58913,7 +59371,6 @@
     "websiteMovedTo": "logiqsystems.com"
   },
   {
-    "id": "plugandplay-upli",
     "source": "plugandplay",
     "name": "Upli",
     "description": "Giving infant an healthy start in life",
@@ -58946,11 +59403,11 @@
       "state_province": "Italy",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-upli",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ascension-earth-resources-ltd",
     "source": "plugandplay",
     "name": "Ascension Earth Resources Ltd",
     "description": "The company focuses on extracting critical minerals from volcanic sources, which are essential for applications in renewable energy, aerospace, electronics, and medical devices. These minerals are utilized in the production of components such as magnets, alloys, and imaging technologies.",
@@ -58983,11 +59440,11 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-ascension-earth-resources-ltd",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-floatsync-ltd",
     "source": "plugandplay",
     "name": "FloatSync Ltd",
     "description": "Recycles plastics to high purity on site, with its own machine design and a special liquid.",
@@ -59020,15 +59477,15 @@
       "state_province": "",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-floatsync-ltd",
     "country": "United Kingdom",
-    "alsoIn": [],
     "descriptionOriginal": "独自の機械式構造と特殊な化学処理液を組み合わせ、オンサイトでの高純度プラスチックリサイクルを実現する",
+    "alsoIn": [],
     "sameAs": [
       "plugandplay-floatsync"
     ]
   },
   {
-    "id": "plugandplay-unbound",
     "source": "plugandplay",
     "name": "Unbound",
     "description": "Unbound is an online crowd-funded publisher that allows authors to pitch their book ideas directly to readers.",
@@ -59061,6 +59518,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-unbound",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -59076,7 +59534,6 @@
     ]
   },
   {
-    "id": "plugandplay-stemma-ai",
     "source": "plugandplay",
     "name": "Stemma AI",
     "description": "Stemma AI is an automated data catalog platform that enables marine insurers to discover and trust fragmented data to accelerate complex claims processing.",
@@ -59109,6 +59566,7 @@
       "state_province": "France",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-stemma-ai",
     "country": "United Kingdom",
     "alsoIn": [
       "techstars"
@@ -59120,7 +59578,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-hyponomy",
     "source": "plugandplay",
     "name": "Hyponomy",
     "description": "Hyponomy turns regulated credit, insurance and wealth products into governed, agent-ready services that AI channels like ChatGPT, Claude and Gemini can discover, explain, qualify, activate and enable direct usage of under the financial institution’s controls.",
@@ -59153,11 +59610,11 @@
       "state_province": "France",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-hyponomy",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-appliedatomics-space",
     "source": "plugandplay",
     "name": "appliedatomics.space",
     "description": "Advanced propulsion for mobility in space",
@@ -59190,11 +59647,11 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-appliedatomics-space",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-bond-credit",
     "source": "plugandplay",
     "name": "bond.credit",
     "description": "bond.credit turns verifiable AI-agent performance into underwriting intelligence and investable financial products.",
@@ -59227,11 +59684,11 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-bond-credit",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-textmine",
     "source": "plugandplay",
     "name": "Textmine",
     "description": "Document compliance for regulated industries.",
@@ -59264,11 +59721,11 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-textmine",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-scalpel",
     "source": "plugandplay",
     "name": "Scalpel",
     "description": "Scalpel provides a platform to optimize surgical procedures in clinics and hospitals.",
@@ -59301,11 +59758,11 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-scalpel",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-panda-surgical",
     "source": "plugandplay",
     "name": "Panda Surgical",
     "description": "Handheld robotic platform with AI software for minimally invasive neurosurgery.",
@@ -59336,6 +59793,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-panda-surgical",
     "country": "United Kingdom",
     "alsoIn": []
   },
@@ -59674,7 +60132,12 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-chronosdx"
+    ]
   },
   {
     "id": "sosv-danu-robotics",
@@ -60052,7 +60515,12 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-lighthearted-ai"
+    ]
   },
   {
     "id": "sosv-cocoon",
@@ -60313,7 +60781,12 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-reach-industries"
+    ]
   },
   {
     "id": "sosv-vitarka-therapeutics",
@@ -60481,7 +60954,12 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-untap"
+    ]
   },
   {
     "id": "sosv-thefutures-io",
@@ -62117,7 +62595,12 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-flowbio"
+    ]
   },
   {
     "id": "sosv-machine-medicine-technologies",
@@ -63394,6 +63877,91 @@
     }
   },
   {
+    "id": "cdl-arda-biomaterials",
+    "source": "cdl",
+    "name": "Arda Biomaterials",
+    "description": "Arda Biomaterials is a materials science company creating a leather alternative from brewery waste for use in the fashion industry.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/06/Arda-Biomaterials-Logo.png",
+    "website": "https://www.arda.bio",
+    "sourceUrl": "https://creativedestructionlab.com/companies/arda-biomaterials/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2022,
+    "program": "Creative Destruction Lab Oxford",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Brett Cotten",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/brett-a-cotten"
+      },
+      {
+        "name": "Edward TJ Mitchell",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/edward-j-mitchell/"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/arda-biomaterials/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "ef",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "ef-arda-biomaterials",
+      "plugandplay-arda-biomaterials"
+    ],
+    "websiteFrom": "plugandplay-arda-biomaterials",
+    "foundersFrom": "ef-arda-biomaterials",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-04-29",
+        "stage": "",
+        "amountEur": 4616196,
+        "investors": [
+          "Clean Growth Fund",
+          "Green Angel Ventures",
+          "Kadmos Capital",
+          "Oyster Bay Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/4D488B36-D8D6-479C-8F05-5F1190170C91"
+      },
+      {
+        "date": "2023-06-12",
+        "stage": "Pre-Seed",
+        "amountEur": 1283877,
+        "investors": [
+          "Angel Investors",
+          "Clean Growth Fund",
+          "Plug and Play",
+          "Satgana",
+          "Serpentine Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3DA4F459-AD03-44DC-A845-9E40290C68E3"
+      }
+    ]
+  },
+  {
     "id": "cdl-asteroid-mining-corporation",
     "source": "cdl",
     "name": "Asteroid Mining Corporation",
@@ -63855,7 +64423,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alex Lempka",
+        "role": "CEO",
+        "linkedin": "http://linkedin.com/in/alexander-lempka-67494b109"
+      },
+      {
+        "name": "Nick Carmont",
+        "role": "Founding CTO",
+        "linkedin": "https://www.linkedin.com/in/ncarmont/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -63867,11 +64446,14 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
+      "ef",
       "plugandplay"
     ],
     "sameAs": [
+      "ef-connect-earth",
       "plugandplay-connect-earth"
     ],
+    "foundersFrom": "ef-connect-earth",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -64084,6 +64666,50 @@
     ]
   },
   {
+    "id": "cdl-dapio-previously-paymob",
+    "source": "cdl",
+    "name": "Dapio (previously Paymob)",
+    "description": "Dapio developed a contactless payment rail for mobile business apps that enables mobile phones to act as payment card terminals. Authorized by the Financial Conduct Authority (FCA), Dapio accepts all major cards and does not require any hardware other than smartphones. Dapio is currently focused on offering the product to technology vendors who serve SMEs/merchants.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Dapio.png",
+    "website": "https://paymobtech.com",
+    "sourceUrl": "https://creativedestructionlab.com/companies/dapio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Creative Destruction Lab Oxford",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/dapio",
+      "twitter": "https://twitter.com/paymobtech",
+      "facebook": "https://facebook.com/paymobtech/",
+      "crunchbase": "https://crunchbase.com/organization/paymob-smart-payments"
+    },
+    "extra": {
+      "country": ""
+    },
+    "formerNames": [
+      "Paymob"
+    ],
+    "country": "United Kingdom",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-dapio"
+    ]
+  },
+  {
     "id": "cdl-digilab",
     "source": "cdl",
     "name": "digiLab",
@@ -64178,7 +64804,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Federico Paoletti",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/federico-paoletti/"
+      },
+      {
+        "name": "Andrea Mambrini",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/mambrini/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -64189,7 +64826,13 @@
       "country": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-exogene"
+    ],
+    "foundersFrom": "ef-exogene"
   },
   {
     "id": "cdl-eye-to-the-future-limited",
@@ -64687,6 +65330,54 @@
     }
   },
   {
+    "id": "cdl-lumi-space",
+    "source": "cdl",
+    "name": "Lumi Space",
+    "description": "Lumi Space has developed an API as a service that precisely locates objects in space 1000 times more precisely than the competition leveraging ground lasers and machine learning. The API provides space situational awareness data and insights for satellite operators and governments which helps reduce the strain to identify and manage collision warnings thanks to a false positive rate below 10% (The current state of the art gives a 99.9% false positive), allowing to save up to €40K EUR for each manoeuver in fuel and satellite lifetime.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/Lumi-Space-Logo.png",
+    "website": "https://lumi.space/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/lumi-space/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Space"
+    ],
+    "year": 2022,
+    "program": "Creative Destruction Lab",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Hira Virdee",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/hira-virdee-75987930/"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-lumi-space"
+    ],
+    "foundersFrom": "ef-lumi-space"
+  },
+  {
     "id": "cdl-marinatex",
     "source": "cdl",
     "name": "MarinaTex",
@@ -64721,6 +65412,59 @@
     },
     "country": "United Kingdom",
     "alsoIn": []
+  },
+  {
+    "id": "cdl-material-difference",
+    "source": "cdl",
+    "name": "Material Difference",
+    "description": "Material Difference is a Cambridge University spin‐out developing an explainable AI solution that integrates geological, geophysical, geochemical, and historical drilling data to optimize drill targeting. It addresses the inefficiencies of traditional, gut‐feel exploration methods that lead to excessive, costly drilling and suboptimal resource confidence. The technology has demonstrated a reduction in data requirements by over 50% to achieve equivalent resource confidence, as validated through extensive back‐testing and early customer engagements.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/07/Material-Difference-CDL.jpg",
+    "website": "https://www.linkedin.com/in/gabrielyoong/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/material-difference/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Minerals"
+    ],
+    "year": 2025,
+    "program": "Creative Destruction Lab",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Gabriel Yoong",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/gabrielyoong/"
+      },
+      {
+        "name": "Luke Cullen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/luke-cullen-41a560134"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-material-difference"
+    ],
+    "foundersFrom": "ef-material-difference"
   },
   {
     "id": "cdl-mindgard",
@@ -66301,6 +67045,63 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mariana Barona",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/mariana-barona-09973b168/"
+      },
+      {
+        "name": "Lukas Schreiner",
+        "role": "CTO",
+        "linkedin": "http://www.linkedin.com/in/lukas-schreiner"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "ef",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "ef-synthera-ai",
+      "plugandplay-synthera-ai"
+    ],
+    "foundersFrom": "ef-synthera-ai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "cdl-syntonym",
+    "source": "cdl",
+    "name": "Syntonym",
+    "description": "Syntonym specializes in generative AI-powered lossless anonymization, focusing on real-time anonymization of faces and license plates in vehicle cameras for OEMs and Tier 1 suppliers. Its proprietary GAN-based technology stands out by offering hyper-realistic anonymization that preserves data utility for AI and machine learning applications. With flexible deployment optimized for both mobile and desktop CPUs, Syntonym's solution uniquely generates synthetic faces in real time, ensuring strong privacy protection without compromising data quality.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/Syntonym-CDL.jpg",
+    "website": "https://syntonym.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/syntonym/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2024,
+    "program": "Creative Destruction Lab Paris",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "",
@@ -66313,13 +67114,51 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
-      "plugandplay"
+      "alchemist",
+      "itucekirdek"
     ],
     "sameAs": [
-      "plugandplay-synthera-ai"
+      "alchemist-syntonym",
+      "itucekirdek-syntonym"
     ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "rounds": [
+      {
+        "date": "2025-01-16",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Teknoloji ve İnovasyon Fonu"
+        ],
+        "url": "https://funding.tech.eu/deals/4D7B80A4-4F7C-4C57-B43F-D3FFBA71CCA2"
+      },
+      {
+        "date": "2023-08-23",
+        "stage": "Seed",
+        "amountEur": 832948,
+        "investors": [
+          "Alchemy VC",
+          "APY Ventures",
+          "INVEST 101",
+          "Simya VC",
+          "TT Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/BC39449A-E26A-4D51-96EA-3CDBD8BAAAFC"
+      },
+      {
+        "date": "2021-08-16",
+        "stage": "Seed",
+        "amountEur": 331295,
+        "investors": [
+          "Albaraka Portfolio Management",
+          "Bilişim Vadisi Venture Capital Investment Fund",
+          "Duran Cesur",
+          "Lima Ventures",
+          "Onur Yaşamtepe",
+          "TT Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/536CEED2-E873-4651-85EB-871FE2337DAF"
+      }
+    ]
   },
   {
     "id": "cdl-testcard",
@@ -66846,9 +67685,9 @@
     "sameAs": [
       "yc-syrona-health"
     ],
+    "foundersFrom": "yc-syrona-health",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-syrona-health"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-uxcam",
@@ -66902,9 +67741,9 @@
     "sameAs": [
       "500-uxcam"
     ],
+    "foundersFrom": "500-uxcam",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-uxcam",
     "rounds": [
       {
         "date": "2021-11-17",
@@ -67648,9 +68487,9 @@
     "sameAs": [
       "yc-autone"
     ],
+    "foundersFrom": "yc-autone",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-autone",
     "rounds": [
       {
         "date": "2024-10-16",
@@ -68137,9 +68976,9 @@
     "sameAs": [
       "yc-questdb"
     ],
+    "foundersFrom": "yc-questdb",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-questdb"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-supercede",
@@ -69232,10 +70071,10 @@
     "sameAs": [
       "500-thriva"
     ],
+    "foundersFrom": "500-thriva",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@thriva.co",
-    "foundersFrom": "500-thriva",
     "rounds": [
       {
         "date": "2020-05-25",
@@ -69399,9 +70238,9 @@
     "sameAs": [
       "500-charlie"
     ],
+    "foundersFrom": "500-charlie",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-charlie"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-ai-build",
@@ -70117,14 +70956,57 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
-      "500"
+      "500",
+      "ef"
     ],
     "sameAs": [
-      "500-hubble"
+      "500-hubble",
+      "ef-hubble"
     ],
+    "foundersFrom": "500-hubble",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-hubble"
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "seedcamp-reedsy",
+    "source": "seedcamp",
+    "name": "Reedsy",
+    "description": "A community of top publishing professionals to create amazing books.",
+    "logo": "",
+    "website": "http://reedsy.com",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace"
+    ],
+    "year": 2014,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-reedsy"
+    ]
   },
   {
     "id": "seedcamp-elliptic",
@@ -70309,9 +71191,9 @@
     "sameAs": [
       "500-erply"
     ],
+    "foundersFrom": "500-erply",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-erply"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "startmate-evidentful",
@@ -72673,7 +73555,7 @@
     "id": "eic-ixaris-technologies",
     "source": "eic",
     "name": "Ixaris Technologies",
-    "description": "G.",
+    "description": "",
     "logo": "",
     "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/666363",
@@ -74281,7 +75163,7 @@
     "name": "Reedsy",
     "description": "Connecting authors and publishers with the world`s best publishing professionals to create high-quality books",
     "logo": "",
-    "website": "",
+    "website": "http://reedsy.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/734046",
     "location": "London, United Kingdom",
     "region": "",
@@ -74318,7 +75200,13 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-reedsy"
+    ],
+    "websiteFrom": "seedcamp-reedsy"
   },
   {
     "id": "eic-aie",
@@ -76683,7 +77571,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shahram Mossayebi",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/mossayebi/"
+      },
+      {
+        "name": "Patrick Camilleri",
+        "role": "Cofounder",
+        "linkedin": "https://www.linkedin.com/in/patrikcamilleri/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -76705,7 +77604,13 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-crypto-quantique"
+    ],
+    "foundersFrom": "ef-crypto-quantique"
   },
   {
     "id": "eic-lightsense-technologies",
@@ -76854,7 +77759,7 @@
     "name": "Orthox",
     "description": "FibroFix™ Cartilage is a well characterised, regenerative orthopaedic repair product to address the unmet and pressing clinical need of large and/or osteoarthritic articular cartilage lesions in the knee, developed by Orthox.",
     "logo": "",
-    "website": "",
+    "website": "https://orthox.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/947454",
     "location": "Abingdon, United Kingdom",
     "region": "",
@@ -76891,7 +77796,26 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-orthox-ltd"
+    ],
+    "websiteFrom": "plugandplay-orthox-ltd",
+    "rounds": [
+      {
+        "date": "2022-02-09",
+        "stage": "Series A",
+        "amountEur": 10931351,
+        "investors": [
+          "Oxford Technology and Innovations EIS Fund (OTIF)",
+          "Parkwalk",
+          "Perivoli Innovations"
+        ],
+        "url": "https://funding.tech.eu/deals/ACDD6B77-89F4-407E-968A-A97B3B27E94F"
+      }
+    ]
   },
   {
     "id": "eic-deep-branch-biotechnology",

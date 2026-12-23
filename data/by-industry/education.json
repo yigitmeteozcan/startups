@@ -3361,7 +3361,18 @@
       "title": "Voice-Based English Tutoring App MyBuddy Merges With a Friend: Edwin | EdSurge News",
       "url": "https://www.edsurge.com/news/2020-03-03-voice-based-english-tutoring-app-mybuddy-merges-with-a-friend-edwin",
       "date": "2020-03-03"
-    }
+    },
+    "rounds": [
+      {
+        "date": "2018-01-01",
+        "stage": "",
+        "amountEur": 1250730,
+        "investors": [
+          "Maxfield Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/CFBA773E-6F29-49CB-CD4A-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-acely",
@@ -12866,7 +12877,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-jackett"
+    ]
   },
   {
     "id": "500-jumpcut",
@@ -13460,6 +13476,9 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "500-open-presence"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "sales@moderncampus.com"
@@ -13869,8 +13888,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/moderncampus",
+      "twitter": "https://x.com/themoderncampus",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13878,7 +13897,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "500-presence"
+    ]
   },
   {
     "id": "500-pandai",
@@ -14213,7 +14235,12 @@
       "country": "Chile"
     },
     "country": "Chile",
-    "alsoIn": []
+    "alsoIn": [
+      "platanus"
+    ],
+    "sameAs": [
+      "platanus-salduu"
+    ]
   },
   {
     "id": "500-qirnas-holdings-limited",
@@ -15373,7 +15400,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "era"
+    ],
+    "sameAs": [
+      "era-admittedly"
+    ]
   },
   {
     "id": "500-ostaz",
@@ -16780,7 +16812,7 @@
     "name": "Jackett",
     "description": "AI-powered personalized assessments for educators.",
     "logo": "",
-    "website": "",
+    "website": "https://jackett.io",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -16809,7 +16841,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/jackett/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -16819,7 +16851,13 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-coteach"
+    ],
+    "websiteFrom": "500-coteach"
   },
   {
     "id": "ef-code-kingdoms",
@@ -18825,9 +18863,9 @@
       "yc-turing-college",
       "startupwiseguys-turing-college"
     ],
+    "foundersFrom": "yc-turing-college",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-turing-college",
     "rounds": [
       {
         "date": "2021-09-06",

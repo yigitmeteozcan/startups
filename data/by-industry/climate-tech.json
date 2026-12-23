@@ -3582,7 +3582,12 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-salient-energy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@salientenergyinc.com"
@@ -3785,7 +3790,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daan Weddepohl",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2459488",
       "twitter": "https://twitter.com/peerby",
@@ -3797,7 +3808,13 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": [],
+    "alsoIn": [
+      "founderinstitute"
+    ],
+    "sameAs": [
+      "founderinstitute-peerby"
+    ],
+    "foundersFrom": "founderinstitute-peerby",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -4395,9 +4412,9 @@
     "sameAs": [
       "yc-green-canopy-node"
     ],
+    "foundersFrom": "yc-green-canopy-node",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-green-canopy-node"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-valueco",
@@ -5753,9 +5770,9 @@
     "sameAs": [
       "era-wattsup"
     ],
+    "foundersFrom": "era-wattsup",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "era-wattsup"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-powerbox-technology",
@@ -9814,9 +9831,9 @@
     "sameAs": [
       "sosv-carbon-bridge"
     ],
+    "foundersFrom": "sosv-carbon-bridge",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-carbon-bridge"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-thisfish",
@@ -15400,7 +15417,7 @@
     "name": "Grove",
     "description": "Technology for local, healthy food. Products that help people grow their own food right where they live.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5313/b897/c1be/43a5/5a00/0006/original/grove-305x305.jpg",
-    "website": "",
+    "website": "http://www.grovelabs.io",
     "location": "Somerville, Massachusetts, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -15430,7 +15447,13 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-grove-grovelabs-io"
+    ],
+    "websiteFrom": "plugandplay-grove-grovelabs-io"
   },
   {
     "id": "techstars-given-goods",
@@ -15597,7 +15620,7 @@
     "name": "Flite Material Sciences",
     "description": "FLITE is developing a technique to prevent ice, rust and fouling on surfaces using clean lasers instead of toxic coatings.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5c45d9d8a36c1177cd000040/original/FLITE-1_%28small%29.jpg",
-    "website": "",
+    "website": "http://www.flite.tech",
     "location": "Montréal, Quebec, Canada",
     "region": "Americas",
     "subregion": "North America",
@@ -15627,7 +15650,15 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-flite-material-sciences"
+    ],
+    "websiteFrom": "plugandplay-flite-material-sciences",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-five-letter-foods",
@@ -16880,7 +16911,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-hydroleap"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -20120,6 +20156,7 @@
       "plugandplay"
     ],
     "sameAs": [
+      "plugandplay-oobli-fka-joywell-foods-miraculex",
       "plugandplay-oobli"
     ],
     "websiteStatus": "ok",
@@ -20420,7 +20457,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-green-li-ion"
+    ]
   },
   {
     "id": "sosv-cleanrobotics",
@@ -21277,7 +21319,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-amber-agriculture"
+    ]
   },
   {
     "id": "sosv-allozymes",
@@ -21343,7 +21390,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-allozymes"
+    ]
   },
   {
     "id": "sosv-keel-labs",
@@ -22855,9 +22907,11 @@
     },
     "country": "Singapore",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-sungreenh2",
       "cdl-sungreenh2"
     ]
   },
@@ -23906,13 +23960,18 @@
       "linkedin": "https://linkedin.com/company/khepra",
       "twitter": "https://twitter.com/KhepraCo",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://crunchbase.com/organization/khepra"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-khepra"
+    ]
   },
   {
     "id": "sosv-spintex",
@@ -24541,7 +24600,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-divigas"
+    ]
   },
   {
     "id": "sosv-lingrove",
@@ -24852,8 +24916,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Hong Kong",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-neptune-robotics"
+    ]
   },
   {
     "id": "sosv-nature-preserve",
@@ -25021,7 +25090,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-drip-ai"
+    ]
   },
   {
     "id": "sosv-puna-bio",

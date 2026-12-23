@@ -186,8 +186,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2014
+    "alsoIn": [
+      "500"
+    ],
+    "founded": 2014,
+    "sameAs": [
+      "500-remix"
+    ]
   },
   {
     "id": "yc-meter-feeder",
@@ -738,8 +743,13 @@
     },
     "extra": {},
     "country": "Mexico",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "500-shuttle-central"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Transporte turístico de pasajeros recupera ritmo de crecimiento tras la pandemia",
@@ -1042,9 +1052,9 @@
     "sameAs": [
       "yc-brumby"
     ],
+    "foundersFrom": "yc-brumby",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-brumby"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "antler-cautio",
@@ -1479,9 +1489,9 @@
     "sameAs": [
       "surge-locad"
     ],
+    "foundersFrom": "surge-locad",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "surge-locad"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "antler-logice",
@@ -3877,10 +3887,12 @@
     },
     "country": "Japan",
     "alsoIn": [
+      "jstartup",
       "plugandplay"
     ],
     "sameAs": [
-      "plugandplay-whill"
+      "plugandplay-whill",
+      "jstartup-whill-inc"
     ]
   },
   {
@@ -4210,13 +4222,18 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/zestyapp"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-zesty"
+    ]
   },
   {
     "id": "500-tailored",
@@ -4491,7 +4508,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Satoshi Sugie",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kenji Goho",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Muneaki Fukuoka",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Junpei Naito",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -4502,7 +4540,15 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [
+      "500",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "500-whill",
+      "plugandplay-whill"
+    ],
+    "foundersFrom": "500-whill"
   },
   {
     "id": "jstartup-cocoa-motors-inc",
@@ -4578,7 +4624,8 @@
       "plugandplay"
     ],
     "sameAs": [
-      "plugandplay-sora-technology"
+      "plugandplay-sora-technology",
+      "plugandplay-sora-tech"
     ]
   },
   {
@@ -7824,7 +7871,7 @@
     "id": "eic-heycharge",
     "source": "eic",
     "name": "HeyCharge",
-    "description": ": SecureCharge FLEX: Offline, smart and inclusive EV charging propelling the electric mobility transition",
+    "description": "SecureCharge FLEX: Offline, smart and inclusive EV charging propelling the electric mobility transition",
     "logo": "",
     "website": "https://heycharge.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101297585",
@@ -7888,9 +7935,9 @@
     "sameAs": [
       "yc-heycharge"
     ],
+    "foundersFrom": "yc-heycharge",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-heycharge",
     "rounds": [
       {
         "date": "2026-02-18",

@@ -6451,6 +6451,9 @@
     },
     "country": "Mexico",
     "alsoIn": [],
+    "sameAs": [
+      "500-first-job"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10772,13 +10775,18 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/gantto"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-gantto"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "tomsplanner.com"
@@ -11215,7 +11223,19 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2019-07-01",
+        "stage": "Seed",
+        "amountEur": 2500000,
+        "investors": [
+          "Acadian Ventures",
+          "InReach Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/FBE34301-226F-4151-DDEF-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-teleborder",

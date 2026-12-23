@@ -209,7 +209,32 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2017-07-07",
+        "stage": "",
+        "amountEur": 4000000,
+        "investors": [
+          "Arthur Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/0B08D4C1-B64E-450F-C4D6-08D91092C887"
+      },
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 893735,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/62465396-7A82-4C2C-C4D4-08D91092C887"
+      },
+      {
+        "date": "2013-12-01",
+        "stage": "Seed",
+        "amountEur": 29388,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B87C339D-4E21-4D19-C4D5-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-classwallet",
@@ -1462,9 +1487,9 @@
     "sameAs": [
       "500-arc"
     ],
+    "foundersFrom": "500-arc",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-arc"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-zzish",
@@ -1994,9 +2019,9 @@
     "sameAs": [
       "500-zoog-a-i"
     ],
+    "foundersFrom": "500-zoog-a-i",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-zoog-a-i"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-blue-studios",
@@ -2053,9 +2078,9 @@
     "sameAs": [
       "500-blue-studios-io-bluestudios"
     ],
+    "foundersFrom": "500-blue-studios-io-bluestudios",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-blue-studios-io-bluestudios"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-tutornow",
@@ -9196,7 +9221,7 @@
     "name": "Jewelbots",
     "description": "Jewelbots are programmable friendship bracelets designed to inspire future engineers",
     "logo": "https://apimg.techstars.com/connect/images/image_files/560c340b8083208bf7000001/original/Jewelbots_-_Icon_white.png",
-    "website": "",
+    "website": "https://jewelbots.com",
     "location": "New York City, New York, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -9213,7 +9238,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Brooke Moreland",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Maria Paula Saba",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sara Chipps",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/jewliebots",
       "twitter": "https://twitter.com/jewelbots",
@@ -9226,7 +9267,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-jewelbots"
+    ],
+    "websiteFrom": "500-jewelbots",
+    "foundersFrom": "500-jewelbots",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hi@jewelbots.com"
   },
   {
     "id": "techstars-iqid-technology",
@@ -11773,13 +11824,18 @@
     ],
     "social": {
       "linkedin": "https://linkedin.com/company/neon-wild",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://twitter.com/neon__wild",
+      "facebook": "https://facebook.com/TheNeonWild/",
+      "crunchbase": "https://crunchbase.com/organization/neon-wild"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-neon-wild"
+    ]
   },
   {
     "id": "speedrun-schemata",
@@ -13494,9 +13550,9 @@
       "yc-turing-college",
       "eic-turing-college"
     ],
+    "foundersFrom": "yc-turing-college",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-turing-college",
     "rounds": [
       {
         "date": "2021-09-06",

@@ -2753,8 +2753,13 @@
     },
     "extra": {},
     "country": "Mexico",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "500-plerk"
+    ],
     "latestNews": {
       "title": "Startups mexicanas Minu y Plerk se fusionan para reforzar mercado de las prestaciones",
       "url": "https://www.bloomberglinea.com/2023/02/20/startups-mexicanas-minu-y-plerk-se-fusionan-para-reforzar-mercado-de-las-prestaciones/",
@@ -5152,8 +5157,13 @@
     },
     "extra": {},
     "country": "Mexico",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "500-shuttle-central"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Transporte turístico de pasajeros recupera ritmo de crecimiento tras la pandemia",
@@ -8070,6 +8080,9 @@
     },
     "country": "Mexico",
     "alsoIn": [],
+    "sameAs": [
+      "500-first-job"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10361,16 +10374,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/shuttlecentral",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/Shuttle-Central-483437205761142",
+      "crunchbase": "https://www.crunchbase.com/organization/shuttle-central"
     },
     "extra": {
       "country": "Mexico"
     },
     "country": "Mexico",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-shuttle-central"
+    ]
   },
   {
     "id": "500-spider-fleet",
@@ -11128,9 +11146,11 @@
     },
     "country": "Mexico",
     "alsoIn": [
+      "alchemist",
       "parallel18"
     ],
     "sameAs": [
+      "alchemist-yaydoo-inc",
       "parallel18-yaydoo"
     ]
   },
@@ -11528,7 +11548,7 @@
     "name": "Yaydoo, Inc",
     "description": "Procure-to-Pay Automation Platform that Streamlines Business Purchasing Using AI-Powered SaaS and B2B Payment Tools",
     "logo": "",
-    "website": "",
+    "website": "https://yaydoo.com",
     "location": "Mexico City, CDMX, Mexico",
     "region": "",
     "subregion": "",
@@ -11578,7 +11598,15 @@
       "country": "Mexico"
     },
     "country": "Mexico",
-    "alsoIn": []
+    "alsoIn": [
+      "500",
+      "parallel18"
+    ],
+    "sameAs": [
+      "500-yaydoo",
+      "parallel18-yaydoo"
+    ],
+    "websiteFrom": "500-yaydoo"
   },
   {
     "id": "alchemist-namalab",
@@ -11629,7 +11657,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-aquosmic",
     "source": "plugandplay",
     "name": "Aquosmic",
     "description": "We transform and facilitate the way of accessing the information on the quality of water in the world.",
@@ -11662,11 +11689,11 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-aquosmic",
     "country": "Mexico",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-pagaris",
     "source": "plugandplay",
     "name": "Pagaris",
     "description": "Pagaris democratizes the SPEI Mexican payments system for companies to automate their payments",
@@ -11699,11 +11726,11 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-pagaris",
     "country": "Mexico",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-albo",
     "source": "plugandplay",
     "name": "albo",
     "description": "albo is a mobile and branchless bank which helps you manage your money.",
@@ -11736,6 +11763,7 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-albo",
     "country": "Mexico",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11743,7 +11771,6 @@
     "websiteMovedTo": "albo.com"
   },
   {
-    "id": "plugandplay-indacar",
     "source": "plugandplay",
     "name": "INDACAR",
     "description": "OBD device that connects to an app and informs you everything in your car",
@@ -11776,11 +11803,11 @@
       "state_province": "",
       "country": "Mexico"
     },
+    "id": "plugandplay-indacar",
     "country": "Mexico",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-garage-tugarage-mx",
     "source": "plugandplay",
     "name": "Garage",
     "description": "Trustworthy mechanics that go wherever you need them to go.",
@@ -11813,13 +11840,13 @@
       "state_province": "",
       "country": "Mexico"
     },
+    "id": "plugandplay-garage-tugarage-mx",
     "country": "Mexico",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-homie",
     "source": "plugandplay",
     "name": "Homie",
     "description": "Platform to assist landlords and tenants in listing/finding rentals and navigating the rental approval process in Mexico.",
@@ -11852,13 +11879,13 @@
       "state_province": "",
       "country": "Mexico"
     },
+    "id": "plugandplay-homie",
     "country": "Mexico",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-finerio",
     "source": "plugandplay",
     "name": "Finerio",
     "description": "Finerio is an automated and free personal finance platform in Mexico.",
@@ -11891,6 +11918,7 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-finerio",
     "country": "Mexico",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11898,7 +11926,6 @@
     "websiteMovedTo": "finerioconnect.com"
   },
   {
-    "id": "plugandplay-alibre",
     "source": "plugandplay",
     "name": "Alibre",
     "description": "We connect people with their trusted circles through our platform.",
@@ -11931,11 +11958,11 @@
       "state_province": "",
       "country": "Mexico"
     },
+    "id": "plugandplay-alibre",
     "country": "Mexico",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-delt-ai",
     "source": "plugandplay",
     "name": "delt.ai",
     "description": "Delt.ai develops an AI-powered platform that manages finances from transactions to records.",
@@ -11984,6 +12011,7 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-delt-ai",
     "country": "Mexico",
     "alsoIn": [
       "yc"
@@ -11991,12 +12019,11 @@
     "sameAs": [
       "yc-delt-ai"
     ],
+    "foundersFrom": "yc-delt-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-delt-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-bochito",
     "source": "plugandplay",
     "name": "Bochito",
     "description": "Bochito helps everyday commuters to share their daily trips within their university or company community in an easy and fast way.",
@@ -12029,11 +12056,11 @@
       "state_province": "",
       "country": "Mexico"
     },
+    "id": "plugandplay-bochito",
     "country": "Mexico",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-shopiboy",
     "source": "plugandplay",
     "name": "ShopiBoy",
     "description": "ShopiBoy is a mobile app connecting customers with a personal delivery boy.",
@@ -12066,11 +12093,11 @@
       "state_province": "",
       "country": "Mexico"
     },
+    "id": "plugandplay-shopiboy",
     "country": "Mexico",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-lernit",
     "source": "plugandplay",
     "name": "Lernit",
     "description": "Lernit allows companies in Latam to set and track goals, evaluate performance and train employees",
@@ -12103,11 +12130,11 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-lernit",
     "country": "Mexico",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-mox-cash",
     "source": "plugandplay",
     "name": "Mox Cash",
     "description": "Mox is a software company that provides a universal Payroll API.",
@@ -12140,6 +12167,7 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-mox-cash",
     "country": "Mexico",
     "alsoIn": [
       "techstars"
@@ -12151,7 +12179,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-hi-hab",
     "source": "plugandplay",
     "name": "Hi Hab",
     "description": "Office space retrofitted into your new home",
@@ -12184,13 +12211,13 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-hi-hab",
     "country": "Mexico",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-kinsu",
     "source": "plugandplay",
     "name": "kinsu",
     "description": "new generation of digital native insurance advisors",
@@ -12223,11 +12250,11 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-kinsu",
     "country": "Mexico",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-porth",
     "source": "plugandplay",
     "name": "Porth",
     "description": "Porth is a Collaborative Control Tower for Global Supply Chain. With full and real-time visibility, automation and collaboration between business partners, we're simplifying global trade.",
@@ -12260,11 +12287,11 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-porth",
     "country": "Mexico",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-diagnostikare",
     "source": "plugandplay",
     "name": "Diagnostikare",
     "description": "Diagnostikare provides a virtual-first primary care service with a focus on preventive health through a data-driven model.",
@@ -12298,13 +12325,13 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-diagnostikare",
     "country": "Mexico",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-firmamex",
     "source": "plugandplay",
     "name": "Firmamex",
     "description": "Firmamex is a software that allows users to sign a document using Advanced Electronic Signatures technology, through different identities.",
@@ -12337,16 +12364,16 @@
       "state_province": "",
       "country": "Mexico"
     },
+    "id": "plugandplay-firmamex",
     "country": "Mexico",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-omica-bio",
     "source": "plugandplay",
     "name": "Omica.Bio",
-    "description": ".",
+    "description": "",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://omica.bio",
     "location": "Mexico",
@@ -12376,6 +12403,7 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-omica-bio",
     "country": "Mexico",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12383,7 +12411,6 @@
     "contactEmail": "contact@omica.bio"
   },
   {
-    "id": "plugandplay-trebu",
     "source": "plugandplay",
     "name": "trebu",
     "description": "We automate logistics tasks in emerging markets and US-Mexico cross border, starting with order entry via email and whatsapp.",
@@ -12432,6 +12459,7 @@
       "state_province": "",
       "country": "Mexico"
     },
+    "id": "plugandplay-trebu",
     "country": "Mexico",
     "alsoIn": [
       "yc"
@@ -12439,12 +12467,11 @@
     "sameAs": [
       "yc-trebu"
     ],
+    "foundersFrom": "yc-trebu",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-trebu"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-greenfluidics-corp",
     "source": "plugandplay",
     "name": "Greenfluidics Corp.",
     "description": "Building panels with microalgae and nanofluids that generate clean energy and cut CO2.",
@@ -12468,20 +12495,21 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/greenfluidics",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://twitter.com/greenfluidics",
+      "facebook": "https://facebook.com/Greenfluidics",
+      "crunchbase": "https://crunchbase.com/organization/greenfluidics"
     },
     "extra": {
       "city": "Tokyo",
       "state_province": "Japan",
       "country": "Mexico"
     },
+    "id": "plugandplay-greenfluidics-corp",
     "country": "Mexico",
+    "descriptionOriginal": "微細藻類とナノ流体を用いたバイオパネルにより、建物のクリーンエネルギー生成とCO2削減を実現する",
     "alsoIn": [
       "techstars"
     ],
-    "descriptionOriginal": "微細藻類とナノ流体を用いたバイオパネルにより、建物のクリーンエネルギー生成とCO2削減を実現する",
     "sameAs": [
       "techstars-greenfluidics",
       "plugandplay-greenfluidics"
@@ -12490,7 +12518,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-greenfluidics",
     "source": "plugandplay",
     "name": "Greenfluidics",
     "description": "Greenfluidics works on the development of sustainable technologies that provide energy efficiency and avant-garde design to green buildings, promoting regeneration and environmental health",
@@ -12514,15 +12541,16 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/greenfluidics",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://twitter.com/greenfluidics",
+      "facebook": "https://facebook.com/Greenfluidics",
+      "crunchbase": "https://crunchbase.com/organization/greenfluidics"
     },
     "extra": {
       "city": "",
       "state_province": "",
       "country": "Mexico"
     },
+    "id": "plugandplay-greenfluidics",
     "firstSeen": "2026-12-04",
     "country": "Mexico",
     "alsoIn": [
@@ -12875,9 +12903,9 @@
     "sameAs": [
       "yc-delee"
     ],
+    "foundersFrom": "yc-delee",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-delee"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-cuida-mi-mascota",
@@ -12936,9 +12964,9 @@
     "sameAs": [
       "500-cuida-mi-mascota"
     ],
+    "foundersFrom": "500-cuida-mi-mascota",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-cuida-mi-mascota"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-ecosis",
@@ -13151,7 +13179,12 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Roberto Flores Riveroll",
+        "name": "Sergio Almaguer",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Bernardo Montalvo",
         "role": "",
         "linkedin": ""
       },
@@ -13161,7 +13194,7 @@
         "linkedin": ""
       },
       {
-        "name": "Sergio Almaguer Ramirez",
+        "name": "Roberto Riveroll",
         "role": "",
         "linkedin": ""
       }
@@ -13177,12 +13210,14 @@
     },
     "country": "Mexico",
     "alsoIn": [
-      "500"
+      "500",
+      "alchemist"
     ],
     "sameAs": [
-      "500-yaydoo"
+      "500-yaydoo",
+      "alchemist-yaydoo-inc"
     ],
-    "foundersFrom": "500-yaydoo"
+    "foundersFrom": "alchemist-yaydoo-inc"
   },
   {
     "id": "platanus-mirlo",
@@ -13339,9 +13374,9 @@
     "sameAs": [
       "yc-altur"
     ],
+    "foundersFrom": "yc-altur",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-altur"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "platanus-onda",
@@ -13851,10 +13886,10 @@
     "sameAs": [
       "yc-boom-ai"
     ],
+    "foundersFrom": "yc-boom-ai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@useboom.ai",
-    "foundersFrom": "yc-boom-ai"
+    "contactEmail": "hello@useboom.ai"
   },
   {
     "id": "platanus-trendi",

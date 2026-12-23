@@ -1223,9 +1223,9 @@
       "500-vivoo",
       "itucekirdek-vivoo"
     ],
+    "foundersFrom": "500-vivoo",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-vivoo"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-sprout-ai",
@@ -1831,7 +1831,18 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2020-08-06",
+        "stage": "Seed",
+        "amountEur": 4217985,
+        "investors": [
+          "Aleph"
+        ],
+        "url": "https://funding.tech.eu/deals/27A26C74-496F-4E0C-ED37-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-blockade-games",
@@ -3369,9 +3380,9 @@
       "500-clara-clara-co",
       "plugandplay-clara"
     ],
+    "foundersFrom": "500-clara-clara-co",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-clara-clara-co",
     "rounds": [
       {
         "date": "2022-04-12",
@@ -3768,7 +3779,12 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-salient-energy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@salientenergyinc.com"
@@ -8959,7 +8975,19 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "Series A",
+        "amountEur": 3231441,
+        "investors": [
+          "Pharmagest",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/484F2AD2-9CF7-4ED7-D743-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-zown",
@@ -10034,7 +10062,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-ejenta"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -11917,7 +11950,16 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2020-11-11",
+        "stage": "Seed",
+        "amountEur": 3924515,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/A3CA0DA2-9420-4ADF-F178-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-mammoth-water",
@@ -14398,7 +14440,7 @@
     "name": "Leo Aerospace",
     "description": "Dedicated Launch Service for Microsatellites",
     "logo": "https://images.crunchbase.com/image/upload/t_cb-default-original/hisxv1s5eqvxlv1x4syx",
-    "website": "",
+    "website": "http://www.leoaerospace.com/",
     "location": "Gardena, California, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -14425,7 +14467,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-leo-aerospace",
+      "cdl-leo-aerospace"
+    ],
+    "websiteFrom": "plugandplay-leo-aerospace",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-kndrd",
@@ -14763,7 +14815,7 @@
     "name": "Flite Material Sciences",
     "description": "FLITE is developing a technique to prevent ice, rust and fouling on surfaces using clean lasers instead of toxic coatings.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5c45d9d8a36c1177cd000040/original/FLITE-1_%28small%29.jpg",
-    "website": "",
+    "website": "http://www.flite.tech",
     "location": "Montréal, Quebec, Canada",
     "region": "Americas",
     "subregion": "North America",
@@ -14793,7 +14845,15 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-flite-material-sciences"
+    ],
+    "websiteFrom": "plugandplay-flite-material-sciences",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-findsisterhood",
@@ -17308,10 +17368,12 @@
     "extra": {},
     "country": "Malaysia",
     "alsoIn": [
+      "500",
       "sosv"
     ],
     "founded": 2018,
     "sameAs": [
+      "500-allsome",
       "sosv-allsome"
     ]
   },
@@ -25045,10 +25107,12 @@
     "extra": {},
     "country": "Singapore",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "founded": 2018,
     "sameAs": [
+      "ef-shiok-meats",
       "cdl-shiok-meats"
     ],
     "websiteStatus": "ok",
@@ -26593,8 +26657,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2017
+    "alsoIn": [
+      "iterative"
+    ],
+    "founded": 2017,
+    "sameAs": [
+      "iterative-allure-systems"
+    ]
   },
   {
     "id": "yc-votingworks",
@@ -31396,8 +31465,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2018
+    "alsoIn": [
+      "cdl"
+    ],
+    "founded": 2018,
+    "sameAs": [
+      "cdl-voyage-biomedical"
+    ]
   },
   {
     "id": "yc-pair-team",
@@ -32811,8 +32885,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2017
+    "alsoIn": [
+      "iterative"
+    ],
+    "founded": 2017,
+    "sameAs": [
+      "iterative-lumineye"
+    ]
   },
   {
     "id": "yc-revel",
@@ -36040,7 +36119,12 @@
     },
     "extra": {},
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative"
+    ],
+    "sameAs": [
+      "iterative-digi-prex"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -37665,8 +37749,13 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "ef-zeroheight"
+    ],
     "latestNews": {
       "title": "zeroheight raises $10M round led by Tribe Capital to scale DesignOps for UX teams – TechCrunch",
       "url": "https://techcrunch.com/2021/08/06/zeroheight-raises-10m-round-led-by-tribe-capital-to-scale-designops-for-ux-teams/",
@@ -38714,7 +38803,12 @@
     },
     "extra": {},
     "country": "Argentina",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative"
+    ],
+    "sameAs": [
+      "iterative-epic-aerospace"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -40616,14 +40710,21 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/allsome/",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/allsomeglobal",
+      "crunchbase": "https://www.crunchbase.com/organization/5688-global-limited"
     },
     "extra": {
       "country": "Malaysia"
     },
     "country": "Malaysia",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-allsome-fulfillment",
+      "sosv-allsome"
+    ]
   },
   {
     "id": "500-alluva",
@@ -40862,7 +40963,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-atomionics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -41264,7 +41370,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-butlr"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -43515,7 +43626,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-hydroleap"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -44081,9 +44197,11 @@
     },
     "country": "Singapore",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-krosslinker",
       "cdl-krosslinker"
     ],
     "websiteStatus": "ok",
@@ -44860,7 +44978,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/weareocta",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -44869,7 +44987,13 @@
       "country": "United Arab Emirates"
     },
     "country": "United Arab Emirates",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "500-octa-weareocta-com",
+      "plugandplay-octa"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -45019,15 +45143,20 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/oxygenbanking/",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/oxygenbankhq",
+      "facebook": "https://www.facebook.com/oxygenbank",
+      "crunchbase": "https://www.crunchbase.com/organization/oxygen-5cc0"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-oxygen"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -45848,7 +45977,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-savion-aerospace"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -47448,7 +47582,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "iterative"
+    ],
+    "sameAs": [
+      "iterative-mercury"
+    ]
   },
   {
     "id": "500-curlec",
@@ -48082,9 +48221,14 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "listed": false,
     "delistedAt": "2026-12-17",
+    "sameAs": [
+      "ef-carnot-innovations"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -48141,7 +48285,7 @@
     "name": "Ochre Bio",
     "description": "Genomic medicine for transplanted livers.",
     "logo": "",
-    "website": "",
+    "website": "https://www.ochre-bio.com/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -48171,8 +48315,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ochre-bio",
+      "twitter": "https://x.com/OchreBio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -48181,7 +48325,16 @@
       "investor": "Khosla Ventures"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-ochre-bio"
+    ],
+    "websiteFrom": "yc-ochre-bio",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@ochre-bio.com"
   },
   {
     "id": "ef-qantev",
@@ -48189,7 +48342,7 @@
     "name": "Qantev",
     "description": "AI claims platform for health and life insurance.",
     "logo": "",
-    "website": "",
+    "website": "https://www.qantev.com",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -48218,7 +48371,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/qantev",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -48228,7 +48381,49 @@
       "investor": "Blossom Capital"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-qantev"
+    ],
+    "websiteFrom": "plugandplay-qantev",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@qantev.com",
+    "rounds": [
+      {
+        "date": "2024-10-10",
+        "stage": "Series B",
+        "amountEur": 30000000,
+        "investors": [
+          "Elaia",
+          "Omnes Capital",
+          "Raise Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B58EC259-DDFD-411A-88BB-E9E30C323742"
+      },
+      {
+        "date": "2022-10-25",
+        "stage": "Series A",
+        "amountEur": 10000000,
+        "investors": [
+          "Elaia",
+          "Omnes Capital",
+          "Raise Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/9E3DD9F0-DB19-45EA-A72E-ADB6C1A9AA7F"
+      },
+      {
+        "date": "2020-11-12",
+        "stage": "Seed",
+        "amountEur": 1444841,
+        "investors": [
+          "Elaia"
+        ],
+        "url": "https://funding.tech.eu/deals/A58A1A90-E5FE-4C44-F16F-08D91092C887"
+      }
+    ]
   },
   {
     "id": "ef-intropic",
@@ -48426,7 +48621,7 @@
     "name": "Unbox Robotics",
     "description": "Vertical sortation robots for e-fulfillment.",
     "logo": "",
-    "website": "",
+    "website": "http://unboxrobotics.com",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -48456,17 +48651,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unboxrobotics/",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/unboxrobotics-labs"
     },
     "extra": {
       "country": "India",
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-unboxrobotics"
+    ],
+    "websiteFrom": "sosv-unboxrobotics"
   },
   {
     "id": "ef-brainsightai",
@@ -48611,7 +48812,7 @@
     "name": "DiviGas",
     "description": "Membranes to purify hydrogen for industry.",
     "logo": "",
-    "website": "",
+    "website": "http://divigas.co",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -48641,7 +48842,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/divigas/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -48651,7 +48852,13 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-divigas"
+    ],
+    "websiteFrom": "sosv-divigas"
   },
   {
     "id": "ef-r-grid",
@@ -48892,7 +49099,7 @@
     "name": "Nostos Genomics",
     "description": "AI variant interpretation for genetic diagnostics.",
     "logo": "",
-    "website": "",
+    "website": "https://nostos-genomics.com",
     "location": "Berlin",
     "region": "",
     "subregion": "",
@@ -48932,7 +49139,13 @@
       "investor": ""
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-nostos-genomics"
+    ],
+    "websiteFrom": "cdl-nostos-genomics"
   },
   {
     "id": "ef-squaremind",
@@ -49082,7 +49295,7 @@
     "name": "Lumi Space",
     "description": "Precision satellite tracking for operators.",
     "logo": "",
-    "website": "",
+    "website": "https://lumi.space/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -49116,7 +49329,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-lumi-space"
+    ],
+    "websiteFrom": "cdl-lumi-space"
   },
   {
     "id": "ef-novoic",
@@ -49266,7 +49485,7 @@
     "name": "Seal",
     "description": "AI-powered cloud for adaptive bioprocess development.",
     "logo": "",
-    "website": "",
+    "website": "https://seal.run",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -49295,7 +49514,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/seal-run",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -49305,7 +49524,16 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-seal"
+    ],
+    "websiteFrom": "yc-seal",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@seal.run"
   },
   {
     "id": "ef-deeplife",
@@ -49585,7 +49813,7 @@
     "name": "KROSSLINKER",
     "description": "Aerogel insulation for cold-chain packaging.",
     "logo": "",
-    "website": "",
+    "website": "https://www.krosslinker.com",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -49620,7 +49848,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/krosslinker",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -49630,7 +49858,17 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "500",
+      "cdl"
+    ],
+    "sameAs": [
+      "500-krosslinker",
+      "cdl-krosslinker"
+    ],
+    "websiteFrom": "500-krosslinker",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-candu",
@@ -50258,7 +50496,7 @@
     "name": "Shiok Meats",
     "description": "Cell-based seafood and meat for sustainable dining.",
     "logo": "",
-    "website": "",
+    "website": "http://www.shiokmeats.com",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -50271,7 +50509,7 @@
     "programSlugs": [
       "ef"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -50283,17 +50521,28 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/shiokmeats",
+      "twitter": "https://x.com/shiokmeats",
+      "facebook": "https://www.facebook.com/shiokmeats",
+      "crunchbase": "https://www.crunchbase.com/organization/shiok-meats"
     },
     "extra": {
       "country": "Singapore",
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "yc"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "yc-shiok-meats",
+      "cdl-shiok-meats"
+    ],
+    "websiteFrom": "yc-shiok-meats",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-volatile-ai",
@@ -50490,7 +50739,7 @@
     "name": "Blazar",
     "description": "ML for predicting immunotherapy response in cancer patients.",
     "logo": "",
-    "website": "",
+    "website": "http://blazar.ai",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -50529,7 +50778,15 @@
       "investor": ""
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-blazar"
+    ],
+    "websiteFrom": "plugandplay-blazar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-mechanix",
@@ -50680,7 +50937,7 @@
     "name": "Spenny",
     "description": "Round-up investing for Indian millennials.",
     "logo": "",
-    "website": "",
+    "website": "http://spennyapp.com",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -50710,8 +50967,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/spenny",
+      "twitter": "https://x.com/spennyapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -50720,7 +50977,17 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "500",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-spenny",
+      "500-spenny"
+    ],
+    "websiteFrom": "yc-spenny",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-quantship",
@@ -50775,7 +51042,7 @@
     "name": "Onebrief",
     "description": "Agile Military Planning — a $33B/year DoD Operation",
     "logo": "",
-    "website": "",
+    "website": "https://onebrief.com",
     "location": "Austin, TX, USA",
     "region": "",
     "subregion": "",
@@ -50786,7 +51053,7 @@
       "alchemist"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -50806,16 +51073,25 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/onebrief",
+      "twitter": "https://x.com/onebriefapp",
+      "facebook": "https://www.facebook.com/onebrief",
+      "crunchbase": "https://www.crunchbase.com/organization/onebrief",
+      "github": "https://github.com/Onebrief"
     },
     "extra": {
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-onebrief"
+    ],
+    "websiteFrom": "yc-onebrief",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "alchemist-coreshell-technologies",
@@ -51158,7 +51434,7 @@
     "name": "testRigor",
     "description": "Write automation in plain English",
     "logo": "",
-    "website": "",
+    "website": "https://testrigor.com",
     "location": "San Francisco, CA, USA",
     "region": "",
     "subregion": "",
@@ -51189,16 +51465,40 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/testrigor",
+      "twitter": "https://x.com/testrigor",
+      "facebook": "https://www.facebook.com/testRigor",
+      "crunchbase": "https://www.crunchbase.com/organization/testrigor",
+      "github": "https://github.com/TestRigor"
     },
     "extra": {
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-testrigor"
+    ],
+    "websiteFrom": "yc-testrigor",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-08-26",
+        "stage": "Seed",
+        "amountEur": 3399337,
+        "investors": [
+          "Angel Investors",
+          "FlashPoint VC",
+          "Phystech Ventures",
+          "PTV",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/9FF287BB-6716-4339-866F-A05311BCB686"
+      }
+    ]
   },
   {
     "id": "alchemist-frontier-bio",
@@ -51509,7 +51809,7 @@
     "name": "Mall IQ",
     "description": "Privacy-First Location Intelligence & AI Platform, Empowering FI’s & Brands in Driving Consumer Intent to Purchases via Proprietary Location Tech & AI",
     "logo": "",
-    "website": "",
+    "website": "https://www.malliq.com",
     "location": "Santa Clara, CA, USA",
     "region": "",
     "subregion": "",
@@ -51540,8 +51840,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mall-iq-inc",
+      "twitter": "https://x.com/mall_iq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -51549,7 +51849,18 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "500",
+      "startx"
+    ],
+    "sameAs": [
+      "500-mall-iq",
+      "startx-mall-iq-inc"
+    ],
+    "websiteFrom": "500-mall-iq",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@malliq.com"
   },
   {
     "id": "alchemist-inti-tech",
@@ -52036,7 +52347,7 @@
     "name": "Evolution Devices",
     "description": "Electrical Stimulation to Rehabilitate Walking",
     "logo": "",
-    "website": "",
+    "website": "http://www.evolutiondevices.com",
     "location": "Berkeley, CA, USA",
     "region": "",
     "subregion": "",
@@ -52081,7 +52392,13 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-evolution-devices"
+    ],
+    "websiteFrom": "cdl-evolution-devices"
   },
   {
     "id": "alchemist-chowmill",
@@ -52200,7 +52517,7 @@
     "name": "CoolSo, Inc.",
     "description": "Wearable Muscle Gesture Control Device for Human: Computer Interactions in Industrial Use Cases and Beyond",
     "logo": "",
-    "website": "",
+    "website": "https://coolsotech.com",
     "location": "Boston, MA, USA",
     "region": "",
     "subregion": "",
@@ -52236,7 +52553,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/coolso",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -52245,7 +52562,13 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-coolso"
+    ],
+    "websiteFrom": "500-coolso"
   },
   {
     "id": "alchemist-yieldigo",
@@ -54565,7 +54888,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-allozymes"
+    ]
   },
   {
     "id": "sosv-aja-labs",
@@ -55873,7 +56201,12 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-unbox-robotics"
+    ]
   },
   {
     "id": "sosv-khepra",
@@ -55923,13 +56256,18 @@
       "linkedin": "https://linkedin.com/company/khepra",
       "twitter": "https://twitter.com/KhepraCo",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://crunchbase.com/organization/khepra"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-khepra"
+    ]
   },
   {
     "id": "sosv-xrobotics",
@@ -56292,7 +56630,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-divigas"
+    ]
   },
   {
     "id": "sosv-catallact-inc",
@@ -58645,16 +58988,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/villagetechnologies",
+      "twitter": "https://twitter.com/Get_Babbly",
+      "facebook": "https://facebook.com/getbabbly",
+      "crunchbase": "https://crunchbase.com/organization/babbly"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-babbly"
+    ]
   },
   {
     "id": "cdl-barrelwise",
@@ -59933,9 +60281,9 @@
     "sameAs": [
       "yc-extend"
     ],
+    "foundersFrom": "yc-extend",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-extend"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-fairom",
@@ -62776,9 +63124,9 @@
     "sameAs": [
       "500-penfield-ai"
     ],
+    "foundersFrom": "500-penfield-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-penfield-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-per-vices",
@@ -62833,9 +63181,9 @@
     "sameAs": [
       "yc-per-vices"
     ],
+    "foundersFrom": "yc-per-vices",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-per-vices"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-phaseshift",
@@ -63421,9 +63769,9 @@
     "sameAs": [
       "yc-revolve-surgical"
     ],
+    "foundersFrom": "yc-revolve-surgical",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-revolve-surgical",
     "milestones": [
       {
         "kind": "fda",
@@ -64761,7 +65109,7 @@
     "name": "Voyage Biomedical",
     "description": "Voyage Biomedical has developed a novel cooling device that allows for targeted, deep, quick cooling to save a patient’s brain in the event of a stroke.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2020/06/Voyage_Biomedical_Alumni.png",
-    "website": "",
+    "website": "https://voyage.bio",
     "sourceUrl": "https://creativedestructionlab.com/companies/voyage-biomedical/",
     "location": "",
     "region": "",
@@ -64772,11 +65120,33 @@
     "programSlugs": [
       "cdl"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Justin Olshavsky",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jolshavsky/",
+        "twitter": "https://twitter.com/olshav",
+        "bio": "Founder of Voyage Bio (S19, acquired by Penumbra), founding partner of Pioneer Bio+Health Fund",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8beae5cc238b762e5eeec94788aecd8ac75235f4.jpg"
+      },
+      {
+        "name": "Robert Schultz",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/robschultzmd",
+        "bio": "MD, heart surgery resident",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6bdc4435522c5847612abfc51ce6cd0dc067a0df.jpg"
+      },
+      {
+        "name": "Bridget Vaughan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/bridgetcvaughan",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/eb0a10c54180e581d2ad33f6c97f8d6e3243ebfd.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -64786,8 +65156,16 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "yc-voyage-biomedical"
+    ],
+    "websiteFrom": "yc-voyage-biomedical",
+    "foundersFrom": "yc-voyage-biomedical"
   },
   {
     "id": "cdl-walkout",
@@ -67379,7 +67757,18 @@
       "techstars-liv"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-10-01",
+        "stage": "Series A",
+        "amountEur": 2300000,
+        "investors": [
+          "Hiro Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/FB64E69C-3088-4F8C-E043-08D91092C887"
+      }
+    ]
   },
   {
     "id": "seedcamp-sorare",
@@ -69504,6 +69893,24 @@
     ],
     "sameAs": [
       "plugandplay-codasip"
+    ],
+    "rounds": [
+      {
+        "date": "2018-12-04",
+        "stage": "Series A",
+        "amountEur": 8824568,
+        "investors": [
+          "Shenzhen Capital Group"
+        ],
+        "url": "https://funding.tech.eu/deals/B7042C21-603A-4BB7-D54D-08D91092C887"
+      },
+      {
+        "date": "2014-04-01",
+        "stage": "Series A",
+        "amountEur": 2030751,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/D5DB5C2A-BCC2-4138-D54C-08D91092C887"
+      }
     ]
   },
   {
@@ -72249,9 +72656,9 @@
     "sameAs": [
       "yc-anasen"
     ],
+    "foundersFrom": "yc-anasen",
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-anasen"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "eic-dhp-technology",
@@ -79611,7 +80018,7 @@
     "name": "eggXYt",
     "description": "EggXYt makes it possible to count your chicken before they hatch - saving the lives of 7 billion layer chicks, saving the industry billions of Euros & adding 7 billion eggs to the global supply.",
     "logo": "",
-    "website": "",
+    "website": "https://www.eggxyt.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/873460",
     "location": "Jerusalem, Israel",
     "region": "",
@@ -79648,7 +80055,13 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-eggxyt"
+    ],
+    "websiteFrom": "cdl-eggxyt"
   },
   {
     "id": "eic-focalspec",

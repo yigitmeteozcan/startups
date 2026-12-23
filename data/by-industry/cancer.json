@@ -121,9 +121,9 @@
     "sameAs": [
       "yc-ananya-health"
     ],
+    "foundersFrom": "yc-ananya-health",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-ananya-health",
     "milestones": [
       {
         "kind": "grant",
@@ -573,7 +573,7 @@
     "name": "Guardian Bio",
     "description": "Guardian Bio is a therapeutics platform creating the next generation of cell-based cancer vaccines for late stage, solid tumor cancer patients. The proprietary platform is based on conventional dendritic cells type 1 (cDC1s), recently defined and identified as primary drivers of anti-cancer immunity. Guardian Bio differentiates a patient’s stem cells into a cDC1-based therapy that drives robust immune responses against multiple cancer targets. Our goal is to bring cancer vaccines and immunotherapy to a new world of patients.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/Gaurdian-Bio-Logo.png",
-    "website": "",
+    "website": "http://www.guardian-bio.com",
     "sourceUrl": "https://creativedestructionlab.com/companies/guardian-bio/",
     "location": "",
     "region": "",
@@ -591,9 +591,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ananya Zutshi",
+        "role": "Founder",
+        "linkedin": "http://linkedin.com/in/ananya-zutshi/",
+        "bio": "Ananya is Co-Founder and CEO of Guardian Bio, a company which controls immunity using dendritic cell-based therapies. She has a Bachelors in Science in Engineering from Duke and Masters in Engineering and MBA from Harvard. Her experiences span across the pharma/biotech industry in operations, engineering, project management, and early stage investing. She is passionate about delivering better therapies for patients and diversity, equity, and inclusion.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5da6cf610555e8dcbaf0a7a21c5130928b164133.jpg"
+      },
+      {
+        "name": "Ricky Barrett",
+        "role": "Founder",
+        "linkedin": "http://www.linkedin.com/in/rickbarrett21/",
+        "bio": "Co-founder and CSO at Guardian Bio. Ricky started his career as a marine biologist and research diver at FAU with a focus on marine natural products and drug discovery. He pursued a PhD at UCF, focused on immunology followed by a postdoc in cancer immunology and tumor microenvironment at the University of Pennsylvania. Ricky is a prolific science communicator creating educational science content for an audience of over a quarter million followers across various social media platforms.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d88e6393dfe01aade28a018e01a7447dab3b88e4.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/guardian-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -601,8 +616,15 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-guardian-bio"
+    ],
+    "websiteFrom": "yc-guardian-bio",
+    "foundersFrom": "yc-guardian-bio"
   },
   {
     "id": "cdl-humane-genomics",
@@ -661,10 +683,10 @@
     "sameAs": [
       "yc-humane-genomics"
     ],
+    "foundersFrom": "yc-humane-genomics",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@humanegenomics.com",
-    "foundersFrom": "yc-humane-genomics"
+    "contactEmail": "info@humanegenomics.com"
   },
   {
     "id": "cdl-integrated-nanotherapeutics-inc",

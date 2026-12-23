@@ -1114,7 +1114,7 @@
     "id": "yc-stitch-technologies",
     "source": "yc",
     "name": "Stitch Technologies",
-    "description": "-",
+    "description": "",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9a179ac34a5ab0366ecb80a5a4abbd3ccc101dbe.png",
     "website": "https://www.stitch.tech",
     "sourceUrl": "https://www.ycombinator.com/companies/stitch-technologies",
@@ -8295,9 +8295,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2023,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "ef-codeant-ai"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "CodeAnt AI uncovered a critical authentication bypass using only public key that went undetected for 6 years, CVE-2026-29000.",

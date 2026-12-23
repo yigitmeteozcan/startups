@@ -1,6 +1,6 @@
 # Startup brief: Fintech
 
-Updated 2026-12-22 23:44 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 00:46 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -10,8 +10,6 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-18: **Selma Finance** (Helsinki, Switzerland, Fintech) raised €1.3M, from Republic Europe. [source](https://funding.tech.eu/deals/A109FBC4-AE2E-48FC-92E8-03C68FEFD692)
 - 2026-12-17: **Copper** (London, United Kingdom, Fintech) raised €19M. [source](https://funding.tech.eu/deals/CEB009C8-7D02-4ECF-A6A5-045864EA4185)
 - 2026-12-17: **SkildMind** (Geneva, Switzerland, Fintech) raised €54K, from FIF Seed Digital. [source](https://funding.tech.eu/deals/621CACAC-3E59-4317-B2A1-B101A09C25C5)
-- 2026-12-16: **Yonder** (London, United Kingdom, Fintech) raised €47M, from Seedcamp, Natwest, RTP Global, Northzone. [source](https://funding.tech.eu/deals/05D62B3D-87EA-4D54-A04F-48A9F8C026C0)
-- 2026-12-16: **GoDutch** (Amsterdam, Netherlands, Fintech) raised €12M, Series A, from Dutch Dragons, Fj Labs, Swan Capital, Luxembourg Finance House. [source](https://funding.tech.eu/deals/1685E467-504D-4BCF-82A2-431BEF990B95)
 
 ## US startups that won a government grant (last 30 days)
 

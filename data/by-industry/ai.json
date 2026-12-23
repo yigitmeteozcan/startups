@@ -2213,7 +2213,20 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "rounds": [
+      {
+        "date": "2017-01-01",
+        "stage": "Seed",
+        "amountEur": 900000,
+        "investors": [
+          "Ace Capital",
+          "Chon Tang",
+          "Studio VC"
+        ],
+        "url": "https://funding.tech.eu/deals/B8E23B72-36D7-4220-BE7F-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-netomi",
@@ -4447,6 +4460,17 @@
           "Y Combinator"
         ],
         "url": "https://funding.tech.eu/deals/1F65ACC2-518D-49EA-96E6-5EC5E06B3846"
+      },
+      {
+        "date": "2018-12-05",
+        "stage": "Seed",
+        "amountEur": 3944255,
+        "investors": [
+          "AME Cloud Ventures",
+          "Ariel Poler",
+          "Real Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/30302E7A-7684-4B94-D54F-08D91092C887"
       }
     ]
   },
@@ -7830,7 +7854,18 @@
       "date": "2023-01-26"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2018-12-17",
+        "stage": "Seed",
+        "amountEur": 2658396,
+        "investors": [
+          "Crosslink Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/47F2222F-0A75-4341-D5BC-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-jitx",
@@ -8568,11 +8603,13 @@
     "extra": {},
     "country": "Puerto Rico",
     "alsoIn": [
+      "alchemist",
       "parallel18"
     ],
     "founded": 2017,
     "partner": "Gustaf Alstromer",
     "sameAs": [
+      "alchemist-brainhi",
       "parallel18-brainhi"
     ],
     "websiteStatus": "ok",
@@ -9150,10 +9187,12 @@
     "extra": {},
     "country": "Malaysia",
     "alsoIn": [
+      "500",
       "sosv"
     ],
     "founded": 2018,
     "sameAs": [
+      "500-allsome",
       "sosv-allsome"
     ]
   },
@@ -10603,8 +10642,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2017
+    "alsoIn": [
+      "iterative"
+    ],
+    "founded": 2017,
+    "sameAs": [
+      "iterative-allure-systems"
+    ]
   },
   {
     "id": "yc-tailor-ed",
@@ -29910,9 +29954,16 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl",
+      "plugandplay"
+    ],
     "founded": 2019,
     "partner": "Brad Flora",
+    "sameAs": [
+      "plugandplay-curacel",
+      "cdl-curacel"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Nigeria’s Curacel raises funding to power insurance offerings and expand into North Africa • TechCrunch",
@@ -42441,9 +42492,14 @@
     },
     "extra": {},
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2022,
     "partner": "Brad Flora",
+    "sameAs": [
+      "ef-floworks"
+    ],
     "latestNews": {
       "title": "YC-backed Indian Startup Claims its AI Agent is Better than OpenAI’s GPT-4o",
       "url": "https://analyticsindiamag.com/aim-exclusive-yc-backed-indian-startup-claims-its-ai-agent-is-better-than-openais-gpt-4o/",
@@ -44631,9 +44687,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "speedrun"
+    ],
     "founded": 2023,
     "partner": "Diana Hu",
+    "sameAs": [
+      "speedrun-rivet"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Our favorite startups from YC's Winter 2023 Demo Day — Part 1 | TechCrunch",
@@ -45138,9 +45199,14 @@
     },
     "extra": {},
     "country": "Switzerland",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2023,
     "partner": "Diana Hu",
+    "sameAs": [
+      "ef-rex-fit"
+    ],
     "latestNews": {
       "title": "Food tracking just got lazy — in the best way possible — with this wearable | Fox News",
       "url": "https://www.foxnews.com/tech/food-tracking-just-got-lazy-best-way-possible-wearable",
@@ -81404,9 +81470,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2024,
     "partner": "Harj Taggar",
+    "sameAs": [
+      "ef-asteroid"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -97968,9 +98039,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2025,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "ef-unsiloed-ai"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents",
@@ -103696,9 +103772,14 @@
     },
     "extra": {},
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2025,
     "partner": "Harshita Arora",
+    "sameAs": [
+      "ef-ressl-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@ressl.ai"
@@ -115609,9 +115690,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2025,
     "partner": "Tyler Bosmeny",
+    "sameAs": [
+      "ef-agnost-ai"
+    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -115856,9 +115942,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2026,
     "partner": "Brad Flora",
+    "sameAs": [
+      "ef-decawork"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@decawork.ai"
@@ -128293,7 +128384,10 @@
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "ef-hug-2"
+    ]
   },
   {
     "id": "ef-open-swarm",
@@ -128387,7 +128481,10 @@
       "investor": ""
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "ef-hug"
+    ]
   },
   {
     "id": "ef-goldfish",
@@ -130900,9 +130997,9 @@
     "sameAs": [
       "yc-armilla-ai"
     ],
+    "foundersFrom": "yc-armilla-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-armilla-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-audio-design-desk",
@@ -131250,9 +131347,9 @@
     "sameAs": [
       "500-benchsci"
     ],
+    "foundersFrom": "500-benchsci",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-benchsci"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-biointelligence",
@@ -132153,10 +132250,10 @@
     "sameAs": [
       "yc-cogram"
     ],
+    "foundersFrom": "yc-cogram",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hi@cogram.com",
-    "foundersFrom": "yc-cogram"
+    "contactEmail": "hi@cogram.com"
   },
   {
     "id": "cdl-cohesic",
@@ -133390,9 +133487,9 @@
     "sameAs": [
       "500-fluent-ai"
     ],
+    "foundersFrom": "500-fluent-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-fluent-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-focoos-ai",
@@ -133588,16 +133685,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/nanotechgalaxy-inc",
+      "twitter": "https://twitter.com/AIgalaxy",
+      "facebook": "https://facebook.com/pg/nanotechgalaxy/",
+      "crunchbase": "https://crunchbase.com/organization/nanotechgalaxy#/entity"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-galaxy-ai"
+    ]
   },
   {
     "id": "cdl-gbatteries",
@@ -133648,9 +133750,9 @@
       "yc-gbatteries",
       "plugandplay-gbatteries"
     ],
+    "foundersFrom": "yc-gbatteries",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-gbatteries"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-geomate",
@@ -134343,9 +134445,9 @@
     "sameAs": [
       "yc-humanly"
     ],
+    "foundersFrom": "yc-humanly",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-humanly"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-illumicell",
@@ -135232,9 +135334,9 @@
     "sameAs": [
       "500-local-logic"
     ],
+    "foundersFrom": "500-local-logic",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-local-logic"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-looksgoodai",
@@ -136193,7 +136295,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Christopher Klich",
+        "role": "Founding CEO",
+        "linkedin": "https://www.linkedin.com/in/christopher-klich/"
+      },
+      {
+        "name": "Justin Cheng",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/justin-cheng-864911122/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -136203,8 +136316,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-mycro-harvest"
+    ],
+    "foundersFrom": "ef-mycro-harvest"
   },
   {
     "id": "cdl-neurocreate",
@@ -136835,9 +136954,9 @@
     "sameAs": [
       "yc-partnerstack"
     ],
+    "foundersFrom": "yc-partnerstack",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-partnerstack"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-penfield-ai",
@@ -136890,9 +137009,9 @@
     "sameAs": [
       "500-penfield-ai"
     ],
+    "foundersFrom": "500-penfield-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-penfield-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-pervazive",
@@ -137238,9 +137357,9 @@
     "sameAs": [
       "500-preteckt"
     ],
+    "foundersFrom": "500-preteckt",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-preteckt"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-qruise",
@@ -138652,9 +138771,9 @@
       "techstars-synervoz-communications",
       "500-synervoz"
     ],
+    "foundersFrom": "500-synervoz",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-synervoz"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-synthera-ai",
@@ -138679,7 +138798,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mariana Barona",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/mariana-barona-09973b168/"
+      },
+      {
+        "name": "Lukas Schreiner",
+        "role": "CTO",
+        "linkedin": "http://www.linkedin.com/in/lukas-schreiner"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -138691,11 +138821,14 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
+      "ef",
       "plugandplay"
     ],
     "sameAs": [
+      "ef-synthera-ai",
       "plugandplay-synthera-ai"
     ],
+    "foundersFrom": "ef-synthera-ai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -138732,11 +138865,13 @@
     "extra": {
       "country": ""
     },
-    "country": "Turkey",
+    "country": "United Kingdom",
     "alsoIn": [
+      "alchemist",
       "itucekirdek"
     ],
     "sameAs": [
+      "alchemist-syntonym",
       "itucekirdek-syntonym"
     ],
     "rounds": [
@@ -139049,11 +139184,27 @@
     "programSlugs": [
       "cdl"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ciro Greco",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jacopo Tagliabue",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mattia Pavoni",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -139063,8 +139214,15 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "alchemist"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "alchemist-tooso"
+    ],
+    "foundersFrom": "alchemist-tooso"
   },
   {
     "id": "cdl-tradeteq",
@@ -140443,14 +140601,16 @@
     },
     "country": "Puerto Rico",
     "alsoIn": [
+      "alchemist",
       "yc"
     ],
     "sameAs": [
-      "yc-brainhi"
+      "yc-brainhi",
+      "alchemist-brainhi"
     ],
+    "foundersFrom": "yc-brainhi",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-brainhi"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-datawifi-co",
@@ -140962,9 +141122,9 @@
     "sameAs": [
       "yc-caveman"
     ],
+    "foundersFrom": "yc-caveman",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-caveman"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-mistt",
@@ -144053,9 +144213,9 @@
     "sameAs": [
       "yc-argil"
     ],
+    "foundersFrom": "yc-argil",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-argil",
     "rounds": [
       {
         "date": "2024-11-27",
@@ -147586,7 +147746,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/bugsterdev",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -147594,8 +147754,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-bugster"
+    ]
   },
   {
     "id": "startmate-kara-technologies",
@@ -147652,8 +147817,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "New Zealand",
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-kara-technologies"
+    ]
   },
   {
     "id": "startmate-chatterize",
@@ -148482,9 +148652,9 @@
       "500-sakana-ai-kabushiki-kaisha",
       "plugandplay-sakana-ai"
     ],
+    "foundersFrom": "500-sakana-ai-kabushiki-kaisha",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-sakana-ai-kabushiki-kaisha"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "jstartup-cinnamon-inc",
@@ -148828,7 +148998,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-medmain-en-medmain-com",
+      "plugandplay-medmain-en-medmain-com-2",
+      "plugandplay-medmain-en-medmain-com-3"
+    ]
   },
   {
     "id": "astanahub-zypl-ai",
@@ -150414,7 +150591,12 @@
         ],
         "url": "https://funding.tech.eu/deals/D9DCE05A-F4D6-46AE-84A6-C801D8396360"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 23,
+      "times": 3.9
+    }
   },
   {
     "id": "eic-sightec-israel",
@@ -150810,7 +150992,7 @@
     "id": "eic-alocalo",
     "source": "eic",
     "name": "Alocalo",
-    "description": ", Amazon, and opens a product site, alocalo’s search algorithm identifies the displayed product and suggests local retailers who provide the searched article.",
+    "description": "When somebody looks at a product on a shop such as Amazon, alocalo’s search algorithm identifies it and suggests local retailers who have it.",
     "logo": "",
     "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/190153016",
@@ -151404,6 +151586,24 @@
     ],
     "sameAs": [
       "plugandplay-codasip"
+    ],
+    "rounds": [
+      {
+        "date": "2018-12-04",
+        "stage": "Series A",
+        "amountEur": 8824568,
+        "investors": [
+          "Shenzhen Capital Group"
+        ],
+        "url": "https://funding.tech.eu/deals/B7042C21-603A-4BB7-D54D-08D91092C887"
+      },
+      {
+        "date": "2014-04-01",
+        "stage": "Series A",
+        "amountEur": 2030751,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/D5DB5C2A-BCC2-4138-D54C-08D91092C887"
+      }
     ]
   },
   {
@@ -153080,9 +153280,9 @@
     "sameAs": [
       "500-iris-ai"
     ],
+    "foundersFrom": "500-iris-ai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-iris-ai",
     "rounds": [
       {
         "date": "2024-05-29",
@@ -155339,9 +155539,9 @@
       "yc-turing-college",
       "startupwiseguys-turing-college"
     ],
+    "foundersFrom": "yc-turing-college",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-turing-college",
     "rounds": [
       {
         "date": "2021-09-06",
@@ -155890,7 +156090,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Oliver Piepenstock",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/oliver-piepenstock/"
+      },
+      {
+        "name": "Marcus Hott",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/marcus-hott-082227151/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -155913,11 +156124,14 @@
     ],
     "country": "Germany",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-noah-labs",
       "cdl-noah-labs"
     ],
+    "foundersFrom": "ef-noah-labs",
     "rounds": [
       {
         "date": "2025-02-20",

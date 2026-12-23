@@ -1,6 +1,6 @@
 # Startup brief: Everything
 
-Updated 2026-12-22 23:44 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 00:46 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -25,7 +25,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-18: **One100** (Vienna, Austria, Healthtech) raised €2M, Pre-Seed, from Ibrahim Imam, Hansmann Family Office, Sander van de Rijdt, Peter Windischhofer. [source](https://funding.tech.eu/deals/0BDC0F7E-CB67-454A-9392-5A659985DAE5)
 - 2026-12-18: **Selma Finance** (Helsinki, Switzerland, Fintech) raised €1.3M, from Republic Europe. [source](https://funding.tech.eu/deals/A109FBC4-AE2E-48FC-92E8-03C68FEFD692)
 - 2026-12-18: **Lyyli AI** (Mikkeli, Finland, Software) raised €160K, Pre-Seed, from Gorilla Capital, South Savo Growth Fund, Expion Oy. [source](https://funding.tech.eu/deals/47EEB11E-0059-434D-A22A-DAE75C5BBC3A)
-- And 41 more: https://yigitmeteozcan.github.io/startups/funding.html
+- And 19 more: https://yigitmeteozcan.github.io/startups/funding.html
 
 ## US startups that won a government grant (last 30 days)
 
@@ -87,8 +87,8 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-17: **Dockazor**: A Mac app to run coding agents in parallel [website](https://www.dockazor.com/) · [discussion](https://news.ycombinator.com/item?id=50936654)
 - 2026-12-16: **WikiTV**: Watch any Wikipedia article as a live-generated TV show [website](https://television.wiki/) · [discussion](https://news.ycombinator.com/item?id=50916764)
 - 2026-12-20: **lilt.work**: Self-hosted alternative to Muse and Claude Cowork [website](https://lilt.work/) · [discussion](https://news.ycombinator.com/item?id=50977707)
-- 2026-12-09: **Trunk Dynamic CI**: Only run the jobs you need [website](https://trunk.io/dynamic-ci) · [discussion](https://news.ycombinator.com/item?id=50823127)
-- And 9 more: https://yigitmeteozcan.github.io/startups/projects.html
+- 2026-12-13: **NousViz**: An open-source BI tool you can self-host [website](https://nousviz.com/) · [discussion](https://news.ycombinator.com/item?id=50876522)
+- And 7 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Hackathon projects still being built
 
@@ -98,7 +98,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Maverick**: Hands-free, camera-checked step guidance on smart glasses. 1st place, Worn hackathon. [project](https://github.com/jordanmahmood/Maverick)
 - **Lunar landing site nav**: NASA Space Apps 2026 Local Winner (Best Use of Data) — Interactive 3D lunar landing site evaluator with LRO LOLA DEM analysis, JPL Horizons ephemeris, rover route optimization, and Gemini AI. [website](https://theo7c.github.io/Lunar-landing-site-nav/) · [project](https://github.com/Theo7c/Lunar-landing-site-nav)
 - **Pursestrings**: 🏆 3rd place, AI Agents track, NEAR HACKATHON. AI agents that run a shop and a DAO bounty board on NEAR, where money only moves by rules a contract enforces. Chain Signatures, NEAR Intents, Sputnik DAO. Live on testnet. [website](https://www.pursestrings.site/) · [project](https://github.com/Abdul-Jimoh/pursestrings)
-- And 143 more: https://yigitmeteozcan.github.io/startups/projects.html
+- And 133 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 

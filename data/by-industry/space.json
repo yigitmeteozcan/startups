@@ -1223,7 +1223,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ethan Barajas",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/ethan-barajas-532961192/"
+      },
+      {
+        "name": "Jamie Palmer",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/palmer-jamie/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1233,8 +1244,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-icarus-robotics-corporation"
+    ],
+    "foundersFrom": "ef-icarus-robotics-corporation"
   },
   {
     "id": "cdl-impact-space-expedition-and-exploration-isee",
@@ -1848,19 +1865,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/18269653",
+      "twitter": "https://twitter.com/leoaerospace",
+      "facebook": "https://facebook.com/Leo-Aerospace-758267854367519",
+      "crunchbase": "https://crunchbase.com/organization/leo-aerospace#section-overview"
     },
     "extra": {
       "country": ""
     },
     "country": "United States",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "techstars"
     ],
     "sameAs": [
+      "techstars-leo-aerospace",
       "plugandplay-leo-aerospace"
     ],
     "websiteStatus": "parked",
@@ -1941,7 +1960,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hira Virdee",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/hira-virdee-75987930/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1951,8 +1976,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-lumi-space"
+    ],
+    "foundersFrom": "ef-lumi-space"
   },
   {
     "id": "cdl-lunar-outpost",
@@ -3128,10 +3159,10 @@
     "sameAs": [
       "yc-quindar"
     ],
+    "foundersFrom": "yc-quindar",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@quindar.space",
-    "foundersFrom": "yc-quindar"
+    "contactEmail": "info@quindar.space"
   },
   {
     "id": "cdl-radical-aero",
@@ -3188,10 +3219,10 @@
     "sameAs": [
       "yc-radical"
     ],
+    "foundersFrom": "yc-radical",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@radicalaero.com",
-    "foundersFrom": "yc-radical"
+    "contactEmail": "info@radicalaero.com"
   },
   {
     "id": "cdl-reaction-dynamics",
@@ -3323,9 +3354,9 @@
       "yc-reditus-space",
       "antler-reditus-space"
     ],
+    "foundersFrom": "yc-reditus-space",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-reditus-space"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-satsearch",
@@ -3678,7 +3709,7 @@
     "name": "SPHERICAL",
     "description": "SPHERICAL is a semiconductor design company. It designs and produces its own electronic subsystems aimed at the space industry. The first product will be a Power Conditioning and Distribution Unit (PCDU), providing electrical power to all subsystems for satellites ranging between 100-1000 kg.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/07/spherical.jpg",
-    "website": "",
+    "website": "http://www.spherical.si/",
     "sourceUrl": "https://creativedestructionlab.com/companies/spherical/",
     "location": "",
     "region": "",
@@ -3705,8 +3736,16 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Netherlands",
+    "alsoIn": [
+      "antler"
+    ],
+    "sameAs": [
+      "antler-spherical"
+    ],
+    "websiteFrom": "antler-spherical",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-starfish-space",
@@ -4221,9 +4260,9 @@
     "sameAs": [
       "yc-wyvern"
     ],
+    "foundersFrom": "yc-wyvern",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-wyvern"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-xona-space-systems",

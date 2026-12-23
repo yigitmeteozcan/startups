@@ -5080,7 +5080,19 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "rounds": [
+      {
+        "date": "2015-09-01",
+        "stage": "Series A",
+        "amountEur": 2000000,
+        "investors": [
+          "Liberty Global Ventures",
+          "Volta Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/361A6415-2FC9-429B-A654-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-haywheel",
@@ -7179,7 +7191,18 @@
       "title": "YouTeam.io - Now Part of Toptal",
       "url": "https://www.toptal.com/youteam",
       "date": "2025-01-17"
-    }
+    },
+    "rounds": [
+      {
+        "date": "2018-02-01",
+        "stage": "",
+        "amountEur": 1204142,
+        "investors": [
+          "U.Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/202B0DCA-8407-4E56-CF24-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-opensea",
@@ -7495,7 +7518,12 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "era"
+    ],
+    "sameAs": [
+      "era-ink-hunter"
+    ]
   },
   {
     "id": "yc-calii",
@@ -21936,15 +21964,20 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/plerk/",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/PlerkHQ",
+      "facebook": "https://www.facebook.com/plerk.io",
+      "crunchbase": "https://www.crunchbase.com/organization/plerk"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-plerk"
+    ]
   },
   {
     "id": "500-alba",
@@ -22697,9 +22730,9 @@
     "sameAs": [
       "500-cuida-mi-mascota"
     ],
+    "foundersFrom": "500-cuida-mi-mascota",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-cuida-mi-mascota"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-don-rifa-llc",
@@ -25062,14 +25095,16 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
-      "500"
+      "500",
+      "ef"
     ],
     "sameAs": [
-      "500-hubble"
+      "500-hubble",
+      "ef-hubble"
     ],
+    "foundersFrom": "500-hubble",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-hubble"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-reedsy",
@@ -25104,8 +25139,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-reedsy"
+    ]
   },
   {
     "id": "seedcamp-bridgeu",

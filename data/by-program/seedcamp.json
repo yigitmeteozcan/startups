@@ -139,9 +139,9 @@
     "sameAs": [
       "yc-caveman"
     ],
+    "foundersFrom": "yc-caveman",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-caveman"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-mistt",
@@ -4183,9 +4183,9 @@
     "sameAs": [
       "yc-argil"
     ],
+    "foundersFrom": "yc-argil",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-argil",
     "rounds": [
       {
         "date": "2024-11-27",
@@ -4917,9 +4917,9 @@
     "sameAs": [
       "yc-autone"
     ],
+    "foundersFrom": "yc-autone",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-autone",
     "rounds": [
       {
         "date": "2024-10-16",
@@ -6780,9 +6780,9 @@
     "sameAs": [
       "yc-liveflow"
     ],
+    "foundersFrom": "yc-liveflow",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-liveflow"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-blobr",
@@ -7721,9 +7721,9 @@
     "sameAs": [
       "yc-questdb"
     ],
+    "foundersFrom": "yc-questdb",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-questdb"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-ben",
@@ -8786,7 +8786,18 @@
       "techstars-liv"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-10-01",
+        "stage": "Series A",
+        "amountEur": 2300000,
+        "investors": [
+          "Hiro Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/FB64E69C-3088-4F8C-E043-08D91092C887"
+      }
+    ]
   },
   {
     "id": "seedcamp-sorare",
@@ -11447,10 +11458,10 @@
     "sameAs": [
       "500-thriva"
     ],
+    "foundersFrom": "500-thriva",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@thriva.co",
-    "foundersFrom": "500-thriva",
     "rounds": [
       {
         "date": "2020-05-25",
@@ -11759,9 +11770,9 @@
     "sameAs": [
       "500-charlie"
     ],
+    "foundersFrom": "500-charlie",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-charlie"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-wefox",
@@ -13371,14 +13382,16 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
-      "500"
+      "500",
+      "ef"
     ],
     "sameAs": [
-      "500-hubble"
+      "500-hubble",
+      "ef-hubble"
     ],
+    "foundersFrom": "500-hubble",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-hubble"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-property-partner",
@@ -13485,8 +13498,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-reedsy"
+    ]
   },
   {
     "id": "seedcamp-bridgeu",
@@ -14477,9 +14495,9 @@
     "sameAs": [
       "500-erply"
     ],
+    "foundersFrom": "500-erply",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-erply"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-codility",

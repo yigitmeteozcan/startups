@@ -2289,7 +2289,20 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2015-11-01",
+        "stage": "Series A",
+        "amountEur": 1815376,
+        "investors": [
+          "500 Startups",
+          "IDG Ventures",
+          "Kalaari Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/AF3C7CFE-3D79-40A5-9A4E-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-prevenotics",
@@ -3012,7 +3025,14 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-spenny",
+      "ef-spenny"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3061,7 +3081,12 @@
       "country": "South Korea"
     },
     "country": "South Korea",
-    "alsoIn": [],
+    "alsoIn": [
+      "sparklabs"
+    ],
+    "sameAs": [
+      "sparklabs-splab"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@sendtime.io"

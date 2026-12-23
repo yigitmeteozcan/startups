@@ -2293,7 +2293,7 @@
     "id": "eic-ixaris-technologies",
     "source": "eic",
     "name": "Ixaris Technologies",
-    "description": "G.",
+    "description": "",
     "logo": "",
     "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/666363",
@@ -15672,7 +15672,7 @@
     "name": "Reedsy",
     "description": "Connecting authors and publishers with the world`s best publishing professionals to create high-quality books",
     "logo": "",
-    "website": "",
+    "website": "http://reedsy.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/734046",
     "location": "London, United Kingdom",
     "region": "",
@@ -15709,7 +15709,13 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-reedsy"
+    ],
+    "websiteFrom": "seedcamp-reedsy"
   },
   {
     "id": "eic-aie",
@@ -37120,9 +37126,9 @@
     "sameAs": [
       "yc-spott"
     ],
+    "foundersFrom": "yc-spott",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-spott",
     "rounds": [
       {
         "date": "2026-09-22",
@@ -43311,9 +43317,9 @@
     "sameAs": [
       "yc-anasen"
     ],
+    "foundersFrom": "yc-anasen",
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-anasen"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "eic-dhp-technology",
@@ -50777,7 +50783,7 @@
     "name": "eggXYt",
     "description": "EggXYt makes it possible to count your chicken before they hatch - saving the lives of 7 billion layer chicks, saving the industry billions of Euros & adding 7 billion eggs to the global supply.",
     "logo": "",
-    "website": "",
+    "website": "https://www.eggxyt.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/873460",
     "location": "Jerusalem, Israel",
     "region": "",
@@ -50814,7 +50820,13 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-eggxyt"
+    ],
+    "websiteFrom": "cdl-eggxyt"
   },
   {
     "id": "eic-focalspec",

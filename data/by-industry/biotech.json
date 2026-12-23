@@ -3188,8 +3188,13 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "ef-ochre-bio"
+    ],
     "latestNews": {
       "title": "Boehringer signs $1.3B MASH collab with RNA biotech Ochre",
       "url": "https://www.fiercebiotech.com/biotech/boehringer-signs-13b-deal-rna-biotech-ochre-bio-team-tackle-mash",
@@ -6356,8 +6361,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2022
+    "alsoIn": [
+      "cdl"
+    ],
+    "founded": 2022,
+    "sameAs": [
+      "cdl-guardian-bio"
+    ]
   },
   {
     "id": "yc-miracle",
@@ -11769,9 +11779,9 @@
       "plugandplay-kresko-rnatech",
       "sosv-kresko-rnatech"
     ],
+    "foundersFrom": "sosv-kresko-rnatech",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-kresko-rnatech"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-labbgo-directlab-llc",
@@ -12269,9 +12279,9 @@
     "sameAs": [
       "500-nuevo-metodo"
     ],
+    "foundersFrom": "500-nuevo-metodo",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-nuevo-metodo"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-nura-health",
@@ -12877,9 +12887,9 @@
     "sameAs": [
       "yc-syrona-health"
     ],
+    "foundersFrom": "yc-syrona-health",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-syrona-health"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-t-can",
@@ -13622,7 +13632,8 @@
       "plugandplay"
     ],
     "sameAs": [
-      "plugandplay-ai-medical-service-ai-ms-com"
+      "plugandplay-ai-medical-service-ai-ms-com",
+      "plugandplay-ai-medical-service-en-ai-ms-com"
     ]
   },
   {
@@ -14351,10 +14362,10 @@
       "500-awakens",
       "startx-genomelink"
     ],
+    "foundersFrom": "500-awakens",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@genomelink.io",
-    "foundersFrom": "500-awakens"
+    "contactEmail": "info@genomelink.io"
   },
   {
     "id": "jstartup-thinkcyte-inc",
@@ -17430,7 +17441,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alexandre Reeber",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/alexandre-reeber/"
+      },
+      {
+        "name": "Chouaib Meziadi",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/chouaib-meziadi-884076150/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/core-biogenesis",
       "twitter": "",
@@ -17453,11 +17475,14 @@
     ],
     "country": "France",
     "alsoIn": [
+      "ef",
       "plugandplay"
     ],
     "sameAs": [
+      "ef-core-biogenesis",
       "plugandplay-core-biogenesis"
     ],
+    "foundersFrom": "ef-core-biogenesis",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -20571,10 +20596,10 @@
     "sameAs": [
       "yc-invitris"
     ],
+    "foundersFrom": "yc-invitris",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@invitris.com",
-    "foundersFrom": "yc-invitris"
+    "contactEmail": "contact@invitris.com"
   },
   {
     "id": "eic-pfx-biotech",
@@ -21301,7 +21326,12 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-planqc"
+    ]
   },
   {
     "id": "eic-soihtu-dtx",

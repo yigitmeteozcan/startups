@@ -2687,10 +2687,10 @@
     "sameAs": [
       "500-ingu"
     ],
+    "foundersFrom": "500-ingu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@ingu.com",
-    "foundersFrom": "500-ingu"
+    "contactEmail": "info@ingu.com"
   },
   {
     "id": "cdl-innova-cleantech",
@@ -4723,10 +4723,10 @@
       "500-seppure",
       "sosv-seppure"
     ],
+    "foundersFrom": "500-seppure",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@seppure.com",
-    "foundersFrom": "500-seppure"
+    "contactEmail": "info@seppure.com"
   },
   {
     "id": "cdl-smart-access",
@@ -5002,16 +5002,13 @@
     "founders": [
       {
         "name": "Tulika Raj",
-        "role": "Co-Founder & CEO",
-        "linkedin": "https://www.linkedin.com/in/tulika-raj-3a14141/",
-        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370461/ytatfm8afkusbw8awmfn.jpg?_a=BACMTiGT"
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/tulika-raj-3a14141"
       },
       {
-        "name": "Saeid Panah",
+        "name": "Saeid masudy panah",
         "role": "CTO",
-        "linkedin": "https://www.linkedin.com/in/saeid-masudy-panah/",
-        "twitter": "https://twitter.com/sosv",
-        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370407/olgudcdgb9brin2tfkg7.jpg?_a=BACMTiGT"
+        "linkedin": "https://sg.linkedin.com/in/saeid-masudy-panah"
       }
     ],
     "social": {
@@ -5025,12 +5022,14 @@
     },
     "country": "Singapore",
     "alsoIn": [
+      "ef",
       "sosv"
     ],
     "sameAs": [
+      "ef-sungreenh2",
       "sosv-sungreenh2"
     ],
-    "foundersFrom": "sosv-sungreenh2"
+    "foundersFrom": "ef-sungreenh2"
   },
   {
     "id": "cdl-swirltex",
@@ -5848,7 +5847,7 @@
     "name": "Voyage Biomedical",
     "description": "Voyage Biomedical has developed a novel cooling device that allows for targeted, deep, quick cooling to save a patient’s brain in the event of a stroke.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2020/06/Voyage_Biomedical_Alumni.png",
-    "website": "",
+    "website": "https://voyage.bio",
     "sourceUrl": "https://creativedestructionlab.com/companies/voyage-biomedical/",
     "location": "",
     "region": "",
@@ -5859,11 +5858,33 @@
     "programSlugs": [
       "cdl"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Justin Olshavsky",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jolshavsky/",
+        "twitter": "https://twitter.com/olshav",
+        "bio": "Founder of Voyage Bio (S19, acquired by Penumbra), founding partner of Pioneer Bio+Health Fund",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8beae5cc238b762e5eeec94788aecd8ac75235f4.jpg"
+      },
+      {
+        "name": "Robert Schultz",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/robschultzmd",
+        "bio": "MD, heart surgery resident",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6bdc4435522c5847612abfc51ce6cd0dc067a0df.jpg"
+      },
+      {
+        "name": "Bridget Vaughan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/bridgetcvaughan",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/eb0a10c54180e581d2ad33f6c97f8d6e3243ebfd.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -5873,8 +5894,16 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "yc-voyage-biomedical"
+    ],
+    "websiteFrom": "yc-voyage-biomedical",
+    "foundersFrom": "yc-voyage-biomedical"
   },
   {
     "id": "cdl-westgen-technologies-inc",

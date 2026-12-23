@@ -2158,7 +2158,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-prefer"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2829,7 +2834,7 @@
     "name": "Shiok Meats",
     "description": "Cell-based seafood and meat for sustainable dining.",
     "logo": "",
-    "website": "",
+    "website": "http://www.shiokmeats.com",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -2842,7 +2847,7 @@
     "programSlugs": [
       "ef"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -2854,17 +2859,28 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/shiokmeats",
+      "twitter": "https://x.com/shiokmeats",
+      "facebook": "https://www.facebook.com/shiokmeats",
+      "crunchbase": "https://www.crunchbase.com/organization/shiok-meats"
     },
     "extra": {
       "country": "Singapore",
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "yc"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "yc-shiok-meats",
+      "cdl-shiok-meats"
+    ],
+    "websiteFrom": "yc-shiok-meats",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-allium-bio",

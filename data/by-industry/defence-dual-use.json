@@ -156,7 +156,7 @@
     "name": "Dispatcher",
     "description": "Agentic AI drones for private physical security industry",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb5e82134ab51a85a059a.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
-    "website": "",
+    "website": "https://dispatchersystems.com/",
     "location": "United States",
     "region": "",
     "subregion": "",
@@ -173,9 +173,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maxwell Wang",
+        "role": "Co-Founder CTO",
+        "linkedin": "https://linkedin.com/in/maxwelllwang",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/bed8380c-4fd6-4967-95ee-4a1b38dad873/images/IMG_9386.jpeg"
+      },
+      {
+        "name": "Nick Clouse",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/nickclouse",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/4c35a69c-2dbe-4743-9836-f503a4b05b8b/images/1516838859854_copy.png"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/dispatchersystems",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -184,7 +197,14 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "speedrun"
+    ],
+    "sameAs": [
+      "speedrun-dispatcher"
+    ],
+    "websiteFrom": "speedrun-dispatcher",
+    "foundersFrom": "speedrun-dispatcher"
   },
   {
     "id": "antler-fibersense",
@@ -581,9 +601,9 @@
       "yc-reditus-space",
       "cdl-reditus-space"
     ],
+    "foundersFrom": "yc-reditus-space",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-reditus-space"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "antler-sand-made",
@@ -767,7 +787,12 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-spherical"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

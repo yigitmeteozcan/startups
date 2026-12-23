@@ -17,7 +17,7 @@ function committedFile(records) {
 }
 
 const run = (fetchers, committed, opts = {}) =>
-  gatherAll({ sources: Object.keys(fetchers), fetchers, committedFile: committedFile(committed), onLog: () => {}, ...opts });
+  gatherAll({ sources: Object.keys(fetchers), fetchers, committedFile: committedFile(committed), onLog: () => {}, retryAfterMs: 0, ...opts });
 
 test('a healthy live result replaces committed data', async () => {
   const r = await run({ yc: async () => many('yc', 110) }, many('yc', 100));
@@ -221,4 +221,28 @@ test('a startup that lost its only link is kept from the committed data', async 
   const bare = { id: 'x-bare', source: 'x', name: 'Bare Co', website: '', description: '', tags: [], firstSeen: '2026-12-22' };
   const { companies } = await run({ x: async () => { throw new Error('down'); } }, [...many('x', 3), bare]);
   assert.ok(companies.some((c) => c.id === 'x-bare'));
+});
+
+test('ids are permanent: a namesake, a second listing or a new name changes none', async () => {
+  const { finalizeCompanies } = require('../src/finalize');
+  const { mergeLiveWithCommitted } = require('../src/sources');
+  const co = (name, website, description) => ({ source: 'plugandplay', name, website, description, tags: [], founders: [] });
+  const first = finalizeCompanies([...many('plugandplay', 60), co('Endia', 'https://endia.com', '胃の中を自由に泳ぐカプセル内視鏡'), co('Hito株式会社', '', 'Runs medical devices'), co('Tawk', 'https://tawk.ai', 'Chat for shops')]);
+  const live = [...many('plugandplay', 60),
+    co('Endia', 'https://endia.com', 'Cleans toilets'), // the text of somebody else
+    co('Endia', 'https://endia.com', '胃の中を自由に泳ぐカプセル内視鏡'),
+    co('Endia', 'https://endia.co.uk', 'A namesake with its own website'),
+    co('Hito株式会社', '', 'Runs medical devices'),
+    co('CopilotKit', 'https://tawk.ai', 'Copilots for shops')];
+  const m = mergeLiveWithCommitted(first, live, new Date('2026-12-23T00:00:00Z'));
+  const out = finalizeCompanies(m.companies);
+  const of = (re) => out.filter((c) => re.test(c.id)).map((c) => [c.id, c.name, c.description, c.firstSeen]);
+  assert.deepEqual(of(/endia/), [
+    ['plugandplay-endia', 'Endia', '胃の中を自由に泳ぐカプセル内視鏡', undefined],
+    ['plugandplay-endia-endia-co-uk', 'Endia', 'A namesake with its own website', '2026-12-23']]);
+  assert.deepEqual(of(/hito/), [['plugandplay-hito', 'Hito', 'Runs medical devices', undefined]]);
+  assert.deepEqual(of(/tawk|copilot/), [['plugandplay-tawk', 'CopilotKit', 'Copilots for shops', undefined]]);
+  assert.equal(m.delisted, 0);
+  assert.equal(m.added, 1);
+  assert.deepEqual(finalizeCompanies(out).map((c) => c.id), out.map((c) => c.id));
 });

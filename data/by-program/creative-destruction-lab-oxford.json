@@ -505,10 +505,10 @@
     "sameAs": [
       "yc-aoa-dx"
     ],
+    "foundersFrom": "yc-aoa-dx",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@aoadx.com",
-    "foundersFrom": "yc-aoa-dx"
+    "contactEmail": "info@aoadx.com"
   },
   {
     "id": "cdl-archai",
@@ -588,7 +588,7 @@
     "name": "Arda Biomaterials",
     "description": "Arda Biomaterials is a materials science company creating a leather alternative from brewery waste for use in the fashion industry.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/06/Arda-Biomaterials-Logo.png",
-    "website": "",
+    "website": "https://www.arda.bio",
     "sourceUrl": "https://creativedestructionlab.com/companies/arda-biomaterials/",
     "location": "",
     "region": "",
@@ -605,7 +605,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Brett Cotten",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/brett-a-cotten"
+      },
+      {
+        "name": "Edward TJ Mitchell",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/edward-j-mitchell/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/arda-biomaterials/",
       "twitter": "",
@@ -615,8 +626,46 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [
+      "ef",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "ef-arda-biomaterials",
+      "plugandplay-arda-biomaterials"
+    ],
+    "websiteFrom": "plugandplay-arda-biomaterials",
+    "foundersFrom": "ef-arda-biomaterials",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-04-29",
+        "stage": "",
+        "amountEur": 4616196,
+        "investors": [
+          "Clean Growth Fund",
+          "Green Angel Ventures",
+          "Kadmos Capital",
+          "Oyster Bay Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/4D488B36-D8D6-479C-8F05-5F1190170C91"
+      },
+      {
+        "date": "2023-06-12",
+        "stage": "Pre-Seed",
+        "amountEur": 1283877,
+        "investors": [
+          "Angel Investors",
+          "Clean Growth Fund",
+          "Plug and Play",
+          "Satgana",
+          "Serpentine Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3DA4F459-AD03-44DC-A845-9E40290C68E3"
+      }
+    ]
   },
   {
     "id": "cdl-arf-financial-gmbh",
@@ -1449,10 +1498,10 @@
     "sameAs": [
       "yc-cogram"
     ],
+    "foundersFrom": "yc-cogram",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hi@cogram.com",
-    "foundersFrom": "yc-cogram"
+    "contactEmail": "hi@cogram.com"
   },
   {
     "id": "cdl-compass-labs",
@@ -1513,7 +1562,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alex Lempka",
+        "role": "CEO",
+        "linkedin": "http://linkedin.com/in/alexander-lempka-67494b109"
+      },
+      {
+        "name": "Nick Carmont",
+        "role": "Founding CTO",
+        "linkedin": "https://www.linkedin.com/in/ncarmont/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1525,11 +1585,14 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
+      "ef",
       "plugandplay"
     ],
     "sameAs": [
+      "ef-connect-earth",
       "plugandplay-connect-earth"
     ],
+    "foundersFrom": "ef-connect-earth",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -1730,7 +1793,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Henry Mascot",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/henrymascot",
+        "twitter": "https://twitter.com/iamhenrymascot",
+        "bio": "Henry, co-founder/CEO of Curacel, has transformed insurance in emerging markets powering big insurers in 10 markets like AXA. Raised $3.5 million from top VCs including YCombinator, Tencent, and Google. He leads product and sales at Curacel. Henry holds an Engineering degree. Previously, he spearheaded growth at 54Gene (YCW19) in the early days, securing major partnerships. At AmplifyPay, he led sales strategies, acquiring significant banking clients, laying the groundwork for Curacel.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/29399af08c115351b743f68417bf16b0dfce6cf2.jpg"
+      },
+      {
+        "name": "John Flash Dada",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/john-dada-16235b57/",
+        "twitter": "https://twitter.com/DrFlash360",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e847cfe04ce09c75e73b67f980c64355fddf2736.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/curacel",
       "twitter": "https://x.com/curacel",
@@ -1742,11 +1821,14 @@
     },
     "country": "Nigeria",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "yc"
     ],
     "sameAs": [
+      "yc-curacel",
       "plugandplay-curacel"
     ],
+    "foundersFrom": "yc-curacel",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "curacel.co",
@@ -1822,10 +1904,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/dapio",
+      "twitter": "https://twitter.com/paymobtech",
+      "facebook": "https://facebook.com/paymobtech/",
+      "crunchbase": "https://crunchbase.com/organization/paymob-smart-payments"
     },
     "extra": {
       "country": ""
@@ -1833,8 +1915,13 @@
     "formerNames": [
       "Paymob"
     ],
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-dapio"
+    ]
   },
   {
     "id": "cdl-dcustody-pka-2pi-network",
@@ -1984,16 +2071,13 @@
     "founders": [
       {
         "name": "Clemens Tepel",
-        "role": "Co-Founder & CEO",
-        "linkedin": "https://linkedin.com/in/cltepel",
-        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370497/t8yidfs8uqdgxzqpesqc.jpg?_a=BACMTiGT"
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/cltepel/"
       },
       {
         "name": "Pedro Silva",
-        "role": "Co-Founder & CTO",
-        "linkedin": "https://www.linkedin.com/in/pedrofreiresilva/",
-        "twitter": "https://twitter.com/sosv",
-        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370403/y4mbpy2bpjjdeswavozp.jpg?_a=BACMTiGT"
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofreiresilva/"
       }
     ],
     "social": {
@@ -2007,12 +2091,14 @@
     },
     "country": "Germany",
     "alsoIn": [
+      "ef",
       "sosv"
     ],
     "sameAs": [
+      "ef-deepspin",
       "sosv-deepspin"
     ],
-    "foundersFrom": "sosv-deepspin",
+    "foundersFrom": "ef-deepspin",
     "rounds": [
       {
         "date": "2020-06-30",
@@ -3812,7 +3898,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Gorgan",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/davidgorgan/"
+      },
+      {
+        "name": "Rocio Acuna Hidalgo",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/rocío-acuña-hidalgo-941a2930/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -3822,8 +3919,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Germany",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-nostos-genomics"
+    ],
+    "foundersFrom": "ef-nostos-genomics"
   },
   {
     "id": "cdl-nsave-pka-masref",
@@ -4771,7 +4874,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maximilian Rolf",
+        "role": "CEO",
+        "linkedin": "http://linkedin.com/in/maximilian-rolf-b38939a3"
+      },
+      {
+        "name": "Bjarne Johannsen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/bjarne-johannsen"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -4782,7 +4896,13 @@
       "country": ""
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-sensmore"
+    ],
+    "foundersFrom": "ef-sensmore",
     "rounds": [
       {
         "date": "2025-05-20",

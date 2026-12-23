@@ -1099,7 +1099,19 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-10-01",
+        "stage": "Series B",
+        "amountEur": 11020296,
+        "investors": [
+          "Route 66 Ventures",
+          "Transamerica Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/935ED728-F1E3-46B8-DE93-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-driver",
@@ -2126,7 +2138,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daan Weddepohl",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2459488",
       "twitter": "https://twitter.com/peerby",
@@ -2138,7 +2156,13 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": [],
+    "alsoIn": [
+      "founderinstitute"
+    ],
+    "sameAs": [
+      "founderinstitute-peerby"
+    ],
+    "foundersFrom": "founderinstitute-peerby",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -5310,9 +5334,9 @@
     "sameAs": [
       "founderinstitute-linxe"
     ],
+    "foundersFrom": "founderinstitute-linxe",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "founderinstitute-linxe"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-solesafe",
@@ -6594,7 +6618,7 @@
     "name": "Galaxy AI",
     "description": "Galaxy AI is an artificial intelligence B2B SaaSsolution which analyzes images and predicts damage and claim estimate for insurance carriers.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/585f4cf1808320a928000017/original/Galaxy_AI_logo-01.png",
-    "website": "",
+    "website": "http://galaxy.ai/",
     "location": "Cambridge, Massachusetts, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -6623,7 +6647,13 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-galaxy-ai"
+    ],
+    "websiteFrom": "cdl-galaxy-ai"
   },
   {
     "id": "techstars-forcefield-io",
@@ -9433,7 +9463,36 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-01-28",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "Change Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5802CD24-4DD0-4E61-F95B-08D91092C887"
+      },
+      {
+        "date": "2017-05-12",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Uniqa"
+        ],
+        "url": "https://funding.tech.eu/deals/4F06F51A-824E-46A0-F959-08D91092C887"
+      },
+      {
+        "date": "2017-04-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Helvetia Venture Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/6E9EAB7D-780B-4A48-F95A-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-autochilango",
@@ -9532,7 +9591,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-handdii",
     "source": "plugandplay",
     "name": "Handdii",
     "description": "Handdii connects the insurance industry directly to contractors who repair customers properties",
@@ -9565,13 +9623,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-handdii",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-precedent",
     "source": "plugandplay",
     "name": "Precedent",
     "description": "Precedent helps to improve communication between attorneys and insurance carriers.",
@@ -9604,13 +9662,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-precedent",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-javelin",
     "source": "plugandplay",
     "name": "Javelin",
     "description": "Enterprise AI Security Platform: Organizational Data Safety & Security for AI-forward Companies",
@@ -9643,6 +9701,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-javelin",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -9650,7 +9709,6 @@
     "websiteMovedTo": "highflame.com"
   },
   {
-    "id": "plugandplay-meanwhile",
     "source": "plugandplay",
     "name": "Meanwhile",
     "description": "BTC-denominated life insurance carrier.",
@@ -9683,6 +9741,7 @@
       "state_province": "California",
       "country": "Bermuda"
     },
+    "id": "plugandplay-meanwhile",
     "country": "Bermuda",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9690,7 +9749,6 @@
     "contactEmail": "hello@meanwhile.bm"
   },
   {
-    "id": "plugandplay-allium-data",
     "source": "plugandplay",
     "name": "Allium Data",
     "description": "Allium Data is a Big Data platform for the insurance industry.",
@@ -9723,13 +9781,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-allium-data",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-gabbi",
     "source": "plugandplay",
     "name": "Gabbi",
     "description": "Gabbi is a woman's virtual breast specialist—assessing a woman's risk of breast cancer in less than 2 minutes, equipping her with a personalized care plan, and ordering all necessary screening and tests via Telehealth.",
@@ -9762,6 +9820,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-gabbi",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9769,7 +9828,6 @@
     "contactEmail": "hello@gabbi.com"
   },
   {
-    "id": "plugandplay-redeo-api",
     "source": "plugandplay",
     "name": "Redeo API",
     "description": "We streamline interactions with primary care providers for insurance companies.",
@@ -9802,13 +9860,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-redeo-api",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-miss-moneypenny-technologies-gmbh",
     "source": "plugandplay",
     "name": "Miss Moneypenny Technologies GmbH",
     "description": "Transforming touchpoints: Miss Moneypenny's Wallet Studio unlocks the potential of digital wallets for seamless customer interaction and streamlined, cost-effective enterprise solutions.",
@@ -9841,11 +9899,11 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-miss-moneypenny-technologies-gmbh",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-digitus",
     "source": "plugandplay",
     "name": "Digitus",
     "description": "Digitus is an embedded insurance platform that integrates auto insurance solutions directly into vehicle sales processes for dealerships and OEMs.",
@@ -9878,13 +9936,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-digitus",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-invive",
     "source": "plugandplay",
     "name": "Invive",
     "description": "At Invive, we're bringing the science of epigenetics to life.",
@@ -9917,13 +9975,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-invive",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-nibbles",
     "source": "plugandplay",
     "name": "Nibbles",
     "description": "Nibbles helps pets and their people enjoy a lifetime of health together",
@@ -9972,6 +10030,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-nibbles",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -9979,13 +10038,12 @@
     "sameAs": [
       "500-nibbles"
     ],
+    "foundersFrom": "500-nibbles",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "nibbles.com",
-    "foundersFrom": "500-nibbles"
+    "websiteMovedTo": "nibbles.com"
   },
   {
-    "id": "plugandplay-arro",
     "source": "plugandplay",
     "name": "Arro",
     "description": "Arro is a Los Angeles-based fintech company democratizing access to credit.",
@@ -10018,13 +10076,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-arro",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-vellum",
     "source": "plugandplay",
     "name": "Vellum",
     "description": "Vellum is a data and analytics platform built specifically for the insurance and reinsurance industry.",
@@ -10057,13 +10115,13 @@
       "state_province": "Germany",
       "country": "United States"
     },
+    "id": "plugandplay-vellum",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-wellth",
     "source": "plugandplay",
     "name": "Wellth",
     "description": "Wellth is a digital health platform that leverages behavioral economics and AI-driven verification to improve care plan adherence among high-risk, chronically ill populations.",
@@ -10096,13 +10154,13 @@
       "state_province": "Japan",
       "country": "United States"
     },
+    "id": "plugandplay-wellth",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-spike",
     "source": "plugandplay",
     "name": "Spike",
     "description": "Spike is an API for fitness and health data from wearables and loT devices.",
@@ -10135,6 +10193,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-spike",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10169,7 +10228,6 @@
     ]
   },
   {
-    "id": "plugandplay-quidkey",
     "source": "plugandplay",
     "name": "Quidkey",
     "description": "Quidkey is changing the way customers access their bank products, simplifying the process of purchasing goods using tailored payment options provided directly from their bank via embedded finance within merchant platforms either online or in-store",
@@ -10202,13 +10260,13 @@
       "state_province": "Germany",
       "country": "United States"
     },
+    "id": "plugandplay-quidkey",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-lapetus-solutions-inc",
     "source": "plugandplay",
     "name": "Lapetus Solutions, Inc",
     "description": "Lapetus Solutions creates science and technology-based solutions for lifecycle event companies.",
@@ -10241,11 +10299,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-lapetus-solutions-inc",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-eden",
     "source": "plugandplay",
     "name": "Eden",
     "description": "The Workplace Management Platform.",
@@ -10278,6 +10336,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-eden",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10285,7 +10344,6 @@
     "websiteMovedTo": "edenworkplace.com"
   },
   {
-    "id": "plugandplay-safelystay",
     "source": "plugandplay",
     "name": "SafelyStay",
     "description": "Predictive analytics and insurance platform to add trust and safety to the sharing economy, beginning with short-term home rentals.",
@@ -10318,6 +10376,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-safelystay",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10325,7 +10384,6 @@
     "websiteMovedTo": "safely.com"
   },
   {
-    "id": "plugandplay-limelight-health-inc",
     "source": "plugandplay",
     "name": "Limelight Health, Inc.",
     "description": "Limelight Health delivers the most efficient and compelling quoting, underwriting, and proposal solution for the employee benefits industry.",
@@ -10358,11 +10416,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-limelight-health-inc",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-rethought-insurance",
     "source": "plugandplay",
     "name": "reThought Insurance",
     "description": "reThought is a technology-centric MGA focused on product innovation for Commercial Lines.",
@@ -10395,6 +10453,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-rethought-insurance",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10402,7 +10461,6 @@
     "websiteMovedTo": "rethoughtflood.com"
   },
   {
-    "id": "plugandplay-mogul",
     "source": "plugandplay",
     "name": "Mogul",
     "description": "Mogul is an all-inclusive technology platform and mobile app reaching across 196 countries and 30,470 cities.",
@@ -10435,11 +10493,11 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-mogul",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-second-nature",
     "source": "plugandplay",
     "name": "Second Nature",
     "description": "Second Nature helps people lose weight and change their habits - sustainably - for good.",
@@ -10483,6 +10541,7 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-second-nature",
     "country": "United Kingdom",
     "alsoIn": [
       "500"
@@ -10490,10 +10549,10 @@
     "sameAs": [
       "500-second-nature"
     ],
+    "foundersFrom": "500-second-nature",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@secondnature.io",
-    "foundersFrom": "500-second-nature",
     "rounds": [
       {
         "date": "2020-02-19",
@@ -10507,7 +10566,6 @@
     ]
   },
   {
-    "id": "plugandplay-spot",
     "source": "plugandplay",
     "name": "Spot",
     "description": "Life By Spot is a short-term injury insurance company, created to give people something worth buying.",
@@ -10540,6 +10598,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-spot",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10548,7 +10607,6 @@
     "contactEmail": "sales@getspot.com"
   },
   {
-    "id": "plugandplay-agentero",
     "source": "plugandplay",
     "name": "Agentero",
     "description": "Agentero is empowering independent insurance agents to thrive.",
@@ -10581,6 +10639,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-agentero",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10588,7 +10647,6 @@
     "contactEmail": "contact@agentero.com"
   },
   {
-    "id": "plugandplay-wellabe-bodylabs-io",
     "source": "plugandplay",
     "name": "Wellabe",
     "description": "Our technology empowers corporates and providers to deliver data-validated and legally compliant personal prevention services.",
@@ -10623,11 +10681,11 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-wellabe-bodylabs-io",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-plot-formerly-known-as-park-evergreen",
     "source": "plugandplay",
     "name": "Plot (Formerly known as Park Evergreen)",
     "description": "Minimizing air travel disruption",
@@ -10660,6 +10718,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-plot-formerly-known-as-park-evergreen",
     "formerNames": [
       "Park Evergreen"
     ],
@@ -10670,7 +10729,6 @@
     "websiteMovedTo": "plotmaps.com"
   },
   {
-    "id": "plugandplay-broker-buddha",
     "source": "plugandplay",
     "name": "Broker Buddha",
     "description": "Broker Buddha helps insurance agents, wholesalers and carriers streamline operations through interactive, customer friendly online smart forms. Our workflow platform helps agencies, wholesalers and carriers save time and improve the customer experience.",
@@ -10703,13 +10761,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-broker-buddha",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-vetty",
     "source": "plugandplay",
     "name": "Vetty",
     "description": "Vetty is an Identity and Background Verification Platform - utilizing deep learning bots and the blockchain.",
@@ -10753,6 +10811,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-vetty",
     "country": "United States",
     "alsoIn": [
       "era"
@@ -10760,12 +10819,11 @@
     "sameAs": [
       "era-vetty"
     ],
+    "foundersFrom": "era-vetty",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "era-vetty"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-fairclaims-inc",
     "source": "plugandplay",
     "name": "FairClaims, Inc.",
     "description": "Disputes. Resolved.",
@@ -10798,13 +10856,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-fairclaims-inc",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-akinova-limited",
     "source": "plugandplay",
     "name": "AKINOVA Limited",
     "description": "AkinovA has built an independent and regulated electronic marketplace for the transfer and trading of (re)insurance risks.",
@@ -10837,13 +10895,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-akinova-limited",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-icon",
     "source": "plugandplay",
     "name": "Icon",
     "description": "A smart alternative to 401k plans. Built and designed for the modern workforce.",
@@ -10876,13 +10934,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-icon",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-sureify",
     "source": "plugandplay",
     "name": "Sureify",
     "description": "Sureify is an industry leading SaaS platform for Life and Annuity companies.",
@@ -10915,11 +10973,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-sureify",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-dobby",
     "source": "plugandplay",
     "name": "Dobby",
     "description": "We are building a post-underwriting customer engagement platform for property insurance careers. Our first product, Dobby, is an AI-driven, zero-touch, fully digital home maintenance platform for homeowners that helps them outsource all things home maintenance, manage inventories, or file a claim.",
@@ -10952,11 +11010,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-dobby",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-evolutioniq",
     "source": "plugandplay",
     "name": "EvolutionIQ",
     "description": "EvolutionIQ is a leading predictive claims analytics platform, combining both carrier and external data to drive better outcomes across claim cost containment, claim handling automation & fraud detection.",
@@ -10989,13 +11047,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-evolutioniq",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-lazarus-ai-lazarusai-com",
     "source": "plugandplay",
     "name": "Lazarus AI",
     "description": "Lazarus AI develops scalable AI systems for complex data challenges across multiple industries.",
@@ -11029,6 +11087,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-lazarus-ai-lazarusai-com",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -11041,7 +11100,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-bold-health",
     "source": "plugandplay",
     "name": "Bold Health",
     "description": "Bold Health provides comprehensive digital therapeutic care for gastrointestinal (GI) health through a multidisciplinary care team and evidence-based digital therapeutic programs.",
@@ -11074,6 +11132,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-bold-health",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -11081,7 +11140,6 @@
     "websiteMovedTo": "loosn.ai"
   },
   {
-    "id": "plugandplay-ansel-health-inc",
     "source": "plugandplay",
     "name": "Ansel Health, Inc.",
     "description": "Ansel Health is a modern supplemental health insurance company that provides personalized financial support to help people on their way to recovery.",
@@ -11120,6 +11178,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-ansel-health-inc",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -11127,12 +11186,11 @@
     "sameAs": [
       "500-clara-joinansel-com"
     ],
+    "foundersFrom": "500-clara-joinansel-com",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-clara-joinansel-com"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-avata",
     "source": "plugandplay",
     "name": "Avata",
     "description": "Avata is an insurtech enabling digital asset risk coverage, such as for NFTs. We connect digital marketplaces and their clients with capacity from our insurance partners to enable consumers to protect their assets.",
@@ -11165,11 +11223,11 @@
       "state_province": "France",
       "country": "Netherlands"
     },
+    "id": "plugandplay-avata",
     "country": "Netherlands",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-stere",
     "source": "plugandplay",
     "name": "Stere",
     "description": "Enabling businesses & platforms to build and provide insurance solutions, through a unique turnkey API",
@@ -11202,13 +11260,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-stere",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-verbal",
     "source": "plugandplay",
     "name": "Verbal",
     "description": "Verbal is an AI powered clinical compliance platform that delivers immediate financial ROI by replacing manual audits with real time, always on analysis that ensures quality, safety, and care protocols are followed across both human and AI driven patient interactions.",
@@ -11252,6 +11310,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-verbal",
     "country": "United States",
     "alsoIn": [
       "500",
@@ -11261,12 +11320,11 @@
       "techstars-verbal",
       "500-verbal"
     ],
+    "foundersFrom": "500-verbal",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-verbal"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-surebright",
     "source": "plugandplay",
     "name": "Surebright",
     "description": "SureBright embeds product warranties into the consumer purchase journey - think of it as an Apple Care-style warranty program for every product, from smartphones to mattresses.",
@@ -11314,6 +11372,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-surebright",
     "country": "Canada",
     "alsoIn": [
       "yc"
@@ -11321,13 +11380,12 @@
     "sameAs": [
       "yc-surebright"
     ],
+    "foundersFrom": "yc-surebright",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@surebright.com",
-    "foundersFrom": "yc-surebright"
+    "contactEmail": "hello@surebright.com"
   },
   {
-    "id": "plugandplay-kustomer",
     "source": "plugandplay",
     "name": "Kustomer",
     "description": "The first platform built around the customer, bringing together everything you need to serve your customers better in one easy-to-use place.",
@@ -11360,13 +11418,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-kustomer",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-tractable-tractable-ai",
     "source": "plugandplay",
     "name": "Tractable",
     "description": "We apply AI to assess, repair and protect cars and homes.",
@@ -11400,6 +11458,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-tractable-tractable-ai",
     "country": "United Kingdom",
     "alsoIn": [],
     "sameAs": [
@@ -11465,7 +11524,6 @@
     ]
   },
   {
-    "id": "plugandplay-graphwear-technologies",
     "source": "plugandplay",
     "name": "GraphWear Technologies",
     "description": "Wear bios to continuously monitor your glucose levels without any needles.",
@@ -11498,13 +11556,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-graphwear-technologies",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-bloomlife",
     "source": "plugandplay",
     "name": "Bloomlife",
     "description": "Women's health company combining clinically validated wearables with data analytics to improve birth outcomes.",
@@ -11537,6 +11595,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-bloomlife",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11544,7 +11603,6 @@
     "websiteMovedTo": "bloom-life.com"
   },
   {
-    "id": "plugandplay-slice-labs",
     "source": "plugandplay",
     "name": "Slice Labs",
     "description": "Slice Labs is an insurance technology that provides an on-demand pay-per-use insurance for the on-demand economy.",
@@ -11577,6 +11635,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-slice-labs",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11585,7 +11644,6 @@
     "contactEmail": "info@slice.ai"
   },
   {
-    "id": "plugandplay-zesty-ai-zesty-ai",
     "source": "plugandplay",
     "name": "Zesty.ai",
     "description": "ZestyAI provides AI-driven insights for smarter insurance underwriting and risk management.",
@@ -11619,6 +11677,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-zesty-ai-zesty-ai",
     "country": "United States",
     "alsoIn": [],
     "sameAs": [
@@ -11628,7 +11687,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-sherpa-joinsherpa-com",
     "source": "plugandplay",
     "name": "Sherpa",
     "description": "Our vision is to enable global travel by providing every traveller with the information they need and documentation they require to move confidently and securely across borders.",
@@ -11662,13 +11720,13 @@
       "state_province": "China",
       "country": "Canada"
     },
+    "id": "plugandplay-sherpa-joinsherpa-com",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-airkit",
     "source": "plugandplay",
     "name": "Airkit",
     "description": "Airkit is a customer engagement platform to rapidly build and deploy intelligent digital journeys across any channel.",
@@ -11701,6 +11759,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-airkit",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -11708,7 +11767,6 @@
     "websiteMovedTo": "salesforce.com"
   },
   {
-    "id": "plugandplay-voom-insurance",
     "source": "plugandplay",
     "name": "VOOM Insurance",
     "description": "Providing digital, flexible & integrated insurance solutions as an MGA or Tech provider",
@@ -11741,13 +11799,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-voom-insurance",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-wellness-coach",
     "source": "plugandplay",
     "name": "Wellness Coach",
     "description": "Helping teams improve their mind, body and sleep wellbeing.",
@@ -11780,13 +11838,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-wellness-coach",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-majorboost",
     "source": "plugandplay",
     "name": "MajorBoost",
     "description": "MajorBoost is to reimagine how doctor’s offices and insurance companies communicate with each other.",
@@ -11819,13 +11877,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-majorboost",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-hammurabi",
     "source": "plugandplay",
     "name": "Hammurabi",
     "description": "A health risk decision engine and MGU for employer health care.",
@@ -11858,13 +11916,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-hammurabi",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-coinnect",
     "source": "plugandplay",
     "name": "Coinnect",
     "description": "We are a Cyber Insurtech Company providing innovative solutions for Cyber Risk Assessment, Mitigation and Response. 100% built for Insurers and to make Cyber Insurance a more profitable business.",
@@ -11897,6 +11955,7 @@
       "state_province": "California",
       "country": "Switzerland"
     },
+    "id": "plugandplay-coinnect",
     "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11904,7 +11963,6 @@
     "websiteMovedTo": "coinnect.com"
   },
   {
-    "id": "plugandplay-uniblox",
     "source": "plugandplay",
     "name": "UniBlox",
     "description": "Uniblox is a low-code/no-code, all-in-one platform designed for building modern application experiences.",
@@ -11937,13 +11995,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-uniblox",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-healthsherpa-insurance-agency",
     "source": "plugandplay",
     "name": "HealthSherpa Insurance Agency",
     "description": "The easiest way to get health insurance.",
@@ -11991,6 +12049,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-healthsherpa-insurance-agency",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -11998,12 +12057,11 @@
     "sameAs": [
       "yc-healthsherpa"
     ],
+    "foundersFrom": "yc-healthsherpa",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-healthsherpa"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-tpa-stream-inc",
     "source": "plugandplay",
     "name": "TPA Stream Inc.",
     "description": "It's like \"Plaid\" for health data through logging in with health insurance credentials.",
@@ -12036,13 +12094,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-tpa-stream-inc",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-rein",
     "source": "plugandplay",
     "name": "REIN",
     "description": "REIN has created the insurtech platform for creating constantly improving insurance products through the connection of digital ecosystems and carriers.",
@@ -12075,11 +12133,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-rein",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-habit-analytics",
     "source": "plugandplay",
     "name": "Habit Analytics",
     "description": "Habit is a data platform company that aggregates multiple sources of data and provides a stack of data intelligence for insurance companies.",
@@ -12112,6 +12170,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-habit-analytics",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -12123,7 +12182,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-aureus-analytics",
     "source": "plugandplay",
     "name": "Aureus Analytics",
     "description": "Data Analytics Solutions for the Insurance Industry.",
@@ -12156,11 +12214,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-aureus-analytics",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-owl-labs-inc",
     "source": "plugandplay",
     "name": "Owl Labs Inc.",
     "description": "owl.co is a fraud detection platform empowering insurers to streamline disability claims management and to unlock millions of dollars in reserves. By analyzing external data from thousands of databases, owl.co flags upto 4x more suspicious activities than manual processes.",
@@ -12193,11 +12251,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-owl-labs-inc",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-skywatch-ai",
     "source": "plugandplay",
     "name": "SkyWatch.AI",
     "description": "The only digital insurance for Light Aircraft and the category leader in Commercial Drone insurance in North America.",
@@ -12230,6 +12288,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-skywatch-ai",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -12241,7 +12300,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-surround-insurance-surroundins-com",
     "source": "plugandplay",
     "name": "Surround Insurance",
     "description": "Surround designs customer-centric insurance products for modern lifestyles. The company’s first offering is a subscription starter pack of insurance coverages for young, urban professionals who rent, share, borrow, and freelance.",
@@ -12274,11 +12332,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-surround-insurance-surroundins-com",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-lovys-lovys-fr",
     "source": "plugandplay",
     "name": "Lovys",
     "description": "Developer of an insurance subscription application designed to offer one-click protection.",
@@ -12311,6 +12369,7 @@
       "state_province": "",
       "country": "France"
     },
+    "id": "plugandplay-lovys-lovys-fr",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12329,7 +12388,6 @@
     ]
   },
   {
-    "id": "plugandplay-e-ai",
     "source": "plugandplay",
     "name": "E-AI",
     "description": "An intelligent character recognition technology provider for insurance and health industry, based on AI deep learning, NLP, and OCR technology.",
@@ -12362,11 +12420,11 @@
       "state_province": "China",
       "country": "China"
     },
+    "id": "plugandplay-e-ai",
     "country": "China",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-garage-tugarage-mx",
     "source": "plugandplay",
     "name": "Garage",
     "description": "Trustworthy mechanics that go wherever you need them to go.",
@@ -12399,13 +12457,13 @@
       "state_province": "",
       "country": "Mexico"
     },
+    "id": "plugandplay-garage-tugarage-mx",
     "country": "Mexico",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-arceo-ai",
     "source": "plugandplay",
     "name": "Arceo.ai",
     "description": "Bridging the gap between cybersecurity and insurance",
@@ -12438,6 +12496,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-arceo-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -12445,7 +12504,6 @@
     "websiteMovedTo": "cyberresilience.com"
   },
   {
-    "id": "plugandplay-alibre",
     "source": "plugandplay",
     "name": "Alibre",
     "description": "We connect people with their trusted circles through our platform.",
@@ -12478,11 +12536,11 @@
       "state_province": "",
       "country": "Mexico"
     },
+    "id": "plugandplay-alibre",
     "country": "Mexico",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-livnao",
     "source": "plugandplay",
     "name": "LivNao",
     "description": "100% passive mental health measurement with behavioral nudges to keep users on a healthier track.",
@@ -12515,6 +12573,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-livnao",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -12524,7 +12583,6 @@
     ]
   },
   {
-    "id": "plugandplay-sherpa-justsherpa-com",
     "source": "plugandplay",
     "name": "Sherpa",
     "description": "Sherpa provides perfectly personalised insurance in one simple account for one payment",
@@ -12557,6 +12615,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-sherpa-justsherpa-com",
     "country": "United States",
     "alsoIn": [],
     "rounds": [
@@ -12580,7 +12639,6 @@
     ]
   },
   {
-    "id": "plugandplay-tcare-inc",
     "source": "plugandplay",
     "name": "TCARE Inc.",
     "description": "TCARE mitigates Long-Term-Care claims and retains family wealth by providing an evidence-based Aging-in-Place solution, preventing the burnout of family caregivers.",
@@ -12613,13 +12671,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-tcare-inc",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-frich-frich-co-jp",
     "source": "plugandplay",
     "name": "Frich",
     "description": "Peer-to-peer insurance.",
@@ -12653,6 +12711,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-frich-frich-co-jp",
     "country": "Japan",
     "alsoIn": [],
     "sameAs": [
@@ -12661,7 +12720,6 @@
     ]
   },
   {
-    "id": "plugandplay-pendella",
     "source": "plugandplay",
     "name": "Pendella",
     "description": "Embedded insurance solution for life and disability insurance",
@@ -12694,6 +12752,7 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-pendella",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12702,7 +12761,6 @@
     "contactEmail": "hello@pendella.com"
   },
   {
-    "id": "plugandplay-steady-technologies-inc",
     "source": "plugandplay",
     "name": "Steady Technologies, Inc.",
     "description": "Protects small landlords from bad tenant outcomes through technology enabled insurance products.",
@@ -12735,6 +12793,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-steady-technologies-inc",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12742,7 +12801,6 @@
     "websiteMovedTo": "steadytech.com"
   },
   {
-    "id": "plugandplay-antara-health",
     "source": "plugandplay",
     "name": "Antara Health",
     "description": "Scaling patient-centered healthcare for everyone",
@@ -12775,6 +12833,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-antara-health",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12782,7 +12841,6 @@
     "contactEmail": "hello@antarahealth.com"
   },
   {
-    "id": "plugandplay-weecover",
     "source": "plugandplay",
     "name": "WEECOVER",
     "description": "Weecover is the 360º tech solution for insurance integration and distribution into your customer journey.",
@@ -12815,6 +12873,7 @@
       "state_province": "Spain",
       "country": "Spain"
     },
+    "id": "plugandplay-weecover",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12857,7 +12916,6 @@
     ]
   },
   {
-    "id": "plugandplay-deinestudienfinanzierung",
     "source": "plugandplay",
     "name": "deineStudienfinanzierung",
     "description": "deineStudienfinanzierung is the digital, automatic platform to help students finance their studies.",
@@ -12890,6 +12948,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-deinestudienfinanzierung",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12897,7 +12956,6 @@
     "contactEmail": "hello@deinestudienfinanzierung.de"
   },
   {
-    "id": "plugandplay-penfold",
     "source": "plugandplay",
     "name": "Penfold",
     "description": "Pensions made easy.",
@@ -12930,6 +12988,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-penfold",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12973,7 +13032,6 @@
     ]
   },
   {
-    "id": "plugandplay-novoic",
     "source": "plugandplay",
     "name": "Novoic",
     "description": "Digital biomarkers to enable targeted treatments and preventative health for neurological diseases",
@@ -13006,6 +13064,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-novoic",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13013,7 +13072,6 @@
     "contactEmail": "contact@novoic.com"
   },
   {
-    "id": "plugandplay-brix-insurance",
     "source": "plugandplay",
     "name": "Brix Insurance",
     "description": "We provide streamlined life insurance products and unique life insurance financial vehicles to serve the under 45 market.",
@@ -13046,6 +13104,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-brix-insurance",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13053,7 +13112,6 @@
     "contactEmail": "hello@brixinsurance.com"
   },
   {
-    "id": "plugandplay-evertas",
     "source": "plugandplay",
     "name": "Evertas",
     "description": "Evertas is a cryptoasset insurance company.",
@@ -13086,13 +13144,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-evertas",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-wellabe-wellabe-de",
     "source": "plugandplay",
     "name": "wellabe",
     "description": "wellabe generates personalized, digital prevention programs based on the most relevant human biomarkers.",
@@ -13125,6 +13183,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-wellabe-wellabe-de",
     "country": "Germany",
     "alsoIn": [],
     "rounds": [
@@ -13138,7 +13197,6 @@
     ]
   },
   {
-    "id": "plugandplay-everyday-life-insurance",
     "source": "plugandplay",
     "name": "Everyday Life Insurance",
     "description": "Everyday Life Insurance specializes in the fields of life insurance, financial inclusion, social impact, and financial security.",
@@ -13171,6 +13229,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-everyday-life-insurance",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -13182,7 +13241,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-qoala-qoala-id",
     "source": "plugandplay",
     "name": "Qoala",
     "description": "Qoala is the leading omnichannel Insurtech in Southeast Asia that",
@@ -13215,11 +13273,11 @@
       "state_province": "",
       "country": "Indonesia"
     },
+    "id": "plugandplay-qoala-qoala-id",
     "country": "Indonesia",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-holly-health",
     "source": "plugandplay",
     "name": "Holly Health",
     "description": "Personalised & compassionate digital coach for physical and mental health behaviour change",
@@ -13252,6 +13310,7 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-holly-health",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13286,7 +13345,6 @@
     ]
   },
   {
-    "id": "plugandplay-susu",
     "source": "plugandplay",
     "name": "Susu",
     "description": "Making healthcare accessible and affordable for Africans",
@@ -13319,11 +13377,11 @@
       "state_province": "California",
       "country": "France"
     },
+    "id": "plugandplay-susu",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-infrasai",
     "source": "plugandplay",
     "name": "InfrasAI",
     "description": "InfrasAI helps financial services and insurance companies use AI Agents to build and QA complex workflow mappings at the speed of thought, with a streamlined human-in-the-loop process to ensure Enterprise grade accuracy and compliance.",
@@ -13356,13 +13414,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-infrasai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-protos-labs",
     "source": "plugandplay",
     "name": "Protos Labs",
     "description": "Protos Labs is a Singapore-based cyber insurtech company founded by ex-Booz Allen cyber leaders and supported by the Cybersecurity Regulator in Singapore. We empower insurers to (1) underwrite cyber risks accurately; and (2) monitor real-time changes in their policyholder's risk profile.",
@@ -13395,6 +13453,7 @@
       "state_province": "",
       "country": "Singapore"
     },
+    "id": "plugandplay-protos-labs",
     "country": "Singapore",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13403,7 +13462,6 @@
     "contactEmail": "enquiry@protoslabs.io"
   },
   {
-    "id": "plugandplay-fize",
     "source": "plugandplay",
     "name": "Fize",
     "description": "Fize enables insurance carriers and insurtechs to instantaneously connect, verify, and collect policy data by allowing users to directly link their active insurance policies via simply supplying their current policy provider's user login credentials.",
@@ -13436,13 +13494,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-fize",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-upsurance",
     "source": "plugandplay",
     "name": "Upsurance",
     "description": "Upsurance is a digital B2B commercial insurance marketplace operating between underwriters and retail brokers",
@@ -13475,13 +13533,13 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-upsurance",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-smile",
     "source": "plugandplay",
     "name": "Smile",
     "description": "Smile provides user-authorized access to valuable employment and income data through a single API.",
@@ -13514,13 +13572,13 @@
       "state_province": "California",
       "country": "Singapore"
     },
+    "id": "plugandplay-smile",
     "country": "Singapore",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-mox-cash",
     "source": "plugandplay",
     "name": "Mox Cash",
     "description": "Mox is a software company that provides a universal Payroll API.",
@@ -13553,6 +13611,7 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-mox-cash",
     "country": "Mexico",
     "alsoIn": [
       "techstars"
@@ -13564,7 +13623,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-kinsu",
     "source": "plugandplay",
     "name": "kinsu",
     "description": "new generation of digital native insurance advisors",
@@ -13597,11 +13655,11 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-kinsu",
     "country": "Mexico",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-lola-health",
     "source": "plugandplay",
     "name": "Lola Health",
     "description": "Lola is the health insurance that changes the traditional guarantee grids to meet today's needs.",
@@ -13634,6 +13692,7 @@
       "state_province": "",
       "country": "France"
     },
+    "id": "plugandplay-lola-health",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13652,7 +13711,6 @@
     ]
   },
   {
-    "id": "plugandplay-breez",
     "source": "plugandplay",
     "name": "Breez",
     "description": "Breez is the world's first smartwatch-centric auto insurer and technology provider. We use smartwatches as a way to acquire customers, measure and influence risk, provide claims efficiencies & other services. Our customers earn a smartwatch at no additional cost when they drive well.",
@@ -13685,11 +13743,11 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-breez",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-mosaic",
     "source": "plugandplay",
     "name": "Mosaic",
     "description": "Health plans for modern teams.",
@@ -13722,11 +13780,11 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-mosaic",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-tensoropera-formerly-fedml",
     "source": "plugandplay",
     "name": "TensorOpera (formerly FedML)",
     "description": "FedML provides a platform & marketplace for decentralized and collaborative ML models and AI applications.",
@@ -13759,6 +13817,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-tensoropera-formerly-fedml",
     "formerNames": [
       "FedML"
     ],
@@ -13768,7 +13827,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-wellx",
     "source": "plugandplay",
     "name": "Wellx",
     "description": "Personalized, gamified health and life coverage, reshaping underwriting and pricing while encouraging healthy lifestyles.",
@@ -13807,6 +13865,7 @@
       "state_province": "United Arab Emirates",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-wellx",
     "country": "United Arab Emirates",
     "alsoIn": [
       "500"
@@ -13817,7 +13876,6 @@
     "foundersFrom": "500-wellxai"
   },
   {
-    "id": "plugandplay-octamile",
     "source": "plugandplay",
     "name": "Octamile",
     "description": "Octamile in an Insurtech business enabling businesses to simplify access to insurance and protect Africans from financial loss.",
@@ -13850,6 +13908,7 @@
       "state_province": "Egypt",
       "country": "United States"
     },
+    "id": "plugandplay-octamile",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13857,7 +13916,6 @@
     "contactEmail": "business@octamile.com"
   },
   {
-    "id": "plugandplay-korr",
     "source": "plugandplay",
     "name": "Korr",
     "description": "Korr is on a mission to replace the operating system of insurance.",
@@ -13890,6 +13948,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-korr",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13897,7 +13956,6 @@
     "websiteMovedTo": "korr.co"
   },
   {
-    "id": "plugandplay-resilience-resilienceinsurance-com",
     "source": "plugandplay",
     "name": "Resilience",
     "description": "Resilience is a cyber insurance provider that offers organizations the tools, guidance, and solutions to insure and secure their data.",
@@ -13930,14 +13988,17 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-resilience-resilienceinsurance-com",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-resilience-cyberresilience-com"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "cyberresilience.com"
   },
   {
-    "id": "plugandplay-lovys-lovys-com",
     "source": "plugandplay",
     "name": "Lovys",
     "description": "Lovys is a digital insurance provider based in France.",
@@ -13970,6 +14031,7 @@
       "state_province": "France",
       "country": "France"
     },
+    "id": "plugandplay-lovys-lovys-com",
     "country": "France",
     "alsoIn": [
       "techstars"
@@ -13981,7 +14043,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-surround-insurance-surroundinsurance-com",
     "source": "plugandplay",
     "name": "Surround Insurance",
     "description": "Surround Insurance is an insurtech company that offers property and casualty insurance products for young urban professionals.",
@@ -14014,13 +14075,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-surround-insurance-surroundinsurance-com",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-openplan",
     "source": "plugandplay",
     "name": "OpenPlan",
     "description": "OpenPlan develops an online platform that offers mini insurance packages.",
@@ -14053,11 +14114,11 @@
       "state_province": "California",
       "country": "South Korea"
     },
+    "id": "plugandplay-openplan",
     "country": "South Korea",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-alaffia-health",
     "source": "plugandplay",
     "name": "Alaffia Health",
     "description": "Alaffia Health is a healthtech company that uses machine learning to identify and eliminate fraud, waste, and abuse in healthcare claims.",
@@ -14101,6 +14162,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-alaffia-health",
     "country": "United States",
     "alsoIn": [
       "era"
@@ -14108,12 +14170,11 @@
     "sameAs": [
       "era-alaffia-health"
     ],
+    "foundersFrom": "era-alaffia-health",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "era-alaffia-health"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-appliedai",
     "source": "plugandplay",
     "name": "AppliedAI",
     "description": "AppliedAI redefines how knowledge work is executed within highly regulated industries via its AI-native supervised automation platform, Opus.",
@@ -14146,13 +14207,13 @@
       "state_province": "Spain",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-appliedai",
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-finres",
     "source": "plugandplay",
     "name": "finres",
     "description": "finres provides an AI SaaS platform for assessment and credit risk evaluation in agriculture, with a focus on improving resilience and crop yields for farmers and reducing non-performing loans for banks.",
@@ -14185,6 +14246,7 @@
       "state_province": "Germany",
       "country": "France"
     },
+    "id": "plugandplay-finres",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14210,7 +14272,6 @@
     ]
   },
   {
-    "id": "plugandplay-super-commerce",
     "source": "plugandplay",
     "name": "Super Commerce",
     "description": "Super Commerce is a toolkit that tech teams can use to create online stores.",
@@ -14243,6 +14304,7 @@
       "state_province": "Germany",
       "country": "Saudi Arabia"
     },
+    "id": "plugandplay-super-commerce",
     "country": "Saudi Arabia",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14250,7 +14312,6 @@
     "websiteMovedTo": "supercommerce.ai"
   },
   {
-    "id": "plugandplay-connect-america",
     "source": "plugandplay",
     "name": "Connect America",
     "description": "Connect America is a PA-based provider of life-saving personal emergency response monitoring services.",
@@ -14283,13 +14344,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-connect-america",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-healthylabs",
     "source": "plugandplay",
     "name": "HealthyLabs",
     "description": "We use data to deliver high quality growth for top health brands (coverage + care).",
@@ -14322,6 +14383,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-healthylabs",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -14329,7 +14391,6 @@
     "websiteMovedTo": "mpa.com"
   },
   {
-    "id": "plugandplay-iconic",
     "source": "plugandplay",
     "name": "Iconic",
     "description": "A world-class advisory platform to help owners sell their businesses faster, more efficiently and to higher-quality buyers.",
@@ -14362,11 +14423,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-iconic",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-bedouin",
     "source": "plugandplay",
     "name": "Bedouin",
     "description": "Embedded Insurance For Cancellation and Loss Events.",
@@ -14399,13 +14460,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-bedouin",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ash-wellness",
     "source": "plugandplay",
     "name": "Ash Wellness",
     "description": "Ash Wellness is a remote diagnostics company that offers at-home diagnostic testing for customers and patients.",
@@ -14459,6 +14520,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-ash-wellness",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -14466,12 +14528,11 @@
     "sameAs": [
       "500-meetash"
     ],
+    "foundersFrom": "500-meetash",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-meetash"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-cbl-technologies-dba-cabal-app",
     "source": "plugandplay",
     "name": "CBL Technologies (dba Cabal App)",
     "description": "Cabal is an application for entrepreneurs and micro-entrepreneurs that manages their finances.",
@@ -14504,6 +14565,7 @@
       "state_province": "California",
       "country": "El Salvador"
     },
+    "id": "plugandplay-cbl-technologies-dba-cabal-app",
     "country": "El Salvador",
     "alsoIn": [
       "startupwiseguys"
@@ -14515,7 +14577,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-oumi-oumi-ai",
     "source": "plugandplay",
     "name": "Oumi",
     "description": "A platform for creating custom AI models in hours, not months.\n\nAutomating evaluations, data synthesis, and training to create small language models (SLMs) that are more accurate and lower cost than out of the box models.",
@@ -14548,6 +14609,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-oumi-oumi-ai",
     "country": "United States",
     "alsoIn": [],
     "sameAs": [
@@ -14557,7 +14619,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-argus-cyber-security-acqu-by-continental",
     "source": "plugandplay",
     "name": "Argus Cyber Security [Acqu. by Continental]",
     "description": "Argus addresses security issues in connected automobiles by providing comprehensive cyber security solutions for the automotive industry.",
@@ -14590,11 +14651,11 @@
       "state_province": "",
       "country": "Israel"
     },
+    "id": "plugandplay-argus-cyber-security-acqu-by-continental",
     "country": "Israel",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-helvengo",
     "source": "plugandplay",
     "name": "Helvengo",
     "description": "The Data-Led Insurance Platform",
@@ -14627,6 +14688,7 @@
       "state_province": "California",
       "country": "Switzerland"
     },
+    "id": "plugandplay-helvengo",
     "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "parked",
@@ -14658,7 +14720,6 @@
     ]
   },
   {
-    "id": "plugandplay-slik",
     "source": "plugandplay",
     "name": "Slik",
     "description": "Slik AI is an intelligent co-pilot for work, accelerating decision-making by swiftly retrieving precise information from extensive documents, all while learning from interactions to continuously improve its assistance.",
@@ -14691,11 +14752,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-slik",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-smirk",
     "source": "plugandplay",
     "name": "Smirk",
     "description": "Smirk Health seamlessly integrates personalized dental care into the wellness economy, offering innovative insurance, at-home products, and a gamified rewards platform.",
@@ -14728,13 +14789,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-smirk",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-se3-labs",
     "source": "plugandplay",
     "name": "SE3 Labs",
     "description": "SE3 Labs transforms diverse data into intelligent, accessible, spatial 3D digital twins with an AI co-pilot for real-time, informed decision-making across various sectors.",
@@ -14767,6 +14828,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-se3-labs",
     "country": "Germany",
     "alsoIn": [
       "seedcamp"
@@ -14811,7 +14873,6 @@
     ]
   },
   {
-    "id": "plugandplay-aquasensing-incorporated",
     "source": "plugandplay",
     "name": "Aquasensing Incorporated",
     "description": "Water leak detection with battery-free wireless technology!",
@@ -14844,13 +14905,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-aquasensing-incorporated",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-penguin-ai",
     "source": "plugandplay",
     "name": "Penguin AI",
     "description": "Penguin Ai is an AI platform purpose-built for healthcare payers and providers to automate administrative workflows.",
@@ -14883,13 +14944,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-penguin-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-sitata",
     "source": "plugandplay",
     "name": "Sitata",
     "description": "Sitata has created the world’s leading travel safety platform by using machine learning to detect and notify travellers about threats or disruptions, and pairing it with personalized travel insurance and assistance.",
@@ -14922,6 +14983,7 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-sitata",
     "country": "Canada",
     "alsoIn": [
       "techstars"
@@ -14933,7 +14995,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-flap-insurance",
     "source": "plugandplay",
     "name": "Flap Insurance",
     "description": "Building an AI-powered distribution platform for insurance companies.",
@@ -14966,11 +15027,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-flap-insurance",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-native-ai",
     "source": "plugandplay",
     "name": "Native AI",
     "description": "The always-on market intelligence platform that helps you understand, innovate, and create ideal experiences for your customers.",
@@ -15003,13 +15064,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-native-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-datavant",
     "source": "plugandplay",
     "name": "Datavant",
     "description": "Datavant is a provider of a healthcare data solutions to help institutions share, protect, and match health data.",
@@ -15042,11 +15103,11 @@
       "state_province": "Japan",
       "country": "United States"
     },
+    "id": "plugandplay-datavant",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-qumis",
     "source": "plugandplay",
     "name": "Qumis",
     "description": "Qumis is an AI-powered platform for insurance knowledge workflows.",
@@ -15079,6 +15140,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-qumis",
     "country": "United States",
     "alsoIn": [
       "cdl"
@@ -15088,7 +15150,6 @@
     ]
   },
   {
-    "id": "plugandplay-ace-ai",
     "source": "plugandplay",
     "name": "Ace AI",
     "description": "Data Infrastructure for ML",
@@ -15121,11 +15182,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-ace-ai",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-annuities-genius",
     "source": "plugandplay",
     "name": "Annuities Genius",
     "description": "Annuities Genius provides software that connects insurance companies, brokers, and retail consumers with insurance rates and benefits.",
@@ -15158,13 +15219,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-annuities-genius",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-beanstalk-benefits-inc",
     "source": "plugandplay",
     "name": "Beanstalk Benefits, Inc.",
     "description": "provides individual employees with access and control to build their own portfolios of \"everyday\" benefits",
@@ -15197,13 +15258,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-beanstalk-benefits-inc",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-fair",
     "source": "plugandplay",
     "name": "Fair",
     "description": "Don't let breakdowns break the bank",
@@ -15236,6 +15297,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-fair",
     "country": "United States",
     "alsoIn": [
       "antler"
@@ -15247,7 +15309,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-bluepond-ai",
     "source": "plugandplay",
     "name": "Bluepond AI",
     "description": "BluePond.Ai is a GenAi based automation and guided decisioning platform for P&C Insurance.",
@@ -15280,6 +15341,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-bluepond-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15287,7 +15349,6 @@
     "contactEmail": "info@bluepond.ai"
   },
   {
-    "id": "plugandplay-t-1",
     "source": "plugandplay",
     "name": "t+1",
     "description": "The next gen actuarial modelling platform for life and annuity products. Uniquely cloud native, GPU powered and no code.",
@@ -15320,11 +15381,11 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-t-1",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-xcela",
     "source": "plugandplay",
     "name": "Xcela",
     "description": "Trustworthy AI, Powering the Success of your Insurance Sales",
@@ -15357,6 +15418,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-xcela",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15364,7 +15426,6 @@
     "contactEmail": "info@xcela.ai"
   },
   {
-    "id": "plugandplay-fleak",
     "source": "plugandplay",
     "name": "Fleak",
     "description": "Universal translator for enterprise security logs",
@@ -15397,6 +15458,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-fleak",
     "country": "United States",
     "alsoIn": [
       "startx"
@@ -15409,7 +15471,6 @@
     "contactEmail": "contact@fleak.ai"
   },
   {
-    "id": "plugandplay-natoma",
     "source": "plugandplay",
     "name": "Natoma",
     "description": "Natoma is a hyperIntelligence context layer that supercharges your AI by securely connecting it to your enterprise tools and data. Fully managed MCP & A2A platform with skills.",
@@ -15442,11 +15503,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-natoma",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-strala",
     "source": "plugandplay",
     "name": "Strala",
     "description": "AI-Assisted Claims Handling",
@@ -15479,13 +15540,13 @@
       "state_province": "Italy",
       "country": "United States"
     },
+    "id": "plugandplay-strala",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-armilla-ai",
     "source": "plugandplay",
     "name": "Armilla AI",
     "description": "Armilla AI protects organisations from AI risks.",
@@ -15518,11 +15579,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-armilla-ai",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-prodmap",
     "source": "plugandplay",
     "name": "Prodmap",
     "description": "Agentic AI platform automating the product development lifecycle from concept to market‐readiness.",
@@ -15555,13 +15616,13 @@
       "state_province": "Germany",
       "country": "United States"
     },
+    "id": "plugandplay-prodmap",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-brev-io",
     "source": "plugandplay",
     "name": "Brev.io",
     "description": "AI agents that persistently monitor your goals & KPIs by connecting to your current tools.",
@@ -15594,13 +15655,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-brev-io",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-skyfire",
     "source": "plugandplay",
     "name": "Skyfire",
     "description": "Autonomous payments and identity for AI and AI agents.",
@@ -15633,13 +15694,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-skyfire",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-outfox-health",
     "source": "plugandplay",
     "name": "Outfox Health",
     "description": "Outfox Health is an enterprise AI platform that helps health plans & self-funded employers recapture $238 billion lost from poor care navigation by giving their members & care navigators instant, personalized guidance on benefits, providers, and costs.",
@@ -15672,13 +15733,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-outfox-health",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-sourcegraph",
     "source": "plugandplay",
     "name": "Sourcegraph",
     "description": "Sourcegraph accelerates how software gets built, helping developers search, understand, and write code in complex codebases with AI.",
@@ -15711,6 +15772,7 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-sourcegraph",
     "country": "United States",
     "alsoIn": [
       "startx"
@@ -15722,7 +15784,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-newcase",
     "source": "plugandplay",
     "name": "NewCase",
     "description": "The AI Platform for Insurance Litigation Teams.",
@@ -15755,13 +15816,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-newcase",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-nativeorange",
     "source": "plugandplay",
     "name": "nativeorange",
     "description": "Nativeorange delivers AI-driven solutions to modernize insurance workflows, enhancing efficiency and customer experience.",
@@ -15794,6 +15855,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-nativeorange",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15801,7 +15863,6 @@
     "contactEmail": "sales@nativeorange.ai"
   },
   {
-    "id": "plugandplay-further-ai",
     "source": "plugandplay",
     "name": "Further AI",
     "description": "FurtherAI provides AI Agents for Commercial P&C Underwriting, Claims, and Compliance Automation.",
@@ -15851,6 +15912,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-further-ai",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -15858,12 +15920,11 @@
     "sameAs": [
       "yc-furtherai"
     ],
+    "foundersFrom": "yc-furtherai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-furtherai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-best-friend-finance",
     "source": "plugandplay",
     "name": "Best Friend Finance",
     "description": "Best Friend Finance (BFF) is a financial services company dedicated to creating a more genuine and empathetic approach to finance, focusing on universal access to essential financial functions.",
@@ -15896,6 +15957,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-best-friend-finance",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15903,7 +15965,6 @@
     "contactEmail": "hello@bestfriend.finance"
   },
   {
-    "id": "plugandplay-storyup-inc-healium",
     "source": "plugandplay",
     "name": "StoryUP, Inc (Healium)",
     "description": "Healium is a clinically validated mental fitness channel that uses virtual and augmented reality apps for the self-management of stress and anxiety. It’s the world’s first virtual and augmented reality media channel powered by brainwaves and heart rate via consumer wearables.",
@@ -15936,13 +15997,13 @@
       "state_province": "Japan",
       "country": "United States"
     },
+    "id": "plugandplay-storyup-inc-healium",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-marvelx",
     "source": "plugandplay",
     "name": "MarvelX",
     "description": "MarvelX develops an AI-driven agentic platform that automates insurance claims workflows, integrating with existing systems to reduce manual intervention and operational costs.",
@@ -15975,6 +16036,7 @@
       "state_province": "France",
       "country": "Netherlands"
     },
+    "id": "plugandplay-marvelx",
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15993,7 +16055,6 @@
     ]
   },
   {
-    "id": "plugandplay-akur8",
     "source": "plugandplay",
     "name": "AKUR8",
     "description": "The next generation insurance pricing solution",
@@ -16026,13 +16087,13 @@
       "state_province": "Japan",
       "country": "France"
     },
+    "id": "plugandplay-akur8",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-pangeai",
     "source": "plugandplay",
     "name": "PangeAI",
     "description": "PangeAI provides instant geospatial analysis via natural language queries, no GIS expertise needed.",
@@ -16065,13 +16126,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-pangeai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-predicti",
     "source": "plugandplay",
     "name": "Predicti",
     "description": "We're driven by a relentless commitment to transform the financial industry through innovative technology and data-driven insights.",
@@ -16104,6 +16165,7 @@
       "state_province": "California",
       "country": "Denmark"
     },
+    "id": "plugandplay-predicti",
     "country": "Denmark",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -16124,7 +16186,6 @@
     ]
   },
   {
-    "id": "plugandplay-solace",
     "source": "plugandplay",
     "name": "solace",
     "description": "Solace Care offers a comprehensive support system for end-of-life. Helping individuals to do legacy planning and guiding families through everything that comes with loss.",
@@ -16157,11 +16218,11 @@
       "state_province": "California",
       "country": "Sweden"
     },
+    "id": "plugandplay-solace",
     "country": "Sweden",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-cypher-leak",
     "source": "plugandplay",
     "name": "Cypher Leak",
     "description": "Cypher leverages the latest cybersecurity developments, a world class team of hackers and constant R&D to provide you with unparalleled cybersecurity offerings. Check our flagship SaaS product Cypherleak | www.cypherleak.com",
@@ -16194,11 +16255,11 @@
       "state_province": "California",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-cypher-leak",
     "country": "United Arab Emirates",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-dairii-ai-dairii-ai",
     "source": "plugandplay",
     "name": "dairii.ai",
     "description": "AI that does the everyday paperwork of insurance agencies around the clock.",
@@ -16231,15 +16292,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-dairii-ai-dairii-ai",
     "country": "Japan",
-    "alsoIn": [],
     "descriptionOriginal": "保険代理店の日常的な事務作業を24時間365日代行するAIソリューションを開発",
+    "alsoIn": [],
     "sameAs": [
       "plugandplay-dairii-ai-dairii-ai-2"
     ]
   },
   {
-    "id": "plugandplay-quanmatic-quanmatic-com",
     "source": "plugandplay",
     "name": "Quanmatic",
     "description": "Quanmatic is an information and technology company that provides algorithms development and solutions to bridge quantum technologies.",
@@ -16272,6 +16333,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-quanmatic-quanmatic-com",
     "country": "Japan",
     "alsoIn": [],
     "sameAs": [
@@ -16279,7 +16341,6 @@
     ]
   },
   {
-    "id": "plugandplay-kikuvi-kikuvi-com",
     "source": "plugandplay",
     "name": "Kikuvi",
     "description": "Kikuvi develops an AI-driven interview agent that automates question design, execution, and analysis.",
@@ -16312,6 +16373,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-kikuvi-kikuvi-com",
     "country": "Japan",
     "alsoIn": [],
     "sameAs": [
@@ -16319,7 +16381,6 @@
     ]
   },
   {
-    "id": "plugandplay-nevado-ai",
     "source": "plugandplay",
     "name": "Nevado AI",
     "description": "NevadoAI is the AI-native foundation for insurance industry helps to modernize without the weight of legacy systems.",
@@ -16352,11 +16413,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-nevado-ai",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-bisu-inc-bisu",
     "source": "plugandplay",
     "name": "Bisu, Inc. (Bisu)",
     "description": "Non-invasive home health testing platform",
@@ -16389,11 +16450,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-bisu-inc-bisu",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-donuts",
     "source": "plugandplay",
     "name": "Donuts",
     "description": "Think: a life insurance / medical insurance offering for folks in Japan, brought to you by Sasuke Financial Lab. The user only answers seven questions and Donuts’ proprietary algorithms proposes the best insurance plan.",
@@ -16426,11 +16487,11 @@
       "state_province": "California",
       "country": "Japan"
     },
+    "id": "plugandplay-donuts",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-frich-frich-co-jp-2",
     "source": "plugandplay",
     "name": "Frich",
     "description": "Peer-to-peer insurance.",
@@ -16463,6 +16524,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-frich-frich-co-jp-2",
     "country": "Japan",
     "alsoIn": [],
     "sameAs": [
@@ -16471,7 +16533,6 @@
     ]
   },
   {
-    "id": "plugandplay-novenine-inc",
     "source": "plugandplay",
     "name": "NOVENINE, Inc.",
     "description": "Development of devices and services targeting periodontal disease etc.",
@@ -16504,11 +16565,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-novenine-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-matrixflow",
     "source": "plugandplay",
     "name": "MatrixFlow",
     "description": "MatrixFlow is a platform to build, test, and deploy machine learning models",
@@ -16541,11 +16602,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-matrixflow",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-daignosis",
     "source": "plugandplay",
     "name": "dAIgnosis",
     "description": "Starting Weather prediction by AI and go into AI collaborating with Cyber security sisytem.",
@@ -16578,11 +16639,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-daignosis",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-mental-health-technologies",
     "source": "plugandplay",
     "name": "Mental Health Technologies",
     "description": "Mentalhealth Technologies is a health care company.",
@@ -16615,11 +16676,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-mental-health-technologies",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-aji-cle",
     "source": "plugandplay",
     "name": "AJI-CLE",
     "description": "Micro Insur-Tec for social development",
@@ -16652,11 +16713,11 @@
       "state_province": "United Arab Emirates",
       "country": "Japan"
     },
+    "id": "plugandplay-aji-cle",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ib-inc",
     "source": "plugandplay",
     "name": "IB Inc",
     "description": "An app that keeps insurance policies in one place, so that no claim is forgotten.",
@@ -16689,12 +16750,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ib-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "弊社のミッションは「保険の請求もれをなくす」ことです。"
+    "descriptionOriginal": "弊社のミッションは「保険の請求もれをなくす」ことです。",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-hokan",
     "source": "plugandplay",
     "name": "Hokan",
     "description": "Hokan develops an InsurTech SaaS service for the insurance industry.",
@@ -16727,11 +16788,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-hokan",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-bankguard",
     "source": "plugandplay",
     "name": "Bankguard",
     "description": "BankGuard is involved in the research and development of countermeasures against attacks on online banking.",
@@ -16764,11 +16825,11 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-bankguard",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-core-concier",
     "source": "plugandplay",
     "name": "Core Concier",
     "description": "Providing older generations with training sessions/programs on how to use apps effectively, aiming at improving their computer and digital literacy.",
@@ -16801,11 +16862,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-core-concier",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-cosolab",
     "source": "plugandplay",
     "name": "Cosolab",
     "description": "Our ongoing research and development aims to provide a system that enables medical professionals, i.e. midwives, public health nurses and doctors, to monitor health of mothers and babies from status of microbiota living in their breast milk.",
@@ -16838,11 +16899,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-cosolab",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-dumsco",
     "source": "plugandplay",
     "name": "Dumsco",
     "description": "People analytics business using business, labor and healthcare data",
@@ -16875,11 +16936,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-dumsco",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ib-113-bo-com",
     "source": "plugandplay",
     "name": "IB",
     "description": "Our company's mission is \"never to forget to file insurance claims.\"",
@@ -16912,11 +16973,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ib-113-bo-com",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-kimamani",
     "source": "plugandplay",
     "name": "Kimamani",
     "description": "We develop digital treatment app specialized in mental diseases and disorders.",
@@ -16949,11 +17010,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-kimamani",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-kyo-diagnostics",
     "source": "plugandplay",
     "name": "Kyo Diagnostics",
     "description": "Personalized healthcare business based on sensitivity testing on anticancer drugs for colorectal cancer.",
@@ -16986,11 +17047,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-kyo-diagnostics",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-linc-well",
     "source": "plugandplay",
     "name": "Linc'well",
     "description": "We produce smart clinics equipped with technologies",
@@ -17023,11 +17084,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-linc-well",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-meetscare-co-ltd",
     "source": "plugandplay",
     "name": "Meetscare Co. Ltd.",
     "description": "We provide one-stop solutions to people who need long-term care.",
@@ -17060,11 +17121,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-meetscare-co-ltd",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-pickupon",
     "source": "plugandplay",
     "name": "Pickupon",
     "description": "Development and operation of Pickupon, a cloud-based AI-powered telephone system that automatically transcribes conversations on the phone into text.",
@@ -17097,11 +17158,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-pickupon",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-justincase",
     "source": "plugandplay",
     "name": "justInCase",
     "description": "justInCase is a licensed small-amount and short-term insurer in Japan, offering mobile-native, data-driven innovative insurance products as well as digital platforms which integrate insurance into various services through insurance APIs.",
@@ -17140,6 +17201,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-justincase",
     "country": "Japan",
     "alsoIn": [
       "500"
@@ -17147,13 +17209,12 @@
     "sameAs": [
       "500-p2p-inc"
     ],
+    "foundersFrom": "500-p2p-inc",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "sony-sasti.jp",
-    "foundersFrom": "500-p2p-inc"
+    "websiteMovedTo": "sony-sasti.jp"
   },
   {
-    "id": "plugandplay-revcomm",
     "source": "plugandplay",
     "name": "RevComm",
     "description": "AIDA Takeshi is the founder and CEO of RevComm Inc (incorporated in Japan). RevComm provides a cloud-based telecommunication service, MiiTel and it enables customers to analyze how good a call was automatically, with the AI RevComm developed by itself.",
@@ -17186,6 +17247,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-revcomm",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -17195,7 +17257,6 @@
     ]
   },
   {
-    "id": "plugandplay-tolleta-cats-former-hachi-tama",
     "source": "plugandplay",
     "name": "Tolleta Cats (Former Hachi Tama)",
     "description": "We help cats live longer. So we developed smart cat litter box \"toletta®\" which can monitor your precious cat's condition 24/7. We also provide unique business model which is a subscription with veterinary services. Toletta achieved #1 best seller in Amazon Japan among cat litter category.",
@@ -17228,6 +17289,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-tolleta-cats-former-hachi-tama",
     "formerNames": [
       "Hachi Tama"
     ],
@@ -17235,7 +17297,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-varinos-inc",
     "source": "plugandplay",
     "name": "Varinos, Inc.",
     "description": "Clinical Genomic Testing",
@@ -17268,11 +17329,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-varinos-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-til-inc",
     "source": "plugandplay",
     "name": "TIL Inc.",
     "description": "RECORIS is a company that develops an AI voice recorder that records and manages on-site voice data between staffs and customers. That enables call center staffs follow up on-site staffs to prevent accidents, claims, and troubles that occur at closed occasions.",
@@ -17305,11 +17366,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-til-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-temari-inc",
     "source": "plugandplay",
     "name": "Temari, inc.",
     "description": "Home healthcare for family QOL via IoT service",
@@ -17342,11 +17403,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-temari-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sparklinks",
     "source": "plugandplay",
     "name": "SPARKLINKS.",
     "description": "Platform that connects medical workers directly with medical institutions.",
@@ -17379,12 +17440,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-sparklinks",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "医療従事者と医療機関を直接つなぐプラットフォーム提供"
+    "descriptionOriginal": "医療従事者と医療機関を直接つなぐプラットフォーム提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-herbio",
     "source": "plugandplay",
     "name": "HERBIO",
     "description": "We are developing a wearable thermometer and researching algorithms to identify physical condition changes.",
@@ -17417,11 +17478,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-herbio",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-emosta-inc",
     "source": "plugandplay",
     "name": "Emosta Inc.",
     "description": "Providing solution combining psychology and technology.",
@@ -17454,11 +17515,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-emosta-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-famione-inc-famione-com",
     "source": "plugandplay",
     "name": "FamiOne, Inc.",
     "description": "Personalized support service for couples working on pregnancy / infertility treatment",
@@ -17491,11 +17552,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-famione-inc-famione-com",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-wellness-inc",
     "source": "plugandplay",
     "name": "Wellness Inc.",
     "description": "Personal doctor service for efficient/seamless preventive care.",
@@ -17528,11 +17589,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-wellness-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-unknown-needy-mh-com",
     "source": "plugandplay",
     "name": "リマイン",
     "description": "A board where people with worries get answers from several kinds of experts, compare them, and book a session with the one that fits.",
@@ -17565,12 +17626,12 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-unknown-needy-mh-com",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "心の悩みを相談しても解決できなかった人が、掲示板に悩みを書き込むことで各種専門家が回答してくれるサービスを作っています。相談者は、いろんな専門家の意見を聞きながら比較・検討をし、自分にぴったりな専門家に個別カウンセリングやセッションを依頼することができます。"
+    "descriptionOriginal": "心の悩みを相談しても解決できなかった人が、掲示板に悩みを書き込むことで各種専門家が回答してくれるサービスを作っています。相談者は、いろんな専門家の意見を聞きながら比較・検討をし、自分にぴったりな専門家に個別カウンセリングやセッションを依頼することができます。",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-osidori",
     "source": "plugandplay",
     "name": "OsidOri",
     "description": "FinTech Wallet Application",
@@ -17603,11 +17664,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-osidori",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-joconne",
     "source": "plugandplay",
     "name": "Joconne",
     "description": "Develop services for women to live with higher health literacy",
@@ -17640,11 +17701,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-joconne",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-winfrontier-co-ltd",
     "source": "plugandplay",
     "name": "WINFrontier Co,.Ltd.",
     "description": "mental healthcare service utilizing smartphone apps and wearable devices, with the strength of technology that analyzes heart rate variability to visualize emotions",
@@ -17677,11 +17738,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-winfrontier-co-ltd",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-adviser-navi",
     "source": "plugandplay",
     "name": "ADVISER navi",
     "description": "Consulting and a platform for independent financial advisers.",
@@ -17714,12 +17775,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-adviser-navi",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "IFA事業者コンサルティング、プラットフォームの運営"
+    "descriptionOriginal": "IFA事業者コンサルティング、プラットフォームの運営",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-anipos",
     "source": "plugandplay",
     "name": "Anipos",
     "description": "Anipos is an application that allows you to easily claim pet insurance.",
@@ -17752,11 +17813,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-anipos",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ubie",
     "source": "plugandplay",
     "name": "Ubie",
     "description": "Ubie is a Tokyo based health-tech startup, provides AI-based healthcare products. Hospital SaaS product and AI symptom checker.",
@@ -17789,11 +17850,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ubie",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ao",
     "source": "plugandplay",
     "name": "AO",
     "description": "Blue ocean to communicate",
@@ -17826,11 +17887,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ao",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-wevnal",
     "source": "plugandplay",
     "name": "Wevnal",
     "description": "BOTCHAN, an online customer service platform that supports marketing.",
@@ -17863,12 +17924,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-wevnal",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "マーケティング支援型のオンライン接客プラットフォーム：BOTCHAN"
+    "descriptionOriginal": "マーケティング支援型のオンライン接客プラットフォーム：BOTCHAN",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-cogent-labs",
     "source": "plugandplay",
     "name": "Cogent Labs",
     "description": "Cogent Labs is solving for practical artificial intelligence.",
@@ -17901,6 +17962,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-cogent-labs",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -17910,7 +17972,6 @@
     ]
   },
   {
-    "id": "plugandplay-play-inc",
     "source": "plugandplay",
     "name": "PLAY Inc.",
     "description": "We are developing process mining/ visualization SaaS tool called \"Ark process mining (Ark).\"",
@@ -17943,11 +18004,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-play-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-137",
     "source": "plugandplay",
     "name": "137",
     "description": "137 is a creative agency that provides project design, web planning, HR development, and consulting services.",
@@ -17980,11 +18041,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-137",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-flipdesk-inc",
     "source": "plugandplay",
     "name": "Flipdesk Inc.",
     "description": "Flipdesk, a tool for serving customers on websites, and marketing support.",
@@ -18017,12 +18078,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-flipdesk-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "WEB接客ツール「Flipdesk」の提供を通じた、マーケティング支援事業。"
+    "descriptionOriginal": "WEB接客ツール「Flipdesk」の提供を通じた、マーケティング支援事業。",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-unifa",
     "source": "plugandplay",
     "name": "UniFa",
     "description": "UniFa is the developer of LookMee, an AI and IoT-powered healthcare solution for tracking kindergarteners' physical and mental growth.",
@@ -18055,6 +18116,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-unifa",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -18064,7 +18126,6 @@
     ]
   },
   {
-    "id": "plugandplay-nupp1-inc",
     "source": "plugandplay",
     "name": "Nupp1, Inc.",
     "description": "Nupp1 is a mobile application to find a fitness center.",
@@ -18097,11 +18158,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-nupp1-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-cloud-sense",
     "source": "plugandplay",
     "name": "Cloud Sense",
     "description": "Safer and more secure childbirth",
@@ -18134,11 +18195,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-cloud-sense",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-green-reach",
     "source": "plugandplay",
     "name": "Green Reach",
     "description": "Green Reach is a technology provider enabling insurance companies to meet the challenges of the Digital Age with the delivery of effective and secure technology and support.",
@@ -18171,11 +18232,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-green-reach",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-edmuse",
     "source": "plugandplay",
     "name": "EdMuse",
     "description": "EdMuse develops cutting-edge IT technologies such as AI, IoT, and DLT.",
@@ -18208,14 +18269,14 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-edmuse",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-digitaleaf-inc",
     "source": "plugandplay",
     "name": "Digitaleaf, inc",
-    "description": "�Ƽ���̳�����ƥ೫ȯ��Web�����ƥ೫ȯ��Web������������ӥ����������ϡ��𼰲��ҥǥ����꡼�դء����衦�߷פ��鳫ȯ�������ݼ��ޤ���������̳���б����ޤ���",
+    "description": "",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "http://www.digitaleaf.com",
     "location": "Japan",
@@ -18245,11 +18306,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-digitaleaf-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-nihon-capital-group",
     "source": "plugandplay",
     "name": "Nihon Capital Group",
     "description": "World's first Diminished Value coverage provider.",
@@ -18282,11 +18343,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-nihon-capital-group",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-symax",
     "source": "plugandplay",
     "name": "Symax",
     "description": "Smart physical condition check",
@@ -18319,6 +18380,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-symax",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -18328,7 +18390,6 @@
     ]
   },
   {
-    "id": "plugandplay-next-meats",
     "source": "plugandplay",
     "name": "Next Meats",
     "description": "Next Meat is a Japanese plant-based meat startup using soybeans and green peas to produce meat alternatives.",
@@ -18361,11 +18422,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-next-meats",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-lily-medtech",
     "source": "plugandplay",
     "name": "Lily MedTech",
     "description": "Lily MedTech is conducting research on imaging systems for breast cancer.",
@@ -18398,6 +18459,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-lily-medtech",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -18407,7 +18469,6 @@
     ]
   },
   {
-    "id": "plugandplay-welmo",
     "source": "plugandplay",
     "name": "WELMO",
     "description": "WELMO has currently been working on R&D to launch Japan's largest welfare AI service platform called \"CPA(Care Plan Assistant)\" .",
@@ -18440,11 +18501,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-welmo",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-aikomi",
     "source": "plugandplay",
     "name": "Aikomi",
     "description": "Aikomi is a Japanese company developing digital therapy for dementia",
@@ -18477,11 +18538,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-aikomi",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-welby",
     "source": "plugandplay",
     "name": "Welby",
     "description": "Welby is specialized in diabetes management.",
@@ -18514,11 +18575,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-welby",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-anamne",
     "source": "plugandplay",
     "name": "Anamne",
     "description": "Anamne is an online medical care platform.",
@@ -18551,11 +18612,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-anamne",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-layerx",
     "source": "plugandplay",
     "name": "LayerX",
     "description": "LayerX promotes the digitization of business processes utilizing technologies such as blockchain technology.",
@@ -18588,11 +18649,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-layerx",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ichain-japan",
     "source": "plugandplay",
     "name": "iChain Japan",
     "description": "iChain is Japanese InsurTech startup that innovates the insurance industry based on Blockchain Technology (Distributed Ledger Tech).",
@@ -18625,11 +18686,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ichain-japan",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ib-hokenbo-com",
     "source": "plugandplay",
     "name": "IB",
     "description": "IB is an insurance book app that allows users to manage insurance policies.",
@@ -18662,11 +18723,11 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-ib-hokenbo-com",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sasuke-financial-lab-konohoken-com",
     "source": "plugandplay",
     "name": "Sasuke Financial Lab",
     "description": "Sasuke Financial Lab is a provider of construction and operation of financial planning platform using the Internet.",
@@ -18699,11 +18760,11 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-sasuke-financial-lab-konohoken-com",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sports-sazen",
     "source": "plugandplay",
     "name": "Sports Sazen",
     "description": "sports safety insurance",
@@ -18736,11 +18797,11 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-sports-sazen",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-uzabase",
     "source": "plugandplay",
     "name": "Uzabase",
     "description": "Uzabase provides information infrastructure supporting decision-making in business activities.",
@@ -18773,6 +18834,7 @@
       "state_province": "California",
       "country": "Japan"
     },
+    "id": "plugandplay-uzabase",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -18782,7 +18844,6 @@
     ]
   },
   {
-    "id": "plugandplay-bitstar-inc",
     "source": "plugandplay",
     "name": "BitStar Inc.",
     "description": "Support for creators, influencers, and companies that utilize their human resources",
@@ -18815,12 +18876,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-bitstar-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Support for creators, influencers, and companies that utilize their human resources / クリエイターやインフルエンサー、そしてその人材を活用する企業の支援"
+    "descriptionOriginal": "Support for creators, influencers, and companies that utilize their human resources / クリエイターやインフルエンサー、そしてその人材を活用する企業の支援",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-midwives-global-inc",
     "source": "plugandplay",
     "name": "MIDWIVES GLOBAL Inc.",
     "description": "For women and families living in Japan and overseas, midwives and experts provide multilingual online consultation / seminars",
@@ -18853,12 +18914,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-midwives-global-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "For women and families living in Japan and overseas, midwives and experts provide multilingual online consultation / seminars / 国内外に居住する女性と家族の為に、助産師と専門家がオンライン相談／セミナーなどを多言語提供"
+    "descriptionOriginal": "For women and families living in Japan and overseas, midwives and experts provide multilingual online consultation / seminars / 国内外に居住する女性と家族の為に、助産師と専門家がオンライン相談／セミナーなどを多言語提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-araya-inc",
     "source": "plugandplay",
     "name": "Araya Inc.",
     "description": "Providing a wide range of services that make full use of artificial intelligence, especially mechanical learning algorithms including deep learning",
@@ -18891,20 +18952,20 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-araya-inc",
     "country": "Japan",
+    "descriptionOriginal": "Providing a wide range of services that make full use of artificial intelligence, especially mechanical learning algorithms including deep learning / 人工知能、特にディープラーニングを含む機械学習アルゴリズムを駆使した幅広いサービスの提供",
     "alsoIn": [
       "jstartup"
     ],
-    "descriptionOriginal": "Providing a wide range of services that make full use of artificial intelligence, especially mechanical learning algorithms including deep learning / 人工知能、特にディープラーニングを含む機械学習アルゴリズムを駆使した幅広いサービスの提供",
     "sameAs": [
       "jstartup-araya-inc"
     ]
   },
   {
-    "id": "plugandplay-japan-healthcare",
     "source": "plugandplay",
     "name": "JAPAN HEALTHCARE",
-    "description": "Prevent muscular diseases with environmental improvement type preventive medicine through walking data acquisition technology and custom -made insoline provision",
+    "description": "Prevent muscular diseases with environmental improvement type preventive medicine through walking data acquisition technology and custom-made insoline provision",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://jp-hc.com",
     "location": "Japan",
@@ -18934,12 +18995,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-japan-healthcare",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Prevent muscular diseases with environmental improvement type preventive medicine through walking data acquisition technology and custom -made insoline provision / 歩行データ取得技術やオーダーメイドインソール提供などを通じ、環境改善型予防医学で筋骨格系疾患を予防"
+    "descriptionOriginal": "Prevent muscular diseases with environmental improvement type preventive medicine through walking data acquisition technology and custom -made insoline provision / 歩行データ取得技術やオーダーメイドインソール提供などを通じ、環境改善型予防医学で筋骨格系疾患を予防",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-levetty-inc",
     "source": "plugandplay",
     "name": "Levetty, inc.",
     "description": "Providing \"CloudBase\" that analyzes and visualizes all cloud environments and realizes safe cloud operation",
@@ -18972,15 +19033,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-levetty-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Providing \"CloudBase\" that analyzes and visualizes all cloud environments and realizes safe cloud operation / 全てのクラウド環境を分析・可視化し、安全なクラウド運用を実現する「Cloudbase」を提供"
+    "descriptionOriginal": "Providing \"CloudBase\" that analyzes and visualizes all cloud environments and realizes safe cloud operation / 全てのクラウド環境を分析・可視化し、安全なクラウド運用を実現する「Cloudbase」を提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-legal-technology-inc",
     "source": "plugandplay",
     "name": "Legal Technology, Inc.",
-    "description": "Developed a cloud -based research tool that allows you to search and browse law specialized books",
+    "description": "Developed a cloud-based research tool that allows you to search and browse law specialized books",
     "logo": "https://cdn.playbook.vc/media/thumbnails/wk5haeane7rd3s71fbcr_cNHZ29R?Expires=1776779615&Signature=DKOY3~6Wz1WPHLxwsMraCXO2BD9heTpo7JN4QD0lNuetYma2kr5w3KA1UeB7e3qRUupEwz6RLJl5LdvrL-cdQAzdgYU-sX6dKDYJnobpy2oPVqftUPafLMPWxfK1HGXdZ0oVs83ezPOF00s5vqxfovxt6LLggzIJvEgAnzYlIHwgxyjmZQQBYgNw7BSWZrzhwxlNblZplSU8kUotKx-zRA-83TwB1g8PGX-CUcAuWi8KivYaxGD4JQyaUHZu7eaCjLwaRd2SGW0n-tcBAsPv1rJ5Rt1W3JrgHK~cl145iO8ZQ2fn~gjI4PLRufhll30s67ZV0-3evU32N82wPi7G3A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.legal-technology.jp/",
     "location": "Japan",
@@ -19010,12 +19071,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-legal-technology-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Developed a cloud -based research tool that allows you to search and browse law specialized books / 法律専門書を検索・閲覧することができるクラウド型リサーチツールを開発"
+    "descriptionOriginal": "Developed a cloud -based research tool that allows you to search and browse law specialized books / 法律専門書を検索・閲覧することができるクラウド型リサーチツールを開発",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-miharu-inc",
     "source": "plugandplay",
     "name": "MIHARU inc.",
     "description": "Providing a wide range of support for the elderly, such as living support for seniors and holding events with local governments",
@@ -19048,12 +19109,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-miharu-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Providing a wide range of support for the elderly, such as living support for seniors and holding events with local governments / シニア世代向けの生活サポート、自治体とのイベント開催等、高齢者向けに幅広いサポートを提供"
+    "descriptionOriginal": "Providing a wide range of support for the elderly, such as living support for seniors and holding events with local governments / シニア世代向けの生活サポート、自治体とのイベント開催等、高齢者向けに幅広いサポートを提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-qasee-inc",
     "source": "plugandplay",
     "name": "Qasee,Inc.",
     "description": "Providing visualization / improvement programs using office big data",
@@ -19086,12 +19147,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-qasee-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Providing visualization / improvement programs using office big data / オフィスビッグデータを用いた、業務状況の可視化／改善プログラムを提供"
+    "descriptionOriginal": "Providing visualization / improvement programs using office big data / オフィスビッグデータを用いた、業務状況の可視化／改善プログラムを提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-vegetabletech-co-ltd",
     "source": "plugandplay",
     "name": "VegetableTech Co. Ltd.",
     "description": "Based on the knowledge of nutrition, we develop and sell vegetables that have been powdered with patented techniques holding vegetables nutrients",
@@ -19124,12 +19185,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-vegetabletech-co-ltd",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Based on the knowledge of nutrition, we develop and sell vegetables that have been powdered with patented techniques holding vegetables nutrients / 栄養学の知見を元に、特許技術を用いて野菜の栄養素を保持したまま粉末化した野菜を開発、販売"
+    "descriptionOriginal": "Based on the knowledge of nutrition, we develop and sell vegetables that have been powdered with patented techniques holding vegetables nutrients / 栄養学の知見を元に、特許技術を用いて野菜の栄養素を保持したまま粉末化した野菜を開発、販売",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-wdc-inc",
     "source": "plugandplay",
     "name": "WDC, Inc.",
     "description": "Development / operation of the robot insurance guide \"Rear Ho\" that can be used from insurance diagnosis to contract procedures with smartphones",
@@ -19162,12 +19223,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-wdc-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Development / operation of the robot insurance guide \"Rear Ho\" that can be used from insurance diagnosis to contract procedures with smartphones / スマホで保険診断から契約手続きまでができる、ロボット保険ガイド「リアほ」の開発／運営"
+    "descriptionOriginal": "Development / operation of the robot insurance guide \"Rear Ho\" that can be used from insurance diagnosis to contract procedures with smartphones / スマホで保険診断から契約手続きまでができる、ロボット保険ガイド「リアほ」の開発／運営",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-babyjob-inc",
     "source": "plugandplay",
     "name": "BABYJOB Inc.",
     "description": "Subscription service that arrives directly with paper diapers and wipes",
@@ -19200,12 +19261,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-babyjob-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Subscription service that arrives directly with paper diapers and wipes / 紙おむつ・おしりふきが直接届くサブスクリプションサービス"
+    "descriptionOriginal": "Subscription service that arrives directly with paper diapers and wipes / 紙おむつ・おしりふきが直接届くサブスクリプションサービス",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-cogsmart-co-ltd",
     "source": "plugandplay",
     "name": "CogSmart Co., Ltd.",
     "description": "Programs to be added to conventional MRI tests that can provide individual advice to prevent dementia",
@@ -19238,15 +19299,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-cogsmart-co-ltd",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Programs to be added to conventional MRI tests that can provide individual advice to prevent dementia / 認知症を防ぐための個別アドバイスを提供できる、従来のMRI検査に追加するプログラム"
+    "descriptionOriginal": "Programs to be added to conventional MRI tests that can provide individual advice to prevent dementia / 認知症を防ぐための個別アドバイスを提供できる、従来のMRI検査に追加するプログラム",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-hanamarutecho",
     "source": "plugandplay",
     "name": "HANAMARUTECHO",
-    "description": "Inheritance measures and end -of -life platforms that can solve various issues related to the end of life and inheritance of funeral homes",
+    "description": "Inheritance measures and end-of-life platforms that can solve various issues related to the end of life and inheritance of funeral homes",
     "logo": "https://cdn.playbook.vc/media/thumbnails/wg3qf0wctyicsihawn5n_I0uqbTU?Expires=1776779722&Signature=TJyH7hoRUHY3AN9RZia80WTiTZgQ1-ZjJ~kqSZP9cQedXSJh7fZ0KwtnN-U9x4fi3y-Hj1hH3L5VC9jdn5V4KrFx7A-2KwEqmvPml56W9Cxhq7NNABSQt52m~pzBmxCLLyaKeE55Wy4wvIm718P0DiomDLqrk61uESI63ynsJHZ25mu69mJdqalZRQCAhE8kstyZ-h99E4B-VRGYwwxzVFX2lyFJ~qZekkHOWDm2BLCIL-5BaLlAG2G8UUGfFSDylnUGXAqscBstwiRJVKeKMvEu~XCyEPLh3ZPtY2j2FHNjXB43cbmE748sfDniIX1GRLXmpRfkLxp9wnTgvkYoNw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://hanamaru-syukatsu.com/",
     "location": "Japan",
@@ -19276,12 +19337,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-hanamarutecho",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Inheritance measures and end -of -life platforms that can solve various issues related to the end of life and inheritance of funeral homes / 葬儀屋発の終活・相続に関わる様々な課題をワンストップで解決できる、相続対策・終活のプラットフォーム"
+    "descriptionOriginal": "Inheritance measures and end -of -life platforms that can solve various issues related to the end of life and inheritance of funeral homes / 葬儀屋発の終活・相続に関わる様々な課題をワンストップで解決できる、相続対策・終活のプラットフォーム",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-ninpath-co-ltd",
     "source": "plugandplay",
     "name": "Ninpath Co., Ltd.",
     "description": "Recording and visualizing fertility treatment and supporting mental care",
@@ -19314,12 +19375,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ninpath-co-ltd",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Recording and visualizing fertility treatment and supporting mental care / 不妊治療を記録・可視化し、メンタルケアまで支援する不妊治療サポートアプリ"
+    "descriptionOriginal": "Recording and visualizing fertility treatment and supporting mental care / 不妊治療を記録・可視化し、メンタルケアまで支援する不妊治療サポートアプリ",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-orange-kitchen-co-ltd",
     "source": "plugandplay",
     "name": "ORANGE kitchen Co., Ltd.",
     "description": "Marketing & solution company that solves the issues of the healthcare business by utilizing the knowledge of \"behavioral change\"",
@@ -19352,12 +19413,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-orange-kitchen-co-ltd",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Marketing & solution company that solves the issues of the healthcare business by utilizing the knowledge of \"behavioral change\" / 「行動変容」の知見を活かしてヘルスケア事業の課題解決を実施するマーケティング＆ソリューション企業"
+    "descriptionOriginal": "Marketing & solution company that solves the issues of the healthcare business by utilizing the knowledge of \"behavioral change\" / 「行動変容」の知見を活かしてヘルスケア事業の課題解決を実施するマーケティング＆ソリューション企業",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-trim-inc",
     "source": "plugandplay",
     "name": "Trim Inc.",
     "description": "Breastfeeding room diaper changing motto search application that can be raised comfortably, complete private room nations",
@@ -19390,12 +19451,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-trim-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Breastfeeding room diaper changing motto search application that can be raised comfortably, complete private room nations / 快適に子育てができるような授乳室おむつ交換台検索アプリ、完全個室ナーシングルーム"
+    "descriptionOriginal": "Breastfeeding room diaper changing motto search application that can be raised comfortably, complete private room nations / 快適に子育てができるような授乳室おむつ交換台検索アプリ、完全個室ナーシングルーム",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-bodygram-japan-inc",
     "source": "plugandplay",
     "name": "Bodygram Japan Inc.",
     "description": "Automatic measurement of the entire body using photos taken with a smartphone and measurement of body fat percentage and muscle mass",
@@ -19434,22 +19495,22 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-bodygram-japan-inc",
     "country": "Japan",
+    "descriptionOriginal": "Automatic measurement of the entire body using photos taken with a smartphone and measurement of body fat percentage and muscle mass / スマートフォンで撮影した写真を用いた全身自動採寸及び体脂肪率・筋肉量推定計測",
     "alsoIn": [
       "500",
       "startx"
     ],
-    "descriptionOriginal": "Automatic measurement of the entire body using photos taken with a smartphone and measurement of body fat percentage and muscle mass / スマートフォンで撮影した写真を用いた全身自動採寸及び体脂肪率・筋肉量推定計測",
     "sameAs": [
       "500-original",
       "startx-bodygram-inc"
     ],
+    "foundersFrom": "500-original",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-original"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-waseda-elderly-health-association",
     "source": "plugandplay",
     "name": "Waseda Elderly Health Association",
     "description": "Providing a service that achieves exercise habits by measuring walking capacity and evaluating exercise habits",
@@ -19482,12 +19543,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-waseda-elderly-health-association",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Providing a service that achieves exercise habits by measuring walking capacity and evaluating exercise habits / 歩行能力測定、及びその評価で運動習慣を身につけることを実現するサービスを提供"
+    "descriptionOriginal": "Providing a service that achieves exercise habits by measuring walking capacity and evaluating exercise habits / 歩行能力測定、及びその評価で運動習慣を身につけることを実現するサービスを提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-warrantee-inc",
     "source": "plugandplay",
     "name": "Warrantee Inc.",
     "description": "A mechanism that contributes to the profits of sponsor companies through the provision of free insulating",
@@ -19520,15 +19581,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-warrantee-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "A mechanism that contributes to the profits of sponsor companies through the provision of free insulating / フリー・インシュアランスの提供を通じて、スポンサー企業の収益に貢献する仕組み"
+    "descriptionOriginal": "A mechanism that contributes to the profits of sponsor companies through the provision of free insulating / フリー・インシュアランスの提供を通じて、スポンサー企業の収益に貢献する仕組み",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-famione-inc-famione-co-jp",
     "source": "plugandplay",
     "name": "FamiOne, Inc.",
-    "description": "Personalized support services for couples working on pregnancy/fertility treatment / 妊娠",
+    "description": "Personalized support services for couples working on pregnancy/fertility treatment",
     "logo": "https://cdn.playbook.vc/media/thumbnails/x5tmiwh3hvbi6pwjqx4i_d6nH2NN?Expires=1776779773&Signature=Wnu9PKscM3M2ujI7tGYMEbTDW0Ve704MmqpVUHBC2HPPPFKXhrxv3T8i~qMr6rMjbM2O0c5M68M~A-N8v6GtJvVxAUNYetS-9dSKqy7gS5tMnrkebkIqJHPMyJDBSpO8SFA24I3viIlLMabY39nWvnzknmjz~JUMlsI8wNEsXrvRq1dtkiT4smq7kzU8cC2fUsmaAf4j~Gau2RyDYVR~CJpUtn1ZH5wd6piNBLe-ZfOvc6bej~1EKdIxGhoOcah5hq3NwhwrhmNSNglWOfXxVHvoIduXWzydryWTN7qePTMbX2EZnCxO2nOlyGARP3~~2fAWqyh3YfkeisvvVhK8Ag__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://famione.co.jp/",
     "location": "Japan",
@@ -19558,12 +19619,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-famione-inc-famione-co-jp",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Personalized support services for couples working on pregnancy/fertility treatment / 妊娠/不妊治療に取り組んでいるカップル向けのパーソナライズされたサポートサービス"
+    "descriptionOriginal": "Personalized support services for couples working on pregnancy/fertility treatment / 妊娠/不妊治療に取り組んでいるカップル向けのパーソナライズされたサポートサービス",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-ib-hokenbo-ib-com",
     "source": "plugandplay",
     "name": "IB",
     "description": "Insurance securities management app with \"eliminating insurance\" as a mission",
@@ -19596,12 +19657,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ib-hokenbo-ib-com",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Insurance securities management app with \"eliminating insurance\" as a mission / 「保険の請求もれをなくす」をミッションにした保険証券管理アプリ"
+    "descriptionOriginal": "Insurance securities management app with \"eliminating insurance\" as a mission / 「保険の請求もれをなくす」をミッションにした保険証券管理アプリ",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-anokoro-communications",
     "source": "plugandplay",
     "name": "Anokoro Communications",
     "description": "Management of businesses aimed at independence support and QOL improvement",
@@ -19634,12 +19695,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-anokoro-communications",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Management of businesses aimed at independence support and QOL improvement / 自立支援やQOL向上を目的とした事業を運営"
+    "descriptionOriginal": "Management of businesses aimed at independence support and QOL improvement / 自立支援やQOL向上を目的とした事業を運営",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-bspr-co-ltd",
     "source": "plugandplay",
     "name": "bspr co., ltd.",
     "description": "Develop and operate the world's first comprehensive dementia prevention service (\"Inspection\"-\"Prevention\"-\"Sharing\")",
@@ -19672,12 +19733,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-bspr-co-ltd",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Develop and operate the world's first comprehensive dementia prevention service (\"Inspection\"-\"Prevention\"-\"Sharing\") / 世界初の認知症予防総合サービス（「検査」-「予防」-「共有」のサービス）を開発・運営"
+    "descriptionOriginal": "Develop and operate the world's first comprehensive dementia prevention service (\"Inspection\"-\"Prevention\"-\"Sharing\") / 世界初の認知症予防総合サービス（「検査」-「予防」-「共有」のサービス）を開発・運営",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-cocolomi-ltd",
     "source": "plugandplay",
     "name": "Cocolomi, Ltd.",
     "description": "Currently expanding the service business based on \"good listening\" to the elderly.",
@@ -19710,15 +19771,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-cocolomi-ltd",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Currently expanding the service business based on \"good listening\" to the elderly. / 「聞き上手」を軸にしたサービス事業を、現在は主に高齢者に向けて展開"
+    "descriptionOriginal": "Currently expanding the service business based on \"good listening\" to the elderly. / 「聞き上手」を軸にしたサービス事業を、現在は主に高齢者に向けて展開",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-robosensor",
     "source": "plugandplay",
     "name": "Robosensor",
-    "description": "We are developing our own ultra -fine piezo electric wire sensor and developing applied products that make use of its features.",
+    "description": "We are developing our own ultra-fine piezo electric wire sensor and developing applied products that make use of its features.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/imonreegucydpkz2mxqb_jcIwbLr?Expires=1776779814&Signature=AlyYbJM1J2fKVc~1fu1yh9SNSwnC4NPZpIxsYzEK3wssPRP1mZuBRRKCA81FFr4Dywr5chBtr~U2c8u-FIz6hCpskIDY0eEgKlmMdiZhWvCbXQEZJ1k8TnvZmp4A1BsyBqy0cvak~FYAoevAbi02cf1BPI-9q0cmKckh565Zwqt8wuK4mlWWg4ZZ8I6hOwgaT7JKwu~T7jkl~s2CaFplEyJkirZOyYI8WNm4OoynzuYmyyzSQmcIcgSuVCSbCjOLohzU1BlYEP-92NlEs4jMuJpQjReFIQP8v4pB8ZFiim3I6Gosn3PxE7mSbAzwwnvA~ysBOfR3SvaiseSYLB27UQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://robosensor.co.jp/",
     "location": "Japan",
@@ -19748,15 +19809,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-robosensor",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "We are developing our own ultra -fine piezo electric wire sensor and developing applied products that make use of its features. / 独自の極細ピエゾ電線センサーを開発し、その特徴を活かした応用製品の展開を進めている"
+    "descriptionOriginal": "We are developing our own ultra -fine piezo electric wire sensor and developing applied products that make use of its features. / 独自の極細ピエゾ電線センサーを開発し、その特徴を活かした応用製品の展開を進めている",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-total-brain-care-tbcare",
     "source": "plugandplay",
     "name": "Total Brain Care (TBcare)",
-    "description": "Achieves a professional neuropsychological test in a 5 -minute game, supports early detection and prevention of dementia",
+    "description": "Achieves a professional neuropsychological test in a 5-minute game, supports early detection and prevention of dementia",
     "logo": "https://cdn.playbook.vc/media/thumbnails/c76f7add22276eb91c8e_WF0PQ3o?Expires=1776779820&Signature=DAI13Ltm8yDCJsK82MPal6RkgnsmtbMRJGecPByu3XB2Z~JH8KD2XqSAwk1hLgCWkXU8tYc4ZzuSHYHDBan9XtLzic0mEFjfIBhbb0iGm4W3~2wGx1grk-joWWxoCJ1t2mDLH0RfPi057Ln7Ch7NNwydT2buipUixTdIR0Nc1I4XJTkNuB0l3bZ4GpQ5D5RkfUdCYaW3sxkJdybv3mQ4YaWnRAoiKgdIcTDDzXX1KdURtBFec0Bmoy-7E2WdL2C4YVxAqvaphpZ4eDThXxoDWUFbV3YFWsbnZoBZOtPc-A7Vyq9AYjCFOBvxIhrIPR5XimF6osRx7rHo8q40~oHi2w__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://tbcare.jp/",
     "location": "Japan",
@@ -19786,15 +19847,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-total-brain-care-tbcare",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Achieves a professional neuropsychological test in a 5 -minute game, supports early detection and prevention of dementia / 専門的な神経心理テストを5 分間のゲームで実現、認知症の早期発見、予防を支援"
+    "descriptionOriginal": "Achieves a professional neuropsychological test in a 5 -minute game, supports early detection and prevention of dementia / 専門的な神経心理テストを5 分間のゲームで実現、認知症の早期発見、予防を支援",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-urdoc",
     "source": "plugandplay",
     "name": "UrDoc",
-    "description": "Based on multilingual online medical consultation, we provide platforms that foreigners support medical experiences in one -stop",
+    "description": "Based on multilingual online medical consultation, we provide platforms that foreigners support medical experiences in one-stop",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "http://www.ur-doc.com",
     "location": "Japan",
@@ -19824,15 +19885,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-urdoc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Based on multilingual online medical consultation, we provide platforms that foreigners support medical experiences in one -stop / 多言語のオンライン医療相談を軸に、外国人が医療体験をワンストップでサポートするプラットフォームを提供"
+    "descriptionOriginal": "Based on multilingual online medical consultation, we provide platforms that foreigners support medical experiences in one -stop / 多言語のオンライン医療相談を軸に、外国人が医療体験をワンストップでサポートするプラットフォームを提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-mealthy",
     "source": "plugandplay",
     "name": "Mealthy",
-    "description": "Apps for health -conscious people who choose a menu that suits your health from a restaurant / take -out menu",
+    "description": "Apps for health-conscious people who choose a menu that suits your health from a restaurant / take-out menu",
     "logo": "https://cdn.playbook.vc/media/thumbnails/iqkk1eicsof644qukmq5_Kxqk9B8?Expires=1776779836&Signature=DICvb39uYoa5FIoq9Ld9JxaSiOYFE5ErmjRcnUxp9rQqFUoiw77tciXyOTqZoK7GohHTdPTT22EzuVo23zeXrXq6SFFnBNM7ZmaJyu2IpghJPtfIkpzkZSYFSr3iapAJOnawIKDaSJ5aw8F21cQmn7yaVovTRgHc69CnbbRxb2qvljzxo8EmGZrk6KRuRhCcA-UHB9R9RrxxQhNl1f8oH0aqrhN8JEG-WhbW-f4wsLzVvu9VbJZL986pz0JBir9xJid99i5fdDEvhcmBBLIVLRkG3kdd0AYtp6-0nPA~Em0YWY2MzYJwZnKFicr0Wbz87TsLXJ7Id0yJ0FI7ZSQ7xQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://mealthy.me/",
     "location": "Japan",
@@ -19862,15 +19923,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-mealthy",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Apps for health -conscious people who choose a menu that suits your health from a restaurant / take -out menu / 外食・テイクアウトのメニューから自分の健康に合ったメニューを選んでくれる健康志向の人のためのアプリ"
+    "descriptionOriginal": "Apps for health -conscious people who choose a menu that suits your health from a restaurant / take -out menu / 外食・テイクアウトのメニューから自分の健康に合ったメニューを選んでくれる健康志向の人のためのアプリ",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-unknown-kazokugohan-com",
     "source": "plugandplay",
     "name": "かぞくごはん",
-    "description": "A tutor \"apron teacher\" supports food education for children of the dual -income generation. Business trip childcare / cooking support service",
+    "description": "A tutor \"apron teacher\" supports food education for children of the dual-income generation. Business trip childcare / cooking support service",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://kazokugohan.com",
     "location": "Japan",
@@ -19900,12 +19961,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-unknown-kazokugohan-com",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "A tutor \"apron teacher\" supports food education for children of the dual -income generation. Business trip childcare / cooking support service / 共働き世代の子供のために、食育を家庭教師「エプロン先生」が支援。出張育児・料理支援サービス"
+    "descriptionOriginal": "A tutor \"apron teacher\" supports food education for children of the dual -income generation. Business trip childcare / cooking support service / 共働き世代の子供のために、食育を家庭教師「エプロン先生」が支援。出張育児・料理支援サービス",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-rehabilitation3-0",
     "source": "plugandplay",
     "name": "Rehabilitation3.0",
     "description": "AI system that estimates activity from sleep",
@@ -19938,12 +19999,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-rehabilitation3-0",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "AI system that estimates activity from sleep / 睡眠から活動能力を推定するAIシステム"
+    "descriptionOriginal": "AI system that estimates activity from sleep / 睡眠から活動能力を推定するAIシステム",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-remohab-inc",
     "source": "plugandplay",
     "name": "Remohab Inc.",
     "description": "Providing a remote control type cardiac rehabilitation system",
@@ -19976,12 +20037,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-remohab-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Providing a remote control type cardiac rehabilitation system / 遠隔管理型の心臓リハビリシステムの提供"
+    "descriptionOriginal": "Providing a remote control type cardiac rehabilitation system / 遠隔管理型の心臓リハビリシステムの提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-menu-for-today-inc",
     "source": "plugandplay",
     "name": "Menu For Today, Inc.",
     "description": "Providing services that allow AI to buy ingredients and menu to AI that are essential for daily dishes",
@@ -20014,12 +20075,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-menu-for-today-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Providing services that allow AI to buy ingredients and menu to AI that are essential for daily dishes / 毎日の料理に不可欠な食材購入や献立決めを AI におまかせできるサービスの提供"
+    "descriptionOriginal": "Providing services that allow AI to buy ingredients and menu to AI that are essential for daily dishes / 毎日の料理に不可欠な食材購入や献立決めを AI におまかせできるサービスの提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-sasuke-financial-lab-sasukefinlab-com",
     "source": "plugandplay",
     "name": "Sasuke Financial Lab",
     "description": "Sasuke Financial Lab is a digital insurance agency that offers financial advice and consulting services.",
@@ -20052,11 +20113,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-sasuke-financial-lab-sasukefinlab-com",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-wingarc1st",
     "source": "plugandplay",
     "name": "WingArc1st",
     "description": "WingArc1st offers a range of business intelligence, enterprise output management, and CRM software solutions.",
@@ -20089,11 +20150,11 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-wingarc1st",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-unknown-hokennomadoguchi-co-jp",
     "source": "plugandplay",
     "name": "ほけんの窓口グループ",
     "description": "Hoken window group provides various types of Life Insurance & other types of Insurance services.",
@@ -20126,11 +20187,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-unknown-hokennomadoguchi-co-jp",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-moneytree",
     "source": "plugandplay",
     "name": "Moneytree",
     "description": "Moneytree is a financial data aggregation platform that provides a personal finance app and a cloud-based accounting service.",
@@ -20163,11 +20224,11 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-moneytree",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-fp-partner",
     "source": "plugandplay",
     "name": "FP Partner",
     "description": "FP Partner is a consulting company",
@@ -20200,11 +20261,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-fp-partner",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-justincasetechnologies",
     "source": "plugandplay",
     "name": "justInCaseTechnologies",
     "description": "justInCase Technologies is an insurance tech company.",
@@ -20237,11 +20298,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-justincasetechnologies",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-m-a-dx",
     "source": "plugandplay",
     "name": "M&A DX",
     "description": "M&A DX is a company that offers M&A support, business succession support, startup support, revitalization support, and marketing services.",
@@ -20274,11 +20335,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-m-a-dx",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-warrantee-warrantee-com",
     "source": "plugandplay",
     "name": "Warrantee",
     "description": "Warrantee provides insurance services for individuals, corporations, and medical institutions.",
@@ -20311,11 +20372,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-warrantee-warrantee-com",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-irrc-corporation",
     "source": "plugandplay",
     "name": "IRRC Corporation",
     "description": "IRRC Corporation is an insurance company.",
@@ -20348,11 +20409,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-irrc-corporation",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-agent",
     "source": "plugandplay",
     "name": "Agent",
     "description": "Agent is an Insurance consulting that provide financial services, insurance, life insurance and retirement plan.",
@@ -20385,11 +20446,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-agent",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-japan-post-holdings",
     "source": "plugandplay",
     "name": "Japan Post Holdings",
     "description": "Japan Post Holdings is a Japanese state-owned conglomerate headquartered in Chiyoda, Tokyo.",
@@ -20422,11 +20483,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-japan-post-holdings",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-behavior",
     "source": "plugandplay",
     "name": "Behavior",
     "description": "Behavior is provides industry RPA SaaS services.",
@@ -20459,11 +20520,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-behavior",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-dai-ichi-life",
     "source": "plugandplay",
     "name": "Dai-ichi Life",
     "description": "Dai-ichi Life is a private insurance company that provides life insurance and pension products services.",
@@ -20496,11 +20557,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-dai-ichi-life",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-dinette",
     "source": "plugandplay",
     "name": "DINETTE",
     "description": "DINETTE is a cosmetics manufacturing company.",
@@ -20533,11 +20594,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-dinette",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-kindler",
     "source": "plugandplay",
     "name": "Kindler",
     "description": "KINDLER creates a website and application that provides information provision services using the internet.",
@@ -20570,11 +20631,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-kindler",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-wray",
     "source": "plugandplay",
     "name": "WRAY",
     "description": "WRAY is a women's healthcare D2C brand that provides supplements that relieve PMS.",
@@ -20607,11 +20668,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-wray",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-novera",
     "source": "plugandplay",
     "name": "Novera",
     "description": "Novera Introducing the latest news and articles on the smartphone app \"viewty\" and smart mirror \"novera\".",
@@ -20644,11 +20705,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-novera",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-dricos",
     "source": "plugandplay",
     "name": "Dricos",
     "description": "Dricos develops HealthServer which produce supplement drinks.",
@@ -20681,11 +20742,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-dricos",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-incubit",
     "source": "plugandplay",
     "name": "Incubit",
     "description": "Incubit is a supporting business development company",
@@ -20718,11 +20779,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-incubit",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-pocket-shelter",
     "source": "plugandplay",
     "name": "Pocket Shelter",
     "description": "Pocket Shelter creates smartphone apps to help people prepare for natural disasters.",
@@ -20755,11 +20816,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-pocket-shelter",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-can-eat-inc",
     "source": "plugandplay",
     "name": "CAN EAT Inc.",
     "description": "CAN EAT is an information-intensive web service that can be expected to prevent allergic accidents.",
@@ -20792,11 +20853,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-can-eat-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-willmore-co-ltd",
     "source": "plugandplay",
     "name": "Willmore Co., Ltd.",
     "description": "willmore is a service that helps people with dietary restrictions such as food allergies, macrobiologists, vegans, vegetarians, etc.",
@@ -20829,11 +20890,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-willmore-co-ltd",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-activaid",
     "source": "plugandplay",
     "name": "Activaid",
     "description": "Activaid owns and operates a social data platform for patients with inflammatory bowel disease.",
@@ -20866,11 +20927,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-activaid",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-asken",
     "source": "plugandplay",
     "name": "Asken",
     "description": "Asken is a diet record and improvement app that helps individuals to record their eating habits and calculate nutrition.",
@@ -20903,11 +20964,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-asken",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-runtrip",
     "source": "plugandplay",
     "name": "Runtrip",
     "description": "Runtrip provide a service where you can find the way you want to run (Location) and your friends (Community).",
@@ -20940,11 +21001,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-runtrip",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-polarify",
     "source": "plugandplay",
     "name": "Polarify",
     "description": "Polarify is a Biotechnology Company.",
@@ -20977,11 +21038,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-polarify",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-normee",
     "source": "plugandplay",
     "name": "NORMEE",
     "description": "NORMEE is a developing a vein authentication system using smartphone and tablet terminals.",
@@ -21014,11 +21075,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-normee",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ensure-data-transparency",
     "source": "plugandplay",
     "name": "Ensure Data Transparency",
     "description": "Ensure Data Transparency. Protect Your Data.",
@@ -21051,11 +21112,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ensure-data-transparency",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-acsion",
     "source": "plugandplay",
     "name": "ACSiON",
     "description": "ACSiON is engaged in providing identity verification and fraud detection platforms along with anti-phishing and consulting services.",
@@ -21088,11 +21149,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-acsion",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-itfor",
     "source": "plugandplay",
     "name": "ITFOR",
     "description": "ITFOR provides system solutions, network solutions and customer services.",
@@ -21125,11 +21186,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-itfor",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-securebrain",
     "source": "plugandplay",
     "name": "SecureBrain",
     "description": "SecureBrain is a providing software and services to help protect enterprises and their customers against cyber crime.",
@@ -21162,11 +21223,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-securebrain",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-menew",
     "source": "plugandplay",
     "name": "Menew",
     "description": "Menew is an online platform that enables users to organize and set menus for family meals.",
@@ -21199,11 +21260,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-menew",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-neurospace",
     "source": "plugandplay",
     "name": "NeuroSpace",
     "description": "NeuroSpace is a developing a program to improve sleep quality for large companies.",
@@ -21236,11 +21297,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-neurospace",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-unknown-deep-percept-co-jp",
     "source": "plugandplay",
     "name": "シンプレクス",
     "description": "Deep Perceptis a joint investment company of Simplex Holdings Co., Ltd. and epiST Co., Ltd.",
@@ -21273,11 +21334,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-unknown-deep-percept-co-jp",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-gmo",
     "source": "plugandplay",
     "name": "GMOインターネットグループ",
     "description": "Globalsign enhances digital life by making interactions safer with trusted identities.",
@@ -21310,11 +21371,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-gmo",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-graffer",
     "source": "plugandplay",
     "name": "Graffer",
     "description": "Graffer is a developer of a compliance platform designed to simplify the process of submitting commercial documents.",
@@ -21358,6 +21419,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-graffer",
     "country": "Japan",
     "alsoIn": [
       "500",
@@ -21367,12 +21429,11 @@
       "500-graffer",
       "jstartup-graffer-inc"
     ],
+    "foundersFrom": "500-graffer",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-graffer"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-piped-bits",
     "source": "plugandplay",
     "name": "Piped Bits",
     "description": "Piped Bits is providing secure online database service with web applications.",
@@ -21405,11 +21466,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-piped-bits",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ibank",
     "source": "plugandplay",
     "name": "iBankマーケティング",
     "description": "iBank Marketing is a banking agency.",
@@ -21442,11 +21503,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ibank",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-accel-factor",
     "source": "plugandplay",
     "name": "Accel Factor",
     "description": "Accel Factor is a factoring company that provides funds for operations and addresses funding shortages by selling accounts receivable.",
@@ -21479,11 +21540,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-accel-factor",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-anew",
     "source": "plugandplay",
     "name": "Anew",
     "description": "Anew focuses on improving cash flow and management support for more SMEs.",
@@ -21516,11 +21577,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-anew",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-lendy-inc",
     "source": "plugandplay",
     "name": "LENDY, Inc.",
     "description": "Lendy is an operation of online lending service.",
@@ -21553,11 +21614,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-lendy-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-yup-inc",
     "source": "plugandplay",
     "name": "yup Inc.",
     "description": "Paytner is providing services to support freelance people's funding.",
@@ -21590,11 +21651,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-yup-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-hey-inc",
     "source": "plugandplay",
     "name": "hey, Inc.",
     "description": "STORES offers internet business planning, development, and operations.",
@@ -21627,11 +21688,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-hey-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-paygent-co-ltd",
     "source": "plugandplay",
     "name": "PAYGENT Co., Ltd.",
     "description": "Easy and secure the settlement agent who is the first time you use the service.",
@@ -21664,11 +21725,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-paygent-co-ltd",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-orphe",
     "source": "plugandplay",
     "name": "ORPHE",
     "description": "Smart shoes, Motion sensor, Motion analysis solutions",
@@ -21701,11 +21762,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-orphe",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-epigeneron-inc",
     "source": "plugandplay",
     "name": "Epigeneron Inc",
     "description": "Epigeneron Inc. is a Drug discovery and detection of gene mutation Company.",
@@ -21738,11 +21799,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-epigeneron-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-nippon-tect-systems",
     "source": "plugandplay",
     "name": "Nippon Tect Systems",
     "description": "Nippon Tect Systems is an ICT company focused on the dementia medical field.",
@@ -21775,11 +21836,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-nippon-tect-systems",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-linkage",
     "source": "plugandplay",
     "name": "Linkage",
     "description": "Linkage is a Online health support business and Online specific health guidance.",
@@ -21812,11 +21873,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-linkage",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-relook",
     "source": "plugandplay",
     "name": "Relook",
     "description": "Relook is a full-fledged mindfulness meditation app with meditation audio content supervised by sleep specialists and psychiatrists.",
@@ -21849,11 +21910,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-relook",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-anshin",
     "source": "plugandplay",
     "name": "Anshin",
     "description": "Anshin Support offers emergency call service, medical service and nursing services.",
@@ -21886,11 +21947,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-anshin",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-fairy-devices-inc",
     "source": "plugandplay",
     "name": "Fairy Devices Inc.",
     "description": "Fairy Devices is providing a multilingual speech translation engine for station guidance robots.",
@@ -21923,11 +21984,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-fairy-devices-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-company-a-i-squared-inc",
     "source": "plugandplay",
     "name": "Company: A.I. Squared, Inc.",
     "description": "AI Squared provides various IT services and consulting using artificial intelligence.",
@@ -21960,11 +22021,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-company-a-i-squared-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-vext-inc",
     "source": "plugandplay",
     "name": "Vext Inc.",
     "description": "Vext is a research and development of text mining technology company.",
@@ -21997,11 +22058,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-vext-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-gene-quest",
     "source": "plugandplay",
     "name": "Gene Quest",
     "description": "Gene Quest is promotes research to spread the correct use of genes and enrich each person's life.",
@@ -22034,11 +22095,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-gene-quest",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-skylight-biotech",
     "source": "plugandplay",
     "name": "Skylight Biotech",
     "description": "Skylight Biotech provides solutions for research, prevention and diagnosis in lifestyle-related diseases.",
@@ -22071,11 +22132,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-skylight-biotech",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-signpost",
     "source": "plugandplay",
     "name": "Signpost",
     "description": "Signpost is a genetic testing service company that provides personalized medicine according to the personal risk of genetic constitution.",
@@ -22108,11 +22169,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-signpost",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-self-care-technologies",
     "source": "plugandplay",
     "name": "Self Care Technologies",
     "description": "Self Care Technologies designs & develops preventive health care platforms which use wearable devices.",
@@ -22145,11 +22206,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-self-care-technologies",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ent",
     "source": "plugandplay",
     "name": "ENT",
     "description": "ENT provides web content Planning, development, design, operation and management.",
@@ -22182,11 +22243,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ent",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-30-f",
     "source": "plugandplay",
     "name": "30.f",
     "description": "30.f is a provider of fitness management services.",
@@ -22219,11 +22280,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-30-f",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-dealive",
     "source": "plugandplay",
     "name": "DeaLive",
     "description": "Prediction of side effects in cancer treatment and management of symptoms, along with nutritional support.",
@@ -22256,11 +22317,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-dealive",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-kiva-hi-helloproteger-com",
     "source": "plugandplay",
     "name": "Kiva",
     "description": "Kiva Corp is a leading extended warranty provider offering Proteger, a solution for extended warranties for online retailers",
@@ -22293,6 +22354,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-kiva-hi-helloproteger-com",
     "country": "Japan",
     "alsoIn": [],
     "sameAs": [
@@ -22300,7 +22362,6 @@
     ]
   },
   {
-    "id": "plugandplay-omada-health",
     "source": "plugandplay",
     "name": "Omada Health",
     "description": "Omada is a virtual care program that gives you personalized support to get to a healthier you",
@@ -22333,11 +22394,11 @@
       "state_province": "Japan",
       "country": "United States"
     },
+    "id": "plugandplay-omada-health",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-highpeakai",
     "source": "plugandplay",
     "name": "highpeakai",
     "description": "Delivering the most powerful and accurate AI/ML predictive solutions at the intersection of life, health, and wealth",
@@ -22370,11 +22431,11 @@
       "state_province": "Japan",
       "country": "United States"
     },
+    "id": "plugandplay-highpeakai",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-desk-ly",
     "source": "plugandplay",
     "name": "desk.ly",
     "description": "Desk Sharing solution.",
@@ -22407,6 +22468,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-desk-ly",
     "country": "Germany",
     "alsoIn": [],
     "rounds": [
@@ -22432,7 +22494,6 @@
     ]
   },
   {
-    "id": "plugandplay-dairii-ai-dairii-ai-2",
     "source": "plugandplay",
     "name": "dairii.ai",
     "description": "AI that does the everyday paperwork of insurance agencies around the clock.",
@@ -22465,15 +22526,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-dairii-ai-dairii-ai-2",
     "country": "Japan",
-    "alsoIn": [],
     "descriptionOriginal": "保険代理店の日常的な事務作業を24時間365日代行するAIソリューションを開発",
+    "alsoIn": [],
     "sameAs": [
       "plugandplay-dairii-ai-dairii-ai"
     ]
   },
   {
-    "id": "plugandplay-quanmatic-quanmatic-com-2",
     "source": "plugandplay",
     "name": "Quanmatic",
     "description": "Quanmatic is an information and technology company that provides algorithms development and solutions to bridge quantum technologies.",
@@ -22506,6 +22567,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-quanmatic-quanmatic-com-2",
     "country": "Japan",
     "alsoIn": [],
     "sameAs": [
@@ -22513,7 +22575,6 @@
     ]
   },
   {
-    "id": "plugandplay-kikuvi-kikuvi-com-2",
     "source": "plugandplay",
     "name": "Kikuvi",
     "description": "Kikuvi develops an AI-driven interview agent that automates question design, execution, and analysis.",
@@ -22546,6 +22607,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-kikuvi-kikuvi-com-2",
     "country": "Japan",
     "alsoIn": [],
     "sameAs": [
@@ -22553,7 +22615,6 @@
     ]
   },
   {
-    "id": "plugandplay-lifesum",
     "source": "plugandplay",
     "name": "Lifesum",
     "description": "Lifesum is a leading global platform for healthy eating, designed to help you make smarter food choices and develop sustainable eating habits, whether your goal is to achieve a healthy weight or enhance long-term health.",
@@ -22586,6 +22647,7 @@
       "state_province": "Japan",
       "country": "Sweden"
     },
+    "id": "plugandplay-lifesum",
     "country": "Sweden",
     "alsoIn": [],
     "rounds": [
@@ -22623,7 +22685,6 @@
     ]
   },
   {
-    "id": "plugandplay-circle-dna",
     "source": "plugandplay",
     "name": "Circle DNA",
     "description": "The world’s first health platform powered—by your DNA.",
@@ -22656,11 +22717,11 @@
       "state_province": "Japan",
       "country": "China"
     },
+    "id": "plugandplay-circle-dna",
     "country": "China",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-covu-covu-com-2",
     "source": "plugandplay",
     "name": "COVU",
     "description": "COVU's mission is to help everyday people and growth-oriented insurance professionals reduce risk and manage insurance smarter.",
@@ -22693,6 +22754,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-covu-covu-com-2",
     "country": "United States",
     "alsoIn": [],
     "sameAs": [
@@ -22702,7 +22764,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-hippo-myhippo-com-2",
     "source": "plugandplay",
     "name": "Hippo",
     "description": "Hippo offers intuitive and proactive home insurance by taking a smarter, tech-driven approach.",
@@ -22735,6 +22796,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-hippo-myhippo-com-2",
     "country": "United States",
     "alsoIn": [],
     "sameAs": [
@@ -22745,7 +22807,6 @@
     "websiteMovedTo": "hippo.com"
   },
   {
-    "id": "plugandplay-lazarus-ai-lazarusai-com-2",
     "source": "plugandplay",
     "name": "Lazarus AI",
     "description": "Lazarus AI develops scalable AI systems for complex data challenges across multiple industries.",
@@ -22779,6 +22840,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-lazarus-ai-lazarusai-com-2",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -22791,7 +22853,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-tractable-tractable-ai-2",
     "source": "plugandplay",
     "name": "Tractable",
     "description": "We apply AI to assess, repair and protect cars and homes.",
@@ -22825,6 +22886,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-tractable-tractable-ai-2",
     "country": "United Kingdom",
     "alsoIn": [],
     "sameAs": [
@@ -22890,7 +22952,6 @@
     ]
   },
   {
-    "id": "plugandplay-zesty-ai-zesty-ai-2",
     "source": "plugandplay",
     "name": "Zesty.ai",
     "description": "ZestyAI provides AI-driven insights for smarter insurance underwriting and risk management.",
@@ -22924,6 +22985,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-zesty-ai-zesty-ai-2",
     "country": "United States",
     "alsoIn": [],
     "sameAs": [
@@ -22933,7 +22995,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-frich-frich-co-jp-3",
     "source": "plugandplay",
     "name": "Frich",
     "description": "Runs a platform for peer-to-peer mutual insurance.",
@@ -22966,16 +23027,16 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-frich-frich-co-jp-3",
     "country": "Japan",
-    "alsoIn": [],
     "descriptionOriginal": "P2P互助プラットフォームの運営",
+    "alsoIn": [],
     "sameAs": [
       "plugandplay-frich-frich-co-jp",
       "plugandplay-frich-frich-co-jp-2"
     ]
   },
   {
-    "id": "plugandplay-kiva-hi-helloproteger-com-2",
     "source": "plugandplay",
     "name": "Kiva",
     "description": "Proteger, a service for extended warranties in shops and online stores.",
@@ -23008,15 +23069,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-kiva-hi-helloproteger-com-2",
     "country": "Japan",
-    "alsoIn": [],
     "descriptionOriginal": "店舗・ECの延長保証支援サービス「Proteger（プロテジャー）」の開発、提供",
+    "alsoIn": [],
     "sameAs": [
       "plugandplay-kiva-hi-helloproteger-com"
     ]
   },
   {
-    "id": "plugandplay-oumi-oumi-ai-2",
     "source": "plugandplay",
     "name": "Oumi",
     "description": "Oumi is the AI engineering platform that builds and continuously improves specialized models and agents.",
@@ -23049,6 +23110,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-oumi-oumi-ai-2",
     "country": "United States",
     "alsoIn": [],
     "sameAs": [
@@ -23058,7 +23120,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-risotto",
     "source": "plugandplay",
     "name": "Risotto",
     "description": "Risotto automates IT support by resolving tickets contextually via existing communication tools.",
@@ -23114,6 +23175,7 @@
       "state_province": "Germany",
       "country": "United States"
     },
+    "id": "plugandplay-risotto",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -23121,12 +23183,11 @@
     "sameAs": [
       "yc-risotto"
     ],
+    "foundersFrom": "yc-risotto",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-risotto"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-collinear-ai",
     "source": "plugandplay",
     "name": "Collinear AI",
     "description": "Collinear AI provides enterprise-grade AI safety and reliability through AI “Judges” that assess, guard, and improve model behavior in real time.",
@@ -23159,11 +23220,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-collinear-ai",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-max-now-pte-ltd",
     "source": "plugandplay",
     "name": "Max Now Pte. Ltd.",
     "description": "Rewards app that earns points and miles on everyday payments and turns them into flights.",
@@ -23196,12 +23257,12 @@
       "state_province": "Japan",
       "country": "Singapore"
     },
+    "id": "plugandplay-max-now-pte-ltd",
     "country": "Singapore",
-    "alsoIn": [],
-    "descriptionOriginal": "日常支払いでポイントとMilesを二重取りし、航空券等に転換できるAI駆動型リワードアプリを提供"
+    "descriptionOriginal": "日常支払いでポイントとMilesを二重取りし、航空券等に転換できるAI駆動型リワードアプリを提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-tsukumo-labs",
     "source": "plugandplay",
     "name": "Tsukumo Labs",
     "description": "Finds workflows and tacit knowledge from PC logs with generative AI, without interviews.",
@@ -23234,15 +23295,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-tsukumo-labs",
     "country": "Japan",
-    "alsoIn": [],
     "descriptionOriginal": "PC操作ログと生成AI解析でヒアリング不要に業務フロー・暗黙知を自動抽出するマイニング基盤を提供",
+    "alsoIn": [],
     "sameAs": [
       "plugandplay-tsukumolabs"
     ]
   },
   {
-    "id": "plugandplay-kh-strategy",
     "source": "plugandplay",
     "name": "KH Strategy",
     "description": "AI-native core system for insurance companies.",
@@ -23275,12 +23336,12 @@
       "state_province": "Japan",
       "country": "United States"
     },
+    "id": "plugandplay-kh-strategy",
     "country": "United States",
-    "alsoIn": [],
-    "descriptionOriginal": "保険会社向けのAIネイティブ保険基盤を提供"
+    "descriptionOriginal": "保険会社向けのAIネイティブ保険基盤を提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-chai-chai-co-jp",
     "source": "plugandplay",
     "name": "Chai",
     "description": "AI research service that tests ideas on five million AI personas to learn quickly what the market needs.",
@@ -23313,15 +23374,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-chai-chai-co-jp",
     "country": "Japan",
-    "alsoIn": [],
     "descriptionOriginal": "500万人のAIペルソナへの仮説検証で市場ニーズを短時間取得するAIリサーチサービスを提供",
+    "alsoIn": [],
     "sameAs": [
       "plugandplay-chai-chai-co-jp-2"
     ]
   },
   {
-    "id": "plugandplay-tsukumolabs",
     "source": "plugandplay",
     "name": "tsukumolabs",
     "description": "Finds workflows and tacit knowledge from PC logs with generative AI, without interviews.",
@@ -23354,16 +23415,16 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-tsukumolabs",
     "firstSeen": "2026-12-04",
     "country": "Japan",
-    "alsoIn": [],
     "descriptionOriginal": "PC操作ログと生成AI解析でヒアリング不要に業務フロー・暗黙知を自動抽出するマイニング基盤を提供",
+    "alsoIn": [],
     "sameAs": [
       "plugandplay-tsukumo-labs"
     ]
   },
   {
-    "id": "plugandplay-kh-consulting-group",
     "source": "plugandplay",
     "name": "KH Consulting Group",
     "description": "KH Consulting Group offers leadership development, strategic planning, HR planning and organizational change management services.",
@@ -23396,12 +23457,12 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-kh-consulting-group",
     "firstSeen": "2026-12-04",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-chai-chai-co-jp-2",
     "source": "plugandplay",
     "name": "Chai",
     "description": "Chai empowers small businesses centered on EC.",
@@ -23434,6 +23495,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-chai-chai-co-jp-2",
     "firstSeen": "2026-12-04",
     "country": "Japan",
     "alsoIn": [],
@@ -23442,7 +23504,6 @@
     ]
   },
   {
-    "id": "plugandplay-stemma-ai",
     "source": "plugandplay",
     "name": "Stemma AI",
     "description": "Stemma AI is an automated data catalog platform that enables marine insurers to discover and trust fragmented data to accelerate complex claims processing.",
@@ -23475,6 +23536,7 @@
       "state_province": "France",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-stemma-ai",
     "country": "United Kingdom",
     "alsoIn": [
       "techstars"
@@ -23486,7 +23548,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-centraleyes",
     "source": "plugandplay",
     "name": "Centraleyes",
     "description": "AI-powered GRC platform with 100+ pre-built frameworks for internal and third-party cyber risk, plus risk quantification.",
@@ -23519,11 +23580,11 @@
       "state_province": "Japan",
       "country": "Israel"
     },
+    "id": "plugandplay-centraleyes",
     "country": "Israel",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-handle",
     "source": "plugandplay",
     "name": "Handle",
     "description": "Handle is a vertical AI agent platform that designed to automate and optimize enterprise operations.",
@@ -23556,11 +23617,11 @@
       "state_province": "Germany",
       "country": "United States"
     },
+    "id": "plugandplay-handle",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-hydronos-labs",
     "source": "plugandplay",
     "name": "Hydronos Labs",
     "description": "Hydronos Labs is transforming access to comprehensive weather and climate risk assessment, planning and mitigation capabilities in a constantly changing climate, delivering the latest science in an easy to digest and cost-effective manner",
@@ -23593,11 +23654,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-hydronos-labs",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-beyondmarket",
     "source": "plugandplay",
     "name": "BeyondMarket",
     "description": "Makes hidden suppliers and real owners visible with computational social science, to show the risk in business relationships.",
@@ -23630,10 +23691,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-beyondmarket",
     "firstSeen": "2026-12-04",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "計算社会科学に基づき見えにくい間接サプライヤーや実質的支配者を解析し、取引に潜むリスクの可視化を支援"
+    "descriptionOriginal": "計算社会科学に基づき見えにくい間接サプライヤーや実質的支配者を解析し、取引に潜むリスクの可視化を支援",
+    "alsoIn": []
   },
   {
     "id": "speedrun-general-magic",

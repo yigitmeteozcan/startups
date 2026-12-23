@@ -1819,7 +1819,12 @@
       "country": "Chile"
     },
     "country": "Chile",
-    "alsoIn": []
+    "alsoIn": [
+      "platanus"
+    ],
+    "sameAs": [
+      "platanus-salduu"
+    ]
   },
   {
     "id": "500-comoquiero",
@@ -2073,7 +2078,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-pago46",
     "source": "plugandplay",
     "name": "PAGO46",
     "description": "Leverages technology to revolutionize payments in emerging markets by making them safer, more convenient, and beneficial for consumers, merchants, and cities",
@@ -2106,6 +2110,7 @@
       "state_province": "California",
       "country": "Chile"
     },
+    "id": "plugandplay-pago46",
     "country": "Chile",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2113,7 +2118,6 @@
     "contactEmail": "hello@pago46.com"
   },
   {
-    "id": "plugandplay-omnix-ia-corp",
     "source": "plugandplay",
     "name": "Omnix IA Corp",
     "description": "OMNIX is a B2B SaaS platform designed for process automation and the improvement of operational fluidity across various industries. The solution focuses on three fundamental pillars: the ability to work with inaccurate data, anomaly detection, and the recovery of operational fluidity.",
@@ -2146,13 +2150,13 @@
       "state_province": "",
       "country": "Chile"
     },
+    "id": "plugandplay-omnix-ia-corp",
     "country": "Chile",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-wareclouds",
     "source": "plugandplay",
     "name": "Wareclouds",
     "description": "Crowdsourcing for ecommerce logistics",
@@ -2185,6 +2189,7 @@
       "state_province": "California",
       "country": "Chile"
     },
+    "id": "plugandplay-wareclouds",
     "country": "Chile",
     "alsoIn": [
       "cdl"
@@ -2196,7 +2201,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-simpliroute",
     "source": "plugandplay",
     "name": "SimpliRoute",
     "description": "SimpliRoute has developed an all-in-one intuitive last-mile platform with advanced route optimization engines and machine learning technology. The company integrates optimization and route tracking into one intuitive online platform.",
@@ -2240,6 +2244,7 @@
       "state_province": "California",
       "country": "Chile"
     },
+    "id": "plugandplay-simpliroute",
     "country": "Chile",
     "alsoIn": [
       "500"
@@ -2247,12 +2252,11 @@
     "sameAs": [
       "500-simpliroute"
     ],
+    "foundersFrom": "500-simpliroute",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-simpliroute"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-fintoc",
     "source": "plugandplay",
     "name": "Fintoc",
     "description": "Plaid for latam",
@@ -2302,6 +2306,7 @@
       "state_province": "California",
       "country": "Chile"
     },
+    "id": "plugandplay-fintoc",
     "country": "Chile",
     "alsoIn": [
       "platanus",
@@ -2311,12 +2316,11 @@
       "yc-fintoc",
       "platanus-fintoc"
     ],
+    "foundersFrom": "yc-fintoc",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-fintoc"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-conomy",
     "source": "plugandplay",
     "name": "Conomy",
     "description": "Conomy develops an online platform that allows management of various financial cards.",
@@ -2349,6 +2353,7 @@
       "state_province": "California",
       "country": "Chile"
     },
+    "id": "plugandplay-conomy",
     "country": "Chile",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3148,9 +3153,9 @@
     "sameAs": [
       "yc-toku"
     ],
+    "foundersFrom": "yc-toku",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-toku"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "platanus-fraccional",
@@ -3490,9 +3495,9 @@
     "sameAs": [
       "yc-plutto"
     ],
+    "foundersFrom": "yc-plutto",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-plutto"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "platanus-cardda",
@@ -3548,9 +3553,9 @@
     "sameAs": [
       "yc-cardda"
     ],
+    "foundersFrom": "yc-cardda",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-cardda"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "platanus-puente-os",
@@ -3777,9 +3782,9 @@
     "sameAs": [
       "yc-examedi"
     ],
+    "foundersFrom": "yc-examedi",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-examedi"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "platanus-comos",
@@ -3940,9 +3945,9 @@
       "yc-fintoc",
       "plugandplay-fintoc"
     ],
+    "foundersFrom": "yc-fintoc",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-fintoc"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "platanus-tushop",
@@ -4170,9 +4175,25 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Angelo López Espíndola",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Benjamín Silva",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Angelo López",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/profe-social/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4181,7 +4202,13 @@
       "country": "Chile"
     },
     "country": "Chile",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-salduu-profe-social"
+    ],
+    "foundersFrom": "500-salduu-profe-social"
   },
   {
     "id": "platanus-cero",
@@ -4245,9 +4272,9 @@
     "sameAs": [
       "yc-cero"
     ],
+    "foundersFrom": "yc-cero",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-cero"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "platanus-wallstate",

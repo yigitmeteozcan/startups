@@ -36,7 +36,12 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-natix-network"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -1282,7 +1287,18 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2018-12-03",
+        "stage": "Seed",
+        "amountEur": 1760718,
+        "investors": [
+          "Vito Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/01FBE220-D89F-4D18-D559-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-beelinguapp",
@@ -11895,7 +11911,18 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 893735,
+        "investors": [
+          "500 Startups"
+        ],
+        "url": "https://funding.tech.eu/deals/1FAD8371-46CA-4750-BA66-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-theamazeapp",
@@ -12143,7 +12170,36 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-01-28",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "Change Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5802CD24-4DD0-4E61-F95B-08D91092C887"
+      },
+      {
+        "date": "2017-05-12",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Uniqa"
+        ],
+        "url": "https://funding.tech.eu/deals/4F06F51A-824E-46A0-F959-08D91092C887"
+      },
+      {
+        "date": "2017-04-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Helvetia Venture Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/6E9EAB7D-780B-4A48-F95A-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-voya",
@@ -12309,7 +12365,7 @@
     "name": "sensmore",
     "description": "Building human-like intelligence for the world’s largest machines.",
     "logo": "",
-    "website": "",
+    "website": "https://www.sensmore.ai",
     "location": "Berlin",
     "region": "",
     "subregion": "",
@@ -12349,7 +12405,28 @@
       "investor": ""
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-sensmore"
+    ],
+    "websiteFrom": "cdl-sensmore",
+    "rounds": [
+      {
+        "date": "2025-05-20",
+        "stage": "",
+        "amountEur": 6494084,
+        "investors": [
+          "Acequia Capital",
+          "Entrepreneur First",
+          "Point Nine Capital",
+          "Prototype Capital",
+          "Tiny Supercomputers"
+        ],
+        "url": "https://funding.tech.eu/deals/85AF1354-5B23-49E4-B1CC-6F1B062416CD"
+      }
+    ]
   },
   {
     "id": "ef-level-nine",
@@ -12405,7 +12482,7 @@
     "name": "DeepSpin",
     "description": "Bringing MRI-scanners into the era of AI.",
     "logo": "",
-    "website": "",
+    "website": "http://deepspin.io",
     "location": "Berlin",
     "region": "",
     "subregion": "",
@@ -12434,7 +12511,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/deepspin",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12444,7 +12521,26 @@
       "investor": ""
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-deepspin",
+      "cdl-deepspin"
+    ],
+    "websiteFrom": "sosv-deepspin",
+    "rounds": [
+      {
+        "date": "2020-06-30",
+        "stage": "Seed",
+        "amountEur": 600000,
+        "investors": [
+          "APEX Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/C1F6C687-6848-4E0D-E544-08D91092C887"
+      }
+    ]
   },
   {
     "id": "ef-textcortex",
@@ -12500,7 +12596,7 @@
     "name": "Nostos Genomics",
     "description": "AI variant interpretation for genetic diagnostics.",
     "logo": "",
-    "website": "",
+    "website": "https://nostos-genomics.com",
     "location": "Berlin",
     "region": "",
     "subregion": "",
@@ -12540,7 +12636,13 @@
       "investor": ""
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-nostos-genomics"
+    ],
+    "websiteFrom": "cdl-nostos-genomics"
   },
   {
     "id": "ef-crane-biosciences",
@@ -12596,7 +12698,7 @@
     "name": "Noah Labs",
     "description": "Voice-based heart failure monitoring.",
     "logo": "",
-    "website": "",
+    "website": "https://www.noah-labs.com/",
     "location": "Berlin",
     "region": "",
     "subregion": "",
@@ -12635,7 +12737,39 @@
       "investor": ""
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "eic"
+    ],
+    "sameAs": [
+      "cdl-noah-labs",
+      "eic-noah-labs"
+    ],
+    "websiteFrom": "cdl-noah-labs",
+    "rounds": [
+      {
+        "date": "2025-02-20",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "Brandenburg Investment Bank's ProFIT Brandenburg",
+          "Nina Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/671B7FD5-C294-4975-AE9F-F8A66E068924"
+      },
+      {
+        "date": "2024-09-20",
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "​​adesso ventures",
+          "Business Angels",
+          "German Heart Center Berlin Foundation",
+          "Nina Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/C26C6AEF-07E4-4683-A7E9-34EA02847E26"
+      }
+    ]
   },
   {
     "id": "ef-mirantus",
@@ -13576,7 +13710,12 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-faradaic-sensors"
+    ]
   },
   {
     "id": "alchemist-36zero-vision",
@@ -13789,7 +13928,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-intouch-robotics",
     "source": "plugandplay",
     "name": "intouch-robotics",
     "description": "Intelligent skin-like sensing technology that makes robots touch-sensitive",
@@ -13822,13 +13960,13 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-intouch-robotics",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-sparetech",
     "source": "plugandplay",
     "name": "SPARETECH",
     "description": "Data-based spare parts management.",
@@ -13861,6 +13999,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-sparetech",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13904,7 +14043,6 @@
     ]
   },
   {
-    "id": "plugandplay-n-robotics",
     "source": "plugandplay",
     "name": "N Robotics",
     "description": "N Robotics is a robotics company that provides academic institutions and industry partners with tailored robotic solutions.",
@@ -13937,11 +14075,11 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-n-robotics",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-olivaw-ai",
     "source": "plugandplay",
     "name": "Olivaw AI",
     "description": "Made for manufacturers, robot fleet operators, integrators and even professional users. Maintain and upskill your professional robot fleet on one single platform.",
@@ -13974,6 +14112,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-olivaw-ai",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13981,7 +14120,6 @@
     "contactEmail": "info@olivaw.ai"
   },
   {
-    "id": "plugandplay-flip",
     "source": "plugandplay",
     "name": "Flip",
     "description": "Empowering every employee. Simple, efficient and engaging: the employee app changing deskless work.",
@@ -14014,6 +14152,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-flip",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14079,7 +14218,6 @@
     }
   },
   {
-    "id": "plugandplay-tenac-io",
     "source": "plugandplay",
     "name": "tenac.io",
     "description": "AI-driven therapy optimization for cardiovascular patients to prevent major CV events and to reduce cost.",
@@ -14112,6 +14250,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-tenac-io",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14119,7 +14258,6 @@
     "contactEmail": "info@tenac.io"
   },
   {
-    "id": "plugandplay-mango-medical",
     "source": "plugandplay",
     "name": "Mango Medical",
     "description": "The Next Generation of Fracture Surgery",
@@ -14170,6 +14308,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-mango-medical",
     "country": "Germany",
     "alsoIn": [
       "yc"
@@ -14177,13 +14316,12 @@
     "sameAs": [
       "yc-mango-medical"
     ],
+    "foundersFrom": "yc-mango-medical",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "mangomedical.com",
-    "foundersFrom": "yc-mango-medical"
+    "websiteMovedTo": "mangomedical.com"
   },
   {
-    "id": "plugandplay-miss-moneypenny-technologies-gmbh",
     "source": "plugandplay",
     "name": "Miss Moneypenny Technologies GmbH",
     "description": "Transforming touchpoints: Miss Moneypenny's Wallet Studio unlocks the potential of digital wallets for seamless customer interaction and streamlined, cost-effective enterprise solutions.",
@@ -14216,11 +14354,11 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-miss-moneypenny-technologies-gmbh",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-finmont",
     "source": "plugandplay",
     "name": "FinMont",
     "description": "Specialized payment orchestration platform designed for TRAVEL MERCHANTS",
@@ -14253,13 +14391,13 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-finmont",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-veecle",
     "source": "plugandplay",
     "name": "Veecle",
     "description": "Veecle provides a software framework that reduces the complexity and the cost of developing vehicles and enable an app-based ecosystem for mobility.",
@@ -14292,6 +14430,7 @@
       "state_province": "Japan",
       "country": "Germany"
     },
+    "id": "plugandplay-veecle",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14313,7 +14452,6 @@
     ]
   },
   {
-    "id": "plugandplay-eversyn",
     "source": "plugandplay",
     "name": "eversyn",
     "description": "Making high-value glycans mainstream",
@@ -14346,6 +14484,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-eversyn",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14353,7 +14492,6 @@
     "contactEmail": "info@eversyn.de"
   },
   {
-    "id": "plugandplay-checkforpet",
     "source": "plugandplay",
     "name": "CheckForPet",
     "description": "CheckForPet supports dog and cat owners in finding the right food.",
@@ -14386,13 +14524,13 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-checkforpet",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-carbmee",
     "source": "plugandplay",
     "name": "carbmee",
     "description": "The carbon management solution for complex supply chains",
@@ -14425,6 +14563,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-carbmee",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14443,7 +14582,6 @@
     ]
   },
   {
-    "id": "plugandplay-botfriends",
     "source": "plugandplay",
     "name": "BOTfriends",
     "description": "BOTfriends is one of the leading chatbot specialists for enterprises.",
@@ -14476,13 +14614,13 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-botfriends",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-klar2o",
     "source": "plugandplay",
     "name": "Klar2O",
     "description": "Microplastic filtration through biochemical smart surface technology",
@@ -14515,11 +14653,11 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-klar2o",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-camsens-gmbh",
     "source": "plugandplay",
     "name": "CAMSENS GmbH",
     "description": "CAMSENS GmbH helps veterinarians and laboratories double the speed of pathogen detection using automation and AI.",
@@ -14552,6 +14690,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-camsens-gmbh",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14559,7 +14698,6 @@
     "contactEmail": "info@camsens.de"
   },
   {
-    "id": "plugandplay-wellabe-bodylabs-io",
     "source": "plugandplay",
     "name": "Wellabe",
     "description": "Our technology empowers corporates and providers to deliver data-validated and legally compliant personal prevention services.",
@@ -14594,11 +14732,11 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-wellabe-bodylabs-io",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-omni-us",
     "source": "plugandplay",
     "name": "Omni:us",
     "description": "Omni:us delivers structured data from highly variable documents to streamline insurance back end processes",
@@ -14631,6 +14769,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-omni-us",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14669,7 +14808,6 @@
     ]
   },
   {
-    "id": "plugandplay-chatchamp",
     "source": "plugandplay",
     "name": "Chatchamp",
     "description": "Chatchamp is the guided selling solution for e-commerce companies with digital shopping assistants (chatbots).",
@@ -14702,6 +14840,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-chatchamp",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -14709,7 +14848,6 @@
     "websiteMovedTo": "trbo.com"
   },
   {
-    "id": "plugandplay-nyris-gmbh",
     "source": "plugandplay",
     "name": "nyris GmbH",
     "description": "We give search the power of sight.",
@@ -14742,6 +14880,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-nyris-gmbh",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14781,7 +14920,6 @@
     ]
   },
   {
-    "id": "plugandplay-waku-robotics",
     "source": "plugandplay",
     "name": "Waku Robotics",
     "description": "Enabling warehouses and factories to select, implement and operate the best robotic solutions.",
@@ -14814,6 +14952,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-waku-robotics",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14846,7 +14985,6 @@
     ]
   },
   {
-    "id": "plugandplay-natix-network",
     "source": "plugandplay",
     "name": "NATIX (Network)",
     "description": "Making cameras smart and privacy compliant",
@@ -14871,22 +15009,27 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/natixnetwork",
       "twitter": "https://x.com/NATIXNetwork",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/natixvision/",
+      "crunchbase": "https://crunchbase.com/organization/natix-31b0"
     },
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-natix-network",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-natix"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "natix.network"
   },
   {
-    "id": "plugandplay-xylene",
     "source": "plugandplay",
     "name": "Xylene",
     "description": "End-to-end traceability solution for increased transparency and trust through digital product passports (DPP)",
@@ -14919,13 +15062,13 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-xylene",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-i2x",
     "source": "plugandplay",
     "name": "i2x",
     "description": "Verbal conversation analytics and training for sales and support teams",
@@ -14958,6 +15101,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-i2x",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14992,7 +15136,6 @@
     ]
   },
   {
-    "id": "plugandplay-ax-semantics",
     "source": "plugandplay",
     "name": "AX Semantics",
     "description": "AX Semantics is a content creation software based on data for e-commerce, Business Intelligence and publishing customers.",
@@ -15025,6 +15168,7 @@
       "state_province": "Japan",
       "country": "Germany"
     },
+    "id": "plugandplay-ax-semantics",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -15052,7 +15196,6 @@
     ]
   },
   {
-    "id": "plugandplay-presize",
     "source": "plugandplay",
     "name": "Presize",
     "description": "The perfect clothing fit for fashion ecommerce users with just one turn in front of a smartphone and/or body shape questions. Size recommendations that people buy (+50%) and keep (+50%).",
@@ -15085,11 +15228,11 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-presize",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-aaron-ai",
     "source": "plugandplay",
     "name": "Aaron.ai",
     "description": "Aaron is the Doctor Assistant powered by conversational AI",
@@ -15123,6 +15266,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-aaron-ai",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -15143,7 +15287,6 @@
     ]
   },
   {
-    "id": "plugandplay-ducktrain",
     "source": "plugandplay",
     "name": "Ducktrain",
     "description": "Smart, clean and efficient urban transportation.",
@@ -15176,6 +15319,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-ducktrain",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -15199,7 +15343,6 @@
     ]
   },
   {
-    "id": "plugandplay-etvas",
     "source": "plugandplay",
     "name": "Etvas",
     "description": "We help banks and retailers target their customers with cashback offers by using anonymised transaction data from card payments",
@@ -15232,6 +15375,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-etvas",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15250,7 +15394,6 @@
     ]
   },
   {
-    "id": "plugandplay-node-robotics",
     "source": "plugandplay",
     "name": "NODE Robotics",
     "description": "Enabling Autonomous Intralogistics.",
@@ -15283,13 +15426,13 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-node-robotics",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-dm-airtech",
     "source": "plugandplay",
     "name": "DM-AirTech",
     "description": "We provide weather analytics for vertiports and drones, using existing sensors and complex algorithms, to support strategic and operational decision-making",
@@ -15322,13 +15465,13 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-dm-airtech",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-mercanis",
     "source": "plugandplay",
     "name": "Mercanis",
     "description": "Mercanis is the new way of procuring services for your organization. Smart. Efficient. Compliant.",
@@ -15361,6 +15504,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-mercanis",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15403,7 +15547,6 @@
     ]
   },
   {
-    "id": "plugandplay-certivity",
     "source": "plugandplay",
     "name": "Certivity",
     "description": "Certivity RegTech Software solution makes regulatory management smarter, more transparent, more efficient, and way cheaper.",
@@ -15436,6 +15579,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-certivity",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15471,7 +15615,6 @@
     }
   },
   {
-    "id": "plugandplay-peregrine-ai",
     "source": "plugandplay",
     "name": "Peregrine.ai",
     "description": "AI-powered vision, for smarter cameras. Creating new value from visual data in mobility.",
@@ -15504,13 +15647,13 @@
       "state_province": "Japan",
       "country": "Germany"
     },
+    "id": "plugandplay-peregrine-ai",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-livil",
     "source": "plugandplay",
     "name": "livil",
     "description": "livil makes it possible to work safely and productively in the vehicle.",
@@ -15543,6 +15686,7 @@
       "state_province": "Japan",
       "country": "Germany"
     },
+    "id": "plugandplay-livil",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15570,7 +15714,6 @@
     ]
   },
   {
-    "id": "plugandplay-cylib",
     "source": "plugandplay",
     "name": "cylib",
     "description": "cylib is on a mission to revolutionize how lithium-ion batteries are recycled in Europe, making the process more efficient and sustainable.",
@@ -15603,6 +15746,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-cylib",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15676,7 +15820,6 @@
     ]
   },
   {
-    "id": "plugandplay-ventus-tech",
     "source": "plugandplay",
     "name": "Ventus Tech",
     "description": "High-resolution wind forecasts at road level.",
@@ -15709,11 +15852,11 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-ventus-tech",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-deltia",
     "source": "plugandplay",
     "name": "Deltia",
     "description": "AI-based process analytics platform to increase productivity and quality in manual shop-floor processes. Processes are captured using computer vision and automatically analysed with a highly flexible AI to identify improvement potential.",
@@ -15746,6 +15889,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-deltia",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -15771,7 +15915,6 @@
     ]
   },
   {
-    "id": "plugandplay-magnotherm-solutions",
     "source": "plugandplay",
     "name": "MagnoTherm Solutions",
     "description": "MAGNOTHERM is an expert in permanent magnets and magnetic cooling.",
@@ -15804,6 +15947,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-magnotherm-solutions",
     "country": "Germany",
     "alsoIn": [
       "eic"
@@ -15815,7 +15959,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-cliniserve",
     "source": "plugandplay",
     "name": "Cliniserve",
     "description": "Cliniserve changes the way nurses are allocated in hospitals while helping nurses with their daily routines.",
@@ -15849,6 +15992,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-cliniserve",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15875,7 +16019,6 @@
     ]
   },
   {
-    "id": "plugandplay-2trde",
     "source": "plugandplay",
     "name": "2trde",
     "description": "Driving Vehicle Profit",
@@ -15908,6 +16051,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-2trde",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15934,7 +16078,6 @@
     ]
   },
   {
-    "id": "plugandplay-idnow-idnow-de",
     "source": "plugandplay",
     "name": "IDnow",
     "description": "IDnow makes the connected world a safer place, with it's AI and machine learning Technology IDnow is able to identify more then 7 BIL People from more than 193 fully automated and in real time.",
@@ -15967,6 +16110,7 @@
       "state_province": "Japan",
       "country": "Germany"
     },
+    "id": "plugandplay-idnow-idnow-de",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15974,7 +16118,6 @@
     "websiteMovedTo": "idnow.io"
   },
   {
-    "id": "plugandplay-myo",
     "source": "plugandplay",
     "name": "myo",
     "description": "myo is a communication platform for nursing homes.",
@@ -16008,6 +16151,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-myo",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -16027,7 +16171,6 @@
     ]
   },
   {
-    "id": "plugandplay-celus",
     "source": "plugandplay",
     "name": "Celus",
     "description": "The smartest way to design electronics. Fully automated Schematics, BOM and PCB Floorplan with AI.",
@@ -16060,6 +16203,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-celus",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -16095,7 +16239,6 @@
     ]
   },
   {
-    "id": "plugandplay-truffls",
     "source": "plugandplay",
     "name": "Truffls",
     "description": "Truffls offers job searching and recruiting app.",
@@ -16128,6 +16271,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-truffls",
     "country": "Germany",
     "alsoIn": [],
     "rounds": [
@@ -16150,7 +16294,6 @@
     ]
   },
   {
-    "id": "plugandplay-weddyplace",
     "source": "plugandplay",
     "name": "Weddyplace",
     "description": "Weddyplace is an online marketplace helping wedding organizers find and book vendors in an easy and convenient way.",
@@ -16183,13 +16326,13 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-weddyplace",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-deinestudienfinanzierung",
     "source": "plugandplay",
     "name": "deineStudienfinanzierung",
     "description": "deineStudienfinanzierung is the digital, automatic platform to help students finance their studies.",
@@ -16222,6 +16365,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-deinestudienfinanzierung",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -16229,7 +16373,6 @@
     "contactEmail": "hello@deinestudienfinanzierung.de"
   },
   {
-    "id": "plugandplay-talentspace",
     "source": "plugandplay",
     "name": "Talentspace",
     "description": "All-in-one virtual career platform, where you can join, engage in or build your own recruiting events.",
@@ -16262,6 +16405,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-talentspace",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -16280,7 +16424,6 @@
     ]
   },
   {
-    "id": "plugandplay-virtonomy",
     "source": "plugandplay",
     "name": "Virtonomy",
     "description": "Our mission is to end the use of animals and humans for medical device testing by utilizing data-driven virtual patients.",
@@ -16314,6 +16457,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-virtonomy",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -16348,7 +16492,6 @@
     ]
   },
   {
-    "id": "plugandplay-algaeing-fka-algalife",
     "source": "plugandplay",
     "name": "Algaeing (fka Algalife)",
     "description": "Algalife explores a holistic and sustainable development of new materials which positively affect both the environment and the human skin.",
@@ -16381,6 +16524,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-algaeing-fka-algalife",
     "formerNames": [
       "Algalife"
     ],
@@ -16388,7 +16532,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-bella-bona",
     "source": "plugandplay",
     "name": "Bella & Bona",
     "description": "Bella & Bona provides an ideal premium quality food delivery service for people to turn lunch breaks into a moment of well-being.",
@@ -16421,13 +16564,13 @@
       "state_province": "Italy",
       "country": "Germany"
     },
+    "id": "plugandplay-bella-bona",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-doctorly",
     "source": "plugandplay",
     "name": "Doctorly",
     "description": "Doctorly is a digital-first, cloud powered, fully centralised, practice management platform for doctors.",
@@ -16460,6 +16603,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-doctorly",
     "country": "Germany",
     "alsoIn": [
       "seedcamp"
@@ -16505,7 +16649,6 @@
     ]
   },
   {
-    "id": "plugandplay-hypatos",
     "source": "plugandplay",
     "name": "Hypatos",
     "description": "Hypatos deep learning technology automates complex document based back office processes like accounting, travel & expense management, loan underwriting or claims handling. We provide end-to-end document automation: We classify, capture data points from, perform validations on & enrich documents",
@@ -16538,6 +16681,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-hypatos",
     "country": "Germany",
     "alsoIn": [],
     "rounds": [
@@ -16565,7 +16709,6 @@
     ]
   },
   {
-    "id": "plugandplay-vara",
     "source": "plugandplay",
     "name": "Vara",
     "description": "Vara streamlines breast cancer screening with its AI-power workflow platform.",
@@ -16599,6 +16742,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-vara",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -16643,7 +16787,6 @@
     ]
   },
   {
-    "id": "plugandplay-idnow-idnow-io",
     "source": "plugandplay",
     "name": "IDnow",
     "description": "IDnow provides advanced machine-learning technology for its Identity Verification-as-a-Service platform.",
@@ -16676,11 +16819,11 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-idnow-idnow-io",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-wellabe-wellabe-de",
     "source": "plugandplay",
     "name": "wellabe",
     "description": "wellabe generates personalized, digital prevention programs based on the most relevant human biomarkers.",
@@ -16713,6 +16856,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-wellabe-wellabe-de",
     "country": "Germany",
     "alsoIn": [],
     "rounds": [
@@ -16726,7 +16870,6 @@
     ]
   },
   {
-    "id": "plugandplay-minqi",
     "source": "plugandplay",
     "name": "MinQi",
     "description": "MinQi ist Deine neue Business Pause",
@@ -16760,11 +16903,11 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-minqi",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-instaff-jobs-gmbh",
     "source": "plugandplay",
     "name": "InStaff & Jobs GmbH",
     "description": "Online Marketplace for Temporary Staff",
@@ -16797,11 +16940,11 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-instaff-jobs-gmbh",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-studysmarter",
     "source": "plugandplay",
     "name": "StudySmarter",
     "description": "StudySmarter is an intelligent platform for lifelong learning.",
@@ -16834,6 +16977,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-studysmarter",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -16871,7 +17015,6 @@
     ]
   },
   {
-    "id": "plugandplay-truckoo",
     "source": "plugandplay",
     "name": "truckoo",
     "description": "The purchasing network for dealers and repair shops.",
@@ -16904,6 +17047,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-truckoo",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -16932,7 +17076,6 @@
     ]
   },
   {
-    "id": "plugandplay-daslab",
     "source": "plugandplay",
     "name": "daslab",
     "description": "Engineering digital diagnostics of the future",
@@ -16966,6 +17109,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-daslab",
     "country": "Germany",
     "alsoIn": [],
     "rounds": [
@@ -16985,7 +17129,6 @@
     ]
   },
   {
-    "id": "plugandplay-una-health",
     "source": "plugandplay",
     "name": "Una Health",
     "description": "The most effective Digital Therapy to reverse metabolic dysfunction based on mobile technology, biosensors, AI and behavioral science.",
@@ -17019,6 +17162,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-una-health",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -17026,7 +17170,6 @@
     "websiteMovedTo": "unahealth.de"
   },
   {
-    "id": "plugandplay-atem",
     "source": "plugandplay",
     "name": "Atem",
     "description": "Simple, efficient carbon offsetting.",
@@ -17059,11 +17202,11 @@
       "state_province": "France",
       "country": "Germany"
     },
+    "id": "plugandplay-atem",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-rhome",
     "source": "plugandplay",
     "name": "rhome",
     "description": "rhome is offering a SaaS-Solution for employers that want to enable their employees to work from anywhere",
@@ -17096,13 +17239,13 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-rhome",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-luchs-security",
     "source": "plugandplay",
     "name": "Luchs Security",
     "description": "Where Automotive Cyber Security regulations meets Hands-On",
@@ -17135,11 +17278,11 @@
       "state_province": "Italy",
       "country": "Germany"
     },
+    "id": "plugandplay-luchs-security",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-colonia-tech",
     "source": "plugandplay",
     "name": "Colonia Tech",
     "description": "B2B Marketplace for Logistic provides",
@@ -17172,13 +17315,13 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-colonia-tech",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-esencia-foods",
     "source": "plugandplay",
     "name": "Esencia Foods",
     "description": "Feeding 10 billion mouths by revolutionizing (sea)food through mycelium fermentation.",
@@ -17211,13 +17354,13 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-esencia-foods",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-crex-capital",
     "source": "plugandplay",
     "name": "CREX.capital",
     "description": "CREX Capital revolutionizes CRE Financing with their E2E lending infrastructure, created to back the first licensed real estate neobank.",
@@ -17250,14 +17393,19 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-crex-capital",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "startupwiseguys"
+    ],
+    "sameAs": [
+      "startupwiseguys-crex-capital"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "crex.digital"
   },
   {
-    "id": "plugandplay-cleoai",
     "source": "plugandplay",
     "name": "CleoAI",
     "description": "We're building the internal ChatGPT for companies",
@@ -17290,13 +17438,13 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-cleoai",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-crewting",
     "source": "plugandplay",
     "name": "Crewting",
     "description": "Optimize hybrid work - platform for hybrid teams and person-centered feedback",
@@ -17329,13 +17477,13 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-crewting",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-cariqa",
     "source": "plugandplay",
     "name": "Cariqa",
     "description": "App combining EV Charging, Battery Monitoring & Routing for EV users.",
@@ -17368,6 +17516,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-cariqa",
     "country": "Germany",
     "alsoIn": [
       "techstars"
@@ -17414,7 +17563,6 @@
     }
   },
   {
-    "id": "plugandplay-contunity",
     "source": "plugandplay",
     "name": "Contunity",
     "description": "Contunity offers a cloud-based software for electronics development with its B2B SaaS platform.",
@@ -17447,6 +17595,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-contunity",
     "country": "Germany",
     "alsoIn": [],
     "rounds": [
@@ -17460,7 +17609,6 @@
     ]
   },
   {
-    "id": "plugandplay-flip-u-g",
     "source": "plugandplay",
     "name": "Flip U.G.",
     "description": "Flip is an employee app for the operational workforce.",
@@ -17493,6 +17641,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-flip-u-g",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -17500,7 +17649,6 @@
     "websiteMovedTo": "getflip.com"
   },
   {
-    "id": "plugandplay-pnpai-co",
     "source": "plugandplay",
     "name": "PnPAi, co.",
     "description": "PnPAI builds an AIaaS engine that helps companies integrate AI into their business in hours. PnPAI makes it easier and cheaper for many companies to adopt AI approaches to improve their business.",
@@ -17533,11 +17681,11 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-pnpai-co",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-n26",
     "source": "plugandplay",
     "name": "N26",
     "description": "N26 is a Berlin-based fintech company that enables its customers to manage their bank accounts through their smartphones.",
@@ -17570,6 +17718,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-n26",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -17628,7 +17777,6 @@
     ]
   },
   {
-    "id": "plugandplay-particula",
     "source": "plugandplay",
     "name": "Particula",
     "description": "Particula provides extensive quality assessments and analytics of tokenized real-world assets, empowering investors for confident decision-making in the digital asset space.",
@@ -17661,6 +17809,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-particula",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -17702,7 +17851,6 @@
     ]
   },
   {
-    "id": "plugandplay-opto",
     "source": "plugandplay",
     "name": "Opto",
     "description": "Opto is building the one-stop-shop for financing trucking companies in Europe.",
@@ -17735,13 +17883,13 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-opto",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ucaneo",
     "source": "plugandplay",
     "name": "Ucaneo",
     "description": "We build the lung for the planet",
@@ -17774,6 +17922,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-ucaneo",
     "country": "Germany",
     "alsoIn": [
       "cdl"
@@ -17808,7 +17957,6 @@
     ]
   },
   {
-    "id": "plugandplay-4tiitoo",
     "source": "plugandplay",
     "name": "4tiitoo",
     "description": "NUIA Eye Control: Higher productivity + healthier and more convenient work in service centers",
@@ -17841,6 +17989,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-4tiitoo",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -17856,7 +18005,6 @@
     ]
   },
   {
-    "id": "plugandplay-evopark",
     "source": "plugandplay",
     "name": "evopark",
     "description": "Mobility tech startup with focus on off-street parking.",
@@ -17889,6 +18037,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-evopark",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -17896,7 +18045,6 @@
     "websiteMovedTo": "scheidt-bachmann.de"
   },
   {
-    "id": "plugandplay-blickshift",
     "source": "plugandplay",
     "name": "Blickshift",
     "description": "Provides software solutions for the efficient analysis of eye movements. Blickshift drastically reduces the time and effort traditionally required to analyze complex and large eye-tracking experiments in just hours.",
@@ -17929,13 +18077,13 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-blickshift",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-free2move",
     "source": "plugandplay",
     "name": "Free2Move",
     "description": "Free2Move combines the offers of all your favorite car sharing providers.",
@@ -17968,13 +18116,13 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-free2move",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-se3-labs",
     "source": "plugandplay",
     "name": "SE3 Labs",
     "description": "SE3 Labs transforms diverse data into intelligent, accessible, spatial 3D digital twins with an AI co-pilot for real-time, informed decision-making across various sectors.",
@@ -18007,6 +18155,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-se3-labs",
     "country": "Germany",
     "alsoIn": [
       "seedcamp"
@@ -18051,7 +18200,6 @@
     ]
   },
   {
-    "id": "plugandplay-voraus-robotik-gmbh",
     "source": "plugandplay",
     "name": "voraus robotik GmbH",
     "description": "voraus. the automation ecosystem.",
@@ -18084,13 +18232,13 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-voraus-robotik-gmbh",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-syn2core",
     "source": "plugandplay",
     "name": "Syn2core",
     "description": "Syn2core develops an AI co-pilot on smart glasses to minimize human errors in automotive assembly today and to enable humanoids with process intelligence in the future.",
@@ -18123,6 +18271,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-syn2core",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -18144,7 +18293,6 @@
     ]
   },
   {
-    "id": "plugandplay-gemesys",
     "source": "plugandplay",
     "name": "Gemesys",
     "description": "We design a chip that works like the human brain to overcome computing bottlenecks and provide AI with the hardware.",
@@ -18177,6 +18325,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-gemesys",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -18198,7 +18347,6 @@
     ]
   },
   {
-    "id": "plugandplay-micropsi-industries",
     "source": "plugandplay",
     "name": "Micropsi Industries",
     "description": "Micropsi industries provides high-end machine learning solutions for robotics and process control.",
@@ -18231,6 +18379,7 @@
       "state_province": "Japan",
       "country": "Germany"
     },
+    "id": "plugandplay-micropsi-industries",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -18256,7 +18405,6 @@
     ]
   },
   {
-    "id": "plugandplay-holo-light",
     "source": "plugandplay",
     "name": "Holo-Light",
     "description": "Holo-Light is a software development company providing technology, which enables the efficient usage of Augmented Reality in industrial environments.",
@@ -18289,6 +18437,7 @@
       "state_province": "Japan",
       "country": "Germany"
     },
+    "id": "plugandplay-holo-light",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -18309,7 +18458,6 @@
     ]
   },
   {
-    "id": "plugandplay-reflekt",
     "source": "plugandplay",
     "name": "Reflekt",
     "description": "Augmented reality platform for maintenance, operations, and training.",
@@ -18342,6 +18490,7 @@
       "state_province": "Japan",
       "country": "Germany"
     },
+    "id": "plugandplay-reflekt",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -18360,7 +18509,6 @@
     ]
   },
   {
-    "id": "plugandplay-jetlite",
     "source": "plugandplay",
     "name": "Jetlite",
     "description": "Jetlite positively impact humans' well-being through personalized lighting tailored to the inner clock.",
@@ -18393,6 +18541,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-jetlite",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -18400,7 +18549,6 @@
     "websiteMovedTo": "jetlite.com"
   },
   {
-    "id": "plugandplay-matterway",
     "source": "plugandplay",
     "name": "Matterway",
     "description": "Matterway (formerly known as Productive Mobile) helps companies increase employees productivity through digital ergonomics.",
@@ -18433,11 +18581,11 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-matterway",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-findiq",
     "source": "plugandplay",
     "name": "FINDIQ",
     "description": "FINDIQ created a unique technique to intelligently combine knowledge management and help systems for machine service.",
@@ -18470,6 +18618,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-findiq",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -18505,7 +18654,6 @@
     ]
   },
   {
-    "id": "plugandplay-nutrisen",
     "source": "plugandplay",
     "name": "NutriSen",
     "description": "NutriSen combines innovative nitrate biosensors and satellite images to provide precise fertilization recommendation for crop farmers.",
@@ -18538,6 +18686,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-nutrisen",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -18545,7 +18694,6 @@
     "contactEmail": "info@nutrisen.eu"
   },
   {
-    "id": "plugandplay-microharvest-gmbh",
     "source": "plugandplay",
     "name": "MicroHarvest GmbH",
     "description": "Delivering BETTER protein ingredients, today.",
@@ -18578,6 +18726,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-microharvest-gmbh",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -18607,7 +18756,6 @@
     ]
   },
   {
-    "id": "plugandplay-histolution",
     "source": "plugandplay",
     "name": "Histolution",
     "description": "Histolution has developed a microscope that utilizes laser technology to generate digital images of tumor samples directly within the operating room.",
@@ -18641,6 +18789,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-histolution",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -18648,7 +18797,6 @@
     "contactEmail": "info@histolution.com"
   },
   {
-    "id": "plugandplay-retailflow",
     "source": "plugandplay",
     "name": "retailflow",
     "description": "With retailflow, stationary retailers who sell products that require explanation can independently create a \"digital sales assistant\" that informs customers about all product details via smartphone and makes it easy for them to make a purchase decision.",
@@ -18681,13 +18829,13 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-retailflow",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-skywalker-energie",
     "source": "plugandplay",
     "name": "Skywalker Energie",
     "description": "Skywalker Energie uses drone technology and a high-resolution thermal imaging camera to capture aerial thermographic photographs to support the municipalities in collecting data as part of heat planning and to identify thermal bridges for building owners, to estimate renovation potential and to ...",
@@ -18720,11 +18868,11 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-skywalker-energie",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-eniqo",
     "source": "plugandplay",
     "name": "Eniqo",
     "description": "The eniqo system consists of a combination of hardware and software that aims to efficiently manage energy consumption and energy storage in order to optimise to optimise the benefits of dynamic electricity tariffs.",
@@ -18757,13 +18905,13 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-eniqo",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-myprotectify",
     "source": "plugandplay",
     "name": "myProtectify",
     "description": "MyProtectify uses AI to enable victims of domestic violence to have better access to support services.",
@@ -18796,11 +18944,11 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-myprotectify",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-pixoanalytics",
     "source": "plugandplay",
     "name": "Pixoanalytics",
     "description": "PixoAnalytics is a unique code generating technology using paper art, and the future technology for non-tampered identification.",
@@ -18833,6 +18981,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-pixoanalytics",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -18851,7 +19000,6 @@
     ]
   },
   {
-    "id": "plugandplay-iceflower",
     "source": "plugandplay",
     "name": "Iceflower",
     "description": "We show companies who their customers are, what they want and how to attract more.",
@@ -18884,6 +19032,7 @@
       "state_province": "Austria",
       "country": "Germany"
     },
+    "id": "plugandplay-iceflower",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -18891,7 +19040,6 @@
     "contactEmail": "info@iceflower.ai"
   },
   {
-    "id": "plugandplay-claro",
     "source": "plugandplay",
     "name": "Claro",
     "description": "AI Knowledge Infrastructure for SMEs",
@@ -18924,6 +19072,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-claro",
     "country": "Germany",
     "alsoIn": [
       "antler"
@@ -18952,7 +19101,6 @@
     ]
   },
   {
-    "id": "plugandplay-linque",
     "source": "plugandplay",
     "name": "Linque",
     "description": "Integrated photonics to unlock the future of computing.",
@@ -18985,6 +19133,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-linque",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -18992,7 +19141,6 @@
     "contactEmail": "contact@linque.eu"
   },
   {
-    "id": "plugandplay-finn",
     "source": "plugandplay",
     "name": "finn",
     "description": "FINN offers flexible car subscriptions, providing an all-inclusive alternative to traditional car ownership or leasing.",
@@ -19025,6 +19173,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-finn",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -19159,7 +19308,6 @@
     }
   },
   {
-    "id": "plugandplay-repaq",
     "source": "plugandplay",
     "name": "Repaq",
     "description": "Zero waste film packaging. Repaq packs food and other products plastic-free, is 100% compostable and guaranteed free of harmful substances.",
@@ -19192,6 +19340,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-repaq",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -19209,7 +19358,6 @@
     ]
   },
   {
-    "id": "plugandplay-blockbrain",
     "source": "plugandplay",
     "name": "Blockbrain",
     "description": "AI-powered process automation meets knowledge management. Boost efficiency, security, and profitability.",
@@ -19242,6 +19390,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-blockbrain",
     "country": "Germany",
     "alsoIn": [],
     "rounds": [
@@ -19305,7 +19454,6 @@
     }
   },
   {
-    "id": "plugandplay-jwp-gmbh-drug-eluting-solutions",
     "source": "plugandplay",
     "name": "JWP GmbH Drug Eluting Solutions",
     "description": "JWP Drug Elution Solutions develops \"in-bone micro-pharmacies\" to transform orthopedic surgery by simultaneously controlling infection and actively regenerating bone, turning two-stage operations into one-stage.",
@@ -19338,11 +19486,11 @@
       "state_province": "Indiana",
       "country": "Germany"
     },
+    "id": "plugandplay-jwp-gmbh-drug-eluting-solutions",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-codasip",
     "source": "plugandplay",
     "name": "Codasip",
     "description": "Codasip is a processor solutions company which uniquely helps developers to differentiate their products",
@@ -19375,16 +19523,34 @@
       "state_province": "Japan",
       "country": "Germany"
     },
+    "id": "plugandplay-codasip",
     "country": "Germany",
     "alsoIn": [
       "eic"
     ],
     "sameAs": [
       "eic-codasip"
+    ],
+    "rounds": [
+      {
+        "date": "2018-12-04",
+        "stage": "Series A",
+        "amountEur": 8824568,
+        "investors": [
+          "Shenzhen Capital Group"
+        ],
+        "url": "https://funding.tech.eu/deals/B7042C21-603A-4BB7-D54D-08D91092C887"
+      },
+      {
+        "date": "2014-04-01",
+        "stage": "Series A",
+        "amountEur": 2030751,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/D5DB5C2A-BCC2-4138-D54C-08D91092C887"
+      }
     ]
   },
   {
-    "id": "plugandplay-desk-ly",
     "source": "plugandplay",
     "name": "desk.ly",
     "description": "Desk Sharing solution.",
@@ -19417,6 +19583,7 @@
       "state_province": "Germany",
       "country": "Germany"
     },
+    "id": "plugandplay-desk-ly",
     "country": "Germany",
     "alsoIn": [],
     "rounds": [
@@ -19442,7 +19609,6 @@
     ]
   },
   {
-    "id": "plugandplay-bieglo",
     "source": "plugandplay",
     "name": "Bieglo",
     "description": "Bieglo is a distribution polymer company specializing in polymers, thermoplastics, polyimide, and PEEK materials.",
@@ -19475,11 +19641,11 @@
       "state_province": "Japan",
       "country": "Germany"
     },
+    "id": "plugandplay-bieglo",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-novaled",
     "source": "plugandplay",
     "name": "Novaled",
     "description": "Novaled provides proprietary organic materials and technologies for superior OLEDs in display, lighting and high performance OSC.",
@@ -19512,11 +19678,11 @@
       "state_province": "Japan",
       "country": "Germany"
     },
+    "id": "plugandplay-novaled",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-labnet-optics",
     "source": "plugandplay",
     "name": "LabNet Optics",
     "description": "LabNet Optics develops laser optics systems for photometric, turbidimetric, nephelometric, or fluorescence measurements.",
@@ -19549,11 +19715,11 @@
       "state_province": "Japan",
       "country": "Germany"
     },
+    "id": "plugandplay-labnet-optics",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-mama-health",
     "source": "plugandplay",
     "name": "mama health",
     "description": "mama health turns real-world patient conversations into structured patient intelligence for pharma launch teams — through an AI-moderated interview app used by 25,000+ patients across disease areas.",
@@ -19586,6 +19752,7 @@
       "state_province": "Italy",
       "country": "Germany"
     },
+    "id": "plugandplay-mama-health",
     "country": "Germany",
     "alsoIn": [],
     "rounds": [
@@ -19604,7 +19771,6 @@
     ]
   },
   {
-    "id": "plugandplay-differential-bio",
     "source": "plugandplay",
     "name": "Differential Bio",
     "description": "We work with you on making microbial growth predictable, scalable, and cost-effective through robotic lab automation and AI-driven insights",
@@ -19637,6 +19803,7 @@
       "state_province": "Italy",
       "country": "Germany"
     },
+    "id": "plugandplay-differential-bio",
     "country": "Germany",
     "alsoIn": [],
     "rounds": [
@@ -19657,7 +19824,6 @@
     ]
   },
   {
-    "id": "plugandplay-swifty-acq-by-revolut",
     "source": "plugandplay",
     "name": "Swifty (acq. by Revolut)",
     "description": "AI B2B travel agent, capable of autonomous travel booking.",
@@ -19690,13 +19856,13 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-swifty-acq-by-revolut",
     "status": "acquired",
     "acquirer": "Revolut",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-puray",
     "source": "plugandplay",
     "name": "Puray",
     "description": "Puray is developing easy to use devices for sterilization with UV Light.",
@@ -19729,11 +19895,11 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-puray",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-greenpow-greenpow-io",
     "source": "plugandplay",
     "name": "GreenPow",
     "description": "Routes cloud workloads by carbon intensity, to cut both emissions and cost.",
@@ -19766,15 +19932,15 @@
       "state_province": "Japan",
       "country": "Germany"
     },
+    "id": "plugandplay-greenpow-greenpow-io",
     "country": "Germany",
-    "alsoIn": [],
     "descriptionOriginal": "従来のクラウド管理と異なり、炭素強度に基づくルーティングで排出量とコストを最適化",
+    "alsoIn": [],
     "sameAs": [
       "plugandplay-greenpow-greenpow-io-2"
     ]
   },
   {
-    "id": "plugandplay-greenpow-greenpow-io-2",
     "source": "plugandplay",
     "name": "GreenPow",
     "description": "1st Carbon-Aware cloud platform offering secure, private, and managed Cloud services, heling businesses reduce emissions by up to 85% in co2",
@@ -19807,6 +19973,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-greenpow-greenpow-io-2",
     "country": "Germany",
     "alsoIn": [],
     "sameAs": [
@@ -19814,7 +19981,6 @@
     ]
   },
   {
-    "id": "plugandplay-altilium-clean-technology-altilium-tech",
     "source": "plugandplay",
     "name": "Altilium Clean Technology",
     "description": "Recovering critical minerals such as lithium from used EV batteries and recycling them into low-carbon battery materials.",
@@ -19847,6 +20013,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-altilium-clean-technology-altilium-tech",
     "firstSeen": "2026-12-04",
     "country": "Germany",
     "alsoIn": [],
@@ -19855,7 +20022,6 @@
     ]
   },
   {
-    "id": "plugandplay-altilium-clean-technology-altilium-tech-2",
     "source": "plugandplay",
     "name": "Altilium Clean Technology",
     "description": "Recovers lithium and other critical minerals from used EV batteries and turns them into low-carbon battery materials.",
@@ -19888,16 +20054,16 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-altilium-clean-technology-altilium-tech-2",
     "firstSeen": "2026-12-04",
     "country": "Germany",
-    "alsoIn": [],
     "descriptionOriginal": "EV廃バッテリーからリチウム等の重要鉱物を回収し、低炭素な電池材料へ再生",
+    "alsoIn": [],
     "sameAs": [
       "plugandplay-altilium-clean-technology-altilium-tech"
     ]
   },
   {
-    "id": "plugandplay-megacool-technologies-megacool-technologies-com",
     "source": "plugandplay",
     "name": "MegaCool Technologies",
     "description": "Develops an ultra-high-performance liquid-cooling system using proprietary algorithms for AI data centers.",
@@ -19930,6 +20096,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-megacool-technologies-megacool-technologies-com",
     "firstSeen": "2026-12-04",
     "country": "Germany",
     "alsoIn": [],
@@ -19938,7 +20105,6 @@
     ]
   },
   {
-    "id": "plugandplay-megacool-technologies-megacool-technologies-com-2",
     "source": "plugandplay",
     "name": "MegaCool Technologies",
     "description": "Ultra-high-performance liquid cooling for AI data centers, based on its own algorithms.",
@@ -19971,10 +20137,11 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-megacool-technologies-megacool-technologies-com-2",
     "firstSeen": "2026-12-04",
     "country": "Germany",
-    "alsoIn": [],
     "descriptionOriginal": "AIデータセンター向けに、独自アルゴリズムを用いた超高性能な液冷システムを開発",
+    "alsoIn": [],
     "sameAs": [
       "plugandplay-megacool-technologies-megacool-technologies-com"
     ]
@@ -20573,9 +20740,11 @@
     },
     "country": "Germany",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-deepspin",
       "cdl-deepspin"
     ],
     "rounds": [
@@ -21154,16 +21323,13 @@
     "founders": [
       {
         "name": "Clemens Tepel",
-        "role": "Co-Founder & CEO",
-        "linkedin": "https://linkedin.com/in/cltepel",
-        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370497/t8yidfs8uqdgxzqpesqc.jpg?_a=BACMTiGT"
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/cltepel/"
       },
       {
         "name": "Pedro Silva",
-        "role": "Co-Founder & CTO",
-        "linkedin": "https://www.linkedin.com/in/pedrofreiresilva/",
-        "twitter": "https://twitter.com/sosv",
-        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370403/y4mbpy2bpjjdeswavozp.jpg?_a=BACMTiGT"
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofreiresilva/"
       }
     ],
     "social": {
@@ -21177,12 +21343,14 @@
     },
     "country": "Germany",
     "alsoIn": [
+      "ef",
       "sosv"
     ],
     "sameAs": [
+      "ef-deepspin",
       "sosv-deepspin"
     ],
-    "foundersFrom": "sosv-deepspin",
+    "foundersFrom": "ef-deepspin",
     "rounds": [
       {
         "date": "2020-06-30",
@@ -21530,7 +21698,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Oliver Piepenstock",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/oliver-piepenstock/"
+      },
+      {
+        "name": "Marcus Hott",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/marcus-hott-082227151/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -21542,11 +21721,14 @@
     },
     "country": "Germany",
     "alsoIn": [
+      "ef",
       "eic"
     ],
     "sameAs": [
+      "ef-noah-labs",
       "eic-noah-labs"
     ],
+    "foundersFrom": "ef-noah-labs",
     "rounds": [
       {
         "date": "2025-02-20",
@@ -21571,6 +21753,59 @@
         "url": "https://funding.tech.eu/deals/C26C6AEF-07E4-4683-A7E9-34EA02847E26"
       }
     ]
+  },
+  {
+    "id": "cdl-nostos-genomics",
+    "source": "cdl",
+    "name": "Nostos Genomics",
+    "description": "Nostos Genomics developed a platform that combines ML with synthetic biology to tackle the problem of identifying genetic mutations that are causing health problems; offering a SaaS for medical labs to diagnose more genetic disorders. Genetic mutation analysis for diagnostics is currently done manually where an analyst spends hours investigating a patient’s genetic mutations.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2021/06/nostos-CDL-alumni.jpg",
+    "website": "https://nostos-genomics.com",
+    "sourceUrl": "https://creativedestructionlab.com/companies/nostos-genomics/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Health"
+    ],
+    "year": 2020,
+    "program": "Creative Destruction Lab Oxford",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "David Gorgan",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/davidgorgan/"
+      },
+      {
+        "name": "Rocio Acuna Hidalgo",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/rocío-acuña-hidalgo-941a2930/"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-nostos-genomics"
+    ],
+    "foundersFrom": "ef-nostos-genomics"
   },
   {
     "id": "cdl-pacifico-biolabs-gmbh",
@@ -21723,7 +21958,12 @@
       "country": ""
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-pixel-photonics"
+    ],
     "rounds": [
       {
         "date": "2026-04-10",
@@ -21797,6 +22037,47 @@
     ],
     "sameAs": [
       "eic-planblue"
+    ]
+  },
+  {
+    "id": "cdl-planqc",
+    "source": "cdl",
+    "name": "PlanQC",
+    "description": "PlanQC is building a neutral atom quantum computer (QC) using strontium atoms. Classical computers struggle with many highly-intensive calculations and have certain problem types they cannot solve, while other QC architectures struggle with scaling qubit count, limiting their ability to perform useful calculations. PlanQC is building a quantum computer that will be more scalable than other architectures while having lower error rates than other neutral atom QCs due to their choice of atom and qubit structure.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Bavarya-QC-Logo.png",
+    "website": "",
+    "sourceUrl": "https://creativedestructionlab.com/companies/plan-qc/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2021,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-planqc"
     ]
   },
   {
@@ -22040,7 +22321,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maximilian Rolf",
+        "role": "CEO",
+        "linkedin": "http://linkedin.com/in/maximilian-rolf-b38939a3"
+      },
+      {
+        "name": "Bjarne Johannsen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/bjarne-johannsen"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -22051,7 +22343,13 @@
       "country": ""
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-sensmore"
+    ],
+    "foundersFrom": "ef-sensmore",
     "rounds": [
       {
         "date": "2025-05-20",
@@ -22168,7 +22466,12 @@
       "country": ""
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-vivalyx"
+    ],
     "rounds": [
       {
         "date": "2025-02-20",
@@ -22887,7 +23190,12 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-crex-capital"
+    ]
   },
   {
     "id": "startupwiseguys-synapze",
@@ -24271,7 +24579,7 @@
     "id": "eic-alocalo",
     "source": "eic",
     "name": "Alocalo",
-    "description": ", Amazon, and opens a product site, alocalo’s search algorithm identifies the displayed product and suggests local retailers who provide the searched article.",
+    "description": "When somebody looks at a product on a shop such as Amazon, alocalo’s search algorithm identifies it and suggests local retailers who have it.",
     "logo": "",
     "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/190153016",
@@ -24658,6 +24966,24 @@
     ],
     "sameAs": [
       "plugandplay-codasip"
+    ],
+    "rounds": [
+      {
+        "date": "2018-12-04",
+        "stage": "Series A",
+        "amountEur": 8824568,
+        "investors": [
+          "Shenzhen Capital Group"
+        ],
+        "url": "https://funding.tech.eu/deals/B7042C21-603A-4BB7-D54D-08D91092C887"
+      },
+      {
+        "date": "2014-04-01",
+        "stage": "Series A",
+        "amountEur": 2030751,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/D5DB5C2A-BCC2-4138-D54C-08D91092C887"
+      }
     ]
   },
   {
@@ -25421,7 +25747,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dr. Ryan Guterman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dr. Alexey Yakushenko",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -25443,7 +25780,13 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-faradaic-sensors"
+    ],
+    "foundersFrom": "alchemist-faradaic-sensors"
   },
   {
     "id": "eic-ionkraft",
@@ -27442,7 +27785,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Oliver Piepenstock",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/oliver-piepenstock/"
+      },
+      {
+        "name": "Marcus Hott",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/marcus-hott-082227151/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -27465,11 +27819,14 @@
     ],
     "country": "Germany",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-noah-labs",
       "cdl-noah-labs"
     ],
+    "foundersFrom": "ef-noah-labs",
     "rounds": [
       {
         "date": "2025-02-20",
@@ -27693,7 +28050,7 @@
     "name": "Vivalyx",
     "description": "Vivalyx technology enables 3-4x organ pool expansion due to the organ resuscitation capabilities.",
     "logo": "",
-    "website": "",
+    "website": "https://vivalyx.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101218516",
     "location": "Cologne, Germany",
     "region": "",
@@ -27730,7 +28087,61 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-vivalyx"
+    ],
+    "websiteFrom": "cdl-vivalyx",
+    "rounds": [
+      {
+        "date": "2025-02-20",
+        "stage": "",
+        "amountEur": 8500000,
+        "investors": [
+          "European Innovation Council (EIC) Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/58AB50FD-212F-4249-ACBC-6F9B5896DDFC"
+      },
+      {
+        "date": "2024-04-30",
+        "stage": "Seed",
+        "amountEur": 5400000,
+        "investors": [
+          "TechVision Fund (TVF)"
+        ],
+        "url": "https://funding.tech.eu/deals/418AB027-E18B-4B73-B8CE-A8FC7577B56F"
+      },
+      {
+        "date": "2023-06-15",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Mario Goetze",
+          "Private investor"
+        ],
+        "url": "https://funding.tech.eu/deals/E6025B43-4664-491A-9955-6596E7E79917"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-11-06",
+        "title": "Hypothermic Kidney Machine Perfusion With Omnisol",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07920926"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-08-28",
+        "title": "Hypothermic Machine Perfusion With Omnisol of Deceased Donor Kidneys Prior to Transplantation",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07792317"
+      }
+    ]
   },
   {
     "id": "eic-invitris",
@@ -27798,10 +28209,10 @@
     "sameAs": [
       "yc-invitris"
     ],
+    "foundersFrom": "yc-invitris",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@invitris.com",
-    "foundersFrom": "yc-invitris"
+    "contactEmail": "contact@invitris.com"
   },
   {
     "id": "eic-semron",
@@ -28394,7 +28805,7 @@
     "id": "eic-heycharge",
     "source": "eic",
     "name": "HeyCharge",
-    "description": ": SecureCharge FLEX: Offline, smart and inclusive EV charging propelling the electric mobility transition",
+    "description": "SecureCharge FLEX: Offline, smart and inclusive EV charging propelling the electric mobility transition",
     "logo": "",
     "website": "https://heycharge.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101297585",
@@ -28458,9 +28869,9 @@
     "sameAs": [
       "yc-heycharge"
     ],
+    "foundersFrom": "yc-heycharge",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-heycharge",
     "rounds": [
       {
         "date": "2026-02-18",
@@ -28751,7 +29162,7 @@
     "name": "Pixel Photonics",
     "description": "Plug-&-Play Superconducting Single-Photon Detection for Critical Applications",
     "logo": "",
-    "website": "",
+    "website": "https://pixelphotonics.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101297193",
     "location": "Muenster, Germany",
     "region": "",
@@ -28790,7 +29201,48 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-pixel-photonics"
+    ],
+    "websiteFrom": "cdl-pixel-photonics",
+    "rounds": [
+      {
+        "date": "2026-04-10",
+        "stage": "Seed",
+        "amountEur": 13500000,
+        "investors": [
+          "European Innovation Council (EIC) Accelerator",
+          "Federal Agency for Disruptive Innovation (SPRIND)",
+          "Futury Capital",
+          "High-Tech Gründerfonds (HTGF)",
+          "Kensho Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/BEA8941A-20B1-4C09-8EDD-9E47D1410DF2"
+      },
+      {
+        "date": "2025-02-07",
+        "stage": "Grant",
+        "amountEur": 1000000,
+        "investors": [
+          "German Federal Agency for Breakthrough Innovation (SPRIND)"
+        ],
+        "url": "https://funding.tech.eu/deals/34F88509-FDC4-4536-A620-DC1733403B84"
+      },
+      {
+        "date": "2022-03-29",
+        "stage": "",
+        "amountEur": 1450000,
+        "investors": [
+          "Hendrik Sabert",
+          "High-Tech Gründerfonds (HTGF)",
+          "Quantonation"
+        ],
+        "url": "https://funding.tech.eu/deals/43D28365-DFDA-4A42-8630-01B6493C9C6A"
+      }
+    ]
   },
   {
     "id": "eic-deepdrive",
@@ -28886,7 +29338,12 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-planqc"
+    ]
   },
   {
     "id": "eic-level-nine-labs",

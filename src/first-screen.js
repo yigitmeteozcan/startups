@@ -39,7 +39,7 @@ function firstScreen(companies, generatedAt, raise) {
     startups: F.once(companies).length,
     unicorns: count((c) => c.isUnicorn),
     exits: count((c) => c.isExit),
-    founders: companies.reduce((n, c) => n + (c.founders || []).length, 0),
+    founders: companies.reduce((n, c) => n + (c.foundersFrom ? 0 : (c.founders || []).length), 0),
     accelerators: new Set(companies.map((c) => c.source)).size,
     boxes: {
       isNew: count((c) => c.newSince && c.newSince >= newSince && c.listed !== false),

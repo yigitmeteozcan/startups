@@ -115,7 +115,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Thibaud Martin",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/thibaudm"
+      },
+      {
+        "name": "Joonatan Laulainen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/joonatan-laulainen/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -126,7 +137,13 @@
       "country": ""
     },
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-altrove"
+    ],
+    "foundersFrom": "ef-altrove",
     "rounds": [
       {
         "date": "2025-10-31",
@@ -636,7 +653,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vassily Carantino",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/vassily-carantino/"
+      },
+      {
+        "name": "James Hastwell",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/jameshastwell/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -646,8 +674,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "France",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-carbonfarm"
+    ],
+    "foundersFrom": "ef-carbonfarm"
   },
   {
     "id": "cdl-co-reactive",
@@ -1299,9 +1333,9 @@
     "sameAs": [
       "yc-hylight"
     ],
+    "foundersFrom": "yc-hylight",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-hylight",
     "rounds": [
       {
         "date": "2026-10-12",
@@ -1584,9 +1618,9 @@
     "sameAs": [
       "500-qarbotech"
     ],
+    "foundersFrom": "500-qarbotech",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-qarbotech"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-renaissance-fusion",
@@ -1757,14 +1791,16 @@
     "status": "acquired",
     "country": "Singapore",
     "alsoIn": [
+      "ef",
       "yc"
     ],
     "sameAs": [
-      "yc-shiok-meats"
+      "yc-shiok-meats",
+      "ef-shiok-meats"
     ],
+    "foundersFrom": "yc-shiok-meats",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-shiok-meats"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-sitowie",
@@ -2042,7 +2078,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mariana Barona",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/mariana-barona-09973b168/"
+      },
+      {
+        "name": "Lukas Schreiner",
+        "role": "CTO",
+        "linkedin": "http://www.linkedin.com/in/lukas-schreiner"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -2054,11 +2101,14 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
+      "ef",
       "plugandplay"
     ],
     "sameAs": [
+      "ef-synthera-ai",
       "plugandplay-synthera-ai"
     ],
+    "foundersFrom": "ef-synthera-ai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2095,11 +2145,13 @@
     "extra": {
       "country": ""
     },
-    "country": "Turkey",
+    "country": "United Kingdom",
     "alsoIn": [
+      "alchemist",
       "itucekirdek"
     ],
     "sameAs": [
+      "alchemist-syntonym",
       "itucekirdek-syntonym"
     ],
     "rounds": [

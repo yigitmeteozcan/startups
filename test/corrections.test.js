@@ -27,7 +27,7 @@ test('a correction only replaces what it was made for', () => {
 });
 
 test('a gap is filled from the other record, founders with their origin, and Y Combinator keeps its own', () => {
-  const rec = (id, source, more) => ({ id, source, name: 'Acme', website: 'https://acme.com', alsoIn: ['x'], founders: [], social: {}, ...more });
+  const rec = (id, source, more) => ({ id, source, name: 'Acme', website: 'https://acme.com', alsoIn: ['x'], sameAs: ['a', 'b', 'c'].filter((o) => o !== id), founders: [], social: {}, ...more });
   const list = () => [rec('a', 'startx', {}), rec('b', 'sosv', { description: 'Robots', founders: [{ name: 'Ada Lovelace' }] }), rec('c', 'yc', {})];
   const out = shareFacts(list());
   assert.deepEqual(out.map((x) => [x.description, x.founders.length, x.foundersFrom]), [['Robots', 1, 'b'], ['Robots', 1, undefined], ['Robots', 0, undefined]]);

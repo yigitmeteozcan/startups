@@ -5,7 +5,7 @@
     "name": "Neptune Robotics",
     "description": "Robotic cleaning for the shipping industry.",
     "logo": "",
-    "website": "",
+    "website": "https://neptune-robotics.com/",
     "location": "Hong Kong",
     "region": "",
     "subregion": "",
@@ -35,7 +35,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/neptunerobotics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -45,7 +45,13 @@
       "investor": "Granite Asia"
     },
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-neptune-robotics"
+    ],
+    "websiteFrom": "sosv-neptune-robotics"
   },
   {
     "id": "ef-cloudnc",
@@ -330,7 +336,12 @@
       "investor": ""
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-syntetica"
+    ]
   },
   {
     "id": "ef-lynceus",
@@ -480,7 +491,7 @@
     "name": "Hydroleap",
     "description": "Modular electrochemical reactors for water treatment.",
     "logo": "",
-    "website": "",
+    "website": "https://hydroleap.com",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -505,7 +516,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hydroleap",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -515,7 +526,15 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-hydroleap"
+    ],
+    "websiteFrom": "500-hydroleap",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-ameba",
@@ -571,7 +590,7 @@
     "name": "DiviGas",
     "description": "Membranes to purify hydrogen for industry.",
     "logo": "",
-    "website": "",
+    "website": "http://divigas.co",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -601,7 +620,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/divigas/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -611,7 +630,13 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-divigas"
+    ],
+    "websiteFrom": "sosv-divigas"
   },
   {
     "id": "ef-altrove",
@@ -619,7 +644,7 @@
     "name": "altrove",
     "description": "AI-guided materials synthesis for industrial manufacturers.",
     "logo": "",
-    "website": "",
+    "website": "https://altrove.ai",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -659,7 +684,40 @@
       "investor": ""
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-altrove"
+    ],
+    "websiteFrom": "cdl-altrove",
+    "rounds": [
+      {
+        "date": "2025-10-31",
+        "stage": "Seed",
+        "amountEur": 8655011,
+        "investors": [
+          "Alven",
+          "Bpifrance’s Digital Venture fund",
+          "Contrarian Ventures",
+          "Emblem"
+        ],
+        "url": "https://funding.tech.eu/deals/FFE9F408-EB6B-4954-9392-4CD3060ADE18"
+      },
+      {
+        "date": "2024-07-03",
+        "stage": "Pre-Seed",
+        "amountEur": 3700000,
+        "investors": [
+          "Contrarian Ventures",
+          "Emblem",
+          "Julien Chaumond",
+          "Nikolaj Deichmann",
+          "Thomas Clozel"
+        ],
+        "url": "https://funding.tech.eu/deals/881A88E1-09AD-4776-ABE3-5670ABA266A6"
+      }
+    ]
   },
   {
     "id": "ef-sensmore",
@@ -667,7 +725,7 @@
     "name": "sensmore",
     "description": "Building human-like intelligence for the world’s largest machines.",
     "logo": "",
-    "website": "",
+    "website": "https://www.sensmore.ai",
     "location": "Berlin",
     "region": "",
     "subregion": "",
@@ -707,7 +765,28 @@
       "investor": ""
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-sensmore"
+    ],
+    "websiteFrom": "cdl-sensmore",
+    "rounds": [
+      {
+        "date": "2025-05-20",
+        "stage": "",
+        "amountEur": 6494084,
+        "investors": [
+          "Acequia Capital",
+          "Entrepreneur First",
+          "Point Nine Capital",
+          "Prototype Capital",
+          "Tiny Supercomputers"
+        ],
+        "url": "https://funding.tech.eu/deals/85AF1354-5B23-49E4-B1CC-6F1B062416CD"
+      }
+    ]
   },
   {
     "id": "ef-caelus-tech",
@@ -1183,7 +1262,12 @@
       "investor": ""
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-ever-dye"
+    ]
   },
   {
     "id": "ef-inversion-semiconductor",
@@ -1285,7 +1369,7 @@
     "name": "Arda Biomaterials",
     "description": "Circular biomaterials from waste feedstocks.",
     "logo": "",
-    "website": "",
+    "website": "https://www.arda.bio",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -1315,7 +1399,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/arda-biomaterials",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1325,7 +1409,44 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-arda-biomaterials",
+      "cdl-arda-biomaterials"
+    ],
+    "websiteFrom": "plugandplay-arda-biomaterials",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-04-29",
+        "stage": "",
+        "amountEur": 4616196,
+        "investors": [
+          "Clean Growth Fund",
+          "Green Angel Ventures",
+          "Kadmos Capital",
+          "Oyster Bay Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/4D488B36-D8D6-479C-8F05-5F1190170C91"
+      },
+      {
+        "date": "2023-06-12",
+        "stage": "Pre-Seed",
+        "amountEur": 1283877,
+        "investors": [
+          "Angel Investors",
+          "Clean Growth Fund",
+          "Plug and Play",
+          "Satgana",
+          "Serpentine Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3DA4F459-AD03-44DC-A845-9E40290C68E3"
+      }
+    ]
   },
   {
     "id": "ef-syn2core",
@@ -1429,7 +1550,7 @@
     "name": "Rightbot",
     "description": "Autonomous unloading robots for warehouses.",
     "logo": "",
-    "website": "",
+    "website": "https://rightbot.com/",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -1459,7 +1580,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/31283602/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1469,7 +1590,13 @@
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-rightbot"
+    ],
+    "websiteFrom": "sosv-rightbot"
   },
   {
     "id": "ef-rama",
@@ -1855,7 +1982,7 @@
     "name": "SixSense",
     "description": "AI defect prediction for manufacturers.",
     "logo": "",
-    "website": "",
+    "website": "https://www.sixsense.ai/",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -1894,7 +2021,13 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "surge"
+    ],
+    "sameAs": [
+      "surge-sixsense"
+    ],
+    "websiteFrom": "surge-sixsense"
   },
   {
     "id": "ef-octeract",
@@ -1993,7 +2126,7 @@
     "name": "Kolibri",
     "description": "Acoustic bioproduction for gene therapies.",
     "logo": "",
-    "website": "",
+    "website": "https://www.kolibrilab.com",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -2023,17 +2156,25 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kolibrilab/",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/kolibri-6ba4"
     },
     "extra": {
       "country": "France",
       "investor": ""
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-kolibri",
+      "cdl-kolibri"
+    ],
+    "websiteFrom": "sosv-kolibri"
   },
   {
     "id": "ef-krosslinker",
@@ -2041,7 +2182,7 @@
     "name": "KROSSLINKER",
     "description": "Aerogel insulation for cold-chain packaging.",
     "logo": "",
-    "website": "",
+    "website": "https://www.krosslinker.com",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -2076,7 +2217,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/krosslinker",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2086,7 +2227,17 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "500",
+      "cdl"
+    ],
+    "sameAs": [
+      "500-krosslinker",
+      "cdl-krosslinker"
+    ],
+    "websiteFrom": "500-krosslinker",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-vanellus",
@@ -2334,7 +2485,7 @@
     "name": "Phasio",
     "description": "AI-driven workflow collaboration for SME manufacturers.",
     "logo": "",
-    "website": "",
+    "website": "https://phas.io",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -2363,7 +2514,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/phasio/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2373,7 +2524,15 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "500",
+      "cdl"
+    ],
+    "sameAs": [
+      "500-phasio",
+      "cdl-phasio"
+    ],
+    "websiteFrom": "500-phasio"
   },
   {
     "id": "ef-movel-ai",
@@ -2381,7 +2540,7 @@
     "name": "Movel AI",
     "description": "AI navigation for indoor robots.",
     "logo": "",
-    "website": "",
+    "website": "https://movel.ai",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -2411,7 +2570,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/movel-ai/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2421,7 +2580,15 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-movel-ai"
+    ],
+    "websiteFrom": "500-movel-ai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-chemastery",
@@ -3038,7 +3205,6 @@
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-inofa-teknoloji",
     "source": "itucekirdek",
     "name": "Inofa Teknoloji",
     "description": "In the industry, it is a software integrated into existing cameras without additional camera costs, using AI-powered image processing technology to detect requested anomalies and report them on a dashboard with mobile feedback.",
@@ -3069,11 +3235,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-inofa-teknoloji",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-md-research-dev",
     "source": "itucekirdek",
     "name": "MD RESEARCH & DEV",
     "description": "It is a project for the production of a single device capable of performing all mechanical checks of radiotherapy linear accelerator machines.",
@@ -3104,11 +3270,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-md-research-dev",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-optimimax",
     "source": "itucekirdek",
     "name": "OPTIMIMAX",
     "description": "Optimimax is an AI-powered eco-design software that enables manufacturing companies to predict and minimize environmental impacts in their product design processes and achieve sustainable production.",
@@ -3139,11 +3305,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-optimimax",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-oxodes",
     "source": "itucekirdek",
     "name": "Oxodes",
     "description": "OXODES is a startup that develops personnel-independent quality control and measurement systems based on precise positioning with the help of hybrid technologies.",
@@ -3174,11 +3340,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-oxodes",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-rownd-precision",
     "source": "itucekirdek",
     "name": "ROWND PRECISION",
     "description": "Rownd Precision is a startup that designs and develops production machines, traditionally used by professionals in the industry, to be accessible and easy to use for everyone.",
@@ -3209,6 +3375,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-rownd-precision",
     "country": "Turkey",
     "alsoIn": [],
     "rounds": [

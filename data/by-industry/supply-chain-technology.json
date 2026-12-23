@@ -706,9 +706,9 @@
       "sosv-milk-moovement",
       "cdl-milk-moovement"
     ],
+    "foundersFrom": "sosv-milk-moovement",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-milk-moovement"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-max-retail",
@@ -1252,9 +1252,9 @@
     "sameAs": [
       "founderinstitute-focal-point"
     ],
+    "foundersFrom": "founderinstitute-focal-point",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "founderinstitute-focal-point"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-voyager-portal",
@@ -3259,9 +3259,9 @@
     "sameAs": [
       "yc-odwen"
     ],
+    "foundersFrom": "yc-odwen",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-odwen"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-made-by-genie",
@@ -4667,7 +4667,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amit Hasak",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Marcelo Oliveira",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Abhishek Iyer",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/transship-corp-llc",
       "twitter": "https://twitter.com/transship",
@@ -4680,7 +4696,13 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-transship-corp"
+    ],
+    "foundersFrom": "alchemist-transship-corp",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4892,6 +4914,9 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-beautygogo"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@vylvet.co"
@@ -7061,6 +7086,9 @@
     "firstSeen": "2026-11-21",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-vendorconnect"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -7242,10 +7270,10 @@
     "sameAs": [
       "sosv-swag-kicks"
     ],
+    "foundersFrom": "sosv-swag-kicks",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@swag-kicks.com",
-    "foundersFrom": "sosv-swag-kicks"
+    "contactEmail": "contact@swag-kicks.com"
   },
   {
     "id": "techstars-halotrade",
@@ -8575,7 +8603,10 @@
     "country": "United States",
     "alsoIn": [],
     "listed": false,
-    "delistedAt": "2026-11-21"
+    "delistedAt": "2026-11-21",
+    "sameAs": [
+      "techstars-netbalance"
+    ]
   },
   {
     "id": "techstars-beautygogo",
@@ -8602,7 +8633,7 @@
     "isCurrentSession": false,
     "social": {
       "linkedin": "https://linkedin.com/company/beautygogo-inc",
-      "twitter": "",
+      "twitter": "https://x.com/Vylvet",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8617,6 +8648,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-11-17",
+    "sameAs": [
+      "techstars-vylvet"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "vylvet.co"

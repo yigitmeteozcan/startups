@@ -2,6 +2,8 @@
 // output without changing it again, and none of them throws anything away: what
 // is not a person's name moves to `teamNotes`, an old name to `formerNames`.
 
+const { COUNTRY_CODES } = require('./data/countries');
+
 const NAMED = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', hellip: '…', eacute: 'é', trade: '™', reg: '®', copy: '©', bull: '•', middot: '·', euro: '€', pound: '£', shy: '', zwnj: '' };
 
 function decodeEntities(s) {
@@ -20,6 +22,22 @@ function fixAccents(s) {
   });
 }
 
+// "friendsâ€™" -> "friends’": the same, once read as Windows-1252.
+const QUOTES = { '™': '’', '˜': '‘', 'œ': '“', '\u009d': '”', '“': '–', '”': '—', '¦': '…', '¢': '•' };
+const fixQuotes = (s) => s.replace(/â€([™˜œ\u009d“”¦¢])/g, (_, c) => QUOTES[c]).replace(/â€/g, '”');
+
+// A description that says nothing ("-", "TBD", "Yes", or only the country), and
+// what is left of a longer line at the start (": SecureCharge FLEX", "-) Recycling").
+function realText(value, name = '') {
+  const s = String(value || '').replace(/^(?:[\s:;,|•)\]–—-]|\.(?=\s|$))+/, '').replace(/^\*([^*]{3,60})\*\s*(?:\/\/|[-–:|])\s*/, '');
+  const bare = s.replace(/[\s.!]+$/, '');
+  if (!/\p{L}{2}/u.test(s) || /^(?:tbd|tba|n\/?a|none|null|undefined|yes|no|test|description|coming soon|stealth)$/i.test(bare)) return '';
+  if (COUNTRY_CODES[bare] && bare.toLowerCase() !== String(name).toLowerCase()) return '';
+  // Half of it unreadable: another alphabet, lost on the way.
+  if ((s.match(/\ufffd/g) || []).length > s.length / 6) return '';
+  return s;
+}
+
 // "R&amp;D&nbsp;<b>tools</b>" -> "R&D tools". Line breaks stay.
 function cleanText(value) {
   let s = String(value || '');
@@ -29,7 +47,7 @@ function cleanText(value) {
     if (next === s) break;
     s = next;
   }
-  return fixAccents(s)
+  return fixQuotes(fixAccents(s))
     .replace(/<br\s*\/?>|<\/(p|div|li|h[1-6])>/gi, '\n')
     .replace(/<\/?(p|div|span|b|i|u|em|strong|a|ul|ol|li|h[1-6]|font|small|sup|sub)(\s[^<>]*)?>/gi, '')
     .replace(/\*\*([^*\n]+)\*\*/g, '$1')
@@ -149,4 +167,4 @@ function readFounder(rawName, rawRole = '') {
   return { name: nameCase(name), role };
 }
 
-module.exports = { cleanText, decodeEntities, readName, cleanWebsite, readFounder, splitPeople, nameCase };
+module.exports = { cleanText, realText, decodeEntities, readName, cleanWebsite, readFounder, splitPeople, nameCase };

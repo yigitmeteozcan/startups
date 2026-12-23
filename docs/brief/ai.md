@@ -1,6 +1,6 @@
 # Startup brief: AI
 
-Updated 2026-12-22 23:44 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 00:46 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -9,8 +9,6 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-21: **Earendil** (Vienna, Austria, AI) raised €23M, Seed, from Accel, Union Square Ventures (USV), Balderton Capital. [source](https://funding.tech.eu/deals/3163B44D-53EF-4F69-ACBB-3F7A048066AB)
 - 2026-12-21: **Desert Ant Labs** (Amsterdam, Netherlands, AI) raised €21M, Seed, from Relentless, Plural. [source](https://funding.tech.eu/deals/6326E0A1-48B5-484F-9F7F-76C54001C5E0)
 - 2026-12-18: **Sablefell** (London, United Kingdom, Cybersecurity and Defence) raised €6.5M, Pre-Seed, from Seedcamp, Revent, Entrepreneurs First, Balderton Capital. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=seedcamp-sablefell) · [source](https://funding.tech.eu/deals/96D1E1D1-363A-495C-B484-796F2AD5CB20)
-- 2026-12-16: **AI Clearing** (Warsaw, Poland, AI) raised €30M, Series B, from Prudence Ventures, Future Energy Ventures, Movens VC, Vinci. [source](https://funding.tech.eu/deals/2CC78BCD-7228-4B8B-BC06-EF33DED9F0EB)
-- 2026-12-16: **GraceX** (Rome, Italy, AI) raised €7.7M, Pre-Seed, from MamaVentures, United Ventures, Riccardo Zacconi, Vento. [source](https://funding.tech.eu/deals/35B1E460-3C58-4E5E-B4EE-E5431BC34C66)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -59,9 +57,9 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-10: **Merrai**: A General Interface for AI with Interoperable Context [website](https://merrai.co/) · [discussion](https://news.ycombinator.com/item?id=50842487)
 - 2026-12-17: **Dockazor**: A Mac app to run coding agents in parallel [website](https://www.dockazor.com/) · [discussion](https://news.ycombinator.com/item?id=50936654)
 - 2026-12-20: **lilt.work**: Self-hosted alternative to Muse and Claude Cowork [website](https://lilt.work/) · [discussion](https://news.ycombinator.com/item?id=50977707)
-- 2026-12-09: **Trunk Dynamic CI**: Only run the jobs you need [website](https://trunk.io/dynamic-ci) · [discussion](https://news.ycombinator.com/item?id=50823127)
 - 2026-12-13: **NousViz**: An open-source BI tool you can self-host [website](https://nousviz.com/) · [discussion](https://news.ycombinator.com/item?id=50876522)
-- And 3 more: https://yigitmeteozcan.github.io/startups/projects.html
+- 2026-12-15: **Terno**: A local email client for Mac, Windows and Linux [website](https://terno.app/) · [discussion](https://news.ycombinator.com/item?id=50910180)
+- And 1 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Hackathon projects still being built
 
@@ -71,7 +69,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Lunar landing site nav**: NASA Space Apps 2026 Local Winner (Best Use of Data) — Interactive 3D lunar landing site evaluator with LRO LOLA DEM analysis, JPL Horizons ephemeris, rover route optimization, and Gemini AI. [website](https://theo7c.github.io/Lunar-landing-site-nav/) · [project](https://github.com/Theo7c/Lunar-landing-site-nav)
 - **Pursestrings**: 🏆 3rd place, AI Agents track, NEAR HACKATHON. AI agents that run a shop and a DAO bounty board on NEAR, where money only moves by rules a contract enforces. Chain Signatures, NEAR Intents, Sputnik DAO. Live on testnet. [website](https://www.pursestrings.site/) · [project](https://github.com/Abdul-Jimoh/pursestrings)
 - **Coverage Keeper**: Photograph a Medicaid letter and see what it asks for, when it is due, and who to call. Winner, AI in Healthcare track, Solix AI Hackathon 2026. [website](https://coverage-keeper.vercel.app/) · [project](https://github.com/AdityaJadhav17/coverage-keeper)
-- And 64 more: https://yigitmeteozcan.github.io/startups/projects.html
+- And 61 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 

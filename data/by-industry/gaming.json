@@ -305,7 +305,18 @@
       "seedcamp-liv"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-10-01",
+        "stage": "Series A",
+        "amountEur": 2300000,
+        "investors": [
+          "Hiro Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/FB64E69C-3088-4F8C-E043-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-blockade-games",
@@ -660,9 +671,9 @@
     "sameAs": [
       "500-playcanvas"
     ],
+    "foundersFrom": "500-playcanvas",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-playcanvas",
     "rounds": [
       {
         "date": "2014-11-01",
@@ -1362,9 +1373,9 @@
     "sameAs": [
       "500-zoog-a-i"
     ],
+    "foundersFrom": "500-zoog-a-i",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-zoog-a-i"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-gamesight",
@@ -2715,9 +2726,9 @@
     "sameAs": [
       "era-immersive-systems"
     ],
+    "foundersFrom": "era-immersive-systems",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "era-immersive-systems"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-groovy-antoid",
@@ -4662,7 +4673,16 @@
     "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2016-01-01",
+        "stage": "Seed",
+        "amountEur": 300000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/52BC50BD-A10D-4DE8-B53D-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-grind-interactive",
@@ -4960,9 +4980,9 @@
       "500-synervoz",
       "cdl-synervoz"
     ],
+    "foundersFrom": "500-synervoz",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-synervoz"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-freewriter",
@@ -6333,7 +6353,7 @@
     "name": "Neon Wild",
     "description": "Neon Wild transforms any child into a custom avatar as the star of immersive stories and games.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/6307fb397ebc2d000a2a4bb6/original/lnkedin.png",
-    "website": "",
+    "website": "https://neonwild.com/",
     "location": "New York City, New York, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -6348,7 +6368,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matt Weckel",
+        "role": "CEO",
+        "linkedin": "https://linkedin.com/in/mattweckel",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/c2f5549b-4619-40a2-a25f-d97736a55630/images/Headshot-01_Large_Medium.jpeg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/neon-wild",
       "twitter": "https://twitter.com/neon__wild",
@@ -6361,7 +6388,14 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "speedrun"
+    ],
+    "sameAs": [
+      "speedrun-neon-wild"
+    ],
+    "websiteFrom": "speedrun-neon-wild",
+    "foundersFrom": "speedrun-neon-wild"
   },
   {
     "id": "techstars-music-mania-games",
@@ -8257,7 +8291,7 @@
     "id": "yc-gamador",
     "source": "yc",
     "name": "Gamador",
-    "description": "Gamador is a social game developer that has released three games so far. The company says that it differentiates itself from other developers by releasing quick, smart games at a very rapid pace (they can develop a game in about a week.\n\nThe company has built its own analytics platform for social games called Rankador, which they liken to a â€˜PageRank for social gamesâ€™.",
+    "description": "Gamador is a social game developer that has released three games so far. The company says that it differentiates itself from other developers by releasing quick, smart games at a very rapid pace (they can develop a game in about a week.\n\nThe company has built its own analytics platform for social games called Rankador, which they liken to a ‘PageRank for social games’.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/gamador",
@@ -12711,8 +12745,15 @@
     },
     "extra": {},
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "500",
+      "plugandplay"
+    ],
     "founded": 2021,
+    "sameAs": [
+      "500-poko",
+      "plugandplay-shoppa"
+    ],
     "latestNews": {
       "title": "Poko raises $4.5m to reduce Web3 payments friction",
       "url": "https://www.techinasia.com/poko-raises-4-5m-to-reduce-web3-payments-friction",
@@ -20685,7 +20726,6 @@
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-arkerobox",
     "source": "itucekirdek",
     "name": "Arkerobox",
     "description": "Arkerobox is a brand that offers educational and fun archaeology excavation kits designed for children. These kits encourage kids to learn about history and cultural heritage while providing them with an excavation experience that makes the learning process more interactive and enjoyable.",
@@ -20716,11 +20756,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-arkerobox",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-gnarly-game-studio",
     "source": "itucekirdek",
     "name": "Gnarly Game Studio",
     "description": "A mobile online war game playable with one hand.",
@@ -20751,11 +20791,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-gnarly-game-studio",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-gordion-game",
     "source": "itucekirdek",
     "name": "Gordion Game",
     "description": "The world's first and only AR (Augmented Reality) technology-based FRP (Fantasy Role-Playing) platform.",
@@ -20786,11 +20826,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-gordion-game",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-nowhere-studios",
     "source": "itucekirdek",
     "name": "NOWHERE STUDIOS",
     "description": "Nowhere Studios, a game and game technologies developer, aims to become the world's most recognized brand in computer games with interactive storytelling.",
@@ -20821,11 +20861,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-nowhere-studios",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-parca-io",
     "source": "itucekirdek",
     "name": "Parca.io",
     "description": "It enables music listeners, fans, or investors to share in music streaming revenues and earn regular income.",
@@ -20856,11 +20896,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-parca-io",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-ranke-studios",
     "source": "itucekirdek",
     "name": "Ranke Studios",
     "description": "Combines emotional storytelling, innovative design, and technical excellence to create captivating game experiences, crafting interactive worlds that merge art and technology to build deep connections with players.",
@@ -20891,11 +20931,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-ranke-studios",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-sekgames",
     "source": "itucekirdek",
     "name": "SekGames",
     "description": "A startup that develops cross-platform games playable with smartphones by using smartwatches as motion-sensing controllers.",
@@ -20926,11 +20966,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-sekgames",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-walkovr",
     "source": "itucekirdek",
     "name": "WALKOVR",
     "description": "WalkOVR is the creation of a control platform and interface that allows anyone wearing virtual reality headsets to move freely without changing location.",
@@ -20961,6 +21001,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-walkovr",
     "country": "Turkey",
     "alsoIn": []
   },

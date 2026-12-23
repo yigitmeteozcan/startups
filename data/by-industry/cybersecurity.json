@@ -1183,7 +1183,27 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2020-01-04",
+        "stage": "Series A",
+        "amountEur": 6279717,
+        "investors": [
+          "Gradient Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5439015D-732B-4D2A-EB1F-08D91092C887"
+      },
+      {
+        "date": "2016-10-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "GECAD Group"
+        ],
+        "url": "https://funding.tech.eu/deals/B03A3971-4106-4BA3-EB1E-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-kriptos",
@@ -4513,9 +4533,9 @@
     "sameAs": [
       "500-blindinsight"
     ],
+    "foundersFrom": "500-blindinsight",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-blindinsight"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-engaiz",
@@ -4677,7 +4697,25 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@teskalabs.com"
+    "contactEmail": "info@teskalabs.com",
+    "rounds": [
+      {
+        "date": "2015-08-01",
+        "stage": "Seed",
+        "amountEur": 337000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/88706EE8-9171-4102-A9A9-08D91092C887"
+      },
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 105461,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/348C42D4-3306-4209-A9AA-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-hackerverse",
@@ -5210,7 +5248,7 @@
     "name": "Grove",
     "description": "Technology for local, healthy food. Products that help people grow their own food right where they live.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5313/b897/c1be/43a5/5a00/0006/original/grove-305x305.jpg",
-    "website": "",
+    "website": "http://www.grovelabs.io",
     "location": "Somerville, Massachusetts, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -5240,7 +5278,13 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-grove-grovelabs-io"
+    ],
+    "websiteFrom": "plugandplay-grove-grovelabs-io"
   },
   {
     "id": "techstars-forcefield-io",
@@ -7408,9 +7452,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2023,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "ef-codeant-ai"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "CodeAnt AI uncovered a critical authentication bypass using only public key that went undetected for 6 years, CVE-2026-29000.",
@@ -9763,9 +9812,11 @@
     },
     "country": "United States",
     "alsoIn": [
+      "alchemist",
       "plugandplay"
     ],
     "sameAs": [
+      "alchemist-cobalt",
       "plugandplay-cobalt"
     ],
     "websiteStatus": "ok",
@@ -14975,7 +15026,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shahram Mossayebi",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/mossayebi/"
+      },
+      {
+        "name": "Patrick Camilleri",
+        "role": "Cofounder",
+        "linkedin": "https://www.linkedin.com/in/patrikcamilleri/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -14997,6 +15059,12 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-crypto-quantique"
+    ],
+    "foundersFrom": "ef-crypto-quantique"
   }
 ]

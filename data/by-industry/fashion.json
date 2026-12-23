@@ -708,7 +708,19 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "rounds": [
+      {
+        "date": "2015-09-01",
+        "stage": "Series A",
+        "amountEur": 2000000,
+        "investors": [
+          "Liberty Global Ventures",
+          "Volta Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/361A6415-2FC9-429B-A654-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-and-comfort",
@@ -2858,16 +2870,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/jewliebots",
       "twitter": "https://x.com/jewelbots",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/jewelbots",
+      "crunchbase": "https://crunchbase.com/organization/jewel-bots"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-jewelbots"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hi@jewelbots.com"
@@ -3555,7 +3572,20 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2015-11-01",
+        "stage": "Series A",
+        "amountEur": 1815376,
+        "investors": [
+          "500 Startups",
+          "IDG Ventures",
+          "Kalaari Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/AF3C7CFE-3D79-40A5-9A4E-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-scentbird",
@@ -5616,7 +5646,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ilan Palacci",
+        "role": "Founding CEO",
+        "linkedin": "https://www.linkedin.com/in/ilan-palacci-463523bb/"
+      },
+      {
+        "name": "Amira Erokh",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/amira-errokh/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -5638,7 +5679,13 @@
       }
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-ever-dye"
+    ],
+    "foundersFrom": "ef-ever-dye"
   },
   {
     "id": "eic-sparxell-uk",

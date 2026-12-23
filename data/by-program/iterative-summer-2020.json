@@ -1,6 +1,5 @@
 [
   {
-    "id": "iterative-become",
     "source": "iterative",
     "name": "Become",
     "description": "Transforming cosmetic dentistry with affordable, convenient teeth straightening.",
@@ -30,11 +29,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-become",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-bungkus",
     "source": "iterative",
     "name": "Bungkus",
     "description": "Halal-only food delivery platform.",
@@ -64,11 +63,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-bungkus",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-haulio",
     "source": "iterative",
     "name": "Haulio",
     "description": "Singapore's largest digital container haulage network.",
@@ -98,11 +97,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-haulio",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-outside-voice",
     "source": "iterative",
     "name": "Outside Voice",
     "description": "Structured data collection via WhatsApp.",
@@ -132,11 +131,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-outside-voice",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-propseller",
     "source": "iterative",
     "name": "Propseller",
     "description": "Tech-powered real estate agency.",
@@ -166,11 +165,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-propseller",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-sendhelper",
     "source": "iterative",
     "name": "Sendhelper",
     "description": "Services platform for household chores.",
@@ -200,11 +199,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-sendhelper",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-starboard",
     "source": "iterative",
     "name": "Starboard",
     "description": "Digitizing corporate secretary firms.",
@@ -234,11 +233,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-starboard",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-tendopay",
     "source": "iterative",
     "name": "Tendopay",
     "description": "Installment shopping for the Philippines.",
@@ -268,11 +267,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-tendopay",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-allure-systems",
     "source": "iterative",
     "name": "Allure Systems",
     "description": "A.I. to create stunning fashion images for eCommerce.",
@@ -288,25 +287,49 @@
     "programSlugs": [
       "iterative"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jeremy CHAMOUX",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/j%C3%A9r%C3%A9my-chamoux-2593a27/",
+        "bio": "Specialties: Generative AI, Deep Learning, and Computer Vision, with a particular passion for imagery and visual data analysis. Strong focus on eCommerce and retail fashion, harnessing advanced AI to drive innovation and business impact in these industries.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/361bd63168291e86f97527a1f1dc7409fe27932d.jpg",
+        "active": false
+      },
+      {
+        "name": "Gabrielle CHOU",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/gabrielle-chou/",
+        "bio": "Information Technology executive - Serial entrepreneur in tech start-ups ( 3 exits) NASDAQ listed Asia-Pacific management Specialities: Generative A.I., Computer vision , imagery, eCommerce & retail fashion",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0b3331e1d6514c1f30b815a6bb99a2669773257.jpg",
+        "active": false
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/allure-systems",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/allure-systems"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-allure-systems",
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "yc-allure-systems"
+    ],
+    "foundersFrom": "yc-allure-systems"
   },
   {
-    "id": "iterative-cottage",
     "source": "iterative",
     "name": "Cottage",
     "description": "The smart way to build a custom ADU.",
@@ -336,16 +359,16 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-cottage",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-digi-prex",
     "source": "iterative",
     "name": "Digi-Prex",
     "description": "Subscription pharmacy for patients with chronic diseases.",
     "logo": "",
-    "website": "",
+    "website": "http://www.digi-prex.com/",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -360,7 +383,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Samarth Sindhi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/samarth-sindhi-694530a7/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ad78b2127e95587dae6d5fa96904c8826ed0e6bd.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -370,11 +400,20 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-digi-prex",
+    "country": "India",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-digi-prex"
+    ],
+    "websiteFrom": "yc-digi-prex",
+    "foundersFrom": "yc-digi-prex",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "iterative-encellin",
     "source": "iterative",
     "name": "Encellin",
     "description": "Helping cells survive in the body, starting with Type 1 diabetes.",
@@ -404,6 +443,7 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-encellin",
     "country": "",
     "alsoIn": [],
     "milestones": [
@@ -426,12 +466,11 @@
     ]
   },
   {
-    "id": "iterative-epic-aerospace",
     "source": "iterative",
     "name": "Epic Aerospace",
     "description": "Last-mile delivery for satellites.",
     "logo": "",
-    "website": "",
+    "website": "http://epic-aerospace.com",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -446,21 +485,37 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ignacio Belieres Montero",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ignacio-b%C3%A9li%C3%A8res-montero-14b457b6/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/795061887da9544770b0779674959587fe78b843.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/epic-aerospace",
+      "twitter": "https://x.com/epicaerospace",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-epic-aerospace",
+    "country": "Argentina",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-epic-aerospace"
+    ],
+    "websiteFrom": "yc-epic-aerospace",
+    "foundersFrom": "yc-epic-aerospace",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "iterative-flat",
     "source": "iterative",
     "name": "Flat",
     "description": "Instant offers to home sellers in Mexico.",
@@ -490,16 +545,16 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-flat",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-homebase",
     "source": "iterative",
     "name": "Homebase",
     "description": "Real estate financing in Vietnam",
     "logo": "",
-    "website": "",
+    "website": "http://www.gethomebase.com/",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -514,7 +569,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jun Yuan Tan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jy-tan/",
+        "bio": "JY is the Co-founder and CEO of Homebase. Before this, he was CEO & Co-founder of Reprice Technologies, a VC-backed software company, and Atlantis Lab, a VC-backed blockchain development & advisory firm. JY studied computer science at University of Pennsylvania, business at University of Manchester and has completed all 3 levels of CFA.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a15a3f092a25d2da10328c8ae964062aa6830cdb.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -524,11 +587,21 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-homebase",
+    "country": "Singapore",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-homebase"
+    ],
+    "websiteFrom": "yc-homebase",
+    "foundersFrom": "yc-homebase",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "homebase.com.vn"
   },
   {
-    "id": "iterative-interprime",
     "source": "iterative",
     "name": "InterPrime",
     "description": "Safe and secure cash management for businesses.",
@@ -558,11 +631,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-interprime",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-invisible-commerce",
     "source": "iterative",
     "name": "Invisible Commerce",
     "description": "Transforming micro-influence into revenue through curated commerce.",
@@ -592,11 +665,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-invisible-commerce",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-jenfi",
     "source": "iterative",
     "name": "Jenfi",
     "description": "Small business lending based on revenue.",
@@ -626,16 +699,16 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-jenfi",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-loop-health",
     "source": "iterative",
     "name": "Loop Health",
     "description": "Modern comprehensive health insurance plan for employees in India.",
     "logo": "",
-    "website": "",
+    "website": "http://www.loophealth.com",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -650,26 +723,52 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ryan Singh",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ryanpreetsingh",
+        "twitter": "https://www.twitter.com/ryansingh123",
+        "bio": "COO and co-founder of Loop Health, a modern primary care plan for India. We're a team of 18 in Pune, India. Before Loop, I led programs in entrepreneurship education at the University of Illinois at Urbana-Champaign (UIUC), co-founding the iVenture Accelerator, the campus’s accelerator for top student startups. I studied Finance and Marketing at the University of Illinois at Urbana-Champaign and was a Watson University Social Enterprise Fellow.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7b4784f9cc28ef95c36cadaff72d2f2e85839e2f.jpg"
+      },
+      {
+        "name": "Mayank Kale",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/kalemayank/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b41b829dcaeeedb1a3c9acc3f55ae3fce63e45c6.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/loop-health",
+      "twitter": "https://x.com/loophealthHQ",
+      "facebook": "https://www.facebook.com/loophealthindia",
+      "crunchbase": "",
+      "github": "https://github.com/loophealth"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-loop-health",
+    "country": "India",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-loop-health"
+    ],
+    "websiteFrom": "yc-loop-health",
+    "foundersFrom": "yc-loop-health",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@loophealth.com"
   },
   {
-    "id": "iterative-lumineye",
     "source": "iterative",
     "name": "Lumineye",
     "description": "X-ray vision for first responders.",
     "logo": "",
-    "website": "",
+    "website": "https://www.lumineye.com",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -684,9 +783,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Robert Kleffner",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/robert-kleffner-051289a4/",
+        "bio": "Lumineye co-founder, programming & constructed language enthusiast, peakbagging junkie",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/30381ed10c6231698e387e198e4f7aa9bceaacbc.jpg",
+        "active": false
+      },
+      {
+        "name": "Megan Lacy",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/lacymegan/",
+        "bio": "I am the co-founder of Lumineye and active board member. I served as the CEO for several years before stepping into a board member/advisory role in August 2023. When I'm not working on Lumineye, I'm probably outside. I represented Team USA on the 2021 World Championship Mountain Running Team and qualified for the Olympic Trials in the marathon while in our YC Batch. I also put on several races and own two local run specialty stores in Boise, ID where I live.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1824a5d5e27dc591e1da7e7b1910ce9d39f07499.jpg",
+        "active": false
+      },
+      {
+        "name": "Corbin Hennen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/corbinhennen/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ca023ca984cee7de5c6d31daaa5e1cdf4ae5cb03.jpg",
+        "active": false
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lumineye-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -694,16 +817,23 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-lumineye",
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-lumineye"
+    ],
+    "websiteFrom": "yc-lumineye",
+    "foundersFrom": "yc-lumineye"
   },
   {
-    "id": "iterative-mercury",
     "source": "iterative",
     "name": "Mercury",
     "description": "Banking built for startups.",
     "logo": "",
-    "website": "",
+    "website": "https://mercury.com",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -715,10 +845,21 @@
       "iterative"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Immad Akhund",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jason Zhang",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -728,11 +869,18 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-mercury",
+    "country": "United States",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-mercury"
+    ],
+    "websiteFrom": "500-mercury",
+    "foundersFrom": "500-mercury"
   },
   {
-    "id": "iterative-modus",
     "source": "iterative",
     "name": "Modus",
     "description": "Simplified home closings.",
@@ -762,11 +910,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-modus",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-moons",
     "source": "iterative",
     "name": "Moons",
     "description": "High quality orthodontics in LATAM at accessible prices.",
@@ -796,11 +944,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-moons",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-nuo",
     "source": "iterative",
     "name": "Nuo",
     "description": "The non-custodial way to lend, borrow or margin trade crypto /assets.",
@@ -830,11 +978,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-nuo",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-prizepool",
     "source": "iterative",
     "name": "Prizepool",
     "description": "Win cash prizes by simply saving money every month.",
@@ -864,11 +1012,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-prizepool",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-proper",
     "source": "iterative",
     "name": "Proper",
     "description": "Property management bookkeeping.",
@@ -898,11 +1046,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-proper",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-valiu",
     "source": "iterative",
     "name": "Valiu",
     "description": "The safest way to send and save money in Venezuela.",
@@ -932,16 +1080,16 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-valiu",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-welcome",
     "source": "iterative",
     "name": "Welcome",
     "description": "Create jaw dropping virtual events.",
     "logo": "",
-    "website": "",
+    "website": "http://www.experiencewelcome.com",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -956,21 +1104,59 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John Keh",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/john-keh/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b4138000b93e9f5ae55a68b3ede7a22bf3f24f21.jpg",
+        "active": false
+      },
+      {
+        "name": "Roberto Ortiz",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/robertoortizux",
+        "bio": "Designer turned CEO. Love building. Girl dad.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d18e29caf17f15a2d8d27e6fbf993b1fdc0fb038.jpg",
+        "active": false
+      },
+      {
+        "name": "Tiger Shen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tigershen/",
+        "bio": "Welcome",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cf6c27c090ea7c28eb42af3f7d08ff7aab4624ff.jpg",
+        "active": false
+      },
+      {
+        "name": "Jerry Shen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/bignoggins/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/37bbe7cc98f1920ffc104f65430e3e0bee88f005.jpg",
+        "active": false
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/createonwelcome",
+      "twitter": "https://x.com/createonwelcome",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-welcome",
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-welcome"
+    ],
+    "websiteFrom": "yc-welcome",
+    "foundersFrom": "yc-welcome"
   },
   {
-    "id": "iterative-withclutch",
     "source": "iterative",
     "name": "WithClutch",
     "description": "Refinance your car loan in less than 2 minutes.",
@@ -1000,11 +1186,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-withclutch",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-xor",
     "source": "iterative",
     "name": "XOR",
     "description": "Modern recruiting platform",
@@ -1034,6 +1220,7 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-xor",
     "country": "",
     "alsoIn": []
   }

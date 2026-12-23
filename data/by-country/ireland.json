@@ -2518,7 +2518,7 @@
     "name": "Legitify",
     "description": "Digital-first notarisation workflows that simplify processes, empower cross-border deals, and drive innovation.",
     "logo": "",
-    "website": "",
+    "website": "https://www.legitify.eu/",
     "location": "Dublin, Ireland",
     "region": "",
     "subregion": "",
@@ -2549,8 +2549,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/legitify",
+      "twitter": "https://x.com/Legitify_Global",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2558,15 +2558,37 @@
       "country": "Ireland"
     },
     "country": "Ireland",
-    "alsoIn": [],
+    "alsoIn": [
+      "antler"
+    ],
     "listed": false,
     "delistedAt": "2026-12-04",
     "teamNotes": [
       "raised $2M+ to date"
+    ],
+    "sameAs": [
+      "antler-legitify"
+    ],
+    "websiteFrom": "antler-legitify",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-03-08",
+        "stage": "Seed",
+        "amountEur": 1500000,
+        "investors": [
+          "Actium Partners",
+          "Enterprise Ireland",
+          "Other investors",
+          "Redbay Ventures",
+          "Verb Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/14B533BC-086C-41E7-B7A9-01B4F4D5DEA2"
+      }
     ]
   },
   {
-    "id": "plugandplay-kota",
     "source": "plugandplay",
     "name": "Kota",
     "description": "Kota is building the operating system for global employee benefits, enabling companies and platforms to instantly embed and manage health, pension, and insurance products across markets through a fully integrated, API-driven infrastructure.",
@@ -2599,6 +2621,7 @@
       "state_province": "California",
       "country": "Ireland"
     },
+    "id": "plugandplay-kota",
     "country": "Ireland",
     "alsoIn": [],
     "rounds": [
@@ -2652,7 +2675,6 @@
     }
   },
   {
-    "id": "plugandplay-omnispirant-limited",
     "source": "plugandplay",
     "name": "Omnispirant Limited",
     "description": "OmniSpirant develops regenerative gene therapies with game changing innovation in respiratory medicine and oncology.",
@@ -2685,11 +2707,11 @@
       "state_province": "Indiana",
       "country": "Ireland"
     },
+    "id": "plugandplay-omnispirant-limited",
     "country": "Ireland",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ht-materials-science",
     "source": "plugandplay",
     "name": "HT Materials Science",
     "description": "HT Materials Science provides nanofluid science in thermal systems for commercial and industrial infrastructure.",
@@ -2722,6 +2744,7 @@
       "state_province": "Japan",
       "country": "Ireland"
     },
+    "id": "plugandplay-ht-materials-science",
     "country": "Ireland",
     "alsoIn": [],
     "rounds": [
@@ -2738,7 +2761,6 @@
     ]
   },
   {
-    "id": "plugandplay-talio",
     "source": "plugandplay",
     "name": "Talio",
     "description": "Talio is at the forefront of market research insights innovation. Streamline your insights with our cutting-edge approach!",
@@ -2771,11 +2793,11 @@
       "state_province": "England",
       "country": "Ireland"
     },
+    "id": "plugandplay-talio",
     "country": "Ireland",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-viotas",
     "source": "plugandplay",
     "name": "VIOTAS",
     "description": "We help large businesses generate revenue and achieve their sustainability goals through smart electricity management and demand response services",
@@ -2808,6 +2830,7 @@
       "state_province": "Japan",
       "country": "Ireland"
     },
+    "id": "plugandplay-viotas",
     "country": "Ireland",
     "alsoIn": [],
     "rounds": [
@@ -2823,7 +2846,6 @@
     ]
   },
   {
-    "id": "plugandplay-nuritas",
     "source": "plugandplay",
     "name": "Nuritas",
     "description": "Nuritas combines artificial intelligence and genomics to discover and unlock natural bioactive peptides with extraordinary health benefits",
@@ -2856,6 +2878,7 @@
       "state_province": "",
       "country": "Ireland"
     },
+    "id": "plugandplay-nuritas",
     "country": "Ireland",
     "alsoIn": [
       "eic"
@@ -2975,7 +2998,6 @@
     ]
   },
   {
-    "id": "plugandplay-head-diagnostics",
     "source": "plugandplay",
     "name": "Head Diagnostics",
     "description": "Head Diagnostics offers AI-driven digital tools for cognitive and neurological assessment.",
@@ -3008,6 +3030,7 @@
       "state_province": "Indiana",
       "country": "Ireland"
     },
+    "id": "plugandplay-head-diagnostics",
     "country": "Ireland",
     "alsoIn": [],
     "milestones": [
@@ -4865,7 +4888,12 @@
         ],
         "url": "https://funding.tech.eu/deals/D9DCE05A-F4D6-46AE-84A6-C801D8396360"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 23,
+      "times": 3.9
+    }
   },
   {
     "id": "eic-invera-medical",

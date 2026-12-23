@@ -85,9 +85,11 @@
     },
     "country": "Canada",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "plugandplay"
     ],
     "sameAs": [
+      "plugandplay-kepler-communications",
       "cdl-kepler"
     ],
     "websiteStatus": "ok",
@@ -3475,9 +3477,9 @@
     "sameAs": [
       "sosv-carbon-bridge"
     ],
+    "foundersFrom": "sosv-carbon-bridge",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-carbon-bridge"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-alterecho",
@@ -5038,7 +5040,7 @@
     "name": "Leo Aerospace",
     "description": "Dedicated Launch Service for Microsatellites",
     "logo": "https://images.crunchbase.com/image/upload/t_cb-default-original/hisxv1s5eqvxlv1x4syx",
-    "website": "",
+    "website": "http://www.leoaerospace.com/",
     "location": "Gardena, California, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -5065,7 +5067,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-leo-aerospace",
+      "cdl-leo-aerospace"
+    ],
+    "websiteFrom": "plugandplay-leo-aerospace",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-lengoo",
@@ -5110,7 +5122,7 @@
     "name": "Flite Material Sciences",
     "description": "FLITE is developing a technique to prevent ice, rust and fouling on surfaces using clean lasers instead of toxic coatings.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5c45d9d8a36c1177cd000040/original/FLITE-1_%28small%29.jpg",
-    "website": "",
+    "website": "http://www.flite.tech",
     "location": "Montréal, Quebec, Canada",
     "region": "Americas",
     "subregion": "North America",
@@ -5140,7 +5152,15 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-flite-material-sciences"
+    ],
+    "websiteFrom": "plugandplay-flite-material-sciences",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-flinja",
@@ -8813,7 +8833,12 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-volans-i-inc"
+    ],
     "latestNews": {
       "title": "Volansi makes autonomous drone delivery between two ships - DroneDJ",
       "url": "https://dronedj.com/2021/08/02/volansi-ship-to-ship-autonomous-drone-delivery/",
@@ -13077,7 +13102,12 @@
     },
     "extra": {},
     "country": "Argentina",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative"
+    ],
+    "sameAs": [
+      "iterative-epic-aerospace"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -39903,10 +39933,10 @@
     "sameAs": [
       "startmate-carbonaught"
     ],
+    "foundersFrom": "startmate-carbonaught",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "kallionlabs.com",
-    "foundersFrom": "startmate-carbonaught"
+    "websiteMovedTo": "kallionlabs.com"
   },
   {
     "id": "antler-carna-robotics",
@@ -39989,7 +40019,7 @@
     "id": "antler-chipchop",
     "source": "antler",
     "name": "Chipchop",
-    "description": "Vietnam",
+    "description": "",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fafacad40ff9749dc9aeb.png&w=750&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://chipchop.ninja/",
     "location": "",
@@ -40028,7 +40058,7 @@
     "name": "Dispatcher",
     "description": "Agentic AI drones for private physical security industry",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb5e82134ab51a85a059a.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
-    "website": "",
+    "website": "https://dispatchersystems.com/",
     "location": "United States",
     "region": "",
     "subregion": "",
@@ -40045,9 +40075,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maxwell Wang",
+        "role": "Co-Founder CTO",
+        "linkedin": "https://linkedin.com/in/maxwelllwang",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/bed8380c-4fd6-4967-95ee-4a1b38dad873/images/IMG_9386.jpeg"
+      },
+      {
+        "name": "Nick Clouse",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/nickclouse",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/4c35a69c-2dbe-4743-9836-f503a4b05b8b/images/1516838859854_copy.png"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/dispatchersystems",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40056,7 +40099,14 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "speedrun"
+    ],
+    "sameAs": [
+      "speedrun-dispatcher"
+    ],
+    "websiteFrom": "speedrun-dispatcher",
+    "foundersFrom": "speedrun-dispatcher"
   },
   {
     "id": "antler-drift",

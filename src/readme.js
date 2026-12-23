@@ -503,9 +503,10 @@ Each company is an object with the following fields:
 | \`contactEmail\` | string | General address (\`info@\`, \`hello@\` …) the company links on its own homepage. Never a person’s address |
 | \`descriptionOriginal\` | string | What the source wrote, where the description is our translation or only its English half |
 | \`foundersFrom\` | string | Id of the startup’s other record that lists its founders; they are repeated here and counted once |
+| \`websiteFrom\` | string | Id of the startup’s other record that lists its website; it is repeated here |
 | \`teamNotes\` | string[] | Lines a source listed as founders that aren’t people |
 | \`social\` | object | \`linkedin\`, \`twitter\`, \`facebook\`, \`crunchbase\`, \`github\` URLs |
-| \`alsoIn\` | string[] | Other portfolios the same company (same website) is in |
+| \`alsoIn\` | string[] | Other portfolios the same company is in |
 | \`sameAs\` | string[] | Ids of the other records of the same company. To count each startup once, keep the first record and skip the ids in its \`sameAs\` |
 | \`listed\` | boolean | Only present (as \`false\`) when the company no longer appears in its source portfolio — it is kept, never deleted |
 | \`formerNames\` | string[] | Previous names: renames seen in its source portfolio, plus former names YC lists (only present if renamed) |
@@ -604,7 +605,8 @@ Spotted a wrong or missing company? [Open a data issue](${GH}/issues/new?templat
 
 ## 🔍 How the data is kept right
 
-- **Each startup once.** One that went through two accelerators has two records, linked by \`sameAs\`. Totals, trends and lists count it once.
+- **Each startup once.** One that went through two accelerators has two records, linked by \`sameAs\`. Totals, trends and lists count it once. Records are linked by website, or by name when a founder, the text or the country and trade fit too ([\`twins.json\`](src/data/twins.json) lists the ones we looked up).
+- **Ids never change.** A startup keeps its \`id\` when it is renamed or a namesake joins, so what you saved keeps working.
 - **Wrong at the source, right here.** Portfolio pages carry mistakes too, such as the text of another company. What we found is in [\`corrections.json\`](src/data/corrections.json), each with its reason; when the source repairs its page, the source counts again.
 - **In English.** Texts a source has only in another language are translated ([\`translations.json\`](src/data/translations.json)); the original stays in \`descriptionOriginal\`.
 - **Websites are visited.** \`websiteStatus\` says whether a site opens, moved or is for sale.

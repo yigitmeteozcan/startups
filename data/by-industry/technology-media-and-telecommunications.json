@@ -82,9 +82,11 @@
     },
     "country": "Canada",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "plugandplay"
     ],
     "sameAs": [
+      "plugandplay-kepler-communications",
       "cdl-kepler"
     ],
     "websiteStatus": "ok",
@@ -2231,10 +2233,10 @@
     "sameAs": [
       "500-eino"
     ],
+    "foundersFrom": "500-eino",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@eino.ai",
-    "foundersFrom": "500-eino"
+    "contactEmail": "hello@eino.ai"
   },
   {
     "id": "techstars-555-comic",
@@ -4308,9 +4310,9 @@
       "sosv-kenyi-technologies-kenyitech-com",
       "sosv-kenyi-technologies-kenyitech-com-2"
     ],
+    "foundersFrom": "sosv-kenyi-technologies-kenyitech-com-2",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-kenyi-technologies-kenyitech-com-2"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-actile-technologies",
@@ -10567,7 +10569,7 @@
     "name": "TicketRev",
     "description": "Reverse marketplace for event tickets, buyers create bids on events, enabling sellers to accept a bid and sell their tickets instantly.",
     "logo": "https://images.crunchbase.com/image/upload/t_cb-default-original/pe0tucmvljrtkttf49tl",
-    "website": "",
+    "website": "https://www.ticketrev.com",
     "location": "Boca Raton, Florida, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -10585,7 +10587,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Shatsky",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/ticketrev",
       "twitter": "https://twitter.com/ticketrev",
@@ -10598,7 +10606,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-ticketrev"
+    ],
+    "websiteFrom": "500-ticketrev",
+    "foundersFrom": "500-ticketrev",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "sales@ticketrev.com"
   },
   {
     "id": "techstars-third-design",

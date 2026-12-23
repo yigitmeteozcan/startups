@@ -263,10 +263,10 @@
     "sameAs": [
       "500-eino"
     ],
+    "foundersFrom": "500-eino",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@eino.ai",
-    "foundersFrom": "500-eino"
+    "contactEmail": "hello@eino.ai"
   },
   {
     "id": "techstars-cast-corporation",
@@ -400,9 +400,9 @@
     "sameAs": [
       "500-zoog-a-i"
     ],
+    "foundersFrom": "500-zoog-a-i",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-zoog-a-i"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-kidas",
@@ -1475,7 +1475,16 @@
     "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2016-01-01",
+        "stage": "Seed",
+        "amountEur": 300000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/52BC50BD-A10D-4DE8-B53D-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-lluna",
@@ -1943,7 +1952,7 @@
     "name": "Neon Wild",
     "description": "Neon Wild transforms any child into a custom avatar as the star of immersive stories and games.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/6307fb397ebc2d000a2a4bb6/original/lnkedin.png",
-    "website": "",
+    "website": "https://neonwild.com/",
     "location": "New York City, New York, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -1958,7 +1967,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matt Weckel",
+        "role": "CEO",
+        "linkedin": "https://linkedin.com/in/mattweckel",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/c2f5549b-4619-40a2-a25f-d97736a55630/images/Headshot-01_Large_Medium.jpeg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/neon-wild",
       "twitter": "https://twitter.com/neon__wild",
@@ -1971,7 +1987,14 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "speedrun"
+    ],
+    "sameAs": [
+      "speedrun-neon-wild"
+    ],
+    "websiteFrom": "speedrun-neon-wild",
+    "foundersFrom": "speedrun-neon-wild"
   },
   {
     "id": "techstars-husslup",

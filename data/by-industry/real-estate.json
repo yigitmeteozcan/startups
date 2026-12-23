@@ -6025,7 +6025,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-butlr"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -7072,9 +7077,11 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
+      "ef",
       "seedcamp"
     ],
     "sameAs": [
+      "ef-hubble",
       "seedcamp-hubble"
     ],
     "websiteStatus": "ok",
@@ -8656,7 +8663,14 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-spenny",
+      "ef-spenny"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10091,7 +10105,28 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2015-03-01",
+        "stage": "Series A",
+        "amountEur": 2224199,
+        "investors": [
+          "500 Startups",
+          "Monk's Hill Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/BEAABE90-94E1-49BD-A3CC-08D91092C887"
+      },
+      {
+        "date": "2014-03-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "500 Startups"
+        ],
+        "url": "https://funding.tech.eu/deals/8EFEE241-471C-4B27-A3CB-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-homeday",
@@ -11388,9 +11423,9 @@
     "sameAs": [
       "500-happyco"
     ],
+    "foundersFrom": "500-happyco",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-happyco"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "startmate-voqo-ai",

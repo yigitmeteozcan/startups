@@ -236,7 +236,7 @@
       stat(s?.startups ?? StartupFind.once(companies).length, "startups"),
       stat(s?.unique?.unicorns ?? s?.unicorns ?? count((c) => c.isUnicorn), "unicorns"),
       stat(s?.unique?.exits ?? s?.exits ?? count((c) => c.isExit), "exits"),
-      stat(s?.founders ?? companies.reduce((n, c) => n + (c.founders || []).length, 0), "founder profiles"),
+      stat(s?.founders ?? companies.reduce((n, c) => n + (c.foundersFrom ? 0 : (c.founders || []).length), 0), "founder profiles"),
       stat(s?.accelerators || Object.keys(s?.bySource || {}).length || new Set(companies.map((c) => c.source)).size, "accelerators"),
     );
     if (s?.generatedAt) $("updated").textContent = `Updated ${s.generatedAt.slice(0, 10)} · `;
@@ -753,7 +753,8 @@
     if (window.Tips) window.Tips.about({ sector: what });
     if (!on) return;
     const n = total();
-    found.replaceChildren(h("b", {}, n === null ? what : `${n.toLocaleString()} ${what}`), n === null ? " startups, the most active first" : ` ${n === 1 ? "startup" : "startups"}, the most active first`);
+    const searched = $("q").value.trim();
+    found.replaceChildren(h("b", {}, n === null ? what : `${n.toLocaleString()} ${what}`), ` ${n === 1 ? "startup" : "startups"}${searched ? ` for “${searched}”` : ""}, the most active first`);
     follow.draw();
     scout.href = `scout.html?${new URLSearchParams({ mode: "startups", for: `${what} startups that nobody has funded yet` })}`;
   }

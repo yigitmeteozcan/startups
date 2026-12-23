@@ -100,7 +100,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yahya Aqel",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ashraf Samhouri",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tariq Khader",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Adel Haddad",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mohamed Batterji",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/aumet-co-",
       "twitter": "https://twitter.com/aumet_me",
@@ -113,11 +139,14 @@
     },
     "country": "Jordan",
     "alsoIn": [
+      "500",
       "plugandplay"
     ],
     "sameAs": [
+      "500-aumet",
       "plugandplay-aumet"
     ],
+    "foundersFrom": "500-aumet",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "aumet.com"
@@ -670,7 +699,7 @@
     "name": "Dapio",
     "description": "Pioneering Frontline Payments. Dapio mobile app transforms ordinary smartphones into payment terminals in line with the latest contactless payments standards",
     "logo": "https://apimg.techstars.com/connect/images/image_files/6246c8f4f01b4e14f48b35f6/original/Dapio_blue_coral_Tap_To_Pay-03.png",
-    "website": "",
+    "website": "https://paymobtech.com",
     "location": "London, United Kingdom",
     "region": "Europe",
     "subregion": "Western Europe",
@@ -697,7 +726,13 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-dapio-previously-paymob"
+    ],
+    "websiteFrom": "cdl-dapio-previously-paymob"
   },
   {
     "id": "techstars-cogniant-co",

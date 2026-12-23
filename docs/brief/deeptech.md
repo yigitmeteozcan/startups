@@ -1,6 +1,6 @@
 # Startup brief: Deep tech
 
-Updated 2026-12-22 23:44 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 00:46 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -10,10 +10,6 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-17: **Vertical** (London, United Kingdom, Deeptech) raised €14M, Seed, from Liquid 2 Ventures, Creandum, House Capital, Seven Stars. [source](https://funding.tech.eu/deals/B2655A94-2289-4F51-8BEB-87EDC39DB03A)
 - 2026-12-17: **iSEE** (Munich, Germany, Space) raised €11M, Seed, from Findus Venture, TTTech, Spacetec Capital, Florian Seibel. [source](https://funding.tech.eu/deals/4838B047-3EE0-44A1-8487-AD9F9558E18E)
 - 2026-12-17: **Quantum Logic** (Delft, Netherlands, Deeptech) raised €1.1M, Pre-Seed, from BCGrowth Equity, QAI Ventures, the Choi family office, Graduate Ventures. [source](https://funding.tech.eu/deals/1469F121-7D5C-4C07-A556-882877DF315A)
-- 2026-12-16: **QphoX** (Netherlands, Deeptech) raised €25M, Series A, from QAI Ventures, Santander Climate Fund, Wind Capital, European Innovation Council (EIC). [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=cdl-qphox) · [source](https://funding.tech.eu/deals/3B89E4E9-7D5B-4E25-AFB1-999C634C7AFA)
-- 2026-12-16: **MemStera** (Nijmegen, Netherlands, Semiconductors) raised €2.5M, from Province of Gelderland, Positron Ventures, PhotonVentures, PhotonDelta. [source](https://funding.tech.eu/deals/74E8225B-5D7C-471C-91C2-8D039225E9FC)
-- 2026-12-16: **Biomixing** (Seville, Spain, Deeptech) raised €2M, from Fundalogy Unicaja, Clave Capital, Axon Partners Group, Jaime Ventura. [source](https://funding.tech.eu/deals/12DC8315-0410-4C64-83B7-1C71A020A60F)
-- 2026-12-16: **CircuitNinja** (Prague, Czechia, Hardware) raised €600K, Pre-Seed, from Purple Ventures, Miton, BUDETO. [source](https://funding.tech.eu/deals/3B4F1672-7295-4FD5-B328-2E196EA344DF)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -65,8 +61,8 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **VAL**: VAL: Valmet Asset Locator. Turns a 3D scan of a plant room into a digital twin with an offline AI copilot. Since AI Hackathon 2026: 4th in the Valmet challenge, MLH Best Use of Entire winner. [project](https://github.com/Sairanyx/VAL)
 - **Sightline**: Finds missing people in search-and-rescue drone photos, ranks the photos for human review, and keeps a Bayesian map of where to search next. Won Best Use of Technology for Social Good at BCS Hackathon 2026. [website](https://sightline-iota-sandy.vercel.app/) · [project](https://github.com/Drivera0/sightline)
 - **Qscope**: Qiskit simulator that locates drift in a four-qubit chain using Bayesian experiment selection. Georgia Tech Quantum Hackathon winner. [website](https://dobromiriiliev.github.io/#project-qscope) · [project](https://github.com/dobromiriiliev/qscope)
-- **Nightwatch Web**: Streamlit dashboard that flags highway streetlight outages from NASA nighttime satellite data · 1st Place CDG CONNEX Hackathon 2026 [project](https://github.com/phasintech/nightwatch-web)
-- And 18 more: https://yigitmeteozcan.github.io/startups/projects.html
+- **Mframa**: Mframa — Know your air, Accra. Real-time PM2.5 protection for Accra, Ghana: live air quality from 85 OpenAQ sensors, +1h offline-station nowcasting (bake-off winner, ACC 0.705), exposure tracking Android companion,… [project](https://github.com/qsxcv20/mframa)
+- And 16 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 

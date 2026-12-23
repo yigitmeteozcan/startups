@@ -2440,7 +2440,12 @@
       "country": "Indonesia"
     },
     "country": "Indonesia",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative"
+    ],
+    "sameAs": [
+      "iterative-cavos"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2931,7 +2936,7 @@
     "id": "antler-mta",
     "source": "antler",
     "name": "MTA",
-    "description": "Indonesia",
+    "description": "",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fdbc3f9a09f1a3bde3eb0.png&w=1080&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://claimmind.life/",
     "location": "",
@@ -5834,7 +5839,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-brankas",
     "source": "plugandplay",
     "name": "Brankas",
     "description": "Brankas is bringing Open Banking to Southeast Asia. Their vision is to make modern financial services available to everyone by working with e-commerce, SMEs, Fortune 100, 500, and ASEAN 50 companies.",
@@ -5867,6 +5871,7 @@
       "state_province": "California",
       "country": "Indonesia"
     },
+    "id": "plugandplay-brankas",
     "country": "Indonesia",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5874,7 +5879,6 @@
     "websiteMovedTo": "brankas.com"
   },
   {
-    "id": "plugandplay-merapi-tani",
     "source": "plugandplay",
     "name": "Merapi Tani",
     "description": "Mertani offers precision agriculture platform solutions by integrating sensor, IoT and Big Data Analytics. Mertani provides farmers with relevant Information and recommendation in real-time through th",
@@ -5907,11 +5911,11 @@
       "state_province": "Indonesia",
       "country": "Indonesia"
     },
+    "id": "plugandplay-merapi-tani",
     "country": "Indonesia",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-periksa-id",
     "source": "plugandplay",
     "name": "Periksa.id",
     "description": "Periksa.id creates solutions that can improve the quality of health services, such as writing notes and prescriptions, code encounters, and manage patients in our fully integrated, cloud-based EHR.",
@@ -5945,13 +5949,13 @@
       "state_province": "",
       "country": "Indonesia"
     },
+    "id": "plugandplay-periksa-id",
     "country": "Indonesia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-rekosistem",
     "source": "plugandplay",
     "name": "Rekosistem",
     "description": "End-to-end Zero Waste Management Start-Up that Aims for Sustainable Ecosystem via Digital Solution and Renewable Energy.",
@@ -5984,13 +5988,13 @@
       "state_province": "",
       "country": "Indonesia"
     },
+    "id": "plugandplay-rekosistem",
     "country": "Indonesia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-qoala-qoala-id",
     "source": "plugandplay",
     "name": "Qoala",
     "description": "Qoala is the leading omnichannel Insurtech in Southeast Asia that",
@@ -6023,11 +6027,11 @@
       "state_province": "",
       "country": "Indonesia"
     },
+    "id": "plugandplay-qoala-qoala-id",
     "country": "Indonesia",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-swoop-swoopmove-com",
     "source": "plugandplay",
     "name": "SWOOP",
     "description": "SWOOP provides hassle-free, affordable shared-mobility solutions using medium capacity vehicles such as vans for everyday commute in Indonesia.",
@@ -6060,11 +6064,11 @@
       "state_province": "",
       "country": "Indonesia"
     },
+    "id": "plugandplay-swoop-swoopmove-com",
     "country": "Indonesia",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-samurai-architects",
     "source": "plugandplay",
     "name": "Samurai Architects",
     "description": "Samurai Architects is a space creation group that offers technology consulting and architectural development software services.",
@@ -6097,6 +6101,7 @@
       "state_province": "Japan",
       "country": "Indonesia"
     },
+    "id": "plugandplay-samurai-architects",
     "country": "Indonesia",
     "alsoIn": []
   },
@@ -6650,7 +6655,48 @@
     "alsoIn": []
   },
   {
-    "id": "iterative-carenow",
+    "source": "iterative",
+    "name": "Cavos",
+    "description": "Next-generation contact centers with voice AI",
+    "logo": "https://cdn.prod.website-files.com/60b1bd0542d31f694712f8ec/68b6a0fbe74cfc8d6ac31c10_Cavos.png",
+    "website": "https://cavos.io/",
+    "sourceUrl": "https://www.iterative.vc/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2025,
+    "program": "Iterative Summer 2025",
+    "programSlugs": [
+      "iterative"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/cavos-io",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "iterative-cavos",
+    "country": "Indonesia",
+    "alsoIn": [
+      "antler"
+    ],
+    "sameAs": [
+      "antler-cavos"
+    ],
+    "websiteFrom": "antler-cavos",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
     "source": "iterative",
     "name": "CareNow",
     "description": "Making healthcare more affordable and accessible for everyone",
@@ -6680,6 +6726,7 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-carenow",
     "country": "Indonesia",
     "alsoIn": [
       "antler"

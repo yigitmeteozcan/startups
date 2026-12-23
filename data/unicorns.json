@@ -117,7 +117,18 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "Series B",
+        "amountEur": 26783442,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/9754AF15-AF9D-4ECF-D807-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-classpass",
@@ -193,7 +204,27 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2015-07-01",
+        "stage": "Series A",
+        "amountEur": 3217446,
+        "investors": [
+          "iTech Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/4A2C49E7-45A5-4A80-A978-08D91092C887"
+      },
+      {
+        "date": "2014-01-01",
+        "stage": "Seed",
+        "amountEur": 471322,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/3CEBEA25-F0F6-4288-A979-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-datarobot",
@@ -413,10 +444,10 @@
     "sameAs": [
       "500-sendgrid"
     ],
+    "foundersFrom": "500-sendgrid",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "twilio.com",
-    "foundersFrom": "500-sendgrid"
+    "websiteMovedTo": "twilio.com"
   },
   {
     "id": "techstars-veho",
@@ -987,9 +1018,9 @@
     "sameAs": [
       "yc-sendbird"
     ],
+    "foundersFrom": "yc-sendbird",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-sendbird"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-pillpack",
@@ -1070,9 +1101,11 @@
     },
     "country": "Canada",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "plugandplay"
     ],
     "sameAs": [
+      "plugandplay-kepler-communications",
       "cdl-kepler"
     ],
     "websiteStatus": "ok",
@@ -2212,14 +2245,19 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/reddit-com",
       "twitter": "https://x.com/reddit",
       "facebook": "https://www.facebook.com/reddit",
       "crunchbase": "https://www.crunchbase.com/organization/reddit"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-reddit"
+    ],
     "latestNews": {
       "title": "Reddit’s I.P.O. Is a Content Moderation Success Story - The New York Times",
       "url": "https://www.nytimes.com/2024/03/21/technology/reddit-ipo-public-content-moderation.html",
@@ -8564,9 +8602,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
     "founded": 2019,
     "partner": "Brad Flora",
+    "sameAs": [
+      "alchemist-onebrief"
+    ],
     "latestNews": {
       "title": "Defense tech startup Onebrief hits $1.1b valuation",
       "url": "https://www.axios.com/pro/enterprise-software-deals/2025/06/16/defense-tech-startup-onebrief-doubles-valuation",
@@ -10265,7 +10308,19 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2018-01-01",
+        "stage": "Series D+",
+        "amountEur": 104227466,
+        "investors": [
+          "Caufield & Byers",
+          "Kleiner Perkins"
+        ],
+        "url": "https://funding.tech.eu/deals/A7DB4254-96F2-4268-CD34-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-ironclad",
@@ -10367,7 +10422,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-launchdarkly"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10427,6 +10487,60 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "500-reddit",
+    "source": "500",
+    "name": "Reddit",
+    "description": "Reddit Inc is engaged in providing internet content. The company provides online services that include gaming, sports, business, crypto, television and others.",
+    "logo": "https://founder-hub-public.s3.amazonaws.com/72ec26a2-a999-4647-933d-0676a0525ed0.png",
+    "website": "https://www.redditinc.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "CloudTech"
+    ],
+    "year": 2013,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Steve Huffman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alexis Ohanian",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/reddit-com",
+      "twitter": "https://x.com/reddit",
+      "facebook": "https://www.facebook.com/reddit",
+      "crunchbase": "https://www.crunchbase.com/organization/reddit"
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-reddit"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10715,7 +10829,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "iterative"
+    ],
+    "sameAs": [
+      "iterative-mercury"
+    ]
   },
   {
     "id": "500-sendgrid",
@@ -10779,7 +10898,119 @@
     "websiteMovedTo": "twilio.com"
   },
   {
-    "id": "plugandplay-glean",
+    "id": "alchemist-onebrief",
+    "source": "alchemist",
+    "name": "Onebrief",
+    "description": "Agile Military Planning — a $33B/year DoD Operation",
+    "logo": "",
+    "website": "https://onebrief.com",
+    "location": "Austin, TX, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2019,
+    "program": "Alchemist Class 23",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "stage": "Series D",
+    "teamSizeRange": "1-10",
+    "totalRaised": 364100000,
+    "founders": [
+      {
+        "name": "Grant Demaree",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rafa Pereira",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/onebrief",
+      "twitter": "https://x.com/onebriefapp",
+      "facebook": "https://www.facebook.com/onebrief",
+      "crunchbase": "https://www.crunchbase.com/organization/onebrief",
+      "github": "https://github.com/Onebrief"
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-onebrief"
+    ],
+    "websiteFrom": "yc-onebrief",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "alchemist-launchdarkly",
+    "source": "alchemist",
+    "name": "LaunchDarkly",
+    "description": "Empowering all teams to deliver and control their software.",
+    "logo": "",
+    "website": "https://launchdarkly.com",
+    "location": "California, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2014,
+    "program": "Alchemist Class 8",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "stage": "Series C",
+    "teamSizeRange": "1-10",
+    "totalRaised": 127700000,
+    "founders": [
+      {
+        "name": "Edith Harbaugh",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "John Kodumal",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/launchdarkly",
+      "twitter": "https://x.com/launchdarkly",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-catamorphic"
+    ],
+    "websiteFrom": "500-catamorphic",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
     "source": "plugandplay",
     "name": "Glean",
     "description": "Glean is the work assistant with intuition. Search across all your company’s apps to find exactly what you need—instantly.",
@@ -10812,13 +11043,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-glean",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-airwallex",
     "source": "plugandplay",
     "name": "Airwallex",
     "description": "Airwallex is a financial technology company that offers integrated solutions to businesses for cross-border transactions.",
@@ -10851,13 +11082,13 @@
       "state_province": "California",
       "country": "Australia"
     },
+    "id": "plugandplay-airwallex",
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-einride",
     "source": "plugandplay",
     "name": "Einride",
     "description": "Einride provides autonomous and all-electric freight transportation.",
@@ -10890,6 +11121,7 @@
       "state_province": "California",
       "country": "Sweden"
     },
+    "id": "plugandplay-einride",
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10991,7 +11223,6 @@
     }
   },
   {
-    "id": "plugandplay-kepler-communications",
     "source": "plugandplay",
     "name": "Kepler Communications",
     "description": "Kepler Communications is a satellite communications company.",
@@ -11016,23 +11247,30 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/kepler-communications-inc-",
       "twitter": "https://x.com/KeplerComms",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/KeplerCommunications",
+      "crunchbase": "https://crunchbase.com/organization/kepler-communications"
     },
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-kepler-communications",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl",
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-kepler-communications",
+      "cdl-kepler"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "kepler.space",
     "contactEmail": "info@kepler.space"
   },
   {
-    "id": "plugandplay-rappi",
     "source": "plugandplay",
     "name": "Rappi",
     "description": "Rappi is a marketplace that connects users who want to purchase prepared foods, groceries, clothes, and more.",
@@ -11087,6 +11325,7 @@
       "state_province": "California",
       "country": "Colombia"
     },
+    "id": "plugandplay-rappi",
     "country": "Colombia",
     "alsoIn": [
       "yc"
@@ -11097,7 +11336,6 @@
     "foundersFrom": "yc-rappi"
   },
   {
-    "id": "plugandplay-bigid",
     "source": "plugandplay",
     "name": "BigID",
     "description": "BigID offers a data intelligence platform that enables organizations to discover, manage, govern, protect, and derive value from their data across security, compliance, privacy, and AI domains.",
@@ -11130,11 +11368,53 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-bigid",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2020-12-16",
+        "stage": "Series D+",
+        "amountEur": 57660626,
+        "investors": [
+          "Salesforce Ventures",
+          "Tiger Global Management"
+        ],
+        "url": "https://funding.tech.eu/deals/8FE27892-A488-4369-F3F7-08D91092C887"
+      },
+      {
+        "date": "2020-07-01",
+        "stage": "Series C",
+        "amountEur": 44650831,
+        "investors": [
+          "Tiger Global Management"
+        ],
+        "url": "https://funding.tech.eu/deals/0F90DFEE-6860-46CD-F3F6-08D91092C887"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series C",
+        "amountEur": 45917899,
+        "investors": [
+          "Bessemer Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/9B5B8D96-CD98-4215-F3F5-08D91092C887"
+      },
+      {
+        "date": "2018-01-01",
+        "stage": "Series A",
+        "amountEur": 11673476,
+        "investors": [
+          "BOLDstart Ventures",
+          "ClearSky Security",
+          "Comcast Ventures",
+          "the SAP.iO Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/ECC5987E-E42A-41A7-F3F4-08D91092C887"
+      }
+    ]
   },
   {
-    "id": "plugandplay-flyr",
     "source": "plugandplay",
     "name": "Flyr",
     "description": "FLYR is the data science company that leverages machine learning to create the next generation pricing and offer management systems for airlines and travel providers worldwide.",
@@ -11167,6 +11447,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-flyr",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11174,7 +11455,6 @@
     "websiteMovedTo": "flyr.com"
   },
   {
-    "id": "plugandplay-flutterwave",
     "source": "plugandplay",
     "name": "Flutterwave",
     "description": "Flutterwave is a payment technology company focused on providing seamless and secure payment experiences anywhere in the world, including Africa.",
@@ -11222,6 +11502,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-flutterwave",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -11232,7 +11513,6 @@
     "foundersFrom": "yc-flutterwave"
   },
   {
-    "id": "plugandplay-owkin",
     "source": "plugandplay",
     "name": "Owkin",
     "description": "Owkin combines life-science and machine learning expertise to make drug development and clinical trial design more targeted and more cost effective. Owkin's machine learning algorithms create models that predict disease evolution and treatment outcomes.",
@@ -11266,6 +11546,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-owkin",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11331,7 +11612,6 @@
     ]
   },
   {
-    "id": "plugandplay-kustomer",
     "source": "plugandplay",
     "name": "Kustomer",
     "description": "The first platform built around the customer, bringing together everything you need to serve your customers better in one easy-to-use place.",
@@ -11364,13 +11644,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-kustomer",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-trulioo",
     "source": "plugandplay",
     "name": "Trulioo",
     "description": "Trulioo, the leading global identity & business verification service, provides instant electronic identity & business verification for 5 billion people and 250 million companies worldwide.",
@@ -11403,6 +11683,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-trulioo",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11455,7 +11736,6 @@
     ]
   },
   {
-    "id": "plugandplay-cloudwalk",
     "source": "plugandplay",
     "name": "Cloudwalk",
     "description": "CloudWalk is a digital payment acquirer",
@@ -11488,13 +11768,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-cloudwalk",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-tractable-tractable-ai",
     "source": "plugandplay",
     "name": "Tractable",
     "description": "We apply AI to assess, repair and protect cars and homes.",
@@ -11528,6 +11808,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-tractable-tractable-ai",
     "country": "United Kingdom",
     "alsoIn": [],
     "sameAs": [
@@ -11593,7 +11874,6 @@
     ]
   },
   {
-    "id": "plugandplay-blockdaemon",
     "source": "plugandplay",
     "name": "Blockdaemon",
     "description": "Blockdaemon is the provider of a blockchain nodes as a service platform designed to empower businesses to simply and efficiently manage blockchain applications.",
@@ -11626,13 +11906,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-blockdaemon",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-flexiv-robotics",
     "source": "plugandplay",
     "name": "Flexiv Robotics",
     "description": "Flexiv is a global leading robotics and AI company, focusing on developing and manufacturing adaptive robots which integrate force control, computer vision and AI technologies.",
@@ -11665,6 +11945,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-flexiv-robotics",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11672,7 +11953,6 @@
     "contactEmail": "business@flexiv.com"
   },
   {
-    "id": "plugandplay-visby-medical",
     "source": "plugandplay",
     "name": "Visby Medical",
     "description": "A device platform that aims to redefine the way we test and treat illness",
@@ -11706,6 +11986,7 @@
       "state_province": "Japan",
       "country": "United States"
     },
+    "id": "plugandplay-visby-medical",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11751,7 +12032,6 @@
     ]
   },
   {
-    "id": "plugandplay-iterative-health",
     "source": "plugandplay",
     "name": "Iterative Health",
     "description": "Computer vision augmented decisions for gastroenterology",
@@ -11785,6 +12065,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-iterative-health",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11807,7 +12088,6 @@
     ]
   },
   {
-    "id": "plugandplay-mantl",
     "source": "plugandplay",
     "name": "MANTL",
     "description": "Mantl is the developer of a cloud-based enterprise software for banks and credit unions.",
@@ -11840,6 +12120,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-mantl",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -11851,7 +12132,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-shippo",
     "source": "plugandplay",
     "name": "Shippo",
     "description": "Shippo helps businesses navigate the complexities of shipping.",
@@ -11900,6 +12180,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-shippo",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -11907,12 +12188,11 @@
     "sameAs": [
       "500-popout"
     ],
+    "foundersFrom": "500-popout",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-popout"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ro",
     "source": "plugandplay",
     "name": "Ro",
     "description": "Ro is a mission-driven healthcare technology company that handles everything from online diagnosis to the delivery of medication.",
@@ -11946,11 +12226,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-ro",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-turing",
     "source": "plugandplay",
     "name": "Turing",
     "description": "Train Frontier Models. Deploy Enterprise AI.",
@@ -11983,13 +12263,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-turing",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-esusu-financial",
     "source": "plugandplay",
     "name": "Esusu Financial",
     "description": "They create digital tools and services that help people: 1) become more financially resilient, and 2) boost their credit scores.",
@@ -12022,6 +12302,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-esusu-financial",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12029,7 +12310,6 @@
     "websiteMovedTo": "esusurent.com"
   },
   {
-    "id": "plugandplay-applyboard",
     "source": "plugandplay",
     "name": "ApplyBoard",
     "description": "ApplyBoard is a SaaS-enabled marketplace making it easy for international students to find matched programs and apply to top universities.",
@@ -12068,6 +12348,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-applyboard",
     "country": "Canada",
     "alsoIn": [
       "500"
@@ -12075,12 +12356,11 @@
     "sameAs": [
       "500-applyboard"
     ],
+    "foundersFrom": "500-applyboard",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-applyboard"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-airalo",
     "source": "plugandplay",
     "name": "Airalo",
     "description": "Airalo is an eSIM marketplace that smartphone users can use to buy temporary mobile data plans when traveling abroad.",
@@ -12119,6 +12399,7 @@
       "state_province": "",
       "country": "Singapore"
     },
+    "id": "plugandplay-airalo",
     "country": "Singapore",
     "alsoIn": [
       "antler",
@@ -12131,7 +12412,6 @@
     "foundersFrom": "surge-airalo"
   },
   {
-    "id": "plugandplay-zama",
     "source": "plugandplay",
     "name": "Zama",
     "description": "End-to-end encryption for AI",
@@ -12164,6 +12444,7 @@
       "state_province": "California",
       "country": "France"
     },
+    "id": "plugandplay-zama",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12205,7 +12486,6 @@
     }
   },
   {
-    "id": "plugandplay-manscaped",
     "source": "plugandplay",
     "name": "Manscaped",
     "description": "Create a dynamic educational movement and culture focused on the importance of men’s health, hygiene, and refinement.",
@@ -12238,11 +12518,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-manscaped",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-veho",
     "source": "plugandplay",
     "name": "Veho",
     "description": "Veho is an end-to-end parcel delivery carrier for e-commerce companies.",
@@ -12275,6 +12555,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-veho",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -12286,7 +12567,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-angle-health",
     "source": "plugandplay",
     "name": "Angle Health",
     "description": "Health insurance plans for startups",
@@ -12334,6 +12614,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-angle-health",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -12341,13 +12622,12 @@
     "sameAs": [
       "yc-angle-health"
     ],
+    "foundersFrom": "yc-angle-health",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hi@anglehealth.com",
-    "foundersFrom": "yc-angle-health"
+    "contactEmail": "hi@anglehealth.com"
   },
   {
-    "id": "plugandplay-sift-sift-com",
     "source": "plugandplay",
     "name": "Sift",
     "description": "Sift applies insights from a global network of data to detect fraud and increase positive user experience. One platform prevents fraud and fake content across your website and mobile devices",
@@ -12391,6 +12671,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-sift-sift-com",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -12398,12 +12679,11 @@
     "sameAs": [
       "yc-sift"
     ],
+    "foundersFrom": "yc-sift",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-sift"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-hippo-myhippo-com",
     "source": "plugandplay",
     "name": "Hippo",
     "description": "Hippo offers intuitive and proactive home insurance by taking a smarter, tech-driven approach.",
@@ -12436,6 +12716,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-hippo-myhippo-com",
     "country": "United States",
     "alsoIn": [],
     "sameAs": [
@@ -12446,7 +12727,6 @@
     "websiteMovedTo": "hippo.com"
   },
   {
-    "id": "plugandplay-course-hero",
     "source": "plugandplay",
     "name": "Course Hero",
     "description": "Course Hero is an online learning platform with study resources that help students feel confident and prepared, from day one to graduation.",
@@ -12479,11 +12759,11 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-course-hero",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-dropbox",
     "source": "plugandplay",
     "name": "Dropbox",
     "description": "Dropbox provides secure file sharing, collaboration, and storage solutions.",
@@ -12533,6 +12813,7 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-dropbox",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -12543,7 +12824,6 @@
     "foundersFrom": "yc-dropbox"
   },
   {
-    "id": "plugandplay-fiscal-note",
     "source": "plugandplay",
     "name": "Fiscal Note",
     "description": "FiscalNote is a better way for organizations to manage the state, federal, and international issues that affect them most.",
@@ -12574,13 +12854,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-fiscal-note",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-honey",
     "source": "plugandplay",
     "name": "Honey",
     "description": "Consumer software company that automates deal and product discovery.",
@@ -12611,13 +12891,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-honey",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-lending-club",
     "source": "plugandplay",
     "name": "Lending Club",
     "description": "Lending Club is an online financial community that brings together creditworthy borrowers and savvy investors.",
@@ -12650,6 +12930,7 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-lending-club",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -12657,7 +12938,6 @@
     "websiteMovedTo": "happen.com"
   },
   {
-    "id": "plugandplay-paypal",
     "source": "plugandplay",
     "name": "PayPal",
     "description": "PayPal provides online payment solutions to its users worldwide.",
@@ -12690,11 +12970,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-paypal",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-quantenna-communications",
     "source": "plugandplay",
     "name": "Quantenna Communications",
     "description": "Quantenna is a global leader and innovator of leading-edge performance Wi-Fi solutions.",
@@ -12727,13 +13007,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-quantenna-communications",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-soundhound",
     "source": "plugandplay",
     "name": "SoundHound",
     "description": "SoundHound is an innovator in voice-enabled AI and conversational intelligence technologies.",
@@ -12766,13 +13046,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-soundhound",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-truebill",
     "source": "plugandplay",
     "name": "Truebill",
     "description": "Truebill is the first platform that allows users to find, track and manage their subscription services and recurring bills.",
@@ -12828,6 +13108,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-truebill",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -12835,13 +13116,12 @@
     "sameAs": [
       "yc-truebill"
     ],
+    "foundersFrom": "yc-truebill",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "rocketmoney.com",
-    "foundersFrom": "yc-truebill"
+    "websiteMovedTo": "rocketmoney.com"
   },
   {
-    "id": "plugandplay-n26",
     "source": "plugandplay",
     "name": "N26",
     "description": "N26 is a Berlin-based fintech company that enables its customers to manage their bank accounts through their smartphones.",
@@ -12874,6 +13154,7 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-n26",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12932,7 +13213,6 @@
     ]
   },
   {
-    "id": "plugandplay-guardant-health",
     "source": "plugandplay",
     "name": "Guardant Health",
     "description": "Guardant Health is committed to positively and significantly impacting patient health through technology breakthroughs in oncology.",
@@ -12963,6 +13243,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-guardant-health",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12987,7 +13268,6 @@
     ]
   },
   {
-    "id": "plugandplay-starcloud",
     "source": "plugandplay",
     "name": "Starcloud",
     "description": "Starcloud (fka Lumen Orbit) is building a network of megawatt-scale data centers in space, scalable to gigawatt capacity.",
@@ -13043,6 +13323,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-starcloud",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -13050,13 +13331,12 @@
     "sameAs": [
       "yc-starcloud"
     ],
+    "foundersFrom": "yc-starcloud",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@starcloud.com",
-    "foundersFrom": "yc-starcloud"
+    "contactEmail": "info@starcloud.com"
   },
   {
-    "id": "plugandplay-decagon",
     "source": "plugandplay",
     "name": "Decagon",
     "description": "Decagon provides AI agents that autonomously resolve complex customer support queries, integrating seamlessly with existing systems to enhance operational efficiency.",
@@ -13089,13 +13369,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-decagon",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-sourcegraph",
     "source": "plugandplay",
     "name": "Sourcegraph",
     "description": "Sourcegraph accelerates how software gets built, helping developers search, understand, and write code in complex codebases with AI.",
@@ -13128,6 +13408,7 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-sourcegraph",
     "country": "United States",
     "alsoIn": [
       "startx"
@@ -13139,7 +13420,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-happyrobot",
     "source": "plugandplay",
     "name": "HappyRobot",
     "description": "Automated communication. Built for logistics.",
@@ -13198,6 +13478,7 @@
       "state_province": "Germany",
       "country": "United States"
     },
+    "id": "plugandplay-happyrobot",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -13205,9 +13486,9 @@
     "sameAs": [
       "yc-happyrobot"
     ],
+    "foundersFrom": "yc-happyrobot",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-happyrobot",
     "rounds": [
       {
         "date": "2026-08-04",
@@ -13251,7 +13532,6 @@
     }
   },
   {
-    "id": "plugandplay-finn",
     "source": "plugandplay",
     "name": "finn",
     "description": "FINN offers flexible car subscriptions, providing an all-inclusive alternative to traditional car ownership or leasing.",
@@ -13284,6 +13564,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-finn",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13418,7 +13699,6 @@
     }
   },
   {
-    "id": "plugandplay-mesh",
     "source": "plugandplay",
     "name": "Mesh",
     "description": "The leading crypto payments network",
@@ -13451,11 +13731,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-mesh",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-eight-sleep",
     "source": "plugandplay",
     "name": "Eight Sleep",
     "description": "Eight Sleep is the world’s first sleep fitness company.",
@@ -13509,6 +13789,7 @@
       "state_province": "Japan",
       "country": "United States"
     },
+    "id": "plugandplay-eight-sleep",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -13529,7 +13810,6 @@
     ]
   },
   {
-    "id": "plugandplay-hippo-myhippo-com-2",
     "source": "plugandplay",
     "name": "Hippo",
     "description": "Hippo offers intuitive and proactive home insurance by taking a smarter, tech-driven approach.",
@@ -13562,6 +13842,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-hippo-myhippo-com-2",
     "country": "United States",
     "alsoIn": [],
     "sameAs": [
@@ -13572,7 +13853,6 @@
     "websiteMovedTo": "hippo.com"
   },
   {
-    "id": "plugandplay-tractable-tractable-ai-2",
     "source": "plugandplay",
     "name": "Tractable",
     "description": "We apply AI to assess, repair and protect cars and homes.",
@@ -13606,6 +13886,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-tractable-tractable-ai-2",
     "country": "United Kingdom",
     "alsoIn": [],
     "sameAs": [
@@ -13671,7 +13952,6 @@
     ]
   },
   {
-    "id": "plugandplay-eliyan",
     "source": "plugandplay",
     "name": "Eliyan",
     "description": "Eliyan manufactures semiconductor interconnects to accelerate chiplet-based systems.",
@@ -13704,6 +13984,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-eliyan",
     "country": "United States",
     "alsoIn": []
   },
@@ -14080,10 +14361,12 @@
     },
     "country": "Canada",
     "alsoIn": [
+      "plugandplay",
       "techstars"
     ],
     "sameAs": [
-      "techstars-kepler-communications"
+      "techstars-kepler-communications",
+      "plugandplay-kepler-communications"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -14438,6 +14721,58 @@
     },
     "country": "",
     "alsoIn": []
+  },
+  {
+    "source": "iterative",
+    "name": "Mercury",
+    "description": "Banking built for startups.",
+    "logo": "",
+    "website": "https://mercury.com",
+    "sourceUrl": "https://www.iterative.vc/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2020,
+    "program": "Iterative Summer 2020",
+    "programSlugs": [
+      "iterative"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Immad Akhund",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jason Zhang",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "iterative-mercury",
+    "country": "United States",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-mercury"
+    ],
+    "websiteFrom": "500-mercury",
+    "foundersFrom": "500-mercury"
   },
   {
     "id": "surge-airalo",

@@ -134,7 +134,7 @@
     "name": "Agritrack",
     "description": "Post-Harvest Perishable Food Quality Platform - Uses AI and Predictive Microbiology to Cut Operational Costs, Reduce Food Losses and Provide Trackability From Farm to Table",
     "logo": "",
-    "website": "",
+    "website": "https://agritrack.io/",
     "location": "Athens, Greece",
     "region": "",
     "subregion": "",
@@ -184,10 +184,17 @@
       "country": "Greece"
     },
     "country": "Greece",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "startupwiseguys"
+    ],
+    "sameAs": [
+      "cdl-agritrack",
+      "startupwiseguys-agritrack"
+    ],
+    "websiteFrom": "cdl-agritrack"
   },
   {
-    "id": "plugandplay-ferto",
     "source": "plugandplay",
     "name": "Ferto",
     "description": "Delivery app for whatever-you-can-think-of.",
@@ -220,13 +227,13 @@
       "state_province": "California",
       "country": "Greece"
     },
+    "id": "plugandplay-ferto",
     "country": "Greece",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-homli",
     "source": "plugandplay",
     "name": "HOMLI",
     "description": "Homli is an artificial intelligence-powered real estate firm that brings clarity to an industry that hasn't changed in decades.",
@@ -282,6 +289,7 @@
       "state_province": "California",
       "country": "Greece"
     },
+    "id": "plugandplay-homli",
     "country": "Greece",
     "alsoIn": [
       "yc"
@@ -292,7 +300,6 @@
     "foundersFrom": "yc-homli"
   },
   {
-    "id": "plugandplay-synthesites",
     "source": "plugandplay",
     "name": "Synthesites",
     "description": "Synthesites offers industrial automation and develops & distributes intelligent process monitoring systems for manufacturing industries.",
@@ -326,6 +333,7 @@
       "state_province": "Japan",
       "country": "Greece"
     },
+    "id": "plugandplay-synthesites",
     "country": "Greece",
     "alsoIn": []
   },
@@ -598,7 +606,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vlasis Tsezos",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Panos Tsakanikas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Nychas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Skrimpas",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -610,11 +639,14 @@
     },
     "country": "Greece",
     "alsoIn": [
+      "alchemist",
       "startupwiseguys"
     ],
     "sameAs": [
+      "alchemist-agritrack",
       "startupwiseguys-agritrack"
-    ]
+    ],
+    "foundersFrom": "alchemist-agritrack"
   },
   {
     "id": "startupwiseguys-agritrack",
@@ -641,7 +673,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vlasis Tsezos",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Panos Tsakanikas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Nychas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Skrimpas",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -653,11 +706,14 @@
     },
     "country": "Greece",
     "alsoIn": [
+      "alchemist",
       "cdl"
     ],
     "sameAs": [
+      "alchemist-agritrack",
       "cdl-agritrack"
-    ]
+    ],
+    "foundersFrom": "alchemist-agritrack"
   },
   {
     "id": "eic-phosprint-a-e",

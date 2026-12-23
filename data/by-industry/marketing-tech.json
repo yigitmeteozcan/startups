@@ -232,9 +232,9 @@
     "sameAs": [
       "500-digits"
     ],
+    "foundersFrom": "500-digits",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-digits"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-placester",
@@ -428,9 +428,23 @@
     "sameAs": [
       "500-appsamurai"
     ],
+    "foundersFrom": "500-appsamurai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-appsamurai"
+    "rounds": [
+      {
+        "date": "2017-07-06",
+        "stage": "Seed",
+        "amountEur": 882690,
+        "investors": [
+          "500 Istanbul",
+          "ACT Venture partners",
+          "Erdem Yurdanur",
+          "Tarkan Onar"
+        ],
+        "url": "https://funding.tech.eu/deals/C675CD0B-7698-4FD3-C611-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-remesh",
@@ -2725,9 +2739,9 @@
     "sameAs": [
       "500-contently"
     ],
+    "foundersFrom": "500-contently",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-contently"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-nevam-cx",
@@ -3002,9 +3016,9 @@
     "sameAs": [
       "500-trend"
     ],
+    "foundersFrom": "500-trend",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-trend"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-foundry",
@@ -3988,10 +4002,10 @@
       "500-whelp",
       "sparklabs-whelp"
     ],
+    "foundersFrom": "500-whelp",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@whelp.co",
-    "foundersFrom": "500-whelp"
+    "contactEmail": "hello@whelp.co"
   },
   {
     "id": "techstars-vascai",
@@ -7647,9 +7661,9 @@
     "sameAs": [
       "founderinstitute-autoparti-kiddo"
     ],
+    "foundersFrom": "founderinstitute-autoparti-kiddo",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "founderinstitute-autoparti-kiddo"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-zealous",
@@ -9106,7 +9120,6 @@
     ]
   },
   {
-    "id": "itucekirdek-glanceai",
     "source": "itucekirdek",
     "name": "GlanceAI",
     "description": "On our 3D Content Platform, you can quickly create 3D models from product images or videos, enrich user experience by adding our interactive 3D viewer to your website, produce high-quality video and visual content, and increase your conversion rates with 3D advertisements.",
@@ -9137,6 +9150,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-glanceai",
     "country": "Turkey",
     "alsoIn": []
   }

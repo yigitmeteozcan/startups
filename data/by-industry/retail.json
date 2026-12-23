@@ -2358,7 +2358,18 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2014-10-01",
+        "stage": "Seed",
+        "amountEur": 95367,
+        "investors": [
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/96F79BF7-A9B0-4222-B200-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-meadow",
@@ -4525,8 +4536,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2017
+    "alsoIn": [
+      "iterative"
+    ],
+    "founded": 2017,
+    "sameAs": [
+      "iterative-allure-systems"
+    ]
   },
   {
     "id": "yc-matagora",
@@ -11394,9 +11410,9 @@
       "500-zeew",
       "plugandplay-zeew"
     ],
+    "foundersFrom": "500-zeew",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-zeew",
     "rounds": [
       {
         "date": "2022-08-29",

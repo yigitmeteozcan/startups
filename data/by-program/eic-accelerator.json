@@ -5599,7 +5599,12 @@
         ],
         "url": "https://funding.tech.eu/deals/D9DCE05A-F4D6-46AE-84A6-C801D8396360"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 23,
+      "times": 3.9
+    }
   },
   {
     "id": "eic-fibritech",
@@ -7316,7 +7321,7 @@
     "id": "eic-alocalo",
     "source": "eic",
     "name": "Alocalo",
-    "description": ", Amazon, and opens a product site, alocalo’s search algorithm identifies the displayed product and suggests local retailers who provide the searched article.",
+    "description": "When somebody looks at a product on a shop such as Amazon, alocalo’s search algorithm identifies it and suggests local retailers who have it.",
     "logo": "",
     "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/190153016",
@@ -9317,6 +9322,24 @@
     ],
     "sameAs": [
       "plugandplay-codasip"
+    ],
+    "rounds": [
+      {
+        "date": "2018-12-04",
+        "stage": "Series A",
+        "amountEur": 8824568,
+        "investors": [
+          "Shenzhen Capital Group"
+        ],
+        "url": "https://funding.tech.eu/deals/B7042C21-603A-4BB7-D54D-08D91092C887"
+      },
+      {
+        "date": "2014-04-01",
+        "stage": "Series A",
+        "amountEur": 2030751,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/D5DB5C2A-BCC2-4138-D54C-08D91092C887"
+      }
     ]
   },
   {
@@ -11789,7 +11812,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alexandre Reeber",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/alexandre-reeber/"
+      },
+      {
+        "name": "Chouaib Meziadi",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/chouaib-meziadi-884076150/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/core-biogenesis",
       "twitter": "",
@@ -11812,11 +11846,14 @@
     ],
     "country": "France",
     "alsoIn": [
+      "ef",
       "plugandplay"
     ],
     "sameAs": [
+      "ef-core-biogenesis",
       "plugandplay-core-biogenesis"
     ],
+    "foundersFrom": "ef-core-biogenesis",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -15738,7 +15775,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dr. Ryan Guterman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dr. Alexey Yakushenko",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -15760,7 +15808,13 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-faradaic-sensors"
+    ],
+    "foundersFrom": "alchemist-faradaic-sensors"
   },
   {
     "id": "eic-enduro-genetics",
@@ -16590,9 +16644,9 @@
     "sameAs": [
       "500-iris-ai"
     ],
+    "foundersFrom": "500-iris-ai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-iris-ai",
     "rounds": [
       {
         "date": "2024-05-29",
@@ -23665,7 +23719,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ilan Palacci",
+        "role": "Founding CEO",
+        "linkedin": "https://www.linkedin.com/in/ilan-palacci-463523bb/"
+      },
+      {
+        "name": "Amira Erokh",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/amira-errokh/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -23687,7 +23752,13 @@
       }
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-ever-dye"
+    ],
+    "foundersFrom": "ef-ever-dye"
   },
   {
     "id": "eic-qustomdot",
@@ -26351,9 +26422,9 @@
       "yc-turing-college",
       "startupwiseguys-turing-college"
     ],
+    "foundersFrom": "yc-turing-college",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-turing-college",
     "rounds": [
       {
         "date": "2021-09-06",
@@ -31415,7 +31486,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Oliver Piepenstock",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/oliver-piepenstock/"
+      },
+      {
+        "name": "Marcus Hott",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/marcus-hott-082227151/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -31438,11 +31520,14 @@
     ],
     "country": "Germany",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-noah-labs",
       "cdl-noah-labs"
     ],
+    "foundersFrom": "ef-noah-labs",
     "rounds": [
       {
         "date": "2025-02-20",
@@ -32104,7 +32189,7 @@
     "name": "Vivalyx",
     "description": "Vivalyx technology enables 3-4x organ pool expansion due to the organ resuscitation capabilities.",
     "logo": "",
-    "website": "",
+    "website": "https://vivalyx.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101218516",
     "location": "Cologne, Germany",
     "region": "",
@@ -32141,7 +32226,61 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-vivalyx"
+    ],
+    "websiteFrom": "cdl-vivalyx",
+    "rounds": [
+      {
+        "date": "2025-02-20",
+        "stage": "",
+        "amountEur": 8500000,
+        "investors": [
+          "European Innovation Council (EIC) Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/58AB50FD-212F-4249-ACBC-6F9B5896DDFC"
+      },
+      {
+        "date": "2024-04-30",
+        "stage": "Seed",
+        "amountEur": 5400000,
+        "investors": [
+          "TechVision Fund (TVF)"
+        ],
+        "url": "https://funding.tech.eu/deals/418AB027-E18B-4B73-B8CE-A8FC7577B56F"
+      },
+      {
+        "date": "2023-06-15",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Mario Goetze",
+          "Private investor"
+        ],
+        "url": "https://funding.tech.eu/deals/E6025B43-4664-491A-9955-6596E7E79917"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-11-06",
+        "title": "Hypothermic Kidney Machine Perfusion With Omnisol",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07920926"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-08-28",
+        "title": "Hypothermic Machine Perfusion With Omnisol of Deceased Donor Kidneys Prior to Transplantation",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07792317"
+      }
+    ]
   },
   {
     "id": "eic-invitris",
@@ -32209,10 +32348,10 @@
     "sameAs": [
       "yc-invitris"
     ],
+    "foundersFrom": "yc-invitris",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@invitris.com",
-    "foundersFrom": "yc-invitris"
+    "contactEmail": "contact@invitris.com"
   },
   {
     "id": "eic-nextkidney",
@@ -35587,7 +35726,7 @@
     "id": "eic-heycharge",
     "source": "eic",
     "name": "HeyCharge",
-    "description": ": SecureCharge FLEX: Offline, smart and inclusive EV charging propelling the electric mobility transition",
+    "description": "SecureCharge FLEX: Offline, smart and inclusive EV charging propelling the electric mobility transition",
     "logo": "",
     "website": "https://heycharge.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101297585",
@@ -35651,9 +35790,9 @@
     "sameAs": [
       "yc-heycharge"
     ],
+    "foundersFrom": "yc-heycharge",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-heycharge",
     "rounds": [
       {
         "date": "2026-02-18",
@@ -37394,7 +37533,7 @@
     "id": "eic-altris",
     "source": "eic",
     "name": "Altris",
-    "description": "-) Recycling Challenges – Complex designs and lack of standardized recycling processes Altris develops and produces Fennac™, a highly sodiated Prussian Blue Analogue (PBA) cathode active material (CAM) for Na-ion batteries, made from sodium-cyanide, iron sulfate, sodium hydroxide, and sulfuric acid.",
+    "description": "Recycling Challenges – Complex designs and lack of standardized recycling processes Altris develops and produces Fennac™, a highly sodiated Prussian Blue Analogue (PBA) cathode active material (CAM) for Na-ion batteries, made from sodium-cyanide, iron sulfate, sodium hydroxide, and sulfuric acid.",
     "logo": "",
     "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/101293932",
@@ -37738,7 +37877,7 @@
     "name": "Pixel Photonics",
     "description": "Plug-&-Play Superconducting Single-Photon Detection for Critical Applications",
     "logo": "",
-    "website": "",
+    "website": "https://pixelphotonics.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101297193",
     "location": "Muenster, Germany",
     "region": "",
@@ -37777,7 +37916,48 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-pixel-photonics"
+    ],
+    "websiteFrom": "cdl-pixel-photonics",
+    "rounds": [
+      {
+        "date": "2026-04-10",
+        "stage": "Seed",
+        "amountEur": 13500000,
+        "investors": [
+          "European Innovation Council (EIC) Accelerator",
+          "Federal Agency for Disruptive Innovation (SPRIND)",
+          "Futury Capital",
+          "High-Tech Gründerfonds (HTGF)",
+          "Kensho Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/BEA8941A-20B1-4C09-8EDD-9E47D1410DF2"
+      },
+      {
+        "date": "2025-02-07",
+        "stage": "Grant",
+        "amountEur": 1000000,
+        "investors": [
+          "German Federal Agency for Breakthrough Innovation (SPRIND)"
+        ],
+        "url": "https://funding.tech.eu/deals/34F88509-FDC4-4536-A620-DC1733403B84"
+      },
+      {
+        "date": "2022-03-29",
+        "stage": "",
+        "amountEur": 1450000,
+        "investors": [
+          "Hendrik Sabert",
+          "High-Tech Gründerfonds (HTGF)",
+          "Quantonation"
+        ],
+        "url": "https://funding.tech.eu/deals/43D28365-DFDA-4A42-8630-01B6493C9C6A"
+      }
+    ]
   },
   {
     "id": "eic-golana",
@@ -38632,7 +38812,12 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-planqc"
+    ]
   },
   {
     "id": "eic-syntetica",
@@ -38658,7 +38843,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Marco Bertone",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/marcobertone/"
+      },
+      {
+        "name": "Louis Monsigny",
+        "role": "Founding CTO",
+        "linkedin": "https://www.linkedin.com/in/louis-monsigny-706b5585"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -38680,7 +38876,13 @@
       }
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-syntetica"
+    ],
+    "foundersFrom": "ef-syntetica"
   },
   {
     "id": "eic-soihtu-dtx",

@@ -103,7 +103,7 @@
     "id": "alchemist-domos-labs",
     "source": "alchemist",
     "name": "Domos Labs",
-    "description": "-",
+    "description": "",
     "logo": "",
     "website": "",
     "location": "",
@@ -209,7 +209,7 @@
     "id": "alchemist-badgermaps",
     "source": "alchemist",
     "name": "BadgerMaps",
-    "description": "-",
+    "description": "",
     "logo": "",
     "website": "",
     "location": "",
@@ -284,6 +284,11 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [
+      "era"
+    ],
+    "sameAs": [
+      "era-eventable"
+    ]
   }
 ]

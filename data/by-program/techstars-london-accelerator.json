@@ -65,9 +65,9 @@
     "sameAs": [
       "yc-sendbird"
     ],
+    "foundersFrom": "yc-sendbird",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-sendbird"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-lifebit-biotech",
@@ -490,9 +490,9 @@
     "sameAs": [
       "surge-auquan"
     ],
+    "foundersFrom": "surge-auquan",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "surge-auquan",
     "rounds": [
       {
         "date": "2024-10-29",
@@ -825,7 +825,19 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-10-01",
+        "stage": "Series B",
+        "amountEur": 11020296,
+        "investors": [
+          "Route 66 Ventures",
+          "Transamerica Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/935ED728-F1E3-46B8-DE93-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-ubio-automation-cloud",
@@ -1322,9 +1334,9 @@
     "sameAs": [
       "500-playcanvas"
     ],
+    "foundersFrom": "500-playcanvas",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-playcanvas",
     "rounds": [
       {
         "date": "2014-11-01",
@@ -2008,7 +2020,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daan Weddepohl",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2459488",
       "twitter": "https://twitter.com/peerby",
@@ -2020,7 +2038,13 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": [],
+    "alsoIn": [
+      "founderinstitute"
+    ],
+    "sameAs": [
+      "founderinstitute-peerby"
+    ],
+    "foundersFrom": "founderinstitute-peerby",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -2169,7 +2193,28 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "Series A",
+        "amountEur": 4471622,
+        "investors": [
+          "Pentech Ventures",
+          "Propel Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/34FD6310-BCB7-468C-D738-08D91092C887"
+      },
+      {
+        "date": "2017-10-18",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Sistema VC"
+        ],
+        "url": "https://funding.tech.eu/deals/34F038EF-982F-4155-D737-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-gravel-ai",
@@ -2321,7 +2366,18 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2018-12-03",
+        "stage": "Seed",
+        "amountEur": 1760718,
+        "investors": [
+          "Vito Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/01FBE220-D89F-4D18-D559-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-vortex-iq",
@@ -3428,7 +3484,16 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@kipwise.com"
+    "contactEmail": "info@kipwise.com",
+    "rounds": [
+      {
+        "date": "2020-03-24",
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/BA6101A3-2440-45EB-E747-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-pixchange",
@@ -5159,7 +5224,25 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@teskalabs.com"
+    "contactEmail": "info@teskalabs.com",
+    "rounds": [
+      {
+        "date": "2015-08-01",
+        "stage": "Seed",
+        "amountEur": 337000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/88706EE8-9171-4102-A9A9-08D91092C887"
+      },
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 105461,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/348C42D4-3306-4209-A9AA-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-krater",

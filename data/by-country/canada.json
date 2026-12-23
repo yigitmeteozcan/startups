@@ -39,9 +39,11 @@
     },
     "country": "Canada",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "plugandplay"
     ],
     "sameAs": [
+      "plugandplay-kepler-communications",
       "cdl-kepler"
     ],
     "websiteStatus": "ok",
@@ -263,9 +265,9 @@
       "sosv-milk-moovement",
       "cdl-milk-moovement"
     ],
+    "foundersFrom": "sosv-milk-moovement",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-milk-moovement"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-skywatch",
@@ -1540,9 +1542,9 @@
     "sameAs": [
       "yc-senso"
     ],
+    "foundersFrom": "yc-senso",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-senso"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-inkblot-therapy",
@@ -1824,7 +1826,12 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-salient-energy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@salientenergyinc.com"
@@ -3156,7 +3163,12 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-hutsy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3248,9 +3260,9 @@
     "sameAs": [
       "sosv-namu-robotics"
     ],
+    "foundersFrom": "sosv-namu-robotics",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-namu-robotics"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-laibl",
@@ -3711,10 +3723,10 @@
       "yc-trexo-robotics",
       "cdl-trexo-robotics"
     ],
+    "foundersFrom": "yc-trexo-robotics",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@trexorobotics.com",
-    "foundersFrom": "yc-trexo-robotics",
     "milestones": [
       {
         "kind": "fda",
@@ -3794,9 +3806,9 @@
     "sameAs": [
       "sosv-treepz"
     ],
+    "foundersFrom": "sosv-treepz",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-treepz"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-roll-scooters",
@@ -7074,7 +7086,7 @@
     "id": "techstars-hazel",
     "source": "techstars",
     "name": "Hazel",
-    "description": "*TOP PITCH FROM DEMO DAY* // Hazel helps growing companies develop their managers. Better managers means increased retention and engagement from every employee.",
+    "description": "Hazel helps growing companies develop their managers. Better managers means increased retention and engagement from every employee.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/585c5692bbe36f991600000b/original/hazel-logo-sq.jpg",
     "website": "https://hazelhq.com",
     "location": "Vancouver, British Columbia, Canada",
@@ -7408,10 +7420,10 @@
     "sameAs": [
       "yc-outlit"
     ],
+    "foundersFrom": "yc-outlit",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@outlit.ai",
-    "foundersFrom": "yc-outlit"
+    "contactEmail": "hello@outlit.ai"
   },
   {
     "id": "techstars-apricotton",
@@ -7819,9 +7831,9 @@
     "sameAs": [
       "founderinstitute-asenion"
     ],
+    "foundersFrom": "founderinstitute-asenion",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "founderinstitute-asenion"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-engaiz",
@@ -8047,9 +8059,9 @@
       "500-synervoz",
       "cdl-synervoz"
     ],
+    "foundersFrom": "500-synervoz",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-synervoz"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-starbem",
@@ -10076,7 +10088,7 @@
     "name": "Flite Material Sciences",
     "description": "FLITE is developing a technique to prevent ice, rust and fouling on surfaces using clean lasers instead of toxic coatings.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5c45d9d8a36c1177cd000040/original/FLITE-1_%28small%29.jpg",
-    "website": "",
+    "website": "http://www.flite.tech",
     "location": "Montréal, Quebec, Canada",
     "region": "Americas",
     "subregion": "North America",
@@ -10106,7 +10118,15 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-flite-material-sciences"
+    ],
+    "websiteFrom": "plugandplay-flite-material-sciences",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-e-o-i-technologies",
@@ -10595,7 +10615,7 @@
     "name": "Babbly",
     "description": "Babbly is an AI-powered mobile platform that helps parents track their child's development using a baby's voice.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5f36e7c734a60d0abe000222/original/Logomark-symbol-blue.png",
-    "website": "",
+    "website": "https://babbly.co/",
     "location": "Toronto, Ontario, Canada",
     "region": "Americas",
     "subregion": "North America",
@@ -10626,7 +10646,13 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-babbly"
+    ],
+    "websiteFrom": "cdl-babbly"
   },
   {
     "id": "techstars-autonopia",
@@ -19336,8 +19362,13 @@
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
     "founded": 2022,
+    "sameAs": [
+      "cdl-lifestylerx"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -25409,7 +25440,7 @@
     "name": "Mycro Harvest",
     "description": "AI-powered mushroom farming for sustainable food and materials.",
     "logo": "",
-    "website": "",
+    "website": "https://www.mycroharvest.com/",
     "location": "Toronto",
     "region": "",
     "subregion": "",
@@ -25448,7 +25479,13 @@
       "investor": ""
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-mycro-harvest"
+    ],
+    "websiteFrom": "cdl-mycro-harvest"
   },
   {
     "id": "ef-triple",
@@ -25653,7 +25690,7 @@
     "id": "alchemist-faber",
     "source": "alchemist",
     "name": "Faber",
-    "description": "-",
+    "description": "",
     "logo": "",
     "website": "",
     "location": "Vancouver, BC, Canada",
@@ -26338,7 +26375,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-hutsy",
     "source": "plugandplay",
     "name": "Hutsy",
     "description": "Hutsy embeds AI in banks, providing efficient and personalized financial advice to enhance the customer experience.",
@@ -26361,23 +26397,28 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/hutsy",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/hutsyfinancial/",
+      "crunchbase": "https://crunchbase.com/organization/hutsy-4383"
     },
     "extra": {
       "city": "Calgary",
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-hutsy",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-hutsy"
+    ],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-twidlee",
     "source": "plugandplay",
     "name": "Twidlee",
     "description": "Twidlee is a platform for restaurants to offer time-sensitive flash deals to maximize sales in less busy hours.",
@@ -26410,13 +26451,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-twidlee",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-10adventures",
     "source": "plugandplay",
     "name": "10Adventures",
     "description": "Book personalized and custom vacations for about the cost of joining a group tour, find active and adventure tours in over 80 countries at 10Adventures",
@@ -26449,13 +26490,13 @@
       "state_province": "Austria",
       "country": "Canada"
     },
+    "id": "plugandplay-10adventures",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-sentry-water-tech",
     "source": "plugandplay",
     "name": "Sentry Water Tech",
     "description": "At SENTRY™, we care about the environment and making better decisions when treating water and wastewater.",
@@ -26488,13 +26529,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-sentry-water-tech",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-cellar-insights",
     "source": "plugandplay",
     "name": "Cellar Insights",
     "description": "We help potato growers protect their hard-earned crop in storage\nMonitor storage facility conditions on your mobile device and take action to prevent excessive shrink or rot with smart remote monitoring.",
@@ -26527,6 +26568,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-cellar-insights",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -26534,7 +26576,6 @@
     "contactEmail": "contact@cellarinsights.com"
   },
   {
-    "id": "plugandplay-axon4d-technologies",
     "source": "plugandplay",
     "name": "Axon4D Technologies",
     "description": "Axon4D Technologies is a technology company that specializes in fiberoptic sensor technology to enterprises worldwide.",
@@ -26567,6 +26608,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-axon4d-technologies",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -26574,7 +26616,6 @@
     "contactEmail": "info@axon4d.com"
   },
   {
-    "id": "plugandplay-protonintel",
     "source": "plugandplay",
     "name": "ProtonIntel",
     "description": "Hyperkalemia (high potassium) affects more than 3.7M Americans. Chronic Kidney Disease is the main cause & heart attacks are the main effect. Proton Intelligence is building the first real-time, on-demand potassium monitoring wearable",
@@ -26634,6 +26675,7 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-protonintel",
     "country": "Canada",
     "alsoIn": [
       "cdl",
@@ -26643,14 +26685,13 @@
       "sosv-protonintel",
       "cdl-proton-intelligence"
     ],
+    "foundersFrom": "sosv-protonintel",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "protonintelligence.com",
-    "contactEmail": "info@protonintel.com",
-    "foundersFrom": "sosv-protonintel"
+    "contactEmail": "info@protonintel.com"
   },
   {
-    "id": "plugandplay-c-zero",
     "source": "plugandplay",
     "name": "C-Zero",
     "description": "Low Cost Ethylene from Industrial Off-Gas",
@@ -26683,11 +26724,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-c-zero",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-truffle-systems",
     "source": "plugandplay",
     "name": "Truffle Systems",
     "description": "Automate your operations with omnichannel solutions for enterprise food & beverage.\nTransform your front of house with Truffle. Automate ordering and pickup, reduce labor costs, and deliver unforgettable guest experiences.",
@@ -26720,13 +26761,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-truffle-systems",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-slow-bottled-sunday",
     "source": "plugandplay",
     "name": "Slow Bottled Sunday",
     "description": "We upcycle undervalued produce into evolved condiments.",
@@ -26759,11 +26800,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-slow-bottled-sunday",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-kumu",
     "source": "plugandplay",
     "name": "Kumu",
     "description": "INNOVATING FOR SUSTAINABILITY\nWe are shaping the single-use plastic landscape of tomorrow using biomaterials from food, plants, and minerals.\nOur products are designed for transparency, biodegradability, and circularity.",
@@ -26796,13 +26837,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-kumu",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-biotwin-biotwin-ai",
     "source": "plugandplay",
     "name": "Biotwin",
     "description": "Biotwin AI preventive healthcare solutions empowers health professional by helping them better to detect, predict, and prevent changes in the health conditions of their patients.",
@@ -26836,13 +26877,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-biotwin-biotwin-ai",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-e2e-energy-solutions",
     "source": "plugandplay",
     "name": "E2E Energy Solutions",
     "description": "E2E Energy Solutions is a renewable energy company that designs and develops geothermal heat and power generation solutions.",
@@ -26875,13 +26916,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-e2e-energy-solutions",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-zeroin",
     "source": "plugandplay",
     "name": "ZeroIN",
     "description": "ZeroIN's Sweet Fiber, the most scalable and cost-efficient, sugar substitute consumers want.",
@@ -26914,6 +26955,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-zeroin",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -26923,7 +26965,6 @@
     ]
   },
   {
-    "id": "plugandplay-awakeai-inc",
     "source": "plugandplay",
     "name": "AwakeAI Inc.",
     "description": "The Next Generation of Computer Vision Platform",
@@ -26957,13 +26998,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-awakeai-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-beekeeping-innovations",
     "source": "plugandplay",
     "name": "Beekeeping innovations",
     "description": "Beekeeping Innovations is developing new technologies and partnerships to promote more sustainable beekeeping.",
@@ -26996,6 +27037,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-beekeeping-innovations",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -27003,7 +27045,6 @@
     "websiteMovedTo": "beekeepinginnovations.ca"
   },
   {
-    "id": "plugandplay-inversion-point",
     "source": "plugandplay",
     "name": "Inversion Point",
     "description": "Clean Air. Less Methane. One Technology.",
@@ -27036,13 +27077,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-inversion-point",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-dog-child",
     "source": "plugandplay",
     "name": "Dog Child",
     "description": "Dog Child is the leading home cooking recipe community for dog parents, providing nutritionist developed recipes and shoppable products.",
@@ -27075,13 +27116,13 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-dog-child",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-loop-parking-technologies-inc",
     "source": "plugandplay",
     "name": "Loop Parking Technologies Inc.",
     "description": "Loop Parking simplifies urban parking with with AI driven parking enforcement and with user-friendly app that let's users to reserve and swap their parking spots —a seamless solution for modern city living.",
@@ -27114,6 +27155,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-loop-parking-technologies-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -27121,7 +27163,6 @@
     "contactEmail": "info@loopparking.ca"
   },
   {
-    "id": "plugandplay-pivot-electric-machine-corp",
     "source": "plugandplay",
     "name": "Pivot Electric Machine Corp.",
     "description": "Reducing mining costs by converting diesel powered heavy haul trucks to battery electric power systems.",
@@ -27154,13 +27195,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-pivot-electric-machine-corp",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-vivent",
     "source": "plugandplay",
     "name": "ViVent",
     "description": "Thinking beyond convention. Developing methane emission reduction solutions",
@@ -27193,11 +27234,11 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-vivent",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-xatoms",
     "source": "plugandplay",
     "name": "Xatoms",
     "description": "Xatoms utilizes AI and quantum chemistry to accurately predict 3D models of photocatalytic structures, aiding in cleaning polluted waters across the globe.",
@@ -27230,6 +27271,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-xatoms",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -27256,7 +27298,6 @@
     ]
   },
   {
-    "id": "plugandplay-yadag",
     "source": "plugandplay",
     "name": "Yadag",
     "description": "Connecting Farmers and Seasonal Workers to Secure Food Production Success.",
@@ -27289,13 +27330,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-yadag",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-centro-commerce",
     "source": "plugandplay",
     "name": "Centro Commerce",
     "description": "Centro is a procurement AI platform that automates, visualizes, and coordinates the full procurement process.",
@@ -27328,6 +27369,7 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-centro-commerce",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -27335,7 +27377,6 @@
     "websiteMovedTo": "store.flpublishers.net"
   },
   {
-    "id": "plugandplay-advanced-symbolics",
     "source": "plugandplay",
     "name": "Advanced Symbolics",
     "description": "Proudly disrupting traditional market research, polling, and behavioural research.",
@@ -27368,6 +27409,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-advanced-symbolics",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -27375,7 +27417,6 @@
     "websiteMovedTo": "askpolly.ai"
   },
   {
-    "id": "plugandplay-redeo-api",
     "source": "plugandplay",
     "name": "Redeo API",
     "description": "We streamline interactions with primary care providers for insurance companies.",
@@ -27408,13 +27449,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-redeo-api",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-the-rubic",
     "source": "plugandplay",
     "name": "The Rubic",
     "description": "The Rubic offers high-end service robotics solutions embedded with AI to resolve issues and increase productivity of your dense warehouse and fulfillment centers",
@@ -27447,6 +27488,7 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-the-rubic",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -27458,7 +27500,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-sonance-ai",
     "source": "plugandplay",
     "name": "Sonance AI",
     "description": "Ultrasound simplified with Artificial Intelligence",
@@ -27492,11 +27533,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-sonance-ai",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-nanoterratech-advanced-materials-inc",
     "source": "plugandplay",
     "name": "NanoTerraTech Advanced Materials Inc.",
     "description": "NanoTerraTech creates BIO-Graphite for the EV Battery Markets from sustainable Forestry Biomass Waste.",
@@ -27529,11 +27570,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-nanoterratech-advanced-materials-inc",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-blackfern-data",
     "source": "plugandplay",
     "name": "Blackfern Data",
     "description": "We aim to reduce the workload of business owners and staff by automating key workflows and bringing AI Teammates© that can perform intelligent tasks at your command.",
@@ -27566,13 +27607,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-blackfern-data",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-solace-power",
     "source": "plugandplay",
     "name": "Solace Power",
     "description": "Solace challenges traditional wired power architectures with a wireless power, sense and data platform based on proprietary technology.",
@@ -27605,13 +27646,13 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-solace-power",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-singularity-health-canada",
     "source": "plugandplay",
     "name": "Singularity Health Canada",
     "description": "The right information at an accurate moment can save lives.",
@@ -27645,13 +27686,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-singularity-health-canada",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-statera-medical",
     "source": "plugandplay",
     "name": "Statera Medical",
     "description": "Orthopedic and Medical Device, Shoulder joint replacement implants",
@@ -27684,13 +27725,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-statera-medical",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-abazyne",
     "source": "plugandplay",
     "name": "ABAzyne",
     "description": "ABAzyne is a Canadian agriculture bioscience company that develops leading patented synthetic Abscisic Acid (ABA).analogs for plant growth regulation applications.",
@@ -27723,6 +27764,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-abazyne",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -27730,7 +27772,6 @@
     "contactEmail": "info@abazyne.com"
   },
   {
-    "id": "plugandplay-coala-energy",
     "source": "plugandplay",
     "name": "Coala Energy",
     "description": "Sustainable heat sources",
@@ -27763,11 +27804,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-coala-energy",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-cence-power-inc",
     "source": "plugandplay",
     "name": "Cence Power Inc.",
     "description": "Industry leading direct current (DC) power distribution for LED lighting, telecom, and data centers",
@@ -27800,13 +27841,13 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-cence-power-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-varme-energy",
     "source": "plugandplay",
     "name": "Varme Energy",
     "description": "Varme is developing the future of the Waste-to-Energy sector with integrated carbon capture",
@@ -27839,13 +27880,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-varme-energy",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-basetwo-ai",
     "source": "plugandplay",
     "name": "Basetwo AI",
     "description": "Next-generation AI platform for highly regulated & complex engineering environments",
@@ -27879,6 +27920,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-basetwo-ai",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -27886,7 +27928,6 @@
     "contactEmail": "contact@basetwo.ai"
   },
   {
-    "id": "plugandplay-tuuli",
     "source": "plugandplay",
     "name": "Tuuli",
     "description": "Getting greener materials into building construction",
@@ -27919,13 +27960,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-tuuli",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-nova",
     "source": "plugandplay",
     "name": "Nova",
     "description": "All-in-one collaboration workspace where teams can manage the whole collaborative process from start to finish.",
@@ -27958,6 +27999,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-nova",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -27965,7 +28007,6 @@
     "contactEmail": "contact@novatools.org"
   },
   {
-    "id": "plugandplay-momentum-materials-solutions",
     "source": "plugandplay",
     "name": "Momentum Materials Solutions",
     "description": "Momentum Materials Solutions is bringing innovative materials to the hydrogen fuel cell market to drive performance and protect the planet.",
@@ -27998,11 +28039,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-momentum-materials-solutions",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-finofo",
     "source": "plugandplay",
     "name": "Finofo",
     "description": "End-to-end AP automation, global treasury, and faster receivables in one-click.",
@@ -28035,13 +28076,13 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-finofo",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-guideline-fyi",
     "source": "plugandplay",
     "name": "Guideline FYI",
     "description": "Enhance the traveller's experience by providing instant airport and airline information. No app required.",
@@ -28074,11 +28115,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-guideline-fyi",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-lupin-platform-inc",
     "source": "plugandplay",
     "name": "Lupin Platform Inc",
     "description": "Establishment of a Lupin ecosystem in Canada, from sustainable farming to producing safe food for consumers.",
@@ -28111,11 +28152,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-lupin-platform-inc",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-biooilsolv",
     "source": "plugandplay",
     "name": "BioOilSolv",
     "description": "Revolutionizing bitumen recovery with biomass-derived solvents produced from forestry and agricultural biomass",
@@ -28148,11 +28189,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-biooilsolv",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-linda-lifetech",
     "source": "plugandplay",
     "name": "LINDA Lifetech",
     "description": "LINDA is a platform that helps doctors and healthcare professionals in the early detection of breast cancer",
@@ -28186,6 +28227,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-linda-lifetech",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -28197,7 +28239,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-walli-hr",
     "source": "plugandplay",
     "name": "Walli HR",
     "description": "Walli uses an AI copilot to make HR easier, faster, and more impactful.",
@@ -28230,11 +28271,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-walli-hr",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-riskmind-ai",
     "source": "plugandplay",
     "name": "RiskMind AI",
     "description": "RiskMind AI helps insurers and brokers extract unstructured data from insurance documents and makes it accessible via a \"chat gpt-like\" interface to boost productivity, service quality & decision making.",
@@ -28267,13 +28308,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-riskmind-ai",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-cyclecarbone",
     "source": "plugandplay",
     "name": "CycleCarbone",
     "description": "CycleCarbone's carbon capture technology makes use of potassium carbonate in water, a harmless salt solution",
@@ -28306,6 +28347,7 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-cyclecarbone",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -28313,7 +28355,6 @@
     "contactEmail": "info@cyclecarbone.com"
   },
   {
-    "id": "plugandplay-qube-technologies",
     "source": "plugandplay",
     "name": "Qube Technologies",
     "description": "Detect, Measure, Reduce. Emissions management through continuous monitoring.",
@@ -28346,6 +28387,7 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-qube-technologies",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -28353,7 +28395,6 @@
     "contactEmail": "info@qubeiot.com"
   },
   {
-    "id": "plugandplay-verano-ai",
     "source": "plugandplay",
     "name": "Verano.AI",
     "description": "Regulatory Compliance Made AI Smart",
@@ -28386,13 +28427,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-verano-ai",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-quantolio",
     "source": "plugandplay",
     "name": "Quantolio",
     "description": "Augmenting the investment management process through AI & ML",
@@ -28425,6 +28466,7 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-quantolio",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -28432,7 +28474,6 @@
     "contactEmail": "sales@quantolio.com"
   },
   {
-    "id": "plugandplay-grohere",
     "source": "plugandplay",
     "name": "GroHERE",
     "description": "groHERE is a total controlled environment agriculture company, using vertical growing technology, scaling up to deliver fresh, premium grade, locally grown strawberries to Albertans.",
@@ -28465,13 +28506,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-grohere",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-wave-view-imaging",
     "source": "plugandplay",
     "name": "Wave View Imaging",
     "description": "Wave View Imaging is developing pain free and timely breast imaging to support the early detection of breast cancer.",
@@ -28505,13 +28546,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-wave-view-imaging",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-modoru",
     "source": "plugandplay",
     "name": "Modoru",
     "description": "Modoru is a SaaS platform that helps F&B chains build fully customised, frictionless and data-driven circular reusable packaging systems",
@@ -28544,13 +28585,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-modoru",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-novaceneai",
     "source": "plugandplay",
     "name": "NovaceneAI",
     "description": "NovaceneAI helps organizations couple their data with AI and machine learning to optimize business objectives.",
@@ -28583,13 +28624,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-novaceneai",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-elderprime-solutions-inc",
     "source": "plugandplay",
     "name": "ElderPRIME Solutions Inc",
     "description": "ElderPRIME is health management for aging adults and their families.",
@@ -28623,6 +28664,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-elderprime-solutions-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -28630,7 +28672,6 @@
     "websiteMovedTo": "primehealthapp.com"
   },
   {
-    "id": "plugandplay-eleat-technologies-inc",
     "source": "plugandplay",
     "name": "Eleat Technologies Inc.",
     "description": "Eleat is revolutionizing the dining experience with a comprehensive mobile app that seamlessly connects food enthusiasts with restaurants while empowering businesses with advanced management tools",
@@ -28663,6 +28704,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-eleat-technologies-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -28670,7 +28712,6 @@
     "websiteMovedTo": "eleat.app"
   },
   {
-    "id": "plugandplay-nurish-d-nutrimeals-inc",
     "source": "plugandplay",
     "name": "Nurish'd (Nutrimeals inc)",
     "description": "Transforming workplace wellness by combating diet-related chronic illnesses with our AI and dietitian-driven approach, seamlessly connecting users tailored food solutions.",
@@ -28703,13 +28744,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-nurish-d-nutrimeals-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-quantized-technologies",
     "source": "plugandplay",
     "name": "Quantized Technologies",
     "description": "A quantum communications startup using quantum tech to solve communication, information, and security challenges.",
@@ -28742,14 +28783,19 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-quantized-technologies",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-quantized-technologies-inc"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@quantizedtech.com"
   },
   {
-    "id": "plugandplay-aion-network",
     "source": "plugandplay",
     "name": "Aion Network",
     "description": "A powerful platform for building decentralized applications.",
@@ -28782,11 +28828,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-aion-network",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-vopay-international-inc",
     "source": "plugandplay",
     "name": "VoPay International Inc",
     "description": "VoPay is finance technology company offering full suite of enterprise payment and banking solutions.",
@@ -28819,13 +28865,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-vopay-international-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-responsive",
     "source": "plugandplay",
     "name": "Responsive",
     "description": "Responsive enhances advisor focus and productivity with Next Best Actions that strengthen relationships and revenue.",
@@ -28858,13 +28904,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-responsive",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-eaigle-inc",
     "source": "plugandplay",
     "name": "EAIGLE Inc.",
     "description": "EAIGLE is an E2E AI-powered computer vision platform that automates gate & yard functions.",
@@ -28897,6 +28943,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-eaigle-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -28904,7 +28951,6 @@
     "contactEmail": "contact@eaigle.com"
   },
   {
-    "id": "plugandplay-semantic-health",
     "source": "plugandplay",
     "name": "Semantic Health",
     "description": "Semantic Health is a healthcare data company using NLP and deep learning.",
@@ -28938,11 +28984,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-semantic-health",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-surebright",
     "source": "plugandplay",
     "name": "Surebright",
     "description": "SureBright embeds product warranties into the consumer purchase journey - think of it as an Apple Care-style warranty program for every product, from smartphones to mattresses.",
@@ -28990,6 +29036,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-surebright",
     "country": "Canada",
     "alsoIn": [
       "yc"
@@ -28997,13 +29044,12 @@
     "sameAs": [
       "yc-surebright"
     ],
+    "foundersFrom": "yc-surebright",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@surebright.com",
-    "foundersFrom": "yc-surebright"
+    "contactEmail": "hello@surebright.com"
   },
   {
-    "id": "plugandplay-quickly",
     "source": "plugandplay",
     "name": "Quickly",
     "description": "Save more, build more with early payments.",
@@ -29036,13 +29082,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-quickly",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-trulioo",
     "source": "plugandplay",
     "name": "Trulioo",
     "description": "Trulioo, the leading global identity & business verification service, provides instant electronic identity & business verification for 5 billion people and 250 million companies worldwide.",
@@ -29075,6 +29121,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-trulioo",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -29127,7 +29174,6 @@
     ]
   },
   {
-    "id": "plugandplay-gbatteries",
     "source": "plugandplay",
     "name": "Gbatteries",
     "description": "GBatteries is on a mission to enable electric vehicles to charge as fast as it takes to fill up a tank of gas.",
@@ -29167,6 +29213,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-gbatteries",
     "country": "Canada",
     "alsoIn": [
       "cdl",
@@ -29176,12 +29223,11 @@
       "yc-gbatteries",
       "cdl-gbatteries"
     ],
+    "foundersFrom": "yc-gbatteries",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-gbatteries"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-acerta",
     "source": "plugandplay",
     "name": "Acerta",
     "description": "Acerta is a software company that delivers machine learning technology to the manufacturing and automotive industries.",
@@ -29214,6 +29260,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-acerta",
     "country": "Canada",
     "alsoIn": [
       "cdl",
@@ -29227,7 +29274,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-sherpa-joinsherpa-com",
     "source": "plugandplay",
     "name": "Sherpa",
     "description": "Our vision is to enable global travel by providing every traveller with the information they need and documentation they require to move confidently and securely across borders.",
@@ -29261,13 +29307,13 @@
       "state_province": "China",
       "country": "Canada"
     },
+    "id": "plugandplay-sherpa-joinsherpa-com",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-railz",
     "source": "plugandplay",
     "name": "Railz",
     "description": "Railz API provides financial institutions and fintechs with instant, real-time access to their business customers’ financial data from different sources such as accounting, banking, tax and commerce to make better data-driven decisions",
@@ -29300,6 +29346,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-railz",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -29307,7 +29354,6 @@
     "websiteMovedTo": "fisglobal.com"
   },
   {
-    "id": "plugandplay-rocket-doctor",
     "source": "plugandplay",
     "name": "Rocket Doctor",
     "description": "Rocket Doctor is a telemedicine marketplace that enables physicians to bring an advanced doctor's office directly to patients’ homes.",
@@ -29341,11 +29387,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-rocket-doctor",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-syantra",
     "source": "plugandplay",
     "name": "Syantra",
     "description": "Syantra Inc. is a precision healthcare company changing the way cancer is detected and treated, starting with breast cancer.",
@@ -29379,6 +29425,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-syantra",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -29396,7 +29443,6 @@
     ]
   },
   {
-    "id": "plugandplay-anodyne-chemistries",
     "source": "plugandplay",
     "name": "Anodyne Chemistries",
     "description": "Anodyne is a carbon utilization company, transforming CO2 into carbon negative products for a climate positive future.",
@@ -29429,6 +29475,7 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-anodyne-chemistries",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -29436,7 +29483,6 @@
     "contactEmail": "info@anodynechemistries.com"
   },
   {
-    "id": "plugandplay-flexibl",
     "source": "plugandplay",
     "name": "Flexibl",
     "description": "Flexibl is a payment intelligence platform for software providers who have integrated payments.",
@@ -29469,6 +29515,7 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-flexibl",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -29480,7 +29527,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-green-edge-computing-aka-gecco",
     "source": "plugandplay",
     "name": "Green Edge Computing (aka GECCO)",
     "description": "GECCO has developed a disruptive multi-server edge computing platform that is 90% smaller and 75% more power efficient than existing technologies while also being ruggedized and designed to specifically meet the unique needs and challenges of edge computing.",
@@ -29513,13 +29559,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-green-edge-computing-aka-gecco",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-attest-laboratories",
     "source": "plugandplay",
     "name": "Attest Laboratories",
     "description": "Next generation metabolite biomarker testing for diabetes and other metabolic conditions. KNOW. NOW.",
@@ -29553,11 +29599,11 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-attest-laboratories",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-simmunome-ai",
     "source": "plugandplay",
     "name": "Simmunome AI",
     "description": "Increasing Clinical Trial Efficacy, One Disease at a Time",
@@ -29591,13 +29637,13 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-simmunome-ai",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-alto",
     "source": "plugandplay",
     "name": "Alto",
     "description": "Reshaping Home Care Delivery",
@@ -29631,6 +29677,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-alto",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -29642,7 +29689,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-owl-labs-inc",
     "source": "plugandplay",
     "name": "Owl Labs Inc.",
     "description": "owl.co is a fraud detection platform empowering insurers to streamline disability claims management and to unlock millions of dollars in reserves. By analyzing external data from thousands of databases, owl.co flags upto 4x more suspicious activities than manual processes.",
@@ -29675,11 +29721,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-owl-labs-inc",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-zerokey",
     "source": "plugandplay",
     "name": "ZeroKey",
     "description": "ZeroKey is a hardware-startup offering IIoT products based on its breakthrough hyper-accurate 3D localisation technology, Smart Space.",
@@ -29712,13 +29758,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-zerokey",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-symend",
     "source": "plugandplay",
     "name": "Symend",
     "description": "Maximize recovery and retention rates—debt collection software that works: Symend delivers hyper-personalized customer engagement that drives repayment and fosters loyalty.",
@@ -29751,13 +29797,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-symend",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-emagin-acq-by-innovyze",
     "source": "plugandplay",
     "name": "EMAGIN (acq. by Innovyze)",
     "description": "Artificial Intelligence for water and wastewater systems.",
@@ -29790,6 +29836,7 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-emagin-acq-by-innovyze",
     "status": "acquired",
     "acquirer": "Innovyze",
     "country": "Canada",
@@ -29798,7 +29845,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-properly-goproperly-com",
     "source": "plugandplay",
     "name": "Properly",
     "description": "Residential real estate marketplace",
@@ -29815,7 +29861,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -29831,14 +29877,17 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-properly-goproperly-com",
     "country": "Canada",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-properly-properly-ca"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "pine.ca"
   },
   {
-    "id": "plugandplay-applyboard",
     "source": "plugandplay",
     "name": "ApplyBoard",
     "description": "ApplyBoard is a SaaS-enabled marketplace making it easy for international students to find matched programs and apply to top universities.",
@@ -29877,6 +29926,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-applyboard",
     "country": "Canada",
     "alsoIn": [
       "500"
@@ -29884,12 +29934,11 @@
     "sameAs": [
       "500-applyboard"
     ],
+    "foundersFrom": "500-applyboard",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-applyboard"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-quadfi",
     "source": "plugandplay",
     "name": "QuadFi",
     "description": "QuadFi is Fintech Startup that uses educational data and utilizes proprietary machine learning/AI algorithm to create a new risk rating methodology, to assess creadit worthiness of aplicants, in particular invisible credit groups (millennials, studnets and recent gards) in North America.",
@@ -29922,13 +29971,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-quadfi",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-nekso",
     "source": "plugandplay",
     "name": "Nekso",
     "description": "Nekso offers solutions for taxi lines, passengers, and drivers, which include ride hailing, payments, delivery, and freight.",
@@ -29961,13 +30010,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-nekso",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-madlipz",
     "source": "plugandplay",
     "name": "Madlipz",
     "description": "MadLipz lets users make instant voiceover and subtitle parodies to share with other people.",
@@ -30000,6 +30049,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-madlipz",
     "country": "Canada",
     "alsoIn": [
       "techstars"
@@ -30009,7 +30059,6 @@
     ]
   },
   {
-    "id": "plugandplay-gofor-delivers",
     "source": "plugandplay",
     "name": "GoFor Delivers",
     "description": "Get It Delivered Now. Express, Same-Day, or Scheduled on-demand services.",
@@ -30042,11 +30091,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-gofor-delivers",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-yourika",
     "source": "plugandplay",
     "name": "YOURIKA",
     "description": "YOURIKA is a conversational AI SaaS platfrom for learning",
@@ -30079,6 +30128,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-yourika",
     "country": "Canada",
     "alsoIn": [
       "techstars"
@@ -30091,7 +30141,6 @@
     "websiteMovedTo": "yourikalabs.com"
   },
   {
-    "id": "plugandplay-spocket",
     "source": "plugandplay",
     "name": "Spocket",
     "description": "Dropshipping marketplace serving 40,000 merchants",
@@ -30124,6 +30173,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-spocket",
     "country": "Canada",
     "alsoIn": [
       "techstars"
@@ -30135,7 +30185,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ofbrains",
     "source": "plugandplay",
     "name": "OfBrains",
     "description": "Technology developer for biomarker discovery.",
@@ -30169,11 +30218,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-ofbrains",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-properly-properly-ca",
     "source": "plugandplay",
     "name": "Properly",
     "description": "Residential real estate marketplace",
@@ -30206,11 +30255,14 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-properly-properly-ca",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "plugandplay-properly-goproperly-com"
+    ]
   },
   {
-    "id": "plugandplay-futurefit-ai",
     "source": "plugandplay",
     "name": "FutureFit AI",
     "description": "We partner with companies and governments to help workers make faster, smarter, and more successful career transitions in the age of disruption and automation",
@@ -30243,6 +30295,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-futurefit-ai",
     "country": "Canada",
     "alsoIn": [
       "techstars"
@@ -30254,7 +30307,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-kiwime",
     "source": "plugandplay",
     "name": "KiwiMe",
     "description": "Platform for last mile delivery that simplifies the process for independent and enterprise retailers",
@@ -30287,11 +30339,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-kiwime",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-carbongraph",
     "source": "plugandplay",
     "name": "CarbonGraph",
     "description": "Discover and share the carbon footprint of your products.",
@@ -30324,13 +30376,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-carbongraph",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-terrazero",
     "source": "plugandplay",
     "name": "TerraZero",
     "description": "TerraZero is a metaverse agency that helps brands build experiences in the metaverse, by helping them with creation, deployment, and platform development.",
@@ -30363,13 +30415,13 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-terrazero",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-perceiv-ai",
     "source": "plugandplay",
     "name": "Perceiv AI",
     "description": "AI-driven precision medicine for clinical trials",
@@ -30403,11 +30455,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-perceiv-ai",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-lemurian-labs",
     "source": "plugandplay",
     "name": "Lemurian Labs",
     "description": "Lemurian Labs develops ultra-efficient, high performance programmable hardware accelerators for edge AI and robotics workloads.",
@@ -30440,13 +30492,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-lemurian-labs",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-release",
     "source": "plugandplay",
     "name": "ReLease",
     "description": "ReLease is a fintech platform that makes leases more flexible for tenants while ensuring stable cash flow for landlords.",
@@ -30479,13 +30531,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-release",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-brightspot",
     "source": "plugandplay",
     "name": "Brightspot",
     "description": "Brightspot distills leading content from some of the planet's most successful professional communities and leaders so that you can get the inside track on personal growth.",
@@ -30518,11 +30570,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-brightspot",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-astrus",
     "source": "plugandplay",
     "name": "Astrus",
     "description": "Automating Analog Layout for Integrated Circuit Design",
@@ -30555,13 +30607,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-astrus",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-obsidian",
     "source": "plugandplay",
     "name": "Obsidian",
     "description": "Obsidian is a powerful knowledge base that works on top of a local folder of plain text Markdown files.",
@@ -30594,13 +30646,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-obsidian",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-asset-direct",
     "source": "plugandplay",
     "name": "Asset Direct",
     "description": "Asset Direct is a groundbreaking global financial services marketplace",
@@ -30647,6 +30699,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-asset-direct",
     "country": "Canada",
     "alsoIn": [
       "sosv"
@@ -30654,12 +30707,11 @@
     "sameAs": [
       "sosv-asset-direct"
     ],
+    "foundersFrom": "sosv-asset-direct",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-asset-direct"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ashare",
     "source": "plugandplay",
     "name": "Ashare",
     "description": "Ashare is a financial services provider that makes personalized financial expertise inclusive and accessible for all employees.",
@@ -30692,6 +30744,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-ashare",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -30699,7 +30752,6 @@
     "contactEmail": "hello@joinashare.com"
   },
   {
-    "id": "plugandplay-autocoin",
     "source": "plugandplay",
     "name": "AutoCoin",
     "description": "Earn while you drive.",
@@ -30732,11 +30784,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-autocoin",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-passage",
     "source": "plugandplay",
     "name": "Passage",
     "description": "Our mission is to provide access to life-changing educational and career opportunities.",
@@ -30769,13 +30821,13 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-passage",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-latium-technologies",
     "source": "plugandplay",
     "name": "Latium Technologies",
     "description": "Bringing a better Industrial IOT Platform to the forefront of Heavy Industry.",
@@ -30808,6 +30860,7 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-latium-technologies",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -30815,7 +30868,6 @@
     "websiteMovedTo": "latiumfleet.com"
   },
   {
-    "id": "plugandplay-moment-energy",
     "source": "plugandplay",
     "name": "Moment Energy",
     "description": "Moment repurposese Electric Vehicle batteries to create Commercial & Industrial, Utility and Microgrid Energy Storage Systems",
@@ -30848,6 +30900,7 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-moment-energy",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -30855,7 +30908,6 @@
     "websiteMovedTo": "momentenergy.com"
   },
   {
-    "id": "plugandplay-cert-systems",
     "source": "plugandplay",
     "name": "CERT Systems",
     "description": "CERT Systems makes essential chemicals without fossil fuels.",
@@ -30888,13 +30940,13 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-cert-systems",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-zerosound",
     "source": "plugandplay",
     "name": "ZeroSound",
     "description": "Active Digital Noise Suppression for Industry & Urban Infrastructure",
@@ -30927,11 +30979,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-zerosound",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-carbomat",
     "source": "plugandplay",
     "name": "CarboMat",
     "description": "Transforming low-value waste by-products from Alberta into high-value carbon fiber.",
@@ -30964,6 +31016,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-carbomat",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -30976,7 +31029,6 @@
     "contactEmail": "info@carbomatinc.com"
   },
   {
-    "id": "plugandplay-aquasensing-incorporated",
     "source": "plugandplay",
     "name": "Aquasensing Incorporated",
     "description": "Water leak detection with battery-free wireless technology!",
@@ -31009,13 +31061,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-aquasensing-incorporated",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-hydron-energy",
     "source": "plugandplay",
     "name": "Hydron Energy",
     "description": "Hydron Energy is commercializing a technology to upgrade biogas and purify hydrogen at high efficiency and low cost.",
@@ -31048,11 +31100,11 @@
       "state_province": "Italy",
       "country": "Canada"
     },
+    "id": "plugandplay-hydron-energy",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-waste2h2",
     "source": "plugandplay",
     "name": "Waste2H2",
     "description": "Upcycling Waste to Low-Carbon Hydrogen",
@@ -31085,11 +31137,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-waste2h2",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-safetyscan-technologies",
     "source": "plugandplay",
     "name": "SafetyScan Technologies",
     "description": "30 second impairment screening for alcohol, drugs, and cognitive fatigue.",
@@ -31123,13 +31175,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-safetyscan-technologies",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-spero-analytics",
     "source": "plugandplay",
     "name": "Spero Analytics",
     "description": "Monitor anything, anywhere, all the time using Spero's off-the-grid environmental monitoring mesh networks.",
@@ -31162,11 +31214,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-spero-analytics",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-amb-ai",
     "source": "plugandplay",
     "name": "Amb.AI",
     "description": "Automated pipeline and sewer condition assessment software.",
@@ -31199,13 +31251,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-amb-ai",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-scient-analytics",
     "source": "plugandplay",
     "name": "Scient Analytics",
     "description": "Scient Analytics provides simplified data analytics tools that standardise the collection and processing of visual data.",
@@ -31238,6 +31290,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-scient-analytics",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -31245,7 +31298,6 @@
     "contactEmail": "contact@scient.ca"
   },
   {
-    "id": "plugandplay-novopower",
     "source": "plugandplay",
     "name": "NovoPower",
     "description": "Turning waste heat into clean power. Pioneering sustainable energy solutions.",
@@ -31278,13 +31330,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-novopower",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-neutral-markets",
     "source": "plugandplay",
     "name": "Neutral Markets",
     "description": "We develop, own and operate products and services that streamline trading in commodity markets.",
@@ -31317,13 +31369,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-neutral-markets",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-chemia-discovery-inc",
     "source": "plugandplay",
     "name": "Chemia Discovery Inc.",
     "description": "Advancing clean energy technologies through accelerated materials R&D.",
@@ -31356,6 +31408,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-chemia-discovery-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -31363,7 +31416,6 @@
     "contactEmail": "info@chemiadiscovery.com"
   },
   {
-    "id": "plugandplay-hythermal",
     "source": "plugandplay",
     "name": "Hythermal",
     "description": "Flexible Gas Separation Solutions.",
@@ -31396,6 +31448,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-hythermal",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -31403,7 +31456,6 @@
     "contactEmail": "info@hythermal.com"
   },
   {
-    "id": "plugandplay-careteam-technologies",
     "source": "plugandplay",
     "name": "Careteam Technologies",
     "description": "Careteam is a virtual care collaboration platform that works as a smart overlay across digital silos generating personalised plan of action for each patient and that everyone involved - from health teams to the patient and their family is on the same page.",
@@ -31437,13 +31489,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-careteam-technologies",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-aiimsense-inc",
     "source": "plugandplay",
     "name": "AiimSense Inc.",
     "description": "AiimSense develops portable brain scanners to turn expensive head scans with specialized procedures into real-time monitoring routine and preventative care at patient’s bedside.",
@@ -31476,13 +31528,13 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-aiimsense-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-the-care-group",
     "source": "plugandplay",
     "name": "The Care Group",
     "description": "CARE Group is a mental health technology organization committed to health optimization and saving lives using our innovative and proprietary portfolio of subscription-based (SaaS) software and virtual health services.",
@@ -31516,13 +31568,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-the-care-group",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ff-tech",
     "source": "plugandplay",
     "name": "ff-tech",
     "description": "Non-Invasive Wearable Continuous Blood Glucose Monitor (NICGM)",
@@ -31556,13 +31608,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-ff-tech",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-asima-health-inc",
     "source": "plugandplay",
     "name": "Asima Health Inc.",
     "description": "World's fastest, simplest and cheapest pan-cancer screening platform.",
@@ -31596,11 +31648,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-asima-health-inc",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-bluebell-village",
     "source": "plugandplay",
     "name": "blueBell Village",
     "description": "Restoring the personhood and independence of those living with dementia™",
@@ -31634,13 +31686,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-bluebell-village",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-symbiotic-ai",
     "source": "plugandplay",
     "name": "Symbiotic AI",
     "description": "Democratizing precision heart health.",
@@ -31674,13 +31726,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-symbiotic-ai",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-klinrisk",
     "source": "plugandplay",
     "name": "Klinrisk",
     "description": "Klinrisk finds progressive kidney disease early before kidney function is lost",
@@ -31714,13 +31766,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-klinrisk",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-carm-a-health",
     "source": "plugandplay",
     "name": "CARM&A Health",
     "description": "Empower healthcare with AI: Streamlined Assessments, Enhanced Efficiency and Improved Patient-Provider Communication",
@@ -31754,13 +31806,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-carm-a-health",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-wound3",
     "source": "plugandplay",
     "name": "Wound³",
     "description": "AI-Powered Mobile Wound Monitoring & Diagnosis",
@@ -31794,6 +31846,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-wound3",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -31801,7 +31854,6 @@
     "contactEmail": "inquiries@wound3.com"
   },
   {
-    "id": "plugandplay-amp-health",
     "source": "plugandplay",
     "name": "Amp Health",
     "description": "Help find your WHY to help support you to prevent diabetes",
@@ -31835,13 +31887,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-amp-health",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-innerzense",
     "source": "plugandplay",
     "name": "InnerZense",
     "description": "Your AI-Powered Wellness Buddy- My life-mission is to make you healthier and your day brighter.",
@@ -31875,13 +31927,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-innerzense",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-deep-breathe",
     "source": "plugandplay",
     "name": "Deep Breathe",
     "description": "Deep Breathe is lung ultrasound and deep learning medical technology company.",
@@ -31915,6 +31967,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-deep-breathe",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -31942,7 +31995,6 @@
     ]
   },
   {
-    "id": "plugandplay-relup",
     "source": "plugandplay",
     "name": "Relup",
     "description": "AI-powered solutions for Alzheimer’s disease and related dementias",
@@ -31976,13 +32028,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-relup",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-index-biosystems",
     "source": "plugandplay",
     "name": "Index Biosystems",
     "description": "Index is a genetic food system traceability solutions provider specializing in source-of-origin traceability and identity preservation.",
@@ -32015,6 +32067,7 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-index-biosystems",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -32027,7 +32080,6 @@
     "contactEmail": "info@indexbiosystems.com"
   },
   {
-    "id": "plugandplay-nuleaf-farms",
     "source": "plugandplay",
     "name": "NuLeaf Farms",
     "description": "NuLeaf Farms provides development and operation of automated indoor farming facilities to help communities with year-round food supply.",
@@ -32060,6 +32112,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-nuleaf-farms",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -32068,7 +32121,6 @@
     "contactEmail": "info@nuleaffarms.ca"
   },
   {
-    "id": "plugandplay-chromasense-technologies-inc",
     "source": "plugandplay",
     "name": "Chromasense Technologies Inc.",
     "description": "Sensing technologies to develop sensors from sustainable materials for applications in residential and industrial food safety settings",
@@ -32101,6 +32153,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-chromasense-technologies-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -32108,7 +32161,6 @@
     "contactEmail": "info@chromasense.ca"
   },
   {
-    "id": "plugandplay-urban-vertical-greens",
     "source": "plugandplay",
     "name": "Urban vertical greens",
     "description": "Urban Vertical Greens Inc. is a business corporation that provides Services in Agricultural Business planning, Vertical farming systems selection and setup, Location selection, SOPs to run systems",
@@ -32141,13 +32193,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-urban-vertical-greens",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-co2brew",
     "source": "plugandplay",
     "name": "CO2Brew",
     "description": "CO2Brew is decarbonizing the brewing industry using carbon capture and utilization technology.",
@@ -32180,6 +32232,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-co2brew",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -32191,7 +32244,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-candry-technologies",
     "source": "plugandplay",
     "name": "CanDry technologies",
     "description": "CanDry revolutionized the agri-food dehydration with its innovative and sustainable low-temperature technology. Our mission is to prevent the nutritional loss in drying of your food, that you deserve to eat!",
@@ -32224,13 +32276,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-candry-technologies",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-cashew-research",
     "source": "plugandplay",
     "name": "Cashew Research",
     "description": "We use progressive AI, mobile, video and data technologies bringing customer research into the modern era.",
@@ -32263,6 +32315,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-cashew-research",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -32274,7 +32327,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-seawise-innovative-packaging",
     "source": "plugandplay",
     "name": "Seawise Innovative Packaging",
     "description": "Specialize in custom insulated packaging for perishables. Creating custom sustainable solutions that are less expensive, perform better by up to 70%.",
@@ -32307,6 +32359,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-seawise-innovative-packaging",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -32319,7 +32372,6 @@
     "websiteMovedTo": "seawisepackaging.ca"
   },
   {
-    "id": "plugandplay-cut-cooking",
     "source": "plugandplay",
     "name": "Cut Cooking",
     "description": "GLUTEN FREE ARTISAN FLOUR",
@@ -32352,13 +32404,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-cut-cooking",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-top-dish",
     "source": "plugandplay",
     "name": "Top Dish",
     "description": "Top Dish increases the capacity utilization of restaurants by filling empty tables, simultaneously collecting key data metrics from guests, promoting restaurants on digital marketing platforms, and attracting first-time customers—all at a net-zero cost to the restaurant owner.",
@@ -32391,6 +32443,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-top-dish",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -32398,7 +32451,6 @@
     "contactEmail": "hello@topdish.ca"
   },
   {
-    "id": "plugandplay-doveka",
     "source": "plugandplay",
     "name": "Doveka",
     "description": "Agricultural IoT solutions for the coffee supply chain",
@@ -32431,13 +32483,13 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-doveka",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-carbon-one",
     "source": "plugandplay",
     "name": "Carbon One",
     "description": "Food & Beverage's Trusted Partner for Carbon Intelligence",
@@ -32470,13 +32522,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-carbon-one",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-maneva",
     "source": "plugandplay",
     "name": "Maneva",
     "description": "Maneva AI revolutionizes manufacturing by offering a superhuman digital workforce tailored to the industry's unique needs. Our AI empowers factories to streamline operations, cut costs, and enhance productivity.",
@@ -32509,6 +32561,7 @@
       "state_province": "Arizona",
       "country": "Canada"
     },
+    "id": "plugandplay-maneva",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -32521,7 +32574,6 @@
     "contactEmail": "sales@maneva.ai"
   },
   {
-    "id": "plugandplay-sitata",
     "source": "plugandplay",
     "name": "Sitata",
     "description": "Sitata has created the world’s leading travel safety platform by using machine learning to detect and notify travellers about threats or disruptions, and pairing it with personalized travel insurance and assistance.",
@@ -32554,6 +32606,7 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-sitata",
     "country": "Canada",
     "alsoIn": [
       "techstars"
@@ -32565,7 +32618,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-paladin-ai-inc",
     "source": "plugandplay",
     "name": "Paladin AI Inc.",
     "description": "Paladin AI is a pilot training data analytics company that accelerates pilot training, objectively qualified pilots, automates competency assessments and virtualizes instruction.",
@@ -32598,13 +32650,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-paladin-ai-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-smart-cocoon",
     "source": "plugandplay",
     "name": "Smart Cocoon",
     "description": "SmartCocoon's room-by-room climate control systems will save our residential clients up to 30% on energy costs and unleash revenues from data monetization for our B2B clients.",
@@ -32637,13 +32689,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-smart-cocoon",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-paytic",
     "source": "plugandplay",
     "name": "PayTic",
     "description": "Our SaaS is the only solution that enables banks and fintech to focus on scale while automating the burdensome and manual back-office tasks related to Payment/Card Operations and Compliance.",
@@ -32676,6 +32728,7 @@
       "state_province": "United Arab Emirates",
       "country": "Canada"
     },
+    "id": "plugandplay-paytic",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -32683,7 +32736,6 @@
     "websiteMovedTo": "paytic.ai"
   },
   {
-    "id": "plugandplay-rewardsx",
     "source": "plugandplay",
     "name": "RewardsX",
     "description": "RewardsX is an A.I to maximize credit card rewards and credit card rewards aggregator platform.",
@@ -32716,13 +32768,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-rewardsx",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-flap-insurance",
     "source": "plugandplay",
     "name": "Flap Insurance",
     "description": "Building an AI-powered distribution platform for insurance companies.",
@@ -32755,11 +32807,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-flap-insurance",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-argentium",
     "source": "plugandplay",
     "name": "Argentium",
     "description": "Lending innovation |AI-powered Document Processing Automation for Mortgage Lending",
@@ -32792,13 +32844,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-argentium",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-black-owl-systems-inc",
     "source": "plugandplay",
     "name": "Black Owl Systems Inc.",
     "description": "Black Owl Systems simplifies lease accounting for businesses of any size by offering software that automates calculations, reporting, and integrates with other business systems.",
@@ -32831,6 +32883,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-black-owl-systems-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -32838,7 +32891,6 @@
     "contactEmail": "sales@blackowlsystems.com"
   },
   {
-    "id": "plugandplay-quota",
     "source": "plugandplay",
     "name": "Quota",
     "description": "A place to compile, compare, and validate real time business data",
@@ -32871,13 +32923,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-quota",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-trueclaim-ai",
     "source": "plugandplay",
     "name": "Trueclaim.ai",
     "description": "Trueclaim.ai is an AI-powered software-as-a-service company that detects and estimates vehicle damages with photos.",
@@ -32910,6 +32962,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-trueclaim-ai",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -32917,7 +32970,6 @@
     "contactEmail": "contact@trueclaim.ai"
   },
   {
-    "id": "plugandplay-easework-ai",
     "source": "plugandplay",
     "name": "Easework AI",
     "description": "AI powered holistic intelligence and workflow automation suite for Procurement & Supply Chain (P2P, S2C)",
@@ -32950,13 +33002,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-easework-ai",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-aiphrodite-ai",
     "source": "plugandplay",
     "name": "aiphrodite.ai",
     "description": "aiphrodite.ai predicts ad performance via AI personas replicating your customers.",
@@ -32989,13 +33041,13 @@
       "state_province": "Germany",
       "country": "Canada"
     },
+    "id": "plugandplay-aiphrodite-ai",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-enu-ai",
     "source": "plugandplay",
     "name": "Enu AI",
     "description": "SQL editor that works like magic",
@@ -33028,13 +33080,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-enu-ai",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ground-truth-agriculture",
     "source": "plugandplay",
     "name": "Ground Truth Agriculture",
     "description": "Ground Truth Agriculture provides automated grain analysis for the supply chain, from farm to destination.",
@@ -33067,13 +33119,13 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-ground-truth-agriculture",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-queva",
     "source": "plugandplay",
     "name": "Queva",
     "description": "Wearable smart dog collar offering early detection and swift solutions to health and behavior issues.",
@@ -33106,11 +33158,11 @@
       "state_province": "Kansas",
       "country": "Canada"
     },
+    "id": "plugandplay-queva",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-gomove",
     "source": "plugandplay",
     "name": "GoMove",
     "description": "Gomove One is an AI-Powered Urban Logistics Platform for Big and Bulky Goods.",
@@ -33143,6 +33195,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-gomove",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -33154,7 +33207,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-custom-capacity",
     "source": "plugandplay",
     "name": "Custom Capacity",
     "description": "In stealth",
@@ -33187,6 +33239,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-custom-capacity",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -33194,7 +33247,6 @@
     "websiteMovedTo": "mosaicltl.com"
   },
   {
-    "id": "plugandplay-carbonrun",
     "source": "plugandplay",
     "name": "CarbonRun",
     "description": "Healthy Rivers. Healthy Planet. Naturally.",
@@ -33227,6 +33279,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-carbonrun",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -33234,7 +33287,6 @@
     "contactEmail": "info@carbonrun.io"
   },
   {
-    "id": "plugandplay-ionada",
     "source": "plugandplay",
     "name": "Ionada",
     "description": "Ionada manufactures membrane scrubbers that allow power plants and shipowners to continue burning low cost heavy fuel oils.",
@@ -33267,13 +33319,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-ionada",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-fex-energy",
     "source": "plugandplay",
     "name": "FeX Energy",
     "description": "Unleash the power of dense, stable, and safe zero carbon heat.",
@@ -33306,6 +33358,7 @@
       "state_province": "Türkiye",
       "country": "Canada"
     },
+    "id": "plugandplay-fex-energy",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -33318,7 +33371,6 @@
     "contactEmail": "info@fexenergy.com"
   },
   {
-    "id": "plugandplay-serenity-power-inc",
     "source": "plugandplay",
     "name": "Serenity Power Inc.",
     "description": "Serenity Power drives the clean energy transition using advanced Solid Oxide Fuel Cell (SOFC) technology, focusing on decarbonizing complex industries.",
@@ -33351,13 +33403,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-serenity-power-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ekstera",
     "source": "plugandplay",
     "name": "Ekstera",
     "description": "Convert any heat source into electricity.",
@@ -33390,6 +33442,7 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-ekstera",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -33401,7 +33454,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-shade-ai-inc",
     "source": "plugandplay",
     "name": "SHADE.ai Inc.",
     "description": "SHADE.ai aims to become the leading conversational intelligent GenAI Agent (GAA) by leveraging advanced Vertical Generative AI.",
@@ -33434,13 +33486,13 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-shade-ai-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-troes-corp",
     "source": "plugandplay",
     "name": "TROES Corp.",
     "description": "TROES is a Canadian company specializing in smart power energy storage technologies, products and solutions in a $170B market. We are an asset light tech company with systems powered by proprietary hardware & software tech which have been certified, commercialized and deployed globally.",
@@ -33473,13 +33525,13 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-troes-corp",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-mitrex-solar-cladding-and-railings",
     "source": "plugandplay",
     "name": "Mitrex: Solar Cladding and Railings",
     "description": "We are focused on making our planet more sustainable through the use of Mitrex Solar Technology. One building at a time.",
@@ -33512,6 +33564,7 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-mitrex-solar-cladding-and-railings",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -33519,7 +33572,6 @@
     "contactEmail": "info@mitrex.com"
   },
   {
-    "id": "plugandplay-armilla-ai",
     "source": "plugandplay",
     "name": "Armilla AI",
     "description": "Armilla AI protects organisations from AI risks.",
@@ -33552,11 +33604,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-armilla-ai",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-fleetmetrica",
     "source": "plugandplay",
     "name": "Fleetmetrica",
     "description": "Fleetmetrica's device-agnostic telematics analytics platform automates risk monitoring of vehicle fleets. Their emphasis on loss control using AI offers an enhancement to traditional insurance that effectively leverages telematics and regulatory data for better insurance outcomes for fleet owners.",
@@ -33589,11 +33641,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-fleetmetrica",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-reactiv",
     "source": "plugandplay",
     "name": "Reactiv",
     "description": "Reactiv is an AI-powered mobile app platform that builds you an iOS and Android shopping app.",
@@ -33626,6 +33678,7 @@
       "state_province": "Germany",
       "country": "Canada"
     },
+    "id": "plugandplay-reactiv",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -33633,7 +33686,6 @@
     "websiteMovedTo": "reactiv.ai"
   },
   {
-    "id": "plugandplay-uplinq",
     "source": "plugandplay",
     "name": "Uplinq",
     "description": "Uplinq enhances small business underwriting outcomes by integrating billions of data points and AI driven insights from over $1.4 Trillion in lending, helping small business lenders globally refine their decision-making processes.",
@@ -33666,13 +33718,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-uplinq",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-mesomat",
     "source": "plugandplay",
     "name": "MesoMat",
     "description": "MesoMat provides a tire management platform by combining proprietary tire-mounted sensors with cloud-based software.",
@@ -33705,6 +33757,7 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-mesomat",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -33716,7 +33769,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-mylia-ai",
     "source": "plugandplay",
     "name": "Mylia.ai",
     "description": "Mylia – Know vehicle risk in real time with AI",
@@ -33749,13 +33801,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-mylia-ai",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-lincoin-technologies-inc",
     "source": "plugandplay",
     "name": "Lincoin Technologies Inc.",
     "description": "Merging energy intelligence into high performance computing",
@@ -33788,13 +33840,13 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-lincoin-technologies-inc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-fabrisight",
     "source": "plugandplay",
     "name": "FabriSight",
     "description": "We help production teams uncover hidden capacity in manufacturing line using Vision AI",
@@ -33827,6 +33879,7 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-fabrisight",
     "country": "Canada",
     "alsoIn": [
       "cdl",
@@ -33840,7 +33893,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-flite-material-sciences",
     "source": "plugandplay",
     "name": "FLITE Material Sciences",
     "description": "FLITE has a patented technique to modify the surface of everyday materials to prevent rust, ice and fouling, using clean lasers instead of toxic or temporary coatings.",
@@ -33866,20 +33918,25 @@
       "linkedin": "https://www.linkedin.com/company/flite-material-sciences",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://crunchbase.com/organization/flite-material-sciences-corp"
     },
     "extra": {
       "city": "Singapore",
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-flite-material-sciences",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-flite-material-sciences"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-fibernx-technologies-inc",
     "source": "plugandplay",
     "name": "Fibernx Technologies Inc.",
     "description": "Fibernx transforms bitumen waste into sustainable, low-cost, high-quality carbon fibers and carbon nanofibers",
@@ -33912,6 +33969,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-fibernx-technologies-inc",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -33923,7 +33981,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-peekage",
     "source": "plugandplay",
     "name": "Peekage",
     "description": "A versatile product testing platform that delivers consumer insights and shopper marketing tools through targeted at-home product testing experiences.",
@@ -33956,6 +34013,7 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-peekage",
     "country": "Canada",
     "alsoIn": [
       "techstars"
@@ -33967,7 +34025,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-lite-1-microbial-colour-ltd",
     "source": "plugandplay",
     "name": "Lite-1: Microbial Colour Ltd.",
     "description": "Makes natural, non-toxic dyes from bio-waste by microbial fermentation.",
@@ -34000,17 +34057,21 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-lite-1-microbial-colour-ltd",
     "firstSeen": "2026-12-04",
     "country": "Canada",
+    "descriptionOriginal": "微生物によるバイオ発酵技術を用い、バイオ廃棄物から100%持続可能で無毒な天然色素・染料を製造",
     "alsoIn": [
       "cdl"
     ],
-    "descriptionOriginal": "微生物によるバイオ発酵技術を用い、バイオ廃棄物から100%持続可能で無毒な天然色素・染料を製造",
+    "sameAs": [
+      "plugandplay-lite-1",
+      "cdl-lite-1"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-lite-1",
     "source": "plugandplay",
     "name": "Lite-1",
     "description": "Makes natural, non-toxic dyes from bio-waste by microbial fermentation.",
@@ -34043,19 +34104,20 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-lite-1",
     "country": "Canada",
+    "descriptionOriginal": "微生物によるバイオ発酵技術を用い、バイオ廃棄物から100%持続可能で無毒な天然色素・染料を製造",
     "alsoIn": [
       "cdl"
     ],
-    "descriptionOriginal": "微生物によるバイオ発酵技術を用い、バイオ廃棄物から100%持続可能で無毒な天然色素・染料を製造",
     "sameAs": [
+      "plugandplay-lite-1-microbial-colour-ltd",
       "cdl-lite-1"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-nexodata-inc",
     "source": "plugandplay",
     "name": "Nexodata Inc.",
     "description": "Protecting enterprises from data loss, the most costly damage in ransomware attacks.",
@@ -34088,6 +34150,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-nexodata-inc",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -34097,7 +34160,6 @@
     ]
   },
   {
-    "id": "plugandplay-swirltex",
     "source": "plugandplay",
     "name": "Swirltex",
     "description": "Swirltex has developed a revolutionary membrane technology that can significantly improve wastewater treatment while facilitating water re-use for industrial applications. \"Buoyancy Based Membrane Filtration\" is designed as to increase efficiency and prolong membrane life, reducing costs.",
@@ -34130,6 +34192,7 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-swirltex",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -34139,7 +34202,6 @@
     ]
   },
   {
-    "id": "plugandplay-livestock-water-recycling",
     "source": "plugandplay",
     "name": "Livestock Water Recycling",
     "description": "LWR facilitates the transformation of manure and food waste from livestock and agriculture into fertilizers, Renewable Natural Gas, carbon credits, and clean water allowing food producers to maximize profits within the circular economy.",
@@ -34172,11 +34234,11 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-livestock-water-recycling",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-bluicity",
     "source": "plugandplay",
     "name": "Bluicity",
     "description": "Bluicity proactively reduces spoilage and waste in food and pharma logitics chain through IoT, SaaS and AI.",
@@ -34209,11 +34271,11 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-bluicity",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sultech-global-innovation-corp",
     "source": "plugandplay",
     "name": "Sultech Global Innovation Corp",
     "description": "MICRONIZED ELEMENTAL SULPHUR FOR CROP NUTRITION AND SOIL AMENDMENT",
@@ -34246,11 +34308,11 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-sultech-global-innovation-corp",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-clever-fruit-products",
     "source": "plugandplay",
     "name": "Clever Fruit Products",
     "description": "We are a developer of innovative fermented health ingredients for nutraceutical, supplement, and functional food brands.",
@@ -34283,11 +34345,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-clever-fruit-products",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-pathoscan-technologies",
     "source": "plugandplay",
     "name": "PathoScan Technologies",
     "description": "A revolutionary crop disease diagnostic tool",
@@ -34320,11 +34382,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-pathoscan-technologies",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-agriassure",
     "source": "plugandplay",
     "name": "Agriassure",
     "description": "Simplifying Agricultural Compliance with AI",
@@ -34357,11 +34419,11 @@
       "state_province": "Arizona",
       "country": "Canada"
     },
+    "id": "plugandplay-agriassure",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-agrivanna",
     "source": "plugandplay",
     "name": "Agrivanna",
     "description": "Agrivanna empowers beef farmers with AI-driven virtual fencing and livestock health management to cut costs, boost productivity, and simplify compliance.",
@@ -34394,11 +34456,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-agrivanna",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-bioeureka",
     "source": "plugandplay",
     "name": "Bioeureka",
     "description": "AI-powered image recognition technology for rapid pathogen identification.",
@@ -34431,11 +34493,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-bioeureka",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-opticag",
     "source": "plugandplay",
     "name": "OpticAg",
     "description": "OpticAg is a Canadian agtech startup founded in 2024 that provides an operating system for growers. Its platform consolidates agricultural data into a unified system, enabling farmers to optimize crop management and decision-making.",
@@ -34468,6 +34530,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-opticag",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -34477,7 +34540,6 @@
     ]
   },
   {
-    "id": "plugandplay-pulr-technologies",
     "source": "plugandplay",
     "name": "PULR Technologies",
     "description": "Sustainable Electronics Deeptech and SaaS that uses AI to predict the shelf life of perishables and recommend the right price just in time.",
@@ -34510,11 +34572,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-pulr-technologies",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-dinefind-ca",
     "source": "plugandplay",
     "name": "dinefind.ca",
     "description": "Discover Restaurant Options For Allergies & Special Diets",
@@ -34547,11 +34609,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-dinefind-ca",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-reach-orthopaedics-inc",
     "source": "plugandplay",
     "name": "Reach Orthopaedics Inc.",
     "description": "Reach Orthopaedics is developing a minimally invasive and joint preserving subacromial, scapular‑fixed shoulder implant to restore function in irreparable rotator cuff tears.",
@@ -34584,6 +34646,7 @@
       "state_province": "Indiana",
       "country": "Canada"
     },
+    "id": "plugandplay-reach-orthopaedics-inc",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -34593,7 +34656,6 @@
     ]
   },
   {
-    "id": "plugandplay-nuvessl",
     "source": "plugandplay",
     "name": "NuVessl",
     "description": "NuVessl unlocks the nutritional potential and bridges the absorption gap in the human body by using patented encapsulation processes powering active ingredients to realize their true potential. We are all natural, simple and promise top-shelf results to create new or enhance existing products.",
@@ -34626,11 +34688,11 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-nuvessl",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-enersion",
     "source": "plugandplay",
     "name": "Enersion",
     "description": "Enersion has invented a refrigerant free HVAC/Chiller that uses 70% less electricity.",
@@ -34663,11 +34725,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-enersion",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-cohesys",
     "source": "plugandplay",
     "name": "Cohesys",
     "description": "Cohesys develops novel biocompatible adhesives for surgical applications.",
@@ -34700,11 +34762,16 @@
       "state_province": "Indiana",
       "country": "Canada"
     },
+    "id": "plugandplay-cohesys",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-cohesys"
+    ]
   },
   {
-    "id": "plugandplay-conscia",
     "source": "plugandplay",
     "name": "Conscia",
     "description": "Conscia enables organizations to build and manage relevant omni-channel customer experiences with its content intelligence platform.",
@@ -34737,11 +34804,11 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-conscia",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-hatch-inc",
     "source": "plugandplay",
     "name": "Hatch Inc",
     "description": "Hatch Inc. provides human resource services.",
@@ -34772,11 +34839,11 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-hatch-inc",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-future-fertility",
     "source": "plugandplay",
     "name": "Future Fertility",
     "description": "Artificial intelligence (AI) med-tech startup focusing on reproductive potential of human eggs (oocytes).",
@@ -34810,6 +34877,7 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-future-fertility",
     "country": "Canada",
     "alsoIn": [],
     "milestones": [
@@ -34831,7 +34899,6 @@
     ]
   },
   {
-    "id": "plugandplay-xlynx",
     "source": "plugandplay",
     "name": "XlynX",
     "description": "XLYNX Materials is a chemical manufacturing company that develops diazirine-based molecules for commercial applications.",
@@ -34864,11 +34931,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-xlynx",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-creative-global-services-inc",
     "source": "plugandplay",
     "name": "Creative Global Services Inc",
     "description": "Specialized in electrical and thermal Insulation materials, includes Polyimide, PET, PTFE, F/G tapes & film, and converting services as well",
@@ -34901,11 +34968,11 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-creative-global-services-inc",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sonus-microsystems",
     "source": "plugandplay",
     "name": "Sonus Microsystems",
     "description": "Sonus Microsystems is a polymer-based ultrasound transducer technology firm.",
@@ -34938,6 +35005,7 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-sonus-microsystems",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -34947,7 +35015,6 @@
     ]
   },
   {
-    "id": "plugandplay-reforus",
     "source": "plugandplay",
     "name": "Reforus",
     "description": "Reforus is a disruptive, green-technology company producing advanced bio-based wood composites.",
@@ -34980,11 +35047,11 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-reforus",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-wuxly",
     "source": "plugandplay",
     "name": "Wuxly",
     "description": "Wuxly is a lifestyle brand that designs outerwear made to perform in the coldest forecast using animal friendly new age technical materials.",
@@ -35017,11 +35084,11 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-wuxly",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-terraverdae-bioworks",
     "source": "plugandplay",
     "name": "TerraVerdae BioWorks",
     "description": "TerraVerdae BioWorks is an innovative green materials and chemicals company dedicated to the development of sustainable products.",
@@ -35054,11 +35121,11 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-terraverdae-bioworks",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-mecademic",
     "source": "plugandplay",
     "name": "Mecademic",
     "description": "Mecademic designs and manufactures the most compact and precise industrial robots.",
@@ -35092,11 +35159,11 @@
       "state_province": "Japan",
       "country": "Canada"
     },
+    "id": "plugandplay-mecademic",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-oraq-ai",
     "source": "plugandplay",
     "name": "OraQ AI",
     "description": "OraQ AI is a clinical decision support system that empowers patients to improve wellness practice through a holistic approach.",
@@ -35129,11 +35196,11 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-oraq-ai",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-aux-labs",
     "source": "plugandplay",
     "name": "AuX Labs",
     "description": "The Future of Dairy Doesn’t Moo.",
@@ -35166,6 +35233,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-aux-labs",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -35175,7 +35243,6 @@
     ]
   },
   {
-    "id": "plugandplay-rozieai-journey",
     "source": "plugandplay",
     "name": "RozieAI Journey",
     "description": "RozieAI Journey uses intelligent orchestration informed by situational awareness to personalize travel experiences, increasing engagement, loyalty, and post-trip value.",
@@ -35208,11 +35275,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-rozieai-journey",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-workind",
     "source": "plugandplay",
     "name": "Workind",
     "description": "Workind helps organizations take care of their employees through a flexible and innovative benefits platform.",
@@ -35245,11 +35312,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-workind",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-tedy",
     "source": "plugandplay",
     "name": "Tedy",
     "description": "Boost hiring and retention with a flexible, personalized and automated Employee Lifestyle Expense Account",
@@ -35282,11 +35349,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-tedy",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-oasis-learning-ai",
     "source": "plugandplay",
     "name": "Oasis Learning AI",
     "description": "Oasis monitors communication across teams and systems to keep enterprise knowledge updated and accurate in real time, eliminating $50M+ per company, per year lost to manual, memory-based collateral updates.",
@@ -35319,6 +35386,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-oasis-learning-ai",
     "country": "Canada",
     "alsoIn": [
       "techstars"
@@ -35330,7 +35398,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-rnarevive",
     "source": "plugandplay",
     "name": "RNARevive",
     "description": "RNARevive is developing a next-generation RNA platform that enables long-lasting, low-dose protein therapeutics. Our lead candidates tackle the anti-aging and longevity space, targeting osteoporosis, age-related macular degeneration (AMD), and liver diseases.",
@@ -35363,11 +35430,11 @@
       "state_province": "Indiana",
       "country": "Canada"
     },
+    "id": "plugandplay-rnarevive",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-aslan-renewables-inc",
     "source": "plugandplay",
     "name": "Aslan Renewables Inc.",
     "description": "Adds modular hydropower to existing dams without power plants: fast, cheap, distributed baseload.",
@@ -35400,10 +35467,49 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-aslan-renewables-inc",
     "firstSeen": "2026-12-04",
     "country": "Canada",
+    "descriptionOriginal": "既存の未発電ダムへの組立式水力レトロフィットにより、早いかつ安い分散型ベースロード電源を実現する。",
+    "alsoIn": []
+  },
+  {
+    "id": "sosv-topologiq-topologiq-ai",
+    "source": "sosv",
+    "name": "TopologiQ",
+    "description": "Building microprocessors/supercomputers for real-time edge compute",
+    "logo": "https://res.cloudinary.com/sosv-development/image/upload/v1793030821/studio-production/companies/zt3tgsvitcmrakmhrdvu.png?_a=BACMTiGT",
+    "website": "https://www.topologiq.ai/",
+    "sourceUrl": "https://sosv.com/company/topologiq-1-2/",
+    "location": "Toronto",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "SOSV",
+    "programSlugs": [
+      "sosv"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/topologiq-inc",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Canada",
     "alsoIn": [],
-    "descriptionOriginal": "既存の未発電ダムへの組立式水力レトロフィットにより、早いかつ安い分散型ベースロード電源を実現する。"
+    "sameAs": [
+      "sosv-topologiq-topologiq-ai-2",
+      "sosv-topologiq-topologiq-ai-3"
+    ]
   },
   {
     "id": "sosv-topologiq-topologiq-ai-2",
@@ -35466,7 +35572,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/topologiq-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -38798,9 +38904,9 @@
     "sameAs": [
       "yc-alt-tex"
     ],
+    "foundersFrom": "yc-alt-tex",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-alt-tex"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-altiro-energy",
@@ -38942,9 +39048,9 @@
     "sameAs": [
       "yc-armilla-ai"
     ],
+    "foundersFrom": "yc-armilla-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-armilla-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-arylla",
@@ -39383,6 +39489,47 @@
     "foundersFrom": "sosv-ayrton-energy"
   },
   {
+    "id": "cdl-babbly",
+    "source": "cdl",
+    "name": "Babbly",
+    "description": "Babbly offers software for parents and health-care providers to monitor early speech-based cognitive development of children and provide personalized recommendations to address potential issues.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2020/06/Babbly_Alumni.png",
+    "website": "https://babbly.co/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/babbly/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Health"
+    ],
+    "year": 2019,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/villagetechnologies",
+      "twitter": "https://twitter.com/Get_Babbly",
+      "facebook": "https://facebook.com/getbabbly",
+      "crunchbase": "https://crunchbase.com/organization/babbly"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Canada",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-babbly"
+    ]
+  },
+  {
     "id": "cdl-barrelwise",
     "source": "cdl",
     "name": "BarrelWise",
@@ -39475,9 +39622,9 @@
     "sameAs": [
       "500-beatdapp"
     ],
+    "foundersFrom": "500-beatdapp",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-beatdapp"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-biomimir",
@@ -39570,9 +39717,9 @@
     "sameAs": [
       "yc-blockscope"
     ],
+    "foundersFrom": "yc-blockscope",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-blockscope"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-bluenode",
@@ -40043,7 +40190,12 @@
       "country": ""
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-cohesys"
+    ]
   },
   {
     "id": "cdl-colab-software-inc",
@@ -40099,9 +40251,9 @@
     "sameAs": [
       "yc-colab"
     ],
+    "foundersFrom": "yc-colab",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-colab"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-connektica",
@@ -40534,9 +40686,9 @@
     "sameAs": [
       "yc-draftaid"
     ],
+    "foundersFrom": "yc-draftaid",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-draftaid"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-dynamik-therapies",
@@ -41364,9 +41516,9 @@
     "sameAs": [
       "yc-feroot-security"
     ],
+    "foundersFrom": "yc-feroot-security",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-feroot-security"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-fex-energy",
@@ -41549,9 +41701,9 @@
     "sameAs": [
       "500-fluent-ai"
     ],
+    "foundersFrom": "500-fluent-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-fluent-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-fluidai-formerly-nerv-technology",
@@ -41777,9 +41929,9 @@
       "yc-gbatteries",
       "plugandplay-gbatteries"
     ],
+    "foundersFrom": "yc-gbatteries",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-gbatteries"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-genecis-envirotech",
@@ -41826,10 +41978,10 @@
     "sameAs": [
       "yc-genecis-bio"
     ],
+    "foundersFrom": "yc-genecis-bio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@genecis.co",
-    "foundersFrom": "yc-genecis-bio"
+    "contactEmail": "info@genecis.co"
   },
   {
     "id": "cdl-geomate",
@@ -42243,10 +42395,10 @@
     "sameAs": [
       "yc-helpwear"
     ],
+    "foundersFrom": "yc-helpwear",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@helpwear.ca",
-    "foundersFrom": "yc-helpwear",
     "milestones": [
       {
         "kind": "trial",
@@ -42583,10 +42735,10 @@
     "sameAs": [
       "500-ingu"
     ],
+    "foundersFrom": "500-ingu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@ingu.com",
-    "foundersFrom": "500-ingu"
+    "contactEmail": "info@ingu.com"
   },
   {
     "id": "cdl-innerspace",
@@ -42642,9 +42794,9 @@
     "sameAs": [
       "500-innerspace"
     ],
+    "foundersFrom": "500-innerspace",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-innerspace"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-innovative-protein-technologies",
@@ -42971,10 +43123,12 @@
     },
     "country": "Canada",
     "alsoIn": [
+      "plugandplay",
       "techstars"
     ],
     "sameAs": [
-      "techstars-kepler-communications"
+      "techstars-kepler-communications",
+      "plugandplay-kepler-communications"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -43170,6 +43324,80 @@
     "alsoIn": []
   },
   {
+    "id": "cdl-lifestylerx",
+    "source": "cdl",
+    "name": "LifestyleRx",
+    "description": "LifestyleRx is a virtual care company focused on Type II diabetes reversal. In addition to providing patients with all the support and tools necessary to reverse their Type II diabetes, LifestyleRx specializes in increasing readiness-for-change and are focused on the 95% of patients with low self-efficacy, rather than only the 5% who are highly motivated. LifestyleRx uses existing reimbursement codes to work inside the system, adapt our common sense dietary approach to each patient, and use medication and other therapies that allow us to reach and help the 95% that others ignore.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/06/LifestyleRx-Logo.png",
+    "website": "https://lifestylerx.io/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/lifestylerx/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biomedical Engineering"
+    ],
+    "year": 2022,
+    "program": "Creative Destruction Lab Vancouver",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jason Kerkvliet",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/jason-kerkvliet-292685107",
+        "bio": "Founder and CEO, LifestyleRx. Recovering EMR founder, Princeton grad, delivering Type 2 Diabetes reversal to thousands of patients!",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a199473f09d01cbdd77dd1a2b7942a6702de78ca.jpg"
+      },
+      {
+        "name": "Brendan Byrne",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/brendan-byrne-17274b",
+        "bio": "Founder and Chief Medical Officer, LifestyleRx. Lifestyle medicine physician and serial entrepreneur. Husband, father (x3), runner, skier and outdoors enthusiast.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/49f9af9b2becb3cd6784d4cfef78aa6658b4fb5c.jpg"
+      },
+      {
+        "name": "Jack Hilliard",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/jackmhilliard",
+        "bio": "Seasoned CPA with years of experience growing, scaling and exiting tech-based companies.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/06c95531e8c805a0a18252c352b80e8e8efe0d64.jpg"
+      },
+      {
+        "name": "Daniel Pfingstgraef",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/pfingstgraef",
+        "bio": "Founder and CTO at LifestyleRx. Built my first EMR when I was 14 for my parent's audiology practice. Studied Computer Science at Western University (London, ON).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/498d9943f27dae35b45b09a228bbec525a28d147.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Canada",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-lifestylerx"
+    ],
+    "websiteFrom": "yc-lifestylerx",
+    "foundersFrom": "yc-lifestylerx",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
     "id": "cdl-linda-lifetech",
     "source": "cdl",
     "name": "LINDA Lifetech",
@@ -43307,6 +43535,50 @@
     ],
     "country": "Canada",
     "alsoIn": []
+  },
+  {
+    "id": "cdl-lite-1",
+    "source": "cdl",
+    "name": "Lite-1",
+    "description": "Lite-1 leverages the functions of microorganisms to manufacture 100% sustainable dyes in a closed, circular system. Lite-1 dyes fit directly into existing dye infrastructures to replace highly-pollutive, synthetic and non-scalable natural dyes with microbial dyes. This unique biotech platform allows industry players to prototype different variations of microbial dyes customised to their needs and minimise their environmental footprint.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/lite-1.jpg",
+    "website": "https://www.lite-1.bio/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/lite-1/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2023,
+    "program": "Creative Destruction Lab Vancouver",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/lite-1",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Canada",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-lite-1-microbial-colour-ltd",
+      "plugandplay-lite-1"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-lithologiq",
@@ -43468,9 +43740,9 @@
     "sameAs": [
       "500-local-logic"
     ],
+    "foundersFrom": "500-local-logic",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-local-logic"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-lucid-inc",
@@ -43857,9 +44129,9 @@
       "techstars-milk-moovement",
       "sosv-milk-moovement"
     ],
+    "foundersFrom": "sosv-milk-moovement",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-milk-moovement"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-mining-microbiome-analytics-platform",
@@ -43952,9 +44224,62 @@
     "sameAs": [
       "yc-modulari-t"
     ],
+    "foundersFrom": "yc-modulari-t",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-modulari-t"
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "cdl-mycro-harvest",
+    "source": "cdl",
+    "name": "Mycro Harvest",
+    "description": "Mycro Harvest is developing robotic mushroom farms that combine low-cost automation to reduce labor and an AI crop management system to accelerate the scalable production of mushrooms for low-carbon foods, bio-materials, supplements, among others. The Mycro Harvest system nearly halves the production cost of mushrooms while doubling the yield, increasing availability and affordability, and eliminating production bottlenecks for mushrooms, the key ingredient in sustainable products.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/mycro-harvest.jpg",
+    "website": "https://www.mycroharvest.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/mycro-harvest/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Christopher Klich",
+        "role": "Founding CEO",
+        "linkedin": "https://www.linkedin.com/in/christopher-klich/"
+      },
+      {
+        "name": "Justin Cheng",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/justin-cheng-864911122/"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Canada",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-mycro-harvest"
+    ],
+    "foundersFrom": "ef-mycro-harvest"
   },
   {
     "id": "cdl-nexodata-inc",
@@ -44329,9 +44654,9 @@
     "sameAs": [
       "yc-ondeck-ai"
     ],
+    "foundersFrom": "yc-ondeck-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-ondeck-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-opticag",
@@ -44517,9 +44842,9 @@
     "sameAs": [
       "yc-partnerstack"
     ],
+    "foundersFrom": "yc-partnerstack",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-partnerstack"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-pcare",
@@ -44608,9 +44933,9 @@
     "sameAs": [
       "500-penfield-ai"
     ],
+    "foundersFrom": "500-penfield-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-penfield-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-per-vices",
@@ -44665,9 +44990,9 @@
     "sameAs": [
       "yc-per-vices"
     ],
+    "foundersFrom": "yc-per-vices",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-per-vices"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-ph7-technologies",
@@ -44831,10 +45156,10 @@
     "sameAs": [
       "yc-piinpoint"
     ],
+    "foundersFrom": "yc-piinpoint",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@piinpoint.com",
-    "foundersFrom": "yc-piinpoint"
+    "contactEmail": "info@piinpoint.com"
   },
   {
     "id": "cdl-plasmagear",
@@ -45085,11 +45410,11 @@
       "plugandplay-protonintel",
       "sosv-protonintel"
     ],
+    "foundersFrom": "sosv-protonintel",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "protonintelligence.com",
-    "contactEmail": "info@protonintel.com",
-    "foundersFrom": "sosv-protonintel"
+    "contactEmail": "info@protonintel.com"
   },
   {
     "id": "cdl-pulsenics",
@@ -45150,6 +45475,51 @@
       "sosv-pulsenics"
     ],
     "foundersFrom": "sosv-pulsenics"
+  },
+  {
+    "id": "cdl-quantized-technologies-inc",
+    "source": "cdl",
+    "name": "Quantized Technologies Inc.",
+    "description": "Quantized Technologies Inc. (QTI) is developing a quantum-proof cybersecurity hardware solution targeting telecommunications, finance, healthcare, energy, and defence customers to keep their data safe from being decrypted by quantum computers and high-performance computing. Quantum computers and AI pose security risks to classical cryptographic methods that are used for cybersecurity. QTI’s solution prevents information about the secure encryption key from being discovered by threat actors, offering security across the network at scale, independent of compromised detection hardware.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/QTi-Logo.png",
+    "website": "https://quantizedtech.com",
+    "sourceUrl": "https://creativedestructionlab.com/companies/quantized-technologies-inc/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2022,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/quantized-technologies",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Canada",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-quantized-technologies"
+    ],
+    "websiteFrom": "plugandplay-quantized-technologies",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@quantizedtech.com"
   },
   {
     "id": "cdl-quebec-government",
@@ -45453,9 +45823,9 @@
     "sameAs": [
       "yc-revolve-surgical"
     ],
+    "foundersFrom": "yc-revolve-surgical",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-revolve-surgical",
     "milestones": [
       {
         "kind": "fda",
@@ -45528,16 +45898,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://linkedin.com/company/salient-energy",
+      "twitter": "https://twitter.com/SalientEnergy",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://crunchbase.com/organization/salient-energy"
     },
     "extra": {
       "country": ""
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-salient-energy"
+    ]
   },
   {
     "id": "cdl-seaformatics-systems-inc",
@@ -46188,9 +46563,9 @@
       "techstars-synervoz-communications",
       "500-synervoz"
     ],
+    "foundersFrom": "500-synervoz",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-synervoz"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-sysnergie",
@@ -46318,9 +46693,9 @@
     "sameAs": [
       "yc-teabot"
     ],
+    "foundersFrom": "yc-teabot",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-teabot"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-technologies-livingsafe",
@@ -46750,10 +47125,10 @@
       "techstars-trexo-robotics",
       "yc-trexo-robotics"
     ],
+    "foundersFrom": "yc-trexo-robotics",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@trexorobotics.com",
-    "foundersFrom": "yc-trexo-robotics",
     "milestones": [
       {
         "kind": "fda",
@@ -47232,9 +47607,9 @@
     "sameAs": [
       "yc-wyvern"
     ],
+    "foundersFrom": "yc-wyvern",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-wyvern"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-xo-technology-inc",
@@ -47358,9 +47733,9 @@
     "sameAs": [
       "yc-alchemy"
     ],
+    "foundersFrom": "yc-alchemy",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-alchemy"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-weavair",

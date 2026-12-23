@@ -707,8 +707,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2014
+    "alsoIn": [
+      "alchemist"
+    ],
+    "founded": 2014,
+    "sameAs": [
+      "alchemist-pomello"
+    ]
   },
   {
     "id": "yc-pachyderm",
@@ -1122,7 +1127,20 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "rounds": [
+      {
+        "date": "2017-01-01",
+        "stage": "Seed",
+        "amountEur": 900000,
+        "investors": [
+          "Ace Capital",
+          "Chon Tang",
+          "Studio VC"
+        ],
+        "url": "https://funding.tech.eu/deals/B8E23B72-36D7-4220-BE7F-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-revl",
@@ -2324,7 +2342,18 @@
       "title": "Voice-Based English Tutoring App MyBuddy Merges With a Friend: Edwin | EdSurge News",
       "url": "https://www.edsurge.com/news/2020-03-03-voice-based-english-tutoring-app-mybuddy-merges-with-a-friend-edwin",
       "date": "2020-03-03"
-    }
+    },
+    "rounds": [
+      {
+        "date": "2018-01-01",
+        "stage": "",
+        "amountEur": 1250730,
+        "investors": [
+          "Maxfield Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/CFBA773E-6F29-49CB-CD4A-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-vathys",
@@ -16019,9 +16048,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2025,
     "partner": "Tyler Bosmeny",
+    "sameAs": [
+      "ef-agnost-ai"
+    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"

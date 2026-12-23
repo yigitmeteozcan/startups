@@ -217,10 +217,10 @@
     "sameAs": [
       "500-cloudability"
     ],
+    "foundersFrom": "500-cloudability",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "ibm.com",
-    "foundersFrom": "500-cloudability"
+    "websiteMovedTo": "ibm.com"
   },
   {
     "id": "techstars-tred",
@@ -593,9 +593,9 @@
     "sameAs": [
       "500-keen-io"
     ],
+    "foundersFrom": "500-keen-io",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-keen-io"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-coachup",
@@ -859,9 +859,9 @@
     "sameAs": [
       "500-careport-health"
     ],
+    "foundersFrom": "500-careport-health",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-careport-health"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-realty-mogul",
@@ -908,9 +908,9 @@
     "sameAs": [
       "founderinstitute-realty-mogul"
     ],
+    "foundersFrom": "founderinstitute-realty-mogul",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "founderinstitute-realty-mogul"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-databox",
@@ -8526,7 +8526,7 @@
     "id": "yc-snapbite",
     "source": "yc",
     "name": "SnapBite",
-    "description": "TBD",
+    "description": "",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/snapbite",
@@ -18670,7 +18670,7 @@
     "id": "alchemist-mobilespan",
     "source": "alchemist",
     "name": "MobileSpan",
-    "description": "-",
+    "description": "",
     "logo": "",
     "website": "",
     "location": "California, USA",
@@ -20877,7 +20877,7 @@
     "name": "VOIQ",
     "description": "VOIQ is SaaS platform powered by AI voice bots. Our AI Voice suite lets companies use conversational voice bots on their websites and over the phone channel to connect, qualify, and engage their leads/customers through highly-personalized, human-like voice conversations.",
     "logo": "https://www.eranyc.com/wp-content/uploads/2016/10/VOIQ-Logo_2018_new-300x82.png",
-    "website": "",
+    "website": "http://voiq.com",
     "sourceUrl": "https://www.eranyc.com/companies/",
     "location": "",
     "region": "",
@@ -20902,16 +20902,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/voiq",
+      "twitter": "https://x.com/voiqinc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/voiq"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-voiq"
+    ],
+    "websiteFrom": "yc-voiq",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "era-wizpert",

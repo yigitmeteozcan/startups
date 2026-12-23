@@ -104,9 +104,9 @@
     "sameAs": [
       "yc-sendbird"
     ],
+    "foundersFrom": "yc-sendbird",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-sendbird"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-kadence",
@@ -1650,7 +1650,40 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2017-08-28",
+        "stage": "",
+        "amountEur": 2710027,
+        "investors": [
+          "Partech Ventures",
+          "R \\ GA",
+          "Techstars Venture Capital Fund",
+          "Verizon Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/A03626BF-EC0F-41E7-C55E-08D91092C887"
+      },
+      {
+        "date": "2015-12-01",
+        "stage": "Early VC",
+        "amountEur": 2363172,
+        "investors": [
+          "Bpifrance",
+          "Partech Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/8E4AF62B-6D57-4128-C55D-08D91092C887"
+      },
+      {
+        "date": "2014-11-01",
+        "stage": "",
+        "amountEur": 106200,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/ADB0FAB4-1226-48E9-C55C-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-fitbark",
@@ -2212,9 +2245,9 @@
     "sameAs": [
       "yc-final"
     ],
+    "foundersFrom": "yc-final",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-final"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-litographs",
@@ -9222,7 +9255,25 @@
       "date": "2022-08-16"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "Series C",
+        "amountEur": 30567686,
+        "investors": [
+          "Viola Growth"
+        ],
+        "url": "https://funding.tech.eu/deals/1B164A15-29E2-47AF-D8C1-08D91092C887"
+      },
+      {
+        "date": "2018-02-01",
+        "stage": "",
+        "amountEur": 15854540,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/57EF973C-69B5-4D80-D8C0-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-terravion",
@@ -9528,7 +9579,7 @@
     "name": "Zesty",
     "description": "Zesty serves delicious, healthy meals from the best local restaurants…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
-    "website": "",
+    "website": "https://zesty.com",
     "sourceUrl": "https://www.ycombinator.com/companies/zesty",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -9576,7 +9627,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-zesty"
+    ],
+    "websiteFrom": "500-zesty"
   },
   {
     "id": "yc-zidisha",
@@ -12940,7 +12997,12 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-permutive"
+    ],
     "latestNews": {
       "title": "Permutive Raised $75 Million From SoftBank",
       "url": "https://www.businessinsider.com/permutive-softbank-75-million-series-c-fundraise-2021-11",
@@ -16222,9 +16284,11 @@
     },
     "country": "United States",
     "alsoIn": [
+      "alchemist",
       "plugandplay"
     ],
     "sameAs": [
+      "alchemist-cobalt",
       "plugandplay-cobalt"
     ],
     "websiteStatus": "ok",
@@ -16640,6 +16704,9 @@
     },
     "country": "Mexico",
     "alsoIn": [],
+    "sameAs": [
+      "500-first-job"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -18453,7 +18520,21 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@slidebean.com"
+    "contactEmail": "info@slidebean.com",
+    "rounds": [
+      {
+        "date": "2017-09-27",
+        "stage": "Seed",
+        "amountEur": 721133,
+        "investors": [
+          "Carao Ventures",
+          "Enlaces",
+          "Firstrock Capital",
+          "Magma Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/504384FD-6B0C-491C-C3FB-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-stripe",
@@ -20090,7 +20171,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "startmate"
+    ],
+    "sameAs": [
+      "startmate-lumific"
+    ]
   },
   {
     "id": "500-predictionio",
@@ -20966,7 +21052,28 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2015-03-01",
+        "stage": "Series A",
+        "amountEur": 2224199,
+        "investors": [
+          "500 Startups",
+          "Monk's Hill Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/BEAABE90-94E1-49BD-A3CC-08D91092C887"
+      },
+      {
+        "date": "2014-03-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "500 Startups"
+        ],
+        "url": "https://funding.tech.eu/deals/8EFEE241-471C-4B27-A3CB-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-freckle-education",
@@ -21183,13 +21290,18 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/zestyapp"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-zesty"
+    ]
   },
   {
     "id": "500-bucket",
@@ -22264,7 +22376,7 @@
     "name": "Permutive",
     "description": "Rebuilding data in advertising to protect privacy.",
     "logo": "",
-    "website": "",
+    "website": "https://permutive.com",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -22293,17 +22405,49 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/permutive",
+      "twitter": "https://x.com/permutive",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/permutive",
+      "github": "https://github.com/permutive"
     },
     "extra": {
       "country": "United Kingdom",
       "investor": "Softbank Vision Fund"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-permutive"
+    ],
+    "websiteFrom": "yc-permutive",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-11-03",
+        "stage": "Series C",
+        "amountEur": 64778027,
+        "investors": [
+          "ACE & Company",
+          "EQT Ventures",
+          "Octopus Ventures",
+          "SoftBank Vision Fund 2"
+        ],
+        "url": "https://funding.tech.eu/deals/21AA1B8A-1499-4830-924C-2EE9717F69D5"
+      },
+      {
+        "date": "2020-07-08",
+        "stage": "Series B",
+        "amountEur": 16386182,
+        "investors": [
+          "Octopus Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/DDC2CA0A-E135-4721-EBED-08D91092C887"
+      }
+    ]
   },
   {
     "id": "ef-converge",
@@ -22676,7 +22820,7 @@
     "name": "LaunchDarkly",
     "description": "Empowering all teams to deliver and control their software.",
     "logo": "",
-    "website": "",
+    "website": "https://launchdarkly.com",
     "location": "California, USA",
     "region": "",
     "subregion": "",
@@ -22687,7 +22831,7 @@
       "alchemist"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -22707,8 +22851,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/launchdarkly",
+      "twitter": "https://x.com/launchdarkly",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22716,7 +22860,15 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-catamorphic"
+    ],
+    "websiteFrom": "500-catamorphic",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "alchemist-groove",
@@ -22803,7 +22955,7 @@
     "name": "Cobalt",
     "description": "Pen Testing as a Service (PTaaS).",
     "logo": "",
-    "website": "",
+    "website": "https://www.cobalt.io",
     "location": "California, USA",
     "region": "",
     "subregion": "",
@@ -22829,8 +22981,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cobalt_io",
+      "twitter": "https://x.com/cobalt_io",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22838,7 +22990,17 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "500",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "500-cobalt",
+      "plugandplay-cobalt"
+    ],
+    "websiteFrom": "500-cobalt",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "alchemist-qc-ware",
@@ -23016,7 +23178,7 @@
     "name": "Billo",
     "description": "Video Production Marketplace for Business",
     "logo": "",
-    "website": "",
+    "website": "http://billo.app",
     "location": "Kaunas, Lithuania",
     "region": "",
     "subregion": "",
@@ -23047,16 +23209,41 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/billo/",
+      "twitter": "https://twitter.com/billoapp",
+      "facebook": "https://facebook.com/billoglobal",
       "crunchbase": ""
     },
     "extra": {
       "country": "Lithuania"
     },
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-billo"
+    ],
+    "websiteFrom": "sosv-billo",
+    "rounds": [
+      {
+        "date": "2021-10-13",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Open Circle Capital",
+          "Practica Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/32D4D0EA-6C67-4233-AAF1-942AB6511482"
+      },
+      {
+        "date": "2021-02-03",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/EDB47C37-185D-4EB1-F6A0-08D91092C887"
+      }
+    ]
   },
   {
     "id": "alchemist-carrum-health",
@@ -23290,7 +23477,7 @@
     "id": "alchemist-freedcamp",
     "source": "alchemist",
     "name": "Freedcamp",
-    "description": "-",
+    "description": "",
     "logo": "",
     "website": "",
     "location": "San Francisco, CA, USA",
@@ -23331,7 +23518,7 @@
     "id": "alchemist-sensorhound",
     "source": "alchemist",
     "name": "SensorHound",
-    "description": "-",
+    "description": "",
     "logo": "",
     "website": "",
     "location": "",
@@ -24065,6 +24252,7 @@
       "plugandplay"
     ],
     "sameAs": [
+      "plugandplay-oobli-fka-joywell-foods-miraculex",
       "plugandplay-oobli"
     ],
     "websiteStatus": "ok",
@@ -27578,14 +27766,16 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
-      "500"
+      "500",
+      "ef"
     ],
     "sameAs": [
-      "500-hubble"
+      "500-hubble",
+      "ef-hubble"
     ],
+    "foundersFrom": "500-hubble",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-hubble"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-property-partner",
@@ -27692,8 +27882,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-reedsy"
+    ]
   },
   {
     "id": "seedcamp-bridgeu",

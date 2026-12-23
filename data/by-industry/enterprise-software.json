@@ -8232,6 +8232,9 @@
     "founded": 2026,
     "partner": "Aaron Epstein",
     "newSince": "2026-12-04",
+    "sameAs": [
+      "yc-reason-machines"
+    ],
     "openRoles": 4,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -10013,6 +10016,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-03",
+    "sameAs": [
+      "yc-reason"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "reason.bot",
@@ -10070,7 +10076,12 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-reach-industries"
+    ]
   },
   {
     "id": "sosv-tappi",
@@ -10676,7 +10687,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-angellist"
+    ]
   },
   {
     "id": "sosv-amp-your-good",
@@ -12901,9 +12917,9 @@
       "techstars-fitco",
       "500-fitco"
     ],
+    "foundersFrom": "500-fitco",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-fitco"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-flutter-labs",
@@ -14716,9 +14732,9 @@
     "sameAs": [
       "500-uxcam"
     ],
+    "foundersFrom": "500-uxcam",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-uxcam",
     "rounds": [
       {
         "date": "2021-11-17",
@@ -14983,9 +14999,9 @@
     "sameAs": [
       "500-konvex-wihom"
     ],
+    "foundersFrom": "500-konvex-wihom",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-konvex-wihom"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-woocar-woolabs-llc",
@@ -15076,9 +15092,9 @@
     "sameAs": [
       "500-woowup"
     ],
+    "foundersFrom": "500-woowup",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-woowup"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "parallel18-workep",
@@ -15217,7 +15233,12 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Roberto Flores Riveroll",
+        "name": "Sergio Almaguer",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Bernardo Montalvo",
         "role": "",
         "linkedin": ""
       },
@@ -15227,7 +15248,7 @@
         "linkedin": ""
       },
       {
-        "name": "Sergio Almaguer Ramirez",
+        "name": "Roberto Riveroll",
         "role": "",
         "linkedin": ""
       }
@@ -15243,12 +15264,14 @@
     },
     "country": "Mexico",
     "alsoIn": [
-      "500"
+      "500",
+      "alchemist"
     ],
     "sameAs": [
-      "500-yaydoo"
+      "500-yaydoo",
+      "alchemist-yaydoo-inc"
     ],
-    "foundersFrom": "500-yaydoo"
+    "foundersFrom": "alchemist-yaydoo-inc"
   },
   {
     "id": "parallel18-yestoday",

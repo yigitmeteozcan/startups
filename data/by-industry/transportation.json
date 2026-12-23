@@ -163,8 +163,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2014
+    "alsoIn": [
+      "500"
+    ],
+    "founded": 2014,
+    "sameAs": [
+      "500-remix"
+    ]
   },
   {
     "id": "yc-vanhawks",
@@ -1720,8 +1725,13 @@
     },
     "extra": {},
     "country": "Mexico",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "500-shuttle-central"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Transporte turístico de pasajeros recupera ritmo de crecimiento tras la pandemia",
@@ -2586,7 +2596,6 @@
     "websiteMovedTo": "olympus.auto"
   },
   {
-    "id": "itucekirdek-abidos",
     "source": "itucekirdek",
     "name": "Abidos",
     "description": "Abidos Information Technologies developed an application called \"Taxi Guide,\" which enables taxi stands to provide more profitable, higher quality, more economical, and safer services by taking full advantage of technology. To use the system, taxis only need a tablet computer with GSM and GPS support running the application, while stands only need an internet-connected computer.",
@@ -2617,11 +2626,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-abidos",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-hergele",
     "source": "itucekirdek",
     "name": "Hergele",
     "description": "Hergele is a domestic electric scooter manufacturer and e-mobility vehicle-sharing technology infrastructure provider.",
@@ -2652,11 +2661,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-hergele",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-metrobi",
     "source": "itucekirdek",
     "name": "Metrobi",
     "description": "Plan your delivery and service tasks to multiple addresses instantly with real-time route optimization and a mobile application.",
@@ -2687,11 +2696,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-metrobi",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-stork-camper",
     "source": "itucekirdek",
     "name": "Stork Camper",
     "description": "It is an expandable modular living cabin designed for pickup truck beds, easily attachable and detachable by the user with a compatible mechanism.",
@@ -2722,11 +2731,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-stork-camper",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-vignetim",
     "source": "itucekirdek",
     "name": "Vignetim",
     "description": "Mobility-as-a-service fintech platform that simplifies cross-border travel by combining digital vignettes, tolls, eSIM, insurance, parking, and EV charging services in one integrated solution.",
@@ -2757,6 +2766,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-vignetim",
     "country": "Turkey",
     "alsoIn": [],
     "rounds": [
@@ -3509,9 +3519,9 @@
       "500-zeew",
       "plugandplay-zeew"
     ],
+    "foundersFrom": "500-zeew",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-zeew",
     "rounds": [
       {
         "date": "2022-08-29",

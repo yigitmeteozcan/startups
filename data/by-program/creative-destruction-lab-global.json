@@ -871,8 +871,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Israel",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-eggxyt"
+    ]
   },
   {
     "id": "cdl-eigen-therapeutics",
@@ -1563,10 +1568,10 @@
     "sameAs": [
       "yc-humane-genomics"
     ],
+    "foundersFrom": "yc-humane-genomics",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@humanegenomics.com",
-    "foundersFrom": "yc-humane-genomics"
+    "contactEmail": "info@humanegenomics.com"
   },
   {
     "id": "cdl-hutano-diagnostics",
@@ -1666,7 +1671,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ethan Barajas",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/ethan-barajas-532961192/"
+      },
+      {
+        "name": "Jamie Palmer",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/palmer-jamie/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1676,8 +1692,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-icarus-robotics-corporation"
+    ],
+    "foundersFrom": "ef-icarus-robotics-corporation"
   },
   {
     "id": "cdl-ilara-health",

@@ -3780,6 +3780,9 @@
     "firstSeen": "2026-11-30",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-tokoshie-birtht-xyz"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5462,10 +5465,10 @@
     "sameAs": [
       "sosv-aja-labs"
     ],
+    "foundersFrom": "sosv-aja-labs",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "nouriehair.com",
-    "foundersFrom": "sosv-aja-labs"
+    "websiteMovedTo": "nouriehair.com"
   },
   {
     "id": "techstars-scoutit",
@@ -8372,7 +8375,7 @@
     "name": "Flite Material Sciences",
     "description": "FLITE is developing a technique to prevent ice, rust and fouling on surfaces using clean lasers instead of toxic coatings.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5c45d9d8a36c1177cd000040/original/FLITE-1_%28small%29.jpg",
-    "website": "",
+    "website": "http://www.flite.tech",
     "location": "Montréal, Quebec, Canada",
     "region": "Americas",
     "subregion": "North America",
@@ -8402,7 +8405,15 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-flite-material-sciences"
+    ],
+    "websiteFrom": "plugandplay-flite-material-sciences",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-ephemeris",
@@ -8717,6 +8728,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-11-30",
+    "sameAs": [
+      "techstars-tokoshie-tokoshie3d-xyz"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "tokoshie3d.xyz"
@@ -17893,9 +17907,9 @@
     "sameAs": [
       "yc-draftaid"
     ],
+    "foundersFrom": "yc-draftaid",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-draftaid"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-easemble",
@@ -18672,10 +18686,12 @@
     },
     "country": "Singapore",
     "alsoIn": [
-      "500"
+      "500",
+      "ef"
     ],
     "sameAs": [
-      "500-phasio"
+      "500-phasio",
+      "ef-phasio"
     ],
     "foundersFrom": "500-phasio"
   },
@@ -18895,10 +18911,10 @@
     "sameAs": [
       "yc-saphira-ai"
     ],
+    "foundersFrom": "yc-saphira-ai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@saphira.ai",
-    "foundersFrom": "yc-saphira-ai"
+    "contactEmail": "contact@saphira.ai"
   },
   {
     "id": "cdl-syenta",
@@ -26426,7 +26442,7 @@
     "name": "Pixel Photonics",
     "description": "Plug-&-Play Superconducting Single-Photon Detection for Critical Applications",
     "logo": "",
-    "website": "",
+    "website": "https://pixelphotonics.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101297193",
     "location": "Muenster, Germany",
     "region": "",
@@ -26465,7 +26481,48 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-pixel-photonics"
+    ],
+    "websiteFrom": "cdl-pixel-photonics",
+    "rounds": [
+      {
+        "date": "2026-04-10",
+        "stage": "Seed",
+        "amountEur": 13500000,
+        "investors": [
+          "European Innovation Council (EIC) Accelerator",
+          "Federal Agency for Disruptive Innovation (SPRIND)",
+          "Futury Capital",
+          "High-Tech Gründerfonds (HTGF)",
+          "Kensho Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/BEA8941A-20B1-4C09-8EDD-9E47D1410DF2"
+      },
+      {
+        "date": "2025-02-07",
+        "stage": "Grant",
+        "amountEur": 1000000,
+        "investors": [
+          "German Federal Agency for Breakthrough Innovation (SPRIND)"
+        ],
+        "url": "https://funding.tech.eu/deals/34F88509-FDC4-4536-A620-DC1733403B84"
+      },
+      {
+        "date": "2022-03-29",
+        "stage": "",
+        "amountEur": 1450000,
+        "investors": [
+          "Hendrik Sabert",
+          "High-Tech Gründerfonds (HTGF)",
+          "Quantonation"
+        ],
+        "url": "https://funding.tech.eu/deals/43D28365-DFDA-4A42-8630-01B6493C9C6A"
+      }
+    ]
   },
   {
     "id": "eic-golana",
@@ -26661,7 +26718,12 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-planqc"
+    ]
   },
   {
     "id": "eic-syntetica",
@@ -26687,7 +26749,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Marco Bertone",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/marcobertone/"
+      },
+      {
+        "name": "Louis Monsigny",
+        "role": "Founding CTO",
+        "linkedin": "https://www.linkedin.com/in/louis-monsigny-706b5585"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -26709,7 +26782,13 @@
       }
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-syntetica"
+    ],
+    "foundersFrom": "ef-syntetica"
   },
   {
     "id": "eic-level-nine-labs",
@@ -33496,9 +33575,9 @@
     "sameAs": [
       "yc-anasen"
     ],
+    "foundersFrom": "yc-anasen",
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-anasen"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "eic-cri",

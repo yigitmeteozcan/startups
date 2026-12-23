@@ -151,7 +151,7 @@
     "id": "alchemist-glidian",
     "source": "alchemist",
     "name": "Glidian",
-    "description": "-",
+    "description": "",
     "logo": "",
     "website": "",
     "location": "Sunnyvale, CA, USA",
@@ -538,7 +538,7 @@
     "name": "Clear Genetics",
     "description": "Clear Genetics is a digital health company that provides personalized, actionable and clear genetic information, needed to tailor ideal treatment plans",
     "logo": "",
-    "website": "",
+    "website": "https://cleargenetics.com/",
     "location": "San Francisco, CA, USA",
     "region": "",
     "subregion": "",
@@ -573,15 +573,24 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/cleargenetics",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/clear-genetics"
     },
     "extra": {
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-clear-genetics"
+    ],
+    "websiteFrom": "yc-clear-genetics",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "invitae.com"
   },
   {
     "id": "alchemist-bentoml",

@@ -393,7 +393,7 @@
     ],
     "isExit": true,
     "stage": "Exited",
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [
@@ -411,14 +411,19 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/reddit-com",
       "twitter": "https://x.com/reddit",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/reddit",
+      "crunchbase": "https://www.crunchbase.com/organization/reddit"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-reddit"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

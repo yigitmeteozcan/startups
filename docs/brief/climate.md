@@ -1,6 +1,6 @@
 # Startup brief: Climate & energy
 
-Updated 2026-12-22 23:08 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 00:46 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -13,10 +13,6 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-17: **Algodin** (Kongens Lyngby, Denmark, Energy) raised €1.7M, from Kasper Andersen, PSV Hafnium, Ehsanullah Ekhlas. [source](https://funding.tech.eu/deals/20634C30-C0BD-4E11-AD96-0E1C9B028216)
 - 2026-12-17: **Powersize** (Leamington Spa, United Kingdom, Energy and Defence) raised €529K. [source](https://funding.tech.eu/deals/F939816A-A164-4B0D-B545-03568770DF94)
 - 2026-12-17: **Lightswing Solar** (Geneva, Switzerland, Energy) raised €108K, from FIF Seed Tech. [source](https://funding.tech.eu/deals/5AC96553-BE93-4883-9D4D-814D79B9A8F2)
-- 2026-12-16: **BEO** (Munich, Germany, Energy) raised €44M, Series A, from Cherry Ventures, European industrial family offices, QED Investors. [source](https://funding.tech.eu/deals/4218CDB0-5B9A-4990-95E4-20428464203C)
-- 2026-12-16: **Qvantum** (Stockholm, Sweden, Energy) raised €30M, Series D+, from IMAS Foundation, Thomas Von Koch. [source](https://funding.tech.eu/deals/9F7305B6-B6DC-44E6-9C29-6E31AF9E475C)
-- 2026-12-16: **SKAIY** (Southampton, United Kingdom, Energy) raised €2.9M, from ACF investors, Green Angel Ventures, Ascension Ventures, Granpool Ventures. [source](https://funding.tech.eu/deals/DFA16905-5B35-4512-AAC7-08B4208C9007)
-- 2026-12-16: **Next-Gen Leather** (Madrid, Spain, Cleantech) raised €2.6M, from BeAble Capital. [source](https://funding.tech.eu/deals/F9E13CA2-B6F4-48F0-9DE0-1BC050471AE3)
 
 ## US startups that won a government grant (last 30 days)
 

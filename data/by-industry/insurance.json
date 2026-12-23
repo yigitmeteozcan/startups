@@ -1497,8 +1497,13 @@
     },
     "extra": {},
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "iterative-loop-health"
+    ],
     "latestNews": {
       "title": "Healthtech Startup Loop Health Secures $25 Mn To Drive Sales",
       "url": "https://inc42.com/buzz/healthtech-startup-loop-health-secures-25-mn-to-drive-sales-acquire-talent/",
@@ -2959,9 +2964,16 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl",
+      "plugandplay"
+    ],
     "founded": 2019,
     "partner": "Brad Flora",
+    "sameAs": [
+      "plugandplay-curacel",
+      "cdl-curacel"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Nigeria’s Curacel raises funding to power insurance offerings and expand into North Africa • TechCrunch",
@@ -7303,7 +7315,7 @@
     "name": "Qantev",
     "description": "AI claims platform for health and life insurance.",
     "logo": "",
-    "website": "",
+    "website": "https://www.qantev.com",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -7332,7 +7344,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/qantev",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -7342,7 +7354,49 @@
       "investor": "Blossom Capital"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-qantev"
+    ],
+    "websiteFrom": "plugandplay-qantev",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@qantev.com",
+    "rounds": [
+      {
+        "date": "2024-10-10",
+        "stage": "Series B",
+        "amountEur": 30000000,
+        "investors": [
+          "Elaia",
+          "Omnes Capital",
+          "Raise Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B58EC259-DDFD-411A-88BB-E9E30C323742"
+      },
+      {
+        "date": "2022-10-25",
+        "stage": "Series A",
+        "amountEur": 10000000,
+        "investors": [
+          "Elaia",
+          "Omnes Capital",
+          "Raise Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/9E3DD9F0-DB19-45EA-A72E-ADB6C1A9AA7F"
+      },
+      {
+        "date": "2020-11-12",
+        "stage": "Seed",
+        "amountEur": 1444841,
+        "investors": [
+          "Elaia"
+        ],
+        "url": "https://funding.tech.eu/deals/A58A1A90-E5FE-4C44-F16F-08D91092C887"
+      }
+    ]
   },
   {
     "id": "ef-strala",

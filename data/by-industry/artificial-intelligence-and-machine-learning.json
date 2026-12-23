@@ -36,7 +36,18 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "Series B",
+        "amountEur": 26783442,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/9754AF15-AF9D-4ECF-D807-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-datarobot",
@@ -303,9 +314,9 @@
     "sameAs": [
       "yc-sendbird"
     ],
+    "foundersFrom": "yc-sendbird",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-sendbird"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-kadence",
@@ -713,9 +724,9 @@
     "sameAs": [
       "500-digits"
     ],
+    "foundersFrom": "500-digits",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-digits"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-regard",
@@ -1047,7 +1058,32 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2017-07-07",
+        "stage": "",
+        "amountEur": 4000000,
+        "investors": [
+          "Arthur Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/0B08D4C1-B64E-450F-C4D6-08D91092C887"
+      },
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 893735,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/62465396-7A82-4C2C-C4D4-08D91092C887"
+      },
+      {
+        "date": "2013-12-01",
+        "stage": "Seed",
+        "amountEur": 29388,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B87C339D-4E21-4D19-C4D5-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-slingshot-aerospace",
@@ -2150,7 +2186,38 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "zendesk.com"
+    "websiteMovedTo": "zendesk.com",
+    "rounds": [
+      {
+        "date": "2020-12-03",
+        "stage": "Series A",
+        "amountEur": 16575501,
+        "investors": [
+          "OMERS Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/86A80DA0-052D-4155-F312-08D91092C887"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Seed",
+        "amountEur": 5969327,
+        "investors": [
+          "HV Holtzbrinck Ventures",
+          "Maki.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/75C80A2D-A06F-4634-F311-08D91092C887"
+      },
+      {
+        "date": "2018-09-18",
+        "stage": "",
+        "amountEur": 1113872,
+        "investors": [
+          "Holtzbrinck Ventures",
+          "Maki.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/7C09168C-4A61-4B7C-F310-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-appsheet",
@@ -2342,10 +2409,10 @@
     "sameAs": [
       "500-cloudability"
     ],
+    "foundersFrom": "500-cloudability",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "ibm.com",
-    "foundersFrom": "500-cloudability"
+    "websiteMovedTo": "ibm.com"
   },
   {
     "id": "techstars-and-global",
@@ -2644,7 +2711,12 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-natix-network"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -2797,7 +2869,41 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2015-06-01",
+        "stage": "Series A",
+        "amountEur": 6381039,
+        "investors": [
+          "Balderton Capital",
+          "FirstMark Capital",
+          "Partech Ventures",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/50C81D0C-BAEF-47AF-913F-08D91092C887"
+      },
+      {
+        "date": "2013-12-01",
+        "stage": "Early VC",
+        "amountEur": 1469400,
+        "investors": [
+          "Balderton Capital",
+          "David Cohen",
+          "Partech Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/91804E4C-05F9-4BA3-913E-08D91092C887"
+      },
+      {
+        "date": "2013-01-01",
+        "stage": "Seed",
+        "amountEur": 378960,
+        "investors": [
+          "Oleg Tscheltzoff"
+        ],
+        "url": "https://funding.tech.eu/deals/8CF79CA5-B075-49D2-913D-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-vector-ai",
@@ -4115,9 +4221,9 @@
     "sameAs": [
       "surge-auquan"
     ],
+    "foundersFrom": "surge-auquan",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "surge-auquan",
     "rounds": [
       {
         "date": "2024-10-29",
@@ -6565,9 +6671,9 @@
     "sameAs": [
       "surge-bifrost"
     ],
+    "foundersFrom": "surge-bifrost",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "surge-bifrost"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-ecomtent",
@@ -7143,9 +7249,9 @@
     "sameAs": [
       "founderinstitute-focal-point"
     ],
+    "foundersFrom": "founderinstitute-focal-point",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "founderinstitute-focal-point"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-tenzo",
@@ -8028,7 +8134,19 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-10-01",
+        "stage": "Series B",
+        "amountEur": 11020296,
+        "investors": [
+          "Route 66 Ventures",
+          "Transamerica Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/935ED728-F1E3-46B8-DE93-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-family-first",
@@ -9864,7 +9982,27 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2020-01-04",
+        "stage": "Series A",
+        "amountEur": 6279717,
+        "investors": [
+          "Gradient Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5439015D-732B-4D2A-EB1F-08D91092C887"
+      },
+      {
+        "date": "2016-10-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "GECAD Group"
+        ],
+        "url": "https://funding.tech.eu/deals/B03A3971-4106-4BA3-EB1E-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-praxispro-ai",
@@ -11318,10 +11456,10 @@
     "sameAs": [
       "500-yaypay"
     ],
+    "foundersFrom": "500-yaypay",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "quadient.com",
-    "foundersFrom": "500-yaypay"
+    "websiteMovedTo": "quadient.com"
   },
   {
     "id": "techstars-cron-systems",
@@ -12644,9 +12782,9 @@
     "sameAs": [
       "yc-senso"
     ],
+    "foundersFrom": "yc-senso",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-senso"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-vxb-aerospace",
@@ -12881,9 +13019,9 @@
       "500-clara-clara-co",
       "plugandplay-clara"
     ],
+    "foundersFrom": "500-clara-clara-co",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-clara-clara-co",
     "rounds": [
       {
         "date": "2022-04-12",
@@ -13085,7 +13223,18 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-04-01",
+        "stage": "",
+        "amountEur": 650000,
+        "investors": [
+          "Kima Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/56011EB6-6F90-4631-C9C9-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-kitro",
@@ -13496,10 +13645,10 @@
     "sameAs": [
       "500-eino"
     ],
+    "foundersFrom": "500-eino",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@eino.ai",
-    "foundersFrom": "500-eino"
+    "contactEmail": "hello@eino.ai"
   },
   {
     "id": "techstars-prograd",
@@ -16303,7 +16452,28 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "Series A",
+        "amountEur": 4471622,
+        "investors": [
+          "Pentech Ventures",
+          "Propel Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/34FD6310-BCB7-468C-D738-08D91092C887"
+      },
+      {
+        "date": "2017-10-18",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Sistema VC"
+        ],
+        "url": "https://funding.tech.eu/deals/34F038EF-982F-4155-D737-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-dimeq",
@@ -16768,9 +16938,9 @@
     "sameAs": [
       "500-zoog-a-i"
     ],
+    "foundersFrom": "500-zoog-a-i",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-zoog-a-i"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-rephrase-ai",
@@ -19669,9 +19839,9 @@
     "sameAs": [
       "yc-final"
     ],
+    "foundersFrom": "yc-final",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-final"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-simreka",
@@ -21411,6 +21581,9 @@
     "firstSeen": "2026-11-18",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-translunar-exports-and-servicing-incorporated"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -22082,9 +22255,9 @@
     "sameAs": [
       "500-wiji"
     ],
+    "foundersFrom": "500-wiji",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-wiji"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-made-by-genie",
@@ -22680,9 +22853,9 @@
     "sameAs": [
       "era-wattsup"
     ],
+    "foundersFrom": "era-wattsup",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "era-wattsup"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-promex",
@@ -23442,9 +23615,9 @@
       "500-verbal",
       "plugandplay-verbal"
     ],
+    "foundersFrom": "500-verbal",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-verbal"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-slideflow-labs",
@@ -24470,10 +24643,10 @@
     "sameAs": [
       "500-orderly-health"
     ],
+    "foundersFrom": "500-orderly-health",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@orderlyhealth.com",
-    "foundersFrom": "500-orderly-health"
+    "contactEmail": "info@orderlyhealth.com"
   },
   {
     "id": "techstars-fintalo",
@@ -24747,9 +24920,9 @@
       "sosv-kenyi-technologies-kenyitech-com",
       "sosv-kenyi-technologies-kenyitech-com-2"
     ],
+    "foundersFrom": "sosv-kenyi-technologies-kenyitech-com-2",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-kenyi-technologies-kenyitech-com-2"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-indexless",
@@ -27275,6 +27448,9 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-kindredpm"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@kindredvoice.ai"
@@ -30049,6 +30225,9 @@
     "firstSeen": "2026-11-30",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "techstars-tokoshie-birtht-xyz"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -31439,10 +31618,10 @@
       "500-whelp",
       "sparklabs-whelp"
     ],
+    "foundersFrom": "500-whelp",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@whelp.co",
-    "foundersFrom": "500-whelp"
+    "contactEmail": "hello@whelp.co"
   },
   {
     "id": "techstars-vakya",
@@ -31614,9 +31793,9 @@
       "500-smart-bricks",
       "speedrun-smart-bricks"
     ],
+    "foundersFrom": "500-smart-bricks",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-smart-bricks"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-nee-ai",
@@ -38029,7 +38208,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-ejenta"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -41159,9 +41343,9 @@
     "sameAs": [
       "startmate-bioticsai"
     ],
+    "foundersFrom": "startmate-bioticsai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "startmate-bioticsai",
     "milestones": [
       {
         "kind": "fda",
@@ -43847,9 +44031,9 @@
     "sameAs": [
       "yc-axiom-ai"
     ],
+    "foundersFrom": "yc-axiom-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-axiom-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-rootine",
@@ -46984,7 +47168,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-kwikkart"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -51239,16 +51428,18 @@
     },
     "country": "United States",
     "alsoIn": [
+      "alchemist",
       "era",
       "startupwiseguys"
     ],
     "sameAs": [
+      "alchemist-sensegrass-inc",
       "era-sensegrass",
       "startupwiseguys-sensegrass"
     ],
+    "foundersFrom": "alchemist-sensegrass-inc",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "era-sensegrass"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-rego",
@@ -51810,7 +52001,16 @@
     "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2016-01-01",
+        "stage": "Seed",
+        "amountEur": 300000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/52BC50BD-A10D-4DE8-B53D-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-heyopal",
@@ -53699,10 +53899,10 @@
     "sameAs": [
       "yc-outlit"
     ],
+    "foundersFrom": "yc-outlit",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@outlit.ai",
-    "foundersFrom": "yc-outlit"
+    "contactEmail": "hello@outlit.ai"
   },
   {
     "id": "techstars-mv-sales-logistics",
@@ -55044,9 +55244,9 @@
     "sameAs": [
       "founderinstitute-asenion"
     ],
+    "foundersFrom": "founderinstitute-asenion",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "founderinstitute-asenion"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-dodocs",
@@ -55191,9 +55391,9 @@
       "500-synervoz",
       "cdl-synervoz"
     ],
+    "foundersFrom": "500-synervoz",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-synervoz"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-osazomon",
@@ -62742,7 +62942,7 @@
     "name": "Pacemaker",
     "description": "Pacemaker allows for the creation and monetization of DJ mixes using licensed streams from Spotify, not illegal files.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/58a9d25bc9aec77a28000066/original/Pacemaker-Logo-Vertical-Color.png",
-    "website": "",
+    "website": "https://pacemaker.net",
     "location": "Stockholm, Sweden",
     "region": "Europe",
     "subregion": "Northern Europe",
@@ -62755,11 +62955,27 @@
     "programSlugs": [
       "music"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Omar Nasser",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniel Wallner",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Olof Berglöf",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/pacemaker%C2%AE",
       "twitter": "https://twitter.com/pacemaker",
@@ -62771,7 +62987,47 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-pacemaker"
+    ],
+    "websiteFrom": "500-pacemaker",
+    "foundersFrom": "500-pacemaker",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-11-16",
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/833197DF-2686-4169-C90D-08D91092C887"
+      },
+      {
+        "date": "2017-07-01",
+        "stage": "Seed",
+        "amountEur": 876271,
+        "investors": [
+          "Soläng Invest",
+          "Spintop Ventures",
+          "Victor & Victor"
+        ],
+        "url": "https://funding.tech.eu/deals/84AB3D37-A4BB-4E99-C90C-08D91092C887"
+      },
+      {
+        "date": "2016-12-01",
+        "stage": "Seed",
+        "amountEur": 900000,
+        "investors": [
+          "Capital A Partners",
+          "Plus 8 Equity",
+          "Spintop Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/373558C6-E4BB-4CE0-C90B-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-oystr-finance",
@@ -65837,7 +66093,7 @@
     "name": "Galaxy AI",
     "description": "Galaxy AI is an artificial intelligence B2B SaaSsolution which analyzes images and predicts damage and claim estimate for insurance carriers.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/585f4cf1808320a928000017/original/Galaxy_AI_logo-01.png",
-    "website": "",
+    "website": "http://galaxy.ai/",
     "location": "Cambridge, Massachusetts, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -65866,7 +66122,13 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-galaxy-ai"
+    ],
+    "websiteFrom": "cdl-galaxy-ai"
   },
   {
     "id": "techstars-gabriel-money",
@@ -68257,7 +68519,7 @@
     "name": "Buyable",
     "description": "Buyable is an intelligent auto loan application process that captures a borrowers complete financial profile and matches them with smart loans and reliable vehicles; increasing revenue for banks and credit unions without compromising credit quality.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_8a1a2a522bad9f69c37ebd6bd.png",
-    "website": "",
+    "website": "https://itsbuyable.com",
     "location": "Dallas, Texas, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -68288,7 +68550,15 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-buyable"
+    ],
+    "websiteFrom": "plugandplay-buyable",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-butterflye",
@@ -68970,7 +69240,7 @@
     "name": "Babbly",
     "description": "Babbly is an AI-powered mobile platform that helps parents track their child's development using a baby's voice.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5f36e7c734a60d0abe000222/original/Logomark-symbol-blue.png",
-    "website": "",
+    "website": "https://babbly.co/",
     "location": "Toronto, Ontario, Canada",
     "region": "Americas",
     "subregion": "North America",
@@ -69001,7 +69271,13 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-babbly"
+    ],
+    "websiteFrom": "cdl-babbly"
   },
   {
     "id": "techstars-baalm",
@@ -70123,6 +70399,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-11-30",
+    "sameAs": [
+      "techstars-tokoshie-tokoshie3d-xyz"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "tokoshie3d.xyz"
@@ -70167,6 +70446,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-11-18",
+    "sameAs": [
+      "techstars-stellerian"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "stellerian.com"
@@ -70252,6 +70534,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-11-17",
+    "sameAs": [
+      "techstars-kindred-voice"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

@@ -935,7 +935,25 @@
       "date": "2022-08-16"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "Series C",
+        "amountEur": 30567686,
+        "investors": [
+          "Viola Growth"
+        ],
+        "url": "https://funding.tech.eu/deals/1B164A15-29E2-47AF-D8C1-08D91092C887"
+      },
+      {
+        "date": "2018-02-01",
+        "stage": "",
+        "amountEur": 15854540,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/57EF973C-69B5-4D80-D8C0-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-ravti",
@@ -10562,9 +10580,14 @@
     },
     "extra": {},
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative"
+    ],
     "listed": false,
     "delistedAt": "2026-12-16",
+    "sameAs": [
+      "iterative-homebase"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "homebase.com.vn"

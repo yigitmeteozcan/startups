@@ -78,9 +78,11 @@
     },
     "country": "Canada",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "plugandplay"
     ],
     "sameAs": [
+      "plugandplay-kepler-communications",
       "cdl-kepler"
     ],
     "websiteStatus": "ok",
@@ -1088,9 +1090,9 @@
       "500-vivoo",
       "itucekirdek-vivoo"
     ],
+    "foundersFrom": "500-vivoo",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-vivoo"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-playerdata",
@@ -4839,7 +4841,18 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2018-12-03",
+        "stage": "Seed",
+        "amountEur": 1760718,
+        "investors": [
+          "Vito Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/01FBE220-D89F-4D18-D559-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-orbiseed",
@@ -6498,9 +6511,9 @@
     "sameAs": [
       "500-wiji"
     ],
+    "foundersFrom": "500-wiji",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-wiji"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-omnio",
@@ -10975,7 +10988,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-kwikkart"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -11693,16 +11711,18 @@
     },
     "country": "United States",
     "alsoIn": [
+      "alchemist",
       "era",
       "startupwiseguys"
     ],
     "sameAs": [
+      "alchemist-sensegrass-inc",
       "era-sensegrass",
       "startupwiseguys-sensegrass"
     ],
+    "foundersFrom": "alchemist-sensegrass-inc",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "era-sensegrass"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-myfitpod",
@@ -12286,7 +12306,25 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@teskalabs.com"
+    "contactEmail": "info@teskalabs.com",
+    "rounds": [
+      {
+        "date": "2015-08-01",
+        "stage": "Seed",
+        "amountEur": 337000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/88706EE8-9171-4102-A9A9-08D91092C887"
+      },
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 105461,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/348C42D4-3306-4209-A9AA-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-nourish-and-bloom-technologies",
@@ -12479,7 +12517,27 @@
       "country": "Portugal"
     },
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2015-05-01",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "Portugal Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/E90B4B29-4542-47F6-B118-08D91092C887"
+      },
+      {
+        "date": "2014-07-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Portugal Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/E1D729DE-D980-4BFF-B119-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-tsenso",
@@ -12981,7 +13039,7 @@
     "name": "Xapix.io",
     "description": "Xapix, the \"Github of APIs\" makes it easy for developers to discover, combine and integrate data/services.",
     "logo": "https://apimg.techstars.com/profiles/1662412381290_202236.png",
-    "website": "",
+    "website": "http://www.xapix.io",
     "location": "San Francisco, California, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -13010,7 +13068,15 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-xapix"
+    ],
+    "websiteFrom": "plugandplay-xapix",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-webcurfew",

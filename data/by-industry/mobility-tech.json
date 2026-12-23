@@ -455,7 +455,12 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-natix-network"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -2857,9 +2862,9 @@
     "sameAs": [
       "era-wattsup"
     ],
+    "foundersFrom": "era-wattsup",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "era-wattsup"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-vectis-ai",
@@ -3359,9 +3364,9 @@
     "sameAs": [
       "sosv-treepz"
     ],
+    "foundersFrom": "sosv-treepz",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-treepz"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-vascai",
@@ -6051,9 +6056,9 @@
     "sameAs": [
       "founderinstitute-autoparti-kiddo"
     ],
+    "foundersFrom": "founderinstitute-autoparti-kiddo",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "founderinstitute-autoparti-kiddo"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-autority-io",
@@ -6919,7 +6924,7 @@
     "name": "Buyable",
     "description": "Buyable is an intelligent auto loan application process that captures a borrowers complete financial profile and matches them with smart loans and reliable vehicles; increasing revenue for banks and credit unions without compromising credit quality.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_8a1a2a522bad9f69c37ebd6bd.png",
-    "website": "",
+    "website": "https://itsbuyable.com",
     "location": "Dallas, Texas, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -6950,6 +6955,14 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-buyable"
+    ],
+    "websiteFrom": "plugandplay-buyable",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

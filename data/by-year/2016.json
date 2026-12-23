@@ -78,9 +78,11 @@
     },
     "country": "Canada",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "plugandplay"
     ],
     "sameAs": [
+      "plugandplay-kepler-communications",
       "cdl-kepler"
     ],
     "websiteStatus": "ok",
@@ -2179,10 +2181,10 @@
     "sameAs": [
       "500-yaypay"
     ],
+    "foundersFrom": "500-yaypay",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "quadient.com",
-    "foundersFrom": "500-yaypay"
+    "websiteMovedTo": "quadient.com"
   },
   {
     "id": "techstars-cheerfy",
@@ -2576,7 +2578,28 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "Series A",
+        "amountEur": 4471622,
+        "investors": [
+          "Pentech Ventures",
+          "Propel Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/34FD6310-BCB7-468C-D738-08D91092C887"
+      },
+      {
+        "date": "2017-10-18",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Sistema VC"
+        ],
+        "url": "https://funding.tech.eu/deals/34F038EF-982F-4155-D737-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-carserv",
@@ -3775,10 +3798,10 @@
     "sameAs": [
       "500-orderly-health"
     ],
+    "foundersFrom": "500-orderly-health",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@orderlyhealth.com",
-    "foundersFrom": "500-orderly-health"
+    "contactEmail": "info@orderlyhealth.com"
   },
   {
     "id": "techstars-cyber-driveware",
@@ -3834,7 +3857,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Grad",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/10499603",
       "twitter": "https://twitter.com/bstowapp",
@@ -3847,7 +3876,13 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-bstow"
+    ],
+    "foundersFrom": "500-bstow"
   },
   {
     "id": "techstars-raklet",
@@ -4823,9 +4858,9 @@
       "500-synervoz",
       "cdl-synervoz"
     ],
+    "foundersFrom": "500-synervoz",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-synervoz"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-zighra",
@@ -5617,7 +5652,7 @@
     "name": "Xapix.io",
     "description": "Xapix, the \"Github of APIs\" makes it easy for developers to discover, combine and integrate data/services.",
     "logo": "https://apimg.techstars.com/profiles/1662412381290_202236.png",
-    "website": "",
+    "website": "http://www.xapix.io",
     "location": "San Francisco, California, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -5646,7 +5681,15 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-xapix"
+    ],
+    "websiteFrom": "plugandplay-xapix",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-wisor",
@@ -7765,7 +7808,7 @@
     "name": "Galaxy AI",
     "description": "Galaxy AI is an artificial intelligence B2B SaaSsolution which analyzes images and predicts damage and claim estimate for insurance carriers.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/585f4cf1808320a928000017/original/Galaxy_AI_logo-01.png",
-    "website": "",
+    "website": "http://galaxy.ai/",
     "location": "Cambridge, Massachusetts, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -7794,7 +7837,13 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-galaxy-ai"
+    ],
+    "websiteFrom": "cdl-galaxy-ai"
   },
   {
     "id": "techstars-forestry-io",
@@ -11195,7 +11244,20 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "rounds": [
+      {
+        "date": "2017-01-01",
+        "stage": "Seed",
+        "amountEur": 900000,
+        "investors": [
+          "Ace Capital",
+          "Chon Tang",
+          "Studio VC"
+        ],
+        "url": "https://funding.tech.eu/deals/B8E23B72-36D7-4220-BE7F-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-revl",
@@ -11997,7 +12059,48 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2016-11-01",
+        "stage": "Early VC",
+        "amountEur": 1800000,
+        "investors": [
+          "Brainchild",
+          "F Prime Capital",
+          "First Round Capital",
+          "FundersClub",
+          "Greg Kidd",
+          "Liquid2 Ventures",
+          "Othman Laraki",
+          "Ryan Petersen",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/2048D329-0033-4E49-BD03-08D91092C887"
+      },
+      {
+        "date": "2016-03-01",
+        "stage": "Early VC",
+        "amountEur": null,
+        "investors": [
+          "FundersClub"
+        ],
+        "url": "https://funding.tech.eu/deals/B5868FE0-F1FA-4E7F-BD04-08D91092C887"
+      },
+      {
+        "date": "2015-02-01",
+        "stage": "Seed",
+        "amountEur": 318443,
+        "investors": [
+          "Anders Frankel",
+          "Erik Byrenius",
+          "Fredrik Nylander",
+          "Hampus Jakobsson",
+          "Henrik Torstensson"
+        ],
+        "url": "https://funding.tech.eu/deals/5DB5093E-8FB4-4DD3-BD05-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-netomi",
@@ -17776,7 +17879,19 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "rounds": [
+      {
+        "date": "2015-09-01",
+        "stage": "Series A",
+        "amountEur": 2000000,
+        "investors": [
+          "Liberty Global Ventures",
+          "Volta Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/361A6415-2FC9-429B-A654-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-haywheel",
@@ -22643,14 +22758,21 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/aumet-co-",
       "twitter": "https://x.com/Aumetinc",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/aumet.me",
+      "crunchbase": "https://crunchbase.com/organization/crunchbase_Aumet"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay",
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-aumet",
+      "plugandplay-aumet"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -23173,7 +23295,18 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-05-30",
+        "stage": "",
+        "amountEur": 270000,
+        "investors": [
+          "ACT Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/63AC6017-2355-4192-C187-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-boxgreen",
@@ -25898,9 +26031,11 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
+      "ef",
       "seedcamp"
     ],
     "sameAs": [
+      "ef-hubble",
       "seedcamp-hubble"
     ],
     "websiteStatus": "ok",
@@ -26465,16 +26600,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/jewliebots",
       "twitter": "https://x.com/jewelbots",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/jewelbots",
+      "crunchbase": "https://crunchbase.com/organization/jewel-bots"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-jewelbots"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hi@jewelbots.com"
@@ -27042,9 +27182,11 @@
     },
     "country": "United States",
     "alsoIn": [
+      "alchemist",
       "startx"
     ],
     "sameAs": [
+      "alchemist-mall-iq",
       "startx-mall-iq-inc"
     ],
     "websiteStatus": "ok",
@@ -27559,6 +27701,9 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "500-open-presence"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "sales@moderncampus.com"
@@ -27999,8 +28144,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/moderncampus",
+      "twitter": "https://x.com/themoderncampus",
       "facebook": "",
       "crunchbase": ""
     },
@@ -28008,7 +28153,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "500-presence"
+    ]
   },
   {
     "id": "500-opensponsorship",
@@ -28747,7 +28895,42 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2016-11-01",
+        "stage": "Series A",
+        "amountEur": 6600000,
+        "investors": [
+          "500 Startups",
+          "Binary Capital",
+          "GGV Capital",
+          "Greycroft Partners",
+          "Root Ventures",
+          "WI Harper Group"
+        ],
+        "url": "https://funding.tech.eu/deals/E7826DF5-BA3B-4557-A5C8-08D91092C887"
+      },
+      {
+        "date": "2015-08-01",
+        "stage": "Early VC",
+        "amountEur": 1823653,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/D7A6F598-7251-4E71-A5C9-08D91092C887"
+      },
+      {
+        "date": "2014-07-01",
+        "stage": "Seed",
+        "amountEur": 146434,
+        "investors": [
+          "Elephants & Ventures",
+          "GGV Capital",
+          "Hardware club",
+          "SOSV"
+        ],
+        "url": "https://funding.tech.eu/deals/23E0570A-2101-4EC2-A5C7-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-qualio",
@@ -32390,9 +32573,11 @@
     },
     "country": "Mexico",
     "alsoIn": [
+      "alchemist",
       "parallel18"
     ],
     "sameAs": [
+      "alchemist-yaydoo-inc",
       "parallel18-yaydoo"
     ]
   },
@@ -32844,16 +33029,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/10499603",
+      "twitter": "https://twitter.com/bstowapp",
+      "facebook": "https://facebook.com/bstowapp/",
+      "crunchbase": "https://crunchbase.com/organization/bstow"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-bstow"
+    ]
   },
   {
     "id": "500-parasut",
@@ -33404,7 +33594,36 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-01-28",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "Change Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5802CD24-4DD0-4E61-F95B-08D91092C887"
+      },
+      {
+        "date": "2017-05-12",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Uniqa"
+        ],
+        "url": "https://funding.tech.eu/deals/4F06F51A-824E-46A0-F959-08D91092C887"
+      },
+      {
+        "date": "2017-04-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Helvetia Venture Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/6E9EAB7D-780B-4A48-F95A-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-voya",
@@ -34696,7 +34915,12 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-crypto-quantique"
+    ]
   },
   {
     "id": "ef-optimal",
@@ -36104,7 +36328,7 @@
     "id": "alchemist-byte-foods-inc",
     "source": "alchemist",
     "name": "Byte Foods, Inc.",
-    "description": "-",
+    "description": "",
     "logo": "",
     "website": "",
     "location": "California, USA",
@@ -36434,7 +36658,7 @@
     "name": "Amber Agriculture",
     "description": "Amber Agriculture uses sensing and analytics to help farmers capture high market prices.\n\nNamed Best Startup at CES 2017 by Engadget.",
     "logo": "",
-    "website": "",
+    "website": "http://amber.ag",
     "location": "",
     "region": "",
     "subregion": "",
@@ -36465,16 +36689,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/amber-agriculture",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/amber-agriculture"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-amber-agriculture"
+    ],
+    "websiteFrom": "sosv-amber-agriculture"
   },
   {
     "id": "alchemist-hotswitch",
@@ -36703,7 +36933,7 @@
     "name": "Cloudastructure",
     "description": "Cloud-controlled infrastructure that enables centralized monitoring and user management of multiple locations from anywhere. Nest for commercial infrastructure.",
     "logo": "",
-    "website": "",
+    "website": "https://www.cloudastructure.com",
     "location": "",
     "region": "",
     "subregion": "",
@@ -36732,7 +36962,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cloudastructure",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -36740,8 +36970,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-cloudastructure-inc"
+    ],
+    "websiteFrom": "500-cloudastructure-inc",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "sales@cloudastructure.com"
   },
   {
     "id": "alchemist-enwoven",
@@ -39003,7 +39242,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-amber-agriculture"
+    ]
   },
   {
     "id": "sosv-sencity",
@@ -42984,9 +43228,9 @@
     "sameAs": [
       "500-fluent-ai"
     ],
+    "foundersFrom": "500-fluent-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-fluent-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-foodmesh",
@@ -43151,16 +43395,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/nanotechgalaxy-inc",
+      "twitter": "https://twitter.com/AIgalaxy",
+      "facebook": "https://facebook.com/pg/nanotechgalaxy/",
+      "crunchbase": "https://crunchbase.com/organization/nanotechgalaxy#/entity"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-galaxy-ai"
+    ]
   },
   {
     "id": "cdl-gbatteries",
@@ -43211,9 +43460,9 @@
       "yc-gbatteries",
       "plugandplay-gbatteries"
     ],
+    "foundersFrom": "yc-gbatteries",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-gbatteries"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-gofetch",
@@ -43294,10 +43543,10 @@
     "sameAs": [
       "yc-helpwear"
     ],
+    "foundersFrom": "yc-helpwear",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@helpwear.ca",
-    "foundersFrom": "yc-helpwear",
     "milestones": [
       {
         "kind": "trial",
@@ -43983,9 +44232,9 @@
       "techstars-synervoz-communications",
       "500-synervoz"
     ],
+    "foundersFrom": "500-synervoz",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-synervoz"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-tenstorrent",
@@ -44119,10 +44368,10 @@
       "techstars-trexo-robotics",
       "yc-trexo-robotics"
     ],
+    "foundersFrom": "yc-trexo-robotics",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@trexorobotics.com",
-    "foundersFrom": "yc-trexo-robotics",
     "milestones": [
       {
         "kind": "fda",
@@ -44799,7 +45048,7 @@
     "name": "Ink Hunter",
     "description": "InkHunter is an augmented reality platform that brings superior AR capabilities to mobile apps. Without sacrificing speed or performance, our technology allows brands and developers to deliver high-quality AR experiences on mobile devices. Our first app, bringing AR to tattoos, has more than 9M downloads since launch.",
     "logo": "https://www.eranyc.com/wp-content/uploads/2016/10/Screen-Shot-2016-10-13-at-5.01.41-PM-300x232.png",
-    "website": "",
+    "website": "http://inkhunter.tattoo/",
     "sourceUrl": "https://www.eranyc.com/companies/",
     "location": "",
     "region": "",
@@ -44829,16 +45078,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/inkhunter",
+      "twitter": "https://x.com/inkhunterapp",
+      "facebook": "https://www.facebook.com/inkhunter",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-inkhunter"
+    ],
+    "websiteFrom": "yc-inkhunter"
   },
   {
     "id": "era-isharing",
@@ -45930,10 +46185,10 @@
     "sameAs": [
       "500-thriva"
     ],
+    "foundersFrom": "500-thriva",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@thriva.co",
-    "foundersFrom": "500-thriva",
     "rounds": [
       {
         "date": "2020-05-25",
@@ -46113,9 +46368,9 @@
     "sameAs": [
       "500-charlie"
     ],
+    "foundersFrom": "500-charlie",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-charlie"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-ai-build",
@@ -52550,7 +52805,7 @@
     "name": "Reedsy",
     "description": "Connecting authors and publishers with the world`s best publishing professionals to create high-quality books",
     "logo": "",
-    "website": "",
+    "website": "http://reedsy.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/734046",
     "location": "London, United Kingdom",
     "region": "",
@@ -52587,7 +52842,13 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-reedsy"
+    ],
+    "websiteFrom": "seedcamp-reedsy"
   },
   {
     "id": "eic-aie",

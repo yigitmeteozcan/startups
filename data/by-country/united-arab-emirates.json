@@ -124,9 +124,9 @@
       "500-clara-clara-co",
       "plugandplay-clara"
     ],
+    "foundersFrom": "500-clara-clara-co",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-clara-clara-co",
     "rounds": [
       {
         "date": "2022-04-12",
@@ -323,9 +323,9 @@
       "500-smart-bricks",
       "speedrun-smart-bricks"
     ],
+    "foundersFrom": "500-smart-bricks",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-smart-bricks"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-zoftware",
@@ -5084,7 +5084,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/weareocta",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -5093,7 +5093,13 @@
       "country": "United Arab Emirates"
     },
     "country": "United Arab Emirates",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "500-octa-weareocta-com",
+      "plugandplay-octa"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5116,7 +5122,7 @@
     "programSlugs": [
       "500"
     ],
-    "isExit": false,
+    "isExit": true,
     "stage": "Pre-Seed",
     "isUnicorn": false,
     "isBCorp": false,
@@ -5157,6 +5163,7 @@
       "plugandplay"
     ],
     "sameAs": [
+      "500-octa-denarii-cash",
       "plugandplay-octa"
     ],
     "websiteStatus": "ok",
@@ -7029,7 +7036,6 @@
     "delistedAt": "2026-12-07"
   },
   {
-    "id": "plugandplay-zypl-ai",
     "source": "plugandplay",
     "name": "zypl.ai",
     "description": "zypl.ai applies 'no data' AI at scale to advance financial inclusion in emerging and frontier markets. Zypl.ai proprietary AI SaaS generates synthetic data to optimize credit decision models (both retail + SME) for financial institutions;",
@@ -7062,6 +7068,7 @@
       "state_province": "United Arab Emirates",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-zypl-ai",
     "country": "United Arab Emirates",
     "alsoIn": [
       "astanahub"
@@ -7074,7 +7081,6 @@
     "contactEmail": "info@zypl.ai"
   },
   {
-    "id": "plugandplay-360vuz",
     "source": "plugandplay",
     "name": "360VUZ",
     "description": "360VUZ is the pioneer LIVE 360 Mobile App in Teleporting people in time.",
@@ -7107,6 +7113,7 @@
       "state_province": "California",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-360vuz",
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -7114,7 +7121,6 @@
     "websiteMovedTo": "vuz.com"
   },
   {
-    "id": "plugandplay-inhovate-solutions",
     "source": "plugandplay",
     "name": "inHovate Solutions",
     "description": "inHovate’s intelligent SaaS platform empowers hospitality operators, owners and asset managers to maximize commercial/financial performance and asset value, while transforming extensive fragmented data into intelligent predictions, prescriptive insights and automated action plans in real time.",
@@ -7147,11 +7153,11 @@
       "state_province": "California",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-inhovate-solutions",
     "country": "United Arab Emirates",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-dapi",
     "source": "plugandplay",
     "name": "Dapi",
     "description": "Dapi has built the first unified financial API in MENA that enables applications to connect with their user's banks.",
@@ -7184,11 +7190,11 @@
       "state_province": "United Arab Emirates",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-dapi",
     "country": "United Arab Emirates",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-huspy",
     "source": "plugandplay",
     "name": "Huspy",
     "description": "Huspy is a digital mortgage broker platform",
@@ -7221,13 +7227,13 @@
       "state_province": "United Arab Emirates",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-huspy",
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-remotepass",
     "source": "plugandplay",
     "name": "RemotePass",
     "description": "Compliance & Payroll for Remote Teams",
@@ -7260,13 +7266,13 @@
       "state_province": "",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-remotepass",
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-takalam",
     "source": "plugandplay",
     "name": "Takalam",
     "description": "Takalam is an online counseling and mental well-being platform offering a convenient and personalized solution to individuals, couples, and organizations through a seamless digital experience using video, audio and instant messaging, with an option of anonymity.",
@@ -7300,13 +7306,13 @@
       "state_province": "",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-takalam",
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-qashio",
     "source": "plugandplay",
     "name": "Qashio",
     "description": "Your financial control center for expense management and corporate cards.",
@@ -7345,6 +7351,7 @@
       "state_province": "California",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-qashio",
     "country": "United Arab Emirates",
     "alsoIn": [
       "500"
@@ -7352,12 +7359,11 @@
     "sameAs": [
       "500-qashio"
     ],
+    "foundersFrom": "500-qashio",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-qashio"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-dukkantek",
     "source": "plugandplay",
     "name": "Dukkantek",
     "description": "Dukkantek provides digital transformation services to improve business processes.",
@@ -7390,11 +7396,11 @@
       "state_province": "California",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-dukkantek",
     "country": "United Arab Emirates",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-wellx",
     "source": "plugandplay",
     "name": "Wellx",
     "description": "Personalized, gamified health and life coverage, reshaping underwriting and pricing while encouraging healthy lifestyles.",
@@ -7433,6 +7439,7 @@
       "state_province": "United Arab Emirates",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-wellx",
     "country": "United Arab Emirates",
     "alsoIn": [
       "500"
@@ -7443,7 +7450,6 @@
     "foundersFrom": "500-wellxai"
   },
   {
-    "id": "plugandplay-jinglepay",
     "source": "plugandplay",
     "name": "JinglePay",
     "description": "Jingle Pay offers social payment solutions for individuals and businesses on mobile & desktop platforms.",
@@ -7482,6 +7488,7 @@
       "state_province": "California",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-jinglepay",
     "country": "United Arab Emirates",
     "alsoIn": [
       "500"
@@ -7489,12 +7496,11 @@
     "sameAs": [
       "500-jingle-pay"
     ],
+    "foundersFrom": "500-jingle-pay",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-jingle-pay"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-appliedai",
     "source": "plugandplay",
     "name": "AppliedAI",
     "description": "AppliedAI redefines how knowledge work is executed within highly regulated industries via its AI-native supervised automation platform, Opus.",
@@ -7527,13 +7533,13 @@
       "state_province": "Spain",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-appliedai",
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-the-digital-hotelier",
     "source": "plugandplay",
     "name": "The Digital Hotelier",
     "description": "Hotels, Hotel apartments and Holiday Homes SaaS",
@@ -7566,13 +7572,13 @@
       "state_province": "Saudi Arabia",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-the-digital-hotelier",
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-safarpass",
     "source": "plugandplay",
     "name": "SafarPass",
     "description": "SafarPass is a SaaS platform for business travel and expense automation.",
@@ -7605,13 +7611,13 @@
       "state_province": "",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-safarpass",
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-camb-ai",
     "source": "plugandplay",
     "name": "Camb.ai",
     "description": "Camb.ai is a generative AI content localization platform designed for media companies and content creators.",
@@ -7644,13 +7650,13 @@
       "state_province": "Saudi Arabia",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-camb-ai",
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-cobi-hellocobi-com",
     "source": "plugandplay",
     "name": "Cobi",
     "description": "Cobi is the AI-powered intelligence layer for financial institutions, transforming every customer interaction into a personalised, revenue-driving opportunity.",
@@ -7683,13 +7689,13 @@
       "state_province": "Saudi Arabia",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-cobi-hellocobi-com",
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-cypher-leak",
     "source": "plugandplay",
     "name": "Cypher Leak",
     "description": "Cypher leverages the latest cybersecurity developments, a world class team of hackers and constant R&D to provide you with unparalleled cybersecurity offerings. Check our flagship SaaS product Cypherleak | www.cypherleak.com",
@@ -7722,11 +7728,11 @@
       "state_province": "California",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-cypher-leak",
     "country": "United Arab Emirates",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-octa",
     "source": "plugandplay",
     "name": "Octa",
     "description": "Octa is a one-click automated system for collecting invoices that ensures timely payment to business-to-business firms.",
@@ -7743,7 +7749,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -7780,19 +7786,20 @@
       "state_province": "Saudi Arabia",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-octa",
     "country": "United Arab Emirates",
     "alsoIn": [
       "500"
     ],
     "sameAs": [
+      "500-octa-denarii-cash",
       "500-octa-weareocta-com"
     ],
+    "foundersFrom": "500-octa-weareocta-com",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-octa-weareocta-com"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-air-water-fzco",
     "source": "plugandplay",
     "name": "AIR WATER FZCO",
     "description": "AWA is the technology that guarantees big quantities of safe drinking water, in each corner of our planet.",
@@ -7825,11 +7832,11 @@
       "state_province": "Japan",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-air-water-fzco",
     "country": "United Arab Emirates",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-vissibl",
     "source": "plugandplay",
     "name": "Vissibl",
     "description": "Vissibl’s AI runs in a company's existing workflow 24/7 and automates evidence collection, generates action plans, and keeps the company audit-ready.",
@@ -7862,11 +7869,11 @@
       "state_province": "United Arab Emirates",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-vissibl",
     "country": "United Arab Emirates",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-xdc-ai",
     "source": "plugandplay",
     "name": "XDC AI",
     "description": "Payment rails for AI agents",
@@ -7899,11 +7906,11 @@
       "state_province": "California",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-xdc-ai",
     "country": "United Arab Emirates",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-quote-trade",
     "source": "plugandplay",
     "name": "Quote.Trade",
     "description": "Quote.trade is a cryptocurrency trading platform that offers dark pool exchange services for digital assets.",
@@ -7936,6 +7943,7 @@
       "state_province": "California",
       "country": "United Arab Emirates"
     },
+    "id": "plugandplay-quote-trade",
     "country": "United Arab Emirates",
     "alsoIn": []
   },

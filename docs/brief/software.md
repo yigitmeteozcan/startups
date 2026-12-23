@@ -1,6 +1,6 @@
 # Startup brief: Software
 
-Updated 2026-12-22 23:44 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 00:46 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -61,10 +61,10 @@ Nothing new.
 - **Statonauts Incnav**: 🏆 1st place, UNHCR Datathon 2026 (team Statonauts). Method + full-stack web app scoring how well countries publish official data on refugees: Romania 47.2, Bulgaria 55.0, Poland 74.1. Vanilla JavaScript (Canvas, SVG),… [website](https://razvanalecse.github.io/statonauts-incnav/) · [project](https://github.com/Mario-Culica/statonauts-incnav)
 - **NoSlop**: NoSlop, winner of the Lovable × GRYT AI hackathon: story-led marketing skill and local review dashboard for any brand. Research, Trial Reels and TikTok workflows, exact approvals, publishing, measurement and recycling. [website](https://noslop-marketing.lovable.app/) · [project](https://github.com/MTADTA/media-engine)
 - **GAMBIT**: Winner of Best Use of the Voxtral API at the Mistral Vibe Hackathon. GAMBIT is a voice-driven grand strategy game with five AI leaders, a real-time War Room, and crisis replays that show what would have happened if you… [project](https://github.com/Infosuii/Mistral-Hackathon)
-- **Daydeck**: 🏆 Buffer Commit Award winner. Run group posting challenges on top of Buffer: daily prompts land as drafts, and progress checks itself. [website](https://daydeckapp.vercel.app/) · [project](https://github.com/dragos-cojocaru/daydeck)
 - **Wolf Day Damage**: Messy free-text German car-damage notes → reliable structured data: schema-validated DeepSeek extraction + deterministic repair logic, feeding a data-driven 2D/3D car dashboard and corpus analytics. 🥇 1st place — Wolf… [website](https://wolf-day-damage.vercel.app/dashboard) · [project](https://github.com/fruitsamurai97/wolf-day-damage)
 - **Antigravity Agent Tracer Plugin**: 1st Place, Google AI Agent Lab Hackathon 2026. Real-time visual step timeline and three-lane architecture explorer for AI agents. [project](https://github.com/elim316/Antigravity-Agent-Tracer-Plugin)
-- And 6 more: https://yigitmeteozcan.github.io/startups/projects.html
+- **Chainlink CRE**: Chainlink CRE: verify court orders vs CourtListener, freeze named wallets on-chain, auto-lift on dissolve/Rule 65(b). Winner — Best CRE workflow, BLI Legal Tech Hackathon 2026. [project](https://github.com/emarc99/writ-dockett)
+- And 5 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 

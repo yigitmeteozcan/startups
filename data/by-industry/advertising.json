@@ -869,7 +869,12 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-permutive"
+    ],
     "latestNews": {
       "title": "Permutive Raised $75 Million From SoftBank",
       "url": "https://www.businessinsider.com/permutive-softbank-75-million-series-c-fundraise-2021-11",
@@ -1991,9 +1996,14 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2021,
-    "partner": "Harj Taggar"
+    "partner": "Harj Taggar",
+    "sameAs": [
+      "ef-kular"
+    ]
   },
   {
     "id": "yc-customeros",
@@ -3233,9 +3243,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
     "founded": 2025,
     "partner": "Andrew Miklas",
+    "sameAs": [
+      "alchemist-instaagent"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3431,7 +3446,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "itucekirdek-airsqreen",
     "source": "itucekirdek",
     "name": "Airsqreen",
     "description": "Airqreen connects to all digital billboards worldwide, enabling advertisers to easily run ads on the screens they choose.",
@@ -3462,6 +3476,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-airsqreen",
     "country": "Turkey",
     "alsoIn": []
   },

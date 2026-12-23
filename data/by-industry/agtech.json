@@ -296,9 +296,9 @@
       "sosv-milk-moovement",
       "cdl-milk-moovement"
     ],
+    "foundersFrom": "sosv-milk-moovement",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-milk-moovement"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-traive",
@@ -1119,9 +1119,9 @@
     "sameAs": [
       "sosv-namu-robotics"
     ],
+    "foundersFrom": "sosv-namu-robotics",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-namu-robotics"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-atmo",
@@ -2062,9 +2062,9 @@
     "sameAs": [
       "sosv-carbon-bridge"
     ],
+    "foundersFrom": "sosv-carbon-bridge",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-carbon-bridge"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-agrocenta",
@@ -4117,7 +4117,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-hydroleap"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4890,7 +4895,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-chomp-energy",
     "source": "plugandplay",
     "name": "Chomp Energy",
     "description": "Chomp transforms food waste into valuable resources.",
@@ -4923,13 +4927,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-chomp-energy",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-digifarm",
     "source": "plugandplay",
     "name": "DigiFarm",
     "description": "DigiFarm detects the world’s most accurate field boundaries to power precision agriculture.",
@@ -4962,6 +4966,7 @@
       "state_province": "",
       "country": "Norway"
     },
+    "id": "plugandplay-digifarm",
     "country": "Norway",
     "alsoIn": [
       "eic"
@@ -4973,7 +4978,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-landprint",
     "source": "plugandplay",
     "name": "LandPrint",
     "description": "LandPrint measures the environmental quality of farms and develops economic and financial mechanisms to transition supply chains towards regenerative agriculture.",
@@ -5006,13 +5010,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-landprint",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-rawdata",
     "source": "plugandplay",
     "name": "RawData",
     "description": "RawData: Integrated farm management and HR solution, optimizing operations, productivity, and workforce management for agricultural businesses.",
@@ -5045,13 +5049,13 @@
       "state_province": "Spain",
       "country": "Spain"
     },
+    "id": "plugandplay-rawdata",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-genotwin",
     "source": "plugandplay",
     "name": "GenoTwin",
     "description": "GenoTwin combines leading genomics expertise and data science to transform the detection of pathogens and assess immune responses to them.",
@@ -5084,11 +5088,11 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-genotwin",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-poultry-patrol",
     "source": "plugandplay",
     "name": "Poultry Patrol",
     "description": "Commercial poultry tending robot that puts more money in the pockets of farmers while making birds healthier leading to more output for similar inputs.",
@@ -5121,13 +5125,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-poultry-patrol",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-yadag",
     "source": "plugandplay",
     "name": "Yadag",
     "description": "Connecting Farmers and Seasonal Workers to Secure Food Production Success.",
@@ -5160,13 +5164,13 @@
       "state_province": "Canada",
       "country": "Canada"
     },
+    "id": "plugandplay-yadag",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-athian",
     "source": "plugandplay",
     "name": "Athian",
     "description": "Athian’s cloud-based platform benchmarks, validates and certifies Scope 3 Greenhouse Gas reductions for the animal agriculture value chain, that are sold as carbon insetting credits to fund on-farm sustainable practice changes.",
@@ -5199,13 +5203,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-athian",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-realmfive",
     "source": "plugandplay",
     "name": "RealmFive",
     "description": "Manage and automate your remote operations with RealmFive SMARTSITES.",
@@ -5238,6 +5242,7 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-realmfive",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5245,7 +5250,6 @@
     "contactEmail": "info@realmfive.com"
   },
   {
-    "id": "plugandplay-mapana",
     "source": "plugandplay",
     "name": "Mapana",
     "description": "Proprietary elemental analysis sensing technology used to analyze plant systems for fertilizer and mineral intake with an AI enabled data and analysis tool for input recommendations and soil health tracking",
@@ -5278,13 +5282,13 @@
       "state_province": "Kansas",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-mapana",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-oaken",
     "source": "plugandplay",
     "name": "Oaken",
     "description": "Oaken is a B2B SaaS platform creating a world where managing, owning, finding, and investing in farmland is magical and effortless.",
@@ -5317,11 +5321,11 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-oaken",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-pebby-corporation",
     "source": "plugandplay",
     "name": "Pebby Corporation",
     "description": "Pebby: The World's Most Advanced Robotic Pet Sitter",
@@ -5354,11 +5358,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-pebby-corporation",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-revolute-robotics",
     "source": "plugandplay",
     "name": "Revolute Robotics",
     "description": "Revolute Robotics offers the ultimate tool for remote inspection, scouting, and surveillance",
@@ -5391,6 +5395,7 @@
       "state_province": "Saudi Arabia",
       "country": "United States"
     },
+    "id": "plugandplay-revolute-robotics",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -5403,7 +5408,6 @@
     "contactEmail": "info@revoluterobotics.com"
   },
   {
-    "id": "plugandplay-tric-robotics",
     "source": "plugandplay",
     "name": "TRIC Robotics",
     "description": "Helping farmers control pests and disease with ultraviolet light in place of chemical pesticides",
@@ -5436,13 +5440,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-tric-robotics",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-singularity-energy",
     "source": "plugandplay",
     "name": "Singularity Energy",
     "description": "Singularity Energy uses real-time carbon data to make better energy decisions.",
@@ -5475,11 +5479,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-singularity-energy",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-core-biogenesis",
     "source": "plugandplay",
     "name": "Core Biogenesis",
     "description": "Core Biogenesis is a biotechnology company building next-generation recombinant protein production technologies.",
@@ -5500,7 +5504,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alexandre Reeber",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/alexandre-reeber/"
+      },
+      {
+        "name": "Chouaib Meziadi",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/chouaib-meziadi-884076150/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/core-biogenesis",
       "twitter": "",
@@ -5512,13 +5527,17 @@
       "state_province": "",
       "country": "France"
     },
+    "id": "plugandplay-core-biogenesis",
     "country": "France",
     "alsoIn": [
+      "ef",
       "eic"
     ],
     "sameAs": [
+      "ef-core-biogenesis",
       "eic-core-biogenesis"
     ],
+    "foundersFrom": "ef-core-biogenesis",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -5549,7 +5568,6 @@
     ]
   },
   {
-    "id": "plugandplay-winich-inc-winich-farms",
     "source": "plugandplay",
     "name": "Winich Inc (Winich Farms)",
     "description": "Supply chain startup providing a platform where informal processors and retailers connect directly with the food producers.",
@@ -5582,13 +5600,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-winich-inc-winich-farms",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-tradebuza",
     "source": "plugandplay",
     "name": "TradeBuza",
     "description": "TradeBuza is a tech-enabled commodities sourcing platform for commodities aggregators and outgrower schemes.",
@@ -5621,13 +5639,13 @@
       "state_province": "Egypt",
       "country": "Nigeria"
     },
+    "id": "plugandplay-tradebuza",
     "country": "Nigeria",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-doveka",
     "source": "plugandplay",
     "name": "Doveka",
     "description": "Agricultural IoT solutions for the coffee supply chain",
@@ -5660,13 +5678,13 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-doveka",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-agarea",
     "source": "plugandplay",
     "name": "Agarea",
     "description": "Agarea is bringing the most transparency and automation to financial risk protection by empowering data produced at the farm level.",
@@ -5699,6 +5717,7 @@
       "state_province": "California",
       "country": "Australia"
     },
+    "id": "plugandplay-agarea",
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5706,7 +5725,6 @@
     "contactEmail": "contact@agarea.com.au"
   },
   {
-    "id": "plugandplay-atolla-tech",
     "source": "plugandplay",
     "name": "Atolla Tech",
     "description": "Atolla Tech develops sensor systems and machine learning providing real-time insect detection and identification",
@@ -5739,11 +5757,11 @@
       "state_province": "Kansas",
       "country": "United States"
     },
+    "id": "plugandplay-atolla-tech",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-upside-robotics",
     "source": "plugandplay",
     "name": "Upside Robotics",
     "description": "AI scout & spray swarm system robots that eliminate the guesswork in nitrogen management",
@@ -5776,13 +5794,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-upside-robotics",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ground-truth-agriculture",
     "source": "plugandplay",
     "name": "Ground Truth Agriculture",
     "description": "Ground Truth Agriculture provides automated grain analysis for the supply chain, from farm to destination.",
@@ -5815,13 +5833,13 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-ground-truth-agriculture",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-convergent-bio",
     "source": "plugandplay",
     "name": "Convergent Bio",
     "description": "Our green nano-bioscience supercharges plant input bio-delivery, empowering abundant and resilient food production and a clean and healthy planet.",
@@ -5854,13 +5872,13 @@
       "state_province": "Kansas",
       "country": "United States"
     },
+    "id": "plugandplay-convergent-bio",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-koralabs",
     "source": "plugandplay",
     "name": "KoraLabs",
     "description": "Kora Labs is bridging the data gap between farms and agri-companies",
@@ -5893,11 +5911,11 @@
       "state_province": "",
       "country": "Switzerland"
     },
+    "id": "plugandplay-koralabs",
     "country": "Switzerland",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-gripp",
     "source": "plugandplay",
     "name": "Gripp",
     "description": "Gripp Ag revolutionizes farm activity and equipment tracking with a simple yet effective QR code",
@@ -5930,13 +5948,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-gripp",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-newwave-biotech",
     "source": "plugandplay",
     "name": "Newwave BioTech",
     "description": "New Wave products are Powering Plants Microbiomes.",
@@ -5969,13 +5987,13 @@
       "state_province": "Kansas",
       "country": "Australia"
     },
+    "id": "plugandplay-newwave-biotech",
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-hinalea-imaging",
     "source": "plugandplay",
     "name": "Hinalea Imaging",
     "description": "Hinalea develops intelligent imaging solutions to automate complex inspection challenges",
@@ -6008,6 +6026,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-hinalea-imaging",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -6015,7 +6034,6 @@
     "websiteMovedTo": "hinalea.ai"
   },
   {
-    "id": "plugandplay-nataur-llc",
     "source": "plugandplay",
     "name": "Natáur LLC",
     "description": "Natáur converts high-value sulfur synthetics to healthy biologicals, starting with our first offering: bio-based taurine.",
@@ -6048,6 +6066,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-nataur-llc",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -6055,7 +6074,6 @@
     "contactEmail": "info@nataur.com"
   },
   {
-    "id": "plugandplay-full-nature-farms",
     "source": "plugandplay",
     "name": "Full Nature Farms",
     "description": "Precision irrigation with AI—grow more, waste less.",
@@ -6088,13 +6106,13 @@
       "state_province": "California",
       "country": "China"
     },
+    "id": "plugandplay-full-nature-farms",
     "country": "China",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-livestock-water-recycling",
     "source": "plugandplay",
     "name": "Livestock Water Recycling",
     "description": "LWR facilitates the transformation of manure and food waste from livestock and agriculture into fertilizers, Renewable Natural Gas, carbon credits, and clean water allowing food producers to maximize profits within the circular economy.",
@@ -6127,11 +6145,11 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-livestock-water-recycling",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sultech-global-innovation-corp",
     "source": "plugandplay",
     "name": "Sultech Global Innovation Corp",
     "description": "MICRONIZED ELEMENTAL SULPHUR FOR CROP NUTRITION AND SOIL AMENDMENT",
@@ -6164,11 +6182,11 @@
       "state_province": "",
       "country": "Canada"
     },
+    "id": "plugandplay-sultech-global-innovation-corp",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-vireo-ag",
     "source": "plugandplay",
     "name": "Vireo Ag",
     "description": "Edit Fast Grow More",
@@ -6201,11 +6219,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-vireo-ag",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-harvestx",
     "source": "plugandplay",
     "name": "HarvestX",
     "description": "HarvestX manufactures fully automatic robots which contributes to the shortage of agricultural human resources and stable food production",
@@ -6238,6 +6256,7 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-harvestx",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -6247,7 +6266,6 @@
     ]
   },
   {
-    "id": "plugandplay-pegara-inc",
     "source": "plugandplay",
     "name": "Pegara, Inc.",
     "description": "World's first cloud service with AMD Radeon Powerful GPU cloud for Deep Learning.",
@@ -6280,11 +6298,11 @@
       "state_province": "Japan",
       "country": ""
     },
+    "id": "plugandplay-pegara-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-plant-data",
     "source": "plugandplay",
     "name": "PLANT DATA",
     "description": "PLANT DATA is a highly novel business from a global perspective",
@@ -6317,11 +6335,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-plant-data",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-excite-japan",
     "source": "plugandplay",
     "name": "Excite Japan",
     "description": "Excite Japan is a Japan-based company focused on the development of internet businesses in Japan.",
@@ -6354,11 +6372,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-excite-japan",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-spicecube",
     "source": "plugandplay",
     "name": "Spicecube",
     "description": "Spicecube is an agriculture firm that aid commercialization of plant factories, production and distribution, and creates business budgets",
@@ -6391,11 +6409,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-spicecube",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-terrace-mile",
     "source": "plugandplay",
     "name": "Terrace Mile",
     "description": "Terrace Mile provides farming support and consulting services.",
@@ -6428,11 +6446,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-terrace-mile",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-trident-arts",
     "source": "plugandplay",
     "name": "TRIDENT-ARTS",
     "description": "TRIDENT-ARTS is based on blockchain and web related technologies.",
@@ -6465,11 +6483,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-trident-arts",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-vertechs",
     "source": "plugandplay",
     "name": "VERTechs",
     "description": "VERTechs provides a virtual environment that can verify driver assistance systems.",
@@ -6502,11 +6520,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-vertechs",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-plants-laboratory",
     "source": "plugandplay",
     "name": "Plants Laboratory",
     "description": "Plants Laboratory is a company that designs, operates, and consults plant factories.",
@@ -6539,11 +6557,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-plants-laboratory",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-plantio",
     "source": "plugandplay",
     "name": "Plantio",
     "description": "Plantio offers AI and IoT based plantation services, enabling customers to get sustainably harvested food.",
@@ -6576,6 +6594,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-plantio",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -6585,7 +6604,6 @@
     ]
   },
   {
-    "id": "plugandplay-unknown-holo-bio-com",
     "source": "plugandplay",
     "name": "ホロバイオ",
     "description": "HOLO BIO, a venture from Kyoto University, focuses on the unique functions of creatures in Japan, using innovative probiotic technology.",
@@ -6618,11 +6636,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-unknown-holo-bio-com",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-unknown-millet-co-jp",
     "source": "plugandplay",
     "name": "ミレー",
     "description": "Millet collaborates with farmers to produce and sell pesticide-free vegetables.",
@@ -6655,11 +6673,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-unknown-millet-co-jp",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-regional-fish",
     "source": "plugandplay",
     "name": "Regional Fish",
     "description": "Regional Fish is a food tech venture that develops high-speed breeding technologies for fish.",
@@ -6692,6 +6710,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-regional-fish",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -6701,7 +6720,6 @@
     ]
   },
   {
-    "id": "plugandplay-nippon-biodiesel-fuel",
     "source": "plugandplay",
     "name": "Nippon Biodiesel Fuel",
     "description": "Nippon Biodiesel Fuel is specializing the production and marketing of biodiesel & wholesale of crude vegetable oils.",
@@ -6734,11 +6752,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-nippon-biodiesel-fuel",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-aiforce-solutions",
     "source": "plugandplay",
     "name": "Aiforce Solutions",
     "description": "Aiforce Solutions is an able to use AI to solve problems in the AI market.",
@@ -6771,11 +6789,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-aiforce-solutions",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-drone-future-aviation",
     "source": "plugandplay",
     "name": "Drone Future Aviation",
     "description": "Drone Future Aviation is the creation of social infrastructure that provides drones.",
@@ -6808,11 +6826,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-drone-future-aviation",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-gra",
     "source": "plugandplay",
     "name": "GRA",
     "description": "GRA is a Production and sales and export of agricultural products company.",
@@ -6845,6 +6863,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-gra",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -6854,7 +6873,6 @@
     ]
   },
   {
-    "id": "plugandplay-kddi-web-communications",
     "source": "plugandplay",
     "name": "KDDI Web Communications",
     "description": "KDDI Web Communications is a Japan-based “shared type” hosting services provider.",
@@ -6887,11 +6905,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-kddi-web-communications",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-root-root-farm-com",
     "source": "plugandplay",
     "name": "Root",
     "description": "Root develops and operates a remote experience farm service",
@@ -6924,11 +6942,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-root-root-farm-com",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-aggregate",
     "source": "plugandplay",
     "name": "Aggregate",
     "description": "Aggregate is the provider of agritech services.",
@@ -6961,11 +6979,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-aggregate",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-unknown-agrimedia-jp",
     "source": "plugandplay",
     "name": "アグリメディア",
     "description": "AGRIMEDIA -Company and corporate philosophy and business and employment information.",
@@ -6998,11 +7016,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-unknown-agrimedia-jp",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-corntec",
     "source": "plugandplay",
     "name": "Corntec",
     "description": "Corntec is a designer, constructor and consultant of a pig raising plant.",
@@ -7035,11 +7053,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-corntec",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-skymatix",
     "source": "plugandplay",
     "name": "SkymatiX",
     "description": "SkymatiX develop and provide remote sensing syng service for drone.",
@@ -7072,6 +7090,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-skymatix",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -7081,7 +7100,6 @@
     ]
   },
   {
-    "id": "plugandplay-techsor",
     "source": "plugandplay",
     "name": "Techsor",
     "description": "Techsor is an IOT based company.",
@@ -7114,11 +7132,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-techsor",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-nileworks",
     "source": "plugandplay",
     "name": "Nileworks",
     "description": "Nileworks is a multicopter that automatically recognizes the shape of the field.",
@@ -7151,11 +7169,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-nileworks",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-unknown-pawone-jp",
     "source": "plugandplay",
     "name": "ぱうれんつ",
     "description": "pawone is an insurance company they provide services to support owners who have such feelings.",
@@ -7188,11 +7206,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-unknown-pawone-jp",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-unknown-farmnote-hd-com",
     "source": "plugandplay",
     "name": "ファームノートホールディングス",
     "description": "Farmnote holdings is an Agriculture based company.",
@@ -7225,11 +7243,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-unknown-farmnote-hd-com",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-unknown-priroda-jp",
     "source": "plugandplay",
     "name": "プリローダ",
     "description": "priroda is a realization of a six-order industrialization of agricultural non-use vegetables, and research activities farm management diet.",
@@ -7262,11 +7280,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-unknown-priroda-jp",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-legmin",
     "source": "plugandplay",
     "name": "Legmin",
     "description": "Legmin is an development of vegetable production / sales farming robot / management system for leafy vegetables.",
@@ -7299,11 +7317,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-legmin",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-agridriver",
     "source": "plugandplay",
     "name": "AgriDriver",
     "description": "AgriDriver is an online matching service company for which delivery orders of farmers agricultural products is to find available drivers.",
@@ -7336,6 +7354,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-agridriver",
     "country": "Japan",
     "alsoIn": []
   },
@@ -8025,7 +8044,12 @@
       "country": "Argentina"
     },
     "country": "Argentina",
-    "alsoIn": []
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-unibaio"
+    ]
   },
   {
     "id": "sosv-earnest-agriculture",
@@ -8944,7 +8968,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-amber-agriculture"
+    ]
   },
   {
     "id": "sosv-alora",
@@ -9649,7 +9678,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-tensorfield-agriculture"
+    ]
   },
   {
     "id": "sosv-microendo",

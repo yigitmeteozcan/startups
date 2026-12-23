@@ -64,9 +64,9 @@
     "sameAs": [
       "500-digits"
     ],
+    "foundersFrom": "500-digits",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-digits"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-endel",
@@ -2342,7 +2342,7 @@
     "name": "Pacemaker",
     "description": "Pacemaker allows for the creation and monetization of DJ mixes using licensed streams from Spotify, not illegal files.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/58a9d25bc9aec77a28000066/original/Pacemaker-Logo-Vertical-Color.png",
-    "website": "",
+    "website": "https://pacemaker.net",
     "location": "Stockholm, Sweden",
     "region": "Europe",
     "subregion": "Northern Europe",
@@ -2355,11 +2355,27 @@
     "programSlugs": [
       "music"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Omar Nasser",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniel Wallner",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Olof Berglöf",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/pacemaker%C2%AE",
       "twitter": "https://twitter.com/pacemaker",
@@ -2371,7 +2387,47 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-pacemaker"
+    ],
+    "websiteFrom": "500-pacemaker",
+    "foundersFrom": "500-pacemaker",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-11-16",
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/833197DF-2686-4169-C90D-08D91092C887"
+      },
+      {
+        "date": "2017-07-01",
+        "stage": "Seed",
+        "amountEur": 876271,
+        "investors": [
+          "Soläng Invest",
+          "Spintop Ventures",
+          "Victor & Victor"
+        ],
+        "url": "https://funding.tech.eu/deals/84AB3D37-A4BB-4E99-C90C-08D91092C887"
+      },
+      {
+        "date": "2016-12-01",
+        "stage": "Seed",
+        "amountEur": 900000,
+        "investors": [
+          "Capital A Partners",
+          "Plus 8 Equity",
+          "Spintop Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/373558C6-E4BB-4CE0-C90B-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-nal-media",

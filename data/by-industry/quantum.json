@@ -351,7 +351,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hrant Gharibyan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Hayk Tepanyan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -361,8 +372,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-bluequbit"
+    ],
+    "foundersFrom": "alchemist-bluequbit"
   },
   {
     "id": "cdl-boston-quantum",
@@ -1298,10 +1315,10 @@
     "sameAs": [
       "yc-menten-ai"
     ],
+    "foundersFrom": "yc-menten-ai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@menten.ai",
-    "foundersFrom": "yc-menten-ai"
+    "contactEmail": "info@menten.ai"
   },
   {
     "id": "cdl-miraex",
@@ -1764,7 +1781,12 @@
       "country": ""
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-pixel-photonics"
+    ],
     "rounds": [
       {
         "date": "2026-04-10",
@@ -1834,8 +1856,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Germany",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-planqc"
+    ]
   },
   {
     "id": "cdl-proteinqure",
@@ -2239,7 +2266,7 @@
     "name": "Quantized Technologies Inc.",
     "description": "Quantized Technologies Inc. (QTI) is developing a quantum-proof cybersecurity hardware solution targeting telecommunications, finance, healthcare, energy, and defence customers to keep their data safe from being decrypted by quantum computers and high-performance computing. Quantum computers and AI pose security risks to classical cryptographic methods that are used for cybersecurity. QTI’s solution prevents information about the secure encryption key from being discovered by threat actors, offering security across the network at scale, independent of compromised detection hardware.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/QTi-Logo.png",
-    "website": "",
+    "website": "https://quantizedtech.com",
     "sourceUrl": "https://creativedestructionlab.com/companies/quantized-technologies-inc/",
     "location": "",
     "region": "",
@@ -2258,7 +2285,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/quantized-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2266,8 +2293,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-quantized-technologies"
+    ],
+    "websiteFrom": "plugandplay-quantized-technologies",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@quantizedtech.com"
   },
   {
     "id": "cdl-quantopo",

@@ -5401,7 +5401,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-agryo",
     "source": "plugandplay",
     "name": "Agryo",
     "description": "Agryo is a data driven AgFintech platform that creates credit profiles for traditionally under-served farming families through sophisticated risk intelligence and predictive yield algorithms. Agryo supports financing through a peer-to-peer lending network and agricultural debt investment accounts.",
@@ -5434,11 +5433,11 @@
       "state_province": "California",
       "country": "Brazil"
     },
+    "id": "plugandplay-agryo",
     "country": "Brazil",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-pluggy",
     "source": "plugandplay",
     "name": "Pluggy",
     "description": "Pluggy is an Open Finance API that allows developers to access their users' financial data.",
@@ -5508,6 +5507,7 @@
       "state_province": "California",
       "country": "Brazil"
     },
+    "id": "plugandplay-pluggy",
     "country": "Brazil",
     "alsoIn": [
       "yc"
@@ -5515,12 +5515,11 @@
     "sameAs": [
       "yc-pluggy"
     ],
+    "foundersFrom": "yc-pluggy",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-pluggy"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-mimoo",
     "source": "plugandplay",
     "name": "Mimoo",
     "description": "We transform CPG industry production waste into brand experience and 1st party data. We are an innovation in ESG that gives free CPG products to middle-low income population in exchange for engagement and 1st data party. For physical retailers, we deliver traffic.",
@@ -5553,11 +5552,11 @@
       "state_province": "Brazil",
       "country": "Brazil"
     },
+    "id": "plugandplay-mimoo",
     "country": "Brazil",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-linkana",
     "source": "plugandplay",
     "name": "Linkana",
     "description": "Linkana is a one-stop shop for supplier data management.",
@@ -5606,6 +5605,7 @@
       "state_province": "California",
       "country": "Brazil"
     },
+    "id": "plugandplay-linkana",
     "country": "Brazil",
     "alsoIn": [
       "yc"
@@ -5613,12 +5613,11 @@
     "sameAs": [
       "yc-linkana"
     ],
+    "foundersFrom": "yc-linkana",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-linkana"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-inytcer",
     "source": "plugandplay",
     "name": "Inytcer",
     "description": "inYtcer's main objective is to introduce artificial intelligence into society, through an innovative and proprietary system, created after more than 15 years of study and development, where we use the concepts of Psychology, Neurology, Philosophy and advanced techniques of Artificial Intelligence.",
@@ -5651,13 +5650,13 @@
       "state_province": "",
       "country": "Brazil"
     },
+    "id": "plugandplay-inytcer",
     "country": "Brazil",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-cliente-agente",
     "source": "plugandplay",
     "name": "Cliente Agente",
     "description": "Client Agent is a technology company that offers solutions for Insurance Brokers to increase their presence on the internet",
@@ -5690,11 +5689,11 @@
       "state_province": "",
       "country": "Brazil"
     },
+    "id": "plugandplay-cliente-agente",
     "country": "Brazil",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-velotax",
     "source": "plugandplay",
     "name": "Velotax",
     "description": "We want to simplify the way people handle their taxes.",
@@ -5727,13 +5726,13 @@
       "state_province": "California",
       "country": "Brazil"
     },
+    "id": "plugandplay-velotax",
     "country": "Brazil",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-amora",
     "source": "plugandplay",
     "name": "aMora",
     "description": "Combining the advantages of purchase with the flexibility of a rental.",
@@ -5766,11 +5765,11 @@
       "state_province": "California",
       "country": "Brazil"
     },
+    "id": "plugandplay-amora",
     "country": "Brazil",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-mabe-bio",
     "source": "plugandplay",
     "name": "MABE Bio",
     "description": "MABE Bio merges technology and nature to develop innovative materials and finishes derived from plants.",
@@ -5803,6 +5802,7 @@
       "state_province": "Brazil",
       "country": "Brazil"
     },
+    "id": "plugandplay-mabe-bio",
     "country": "Brazil",
     "alsoIn": [
       "antler"
@@ -5814,7 +5814,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-scorify",
     "source": "plugandplay",
     "name": "Scorify",
     "description": "Scorify helps Brazilians improve their credit scores by reporting rent payments to all major credit bureaus.",
@@ -5847,11 +5846,11 @@
       "state_province": "Brazil",
       "country": "Brazil"
     },
+    "id": "plugandplay-scorify",
     "country": "Brazil",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-cryptum",
     "source": "plugandplay",
     "name": "Cryptum",
     "description": "Cryptum is an operator of a web3 application development platform.",
@@ -5882,13 +5881,13 @@
       "state_province": "California",
       "country": "Brazil"
     },
+    "id": "plugandplay-cryptum",
     "country": "Brazil",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-hedro-sistemas-inteligentes",
     "source": "plugandplay",
     "name": "Hedro Sistemas Inteligentes",
     "description": "Hedro Sistemas Inteligentes is an it consulting firm that sensors enable efficient and personalized data collection.",
@@ -5921,13 +5920,13 @@
       "state_province": "",
       "country": "Brazil"
     },
+    "id": "plugandplay-hedro-sistemas-inteligentes",
     "country": "Brazil",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-truckpad",
     "source": "plugandplay",
     "name": "TruckPad",
     "description": "TruckPad is a platform for managing and hiring freelance truck drivers to reduce costs, optimize processes, and reduce environmental impact.",
@@ -5960,11 +5959,11 @@
       "state_province": "California",
       "country": "Brazil"
     },
+    "id": "plugandplay-truckpad",
     "country": "Brazil",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-tabia",
     "source": "plugandplay",
     "name": "Tabia",
     "description": "Software for care orchestration, leveraging AI",
@@ -5998,13 +5997,13 @@
       "state_province": "Brazil",
       "country": "Brazil"
     },
+    "id": "plugandplay-tabia",
     "country": "Brazil",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-globalyeast",
     "source": "plugandplay",
     "name": "GlobalYeast",
     "description": "GlobalYeast is a biotechnology startup focused on developing and deploying products and solutions for the industry.",
@@ -6037,11 +6036,11 @@
       "state_province": "Japan",
       "country": "Brazil"
     },
+    "id": "plugandplay-globalyeast",
     "country": "Brazil",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sinatra",
     "source": "plugandplay",
     "name": "Sinatra",
     "description": "Sinatra's AI copilot for e-commerce assists medium and big firms in streamlining operations.",
@@ -6074,11 +6073,11 @@
       "state_province": "Brazil",
       "country": "Brazil"
     },
+    "id": "plugandplay-sinatra",
     "country": "Brazil",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-beegol",
     "source": "plugandplay",
     "name": "Beegol",
     "description": "Beegol is a Machine Learning based platform to monitor and improve the Quality of Experience of broadband and wifi customers.",
@@ -6111,11 +6110,11 @@
       "state_province": "",
       "country": "Brazil"
     },
+    "id": "plugandplay-beegol",
     "country": "Brazil",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-zeom",
     "source": "plugandplay",
     "name": "Zeom",
     "description": "Zeom is a wealthtech platform that helps everyday investors protect and grow their savings in emerging markets",
@@ -6148,6 +6147,7 @@
       "state_province": "California",
       "country": "Brazil"
     },
+    "id": "plugandplay-zeom",
     "country": "Brazil",
     "alsoIn": []
   },

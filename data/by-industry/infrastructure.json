@@ -39,9 +39,11 @@
     },
     "country": "Canada",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "plugandplay"
     ],
     "sameAs": [
+      "plugandplay-kepler-communications",
       "cdl-kepler"
     ],
     "websiteStatus": "ok",
@@ -1543,7 +1545,19 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-10-01",
+        "stage": "Series B",
+        "amountEur": 11020296,
+        "investors": [
+          "Route 66 Ventures",
+          "Transamerica Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/935ED728-F1E3-46B8-DE93-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-azora",
@@ -1668,7 +1682,40 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2017-08-28",
+        "stage": "",
+        "amountEur": 2710027,
+        "investors": [
+          "Partech Ventures",
+          "R \\ GA",
+          "Techstars Venture Capital Fund",
+          "Verizon Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/A03626BF-EC0F-41E7-C55E-08D91092C887"
+      },
+      {
+        "date": "2015-12-01",
+        "stage": "Early VC",
+        "amountEur": 2363172,
+        "investors": [
+          "Bpifrance",
+          "Partech Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/8E4AF62B-6D57-4128-C55D-08D91092C887"
+      },
+      {
+        "date": "2014-11-01",
+        "stage": "",
+        "amountEur": 106200,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/ADB0FAB4-1226-48E9-C55C-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-valid-it",
@@ -1755,7 +1802,27 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2020-01-04",
+        "stage": "Series A",
+        "amountEur": 6279717,
+        "investors": [
+          "Gradient Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5439015D-732B-4D2A-EB1F-08D91092C887"
+      },
+      {
+        "date": "2016-10-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "GECAD Group"
+        ],
+        "url": "https://funding.tech.eu/deals/B03A3971-4106-4BA3-EB1E-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-kriptos",
@@ -4290,9 +4357,9 @@
     "sameAs": [
       "era-wattsup"
     ],
+    "foundersFrom": "era-wattsup",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "era-wattsup"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-zilper-trenchless",
@@ -4685,9 +4752,9 @@
       "sosv-kenyi-technologies-kenyitech-com",
       "sosv-kenyi-technologies-kenyitech-com-2"
     ],
+    "foundersFrom": "sosv-kenyi-technologies-kenyitech-com-2",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-kenyi-technologies-kenyitech-com-2"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-indexless",
@@ -5819,9 +5886,9 @@
     "sameAs": [
       "sosv-treepz"
     ],
+    "foundersFrom": "sosv-treepz",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-treepz"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-nayamwings",
@@ -7109,10 +7176,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Madeleine Allen",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/allenmadeleine/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1588789363/svxgh4zmke8r7mwbxehy.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Julie Kring",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/julie-k-70425689/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1603376414/zxx2hpxcewibjjfpvzgt.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/khepra",
-      "twitter": "",
+      "twitter": "https://twitter.com/KhepraCo",
       "facebook": "",
       "crunchbase": "https://crunchbase.com/organization/khepra"
     },
@@ -7122,7 +7203,13 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-khepra"
+    ],
+    "foundersFrom": "sosv-khepra",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@khepra.io"
@@ -10090,9 +10177,9 @@
     "sameAs": [
       "500-blindinsight"
     ],
+    "foundersFrom": "500-blindinsight",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-blindinsight"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-periculum",
@@ -16436,7 +16523,31 @@
       "title": "Microsoft Acquires Peer5 to Enhance Live Video Streaming in Microsoft Teams",
       "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/microsoft-acquires-peer5-to-enhance-live-video-streaming-in/ba-p/2628950",
       "date": "2021-08-10"
-    }
+    },
+    "rounds": [
+      {
+        "date": "2017-07-24",
+        "stage": "Seed",
+        "amountEur": 2147397,
+        "investors": [
+          "Buddy Arnheim",
+          "Ed Roman",
+          "FundersClub",
+          "James Sowers",
+          "Leorsa Group",
+          "Tank Hill Ventures",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/474F2295-78B8-4ABF-C564-08D91092C887"
+      },
+      {
+        "date": "2015-01-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/13F04BA1-ED95-4CF3-C563-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-assemblyai",
@@ -16757,7 +16868,18 @@
       "date": "2023-01-26"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2018-12-17",
+        "stage": "Seed",
+        "amountEur": 2658396,
+        "investors": [
+          "Crosslink Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/47F2222F-0A75-4341-D5BC-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-fuzzbuzz",
@@ -25148,9 +25270,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "speedrun"
+    ],
     "founded": 2023,
     "partner": "Diana Hu",
+    "sameAs": [
+      "speedrun-rivet"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Our favorite startups from YC's Winter 2023 Demo Day — Part 1 | TechCrunch",
@@ -25464,9 +25591,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
     "founded": 2023,
     "partner": "David Lieb",
+    "sameAs": [
+      "plugandplay-bland-ai"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Exclusive: Voice AI startup Bland raises $50 million after being rejected by 180 investors | Fortune",
@@ -29749,9 +29881,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2024,
     "partner": "Harj Taggar",
+    "sameAs": [
+      "ef-zeroentropy"
+    ],
     "latestNews": {
       "title": "Moroccan founder raises $4.2M for her YC-backed startup building the next layer of AI search | TechCrunch",
       "url": "https://techcrunch.com/2025/07/09/moroccan-founder-raises-4-2m-for-her-yc-backed-startup-building-the-next-layer-of-ai-search/",
@@ -33367,9 +33504,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2025,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "ef-unsiloed-ai"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents",
@@ -38569,9 +38711,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2026,
     "partner": "Brad Flora",
+    "sameAs": [
+      "ef-decawork"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@decawork.ai"
@@ -43130,7 +43277,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-transcelestial"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -43292,9 +43444,11 @@
     },
     "country": "Mexico",
     "alsoIn": [
+      "alchemist",
       "parallel18"
     ],
     "sameAs": [
+      "alchemist-yaydoo-inc",
       "parallel18-yaydoo"
     ]
   },
@@ -43573,7 +43727,10 @@
       "investor": ""
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "ef-shatterdome-energy-2"
+    ]
   },
   {
     "id": "ef-harlow",

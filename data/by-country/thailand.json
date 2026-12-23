@@ -2150,7 +2150,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-cirac",
     "source": "plugandplay",
     "name": "CIRAC",
     "description": "CIRAC addresses recycling challenges posed by multi-layered plastic that is difficult to recycle to aluminum and fuel.",
@@ -2183,6 +2182,7 @@
       "state_province": "California",
       "country": "Thailand"
     },
+    "id": "plugandplay-cirac",
     "country": "Thailand",
     "alsoIn": []
   },
@@ -2343,7 +2343,6 @@
     "alsoIn": []
   },
   {
-    "id": "iterative-issa",
     "source": "iterative",
     "name": "Issa",
     "description": "Software-automated visas and immigration. Part of Iterative's W23 batch.",
@@ -2379,6 +2378,7 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-issa",
     "country": "Thailand",
     "alsoIn": [
       "500"
@@ -2386,8 +2386,8 @@
     "sameAs": [
       "500-issa"
     ],
+    "foundersFrom": "500-issa",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-issa"
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

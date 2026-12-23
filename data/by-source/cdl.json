@@ -2106,7 +2106,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vlasis Tsezos",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Panos Tsakanikas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Nychas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Skrimpas",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -2118,11 +2139,14 @@
     },
     "country": "Greece",
     "alsoIn": [
+      "alchemist",
       "startupwiseguys"
     ],
     "sameAs": [
+      "alchemist-agritrack",
       "startupwiseguys-agritrack"
-    ]
+    ],
+    "foundersFrom": "alchemist-agritrack"
   },
   {
     "id": "cdl-ai-health-highway",
@@ -3565,9 +3589,9 @@
     "sameAs": [
       "yc-alt-tex"
     ],
+    "foundersFrom": "yc-alt-tex",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-alt-tex"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-altay-therapeutics",
@@ -3622,10 +3646,10 @@
     "sameAs": [
       "yc-altay-therapeutics"
     ],
+    "foundersFrom": "yc-altay-therapeutics",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@altaytherapeutics.com",
-    "foundersFrom": "yc-altay-therapeutics",
     "milestones": [
       {
         "kind": "grant",
@@ -3873,7 +3897,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Thibaud Martin",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/thibaudm"
+      },
+      {
+        "name": "Joonatan Laulainen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/joonatan-laulainen/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -3884,7 +3919,13 @@
       "country": ""
     },
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-altrove"
+    ],
+    "foundersFrom": "ef-altrove",
     "rounds": [
       {
         "date": "2025-10-31",
@@ -4187,9 +4228,9 @@
     "sameAs": [
       "yc-ananya-health"
     ],
+    "foundersFrom": "yc-ananya-health",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-ananya-health",
     "milestones": [
       {
         "kind": "grant",
@@ -4452,10 +4493,10 @@
     "sameAs": [
       "yc-aoa-dx"
     ],
+    "foundersFrom": "yc-aoa-dx",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@aoadx.com",
-    "foundersFrom": "yc-aoa-dx"
+    "contactEmail": "info@aoadx.com"
   },
   {
     "id": "cdl-aperture-bio",
@@ -5268,7 +5309,7 @@
     "name": "Arda Biomaterials",
     "description": "Arda Biomaterials is a materials science company creating a leather alternative from brewery waste for use in the fashion industry.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/06/Arda-Biomaterials-Logo.png",
-    "website": "",
+    "website": "https://www.arda.bio",
     "sourceUrl": "https://creativedestructionlab.com/companies/arda-biomaterials/",
     "location": "",
     "region": "",
@@ -5285,7 +5326,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Brett Cotten",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/brett-a-cotten"
+      },
+      {
+        "name": "Edward TJ Mitchell",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/edward-j-mitchell/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/arda-biomaterials/",
       "twitter": "",
@@ -5295,8 +5347,46 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [
+      "ef",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "ef-arda-biomaterials",
+      "plugandplay-arda-biomaterials"
+    ],
+    "websiteFrom": "plugandplay-arda-biomaterials",
+    "foundersFrom": "ef-arda-biomaterials",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-04-29",
+        "stage": "",
+        "amountEur": 4616196,
+        "investors": [
+          "Clean Growth Fund",
+          "Green Angel Ventures",
+          "Kadmos Capital",
+          "Oyster Bay Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/4D488B36-D8D6-479C-8F05-5F1190170C91"
+      },
+      {
+        "date": "2023-06-12",
+        "stage": "Pre-Seed",
+        "amountEur": 1283877,
+        "investors": [
+          "Angel Investors",
+          "Clean Growth Fund",
+          "Plug and Play",
+          "Satgana",
+          "Serpentine Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3DA4F459-AD03-44DC-A845-9E40290C68E3"
+      }
+    ]
   },
   {
     "id": "cdl-ardra-inc",
@@ -5862,9 +5952,9 @@
     "sameAs": [
       "yc-armilla-ai"
     ],
+    "foundersFrom": "yc-armilla-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-armilla-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-arolytics",
@@ -8128,16 +8218,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/villagetechnologies",
+      "twitter": "https://twitter.com/Get_Babbly",
+      "facebook": "https://facebook.com/getbabbly",
+      "crunchbase": "https://crunchbase.com/organization/babbly"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-babbly"
+    ]
   },
   {
     "id": "cdl-bairitone-health",
@@ -8231,9 +8326,9 @@
     "sameAs": [
       "500-baniql"
     ],
+    "foundersFrom": "500-baniql",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-baniql"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-barrelwise",
@@ -8436,9 +8531,9 @@
     "sameAs": [
       "500-beatdapp"
     ],
+    "foundersFrom": "500-beatdapp",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-beatdapp"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-beaver-health",
@@ -8635,9 +8730,9 @@
     "sameAs": [
       "500-benchsci"
     ],
+    "foundersFrom": "500-benchsci",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-benchsci"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-bereda-training-inc",
@@ -9567,9 +9662,9 @@
     "sameAs": [
       "yc-birch-biosciences"
     ],
+    "foundersFrom": "yc-birch-biosciences",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-birch-biosciences",
     "milestones": [
       {
         "kind": "grant",
@@ -9808,9 +9903,9 @@
     "sameAs": [
       "500-blassa-inc"
     ],
+    "foundersFrom": "500-blassa-inc",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-blassa-inc"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-blaze-energy-technologies-corporation",
@@ -9944,9 +10039,9 @@
     "sameAs": [
       "yc-blockscope"
     ],
+    "foundersFrom": "yc-blockscope",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-blockscope"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-blockseat",
@@ -10556,7 +10651,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hrant Gharibyan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Hayk Tepanyan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -10566,8 +10672,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-bluequbit"
+    ],
+    "foundersFrom": "alchemist-bluequbit"
   },
   {
     "id": "cdl-bluesonde-technologies-inc",
@@ -10695,9 +10807,9 @@
     "sameAs": [
       "500-boon"
     ],
+    "foundersFrom": "500-boon",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-boon"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-borealis-wind",
@@ -12797,7 +12909,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vassily Carantino",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/vassily-carantino/"
+      },
+      {
+        "name": "James Hastwell",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/jameshastwell/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -12807,8 +12930,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "France",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-carbonfarm"
+    ],
+    "foundersFrom": "ef-carbonfarm"
   },
   {
     "id": "cdl-carbonlume",
@@ -13009,9 +13138,9 @@
     "sameAs": [
       "yc-care-weather"
     ],
+    "foundersFrom": "yc-care-weather",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-care-weather"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-careteam-technologies",
@@ -13318,10 +13447,10 @@
     "sameAs": [
       "yc-catena-biosciences"
     ],
+    "foundersFrom": "yc-catena-biosciences",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "catenabio.com",
-    "foundersFrom": "yc-catena-biosciences",
     "milestones": [
       {
         "kind": "grant",
@@ -13530,9 +13659,9 @@
     "sameAs": [
       "yc-cellchorus"
     ],
+    "foundersFrom": "yc-cellchorus",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-cellchorus",
     "milestones": [
       {
         "kind": "grant",
@@ -15619,10 +15748,10 @@
     "sameAs": [
       "yc-cogram"
     ],
+    "foundersFrom": "yc-cogram",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hi@cogram.com",
-    "foundersFrom": "yc-cogram"
+    "contactEmail": "hi@cogram.com"
   },
   {
     "id": "cdl-cogwear-llc",
@@ -15728,7 +15857,12 @@
       "country": ""
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-cohesys"
+    ]
   },
   {
     "id": "cdl-colab-software-inc",
@@ -15784,9 +15918,9 @@
     "sameAs": [
       "yc-colab"
     ],
+    "foundersFrom": "yc-colab",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-colab"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-coloursmith",
@@ -16107,7 +16241,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alex Lempka",
+        "role": "CEO",
+        "linkedin": "http://linkedin.com/in/alexander-lempka-67494b109"
+      },
+      {
+        "name": "Nick Carmont",
+        "role": "Founding CTO",
+        "linkedin": "https://www.linkedin.com/in/ncarmont/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -16119,11 +16264,14 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
+      "ef",
       "plugandplay"
     ],
     "sameAs": [
+      "ef-connect-earth",
       "plugandplay-connect-earth"
     ],
+    "foundersFrom": "ef-connect-earth",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -16728,9 +16876,9 @@
     "sameAs": [
       "yc-corveus-medical"
     ],
+    "foundersFrom": "yc-corveus-medical",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-corveus-medical"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-cosm-medical",
@@ -17840,7 +17988,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Henry Mascot",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/henrymascot",
+        "twitter": "https://twitter.com/iamhenrymascot",
+        "bio": "Henry, co-founder/CEO of Curacel, has transformed insurance in emerging markets powering big insurers in 10 markets like AXA. Raised $3.5 million from top VCs including YCombinator, Tencent, and Google. He leads product and sales at Curacel. Henry holds an Engineering degree. Previously, he spearheaded growth at 54Gene (YCW19) in the early days, securing major partnerships. At AmplifyPay, he led sales strategies, acquiring significant banking clients, laying the groundwork for Curacel.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/29399af08c115351b743f68417bf16b0dfce6cf2.jpg"
+      },
+      {
+        "name": "John Flash Dada",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/john-dada-16235b57/",
+        "twitter": "https://twitter.com/DrFlash360",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e847cfe04ce09c75e73b67f980c64355fddf2736.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/curacel",
       "twitter": "https://x.com/curacel",
@@ -17852,11 +18016,14 @@
     },
     "country": "Nigeria",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "yc"
     ],
     "sameAs": [
+      "yc-curacel",
       "plugandplay-curacel"
     ],
+    "foundersFrom": "yc-curacel",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "curacel.co",
@@ -18413,10 +18580,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/dapio",
+      "twitter": "https://twitter.com/paymobtech",
+      "facebook": "https://facebook.com/paymobtech/",
+      "crunchbase": "https://crunchbase.com/organization/paymob-smart-payments"
     },
     "extra": {
       "country": ""
@@ -18424,8 +18591,13 @@
     "formerNames": [
       "Paymob"
     ],
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-dapio"
+    ]
   },
   {
     "id": "cdl-darwin-ai",
@@ -18922,16 +19094,13 @@
     "founders": [
       {
         "name": "Clemens Tepel",
-        "role": "Co-Founder & CEO",
-        "linkedin": "https://linkedin.com/in/cltepel",
-        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370497/t8yidfs8uqdgxzqpesqc.jpg?_a=BACMTiGT"
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/cltepel/"
       },
       {
         "name": "Pedro Silva",
-        "role": "Co-Founder & CTO",
-        "linkedin": "https://www.linkedin.com/in/pedrofreiresilva/",
-        "twitter": "https://twitter.com/sosv",
-        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370403/y4mbpy2bpjjdeswavozp.jpg?_a=BACMTiGT"
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofreiresilva/"
       }
     ],
     "social": {
@@ -18945,12 +19114,14 @@
     },
     "country": "Germany",
     "alsoIn": [
+      "ef",
       "sosv"
     ],
     "sameAs": [
+      "ef-deepspin",
       "sosv-deepspin"
     ],
-    "foundersFrom": "sosv-deepspin",
+    "foundersFrom": "ef-deepspin",
     "rounds": [
       {
         "date": "2020-06-30",
@@ -20144,9 +20315,9 @@
     "sameAs": [
       "yc-draftaid"
     ],
+    "foundersFrom": "yc-draftaid",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-draftaid"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-dreamfold",
@@ -20999,8 +21170,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Israel",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-eggxyt"
+    ]
   },
   {
     "id": "cdl-ehva",
@@ -23212,7 +23388,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pierluigi Mantovani",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Juan Rodriguez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dr. Andrew Ekelem",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -23222,8 +23414,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-evolution-devices"
+    ],
+    "foundersFrom": "alchemist-evolution-devices"
   },
   {
     "id": "cdl-exin-therapeutics-inc",
@@ -23282,9 +23480,9 @@
     "sameAs": [
       "yc-exin-therapeutics"
     ],
+    "foundersFrom": "yc-exin-therapeutics",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-exin-therapeutics"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-exogene",
@@ -23309,7 +23507,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Federico Paoletti",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/federico-paoletti/"
+      },
+      {
+        "name": "Andrea Mambrini",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/mambrini/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -23320,7 +23529,13 @@
       "country": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-exogene"
+    ],
+    "foundersFrom": "ef-exogene"
   },
   {
     "id": "cdl-expost-technology",
@@ -23420,9 +23635,9 @@
     "sameAs": [
       "yc-extend"
     ],
+    "foundersFrom": "yc-extend",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-extend"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-extrasense-technologies",
@@ -24203,9 +24418,9 @@
     "sameAs": [
       "yc-feroot-security"
     ],
+    "foundersFrom": "yc-feroot-security",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-feroot-security"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-fex-energy",
@@ -24778,9 +24993,9 @@
     "sameAs": [
       "500-fluent-ai"
     ],
+    "foundersFrom": "500-fluent-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-fluent-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-fluid-biomed",
@@ -25900,16 +26115,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/nanotechgalaxy-inc",
+      "twitter": "https://twitter.com/AIgalaxy",
+      "facebook": "https://facebook.com/pg/nanotechgalaxy/",
+      "crunchbase": "https://crunchbase.com/organization/nanotechgalaxy#/entity"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-galaxy-ai"
+    ]
   },
   {
     "id": "cdl-gastronomous-technologies-inc",
@@ -25994,9 +26214,9 @@
       "yc-gbatteries",
       "plugandplay-gbatteries"
     ],
+    "foundersFrom": "yc-gbatteries",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-gbatteries"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-geckomatics",
@@ -26115,10 +26335,10 @@
     "sameAs": [
       "yc-genecis-bio"
     ],
+    "foundersFrom": "yc-genecis-bio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@genecis.co",
-    "foundersFrom": "yc-genecis-bio"
+    "contactEmail": "info@genecis.co"
   },
   {
     "id": "cdl-geneial",
@@ -27878,7 +28098,7 @@
     "name": "Guardian Bio",
     "description": "Guardian Bio is a therapeutics platform creating the next generation of cell-based cancer vaccines for late stage, solid tumor cancer patients. The proprietary platform is based on conventional dendritic cells type 1 (cDC1s), recently defined and identified as primary drivers of anti-cancer immunity. Guardian Bio differentiates a patient’s stem cells into a cDC1-based therapy that drives robust immune responses against multiple cancer targets. Our goal is to bring cancer vaccines and immunotherapy to a new world of patients.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/Gaurdian-Bio-Logo.png",
-    "website": "",
+    "website": "http://www.guardian-bio.com",
     "sourceUrl": "https://creativedestructionlab.com/companies/guardian-bio/",
     "location": "",
     "region": "",
@@ -27896,9 +28116,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ananya Zutshi",
+        "role": "Founder",
+        "linkedin": "http://linkedin.com/in/ananya-zutshi/",
+        "bio": "Ananya is Co-Founder and CEO of Guardian Bio, a company which controls immunity using dendritic cell-based therapies. She has a Bachelors in Science in Engineering from Duke and Masters in Engineering and MBA from Harvard. Her experiences span across the pharma/biotech industry in operations, engineering, project management, and early stage investing. She is passionate about delivering better therapies for patients and diversity, equity, and inclusion.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5da6cf610555e8dcbaf0a7a21c5130928b164133.jpg"
+      },
+      {
+        "name": "Ricky Barrett",
+        "role": "Founder",
+        "linkedin": "http://www.linkedin.com/in/rickbarrett21/",
+        "bio": "Co-founder and CSO at Guardian Bio. Ricky started his career as a marine biologist and research diver at FAU with a focus on marine natural products and drug discovery. He pursued a PhD at UCF, focused on immunology followed by a postdoc in cancer immunology and tumor microenvironment at the University of Pennsylvania. Ricky is a prolific science communicator creating educational science content for an audience of over a quarter million followers across various social media platforms.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d88e6393dfe01aade28a018e01a7447dab3b88e4.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/guardian-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -27906,8 +28141,15 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-guardian-bio"
+    ],
+    "websiteFrom": "yc-guardian-bio",
+    "foundersFrom": "yc-guardian-bio"
   },
   {
     "id": "cdl-guidestar-medical-devices",
@@ -29016,10 +29258,10 @@
     "sameAs": [
       "yc-helpwear"
     ],
+    "foundersFrom": "yc-helpwear",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@helpwear.ca",
-    "foundersFrom": "yc-helpwear",
     "milestones": [
       {
         "kind": "trial",
@@ -29807,10 +30049,10 @@
     "sameAs": [
       "yc-humane-genomics"
     ],
+    "foundersFrom": "yc-humane-genomics",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@humanegenomics.com",
-    "foundersFrom": "yc-humane-genomics"
+    "contactEmail": "info@humanegenomics.com"
   },
   {
     "id": "cdl-humanfirst",
@@ -29943,9 +30185,9 @@
     "sameAs": [
       "yc-humanly"
     ],
+    "foundersFrom": "yc-humanly",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-humanly"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-humon",
@@ -30317,9 +30559,9 @@
     "sameAs": [
       "yc-hylight"
     ],
+    "foundersFrom": "yc-hylight",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-hylight",
     "rounds": [
       {
         "date": "2026-10-12",
@@ -30637,7 +30879,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ethan Barajas",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/ethan-barajas-532961192/"
+      },
+      {
+        "name": "Jamie Palmer",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/palmer-jamie/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -30647,8 +30900,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-icarus-robotics-corporation"
+    ],
+    "foundersFrom": "ef-icarus-robotics-corporation"
   },
   {
     "id": "cdl-icosa-computing",
@@ -31828,10 +32087,10 @@
     "sameAs": [
       "500-ingu"
     ],
+    "foundersFrom": "500-ingu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@ingu.com",
-    "foundersFrom": "500-ingu"
+    "contactEmail": "info@ingu.com"
   },
   {
     "id": "cdl-inia-biosciences",
@@ -32031,9 +32290,9 @@
     "sameAs": [
       "500-innerspace"
     ],
+    "foundersFrom": "500-innerspace",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-innerspace"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-innkia",
@@ -34608,10 +34867,12 @@
     },
     "country": "Canada",
     "alsoIn": [
+      "plugandplay",
       "techstars"
     ],
     "sameAs": [
-      "techstars-kepler-communications"
+      "techstars-kepler-communications",
+      "plugandplay-kepler-communications"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -35085,7 +35346,7 @@
     "name": "Kolibri",
     "description": "Kolibri is revolutionizing the way we grow cells at scale using sound. Showing 100x increase in cell density and 50x reduction in production costs, Kolibri patented bioreactors which help our partners in drug development unlock patient access to gene therapies. Being cell-agnostic and scalable, Kolibri’s process has significant potential across a range of high-value cell-based therapies – or in the cellular agriculture space more broadly.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/Kolibri-Logo.png",
-    "website": "",
+    "website": "https://www.kolibrilab.com",
     "sourceUrl": "https://creativedestructionlab.com/companies/kolibri/",
     "location": "",
     "region": "",
@@ -35102,18 +35363,38 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amélie Quilichini",
+        "role": "Founding CEO",
+        "linkedin": "https://www.linkedin.com/in/ameliequilichini"
+      },
+      {
+        "name": "Gabriel Dumy",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/gabrieldumy/"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kolibrilab/",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/kolibri-6ba4"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "France",
+    "alsoIn": [
+      "ef",
+      "sosv"
+    ],
+    "sameAs": [
+      "ef-kolibri",
+      "sosv-kolibri"
+    ],
+    "websiteFrom": "sosv-kolibri",
+    "foundersFrom": "ef-kolibri"
   },
   {
     "id": "cdl-komfort-iq",
@@ -35409,14 +35690,16 @@
     },
     "country": "Singapore",
     "alsoIn": [
-      "500"
+      "500",
+      "ef"
     ],
     "sameAs": [
-      "500-krosslinker"
+      "500-krosslinker",
+      "ef-krosslinker"
     ],
+    "foundersFrom": "500-krosslinker",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-krosslinker"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-krucial",
@@ -35585,7 +35868,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Emilia McLaughlin",
+        "role": "Cofounder",
+        "linkedin": "https://www.linkedin.com/in/emilia-mclaughlin-0ab398198/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -35596,7 +35885,13 @@
       "country": ""
     },
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-kyron-bio"
+    ],
+    "foundersFrom": "ef-kyron-bio",
     "rounds": [
       {
         "date": "2025-05-28",
@@ -36257,19 +36552,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/18269653",
+      "twitter": "https://twitter.com/leoaerospace",
+      "facebook": "https://facebook.com/Leo-Aerospace-758267854367519",
+      "crunchbase": "https://crunchbase.com/organization/leo-aerospace#section-overview"
     },
     "extra": {
       "country": ""
     },
     "country": "United States",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "techstars"
     ],
     "sameAs": [
+      "techstars-leo-aerospace",
       "plugandplay-leo-aerospace"
     ],
     "websiteStatus": "parked",
@@ -36450,7 +36747,7 @@
     "name": "LifestyleRx",
     "description": "LifestyleRx is a virtual care company focused on Type II diabetes reversal. In addition to providing patients with all the support and tools necessary to reverse their Type II diabetes, LifestyleRx specializes in increasing readiness-for-change and are focused on the 95% of patients with low self-efficacy, rather than only the 5% who are highly motivated. LifestyleRx uses existing reimbursement codes to work inside the system, adapt our common sense dietary approach to each patient, and use medication and other therapies that allow us to reach and help the 95% that others ignore.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/06/LifestyleRx-Logo.png",
-    "website": "",
+    "website": "https://lifestylerx.io/",
     "sourceUrl": "https://creativedestructionlab.com/companies/lifestylerx/",
     "location": "",
     "region": "",
@@ -36467,7 +36764,36 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Kerkvliet",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/jason-kerkvliet-292685107",
+        "bio": "Founder and CEO, LifestyleRx. Recovering EMR founder, Princeton grad, delivering Type 2 Diabetes reversal to thousands of patients!",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a199473f09d01cbdd77dd1a2b7942a6702de78ca.jpg"
+      },
+      {
+        "name": "Brendan Byrne",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/brendan-byrne-17274b",
+        "bio": "Founder and Chief Medical Officer, LifestyleRx. Lifestyle medicine physician and serial entrepreneur. Husband, father (x3), runner, skier and outdoors enthusiast.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/49f9af9b2becb3cd6784d4cfef78aa6658b4fb5c.jpg"
+      },
+      {
+        "name": "Jack Hilliard",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/jackmhilliard",
+        "bio": "Seasoned CPA with years of experience growing, scaling and exiting tech-based companies.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/06c95531e8c805a0a18252c352b80e8e8efe0d64.jpg"
+      },
+      {
+        "name": "Daniel Pfingstgraef",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/pfingstgraef",
+        "bio": "Founder and CTO at LifestyleRx. Built my first EMR when I was 14 for my parent's audiology practice. Studied Computer Science at Western University (London, ON).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/498d9943f27dae35b45b09a228bbec525a28d147.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -36477,8 +36803,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-lifestylerx"
+    ],
+    "websiteFrom": "yc-lifestylerx",
+    "foundersFrom": "yc-lifestylerx",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-lightcode-photonics",
@@ -37147,11 +37482,12 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "Canada",
     "alsoIn": [
       "plugandplay"
     ],
     "sameAs": [
+      "plugandplay-lite-1-microbial-colour-ltd",
       "plugandplay-lite-1"
     ],
     "websiteStatus": "ok",
@@ -37423,9 +37759,9 @@
     "sameAs": [
       "500-local-logic"
     ],
+    "foundersFrom": "500-local-logic",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-local-logic"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-locarius",
@@ -38092,7 +38428,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hira Virdee",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/hira-virdee-75987930/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -38102,8 +38444,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-lumi-space"
+    ],
+    "foundersFrom": "ef-lumi-space"
   },
   {
     "id": "cdl-lumii",
@@ -39620,7 +39968,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gabriel Yoong",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/gabrielyoong/"
+      },
+      {
+        "name": "Luke Cullen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/luke-cullen-41a560134"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -39630,8 +39989,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-material-difference"
+    ],
+    "foundersFrom": "ef-material-difference"
   },
   {
     "id": "cdl-maxa",
@@ -40274,10 +40639,10 @@
     "sameAs": [
       "yc-menten-ai"
     ],
+    "foundersFrom": "yc-menten-ai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@menten.ai",
-    "foundersFrom": "yc-menten-ai"
+    "contactEmail": "info@menten.ai"
   },
   {
     "id": "cdl-meomics-precision-medicine",
@@ -40397,15 +40762,17 @@
     },
     "country": "Singapore",
     "alsoIn": [
-      "500"
+      "500",
+      "ef"
     ],
     "sameAs": [
-      "500-merkle-science"
+      "500-merkle-science",
+      "ef-merkle-science"
     ],
+    "foundersFrom": "500-merkle-science",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@merklescience.com",
-    "foundersFrom": "500-merkle-science"
+    "contactEmail": "contact@merklescience.com"
   },
   {
     "id": "cdl-mesentech",
@@ -41030,9 +41397,9 @@
       "techstars-milk-moovement",
       "sosv-milk-moovement"
     ],
+    "foundersFrom": "sosv-milk-moovement",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-milk-moovement"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-milvus-advanced",
@@ -41911,9 +42278,9 @@
     "sameAs": [
       "yc-mobot"
     ],
+    "foundersFrom": "yc-mobot",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-mobot"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-modality-ai",
@@ -42114,9 +42481,9 @@
     "sameAs": [
       "yc-modulari-t"
     ],
+    "foundersFrom": "yc-modulari-t",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-modulari-t"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-modulo-bio",
@@ -42915,7 +43282,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Christopher Klich",
+        "role": "Founding CEO",
+        "linkedin": "https://www.linkedin.com/in/christopher-klich/"
+      },
+      {
+        "name": "Justin Cheng",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/justin-cheng-864911122/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -42925,8 +43303,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-mycro-harvest"
+    ],
+    "foundersFrom": "ef-mycro-harvest"
   },
   {
     "id": "cdl-mykor-ltd",
@@ -43893,9 +44277,9 @@
     "sameAs": [
       "yc-nearwave"
     ],
+    "foundersFrom": "yc-nearwave",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-nearwave"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-nectar",
@@ -45524,7 +45908,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Oliver Piepenstock",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/oliver-piepenstock/"
+      },
+      {
+        "name": "Marcus Hott",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/marcus-hott-082227151/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -45536,11 +45931,14 @@
     },
     "country": "Germany",
     "alsoIn": [
+      "ef",
       "eic"
     ],
     "sameAs": [
+      "ef-noah-labs",
       "eic-noah-labs"
     ],
+    "foundersFrom": "ef-noah-labs",
     "rounds": [
       {
         "date": "2025-02-20",
@@ -46011,7 +46409,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Gorgan",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/davidgorgan/"
+      },
+      {
+        "name": "Rocio Acuna Hidalgo",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/rocío-acuña-hidalgo-941a2930/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -46021,8 +46430,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Germany",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-nostos-genomics"
+    ],
+    "foundersFrom": "ef-nostos-genomics"
   },
   {
     "id": "cdl-notch-therapeutics",
@@ -47995,9 +48410,9 @@
     "sameAs": [
       "yc-ondeck-ai"
     ],
+    "foundersFrom": "yc-ondeck-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-ondeck-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-onecup-ai",
@@ -50356,10 +50771,10 @@
     "sameAs": [
       "yc-pando-bioscience"
     ],
+    "foundersFrom": "yc-pando-bioscience",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "founders@pando.bio",
-    "foundersFrom": "yc-pando-bioscience"
+    "contactEmail": "founders@pando.bio"
   },
   {
     "id": "cdl-pani-energy",
@@ -50795,9 +51210,9 @@
     "sameAs": [
       "yc-partnerstack"
     ],
+    "foundersFrom": "yc-partnerstack",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-partnerstack"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-pascal-technologies-as",
@@ -51333,9 +51748,9 @@
     "sameAs": [
       "500-penfield-ai"
     ],
+    "foundersFrom": "500-penfield-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-penfield-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-per-vices",
@@ -51390,9 +51805,9 @@
     "sameAs": [
       "yc-per-vices"
     ],
+    "foundersFrom": "yc-per-vices",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-per-vices"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-percs",
@@ -51946,10 +52361,12 @@
     },
     "country": "Singapore",
     "alsoIn": [
-      "500"
+      "500",
+      "ef"
     ],
     "sameAs": [
-      "500-phasio"
+      "500-phasio",
+      "ef-phasio"
     ],
     "foundersFrom": "500-phasio"
   },
@@ -52434,10 +52851,10 @@
     "sameAs": [
       "yc-piinpoint"
     ],
+    "foundersFrom": "yc-piinpoint",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@piinpoint.com",
-    "foundersFrom": "yc-piinpoint"
+    "contactEmail": "info@piinpoint.com"
   },
   {
     "id": "cdl-pills-with-wheels",
@@ -52645,7 +53062,12 @@
       "country": ""
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-pixel-photonics"
+    ],
     "rounds": [
       {
         "date": "2026-04-10",
@@ -52833,8 +53255,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Germany",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-planqc"
+    ]
   },
   {
     "id": "cdl-plantible-foods",
@@ -53961,9 +54388,9 @@
     "sameAs": [
       "500-preteckt"
     ],
+    "foundersFrom": "500-preteckt",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-preteckt"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-prewitt-ridge",
@@ -54792,11 +55219,11 @@
       "plugandplay-protonintel",
       "sosv-protonintel"
     ],
+    "foundersFrom": "sosv-protonintel",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "protonintelligence.com",
-    "contactEmail": "info@protonintel.com",
-    "foundersFrom": "sosv-protonintel"
+    "contactEmail": "info@protonintel.com"
   },
   {
     "id": "cdl-protosure",
@@ -55376,9 +55803,9 @@
     "sameAs": [
       "500-qarbotech"
     ],
+    "foundersFrom": "500-qarbotech",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-qarbotech"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-qassurance",
@@ -56002,7 +56429,7 @@
     "name": "Quantized Technologies Inc.",
     "description": "Quantized Technologies Inc. (QTI) is developing a quantum-proof cybersecurity hardware solution targeting telecommunications, finance, healthcare, energy, and defence customers to keep their data safe from being decrypted by quantum computers and high-performance computing. Quantum computers and AI pose security risks to classical cryptographic methods that are used for cybersecurity. QTI’s solution prevents information about the secure encryption key from being discovered by threat actors, offering security across the network at scale, independent of compromised detection hardware.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/QTi-Logo.png",
-    "website": "",
+    "website": "https://quantizedtech.com",
     "sourceUrl": "https://creativedestructionlab.com/companies/quantized-technologies-inc/",
     "location": "",
     "region": "",
@@ -56021,7 +56448,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/quantized-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -56029,8 +56456,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-quantized-technologies"
+    ],
+    "websiteFrom": "plugandplay-quantized-technologies",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@quantizedtech.com"
   },
   {
     "id": "cdl-quantopo",
@@ -56672,10 +57108,10 @@
     "sameAs": [
       "yc-quindar"
     ],
+    "foundersFrom": "yc-quindar",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@quindar.space",
-    "foundersFrom": "yc-quindar"
+    "contactEmail": "info@quindar.space"
   },
   {
     "id": "cdl-qumis",
@@ -57162,10 +57598,10 @@
     "sameAs": [
       "yc-radical"
     ],
+    "foundersFrom": "yc-radical",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@radicalaero.com",
-    "foundersFrom": "yc-radical"
+    "contactEmail": "info@radicalaero.com"
   },
   {
     "id": "cdl-radio-wires-inc",
@@ -58076,9 +58512,9 @@
       "yc-reditus-space",
       "antler-reditus-space"
     ],
+    "foundersFrom": "yc-reditus-space",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-reditus-space"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-redock",
@@ -59174,9 +59610,9 @@
     "sameAs": [
       "yc-revolve-surgical"
     ],
+    "foundersFrom": "yc-revolve-surgical",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-revolve-surgical",
     "milestones": [
       {
         "kind": "fda",
@@ -60357,16 +60793,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://linkedin.com/company/salient-energy",
+      "twitter": "https://twitter.com/SalientEnergy",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://crunchbase.com/organization/salient-energy"
     },
     "extra": {
       "country": ""
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-salient-energy"
+    ]
   },
   {
     "id": "cdl-salo-sciences",
@@ -60623,10 +61064,10 @@
     "sameAs": [
       "yc-saphira-ai"
     ],
+    "foundersFrom": "yc-saphira-ai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@saphira.ai",
-    "foundersFrom": "yc-saphira-ai"
+    "contactEmail": "contact@saphira.ai"
   },
   {
     "id": "cdl-satsearch",
@@ -61431,7 +61872,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maximilian Rolf",
+        "role": "CEO",
+        "linkedin": "http://linkedin.com/in/maximilian-rolf-b38939a3"
+      },
+      {
+        "name": "Bjarne Johannsen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/bjarne-johannsen"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -61442,7 +61894,13 @@
       "country": ""
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-sensmore"
+    ],
+    "foundersFrom": "ef-sensmore",
     "rounds": [
       {
         "date": "2025-05-20",
@@ -61542,10 +62000,10 @@
       "500-seppure",
       "sosv-seppure"
     ],
+    "foundersFrom": "500-seppure",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@seppure.com",
-    "foundersFrom": "500-seppure"
+    "contactEmail": "info@seppure.com"
   },
   {
     "id": "cdl-seqera-labs",
@@ -62125,14 +62583,16 @@
     "status": "acquired",
     "country": "Singapore",
     "alsoIn": [
+      "ef",
       "yc"
     ],
     "sameAs": [
-      "yc-shiok-meats"
+      "yc-shiok-meats",
+      "ef-shiok-meats"
     ],
+    "foundersFrom": "yc-shiok-meats",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-shiok-meats"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-shipreality-inc",
@@ -64424,7 +64884,7 @@
     "name": "SPHERICAL",
     "description": "SPHERICAL is a semiconductor design company. It designs and produces its own electronic subsystems aimed at the space industry. The first product will be a Power Conditioning and Distribution Unit (PCDU), providing electrical power to all subsystems for satellites ranging between 100-1000 kg.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/07/spherical.jpg",
-    "website": "",
+    "website": "http://www.spherical.si/",
     "sourceUrl": "https://creativedestructionlab.com/companies/spherical/",
     "location": "",
     "region": "",
@@ -64451,8 +64911,16 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Netherlands",
+    "alsoIn": [
+      "antler"
+    ],
+    "sameAs": [
+      "antler-spherical"
+    ],
+    "websiteFrom": "antler-spherical",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-spicenet",
@@ -65771,16 +66239,13 @@
     "founders": [
       {
         "name": "Tulika Raj",
-        "role": "Co-Founder & CEO",
-        "linkedin": "https://www.linkedin.com/in/tulika-raj-3a14141/",
-        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370461/ytatfm8afkusbw8awmfn.jpg?_a=BACMTiGT"
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/tulika-raj-3a14141"
       },
       {
-        "name": "Saeid Panah",
+        "name": "Saeid masudy panah",
         "role": "CTO",
-        "linkedin": "https://www.linkedin.com/in/saeid-masudy-panah/",
-        "twitter": "https://twitter.com/sosv",
-        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370407/olgudcdgb9brin2tfkg7.jpg?_a=BACMTiGT"
+        "linkedin": "https://sg.linkedin.com/in/saeid-masudy-panah"
       }
     ],
     "social": {
@@ -65794,12 +66259,14 @@
     },
     "country": "Singapore",
     "alsoIn": [
+      "ef",
       "sosv"
     ],
     "sameAs": [
+      "ef-sungreenh2",
       "sosv-sungreenh2"
     ],
-    "foundersFrom": "sosv-sungreenh2"
+    "foundersFrom": "ef-sungreenh2"
   },
   {
     "id": "cdl-sureel",
@@ -66365,9 +66832,9 @@
       "techstars-synervoz-communications",
       "500-synervoz"
     ],
+    "foundersFrom": "500-synervoz",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-synervoz"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-synex-medical",
@@ -66469,7 +66936,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mariana Barona",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/mariana-barona-09973b168/"
+      },
+      {
+        "name": "Lukas Schreiner",
+        "role": "CTO",
+        "linkedin": "http://www.linkedin.com/in/lukas-schreiner"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -66481,11 +66959,14 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
+      "ef",
       "plugandplay"
     ],
     "sameAs": [
+      "ef-synthera-ai",
       "plugandplay-synthera-ai"
     ],
+    "foundersFrom": "ef-synthera-ai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -66590,11 +67071,13 @@
     "extra": {
       "country": ""
     },
-    "country": "Turkey",
+    "country": "United Kingdom",
     "alsoIn": [
+      "alchemist",
       "itucekirdek"
     ],
     "sameAs": [
+      "alchemist-syntonym",
       "itucekirdek-syntonym"
     ],
     "rounds": [
@@ -67024,10 +67507,10 @@
     "sameAs": [
       "yc-talus-bio"
     ],
+    "foundersFrom": "yc-talus-bio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@talus.bio",
-    "foundersFrom": "yc-talus-bio"
+    "contactEmail": "hello@talus.bio"
   },
   {
     "id": "cdl-talyn-air",
@@ -67085,9 +67568,9 @@
     "sameAs": [
       "yc-talyn-air"
     ],
+    "foundersFrom": "yc-talyn-air",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-talyn-air"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-tamarin-health",
@@ -67391,9 +67874,9 @@
     "sameAs": [
       "yc-teabot"
     ],
+    "foundersFrom": "yc-teabot",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-teabot"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-team-mobot",
@@ -69011,11 +69494,27 @@
     "programSlugs": [
       "cdl"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ciro Greco",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jacopo Tagliabue",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mattia Pavoni",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -69025,8 +69524,15 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "alchemist"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "alchemist-tooso"
+    ],
+    "foundersFrom": "alchemist-tooso"
   },
   {
     "id": "cdl-total-flow-cannula",
@@ -69571,10 +70077,10 @@
       "plugandplay-trellisense",
       "sosv-trellisense"
     ],
+    "foundersFrom": "sosv-trellisense",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@trellisense.com",
-    "foundersFrom": "sosv-trellisense"
+    "contactEmail": "info@trellisense.com"
   },
   {
     "id": "cdl-tressl",
@@ -69665,10 +70171,10 @@
       "techstars-trexo-robotics",
       "yc-trexo-robotics"
     ],
+    "foundersFrom": "yc-trexo-robotics",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@trexorobotics.com",
-    "foundersFrom": "yc-trexo-robotics",
     "milestones": [
       {
         "kind": "fda",
@@ -70351,9 +70857,9 @@
       "yc-tybr-health",
       "plugandplay-tybr-health"
     ],
+    "foundersFrom": "yc-tybr-health",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-tybr-health",
     "milestones": [
       {
         "kind": "fda",
@@ -70669,7 +71175,7 @@
     "name": "Umami Meats",
     "description": "Umami Meats is an alternative protein company developing cultured seafood based on a proprietary, low-cost, and sustainable formulation of growth factors (Umami Meats Serum, UMS).",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2021/06/umami-meats-CDL-alumni.jpg",
-    "website": "",
+    "website": "http://umamimeats.com",
     "sourceUrl": "https://creativedestructionlab.com/companies/umami-meats/",
     "location": "",
     "region": "",
@@ -70688,7 +71194,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/umamibioworks",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -70696,8 +71202,18 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Singapore",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-umami-meats"
+    ],
+    "websiteFrom": "plugandplay-umami-meats",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "umamibioworks.com",
+    "contactEmail": "partnerships@umamibioworks.com"
   },
   {
     "id": "cdl-umay-care",
@@ -72456,7 +72972,12 @@
       "country": ""
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-vivalyx"
+    ],
     "rounds": [
       {
         "date": "2025-02-20",
@@ -73468,7 +73989,7 @@
     "name": "Voyage Biomedical",
     "description": "Voyage Biomedical has developed a novel cooling device that allows for targeted, deep, quick cooling to save a patient’s brain in the event of a stroke.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2020/06/Voyage_Biomedical_Alumni.png",
-    "website": "",
+    "website": "https://voyage.bio",
     "sourceUrl": "https://creativedestructionlab.com/companies/voyage-biomedical/",
     "location": "",
     "region": "",
@@ -73479,11 +74000,33 @@
     "programSlugs": [
       "cdl"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Justin Olshavsky",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jolshavsky/",
+        "twitter": "https://twitter.com/olshav",
+        "bio": "Founder of Voyage Bio (S19, acquired by Penumbra), founding partner of Pioneer Bio+Health Fund",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8beae5cc238b762e5eeec94788aecd8ac75235f4.jpg"
+      },
+      {
+        "name": "Robert Schultz",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/robschultzmd",
+        "bio": "MD, heart surgery resident",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6bdc4435522c5847612abfc51ce6cd0dc067a0df.jpg"
+      },
+      {
+        "name": "Bridget Vaughan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/bridgetcvaughan",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/eb0a10c54180e581d2ad33f6c97f8d6e3243ebfd.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -73493,8 +74036,16 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "yc-voyage-biomedical"
+    ],
+    "websiteFrom": "yc-voyage-biomedical",
+    "foundersFrom": "yc-voyage-biomedical"
   },
   {
     "id": "cdl-vsoptima",
@@ -74897,9 +75448,9 @@
     "sameAs": [
       "yc-wyvern"
     ],
+    "foundersFrom": "yc-wyvern",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-wyvern"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-xampla",

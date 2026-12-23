@@ -57,9 +57,9 @@
       "500-fitco",
       "parallel18-fitco"
     ],
+    "foundersFrom": "500-fitco",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-fitco"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-aimo",
@@ -951,7 +951,12 @@
       "country": "Peru"
     },
     "country": "Peru",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-preauth"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "reevalua.com"
@@ -1144,7 +1149,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-preauth",
     "source": "plugandplay",
     "name": "Preauth",
     "description": "PreAUTH is a collateral manager boosting credit inclusion enabling creditors to secure guarantees for their customer payment promises by pre-authorizing various debtor assets as collateral.",
@@ -1165,7 +1169,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Luis Chau",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Juan Jose Roca Rey Valdez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sebastian Burgos",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1177,13 +1197,19 @@
       "state_province": "California",
       "country": "Peru"
     },
+    "id": "plugandplay-preauth",
     "country": "Peru",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-preauth-instacash"
+    ],
+    "foundersFrom": "500-preauth-instacash",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-turbodega",
     "source": "plugandplay",
     "name": "Turbodega",
     "description": "Digitizing the supply chain of small grocery stores in Latam",
@@ -1216,6 +1242,7 @@
       "state_province": "California",
       "country": "Peru"
     },
+    "id": "plugandplay-turbodega",
     "country": "Peru",
     "alsoIn": [
       "cdl"
@@ -1381,9 +1408,9 @@
       "techstars-fitco",
       "500-fitco"
     ],
+    "foundersFrom": "500-fitco",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-fitco"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "platanus-kambia",

@@ -581,7 +581,7 @@
     "name": "BlueQubit",
     "description": "Building First-in-Class Quantum Software and Accelerating Quantum Revolution",
     "logo": "",
-    "website": "",
+    "website": "https://www.bluequbit.io/",
     "location": "Palo Alto, CA, USA",
     "region": "",
     "subregion": "",
@@ -620,7 +620,13 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-bluequbit"
+    ],
+    "websiteFrom": "cdl-bluequbit"
   },
   {
     "id": "alchemist-piklema",
@@ -771,7 +777,7 @@
     "name": "Legitify",
     "description": "Digital-first notarisation workflows that simplify processes, empower cross-border deals, and drive innovation.",
     "logo": "",
-    "website": "",
+    "website": "https://www.legitify.eu/",
     "location": "Dublin, Ireland",
     "region": "",
     "subregion": "",
@@ -802,8 +808,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/legitify",
+      "twitter": "https://x.com/Legitify_Global",
       "facebook": "",
       "crunchbase": ""
     },
@@ -811,11 +817,34 @@
       "country": "Ireland"
     },
     "country": "Ireland",
-    "alsoIn": [],
+    "alsoIn": [
+      "antler"
+    ],
     "listed": false,
     "delistedAt": "2026-12-04",
     "teamNotes": [
       "raised $2M+ to date"
+    ],
+    "sameAs": [
+      "antler-legitify"
+    ],
+    "websiteFrom": "antler-legitify",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-03-08",
+        "stage": "Seed",
+        "amountEur": 1500000,
+        "investors": [
+          "Actium Partners",
+          "Enterprise Ireland",
+          "Other investors",
+          "Redbay Ventures",
+          "Verb Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/14B533BC-086C-41E7-B7A9-01B4F4D5DEA2"
+      }
     ]
   }
 ]

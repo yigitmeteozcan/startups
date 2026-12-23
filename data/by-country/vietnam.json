@@ -672,7 +672,7 @@
     "id": "antler-chipchop",
     "source": "antler",
     "name": "Chipchop",
-    "description": "Vietnam",
+    "description": "",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fafacad40ff9749dc9aeb.png&w=750&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://chipchop.ninja/",
     "location": "",
@@ -838,7 +838,7 @@
     "id": "antler-profytai",
     "source": "antler",
     "name": "ProfytAI",
-    "description": "Vietnam",
+    "description": "",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd56cb669578e0fd81060.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://profyt.ai/",
     "location": "",
@@ -1132,7 +1132,7 @@
     "id": "antler-yoosay",
     "source": "antler",
     "name": "yoosay",
-    "description": "Vietnam",
+    "description": "",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F41adb2b6c129b11e82fa.png&w=828&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "",
     "location": "",
@@ -1493,7 +1493,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-shoppa",
     "source": "plugandplay",
     "name": "Shoppa",
     "description": "We use a Community Commerce model to bring products to underserved Rurban communities. Community leaders (mainly women) manage last-mile logistics, customer acquisitions and payments, helping us reduce the costs of bringing selection to these communities.",
@@ -1516,24 +1515,33 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Van Tran",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "Geoffrey See",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/geoffreysee/",
+        "bio": "Chief Strategy Officer and founding team of $2.4B coin cap (at peak) protocol Zilliqa. Launched a digital identity product and onboarded 20M users in India/Vietnam in 1 year. I am a former Ethereum Foundation Fellow, World Economic Forum Council member for Cross-Border Digital Payments and Digital Currency, and a Kauffman Fellow. At Bain & Co., I worked on private equity, technology and retail. I graduated from Wharton and Yale.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9c6b3f176e34b4c222f3f7e101b933d66f2bcd6f.jpg",
+        "active": false
       },
       {
         "name": "Sean Ang",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/seanangsr/",
+        "bio": "Experienced community builder, obsessed over customer service excellence. Built a community for thousands of youth in mental health to communicate under one platform. Started a podcast on Facebook and Youtube to interview experts on healthcare communications and psychological well-being and brought together healthcare professionals to propose changes to the practice for healthcare professionals in Singapore. Passionate about human connection, customer service and an avid squash player.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/273b403b5f50567707492db3e616a34e0df350ca.jpg",
+        "active": false
+      },
+      {
+        "name": "Van Tran",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tranngocvan210/",
+        "bio": "Van Tran has spent the last 3 years leading marketing strategy and growth for Netflix Southeast Asia and Australia to establish Netflix presence and build up fan communities in the region. Previously, she worked on building student communities for the first liberal art college in Singapore Yale-NUS. She also has experience working in management consulting at Bain & Co. and product manager at Amazon.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d9aac268a7a42907eff8d6d11c3fcfc5920796c5.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pokoapp",
+      "twitter": "https://x.com/poko_app",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1542,14 +1550,17 @@
       "state_province": "",
       "country": "Viet Nam"
     },
+    "id": "plugandplay-shoppa",
     "country": "Vietnam",
     "alsoIn": [
-      "500"
+      "500",
+      "yc"
     ],
     "sameAs": [
+      "yc-poko",
       "500-poko"
     ],
-    "foundersFrom": "500-poko"
+    "foundersFrom": "yc-poko"
   },
   {
     "id": "sparklabs-shark-market",
@@ -1718,7 +1729,6 @@
     "alsoIn": []
   },
   {
-    "id": "iterative-inflow",
     "source": "iterative",
     "name": "Inflow",
     "description": "B2B fashion marketplace that helps suppliers manage operations",
@@ -1764,6 +1774,7 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-inflow",
     "country": "Vietnam",
     "alsoIn": [
       "500",

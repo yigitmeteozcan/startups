@@ -1349,7 +1349,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-mintneuro",
     "source": "plugandplay",
     "name": "mintneuro",
     "description": "Chip design for neural implants",
@@ -1382,6 +1381,7 @@
       "state_province": "Germany",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-mintneuro",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1419,7 +1419,6 @@
     ]
   },
   {
-    "id": "plugandplay-linque",
     "source": "plugandplay",
     "name": "Linque",
     "description": "Integrated photonics to unlock the future of computing.",
@@ -1452,6 +1451,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-linque",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1459,7 +1459,6 @@
     "contactEmail": "contact@linque.eu"
   },
   {
-    "id": "plugandplay-leapmind",
     "source": "plugandplay",
     "name": "LeapMind",
     "description": "LeapMind makes deep learning “small and compact” and accessible across a broad spectrum of applications, evolving the Internet of Things.",
@@ -1492,11 +1491,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-leapmind",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-nagoya-startup-news",
     "source": "plugandplay",
     "name": "Nagoya Startup News",
     "description": "Nagoya Startup News is a an online economic newspaper that provides news, interviews and information about to venture companies.",
@@ -1529,11 +1528,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-nagoya-startup-news",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sk-electronics",
     "source": "plugandplay",
     "name": "SK-Electronics",
     "description": "SK-Electronics is a photomask manufacturer company.",
@@ -1566,11 +1565,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-sk-electronics",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sakigake",
     "source": "plugandplay",
     "name": "SAKIGAKE",
     "description": "SAKIGAKE is a company that development and manufacture and sale of the semiconductor manufacturing apparatus according to contract research",
@@ -1603,11 +1602,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-sakigake",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-kamata",
     "source": "plugandplay",
     "name": "Kamata",
     "description": "Kamata designs and constructs clean room, clean covers, labor-saving devices.",
@@ -1640,11 +1639,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-kamata",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-phosio-corporation-phosio-com-2",
     "source": "plugandplay",
     "name": "Phosio Corporation",
     "description": "Transparent thin films",
@@ -1677,6 +1676,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-phosio-corporation-phosio-com-2",
     "country": "United States",
     "alsoIn": [],
     "sameAs": [
@@ -1856,7 +1856,12 @@
         ],
         "url": "https://funding.tech.eu/deals/D9DCE05A-F4D6-46AE-84A6-C801D8396360"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 23,
+      "times": 3.9
+    }
   },
   {
     "id": "eic-comptek-solutions",
@@ -2163,6 +2168,24 @@
     ],
     "sameAs": [
       "plugandplay-codasip"
+    ],
+    "rounds": [
+      {
+        "date": "2018-12-04",
+        "stage": "Series A",
+        "amountEur": 8824568,
+        "investors": [
+          "Shenzhen Capital Group"
+        ],
+        "url": "https://funding.tech.eu/deals/B7042C21-603A-4BB7-D54D-08D91092C887"
+      },
+      {
+        "date": "2014-04-01",
+        "stage": "Series A",
+        "amountEur": 2030751,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/D5DB5C2A-BCC2-4138-D54C-08D91092C887"
+      }
     ]
   },
   {

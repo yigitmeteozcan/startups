@@ -630,9 +630,9 @@
       "sosv-milk-moovement",
       "cdl-milk-moovement"
     ],
+    "foundersFrom": "sosv-milk-moovement",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-milk-moovement"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-tilt",
@@ -1458,9 +1458,9 @@
     "sameAs": [
       "surge-bifrost"
     ],
+    "foundersFrom": "surge-bifrost",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "surge-bifrost"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-elara-spatial",
@@ -1567,7 +1567,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yahya Aqel",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ashraf Samhouri",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tariq Khader",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Adel Haddad",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mohamed Batterji",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/aumet-co-",
       "twitter": "https://twitter.com/aumet_me",
@@ -1580,11 +1606,14 @@
     },
     "country": "Jordan",
     "alsoIn": [
+      "500",
       "plugandplay"
     ],
     "sameAs": [
+      "500-aumet",
       "plugandplay-aumet"
     ],
+    "foundersFrom": "500-aumet",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "aumet.com"
@@ -4647,9 +4676,9 @@
     "sameAs": [
       "500-blue-studios-io-bluestudios"
     ],
+    "foundersFrom": "500-blue-studios-io-bluestudios",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-blue-studios-io-bluestudios"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-tatio",
@@ -6769,9 +6798,9 @@
     "sameAs": [
       "yc-odwen"
     ],
+    "foundersFrom": "yc-odwen",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-odwen"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-powermarket",
@@ -7593,7 +7622,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kobina Ansah",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/getcoverr",
       "twitter": "https://twitter.com/withCOVERR",
@@ -7606,7 +7641,13 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "era"
+    ],
+    "sameAs": [
+      "era-coverr"
+    ],
+    "foundersFrom": "era-coverr",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9498,9 +9539,9 @@
       "500-fitco",
       "parallel18-fitco"
     ],
+    "foundersFrom": "500-fitco",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-fitco"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-finkraft",
@@ -13984,7 +14025,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "techstars-ojaexpress-com"
+    ]
   },
   {
     "id": "techstars-ohwow",
@@ -15860,7 +15904,7 @@
     "name": "Babbly",
     "description": "Babbly is an AI-powered mobile platform that helps parents track their child's development using a baby's voice.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5f36e7c734a60d0abe000222/original/Logomark-symbol-blue.png",
-    "website": "",
+    "website": "https://babbly.co/",
     "location": "Toronto, Ontario, Canada",
     "region": "Americas",
     "subregion": "North America",
@@ -15891,7 +15935,13 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-babbly"
+    ],
+    "websiteFrom": "cdl-babbly"
   },
   {
     "id": "techstars-ayana-therapy",
@@ -16462,7 +16512,10 @@
     "country": "United States",
     "alsoIn": [],
     "listed": false,
-    "delistedAt": "2026-11-17"
+    "delistedAt": "2026-11-17",
+    "sameAs": [
+      "techstars-ojaexpress"
+    ]
   },
   {
     "id": "yc-genecis-bio",
@@ -16900,8 +16953,13 @@
     },
     "extra": {},
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "iterative-loop-health"
+    ],
     "latestNews": {
       "title": "Healthtech Startup Loop Health Secures $25 Mn To Drive Sales",
       "url": "https://inc42.com/buzz/healthtech-startup-loop-health-secures-25-mn-to-drive-sales-acquire-talent/",
@@ -24018,8 +24076,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2020
+    "alsoIn": [
+      "iterative"
+    ],
+    "founded": 2020,
+    "sameAs": [
+      "iterative-welcome"
+    ]
   },
   {
     "id": "yc-salesform",
@@ -27467,7 +27530,14 @@
     },
     "extra": {},
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "500",
+      "ef"
+    ],
+    "sameAs": [
+      "500-spenny",
+      "ef-spenny"
+    ],
     "latestNews": {
       "title": "CRED Acquires Savings And Investment Platform Spenny | Entrepreneur",
       "url": "https://www.entrepreneur.com/en-in/news-and-trends/cred-acquires-savings-and-investment-platform-spenny/454679",
@@ -31871,8 +31941,13 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "ef-ochre-bio"
+    ],
     "latestNews": {
       "title": "Boehringer signs $1.3B MASH collab with RNA biotech Ochre",
       "url": "https://www.fiercebiotech.com/biotech/boehringer-signs-13b-deal-rna-biotech-ochre-bio-team-tackle-mash",
@@ -36877,9 +36952,14 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2019,
     "partner": "Harj Taggar",
+    "sameAs": [
+      "ef-seal"
+    ],
     "openRoles": 4,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -38397,8 +38477,13 @@
     },
     "extra": {},
     "country": "Mexico",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "500-plerk"
+    ],
     "latestNews": {
       "title": "Startups mexicanas Minu y Plerk se fusionan para reforzar mercado de las prestaciones",
       "url": "https://www.bloomberglinea.com/2023/02/20/startups-mexicanas-minu-y-plerk-se-fusionan-para-reforzar-mercado-de-las-prestaciones/",
@@ -45183,9 +45268,9 @@
     "sameAs": [
       "yc-instakin"
     ],
+    "foundersFrom": "yc-instakin",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-instakin"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "antler-dolprop",
@@ -45545,9 +45630,9 @@
     "sameAs": [
       "surge-locad"
     ],
+    "foundersFrom": "surge-locad",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "surge-locad"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "antler-marco",
@@ -46034,9 +46119,9 @@
     "sameAs": [
       "yc-powerx"
     ],
+    "foundersFrom": "yc-powerx",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-powerx"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "antler-rechargly",
@@ -46190,7 +46275,7 @@
     "id": "antler-second-body",
     "source": "antler",
     "name": "Second Body",
-    "description": "Yes",
+    "description": "",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fdf80b4b8c5e82a46b028.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://www.secondbody.co/",
     "location": "United States",
@@ -46869,9 +46954,9 @@
     "sameAs": [
       "yc-volopay"
     ],
+    "foundersFrom": "yc-volopay",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-volopay"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "antler-werkit",
@@ -49969,7 +50054,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-movel-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -51447,7 +51537,14 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-spenny",
+      "ef-spenny"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -52917,7 +53014,7 @@
     "name": "Green Li-ion",
     "description": "World-first deep-clean technology to fully rejuvenate lithium-ion batteries.",
     "logo": "",
-    "website": "",
+    "website": "http://greenli-ion.com",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -52947,7 +53044,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/green-li-ion",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -52957,7 +53054,13 @@
       "investor": "TRIREC"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-green-li-ion"
+    ],
+    "websiteFrom": "sosv-green-li-ion"
   },
   {
     "id": "ef-magdrive",
@@ -53149,7 +53252,7 @@
     "name": "Allozymes",
     "description": "Evolving biology for a sustainable future.",
     "logo": "",
-    "website": "",
+    "website": "http://allozymes.com",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -53179,7 +53282,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/allozymes",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -53189,7 +53292,13 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-allozymes"
+    ],
+    "websiteFrom": "sosv-allozymes"
   },
   {
     "id": "ef-pact",
@@ -53287,7 +53396,7 @@
     "name": "Core Biogenesis",
     "description": "Plant biofactories for recombinant proteins.",
     "logo": "",
-    "website": "",
+    "website": "http://corebiogenesis.com",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -53317,7 +53426,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/core-biogenesis",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -53327,7 +53436,43 @@
       "investor": ""
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "eic",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-core-biogenesis",
+      "eic-core-biogenesis"
+    ],
+    "websiteFrom": "plugandplay-core-biogenesis",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-07-29",
+        "stage": "Series A",
+        "amountEur": 10296136,
+        "investors": [
+          "Blue Horizon Ventures",
+          "Thia Ventures",
+          "XAnge"
+        ],
+        "url": "https://funding.tech.eu/deals/03C63C24-74B9-4922-82F0-8DD417743760"
+      },
+      {
+        "date": "2022-03-29",
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [
+          "Angel Investors",
+          "Blue Horizon Ventures",
+          "Entrepreneur First",
+          "Thia Ventures",
+          "XAnge"
+        ],
+        "url": "https://funding.tech.eu/deals/EBBD53CB-4B64-4C38-9486-FB25B305CE5D"
+      }
+    ]
   },
   {
     "id": "ef-micrographia-bio",
@@ -53824,7 +53969,7 @@
     "name": "DeepSpin",
     "description": "Bringing MRI-scanners into the era of AI.",
     "logo": "",
-    "website": "",
+    "website": "http://deepspin.io",
     "location": "Berlin",
     "region": "",
     "subregion": "",
@@ -53853,7 +53998,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/deepspin",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -53863,7 +54008,26 @@
       "investor": ""
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl",
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-deepspin",
+      "cdl-deepspin"
+    ],
+    "websiteFrom": "sosv-deepspin",
+    "rounds": [
+      {
+        "date": "2020-06-30",
+        "stage": "Seed",
+        "amountEur": 600000,
+        "investors": [
+          "APEX Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/C1F6C687-6848-4E0D-E544-08D91092C887"
+      }
+    ]
   },
   {
     "id": "ef-phycobloom",
@@ -53919,7 +54083,7 @@
     "name": "Haystack",
     "description": "Delivery analytics for engineering teams.",
     "logo": "",
-    "website": "",
+    "website": "https://usehaystack.io/",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -53948,17 +54112,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/31456802",
+      "twitter": "https://x.com/usehaystack",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/haystack-e170"
     },
     "extra": {
       "country": "Singapore",
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-haystack-usehaystack-io"
+    ],
+    "websiteFrom": "yc-haystack-usehaystack-io"
   },
   {
     "id": "ef-rightbot",
@@ -53966,7 +54136,7 @@
     "name": "Rightbot",
     "description": "Autonomous unloading robots for warehouses.",
     "logo": "",
-    "website": "",
+    "website": "https://rightbot.com/",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -53996,7 +54166,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/31283602/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -54006,7 +54176,13 @@
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-rightbot"
+    ],
+    "websiteFrom": "sosv-rightbot"
   },
   {
     "id": "ef-reach-industries",
@@ -54014,7 +54190,7 @@
     "name": "Reach Industries",
     "description": "Lab workflow automation for research teams.",
     "logo": "",
-    "website": "",
+    "website": "https://www.reach.industries/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -54044,7 +54220,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/reachindustries",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -54054,7 +54230,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-reach-industries"
+    ],
+    "websiteFrom": "sosv-reach-industries"
   },
   {
     "id": "ef-fairmart",
@@ -54062,7 +54244,7 @@
     "name": "Fairmart",
     "description": "Instant inventory digitization for retailers.",
     "logo": "",
-    "website": "",
+    "website": "http://fairmart.app",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -54091,7 +54273,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fairmart-technology",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -54101,7 +54283,13 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-fairmart"
+    ],
+    "websiteFrom": "sosv-fairmart"
   },
   {
     "id": "ef-byways",
@@ -54204,7 +54392,7 @@
     "name": "FLOWBIO",
     "description": "Real-time hydration insights for athletes.",
     "logo": "",
-    "website": "",
+    "website": "http://flowbio.com",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -54243,7 +54431,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-flowbio"
+    ],
+    "websiteFrom": "sosv-flowbio"
   },
   {
     "id": "ef-samp",
@@ -54536,7 +54730,7 @@
     "name": "Exogene",
     "description": "AI for T-cell receptor discovery in oncology.",
     "logo": "",
-    "website": "",
+    "website": "https://exogene.co.uk/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -54576,7 +54770,13 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-exogene"
+    ],
+    "websiteFrom": "cdl-exogene"
   },
   {
     "id": "ef-medpay",
@@ -56716,7 +56916,7 @@
     "name": "Sensegrass Inc",
     "description": "Soil Intelligence Platform for Fertilizer Reduction and Chemical Analysis to Improve the Crop Production.",
     "logo": "",
-    "website": "",
+    "website": "https://sensegrass.com",
     "location": "Paris, France",
     "region": "",
     "subregion": "",
@@ -56747,16 +56947,28 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/13419436",
+      "twitter": "https://twitter.com/Sensegrass1",
+      "facebook": "https://facebook.com/sensegrass",
+      "crunchbase": "https://crunchbase.com/organization/sensegrass-inc"
     },
     "extra": {
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "era",
+      "startupwiseguys",
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-sensegrass",
+      "era-sensegrass",
+      "startupwiseguys-sensegrass"
+    ],
+    "websiteFrom": "techstars-sensegrass",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "alchemist-predictive-wear",
@@ -57750,7 +57962,12 @@
       "country": "Argentina"
     },
     "country": "Argentina",
-    "alsoIn": []
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-unibaio"
+    ]
   },
   {
     "id": "sosv-xias-bio",
@@ -57968,7 +58185,12 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-reach-industries"
+    ]
   },
   {
     "id": "sosv-infiniteup",
@@ -58299,7 +58521,12 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-rightbot"
+    ]
   },
   {
     "id": "sosv-renegade-bio",
@@ -58808,7 +59035,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-green-li-ion"
+    ]
   },
   {
     "id": "sosv-fairmart",
@@ -58860,7 +59092,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-fairmart"
+    ]
   },
   {
     "id": "sosv-conan-medtech",
@@ -59226,7 +59463,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/butlr-io",
-      "twitter": "",
+      "twitter": "https://x.com/butlr_io",
       "facebook": "",
       "crunchbase": ""
     },
@@ -59234,7 +59471,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-butlr-technologies"
+    ]
   },
   {
     "id": "sosv-buildpan",
@@ -59474,7 +59716,12 @@
       "country": "Lithuania"
     },
     "country": "Lithuania",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-billo"
+    ],
     "rounds": [
       {
         "date": "2021-10-13",
@@ -60320,9 +60567,11 @@
     },
     "country": "Singapore",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-sungreenh2",
       "cdl-sungreenh2"
     ]
   },
@@ -61279,7 +61528,12 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-flowbio"
+    ]
   },
   {
     "id": "sosv-robomart",
@@ -61393,9 +61647,11 @@
     },
     "country": "Germany",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-deepspin",
       "cdl-deepspin"
     ],
     "rounds": [
@@ -63509,9 +63765,9 @@
     "sameAs": [
       "yc-alt-tex"
     ],
+    "foundersFrom": "yc-alt-tex",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-alt-tex"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-altay-therapeutics",
@@ -63566,10 +63822,10 @@
     "sameAs": [
       "yc-altay-therapeutics"
     ],
+    "foundersFrom": "yc-altay-therapeutics",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@altaytherapeutics.com",
-    "foundersFrom": "yc-altay-therapeutics",
     "milestones": [
       {
         "kind": "grant",
@@ -63923,9 +64179,9 @@
     "sameAs": [
       "yc-armilla-ai"
     ],
+    "foundersFrom": "yc-armilla-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-armilla-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-ascribe-bioscience",
@@ -65093,16 +65349,13 @@
     "founders": [
       {
         "name": "Clemens Tepel",
-        "role": "Co-Founder & CEO",
-        "linkedin": "https://linkedin.com/in/cltepel",
-        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370497/t8yidfs8uqdgxzqpesqc.jpg?_a=BACMTiGT"
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/cltepel/"
       },
       {
         "name": "Pedro Silva",
-        "role": "Co-Founder & CTO",
-        "linkedin": "https://www.linkedin.com/in/pedrofreiresilva/",
-        "twitter": "https://twitter.com/sosv",
-        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370403/y4mbpy2bpjjdeswavozp.jpg?_a=BACMTiGT"
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofreiresilva/"
       }
     ],
     "social": {
@@ -65116,12 +65369,14 @@
     },
     "country": "Germany",
     "alsoIn": [
+      "ef",
       "sosv"
     ],
     "sameAs": [
+      "ef-deepspin",
       "sosv-deepspin"
     ],
-    "foundersFrom": "sosv-deepspin",
+    "foundersFrom": "ef-deepspin",
     "rounds": [
       {
         "date": "2020-06-30",
@@ -65536,7 +65791,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Federico Paoletti",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/federico-paoletti/"
+      },
+      {
+        "name": "Andrea Mambrini",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/mambrini/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -65547,7 +65813,13 @@
       "country": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-exogene"
+    ],
+    "foundersFrom": "ef-exogene"
   },
   {
     "id": "cdl-figur8",
@@ -66126,9 +66398,9 @@
     "sameAs": [
       "yc-humanly"
     ],
+    "foundersFrom": "yc-humanly",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-humanly"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-hydromea",
@@ -67361,15 +67633,17 @@
     },
     "country": "Singapore",
     "alsoIn": [
-      "500"
+      "500",
+      "ef"
     ],
     "sameAs": [
-      "500-merkle-science"
+      "500-merkle-science",
+      "ef-merkle-science"
     ],
+    "foundersFrom": "500-merkle-science",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@merklescience.com",
-    "foundersFrom": "500-merkle-science"
+    "contactEmail": "contact@merklescience.com"
   },
   {
     "id": "cdl-milk-moovement",
@@ -67421,9 +67695,9 @@
       "techstars-milk-moovement",
       "sosv-milk-moovement"
     ],
+    "foundersFrom": "sosv-milk-moovement",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-milk-moovement"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-mindtrace",
@@ -67921,7 +68195,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Gorgan",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/davidgorgan/"
+      },
+      {
+        "name": "Rocio Acuna Hidalgo",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/rocío-acuña-hidalgo-941a2930/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -67931,8 +68216,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Germany",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-nostos-genomics"
+    ],
+    "foundersFrom": "ef-nostos-genomics"
   },
   {
     "id": "cdl-okko-health",
@@ -69571,10 +69862,10 @@
       "500-seppure",
       "sosv-seppure"
     ],
+    "foundersFrom": "500-seppure",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@seppure.com",
-    "foundersFrom": "500-seppure"
+    "contactEmail": "info@seppure.com"
   },
   {
     "id": "cdl-shiok-meats",
@@ -69629,14 +69920,16 @@
     "status": "acquired",
     "country": "Singapore",
     "alsoIn": [
+      "ef",
       "yc"
     ],
     "sameAs": [
-      "yc-shiok-meats"
+      "yc-shiok-meats",
+      "ef-shiok-meats"
     ],
+    "foundersFrom": "yc-shiok-meats",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-shiok-meats"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-similar-ai",
@@ -70430,7 +70723,7 @@
     "name": "Umami Meats",
     "description": "Umami Meats is an alternative protein company developing cultured seafood based on a proprietary, low-cost, and sustainable formulation of growth factors (Umami Meats Serum, UMS).",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2021/06/umami-meats-CDL-alumni.jpg",
-    "website": "",
+    "website": "http://umamimeats.com",
     "sourceUrl": "https://creativedestructionlab.com/companies/umami-meats/",
     "location": "",
     "region": "",
@@ -70449,7 +70742,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/umamibioworks",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -70457,8 +70750,18 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Singapore",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-umami-meats"
+    ],
+    "websiteFrom": "plugandplay-umami-meats",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "umamibioworks.com",
+    "contactEmail": "partnerships@umamibioworks.com"
   },
   {
     "id": "cdl-unbound-chemicals",
@@ -72273,9 +72576,9 @@
     "sameAs": [
       "yc-liveflow"
     ],
+    "foundersFrom": "yc-liveflow",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-liveflow"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-blobr",
@@ -73214,9 +73517,9 @@
     "sameAs": [
       "yc-questdb"
     ],
+    "foundersFrom": "yc-questdb",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-questdb"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "startmate-landlord-studio",
@@ -74769,7 +75072,6 @@
     ]
   },
   {
-    "id": "iterative-become",
     "source": "iterative",
     "name": "Become",
     "description": "Transforming cosmetic dentistry with affordable, convenient teeth straightening.",
@@ -74799,11 +75101,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-become",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-bungkus",
     "source": "iterative",
     "name": "Bungkus",
     "description": "Halal-only food delivery platform.",
@@ -74833,11 +75135,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-bungkus",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-haulio",
     "source": "iterative",
     "name": "Haulio",
     "description": "Singapore's largest digital container haulage network.",
@@ -74867,11 +75169,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-haulio",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-outside-voice",
     "source": "iterative",
     "name": "Outside Voice",
     "description": "Structured data collection via WhatsApp.",
@@ -74901,11 +75203,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-outside-voice",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-propseller",
     "source": "iterative",
     "name": "Propseller",
     "description": "Tech-powered real estate agency.",
@@ -74935,11 +75237,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-propseller",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-sendhelper",
     "source": "iterative",
     "name": "Sendhelper",
     "description": "Services platform for household chores.",
@@ -74969,11 +75271,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-sendhelper",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-starboard",
     "source": "iterative",
     "name": "Starboard",
     "description": "Digitizing corporate secretary firms.",
@@ -75003,11 +75305,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-starboard",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-tendopay",
     "source": "iterative",
     "name": "Tendopay",
     "description": "Installment shopping for the Philippines.",
@@ -75037,11 +75339,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-tendopay",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-allure-systems",
     "source": "iterative",
     "name": "Allure Systems",
     "description": "A.I. to create stunning fashion images for eCommerce.",
@@ -75057,25 +75359,49 @@
     "programSlugs": [
       "iterative"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jeremy CHAMOUX",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/j%C3%A9r%C3%A9my-chamoux-2593a27/",
+        "bio": "Specialties: Generative AI, Deep Learning, and Computer Vision, with a particular passion for imagery and visual data analysis. Strong focus on eCommerce and retail fashion, harnessing advanced AI to drive innovation and business impact in these industries.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/361bd63168291e86f97527a1f1dc7409fe27932d.jpg",
+        "active": false
+      },
+      {
+        "name": "Gabrielle CHOU",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/gabrielle-chou/",
+        "bio": "Information Technology executive - Serial entrepreneur in tech start-ups ( 3 exits) NASDAQ listed Asia-Pacific management Specialities: Generative A.I., Computer vision , imagery, eCommerce & retail fashion",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0b3331e1d6514c1f30b815a6bb99a2669773257.jpg",
+        "active": false
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/allure-systems",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/allure-systems"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-allure-systems",
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "yc-allure-systems"
+    ],
+    "foundersFrom": "yc-allure-systems"
   },
   {
-    "id": "iterative-cottage",
     "source": "iterative",
     "name": "Cottage",
     "description": "The smart way to build a custom ADU.",
@@ -75105,16 +75431,16 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-cottage",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-digi-prex",
     "source": "iterative",
     "name": "Digi-Prex",
     "description": "Subscription pharmacy for patients with chronic diseases.",
     "logo": "",
-    "website": "",
+    "website": "http://www.digi-prex.com/",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -75129,7 +75455,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Samarth Sindhi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/samarth-sindhi-694530a7/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ad78b2127e95587dae6d5fa96904c8826ed0e6bd.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -75139,11 +75472,20 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-digi-prex",
+    "country": "India",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-digi-prex"
+    ],
+    "websiteFrom": "yc-digi-prex",
+    "foundersFrom": "yc-digi-prex",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "iterative-encellin",
     "source": "iterative",
     "name": "Encellin",
     "description": "Helping cells survive in the body, starting with Type 1 diabetes.",
@@ -75173,6 +75515,7 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-encellin",
     "country": "",
     "alsoIn": [],
     "milestones": [
@@ -75195,12 +75538,11 @@
     ]
   },
   {
-    "id": "iterative-epic-aerospace",
     "source": "iterative",
     "name": "Epic Aerospace",
     "description": "Last-mile delivery for satellites.",
     "logo": "",
-    "website": "",
+    "website": "http://epic-aerospace.com",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -75215,21 +75557,37 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ignacio Belieres Montero",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ignacio-b%C3%A9li%C3%A8res-montero-14b457b6/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/795061887da9544770b0779674959587fe78b843.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/epic-aerospace",
+      "twitter": "https://x.com/epicaerospace",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-epic-aerospace",
+    "country": "Argentina",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-epic-aerospace"
+    ],
+    "websiteFrom": "yc-epic-aerospace",
+    "foundersFrom": "yc-epic-aerospace",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "iterative-flat",
     "source": "iterative",
     "name": "Flat",
     "description": "Instant offers to home sellers in Mexico.",
@@ -75259,16 +75617,16 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-flat",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-homebase",
     "source": "iterative",
     "name": "Homebase",
     "description": "Real estate financing in Vietnam",
     "logo": "",
-    "website": "",
+    "website": "http://www.gethomebase.com/",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -75283,7 +75641,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jun Yuan Tan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jy-tan/",
+        "bio": "JY is the Co-founder and CEO of Homebase. Before this, he was CEO & Co-founder of Reprice Technologies, a VC-backed software company, and Atlantis Lab, a VC-backed blockchain development & advisory firm. JY studied computer science at University of Pennsylvania, business at University of Manchester and has completed all 3 levels of CFA.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a15a3f092a25d2da10328c8ae964062aa6830cdb.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -75293,11 +75659,21 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-homebase",
+    "country": "Singapore",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-homebase"
+    ],
+    "websiteFrom": "yc-homebase",
+    "foundersFrom": "yc-homebase",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "homebase.com.vn"
   },
   {
-    "id": "iterative-interprime",
     "source": "iterative",
     "name": "InterPrime",
     "description": "Safe and secure cash management for businesses.",
@@ -75327,11 +75703,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-interprime",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-invisible-commerce",
     "source": "iterative",
     "name": "Invisible Commerce",
     "description": "Transforming micro-influence into revenue through curated commerce.",
@@ -75361,11 +75737,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-invisible-commerce",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-jenfi",
     "source": "iterative",
     "name": "Jenfi",
     "description": "Small business lending based on revenue.",
@@ -75395,16 +75771,16 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-jenfi",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-loop-health",
     "source": "iterative",
     "name": "Loop Health",
     "description": "Modern comprehensive health insurance plan for employees in India.",
     "logo": "",
-    "website": "",
+    "website": "http://www.loophealth.com",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -75419,26 +75795,52 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ryan Singh",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ryanpreetsingh",
+        "twitter": "https://www.twitter.com/ryansingh123",
+        "bio": "COO and co-founder of Loop Health, a modern primary care plan for India. We're a team of 18 in Pune, India. Before Loop, I led programs in entrepreneurship education at the University of Illinois at Urbana-Champaign (UIUC), co-founding the iVenture Accelerator, the campus’s accelerator for top student startups. I studied Finance and Marketing at the University of Illinois at Urbana-Champaign and was a Watson University Social Enterprise Fellow.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7b4784f9cc28ef95c36cadaff72d2f2e85839e2f.jpg"
+      },
+      {
+        "name": "Mayank Kale",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/kalemayank/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b41b829dcaeeedb1a3c9acc3f55ae3fce63e45c6.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/loop-health",
+      "twitter": "https://x.com/loophealthHQ",
+      "facebook": "https://www.facebook.com/loophealthindia",
+      "crunchbase": "",
+      "github": "https://github.com/loophealth"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-loop-health",
+    "country": "India",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-loop-health"
+    ],
+    "websiteFrom": "yc-loop-health",
+    "foundersFrom": "yc-loop-health",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@loophealth.com"
   },
   {
-    "id": "iterative-lumineye",
     "source": "iterative",
     "name": "Lumineye",
     "description": "X-ray vision for first responders.",
     "logo": "",
-    "website": "",
+    "website": "https://www.lumineye.com",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -75453,9 +75855,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Robert Kleffner",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/robert-kleffner-051289a4/",
+        "bio": "Lumineye co-founder, programming & constructed language enthusiast, peakbagging junkie",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/30381ed10c6231698e387e198e4f7aa9bceaacbc.jpg",
+        "active": false
+      },
+      {
+        "name": "Megan Lacy",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/lacymegan/",
+        "bio": "I am the co-founder of Lumineye and active board member. I served as the CEO for several years before stepping into a board member/advisory role in August 2023. When I'm not working on Lumineye, I'm probably outside. I represented Team USA on the 2021 World Championship Mountain Running Team and qualified for the Olympic Trials in the marathon while in our YC Batch. I also put on several races and own two local run specialty stores in Boise, ID where I live.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1824a5d5e27dc591e1da7e7b1910ce9d39f07499.jpg",
+        "active": false
+      },
+      {
+        "name": "Corbin Hennen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/corbinhennen/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ca023ca984cee7de5c6d31daaa5e1cdf4ae5cb03.jpg",
+        "active": false
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lumineye-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -75463,16 +75889,23 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-lumineye",
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-lumineye"
+    ],
+    "websiteFrom": "yc-lumineye",
+    "foundersFrom": "yc-lumineye"
   },
   {
-    "id": "iterative-mercury",
     "source": "iterative",
     "name": "Mercury",
     "description": "Banking built for startups.",
     "logo": "",
-    "website": "",
+    "website": "https://mercury.com",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -75484,10 +75917,21 @@
       "iterative"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Immad Akhund",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jason Zhang",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -75497,11 +75941,18 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-mercury",
+    "country": "United States",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-mercury"
+    ],
+    "websiteFrom": "500-mercury",
+    "foundersFrom": "500-mercury"
   },
   {
-    "id": "iterative-modus",
     "source": "iterative",
     "name": "Modus",
     "description": "Simplified home closings.",
@@ -75531,11 +75982,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-modus",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-moons",
     "source": "iterative",
     "name": "Moons",
     "description": "High quality orthodontics in LATAM at accessible prices.",
@@ -75565,11 +76016,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-moons",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-nuo",
     "source": "iterative",
     "name": "Nuo",
     "description": "The non-custodial way to lend, borrow or margin trade crypto /assets.",
@@ -75599,11 +76050,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-nuo",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-prizepool",
     "source": "iterative",
     "name": "Prizepool",
     "description": "Win cash prizes by simply saving money every month.",
@@ -75633,11 +76084,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-prizepool",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-proper",
     "source": "iterative",
     "name": "Proper",
     "description": "Property management bookkeeping.",
@@ -75667,11 +76118,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-proper",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-valiu",
     "source": "iterative",
     "name": "Valiu",
     "description": "The safest way to send and save money in Venezuela.",
@@ -75701,16 +76152,16 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-valiu",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-welcome",
     "source": "iterative",
     "name": "Welcome",
     "description": "Create jaw dropping virtual events.",
     "logo": "",
-    "website": "",
+    "website": "http://www.experiencewelcome.com",
     "sourceUrl": "https://www.iterative.vc/companies",
     "location": "",
     "region": "",
@@ -75725,21 +76176,59 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John Keh",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/john-keh/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b4138000b93e9f5ae55a68b3ede7a22bf3f24f21.jpg",
+        "active": false
+      },
+      {
+        "name": "Roberto Ortiz",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/robertoortizux",
+        "bio": "Designer turned CEO. Love building. Girl dad.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d18e29caf17f15a2d8d27e6fbf993b1fdc0fb038.jpg",
+        "active": false
+      },
+      {
+        "name": "Tiger Shen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tigershen/",
+        "bio": "Welcome",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cf6c27c090ea7c28eb42af3f7d08ff7aab4624ff.jpg",
+        "active": false
+      },
+      {
+        "name": "Jerry Shen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/bignoggins/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/37bbe7cc98f1920ffc104f65430e3e0bee88f005.jpg",
+        "active": false
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/createonwelcome",
+      "twitter": "https://x.com/createonwelcome",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "id": "iterative-welcome",
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-welcome"
+    ],
+    "websiteFrom": "yc-welcome",
+    "foundersFrom": "yc-welcome"
   },
   {
-    "id": "iterative-withclutch",
     "source": "iterative",
     "name": "WithClutch",
     "description": "Refinance your car loan in less than 2 minutes.",
@@ -75769,11 +76258,11 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-withclutch",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "iterative-xor",
     "source": "iterative",
     "name": "XOR",
     "description": "Modern recruiting platform",
@@ -75803,6 +76292,7 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-xor",
     "country": "",
     "alsoIn": []
   },
@@ -75860,9 +76350,9 @@
     "sameAs": [
       "yc-cardda"
     ],
+    "foundersFrom": "yc-cardda",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-cardda"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "platanus-fintoc",
@@ -75921,9 +76411,9 @@
       "yc-fintoc",
       "plugandplay-fintoc"
     ],
+    "foundersFrom": "yc-fintoc",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-fintoc"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "platanus-reversso",
@@ -79113,7 +79603,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shahram Mossayebi",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/mossayebi/"
+      },
+      {
+        "name": "Patrick Camilleri",
+        "role": "Cofounder",
+        "linkedin": "https://www.linkedin.com/in/patrikcamilleri/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -79135,7 +79636,13 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-crypto-quantique"
+    ],
+    "foundersFrom": "ef-crypto-quantique"
   },
   {
     "id": "eic-ophiomics",
@@ -84695,7 +85202,7 @@
     "name": "Orthox",
     "description": "FibroFix™ Cartilage is a well characterised, regenerative orthopaedic repair product to address the unmet and pressing clinical need of large and/or osteoarthritic articular cartilage lesions in the knee, developed by Orthox.",
     "logo": "",
-    "website": "",
+    "website": "https://orthox.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/947454",
     "location": "Abingdon, United Kingdom",
     "region": "",
@@ -84732,7 +85239,26 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-orthox-ltd"
+    ],
+    "websiteFrom": "plugandplay-orthox-ltd",
+    "rounds": [
+      {
+        "date": "2022-02-09",
+        "stage": "Series A",
+        "amountEur": 10931351,
+        "investors": [
+          "Oxford Technology and Innovations EIS Fund (OTIF)",
+          "Parkwalk",
+          "Perivoli Innovations"
+        ],
+        "url": "https://funding.tech.eu/deals/ACDD6B77-89F4-407E-968A-A97B3B27E94F"
+      }
+    ]
   },
   {
     "id": "eic-glasport-bio",

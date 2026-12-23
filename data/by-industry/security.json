@@ -300,7 +300,7 @@
     "id": "yc-clickfacts",
     "source": "yc",
     "name": "Clickfacts",
-    "description": "ClickFacts is a Malware Software Solutions company for buyers and sellers of online media. Its automated plug and play malware discovery solution tests online ads (SWFs & 3rd Party Ad Tags) and web pages within websites to ensure they do not distribute malware onto usersâ€™ computers (which can lead to identity theft). Its moderation software solution monitors websites to ensure the ads running on them are free of inappropriate content (e.g., nudity, racism), and its Ad Buddy product provides to advertisers real-time continuous monitoring and a complete history of where their ads have run. ClickFacts Inc. was founded in 2005 by Mikhail Ledvich, Mikhail Gurevich, and Greg Gurevich in Boston Mass, with initial funding by YCombinator. It is now based in San Francisco, California.",
+    "description": "ClickFacts is a Malware Software Solutions company for buyers and sellers of online media. Its automated plug and play malware discovery solution tests online ads (SWFs & 3rd Party Ad Tags) and web pages within websites to ensure they do not distribute malware onto users’ computers (which can lead to identity theft). Its moderation software solution monitors websites to ensure the ads running on them are free of inappropriate content (e.g., nudity, racism), and its Ad Buddy product provides to advertisers real-time continuous monitoring and a complete history of where their ads have run. ClickFacts Inc. was founded in 2005 by Mikhail Ledvich, Mikhail Gurevich, and Greg Gurevich in Boston Mass, with initial funding by YCombinator. It is now based in San Francisco, California.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/clickfacts",
@@ -1176,7 +1176,48 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2016-11-01",
+        "stage": "Early VC",
+        "amountEur": 1800000,
+        "investors": [
+          "Brainchild",
+          "F Prime Capital",
+          "First Round Capital",
+          "FundersClub",
+          "Greg Kidd",
+          "Liquid2 Ventures",
+          "Othman Laraki",
+          "Ryan Petersen",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/2048D329-0033-4E49-BD03-08D91092C887"
+      },
+      {
+        "date": "2016-03-01",
+        "stage": "Early VC",
+        "amountEur": null,
+        "investors": [
+          "FundersClub"
+        ],
+        "url": "https://funding.tech.eu/deals/B5868FE0-F1FA-4E7F-BD04-08D91092C887"
+      },
+      {
+        "date": "2015-02-01",
+        "stage": "Seed",
+        "amountEur": 318443,
+        "investors": [
+          "Anders Frankel",
+          "Erik Byrenius",
+          "Fredrik Nylander",
+          "Hampus Jakobsson",
+          "Henrik Torstensson"
+        ],
+        "url": "https://funding.tech.eu/deals/5DB5093E-8FB4-4DD3-BD05-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-patchwork-security",
@@ -9667,9 +9708,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2026,
     "partner": "Brad Flora",
+    "sameAs": [
+      "ef-decawork"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@decawork.ai"
@@ -10365,7 +10411,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "itucekirdek-bellum",
     "source": "itucekirdek",
     "name": "Bellum",
     "description": "The technology interpreted as \"Liquid Armor\" functions as a fluid flexible enough not to restrict movement, yet solid enough to stop a bullet.",
@@ -10396,11 +10441,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-bellum",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-eyedius",
     "source": "itucekirdek",
     "name": "Eyedius",
     "description": "Eyedius is a high-tech company that provides smart security solutions through image auto-interpretation technologies.",
@@ -10431,11 +10476,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-eyedius",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-mimiq",
     "source": "itucekirdek",
     "name": "Mimiq",
     "description": "It is a security platform that you can carry with you wherever you go and use according to the profiles you create.",
@@ -10466,6 +10511,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-mimiq",
     "country": "Turkey",
     "alsoIn": []
   },

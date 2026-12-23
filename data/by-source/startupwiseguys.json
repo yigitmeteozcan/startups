@@ -1268,10 +1268,10 @@
     "sameAs": [
       "500-cenos"
     ],
+    "foundersFrom": "500-cenos",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@cenos-platform.com",
-    "foundersFrom": "500-cenos",
     "rounds": [
       {
         "date": "2022-02-01",
@@ -1337,9 +1337,9 @@
       "500-zeew",
       "plugandplay-zeew"
     ],
+    "foundersFrom": "500-zeew",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-zeew",
     "rounds": [
       {
         "date": "2022-08-29",
@@ -5314,16 +5314,18 @@
     },
     "country": "France",
     "alsoIn": [
+      "alchemist",
       "era",
       "techstars"
     ],
     "sameAs": [
       "techstars-sensegrass",
+      "alchemist-sensegrass-inc",
       "era-sensegrass"
     ],
+    "foundersFrom": "alchemist-sensegrass-inc",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "era-sensegrass"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "startupwiseguys-beesage",
@@ -5436,7 +5438,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vlasis Tsezos",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Panos Tsakanikas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Nychas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Skrimpas",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -5448,11 +5471,14 @@
     },
     "country": "Greece",
     "alsoIn": [
+      "alchemist",
       "cdl"
     ],
     "sameAs": [
+      "alchemist-agritrack",
       "cdl-agritrack"
-    ]
+    ],
+    "foundersFrom": "alchemist-agritrack"
   },
   {
     "id": "startupwiseguys-decomer-technology",
@@ -8973,7 +8999,12 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-crex-capital"
+    ]
   },
   {
     "id": "startupwiseguys-ciclogreen",
@@ -11755,9 +11786,9 @@
       "yc-turing-college",
       "eic-turing-college"
     ],
+    "foundersFrom": "yc-turing-college",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-turing-college",
     "rounds": [
       {
         "date": "2021-09-06",
@@ -12329,9 +12360,9 @@
     "sameAs": [
       "500-epoint"
     ],
+    "foundersFrom": "500-epoint",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-epoint"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "startupwiseguys-yaga",

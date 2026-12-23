@@ -892,7 +892,7 @@
     "name": "Lumific",
     "description": "Your photos automatically organised and enhanced",
     "logo": "",
-    "website": "",
+    "website": "https://lumific.com",
     "sourceUrl": "https://www.startmate.com/portfolio-companies/lumific",
     "location": "",
     "region": "",
@@ -905,11 +905,22 @@
     "programSlugs": [
       "startmate"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Desmond Chik",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jonathan Wills",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -919,8 +930,15 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-lumific"
+    ],
+    "websiteFrom": "500-lumific",
+    "foundersFrom": "500-lumific"
   },
   {
     "id": "startmate-sporthold",
@@ -1350,9 +1368,9 @@
     "sameAs": [
       "500-happyco"
     ],
+    "foundersFrom": "500-happyco",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-happyco"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "startmate-moojive",

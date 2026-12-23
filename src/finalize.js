@@ -12,6 +12,7 @@
 //   + teamNotes   lines of a team text that are not a person ("3 patents")
 //   + descriptionOriginal   what the source wrote, where we put it in English
 //   + foundersFrom   id of the startup's other record that lists its founders
+//   + websiteFrom    id of the startup's other record that names its website
 // Optional detail fields (status, teamSize, teamSizeRange, totalRaised, stage,
 // topCompany, nonprofit, formerNames) are
 // dropped when empty / false so they only appear where a source provides them.
@@ -19,8 +20,9 @@
 const { addHttps, cleanTags, collapseSpaces, splitFounderNames, stripUrlSignature } = require('./normalize');
 const { deriveCountry } = require('./data/countries');
 const { isKnownUnicorn, domainOf } = require('./data/unicorns');
-const { cleanText, cleanWebsite, readFounder, splitPeople, readName } = require('./clean');
+const { realText, cleanText, cleanWebsite, readFounder, splitPeople, readName } = require('./clean');
 const { SHARED_HOSTS } = require('./shared-hosts');
+const { findTwins, withoutLoans } = require('./twins');
 const { correct } = require('./corrections');
 const M = require('../docs/match.js');
 
@@ -176,13 +178,15 @@ function fixAntlerWebsite(url) {
   return /^[a-z0-9-]+(\.[a-z0-9-]+)+(\/.*)?$/i.test(rest) && /\.[a-z]{2,}(\/|$)/i.test(rest) ? rest : '';
 }
 
+// "Relive -", "Samaria Inc Ltd,": leftovers of a longer line. The slug, and so
+// the id, stays the same. "Warmly," is really called that.
+const cleanName = (name) => collapseSpaces(cleanText(name)).replace(/\s+[-–]$/, '').replace(/\b(Inc|Ltd|LLC|Co|Corp)(\.?),$/i, '$1$2')
+  .replace(/^(?:株式会社|合同会社|有限会社)\s*(?=\S)|(?<=\S)\s*(?:株式会社|合同会社|有限会社)$/g, '');
+
 function repairCompany(c) {
   const out = { ...c };
-  // "Relive -", "Samaria Inc Ltd,": leftovers of a longer line. The slug, and so
-  // the id, stays the same. "Warmly," is really called that.
-  out.name = collapseSpaces(cleanText(c.name)).replace(/\s+[-–]$/, '').replace(/\b(Inc|Ltd|LLC|Co|Corp)(\.?),$/i, '$1$2')
-    .replace(/^(?:株式会社|合同会社|有限会社)\s*(?=\S)|(?<=\S)\s*(?:株式会社|合同会社|有限会社)$/g, '');
-  out.description = cleanText(c.description);
+  out.name = cleanName(c.name);
+  out.description = realText(cleanText(c.description), out.name);
   // The portfolio's name stays as it is ("Quo (fka OpenPhone)"), and the id with
   // it; what it says is also put in the field where people look for it.
   const read = readName(out.name);
@@ -270,8 +274,9 @@ function canonicalizeTags(companies) {
 
 // Stable, unique id per company: "<source>-<name-slug>", disambiguated by the
 // website domain (then a counter) when two companies in a source share a name.
-// Ids are permanent. This one was made from a website that turned out to be
-// "https://N/A" and is now empty.
+// Ids are permanent: a record that has one keeps it, also when its startup is
+// renamed or a namesake joins; only records without one get a new id. This one
+// was made from a website that turned out to be "https://N/A" and is now empty.
 const KEPT_IDS = new Map([['plugandplay-frich', 'plugandplay-frich-n']]);
 
 function assignIds(companies) {
@@ -279,10 +284,13 @@ function assignIds(companies) {
   const counts = new Map();
   for (const c of companies) counts.set(baseOf(c), (counts.get(baseOf(c)) || 0) + 1);
   const used = new Set();
+  const owner = new Map();
+  for (const c of companies) if (c.id && !owner.has(c.id)) { owner.set(c.id, c); used.add(c.id); }
   return companies.map((c) => {
+    if (c.id && owner.get(c.id) === c) return c;
     const base = baseOf(c);
     let id = base;
-    if (counts.get(base) > 1) {
+    if (counts.get(base) > 1 || used.has(base)) {
       const dom = domainOf(c.website);
       id = dom ? `${base}-${idSlug(dom)}` : KEPT_IDS.get(base) || base;
     }
@@ -365,6 +373,15 @@ function assignAlsoIn(companies) {
       if (same.length) sameAs.set(c, same);
     }
   }
+  // And those that share no website: see src/twins.js.
+  const byId = new Map(companies.map((c) => [c.id, c]));
+  for (const group of findTwins(companies, [...sameAs].map(([c, ids]) => [c, ...ids.map((id) => byId.get(id))]))) {
+    for (const c of group) {
+      if (group.some((o) => o.isUnicorn)) unicorns.add(c);
+      alsoIn.set(c, [...new Set([...(alsoIn.get(c) || []), ...group.map((o) => o.source)])].filter((s) => s !== c.source).sort());
+      sameAs.set(c, group.filter((o) => o !== c).map((o) => o.id));
+    }
+  }
   return companies.map(({ sameAs: _, ...c0 }, i) => {
     const c = companies[i];
     return { ...c0, isUnicorn: !!c.isUnicorn || unicorns.has(c), alsoIn: alsoIn.get(c) || [], ...(sameAs.has(c) ? { sameAs: sameAs.get(c) } : {}) };
@@ -390,21 +407,17 @@ function splitGluedTags(companies) {
 // says about the company itself also holds for the others. Only blanks are
 // filled, and Y Combinator's own status is never overruled.
 function shareFacts(companies) {
-  const byDomain = new Map();
-  for (const c of companies) {
-    // Lent by another record earlier; it is asked again.
-    if (c.foundersFrom) { c.founders = []; delete c.foundersFrom; }
-    if (!(c.alsoIn || []).length) continue;
-    const d = domainOf(c.website);
-    if (!byDomain.has(d)) byDomain.set(d, []);
-    byDomain.get(d).push(c);
-  }
-  for (const list of byDomain.values()) {
-    // Two startups of one portfolio on the same website: not one company.
-    if (list.some((c) => list.some((o) => o !== c && o.source === c.source && o.name !== c.name))) continue;
+  const byId = new Map(companies.map((c) => [c.id, c]));
+  const done = new Set();
+  for (const first of companies) {
+    if (done.has(first) || !(first.sameAs || []).length) continue;
+    const list = [first, ...first.sameAs.map((id) => byId.get(id))].filter(Boolean);
+    for (const c of list) done.add(c);
     const exit = list.find((c) => c.isExit && c.status) || list.find((c) => c.isExit);
-    const place = list.find((c) => c.country);
+    // Best told by a record with the same website.
+    const placeOf = (c) => (list.find((o) => o.country && c.website && domainOf(o.website) === domainOf(c.website)) || list.find((o) => o.country) || {}).country;
     const said = list.filter((c) => c.description).sort((a, b) => b.description.length - a.description.length)[0];
+    const site = list.find((c) => c.website && !SHARED_HOSTS.has(domainOf(c.website)) && !readSocial(c.website));
     const team = list.filter((c) => (c.founders || []).length).sort((a, b) => b.founders.length - a.founders.length)[0];
     for (const c of list) {
       if (exit && !c.isExit && !c.status) {
@@ -412,8 +425,9 @@ function shareFacts(companies) {
         if (exit.status) c.status = exit.status;
         if (exit.acquirer) c.acquirer = exit.acquirer;
       }
-      if (place && !c.country) c.country = place.country;
+      if (!c.country && placeOf(c)) c.country = placeOf(c);
       if (said && !c.description) c.description = said.description;
+      if (site && !c.website) { c.website = site.website; c.websiteFrom = site.id; }
       // Y Combinator's own pages are read for founders, so its records wait for them.
       if (team && !(c.founders || []).length && c.source !== 'yc') { c.founders = team.founders.map((f) => ({ ...f })); c.foundersFrom = team.id; }
       for (const other of list) {
@@ -434,7 +448,7 @@ function countryOfSite(website) {
 }
 
 function finalizeCompanies(companies) {
-  let out = splitGluedTags(dropSharedSocial(companies.map(repairCompany)));
+  let out = splitGluedTags(dropSharedSocial(companies.map(withoutLoans).map(repairCompany)));
   out = canonicalizeTags(out);
   out = out.map((c) => ({
     ...c,
@@ -448,6 +462,7 @@ function finalizeCompanies(companies) {
 module.exports = {
   finalizeCompanies,
   repairCompany,
+  cleanName,
   dropSharedSocial,
   repairFounders,
   canonicalizeTags,

@@ -2678,9 +2678,9 @@
       "500-verbal",
       "plugandplay-verbal"
     ],
+    "foundersFrom": "500-verbal",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-verbal"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-slideflow-labs",
@@ -5087,7 +5087,19 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "Series A",
+        "amountEur": 3231441,
+        "investors": [
+          "Pharmagest",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/484F2AD2-9CF7-4ED7-D743-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-technovatime",
@@ -18539,7 +18551,21 @@
     "stage": "Series A(+)",
     "teamSizeRange": "51-200",
     "totalRaised": 285000,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Todd Haedrich",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/thaedrich/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1684520487/quajrmawwx8hvwacfxcn.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Ryan Maharaj",
+        "role": "Head of Finance",
+        "linkedin": "https://linkedin.com/in/ryanmaharaj",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1714073049/hrocjpcedjrx24p8jvck.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/arthurhealth",
       "twitter": "https://twitter.com/pillsyapp",
@@ -18553,7 +18579,8 @@
     "alsoIn": [],
     "sameAs": [
       "sosv-optimize-health-optimize-health-2"
-    ]
+    ],
+    "foundersFrom": "sosv-optimize-health-optimize-health-2"
   },
   {
     "id": "sosv-metabolic-psychiatry-labs",

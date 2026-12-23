@@ -35,9 +35,15 @@ const { isPlausibleCompany, collapseSpaces } = require('../normalize');
 const { withTimeout } = require('../http');
 const { domainOf } = require('../data/unicorns');
 const { SHARED_HOSTS } = require('../finalize');
+const { withoutLoans } = require('../twins');
+const { cleanName } = require('../finalize');
+const { isForeign, toEnglish } = require('../corrections');
 
 const DEFAULT_COMMITTED_FILE = path.resolve(__dirname, '../../data/all.json');
 const MIN_RATIO = Number(process.env.SOURCE_MIN_RATIO || 0.8);
+// What a second try can mend.
+const PASSING = /returned (?:no|only)|empty|fetch failed|ECONN|ETIMEDOUT|socket|HTTP (?:429|5\d\d)/i;
+const RETRY_AFTER_MS = Number(process.env.SOURCE_RETRY_AFTER_MS || 60 * 1000);
 const SOURCE_TIMEOUT_MS = Number(process.env.SOURCE_TIMEOUT_MS) || 8 * 60 * 1000;
 
 // Techstars: query its Typesense index directly when TYPESENSE_API_KEY is set.
@@ -90,7 +96,7 @@ function readCommitted(file) {
 
 // Previously committed records for one source (junk filtered out).
 function committedFor(name, committed = readCommitted(DEFAULT_COMMITTED_FILE)) {
-  return committed.filter((c) => c.source === name && isPlausibleCompany(c));
+  return committed.filter((c) => c.source === name && isPlausibleCompany(c)).map(withoutLoans);
 }
 
 // Decide whether a live result can replace the committed records.
@@ -122,13 +128,17 @@ function vetLiveResult(name, fetched, prior, { minRatio = MIN_RATIO } = {}) {
 // name or the same (non-shared) website domain. If it reappears, the live
 // record replaces it and it is listed again.
 // Pair live records with committed ones, one-to-one, in priority order:
+//   0. same name, same website and the very same text (one startup can be
+//      listed twice, once with the text of another startup)
 //   1. same name and same website (or both without a website)
 //   2. same website, different name   -> a rename
 //   3. same name, different website   -> a website change
 // One-to-one matters: sources list some companies twice (Plug and Play has
 // two "folio" entries), and duplicates must not borrow each other's data.
+const norm = (name) => cleanName(name).toLowerCase();
+const flat = (s) => collapseSpaces(String(s || ''));
+
 function matchPrior(prior, live) {
-  const norm = (s) => collapseSpaces(s).toLowerCase();
   const dom = (c) => {
     const d = domainOf(c.website);
     return d && !SHARED_HOSTS.has(d) ? d : '';
@@ -146,6 +156,7 @@ function matchPrior(prior, live) {
     return m;
   };
   const tiers = [
+    [index((p) => `${norm(p.name)}|${dom(p)}|${flat(p.descriptionOriginal || p.description)}`), (c) => `${norm(c.name)}|${dom(c)}|${flat(c.description)}`],
     [index((p) => `${norm(p.name)}|${dom(p)}`), (c) => `${norm(c.name)}|${dom(c)}`],
     [index((p) => dom(p)), (c) => dom(c)],
     [index((p) => norm(p.name)), (c) => norm(c.name)],
@@ -190,8 +201,8 @@ const empty = (v) => v == null || v === '' || (Array.isArray(v) && v.length === 
 
 // Merge one committed record (`match`) into one live record (`c`).
 function mergeRecord(c, match) {
-  const norm = (s) => collapseSpaces(s).toLowerCase();
   const out = { ...c };
+  if (!out.id && match.id) out.id = match.id;
 
   const names = new Set([...(c.formerNames || []), ...(match.formerNames || [])]);
   if (norm(match.name) !== norm(c.name)) names.add(collapseSpaces(match.name));
@@ -199,6 +210,8 @@ function mergeRecord(c, match) {
   if (names.size) out.formerNames = [...names];
 
   for (const f of BACKFILL_FIELDS) if (empty(out[f]) && !empty(match[f])) out[f] = match[f];
+  // A new text in another language that nobody has translated yet: the English one stays.
+  if (isForeign(c.description) && !toEnglish(c.description) && match.description && !isForeign(match.description)) out.description = match.description;
   // Tags: keep earlier categories too (sources re-categorise over time).
   if (!empty(match.tags)) {
     const seen = new Set((out.tags || []).map((t) => String(t).toLowerCase()));
@@ -230,7 +243,6 @@ function mergeWithPrior(prior, live) {
 // still listed (sources list some companies twice) are folded into it, and
 // companies that are really gone are kept as listed:false.
 function mergeLiveWithCommitted(prior, live, now = new Date()) {
-  const norm = (s) => collapseSpaces(s).toLowerCase();
   const twinKey = (c) => {
     const d = domainOf(c.website);
     return `${norm(c.name)}|${d && !SHARED_HOSTS.has(d) ? d : ''}`;
@@ -238,7 +250,7 @@ function mergeLiveWithCommitted(prior, live, now = new Date()) {
   // A source that returns the very same record twice (Plug and Play's API
   // did, through overlapping pages) must not create duplicate companies.
   const seenLive = new Set();
-  live = live.filter((c) => {
+  live = live.map(({ id, ...c }) => c).filter((c) => { // ids are ours to give
     const k = JSON.stringify(c);
     if (seenLive.has(k)) return false;
     seenLive.add(k);
@@ -255,6 +267,17 @@ function mergeLiveWithCommitted(prior, live, now = new Date()) {
   const unmatchedLive = live.filter((_, li) => !pairs[li]).length;
   const stampNew = prior.length > 0 && unmatchedLive <= Math.max(50, Math.round(live.length * 0.25));
   const priorKeys = new Set(prior.map(twinKey));
+  // One more listing of a startup that is already there, or that comes with this
+  // very list, is not one more startup. (Without a website it could be a namesake.)
+  const listedOnce = new Set(prior.map(twinKey));
+  const again = live.map((c, li) => {
+    if (pairs[li]) return false;
+    const k = twinKey(c);
+    if (k.endsWith('|')) return false;
+    if (listedOnce.has(k)) return true;
+    listedOnce.add(k);
+    return false;
+  });
   const merged = live.map((c, li) => {
     if (pairs[li]) return mergeRecord(c, pairs[li]);
     return stampNew && !c.firstSeen && !priorKeys.has(twinKey(c)) ? { ...c, firstSeen: today } : c;
@@ -276,8 +299,8 @@ function mergeLiveWithCommitted(prior, live, now = new Date()) {
       }
     } else delisted.push({ ...p, listed: false, delistedAt: p.delistedAt || today });
   }
-  const added = merged.filter((c, i) => !pairs[i] && c.firstSeen === today).length;
-  return { companies: [...merged, ...delisted], delisted: delisted.length, folded: unmatched.length - delisted.length, added };
+  const added = merged.filter((c, i) => !again[i] && !pairs[i] && c.firstSeen === today).length;
+  return { companies: [...merged.filter((_, i) => !again[i]), ...delisted], delisted: delisted.length, folded: unmatched.length - delisted.length, added };
 }
 
 // Backwards-compatible name.
@@ -299,6 +322,7 @@ async function gatherAll({
   fetchers = SOURCES,
   minRatio = MIN_RATIO,
   sourceTimeoutMs = SOURCE_TIMEOUT_MS,
+  retryAfterMs = RETRY_AFTER_MS,
 } = {}) {
   const committed = readCommitted(committedFile);
 
@@ -366,6 +390,15 @@ async function gatherAll({
       }
     })
   );
+
+  // Some sites answer with an empty page now and then and are fine a minute
+  // later. Those get a second try; a refusal (401, 403) or a missing key does not.
+  const again = sources.map((name, i) => ({ name, i })).filter(({ i }) => results[i] && results[i].status.status !== 'live' && PASSING.test(results[i].status.reason));
+  if (again.length && retryAfterMs >= 0) {
+    onLog(`  ↻ A second try for ${again.map((x) => x.name).join(', ')}`);
+    await new Promise((resolve) => setTimeout(resolve, retryAfterMs));
+    for (const { name, i } of again) results[i] = await gather(name);
+  }
 
   const all = [];
   const summary = {};

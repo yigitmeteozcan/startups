@@ -125,10 +125,12 @@
     "extra": {},
     "country": "Malaysia",
     "alsoIn": [
+      "500",
       "sosv"
     ],
     "founded": 2018,
     "sameAs": [
+      "500-allsome",
       "sosv-allsome"
     ]
   },
@@ -952,9 +954,9 @@
     "sameAs": [
       "500-nebu"
     ],
+    "foundersFrom": "500-nebu",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-nebu"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "antler-obiguard",
@@ -1367,14 +1369,21 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/allsome/",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/allsomeglobal",
+      "crunchbase": "https://www.crunchbase.com/organization/5688-global-limited"
     },
     "extra": {
       "country": "Malaysia"
     },
     "country": "Malaysia",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-allsome-fulfillment",
+      "sosv-allsome"
+    ]
   },
   {
     "id": "500-aone-schools",
@@ -4420,7 +4429,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-hata",
     "source": "plugandplay",
     "name": "Hata",
     "description": "Malaysian licensed / regulated exchange with digital asset broker, exchange and custody features.",
@@ -4453,11 +4461,11 @@
       "state_province": "Malaysia",
       "country": "Malaysia"
     },
+    "id": "plugandplay-hata",
     "country": "Malaysia",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-fathopes-energy",
     "source": "plugandplay",
     "name": "FatHopes Energy",
     "description": "FatHopes Energy is a multi-faceted business that was established in 2010 with the primary focus of developing sustainable fats, oils and grease solutions for the primary purpose of advanced biofuel production. The company is headquartered in Shah Alam, Selangor, Malaysia.",
@@ -4490,6 +4498,7 @@
       "state_province": "Japan",
       "country": "Malaysia"
     },
+    "id": "plugandplay-fathopes-energy",
     "country": "Malaysia",
     "alsoIn": []
   },
@@ -4776,9 +4785,9 @@
     "sameAs": [
       "500-qarbotech"
     ],
+    "foundersFrom": "500-qarbotech",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-qarbotech"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "startupwiseguys-eachhire",
@@ -4820,7 +4829,6 @@
     "alsoIn": []
   },
   {
-    "id": "iterative-supa",
     "source": "iterative",
     "name": "Supa",
     "description": "Data-labeling platform",
@@ -4876,6 +4884,7 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-supa",
     "country": "Malaysia",
     "alsoIn": [
       "500"
@@ -4883,8 +4892,8 @@
     "sameAs": [
       "500-supa"
     ],
+    "foundersFrom": "500-supa",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-supa"
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

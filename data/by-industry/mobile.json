@@ -134,10 +134,10 @@
     "sameAs": [
       "500-sendgrid"
     ],
+    "foundersFrom": "500-sendgrid",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "twilio.com",
-    "foundersFrom": "500-sendgrid"
+    "websiteMovedTo": "twilio.com"
   },
   {
     "id": "techstars-self",
@@ -408,9 +408,9 @@
     "sameAs": [
       "yc-sendbird"
     ],
+    "foundersFrom": "yc-sendbird",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-sendbird"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-kadence",
@@ -657,9 +657,9 @@
     "sameAs": [
       "500-digits"
     ],
+    "foundersFrom": "500-digits",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-digits"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-beam-health",
@@ -1077,9 +1077,23 @@
     "sameAs": [
       "500-appsamurai"
     ],
+    "foundersFrom": "500-appsamurai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-appsamurai"
+    "rounds": [
+      {
+        "date": "2017-07-06",
+        "stage": "Seed",
+        "amountEur": 882690,
+        "investors": [
+          "500 Istanbul",
+          "ACT Venture partners",
+          "Erdem Yurdanur",
+          "Tarkan Onar"
+        ],
+        "url": "https://funding.tech.eu/deals/C675CD0B-7698-4FD3-C611-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-brandfolder",
@@ -1461,7 +1475,38 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "zendesk.com"
+    "websiteMovedTo": "zendesk.com",
+    "rounds": [
+      {
+        "date": "2020-12-03",
+        "stage": "Series A",
+        "amountEur": 16575501,
+        "investors": [
+          "OMERS Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/86A80DA0-052D-4155-F312-08D91092C887"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Seed",
+        "amountEur": 5969327,
+        "investors": [
+          "HV Holtzbrinck Ventures",
+          "Maki.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/75C80A2D-A06F-4634-F311-08D91092C887"
+      },
+      {
+        "date": "2018-09-18",
+        "stage": "",
+        "amountEur": 1113872,
+        "investors": [
+          "Holtzbrinck Ventures",
+          "Maki.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/7C09168C-4A61-4B7C-F310-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-appsheet",
@@ -2072,9 +2117,9 @@
       "sosv-milk-moovement",
       "cdl-milk-moovement"
     ],
+    "foundersFrom": "sosv-milk-moovement",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-milk-moovement"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-splash",
@@ -2981,9 +3026,9 @@
       "500-vivoo",
       "itucekirdek-vivoo"
     ],
+    "foundersFrom": "500-vivoo",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-vivoo"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-memrise",
@@ -4138,9 +4183,9 @@
     "sameAs": [
       "500-gospotcheck"
     ],
+    "foundersFrom": "500-gospotcheck",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-gospotcheck"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-safely",
@@ -4604,7 +4649,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yahya Aqel",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ashraf Samhouri",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tariq Khader",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Adel Haddad",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mohamed Batterji",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/aumet-co-",
       "twitter": "https://twitter.com/aumet_me",
@@ -4617,11 +4688,14 @@
     },
     "country": "Jordan",
     "alsoIn": [
+      "500",
       "plugandplay"
     ],
     "sameAs": [
+      "500-aumet",
       "plugandplay-aumet"
     ],
+    "foundersFrom": "500-aumet",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "aumet.com"
@@ -8136,7 +8210,18 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-04-01",
+        "stage": "",
+        "amountEur": 650000,
+        "investors": [
+          "Kima Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/56011EB6-6F90-4631-C9C9-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-remio",
@@ -8490,9 +8575,9 @@
     "sameAs": [
       "founderinstitute-blackchain-ops-llc"
     ],
+    "foundersFrom": "founderinstitute-blackchain-ops-llc",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "founderinstitute-blackchain-ops-llc"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-polymorph",
@@ -9907,7 +9992,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daan Weddepohl",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2459488",
       "twitter": "https://twitter.com/peerby",
@@ -9919,7 +10010,13 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": [],
+    "alsoIn": [
+      "founderinstitute"
+    ],
+    "sameAs": [
+      "founderinstitute-peerby"
+    ],
+    "foundersFrom": "founderinstitute-peerby",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -10380,9 +10477,9 @@
     "sameAs": [
       "500-zoog-a-i"
     ],
+    "foundersFrom": "500-zoog-a-i",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-zoog-a-i"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-bybe",
@@ -10613,9 +10710,9 @@
     "sameAs": [
       "500-blue-studios-io-bluestudios"
     ],
+    "foundersFrom": "500-blue-studios-io-bluestudios",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-blue-studios-io-bluestudios"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-maxrewards",
@@ -11208,7 +11305,18 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2018-12-03",
+        "stage": "Seed",
+        "amountEur": 1760718,
+        "investors": [
+          "Vito Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/01FBE220-D89F-4D18-D559-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-kidas",
@@ -12253,9 +12361,9 @@
     "sameAs": [
       "sosv-crowdly"
     ],
+    "foundersFrom": "sosv-crowdly",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-crowdly"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-psycapps",
@@ -12783,9 +12891,9 @@
     "sameAs": [
       "yc-final"
     ],
+    "foundersFrom": "yc-final",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-final"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-vidrovr",
@@ -14521,9 +14629,9 @@
     "sameAs": [
       "500-boomerang"
     ],
+    "foundersFrom": "500-boomerang",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-boomerang"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-epinium",
@@ -15833,9 +15941,9 @@
       "sosv-kenyi-technologies-kenyitech-com",
       "sosv-kenyi-technologies-kenyitech-com-2"
     ],
+    "foundersFrom": "sosv-kenyi-technologies-kenyitech-com-2",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-kenyi-technologies-kenyitech-com-2"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-stepout",
@@ -16234,7 +16342,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Grad",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/10499603",
       "twitter": "https://twitter.com/bstowapp",
@@ -16247,7 +16361,13 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-bstow"
+    ],
+    "foundersFrom": "500-bstow"
   },
   {
     "id": "techstars-raklet",
@@ -17412,9 +17532,9 @@
     "sameAs": [
       "sosv-treepz"
     ],
+    "foundersFrom": "sosv-treepz",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-treepz"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-roll-scooters",
@@ -18101,9 +18221,9 @@
     "sameAs": [
       "era-immersive-systems"
     ],
+    "foundersFrom": "era-immersive-systems",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "era-immersive-systems"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-groovy-antoid",
@@ -19422,9 +19542,9 @@
       "500-fitco",
       "parallel18-fitco"
     ],
+    "foundersFrom": "500-fitco",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-fitco"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-corra-health",
@@ -26166,16 +26286,18 @@
     },
     "country": "United States",
     "alsoIn": [
+      "alchemist",
       "era",
       "startupwiseguys"
     ],
     "sameAs": [
+      "alchemist-sensegrass-inc",
       "era-sensegrass",
       "startupwiseguys-sensegrass"
     ],
+    "foundersFrom": "alchemist-sensegrass-inc",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "era-sensegrass"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-rivetapp",
@@ -28686,9 +28808,9 @@
       "500-synervoz",
       "cdl-synervoz"
     ],
+    "foundersFrom": "500-synervoz",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-synervoz"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-uxtesting",
@@ -28918,7 +29040,25 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@teskalabs.com"
+    "contactEmail": "info@teskalabs.com",
+    "rounds": [
+      {
+        "date": "2015-08-01",
+        "stage": "Seed",
+        "amountEur": 337000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/88706EE8-9171-4102-A9A9-08D91092C887"
+      },
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 105461,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/348C42D4-3306-4209-A9AA-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-switch",
@@ -29879,7 +30019,27 @@
       "country": "Portugal"
     },
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2015-05-01",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "Portugal Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/E90B4B29-4542-47F6-B118-08D91092C887"
+      },
+      {
+        "date": "2014-07-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Portugal Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/E1D729DE-D980-4BFF-B119-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-sensobi",
@@ -31509,7 +31669,16 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2020-11-11",
+        "stage": "Seed",
+        "amountEur": 3924515,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/A3CA0DA2-9420-4ADF-F178-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-klooff",
@@ -32370,7 +32539,7 @@
     "name": "Xapix.io",
     "description": "Xapix, the \"Github of APIs\" makes it easy for developers to discover, combine and integrate data/services.",
     "logo": "https://apimg.techstars.com/profiles/1662412381290_202236.png",
-    "website": "",
+    "website": "http://www.xapix.io",
     "location": "San Francisco, California, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -32399,7 +32568,15 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-xapix"
+    ],
+    "websiteFrom": "plugandplay-xapix",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-wysefit",
@@ -38235,7 +38412,7 @@
     "name": "Pacemaker",
     "description": "Pacemaker allows for the creation and monetization of DJ mixes using licensed streams from Spotify, not illegal files.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/58a9d25bc9aec77a28000066/original/Pacemaker-Logo-Vertical-Color.png",
-    "website": "",
+    "website": "https://pacemaker.net",
     "location": "Stockholm, Sweden",
     "region": "Europe",
     "subregion": "Northern Europe",
@@ -38248,11 +38425,27 @@
     "programSlugs": [
       "music"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Omar Nasser",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniel Wallner",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Olof Berglöf",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/pacemaker%C2%AE",
       "twitter": "https://twitter.com/pacemaker",
@@ -38264,7 +38457,47 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-pacemaker"
+    ],
+    "websiteFrom": "500-pacemaker",
+    "foundersFrom": "500-pacemaker",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-11-16",
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/833197DF-2686-4169-C90D-08D91092C887"
+      },
+      {
+        "date": "2017-07-01",
+        "stage": "Seed",
+        "amountEur": 876271,
+        "investors": [
+          "Soläng Invest",
+          "Spintop Ventures",
+          "Victor & Victor"
+        ],
+        "url": "https://funding.tech.eu/deals/84AB3D37-A4BB-4E99-C90C-08D91092C887"
+      },
+      {
+        "date": "2016-12-01",
+        "stage": "Seed",
+        "amountEur": 900000,
+        "investors": [
+          "Capital A Partners",
+          "Plus 8 Equity",
+          "Spintop Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/373558C6-E4BB-4CE0-C90B-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-owntrail",
@@ -41680,7 +41913,7 @@
     "name": "Grove",
     "description": "Technology for local, healthy food. Products that help people grow their own food right where they live.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5313/b897/c1be/43a5/5a00/0006/original/grove-305x305.jpg",
-    "website": "",
+    "website": "http://www.grovelabs.io",
     "location": "Somerville, Massachusetts, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -41710,7 +41943,13 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-grove-grovelabs-io"
+    ],
+    "websiteFrom": "plugandplay-grove-grovelabs-io"
   },
   {
     "id": "techstars-grit",
@@ -43959,7 +44198,7 @@
     "name": "Dapio",
     "description": "Pioneering Frontline Payments. Dapio mobile app transforms ordinary smartphones into payment terminals in line with the latest contactless payments standards",
     "logo": "https://apimg.techstars.com/connect/images/image_files/6246c8f4f01b4e14f48b35f6/original/Dapio_blue_coral_Tap_To_Pay-03.png",
-    "website": "",
+    "website": "https://paymobtech.com",
     "location": "London, United Kingdom",
     "region": "Europe",
     "subregion": "Western Europe",
@@ -43986,7 +44225,13 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-dapio-previously-paymob"
+    ],
+    "websiteFrom": "cdl-dapio-previously-paymob"
   },
   {
     "id": "techstars-curu",
@@ -45916,7 +46161,7 @@
     "name": "Babbly",
     "description": "Babbly is an AI-powered mobile platform that helps parents track their child's development using a baby's voice.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5f36e7c734a60d0abe000222/original/Logomark-symbol-blue.png",
-    "website": "",
+    "website": "https://babbly.co/",
     "location": "Toronto, Ontario, Canada",
     "region": "Americas",
     "subregion": "North America",
@@ -45947,7 +46192,13 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-babbly"
+    ],
+    "websiteFrom": "cdl-babbly"
   },
   {
     "id": "techstars-ayana-therapy",
@@ -46490,7 +46741,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Joshua Adam Brueckner",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Brian D. Flynn",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/10259840",
       "twitter": "https://twitter.com/airtailor",
@@ -46503,7 +46765,13 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "era"
+    ],
+    "sameAs": [
+      "era-air-tailor"
+    ],
+    "foundersFrom": "era-air-tailor"
   },
   {
     "id": "techstars-agovest",

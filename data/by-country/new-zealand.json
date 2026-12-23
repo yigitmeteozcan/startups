@@ -509,7 +509,7 @@
     "name": "Kara Technologies",
     "description": "AI Powered Digital Humans Deliver Sign Language Access Instantly and at Scale",
     "logo": "",
-    "website": "",
+    "website": "https://www.kara.tech",
     "location": "Auckland, New Zealand",
     "region": "",
     "subregion": "",
@@ -559,10 +559,15 @@
       "country": "New Zealand"
     },
     "country": "New Zealand",
-    "alsoIn": []
+    "alsoIn": [
+      "startmate"
+    ],
+    "sameAs": [
+      "startmate-kara-technologies"
+    ],
+    "websiteFrom": "startmate-kara-technologies"
   },
   {
-    "id": "plugandplay-hiringa-energy",
     "source": "plugandplay",
     "name": "Hiringa Energy",
     "description": "Hiringa Energy's vision is to create a zero emission energy future for New Zealand. Hydrogen is a key to creating this future.",
@@ -595,11 +600,11 @@
       "state_province": "Japan",
       "country": "New Zealand"
     },
+    "id": "plugandplay-hiringa-energy",
     "country": "New Zealand",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-vortex-power-systems",
     "source": "plugandplay",
     "name": "Vortex Power Systems",
     "description": "Developer of energy technology designed to improve efficiencies in power generation. The company's technology offers proprietary systems to capture and convert waste heat at existing thermal power stations to electricity.",
@@ -632,11 +637,11 @@
       "state_province": "Japan",
       "country": "New Zealand"
     },
+    "id": "plugandplay-vortex-power-systems",
     "country": "New Zealand",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-dennisson-dennisson-tech",
     "source": "plugandplay",
     "name": "Dennisson",
     "description": "Develops thin, lightweight artificial muscles powered by light, providing next-generation actuation technology for fields such as robotics, wearables, and healthcare.",
@@ -680,6 +685,7 @@
       "state_province": "Texas",
       "country": "New Zealand"
     },
+    "id": "plugandplay-dennisson-dennisson-tech",
     "firstSeen": "2026-12-04",
     "country": "New Zealand",
     "alsoIn": [
@@ -692,7 +698,6 @@
     "foundersFrom": "startmate-dennisson-technologies"
   },
   {
-    "id": "plugandplay-dennisson-dennisson-tech-2",
     "source": "plugandplay",
     "name": "Dennisson",
     "description": "Thin, light artificial muscles driven by light, for robots, wearables and medicine.",
@@ -736,12 +741,13 @@
       "state_province": "Texas",
       "country": "New Zealand"
     },
+    "id": "plugandplay-dennisson-dennisson-tech-2",
     "firstSeen": "2026-12-04",
     "country": "New Zealand",
+    "descriptionOriginal": "光で駆動する薄型・軽量の人工筋肉を開発し、ロボット、ウェアラブル、医療などの分野に次世代のアクチュエーション技術を提供",
     "alsoIn": [
       "startmate"
     ],
-    "descriptionOriginal": "光で駆動する薄型・軽量の人工筋肉を開発し、ロボット、ウェアラブル、医療などの分野に次世代のアクチュエーション技術を提供",
     "sameAs": [
       "plugandplay-dennisson-dennisson-tech",
       "startmate-dennisson-technologies"
@@ -906,6 +912,69 @@
     "sameAs": [
       "plugandplay-dennisson-dennisson-tech",
       "plugandplay-dennisson-dennisson-tech-2"
+    ]
+  },
+  {
+    "id": "startmate-kara-technologies",
+    "source": "startmate",
+    "name": "Kara Technologies",
+    "description": "Making content accessible to sign language users with AI digital humans.",
+    "logo": "",
+    "website": "https://www.kara.tech",
+    "sourceUrl": "https://www.startmate.com/portfolio-companies/kara-technologies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2022,
+    "program": "Startmate Summer 2022",
+    "programSlugs": [
+      "startmate"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ken Erskine",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/kenerskine/"
+      },
+      {
+        "name": "Sahar Izadi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sahar-izadi-2b3b597/"
+      },
+      {
+        "name": "Farmehr Farhour",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ffarhour/"
+      },
+      {
+        "name": "Arash Tayebi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/arash-tayebi-90104347/"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "New Zealand",
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-kara-technologies"
     ]
   }
 ]

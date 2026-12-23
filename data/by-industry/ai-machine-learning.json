@@ -1030,7 +1030,12 @@
       "country": "UNITED STATES"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-cloudastructure"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "sales@cloudastructure.com"
@@ -2577,7 +2582,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-jackett"
+    ]
   },
   {
     "id": "500-joyspace-ai",
@@ -2880,7 +2890,23 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-04-01",
+        "stage": "",
+        "amountEur": 2700000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/2416DE62-A846-49A8-DADE-08D91092C887"
+      },
+      {
+        "date": "2015-10-01",
+        "stage": "Seed",
+        "amountEur": 400000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/800DF446-A454-423E-DADD-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-konvex-wihom",
@@ -3250,9 +3276,11 @@
     },
     "country": "Singapore",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-merkle-science",
       "cdl-merkle-science"
     ],
     "websiteStatus": "ok",
@@ -3413,7 +3441,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-movel-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4138,15 +4171,21 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/play-ht/",
-      "twitter": "",
+      "twitter": "https://x.com/play_ht",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/playht"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-playai"
+    ]
   },
   {
     "id": "500-playroom",
@@ -7599,9 +7638,9 @@
       "techstars-kenyi-technologies",
       "sosv-kenyi-technologies-kenyitech-com-2"
     ],
+    "foundersFrom": "sosv-kenyi-technologies-kenyitech-com-2",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-kenyi-technologies-kenyitech-com-2"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "sosv-kenyi-technologies-kenyitech-com-2",
@@ -8011,7 +8050,12 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-lighthearted-ai"
+    ]
   },
   {
     "id": "sosv-algoma",
@@ -9020,7 +9064,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/butlr-io",
-      "twitter": "",
+      "twitter": "https://x.com/butlr_io",
       "facebook": "",
       "crunchbase": ""
     },
@@ -9028,7 +9072,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-butlr-technologies"
+    ]
   },
   {
     "id": "sosv-braingaze",
@@ -10394,8 +10443,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Hong Kong",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-neptune-robotics"
+    ]
   },
   {
     "id": "sosv-nura",
@@ -11064,7 +11118,12 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-crex-capital"
+    ]
   },
   {
     "id": "startupwiseguys-interviewer-ai",

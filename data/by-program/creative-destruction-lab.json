@@ -1500,7 +1500,7 @@
     "name": "Guardian Bio",
     "description": "Guardian Bio is a therapeutics platform creating the next generation of cell-based cancer vaccines for late stage, solid tumor cancer patients. The proprietary platform is based on conventional dendritic cells type 1 (cDC1s), recently defined and identified as primary drivers of anti-cancer immunity. Guardian Bio differentiates a patient’s stem cells into a cDC1-based therapy that drives robust immune responses against multiple cancer targets. Our goal is to bring cancer vaccines and immunotherapy to a new world of patients.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/Gaurdian-Bio-Logo.png",
-    "website": "",
+    "website": "http://www.guardian-bio.com",
     "sourceUrl": "https://creativedestructionlab.com/companies/guardian-bio/",
     "location": "",
     "region": "",
@@ -1518,9 +1518,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ananya Zutshi",
+        "role": "Founder",
+        "linkedin": "http://linkedin.com/in/ananya-zutshi/",
+        "bio": "Ananya is Co-Founder and CEO of Guardian Bio, a company which controls immunity using dendritic cell-based therapies. She has a Bachelors in Science in Engineering from Duke and Masters in Engineering and MBA from Harvard. Her experiences span across the pharma/biotech industry in operations, engineering, project management, and early stage investing. She is passionate about delivering better therapies for patients and diversity, equity, and inclusion.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5da6cf610555e8dcbaf0a7a21c5130928b164133.jpg"
+      },
+      {
+        "name": "Ricky Barrett",
+        "role": "Founder",
+        "linkedin": "http://www.linkedin.com/in/rickbarrett21/",
+        "bio": "Co-founder and CSO at Guardian Bio. Ricky started his career as a marine biologist and research diver at FAU with a focus on marine natural products and drug discovery. He pursued a PhD at UCF, focused on immunology followed by a postdoc in cancer immunology and tumor microenvironment at the University of Pennsylvania. Ricky is a prolific science communicator creating educational science content for an audience of over a quarter million followers across various social media platforms.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d88e6393dfe01aade28a018e01a7447dab3b88e4.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/guardian-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1528,8 +1543,15 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-guardian-bio"
+    ],
+    "websiteFrom": "yc-guardian-bio",
+    "foundersFrom": "yc-guardian-bio"
   },
   {
     "id": "cdl-hdax-therapeutics",
@@ -1867,7 +1889,7 @@
     "name": "Kolibri",
     "description": "Kolibri is revolutionizing the way we grow cells at scale using sound. Showing 100x increase in cell density and 50x reduction in production costs, Kolibri patented bioreactors which help our partners in drug development unlock patient access to gene therapies. Being cell-agnostic and scalable, Kolibri’s process has significant potential across a range of high-value cell-based therapies – or in the cellular agriculture space more broadly.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/Kolibri-Logo.png",
-    "website": "",
+    "website": "https://www.kolibrilab.com",
     "sourceUrl": "https://creativedestructionlab.com/companies/kolibri/",
     "location": "",
     "region": "",
@@ -1884,18 +1906,38 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amélie Quilichini",
+        "role": "Founding CEO",
+        "linkedin": "https://www.linkedin.com/in/ameliequilichini"
+      },
+      {
+        "name": "Gabriel Dumy",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/gabrieldumy/"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kolibrilab/",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/kolibri-6ba4"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "France",
+    "alsoIn": [
+      "ef",
+      "sosv"
+    ],
+    "sameAs": [
+      "ef-kolibri",
+      "sosv-kolibri"
+    ],
+    "websiteFrom": "sosv-kolibri",
+    "foundersFrom": "ef-kolibri"
   },
   {
     "id": "cdl-lilium-therapeutics",
@@ -1956,7 +1998,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hira Virdee",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/hira-virdee-75987930/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1966,8 +2014,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-lumi-space"
+    ],
+    "foundersFrom": "ef-lumi-space"
   },
   {
     "id": "cdl-magdrive",
@@ -2098,7 +2152,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gabriel Yoong",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/gabrielyoong/"
+      },
+      {
+        "name": "Luke Cullen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/luke-cullen-41a560134"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -2108,8 +2173,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-material-difference"
+    ],
+    "foundersFrom": "ef-material-difference"
   },
   {
     "id": "cdl-mechano-therapeutics",
@@ -2238,9 +2309,9 @@
     "sameAs": [
       "yc-modulari-t"
     ],
+    "foundersFrom": "yc-modulari-t",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-modulari-t"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-myogene-bio",
@@ -2566,10 +2637,10 @@
     "sameAs": [
       "yc-pando-bioscience"
     ],
+    "foundersFrom": "yc-pando-bioscience",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "founders@pando.bio",
-    "foundersFrom": "yc-pando-bioscience"
+    "contactEmail": "founders@pando.bio"
   },
   {
     "id": "cdl-pilot-pmr",
@@ -2830,10 +2901,10 @@
     "sameAs": [
       "yc-quindar"
     ],
+    "foundersFrom": "yc-quindar",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@quindar.space",
-    "foundersFrom": "yc-quindar"
+    "contactEmail": "info@quindar.space"
   },
   {
     "id": "cdl-radical-aero",
@@ -2890,10 +2961,10 @@
     "sameAs": [
       "yc-radical"
     ],
+    "foundersFrom": "yc-radical",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@radicalaero.com",
-    "foundersFrom": "yc-radical"
+    "contactEmail": "info@radicalaero.com"
   },
   {
     "id": "cdl-rbc",
@@ -3059,9 +3130,9 @@
       "yc-reditus-space",
       "antler-reditus-space"
     ],
+    "foundersFrom": "yc-reditus-space",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-reditus-space"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-remephy-technologies",
@@ -3510,7 +3581,7 @@
     "name": "SPHERICAL",
     "description": "SPHERICAL is a semiconductor design company. It designs and produces its own electronic subsystems aimed at the space industry. The first product will be a Power Conditioning and Distribution Unit (PCDU), providing electrical power to all subsystems for satellites ranging between 100-1000 kg.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/07/spherical.jpg",
-    "website": "",
+    "website": "http://www.spherical.si/",
     "sourceUrl": "https://creativedestructionlab.com/companies/spherical/",
     "location": "",
     "region": "",
@@ -3537,8 +3608,16 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Netherlands",
+    "alsoIn": [
+      "antler"
+    ],
+    "sameAs": [
+      "antler-spherical"
+    ],
+    "websiteFrom": "antler-spherical",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-sri-capital",

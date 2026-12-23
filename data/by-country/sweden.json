@@ -585,7 +585,7 @@
     "name": "Pacemaker",
     "description": "Pacemaker allows for the creation and monetization of DJ mixes using licensed streams from Spotify, not illegal files.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/58a9d25bc9aec77a28000066/original/Pacemaker-Logo-Vertical-Color.png",
-    "website": "",
+    "website": "https://pacemaker.net",
     "location": "Stockholm, Sweden",
     "region": "Europe",
     "subregion": "Northern Europe",
@@ -598,11 +598,27 @@
     "programSlugs": [
       "music"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Omar Nasser",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniel Wallner",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Olof Berglöf",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/pacemaker%C2%AE",
       "twitter": "https://twitter.com/pacemaker",
@@ -614,7 +630,47 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-pacemaker"
+    ],
+    "websiteFrom": "500-pacemaker",
+    "foundersFrom": "500-pacemaker",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-11-16",
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/833197DF-2686-4169-C90D-08D91092C887"
+      },
+      {
+        "date": "2017-07-01",
+        "stage": "Seed",
+        "amountEur": 876271,
+        "investors": [
+          "Soläng Invest",
+          "Spintop Ventures",
+          "Victor & Victor"
+        ],
+        "url": "https://funding.tech.eu/deals/84AB3D37-A4BB-4E99-C90C-08D91092C887"
+      },
+      {
+        "date": "2016-12-01",
+        "stage": "Seed",
+        "amountEur": 900000,
+        "investors": [
+          "Capital A Partners",
+          "Plus 8 Equity",
+          "Spintop Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/373558C6-E4BB-4CE0-C90B-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-emigreat",
@@ -3294,7 +3350,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Aida Luta",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "now looking to scale GTM+tech.",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/legitify",
       "twitter": "https://x.com/Legitify_Global",
@@ -3305,7 +3372,13 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-legitify"
+    ],
+    "foundersFrom": "alchemist-legitify",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -4695,16 +4768,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/pacemaker%C2%AE",
       "twitter": "https://x.com/pacemaker",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/pacemakermusic",
+      "crunchbase": "https://crunchbase.com/organization/pacemaker"
     },
     "extra": {
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-pacemaker"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -4810,7 +4888,6 @@
     ]
   },
   {
-    "id": "plugandplay-gardskapital",
     "source": "plugandplay",
     "name": "Gårdskapital",
     "description": "Gårdskapital bridges the gap between farmers and investors through a direct lending platform and private debt fund to accelerate the transition to sustainable agriculture. Technically it focuses on building models for financial and environmental assessment, to the benefit of farmers and investors.",
@@ -4843,13 +4920,13 @@
       "state_province": "",
       "country": "Sweden"
     },
+    "id": "plugandplay-gardskapital",
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-klimator-ab",
     "source": "plugandplay",
     "name": "Klimator AB",
     "description": "Klimator is a knowledge based company linked to the University of Gothenburg.",
@@ -4882,13 +4959,13 @@
       "state_province": "California",
       "country": "Sweden"
     },
+    "id": "plugandplay-klimator-ab",
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-flexpenser",
     "source": "plugandplay",
     "name": "Flexpenser",
     "description": "Revolutionizing Liquid Delivery Systems to Minimize Ecological Footprint",
@@ -4921,13 +4998,13 @@
       "state_province": "California",
       "country": "Sweden"
     },
+    "id": "plugandplay-flexpenser",
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-einride",
     "source": "plugandplay",
     "name": "Einride",
     "description": "Einride provides autonomous and all-electric freight transportation.",
@@ -4960,6 +5037,7 @@
       "state_province": "California",
       "country": "Sweden"
     },
+    "id": "plugandplay-einride",
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5061,7 +5139,6 @@
     }
   },
   {
-    "id": "plugandplay-emsense",
     "source": "plugandplay",
     "name": "Emsense",
     "description": "Contactless in-cabin health monitoring to prevent and assist in traffic accidents",
@@ -5094,6 +5171,7 @@
       "state_province": "Italy",
       "country": "Sweden"
     },
+    "id": "plugandplay-emsense",
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5101,7 +5179,6 @@
     "contactEmail": "info@emsensetech.com"
   },
   {
-    "id": "plugandplay-embedl",
     "source": "plugandplay",
     "name": "EmbeDL",
     "description": "Efficient deep learning in embedded systems.",
@@ -5134,6 +5211,7 @@
       "state_province": "Japan",
       "country": "Sweden"
     },
+    "id": "plugandplay-embedl",
     "country": "Sweden",
     "alsoIn": [
       "eic"
@@ -5184,7 +5262,6 @@
     ]
   },
   {
-    "id": "plugandplay-gokind",
     "source": "plugandplay",
     "name": "Gokind",
     "description": "By using open banking and ESG data, we created the simplest way for consumers to find and make sustainable choices.",
@@ -5217,13 +5294,13 @@
       "state_province": "",
       "country": "Sweden"
     },
+    "id": "plugandplay-gokind",
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-elonroad",
     "source": "plugandplay",
     "name": "Elonroad",
     "description": "Elonroad is a hightech electric road concept. It auto charges all types of electric vehicles when parked as well as when driving.",
@@ -5256,6 +5333,7 @@
       "state_province": "",
       "country": "Sweden"
     },
+    "id": "plugandplay-elonroad",
     "country": "Sweden",
     "alsoIn": [
       "eic"
@@ -5278,7 +5356,6 @@
     ]
   },
   {
-    "id": "plugandplay-voxo",
     "source": "plugandplay",
     "name": "Voxo",
     "description": "Voxo enables efficiency, compliance and client insight in financial advisory through voice conversation parsing and analytics.",
@@ -5311,6 +5388,7 @@
       "state_province": "",
       "country": "Sweden"
     },
+    "id": "plugandplay-voxo",
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5338,7 +5416,6 @@
     ]
   },
   {
-    "id": "plugandplay-plasticfri",
     "source": "plugandplay",
     "name": "PlasticFri",
     "description": "Turning Agricultural Waste To Plant-based Alternatives for replacing Plastics",
@@ -5371,11 +5448,11 @@
       "state_province": "",
       "country": "Sweden"
     },
+    "id": "plugandplay-plasticfri",
     "country": "Sweden",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-solace",
     "source": "plugandplay",
     "name": "solace",
     "description": "Solace Care offers a comprehensive support system for end-of-life. Helping individuals to do legacy planning and guiding families through everything that comes with loss.",
@@ -5408,11 +5485,11 @@
       "state_province": "California",
       "country": "Sweden"
     },
+    "id": "plugandplay-solace",
     "country": "Sweden",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-intelligent-implants",
     "source": "plugandplay",
     "name": "Intelligent Implants",
     "description": "Intelligent Implants integrates electronics into standard orthopedic instrumentation getting bone to grow faster, preventing non-unions",
@@ -5445,6 +5522,7 @@
       "state_province": "Japan",
       "country": "Sweden"
     },
+    "id": "plugandplay-intelligent-implants",
     "country": "Sweden",
     "alsoIn": [],
     "rounds": [
@@ -5462,7 +5540,6 @@
     ]
   },
   {
-    "id": "plugandplay-lifesum",
     "source": "plugandplay",
     "name": "Lifesum",
     "description": "Lifesum is a leading global platform for healthy eating, designed to help you make smarter food choices and develop sustainable eating habits, whether your goal is to achieve a healthy weight or enhance long-term health.",
@@ -5495,6 +5572,7 @@
       "state_province": "Japan",
       "country": "Sweden"
     },
+    "id": "plugandplay-lifesum",
     "country": "Sweden",
     "alsoIn": [],
     "rounds": [
@@ -5532,7 +5610,6 @@
     ]
   },
   {
-    "id": "plugandplay-westra-materials",
     "source": "plugandplay",
     "name": "Westra Materials",
     "description": "RethInk electronics with n-Ink. Stable, printable n-type semiconductive ink.",
@@ -5565,6 +5642,7 @@
       "state_province": "Japan",
       "country": "Sweden"
     },
+    "id": "plugandplay-westra-materials",
     "country": "Sweden",
     "alsoIn": [
       "eic"
@@ -5574,7 +5652,6 @@
     ]
   },
   {
-    "id": "plugandplay-jord-innovation",
     "source": "plugandplay",
     "name": "Jord Innovation",
     "description": "Jord Innovation develops new bio-based degradable materials for the candle industry.",
@@ -5607,11 +5684,11 @@
       "state_province": "Japan",
       "country": "Sweden"
     },
+    "id": "plugandplay-jord-innovation",
     "country": "Sweden",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-intelligyn",
     "source": "plugandplay",
     "name": "Intelligyn",
     "description": "Building the future of women's health imaging diagnostics with AI-driven interpretation for gynecology.",
@@ -5644,11 +5721,11 @@
       "state_province": "California",
       "country": "Sweden"
     },
+    "id": "plugandplay-intelligyn",
     "country": "Sweden",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-toristy",
     "source": "plugandplay",
     "name": "Toristy",
     "description": "Toristy helps travel operators drive sales of experiences all through the travel cycle, from research to in-trip.",
@@ -5681,11 +5758,11 @@
       "state_province": "",
       "country": "Sweden"
     },
+    "id": "plugandplay-toristy",
     "country": "Sweden",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-auki-labs-inc",
     "source": "plugandplay",
     "name": "Auki Labs Inc.",
     "description": "Auki Labs turns any phone into a collaborative AR tool that maps stores, optimizes click-and-collect routes, and streamlines in-store tasks with AI-driven spatial computing.",
@@ -5718,11 +5795,11 @@
       "state_province": "California",
       "country": "Sweden"
     },
+    "id": "plugandplay-auki-labs-inc",
     "country": "Sweden",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-hydroyal",
     "source": "plugandplay",
     "name": "Hydroyal",
     "description": "Accelerating the transition to green hydrogen",
@@ -5755,11 +5832,11 @@
       "state_province": "California",
       "country": "Sweden"
     },
+    "id": "plugandplay-hydroyal",
     "country": "Sweden",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-calejo",
     "source": "plugandplay",
     "name": "Calejo",
     "description": "Calejo is an intelligence platforms that leverages the AI-potential helping corporates to optimize their business.",
@@ -5792,6 +5869,7 @@
       "state_province": "Italy",
       "country": "Sweden"
     },
+    "id": "plugandplay-calejo",
     "country": "Sweden",
     "alsoIn": []
   },
@@ -9122,7 +9200,7 @@
     "id": "eic-altris",
     "source": "eic",
     "name": "Altris",
-    "description": "-) Recycling Challenges – Complex designs and lack of standardized recycling processes Altris develops and produces Fennac™, a highly sodiated Prussian Blue Analogue (PBA) cathode active material (CAM) for Na-ion batteries, made from sodium-cyanide, iron sulfate, sodium hydroxide, and sulfuric acid.",
+    "description": "Recycling Challenges – Complex designs and lack of standardized recycling processes Altris develops and produces Fennac™, a highly sodiated Prussian Blue Analogue (PBA) cathode active material (CAM) for Na-ion batteries, made from sodium-cyanide, iron sulfate, sodium hydroxide, and sulfuric acid.",
     "logo": "",
     "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/101293932",

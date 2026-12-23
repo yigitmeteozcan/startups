@@ -2217,7 +2217,16 @@
     "alsoIn": [],
     "founded": 2015,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2015-11-01",
+        "stage": "Seed",
+        "amountEur": 1089226,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/6F5CC718-5672-46D9-B4B6-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-font-awesome",
@@ -2547,7 +2556,48 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2016-11-01",
+        "stage": "Early VC",
+        "amountEur": 1800000,
+        "investors": [
+          "Brainchild",
+          "F Prime Capital",
+          "First Round Capital",
+          "FundersClub",
+          "Greg Kidd",
+          "Liquid2 Ventures",
+          "Othman Laraki",
+          "Ryan Petersen",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/2048D329-0033-4E49-BD03-08D91092C887"
+      },
+      {
+        "date": "2016-03-01",
+        "stage": "Early VC",
+        "amountEur": null,
+        "investors": [
+          "FundersClub"
+        ],
+        "url": "https://funding.tech.eu/deals/B5868FE0-F1FA-4E7F-BD04-08D91092C887"
+      },
+      {
+        "date": "2015-02-01",
+        "stage": "Seed",
+        "amountEur": 318443,
+        "investors": [
+          "Anders Frankel",
+          "Erik Byrenius",
+          "Fredrik Nylander",
+          "Hampus Jakobsson",
+          "Henrik Torstensson"
+        ],
+        "url": "https://funding.tech.eu/deals/5DB5093E-8FB4-4DD3-BD05-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-luciq-formerly-instabug",
@@ -5905,8 +5955,13 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "ef-zeroheight"
+    ],
     "latestNews": {
       "title": "zeroheight raises $10M round led by Tribe Capital to scale DesignOps for UX teams – TechCrunch",
       "url": "https://techcrunch.com/2021/08/06/zeroheight-raises-10m-round-led-by-tribe-capital-to-scale-designops-for-ux-teams/",
@@ -12768,8 +12823,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "alchemist-testrigor"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "testRigor scores $4M seed to turn a list of actions into a QA testing script – TechCrunch",
@@ -15967,8 +16027,15 @@
     },
     "extra": {},
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "500",
+      "plugandplay"
+    ],
     "founded": 2021,
+    "sameAs": [
+      "500-poko",
+      "plugandplay-shoppa"
+    ],
     "latestNews": {
       "title": "Poko raises $4.5m to reduce Web3 payments friction",
       "url": "https://www.techinasia.com/poko-raises-4-5m-to-reduce-web3-payments-friction",
@@ -23526,7 +23593,7 @@
     "id": "yc-stitch-technologies",
     "source": "yc",
     "name": "Stitch Technologies",
-    "description": "-",
+    "description": "",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9a179ac34a5ab0366ecb80a5a4abbd3ccc101dbe.png",
     "website": "https://www.stitch.tech",
     "sourceUrl": "https://www.ycombinator.com/companies/stitch-technologies",
@@ -35109,6 +35176,9 @@
     "founded": 2026,
     "partner": "Aaron Epstein",
     "newSince": "2026-12-04",
+    "sameAs": [
+      "yc-reason-machines"
+    ],
     "openRoles": 4,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -36249,9 +36319,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2025,
     "partner": "Tyler Bosmeny",
+    "sameAs": [
+      "ef-agnost-ai"
+    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -39244,6 +39319,9 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-03",
+    "sameAs": [
+      "yc-reason"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "reason.bot",
@@ -40282,7 +40360,18 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-05-30",
+        "stage": "",
+        "amountEur": 270000,
+        "investors": [
+          "ACT Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/63AC6017-2355-4192-C187-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-bricks",
@@ -41648,7 +41737,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-launchdarkly"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -43490,7 +43584,12 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-transcelestial"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -46469,7 +46568,12 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "era"
+    ],
+    "sameAs": [
+      "era-api-fortress"
+    ]
   },
   {
     "id": "500-unow",
@@ -47912,9 +48016,9 @@
     "sameAs": [
       "yc-caveman"
     ],
+    "foundersFrom": "yc-caveman",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-caveman"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-daisytuner",
@@ -48392,9 +48496,9 @@
     "sameAs": [
       "yc-argil"
     ],
+    "foundersFrom": "yc-argil",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-argil",
     "rounds": [
       {
         "date": "2024-11-27",
@@ -49025,9 +49129,9 @@
     "sameAs": [
       "yc-questdb"
     ],
+    "foundersFrom": "yc-questdb",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-questdb"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "seedcamp-primer",

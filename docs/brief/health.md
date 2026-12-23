@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-22 23:32 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 00:46 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -10,9 +10,6 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-17: **Sencure** (Enschede, Netherlands, Healthtech) raised €8.5M, Series B, from Cottonwood Technology Fund, Waves Capital Partners. [source](https://funding.tech.eu/deals/B4566439-62E3-4345-B13F-F8B658B0EA63)
 - 2026-12-17: **Kylys Aesthetics** (Geneva, Switzerland, Healthtech) raised €430K, from FIF Growth. [source](https://funding.tech.eu/deals/7D3404F6-8DA8-4292-94C9-C687C5223617)
 - 2026-12-17: **Anorit Medical** (Espergærde, Denmark, Healthtech) raised €161K, from Gitte Stausholm, Gudrid Mohr Bisgaard, Dorte Iben Toftegaard, Marie-Louise Bjerg. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-anorit-medical) · [source](https://funding.tech.eu/deals/FD9C16FB-F300-4FFC-8E4B-725EBD885985)
-- 2026-12-16: **Apersys** (Zurich, Switzerland, Healthtech) raised €7.5M, from new shareholders, existing shareholders. [source](https://funding.tech.eu/deals/214995CE-D3C2-4A2C-A839-6C20DF2D1D93)
-- 2026-12-16: **Prescriby** (Reykjavík, Iceland, Healthtech) raised €1.2M, from Festen, Heilsa Kría, Crowberry Capital, Omega. [source](https://funding.tech.eu/deals/23F70569-AF70-4C71-ACE5-CC9870405A35)
-- 2026-12-16: **Doctario** (Munich, Germany, Healthtech) raised €915K, Pre-Seed, from Altitude, Maximilian Greschke, Carla Naumann. [source](https://funding.tech.eu/deals/10241A38-FF07-4AAE-AE1F-146932672F66)
 
 ## US startups that won a government grant (last 30 days)
 

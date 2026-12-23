@@ -274,9 +274,9 @@
     "sameAs": [
       "500-baniql"
     ],
+    "foundersFrom": "500-baniql",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-baniql"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-big-blue-technologies",
@@ -761,7 +761,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gabriel Yoong",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/gabrielyoong/"
+      },
+      {
+        "name": "Luke Cullen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/luke-cullen-41a560134"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -771,8 +782,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-material-difference"
+    ],
+    "foundersFrom": "ef-material-difference"
   },
   {
     "id": "cdl-minersai",
@@ -1092,7 +1109,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maximilian Rolf",
+        "role": "CEO",
+        "linkedin": "http://linkedin.com/in/maximilian-rolf-b38939a3"
+      },
+      {
+        "name": "Bjarne Johannsen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/bjarne-johannsen"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1103,7 +1131,13 @@
       "country": ""
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-sensmore"
+    ],
+    "foundersFrom": "ef-sensmore",
     "rounds": [
       {
         "date": "2025-05-20",

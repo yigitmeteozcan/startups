@@ -701,9 +701,9 @@
     "sameAs": [
       "era-wattsup"
     ],
+    "foundersFrom": "era-wattsup",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "era-wattsup"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-promex",
@@ -1683,10 +1683,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Madeleine Allen",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/allenmadeleine/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1588789363/svxgh4zmke8r7mwbxehy.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Julie Kring",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/julie-k-70425689/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1603376414/zxx2hpxcewibjjfpvzgt.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/khepra",
-      "twitter": "",
+      "twitter": "https://twitter.com/KhepraCo",
       "facebook": "",
       "crunchbase": "https://crunchbase.com/organization/khepra"
     },
@@ -1696,7 +1710,13 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-khepra"
+    ],
+    "foundersFrom": "sosv-khepra",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@khepra.io"

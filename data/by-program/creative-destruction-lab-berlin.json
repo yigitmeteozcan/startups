@@ -521,7 +521,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Emilia McLaughlin",
+        "role": "Cofounder",
+        "linkedin": "https://www.linkedin.com/in/emilia-mclaughlin-0ab398198/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -532,7 +538,13 @@
       "country": ""
     },
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-kyron-bio"
+    ],
+    "foundersFrom": "ef-kyron-bio",
     "rounds": [
       {
         "date": "2025-05-28",
@@ -680,7 +692,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Oliver Piepenstock",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/oliver-piepenstock/"
+      },
+      {
+        "name": "Marcus Hott",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/marcus-hott-082227151/"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -692,11 +715,14 @@
     },
     "country": "Germany",
     "alsoIn": [
+      "ef",
       "eic"
     ],
     "sameAs": [
+      "ef-noah-labs",
       "eic-noah-labs"
     ],
+    "foundersFrom": "ef-noah-labs",
     "rounds": [
       {
         "date": "2025-02-20",
@@ -1131,7 +1157,12 @@
       "country": ""
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-vivalyx"
+    ],
     "rounds": [
       {
         "date": "2025-02-20",

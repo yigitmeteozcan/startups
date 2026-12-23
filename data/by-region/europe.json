@@ -595,7 +595,38 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "zendesk.com"
+    "websiteMovedTo": "zendesk.com",
+    "rounds": [
+      {
+        "date": "2020-12-03",
+        "stage": "Series A",
+        "amountEur": 16575501,
+        "investors": [
+          "OMERS Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/86A80DA0-052D-4155-F312-08D91092C887"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Seed",
+        "amountEur": 5969327,
+        "investors": [
+          "HV Holtzbrinck Ventures",
+          "Maki.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/75C80A2D-A06F-4634-F311-08D91092C887"
+      },
+      {
+        "date": "2018-09-18",
+        "stage": "",
+        "amountEur": 1113872,
+        "investors": [
+          "Holtzbrinck Ventures",
+          "Maki.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/7C09168C-4A61-4B7C-F310-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-circuit",
@@ -674,7 +705,12 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-natix-network"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -1307,9 +1343,9 @@
     "sameAs": [
       "surge-auquan"
     ],
+    "foundersFrom": "surge-auquan",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "surge-auquan",
     "rounds": [
       {
         "date": "2024-10-29",
@@ -5579,9 +5615,9 @@
     "sameAs": [
       "500-playcanvas"
     ],
+    "foundersFrom": "500-playcanvas",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-playcanvas",
     "rounds": [
       {
         "date": "2014-11-01",
@@ -8483,7 +8519,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daan Weddepohl",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2459488",
       "twitter": "https://twitter.com/peerby",
@@ -8495,7 +8537,13 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": [],
+    "alsoIn": [
+      "founderinstitute"
+    ],
+    "sameAs": [
+      "founderinstitute-peerby"
+    ],
+    "foundersFrom": "founderinstitute-peerby",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -9067,7 +9115,28 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "Series A",
+        "amountEur": 4471622,
+        "investors": [
+          "Pentech Ventures",
+          "Propel Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/34FD6310-BCB7-468C-D738-08D91092C887"
+      },
+      {
+        "date": "2017-10-18",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Sistema VC"
+        ],
+        "url": "https://funding.tech.eu/deals/34F038EF-982F-4155-D737-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-dimeq",
@@ -10075,7 +10144,18 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2018-12-03",
+        "stage": "Seed",
+        "amountEur": 1760718,
+        "investors": [
+          "Vito Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/01FBE220-D89F-4D18-D559-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-bizzon",
@@ -24763,9 +24843,9 @@
     "sameAs": [
       "yc-axiom-ai"
     ],
+    "foundersFrom": "yc-axiom-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-axiom-ai"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-veeplay",
@@ -27626,7 +27706,16 @@
     "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2016-01-01",
+        "stage": "Seed",
+        "amountEur": 300000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/52BC50BD-A10D-4DE8-B53D-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-grayscale-ai",
@@ -28544,7 +28633,25 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@teskalabs.com"
+    "contactEmail": "info@teskalabs.com",
+    "rounds": [
+      {
+        "date": "2015-08-01",
+        "stage": "Seed",
+        "amountEur": 337000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/88706EE8-9171-4102-A9A9-08D91092C887"
+      },
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 105461,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/348C42D4-3306-4209-A9AA-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-logra",
@@ -28852,7 +28959,27 @@
       "country": "Portugal"
     },
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2015-05-01",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "Portugal Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/E90B4B29-4542-47F6-B118-08D91092C887"
+      },
+      {
+        "date": "2014-07-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Portugal Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/E1D729DE-D980-4BFF-B119-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-fragpaul",
@@ -33885,7 +34012,7 @@
     "name": "Pacemaker",
     "description": "Pacemaker allows for the creation and monetization of DJ mixes using licensed streams from Spotify, not illegal files.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/58a9d25bc9aec77a28000066/original/Pacemaker-Logo-Vertical-Color.png",
-    "website": "",
+    "website": "https://pacemaker.net",
     "location": "Stockholm, Sweden",
     "region": "Europe",
     "subregion": "Northern Europe",
@@ -33898,11 +34025,27 @@
     "programSlugs": [
       "music"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Omar Nasser",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniel Wallner",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Olof Berglöf",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/pacemaker%C2%AE",
       "twitter": "https://twitter.com/pacemaker",
@@ -33914,7 +34057,47 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-pacemaker"
+    ],
+    "websiteFrom": "500-pacemaker",
+    "foundersFrom": "500-pacemaker",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-11-16",
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/833197DF-2686-4169-C90D-08D91092C887"
+      },
+      {
+        "date": "2017-07-01",
+        "stage": "Seed",
+        "amountEur": 876271,
+        "investors": [
+          "Soläng Invest",
+          "Spintop Ventures",
+          "Victor & Victor"
+        ],
+        "url": "https://funding.tech.eu/deals/84AB3D37-A4BB-4E99-C90C-08D91092C887"
+      },
+      {
+        "date": "2016-12-01",
+        "stage": "Seed",
+        "amountEur": 900000,
+        "investors": [
+          "Capital A Partners",
+          "Plus 8 Equity",
+          "Spintop Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/373558C6-E4BB-4CE0-C90B-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-osu",
@@ -37061,7 +37244,7 @@
     "name": "Dapio",
     "description": "Pioneering Frontline Payments. Dapio mobile app transforms ordinary smartphones into payment terminals in line with the latest contactless payments standards",
     "logo": "https://apimg.techstars.com/connect/images/image_files/6246c8f4f01b4e14f48b35f6/original/Dapio_blue_coral_Tap_To_Pay-03.png",
-    "website": "",
+    "website": "https://paymobtech.com",
     "location": "London, United Kingdom",
     "region": "Europe",
     "subregion": "Western Europe",
@@ -37088,7 +37271,13 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-dapio-previously-paymob"
+    ],
+    "websiteFrom": "cdl-dapio-previously-paymob"
   },
   {
     "id": "techstars-curie-london",
@@ -41026,9 +41215,11 @@
     },
     "country": "United Kingdom",
     "alsoIn": [
+      "ef",
       "seedcamp"
     ],
     "sameAs": [
+      "ef-hubble",
       "seedcamp-hubble"
     ],
     "websiteStatus": "ok",
@@ -42841,16 +43032,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/pacemaker%C2%AE",
       "twitter": "https://x.com/pacemaker",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/pacemakermusic",
+      "crunchbase": "https://crunchbase.com/organization/pacemaker"
     },
     "extra": {
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-pacemaker"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -45093,7 +45289,18 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 893735,
+        "investors": [
+          "500 Startups"
+        ],
+        "url": "https://funding.tech.eu/deals/1FAD8371-46CA-4750-BA66-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-paynas",
@@ -45814,7 +46021,36 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-01-28",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "Change Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5802CD24-4DD0-4E61-F95B-08D91092C887"
+      },
+      {
+        "date": "2017-05-12",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Uniqa"
+        ],
+        "url": "https://funding.tech.eu/deals/4F06F51A-824E-46A0-F959-08D91092C887"
+      },
+      {
+        "date": "2017-04-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Helvetia Venture Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/6E9EAB7D-780B-4A48-F95A-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-voya",
@@ -46179,7 +46415,19 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2019-07-01",
+        "stage": "Seed",
+        "amountEur": 2500000,
+        "investors": [
+          "Acadian Ventures",
+          "InReach Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/FBE34301-226F-4151-DDEF-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-cesanta",

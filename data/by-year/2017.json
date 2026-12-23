@@ -224,9 +224,9 @@
     "sameAs": [
       "500-digits"
     ],
+    "foundersFrom": "500-digits",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-digits"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-regard",
@@ -702,9 +702,23 @@
     "sameAs": [
       "500-appsamurai"
     ],
+    "foundersFrom": "500-appsamurai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-appsamurai"
+    "rounds": [
+      {
+        "date": "2017-07-06",
+        "stage": "Seed",
+        "amountEur": 882690,
+        "investors": [
+          "500 Istanbul",
+          "ACT Venture partners",
+          "Erdem Yurdanur",
+          "Tarkan Onar"
+        ],
+        "url": "https://funding.tech.eu/deals/C675CD0B-7698-4FD3-C611-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-ultimate-ai",
@@ -744,7 +758,38 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "zendesk.com"
+    "websiteMovedTo": "zendesk.com",
+    "rounds": [
+      {
+        "date": "2020-12-03",
+        "stage": "Series A",
+        "amountEur": 16575501,
+        "investors": [
+          "OMERS Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/86A80DA0-052D-4155-F312-08D91092C887"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Seed",
+        "amountEur": 5969327,
+        "investors": [
+          "HV Holtzbrinck Ventures",
+          "Maki.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/75C80A2D-A06F-4634-F311-08D91092C887"
+      },
+      {
+        "date": "2018-09-18",
+        "stage": "",
+        "amountEur": 1113872,
+        "investors": [
+          "Holtzbrinck Ventures",
+          "Maki.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/7C09168C-4A61-4B7C-F310-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-kard",
@@ -2038,7 +2083,18 @@
       "seedcamp-liv"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-10-01",
+        "stage": "Series A",
+        "amountEur": 2300000,
+        "investors": [
+          "Hiro Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/FB64E69C-3088-4F8C-E043-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-silene-biotech",
@@ -2187,7 +2243,28 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2020-08-13",
+        "stage": "Series D+",
+        "amountEur": 25486365,
+        "investors": [
+          "Endeavour Vision",
+          "Optum Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/F45878CF-58EA-496C-ED8D-08D91092C887"
+      },
+      {
+        "date": "2018-12-04",
+        "stage": "Series C",
+        "amountEur": 24708789,
+        "investors": [
+          "LSP BioVentures"
+        ],
+        "url": "https://funding.tech.eu/deals/B5874D11-ABC7-41D0-ED8C-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-careacademy",
@@ -3491,7 +3568,18 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-04-01",
+        "stage": "",
+        "amountEur": 650000,
+        "investors": [
+          "Kima Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/56011EB6-6F90-4631-C9C9-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-kitro",
@@ -4356,7 +4444,18 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2018-12-03",
+        "stage": "Seed",
+        "amountEur": 1760718,
+        "investors": [
+          "Vito Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/01FBE220-D89F-4D18-D559-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-fraudfinder",
@@ -6191,10 +6290,10 @@
       "yc-trexo-robotics",
       "cdl-trexo-robotics"
     ],
+    "foundersFrom": "yc-trexo-robotics",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@trexorobotics.com",
-    "foundersFrom": "yc-trexo-robotics",
     "milestones": [
       {
         "kind": "fda",
@@ -6964,7 +7063,7 @@
     "id": "techstars-hazel",
     "source": "techstars",
     "name": "Hazel",
-    "description": "*TOP PITCH FROM DEMO DAY* // Hazel helps growing companies develop their managers. Better managers means increased retention and engagement from every employee.",
+    "description": "Hazel helps growing companies develop their managers. Better managers means increased retention and engagement from every employee.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/585c5692bbe36f991600000b/original/hazel-logo-sq.jpg",
     "website": "https://hazelhq.com",
     "location": "Vancouver, British Columbia, Canada",
@@ -7303,7 +7402,27 @@
       "country": "Portugal"
     },
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2015-05-01",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "Portugal Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/E90B4B29-4542-47F6-B118-08D91092C887"
+      },
+      {
+        "date": "2014-07-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Portugal Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/E1D729DE-D980-4BFF-B119-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-teachertalent",
@@ -9231,7 +9350,7 @@
     "name": "Pacemaker",
     "description": "Pacemaker allows for the creation and monetization of DJ mixes using licensed streams from Spotify, not illegal files.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/58a9d25bc9aec77a28000066/original/Pacemaker-Logo-Vertical-Color.png",
-    "website": "",
+    "website": "https://pacemaker.net",
     "location": "Stockholm, Sweden",
     "region": "Europe",
     "subregion": "Northern Europe",
@@ -9244,11 +9363,27 @@
     "programSlugs": [
       "music"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Omar Nasser",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniel Wallner",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Olof Berglöf",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/pacemaker%C2%AE",
       "twitter": "https://twitter.com/pacemaker",
@@ -9260,7 +9395,47 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-pacemaker"
+    ],
+    "websiteFrom": "500-pacemaker",
+    "foundersFrom": "500-pacemaker",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-11-16",
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/833197DF-2686-4169-C90D-08D91092C887"
+      },
+      {
+        "date": "2017-07-01",
+        "stage": "Seed",
+        "amountEur": 876271,
+        "investors": [
+          "Soläng Invest",
+          "Spintop Ventures",
+          "Victor & Victor"
+        ],
+        "url": "https://funding.tech.eu/deals/84AB3D37-A4BB-4E99-C90C-08D91092C887"
+      },
+      {
+        "date": "2016-12-01",
+        "stage": "Seed",
+        "amountEur": 900000,
+        "investors": [
+          "Capital A Partners",
+          "Plus 8 Equity",
+          "Spintop Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/373558C6-E4BB-4CE0-C90B-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-ownerhood",
@@ -11424,7 +11599,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Joshua Adam Brueckner",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Brian D. Flynn",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/10259840",
       "twitter": "https://twitter.com/airtailor",
@@ -11437,7 +11623,13 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "era"
+    ],
+    "sameAs": [
+      "era-air-tailor"
+    ],
+    "foundersFrom": "era-air-tailor"
   },
   {
     "id": "techstars-additive-rocket-corporation",
@@ -11806,8 +11998,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "alchemist-clear-genetics"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "invitae.com"
@@ -12759,7 +12956,12 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist"
+    ],
+    "sameAs": [
+      "alchemist-volans-i-inc"
+    ],
     "latestNews": {
       "title": "Volansi makes autonomous drone delivery between two ships - DroneDJ",
       "url": "https://dronedj.com/2021/08/02/volansi-ship-to-ship-autonomous-drone-delivery/",
@@ -16804,6 +17006,17 @@
           "Y Combinator"
         ],
         "url": "https://funding.tech.eu/deals/1F65ACC2-518D-49EA-96E6-5EC5E06B3846"
+      },
+      {
+        "date": "2018-12-05",
+        "stage": "Seed",
+        "amountEur": 3944255,
+        "investors": [
+          "AME Cloud Ventures",
+          "Ariel Poler",
+          "Real Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/30302E7A-7684-4B94-D54F-08D91092C887"
       }
     ]
   },
@@ -18266,7 +18479,31 @@
       "title": "Microsoft Acquires Peer5 to Enhance Live Video Streaming in Microsoft Teams",
       "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/microsoft-acquires-peer5-to-enhance-live-video-streaming-in/ba-p/2628950",
       "date": "2021-08-10"
-    }
+    },
+    "rounds": [
+      {
+        "date": "2017-07-24",
+        "stage": "Seed",
+        "amountEur": 2147397,
+        "investors": [
+          "Buddy Arnheim",
+          "Ed Roman",
+          "FundersClub",
+          "James Sowers",
+          "Leorsa Group",
+          "Tank Hill Ventures",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/474F2295-78B8-4ABF-C564-08D91092C887"
+      },
+      {
+        "date": "2015-01-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/13F04BA1-ED95-4CF3-C563-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-helix-nanotechnologies",
@@ -24674,8 +24911,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2015
+    "alsoIn": [
+      "500"
+    ],
+    "founded": 2015,
+    "sameAs": [
+      "500-polly"
+    ]
   },
   {
     "id": "yc-cambridge-cancer-genomics",
@@ -26455,7 +26697,21 @@
       "techstars-app-samurai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-07-06",
+        "stage": "Seed",
+        "amountEur": 882690,
+        "investors": [
+          "500 Istanbul",
+          "ACT Venture partners",
+          "Erdem Yurdanur",
+          "Tarkan Onar"
+        ],
+        "url": "https://funding.tech.eu/deals/C675CD0B-7698-4FD3-C611-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-asaak",
@@ -29648,7 +29904,19 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-04-01",
+        "stage": "",
+        "amountEur": 7120605,
+        "investors": [
+          "CABRA.VC",
+          "Impulse VC"
+        ],
+        "url": "https://funding.tech.eu/deals/6EF84C11-C54B-4EE1-D972-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-infonesia",
@@ -35253,7 +35521,18 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2016-09-01",
+        "stage": "Seed",
+        "amountEur": 200000,
+        "investors": [
+          "StartupHighway"
+        ],
+        "url": "https://funding.tech.eu/deals/AB71517E-4E09-4579-BB77-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-prolaera",
@@ -37331,15 +37610,20 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/polly-app"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
     "listed": false,
-    "delistedAt": "2026-12-17"
+    "delistedAt": "2026-12-17",
+    "sameAs": [
+      "yc-polly"
+    ]
   },
   {
     "id": "ef-polyai",
@@ -37457,7 +37741,7 @@
     "name": "Hydroleap",
     "description": "Modular electrochemical reactors for water treatment.",
     "logo": "",
-    "website": "",
+    "website": "https://hydroleap.com",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -37482,7 +37766,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hydroleap",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -37492,7 +37776,15 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-hydroleap"
+    ],
+    "websiteFrom": "500-hydroleap",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-transcelestial",
@@ -37500,7 +37792,7 @@
     "name": "Transcelestial",
     "description": "Wireless laser connectivity for last-mile networks.",
     "logo": "",
-    "website": "",
+    "website": "https://transcelestial.com",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -37530,8 +37822,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/transcelestial",
+      "twitter": "https://x.com/trans_celestial",
       "facebook": "",
       "crunchbase": ""
     },
@@ -37540,7 +37832,15 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-transcelestial"
+    ],
+    "websiteFrom": "500-transcelestial",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-see-mode",
@@ -37832,7 +38132,7 @@
     "name": "Kinexcs",
     "description": "AI wearables for musculoskeletal rehabilitation.",
     "logo": "",
-    "website": "",
+    "website": "http://www.kinexcs.com",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -37856,7 +38156,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kinexcs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -37866,7 +38166,13 @@
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-kinexcs"
+    ],
+    "websiteFrom": "sosv-kinexcs"
   },
   {
     "id": "ef-uilicious",
@@ -38063,7 +38369,7 @@
     "name": "Movel AI",
     "description": "AI navigation for indoor robots.",
     "logo": "",
-    "website": "",
+    "website": "https://movel.ai",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -38093,7 +38399,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/movel-ai/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -38103,7 +38409,15 @@
       "investor": ""
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-movel-ai"
+    ],
+    "websiteFrom": "500-movel-ai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-resync",
@@ -39346,7 +39660,7 @@
     "id": "alchemist-faber",
     "source": "alchemist",
     "name": "Faber",
-    "description": "-",
+    "description": "",
     "logo": "",
     "website": "",
     "location": "Vancouver, BC, Canada",
@@ -39447,7 +39761,7 @@
     "id": "alchemist-glidian",
     "source": "alchemist",
     "name": "Glidian",
-    "description": "-",
+    "description": "",
     "logo": "",
     "website": "",
     "location": "Sunnyvale, CA, USA",
@@ -39981,7 +40295,7 @@
     "id": "alchemist-aitoelabs",
     "source": "alchemist",
     "name": "AitoeLabs",
-    "description": "-",
+    "description": "",
     "logo": "",
     "website": "",
     "location": "San Francisco, CA, USA",
@@ -40216,9 +40530,9 @@
     "id": "alchemist-savion-aerospace",
     "source": "alchemist",
     "name": "Savion Aerospace",
-    "description": "",
+    "description": "Developer of natural gas-powered aircraft designed to transform the aviation industry. The company's aircraft facilitates the rapid adoption of natural gas vehicles and sources carbon-negative renewable LNG for its customers at low cost as it does not increase the cost of frequently replacing batteries or a heavier aircraft to carry them, enabling clients to avail a carbon-negative air transport system that is economically competitive.",
     "logo": "",
-    "website": "",
+    "website": "https://www.flysavion.com",
     "location": "San Francisco, CA, USA",
     "region": "",
     "subregion": "",
@@ -40244,8 +40558,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/savionaerospace",
+      "twitter": "https://x.com/SavionFly",
       "facebook": "",
       "crunchbase": ""
     },
@@ -40253,7 +40567,15 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-savion-aerospace"
+    ],
+    "websiteFrom": "500-savion-aerospace",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "alchemist-tooso",
@@ -40261,7 +40583,7 @@
     "name": "Tooso",
     "description": "Tooso provides eCommerce websites with AI search technology that understands users’ intentions and learns from their behavior.",
     "logo": "",
-    "website": "",
+    "website": "https://tooso.ai/",
     "location": "San Francisco, CA, USA",
     "region": "",
     "subregion": "",
@@ -40304,7 +40626,13 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-tooso"
+    ],
+    "websiteFrom": "cdl-tooso"
   },
   {
     "id": "alchemist-arrivy",
@@ -40550,7 +40878,7 @@
     "name": "Clear Genetics",
     "description": "Clear Genetics is a digital health company that provides personalized, actionable and clear genetic information, needed to tailor ideal treatment plans",
     "logo": "",
-    "website": "",
+    "website": "https://cleargenetics.com/",
     "location": "San Francisco, CA, USA",
     "region": "",
     "subregion": "",
@@ -40585,15 +40913,24 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/cleargenetics",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/clear-genetics"
     },
     "extra": {
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-clear-genetics"
+    ],
+    "websiteFrom": "yc-clear-genetics",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "invitae.com"
   },
   {
     "id": "alchemist-aatonomy",
@@ -41901,10 +42238,12 @@
     },
     "country": "China",
     "alsoIn": [
+      "500",
       "yc"
     ],
     "sameAs": [
-      "yc-allsome-fulfillment"
+      "yc-allsome-fulfillment",
+      "500-allsome"
     ]
   },
   {
@@ -46081,10 +46420,10 @@
     "sameAs": [
       "yc-genecis-bio"
     ],
+    "foundersFrom": "yc-genecis-bio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@genecis.co",
-    "foundersFrom": "yc-genecis-bio"
+    "contactEmail": "info@genecis.co"
   },
   {
     "id": "cdl-graphite-innovation-technologies-git",
@@ -46567,10 +46906,10 @@
     "sameAs": [
       "500-ingu"
     ],
+    "foundersFrom": "500-ingu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@ingu.com",
-    "foundersFrom": "500-ingu"
+    "contactEmail": "info@ingu.com"
   },
   {
     "id": "cdl-innerspace",
@@ -46626,9 +46965,9 @@
     "sameAs": [
       "500-innerspace"
     ],
+    "foundersFrom": "500-innerspace",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-innerspace"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-innovative-protein-technologies",
@@ -47103,9 +47442,9 @@
     "sameAs": [
       "500-local-logic"
     ],
+    "foundersFrom": "500-local-logic",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-local-logic"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-lumiq",
@@ -48174,16 +48513,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://linkedin.com/company/salient-energy",
+      "twitter": "https://twitter.com/SalientEnergy",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://crunchbase.com/organization/salient-energy"
     },
     "extra": {
       "country": ""
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-salient-energy"
+    ]
   },
   {
     "id": "cdl-savormetrics",
@@ -49263,16 +49607,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/10259840",
+      "twitter": "https://twitter.com/airtailor",
+      "facebook": "https://facebook.com/airtailor/",
+      "crunchbase": "https://crunchbase.com/organization/air-tailor"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-air-tailor"
+    ]
   },
   {
     "id": "era-auto-i",
@@ -51611,10 +51960,10 @@
     "sameAs": [
       "500-cenos"
     ],
+    "foundersFrom": "500-cenos",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@cenos-platform.com",
-    "foundersFrom": "500-cenos",
     "rounds": [
       {
         "date": "2022-02-01",
@@ -51680,9 +52029,9 @@
       "500-zeew",
       "plugandplay-zeew"
     ],
+    "foundersFrom": "500-zeew",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-zeew",
     "rounds": [
       {
         "date": "2022-08-29",

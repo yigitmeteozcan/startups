@@ -634,9 +634,9 @@
     "sameAs": [
       "yc-odwen"
     ],
+    "foundersFrom": "yc-odwen",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-odwen"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-lightwing",
@@ -5607,7 +5607,12 @@
     },
     "extra": {},
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative"
+    ],
+    "sameAs": [
+      "iterative-digi-prex"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5799,8 +5804,13 @@
     },
     "extra": {},
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "iterative"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "iterative-loop-health"
+    ],
     "latestNews": {
       "title": "Healthtech Startup Loop Health Secures $25 Mn To Drive Sales",
       "url": "https://inc42.com/buzz/healthtech-startup-loop-health-secures-25-mn-to-drive-sales-acquire-talent/",
@@ -6979,7 +6989,14 @@
     },
     "extra": {},
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "500",
+      "ef"
+    ],
+    "sameAs": [
+      "500-spenny",
+      "ef-spenny"
+    ],
     "latestNews": {
       "title": "CRED Acquires Savings And Investment Platform Spenny | Entrepreneur",
       "url": "https://www.entrepreneur.com/en-in/news-and-trends/cred-acquires-savings-and-investment-platform-spenny/454679",
@@ -13324,8 +13341,13 @@
     },
     "extra": {},
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2022,
+    "sameAs": [
+      "ef-coupl"
+    ],
     "latestNews": {
       "title": "Coupl",
       "url": "https://www.forbes.com/profile/coupl/",
@@ -14444,9 +14466,14 @@
     },
     "extra": {},
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2022,
     "partner": "Brad Flora",
+    "sameAs": [
+      "ef-floworks"
+    ],
     "latestNews": {
       "title": "YC-backed Indian Startup Claims its AI Agent is Better than OpenAI’s GPT-4o",
       "url": "https://analyticsindiamag.com/aim-exclusive-yc-backed-indian-startup-claims-its-ai-agent-is-better-than-openais-gpt-4o/",
@@ -16115,9 +16142,14 @@
     },
     "extra": {},
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef"
+    ],
     "founded": 2025,
     "partner": "Harshita Arora",
+    "sameAs": [
+      "ef-ressl-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@ressl.ai"
@@ -17727,9 +17759,9 @@
     "sameAs": [
       "yc-infer"
     ],
+    "foundersFrom": "yc-infer",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-infer"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "antler-inka-insurance",
@@ -20350,7 +20382,20 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2015-11-01",
+        "stage": "Series A",
+        "amountEur": 1815376,
+        "investors": [
+          "500 Startups",
+          "IDG Ventures",
+          "Kalaari Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/AF3C7CFE-3D79-40A5-9A4E-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-resulticks",
@@ -20590,7 +20635,14 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": [],
+    "alsoIn": [
+      "ef",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-spenny",
+      "ef-spenny"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -21918,7 +21970,10 @@
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "ef-hug-2"
+    ]
   },
   {
     "id": "ef-tieout",
@@ -22026,7 +22081,7 @@
     "name": "CodeAnt AI",
     "description": "AI code review for faster, secure pull requests.",
     "logo": "",
-    "website": "",
+    "website": "https://codeant.ai/",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -22056,17 +22111,25 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/codeant-ai",
+      "twitter": "https://x.com/CodeAntAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/codeant-ai"
     },
     "extra": {
       "country": "India",
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-codeant-ai"
+    ],
+    "websiteFrom": "yc-codeant-ai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-unbox-robotics",
@@ -22074,7 +22137,7 @@
     "name": "Unbox Robotics",
     "description": "Vertical sortation robots for e-fulfillment.",
     "logo": "",
-    "website": "",
+    "website": "http://unboxrobotics.com",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -22104,17 +22167,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unboxrobotics/",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/unboxrobotics-labs"
     },
     "extra": {
       "country": "India",
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-unboxrobotics"
+    ],
+    "websiteFrom": "sosv-unboxrobotics"
   },
   {
     "id": "ef-brainsightai",
@@ -22554,7 +22623,7 @@
     "name": "Ressl AI",
     "description": "AI Salesforce Engineer.",
     "logo": "",
-    "website": "",
+    "website": "https://ressl.ai",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -22583,8 +22652,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ressl-ai",
+      "twitter": "https://x.com/resslai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22593,7 +22662,16 @@
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-ressl-ai"
+    ],
+    "websiteFrom": "yc-ressl-ai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@ressl.ai"
   },
   {
     "id": "ef-locksmith-bio",
@@ -22696,7 +22774,7 @@
     "name": "Rightbot",
     "description": "Autonomous unloading robots for warehouses.",
     "logo": "",
-    "website": "",
+    "website": "https://rightbot.com/",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -22726,7 +22804,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/31283602/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -22736,7 +22814,13 @@
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-rightbot"
+    ],
+    "websiteFrom": "sosv-rightbot"
   },
   {
     "id": "ef-brushless",
@@ -22838,7 +22922,7 @@
     "name": "Unsiloed AI",
     "description": "AI agents for unstructured financial data.",
     "logo": "",
-    "website": "",
+    "website": "https://www.unsiloed.ai/",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -22868,17 +22952,25 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/unsiloed-ai",
+      "twitter": "https://x.com/UnsiloedHQ",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/unsiloed-ai"
     },
     "extra": {
       "country": "India",
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-unsiloed-ai"
+    ],
+    "websiteFrom": "yc-unsiloed-ai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-shatterdome-energy-2",
@@ -22921,7 +23013,10 @@
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "ef-shatterdome-energy"
+    ]
   },
   {
     "id": "ef-lightspeed-photonics",
@@ -22976,7 +23071,7 @@
     "name": "Floworks",
     "description": "Field-force automation via WhatsApp.",
     "logo": "",
-    "website": "",
+    "website": "https://floworks.ai/",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -23006,8 +23101,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/floworkssolutions",
+      "twitter": "https://x.com/Floworks4",
       "facebook": "",
       "crunchbase": ""
     },
@@ -23016,7 +23111,15 @@
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-floworks"
+    ],
+    "websiteFrom": "yc-floworks",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-steadwing",
@@ -23213,7 +23316,7 @@
     "name": "Kinexcs",
     "description": "AI wearables for musculoskeletal rehabilitation.",
     "logo": "",
-    "website": "",
+    "website": "http://www.kinexcs.com",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -23237,7 +23340,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kinexcs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23247,7 +23350,13 @@
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-kinexcs"
+    ],
+    "websiteFrom": "sosv-kinexcs"
   },
   {
     "id": "ef-immunitoai",
@@ -23595,7 +23704,7 @@
     "name": "Agnost AI",
     "description": "Infrastructure for self-improving agents.",
     "logo": "",
-    "website": "",
+    "website": "https://agnost.ai",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -23624,17 +23733,26 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/agnostai",
+      "twitter": "https://x.com/agnostai",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/AgnostAI"
     },
     "extra": {
       "country": "India",
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-agnost-ai"
+    ],
+    "websiteFrom": "yc-agnost-ai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-waterfly",
@@ -23971,7 +24089,7 @@
     "name": "Coupl",
     "description": "Joint banking for millennial couples.",
     "logo": "",
-    "website": "",
+    "website": "https://coupl.money/",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -24001,17 +24119,25 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/coupl",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/coupl"
     },
     "extra": {
       "country": "India",
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-coupl"
+    ],
+    "websiteFrom": "yc-coupl",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "ef-orbi",
@@ -24217,7 +24343,7 @@
     "name": "Decawork",
     "description": "AI agents for IT teams.",
     "logo": "",
-    "website": "",
+    "website": "https://decawork.ai/",
     "location": "Bangalore",
     "region": "",
     "subregion": "",
@@ -24246,8 +24372,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/decawork-ai",
+      "twitter": "https://x.com/decawork",
       "facebook": "",
       "crunchbase": ""
     },
@@ -24256,7 +24382,16 @@
       "investor": ""
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-decawork"
+    ],
+    "websiteFrom": "yc-decawork",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "founders@decawork.ai"
   },
   {
     "id": "ef-miles",
@@ -24859,7 +24994,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sportsseam",
     "source": "plugandplay",
     "name": "SportsSeam",
     "description": "SportsSeam is an artificial intelligence based platform that provides tools to empower fantasy players to make informed decisions.",
@@ -24893,13 +25027,13 @@
       "state_province": "California",
       "country": "India"
     },
+    "id": "plugandplay-sportsseam",
     "country": "India",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-zypp-electric",
     "source": "plugandplay",
     "name": "Zypp Electric",
     "description": "Zypp Electric is an EV delivery app that operates in the last-mile space. Zypp is working to convert all deliveries for e-commerce, grocery, medicine, and food verticals to go electric with an e-scooter sharing app. Making last-mile delivery more affordable, time-saving, and with zero emission. ...",
@@ -24932,11 +25066,11 @@
       "state_province": "Japan",
       "country": "India"
     },
+    "id": "plugandplay-zypp-electric",
     "country": "India",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-maithri-aquatech",
     "source": "plugandplay",
     "name": "Maithri Aquatech",
     "description": "Maithri Aquatech is a Water Tech company focused on meeting the growing demands of the World's potable water needs, through our innovative solution MEGHDOOT, which harvests water from the AIR!",
@@ -24969,11 +25103,11 @@
       "state_province": "Japan",
       "country": "India"
     },
+    "id": "plugandplay-maithri-aquatech",
     "country": "India",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-mapmyindia",
     "source": "plugandplay",
     "name": "MapMyIndia",
     "description": "MapmyIndia uses deep technological trends in offering interactive map portals with GPS navigation systems and detailed level map searches.",
@@ -25006,11 +25140,11 @@
       "state_province": "Japan",
       "country": "India"
     },
+    "id": "plugandplay-mapmyindia",
     "country": "India",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-qpiai",
     "source": "plugandplay",
     "name": "Qpiai",
     "description": "QpiAI is a quantum computing and generative AI.",
@@ -25043,11 +25177,11 @@
       "state_province": "Gujarat",
       "country": "India"
     },
+    "id": "plugandplay-qpiai",
     "country": "India",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-roha-biotech",
     "source": "plugandplay",
     "name": "Roha Biotech",
     "description": "Roha Biotech is a biotech company that produces alternative packaging using mycelium biocomposites based sustainable materials.",
@@ -25080,11 +25214,11 @@
       "state_province": "Japan",
       "country": "India"
     },
+    "id": "plugandplay-roha-biotech",
     "country": "India",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-varsya",
     "source": "plugandplay",
     "name": "Varsya",
     "description": "VARSYA is an emerging Indian Eco brand solving the use of plastic from packaging.",
@@ -25117,11 +25251,11 @@
       "state_province": "California",
       "country": "India"
     },
+    "id": "plugandplay-varsya",
     "country": "India",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-evoxia-labs",
     "source": "plugandplay",
     "name": "Evoxia Labs",
     "description": "Bioplastics to substitute fossil plastics.",
@@ -25154,6 +25288,7 @@
       "state_province": "California",
       "country": "India"
     },
+    "id": "plugandplay-evoxia-labs",
     "country": "India",
     "alsoIn": []
   },
@@ -25496,7 +25631,12 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-rightbot"
+    ]
   },
   {
     "id": "sosv-kiko-tv",
@@ -26363,7 +26503,12 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-unbox-robotics"
+    ]
   },
   {
     "id": "sosv-mikelegal",
@@ -27319,7 +27464,6 @@
     "alsoIn": []
   },
   {
-    "id": "iterative-medpiper",
     "source": "iterative",
     "name": "Medpiper",
     "description": "Middleware platform for health insurance",
@@ -27374,6 +27518,7 @@
     "extra": {
       "country": ""
     },
+    "id": "iterative-medpiper",
     "country": "India",
     "alsoIn": [
       "yc"
@@ -27381,9 +27526,119 @@
     "sameAs": [
       "yc-medpiper-technologies-inc"
     ],
+    "foundersFrom": "yc-medpiper-technologies-inc",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "iterative",
+    "name": "Digi-Prex",
+    "description": "Subscription pharmacy for patients with chronic diseases.",
+    "logo": "",
+    "website": "http://www.digi-prex.com/",
+    "sourceUrl": "https://www.iterative.vc/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2020,
+    "program": "Iterative Summer 2020",
+    "programSlugs": [
+      "iterative"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Samarth Sindhi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/samarth-sindhi-694530a7/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ad78b2127e95587dae6d5fa96904c8826ed0e6bd.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "iterative-digi-prex",
+    "country": "India",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-digi-prex"
+    ],
+    "websiteFrom": "yc-digi-prex",
+    "foundersFrom": "yc-digi-prex",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "iterative",
+    "name": "Loop Health",
+    "description": "Modern comprehensive health insurance plan for employees in India.",
+    "logo": "",
+    "website": "http://www.loophealth.com",
+    "sourceUrl": "https://www.iterative.vc/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2020,
+    "program": "Iterative Summer 2020",
+    "programSlugs": [
+      "iterative"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ryan Singh",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ryanpreetsingh",
+        "twitter": "https://www.twitter.com/ryansingh123",
+        "bio": "COO and co-founder of Loop Health, a modern primary care plan for India. We're a team of 18 in Pune, India. Before Loop, I led programs in entrepreneurship education at the University of Illinois at Urbana-Champaign (UIUC), co-founding the iVenture Accelerator, the campus’s accelerator for top student startups. I studied Finance and Marketing at the University of Illinois at Urbana-Champaign and was a Watson University Social Enterprise Fellow.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7b4784f9cc28ef95c36cadaff72d2f2e85839e2f.jpg"
+      },
+      {
+        "name": "Mayank Kale",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/kalemayank/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b41b829dcaeeedb1a3c9acc3f55ae3fce63e45c6.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/loop-health",
+      "twitter": "https://x.com/loophealthHQ",
+      "facebook": "https://www.facebook.com/loophealthindia",
+      "crunchbase": "",
+      "github": "https://github.com/loophealth"
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "iterative-loop-health",
+    "country": "India",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-loop-health"
+    ],
+    "websiteFrom": "yc-loop-health",
+    "foundersFrom": "yc-loop-health",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-medpiper-technologies-inc"
+    "contactEmail": "info@loophealth.com"
   },
   {
     "id": "surge-khatabook",

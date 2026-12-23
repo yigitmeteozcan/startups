@@ -2658,7 +2658,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "itucekirdek-beeplant",
     "source": "itucekirdek",
     "name": "BeePlant",
     "description": "It is a modular hive system that protects human and bee health while enabling royal jelly production and larva transfer with a single button.",
@@ -2689,11 +2688,11 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-beeplant",
     "country": "Turkey",
     "alsoIn": []
   },
   {
-    "id": "itucekirdek-hextech-green",
     "source": "itucekirdek",
     "name": "Hextech Green",
     "description": "Production of an agricultural machine that will start a new era in vegetable cultivation, enabling producers to grow natural seedlings unaffected by disasters and consumers to grow their own natural vegetables in their kitchens.",
@@ -2724,6 +2723,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-hextech-green",
     "country": "Turkey",
     "alsoIn": [],
     "rounds": [
@@ -2737,7 +2737,6 @@
     ]
   },
   {
-    "id": "itucekirdek-plant-protection-robot",
     "source": "itucekirdek",
     "name": "PLANT PROTECTION ROBOT",
     "description": "Fight harmful microorganisms with autonomous robots, create a shield for the plant, and monitor its optimal growth.",
@@ -2768,6 +2767,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "itucekirdek-plant-protection-robot",
     "country": "Turkey",
     "alsoIn": []
   },
@@ -3923,10 +3923,10 @@
       "500-seppure",
       "sosv-seppure"
     ],
+    "foundersFrom": "500-seppure",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@seppure.com",
-    "foundersFrom": "500-seppure"
+    "contactEmail": "info@seppure.com"
   },
   {
     "id": "cdl-sylvarum",

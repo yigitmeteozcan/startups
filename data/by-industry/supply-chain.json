@@ -6277,14 +6277,21 @@
     "social": {
       "linkedin": "https://www.linkedin.com/company/allsome/",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/allsomeglobal",
+      "crunchbase": "https://www.crunchbase.com/organization/5688-global-limited"
     },
     "extra": {
       "country": "Malaysia"
     },
     "country": "Malaysia",
-    "alsoIn": []
+    "alsoIn": [
+      "sosv",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-allsome-fulfillment",
+      "sosv-allsome"
+    ]
   },
   {
     "id": "500-arka",
@@ -8068,9 +8075,11 @@
     },
     "country": "Singapore",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "ef"
     ],
     "sameAs": [
+      "ef-phasio",
       "cdl-phasio"
     ]
   },
@@ -9761,7 +9770,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-spectrohm",
     "source": "plugandplay",
     "name": "Spectrohm",
     "description": "Spectrohm uses radio waves to identify what's inside of objects, packages, and even people",
@@ -9794,13 +9802,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-spectrohm",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-soource",
     "source": "plugandplay",
     "name": "Soource",
     "description": "AI-driven sourcing and massive suppliers’ qualification with a plug&play solution.",
@@ -9833,6 +9841,7 @@
       "state_province": "California",
       "country": "Italy"
     },
+    "id": "plugandplay-soource",
     "country": "Italy",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9870,7 +9879,6 @@
     ]
   },
   {
-    "id": "plugandplay-invoke-ai",
     "source": "plugandplay",
     "name": "Invoke AI",
     "description": "InvokeAI is a tool that generates and creates visual media using AI technologies.",
@@ -9903,13 +9911,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-invoke-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-apian",
     "source": "plugandplay",
     "name": "Apian",
     "description": "Apian is an API that integrates drones into the healthcare ecosystem in a simple, scalable and sustainable way.",
@@ -9942,6 +9950,7 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-apian",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9950,7 +9959,6 @@
     "contactEmail": "hello@apian.health"
   },
   {
-    "id": "plugandplay-query-vary",
     "source": "plugandplay",
     "name": "Query Vary",
     "description": "Build Trusted, Enterprise-Grade LLM Applications",
@@ -9991,6 +9999,7 @@
       "state_province": "California",
       "country": "Singapore"
     },
+    "id": "plugandplay-query-vary",
     "country": "Singapore",
     "alsoIn": [
       "yc"
@@ -10001,7 +10010,6 @@
     "foundersFrom": "yc-query-vary"
   },
   {
-    "id": "plugandplay-ship-angel",
     "source": "plugandplay",
     "name": "Ship Angel",
     "description": "Ship Angel is a SaaS company that bringing AI-enabled rate management to global shippers and cargo owners.",
@@ -10034,13 +10042,13 @@
       "state_province": "Arizona",
       "country": "United States"
     },
+    "id": "plugandplay-ship-angel",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-supplyhub-ai",
     "source": "plugandplay",
     "name": "Supplyhub AI",
     "description": "Easy to use, AI driven software solution for strategic sourcing.",
@@ -10073,11 +10081,11 @@
       "state_province": "Arizona",
       "country": "United States"
     },
+    "id": "plugandplay-supplyhub-ai",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-vivity-ai",
     "source": "plugandplay",
     "name": "Vivity AI",
     "description": "Vivity AI is building a sustainable future for heavy industry and logistics by leveraging latest AI technologies.",
@@ -10110,6 +10118,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-vivity-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10117,7 +10126,6 @@
     "contactEmail": "contact@vivity.ai"
   },
   {
-    "id": "plugandplay-montblancai",
     "source": "plugandplay",
     "name": "MontblancAI",
     "description": "Manufacturing machine data analysis, aiming to provide production monitoring services along with asset predictive maintenance",
@@ -10150,13 +10158,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-montblancai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-voxel",
     "source": "plugandplay",
     "name": "Voxel",
     "description": "Voxel uses AI and existing cameras to deliver real-time industrial safety and operational insights.",
@@ -10189,6 +10197,7 @@
       "state_province": "Japan",
       "country": "United States"
     },
+    "id": "plugandplay-voxel",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10196,7 +10205,6 @@
     "contactEmail": "sales@voxelai.com"
   },
   {
-    "id": "plugandplay-zerio",
     "source": "plugandplay",
     "name": "Zerio",
     "description": "Zerio: Pioneering the logistics revolution with the world's first trust management platform, ensuring seamless compliance with international supply chain security standards for global shippers and carriers, offering real-time monitoring for a 360-degree view of shipment security.",
@@ -10229,6 +10237,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-zerio",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -10241,7 +10250,6 @@
     "contactEmail": "hello@zerio.com"
   },
   {
-    "id": "plugandplay-apptronik",
     "source": "plugandplay",
     "name": "Apptronik",
     "description": "Apptronik designs and manufacturers humanoid robots initially focused on logistics and manufacturing.",
@@ -10274,13 +10282,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-apptronik",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-dexory",
     "source": "plugandplay",
     "name": "Dexory",
     "description": "Dexory captures real-time insights of warehouse operations using fully autonomous robots and Artificial Intelligence.",
@@ -10313,6 +10321,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-dexory",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10384,7 +10393,6 @@
     }
   },
   {
-    "id": "plugandplay-banf",
     "source": "plugandplay",
     "name": "BANF",
     "description": "BANF´s sensor provides real-time tire and road analysis, preventing accidents, reducing operating costs, optimizing fuel efficiency, and enhancing safety.",
@@ -10417,11 +10425,11 @@
       "state_province": "California",
       "country": "South Korea"
     },
+    "id": "plugandplay-banf",
     "country": "South Korea",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-facilis-ai",
     "source": "plugandplay",
     "name": "Facilis AI",
     "description": "We're on a mission to trivialize manufacturing analytics and process control.\nWe are offering a turn-key AI-based analytics platform to help manufacturing and business personnel with no data science and engineering training turn raw data and domain knowledge into actionable insights with extendable",
@@ -10454,13 +10462,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-facilis-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-auba-ai",
     "source": "plugandplay",
     "name": "Auba.ai",
     "description": "Auba is an AI-based assistant designed to prevent supply chain disruption and identify opportunities to realize cost savings across core industries.",
@@ -10493,6 +10501,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-auba-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -10500,7 +10509,6 @@
     "websiteMovedTo": "desteia.com"
   },
   {
-    "id": "plugandplay-protex-ai",
     "source": "plugandplay",
     "name": "Protex AI",
     "description": "At Protex AI, we're helping enterprise EHS teams to revolutionise how they make proactive safety decisions that help contribute to a safer work environment.",
@@ -10549,6 +10557,7 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-protex-ai",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -10556,10 +10565,10 @@
     "sameAs": [
       "yc-protex-ai"
     ],
+    "foundersFrom": "yc-protex-ai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@protex.ai",
-    "foundersFrom": "yc-protex-ai",
     "rounds": [
       {
         "date": "2022-08-30",
@@ -10578,7 +10587,6 @@
     ]
   },
   {
-    "id": "plugandplay-revoy",
     "source": "plugandplay",
     "name": "Revoy",
     "description": "EV vehicle between the tractor and the trailer to help power the truck and reduce diesel fuel consumption.",
@@ -10619,6 +10627,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-revoy",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -10626,12 +10635,11 @@
     "sameAs": [
       "yc-revoy"
     ],
+    "foundersFrom": "yc-revoy",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-revoy"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-sparta-science",
     "source": "plugandplay",
     "name": "Sparta Science",
     "description": "Sparta reduces injuries and optimizes performance with validated scientific assessments and evidence based prescriptions.",
@@ -10664,11 +10672,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-sparta-science",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-filuta-ai",
     "source": "plugandplay",
     "name": "Filuta AI",
     "description": "Operationalize composite artificial intelligence to democratize the intelligent automation market.",
@@ -10701,13 +10709,13 @@
       "state_province": "California",
       "country": "Czech Republic"
     },
+    "id": "plugandplay-filuta-ai",
     "country": "Czechia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-kermdinger",
     "source": "plugandplay",
     "name": "Kermdinger",
     "description": "The team behind Boondogl, the world's first platform agnostic video game marketplace. All your games. All your devices. One marketplace.",
@@ -10740,13 +10748,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-kermdinger",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-seeloz",
     "source": "plugandplay",
     "name": "Seeloz",
     "description": "Seeloz is an emerging leader in the Vertical-Specific AI-driven software space.",
@@ -10795,6 +10803,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-seeloz",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -10805,7 +10814,6 @@
     "foundersFrom": "500-seeloz"
   },
   {
-    "id": "plugandplay-fellow-robots",
     "source": "plugandplay",
     "name": "Fellow Robots",
     "description": "Fellow Robots is Empowering your retail workforce with Inventory Management and Customer Service.",
@@ -10838,11 +10846,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-fellow-robots",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-lynks",
     "source": "plugandplay",
     "name": "Lynks",
     "description": "Lynks Inc. provides browsing solutions for various online stores for clients in Egypt.",
@@ -10882,6 +10890,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-lynks",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -10889,12 +10898,11 @@
     "sameAs": [
       "yc-lynks"
     ],
+    "foundersFrom": "yc-lynks",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-lynks"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-lumenora",
     "source": "plugandplay",
     "name": "Lumenora",
     "description": "The iPhone / Android for Augmented Reality",
@@ -10927,13 +10935,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-lumenora",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-pathover",
     "source": "plugandplay",
     "name": "Pathover",
     "description": "Pathover is an API-based intelligent optimization and logistics solution for the last mile.",
@@ -10966,13 +10974,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-pathover",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-mercaux",
     "source": "plugandplay",
     "name": "Mercaux",
     "description": "Enabling in-store digital transformation.",
@@ -11005,6 +11013,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-mercaux",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11022,7 +11031,6 @@
     ]
   },
   {
-    "id": "plugandplay-omni-us",
     "source": "plugandplay",
     "name": "Omni:us",
     "description": "Omni:us delivers structured data from highly variable documents to streamline insurance back end processes",
@@ -11055,6 +11063,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-omni-us",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11093,7 +11102,6 @@
     ]
   },
   {
-    "id": "plugandplay-dowsure",
     "source": "plugandplay",
     "name": "Dowsure",
     "description": "Dowsure is a cross-border e-commerce digital API platform. We leverage our API technologies to connect isolated data in this industry, by using advanced modeling and algorithm, we provide innovative digital products and risk solutions.",
@@ -11126,11 +11134,11 @@
       "state_province": "California",
       "country": "China"
     },
+    "id": "plugandplay-dowsure",
     "country": "China",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-nemodata",
     "source": "plugandplay",
     "name": "Nemodata",
     "description": "Accelerate EV adoption and reduce greenhouse gas emissions while enabling the world’s fleets to run continuously",
@@ -11163,11 +11171,11 @@
       "state_province": "California",
       "country": "Israel"
     },
+    "id": "plugandplay-nemodata",
     "country": "Israel",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-xylene",
     "source": "plugandplay",
     "name": "Xylene",
     "description": "End-to-end traceability solution for increased transparency and trust through digital product passports (DPP)",
@@ -11200,13 +11208,13 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-xylene",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-vizen-analytics",
     "source": "plugandplay",
     "name": "Vizen Analytics",
     "description": "Reimagining Just-in-Time Inventory With Vizen's Causal-AI",
@@ -11239,6 +11247,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-vizen-analytics",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11246,7 +11255,6 @@
     "contactEmail": "info@vizenanalytics.com"
   },
   {
-    "id": "plugandplay-lula-luladelivery-com",
     "source": "plugandplay",
     "name": "Lula",
     "description": "We're creating the world's largest convenience store by empowering local retail. An instant needs delivery service which reduces plastic waste and carbon emissions while bringing convenience to you!",
@@ -11294,6 +11302,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-lula-luladelivery-com",
     "country": "United States",
     "alsoIn": [
       "sosv"
@@ -11301,13 +11310,12 @@
     "sameAs": [
       "sosv-lula-inc"
     ],
+    "foundersFrom": "sosv-lula-inc",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "lulacommerce.com",
-    "foundersFrom": "sosv-lula-inc"
+    "websiteMovedTo": "lulacommerce.com"
   },
   {
-    "id": "plugandplay-omnix-ia-corp",
     "source": "plugandplay",
     "name": "Omnix IA Corp",
     "description": "OMNIX is a B2B SaaS platform designed for process automation and the improvement of operational fluidity across various industries. The solution focuses on three fundamental pillars: the ability to work with inaccurate data, anomaly detection, and the recovery of operational fluidity.",
@@ -11340,13 +11348,13 @@
       "state_province": "",
       "country": "Chile"
     },
+    "id": "plugandplay-omnix-ia-corp",
     "country": "Chile",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-icustoms",
     "source": "plugandplay",
     "name": "icustoms",
     "description": "ClearCustoms use AI & ML to reduce 200m new annual customs declarations time",
@@ -11379,6 +11387,7 @@
       "state_province": "California",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-icustoms",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11401,7 +11410,6 @@
     ]
   },
   {
-    "id": "plugandplay-koffie-labs",
     "source": "plugandplay",
     "name": "Koffie Labs",
     "description": "AI-driven insurance for commercial fleets.",
@@ -11434,13 +11442,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-koffie-labs",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-i2x",
     "source": "plugandplay",
     "name": "i2x",
     "description": "Verbal conversation analytics and training for sales and support teams",
@@ -11473,6 +11481,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-i2x",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11507,7 +11516,6 @@
     ]
   },
   {
-    "id": "plugandplay-ownest-sas",
     "source": "plugandplay",
     "name": "Ownest SAS",
     "description": "Ownest is the Blockchain solution bringing 100% traceability through proof of Ownership across any supply chain.",
@@ -11540,13 +11548,13 @@
       "state_province": "France",
       "country": "France"
     },
+    "id": "plugandplay-ownest-sas",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-blueboard",
     "source": "plugandplay",
     "name": "Blueboard",
     "description": "Blueboard is the employee rewards and recognition platform for the modern workplace. Blueboard enables companies to reward top employees with memorable, personal and shareable experiences.",
@@ -11579,11 +11587,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-blueboard",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-flavorcloud-inc",
     "source": "plugandplay",
     "name": "FlavorCloud Inc.",
     "description": "FlavorCloud makes international shipping easy, affordable and friction free for retailers and their consumers.",
@@ -11616,13 +11624,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-flavorcloud-inc",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-wheel-the-world",
     "source": "plugandplay",
     "name": "Wheel The World",
     "description": "Wheel the World is the one Stop Shop for people with disabilities to find and book accessible hotels and tours around the world the easiest way possible.",
@@ -11655,13 +11663,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-wheel-the-world",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-repurpose-global",
     "source": "plugandplay",
     "name": "rePurpose Global",
     "description": "A global movement of conscious consumers and businesses going Plastic Neutral. As the world's first Plastic Credit Platform, we make environmental action simple for companies of all sizes by removing and recycling as much nature-bound plastic waste as they use in their packaging & operations.",
@@ -11694,13 +11702,13 @@
       "state_province": "Japan",
       "country": "United Kingdom"
     },
+    "id": "plugandplay-repurpose-global",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-usyncro",
     "source": "plugandplay",
     "name": "USYNCRO",
     "description": "Synchronizes Global trade. Simplify the management of your shipments by synchronizing every party involved, transactions and documents in one place.",
@@ -11733,13 +11741,13 @@
       "state_province": "Spain",
       "country": "Spain"
     },
+    "id": "plugandplay-usyncro",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-rapidfort",
     "source": "plugandplay",
     "name": "RAPIDFORT",
     "description": "RapidFort is the first Software Attack Surface Optimization Platform.",
@@ -11772,13 +11780,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-rapidfort",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-wareclouds",
     "source": "plugandplay",
     "name": "Wareclouds",
     "description": "Crowdsourcing for ecommerce logistics",
@@ -11811,6 +11819,7 @@
       "state_province": "California",
       "country": "Chile"
     },
+    "id": "plugandplay-wareclouds",
     "country": "Chile",
     "alsoIn": [
       "cdl"
@@ -11822,7 +11831,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ceres-technology",
     "source": "plugandplay",
     "name": "Ceres Technology",
     "description": "Ceres uses AI to predict supply chain delays months in advance.",
@@ -11855,13 +11863,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-ceres-technology",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-wilya-fka-gig-and-take",
     "source": "plugandplay",
     "name": "Wilya (FKA Gig and Take)",
     "description": "Wilya assists factories in developing and managing a flexible, on-demand workforce.",
@@ -11894,6 +11902,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-wilya-fka-gig-and-take",
     "formerNames": [
       "Gig and Take"
     ],
@@ -11901,7 +11910,6 @@
     "alsoIn": []
   },
   {
-    "id": "plugandplay-qaptis",
     "source": "plugandplay",
     "name": "Qaptis",
     "description": "A carbon capture kit that can capture up to 90% of carbon emissions from trucks.",
@@ -11934,6 +11942,7 @@
       "state_province": "California",
       "country": "Switzerland"
     },
+    "id": "plugandplay-qaptis",
     "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11962,7 +11971,6 @@
     ]
   },
   {
-    "id": "plugandplay-new-iridium",
     "source": "plugandplay",
     "name": "New Iridium",
     "description": "Photocatalyst platform driving unprecedented efficiencies in chemical and pharmaceutical manufacturing.",
@@ -11995,6 +12003,7 @@
       "state_province": "Japan",
       "country": "United States"
     },
+    "id": "plugandplay-new-iridium",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -12002,7 +12011,6 @@
     "websiteMovedTo": "kemvera.com"
   },
   {
-    "id": "plugandplay-skywatch",
     "source": "plugandplay",
     "name": "Skywatch",
     "description": "SkyWatch provides a digital infrastructure for the distribution of Earth observation data and derived intelligence.",
@@ -12035,6 +12043,7 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-skywatch",
     "country": "United States",
     "alsoIn": [
       "cdl"
@@ -12044,7 +12053,6 @@
     ]
   },
   {
-    "id": "plugandplay-shippo",
     "source": "plugandplay",
     "name": "Shippo",
     "description": "Shippo helps businesses navigate the complexities of shipping.",
@@ -12093,6 +12101,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-shippo",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -12100,12 +12109,11 @@
     "sameAs": [
       "500-popout"
     ],
+    "foundersFrom": "500-popout",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-popout"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ship2myid",
     "source": "plugandplay",
     "name": "Ship2MyID",
     "description": "Ship2MyID is a patented platform which allows anyone to ship and receive using an email, social login, or cell phone number, essentially replacing mailing address by digital identities.",
@@ -12138,11 +12146,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-ship2myid",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-zuum-transportation",
     "source": "plugandplay",
     "name": "Zuum Transportation",
     "description": "Zuum provides shippers with on-demand truck drivers ready to pickup and deliver their freight.",
@@ -12175,11 +12183,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-zuum-transportation",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-rigbasket",
     "source": "plugandplay",
     "name": "RigBasket",
     "description": "RigBasket offers intelligence-based supply chain solutions to its clients.",
@@ -12212,11 +12220,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-rigbasket",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-zeew",
     "source": "plugandplay",
     "name": "Zeew",
     "description": "Zeew is Latvian startup that offers on-demand delivery to businesses, Uber for packages",
@@ -12255,6 +12263,7 @@
       "state_province": "California",
       "country": "Estonia"
     },
+    "id": "plugandplay-zeew",
     "country": "Estonia",
     "alsoIn": [
       "500",
@@ -12264,9 +12273,9 @@
       "500-zeew",
       "startupwiseguys-zeew"
     ],
+    "foundersFrom": "500-zeew",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-zeew",
     "rounds": [
       {
         "date": "2022-08-29",
@@ -12282,7 +12291,6 @@
     ]
   },
   {
-    "id": "plugandplay-deepvu",
     "source": "plugandplay",
     "name": "DeepVu",
     "description": "Artificial Intelligence solution for supply chain optimization and maximizing margins.",
@@ -12315,13 +12323,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-deepvu",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-golden",
     "source": "plugandplay",
     "name": "Golden",
     "description": "Golden is automating the construction of the largest open knowledge base of entities and topics.",
@@ -12354,13 +12362,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-golden",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-newtrul",
     "source": "plugandplay",
     "name": "newtrul",
     "description": "newtrul is a shipment aggregation platform that provides freight carriers an easier way to search for their next job. We do this by providing a free search engine (like expedia.com) for freight carriers which allows them to easily search, find and digitally book their customers freight.",
@@ -12393,6 +12401,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-newtrul",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -12400,7 +12409,6 @@
     "websiteMovedTo": "highway.com"
   },
   {
-    "id": "plugandplay-tyrehub",
     "source": "plugandplay",
     "name": "Tyrehub",
     "description": "Tyrehub is a developer of tire intelligent testing equipment. Their products can automatically detect the pattern wear of tires, checking whether it needs to be used for four-wheel positioning, braking distance of wear conditions, etc.",
@@ -12433,11 +12441,11 @@
       "state_province": "",
       "country": "China"
     },
+    "id": "plugandplay-tyrehub",
     "country": "China",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-dimaag",
     "source": "plugandplay",
     "name": "DIMAAG",
     "description": "Building cutting-edge products and software services encompassing AI, Autonomous Navigation, Electric Vehicles, and Robotics.",
@@ -12470,6 +12478,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-dimaag",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12477,7 +12486,6 @@
     "contactEmail": "info@dimaag.ai"
   },
   {
-    "id": "plugandplay-mvxchange",
     "source": "plugandplay",
     "name": "MVXchange",
     "description": "A digital maritime trade and logistics service connecting African businesses to international trade.",
@@ -12510,13 +12518,13 @@
       "state_province": "California",
       "country": "Nigeria"
     },
+    "id": "plugandplay-mvxchange",
     "country": "Nigeria",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-avatour",
     "source": "plugandplay",
     "name": "AVATOUR",
     "description": "AVATOUR remote presence makes it possible to visit a facility or job site without travel. Combining full-motion 360° capture with real-time communication, AVATOUR enables remote inspections, marketing tours, training, and more - saving time and money while keeping personnel safe.",
@@ -12565,6 +12573,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-avatour",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -12572,13 +12581,12 @@
     "sameAs": [
       "500-avatour-imeve"
     ],
+    "foundersFrom": "500-avatour-imeve",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "avatour.com",
-    "foundersFrom": "500-avatour-imeve"
+    "websiteMovedTo": "avatour.com"
   },
   {
-    "id": "plugandplay-turbodega",
     "source": "plugandplay",
     "name": "Turbodega",
     "description": "Digitizing the supply chain of small grocery stores in Latam",
@@ -12611,6 +12619,7 @@
       "state_province": "California",
       "country": "Peru"
     },
+    "id": "plugandplay-turbodega",
     "country": "Peru",
     "alsoIn": [
       "cdl"
@@ -12622,7 +12631,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-linquip",
     "source": "plugandplay",
     "name": "LinQuip",
     "description": "It is an Ultimate AI-based professional network for equipment manufacturers, industrial users and service providers",
@@ -12655,6 +12663,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-linquip",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12662,7 +12671,6 @@
     "contactEmail": "info@linquip.com"
   },
   {
-    "id": "plugandplay-veho",
     "source": "plugandplay",
     "name": "Veho",
     "description": "Veho is an end-to-end parcel delivery carrier for e-commerce companies.",
@@ -12695,6 +12703,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-veho",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -12706,7 +12715,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-designerinc",
     "source": "plugandplay",
     "name": "DesignerInc",
     "description": "A trade-only, B2B ecommerce marketplace for the interior design industry",
@@ -12739,11 +12747,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-designerinc",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-skelmet",
     "source": "plugandplay",
     "name": "Skelmet",
     "description": "Skelmet is a performance wearables company making custom tailored sport sunglasses using 3D scanning & 3D printing.",
@@ -12776,11 +12784,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-skelmet",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-shopiboy",
     "source": "plugandplay",
     "name": "ShopiBoy",
     "description": "ShopiBoy is a mobile app connecting customers with a personal delivery boy.",
@@ -12813,11 +12821,11 @@
       "state_province": "",
       "country": "Mexico"
     },
+    "id": "plugandplay-shopiboy",
     "country": "Mexico",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-fourstay",
     "source": "plugandplay",
     "name": "Fourstay",
     "description": "4stay - SaaS enabled online marketplace for student and intern housing.",
@@ -12850,11 +12858,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-fourstay",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-prismpop",
     "source": "plugandplay",
     "name": "Prismpop",
     "description": "Prismpop is an online beauty community that helps users in finding products that are personalized to their needs.",
@@ -12887,11 +12895,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-prismpop",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-fellow-ai",
     "source": "plugandplay",
     "name": "Fellow Ai",
     "description": "Supply Chain and Inventory Management Automation.",
@@ -12924,11 +12932,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-fellow-ai",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-upgraded-technologies",
     "source": "plugandplay",
     "name": "Upgraded Technologies",
     "description": "Upgraded sells and manages device subscription plans. Upgraded customers always own the latest and responsibly repurpose or recycle the old.",
@@ -12977,6 +12985,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-upgraded-technologies",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -12984,12 +12993,11 @@
     "sameAs": [
       "yc-upgraded"
     ],
+    "foundersFrom": "yc-upgraded",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-upgraded"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-cloudfret",
     "source": "plugandplay",
     "name": "Cloudfret",
     "description": "First trucking network between Europe and Africa",
@@ -13022,11 +13030,11 @@
       "state_province": "",
       "country": "Morocco"
     },
+    "id": "plugandplay-cloudfret",
     "country": "Morocco",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-quotebeam",
     "source": "plugandplay",
     "name": "Quotebeam",
     "description": "Quotebeam connects collaboration tools, engineering design, and supply chain, where equipment manufacturers can manage the end to end proposal generation.",
@@ -13059,13 +13067,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-quotebeam",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-kiwime",
     "source": "plugandplay",
     "name": "KiwiMe",
     "description": "Platform for last mile delivery that simplifies the process for independent and enterprise retailers",
@@ -13098,11 +13106,11 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-kiwime",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-repowr",
     "source": "plugandplay",
     "name": "REPOWR",
     "description": "A collaborative logistics marketplace and digital-leasing platform for logistics companies.",
@@ -13135,6 +13143,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-repowr",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13142,7 +13151,6 @@
     "contactEmail": "info@repowr.com"
   },
   {
-    "id": "plugandplay-gearup",
     "source": "plugandplay",
     "name": "GearUp",
     "description": "GearUp is a peer to peer marketplace for creatives to buy and sell new and used creative equipment.",
@@ -13175,6 +13183,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-gearup",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13182,7 +13191,6 @@
     "contactEmail": "hello@gearupcamera.com"
   },
   {
-    "id": "plugandplay-rubi",
     "source": "plugandplay",
     "name": "Rubi",
     "description": "We turn carbon emissions into sustainable cellulosic textiles for the fashion industry.",
@@ -13215,6 +13223,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-rubi",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13222,7 +13231,6 @@
     "contactEmail": "hello@rubi.earth"
   },
   {
-    "id": "plugandplay-ferto",
     "source": "plugandplay",
     "name": "Ferto",
     "description": "Delivery app for whatever-you-can-think-of.",
@@ -13255,13 +13263,13 @@
       "state_province": "California",
       "country": "Greece"
     },
+    "id": "plugandplay-ferto",
     "country": "Greece",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-syncware",
     "source": "plugandplay",
     "name": "Syncware",
     "description": "SYNCWARE uses AI to calculate better picking routes, slotting strategies, and warehouse layouts.",
@@ -13294,11 +13302,11 @@
       "state_province": "California",
       "country": "Singapore"
     },
+    "id": "plugandplay-syncware",
     "country": "Singapore",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-duke-ai",
     "source": "plugandplay",
     "name": "DUKE.AI",
     "description": "RPA Bookkeeping and Factoring Invoicing.",
@@ -13331,13 +13339,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-duke-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-xnova-international",
     "source": "plugandplay",
     "name": "xNova International",
     "description": "SaaS that arms SMEs with the market intelligence they need to enter and consolidate in international markets through a platform that analyzes international goods transactions.",
@@ -13370,6 +13378,7 @@
       "state_province": "California",
       "country": "Spain"
     },
+    "id": "plugandplay-xnova-international",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13377,7 +13386,6 @@
     "contactEmail": "info@xnovainternational.com"
   },
   {
-    "id": "plugandplay-porth",
     "source": "plugandplay",
     "name": "Porth",
     "description": "Porth is a Collaborative Control Tower for Global Supply Chain. With full and real-time visibility, automation and collaboration between business partners, we're simplifying global trade.",
@@ -13410,11 +13418,11 @@
       "state_province": "California",
       "country": "Mexico"
     },
+    "id": "plugandplay-porth",
     "country": "Mexico",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-thinkbe",
     "source": "plugandplay",
     "name": "ThinkBe",
     "description": "Freeing AI from software entirely",
@@ -13447,11 +13455,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-thinkbe",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-aircon",
     "source": "plugandplay",
     "name": "Aircon",
     "description": "AirCon is the first gateway-as-a-service in the air cargo industry.",
@@ -13484,6 +13492,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-aircon",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13491,7 +13500,6 @@
     "websiteMovedTo": "aircon.ai"
   },
   {
-    "id": "plugandplay-firstshift-inc",
     "source": "plugandplay",
     "name": "FirstShift Inc",
     "description": "AI driven supply chain planning",
@@ -13524,13 +13532,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-firstshift-inc",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-genlogs",
     "source": "plugandplay",
     "name": "GenLogs",
     "description": "GenLogs delivers real-time freight intelligence via a nationwide camera and roadside sensor network to optimize capacity sourcing, fraud prevention, insurance underwriting, and asset recovery.",
@@ -13563,6 +13571,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-genlogs",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13570,7 +13579,6 @@
     "contactEmail": "contact@genlogs.io"
   },
   {
-    "id": "plugandplay-equiptal",
     "source": "plugandplay",
     "name": "Equiptal",
     "description": "Equiptal is a heavy tools rental marketplace that allows you to rent equipment from verified suppliers at predefined or amended rates.",
@@ -13609,6 +13617,7 @@
       "state_province": "Saudi Arabia",
       "country": "Saudi Arabia"
     },
+    "id": "plugandplay-equiptal",
     "country": "Saudi Arabia",
     "alsoIn": [
       "500"
@@ -13616,12 +13625,11 @@
     "sameAs": [
       "500-equiptal"
     ],
+    "foundersFrom": "500-equiptal",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-equiptal"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-sabipay-dba-pastel-africa",
     "source": "plugandplay",
     "name": "Sabipay (dba Pastel Africa)",
     "description": "Pastel supports African businesses by offering tools that help manage their businesses and maximize efficiency.",
@@ -13654,11 +13662,11 @@
       "state_province": "California",
       "country": "Nigeria"
     },
+    "id": "plugandplay-sabipay-dba-pastel-africa",
     "country": "Nigeria",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-afforai",
     "source": "plugandplay",
     "name": "Afforai",
     "description": "Your second brain to distill infinite knowledge to produce TRUSTWORTHY research.",
@@ -13691,6 +13699,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-afforai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -13698,7 +13707,6 @@
     "websiteMovedTo": "logically.app"
   },
   {
-    "id": "plugandplay-pointai",
     "source": "plugandplay",
     "name": "PointAI",
     "description": "Transforming Customer Journeys with AI-Powered Interactions",
@@ -13731,11 +13739,11 @@
       "state_province": "California",
       "country": "Uzbekistan"
     },
+    "id": "plugandplay-pointai",
     "country": "Uzbekistan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-opto",
     "source": "plugandplay",
     "name": "Opto",
     "description": "Opto is building the one-stop-shop for financing trucking companies in Europe.",
@@ -13768,13 +13776,13 @@
       "state_province": "",
       "country": "Germany"
     },
+    "id": "plugandplay-opto",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-maximum-ai",
     "source": "plugandplay",
     "name": "Maximum AI",
     "description": "Maximum AI is a communications platform built for freight brokers that maximizes their matches for potential quotes to potential capacity.",
@@ -13807,13 +13815,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-maximum-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-holosgen",
     "source": "plugandplay",
     "name": "HolosGen",
     "description": "HolosGen has developed mobile scalable integral nuclear generators with a simplified and innovative design optimised to produce economical, distributable, pollutant-free and, most importantly, safe electricity.",
@@ -13846,13 +13854,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-holosgen",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-n-join",
     "source": "plugandplay",
     "name": "n-Join",
     "description": "N-Join is a technology development company focused on the industrial market.",
@@ -13885,6 +13893,7 @@
       "state_province": "California",
       "country": "Israel"
     },
+    "id": "plugandplay-n-join",
     "country": "Israel",
     "alsoIn": [],
     "rounds": [
@@ -13900,7 +13909,6 @@
     ]
   },
   {
-    "id": "plugandplay-lvrg",
     "source": "plugandplay",
     "name": "LVRG",
     "description": "Leverage delivers end-to-end supply chain management powered by AI.",
@@ -13933,6 +13941,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-lvrg",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -13940,7 +13949,6 @@
     "websiteMovedTo": "tryleverage.ai"
   },
   {
-    "id": "plugandplay-tubular-network",
     "source": "plugandplay",
     "name": "Tubular Network",
     "description": "To move goods more like we do information.",
@@ -13973,6 +13981,7 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-tubular-network",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13980,7 +13989,6 @@
     "contactEmail": "info@tubular.network"
   },
   {
-    "id": "plugandplay-goxlabs",
     "source": "plugandplay",
     "name": "GoXLabs",
     "description": "GoX Labs predicts and prevents over 50% of work force injury using AI and wearables saving the company over 30% in related costs.",
@@ -14013,6 +14021,7 @@
       "state_province": "Spain",
       "country": "United States"
     },
+    "id": "plugandplay-goxlabs",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14020,7 +14029,6 @@
     "contactEmail": "info@goxlabs.com"
   },
   {
-    "id": "plugandplay-realizse",
     "source": "plugandplay",
     "name": "Realizse",
     "description": "Realizse's mission is to accelerate the world's transition to sustainable products. Realizse is a Web3 platform for the circular economy. Realizse creates verifiable assets with digital twins supporting circularity, sustainability, and traceability for supply chain interoperability.",
@@ -14053,13 +14061,13 @@
       "state_province": "Japan",
       "country": "United States"
     },
+    "id": "plugandplay-realizse",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-baltu-technologies",
     "source": "plugandplay",
     "name": "Baltu Technologies",
     "description": "Baltu Technologies empowers the workforce with SuperDoc, a Just-in Time training platform that upskills workers and reduces machinery downtime.",
@@ -14092,6 +14100,7 @@
       "state_province": "Arizona",
       "country": "United States"
     },
+    "id": "plugandplay-baltu-technologies",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14099,7 +14108,6 @@
     "websiteMovedTo": "baltu.app"
   },
   {
-    "id": "plugandplay-densec-id",
     "source": "plugandplay",
     "name": "Densec ID",
     "description": "Enabling Item level traceability in industrial equipment supply chains. A comprehensive solution for the serialization, tracking, tracing, and authentication of individual items.",
@@ -14132,6 +14140,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-densec-id",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14139,7 +14148,6 @@
     "contactEmail": "info@densecid.com"
   },
   {
-    "id": "plugandplay-molg-ai",
     "source": "plugandplay",
     "name": "Molg Ai",
     "description": "Autonomous manufacturing for the circular economy",
@@ -14172,6 +14180,7 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-molg-ai",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -14183,7 +14192,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ventory",
     "source": "plugandplay",
     "name": "Ventory",
     "description": "Providing visibility and control of your field inventory!",
@@ -14216,6 +14224,7 @@
       "state_province": "Belgium",
       "country": "Belgium"
     },
+    "id": "plugandplay-ventory",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14246,7 +14255,6 @@
     ]
   },
   {
-    "id": "plugandplay-denim",
     "source": "plugandplay",
     "name": "Denim",
     "description": "Denim is the easiest way to retain a happier, more productive hourly workforce. We deliver a mobile employee experience solution purpose-built for the deskless workforce, with a simple, engaging interface and a portfolio of insights, analytics and automated campaigns to drive the right behaviors.",
@@ -14279,11 +14287,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-denim",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-smartcert",
     "source": "plugandplay",
     "name": "SmartCert",
     "description": "SmartCert is a subscription collaboration platform to communicate and exchange documentation in supply chains that require traceability.",
@@ -14316,13 +14324,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-smartcert",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-supply-lock-ai",
     "source": "plugandplay",
     "name": "Supply Lock AI",
     "description": "Supply Lock AI drives revenue improvements and ensures critical goods availability for industrial manufacturers with an enterprise SaaS application to reserve, price and trade future production.",
@@ -14355,13 +14363,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-supply-lock-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-sky-republic",
     "source": "plugandplay",
     "name": "Sky Republic",
     "description": "Sky Republic offers the first zero-trust app platform as a service - zPaaS- to unlock supply chain performance and sustainability with verifiable, multi-tier data.",
@@ -14394,11 +14402,11 @@
       "state_province": "Arizona",
       "country": "United States"
     },
+    "id": "plugandplay-sky-republic",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-bitpesa",
     "source": "plugandplay",
     "name": "BitPesa",
     "description": "BitPesa is a digital market-maker in frontier currencies, enabling businesses to reduce their risk, make & collect payments from suppliers with ease, and lower the cost of operating in frontier markets",
@@ -14431,11 +14439,11 @@
       "state_province": "California",
       "country": "Kenya"
     },
+    "id": "plugandplay-bitpesa",
     "country": "Kenya",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-intellact",
     "source": "plugandplay",
     "name": "IntellAct",
     "description": "Allows airlines, airports and ground handling teams to address turnaround services performance bottlenecks and achieve significant operational improvements.",
@@ -14468,11 +14476,11 @@
       "state_province": "Japan",
       "country": "Israel"
     },
+    "id": "plugandplay-intellact",
     "country": "Israel",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-evolv-ai",
     "source": "plugandplay",
     "name": "Evolv AI",
     "description": "Evolv AI is the first AI-led experience optimization platform that recommends, creates, and optimizes digital experiences.",
@@ -14505,11 +14513,11 @@
       "state_province": "Japan",
       "country": "United States"
     },
+    "id": "plugandplay-evolv-ai",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-pass-by",
     "source": "plugandplay",
     "name": "pass_by",
     "description": "Access any store’s performance with AI",
@@ -14542,13 +14550,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-pass-by",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-senzit",
     "source": "plugandplay",
     "name": "Senzit",
     "description": "Fleet management and predictive maintenance IoT/SaaS solution for heavy-duty vehicles.",
@@ -14581,13 +14589,13 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-senzit",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-diploai",
     "source": "plugandplay",
     "name": "DiploAI",
     "description": "Identify relevant regulations and generate requirements in minutes.",
@@ -14620,6 +14628,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-diploai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -14627,7 +14636,6 @@
     "websiteMovedTo": "daptic.com"
   },
   {
-    "id": "plugandplay-dashbot",
     "source": "plugandplay",
     "name": "Dashbot",
     "description": "Dashbot is a conversation data platform that analyzes each and every customer interaction across all of your channels, and leverages A.I. to provide out-of-the-box, predictive insights to address your most important Sales, CX, and Contact Center issues.",
@@ -14660,6 +14668,7 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-dashbot",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -14667,7 +14676,6 @@
     "websiteMovedTo": "dimensionlabs.io"
   },
   {
-    "id": "plugandplay-aisle-ai",
     "source": "plugandplay",
     "name": "Aisle AI",
     "description": "AisleAI equips your teams with powerful, dynamic data and insights to make informed decisions and drive your brand’s success in the independent C-Store channel.",
@@ -14700,13 +14708,13 @@
       "state_province": "Arizona",
       "country": "United States"
     },
+    "id": "plugandplay-aisle-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-ryvid",
     "source": "plugandplay",
     "name": "Ryvid",
     "description": "Ryvid is a manufacturing company that specializes in the manufacturing of electric motorcycles.",
@@ -14739,13 +14747,13 @@
       "state_province": "Arizona",
       "country": "United States"
     },
+    "id": "plugandplay-ryvid",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-contoro-robotics",
     "source": "plugandplay",
     "name": "Contoro Robotics",
     "description": "Contoro Robotics combines AI and human intelligence with teleoperation.",
@@ -14778,11 +14786,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-contoro-robotics",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-pixoanalytics",
     "source": "plugandplay",
     "name": "Pixoanalytics",
     "description": "PixoAnalytics is a unique code generating technology using paper art, and the future technology for non-tampered identification.",
@@ -14815,6 +14823,7 @@
       "state_province": "California",
       "country": "Germany"
     },
+    "id": "plugandplay-pixoanalytics",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14833,7 +14842,6 @@
     ]
   },
   {
-    "id": "plugandplay-flexify",
     "source": "plugandplay",
     "name": "Flexify",
     "description": "The language of supply chains",
@@ -14866,13 +14874,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-flexify",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-procuro",
     "source": "plugandplay",
     "name": "Procuro",
     "description": "AI-Powered Procurement Contract Automation for Smarter Sourcing",
@@ -14905,11 +14913,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-procuro",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-custom-capacity",
     "source": "plugandplay",
     "name": "Custom Capacity",
     "description": "In stealth",
@@ -14942,6 +14950,7 @@
       "state_province": "California",
       "country": "Canada"
     },
+    "id": "plugandplay-custom-capacity",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -14949,7 +14958,6 @@
     "websiteMovedTo": "mosaicltl.com"
   },
   {
-    "id": "plugandplay-everest-ai-inc",
     "source": "plugandplay",
     "name": "Everest AI, Inc",
     "description": "Solving the most complex problems in logistics using AI",
@@ -14982,6 +14990,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-everest-ai-inc",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14989,7 +14998,6 @@
     "contactEmail": "hello@useeverest.com"
   },
   {
-    "id": "plugandplay-fj-dynamics",
     "source": "plugandplay",
     "name": "FJ Dynamics",
     "description": "FJ Dynamics is a global robotic company focusing on AI, advanced manufacturing and new energy.",
@@ -15022,11 +15030,11 @@
       "state_province": "California",
       "country": "China"
     },
+    "id": "plugandplay-fj-dynamics",
     "country": "China",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-claryo",
     "source": "plugandplay",
     "name": "Claryo",
     "description": "The leading provider of Spatial Generative AI, Claryo is a turnkey\nway to upgrade your entire warehouse ecosystem",
@@ -15059,13 +15067,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-claryo",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-upwell",
     "source": "plugandplay",
     "name": "Upwell",
     "description": "Order to Cash Automation for Logistics",
@@ -15098,11 +15106,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-upwell",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-mooreslabai",
     "source": "plugandplay",
     "name": "MooresLabAI",
     "description": "Agentic AI for Silicon Engineering",
@@ -15135,13 +15143,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-mooreslabai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-cartesian-kinetics",
     "source": "plugandplay",
     "name": "Cartesian Kinetics",
     "description": "Cartesian Kinetics is an automation machinery manufacturing that helps to automate store-backs, darkstores, and MFCs.",
@@ -15174,6 +15182,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-cartesian-kinetics",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15181,7 +15190,6 @@
     "contactEmail": "contact@cartesiankinetics.com"
   },
   {
-    "id": "plugandplay-leeap-labs",
     "source": "plugandplay",
     "name": "Leeap Labs",
     "description": "Digital-Twin and AI-powered incremental, optimized, implementable plans for end-to-end supply chain",
@@ -15214,13 +15222,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-leeap-labs",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-pfnz",
     "source": "plugandplay",
     "name": "PFNZ",
     "description": "PFNZ matches trucking fleets' unused capacity with freight loads to cut empty miles, reduce emissions, and improve efficiency",
@@ -15253,6 +15261,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-pfnz",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15260,7 +15269,6 @@
     "contactEmail": "sales@privatefleetnz.com"
   },
   {
-    "id": "plugandplay-trebu",
     "source": "plugandplay",
     "name": "trebu",
     "description": "We automate logistics tasks in emerging markets and US-Mexico cross border, starting with order entry via email and whatsapp.",
@@ -15309,6 +15317,7 @@
       "state_province": "",
       "country": "Mexico"
     },
+    "id": "plugandplay-trebu",
     "country": "Mexico",
     "alsoIn": [
       "yc"
@@ -15316,12 +15325,11 @@
     "sameAs": [
       "yc-trebu"
     ],
+    "foundersFrom": "yc-trebu",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-trebu"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-unbound-potential",
     "source": "plugandplay",
     "name": "Unbound Potential",
     "description": "The focus of UP is to create innovative solutions for long-term energy storage based on a novel membrane-free redox flow battery technology.",
@@ -15354,6 +15362,7 @@
       "state_province": "",
       "country": "Switzerland"
     },
+    "id": "plugandplay-unbound-potential",
     "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15390,7 +15399,6 @@
     }
   },
   {
-    "id": "plugandplay-mvx",
     "source": "plugandplay",
     "name": "MVX",
     "description": "An Austin and Lagos-based software company simplifying global trade for businesses in emerging markets using technology; MVX & TradeAlly.",
@@ -15423,11 +15431,11 @@
       "state_province": "California",
       "country": "Nigeria"
     },
+    "id": "plugandplay-mvx",
     "country": "Nigeria",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-dyna-robotics",
     "source": "plugandplay",
     "name": "Dyna Robotics",
     "description": "Our mission is to empower businesses by automating repetitive, stationary tasks with affordable, intelligent robotic arm",
@@ -15460,6 +15468,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-dyna-robotics",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15467,7 +15476,6 @@
     "websiteMovedTo": "dyna.co"
   },
   {
-    "id": "plugandplay-aerial-systems",
     "source": "plugandplay",
     "name": "Aerial Systems",
     "description": "A Screenless Aerial Display",
@@ -15500,11 +15508,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-aerial-systems",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-axelspace",
     "source": "plugandplay",
     "name": "Axelspace",
     "description": "Axelspace is a commercial microsatellite developer and satellite imagery provider.",
@@ -15537,6 +15545,7 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-axelspace",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -15546,7 +15555,6 @@
     ]
   },
   {
-    "id": "plugandplay-infostellar",
     "source": "plugandplay",
     "name": "Infostellar",
     "description": "A global network of ground stations to help satellite operators to flexibly connect at scale to their spacecraft and constellations of satellites.",
@@ -15595,6 +15603,7 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-infostellar",
     "country": "Japan",
     "alsoIn": [
       "500",
@@ -15604,12 +15613,11 @@
       "500-infostellar",
       "jstartup-infostellar"
     ],
+    "foundersFrom": "500-infostellar",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-infostellar"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-hacobu",
     "source": "plugandplay",
     "name": "Hacobu",
     "description": "Open Logistics Platform",
@@ -15642,11 +15650,11 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-hacobu",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-locarise-inc",
     "source": "plugandplay",
     "name": "Locarise Inc.",
     "description": "Locarise positions itself on top of retail analytics solutions by making sense of the quantified physical world thanks to a unique knowledge base of retail. We aim at being the leader in IoT contextualized data at a global scale.",
@@ -15679,11 +15687,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-locarise-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-micin-inc",
     "source": "plugandplay",
     "name": "MICIN Inc.",
     "description": "MICIN is a medical IT company that offers a free app for patient charts, billing, and video chatting between doctors and patients.",
@@ -15716,6 +15724,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-micin-inc",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -15725,7 +15734,6 @@
     ]
   },
   {
-    "id": "plugandplay-drone-pilot-agency",
     "source": "plugandplay",
     "name": "DRONE PILOT AGENCY",
     "description": "Diagnosis of structures using drones, image analysis and AI.",
@@ -15758,11 +15766,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-drone-pilot-agency",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-unerry-inc",
     "source": "plugandplay",
     "name": "unerry Inc.",
     "description": "Location based service platform using 1.5 mils beacons and GPS of 60 mils DL apps.",
@@ -15795,6 +15803,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-unerry-inc",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -15804,7 +15813,6 @@
     ]
   },
   {
-    "id": "plugandplay-bebridge-inc",
     "source": "plugandplay",
     "name": "BeBridge, Inc.",
     "description": "We are a strategy consulting firm with a focus on xR business.",
@@ -15837,11 +15845,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-bebridge-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-grip-inc",
     "source": "plugandplay",
     "name": "GRIP Inc.",
     "description": "Shopping as a game: a store you play through online claw machines.",
@@ -15874,12 +15882,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-grip-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "クレーンゲームを使った遊べるコマースサービス"
+    "descriptionOriginal": "クレーンゲームを使った遊べるコマースサービス",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-atta-inc",
     "source": "plugandplay",
     "name": "atta Inc.",
     "description": "Digital transformer for retail and travel business. Travel metasearch and tells you the best time to book by AI, and providing click&collect and same day delivery for retail business.",
@@ -15912,11 +15920,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-atta-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-openlogi-openlogi-com",
     "source": "plugandplay",
     "name": "OpenLogi",
     "description": "OpenLogi is a Tokyo based logistics platform focused on SMEs and freelancers.",
@@ -15950,11 +15958,14 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-openlogi-openlogi-com",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "plugandplay-openlogi-service-openlogi-com"
+    ]
   },
   {
-    "id": "plugandplay-kinix",
     "source": "plugandplay",
     "name": "Kinix",
     "description": "We bring physical exertion to e-sports",
@@ -15987,11 +15998,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-kinix",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-edge-technology",
     "source": "plugandplay",
     "name": "EDGE Technology",
     "description": "EDGE Technology Inc. is an independent AI solution company, transforming clients’ business, operating and technology models for the digital era.",
@@ -16024,11 +16035,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-edge-technology",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-chinougijutsu-co-ltd",
     "source": "plugandplay",
     "name": "Chinougijutsu Co., Ltd.",
     "description": "Developing Robots and Artificial Intelligence for governments, companies and medical institutions",
@@ -16061,11 +16072,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-chinougijutsu-co-ltd",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-e-gao",
     "source": "plugandplay",
     "name": "E-GAO",
     "description": "We provide testing services that use advanced blood tests to objectively assess an individual's mental health, including mental illness, and support services to improve that condition.",
@@ -16098,11 +16109,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-e-gao",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ubitone-inc",
     "source": "plugandplay",
     "name": "Ubitone Inc.",
     "description": "Developing a novel communication system, including wearable devices and AI.",
@@ -16135,11 +16146,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ubitone-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-abeja",
     "source": "plugandplay",
     "name": "ABEJA",
     "description": "ABEJA is a platform that integrate state-of-the-art AI technologies including IoT, big data, and deep learning.",
@@ -16172,6 +16183,7 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-abeja",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -16181,7 +16193,6 @@
     ]
   },
   {
-    "id": "plugandplay-quintet",
     "source": "plugandplay",
     "name": "quintet",
     "description": "Making people increase satisfaction for their life through our own services.",
@@ -16214,11 +16225,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-quintet",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-alphaus-mobingi",
     "source": "plugandplay",
     "name": "Alphaus (Mobingi)",
     "description": "A Tokyo- & KL-based SaaS provider offering a cloud-finance management platform.",
@@ -16267,6 +16278,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-alphaus-mobingi",
     "country": "Japan",
     "alsoIn": [
       "500"
@@ -16274,12 +16286,11 @@
     "sameAs": [
       "500-alphaus"
     ],
+    "foundersFrom": "500-alphaus",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-alphaus"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-cellid-inc",
     "source": "plugandplay",
     "name": "Cellid Inc",
     "description": "Smart AR Glass",
@@ -16312,11 +16323,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-cellid-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ken-robotec",
     "source": "plugandplay",
     "name": "Ken Robotec",
     "description": "Ken Robotec is a construction company that provides labor-saving solutions.",
@@ -16349,6 +16360,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ken-robotec",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -16358,7 +16370,6 @@
     ]
   },
   {
-    "id": "plugandplay-sceneryscent",
     "source": "plugandplay",
     "name": "SceneryScent",
     "description": "Scents for spaces that make moments memorable.",
@@ -16391,12 +16402,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-sceneryscent",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "夢と感動の「記憶」を作る香り空間演出。"
+    "descriptionOriginal": "夢と感動の「記憶」を作る香り空間演出。",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-goyoh-inc",
     "source": "plugandplay",
     "name": "GOYOH Inc.",
     "description": "We provide ESG proptech \"EaSyGo\" - SaaS for real estate fund managers and owners to evaluate sustainability, take actions for ESG and Climate Change, optimize ESG asset management, and share with institutional investors",
@@ -16429,11 +16440,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-goyoh-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-boot-home-inc",
     "source": "plugandplay",
     "name": "Boot home, Inc.",
     "description": "Digital healthcare platform",
@@ -16466,11 +16477,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-boot-home-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-aerosense",
     "source": "plugandplay",
     "name": "Aerosense",
     "description": "Develops comprehensive solutions that meet needs including measuring, surveying, observing, and inspecting.",
@@ -16503,11 +16514,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-aerosense",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-nevermile",
     "source": "plugandplay",
     "name": "NeverMile",
     "description": "NeverMile specializes in the supply chain management industries.",
@@ -16540,11 +16551,11 @@
       "state_province": "",
       "country": "Japan"
     },
+    "id": "plugandplay-nevermile",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-oyraa-inc",
     "source": "plugandplay",
     "name": "Oyraa Inc.",
     "description": "Oyraa is a freelancer platform for professional interpreters and multilinguals.",
@@ -16577,11 +16588,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-oyraa-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-recotech",
     "source": "plugandplay",
     "name": "RECOTECH",
     "description": "Recotech. Co. provides total waste stream solutions combining hard and soft approaches. -",
@@ -16614,11 +16625,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-recotech",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-wota",
     "source": "plugandplay",
     "name": "WOTA",
     "description": "WOTA makes enormous efforts and responsibilities for human life.",
@@ -16651,6 +16662,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-wota",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -16660,7 +16672,6 @@
     ]
   },
   {
-    "id": "plugandplay-kp-technologies",
     "source": "plugandplay",
     "name": "KP TECHNOLOGIES",
     "description": "KP TECHNOLOGIES is a contract development and construction management company.",
@@ -16693,11 +16704,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-kp-technologies",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sustainaseed-inc",
     "source": "plugandplay",
     "name": "SustainaSeed Inc.",
     "description": "We support sustainable solution holders by our platform for the fundraising, potential client matching, and collaboration partner search.",
@@ -16730,11 +16741,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-sustainaseed-inc",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-intellingece-design",
     "source": "plugandplay",
     "name": "Intellingece Design",
     "description": "Intelligence Design offers artificial intelligence technology services.",
@@ -16767,11 +16778,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-intellingece-design",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-andeco",
     "source": "plugandplay",
     "name": "Andeco",
     "description": "Andeco provides design and consulting services as a link between analog and digital to realize a rich world for people to live happily .",
@@ -16804,11 +16815,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-andeco",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-ond",
     "source": "plugandplay",
     "name": "Ond",
     "description": "Ond develops software & systems to calculate supply chain emission and provides consultation related to risks of climate change.",
@@ -16841,11 +16852,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ond",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-parity-innovations",
     "source": "plugandplay",
     "name": "Parity Innovations",
     "description": "Parity Innovations is researching and developing next-generation video technology \"Aerial Video / Aerial Display\"",
@@ -16878,11 +16889,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-parity-innovations",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sagri",
     "source": "plugandplay",
     "name": "Sagri",
     "description": "Sagri is developing agriculture software for experienced farmers.",
@@ -16915,6 +16926,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-sagri",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -16924,7 +16936,6 @@
     ]
   },
   {
-    "id": "plugandplay-ridge-i",
     "source": "plugandplay",
     "name": "Ridge-i",
     "description": "Proposing and developing an appropriate combination of technologies including AI in various phases of the company",
@@ -16957,11 +16968,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-ridge-i",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-eii",
     "source": "plugandplay",
     "name": "Eii",
     "description": "Autonomous Waste Sorting Robot for Management",
@@ -16994,11 +17005,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-eii",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-zeals",
     "source": "plugandplay",
     "name": "ZEALS",
     "description": "ZEALS is the #1 Japanese Chat Commerce solution with a 9.6% average conversion rate, helping over 480 customers acquire faster, monetize better, and discover more about their consumers through personalized, automated conversations using a social messaging platform.",
@@ -17031,11 +17042,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-zeals",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-gigalogy",
     "source": "plugandplay",
     "name": "Gigalogy",
     "description": "We offer AI personalization with blockchain based reward management for E-Commerce businesses.",
@@ -17068,11 +17079,11 @@
       "state_province": "California",
       "country": "Japan"
     },
+    "id": "plugandplay-gigalogy",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-bonx",
     "source": "plugandplay",
     "name": "BONX",
     "description": "BONX provides a one-stop voice-centric communication solution for deskless teams.\nBy integrating hardware and software, our voice communication excels in usability and flexibility. We also offer text chat, BOT solution, etc. and aim to become “Slack for deskless workers.\"",
@@ -17105,11 +17116,11 @@
       "state_province": "California",
       "country": "Japan"
     },
+    "id": "plugandplay-bonx",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-asuene",
     "source": "plugandplay",
     "name": "Asuene",
     "description": "To make a better world for next generations",
@@ -17142,6 +17153,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-asuene",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -17151,7 +17163,6 @@
     ]
   },
   {
-    "id": "plugandplay-hmcomm-inc",
     "source": "plugandplay",
     "name": "Hmcomm Inc.",
     "description": "Providing a platform solution that visualizes sounds such as audio and environmental sounds using deep learning",
@@ -17184,12 +17195,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-hmcomm-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Providing a platform solution that visualizes sounds such as audio and environmental sounds using deep learning / 音声や環境音などの音をディープラーニングを用いて可視化するプラットフォームソリューションを提供"
+    "descriptionOriginal": "Providing a platform solution that visualizes sounds such as audio and environmental sounds using deep learning / 音声や環境音などの音をディープラーニングを用いて可視化するプラットフォームソリューションを提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-code-meee-inc",
     "source": "plugandplay",
     "name": "CODE Meee Inc.",
     "description": "Deliver personalized aroma to each user to your home and provide a scent experience through IoT diffuser",
@@ -17222,12 +17233,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-code-meee-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Deliver personalized aroma to each user to your home and provide a scent experience through IoT diffuser / 各ユーザーにパーソナライズされたアロマを自宅へ届け、IoT型ディフューザーを通じて香り体験を提供する"
+    "descriptionOriginal": "Deliver personalized aroma to each user to your home and provide a scent experience through IoT diffuser / 各ユーザーにパーソナライズされたアロマを自宅へ届け、IoT型ディフューザーを通じて香り体験を提供する",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-tailor-works-inc",
     "source": "plugandplay",
     "name": "Tailor Works Inc.",
     "description": "Supporting industrial activity and ecosystem creation through mutual assistance communities by providing community apps and supporting accompaniment",
@@ -17260,15 +17271,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-tailor-works-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Supporting industrial activity and ecosystem creation through mutual assistance communities by providing community apps and supporting accompaniment / コミュニティアプリの提供と伴走支援で、共助型コミュニティを通じた産業活性・エコシステム作りをサポート"
+    "descriptionOriginal": "Supporting industrial activity and ecosystem creation through mutual assistance communities by providing community apps and supporting accompaniment / コミュニティアプリの提供と伴走支援で、共助型コミュニティを通じた産業活性・エコシステム作りをサポート",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-sensing",
     "source": "plugandplay",
     "name": "SENSING",
-    "description": "Developed a camera (due to complexion recognition) non -contact vital sensing, emotional analysis algorithm",
+    "description": "Developed a camera (due to complexion recognition) non-contact vital sensing, emotional analysis algorithm",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://sensing-art.com",
     "location": "Japan",
@@ -17298,12 +17309,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-sensing",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Developed a camera (due to complexion recognition) non -contact vital sensing, emotional analysis algorithm / カメラ（顔色素認識による）非接触バイタルセンシング、感情分析アルゴリズムを開発"
+    "descriptionOriginal": "Developed a camera (due to complexion recognition) non -contact vital sensing, emotional analysis algorithm / カメラ（顔色素認識による）非接触バイタルセンシング、感情分析アルゴリズムを開発",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-spark-neuro-japan",
     "source": "plugandplay",
     "name": "SPARK Neuro Japan",
     "description": "A service that uses biological data such as brain waves to visualize viewers' reactions to content with \"attention\" and \"emotional ups and downs\"",
@@ -17336,15 +17347,15 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-spark-neuro-japan",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "A service that uses biological data such as brain waves to visualize viewers' reactions to content with \"attention\" and \"emotional ups and downs\" / 脳波などの生体データを用いて、コンテンツへの視聴者の反応を「注目度」と「感情の起伏」で可視化するサービス"
+    "descriptionOriginal": "A service that uses biological data such as brain waves to visualize viewers' reactions to content with \"attention\" and \"emotional ups and downs\" / 脳波などの生体データを用いて、コンテンツへの視聴者の反応を「注目度」と「感情の起伏」で可視化するサービス",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-x-locations-inc",
     "source": "plugandplay",
     "name": "X-Locations Inc.",
-    "description": "Location information Big data is high -speed analysis and provides services that can be used for marketing and business strategy planning",
+    "description": "Location information Big data is high-speed analysis and provides services that can be used for marketing and business strategy planning",
     "logo": "https://cdn.playbook.vc/media/thumbnails/84f065090e311646b958_H4G8dEy?Expires=1776780025&Signature=c3mKN7eHDiuqQop1H~RcTw8AOG88icWObQqU4sRbKJJ8rFzs1jfsQFuf5NKEurroVB0lLdQcgQpAv7kSIbVDBHRNpjx6p-gtV33E48djD3l56mxcnlyVkwXNeXT1LeQ9FrLlyhWA36SeN3ZUjI3MnYrL7vnD5ax3wFCurGo92xXprg6cvG1LHHOvB0MIQvOkssALMHAn~yRo6-FebZKN3TqZ3kxPMRljwVUv~GHjOJ75eVVxgSF7iySAy13uUJOgaOnTlIAAn8CrKcNCrrhAqvPhN7OEB0fi41Xu4DAsySoMcuxg40YBa414PK2dO5PQQgB2QNrvMIdmesWAvq96NQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.x-locations.com/",
     "location": "Japan",
@@ -17374,12 +17385,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-x-locations-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Location information Big data is high -speed analysis and provides services that can be used for marketing and business strategy planning / 位置情報ビックデータを高速解析し、マーケティング・事業戦略立案に活用可能なサービスを開発・提供"
+    "descriptionOriginal": "Location information Big data is high -speed analysis and provides services that can be used for marketing and business strategy planning / 位置情報ビックデータを高速解析し、マーケティング・事業戦略立案に活用可能なサービスを開発・提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-pixie-dust-technologies-inc",
     "source": "plugandplay",
     "name": "Pixie Dust Technologies, Inc.",
     "description": "Research and development of various products to form the optimal relationship between computers and humans or things",
@@ -17412,17 +17423,17 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-pixie-dust-technologies-inc",
     "country": "Japan",
+    "descriptionOriginal": "Research and development of various products to form the optimal relationship between computers and humans or things / 計算機とヒトあるいはモノの最適な関係性を形作るための各種プロダクトを研究・開発",
     "alsoIn": [
       "jstartup"
     ],
-    "descriptionOriginal": "Research and development of various products to form the optimal relationship between computers and humans or things / 計算機とヒトあるいはモノの最適な関係性を形作るための各種プロダクトを研究・開発",
     "sameAs": [
       "jstartup-pixie-dust-technologies-inc"
     ]
   },
   {
-    "id": "plugandplay-apto-inc",
     "source": "plugandplay",
     "name": "APTO, Inc.",
     "description": "Providing HARBEST, which can quickly and high quality data creation work that becomes a bottleneck in AI development",
@@ -17455,12 +17466,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-apto-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Providing HARBEST, which can quickly and high quality data creation work that becomes a bottleneck in AI development / AI開発でボトルネックになるデータ作成作業を素早く低コスト・高品質に実施できるharBestを提供"
+    "descriptionOriginal": "Providing HARBEST, which can quickly and high quality data creation work that becomes a bottleneck in AI development / AI開発でボトルネックになるデータ作成作業を素早く低コスト・高品質に実施できるharBestを提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-serendious-inc",
     "source": "plugandplay",
     "name": "Serendious, Inc.",
     "description": "Providing the artist creator and the exhibition and sales matching service \"Serendious\"",
@@ -17493,12 +17504,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-serendious-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Providing the artist creator and the exhibition and sales matching service \"Serendious\" / アーティスト・クリエイターと展示販売スペースのマッチングサービス「SERENDIOUS（セレンディアス）」を提供"
+    "descriptionOriginal": "Providing the artist creator and the exhibition and sales matching service \"Serendious\" / アーティスト・クリエイターと展示販売スペースのマッチングサービス「SERENDIOUS（セレンディアス）」を提供",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-astroflash-inc",
     "source": "plugandplay",
     "name": "ASTROFLASH Inc.",
     "description": "Manufacture, operation, and development of artificial satellites that can be controlled at the individual level",
@@ -17531,12 +17542,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-astroflash-inc",
     "country": "Japan",
-    "alsoIn": [],
-    "descriptionOriginal": "Manufacture, operation, and development of artificial satellites that can be controlled at the individual level / 個人レベルでコントロール可能な人工衛星の製造・運用・開発"
+    "descriptionOriginal": "Manufacture, operation, and development of artificial satellites that can be controlled at the individual level / 個人レベルでコントロール可能な人工衛星の製造・運用・開発",
+    "alsoIn": []
   },
   {
-    "id": "plugandplay-cbcloud",
     "source": "plugandplay",
     "name": "CBCLOUD",
     "description": "CBCLOUD is offers outsourcing services.",
@@ -17569,11 +17580,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-cbcloud",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-datumix",
     "source": "plugandplay",
     "name": "Datumix",
     "description": "Datumix is an AI SaaS company.",
@@ -17606,11 +17617,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-datumix",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-i-pex",
     "source": "plugandplay",
     "name": "I-PEX",
     "description": "I-PEX designs and manufacturers very small, high quality connectors.",
@@ -17643,11 +17654,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-i-pex",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-paintnote",
     "source": "plugandplay",
     "name": "Paintnote",
     "description": "Paintnote is a solution to streamline the distribution and sales management in the paint industry.",
@@ -17680,11 +17691,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-paintnote",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-sotas",
     "source": "plugandplay",
     "name": "Sotas",
     "description": "Sotas provides services to chemical trading companies and bridges the gap between raw material producers and consumers.",
@@ -17717,11 +17728,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-sotas",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-willbox",
     "source": "plugandplay",
     "name": "Willbox",
     "description": "Willbox is an international logistics company providing an international logistics digital platform for shippers and logistics companies.",
@@ -17754,11 +17765,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-willbox",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-uridoki-co-ltd",
     "source": "plugandplay",
     "name": "Uridoki Co., Ltd",
     "description": "Uridoki Co., Ltd. is a Matching service providing firm that connects the people and professional assessment officer to sell \"Uridoki\" .",
@@ -17791,11 +17802,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-uridoki-co-ltd",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-creationline",
     "source": "plugandplay",
     "name": "Creationline",
     "description": "Creationline provides cloud platform deployment and operations support services to telecommunication carriers and data centers",
@@ -17828,11 +17839,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-creationline",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-harmonia",
     "source": "plugandplay",
     "name": "Harmonia",
     "description": "Harmonia is an information technology company that offers dynamic transformation support and organizational development.",
@@ -17865,11 +17876,11 @@
       "state_province": "Japan",
       "country": ""
     },
+    "id": "plugandplay-harmonia",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-full-kaiten",
     "source": "plugandplay",
     "name": "Full Kaiten",
     "description": "Full Kaiten is a companyprovides the main functions of inventory reduction, purchasing optimization, and sales increase.",
@@ -17902,11 +17913,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-full-kaiten",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-port",
     "source": "plugandplay",
     "name": "PORT",
     "description": "PORT provides internet media services.",
@@ -17939,11 +17950,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-port",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-unknown-mono-revo-co-jp",
     "source": "plugandplay",
     "name": "ものレボ",
     "description": "mono-revo provide various services that support the improvement of productivity through the automation and IT.",
@@ -17976,11 +17987,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-unknown-mono-revo-co-jp",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-yourtrade",
     "source": "plugandplay",
     "name": "YourTrade",
     "description": "YourTrade helps cross-border e-commerce companies to resale unsold goods and backlogged inventory from overseas sales.",
@@ -18013,11 +18024,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-yourtrade",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-tokyo-robotics",
     "source": "plugandplay",
     "name": "Tokyo Robotics",
     "description": "Tokyo Robotics provide innovative robotic applications by both discovering and creating unknown market needs and technology seeds.",
@@ -18050,11 +18061,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-tokyo-robotics",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-jij",
     "source": "plugandplay",
     "name": "Jij",
     "description": "Jij creates quantum mechanics and information for annealing technology.",
@@ -18087,11 +18098,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-jij",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-meily",
     "source": "plugandplay",
     "name": "Meily",
     "description": "Meily is Creating a base for the minds of people who struggle with appearance.",
@@ -18124,11 +18135,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-meily",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-shippio",
     "source": "plugandplay",
     "name": "Shippio",
     "description": "Shippio is a service that enables a wide range of collective international logistics arrangements and management solutions via web.",
@@ -18161,6 +18172,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-shippio",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -18170,7 +18182,6 @@
     ]
   },
   {
-    "id": "plugandplay-ye-digital",
     "source": "plugandplay",
     "name": "YE DIGITAL",
     "description": "YE DIGITAL offers innovative IoT solutions.",
@@ -18203,11 +18214,11 @@
       "state_province": "Japan",
       "country": "United States"
     },
+    "id": "plugandplay-ye-digital",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-asterisk",
     "source": "plugandplay",
     "name": "Asterisk",
     "description": "Asterisk is a startup that has created new value for barcodes and RFID using mobile solutions and IoT.",
@@ -18240,11 +18251,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-asterisk",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-unknown-e-logit-com",
     "source": "plugandplay",
     "name": "イー・ロジット",
     "description": "No1 fulfillment service company for eCommerce companies in Japan, based on excellent logistics services",
@@ -18277,11 +18288,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-unknown-e-logit-com",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-air-trunk",
     "source": "plugandplay",
     "name": "AIR TRUNK",
     "description": "AIR TRUNK offers trunk room service that allows free pick-up and delivery at any time.",
@@ -18314,11 +18325,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-air-trunk",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-nna-japan",
     "source": "plugandplay",
     "name": "NNA JAPAN",
     "description": "NNA JAPAN is a news publishing company that provides economic and business information services.",
@@ -18351,11 +18362,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-nna-japan",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-optimind",
     "source": "plugandplay",
     "name": "OPTIMIND",
     "description": "OPTIMIND is a tech venture company from Nagoya University.",
@@ -18388,6 +18399,7 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-optimind",
     "country": "Japan",
     "alsoIn": [
       "jstartup"
@@ -18397,7 +18409,6 @@
     ]
   },
   {
-    "id": "plugandplay-kaminashi",
     "source": "plugandplay",
     "name": "Kaminashi",
     "description": "Kaminashi develops and provides site management application.",
@@ -18430,11 +18441,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-kaminashi",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-cotobadeslgn",
     "source": "plugandplay",
     "name": "Cotobadeslgn",
     "description": "Cotobadeslgn is a Manufacturing company.",
@@ -18467,11 +18478,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-cotobadeslgn",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-naoseru",
     "source": "plugandplay",
     "name": "Naoseru",
     "description": "Naoseru is a junk flea market app that specializes in buying and selling broken smartphones and other electrical devices.",
@@ -18504,11 +18515,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-naoseru",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-batonz",
     "source": "plugandplay",
     "name": "Batonz",
     "description": "Batonz provides planning, production, operation and management of M&A matching and management consulting websites using the Internet.",
@@ -18541,11 +18552,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-batonz",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-prored-partners",
     "source": "plugandplay",
     "name": "Prored Partners",
     "description": "Prored Partners is a Management consulting services.",
@@ -18578,11 +18589,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-prored-partners",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-logikura",
     "source": "plugandplay",
     "name": "Logikura",
     "description": "Logikura offers inventory management software for logistics industries.",
@@ -18615,11 +18626,11 @@
       "state_province": "Japan",
       "country": "Japan"
     },
+    "id": "plugandplay-logikura",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-kisui-tech",
     "source": "plugandplay",
     "name": "Kisui Tech",
     "description": "Creating AI robotic services that empower small-medium-sized family farmers to manage larger farms with fewer people in order to overcome the labor shortage and aging society by providing machines that can do work without needing a human operator.",
@@ -18652,11 +18663,11 @@
       "state_province": "Kansas",
       "country": "Japan"
     },
+    "id": "plugandplay-kisui-tech",
     "country": "Japan",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-mithra",
     "source": "plugandplay",
     "name": "Mithra",
     "description": "Prescriptive spend insights",
@@ -18689,11 +18700,11 @@
       "state_province": "California",
       "country": "Netherlands"
     },
+    "id": "plugandplay-mithra",
     "country": "Netherlands",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-shipbubble",
     "source": "plugandplay",
     "name": "Shipbubble",
     "description": "Shipbubble is a shipping platform that helps African retailers automate their shipping processes and improve their post-purchase experience.",
@@ -18726,6 +18737,7 @@
       "state_province": "California",
       "country": "Nigeria"
     },
+    "id": "plugandplay-shipbubble",
     "country": "Nigeria",
     "alsoIn": [
       "startupwiseguys"
@@ -18735,7 +18747,6 @@
     ]
   },
   {
-    "id": "plugandplay-expost",
     "source": "plugandplay",
     "name": "ExPost",
     "description": "EV recycling",
@@ -18768,6 +18779,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-expost",
     "country": "United States",
     "alsoIn": [
       "cdl"
@@ -18777,7 +18789,6 @@
     ]
   },
   {
-    "id": "plugandplay-phoenix-tailings-phoenixtailings-com-2",
     "source": "plugandplay",
     "name": "Phoenix Tailings",
     "description": "Phoenix Tailings eliminates hazardous mining and industrial waste by reclaiming recycled sustainable materials from mining waste.",
@@ -18810,6 +18821,7 @@
       "state_province": "",
       "country": "United States"
     },
+    "id": "plugandplay-phoenix-tailings-phoenixtailings-com-2",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -18822,7 +18834,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "plugandplay-pastel",
     "source": "plugandplay",
     "name": "Pastel",
     "description": "Agentic AI for Modern Banking Operations",
@@ -18855,11 +18866,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-pastel",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "plugandplay-field-ai-inc",
     "source": "plugandplay",
     "name": "Field AI, Inc.",
     "description": "",
@@ -18892,6 +18903,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "plugandplay-field-ai-inc",
     "firstSeen": "2026-12-04",
     "country": "United States",
     "alsoIn": []
@@ -18955,7 +18967,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vlasis Tsezos",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Panos Tsakanikas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Nychas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Skrimpas",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -18967,11 +19000,14 @@
     },
     "country": "Greece",
     "alsoIn": [
+      "alchemist",
       "startupwiseguys"
     ],
     "sameAs": [
+      "alchemist-agritrack",
       "startupwiseguys-agritrack"
-    ]
+    ],
+    "foundersFrom": "alchemist-agritrack"
   },
   {
     "id": "cdl-autozen-technology",
@@ -19235,9 +19271,9 @@
     "sameAs": [
       "500-blassa-inc"
     ],
+    "foundersFrom": "500-blassa-inc",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "500-blassa-inc"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-bluenode",
@@ -19591,9 +19627,9 @@
     "sameAs": [
       "yc-extend"
     ],
+    "foundersFrom": "yc-extend",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-extend"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-femtum",
@@ -20315,9 +20351,9 @@
       "techstars-milk-moovement",
       "sosv-milk-moovement"
     ],
+    "foundersFrom": "sosv-milk-moovement",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "sosv-milk-moovement"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-monoceros",
@@ -21380,9 +21416,9 @@
     "sameAs": [
       "yc-talyn-air"
     ],
+    "foundersFrom": "yc-talyn-air",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersFrom": "yc-talyn-air"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "cdl-tariff-sense",
