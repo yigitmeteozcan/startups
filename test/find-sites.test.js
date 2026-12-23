@@ -6,7 +6,7 @@ const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
 const { addresses, whose, findSite, findSites } = require('../src/find-sites');
-const { withFound, completeTechnoparks, asSites } = require('../src/technoparks');
+const { withFound, updateTechnoparks, completeTechnoparks, asSites } = require('../src/technoparks');
 const { foundedIn, checkSite, applyWebsites, belongs } = require('../src/websites');
 
 const PARKS = new Map([['mersin', { id: 'mersin', name: 'Mersin Technoscope', city: 'Mersin' }], ['ankara', { id: 'ankara', name: 'Teknopark Ankara', city: 'Ankara' }], ['odtu', { id: 'odtu', name: 'ODTÜ Teknokent', city: 'Ankara' }]]);
@@ -123,4 +123,24 @@ test('a LinkedIn page that starts with the one word that is the name', () => {
   assert.equal(belongs('https://www.linkedin.com/company/hal-bilgi', c), true);
   assert.equal(belongs('https://www.linkedin.com/company/halil-usta', { ...c, website: 'https://x.com' }), true === false);
   assert.equal(asSites({ companies: [{ id: '1', name: 'Dijital Varlıklar', website: 'https://a.com' }] })[0].core, '', 'a common word is no name');
+});
+
+test('a park read again: what we found ourselves stays, still marked as found', async () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'parks-'));
+  fs.mkdirSync(path.join(root, 'data'));
+  const names = ['Daka Mühendislik Ltd. Şti.', 'Beko A.Ş.', 'Ceren A.Ş.', 'Deniz A.Ş.', 'Ege A.Ş.', 'Sisord', 'Sisord Teknoloji'];
+  const parks = [{ id: 'mersin', name: 'M', city: 'Mersin', url: 'https://m.example', read: async () => names.map((legal) => ({ legal })) }];
+  const found = { 'tp-daka-m-hendislik': { url: 'https://daka.com.tr/' } };
+  const web = { 'daka.com.tr': { at: '2026-12-23', s: 'ok', f: 2015 } };
+  const go = async (now) => { await updateTechnoparks({ rootDir: root, parks, wait: 0, log: () => {}, now: new Date(now), force: true }); return completeTechnoparks(root, [], web, [], found).companies; };
+  const first = await go('2026-12-20'), second = await go('2026-12-27');
+  for (const list of [first, second]) {
+    const c = list.find((x) => x.id === 'tp-daka-m-hendislik');
+    assert.deepEqual([c.website, c.websiteFrom, c.founded, c.foundedFrom], ['https://daka.com.tr/', 'search', 2015, 'website']);
+    assert.equal(list.filter((x) => /^Sisord/.test(x.name)).length, 1, 'one firm, written twice');
+  }
+  names[0] = 'Daka Mühendislik Ltd. Şti.';
+  parks[0].read = async () => names.map((legal) => ({ legal, site: /Daka/.test(legal) ? 'https://daka.com' : '', founded: /Daka/.test(legal) ? 2014 : null }));
+  const c = (await go('2027-01-03')).find((x) => x.id === 'tp-daka-m-hendislik');
+  assert.deepEqual([c.website, c.websiteFrom, c.founded, c.foundedFrom], ['https://daka.com', undefined, 2014, undefined], 'the park says it now');
 });

@@ -335,7 +335,7 @@ function entry(parkId, raw, seenAt) {
   return { name, legalName, sector: sector || sectorFromName(legalName), sectorFrom: sector ? 'park' : 'name', website, founded: raw.founded || null, team: raw.team || null, incubator: Boolean(raw.incubator), parks: [parkId], addedAt: seenAt };
 }
 // One firm, written in ways no rule would join.
-const SAME_FIRM = { tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul' };
+const SAME_FIRM = { tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon' };
 const longKey = (c) => { const k = bare(withoutForm(c.legalName)); return SAME_FIRM[k] || (/^softtechyazilimteknolojileri/.test(k) ? 'softtechyazilimteknolojileri' : k); };
 const firstWord = (c) => bare(c.name.split(' ')[0]);
 function finder(list) {
@@ -400,6 +400,8 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
     const legalName = withoutPeople(c.legalName) || brandOf(c.legalName, c.website);
     return legalName && legalName !== c.legalName ? { ...c, legalName, name: shortName(legalName, c.website) } : c;
   });
+  // What we found out ourselves is not the park's word: completeTechnoparks adds it again.
+  before.companies = before.companies.map(({ websiteFrom, foundedFrom, ...c }) => ({ ...c, ...(websiteFrom ? { website: '' } : {}), ...(foundedFrom ? { founded: null } : {}) }));
   const today = day(now);
   if (!force && before.checkedAt && Date.parse(today) - Date.parse(before.checkedAt) < DAYS * 86400000) return before;
   if (fetchFn === fetchWithTimeout) addMissingLink();
@@ -461,9 +463,6 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
     // The same letters: how the company itself writes them (AirTies) was found out before.
     const out = { id, name: was && bare(was.name) === bare(e.name) && !/\p{Lu}{5}/u.test(was.name) ? was.name : e.name, legalName: e.legalName, parks: e.parks, sector: e.sector, sectorFrom: e.sector ? e.sectorFrom : '', website: e.website || (was && was.website) || '', founded: e.founded || (was && was.founded) || null, team: e.team || (was && was.team) || null, incubator: e.incubator, young: false, companyId, addedAt: (was && was.addedAt) || today };
     out.young = Boolean(isYoung(out, now));
-    // Found out by ourselves before, and the park still doesn't say.
-    if (was && was.websiteFrom && !e.website) out.websiteFrom = was.websiteFrom;
-    if (was && was.foundedFrom && !e.founded) out.foundedFrom = was.foundedFrom;
     return out;
   });
   // Not gone: two lines that turned out to be one firm. The old id says where it is now.
@@ -583,7 +582,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
     const s = said.get(c.id) || {};
     // The year its own site gives, where the park gives none.
     if (c.foundedFrom) { c.founded = null; delete c.foundedFrom; }
-    const f = !c.founded && s.websiteStatus === 'ok' && (websites[domainOf(c.website)] || {}).f;
+    const f = !c.founded && !['parked', 'moved'].includes(s.websiteStatus) && (websites[domainOf(c.website)] || {}).f;
     if (f) Object.assign(c, { founded: f, foundedFrom: 'website' });
     const twin = byDomain.get(domainOf(c.website));
     const about = aboutText((twin && twin.description) || s.description, c.id);

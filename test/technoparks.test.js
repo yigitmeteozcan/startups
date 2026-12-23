@@ -5,6 +5,7 @@ const os = require('os');
 const path = require('path');
 const T = require('../src/technoparks');
 const { nearby } = require('../src/near');
+const { MAILBOX } = require('../src/websites');
 
 test('technoparks: a registered name becomes a short one, and stays beside it', () => {
   const short = (legal, site) => T.entry('x', { legal, site }, '').name;
@@ -88,7 +89,7 @@ test('technoparks: one firm in two parks is one line, firms of a group stay apar
   assert.equal((await run('2026-12-20')).companies.filter((c) => !c.leftAt).length, 5);
 });
 
-test('technoparks: never among the startups, and no contact details', () => {
+test('technoparks: never among the startups, and no personal details', () => {
   const data = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'technoparks.json'), 'utf8'));
   assert.ok(data.companies.length > 2000);
   assert.equal(new Set(data.companies.map((c) => c.id)).size, data.companies.length);
@@ -97,6 +98,8 @@ test('technoparks: never among the startups, and no contact details', () => {
   assert.ok(!all.some((c) => c.id.startsWith('tp-')));
   for (const c of data.companies) {
     assert.ok(!c.companyId || ids.has(c.companyId), c.id);
+    // The one general address the company links on its own site, never a person's.
+    if (c.contactEmail) assert.match(c.contactEmail, new RegExp(`^(${MAILBOX.join('|')})@[a-z0-9.-]+$`), c.id);
     assert.doesNotMatch(`${c.name} ${c.legalName} ${c.website} ${c.description || ''}`, /\w@\w|\+90/);
   }
 });

@@ -227,7 +227,7 @@ function foundedIn(html, now = Date.now()) {
   return years.size === 1 ? [...years][0] : 0;
 }
 
-const MAILBOX = ['info', 'hello', 'contact', 'hi', 'team', 'contactus', 'office', 'hey', 'enquiries', 'inquiries', 'enquiry', 'general', 'mail', 'founders', 'sales', 'business', 'partnerships'];
+const MAILBOX = ['info', 'hello', 'contact', 'hi', 'team', 'contactus', 'office', 'hey', 'enquiries', 'inquiries', 'enquiry', 'general', 'mail', 'founders', 'sales', 'business', 'partnerships', 'bilgi', 'iletisim', 'merhaba', 'ofis', 'satis'];
 // A general address of the company, on its own domain. Never a person's.
 function mailbox(html, hosts) {
   const own = new Set(hosts.map(baseDomain));
@@ -418,7 +418,7 @@ function remember(prev, result, now = Date.now()) {
   if (result.s === 'down') {
     const since = prev && prev.bad ? prev.bad : at;
     const sure = now - Date.parse(since) >= RETRY_DAYS * 86400000;
-    return sure ? { at, s: 'down', bad: since, why: result.why } : { ...(prev || { s: 'unknown' }), at, bad: since, why: result.why };
+    return sure ? { at, s: 'down', bad: since, why: result.why, ...(prev && prev.f ? { f: prev.f } : {}) } : { ...(prev || { s: 'unknown' }), at, bad: since, why: result.why };
   }
   if (result.s === 'unknown' && prev && prev.s !== 'unknown') return { ...prev, at, why: result.why }; // blocked today: keep what we knew
   const next = { at, ...result };
@@ -534,4 +534,4 @@ function saveWebsites(rootDir, state) {
 
 const isTaken = (text) => PARKED.test(text) || TAKEN_PAGE.test(text) || CLOSED.test(text.slice(0, 400)) || BLANK.test(text);
 
-module.exports = { visit, readText, isTaken, foundedIn, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
+module.exports = { visit, readText, isTaken, foundedIn, MAILBOX, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
