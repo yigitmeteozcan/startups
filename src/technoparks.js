@@ -335,7 +335,7 @@ function entry(parkId, raw, seenAt) {
   return { name, legalName, sector: sector || sectorFromName(legalName), sectorFrom: sector ? 'park' : 'name', website, founded: raw.founded || null, team: raw.team || null, incubator: Boolean(raw.incubator), parks: [parkId], addedAt: seenAt };
 }
 // One firm, written in ways no rule would join.
-const SAME_FIRM = { tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon' };
+const SAME_FIRM = { i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon' };
 const longKey = (c) => { const k = bare(withoutForm(c.legalName)); return SAME_FIRM[k] || (/^softtechyazilimteknolojileri/.test(k) ? 'softtechyazilimteknolojileri' : k); };
 const firstWord = (c) => bare(c.name.split(' ')[0]);
 function finder(list) {
@@ -571,6 +571,8 @@ function spelled(name, texts) {
 const TEXTS = require('./data/technopark-texts.json');
 function told(id, about, texts = TEXTS) {
   const note = texts[id];
+  // A line of ours for a site that says nothing about itself: only while it says nothing.
+  if (note && note.en && !note.was && !about) return { description: note.en };
   if (!note || !about.startsWith(note.was)) return about ? { description: about } : {};
   if (note.drop) return {};
   if (!note.en) return { description: about };
@@ -597,7 +599,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
   applyWebsites(sites, websites);
   const said = new Map(sites.map((c) => [c.id, c]));
   const raised = matchRounds(data.companies, rounds);
-  data.companies = data.companies.map(({ description, descriptionOriginal, linkedin, twitter, contactEmail, websiteStatus, raised: _, ...c }) => {
+  data.companies = data.companies.map(({ description, descriptionOriginal, linkedin, twitter, contactEmail, websiteStatus, kind, raised: _, ...c }) => {
     const [last] = raised.get(c.id) || [];
     const s = said.get(c.id) || {};
     // The year its own site gives, where the park gives none.
@@ -609,7 +611,10 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
     const about = aboutText((twin && twin.description) || s.description, c.id);
     return {
       ...c,
-      name: spelled(shout(withoutForm(c.legalName)) ? c.name.split(' ').map((w) => (KNOWN.has(bare(w)) && w === w.toUpperCase() ? KNOWN.get(bare(w)) : latin(w))).join(' ') : c.name, [twin && twin.name, s.description, last && last.company]),
+      // Known by another name than the registered one: "Param", not "Turk Elektronik".
+      name: (TEXTS[c.id] || {}).name || spelled(shout(withoutForm(c.legalName)) ? c.name.split(' ').map((w) => (KNOWN.has(bare(w)) && w === w.toUpperCase() ? KNOWN.get(bare(w)) : latin(w))).join(' ') : c.name, [twin && twin.name, s.description, last && last.company]),
+      // A university, an association, a café: in the park's list, but no company to back.
+      ...((TEXTS[c.id] || {}).kind ? { kind: TEXTS[c.id].kind } : {}),
       companyId: twin ? twin.id : '',
       young: Boolean(isYoung(c, data.checkedAt)),
       ...sectorToday(c),

@@ -163,6 +163,8 @@ test('technoparks: a line in English for a Turkish page, nothing for an empty on
   assert.deepEqual(T.told('b', 'Welcome to our page', texts), {});
   assert.deepEqual(T.told('c', '', texts), {});
   assert.deepEqual(T.told('d', 'Studio led by a person', { d: { was: 'Studio', en: 'Music studio.', alone: true } }), { description: 'Music studio.' });
+  assert.deepEqual(T.told('e', '', { e: { en: 'Digital bank.' } }), { description: 'Digital bank.' }, 'a line of ours while the site says nothing');
+  assert.deepEqual(T.told('e', 'We are a bank', { e: { en: 'Digital bank.' } }), { description: 'We are a bank' });
   assert.deepEqual(T.sectorToday({ id: 'a', sector: 'Software', sectorFrom: 'park' }, texts), { sector: 'Food & Agriculture', sectorFrom: 'website' });
   assert.deepEqual(T.sectorToday({ id: 'x', sector: 'Defence', sectorFrom: 'park' }, texts), {});
   assert.deepEqual(T.sectorToday({ id: 'x', legalName: 'ACME SİBER GÜVENLİK A.Ş.', sector: 'Software', sectorFrom: 'name' }, texts), { sector: 'Cyber Security', sectorFrom: 'name' });
@@ -173,7 +175,9 @@ test('technoparks: the lines written by hand are complete and carry no contact d
   const sectors = new Set(Object.values(texts).map((t) => t.sector).filter(Boolean));
   assert.ok(sectors.size < 20, [...sectors].join(', '));
   for (const [id, t] of Object.entries(texts)) {
-    assert.ok(t.was && (t.en || t.drop || t.sector), id);
+    // Without `was` a line stands while the site says nothing; hiding a text always needs the text.
+    assert.ok(t.was ? t.en || t.drop || t.sector : !t.drop && (t.en || t.sector || t.name), id);
+    assert.ok(!t.kind || ['institution', 'service'].includes(t.kind), id);
     if (t.en) assert.match(t.en, /^[^@]{5,170}[.!]$/, id);
     assert.doesNotMatch(t.en || '', /\+90|\b0\d{3} \d{3}/, id);
   }
