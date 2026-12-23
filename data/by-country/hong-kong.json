@@ -280,6 +280,7 @@
     "source": "yc",
     "name": "9gag",
     "description": "Make the world happier. 9GAG is the global cross-platform entertainment media network.",
+    "oneLiner": "Make the world happier.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/740a3abe05919cd6bb1c955dbff43d4c41dbb1d3.png",
     "website": "http://9gag.com",
     "sourceUrl": "https://www.ycombinator.com/companies/9gag",
@@ -352,7 +353,6 @@
       "500"
     ],
     "founded": 2007,
-    "oneLiner": "Make the world happier.",
     "sameAs": [
       "500-9gag"
     ],
@@ -417,12 +417,16 @@
     "country": "Hong Kong",
     "alsoIn": [],
     "founded": 2014,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "teamnote.ai",
     "wikidata": "Q22909286"
   },
   {
     "source": "yc",
     "name": "Branch8",
     "description": "Branch8 offers e-commerce sellers access to a single platform that lets them list their products across a wide swath of e-commerce sites.",
+    "oneLiner": "Branch8 helps sellers to list and manage products on e-commerce…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8406b479dfebaf22cad2cd5f8b799ff051fe87e1.png",
     "website": "https://www.branch8.com",
     "sourceUrl": "https://www.ycombinator.com/companies/branch8",
@@ -468,7 +472,8 @@
     "id": "yc-branch8",
     "country": "Hong Kong",
     "alsoIn": [],
-    "oneLiner": "Branch8 helps sellers to list and manage products on e-commerce…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -529,6 +534,8 @@
     "country": "Hong Kong",
     "alsoIn": [],
     "founded": 2014,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q22095813"
   },
   {
@@ -585,12 +592,15 @@
     "id": "yc-aurabeat",
     "country": "Hong Kong",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "DimOrder",
     "description": "Toast for Southeast Asia. DimOrder - Restaurant POS system for Southeast Asia",
+    "oneLiner": "Toast for Southeast Asia",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a0a68dcf9898cd2ec07ae77181dd232dfe03396f.png",
     "website": "https://dimorder.com",
     "sourceUrl": "https://www.ycombinator.com/companies/dimorder",
@@ -648,7 +658,6 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Brad Flora",
-    "oneLiner": "Toast for Southeast Asia",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@dimorder.com"
@@ -657,6 +666,7 @@
     "source": "yc",
     "name": "General Learning",
     "description": "AI tutors for students. General Learning builds AI-powered learning platforms for the world's major curricula.",
+    "oneLiner": "AI tutors for students.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c81f81e9e5f5c52a1f75270cb3b6af99f88496e.png",
     "website": "https://generallearning.com",
     "sourceUrl": "https://www.ycombinator.com/companies/general-learning",
@@ -719,7 +729,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
-    "oneLiner": "AI tutors for students.",
     "latestNews": {
       "title": "RevisionDojo (formerly StudyDojo) raises $3.4M to supercharge AI-first learning | RevisionDojo",
       "url": "https://www.revisiondojo.com/fundraise",
@@ -822,10 +831,12 @@
     "id": "500-appionics",
     "country": "Hong Kong",
     "alsoIn": [
+      "aef",
       "plugandplay"
     ],
     "sameAs": [
-      "plugandplay-animoca-brands"
+      "plugandplay-animoca-brands",
+      "aef-animoca-brands"
     ]
   },
   {
@@ -937,7 +948,12 @@
     },
     "id": "500-daydaycook",
     "country": "Hong Kong",
-    "alsoIn": [],
+    "alsoIn": [
+      "aef"
+    ],
+    "sameAs": [
+      "aef-daydaycook"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1047,6 +1063,8 @@
     "id": "500-eventxtra",
     "country": "Hong Kong",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q101054129",
     "founded": 2012,
     "foundedVia": "Wikidata"
@@ -1163,7 +1181,12 @@
     },
     "id": "500-grana",
     "country": "Hong Kong",
-    "alsoIn": [],
+    "alsoIn": [
+      "aef"
+    ],
+    "sameAs": [
+      "aef-grana"
+    ],
     "wikidata": "Q22908739",
     "founded": 2014,
     "foundedVia": "Wikidata"
@@ -1641,6 +1664,65 @@
   },
   {
     "source": "500",
+    "name": "Shopline",
+    "description": "Developer of a DIY e-commerce platform designed to create online shops for merchants in Asia. The company's e-commerce platform allows merchants to apply for one free custom domain for their shop and provides professional and well-designed to customize their storefront, enabling them to launch an online shop in minutes, no coding required.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/72075c38-4c1a-4b81-b550-173afb641c20.png",
+    "website": "https://shoplineapp.com",
+    "location": "Hong Kong",
+    "region": "Latin America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2014,
+    "program": "GA 10",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Fiona Lau",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Raymond Yip",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tony Wong",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/shopline",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Cayman Islands"
+    },
+    "id": "500-shopline",
+    "country": "Hong Kong",
+    "alsoIn": [
+      "aef"
+    ],
+    "sameAs": [
+      "aef-shopline"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "500",
     "name": "Prenetics",
     "description": "Developer of a pharmacogenomics platform designed to offer personalized, predictive and preventive treatments. The company's pharmacogenomics platform offers a health-coaching application that provides individuals with a DNA profile in order to facilitate optimal diet, fitness and response to drugs and enables them to understand their genetic risk of common health conditions such as Type 2 Diabetes, High Blood Pressure and High Cholesterol, enabling physicians to help patients identify the right drug, right dosage and to list out potential adverse drug effects (ADEs), based on one's genetic profile platform.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/e17a1a96-4df4-4a60-a633-e41e847d4427.png",
@@ -1689,7 +1771,12 @@
     },
     "id": "500-prenetics",
     "country": "Hong Kong",
-    "alsoIn": [],
+    "alsoIn": [
+      "aef"
+    ],
+    "sameAs": [
+      "aef-prenetics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q50040534",
@@ -2482,6 +2569,65 @@
   },
   {
     "source": "plugandplay",
+    "name": "Animoca Brands",
+    "description": "Animoca Brands focuses on driving digital property rights via NFTs and gaming to help build the open metaverse.",
+    "logo": "https://cdn.playbook.vc/media/thumbnails/animoca.jpg?Expires=1763935388&Signature=UVJpP20dhxg97C1dhSyt3~WZsYiZBY0g9utl2AMcxbV-os~5aIRM7jIZ2~dmnOTJHPsIYOIkswYdZfOjn7tI8toVBNYXjfOzsB6xaVDDBnGt2ulC6x85o1CcFiWsQg7im3gyUZKThygt~nhB8jdgXv-Awi2fWc3D0PrwHd-4JPa7hGPN0PcqIxnjJ0BmUD~zR1ggjGzmN99GQiDCKNlV6b4gmuuQsyHdFxpX0rPoyZ7ZtBdAo~3jNwnazlxp5U86Z0RI8hs2y2R1iQ0jIJMk-TzAGP~XhUH9ayIN42qTocy4BkXbWW99akfGq7yFFIwshKTfkGTCXnxpPi9Lytx44w__&Key-Pair-Id=K1EZH924FG48TE",
+    "website": "https://animocabrands.com",
+    "location": "Hong Kong",
+    "region": "Asia",
+    "subregion": "",
+    "tags": [
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Yat Siu",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "David Kim",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/animoca-brands",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/animoca-brands-corporation"
+    },
+    "extra": {
+      "city": "Silicon Valley",
+      "state_province": "California",
+      "country": "China"
+    },
+    "id": "plugandplay-animoca-brands",
+    "country": "Hong Kong",
+    "alsoIn": [
+      "500",
+      "aef"
+    ],
+    "sameAs": [
+      "500-appionics",
+      "aef-animoca-brands"
+    ],
+    "foundersFrom": "aef-animoca-brands",
+    "wikidata": "Q4765195",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "source": "plugandplay",
     "name": "Belun Technology",
     "description": "Belun Technology makes a wearable device for monitoring users' health while sleeping.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/i4fd5kkv6tzogso9oqap_sFQgrvD.png?Expires=1748966302&Signature=O4WSBaF1FC0D78ONsbO8SGgL0G21ZR4Q83rrUaGEea7IYSY9kTCxs-kaJMIJQniIUKzZCiZeRnzQ7ErENseE9ZgSgETCzr1L10YvbKqZgNGXn1OSr57h40tWW~xEdEiCq9RRGiifLDWcMpDFEElbgVjKOaWrc3~KAYEm~RDOcnY1bC-3zIk5KGhnzQ8k3FkqscNrV96kymM5z59pPR5tA1SQwW7B6L9XCJXZF9~3~kecnLObqULPvDHKcxe6wWMFeCNnbIgxXxWV46AndWxOcPtFsko58nfBpQ5ugxjzEv8Ohk0ocoSbjvp5kyoOcxA8uV90GF0ml7sWc3PAjAI5jA__&Key-Pair-Id=K1EZH924FG48TE",
@@ -2549,7 +2695,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tu Hau Kwan Patrick",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Chu Hin Ching Alex",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ho Chun Ting Eugene",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -2563,7 +2725,13 @@
     },
     "id": "plugandplay-dayta-ai",
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [
+      "aef"
+    ],
+    "sameAs": [
+      "aef-dayta-ai"
+    ],
+    "foundersFrom": "aef-dayta-ai"
   },
   {
     "source": "plugandplay",
@@ -2642,7 +2810,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Calvin Sio",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Bob Lei",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Fever Chu",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jay Chan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -2656,7 +2845,67 @@
     },
     "id": "plugandplay-zence-object-tech",
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [
+      "aef"
+    ],
+    "sameAs": [
+      "aef-chazence"
+    ],
+    "foundersFrom": "aef-chazence"
+  },
+  {
+    "source": "plugandplay",
+    "name": "Great Bay Bio 大湾生物",
+    "description": "By utilizing AI and other cutting-edge technologies, GBB aims to address the challenges of long timelines, high costs, and low success rates in drug development.",
+    "logo": "https://cdn.playbook.vc/media/thumbnails/r55bmt1xeamgrjlxuzbl?Expires=1754020728&Signature=MXLg6bgbFe8mM2jzcm8R8O8P~obAYLQZXmE~cHge8RZShUoZBdbVVb49Y3O7x2Kv8vVXcbUdOrqU2jCfM4S5jf46BT3YfI7vskREznLMgXfjXEp0JLRpa4zElMY3TaPl3SXMubXRC8Pmh3gc5VzcjKF5AD~qddNktENDgXt4LeG0k92IMmqdXsz2BAJOCBGcTqyOPVTst8RH4zRhALjCGDjs063elEESXhJkge24t3H7W09AsD9~r2CUHGSf3HjHE0RPlzjkS-gxpzzgXU~NTS-aORs4nhfXfjmQhb44b4wg~4-chbAUl6USv8AP2GkGv0oojmsZoSJXatV9uP0tXA__&Key-Pair-Id=K1EZH924FG48TE",
+    "website": "https://greatbay-bio.com/",
+    "location": "Hong Kong",
+    "region": "Asia",
+    "subregion": "",
+    "tags": [
+      "Global Overseas Acceleration & Learning (GOAL)"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kingsley Leung",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Chen",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Silicon Valley",
+      "state_province": "California",
+      "country": "China"
+    },
+    "id": "plugandplay-great-bay-bio",
+    "country": "Hong Kong",
+    "alsoIn": [
+      "aef"
+    ],
+    "sameAs": [
+      "aef-great-bay-bio"
+    ],
+    "foundersFrom": "aef-great-bay-bio"
   },
   {
     "source": "plugandplay",
@@ -2882,6 +3131,60 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
+    "source": "sosv",
+    "name": "viAct.ai",
+    "description": "Automate construction monitoring through AI computer vision",
+    "logo": "https://res.cloudinary.com/sosv-development/image/upload/v1781223644/fl4vicqfmgxbqtgq3kwo.png?_a=BACMTiGT",
+    "website": "http://www.viact.ai",
+    "sourceUrl": "https://sosv.com/company/viactai/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI & Machine Learning"
+    ],
+    "year": 2019,
+    "program": "Orbit Startups - Chinaccelerator 16",
+    "programSlugs": [
+      "sosv"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "stage": "Seed",
+    "teamSizeRange": "2-10",
+    "totalRaised": 250000,
+    "founders": [
+      {
+        "name": "Gary Ng",
+        "role": "CEO",
+        "linkedin": "https://linkedin.com/in/gary-ng-86323b32",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1570269816/nx9ipslqptd27nchddya.jpg?_a=BACMTiGT"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/viactai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/customindz"
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "sosv-viact-ai",
+    "country": "Hong Kong",
+    "alsoIn": [
+      "aef"
+    ],
+    "sameAs": [
+      "aef-viact"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
     "source": "sparklabs",
     "name": "ZhenHub",
     "description": "ZhenHub provides a platform that allows users to execute logistics operations with a single click, making global e-commerce easier and more accessible. Through the 'sharing economy,' ZhenHub offers an affordable logistics solution that makes use of available s",
@@ -2912,7 +3215,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/zhenhub/",
-      "twitter": "",
+      "twitter": "https://x.com/zhenhub",
       "facebook": "https://www.facebook.com/zhenhub",
       "crunchbase": ""
     },
@@ -2921,7 +3224,10 @@
     },
     "id": "sparklabs-zhenhub",
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@zhenhub.com"
   },
   {
     "source": "founderinstitute",
@@ -3093,5 +3399,2459 @@
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "vidilabs.ai",
     "contactEmail": "info@vidilabs.ai"
+  },
+  {
+    "id": "aef-onedegree",
+    "source": "aef",
+    "name": "OneDegree",
+    "description": "Founded in 2016, AI Financial Technology Holding Company (“OneDegree”) is backed by renowned investors including BitRock Capital, Cyberport Macro Fund, Cathay Venture and Alibaba Entrepreneurs Fund. OneDegree Hong Kong Limited and OneDegree Global Limited are both subsidiaries of OneDegree. OneDegree Hong Kong Limited is the first TechInsurer authorized to operate as a virtual general insurer in Hong Kong. Our mission is to set new standards for insurance that put customers first. We partner with leading reinsurance companies including Munich Re and Scor Re.",
+    "logo": "",
+    "website": "http://www.onedegree.hk",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/85",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2018,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2016,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Alvin Kwock",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Alex Leung",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-aitrasound-medical",
+    "source": "aef",
+    "name": "Aitrasound Medical",
+    "description": "Aitrasound Medical Group was established in 2012 and focused on creating innovative 3D medical ultrasound imaging equipment solutions. It is an innovative company focusing on medical imaging equipment research and development, production, marketing and sales. Scolioscan is the world’s first and the only ultrasound scoliosis assessment system, and it has more than 26 clusters of patents,total number of patents over 100.",
+    "logo": "",
+    "website": "http://www.scolioscan.com/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/119",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2023,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2012,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "ZHENG Yongping",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "HAN Mingzhu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-animoca-brands",
+    "source": "aef",
+    "name": "Animoca Brands",
+    "description": "Animoca Brands, a Deloitte Tech Fast winner and ranked in the Financial Times list of High Growth Companies Asia-Pacific 2021, is a leader in digital entertainment, blockchain, and gamification that is working to advance digital property rights and contribute to the establishment of the open metaverse.",
+    "logo": "",
+    "website": "http://www.animocabrands.com/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/116",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2014,
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Yat Siu",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "David Kim",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/animoca-brands",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/animoca-brands-corporation"
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": [
+      "500",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "500-appionics",
+      "plugandplay-animoca-brands"
+    ],
+    "wikidata": "Q4765195"
+  },
+  {
+    "id": "aef-aqumon",
+    "source": "aef",
+    "name": "Aqumon",
+    "description": "AQUMON is a leading startup in the FinTech space. Through our algorithm-based robo (investment) advisor, we are able to provide intelligent, automated and tailor-made investment portfolio management services directly to Hong Kong investors. Since our launch, we have partnered with 60+ financial institutional, including ChinaAMC, BOCI and CMB Wing Lung Bank. AQUMON is one of the first robo advisors in Hong Kong to be fully licensed by the Securities and Futures Commission of Hong Kong and the U.S. Securities and Exchange Commission.",
+    "logo": "",
+    "website": "http://www.aqumon.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/9",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2015,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kelvin Lei",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Don Huang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-atom-semiconductor",
+    "source": "aef",
+    "name": "Atom Semiconductor",
+    "description": "Atom Semiconductor is an IC design company specialising in analog signal-chain integrated chips originated from HKUST and with headquarters in Hong Kong Science Park. Currently, Atom has established itself both in Hong Kong and in Shenzhen, where they have highly technical teams to address customers’ demands. After years of cutting-edge research at HKUST, Atom has accumulated a wide range of tools, technologies and patents that allows them to design ICs that meet the highest international standards.",
+    "logo": "",
+    "website": "http://www.atom-semiconductor.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/92",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Semiconductors"
+    ],
+    "year": 2020,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2020,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "George Yuan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-avaron-technologies",
+    "source": "aef",
+    "name": "Avaron Technologies",
+    "description": "Avaron offers AI-powered turnkey product solutions for Smart Building and Smart Mobility applications. Utilizing green technologies and a proprietary Smart Neural Optical Sensing Network, the solutions measure a wide range of parameters with enhanced sensitivity to accomplish effective predictive monitoring of mission-critical components used in elevators, escalators, air-conditioners and fire detection.",
+    "logo": "",
+    "website": "http://www.avarontechs.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/75",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "IoT",
+      "Real Estate"
+    ],
+    "year": 2020,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "H.Y. Tam",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jonathan Chee",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-big-bang-academy",
+    "source": "aef",
+    "name": "Big Bang Academy",
+    "description": "Big Bang Academy is an edtech media company revolutionaizing how children learn science. With their innovative hybrid learning technology, children of age 3-12 can learn STEAM in an effective and engaging way anytime, anywhere. Big Bang Academy produces in-house IP content combining with their award-winning curriculum, e-learning platform and hands-on science kit to deliver an all-in-one solution for schools and students around the globe.",
+    "logo": "",
+    "website": "http://www.bigbangacademyhk.com/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/102",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education"
+    ],
+    "year": 2021,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2020,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Sarah Tong",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nixon Chan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-biomed-technology",
+    "source": "aef",
+    "name": "BioMed Technology",
+    "description": "Established in Sept 2018, BioMed was founded by a dedicated team of medical specialists, university professors, scientific researchers and healthcare professionals, pioneering the provision of gut microbiome-based intervention for wellness and disease prevention. BioMed is committed to promoting knowledge and practice of personalised microbiome health management based on a body of science which has been built over the past decade for the benefit of reducing or even preventing certain conditions or diseases.",
+    "logo": "",
+    "website": "http://biomed.hk",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/118",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": "",
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2018,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Vincent Tsang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-chazence",
+    "source": "aef",
+    "name": "Chazence",
+    "description": "Sustainable Production Methods Using Recycled Materials in the East Zence Object Technology is an innovative company dedicated to solving global waste problems. Based in important cities in Asia, we develop technological innovation to transform inconspicuous waste materials, such as bamboo, chaff, straws, tea residue, Chinese herbal medicine residue, and more, into genuine Eastern eco-friendly materials that integrate into people's daily lives. Our representing product is \"Chazence,\" a sustainable, versatile, and mass-producible Eastern eco-friendly material.",
+    "logo": "",
+    "website": "http://www.zenceobject.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/123",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cleantech"
+    ],
+    "year": 2023,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Calvin Sio",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Bob Lei",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Fever Chu",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jay Chan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Hong Kong",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-zence-object-tech"
+    ]
+  },
+  {
+    "id": "aef-clearbot",
+    "source": "aef",
+    "name": "Clearbot",
+    "description": "Clearbot is a battery powered, autonomous robot that helps automate marine services with ZERO emissions. Equipped with an AI system onboard, Clearbot collects data and provides analytics simultaneous to performing tasks such as pollution recovery, goods delivery, surveillance, rescue etc. With Clearbot’s system, we can improve safety, sustainability and cost efficiency in the marine services industry without changing existing processes. and the winner of both JUMPSTARTER 2022 Global Pitch Competition and JUMPSTARTER 2020 IdeaPOP!.",
+    "logo": "",
+    "website": "http://www.clearbot.org",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/110",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cleantech"
+    ],
+    "year": 2022,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Sidhant Gupta",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Utkarsh Goel",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-cloudbreakr",
+    "source": "aef",
+    "name": "Cloudbreakr",
+    "description": "Cloudbreakr is a big data and AI-powered media analytics company, with business operations in Hong Kong, Taiwan, Malaysia and Thailand. Utilizing the latest marketing technology applications and integrated solutions, Cloudbreakr provides international clients with influencer and content discovery tool, customized analysis report and influencer marketing strategy. It also offers its platform solutions to marketers around the regions.",
+    "logo": "",
+    "website": "http://www.cloudbreakr.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/52",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "SaaS"
+    ],
+    "year": 2018,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2015,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Edwin Wong",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Rudy Chan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Leo Siu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-viact",
+    "source": "aef",
+    "name": "viAct",
+    "description": "Granted Top 100 Global ConTech startups by Buildworld and PwC in 2019, viAct is Asia’s first AI monitoring integration platform for the construction industry. viAct’s proprietary vision cloud platform connects all types of IP cameras to automate construction monitoring in real time in order to help the government, property developers and construction enterprises to improve safety, increase productivity and profitability.",
+    "logo": "",
+    "website": "http://www.viact.ai",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/65",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "SaaS"
+    ],
+    "year": 2019,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Gary Ng",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/viactai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/customindz"
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-viact-ai"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "aef-echox-technology",
+    "source": "aef",
+    "name": "EchoX Technology",
+    "description": "EchoX Technology Limited is a Hong Kong-based startup that aims to make ultrasound imaging an accessible and ubiquitous tool for the medical industry to solve common and everyday problems in healthcare. The founding team consists of experts in different fields, including medical imaging analysis and deep learning, mathematical algorithms, optimization and ultrasound imaging techniques.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/66",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare"
+    ],
+    "year": 2019,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Sun Xiao Fei",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Guo Weiwei",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Li Dan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-ecoinno",
+    "source": "aef",
+    "name": "Ecoinno",
+    "description": "Ecoinno transforms natural plant fibres into Green Composite MaterialTM with remarkable functionalities. We develop proprietary industrial processes to produce market-specific, versatile commercial GCMTM products which are clean, free from toxic chemicals. We are a multi-disciplinary team of dedicated young engineers, scientists and technicians who possess both high skills and entrepreneurial spirit in equal measure. Committed to re-industrialize Hong Kong’s industries and upgrade its technology status internationally.",
+    "logo": "",
+    "website": "http://www.ecoinno.com.hk",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/86",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cleantech"
+    ],
+    "year": 2020,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2015,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "George Chen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Vivian Chang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-fano-labs",
+    "source": "aef",
+    "name": "Fano Labs",
+    "description": "Fano Labs is an AI company headquartered in Hong Kong specialised in Speech Recognition, Natural Language Processing, and Voice Biometrics technologies. Focusing in a variety of languages, dialects and mixed languages, specially Cantonese and languages in Southeast Asia, our solutions help enterprises from various sectors with customer service, compliance and other lines of business.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/90",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2020,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2015,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Miles Wen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Victor O.K. Li",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-forkast",
+    "source": "aef",
+    "name": "Forkast",
+    "description": "Founded in 2018, Forkast.News is a digital media platform covering all things blockchain and emerging technology at the intersection of business, economy, and finance. From Asia, to the world. Led by former Bloomberg TV anchor Angie Lau, Forkast.News is an authority in this space and has interviewed a number of blockchain leaders such as Vitalik Buterin, Joseph Lubin, CZ, Roger Ver, Tim Draper, and have partnered with some organizations like OECD, World Economic Forum, IBM, EY, and more -- to elevate conversations about blockchain and emerging tech.",
+    "logo": "",
+    "website": "http://www.forkast.news",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/95",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media"
+    ],
+    "year": 2021,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2018,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Angie Lau",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sarah Chang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-geneditbio",
+    "source": "aef",
+    "name": "GenEditBio",
+    "description": "We are a clinical-stage biotechnology startup company specializing in CRISPR-based precision genome editing medicine. We focus on delivering affordable one-and-done in-body “DNA surgery” for genetic diseases with unmet needs.",
+    "logo": "",
+    "website": "https://www.geneditbio.com/home",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/134",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare"
+    ],
+    "year": 2024,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Zongli ZHENG",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Tian ZHU",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-gense-technologies",
+    "source": "aef",
+    "name": "Gense Technologies",
+    "description": "Gense offers an affordable and portable self-help medical imaging device for in-depth health monitoring and preventive screening at home and clinics. The device targets some of the costliest diseases’ early detection and chronic disease monitoring, specifically in lung, liver, kidney and more Developed as a home-based medical imaging modality to assist telemedicine, the imaging scan can be self-administrable by users without any medical training. It is also powered by cloud-based machine learning algorithms to generate screening results in real-time.",
+    "logo": "",
+    "website": "http://www.gensetechnologies.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/108",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": "",
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2017,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Pak Heng Justin CHAN",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Russell Wade CHAN",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Chung San WONG",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-great-bay-bio",
+    "source": "aef",
+    "name": "Great Bay Bio",
+    "description": "Headquartered in Hong Kong, GBB is a high-tech enterprise dedicated to applying artificial intelligence and other cutting-edge technologies to CMC (Chemistry, Manufacturing, Control) for development of biopharmaceuticals and other blue ocean bio-products (such as cell therapy), ultimately solving numerous pain points of CMC development, including high failure rates, long development timeline and high costs. Since the company’s establishment, it has obtained massive data from conventional biologics development in its 3100 m2 CMC facilities in Dongguan, PRC.",
+    "logo": "",
+    "website": "http://www.greatbay-bio.com/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/91",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech"
+    ],
+    "year": 2021,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kingsley Leung",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Chen",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-great-bay-bio"
+    ]
+  },
+  {
+    "id": "aef-immuno-cure",
+    "source": "aef",
+    "name": "Immuno Cure",
+    "description": "Immuno Cure Holding Limited is a clinical-stage biotechnology group based in the Hong Kong Science Park, focusing on the innovative DNA vaccines, antibody and immunotherapies to fight cancers, inflammations, and infectious diseases. “ PD-1-enhanced DNA Vaccine Platform ” was licensed in from HKU. Comparing with traditional vaccines and mRNA vaccines, our DNA vaccines has numerous advantages such as excellent immunogenicity, safety, rapid vaccine design and manufacture, and high stability at 4 &deg;C for easy storage and transport.",
+    "logo": "",
+    "website": "https://immunocure.hk/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/124",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech"
+    ],
+    "year": 2023,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2015,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Zhiwei Chen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Percy Cheng",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Xia Jin",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Andy Wong",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom Lau",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Peter Tang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-isbim",
+    "source": "aef",
+    "name": "isBIM",
+    "description": "A Digital-Built Leader Since 2010 isBIM is a construction technology leader that offers a wide spectrum of digital-build solutions, backed by MTR Lab, a wholly owned subsidiary of MTR Corporation, Gobi Partners GBA, the sole general partner (GP) of the Alibaba Hong Kong Entrepreneurs Fund (AEF) as well as the AEF Greater Bay Area Fund (AEF GBA Fund), and C Cheng Holdings Limited (HKEX Stock Code: 1486).",
+    "logo": "",
+    "website": "http://www.isbim.com.hk/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/122",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Real Estate",
+      "SaaS"
+    ],
+    "year": 2022,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2010,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Elvis Li",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-kickscrew",
+    "source": "aef",
+    "name": "KicksCrew",
+    "description": "KICKS CREW is a leading global platform for authentic athletic footwear and sportswear. The company has a unique cross-border B2B2C business model (FarFetch model) that enables retailers and platform sellers to reach a global audience without worries of a own D2C business. We have a 70% USA demand whilst leveraging 90% APAC supply, a true demonstration of our global supply excellence. The company has 5 offices, Los Angeles, Tokyo, Shanghai, Hong Kong and Taiwan. Our Mission is to democratize sneaker culture, making it inclusive and accessible to all consumers and global taste differences.",
+    "logo": "",
+    "website": "http://www.kickscrew.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/100",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2022,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2021,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Johnny Mak",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ross Adrian Yip",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Gary Hui",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-panopticai",
+    "source": "aef",
+    "name": "PanopticAI",
+    "description": "At PanopticAI, we innovate to empower everyone to take charge of their health—especially the lower income brackets and other vulnerable segments across the globe—for a safe, healthy and productive environment in every city, workplace and home. To this end, we are building cutting-edge solutions that are globally recognised for innovation, scientific achievement and accuracy. Our goal is to be universally trusted as the go-to option by businesses as well as consumers looking to reach their full health potential.",
+    "logo": "",
+    "website": "http://www.panoptic.ai",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/115",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2022,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2020,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kyle Wong",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nick Chin",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Teric Chan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Richard So",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-pokeguide",
+    "source": "aef",
+    "name": "Pokeguide",
+    "description": "Pokeguide Limited provides a geographical smart city solution for the general public, consumer brands, shopping malls and merchants. The Pokeguide app was launched in several major cities in the world with hundreds of thousands of downloads, serving users with AI and VR technologies, making it a widely acclaimed app across cities.",
+    "logo": "",
+    "website": "http://www.pokeguide.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/68",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Real Estate"
+    ],
+    "year": 2019,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Brian Hui",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Andre Hui",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ian Fung",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-preface",
+    "source": "aef",
+    "name": "Preface",
+    "description": "Preface is a global tech-enabling company. We create and deliver scalable, relevant, and customized technology education content and unique experiences through a Learning-On-Demand model. Through demystifying the latest technology knowledge and transforming it into bite-sized content, we empower learners worldwide to excel in the emerging Web 3.0 era. Preface is comprised of two business entities - Preface and Preface Coffee & Wine. As part of the larger Preface ecosystem, the two branches work complementarily to showcase how tech and learning can be infused into daily life and the community.",
+    "logo": "",
+    "website": "http://www.preface.ai/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/103",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education"
+    ],
+    "year": 2021,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2018,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Tommie Lo",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-qooapp",
+    "source": "aef",
+    "name": "QooApp",
+    "description": "QooApp is a professional platform specializing in anime games and otaku cultures. Our goals are to create a virtual haven for all ACG lovers to discover new games and series and share the things that they love with kindred spirits around the world. QooApp is not only a game store but also a media platform, a game publisher, an offline event organizer, and most of all, an active online community that evolves according to gamers’ needs, creating new dimensions breaking gaming experiences for gamers across the world.",
+    "logo": "",
+    "website": "http://www.qoo-app.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/14",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2014,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Stephen Po",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Lisa Chen",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-qupital",
+    "source": "aef",
+    "name": "Qupital",
+    "description": "As a leading e-commerce financing platform in Asia, Qupital aims to provide different e-commerce sellers with financing solutions that are lower cost and more efficient and easier to apply through the empowerment of financial technology. Qupital enables e-commerce clients to connect to professional investors through the platform for financing transactions. On the one hand, it allows e-commerce merchants to gain access to financing.",
+    "logo": "",
+    "website": "http://qupital.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/8",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2016,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Andy Chan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Winston Wong",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-raspect",
+    "source": "aef",
+    "name": "RaSpect",
+    "description": "RaSpect is an AI deep tech company for smart city solution, with a vision to create a safer, smarter and greener society through AI inspection, IoT sensing and predictive maintenance technology solutions. RaSpect builds patented safety AI technology especially for smart buildings and smart infrastructure. RaSpect offers AI SaaS solutions as well as AI services for property owners, property management companies and government.",
+    "logo": "",
+    "website": "https://raspect.ai",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/69",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Real Estate"
+    ],
+    "year": 2018,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Harris Sun Chi Chun",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-realeague",
+    "source": "aef",
+    "name": "Realeague",
+    "description": "Realeague, founded in 2023 in Hong Kong, is an innovative sports entertainment brand dedicated to the next generation of basketball fans in Asia. It plans to launch a brand-new East Asia regional professional basketball competition with participating teams from Greater China, Japan and Korea.",
+    "logo": "",
+    "website": "http://www.projectreal.team/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/129",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2024,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jay Jintian Li",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-welab",
+    "source": "aef",
+    "name": "WeLab",
+    "description": "WeLab is a leading fintech company in Asia with one of the first virtual banks established in Hong Kong. WeLab provides financial services by creating seamless digital experiences to over 42 million users across Hong Kong, Mainland China, and Indonesia. WeLab was named in a KPMG-sponsored report as one of the top 100 FinTech companies in the world – #23 globally and #6 in China. WeLab was ranked #1 as the “2020 Growth Champions of the Greater Bay Area” in a report by SCMP.",
+    "logo": "",
+    "website": "http://WeLab.co",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/13",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2013,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Simon Loong",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-wristcheck",
+    "source": "aef",
+    "name": "Wristcheck",
+    "description": "Wristcheck was founded by Austen Chu & Sean Wong, two die-hard watch lovers who have personally experienced the frustrations of the traditional grey market – Wristcheck is a holistic watch platform aiming to revolutionize the way people buy and sell watches. The first technology-driven marketplace to operate on the pillars of trust and transparency, users can buy or consign watches safely and securely: Wristcheck works directly with brands for authentication as an additional layer of buyer protection.",
+    "logo": "",
+    "website": "http://wristcheck.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/114",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2022,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2020,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Austen Chu",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sean Wong",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Henek Lo",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-apoidea-group",
+    "source": "aef",
+    "name": "Apoidea Group",
+    "description": "Apoidea Group is a fintech company focusing on providing AI solution which enhances the financial institutions’ operational efficiency. Altive is a SFC-licensed asset management company under Apoidea Group, which leverages the Group’s technology to build an efficient digital investment platform, and empower institutional asset managers to distribute to high net worth individuals through private banks, family offices and wealth management firms, with subscription and account opening efficiently managed.",
+    "logo": "",
+    "website": "http://www.apoidea.ai/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/97",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2018,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Cheney Cheng",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Hardy Liu",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Justin Chiu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-datago-technology",
+    "source": "aef",
+    "name": "Datago Technology",
+    "description": "Datago Technology Limited is a FinTech expert specializing in Chinese text data analytics in the financial sector of mainland China and Hong Kong. Utilizing big data and artificial intelligence technology, Datago mines quantitative, easy-to-use structured data from large-scale text data such as news, reports and social media in real time, so that clients can efficiently incorporate the information into their trading strategies and risk management tools in order to enhance return and reduce risk.",
+    "logo": "",
+    "website": "http://www.datago.com.hk",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/76",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2020,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "ZHANG Tianyu",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "WONG Tak-Jun",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "LONG Yi",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-daydaycook",
+    "source": "aef",
+    "name": "DayDayCook",
+    "description": "Established in 2012, DayDayCook is a multimedia platform that strives to share the love of cooking and support a healthy lifestyle, by providing recipes, videos, cooking classes and products like sauces, honey tea and Ready-To-Eat dish pack. DayDayCook aims to bring the fun of cooking into everyone’s daily life and become the first choice of those seeking culinary inspiration. DayDayCook is now one of the most popular lifestyle and cooking content providers in Hong Kong and China.",
+    "logo": "",
+    "website": "http://daydaycook.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/1",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media"
+    ],
+    "year": 2016,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2012,
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Norma Chu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-daydaycook"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "aef-dayta-ai",
+    "source": "aef",
+    "name": "Dayta AI",
+    "description": "Dayta is an AI software company that develops a cloud-based ecosystem, which integrates different SaaS models and computer vision applications. Dayta’s flagship product, Cyclops, connects to any surveillance camera in order to help clients acquire, evaluate and interpret in-store data such as traffic, demographics and heatmap.",
+    "logo": "",
+    "website": "http://www.dayta.ai",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/53",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "SaaS"
+    ],
+    "year": 2018,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2018,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Tu Hau Kwan Patrick",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Chu Hin Ching Alex",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ho Chun Ting Eugene",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-dayta-ai"
+    ]
+  },
+  {
+    "id": "aef-en-trak",
+    "source": "aef",
+    "name": "En-trak",
+    "description": "En-trak is an award-winning property technology company. Our mission is to make buildings smarter, more efficient and sustainable. Our flagship solution En-trak™ Tenant Experience Platform enables building occupants to control and personalize their office thermal comfort & lighting with full integration with existing office solutions such as meeting room booking, access control and building management systems.",
+    "logo": "",
+    "website": "http://en-trak.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/16",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cleantech"
+    ],
+    "year": 2018,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2013,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Vincent Chow",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Tyler Holland",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-farm66",
+    "source": "aef",
+    "name": "Farm66",
+    "description": "Prenetics Farm 66 Investment Limited has been the Agri-tech pioneer in achieving the goal of indoor farming factory in Hong Kong. Since 2013, Farm66 has been developing and practising the concept of urban farming. Through patented in-house innovations, such as \"Multi-layer Vertical Planting (MVP) structure\", \"Soilless Hydroponics Farming (SHF) techniques\", \"Indoor Aquaponics Farming Eco-system (IAFE)\", \"Energy-efficient LED Wavelength Farming\" and \"Cloud-based Farming Parameters (CFP) monitoring\", Farm66 grows quality vegetables locally and efficiently by taking farming indoors.",
+    "logo": "",
+    "website": "http://www.farm66.com/en/home",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/74",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cleantech"
+    ],
+    "year": 2019,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2013,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Gordon Tam",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Terry Chau",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Billy Lam",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-gobee-bike",
+    "source": "aef",
+    "name": "Gobee Bike",
+    "description": "Founded in March 2017, Gobee Bike was the first dockless bike-sharing platform in Hong Kong. The platform allowed users to avail of publicly available bikes provided by Gobee; bikes were unlocked via the Gobee mobile app, and could be ridden and returned to any publicly designated bike parking location in Hong Kong.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/80",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2017,
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-gogox",
+    "source": "aef",
+    "name": "GOGOX",
+    "description": "Established in 2013, GOGOX is the first app-based platform for delivering goods in Asia, which is dedicated in offering excellent delivery service through innovative technology. Since then, GOGOX has extended its service to various platforms. The company connects individuals and businesses directly to millions of drivers for their real-time delivery needs, and redefines the everyday delivery experience by providing a convenient and efficient service.",
+    "logo": "",
+    "website": "http://www.gogox.com/hk/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/2",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics"
+    ],
+    "year": 2016,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2013,
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Steven Lam",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Reeve kwan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nick Tang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-grana",
+    "source": "aef",
+    "name": "GRANA",
+    "description": "GRANA is a direct-to-consumer online fashion brand designing wardrobe essentials in-house, using the finest fabrics from around the world, available at an honest price. Making affordable luxury accessible to everyone. Strategically headquartered in Hong Kong, GRANA was founded by Luke Grana and Pieter Paul Wittgen officially launching in October 2014. GRANA has global shipping directly to 12 locations within 1-2 days including Australia, United States, Singapore, Hong Kong, Belgium, France, Germany, Italy, Netherlands, New Zealand, and Spain.",
+    "logo": "",
+    "website": "http://grana.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/3",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2016,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2014,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Luke Grana",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Pieter Paul Wittgen",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/grana"
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-grana"
+    ],
+    "wikidata": "Q22908739"
+  },
+  {
+    "id": "aef-nosh",
+    "source": "aef",
+    "name": "NOSH",
+    "description": "NOSH believes in re-inventing the takeaway business in Hong Kong. Sharing Secret Ingredient’s standards and passion for good food, all NOSH recipes are created by the award-winning company’s Executive Chef Kevin James, with all of the recipes being under 550 calories and made with the best seasonal ingredients sourced globally. To deliver on its “Eat Better Live Better.” motto, all NOSH products are packaged in biodegradable materials.",
+    "logo": "",
+    "website": "http://nosh.hk",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/4",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2016,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2015,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Max Von Poelnitz",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-origami-labs",
+    "source": "aef",
+    "name": "Origami Labs",
+    "description": "Origami Labs was the maker OFLO System, a communication device designed to connect frontline and back office, increasing team’s efficiency and guest experience for all businesses in need. The idea began with Kevin's (our CEO) father. Kevin grew up with his visually-impaired father and watched him use screen-free alternatives to interact with technology. Inspired by the principles of inclusive design, the team experimented with ways to make interacting with phones screen-free.",
+    "logo": "",
+    "website": "http://orii.io",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/7",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "IoT"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2015,
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kevin Johan Wong",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Marcus Leung-Shea",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Emile Chan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-pantheon-lab",
+    "source": "aef",
+    "name": "Pantheon Lab",
+    "description": "We strive to revolutionize multimedia content production with our scalable synthetic media technologies. Our SaaS platform AIDOL Studio allows brands and corporates to create their own virtual ambassadors and produce marketing and internal training videos in over 30 languages without the need of a physical set, production crew, or even actors/anchors.",
+    "logo": "",
+    "website": "http://www.pantheonlab.ai",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/109",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2022,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ivan Lau",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mark Chan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Christina Tse",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-pickupp",
+    "source": "aef",
+    "name": "Pickupp",
+    "description": "Pickupp is a fast growing logistics optimization platform offering the most efficient, dynamic, low-cost solutions for merchants with delivery needs. Pickupp is specialised in providing on-demand, 4-hour, or same-day door-to-door delivery service with a diverse supply network. Pickupp's uniqueness lies in the highly optimized batching & chaining technology, we provide tailored last-mile service for both bulk & ad-hoc deliveries.",
+    "logo": "",
+    "website": "http://hk.pickupp.io/en/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/49",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics"
+    ],
+    "year": 2018,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2016,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Pang Tsi Fung Crystal",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-prenetics",
+    "source": "aef",
+    "name": "Prenetics",
+    "description": "Prenetics is the leading genetics testing and digital health company in Southeast Asia that has rapidly expanded its footprint globally, with the most recent acquisition of Europe-based consumer genetics testing startup, DNAFit. At Prenetics, our mission is to help people lead healthier, more active lives by empowering them with personalized, predictive, and preventive measures using the latest proven innovations in DNA and mobile technology.",
+    "logo": "",
+    "website": "http://www.prenetics.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/11",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2014,
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Danny Yeung",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Lawrence Tzang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/prenetics",
+      "twitter": "https://x.com/prenetics",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/prenetics"
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-prenetics"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q50040534"
+  },
+  {
+    "id": "aef-rice-robotics",
+    "source": "aef",
+    "name": "Rice Robotics",
+    "description": "At Rice Robotics, we are building the friendliest robots at your service. Our robots are autonomous with personalities, navigating in crowded areas and charging without help. The robots can be controlled and monitored on our cloud platform RiceCore.",
+    "logo": "",
+    "website": "http://www.ricerobotics.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/96",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2021,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Victor Lee",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-shopline",
+    "source": "aef",
+    "name": "SHOPLINE",
+    "description": "SHOPLINE - Asia’s biggest smart commerce platform. Founded in 2013, SHOPLINE was accepted into the Silicon Valley-based 500 Startups accelerator in 2014, with offices now in Hong Kong, Taiwan, Ho Chi Minh City, Shenzhen, and Kuala Lumpur. SHOPLINE always prioritises its customers to help brands of all sizes strengthen their local businesses and sell products worldwide. SHOPLINE offers seven key services to customers including opening stores, advertising services, strategy consulting, interface design, marketing and O2O support.",
+    "logo": "",
+    "website": "http://shopline.hk",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/5",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS"
+    ],
+    "year": 2016,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2014,
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Tony Wong",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Fiona Lau",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/shopline",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-shopline"
+    ]
+  },
+  {
+    "id": "aef-stockviva",
+    "source": "aef",
+    "name": "StockViva",
+    "description": "Real time investment analysis service from top financial KOLs on StockViva! Investment is very time sensitive and traditional articles cannot solve the real problem of retail investors. StockViva is the first to offer a platform for financial Key Opinion Leaders (“KOLs”) to provide instant trading analysis to retail investors via chatgroups, live streaming and stock Q&A. On the other hand, retail investors can ask questions anytime and they will receive analysis quickly.",
+    "logo": "",
+    "website": "http://www.stockviva.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/50",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2018,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2016,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Wan Chun Him Samuel",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Law Chi Ho",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-yeechoo",
+    "source": "aef",
+    "name": "YEECHOO",
+    "description": "YEECHOO was one of Asia's biggest online designer fashion sharing platforms, which operated in Hong Kong & Shanghai, mainland China. YEECHOO experience was simple and convenient. The company partnered up with 300 top designer brands across the globe, and offered 5,000+ latest season styles to customers via its APP. Hence, YEECHOO would deliver, collect and take care of dry-cleaning and maintenance after every rental.",
+    "logo": "",
+    "website": "http://yeechoo.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/6",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2016,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2014,
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Shan Shan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Abby Zhang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
   }
 ]

@@ -312,7 +312,10 @@
     },
     "id": "techstars-daitum",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@daitum.com"
   },
   {
     "source": "techstars",
@@ -424,7 +427,9 @@
     },
     "id": "techstars-nevam-cx",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -2799,7 +2804,9 @@
       "title": "Go1 nabs $100M at a $2B+ valuation to upgrade its curated enterprise learning platform – TechCrunch",
       "url": "https://techcrunch.com/2022/06/06/go1-nabs-100m-at-a-2b-valuation-to-upgrade-its-curated-enterprise-learning-platform/",
       "date": "2022-06-06"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2933,7 +2940,10 @@
     "id": "yc-greaseboss",
     "country": "Australia",
     "alsoIn": [],
-    "founded": 2020
+    "founded": 2020,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "greaseboss.io"
   },
   {
     "source": "yc",
@@ -8811,7 +8821,28 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jack Zhang",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Lucy Liu",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Xijing Dai",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Max Li",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/airwallex",
       "twitter": "https://x.com/airwallex",
@@ -8825,7 +8856,13 @@
     },
     "id": "plugandplay-airwallex",
     "country": "Australia",
-    "alsoIn": [],
+    "alsoIn": [
+      "aef"
+    ],
+    "sameAs": [
+      "aef-airwallex"
+    ],
+    "foundersFrom": "aef-airwallex",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q112228127",
@@ -9649,7 +9686,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/checkboxai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9664,7 +9701,9 @@
     ],
     "sameAs": [
       "surge-checkbox"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "founderinstitute",
@@ -9959,7 +9998,47 @@
     },
     "id": "cdl-bionica",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "cdl",
+    "name": "Brightspace",
+    "description": "Brightspace improves building energy efficiency with wireless edge AI sensors that optimize HVAC operations in real-time. By privately tracking occupants, the system adjusts services per person, reducing energy use without disruptions, offering a cost-effective solution for both new and existing buildings.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/Brightspace-CDL.jpg",
+    "website": "https://www.brightspace.ai/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/brightspace/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Creative Destruction Lab Melbourne",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/brightspaceai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-brightspace",
+    "country": "Australia",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "hello@brightspace.ai"
   },
   {
     "source": "cdl",
@@ -10033,7 +10112,9 @@
     },
     "id": "cdl-ecohoist-economical-energy-pty-ltd",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -10130,8 +10211,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/kaspr-datahaus",
+      "twitter": "https://x.com/KasprDatahaus",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/kaspr-datahaus"
     },
@@ -10141,8 +10222,11 @@
     "id": "cdl-kaspr-datahaus",
     "country": "Australia",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@kasprdata.com",
     "wikidata": "Q142089083",
-    "countryVia": "Wikidata",
     "founded": 2018,
     "foundedVia": "Wikidata"
   },
@@ -10204,7 +10288,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/plasmashield",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -10214,7 +10298,10 @@
     },
     "id": "cdl-plasmashield-ltd",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@plasmashield.com.au"
   },
   {
     "source": "cdl",
@@ -14098,7 +14185,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/checkboxai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -14113,7 +14200,9 @@
     ],
     "sameAs": [
       "founderinstitute-checkbox"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "surge",
@@ -14172,5 +14261,71 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "puralink.com"
+  },
+  {
+    "id": "aef-airwallex",
+    "source": "aef",
+    "name": "Airwallex",
+    "description": "Founded in 2015, Airwallex is a technology company that revolutionises the way businesses operate globally. Our financial infrastructure provides a modern technology stack for businesses to operate internationally, without the challenges of the current global financial system. Businesses use Airwallex as their end-to-end global financial services platform. Whether it’s making or receiving payments from customers, domestically or internationally, Airwallex saves businesses time and money by offering real-time, reliable and cost-effective financial solutions.",
+    "logo": "",
+    "website": "http://www.airwallex.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/88",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2020,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2015,
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jack Zhang",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Lucy Liu",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Xijing Dai",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Max Li",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/airwallex",
+      "twitter": "https://x.com/airwallex",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/airwallex"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Australia",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-airwallex"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q112228127"
   }
 ]

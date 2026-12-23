@@ -1513,7 +1513,9 @@
     },
     "id": "techstars-orbital-arc",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -1550,7 +1552,10 @@
     },
     "id": "techstars-kairos-sports-tech",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "teamworks.com"
   },
   {
     "source": "techstars",
@@ -2408,7 +2413,9 @@
     },
     "id": "techstars-equipment-connect",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -2446,7 +2453,9 @@
     },
     "id": "techstars-surgicure-technologies",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -2671,7 +2680,12 @@
     },
     "id": "techstars-s-lab",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "startupwiseguys"
+    ],
+    "sameAs": [
+      "startupwiseguys-s-lab"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -7576,7 +7590,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/capoom",
-      "twitter": "",
+      "twitter": "https://x.com/capoom_inc",
       "facebook": "",
       "crunchbase": "https://crunchbase.com/organization/capoom"
     },
@@ -7587,7 +7601,10 @@
     },
     "id": "techstars-capoom",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@capoom.com"
   },
   {
     "source": "techstars",
@@ -8946,12 +8963,16 @@
     "id": "yc-vastrm",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012
+    "founded": 2012,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "stantt.com"
   },
   {
     "source": "yc",
     "name": "Logiblock",
     "description": "Logiblock makes electronic product development faster for startups and established firms alike.",
+    "oneLiner": "Logiblock engineers electronics and development tools to dramatically…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://logiblock.com",
     "sourceUrl": "https://www.ycombinator.com/companies/logiblock",
@@ -8995,7 +9016,6 @@
     "id": "yc-logiblock",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Logiblock engineers electronics and development tools to dramatically…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9003,6 +9023,7 @@
     "source": "yc",
     "name": "Pakible",
     "description": "We make it insanely easy to design, price, and manufacture custom product packaging.",
+    "oneLiner": "We make it insanely easy to design, price, and manufacture custom…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fcb8f74b73307ed4303eceb91f55cc00e877aa35.png",
     "website": "https://pakible.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pakible",
@@ -9053,8 +9074,7 @@
     "extra": {},
     "id": "yc-pakible",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "We make it insanely easy to design, price, and manufacture custom…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -9283,6 +9303,8 @@
     "id": "yc-synvivia",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "grant",
@@ -9298,6 +9320,7 @@
     "source": "yc",
     "name": "The Essential",
     "description": "E-commerce 2.0. The Essential is a factory-direct ecommerce company.",
+    "oneLiner": "E-commerce 2.0",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/45582b16a5d938bbad091f36c2df3206414b1b7e.png",
     "website": "http://www.theessential.com",
     "sourceUrl": "https://www.ycombinator.com/companies/the-essential",
@@ -9347,7 +9370,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
-    "oneLiner": "E-commerce 2.0",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9794,7 +9816,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/overview-ai",
-      "twitter": "",
+      "twitter": "https://x.com/overview_ai",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/overview-ai"
     },
@@ -9804,7 +9826,10 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Brad Flora",
-    "openRoles": 13
+    "openRoles": 13,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@overview.ai"
   },
   {
     "source": "yc",
@@ -10168,7 +10193,9 @@
       "title": "Pentagon to back Detroit tool-and-die startup with loan up to $1.125 billion",
       "url": "https://finance.yahoo.com/small-business/articles/pentagon-back-detroit-tool-die-144424035.html",
       "date": "2026-12-16"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -10735,6 +10762,7 @@
     "source": "yc",
     "name": "Industrial Next",
     "description": "We're building the brain for the factory floor, developing AI-driven robotic systems powered by a proprietary foundation model for the difficult, contact-rich manufacturing tasks where conventional automation falls short.",
+    "oneLiner": "IndustrialNext builds the AI brain for manufacturing –…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f77b3fae4e9032c53ab1dabf92d2dde1c13be9a0.png",
     "website": "https://www.industrialnext.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/industrial-next",
@@ -10792,7 +10820,6 @@
     ],
     "founded": 2021,
     "partner": "Diana Hu",
-    "oneLiner": "IndustrialNext builds the AI brain for manufacturing –…",
     "sameAs": [
       "plugandplay-industrial-next"
     ],
@@ -13072,6 +13099,7 @@
     "source": "yc",
     "name": "Reditus Space",
     "description": "We are making reusable satellites for zero-g manufacturing & Hypersonic Technology Development.",
+    "oneLiner": "Reusable Satellites",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f567bf243e624ac80b841cec50ec05ef7e87c1ac.png",
     "website": "https://www.reditus.space/",
     "sourceUrl": "https://www.ycombinator.com/companies/reditus-space",
@@ -13130,7 +13158,6 @@
     ],
     "founded": 2024,
     "partner": "Tyler Bosmeny",
-    "oneLiner": "Reusable Satellites",
     "sameAs": [
       "antler-reditus-space",
       "cdl-reditus-space"
@@ -13275,6 +13302,7 @@
     "source": "yc",
     "name": "Almond",
     "description": "America's robot factory. We build robots for physical AI.",
+    "oneLiner": "America's robot factory",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37312e12dc6f12e2470a531052ec0e30ee697a75.png",
     "website": "https://almond.bot/",
     "sourceUrl": "https://www.ycombinator.com/companies/almond-2",
@@ -13333,7 +13361,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "David Lieb",
-    "oneLiner": "America's robot factory",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -14871,6 +14898,7 @@
     "source": "yc",
     "name": "HERA",
     "description": "Agents for Industrials. At Hera, we build physical AI tools that help heavy engineering teams bring products to market up to 20× faster.",
+    "oneLiner": "Agents for Industrials",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/caa902826145e78311e27007937976e8663a9265.png",
     "website": "https://www.manufacturingintelligence.org",
     "sourceUrl": "https://www.ycombinator.com/companies/manufacturingintelligence",
@@ -14927,7 +14955,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Diana Hu",
-    "oneLiner": "Agents for Industrials",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -18247,7 +18274,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lambda-function",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18256,8 +18283,12 @@
       "country": ""
     },
     "id": "cdl-lambda-function",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@lambdafunction.ai"
   },
   {
     "source": "cdl",
@@ -18875,7 +18906,9 @@
     "sameAs": [
       "500-phasio",
       "ef-phasio"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -19029,6 +19062,9 @@
     "id": "cdl-resilco",
     "country": "Italy",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@resilco.it",
     "rounds": [
       {
         "date": "2025-03-19",
@@ -19202,7 +19238,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/triolabsinc.",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -19211,8 +19247,12 @@
       "country": ""
     },
     "id": "cdl-trio-labs-inc",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "triolabs.com",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -19370,7 +19410,7 @@
   {
     "source": "parallel18",
     "name": "Barras Jabón Artesanal (Barras LLC)",
-    "description": "",
+    "description": "Local brand from Puerto Rico updating the soap game.",
     "logo": "",
     "website": "https://shopbarras.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -19401,7 +19441,9 @@
     },
     "id": "parallel18-barras-jabon-artesanal-barras-llc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -19438,8 +19480,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/trueface.ai",
+      "twitter": "https://x.com/Trueface_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19454,7 +19496,9 @@
     "sameAs": [
       "500-chui"
     ],
-    "foundersFrom": "500-chui"
+    "foundersFrom": "500-chui",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -19567,7 +19611,7 @@
   {
     "source": "parallel18",
     "name": "La Destileria",
-    "description": "",
+    "description": "Experience the rich heritage of fine spirits. Discover unique artisanal products, book exclusive tastings and tours, and connect with our experts.",
     "logo": "",
     "website": "https://www.destileria.co",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -19598,7 +19642,9 @@
     },
     "id": "parallel18-la-destileria",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -19922,7 +19968,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/instalimb",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -19932,7 +19978,9 @@
     },
     "id": "jstartup-instalimb-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -19974,7 +20022,9 @@
     ],
     "sameAs": [
       "plugandplay-ai-silk"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -20011,7 +20061,9 @@
     },
     "id": "jstartup-ef-polymer-k-k",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -20137,7 +20189,9 @@
     },
     "id": "jstartup-ookuma-diamond-device-co-ltd",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -20477,7 +20531,9 @@
     ],
     "sameAs": [
       "plugandplay-photo-electron-soul"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -20546,7 +20602,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/microwavechemical",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -20561,7 +20617,9 @@
     ],
     "sameAs": [
       "plugandplay-microwave-chemical"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -20716,6 +20774,140 @@
     },
     "id": "astanahub-iotics",
     "country": "Uzbekistan",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-nsynu",
+    "source": "aef",
+    "name": "NSYNU",
+    "description": "Xinsnuo Group (NSYNU), established in October 2022, is a leading global provider of AMHS (Automated Material Handling System) equipment and software solutions. The company was jointly founded by Shenyang Xinsong Robotics Automation Co., Ltd. (SZ.300024) and various industry investors, with a registered capital of 1.09 billion RMB. The company’s wholly-owned subsidiary, Synus Tech, founded in 1977 in South Korea, specializes in industries including semiconductors, panels, and new energy batteries.",
+    "logo": "",
+    "website": "http://www.nsynu.com/sy",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/133",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "Deep Tech"
+    ],
+    "year": 2024,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2022,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "BinBin Chen",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-quikec-international",
+    "source": "aef",
+    "name": "Quikec International",
+    "description": "Quikec utilizes AI, big data and patented smart devices to help B2B buyers and manufacturers add value and efficiency to their Quality Assurance and Quality Control activities.",
+    "logo": "",
+    "website": "http://www.quikec.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/79",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Manufacturing"
+    ],
+    "year": 2020,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Peter Li",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ted Wu",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Evan Chau",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "miracleplus-standard-robots",
+    "source": "miracleplus",
+    "name": "Standard Robots",
+    "description": "Autonomous mobile robots that move goods inside factories. In Chinese: 斯坦德机器人.",
+    "logo": "",
+    "website": "https://www.standard-robots.com",
+    "sourceUrl": "https://www.miracleplus.com/en/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "year": "",
+    "program": "MiraclePlus",
+    "programSlugs": [
+      "miracleplus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
     "alsoIn": []
   },
   {
@@ -28783,6 +28975,8 @@
       "cdl-pixel-photonics"
     ],
     "websiteFrom": "cdl-pixel-photonics",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-04-10",
@@ -30773,8 +30967,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/graphenea",
+      "twitter": "https://x.com/graphenea",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/graphenea"
     },
@@ -30795,6 +30989,8 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-graphenea",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q30295189",
     "founded": 2010,
     "foundedVia": "Wikidata",
@@ -31605,7 +31801,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/soltigua",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -31627,6 +31823,9 @@
     "country": "Italy",
     "alsoIn": [],
     "id": "eic-soltigua",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@soltigua.com",
     "milestones": [
       {
         "kind": "eu",
@@ -37476,7 +37675,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eirecomposites-teo",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -37498,6 +37697,8 @@
     "country": "Ireland",
     "alsoIn": [],
     "id": "eic-eirecomposites-teoranta",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",

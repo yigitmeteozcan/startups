@@ -100,10 +100,10 @@
     "extra": {},
     "id": "yc-pixate",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2012,
     "acquirer": "Google",
     "acquiredSource": "https://www.ycombinator.com/companies/pixate",
+    "alsoIn": [],
+    "founded": 2012,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -111,6 +111,7 @@
     "source": "yc",
     "name": "Knowmia",
     "description": "Pandora meets Yelp for K-12 educational videos. Knowmia is a destination for learning that features short video lessons from great teachers everywhere.",
+    "oneLiner": "Pandora meets Yelp for K-12 educational videos. We match each…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://knowmia.com",
     "sourceUrl": "https://www.ycombinator.com/companies/knowmia",
@@ -162,7 +163,9 @@
     "id": "yc-knowmia",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Pandora meets Yelp for K-12 educational videos. We match each…"
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "techsmith.com"
   },
   {
     "source": "yc",
@@ -301,6 +304,7 @@
     "source": "yc",
     "name": "Canopy Labs",
     "description": "Our platform is currently being used in a variety of industries, including sports, ticket sales, daily deals, and online retail, and customers ranging from $10B retailers to small online businesses.",
+    "oneLiner": "Canopy Labs automates customer analytics for small and medium-sized…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://canopylabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/canopy-labs",
@@ -350,7 +354,6 @@
     "id": "yc-canopy-labs",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Canopy Labs automates customer analytics for small and medium-sized…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q17183370",
@@ -642,6 +645,7 @@
     "source": "yc",
     "name": "Fullstack Academy",
     "description": "Pioneer in immersive code education. Fullstack Academy's JavaScript-driven curriculum immerses you in the latest web technologies including Node.js, React and MongoDB.",
+    "oneLiner": "Pioneer in immersive code education. Acquired by Zovio (NASDAQ: ZVO)…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/eeb2ad7ced858606eca70b49c48de9f791e4b000.png",
     "website": "http://fullstackacademy.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fullstack-academy",
@@ -693,22 +697,24 @@
     "extra": {},
     "id": "yc-fullstack-academy",
     "country": "United States",
+    "acquirer": "Zovio",
+    "acquiredSource": "https://www.ycombinator.com/companies/fullstack-academy",
     "alsoIn": [
       "500"
     ],
     "founded": 2012,
-    "acquirer": "Zovio",
-    "acquiredSource": "https://www.ycombinator.com/companies/fullstack-academy",
-    "oneLiner": "Pioneer in immersive code education. Acquired by Zovio (NASDAQ: ZVO)…",
     "sameAs": [
       "500-yealthy"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q24040096"
   },
   {
     "source": "yc",
     "name": "OmniVirt",
     "description": "OmniVirt is 360° Virtual Reality advertising platform for brands and publishers.",
+    "oneLiner": "OmniVirt is the leading VR Advertising platform for brands and…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.omnivirt.com",
     "sourceUrl": "https://www.ycombinator.com/companies/omnivirt",
@@ -754,8 +760,7 @@
     "extra": {},
     "id": "yc-omnivirt",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "OmniVirt is the leading VR Advertising platform for brands and…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -824,6 +829,7 @@
     "source": "yc",
     "name": "Streem",
     "description": "Acquired by Box in June 2014. Streem (https://www.streem.com) offers unlimited cloud storage for your media.",
+    "oneLiner": "Acquired by Box in June 2014. We built: (1) a native win/mac…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2049850051a3ec57117c5b9047ec860b912f8bf6.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/streem",
@@ -882,17 +888,17 @@
     "extra": {},
     "id": "yc-streem",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2012,
     "acquirer": "Box",
     "acquiredYear": 2014,
     "acquiredSource": "https://www.ycombinator.com/companies/streem",
-    "oneLiner": "Acquired by Box in June 2014. We built: (1) a native win/mac…"
+    "alsoIn": [],
+    "founded": 2012
   },
   {
     "source": "yc",
     "name": "Mth Sense",
     "description": "mth sense focuses on finding solutions to \"blind\" ads. mth sense offers its users an audience library to target certain demographics and psychographics.",
+    "oneLiner": "We're a mobile on-device profiling and ad-serving platform initially…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.mthsense.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/mth-sense",
@@ -943,7 +949,6 @@
     "id": "yc-mth-sense",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We're a mobile on-device profiling and ad-serving platform initially…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1008,7 +1013,9 @@
     ],
     "sameAs": [
       "startx-humandx"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1135,6 +1142,7 @@
     "source": "yc",
     "name": "Framebase",
     "description": "API for video. Framebase is programmatic video.",
+    "oneLiner": "API for video.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://framebase.io",
     "sourceUrl": "https://www.ycombinator.com/companies/framebase",
@@ -1205,7 +1213,6 @@
     "id": "yc-framebase",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "API for video.",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1486,6 +1493,7 @@
     "source": "yc",
     "name": "DataNitro",
     "description": "We speed up Excel. DataNitro integrates Excel with Python.",
+    "oneLiner": "We speed up Excel.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://datanitro.com",
     "sourceUrl": "https://www.ycombinator.com/companies/datanitro",
@@ -1535,8 +1543,7 @@
     "extra": {},
     "id": "yc-datanitro",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "We speed up Excel."
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1608,6 +1615,7 @@
     "source": "yc",
     "name": "Vayable",
     "description": "Vayable makes it easy to discover and book unique experiences and activities worldwide offered by independent companies and local experts.",
+    "oneLiner": "We're building a marketplace for unique travel experiences (it's…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8f63e349953348633f283cb26cdc0d8b2237b0fe.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/vayable",
@@ -1652,8 +1660,7 @@
     "id": "yc-vayable",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011,
-    "oneLiner": "We're building a marketplace for unique travel experiences (it's…"
+    "founded": 2011
   },
   {
     "source": "yc",
@@ -1717,6 +1724,7 @@
     "source": "yc",
     "name": "FundersClub",
     "description": "Online VC. FundersClub discovers, funds, and supports the world's best technology startups.",
+    "oneLiner": "Online VC",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c061cb24a07575fbc87416275d710b7b6280df2f.png",
     "website": "https://fundersclub.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/fundersclub",
@@ -1771,7 +1779,6 @@
       "plugandplay"
     ],
     "founded": 2012,
-    "oneLiner": "Online VC",
     "sameAs": [
       "plugandplay-fundersclub"
     ],
@@ -2004,7 +2011,9 @@
     "id": "yc-braintripping",
     "country": "",
     "alsoIn": [],
-    "founded": 2012
+    "founded": 2012,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2079,6 +2088,7 @@
     "source": "yc",
     "name": "Hiptype",
     "description": "Hiptype is a marketing and analytics platform for eBooks. Hiptype brings analytics and targeted advertising capabilities to the most popular eBook platforms, where these powerful features have never before been possible.",
+    "oneLiner": "Hiptype is a marketing and analytics platform for eBooks. We can…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://hiptype.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hiptype",
@@ -2129,8 +2139,7 @@
     "extra": {},
     "id": "yc-hiptype",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Hiptype is a marketing and analytics platform for eBooks. We can…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2193,6 +2202,7 @@
     "source": "yc",
     "name": "Easel",
     "description": "Easel is a visual design tool built for the web. Easel was borne out of our frustration with the current state of design tools.",
+    "oneLiner": "Easel is a visual design tool built for the web. Since the web is…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://easel.io",
     "sourceUrl": "https://www.ycombinator.com/companies/easel",
@@ -2242,8 +2252,7 @@
     "extra": {},
     "id": "yc-easel",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Easel is a visual design tool built for the web. Since the web is…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2310,6 +2319,7 @@
     "source": "yc",
     "name": "FileStack",
     "description": "Filestack helps 100,000 apps access, personalize and embed end user content, all in one API.",
+    "oneLiner": "Acquired by Xenon Ventures.We enable website developers to hook into…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.filestack.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/filestack",
@@ -2378,11 +2388,10 @@
     "extra": {},
     "id": "yc-filestack",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2012,
     "acquirer": "Xenon Ventures",
     "acquiredSource": "https://www.ycombinator.com/companies/filestack",
-    "oneLiner": "Acquired by Xenon Ventures.We enable website developers to hook into…",
+    "alsoIn": [],
+    "founded": 2012,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2390,6 +2399,7 @@
     "source": "yc",
     "name": "Collections",
     "description": "Finder for the Cloud. Collections is a cross-platform personal content manager built for the age of cloud computing.",
+    "oneLiner": "Finder for the Cloud",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/collections",
@@ -2440,8 +2450,7 @@
     "extra": {},
     "id": "yc-collections",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Finder for the Cloud"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2540,7 +2549,10 @@
     "id": "yc-upwave",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012
+    "founded": 2012,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@www.upwave.com"
   },
   {
     "source": "yc",
@@ -2679,6 +2691,7 @@
     "source": "yc",
     "name": "Keychain Logistics",
     "description": "Keychain Logistics is a software marketplace that directly connects companies shipping products with independent semi-truck owner-operators.",
+    "oneLiner": "Software that connects the supply side of companies that ship product…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://keychainlogistics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/keychain-logistics",
@@ -2733,7 +2746,6 @@
     "id": "yc-keychain-logistics",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Software that connects the supply side of companies that ship product…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2791,6 +2803,7 @@
     "source": "yc",
     "name": "BufferBox",
     "description": "The future of package delivery. BufferBox® Inc. is an innovation driven technology company that specializes in the design of automated self-service technologies to lower costs and increase convenience in the parcel delivery industry.",
+    "oneLiner": "The future of package delivery. We are building a network of…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://bufferbox.com",
     "sourceUrl": "https://www.ycombinator.com/companies/bufferbox",
@@ -2853,7 +2866,6 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2011,
-    "oneLiner": "The future of package delivery. We are building a network of…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q4985941"
@@ -2911,6 +2923,7 @@
     "source": "yc",
     "name": "Profig",
     "description": "The phone system for businesses. Profig provides transcriptions, call tracking, voice broadcasting, CRM integration and other custom features to businesses.",
+    "oneLiner": "The phone system for businesses. Manage everything from your company…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://profig.com",
     "sourceUrl": "https://www.ycombinator.com/companies/profig",
@@ -2952,12 +2965,14 @@
     "id": "yc-profig",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "The phone system for businesses. Manage everything from your company…"
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Partnered",
     "description": "Partnered is the exclusive digital network connecting leading brands and emerging tech companies.",
+    "oneLiner": "Partnered is a digital platform automating business development…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/partnered",
@@ -3024,8 +3039,7 @@
     "extra": {},
     "id": "yc-partnered",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Partnered is a digital platform automating business development…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -3078,6 +3092,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q16927736"
   },
   {
@@ -3209,6 +3225,7 @@
     "source": "yc",
     "name": "Mattermark",
     "description": "Mattermark collects and organizes comprehensive information on the world’s fastest growing companies.",
+    "oneLiner": "Big Data Meets Startup Investing The best tool for tracking and…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://mattermark.com",
     "sourceUrl": "https://www.ycombinator.com/companies/mattermark",
@@ -3263,8 +3280,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mattermark",
+      "twitter": "https://x.com/mattermark",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/mattermark"
     },
@@ -3274,10 +3291,11 @@
     "alsoIn": [
       "500"
     ],
-    "oneLiner": "Big Data Meets Startup Investing The best tool for tracking and…",
     "sameAs": [
       "500-referly"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3335,6 +3353,8 @@
       "url": "https://www.ycombinator.com/blog/building-apis-for-ai-an-interview-with-zapiers-bryan-helmig",
       "date": "2023-03-22"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q27150165"
   },
   {
@@ -3390,11 +3410,14 @@
     "extra": {},
     "id": "yc-voicegem",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2012,
     "acquirer": "Palantir",
     "acquiredYear": 2013,
-    "acquiredSource": "https://www.ycombinator.com/companies/voicegem"
+    "acquiredSource": "https://www.ycombinator.com/companies/voicegem",
+    "alsoIn": [],
+    "founded": 2012,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@voicegem.com"
   },
   {
     "source": "yc",
@@ -3514,6 +3537,8 @@
       "url": "https://www.forbes.com/sites/stevenli1/2022/03/21/he-left-mit-at-22-to-solve-a-problem-investors-didnt-get-now-his-company-is-worth-6-billion/",
       "date": "2022-03-21"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q63417942"
   },
   {
@@ -3707,7 +3732,9 @@
     "id": "yc-tastemaker",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012
+    "founded": 2012,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3883,6 +3910,7 @@
     "source": "yc",
     "name": "MicroEval",
     "description": "MicroEval will help you create modern, helpful performance reviews.",
+    "oneLiner": "Changing the way companies review employee performance with…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://microeval.com",
     "sourceUrl": "https://www.ycombinator.com/companies/microeval",
@@ -3942,8 +3970,7 @@
     "extra": {},
     "id": "yc-microeval",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Changing the way companies review employee performance with…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -4014,6 +4041,7 @@
     "source": "yc",
     "name": "Celery",
     "description": "Celery is a platform for pre-orders (www.trycelery.com). Celery emerged from Y Combinator in 2012 with one goal: to help you sell your great ideas, better.",
+    "oneLiner": "Celery is a platform for pre-orders (www.trycelery.com). Accept…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://trycelery.com",
     "sourceUrl": "https://www.ycombinator.com/companies/celery",
@@ -4075,13 +4103,13 @@
     "extra": {},
     "id": "yc-celery",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Celery is a platform for pre-orders (www.trycelery.com). Accept…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Virool",
     "description": "Virool is a video distribution platform for brand marketers that leverages programmatic technology to reach key influencers, making content more engaging and the ability to share easier than ever.",
+    "oneLiner": "Virool provides native video advertising experience for the biggest…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://virool.com",
     "sourceUrl": "https://www.ycombinator.com/companies/virool",
@@ -4117,8 +4145,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/virool",
+      "twitter": "https://x.com/Virool",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/virool"
     },
@@ -4128,10 +4156,11 @@
     "alsoIn": [
       "500"
     ],
-    "oneLiner": "Virool provides native video advertising experience for the biggest…",
     "sameAs": [
       "500-virool"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4179,6 +4208,8 @@
     "id": "yc-parallel-universe",
     "country": "",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q7134979",
     "founded": 2012,
     "foundedVia": "Wikidata"
@@ -4187,6 +4218,7 @@
     "source": "yc",
     "name": "Viacycle",
     "description": "viaCycle brings affordable, sustainable transportation to areas that need it most.",
+    "oneLiner": "viaCycle makes simple, inexpensive bicycle sharing systems that allow…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4a245b30b22d9c29d4be0d7a9aa454134f87f37c.png",
     "website": "http://viacycle.com",
     "sourceUrl": "https://www.ycombinator.com/companies/viacycle",
@@ -4251,8 +4283,7 @@
     "extra": {},
     "id": "yc-viacycle",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "viaCycle makes simple, inexpensive bicycle sharing systems that allow…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -4305,6 +4336,7 @@
     "source": "yc",
     "name": "Scoutzie",
     "description": "Scoutzie is a curated community for the best mobile designers. Scoutzie is the best way to find the right designer for your project.",
+    "oneLiner": "Scoutzie is a curated community for the best mobile designers. If…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://scoutzie.com",
     "sourceUrl": "https://www.ycombinator.com/companies/scoutzie",
@@ -4349,7 +4381,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/scoutzie",
       "twitter": "",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/scoutzie"
@@ -4358,7 +4390,9 @@
     "id": "yc-scoutzie",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Scoutzie is a curated community for the best mobile designers. If…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@scoutzie.com"
   },
   {
     "source": "yc",
@@ -4409,12 +4443,16 @@
     "id": "yc-vastrm",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012
+    "founded": 2012,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "stantt.com"
   },
   {
     "source": "yc",
     "name": "Double Robotics",
     "description": "Telepresence robots. Double Robotics is the creator of Double, the world’s leading telepresence robot.",
+    "oneLiner": "Telepresence robots",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://doublerobotics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/double-robotics",
@@ -4465,7 +4503,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
-    "oneLiner": "Telepresence robots",
     "wikidata": "Q3037479"
   },
   {
@@ -4513,12 +4550,12 @@
     "extra": {},
     "id": "yc-study-edge",
     "country": "United States",
+    "acquirer": "Carlyle",
+    "acquiredSource": "https://www.ycombinator.com/companies/study-edge",
     "alsoIn": [
       "500"
     ],
     "founded": 2011,
-    "acquirer": "Carlyle",
-    "acquiredSource": "https://www.ycombinator.com/companies/study-edge",
     "sameAs": [
       "500-studyedge"
     ]
@@ -4527,6 +4564,7 @@
     "source": "yc",
     "name": "GetGoing",
     "description": "GetGoing is a travel technology company simplifying the business of travel so that our partners can focus on running their core business.",
+    "oneLiner": "We are building a \"transparent opaque\" airfare and hotel booking site…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/getgoing",
@@ -4585,13 +4623,13 @@
     "extra": {},
     "id": "yc-getgoing",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "We are building a \"transparent opaque\" airfare and hotel booking site…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Plivo",
     "description": "Plivo's platform helps businesses create and deploy Voice AI Agents for various roles like customer support, marketing engagement, lead qualification including channels like WhatsApp, Chat & SMS.",
+    "oneLiner": "Voice AI Agents for customer engagement, including WhatsApp, SMS &…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7786f1c9837ea6e7696e60b95c00273cccbf9723.png",
     "website": "https://plivo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/plivo",
@@ -4645,7 +4683,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2011,
-    "oneLiner": "Voice AI Agents for customer engagement, including WhatsApp, SMS &…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4813,6 +4852,7 @@
     "source": "yc",
     "name": "Svbtle",
     "description": "A publishing platform designed to work the same way your brain does.",
+    "oneLiner": "A publishing platform.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e95820162990dcc07b2965037e9232015b67bd64.png",
     "website": "https://svbtle.com",
     "sourceUrl": "https://www.ycombinator.com/companies/svbtle",
@@ -4857,7 +4897,6 @@
     "id": "yc-svbtle",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "A publishing platform.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4945,6 +4984,7 @@
     "source": "yc",
     "name": "9gag",
     "description": "Make the world happier. 9GAG is the global cross-platform entertainment media network.",
+    "oneLiner": "Make the world happier.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/740a3abe05919cd6bb1c955dbff43d4c41dbb1d3.png",
     "website": "http://9gag.com",
     "sourceUrl": "https://www.ycombinator.com/companies/9gag",
@@ -5017,7 +5057,6 @@
       "500"
     ],
     "founded": 2007,
-    "oneLiner": "Make the world happier.",
     "sameAs": [
       "500-9gag"
     ],

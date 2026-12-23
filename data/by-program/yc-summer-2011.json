@@ -67,6 +67,7 @@
     "source": "yc",
     "name": "Freshplum",
     "description": "Analytics with action. Freshplum's goal is to bring the decision-making power of data science to companies who sell goods and services electronically.",
+    "oneLiner": "Analytics with action",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://freshplum.com",
     "sourceUrl": "https://www.ycombinator.com/companies/freshplum",
@@ -117,7 +118,6 @@
     "id": "yc-freshplum",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Analytics with action",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -125,6 +125,7 @@
     "source": "yc",
     "name": "Clutch",
     "description": "Clutch.io builds tools for mobile application developers.",
+    "oneLiner": "An easy to integrate library for native iOS applications designed to…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/clutch",
@@ -165,8 +166,7 @@
     "extra": {},
     "id": "yc-clutch",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "An easy to integrate library for native iOS applications designed to…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -237,7 +237,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
-    "openRoles": 2
+    "openRoles": 2,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -361,15 +363,16 @@
     "extra": {},
     "id": "yc-stypi",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Salesforce",
     "acquiredYear": 2012,
-    "acquiredSource": "https://www.ycombinator.com/companies/stypi"
+    "acquiredSource": "https://www.ycombinator.com/companies/stypi",
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Genius",
     "description": "Music Intelligence. Genius is the world's biggest encyclopedia of music.",
+    "oneLiner": "Music Intelligence",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/22f70a1747582c2bb1d490082ec34e1607eca028.png",
     "website": "https://genius.com",
     "sourceUrl": "https://www.ycombinator.com/companies/genius",
@@ -419,7 +422,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2009,
-    "oneLiner": "Music Intelligence",
     "wikidata": "Q1009217"
   },
   {
@@ -489,6 +491,7 @@
     "source": "yc",
     "name": "Zigfu",
     "description": "Layer above Kinect. Zigfu is the easiest way to make and play Kinect apps.",
+    "oneLiner": "Layer above Kinect.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://breaks.nu",
     "sourceUrl": "https://www.ycombinator.com/companies/zigfu",
@@ -553,7 +556,6 @@
     "id": "yc-zigfu",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Layer above Kinect.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -613,6 +615,7 @@
     "source": "yc",
     "name": "Aisle50",
     "description": "Grocery deals. Aisle50 came out of the summer 2011 class at Y Combinator, the Silicon Valley accelerator.",
+    "oneLiner": "Grocery deals.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://aisle50.com",
     "sourceUrl": "https://www.ycombinator.com/companies/aisle50",
@@ -670,7 +673,6 @@
     "id": "yc-aisle50",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Grocery deals.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -740,6 +742,7 @@
     "source": "yc",
     "name": "Proxino",
     "description": "Javascript proxy. Proxino is a cloud platform for monitoring and debugging client-side JavaScript.",
+    "oneLiner": "Javascript proxy.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://proxino.com",
     "sourceUrl": "https://www.ycombinator.com/companies/proxino",
@@ -791,8 +794,7 @@
     "id": "yc-proxino",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011,
-    "oneLiner": "Javascript proxy."
+    "founded": 2011
   },
   {
     "source": "yc",
@@ -841,7 +843,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1089,6 +1093,7 @@
     "source": "yc",
     "name": "Cryptoseal",
     "description": "Server key management, VPN as a Service, Privacy VPN. CryptoSeal provides Virtual Private Networks (VPNs) as a service.",
+    "oneLiner": "Server key management, VPN as a Service, Privacy VPN. Sold to…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f01716372f6f7ee7618920ade7a25141ed7d5274.png",
     "website": "http://cryptoseal.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cryptoseal",
@@ -1151,8 +1156,7 @@
     "id": "yc-cryptoseal",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011,
-    "oneLiner": "Server key management, VPN as a Service, Privacy VPN. Sold to…"
+    "founded": 2011
   },
   {
     "source": "yc",
@@ -1205,7 +1209,10 @@
       "title": "Segment founder on future of customer data management and acquisition by Twilio | VentureBeat",
       "url": "https://venturebeat.com/business/segment-founder-on-future-of-customer-data-management-and-acquisition-by-twilio/",
       "date": "2021-04-06"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "twilio.com"
   },
   {
     "source": "yc",
@@ -1506,6 +1513,7 @@
     "source": "yc",
     "name": "Zenbox",
     "description": "Zenbox is a browser extension that connects all of your SaaS services.",
+    "oneLiner": "Brings dozens of SaaS's (Mailchimp, Stripe, Shopify, Salesforce,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/44083b67fef2161f2a65963962a2e9aa86f80e50.png",
     "website": "http://zenboxapp.com",
     "sourceUrl": "https://www.ycombinator.com/companies/zenbox",
@@ -1560,7 +1568,6 @@
     "id": "yc-zenbox",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Brings dozens of SaaS's (Mailchimp, Stripe, Shopify, Salesforce,…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1617,6 +1624,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2011,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "mongodb.com",
     "rounds": [
       {
         "date": "2021-05-20",
@@ -1689,10 +1699,13 @@
     "extra": {},
     "id": "yc-firebase",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Google",
     "acquiredYear": 2014,
-    "acquiredSource": "https://www.ycombinator.com/companies/firebase"
+    "acquiredSource": "https://www.ycombinator.com/companies/firebase",
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "firebase.google.com"
   },
   {
     "source": "yc",
@@ -1907,10 +1920,10 @@
     "extra": {},
     "id": "yc-pagelever",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Unified",
     "acquiredYear": 2013,
     "acquiredSource": "https://www.ycombinator.com/companies/pagelever",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "unified.com"
@@ -1966,6 +1979,7 @@
     "source": "yc",
     "name": "Fobo",
     "description": "Sell to people nearby. FOBO is a local marketplace for selling consumer electronics.",
+    "oneLiner": "Sell to people nearby.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/58b5a8806dd90340924072c01fa32b58d88ba99f.png",
     "website": "http://fobo.net",
     "sourceUrl": "https://www.ycombinator.com/companies/fobo",
@@ -2020,8 +2034,7 @@
     "extra": {},
     "id": "yc-fobo",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Sell to people nearby."
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2144,6 +2157,8 @@
     "id": "yc-verbling",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q28033164",
     "founded": 2011,
     "foundedVia": "Wikidata"
@@ -2193,15 +2208,16 @@
     "extra": {},
     "id": "yc-embark",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Apple",
     "acquiredYear": 2013,
-    "acquiredSource": "https://www.ycombinator.com/companies/embark"
+    "acquiredSource": "https://www.ycombinator.com/companies/embark",
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "LeadGenius",
     "description": "LeadGenius is the most efficient way to equip sales and marketing teams with custom B2B lead data at scale.",
+    "oneLiner": "LeadGenius is an account-based marketing and lead generation…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://leadgenius.com",
     "sourceUrl": "https://www.ycombinator.com/companies/leadgenius",
@@ -2274,7 +2290,6 @@
     "alsoIn": [
       "500"
     ],
-    "oneLiner": "LeadGenius is an account-based marketing and lead generation…",
     "sameAs": [
       "500-leadgenius"
     ],
@@ -2288,6 +2303,7 @@
     "source": "yc",
     "name": "Caviar",
     "description": "Uber for food. Caviar delivers the best restaurants.",
+    "oneLiner": "Uber for food.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/77d6d536a06ef265d073aef319db0800b6b5bda6.png",
     "website": "http://trycaviar.com",
     "sourceUrl": "https://www.ycombinator.com/companies/caviar",
@@ -2354,8 +2370,7 @@
     "extra": {},
     "id": "yc-caviar",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Uber for food."
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2478,6 +2493,7 @@
     "source": "yc",
     "name": "Opez",
     "description": "Yelp for service pros. Opez is dedicated to helping you discover exceptional service professionals.",
+    "oneLiner": "Yelp for service pros.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://opez.com",
     "sourceUrl": "https://www.ycombinator.com/companies/opez",
@@ -2521,7 +2537,6 @@
     "id": "yc-opez",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Yelp for service pros.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2635,14 +2650,15 @@
     "extra": {},
     "id": "yc-kicksend",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Lyft",
-    "acquiredSource": "https://www.ycombinator.com/companies/kicksend"
+    "acquiredSource": "https://www.ycombinator.com/companies/kicksend",
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Videopixie",
     "description": "Marketplace for Video Production Services. Videopixie is a marketplace for video production that allows users to have great video on the website, such as promotional videos and etc.",
+    "oneLiner": "Marketplace for Video Production Services. We help you hire the best…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://videopixie.com",
     "sourceUrl": "https://www.ycombinator.com/companies/videopixie",
@@ -2690,7 +2706,6 @@
     "alsoIn": [
       "500"
     ],
-    "oneLiner": "Marketplace for Video Production Services. We help you hire the best…",
     "sameAs": [
       "500-tt-labs"
     ],
@@ -2822,11 +2837,11 @@
     "extra": {},
     "id": "yc-launchpad-toys",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2010,
     "acquirer": "Google",
     "acquiredYear": 2015,
-    "acquiredSource": "https://www.ycombinator.com/companies/launchpad-toys"
+    "acquiredSource": "https://www.ycombinator.com/companies/launchpad-toys",
+    "alsoIn": [],
+    "founded": 2010
   },
   {
     "source": "yc",
@@ -2886,6 +2901,7 @@
     "source": "yc",
     "name": "Compose",
     "description": "We make it easy to run databases. Compose is a fully-managed platform used by developers to deploy, host, and scale databases to help you conquer the data layer. www.compose.io",
+    "oneLiner": "We make it easy to run databases. PostgreSQL, Redis, MongoDB,…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://mongohq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/compose",
@@ -2938,7 +2954,6 @@
     "id": "yc-compose",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We make it easy to run databases. PostgreSQL, Redis, MongoDB,…",
     "latestNews": {
       "title": "Compose.ai raises $2.1M to help everyone write faster – TechCrunch",
       "url": "https://techcrunch.com/2021/06/08/compose-ai-raises-2-1m-to-help-everyone-write-faster/",
@@ -3006,15 +3021,16 @@
     "extra": {},
     "id": "yc-glassmap",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Groupon",
     "acquiredYear": 2013,
-    "acquiredSource": "https://www.ycombinator.com/companies/glassmap"
+    "acquiredSource": "https://www.ycombinator.com/companies/glassmap",
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Vidyard",
     "description": "Video for business. Vidyard is The Video Platform for Marketing, Sales & Secure Communications.",
+    "oneLiner": "Video for business.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/934307090567f3d1ab554fdee17624890cb7199b.png",
     "website": "http://vidyard.com",
     "sourceUrl": "https://www.ycombinator.com/companies/vidyard",
@@ -3065,7 +3081,6 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2011,
-    "oneLiner": "Video for business.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q7928214"
@@ -3256,15 +3271,16 @@
     "extra": {},
     "id": "yc-tapengage",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2011,
     "acquirer": "Dropbox",
-    "acquiredSource": "https://www.ycombinator.com/companies/tapengage"
+    "acquiredSource": "https://www.ycombinator.com/companies/tapengage",
+    "alsoIn": [],
+    "founded": 2011
   },
   {
     "source": "yc",
     "name": "Snapjoy",
     "description": "Photo library. Snapjoy is an online photo storage service that imports photos from anywhere and organizes them in a meaningful way.",
+    "oneLiner": "Photo library.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://snapjoy.com",
     "sourceUrl": "https://www.ycombinator.com/companies/snapjoy",
@@ -3317,7 +3333,6 @@
     "id": "yc-snapjoy",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Photo library.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3383,6 +3398,7 @@
     "source": "yc",
     "name": "Rentobo",
     "description": "The easiest way to find a tenant. Rentobo is a new tool built for landlords, managers, and agents of all sizes to simplify the process of finding and signing a new tenant for your rental property.",
+    "oneLiner": "The easiest way to find a tenant. Rentobo is a tool that makes it…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://rentobo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/rentobo",
@@ -3449,13 +3465,13 @@
     "extra": {},
     "id": "yc-rentobo",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "The easiest way to find a tenant. Rentobo is a tool that makes it…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Draft",
     "description": "Making Draft. Draft is a streamlined online word processor with version control.",
+    "oneLiner": "Making Draft. Super simple version control and collaboration for…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://draftin.com",
     "sourceUrl": "https://www.ycombinator.com/companies/draft",
@@ -3503,8 +3519,7 @@
     "id": "yc-draft",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011,
-    "oneLiner": "Making Draft. Super simple version control and collaboration for…"
+    "founded": 2011
   },
   {
     "source": "yc",
@@ -3722,9 +3737,9 @@
     "extra": {},
     "id": "yc-hungry-labs",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Snaplayer",
     "acquiredSource": "https://www.ycombinator.com/companies/hungry-labs",
+    "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   }

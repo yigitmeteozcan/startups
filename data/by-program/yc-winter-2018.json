@@ -208,6 +208,7 @@
     "source": "yc",
     "name": "Sketchbox",
     "description": "Wordpress for AR & VR. Sketchbox is like WordPress for VR training simulations, we’ve built the underlying infrastructure that makes creating and updating VR training simulations fast.",
+    "oneLiner": "Wordpress for AR & VR",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2df5faaf3a1b84d44ea388d53291a399c7f6c297.png",
     "website": "https://www.sketchbox3d.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sketchbox",
@@ -261,7 +262,6 @@
     "id": "yc-sketchbox",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Wordpress for AR & VR",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -375,11 +375,11 @@
     "extra": {},
     "id": "yc-mayhem",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2018,
     "acquirer": "Niantic",
     "acquiredYear": 2020,
     "acquiredSource": "https://www.ycombinator.com/companies/mayhem",
+    "alsoIn": [],
+    "founded": 2018,
     "latestNews": {
       "title": "Niantic buys competitive gaming platform Mayhem • TechCrunch",
       "url": "https://techcrunch.com/2021/01/05/niantic-buys-competitive-gaming-platform-mayhem/",
@@ -511,6 +511,7 @@
     "source": "yc",
     "name": "Spellbrush",
     "description": "Making Anime Real. We also happen to be the world's leading generative AI studio — we're the team behind niji・journey.",
+    "oneLiner": "Making Anime Real",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fb441dcc9519c0cc22e2464b6b1c3b1ca462403b.png",
     "website": "https://spellbrush.com",
     "sourceUrl": "https://www.ycombinator.com/companies/spellbrush",
@@ -579,7 +580,6 @@
     "alsoIn": [],
     "founded": 2018,
     "partner": "Diana Hu",
-    "oneLiner": "Making Anime Real",
     "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -903,12 +903,15 @@
       "title": "Jasper launches new marketing AI copilot | VentureBeat",
       "url": "https://venturebeat.com/ai/jasper-launches-new-marketing-ai-copilot-no-one-should-have-to-work-alone-again/",
       "date": "2023-10-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Ovipost",
     "description": "Automated insect farming. Ovipost builds automated insect farms.",
+    "oneLiner": "Automated insect farming",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e02035f8a52b75f92fad791bafe6e88fb705655d.png",
     "website": "https://ovipost.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ovipost",
@@ -966,7 +969,8 @@
     "id": "yc-ovipost",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Automated insect farming"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1219,6 +1223,7 @@
     "source": "yc",
     "name": "Pulse",
     "description": "Pulse is a startup building a crowdsourced knowledge marketplace for C-Suite Technology executives and the vendors that work with them.",
+    "oneLiner": "We're crowdsourced Gartner so IT executives can learn directly from…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/25d86eb03156941574fe6ae1c6503e39212d3030.png",
     "website": "https://www.pulse.qa",
     "sourceUrl": "https://www.ycombinator.com/companies/pulse-2",
@@ -1264,8 +1269,7 @@
     "extra": {},
     "id": "yc-pulse-pulse-qa",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "We're crowdsourced Gartner so IT executives can learn directly from…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1602,7 +1606,9 @@
     "id": "yc-glowing-io",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2005
+    "founded": 2005,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2413,6 +2419,7 @@
     "source": "yc",
     "name": "onederful",
     "description": "Dental Insurance API. Onederful is an API for dental insurance.",
+    "oneLiner": "Dental Insurance API",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/415f38a87a17fc0cfa4d081aff6eac5f9f09d510.png",
     "website": "http://www.onederful.co",
     "sourceUrl": "https://www.ycombinator.com/companies/onederful",
@@ -2457,12 +2464,14 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "Dental Insurance API",
     "latestNews": {
       "title": "Vyne Dental Acquires Dental Plan Eligibility Software Maker Onederful",
       "url": "https://www.prnewswire.com/news-releases/vyne-dental-acquires-dental-plan-eligibility-software-maker-onederful-301443979.html",
       "date": "2021-12-14"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vynedental.com"
   },
   {
     "source": "yc",
@@ -2581,6 +2590,7 @@
     "source": "yc",
     "name": "CodeStream",
     "description": "CodeStream's IDE plugins take the pain out of code reviews.",
+    "oneLiner": "CodeStream is a Developer Collaboration Platform designed to…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/162cbcf64286492bd4d396c89184015bac491ca1.png",
     "website": "http://codestream.com",
     "sourceUrl": "https://www.ycombinator.com/companies/codestream",
@@ -2628,7 +2638,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "CodeStream is a Developer Collaboration Platform designed to…",
     "latestNews": {
       "title": "NewRelic acquires CodeStream to provide chat in developer environments, inks Microsoft IDE partnership – TechCrunch",
       "url": "https://techcrunch.com/2021/10/21/newrelic-acquires-codestream-to-provide-chat-in-developer-environments-inks-microsoft-ide-partnership/",
@@ -2724,7 +2733,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tradewind-bioscience",
       "twitter": "https://x.com/tradewindbio",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/tradewind-bioscience"
@@ -2733,7 +2742,9 @@
     "id": "yc-tradewind-bioscience",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2798,7 +2809,9 @@
       "title": "Next Billion-Dollar Startups: This Kinder, Gentler Bill Collector Is Helping People Keep The Lights On",
       "url": "https://www.forbes.com/sites/amyfeldman/2024/08/14/this-kinder-gentler-bill-collector-is-helping-people-keep-the-lights-on-promise-phaedra-ellis-lamkins/",
       "date": "2024-08-14"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2976,7 +2989,9 @@
     "id": "yc-tingles",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3040,6 +3055,9 @@
       "url": "https://techcrunch.com/2022/07/19/persephone-puts-poop-to-work-to-explore-and-heal-your-gut-microbiome/",
       "date": "2022-07-19"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "persephone.bio",
     "milestones": [
       {
         "kind": "trial",
@@ -3339,6 +3357,7 @@
     "source": "yc",
     "name": "Dear Brightly",
     "description": "Dear Brightly offers prescription skin products online.",
+    "oneLiner": "Dear Brightly makes personalized prescription skincare products,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c32d165d91cfa6f986d3b77764a91c313b23744b.png",
     "website": "https://www.dearbrightly.com",
     "sourceUrl": "https://www.ycombinator.com/companies/dear-brightly",
@@ -3392,12 +3411,14 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
-    "oneLiner": "Dear Brightly makes personalized prescription skincare products,…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Squad",
     "description": "Squad adds screen sharing to video chats so you can use any app with friends",
+    "oneLiner": "Squad is an app for live communities to have shared experiences…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/19a9dff8066f2bf839ae7e07c10b32a4bac944d1.png",
     "website": "http://squadapp.io",
     "sourceUrl": "https://www.ycombinator.com/companies/squad",
@@ -3447,7 +3468,6 @@
     "alsoIn": [
       "cdl"
     ],
-    "oneLiner": "Squad is an app for live communities to have shared experiences…",
     "sameAs": [
       "cdl-squad"
     ]
@@ -3456,6 +3476,7 @@
     "source": "yc",
     "name": "Vanta",
     "description": "Vanta: the trust infrastructure for YC companies.",
+    "oneLiner": "Vanta—the proven leader in automated compliance helping startups…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0660fb546ece5e50a895e790c299dcaaeeefad32.png",
     "website": "https://vanta.com",
     "sourceUrl": "https://www.ycombinator.com/companies/vanta",
@@ -3502,13 +3523,14 @@
     "alsoIn": [],
     "founded": 2018,
     "partner": "Jared Friedman",
-    "oneLiner": "Vanta—the proven leader in automated compliance helping startups…",
     "openRoles": 2,
     "latestNews": {
       "title": "Exclusive: Vanta hits $300 million ARR as ‘shadow AI’ explodes across corporate America | Fortune",
       "url": "https://fortune.com/2026/04/29/exclusive-vanta-arr-300-million-sequoia-shadow-ai-claude-cursor/",
       "date": "2026-04-29"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3610,7 +3632,10 @@
     "extra": {},
     "id": "yc-lus-brands",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "loveurcurls.com"
   },
   {
     "source": "yc",
@@ -3665,7 +3690,9 @@
     "id": "yc-draftbit",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3726,7 +3753,9 @@
     "founded": 2017,
     "sameAs": [
       "500-meitre"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4396,7 +4425,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/tributi",
-      "twitter": "",
+      "twitter": "https://x.com/tributi_online",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/tributi"
     },
@@ -4404,7 +4433,9 @@
     "id": "yc-tributi",
     "country": "Colombia",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4468,7 +4499,9 @@
     "extra": {},
     "id": "yc-meson",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4520,7 +4553,9 @@
     "id": "yc-supermedium",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4573,6 +4608,7 @@
     "source": "yc",
     "name": "Evolve (makers of Podcast App & Rest)",
     "description": "We're a YC W18 company with two products.",
+    "oneLiner": "Rest is an AI sleep coach that helps you fix your sleep for good,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7f40763c81d68b874181ebfd712ca663ff02c577.png",
     "website": "https://getrest.app",
     "sourceUrl": "https://www.ycombinator.com/companies/evolve-makers-of-podcast-app-and-rest",
@@ -4627,7 +4663,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "Rest is an AI sleep coach that helps you fix your sleep for good,…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4680,7 +4717,9 @@
     "extra": {},
     "id": "yc-miru-miruhome-com",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4992,7 +5031,9 @@
       "title": "Mobile website builder Universe launches AI-powered designer | TechCrunch",
       "url": "https://techcrunch.com/2023/07/27/mobile-website-builder-universe-launches-ai-powered-designer/",
       "date": "2023-07-27"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -5110,7 +5151,9 @@
       "title": "Proving that banking as a service is hotter than ever, Treasury Prime raises $40M Series C • TechCrunch",
       "url": "https://techcrunch.com/2023/02/01/proving-that-banking-as-a-service-is-hotter-than-ever-treasury-prime-raises-40m-series-c/",
       "date": "2023-02-01"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -5225,7 +5268,9 @@
     "id": "yc-psylaris",
     "country": "Netherlands",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -5295,7 +5340,10 @@
       "title": "Players' Lounge raises $10.5M in funding, plans future expansion | VentureBeat",
       "url": "https://venturebeat.com/2022/07/28/players-lounge-raises-10-5m-in-funding-plans-future-expansion/",
       "date": "2022-07-28"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "playerslounge.com"
   },
   {
     "source": "yc",
@@ -5404,7 +5452,9 @@
     "id": "yc-cognition-ip",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -5452,7 +5502,9 @@
     "id": "yc-gainful",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -5504,6 +5556,7 @@
     "source": "yc",
     "name": "Hunter2",
     "description": "Hunter2 teaches modern appsec to engineering teams through interactive labs.",
+    "oneLiner": "Hunter2 trains engineering teams in application security through…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://hunter2.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hunter2",
@@ -5545,8 +5598,7 @@
     "extra": {},
     "id": "yc-hunter2",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Hunter2 trains engineering teams in application security through…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -5695,7 +5747,10 @@
     "id": "yc-naborly",
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2016
+    "founded": 2016,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "singlekey.com"
   },
   {
     "source": "yc",
@@ -5811,7 +5866,9 @@
       "title": "Volley relocates its offices from Hayes Valley to Union Square",
       "url": "https://sfstandard.com/2024/09/30/ai-gaming-company-finds-a-new-home-in-union-square/",
       "date": "2024-09-30"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -6010,7 +6067,9 @@
       "title": "YC-backed Pelago, a virtual clinic for addiction treatment, raises $58M Series C | TechCrunch",
       "url": "https://techcrunch.com/2024/03/28/yc-backed-pelago-a-virtual-clinic-for-addiction-treatment-raises-58m-series-c/",
       "date": "2024-03-28"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -6065,11 +6124,11 @@
     "extra": {},
     "id": "yc-dataform",
     "country": "United Kingdom",
-    "alsoIn": [],
-    "founded": 2017,
     "acquirer": "Google Cloud",
     "acquiredYear": 2020,
     "acquiredSource": "https://www.ycombinator.com/companies/dataform",
+    "alsoIn": [],
+    "founded": 2017,
     "rounds": [
       {
         "date": "2019-07-01",
@@ -6086,6 +6145,7 @@
     "source": "yc",
     "name": "Pagedraw",
     "description": "Pagedraw is a platform for productionizing designs into code. Pagedraw turns UI drawings into code, bringing your app's look to life, and ready to deploy to production",
+    "oneLiner": "Pagedraw is a platform for productionizing designs into code. Thanks…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d3bf96698ab83d289203f5d057793a42c2bf6e4.png",
     "website": "https://pagedraw.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/pagedraw",
@@ -6137,7 +6197,6 @@
     "id": "yc-pagedraw",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Pagedraw is a platform for productionizing designs into code. Thanks…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6211,7 +6270,10 @@
       "title": "Multicoin Capital leads $60M investment in Delphia to give retail investors edge against hedge funds – TechCrunch",
       "url": "https://techcrunch.com/2022/06/08/multicoin-capital-leads-60m-investment-in-delphia-to-give-retail-investors-edge-against-hedge-funds/",
       "date": "2022-06-08"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "tilt.now"
   },
   {
     "source": "yc",
@@ -6267,7 +6329,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/safetywing",
-      "twitter": "",
+      "twitter": "https://x.com/safetywing",
       "facebook": "https://www.facebook.com/safetywing",
       "crunchbase": "https://www.crunchbase.com/organization/safetywing",
       "github": "https://github.com/safetywing"
@@ -6278,6 +6340,8 @@
     "alsoIn": [],
     "founded": 2018,
     "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2022-04-21",
@@ -6511,7 +6575,9 @@
       "title": "How RoboGPT Is Making Robotic Arms Affordable For SMEs - Forbes India",
       "url": "https://www.forbesindia.com/article/innovation/how-robogpt-is-making-robotic-arms-affordable-for-smes/89065/1",
       "date": "2023-10-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -6582,6 +6648,9 @@
       "url": "https://www.toptal.com/youteam",
       "date": "2025-01-17"
     },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "toptal.com",
     "rounds": [
       {
         "date": "2018-02-01",
@@ -6802,7 +6871,10 @@
       "title": "Memora Health nabs $30M to scale up complex care management solution",
       "url": "https://www.fiercehealthcare.com/health-tech/memora-health-nabs-30m-scale-complex-care-management-solution",
       "date": "2023-04-20"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@memorahealth.com"
   },
   {
     "source": "yc",
@@ -6983,6 +7055,7 @@
     "source": "yc",
     "name": "OpenSea",
     "description": "OpenSea is your home for trading everything onchain.",
+    "oneLiner": "This isn't just a marketplace; we're shaping the future of digital…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/be12a7a3bea106077960a6e544db5840291bb150.png",
     "website": "https://opensea.io",
     "sourceUrl": "https://www.ycombinator.com/companies/opensea",
@@ -7034,7 +7107,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "This isn't just a marketplace; we're shaping the future of digital…",
     "latestNews": {
       "title": "OpenSea launches NFT marketplace on Avalanche • TechCrunch",
       "url": "https://techcrunch.com/2022/10/11/opensea-launches-nft-marketplace-on-avalanche/",
@@ -7141,7 +7213,9 @@
     "id": "yc-archform",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -7217,6 +7291,7 @@
     "source": "yc",
     "name": "Voicery",
     "description": "Voicery synthesizes the most realistic human voices using deep neural networks.",
+    "oneLiner": "Automated voice acting and emotive speech synthesis with deep neural…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d304f1473be86d423a2e762c1011d2016d56c04b.png",
     "website": "http://www.voicery.com",
     "sourceUrl": "https://www.ycombinator.com/companies/voicery",
@@ -7263,7 +7338,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "Automated voice acting and emotive speech synthesis with deep neural…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -7574,6 +7648,7 @@
     "source": "yc",
     "name": "Point API",
     "description": "Point stores things you send over and over again and helps you re-use them instantly.",
+    "oneLiner": "Point stores things you send over and over again and helps you re-use…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/24a1b10ecd88a95d991b58dfef7185c0450e3ce6.png",
     "website": "https://pointapi.com",
     "sourceUrl": "https://www.ycombinator.com/companies/point-api",
@@ -7622,8 +7697,7 @@
     "id": "yc-point-api",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017,
-    "oneLiner": "Point stores things you send over and over again and helps you re-use…"
+    "founded": 2017
   },
   {
     "source": "yc",
@@ -7807,11 +7881,11 @@
     "extra": {},
     "id": "yc-tarjimly-acquired",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2017,
     "acquirer": "CLEAR Global",
     "acquiredYear": 2025,
     "acquiredSource": "https://www.ycombinator.com/companies/tarjimly-acquired",
+    "alsoIn": [],
+    "founded": 2017,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

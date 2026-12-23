@@ -3,6 +3,7 @@
     "source": "yc",
     "name": "Cryptoseal",
     "description": "Server key management, VPN as a Service, Privacy VPN. CryptoSeal provides Virtual Private Networks (VPNs) as a service.",
+    "oneLiner": "Server key management, VPN as a Service, Privacy VPN. Sold to…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f01716372f6f7ee7618920ade7a25141ed7d5274.png",
     "website": "http://cryptoseal.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cryptoseal",
@@ -65,8 +66,7 @@
     "id": "yc-cryptoseal",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011,
-    "oneLiner": "Server key management, VPN as a Service, Privacy VPN. Sold to…"
+    "founded": 2011
   },
   {
     "source": "yc",
@@ -244,7 +244,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mezmo",
       "twitter": "https://x.com/mezmo",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/logdna"
@@ -258,7 +258,9 @@
       "title": "LogDNA raises $50M to bring 'full power' of observability data to security | VentureBeat",
       "url": "https://venturebeat.com/2021/12/06/logdna-raises-50m-to-bring-full-power-of-observability-data-to-security/",
       "date": "2021-12-06"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -320,7 +322,9 @@
       "title": "GitLab shares climb on higher 3Q revenue, outlook boost",
       "url": "https://www.marketwatch.com/story/gitlab-shares-climb-on-higher-3q-revenue-outlook-boost-0cc2cc51",
       "date": "2026-12-01"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1121,6 +1125,7 @@
     "source": "yc",
     "name": "Speedscale",
     "description": "Speedscale helps engineers validate their code with real, sanitized traffic.",
+    "oneLiner": "Accelerate development by simulating production conditions with real…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/40d5aa656f3eeb2e41246071bedc530116c5eea8.png",
     "website": "https://speedscale.com",
     "sourceUrl": "https://www.ycombinator.com/companies/speedscale",
@@ -1174,7 +1179,8 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Accelerate development by simulating production conditions with real…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1604,12 +1610,15 @@
       "title": "Announcing our $8m Series Seed - Massdriver Blog",
       "url": "https://blog.massdriver.cloud/posts/announcing-our-series-seed-round/",
       "date": "2023-08-22"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Slauth.io",
     "description": "The IAM Policy Copilot. Slauth.io generates and rightsizes IAM policies in order to save engineering time and secure the organization.",
+    "oneLiner": "The IAM Policy Copilot",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/004f2f17d69c6a7d9b09c060c1c5711e24251d97.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/slauth-io",
@@ -1674,8 +1683,7 @@
     "country": "Israel",
     "alsoIn": [],
     "founded": 2022,
-    "partner": "Nicolas Dessaigne",
-    "oneLiner": "The IAM Policy Copilot"
+    "partner": "Nicolas Dessaigne"
   },
   {
     "source": "yc",
@@ -1854,12 +1862,12 @@
     "extra": {},
     "id": "yc-edgebit",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2022,
-    "partner": "Gustaf Alstromer",
     "acquirer": "FOSSA",
     "acquiredYear": 2025,
     "acquiredSource": "https://www.ycombinator.com/companies/edgebit",
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer",
     "latestNews": {
       "title": "FOSSA Acquires EdgeBit: From Scanning to Updating",
       "url": "https://fossa.com/blog/fossa-acquires-edgebit/",
@@ -1872,6 +1880,7 @@
     "source": "yc",
     "name": "Metalware",
     "description": "Firmware cybersecurity. Metalware is the first AI-native platform that finds security and reliability flaws in embedded systems across aerospace, defense, medical devices, critical infrastructure, and more.",
+    "oneLiner": "Firmware cybersecurity",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/17a2d106f9cdebdba12fd6e7d00d9e948e77f5be.png",
     "website": "https://www.metalware.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/metalware",
@@ -1931,7 +1940,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "oneLiner": "Firmware cybersecurity",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -2116,6 +2124,7 @@
     "source": "yc",
     "name": "Tolmo",
     "description": "Tolmo is an agent-driven security platform that secures every layer — code, CI, cloud applications at the speed of AI changes.",
+    "oneLiner": "Tolmo is the AI security platform that secures every layer of cloud…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8b1fe60a254c3f83e0d218298337418aad753714.png",
     "website": "https://www.tolmo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tolmo",
@@ -2174,7 +2183,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Nicolas Dessaigne",
-    "oneLiner": "Tolmo is the AI security platform that secures every layer of cloud…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

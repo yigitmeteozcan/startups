@@ -7753,8 +7753,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bioweg",
+      "twitter": "https://x.com/bioweg_ug",
       "facebook": "",
       "crunchbase": ""
     },
@@ -7780,6 +7780,8 @@
     "sameAs": [
       "cdl-bioweg"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-23",
@@ -9646,7 +9648,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/dermagnostix",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9672,7 +9674,10 @@
     "id": "eic-dermagnostix",
     "sameAs": [
       "cdl-dermagnostix"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@dermagnostix.com"
   },
   {
     "source": "eic",
@@ -12442,7 +12447,7 @@
     "name": "Carbo Culture",
     "description": "CARBONCAPS - Efficient and verifiable carbon removal with ecosystem co-benefits.",
     "logo": "",
-    "website": "",
+    "website": "https://www.carboculture.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/190108904",
     "location": "Helsinki, Finland",
     "region": "",
@@ -12463,8 +12468,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/carbo-culture",
+      "twitter": "https://x.com/carboculture",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12483,8 +12488,16 @@
       }
     ],
     "country": "Finland",
-    "alsoIn": [],
-    "id": "eic-carbo-culture"
+    "alsoIn": [
+      "startx"
+    ],
+    "id": "eic-carbo-culture",
+    "sameAs": [
+      "startx-carbo-culture"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@carboculture.com"
   },
   {
     "source": "eic",
@@ -44216,7 +44229,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/leydenlabs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -44239,6 +44252,9 @@
     "alsoIn": [],
     "id": "eic-leyden-labs",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@leydenlabs.com",
     "rounds": [
       {
         "date": "2026-06-25",
@@ -50651,6 +50667,8 @@
       "cdl-pixel-photonics"
     ],
     "websiteFrom": "cdl-pixel-photonics",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-04-10",
@@ -51350,11 +51368,12 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
+    "id": "eic-recurvia",
     "source": "eic",
-    "name": "Inephany",
-    "description": "Paramorph is an advanced AI optimisation technology developed by Inephany to improve neural network training efficiency and efficacy.",
+    "name": "Recurvia",
+    "description": "Revolutionising Neural Network Training with Intelligent Hyperparameter Control",
     "logo": "",
-    "website": "https://www.inephany.com/",
+    "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/101330944",
     "location": "London, United Kingdom",
     "region": "",
@@ -51395,22 +51414,8 @@
     ],
     "country": "United Kingdom",
     "alsoIn": [],
-    "id": "eic-inephany",
-    "websiteVia": "Tech.eu",
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "recurvia.ai",
-    "rounds": [
-      {
-        "date": "2025-04-16",
-        "stage": "Pre-Seed",
-        "amountEur": 1937472,
-        "investors": [
-          "Amadeus Capital Partners"
-        ],
-        "url": "https://funding.tech.eu/deals/CF6D712F-F938-4B50-A1B1-28CF97A0F80B"
-      }
-    ]
+    "firstSeen": "2026-12-23",
+    "newSince": "2026-12-23"
   },
   {
     "source": "eic",
@@ -53641,5 +53646,70 @@
     "country": "Switzerland",
     "alsoIn": [],
     "id": "eic-eightinks"
+  },
+  {
+    "source": "eic",
+    "name": "Inephany",
+    "description": "Paramorph is an advanced AI optimisation technology developed by Inephany to improve neural network training efficiency and efficacy.",
+    "logo": "",
+    "website": "https://www.inephany.com/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101330944",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Climate"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "London",
+      "country": "United Kingdom",
+      "eicId": "867846585"
+    },
+    "grants": [
+      {
+        "date": "2026-07-28",
+        "amountEur": 2441695,
+        "program": "EIC Accelerator",
+        "project": "Paramorph",
+        "url": "https://cordis.europa.eu/project/id/101330944"
+      }
+    ],
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "id": "eic-inephany",
+    "listed": false,
+    "delistedAt": "2026-12-23",
+    "websiteVia": "Tech.eu",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "recurvia.ai",
+    "rounds": [
+      {
+        "date": "2025-04-16",
+        "stage": "Pre-Seed",
+        "amountEur": 1937472,
+        "investors": [
+          "Amadeus Capital Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/CF6D712F-F938-4B50-A1B1-28CF97A0F80B"
+      }
+    ]
   }
 ]

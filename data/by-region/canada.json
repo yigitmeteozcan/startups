@@ -124,6 +124,7 @@
     "source": "yc",
     "name": "Vidyard",
     "description": "Video for business. Vidyard is The Video Platform for Marketing, Sales & Secure Communications.",
+    "oneLiner": "Video for business.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/934307090567f3d1ab554fdee17624890cb7199b.png",
     "website": "http://vidyard.com",
     "sourceUrl": "https://www.ycombinator.com/companies/vidyard",
@@ -174,7 +175,6 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2011,
-    "oneLiner": "Video for business.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q7928214"
@@ -183,6 +183,7 @@
     "source": "yc",
     "name": "Upverter",
     "description": "The future of hardware design. Upverter is social making.",
+    "oneLiner": "The future of hardware design. A marketplace for hardware engineering…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://upverter.com",
     "sourceUrl": "https://www.ycombinator.com/companies/upverter",
@@ -225,7 +226,6 @@
     "id": "yc-upverter",
     "country": "Canada",
     "alsoIn": [],
-    "oneLiner": "The future of hardware design. A marketplace for hardware engineering…",
     "wikidata": "Q22909568",
     "founded": 2011,
     "foundedVia": "Wikidata"
@@ -278,12 +278,15 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2009,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q30282469"
   },
   {
     "source": "yc",
     "name": "BufferBox",
     "description": "The future of package delivery. BufferBox® Inc. is an innovation driven technology company that specializes in the design of automated self-service technologies to lower costs and increase convenience in the parcel delivery industry.",
+    "oneLiner": "The future of package delivery. We are building a network of…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://bufferbox.com",
     "sourceUrl": "https://www.ycombinator.com/companies/bufferbox",
@@ -346,7 +349,6 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2011,
-    "oneLiner": "The future of package delivery. We are building a network of…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q4985941"
@@ -425,6 +427,7 @@
     "source": "yc",
     "name": "Reebee",
     "description": "Flyer app. Reebee is the best way to browse and distribute flyers.",
+    "oneLiner": "Flyer app.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://reebee.com",
     "sourceUrl": "https://www.ycombinator.com/companies/reebee",
@@ -476,7 +479,9 @@
     "id": "yc-reebee",
     "country": "Canada",
     "alsoIn": [],
-    "oneLiner": "Flyer app."
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "flipp.com"
   },
   {
     "source": "yc",
@@ -617,6 +622,7 @@
     "source": "yc",
     "name": "GBatteries",
     "description": "Our technology enables li-ion batteries to charge extremely fast while retaining long cycle life using smart control algorithms.",
+    "oneLiner": "Enabling li-ion batteries to charge ultra fast without compromising…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/79847364e215c69a3ff37ac2ae702dfa827a647b.png",
     "website": "https://www.gbatteries.com",
     "sourceUrl": "https://www.ycombinator.com/companies/gbatteries",
@@ -668,7 +674,6 @@
       "plugandplay"
     ],
     "founded": 2014,
-    "oneLiner": "Enabling li-ion batteries to charge ultra fast without compromising…",
     "sameAs": [
       "plugandplay-gbatteries",
       "cdl-gbatteries"
@@ -737,6 +742,7 @@
     "source": "yc",
     "name": "Whirlscape",
     "description": "Mobile keyboards + emoji + deep learning. We make Dango. Whirlscape high-tech startup with roots in human-computer interaction (HCI) and advanced machine learning/computational linguistics.",
+    "oneLiner": "Mobile keyboards + emoji + deep learning. We make Dango. We also made…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3cc04b8a638bb1593e2663d97582844316a033cb.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/whirlscape",
@@ -788,13 +794,13 @@
     "id": "yc-whirlscape",
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2014,
-    "oneLiner": "Mobile keyboards + emoji + deep learning. We make Dango. We also made…"
+    "founded": 2014
   },
   {
     "source": "yc",
     "name": "Bitaccess",
     "description": "We make bitcoin simple. We make enterprise software for crypto.",
+    "oneLiner": "We make bitcoin simple.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c08fc941c091f26331f34ae8c8b4c5585da5e276.png",
     "website": "http://bitaccess.com",
     "sourceUrl": "https://www.ycombinator.com/companies/bitaccess",
@@ -864,7 +870,6 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2014,
-    "oneLiner": "We make bitcoin simple.",
     "latestNews": {
       "title": "Bitcoin Depot to Begin Trading on July 3rd on the Nasdaq Under Ticker Symbol BTM",
       "url": "https://www.globenewswire.com/news-release/2023/06/30/2698079/0/en/Bitcoin-Depot-and-GSR-II-Meteora-Acquisition-Corp-Announce-Closing-of-Business-Combination.html",
@@ -1115,7 +1120,9 @@
       "title": "Live event marketing tech startup Hive brings on Frontier Growth with Series B",
       "url": "https://betakit.com/live-event-marketing-tech-startup-hive-brings-on-frontier-growth-with-series-b/",
       "date": "2026-10-21"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1179,7 +1186,9 @@
     "id": "yc-tinker",
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1235,7 +1244,9 @@
     "id": "yc-higherme",
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1295,7 +1306,10 @@
     "id": "yc-bonfire",
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2012
+    "founded": 2012,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "eunasolutions.com"
   },
   {
     "source": "yc",
@@ -1373,6 +1387,7 @@
     "source": "yc",
     "name": "Vanhawks",
     "description": "Our product is the Valour, a connected, carbon fibre, commuter bicycle with built in GPS, blind-spot sensors, integrated front and back lights, and more.",
+    "oneLiner": "We are making the smart carbon fibre commuting bike and platform for…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://vanhawks.com",
     "sourceUrl": "https://www.ycombinator.com/companies/vanhawks",
@@ -1428,13 +1443,13 @@
     "extra": {},
     "id": "yc-vanhawks",
     "country": "Canada",
-    "alsoIn": [],
-    "oneLiner": "We are making the smart carbon fibre commuting bike and platform for…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "teaBOT",
     "description": "A robot that makes tea! teaBOT offers an amenity-as-a-services to offices and showrooms.",
+    "oneLiner": "A robot that makes tea!",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/505488f8533d6ad0f763f2073cd9f12607094ea9.png",
     "website": "http://teaBOT.com",
     "sourceUrl": "https://www.ycombinator.com/companies/teabot",
@@ -1482,7 +1497,6 @@
       "cdl"
     ],
     "founded": 2013,
-    "oneLiner": "A robot that makes tea!",
     "sameAs": [
       "cdl-teabot"
     ],
@@ -1578,6 +1592,7 @@
     "source": "yc",
     "name": "Appcanary",
     "description": "We monitor your servers, and notify you when you need to update.",
+    "oneLiner": "Appcanary tracks the dependencies you use in your apps and servers…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/812e3473cee76ddf3c226c05edc2883848c5fb14.png",
     "website": "http://appcanary.com",
     "sourceUrl": "https://www.ycombinator.com/companies/appcanary",
@@ -1629,7 +1644,6 @@
     "id": "yc-appcanary",
     "country": "Canada",
     "alsoIn": [],
-    "oneLiner": "Appcanary tracks the dependencies you use in your apps and servers…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1697,6 +1711,7 @@
     "source": "yc",
     "name": "Pave",
     "description": "We turn your Google Analytics data in actionable insights + reports with our data science AI algorithm.",
+    "oneLiner": "Pave analyzes Google Analytics + marketing data and sends you reports…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f3716a09550a1b2c2c7a45343cc359f6817528cf.png",
     "website": "https://www.paveai.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/pave",
@@ -1742,7 +1757,6 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2016,
-    "oneLiner": "Pave analyzes Google Analytics + marketing data and sends you reports…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "team@paveai.com"
@@ -1935,6 +1949,7 @@
     "source": "yc",
     "name": "Sage Care",
     "description": "Get care at home for mom or dad from trusted professionals in their neighbourhood.",
+    "oneLiner": "Get care at home for mom or dad from trusted professionals in their…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.getsagecare.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sage-care",
@@ -1975,8 +1990,7 @@
     "extra": {},
     "id": "yc-sage-care-getsagecare-com",
     "country": "Canada",
-    "alsoIn": [],
-    "oneLiner": "Get care at home for mom or dad from trusted professionals in their…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2037,12 +2051,15 @@
       "title": "Validere Raises $43MM to Scale Its All-in-One Commodity Management Platform | Business Wire",
       "url": "https://www.businesswire.com/news/home/20220315005349/en/Validere-Raises-43MM-to-Scale-Its-All-in-One-Commodity-Management-Platform/",
       "date": "2022-03-15"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Ready Education",
     "description": "Ready Education is building the mobile OS for higher education. Ready Education, the preferred choice of over 350 higher ed institutions, offers custom mobile app solutions that enable colleges and universities to personalize the student experience and support engagement.",
+    "oneLiner": "Ready Education is building the mobile OS for higher education. We…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.readyeducation.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ready-education",
@@ -2095,8 +2112,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ready-education",
+      "twitter": "https://x.com/readyeducation",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/oohlala-mobile"
     },
@@ -2104,12 +2121,14 @@
     "id": "yc-ready-education",
     "country": "Canada",
     "alsoIn": [],
-    "oneLiner": "Ready Education is building the mobile OS for higher education. We…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Fiix",
     "description": "Fiix offers auto repair services for its clients.",
+    "oneLiner": "Fiix sends expert auto mechanics to your home, so you don’t have to…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.fiix.io",
     "sourceUrl": "https://www.ycombinator.com/companies/fiix",
@@ -2164,8 +2183,7 @@
     "extra": {},
     "id": "yc-fiix",
     "country": "Canada",
-    "alsoIn": [],
-    "oneLiner": "Fiix sends expert auto mechanics to your home, so you don’t have to…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2358,13 +2376,13 @@
     "extra": {},
     "id": "yc-humi",
     "country": "Canada",
+    "acquirer": "Employment Hero",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.ycombinator.com/companies/humi",
     "alsoIn": [
       "500"
     ],
     "founded": 2016,
-    "acquirer": "Employment Hero",
-    "acquiredYear": 2025,
-    "acquiredSource": "https://www.ycombinator.com/companies/humi",
     "sameAs": [
       "500-humi-ca"
     ],
@@ -2777,7 +2795,10 @@
     "extra": {},
     "id": "yc-lus-brands",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "loveurcurls.com"
   },
   {
     "source": "yc",
@@ -2892,7 +2913,10 @@
     "id": "yc-naborly",
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2016
+    "founded": 2016,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "singlekey.com"
   },
   {
     "source": "yc",
@@ -3029,7 +3053,10 @@
       "title": "Multicoin Capital leads $60M investment in Delphia to give retail investors edge against hedge funds – TechCrunch",
       "url": "https://techcrunch.com/2022/06/08/multicoin-capital-leads-60m-investment-in-delphia-to-give-retail-investors-edge-against-hedge-funds/",
       "date": "2022-06-08"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "tilt.now"
   },
   {
     "source": "yc",
@@ -3442,6 +3469,7 @@
     "source": "yc",
     "name": "Intelline",
     "description": "Intelline makes fuel agnostic engines for practical, clean, and low-cost industrial power.",
+    "oneLiner": "Intelline makes the world's most efficient fuel agnostic engines for…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/00d76c09d68459b13ffc2910fece040246c89806.png",
     "website": "https://www.intelline.ca/",
     "sourceUrl": "https://www.ycombinator.com/companies/intelline",
@@ -3496,7 +3524,6 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "Intelline makes the world's most efficient fuel agnostic engines for…",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -3505,6 +3532,7 @@
     "source": "yc",
     "name": "Switchboard",
     "description": "Technology for Trucking. Switchboard uses real-time data obtained by Switchboard devices installed on commercial vehicles to provide visibility and reporting on freight location, routing availability, and other related data important to manage freight movement across North America.",
+    "oneLiner": "Technology for Trucking",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dfaf68c602e9d13793a1ce6bf58310eff1ce2121.png",
     "website": "https://www.onswitchboard.com",
     "sourceUrl": "https://www.ycombinator.com/companies/switchboard",
@@ -3550,7 +3578,6 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "Technology for Trucking",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4301,6 +4328,7 @@
     "source": "yc",
     "name": "Taiv",
     "description": "Taiv puts business TVs on autopilot, automatically switching between cable, our own streaming channels, digital signage, and trivia.",
+    "oneLiner": "AI-powered tech that makes business TV smarter, engaging, and…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/86c32f1abe7d2cba987238d8fbcc9048fc815dfe.png",
     "website": "https://taiv.tv",
     "sourceUrl": "https://www.ycombinator.com/companies/taiv",
@@ -4360,7 +4388,6 @@
     "alsoIn": [],
     "founded": 2018,
     "partner": "Jared Friedman",
-    "oneLiner": "AI-powered tech that makes business TV smarter, engaging, and…",
     "openRoles": 20,
     "latestNews": {
       "title": "Ad Tech Companies Are Trying To Make CTV Out-Of-Home Happen | AdExchanger",
@@ -4791,7 +4818,9 @@
     "id": "yc-nototo",
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2019
+    "founded": 2019,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -5277,7 +5306,9 @@
       "title": "Microsoft leads MedMe’s $3.4 million CAD seed round to help pharmacies expand beyond retail | BetaKit",
       "url": "https://betakit.com/microsoft-leads-medmes-3-4-million-cad-seed-round-to-help-pharmacies-expand-beyond-retail/",
       "date": "2022-03-17"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -5415,7 +5446,9 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2019,
-    "partner": "Nicolas Dessaigne"
+    "partner": "Nicolas Dessaigne",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -5484,6 +5517,7 @@
     "source": "yc",
     "name": "Aviron Interactive",
     "description": "We're on a mission to build the leading fitness entertainment experience, motivating our community through game psychology, engaging content, and innovative technology.",
+    "oneLiner": "Aviron transforms workouts with game-based exercise machines, making…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8d1b859d99f654a1c205c27880e536814118b5c7.png",
     "website": "https://www.avironactive.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/aviron-interactive",
@@ -5531,7 +5565,6 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2018,
-    "oneLiner": "Aviron transforms workouts with game-based exercise machines, making…",
     "latestNews": {
       "title": "Gamified home rowing machine Aviron raises $4.5M – TechCrunch",
       "url": "https://techcrunch.com/2021/08/11/gamified-home-rowing-machine-aviron-raises-4-5m/",
@@ -5677,7 +5710,9 @@
       "title": "Phoenix secures equity funding from Valspring, venture debt from CIBC for prescription drug service geared to men | BetaKit",
       "url": "https://betakit.com/phoenix-secures-equity-funding-from-valspring-venture-debt-from-cibc-for-prescription-drug-service-geared-to-men/",
       "date": "2025-03-13"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -7139,6 +7174,7 @@
     "source": "yc",
     "name": "SnapTrade",
     "description": "Plaid for trading. SnapTrade is an API to connect retail brokerage accounts to any fintech app.",
+    "oneLiner": "Plaid for trading",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2b885be266500441faed35bf0a42f335c62c60b2.png",
     "website": "https://snaptrade.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/snaptrade",
@@ -7195,7 +7231,6 @@
     "alsoIn": [],
     "founded": 2017,
     "partner": "Aaron Epstein",
-    "oneLiner": "Plaid for trading",
     "latestNews": {
       "title": "Passiv Joins Y Combinator Accelerator Cohort - Huddle.Today",
       "url": "https://huddle.today/2022/02/07/passiv-joins-american-startup-accelerator-cohort/",
@@ -8868,6 +8903,7 @@
     "source": "yc",
     "name": "Spaceium Inc",
     "description": "In-Space Refueling. We have secured $86.1 million in binding commercial contracts and have an additional $230 million in the pipeline.",
+    "oneLiner": "In-Space Refueling",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0afea0e3a81a3c4895401d9a1e4f5620a04a076b.png",
     "website": "https://spaceium.com",
     "sourceUrl": "https://www.ycombinator.com/companies/spaceium-inc",
@@ -8922,7 +8958,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Brad Flora",
-    "oneLiner": "In-Space Refueling",
     "openRoles": 1,
     "latestNews": {
       "title": "Y Combinator grad Spaceium raises oversubscribed $6.3M for space re-fueling | TechCrunch",
@@ -9001,6 +9036,7 @@
     "source": "yc",
     "name": "Stempad",
     "description": "Notion for science. Stempad allows you to share your work, collaborate in real time, store your data, annotate, write papers, plan, takes notes, create presentations, and so much more.",
+    "oneLiner": "Notion for science",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ad2c2bac43ac73d823e1b7175c3e0daf2bec8e45.png",
     "website": "https://www.stempad.com",
     "sourceUrl": "https://www.ycombinator.com/companies/stempad",
@@ -9044,7 +9080,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Harj Taggar",
-    "oneLiner": "Notion for science",
     "latestNews": {
       "title": "Y Combinator backed Stempad takes on scientific note-taking",
       "url": "https://www.rdworldonline.com/y-combinator-backed-stempad-tackles-challenges-in-scientific-note-taking/",
@@ -9457,6 +9492,7 @@
     "source": "yc",
     "name": "SideKit",
     "description": "SideKit is a consumer app studio that makes Island, a different kind of screen time app.",
+    "oneLiner": "Consumer app studio.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3f92328a175964c6444951d5ecf374ac25667dab.png",
     "website": "https://appsidekit.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sidekit",
@@ -9515,7 +9551,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Diana Hu",
-    "oneLiner": "Consumer app studio.",
     "latestNews": {
       "title": "Island is a new screen-time app that turns staying off your phone into a game | TechCrunch",
       "url": "https://techcrunch.com/2026/11/16/island-is-a-new-screen-time-app-that-turns-staying-off-your-phone-into-a-game/",
@@ -10644,7 +10679,10 @@
     },
     "id": "500-element-ai",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "servicenow.com"
   },
   {
     "source": "500",
@@ -12401,7 +12439,9 @@
     },
     "id": "500-clarity",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -12433,7 +12473,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/chatterresearch",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12443,7 +12483,10 @@
     },
     "id": "500-chatter-research",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@chatterresearch.com"
   },
   {
     "source": "500",
@@ -12479,7 +12522,9 @@
     },
     "id": "500-cadee",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -12723,6 +12768,9 @@
     "id": "500-famebit",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "support.google.com",
     "wikidata": "Q54958386",
     "founded": 2013,
     "foundedVia": "Wikidata"
@@ -12777,7 +12825,9 @@
     },
     "id": "500-lagoa",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -12819,7 +12869,10 @@
     },
     "id": "500-attendease",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "eventupplanner.com"
   },
   {
     "source": "500",
@@ -12866,7 +12919,9 @@
     },
     "id": "500-innohub",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -12976,7 +13031,10 @@
     },
     "id": "500-turnstyle",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "business.yelp.com"
   },
   {
     "source": "500",
@@ -13029,7 +13087,10 @@
     },
     "id": "500-obie",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "seismic.com"
   },
   {
     "id": "500-remitbee",

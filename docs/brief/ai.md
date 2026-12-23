@@ -1,6 +1,6 @@
 # Startup brief: AI
 
-Updated 2026-12-23 07:55 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 09:36 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -24,6 +24,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## New startups in accelerators
 
+- 2026-12-23: **Recurvia** (London, United Kingdom, EIC Accelerator (EU)): Revolutionising Neural Network Training with Intelligent Hyperparameter Control [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-recurvia)
 - 2026-12-23: **SESA** (United States, Y Combinator): AI requirements management for construction [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-sesa) · [website](https://www.usesesa.com/)
 - 2026-12-23: **Satorus Group** (United Kingdom, Y Combinator): AI-powered intelligence investigations for risk and security [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-satorus-group) · [website](https://www.satorusgroup.com/)
 - 2026-12-20: **microsandbox** (Y Combinator): a computer for AI agents, wherever you need it. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-microsandbox) · [website](https://microsandbox.dev)

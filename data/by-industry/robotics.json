@@ -178,6 +178,7 @@
     "source": "yc",
     "name": "Double Robotics",
     "description": "Telepresence robots. Double Robotics is the creator of Double, the world’s leading telepresence robot.",
+    "oneLiner": "Telepresence robots",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://doublerobotics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/double-robotics",
@@ -228,7 +229,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
-    "oneLiner": "Telepresence robots",
     "wikidata": "Q3037479"
   },
   {
@@ -345,6 +345,7 @@
     "source": "yc",
     "name": "teaBOT",
     "description": "A robot that makes tea! teaBOT offers an amenity-as-a-services to offices and showrooms.",
+    "oneLiner": "A robot that makes tea!",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/505488f8533d6ad0f763f2073cd9f12607094ea9.png",
     "website": "http://teaBOT.com",
     "sourceUrl": "https://www.ycombinator.com/companies/teabot",
@@ -392,7 +393,6 @@
       "cdl"
     ],
     "founded": 2013,
-    "oneLiner": "A robot that makes tea!",
     "sameAs": [
       "cdl-teabot"
     ],
@@ -408,6 +408,7 @@
     "source": "yc",
     "name": "Shotput",
     "description": "We're trusted to simplify e-commerce and logistics by building the necessary tools for companies to improve their operations.",
+    "oneLiner": "Shotput (S15) develops AI and robotics to completely automate…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5485038f7b525cb9b25bb96164bd20b909d775c7.png",
     "website": "http://theshotput.com",
     "sourceUrl": "https://www.ycombinator.com/companies/shotput",
@@ -463,8 +464,7 @@
     "id": "yc-shotput",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014,
-    "oneLiner": "Shotput (S15) develops AI and robotics to completely automate…"
+    "founded": 2014
   },
   {
     "source": "yc",
@@ -807,12 +807,15 @@
     "extra": {},
     "id": "yc-multiply-labs",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Robby Technologies",
     "description": "Robby Technologies is building self-driving robots for last-mile delivery of food, groceries and packages.",
+    "oneLiner": "We are building a fleet of autonomous mobile robots that travel on…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://robby.io",
     "sourceUrl": "https://www.ycombinator.com/companies/robby-technologies",
@@ -864,7 +867,8 @@
     "id": "yc-robby-technologies",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We are building a fleet of autonomous mobile robots that travel on…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1188,7 +1192,9 @@
       "title": "How RoboGPT Is Making Robotic Arms Affordable For SMEs - Forbes India",
       "url": "https://www.forbesindia.com/article/innovation/how-robogpt-is-making-robotic-arms-affordable-for-smes/89065/1",
       "date": "2023-10-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1239,7 +1245,9 @@
     "id": "yc-archform",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1705,6 +1713,7 @@
     "source": "yc",
     "name": "Nebullam (DBA Clayton Farms)",
     "description": "We accomplish this mission by putting farms inside restaurants, so everyone gets healthier food.",
+    "oneLiner": "We put farms inside restaurants, so customers get healthier food and…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4325a5669bb6bc89e5b093a34131d918bca76ffc.png",
     "website": "http://ClaytonFarms.com",
     "sourceUrl": "https://www.ycombinator.com/companies/nebullam-dba-clayton-farms",
@@ -1745,7 +1754,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "We put farms inside restaurants, so customers get healthier food and…",
     "latestNews": {
       "title": "AREA Podcast #018 with Clayton Mooney - YouTube",
       "url": "https://www.youtube.com/watch?v=cudnEnb6yxM&t=3013s",
@@ -2152,6 +2160,7 @@
     "source": "yc",
     "name": "RoboTire",
     "description": "ROBOTIRE will bring manufacturing-level automation to vehicle servicing.",
+    "oneLiner": "Robotire is automating vehicle maintenance for today and future…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/07e8ffa81c10eb2269c2c3a93e56b98e17f2aef9.png",
     "website": "http://www.robotire.com",
     "sourceUrl": "https://www.ycombinator.com/companies/robotire",
@@ -2208,7 +2217,6 @@
     "id": "yc-robotire",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Robotire is automating vehicle maintenance for today and future…",
     "latestNews": {
       "title": "VIDEO: Arlington Discount Tire uses tire-changing robot to help speed process",
       "url": "https://www.dallasnews.com/video/2023/03/03/video-arlington-discount-tire-uses-tire-changing-robot-to-help-speed-process/",
@@ -2558,6 +2566,7 @@
     "source": "yc",
     "name": "Nextera Robotics | DIDGE.ai",
     "description": "AI-native Robotics and Industrial Automation.",
+    "oneLiner": "AI-native Robotics",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/98038d3f6de4865c9f869822e2af32391f49256e.png",
     "website": "https://nexterarobotics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/nextera-robotics-didgeai",
@@ -2619,8 +2628,10 @@
     "alsoIn": [],
     "founded": 2015,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "AI-native Robotics",
-    "openRoles": 6
+    "openRoles": 6,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "didge.ai"
   },
   {
     "source": "yc",
@@ -2756,7 +2767,10 @@
       "title": "B’luru startup eyes US market with self-drive truck kits - Times of India",
       "url": "https://timesofindia.indiatimes.com/business/india-business/bluru-startup-eyes-us-market-with-self-drive-truck-kits/articleshow/60077696.cms",
       "date": "2022-12-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@fluxauto.ai"
   },
   {
     "source": "yc",
@@ -3359,6 +3373,7 @@
     "source": "yc",
     "name": "Buoyant Aero",
     "description": "Bringing back blimps. Buoyant Aero builds zero-emissions autonomous drone blimps to break free from existing advertising paradigms and reach new audiences in new places.",
+    "oneLiner": "Bringing back blimps",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8a7ac8d28bd5a2bea4410ab6e9333809385e98d9.png",
     "website": "https://www.buoyant.aero",
     "sourceUrl": "https://www.ycombinator.com/companies/buoyant-aero",
@@ -3408,7 +3423,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
-    "oneLiner": "Bringing back blimps",
     "openRoles": 2,
     "latestNews": {
       "title": "YC grad Buoyant wants to solve middle-mile delivery with cargo airships – TechCrunch",
@@ -3491,6 +3505,7 @@
     "source": "yc",
     "name": "AstroForge",
     "description": "We Mine Asteroids. AstroForge is an asteroid mining company.",
+    "oneLiner": "We Mine Asteroids",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/082bfcbfaacfcf7fb550c29a3ff76a83bf574e79.png",
     "website": "https://www.astroforge.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/astroforge",
@@ -3542,7 +3557,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Garry Tan",
-    "oneLiner": "We Mine Asteroids",
     "openRoles": 2,
     "latestNews": {
       "title": "AstroForge Prepares a $10 Million Mission to Mine an Asteroid - Bloomberg",
@@ -3628,6 +3642,7 @@
     "source": "yc",
     "name": "Fleetzero",
     "description": "Making all ships robots. Fleetzero builds robot ships to deliver cargo for customers.",
+    "oneLiner": "Making all ships robots.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/72afaac30b2857360fd2c20810a8d2c00083b39a.png",
     "website": "https://www.fleetzero.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fleetzero",
@@ -3683,7 +3698,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Making all ships robots.",
     "latestNews": {
       "title": "Fleetzero begins its search for the first giant ship to convert to battery power – TechCrunch",
       "url": "https://techcrunch.com/2022/06/30/fleetzero-begins-its-search-for-the-first-giant-ship-to-convert-to-battery-power/",
@@ -3696,6 +3710,7 @@
     "source": "yc",
     "name": "Industrial Next",
     "description": "We're building the brain for the factory floor, developing AI-driven robotic systems powered by a proprietary foundation model for the difficult, contact-rich manufacturing tasks where conventional automation falls short.",
+    "oneLiner": "IndustrialNext builds the AI brain for manufacturing –…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f77b3fae4e9032c53ab1dabf92d2dde1c13be9a0.png",
     "website": "https://www.industrialnext.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/industrial-next",
@@ -3753,7 +3768,6 @@
     ],
     "founded": 2021,
     "partner": "Diana Hu",
-    "oneLiner": "IndustrialNext builds the AI brain for manufacturing –…",
     "sameAs": [
       "plugandplay-industrial-next"
     ],
@@ -4861,6 +4875,7 @@
     "source": "yc",
     "name": "Spaceium Inc",
     "description": "In-Space Refueling. We have secured $86.1 million in binding commercial contracts and have an additional $230 million in the pipeline.",
+    "oneLiner": "In-Space Refueling",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0afea0e3a81a3c4895401d9a1e4f5620a04a076b.png",
     "website": "https://spaceium.com",
     "sourceUrl": "https://www.ycombinator.com/companies/spaceium-inc",
@@ -4915,7 +4930,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Brad Flora",
-    "oneLiner": "In-Space Refueling",
     "openRoles": 1,
     "latestNews": {
       "title": "Y Combinator grad Spaceium raises oversubscribed $6.3M for space re-fueling | TechCrunch",
@@ -5267,6 +5281,7 @@
     "source": "yc",
     "name": "Innate",
     "description": "We make personal AI robots.",
+    "oneLiner": "Personal AI Robots",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/374e6b2cd282f5fe31c64fcc82aaebb3105153c9.png",
     "website": "https://innate.bot",
     "sourceUrl": "https://www.ycombinator.com/companies/innate",
@@ -5323,7 +5338,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
-    "oneLiner": "Personal AI Robots",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -5650,6 +5664,7 @@
     "source": "yc",
     "name": "Almond",
     "description": "America's robot factory. We build robots for physical AI.",
+    "oneLiner": "America's robot factory",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37312e12dc6f12e2470a531052ec0e30ee697a75.png",
     "website": "https://almond.bot/",
     "sourceUrl": "https://www.ycombinator.com/companies/almond-2",
@@ -5708,7 +5723,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "David Lieb",
-    "oneLiner": "America's robot factory",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -7171,6 +7185,7 @@
     "source": "yc",
     "name": "Lightberry",
     "description": "Robots with soul. We build brains for robots.",
+    "oneLiner": "Robots with soul",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e293e7e459ca366271fd5317cd8af37ed2cd6625.png",
     "website": "https://lightberry.com",
     "sourceUrl": "https://www.ycombinator.com/companies/lightberry",
@@ -7228,7 +7243,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Garry Tan",
-    "oneLiner": "Robots with soul",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -7707,6 +7721,7 @@
     "source": "yc",
     "name": "Libra Robotics",
     "description": "Robot Deployment Engine. Libra Robotics is building the deployment engine for robots, turning customer requirements into deployable robotic solutions - from hardware configuration to executable software.",
+    "oneLiner": "Robot Deployment Engine",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e588f98ac537da3d55ea3c2b43b0bd505524c7f8.png",
     "website": "https://www.librabots.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/libra-robotics",
@@ -7763,7 +7778,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tyler Bosmeny",
-    "oneLiner": "Robot Deployment Engine",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@librabots.com"
@@ -7903,6 +7917,7 @@
     "source": "yc",
     "name": "PerfectBit, Inc.",
     "description": "Robotics. We train manipulation and control policies that hold up outside the lab, in the unstructured environments where real tasks actually happen.",
+    "oneLiner": "Robotics",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/900c210e3f57ee42221dbb5ea21f81418b553e70.png",
     "website": "https://perfectbit.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/perfectbit-inc",
@@ -7961,7 +7976,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Garry Tan",
-    "oneLiner": "Robotics",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -7970,6 +7984,7 @@
     "source": "yc",
     "name": "Most Robotic",
     "description": "Most Robotic is a robotics research lab testing physical AI in the real world.",
+    "oneLiner": "Robotics research lab",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/16ccadcbd2ec474ed470efbc872763f4a7984ec0.png",
     "website": "https://mostrobotic.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/most-robotic",
@@ -8028,7 +8043,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Ankit Gupta",
-    "oneLiner": "Robotics research lab",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -8748,6 +8762,7 @@
     "source": "yc",
     "name": "Edgerun",
     "description": "Edgerun builds military exoskeletons.",
+    "oneLiner": "Military exoskeletons",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8fb84bc8b7f8d02b776dec7685bbaf102fdadf1c.png",
     "website": "https://edgerun.com",
     "sourceUrl": "https://www.ycombinator.com/companies/edgerun",
@@ -8799,7 +8814,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Tyler Bosmeny",
-    "oneLiner": "Military exoskeletons",
     "openRoles": 6,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -9702,6 +9716,7 @@
     "source": "yc",
     "name": "Moving Atoms",
     "description": "AI Scan to BIM. Moving Atoms turns laser scans into editable BIM with AI.",
+    "oneLiner": "AI Scan to BIM",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ee4bd602221f77fc05dda940b7202523dd2b9d10.png",
     "website": "https://movingatoms.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/moving-atoms",
@@ -9767,7 +9782,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Brad Flora",
-    "oneLiner": "AI Scan to BIM",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10035,6 +10049,7 @@
     "source": "yc",
     "name": "Robocurve",
     "description": "Evals for robots. Robocurve builds open-source tools and independent benchmarks to measure how well robots can do real-world jobs.",
+    "oneLiner": "Evals for robots",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1cfdafb2f71eef92d986496e842d5218b330742b.png",
     "website": "https://robocurve.org",
     "sourceUrl": "https://www.ycombinator.com/companies/robocurve",
@@ -10089,7 +10104,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Ankit Gupta",
-    "oneLiner": "Evals for robots",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10160,6 +10174,7 @@
     "source": "yc",
     "name": "Runtime",
     "description": "Agentic Robotics. Runtime is building a fast, reliable agentic robot brain that helps robots learn new tasks without fine-tuning.",
+    "oneLiner": "Agentic Robotics",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/461a9d05728add7a3449b82167ac418e94d301eb.png",
     "website": "https://runtime.si/",
     "sourceUrl": "https://www.ycombinator.com/companies/runtime-si",
@@ -10226,7 +10241,6 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Aaron Epstein",
-    "oneLiner": "Agentic Robotics",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -11355,6 +11369,7 @@
     "source": "yc",
     "name": "Axonnic",
     "description": "Capturing Human Skill. Axonnic captures human intent, effort and force directly from muscle activity as people demonstrate physical tasks.",
+    "oneLiner": "Capturing Human Skill",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f269fdfc703083f216ecc708a1d72e1eec821657.png",
     "website": "https://www.axonnic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/axonnic",
@@ -11410,7 +11425,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Aaron Epstein",
-    "oneLiner": "Capturing Human Skill",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@axonnic.com"
@@ -14342,7 +14356,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lexxpluss/",
-      "twitter": "",
+      "twitter": "https://x.com/LexxPluss",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14356,7 +14370,9 @@
     ],
     "sameAs": [
       "plugandplay-lexxpluss"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -18071,8 +18087,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/frontline-robots",
+      "twitter": "https://x.com/frontline_ua",
       "facebook": "",
       "crunchbase": ""
     },
@@ -18081,7 +18097,9 @@
     },
     "id": "startupwiseguys-frontline",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -18378,8 +18396,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/closer-inc",
+      "twitter": "https://x.com/CloserRobotics",
       "facebook": "",
       "crunchbase": ""
     },
@@ -18393,7 +18411,9 @@
     ],
     "sameAs": [
       "plugandplay-closer"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -18419,8 +18439,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sensyn-robotics",
+      "twitter": "https://x.com/SensynRobotics",
       "facebook": "",
       "crunchbase": ""
     },
@@ -18434,7 +18454,9 @@
     ],
     "sameAs": [
       "plugandplay-sensyn-robotics"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -18470,7 +18492,10 @@
     },
     "id": "jstartup-turing-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "tur.ing"
   },
   {
     "source": "jstartup",
@@ -18864,7 +18889,9 @@
     ],
     "sameAs": [
       "plugandplay-linkwiz"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "astanahub",
@@ -18900,6 +18927,571 @@
     },
     "id": "astanahub-taza",
     "country": "Kazakhstan",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-corenetic",
+    "source": "aef",
+    "name": "CoreNetic",
+    "description": "Corenetic.ai researches, develops, produces, and manufactures embodied AI. Embodied AI refers to endowing robots with AI capabilities, allowing them to interact with the physical world, make intelligent decisions, and ultimately realize the vision of general-purpose robots. Founded in July 2023, the company is currently focusing on the research and development of the first prototype of intelligent assistant and intelligent robot for biomedical use cases.",
+    "logo": "",
+    "website": "https://www.corenetic.ai/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/138",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Robotics"
+    ],
+    "year": 2024,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Wenzhao Lian",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-yueshi-robot",
+    "source": "aef",
+    "name": "Yueshi Robot",
+    "description": "Yueshi Robot is a one-stop cold chain intelligent logistics robot cloud platform company, providing customers with hardware and software solutions in cold chain storage warehouses. Our business covers unmanned cold chain factories, robot cloud platforms, and cold chain robots.",
+    "logo": "",
+    "website": "http://www.ysjiqi.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/126",
+    "location": "Shenzhen, China",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2023,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2022,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Chen Bin",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Chen Bowen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Zhang Haoran",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-xense-robotics",
+    "source": "aef",
+    "name": "Xense Robotics",
+    "description": "Founded in 2024, Xense Robotics develops vision-based tactile sensors, which utilize internal light sources and imaging modules to detect deformations in elastic materials upon contact with objects, translating these deformations into force, torque, and related data through advanced algorithms, enabling the development of industrial robotic solutions and dexterous robotic hands.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/139",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Robotics"
+    ],
+    "year": 2024,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2024,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Daolin Ma",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-rice-robotics",
+    "source": "aef",
+    "name": "Rice Robotics",
+    "description": "At Rice Robotics, we are building the friendliest robots at your service. Our robots are autonomous with personalities, navigating in crowded areas and charging without help. The robots can be controlled and monitored on our cloud platform RiceCore.",
+    "logo": "",
+    "website": "http://www.ricerobotics.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/96",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2021,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Victor Lee",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-horizon-robotics",
+    "source": "zhenfund",
+    "name": "Horizon Robotics",
+    "description": "Horizon Robotics is a leading provider of Smart Driving solutions for passenger vehicles, empowered by its proprietary software and hardware technologies. The company develops artificial intelligence (AI) chips used in self-driving cars and advanced driver assistance systems (ADAS).",
+    "logo": "",
+    "website": "https://www.horizon.auto/en/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Robotics",
+      "Transportation",
+      "Semiconductors"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-nuro",
+    "source": "zhenfund",
+    "name": "Nuro",
+    "description": "Nuro is an American robotics company that specializes in developing autonomous driving technology. Its mission is to make autonomy accessible to all by building an AI-first self-driving system, the Nuro Driver™, which can be licensed to automakers and mobility providers. The company also develops and operates autonomous delivery vehicles for various commercial services.",
+    "logo": "",
+    "website": "https://www.nuro.ai/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Robotics",
+      "Transportation"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-wuji",
+    "source": "zhenfund",
+    "name": "WUJI",
+    "description": "WUJI is a high-tech enterprise dedicated to enabling robots to achieve human-level physical capability in manipulation. In 2025, WUJI unveiled the first generation of the WUJI Hand, a dexterous robotic hand featuring 20 active degrees of freedom.",
+    "logo": "",
+    "website": "https://wuji.tech/en/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-flexiv",
+    "source": "zhenfund",
+    "name": "Flexiv",
+    "description": "Flexiv is a deep-tech company committed to developing and manufacturing general-purpose adaptive robots that redefine intelligent automation. They combine advanced robotics and artificial intelligence with human-centered design to empower businesses to flexibly automate complex tasks with intuitive and easy-to-use interfaces.",
+    "logo": "",
+    "website": "https://www.flexiv.cn",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Robotics"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-arx",
+    "source": "zhenfund",
+    "name": "ARX",
+    "description": "A high-tech robotics manufacturer dedicated to the research, development, and production of advanced and practical robots, aiming to promote robotics technology to serve humanity and bring significant changes to human productivity.",
+    "logo": "",
+    "website": "https://arx-x.com/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "miracleplus-standard-robots",
+    "source": "miracleplus",
+    "name": "Standard Robots",
+    "description": "Autonomous mobile robots that move goods inside factories. In Chinese: 斯坦德机器人.",
+    "logo": "",
+    "website": "https://www.standard-robots.com",
+    "sourceUrl": "https://www.miracleplus.com/en/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "year": "",
+    "program": "MiraclePlus",
+    "programSlugs": [
+      "miracleplus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "miracleplus-paxini",
+    "source": "miracleplus",
+    "name": "PaXini",
+    "description": "Tactile sensors, dexterous hands and humanoid robots that feel what they touch. In Chinese: 帕西尼.",
+    "logo": "",
+    "website": "https://paxini.com",
+    "sourceUrl": "https://www.miracleplus.com/en/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Hardware"
+    ],
+    "year": "",
+    "program": "MiraclePlus",
+    "programSlugs": [
+      "miracleplus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "miracleplus-direct-drive-tech",
+    "source": "miracleplus",
+    "name": "Direct Drive Tech",
+    "description": "Direct-drive motors and the robots built on them, on wheels and legs. In Chinese: 本末科技.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.miracleplus.com/en/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Hardware"
+    ],
+    "year": "",
+    "program": "MiraclePlus",
+    "programSlugs": [
+      "miracleplus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "miracleplus-lightwheel-ai",
+    "source": "miracleplus",
+    "name": "Lightwheel AI",
+    "description": "Simulation and synthetic data for training robots and embodied AI. In Chinese: 光轮智能.",
+    "logo": "",
+    "website": "https://www.lightwheel.ai",
+    "sourceUrl": "https://www.miracleplus.com/en/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Robotics"
+    ],
+    "year": "",
+    "program": "MiraclePlus",
+    "programSlugs": [
+      "miracleplus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-lightwheel-lightwheel-ai",
+      "plugandplay-lightwheel-lightwheel-ai-2"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "miracleplus-hypershell",
+    "source": "miracleplus",
+    "name": "Hypershell",
+    "description": "Powered exoskeletons for hiking, running and cycling. In Chinese: 极壳科技.",
+    "logo": "",
+    "website": "https://hypershell.tech",
+    "sourceUrl": "https://www.miracleplus.com/en/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Consumer",
+      "Hardware"
+    ],
+    "year": "",
+    "program": "MiraclePlus",
+    "programSlugs": [
+      "miracleplus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
     "alsoIn": []
   },
   {
@@ -29136,6 +29728,8 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-bcb",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",

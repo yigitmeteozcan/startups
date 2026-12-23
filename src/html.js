@@ -2,7 +2,7 @@
 
 const NAMED = {
   amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', hellip: '…',
-  rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', laquo: '«', raquo: '»', middot: '·', bull: '•',
+  rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', laquo: '«', raquo: '»', middot: '·', bull: '•', deg: '°', micro: 'µ', times: '×', plusmn: '±', reg: '®', trade: '™', copy: '©', eacute: 'é', ouml: 'ö', uuml: 'ü', auml: 'ä', ccedil: 'ç',
 };
 
 // "&amp;" / "&#8217;" / "&#x27;" -> the character. Unknown entities are left alone.

@@ -1165,6 +1165,7 @@
     "source": "yc",
     "name": "Tech in Asia",
     "description": "Tech in Asia (YC W15) is the largest English-language technology media company that focuses on Asia.",
+    "oneLiner": "Tech in Asia (YC W15) is the largest English-language technology…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/054014714327c1ca4a89093ff488ef0e91f04649.png",
     "website": "http://techinasia.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tech-in-asia",
@@ -1214,8 +1215,7 @@
     "id": "yc-tech-in-asia",
     "country": "Singapore",
     "alsoIn": [],
-    "founded": 2011,
-    "oneLiner": "Tech in Asia (YC W15) is the largest English-language technology…"
+    "founded": 2011
   },
   {
     "source": "yc",
@@ -1336,6 +1336,7 @@
     "source": "yc",
     "name": "Saleswhale",
     "description": "Saleswhale is an AI Sales Assistant that scales lead qualification via two-way email conversation.",
+    "oneLiner": "Saleswhale is an automated sales assistant that follows up with your…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f3e1d2e189bfe1bf79821761ab3019c3f1921ff3.png",
     "website": "https://www.saleswhale.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/saleswhale",
@@ -1392,7 +1393,6 @@
     "id": "yc-saleswhale",
     "country": "Singapore",
     "alsoIn": [],
-    "oneLiner": "Saleswhale is an automated sales assistant that follows up with your…",
     "latestNews": {
       "title": "Saleswhale + 6sense: Our next play begins",
       "url": "https://blog.saleswhale.com/saleswhale-6sense-our-next-play-begins",
@@ -1403,6 +1403,7 @@
     "source": "yc",
     "name": "AlemHealth",
     "description": "AlemHealth connects hospitals and diagnostic centres in emerging markets to a global network of diagnostic imaging services.",
+    "oneLiner": "AI Radiologist in a Box - We provide a vertically integrated AI…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/48fa317046a8258e93fd5a9fb962f92a1dd83daf.png",
     "website": "https://www.alemhealth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/alemhealth",
@@ -1455,7 +1456,6 @@
     "id": "yc-alemhealth",
     "country": "Singapore",
     "alsoIn": [],
-    "oneLiner": "AI Radiologist in a Box - We provide a vertically integrated AI…",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -1522,7 +1522,9 @@
     "extra": {},
     "id": "yc-meson",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2452,6 +2454,7 @@
     "source": "yc",
     "name": "Finantier",
     "description": "Finantier is Plaid for Southeast Asia, providing the infrastructure and data products required by businesses to build the next generation of financial services.",
+    "oneLiner": "Plaid for Southeast Asia",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3082aaa191a19f354ad6279b75ef9892a36877a5.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/finantier",
@@ -2508,7 +2511,6 @@
     "country": "Singapore",
     "alsoIn": [],
     "founded": 2020,
-    "oneLiner": "Plaid for Southeast Asia",
     "latestNews": {
       "title": "Tech in Asia - Connecting Asia's startup ecosystem",
       "url": "https://www.techinasia.com/finantiers-valuatuon-jumps-over38m-east-ventures-coled-seed-round",
@@ -3652,6 +3654,7 @@
     "source": "yc",
     "name": "Unravel Carbon",
     "description": "Unravel Carbon is a leading sustainability data management platform, used in 48+ countries.",
+    "oneLiner": "Enterprise software for companies to track & reduce their carbon…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5ea8243f6dc8eeb03dde825a84292c7087f12559.png",
     "website": "http://unravelcarbon.com",
     "sourceUrl": "https://www.ycombinator.com/companies/unravel-carbon",
@@ -3705,7 +3708,6 @@
     ],
     "founded": 2021,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Enterprise software for companies to track & reduce their carbon…",
     "sameAs": [
       "surge-unravel-carbon"
     ],
@@ -3993,7 +3995,10 @@
     "country": "Singapore",
     "alsoIn": [],
     "founded": 2022,
-    "partner": "Nicolas Dessaigne"
+    "partner": "Nicolas Dessaigne",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "strinkl.com"
   },
   {
     "source": "yc",
@@ -4455,6 +4460,7 @@
     "source": "yc",
     "name": "Flywheel AI",
     "description": "Waymo for excavators. Flywheel AI converts any existing excavators for contractors to enable remote ops to increase safety and productivity, and use robotics context dataset to train autonomous policies.",
+    "oneLiner": "Waymo for excavators",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/20c7285daed594e49818c41dd7e677796b8e4b61.png",
     "website": "https://useflywheel.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/flywheel-ai",
@@ -4502,8 +4508,7 @@
     "country": "Singapore",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Ankit Gupta",
-    "oneLiner": "Waymo for excavators"
+    "partner": "Ankit Gupta"
   },
   {
     "id": "yc-homebase",
@@ -5330,7 +5335,7 @@
   {
     "source": "antler",
     "name": "Cinnex",
-    "description": "",
+    "description": "Cinnex transforms supply chain operations with AI-powered intelligence.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F97f69ea79c0a19c89f17.png&w=640&q=80",
     "website": "https://www.cinnex.co/",
     "location": "",
@@ -5744,7 +5749,7 @@
   {
     "source": "antler",
     "name": "demoKraft AI",
-    "description": "",
+    "description": "Your product is only as powerful as your team’s ability to explain it. demoKraft AI helps every team create studio-quality product & solution videos with motion graphics, guides and gifs — without designers, agencies, or weeks of production.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F39471897cd7d0c246dee.png&w=640&q=80",
     "website": "https://demokraft.ai/",
     "location": "",
@@ -6939,7 +6944,7 @@
   {
     "source": "antler",
     "name": "Lingosnap",
-    "description": "",
+    "description": "Practice Japanese, French or Spanish with free illustrated lessons in your browser. Listen to each word, read examples and take a short quiz.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F5b57942c64e55bc650d6.png&w=640&q=80",
     "website": "https://www.lingosnap.co/",
     "location": "",
@@ -7729,7 +7734,7 @@
   {
     "source": "antler",
     "name": "phablo.ai",
-    "description": "",
+    "description": "Phablo.ai is an AI-native compliance platform for life sciences. Automate gap analysis, risk detection, audit workflows, and regulatory reporting with speed, accuracy, and confidence.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ffd7880917907283bd5fd.png&w=640&q=80",
     "website": "https://www.phablo.ai/",
     "location": "",
@@ -9336,7 +9341,9 @@
     "country": "Singapore",
     "alsoIn": [],
     "listed": false,
-    "delistedAt": "2026-12-02"
+    "delistedAt": "2026-12-02",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "antler-eonlabs-ai-formerly-dataflex-ai",
@@ -9376,7 +9383,9 @@
     "delistedAt": "2026-12-02",
     "formerNames": [
       "DataFlex AI"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "antler-intelligible",
@@ -9458,7 +9467,7 @@
     "id": "antler-memoires",
     "source": "antler",
     "name": "Memoires",
-    "description": "",
+    "description": "Create beautiful biographies from your life stories. The perfect gift for preserving memories and sharing wisdom across generations.",
     "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6ade9c6e10b8d1d09ead5c3a_teams%252F349e392f-ddda-4893-9699-5fc11f365570%252Flogos%252FMemoires%2520for%2520FB.jpeg",
     "website": "https://www.lesmemoires.fr/",
     "location": "",
@@ -9627,7 +9636,10 @@
     },
     "id": "500-99-co",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@99.co"
   },
   {
     "source": "500",
@@ -9671,7 +9683,9 @@
     },
     "id": "500-abillion",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -11114,7 +11128,9 @@
     },
     "id": "500-enya",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -12099,8 +12115,8 @@
     },
     "id": "500-init-6",
     "country": "Singapore",
-    "alsoIn": [],
-    "notStartup": "fund"
+    "notStartup": "fund",
+    "alsoIn": []
   },
   {
     "source": "500",
@@ -13425,7 +13441,9 @@
     "sameAs": [
       "ef-phasio",
       "cdl-phasio"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -13472,7 +13490,9 @@
     },
     "id": "500-plusmargin",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -14949,7 +14969,9 @@
     },
     "id": "500-japan",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -15146,7 +15168,10 @@
     },
     "id": "500-tappy",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@tappy.co"
   },
   {
     "source": "500",
@@ -15198,7 +15223,9 @@
     },
     "id": "500-dropsuite",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -15255,7 +15282,9 @@
     "sameAs": [
       "yc-poko",
       "plugandplay-shoppa"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -15307,7 +15336,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fave-group",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -15317,7 +15346,9 @@
     },
     "id": "500-fave",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -15370,6 +15401,9 @@
     "id": "500-tradegecko",
     "country": "Singapore",
     "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "letuinexpert.com",
     "wikidata": "Q17054602",
     "founded": 2012,
     "foundedVia": "Wikidata"
@@ -15527,8 +15561,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wallex",
+      "twitter": "https://x.com/wallexglobal",
       "facebook": "",
       "crunchbase": ""
     },
@@ -15537,7 +15571,9 @@
     },
     "id": "500-wallex",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -17192,7 +17228,10 @@
     "sameAs": [
       "yc-haystack-usehaystack-io"
     ],
-    "websiteFrom": "yc-haystack-usehaystack-io"
+    "websiteFrom": "yc-haystack-usehaystack-io",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@usehaystack.io"
   },
   {
     "source": "ef",
@@ -18199,7 +18238,9 @@
       "500-phasio",
       "cdl-phasio"
     ],
-    "websiteFrom": "500-phasio"
+    "websiteFrom": "500-phasio",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",
@@ -21215,7 +21256,9 @@
     },
     "id": "plugandplay-keychain",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -23611,7 +23654,9 @@
     },
     "id": "sparklabs-gmg",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -23644,7 +23689,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/swingvy",
-      "twitter": "",
+      "twitter": "https://x.com/swingvyofficial",
       "facebook": "https://www.facebook.com/swingvy",
       "crunchbase": ""
     },
@@ -23653,7 +23698,9 @@
     },
     "id": "sparklabs-swingvy",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -23948,7 +23995,9 @@
     "sameAs": [
       "500-phasio",
       "ef-phasio"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -24381,6 +24430,44 @@
     "foundersFrom": "500-seedflex",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "iterative",
+    "name": "Ara Research",
+    "description": "Uses AI to help people get out of debt through personalised repayment solutions",
+    "logo": "https://cdn.prod.website-files.com/60b1bd0542d31f694712f8ec/66c87565d3b9872450bc8658_Ara.png",
+    "website": "http://ara-research.ai/",
+    "sourceUrl": "https://www.iterative.vc/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Iterative Summer 2024",
+    "programSlugs": [
+      "iterative"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "iterative-ara-research",
+    "country": "Singapore",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "sales@ara-research.ai"
   },
   {
     "source": "iterative",
@@ -25190,6 +25277,51 @@
   },
   {
     "source": "surge",
+    "name": "PerroMart",
+    "description": "PerroMart is an O2O pet care company with a mission to help strengthen the bond between pets and humans for a lifetime.",
+    "logo": "https://cdn.prod.website-files.com/69df604ef6621ee4c73bad6c/6a228ea7079ef277ec5ac61b_petico_sg.png",
+    "website": "https://petico.sg/",
+    "sourceUrl": "https://surge.peakxv.com/companies/perromart",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Surge 02",
+    "programSlugs": [
+      "surge"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Hideki Fujita",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Roy Lim",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "surge-perromart",
+    "country": "Singapore",
+    "alsoIn": []
+  },
+  {
+    "source": "surge",
     "name": "SixSense",
     "description": "SixSense converts complex semiconductor manufacturing data into real-time predictive insights, helping factories detect issues early and maximize yield, quality and productivity.",
     "logo": "",
@@ -25395,8 +25527,7 @@
     "country": "Singapore",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "astanahub",
@@ -25429,6 +25560,115 @@
       "country": "Singapore"
     },
     "id": "astanahub-aidmi",
+    "country": "Singapore",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-manus",
+    "source": "zhenfund",
+    "name": "Manus",
+    "description": "Manus is an autonomous artificial intelligence agent designed to independently carry out complex real-world tasks without direct or continuous human guidance. It bridges mind and action, leveraging evolving model capabilities to enhance human productivity and automate various tasks in work and life.",
+    "logo": "",
+    "website": "https://manus.im/app",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Singapore"
+    },
+    "country": "Singapore",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-habby",
+    "source": "zhenfund",
+    "name": "Habby",
+    "description": "Habby is a mobile game publisher and developer focused on creating happiness through games. They publish iOS and Android titles globally, aiming to bring fun and interaction to players.",
+    "logo": "",
+    "website": "https://www.habby.com/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Singapore"
+    },
+    "country": "Singapore",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-advance-ai",
+    "source": "zhenfund",
+    "name": "ADVANCE.AI",
+    "description": "ADVANCE.AI is an early-stage project invested in by ZhenFund in 2015. It is an AI-driven technology group, with subsidiaries in enterprise services (ADVANCE.AI), consumer services (Atome Financial), and merchant services (Ginee). Currently, the group has completed Series D financing, with business operations covering 12 market regions, including Singapore, Indonesia, Mainland China, India, Vietnam, the Philippines, Malaysia, Hong Kong, Thailand, Taiwan, Mexico, and Pakistan.",
+    "logo": "",
+    "website": "https://www.advanceai.com.cn/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Fintech"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Singapore"
+    },
     "country": "Singapore",
     "alsoIn": []
   }

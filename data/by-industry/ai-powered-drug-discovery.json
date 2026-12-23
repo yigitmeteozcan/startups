@@ -3,6 +3,7 @@
     "source": "yc",
     "name": "Teevox",
     "description": "Teevox is the company behind teevoxRemote, an app that allows an iPhone/iPad Touch to be used as a remote control for Hulu and Netflix.",
+    "oneLiner": "Teevox",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://teevox.com",
     "sourceUrl": "https://www.ycombinator.com/companies/teevox",
@@ -48,7 +49,6 @@
     "id": "yc-teevox",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Teevox",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -128,7 +128,9 @@
     ],
     "sameAs": [
       "cdl-atomwise"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -330,6 +332,9 @@
       "url": "https://techcrunch.com/2022/07/19/persephone-puts-poop-to-work-to-explore-and-heal-your-gut-microbiome/",
       "date": "2022-07-19"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "persephone.bio",
     "milestones": [
       {
         "kind": "trial",
@@ -736,7 +741,8 @@
   {
     "source": "yc",
     "name": "PostEra",
-    "description": "PostEra is building an AI-first biotech. We use Proton, our AI platform for medicinal chemistry, to discover and develop new medicines for patients.",
+    "description": "PostEra is building an AI-first biotech. PostEra is building a modern 21st century biopharma.",
+    "oneLiner": "PostEra is building an AI-first biotech. We use Proton, our AI…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6f01f8ef89abde929fff3e9924c177906b679828.png",
     "website": "https://postera.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/postera",
@@ -796,7 +802,6 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Jared Friedman",
-    "oneLiner": "PostEra is building an AI-first biotech. We use Proton, our AI…",
     "latestNews": {
       "title": "Pfizer extends AI drug discovery pact with PostEra, adding ADCs to deal",
       "url": "https://endpts.com/pfizer-extends-ai-drug-discovery-pact-with-postera-adding-adcs-to-deal/",
@@ -810,6 +815,7 @@
     "source": "yc",
     "name": "Menten AI",
     "description": "Menten AI designs protein drugs and enzymes using quantum computing and machine learning.",
+    "oneLiner": "Menten AI designs peptide and protein therapeutics using quantum…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/43efdb0c86614e744393f6e6d327d93e3d19486e.png",
     "website": "http://menten.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/menten-ai",
@@ -868,7 +874,6 @@
     "alsoIn": [
       "cdl"
     ],
-    "oneLiner": "Menten AI designs peptide and protein therapeutics using quantum…",
     "sameAs": [
       "cdl-menten"
     ],
@@ -928,7 +933,10 @@
       "title": "Known Medicine is using machine learning to cure cancer",
       "url": "https://www.utahbusiness.com/known-medicine-is-using-machine-learning-to-cure-cancer/",
       "date": "2023-03-28"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@knownmed.com"
   },
   {
     "source": "yc",
@@ -1131,7 +1139,9 @@
       "title": "Accelerating Organoid Adoption Set to Transform Cancer Drugs",
       "url": "https://www.genengnews.com/topics/drug-discovery/accelerating-organoid-adoption-set-to-transform-cancer-drugs/",
       "date": "2026-04-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1725,6 +1735,7 @@
     "source": "yc",
     "name": "Lavo Life Sciences",
     "description": "AI for drug formulation. Lavo Life Sciences runs simulations of drug molecules on computers.",
+    "oneLiner": "AI for drug formulation",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/590ccfba5d4f0f97ed00fd962f2fdea307dbea2f.png",
     "website": "https://www.lavo.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/lavo-life-sciences",
@@ -1788,7 +1799,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "oneLiner": "AI for drug formulation",
     "countryVia": "grant",
     "milestones": [
       {

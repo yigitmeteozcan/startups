@@ -109,6 +109,7 @@
     "source": "yc",
     "name": "Caviar",
     "description": "Uber for food. Caviar delivers the best restaurants.",
+    "oneLiner": "Uber for food.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/77d6d536a06ef265d073aef319db0800b6b5bda6.png",
     "website": "http://trycaviar.com",
     "sourceUrl": "https://www.ycombinator.com/companies/caviar",
@@ -175,13 +176,13 @@
     "extra": {},
     "id": "yc-caviar",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Uber for food."
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "OrderAhead",
     "description": "Order ahead for pickup. OrderAhead is a mobile ordering and payments company that enables millions of users to order pickup from thousands of local merchants.",
+    "oneLiner": "Order ahead for pickup",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e334d62bafa0332695cbf9c8cdda90c9f097a691.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/orderahead",
@@ -244,8 +245,7 @@
     "id": "yc-orderahead",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012,
-    "oneLiner": "Order ahead for pickup"
+    "founded": 2012
   },
   {
     "source": "yc",
@@ -933,6 +933,7 @@
     "source": "yc",
     "name": "Zenamins",
     "description": "Zenamins is a comprehensive online vitamin subscription service that is personalized and designed specifically with the individual in mind.",
+    "oneLiner": "Personalized health company doing customized vitamin packs on…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://zenamins.com",
     "sourceUrl": "https://www.ycombinator.com/companies/zenamins",
@@ -974,8 +975,7 @@
     "extra": {},
     "id": "yc-zenamins",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Personalized health company doing customized vitamin packs on…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1047,6 +1047,8 @@
     "sameAs": [
       "500-labdoor"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q39054513"
   },
   {
@@ -1250,6 +1252,7 @@
     "source": "yc",
     "name": "PlateJoy",
     "description": "PlateJoy uses 50 data points about how you eat and live to determine what you should be eating and provides customized meal plans and shopping lists to help you reach your goals.",
+    "oneLiner": "PlateJoy is building the technology to power disease prevention and…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7c1c96eca021da99c9b0563521d46193e6ba5a91.png",
     "website": "http://platejoy.com",
     "sourceUrl": "https://www.ycombinator.com/companies/platejoy",
@@ -1301,7 +1304,6 @@
     "alsoIn": [
       "500"
     ],
-    "oneLiner": "PlateJoy is building the technology to power disease prevention and…",
     "sameAs": [
       "500-platejoy"
     ]
@@ -1347,14 +1349,17 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/vinebox",
-      "twitter": "",
+      "twitter": "https://x.com/getvinebox",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/vinebox"
     },
     "extra": {},
     "id": "yc-vinebox-usual-beverage-co",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vinebox.com"
   },
   {
     "source": "yc",
@@ -1429,7 +1434,10 @@
       "title": "Colombian on-demand delivery startup Rappi raises ‘over’ $500M at a $5.25B valuation – TechCrunch",
       "url": "https://techcrunch.com/2021/07/19/colombian-on-demand-delivery-startup-rappi-raises-over-500m-at-a-5-25b-valuation/",
       "date": "2021-07-19"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "rappi.com.mx"
   },
   {
     "source": "yc",
@@ -1588,15 +1596,16 @@
     "extra": {},
     "id": "yc-supr-daily",
     "country": "India",
-    "alsoIn": [],
-    "founded": 2016,
     "acquirer": "Swiggy",
-    "acquiredSource": "https://www.ycombinator.com/companies/supr-daily"
+    "acquiredSource": "https://www.ycombinator.com/companies/supr-daily",
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "source": "yc",
     "name": "ZipX",
     "description": "We were faced with bad alternatives such as overpriced grocery stores, or expensive package forwarding companies.",
+    "oneLiner": "We allow anyone in South East Asia to instantly order any product…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ac1a9b419c6e0296d9979a3dfcc7b192613d95ea.png",
     "website": "https://zipx.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/zipx",
@@ -1653,7 +1662,6 @@
     "id": "yc-zipx",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We allow anyone in South East Asia to instantly order any product…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2018,7 +2026,9 @@
     "id": "yc-gainful",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2194,6 +2204,7 @@
     "source": "yc",
     "name": "Mylk Guys",
     "description": "Amazon for Vegans. We are a national vegan specialty store.",
+    "oneLiner": "Amazon for Vegans",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ba5aba95e2650735ce66141f5a8e408c53f4f7c3.png",
     "website": "http://www.mylkguys.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/mylk-guys",
@@ -2246,7 +2257,6 @@
     "id": "yc-mylk-guys",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Amazon for Vegans",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2317,6 +2327,7 @@
     "source": "yc",
     "name": "The Buttermilk Company",
     "description": "Instant, fresh ethnic food that actually taste homemade. The Buttermilk Company is a direct-to-consumer business focused on bringing authentic and simple recipes from different cuisines to an American audience.",
+    "oneLiner": "Instant, fresh ethnic food that actually taste homemade. We're…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/the-buttermilk-company",
@@ -2360,8 +2371,7 @@
     "extra": {},
     "id": "yc-the-buttermilk-company",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Instant, fresh ethnic food that actually taste homemade. We're…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2666,20 +2676,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bottomless",
+      "twitter": "https://x.com/bottomless",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/bottomless"
     },
     "extra": {},
     "id": "yc-bottomless",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@bottomless.com"
   },
   {
     "source": "yc",
     "name": "Nebullam (DBA Clayton Farms)",
     "description": "We accomplish this mission by putting farms inside restaurants, so everyone gets healthier food.",
+    "oneLiner": "We put farms inside restaurants, so customers get healthier food and…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4325a5669bb6bc89e5b093a34131d918bca76ffc.png",
     "website": "http://ClaytonFarms.com",
     "sourceUrl": "https://www.ycombinator.com/companies/nebullam-dba-clayton-farms",
@@ -2720,7 +2734,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "We put farms inside restaurants, so customers get healthier food and…",
     "latestNews": {
       "title": "AREA Podcast #018 with Clayton Mooney - YouTube",
       "url": "https://www.youtube.com/watch?v=cudnEnb6yxM&t=3013s",
@@ -2965,6 +2978,7 @@
     "source": "yc",
     "name": "Eclipse Foods",
     "description": "Eclipse Foods is building the future of dairy using micelles (the microscopic magic of milk.) Eclipse has developed the world's first plant-based dairy platform which makes plant-based products with the taste, texture, and functionality of conventional dairy.",
+    "oneLiner": "Eclipse Foods is building the future of dairy using micelles, the…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/515be9fcda4dad738d6f69b48e4df0e71ed64103.png",
     "website": "http://www.eclipsefoods.com",
     "sourceUrl": "https://www.ycombinator.com/companies/eclipse-foods",
@@ -3020,7 +3034,6 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Eclipse Foods is building the future of dairy using micelles, the…",
     "latestNews": {
       "title": "Eclipse Foods isn’t out to substitute dairy — it’s on a mission to replace it – TechCrunch",
       "url": "https://techcrunch.com/2022/06/28/eclipse-foods-isnt-out-to-substitute-dairy-its-on-a-mission-to-replace-it/",
@@ -3540,7 +3553,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3915,7 +3930,9 @@
     "id": "yc-unfurl",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2019
+    "founded": 2019,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4404,7 +4421,10 @@
       "title": "Meta and Google’s Gradient back LatAm startup OlaClick – TechCrunch",
       "url": "https://techcrunch.com/2022/05/26/meta-and-google-gradient-invest-latam-startup-olaclick/",
       "date": "2022-05-26"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@olaclick.com"
   },
   {
     "source": "yc",
@@ -5220,6 +5240,7 @@
     "source": "yc",
     "name": "Heyfood",
     "description": "Heyfood is building the “Doordash for Africa”.",
+    "oneLiner": "Doordash for Africa",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f8e898fc9723f38fdd01a22ea10b8856c3e66d4b.png",
     "website": "https://heyfood.africa/",
     "sourceUrl": "https://www.ycombinator.com/companies/heyfood",
@@ -5274,7 +5295,6 @@
     "country": "Nigeria",
     "alsoIn": [],
     "founded": 2022,
-    "oneLiner": "Doordash for Africa",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

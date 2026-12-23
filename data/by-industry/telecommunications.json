@@ -129,6 +129,7 @@
     "source": "yc",
     "name": "Profig",
     "description": "The phone system for businesses. Profig provides transcriptions, call tracking, voice broadcasting, CRM integration and other custom features to businesses.",
+    "oneLiner": "The phone system for businesses. Manage everything from your company…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://profig.com",
     "sourceUrl": "https://www.ycombinator.com/companies/profig",
@@ -170,7 +171,8 @@
     "id": "yc-profig",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "The phone system for businesses. Manage everything from your company…"
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -232,6 +234,7 @@
     "source": "yc",
     "name": "Tizeti",
     "description": "ISP for Africa. Tizeti provides broadband internet services to densely populated urban centers in Africa.",
+    "oneLiner": "ISP for Africa",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/60b8c9049781514a899127e43df42c016ba7e206.png",
     "website": "http://www.tizeti.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tizeti",
@@ -279,7 +282,6 @@
     "id": "yc-tizeti",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "ISP for Africa",
     "latestNews": {
       "title": "Nigerian Solar-Based Internet Provider Tizeti Seeks IPO, $50 Million - Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2022-09-01/nigerian-solar-based-internet-provider-seeks-ipo-50-million",
@@ -536,6 +538,7 @@
     "source": "yc",
     "name": "Ready",
     "description": "Ready builds AI-ready enclosures to ensure AI delivers what people need, when and where they need it.",
+    "oneLiner": "Ensuring AI delivers what people need, when and where they need it,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1ac7d4d42d82d2423bb634e41e990a6d65348212.png",
     "website": "https://ready.net",
     "sourceUrl": "https://www.ycombinator.com/companies/ready",
@@ -591,7 +594,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
-    "oneLiner": "Ensuring AI delivers what people need, when and where they need it,…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -643,8 +645,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/gaiiasoftware",
+      "twitter": "https://x.com/gaiia_software",
       "facebook": "",
       "crunchbase": ""
     },
@@ -658,7 +660,10 @@
       "title": "Fast-growing gaiia raises $22.5M more for its internet provider operating system - SiliconANGLE",
       "url": "https://siliconangle.com/2026/12/01/fast-growing-gaiia-raises-22-5m-more-for-its-internet-provider-operating-system/",
       "date": "2026-12-01"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@gaiia.com"
   },
   {
     "source": "yc",
@@ -783,7 +788,10 @@
       "title": "Somos Internet Raises $40M Series B To Expand To Mexico City",
       "url": "https://www.upstartsmedia.com/p/somos-internet-raises-40-million",
       "date": "2026-03-31"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "somosinternet.com"
   },
   {
     "source": "yc",
@@ -1250,6 +1258,8 @@
       "url": "https://blog.salvy.com.br/salvy-raises-1m-in-a-seed-round-with-participation-from-y-combinator-and-led-by-saasholic/",
       "date": "2024-02-20"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q141152395"
   },
   {
@@ -1330,6 +1340,7 @@
     "source": "yc",
     "name": "Surge",
     "description": "Surge is Stripe for telephony.",
+    "oneLiner": "Stripe for telephony",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1f4a489f75647f08676e6de181d0f4d27016b18f.png",
     "website": "https://surge.app",
     "sourceUrl": "https://www.ycombinator.com/companies/surge",
@@ -1387,7 +1398,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "oneLiner": "Stripe for telephony",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "sales@surge.app"

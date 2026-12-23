@@ -72,9 +72,9 @@
     "extra": {},
     "id": "yc-loom",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Dropbox",
-    "acquiredSource": "https://www.ycombinator.com/companies/loom"
+    "acquiredSource": "https://www.ycombinator.com/companies/loom",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -217,6 +217,7 @@
     "source": "yc",
     "name": "Videopixie",
     "description": "Marketplace for Video Production Services. Videopixie is a marketplace for video production that allows users to have great video on the website, such as promotional videos and etc.",
+    "oneLiner": "Marketplace for Video Production Services. We help you hire the best…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://videopixie.com",
     "sourceUrl": "https://www.ycombinator.com/companies/videopixie",
@@ -264,7 +265,6 @@
     "alsoIn": [
       "500"
     ],
-    "oneLiner": "Marketplace for Video Production Services. We help you hire the best…",
     "sameAs": [
       "500-tt-labs"
     ],
@@ -503,10 +503,10 @@
     "extra": {},
     "id": "yc-bitplay",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Jive Software",
     "acquiredYear": 2013,
-    "acquiredSource": "https://www.ycombinator.com/companies/bitplay"
+    "acquiredSource": "https://www.ycombinator.com/companies/bitplay",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -577,7 +577,10 @@
     ],
     "sameAs": [
       "500-zencoder"
-    ]
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "brightcove.com"
   },
   {
     "source": "yc",
@@ -681,10 +684,10 @@
     "extra": {},
     "id": "yc-omnisio",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Google",
     "acquiredYear": 2008,
-    "acquiredSource": "https://www.ycombinator.com/companies/omnisio"
+    "acquiredSource": "https://www.ycombinator.com/companies/omnisio",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -768,6 +771,7 @@
     "source": "yc",
     "name": "Knowmia",
     "description": "Pandora meets Yelp for K-12 educational videos. Knowmia is a destination for learning that features short video lessons from great teachers everywhere.",
+    "oneLiner": "Pandora meets Yelp for K-12 educational videos. We match each…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://knowmia.com",
     "sourceUrl": "https://www.ycombinator.com/companies/knowmia",
@@ -819,12 +823,15 @@
     "id": "yc-knowmia",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Pandora meets Yelp for K-12 educational videos. We match each…"
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "techsmith.com"
   },
   {
     "source": "yc",
     "name": "Framebase",
     "description": "API for video. Framebase is programmatic video.",
+    "oneLiner": "API for video.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://framebase.io",
     "sourceUrl": "https://www.ycombinator.com/companies/framebase",
@@ -895,7 +902,6 @@
     "id": "yc-framebase",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "API for video.",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1085,6 +1091,7 @@
     "source": "yc",
     "name": "Virool",
     "description": "Virool is a video distribution platform for brand marketers that leverages programmatic technology to reach key influencers, making content more engaging and the ability to share easier than ever.",
+    "oneLiner": "Virool provides native video advertising experience for the biggest…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://virool.com",
     "sourceUrl": "https://www.ycombinator.com/companies/virool",
@@ -1120,8 +1127,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/virool",
+      "twitter": "https://x.com/Virool",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/virool"
     },
@@ -1131,15 +1138,17 @@
     "alsoIn": [
       "500"
     ],
-    "oneLiner": "Virool provides native video advertising experience for the biggest…",
     "sameAs": [
       "500-virool"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "One Month",
     "description": "One Month is an accelerated learning platform.",
+    "oneLiner": "One Month's affordable online bootcamps teach people how to code in…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cb795f4d206814372388c1af8f7e40384ccb424f.png",
     "website": "http://onemonth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/one-month",
@@ -1195,7 +1204,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
-    "oneLiner": "One Month's affordable online bootcamps teach people how to code in…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1347,15 +1357,16 @@
     "extra": {},
     "id": "yc-vidpresso",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2013,
     "acquirer": "Facebook",
-    "acquiredSource": "https://www.ycombinator.com/companies/vidpresso"
+    "acquiredSource": "https://www.ycombinator.com/companies/vidpresso",
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "source": "yc",
     "name": "Afrostream",
     "description": "Afrostream brings you the best black shows, films, web series and more, streaming online anytime, anywhere.",
+    "oneLiner": "AFROSTREAM is Netflix for African-American and African content…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/23bac7bdf8fa6ab458a9ef96ac2eb95deda6eb0a.png",
     "website": "http://afrostream.tv",
     "sourceUrl": "https://www.ycombinator.com/companies/afrostream",
@@ -1411,7 +1422,6 @@
     "country": "France",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "AFROSTREAM is Netflix for African-American and African content…",
     "rounds": [
       {
         "date": "2015-10-01",
@@ -1430,6 +1440,7 @@
     "source": "yc",
     "name": "Shred Video",
     "description": "Shred Video, a new startup launching out of Y Combinator, allows users to take footage from their iPhone, GoPro or drone and simply match it with a song from the user’s iTunes library.",
+    "oneLiner": "Shred Video builds automated video & photo systems that allow…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3d612516760a137f36f04de94b593835d2a101f5.png",
     "website": "https://shredvideo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/shred-video",
@@ -1480,7 +1491,6 @@
     "id": "yc-shred-video",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Shred Video builds automated video & photo systems that allow…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1767,6 +1777,7 @@
     "source": "yc",
     "name": "Coub",
     "description": "Coub is YouTube for video loops. Coub is a short looped video service.",
+    "oneLiner": "Coub is YouTube for video loops. You can take any video from YouTube,…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://coub.com",
     "sourceUrl": "https://www.ycombinator.com/companies/coub",
@@ -1810,7 +1821,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/coub",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/coub"
     },
@@ -1818,7 +1829,8 @@
     "id": "yc-coub",
     "country": "Russia",
     "alsoIn": [],
-    "oneLiner": "Coub is YouTube for video loops. You can take any video from YouTube,…",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2014-08-01",
@@ -1970,6 +1982,7 @@
     "source": "yc",
     "name": "Cartcam",
     "description": "Cartcam is an app for opinionated, deal-seeking shoppers. Cartcam is a shopping platform that gives people discounts for creating short video reviews.",
+    "oneLiner": "Cartcam is an app for opinionated, deal-seeking shoppers. It gives…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.cartcam.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cartcam",
@@ -2016,8 +2029,7 @@
     "extra": {},
     "id": "yc-cartcam",
     "country": "",
-    "alsoIn": [],
-    "oneLiner": "Cartcam is an app for opinionated, deal-seeking shoppers. It gives…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2278,7 +2290,10 @@
     "extra": {},
     "id": "yc-indivio",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "epicbuzzer.com"
   },
   {
     "source": "yc",
@@ -2472,6 +2487,7 @@
     "source": "yc",
     "name": "Jamiphy",
     "description": "TikTok for Musicians. Jamiphy is the destination for live music.",
+    "oneLiner": "TikTok for Musicians",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9a989e6c7b77299d8e47c0afbbce8b8473904f5d.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/jamiphy",
@@ -2517,8 +2533,7 @@
     "extra": {},
     "id": "yc-jamiphy",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "TikTok for Musicians"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2775,6 +2790,8 @@
       "url": "https://techfundingnews.com/exclusive-tella-lands-2-1m-to-lead-the-next-wave-of-screen-recording-software-challenging-looms-dominance/",
       "date": "2025-04-22"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-04-22",
@@ -3073,6 +3090,7 @@
     "source": "yc",
     "name": "Camlist",
     "description": "Camlist is the super app for pets, a video-first, mobile-only, social platform that allows pet breeders and pet parents to interact, transact, and care for their furry friends all under one roof.",
+    "oneLiner": "The super app for pets",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/33eae1fc1075a7f90669145824533f54bfd6bd3f.png",
     "website": "https://www.camlist.com",
     "sourceUrl": "https://www.ycombinator.com/companies/camelan",
@@ -3128,7 +3146,6 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2020,
-    "oneLiner": "The super app for pets",
     "latestNews": {
       "title": "Pet video marketplace Camlist eyes UK growth after raising $1.3 million pre-seed funding – TechCrunch",
       "url": "https://techcrunch.com/2021/11/24/pet-video-marketplace-camlist-eyes-uk-growth-after-raising-1-3-million-pre-seed-funding/",
@@ -3402,6 +3419,7 @@
     "source": "yc",
     "name": "Sieve",
     "description": "The multimodal data lab. Sieve builds the data and environments frontier AI labs use to train the next generation of multimodal systems.",
+    "oneLiner": "The multimodal data lab",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b247c36fd7cd016d5bb505d32429cd07b9acfcbb.png",
     "website": "https://sievedata.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/sieve",
@@ -3459,7 +3477,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Diana Hu",
-    "oneLiner": "The multimodal data lab",
     "openRoles": 8,
     "latestNews": {
       "title": "Sieve's Video AI API Beta and ~$4M Raise | Sieve Blog - Video AI | Sieve",
@@ -3965,6 +3982,7 @@
     "source": "yc",
     "name": "Linum",
     "description": "type text, dream video. Linum builds generative video models.",
+    "oneLiner": "type text, dream video",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dfa8ece84ef2c7a7d1d679ee7a41f9d4e488ac86.png",
     "website": "https://www.linum.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/linum",
@@ -4021,7 +4039,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Jared Friedman",
-    "oneLiner": "type text, dream video",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4158,6 +4175,7 @@
     "source": "yc",
     "name": "Decohere",
     "description": "Decohere is building product and infrastructure for real-time generative AI.",
+    "oneLiner": "Real-time generative AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c8b52d23619be197ec836547295f0d1ac0bf36b9.png",
     "website": "https://decohere.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/decohere",
@@ -4217,7 +4235,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Diana Hu",
-    "oneLiner": "Real-time generative AI",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "decohere.co"
@@ -4537,7 +4554,9 @@
       "title": "President Trump Chats With AI Teddy Roosevelt About the Panama Canal",
       "url": "https://gizmodo.com/president-trump-chats-with-ai-teddy-roosevelt-about-the-panama-canal-2000780299",
       "date": "2026-07-01"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4733,6 +4752,7 @@
     "source": "yc",
     "name": "Latted",
     "description": "Automated Content Engine. Latted is an all-in one tool to generate and edit professional AI video projects.",
+    "oneLiner": "Automated Content Engine",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9b29e2d502cf6d25b0468bc3a78f72aad18346f8.png",
     "website": "https://latted.com",
     "sourceUrl": "https://www.ycombinator.com/companies/latted",
@@ -4790,7 +4810,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Harj Taggar",
-    "oneLiner": "Automated Content Engine",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -5507,6 +5526,7 @@
     "source": "yc",
     "name": "Koyal",
     "description": "The AI Film Company. Koyal is an AI research lab purpose-built for filmmaking.",
+    "oneLiner": "The AI Film Company",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0d6be5eec5520358437374d48ae33d4a26eadd56.png",
     "website": "https://koyal.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/koyal",
@@ -5565,7 +5585,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Nicolas Dessaigne",
-    "oneLiner": "The AI Film Company",
     "openRoles": 1,
     "latestNews": {
       "title": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking",
@@ -5863,6 +5882,7 @@
     "source": "yc",
     "name": "Wideframe",
     "description": "AI video editor. We help video teams deliver better edits, faster.",
+    "oneLiner": "AI video editor",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/18022eca0289ec27600e4e7461ba17298b397ffa.png",
     "website": "https://wideframe.com",
     "sourceUrl": "https://www.ycombinator.com/companies/wideframe",
@@ -5920,7 +5940,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Brad Flora",
-    "oneLiner": "AI video editor",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

@@ -258,7 +258,12 @@
     },
     "id": "techstars-s-lab",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "startupwiseguys"
+    ],
+    "sameAs": [
+      "startupwiseguys-s-lab"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -757,7 +762,9 @@
     },
     "id": "techstars-protopixel",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -998,7 +1005,9 @@
     },
     "id": "techstars-slait-school",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -1293,7 +1302,9 @@
     "id": "yc-democracy-earth",
     "country": "Spain",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2234,6 +2245,7 @@
     "source": "yc",
     "name": "Fuell",
     "description": "Fuell is a leading Expense Management solution that modernizes finance for SMEs by merging software and intelligent corporate cards into a single, unified platform.",
+    "oneLiner": "Fuell is a leading Expense Management solution that modernizes…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c3b9795e229abf871658c50860feea60e62240de.png",
     "website": "https://getfuell.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/fuell",
@@ -2279,7 +2291,6 @@
     "acquirer": "Factorial",
     "alsoIn": [],
     "founded": 2019,
-    "oneLiner": "Fuell is a leading Expense Management solution that modernizes…",
     "latestNews": {
       "title": "Barcelona-based unicorn Factorial acquires expense management startup Fuell to further empower employees | EU-Startups",
       "url": "https://www.eu-startups.com/2023/10/barcelona-based-unicorn-factorial-acquires-expense-management-startup-fuell-to-further-empower-employees/",
@@ -2396,6 +2407,7 @@
     "source": "yc",
     "name": "SNAB",
     "description": "Snab aims to automate & centralize access and management of global banking for complex business groups with multiple subsidiaries, and digitize their access to financial services.",
+    "oneLiner": "A global finance automation platform for complex multi-entity…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/beed13dcdb170626c398b7c8ce66df8a3978a4e3.png",
     "website": "https://www.snabfinance.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/snab",
@@ -2446,7 +2458,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Tom Blomfield",
-    "oneLiner": "A global finance automation platform for complex multi-entity…",
     "latestNews": {
       "title": "Spanish startup Snab snaps up €1.1 million for its B2B banking platform | EU-Startups",
       "url": "https://www.eu-startups.com/2023/02/spanish-startup-snab-snaps-up-e1-1-million-for-its-b2b-banking-platform/",
@@ -3105,7 +3116,9 @@
     "country": "Spain",
     "alsoIn": [],
     "listed": false,
-    "delistedAt": "2026-12-02"
+    "delistedAt": "2026-12-02",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -4883,8 +4896,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nemuru",
+      "twitter": "https://x.com/nemurudigital",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4896,6 +4909,8 @@
     "id": "plugandplay-nemuru",
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2019-04-01",
@@ -5492,7 +5507,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cafler",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -5505,6 +5520,9 @@
     "id": "plugandplay-cafler",
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cafler.ai",
     "rounds": [
       {
         "date": "2025-02-25",
@@ -6181,7 +6199,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/KreiosSpace",
       "facebook": "",
       "crunchbase": ""
     },
@@ -6193,6 +6211,9 @@
     "id": "plugandplay-kreios-space",
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@kreiosspace.com",
     "rounds": [
       {
         "date": "2025-09-18",
@@ -7278,6 +7299,46 @@
   },
   {
     "source": "cdl",
+    "name": "Falcondale",
+    "description": "Falcondale offers a quantum software-as-a-service (QSaaS) solution for the finance sector. It focuses on enhancing quantum machine learning (QML) models for improved fraud detection and credit scoring. The solutions help banks, fintechs, and neobanks better screen applicants and create tailored financial products without requiring in-depth expertise in the quantum domain.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/01/Falcondale-CDL.jpg",
+    "website": "http://www.falcondale.pro",
+    "sourceUrl": "https://creativedestructionlab.com/companies/falcondale/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2024,
+    "program": "Creative Destruction Lab Global",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-falcondale",
+    "country": "Spain",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "contact@falcondale.pro"
+  },
+  {
+    "source": "cdl",
     "name": "Multiverse Computing",
     "description": "Multiverse Computing offers quantum and quantum-inspired software development kits (SDKs) to solve complex problems in the finance industry.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2020/06/Multiverse_Computing_Alumni.png",
@@ -7857,6 +7918,9 @@
     "id": "startupwiseguys-nymiz-software-company",
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@nymiz.com",
     "rounds": [
       {
         "date": "2025-10-09",
@@ -14856,6 +14920,8 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-bcb",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -15243,8 +15309,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/graphenea",
+      "twitter": "https://x.com/graphenea",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/graphenea"
     },
@@ -15265,6 +15331,8 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-graphenea",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q30295189",
     "founded": 2010,
     "foundedVia": "Wikidata",

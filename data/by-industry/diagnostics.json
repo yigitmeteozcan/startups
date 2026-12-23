@@ -60,7 +60,9 @@
     ],
     "sameAs": [
       "startx-humandx"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -190,6 +192,9 @@
       "url": "https://www.forbes.com/sites/saibala/2024/09/17/exclusive-google-cloud--ginkgo-bioworks-partner-to-launch-new-protein-llm-and-api/",
       "date": "2024-09-17"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ginkgo.bio",
     "milestones": [
       {
         "kind": "eu",
@@ -250,7 +255,9 @@
     "id": "yc-one-codex",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -436,6 +443,7 @@
     "source": "yc",
     "name": "Klarismo",
     "description": "Klarismo turns your body into an interactive experience. Our software converts a user’s full body magnetic resonance scan (MRI) into a 3D virtual model of their body in the cloud.",
+    "oneLiner": "Klarismo turns your body into an interactive experience. We built a…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9b735035a5d3492fb1057eb5b35bd5b80ee018df.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/klarismo",
@@ -482,8 +490,7 @@
     "id": "yc-klarismo",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014,
-    "oneLiner": "Klarismo turns your body into an interactive experience. We built a…"
+    "founded": 2014
   },
   {
     "source": "yc",
@@ -936,6 +943,7 @@
     "source": "yc",
     "name": "Shield Bio",
     "description": "Shield Bio is a precision medicine company with a",
+    "oneLiner": "Bringing 3rd generation, nanopore sequencing to healthcare to solve…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://shieldbio.com",
     "sourceUrl": "https://www.ycombinator.com/companies/shield-bio",
@@ -983,8 +991,7 @@
     "extra": {},
     "id": "yc-shield-bio",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Bringing 3rd generation, nanopore sequencing to healthcare to solve…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1110,6 +1117,7 @@
     "source": "yc",
     "name": "Delee",
     "description": "Delee is a medical device company that developed a blood-testing device for early diagnosis of cancer and treatment monitoring through the isolation and analysis of the circulating tumor cells.",
+    "oneLiner": "Blood testing device for early diagnosis of cancer and treatment…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/badd1b077ec76be8053aae9a5daf9d6f1afd8d56.png",
     "website": "http://www.delee.bio",
     "sourceUrl": "https://www.ycombinator.com/companies/delee",
@@ -1172,7 +1180,6 @@
       "startx"
     ],
     "founded": 2017,
-    "oneLiner": "Blood testing device for early diagnosis of cancer and treatment…",
     "sameAs": [
       "startx-delee-corp"
     ],
@@ -1426,6 +1433,7 @@
     "source": "yc",
     "name": "Cambridge Cancer Genomics",
     "description": "We build the software to enable data-driven precision oncology and systematically develop data-driven biomarkers indicative of treatment response.",
+    "oneLiner": "CCG.ai empowers clinicians to make personalised treatment strategies…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/53b0518d38ef7cc187360951dee976ad809db1d9.png",
     "website": "http://ccg.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/cambridge-cancer-genomics",
@@ -1484,7 +1492,6 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "CCG.ai empowers clinicians to make personalised treatment strategies…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q64027570"
@@ -1864,6 +1871,7 @@
     "source": "yc",
     "name": "BrainKey",
     "description": "Brain Longevity. BrainKey is an AI-driven digital healthcare company with a mission to create a world free from dementia.",
+    "oneLiner": "Brain Longevity",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37ef137c0b25704bcbf6c8a2e9e8910944567fe6.png",
     "website": "https://www.brainkey.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/brainkey",
@@ -1916,7 +1924,6 @@
       "startx"
     ],
     "founded": 2018,
-    "oneLiner": "Brain Longevity",
     "sameAs": [
       "startx-brainkey"
     ],
@@ -1995,6 +2002,7 @@
     "source": "yc",
     "name": "PNOĒ",
     "description": "PNOĒ changed that through the first easy-to-use clinical-grade breath analysis device, proprietary software package, and dedicated metabolic expert support.",
+    "oneLiner": "Enabling health professionals to prescribe clinical-grade wellness…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/pnoe",
@@ -2049,7 +2057,6 @@
     "alsoIn": [],
     "founded": 2016,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Enabling health professionals to prescribe clinical-grade wellness…",
     "openRoles": 1
   },
   {
@@ -3859,6 +3866,7 @@
     "source": "yc",
     "name": "Scanbase",
     "description": "Scanbase makes it easy for medical companies to convert photos of rapid diagnostic tests into results.",
+    "oneLiner": "The API for Diagnostic Test Analysis (COVID-19, FLU, RSV, STD,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c9177f461ffabba1796fab772ec9f376ad91bf4e.png",
     "website": "https://www.scanbase.com",
     "sourceUrl": "https://www.ycombinator.com/companies/scanbase",
@@ -3918,7 +3926,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Tom Blomfield",
-    "oneLiner": "The API for Diagnostic Test Analysis (COVID-19, FLU, RSV, STD,…",
     "latestNews": {
       "title": "Y Combinator’s Most Recent Winter 2023 Batch Shows A Shift To AI, DevTools And B2B",
       "url": "https://news.crunchbase.com/venture/y-combinator-winter-2023-shift-ai-devtools-b2b/",

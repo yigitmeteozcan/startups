@@ -49,7 +49,9 @@
     "id": "yc-one-codex",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -190,6 +192,7 @@
     "source": "yc",
     "name": "Shield Bio",
     "description": "Shield Bio is a precision medicine company with a",
+    "oneLiner": "Bringing 3rd generation, nanopore sequencing to healthcare to solve…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://shieldbio.com",
     "sourceUrl": "https://www.ycombinator.com/companies/shield-bio",
@@ -237,8 +240,7 @@
     "extra": {},
     "id": "yc-shield-bio",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Bringing 3rd generation, nanopore sequencing to healthcare to solve…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -297,6 +299,7 @@
     "source": "yc",
     "name": "Sigma Genetics",
     "description": "Sigma Genetics develops devices that can deliver DNA, RNA, and other charged molecules into cells by using magnetic fields.",
+    "oneLiner": "Sigma Genetics is a biotechnology company that is building…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3d163f0758d535d9b800f2a88bdefffc73c5bbe2.png",
     "website": "http://www.sigmagenetics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sigma-genetics",
@@ -358,7 +361,6 @@
     "id": "yc-sigma-genetics",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Sigma Genetics is a biotechnology company that is building…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -366,6 +368,7 @@
     "source": "yc",
     "name": "Cambridge Cancer Genomics",
     "description": "We build the software to enable data-driven precision oncology and systematically develop data-driven biomarkers indicative of treatment response.",
+    "oneLiner": "CCG.ai empowers clinicians to make personalised treatment strategies…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/53b0518d38ef7cc187360951dee976ad809db1d9.png",
     "website": "http://ccg.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/cambridge-cancer-genomics",
@@ -424,7 +427,6 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "CCG.ai empowers clinicians to make personalised treatment strategies…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q64027570"
@@ -898,6 +900,7 @@
     "source": "yc",
     "name": "Arpeggio Bio",
     "description": "Arpeggio Bio is a pioneering pharmaceutical company that develops drugs targeting transcription factors using AI and high-throughput RNA-sequencing.",
+    "oneLiner": "Arpeggio Bio develops drugs targeting transcription factors using AI…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/254b79d146cf6fc4b70498fed074d6743d577e13.png",
     "website": "http://www.arpeggiobio.com",
     "sourceUrl": "https://www.ycombinator.com/companies/arpeggio-bio",
@@ -945,13 +948,13 @@
     "id": "yc-arpeggio-bio",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2018,
-    "oneLiner": "Arpeggio Bio develops drugs targeting transcription factors using AI…"
+    "founded": 2018
   },
   {
     "source": "yc",
     "name": "Kern Systems",
     "description": "Using DNA to store data. We are pioneering new approaches to synthesizing DNA for data storage with enzymes and custom digital codecs.",
+    "oneLiner": "Using DNA to store data.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/960f475f7529b916c176fbf83565873d60242a91.png",
     "website": "https://www.kernsystems.com",
     "sourceUrl": "https://www.ycombinator.com/companies/kern-systems",
@@ -998,7 +1001,6 @@
     "id": "yc-kern-systems",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Using DNA to store data.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1474,6 +1476,7 @@
     "source": "yc",
     "name": "Genomelink",
     "description": "Genomelink is a DNA App Store.",
+    "oneLiner": "DNA App Store",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/61c755cb25ac9262366c90a49a285fcd2783647e.png",
     "website": "https://genomelink.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/genomelink",
@@ -1533,7 +1536,6 @@
     ],
     "founded": 2017,
     "partner": "Jared Friedman",
-    "oneLiner": "DNA App Store",
     "sameAs": [
       "500-awakens",
       "startx-genomelink",

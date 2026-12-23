@@ -60,6 +60,7 @@
     "source": "yc",
     "name": "Compose",
     "description": "We make it easy to run databases. Compose is a fully-managed platform used by developers to deploy, host, and scale databases to help you conquer the data layer. www.compose.io",
+    "oneLiner": "We make it easy to run databases. PostgreSQL, Redis, MongoDB,…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://mongohq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/compose",
@@ -112,7 +113,6 @@
     "id": "yc-compose",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We make it easy to run databases. PostgreSQL, Redis, MongoDB,…",
     "latestNews": {
       "title": "Compose.ai raises $2.1M to help everyone write faster – TechCrunch",
       "url": "https://techcrunch.com/2021/06/08/compose-ai-raises-2-1m-to-help-everyone-write-faster/",
@@ -289,7 +289,9 @@
     "extra": {},
     "id": "yc-ninite",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -337,6 +339,8 @@
     "id": "yc-parallel-universe",
     "country": "",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q7134979",
     "founded": 2012,
     "foundedVia": "Wikidata"
@@ -399,7 +403,9 @@
     "extra": {},
     "id": "yc-stackmachine",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -447,14 +453,17 @@
     "extra": {},
     "id": "yc-coreos",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Red Hat",
     "acquiredSource": "https://www.ycombinator.com/companies/coreos",
+    "alsoIn": [],
     "latestNews": {
       "title": "Red Hat acquires CoreOS for $250 million to double down on Kubernetes | VentureBeat",
       "url": "https://venturebeat.com/business/red-hat-acquires-coreos-for-250-million-to-double-down-on-kubernetes/",
       "date": "2018-01-30"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "redhat.com"
   },
   {
     "source": "yc",
@@ -583,6 +592,7 @@
     "source": "yc",
     "name": "Nextop",
     "description": "Nextop optimizes the path between your app and backend. Nextop IO is a mobile content delivery network (CDN) that optimizes the path between mobile applications and back ends.",
+    "oneLiner": "Nextop optimizes the path between your app and backend. Client…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://nextop.io",
     "sourceUrl": "https://www.ycombinator.com/companies/nextop",
@@ -626,8 +636,7 @@
     "extra": {},
     "id": "yc-nextop",
     "country": "",
-    "alsoIn": [],
-    "oneLiner": "Nextop optimizes the path between your app and backend. Client…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -753,6 +762,7 @@
     "source": "yc",
     "name": "FastJVM",
     "description": "Making the JVM faster. FastJVM analyzes JVM bytecode and applies provably safe optimizations such as automatic parallelization.",
+    "oneLiner": "Making the JVM faster",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d20c1dd1d05527f51041212802e5e737587823ff.png",
     "website": "https://fastjvm.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fastjvm",
@@ -809,7 +819,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
-    "oneLiner": "Making the JVM faster",
     "latestNews": {
       "title": "How Inboxbooster Plans To Keep Your Emails Out Of The Spam Folder",
       "url": "https://www.forbes.com/sites/davidprosser/2023/04/18/how-inboxbooster-plans-to-keep-your-emails-out-of-the-spam-folder/",
@@ -1053,6 +1062,7 @@
     "source": "yc",
     "name": "Shuttle",
     "description": "Build Backends. Fast. We are open source community-driven and loved by thousands of engineers.",
+    "oneLiner": "Build Backends. Fast.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c189cabb560e9c254a44aff2d8e3ff94ea9d36e.png",
     "website": "https://www.shuttle.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/shuttle",
@@ -1115,7 +1125,6 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Brad Flora",
-    "oneLiner": "Build Backends. Fast.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2654,6 +2663,7 @@
     "source": "yc",
     "name": "StarSling",
     "description": "Self-improving CI. StarSling Runners continuously improve your CI to make it up to 10x faster and 13x cheaper.",
+    "oneLiner": "Self-improving CI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fae29a98d132c4b435b336dbb5d6cf4a1aaf5de7.png",
     "website": "https://starsling.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/starsling",
@@ -2710,7 +2720,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tom Blomfield",
-    "oneLiner": "Self-improving CI",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@starsling.dev"

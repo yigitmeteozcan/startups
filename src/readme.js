@@ -96,7 +96,7 @@ function renderReadme(meta, stats) {
   <b>The free, open API for ${n(stats.startups)} startups funded by the world's top accelerators.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
   Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network · Start-Up Chile · Village Global · Founders Factory · Alibaba Entrepreneurs Fund · ZhenFund · MiraclePlus · EIC Accelerator<br>
-  JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. Refreshed daily. No key, no rate limits.
+  JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. New startups and rounds every three hours. No sign-up, no key, no rate limits.
 </p>
 
 <p align="center">
@@ -324,7 +324,7 @@ ${E.game ? `- [Would you have backed it?](${SITE}play.html) ([\`game.json\`](${E
 
 ` : ''}${parks.count ? `## 🏢 Companies in Turkey's technoparks
 
-[${n(parks.count)} companies in ${parks.parks} technoparks](${SITE}parks.html), from the lists the parks publish: ODTÜ, İTÜ ARI, Yıldız, Bilişim Vadisi, Teknopark İstanbul, Teknopark İzmir, GOSB and Erciyes. Name, park, sector and website; year founded and team size where the park gives them. The young ones and those in a park's incubator come first.
+[${n(parks.count)} companies in ${parks.parks} technoparks](${SITE}parks.html), from the lists the parks publish: ODTÜ, İTÜ ARI, Yıldız, Bilişim Vadisi, Teknopark İstanbul, Teknopark İzmir, GOSB, Erciyes, Ankara, Entertech, Hacettepe, Antalya and Ulutek. Name, park, sector and website; year founded and team size where the park gives them. The young ones and those in a park's incubator come first.
 
 **A list of its own.** A technopark rents offices with a tax break for R&D and picks nobody, so these companies are never mixed with the startups above or counted among them. Company facts only: no people, no e-mail addresses, no phone numbers. Data: [\`technoparks.json\`](${parks.api}).
 

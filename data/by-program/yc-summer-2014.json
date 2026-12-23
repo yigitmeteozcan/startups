@@ -442,6 +442,7 @@
     "source": "yc",
     "name": "Bitaccess",
     "description": "We make bitcoin simple. We make enterprise software for crypto.",
+    "oneLiner": "We make bitcoin simple.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c08fc941c091f26331f34ae8c8b4c5585da5e276.png",
     "website": "http://bitaccess.com",
     "sourceUrl": "https://www.ycombinator.com/companies/bitaccess",
@@ -511,7 +512,6 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2014,
-    "oneLiner": "We make bitcoin simple.",
     "latestNews": {
       "title": "Bitcoin Depot to Begin Trading on July 3rd on the Nasdaq Under Ticker Symbol BTM",
       "url": "https://www.globenewswire.com/news-release/2023/06/30/2698079/0/en/Bitcoin-Depot-and-GSR-II-Meteora-Acquisition-Corp-Announce-Closing-of-Business-Combination.html",
@@ -522,6 +522,7 @@
     "source": "yc",
     "name": "Carlypso",
     "description": "We’re here to change the used car marketplace.",
+    "oneLiner": "Used car marketplace",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/carlypso",
@@ -571,8 +572,7 @@
     "extra": {},
     "id": "yc-carlypso",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Used car marketplace"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -639,12 +639,15 @@
       "title": "Announcing Checkr.org - Committed to Accelerating the Fair Chance Movement",
       "url": "https://www.linkedin.com/posts/yanisse_checkr-fairchance-future-activity-6863580155370201088-Jl8B/",
       "date": "2022-02-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Clara Labs",
     "description": "Clara is a human-in-the-loop assistant that helps automate repetitive tasks.",
+    "oneLiner": "Clara is a human-in-the-loop assistant that helps automate repetitive…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://claralabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/clara-labs",
@@ -692,8 +695,7 @@
     "id": "yc-clara-labs",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014,
-    "oneLiner": "Clara is a human-in-the-loop assistant that helps automate repetitive…"
+    "founded": 2014
   },
   {
     "source": "yc",
@@ -824,6 +826,7 @@
     "source": "yc",
     "name": "PersistIQ",
     "description": "PersistIQ is a free email automation platform to send a small batch of personalized emails.",
+    "oneLiner": "PersistIQ is a free email automation platform to send a small batch…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6ac43c20fc7f26776b3ffae37509dfecb60b9ef2.png",
     "website": "http://www.persistiq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/persistiq",
@@ -876,7 +879,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2014,
-    "oneLiner": "PersistIQ is a free email automation platform to send a small batch…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -884,6 +886,7 @@
     "source": "yc",
     "name": "Doblet",
     "description": "Doblet solves the phone battery problem. Doblet is the world’s first network of batteries on demand for charging phones everywhere.",
+    "oneLiner": "Doblet solves the phone battery problem. We're building the first…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://doblet.com",
     "sourceUrl": "https://www.ycombinator.com/companies/doblet",
@@ -935,7 +938,6 @@
     "id": "yc-doblet",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Doblet solves the phone battery problem. We're building the first…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1266,6 +1268,7 @@
     "source": "yc",
     "name": "TAXA Biotechnologies",
     "description": "We provide access to protein engineering, DNA assembly, transient experiments and stable transformation as a service.",
+    "oneLiner": "We enable cheaper, faster, and better genetic engineering of plants.…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/taxa-biotechnologies",
@@ -1315,7 +1318,6 @@
     "id": "yc-taxa-biotechnologies",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We enable cheaper, faster, and better genetic engineering of plants.…",
     "milestones": [
       {
         "kind": "eu",
@@ -1372,7 +1374,10 @@
     "id": "yc-govpredict",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "quorum.us"
   },
   {
     "source": "yc",
@@ -1496,6 +1501,7 @@
     "source": "yc",
     "name": "Hublo",
     "description": "Hublo is making data-driven marketing simpler. Hublo (www.hublo.com) is making data-driven marketing simpler.",
+    "oneLiner": "Hublo is making data-driven marketing simpler. It's a super simple…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/hublo",
@@ -1551,8 +1557,7 @@
     "extra": {},
     "id": "yc-hublo",
     "country": "France",
-    "alsoIn": [],
-    "oneLiner": "Hublo is making data-driven marketing simpler. It's a super simple…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1947,7 +1952,10 @@
     "extra": {},
     "id": "yc-replenish",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@getreplenish.com"
   },
   {
     "source": "yc",
@@ -2008,6 +2016,7 @@
     "source": "yc",
     "name": "MTailor",
     "description": "MTailor is an ipad or iphone service for men to capture their shirt size dimensions and have tailor made shirts made and delivered.",
+    "oneLiner": "Get measured by your phone in under 30 seconds for perfect fitting…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ed1836376602c7f94a02b0049a5258986172b1ac.png",
     "website": "http://mtailor.com",
     "sourceUrl": "https://www.ycombinator.com/companies/mtailor",
@@ -2053,8 +2062,7 @@
     "id": "yc-mtailor",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012,
-    "oneLiner": "Get measured by your phone in under 30 seconds for perfect fitting…"
+    "founded": 2012
   },
   {
     "source": "yc",
@@ -2458,6 +2466,7 @@
     "source": "yc",
     "name": "In Your Corner",
     "description": "In Your Corner is a marketplace for online counseling and coaching services.",
+    "oneLiner": "We've transformed traditional therapy into an experience that is…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/in-your-corner",
@@ -2514,8 +2523,7 @@
     "extra": {},
     "id": "yc-in-your-corner",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "We've transformed traditional therapy into an experience that is…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2667,8 +2675,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rigetti-computing",
+      "twitter": "https://x.com/rigetti",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/rigetti-computing"
     },
@@ -2681,6 +2689,8 @@
     "sameAs": [
       "cdl-rigetti"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q38819634",
     "founded": 2013,
     "foundedVia": "Wikidata"
@@ -2689,6 +2699,7 @@
     "source": "yc",
     "name": "Roost",
     "description": "Web push notifications. Roost is the first to provide push notifications for websites.",
+    "oneLiner": "Web push notifications.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://goroost.com",
     "sourceUrl": "https://www.ycombinator.com/companies/roost",
@@ -2728,8 +2739,7 @@
     "extra": {},
     "id": "yc-roost",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Web push notifications."
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2794,6 +2804,8 @@
     "sameAs": [
       "plugandplay-sfox"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q114587135"
   },
   {
@@ -2855,6 +2867,7 @@
     "source": "yc",
     "name": "Apto Payments",
     "description": "Apto Payments provides a white-label, turnkey solution to launch innovative, user-first, card programs.",
+    "oneLiner": "API platform for partners to issue branded debit and credit cards to…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/75e540aa00e6d4d7c686312ec0d7b3d44772f12e.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/apto-payments",
@@ -2907,8 +2920,7 @@
     "id": "yc-apto-payments",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014,
-    "oneLiner": "API platform for partners to issue branded debit and credit cards to…"
+    "founded": 2014
   },
   {
     "source": "yc",
@@ -2970,12 +2982,15 @@
       "url": "https://techcrunch.com/2021/06/29/shipbob-nabs-200m-at-a-1b-valuation-to-help-e-commerce-companies-run-logistics-like-amazons/",
       "date": "2021-06-29"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q39054083"
   },
   {
     "source": "yc",
     "name": "Shout",
     "description": "Real-Time Classifieds. Shout is a one-to-one exchange platform that enables its users to post classifieds to sell tickets and reservations.",
+    "oneLiner": "Real-Time Classifieds",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://useshout.com",
     "sourceUrl": "https://www.ycombinator.com/companies/shout",
@@ -3026,8 +3041,7 @@
     "extra": {},
     "id": "yc-shout",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Real-Time Classifieds"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -3087,6 +3101,7 @@
     "source": "yc",
     "name": "SpotAngels",
     "description": "SpotAngels is Waze for parking.",
+    "oneLiner": "Waze for parking",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/19a7e01b81bddc728dcd013b6d2e98e35de1efcd.png",
     "website": "http://www.spotangels.com",
     "sourceUrl": "https://www.ycombinator.com/companies/spotangels",
@@ -3135,7 +3150,8 @@
     "id": "yc-spotangels",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Waze for parking"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3246,7 +3262,9 @@
     "id": "yc-tenjin",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3303,6 +3321,7 @@
     "source": "yc",
     "name": "Think Gaming",
     "description": "Think Gaming uses data science to connect the best mobile freemium games with publishers and investors that can help them grow.",
+    "oneLiner": "We provide market data on the mobile games business to developers,…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://thinkgaming.com",
     "sourceUrl": "https://www.ycombinator.com/companies/think-gaming",
@@ -3354,8 +3373,7 @@
     "extra": {},
     "id": "yc-think-gaming",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "We provide market data on the mobile games business to developers,…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -3422,7 +3440,9 @@
       "title": "Live event marketing tech startup Hive brings on Frontier Growth with Series B",
       "url": "https://betakit.com/live-event-marketing-tech-startup-hive-brings-on-frontier-growth-with-series-b/",
       "date": "2026-10-21"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3490,7 +3510,10 @@
     "extra": {},
     "id": "yc-payable",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "support.stripe.com"
   },
   {
     "source": "yc",
@@ -3554,7 +3577,9 @@
     "id": "yc-tinker",
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3619,12 +3644,16 @@
     "id": "yc-tule",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "help.cropx.com"
   },
   {
     "source": "yc",
     "name": "Roomstorm",
     "description": "Roomstorm has developed the airline industry's first ever fully automated platform for providing hotel accommodations to distressed passengers during flight disruptions.",
+    "oneLiner": "Real time B2B hotel room marketplace for various industries…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cce01a2f70c807a6306657d37ae4196d8bd4c40d.png",
     "website": "http://roomstorm.com",
     "sourceUrl": "https://www.ycombinator.com/companies/roomstorm",
@@ -3671,7 +3700,8 @@
     "id": "yc-roomstorm",
     "country": "Czechia",
     "alsoIn": [],
-    "oneLiner": "Real time B2B hotel room marketplace for various industries…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3774,6 +3804,7 @@
     "source": "yc",
     "name": "Women.com",
     "description": "Quora/Cosmo for women. We aim to support and promote women who are creating wonderful and beautiful things.",
+    "oneLiner": "Quora/Cosmo for women",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e4f8ed932c2e721ea98443339d0a57370a4299d5.png",
     "website": "http://women.com",
     "sourceUrl": "https://www.ycombinator.com/companies/women-com",
@@ -3816,7 +3847,8 @@
     "id": "yc-women-com",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Quora/Cosmo for women"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3998,6 +4030,8 @@
       "url": "https://www.bloomberg.com/news/articles/2022-06-28/salesforce-backed-front-valued-at-1-7-billion-in-funding-round",
       "date": "2022-06-28"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2022-06-29",
@@ -4036,6 +4070,7 @@
     "source": "yc",
     "name": "Cognito",
     "description": "Cognito is the highest converting ID verification system on the market.",
+    "oneLiner": "Frictionless, modern identity verification that starts with just a…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a1000d5d5bee5c940de394e0841af070cfa6e903.png",
     "website": "https://cognitohq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cognito",
@@ -4099,12 +4134,14 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
-    "oneLiner": "Frictionless, modern identity verification that starts with just a…",
     "latestNews": {
       "title": "Plaid buys Cognito as it moves beyond merely connecting accounts – TechCrunch",
       "url": "https://techcrunch.com/2022/01/20/plaid-buys-cognito-to-bolster-its-feature-set-as-it-moves-beyond-simply-connecting-accounts/",
       "date": "2022-01-20"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@cognitohq.com"
   },
   {
     "source": "yc",
@@ -4185,6 +4222,9 @@
       "url": "https://www.forbes.com/sites/saibala/2024/09/17/exclusive-google-cloud--ginkgo-bioworks-partner-to-launch-new-protein-llm-and-api/",
       "date": "2024-09-17"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ginkgo.bio",
     "milestones": [
       {
         "kind": "eu",
@@ -4260,6 +4300,8 @@
       "url": "https://techcrunch.com/2026/10/22/fusion-startup-helion-is-developing-new-semiconductors-that-could-double-output-of-its-power-plants/",
       "date": "2026-10-22"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q18125525"
   },
   {
@@ -4328,6 +4370,8 @@
       "url": "https://seekingalpha.com/news/4671641-oklo-centrus-sign-haleu-fuel-supply-contracts-for-ohio-nuclear-campus",
       "date": "2026-11-12"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q110706493"
   },
   {
@@ -4366,7 +4410,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bayes-impact",
       "twitter": "https://x.com/bayesimpact",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/bayes-impact",
@@ -4375,12 +4419,15 @@
     "extra": {},
     "id": "yc-bayes-impact",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Zenamins",
     "description": "Zenamins is a comprehensive online vitamin subscription service that is personalized and designed specifically with the individual in mind.",
+    "oneLiner": "Personalized health company doing customized vitamin packs on…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://zenamins.com",
     "sourceUrl": "https://www.ycombinator.com/companies/zenamins",
@@ -4422,8 +4469,7 @@
     "extra": {},
     "id": "yc-zenamins",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Personalized health company doing customized vitamin packs on…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -4475,12 +4521,15 @@
     "id": "yc-one-codex",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Ravti",
     "description": "Ravti makes HVAC easier for the Real Estate world.",
+    "oneLiner": "Software to track, manage, and procure HVAC for commercial real…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/66e0fea4fc9748fe38cfb9eaf723a6a488b0c372.png",
     "website": "http://ravti.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ravti",
@@ -4534,8 +4583,7 @@
     "id": "yc-ravti",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014,
-    "oneLiner": "Software to track, manage, and procure HVAC for commercial real…"
+    "founded": 2014
   },
   {
     "source": "yc",
@@ -4597,6 +4645,7 @@
     "source": "yc",
     "name": "Unwind Me",
     "description": "Homejoy for massage. Unwind Me is making massage and wellness more accessible.",
+    "oneLiner": "Homejoy for massage",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://unwind.me",
     "sourceUrl": "https://www.ycombinator.com/companies/unwind-me",
@@ -4641,7 +4690,6 @@
     "alsoIn": [
       "500"
     ],
-    "oneLiner": "Homejoy for massage",
     "sameAs": [
       "500-health-co-stealth"
     ]

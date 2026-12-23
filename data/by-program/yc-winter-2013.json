@@ -3,6 +3,7 @@
     "source": "yc",
     "name": "StyleUP",
     "description": "StyleUp brings effortless joy to getting dressed with daily, weather-appropriate advice tailored to suit your life and style.",
+    "oneLiner": "StyleUp brings effortless joy to getting dressed with daily,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0b9e6ef382c45610608bd2bdb72d905cd6a41486.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/styleup",
@@ -54,8 +55,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
-    "partner": "Jared Friedman",
-    "oneLiner": "StyleUp brings effortless joy to getting dressed with daily,…"
+    "partner": "Jared Friedman"
   },
   {
     "source": "yc",
@@ -122,6 +122,7 @@
     "source": "yc",
     "name": "Screenhero",
     "description": "Screenhero lets you screen share any application with anyone, no matter where they are.",
+    "oneLiner": "Collaborative Screen Sharing — you each get your own mouse, and…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://screenhero.com",
     "sourceUrl": "https://www.ycombinator.com/companies/screenhero",
@@ -192,7 +193,6 @@
     "country": "United States",
     "acquirer": "Slack",
     "alsoIn": [],
-    "oneLiner": "Collaborative Screen Sharing — you each get your own mouse, and…",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "slack.com"
@@ -432,6 +432,7 @@
     "source": "yc",
     "name": "PayTango",
     "description": "Simple invoicing. PayTango is simple, modern invoicing.",
+    "oneLiner": "Simple invoicing",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/paytango",
@@ -473,13 +474,13 @@
     "extra": {},
     "id": "yc-paytango",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Simple invoicing"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "VaycayHero",
     "description": "VaycayHero takes the hassle out of booking vacation rentals.",
+    "oneLiner": "VaycayHero is a marketplace of professionally managed vacation…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a3ed8ebe374e674c6e6ada00d5e688a2f0309455.png",
     "website": "https://www.vaycayhero.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/vaycayhero",
@@ -531,7 +532,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2011,
-    "oneLiner": "VaycayHero is a marketplace of professionally managed vacation…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -539,6 +539,7 @@
     "source": "yc",
     "name": "BuildZoom",
     "description": "BuildZoom is a better way to remodel.",
+    "oneLiner": "BuildZoom is a better way to remodel. We connect homeowners to the…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fa4cae75b1ea33cb97e24469d7bae5435b230e2f.png",
     "website": "https://www.buildzoom.com",
     "sourceUrl": "https://www.ycombinator.com/companies/buildzoom",
@@ -590,8 +591,7 @@
     "id": "yc-buildzoom",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013,
-    "oneLiner": "BuildZoom is a better way to remodel. We connect homeowners to the…"
+    "founded": 2013
   },
   {
     "source": "yc",
@@ -770,6 +770,8 @@
       "url": "https://techcrunch.com/2024/06/04/fivetran-launches-a-managed-data-lake-service/",
       "date": "2024-06-04"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q109827378"
   },
   {
@@ -975,7 +977,9 @@
     "extra": {},
     "id": "yc-cheetah",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1014,15 +1018,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/medisas",
+      "twitter": "https://x.com/medisashq",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/medisas"
     },
     "extra": {},
     "id": "yc-medisas",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1177,6 +1183,8 @@
       "url": "https://techcrunch.com/2023/02/13/influxdata-lands-51m-to-grow-its-time-series-database-offerings",
       "date": "2023-02-13"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q110705768"
   },
   {
@@ -1288,7 +1296,9 @@
     "extra": {},
     "id": "yc-lollipuff",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1412,15 +1422,16 @@
     "extra": {},
     "id": "yc-meldium",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2012,
     "acquirer": "LogMeIn",
-    "acquiredSource": "https://www.ycombinator.com/companies/meldium"
+    "acquiredSource": "https://www.ycombinator.com/companies/meldium",
+    "alsoIn": [],
+    "founded": 2012
   },
   {
     "source": "yc",
     "name": "BeatDeck",
     "description": "Music, Metrics... Meritocracy. Beatdeck is a big data music analytics platform.",
+    "oneLiner": "Music, Metrics... Meritocracy. (Upload Music, Connect your Social…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://beatdeck.com",
     "sourceUrl": "https://www.ycombinator.com/companies/beatdeck",
@@ -1464,7 +1475,6 @@
     "id": "yc-beatdeck",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Music, Metrics... Meritocracy. (Upload Music, Connect your Social…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1635,7 +1645,9 @@
       "title": "Heap raises $110M to automate analytics for digital experiences | VentureBeat",
       "url": "https://venturebeat.com/2021/12/07/heap-raises-110-to-automate-analytics-for-digital-experiences/",
       "date": "2021-12-07"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1727,7 +1739,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/simplyinsured",
       "twitter": "https://x.com/simplyinsured",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/simplyinsured",
@@ -1738,12 +1750,15 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
-    "openRoles": 4
+    "openRoles": 4,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "FlightCar",
     "description": "FlightCar is the Airbnb of Car Rentals at Airports. We make it convenient and enjoyable for anyone to experience traveling in an original way at a great value.",
+    "oneLiner": "FlightCar is the Airbnb of Car Rentals at Airports. We allow people…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/flightcar",
@@ -1794,13 +1809,13 @@
     "extra": {},
     "id": "yc-flightcar",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "FlightCar is the Airbnb of Car Rentals at Airports. We allow people…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "CrowdMed",
     "description": "CrowdMed is an innovative healthcare startup harnessing the wisdom of crowds to help solve complicated medical cases more quickly and efficiently.",
+    "oneLiner": "CrowdMed harnesses the wisdom of crowds to solve difficult medical…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c17deab73292015be62a5d49331aa6dd3156d844.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/crowdmed",
@@ -1845,8 +1860,7 @@
     "id": "yc-crowdmed",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012,
-    "oneLiner": "CrowdMed harnesses the wisdom of crowds to solve difficult medical…"
+    "founded": 2012
   },
   {
     "source": "yc",
@@ -1921,6 +1935,7 @@
     "source": "yc",
     "name": "Coin",
     "description": "Coin 2.0 smart payment device",
+    "oneLiner": "A mobile wallet that allows you to pay everywhere credit cards are…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/coin",
@@ -1972,13 +1987,13 @@
     "extra": {},
     "id": "yc-coin",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "A mobile wallet that allows you to pay everywhere credit cards are…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Wevorce",
     "description": "Wevorce is fixing divorce by ensuring kids come first, costs stay affordable, and the transition is appropriately paced, so that couples can focus on parenting, not fighting.",
+    "oneLiner": "Changing divorce for good by making it a way less horrible experience…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://wevorce.com",
     "sourceUrl": "https://www.ycombinator.com/companies/wevorce",
@@ -2026,7 +2041,6 @@
     "alsoIn": [
       "500"
     ],
-    "oneLiner": "Changing divorce for good by making it a way less horrible experience…",
     "sameAs": [
       "500-wevorce"
     ]
@@ -2095,7 +2109,9 @@
     "id": "yc-kalibrr",
     "country": "Philippines",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2158,6 +2174,9 @@
       "url": "https://www.marketwatch.com/story/trinet-to-expand-hr-cloud-software-business-by-acquiring-zenefits-11640296211",
       "date": "2022-12-20"
     },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "trinet.com",
     "wikidata": "Q20155991",
     "founded": 2013,
     "foundedVia": "Wikidata"
@@ -2244,6 +2263,7 @@
     "source": "yc",
     "name": "Logiblock",
     "description": "Logiblock makes electronic product development faster for startups and established firms alike.",
+    "oneLiner": "Logiblock engineers electronics and development tools to dramatically…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://logiblock.com",
     "sourceUrl": "https://www.ycombinator.com/companies/logiblock",
@@ -2287,7 +2307,6 @@
     "id": "yc-logiblock",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Logiblock engineers electronics and development tools to dramatically…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2399,12 +2418,16 @@
     "extra": {},
     "id": "yc-teespring",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "amazecommerce.com"
   },
   {
     "source": "yc",
     "name": "Airware",
     "description": "Airware offers commercial drone solutions, enabling enterprises to take full advantage of aerial data for any business application.",
+    "oneLiner": "Airware provides end-to-end solutions that enable enterprises to…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://airware.com",
     "sourceUrl": "https://www.ycombinator.com/companies/airware",
@@ -2459,7 +2482,6 @@
     "id": "yc-airware",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Airware provides end-to-end solutions that enable enterprises to…",
     "wikidata": "Q16970586",
     "founded": 2010,
     "foundedVia": "Wikidata"
@@ -2578,6 +2600,7 @@
     "source": "yc",
     "name": "Watsi",
     "description": "We’re building technology to finance universal healthcare by crowdfunding surgeries and providing coverage for primary care.",
+    "oneLiner": "Watsi is the first global crowdfunding platform for medical…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/032dd510315da8e9725ccf64425c7a8d798fd100.png",
     "website": "https://watsi.org",
     "sourceUrl": "https://www.ycombinator.com/companies/watsi",
@@ -2631,13 +2654,13 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2011,
-    "oneLiner": "Watsi is the first global crowdfunding platform for medical…",
     "wikidata": "Q7974772"
   },
   {
     "source": "yc",
     "name": "Posthaven",
     "description": "Blog site. Posthaven is a importer for your Posterous blogs.",
+    "oneLiner": "Blog site.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dadfd893cb8a2bb5204d99ca26213f9c31bc5378.png",
     "website": "http://posthaven.com",
     "sourceUrl": "https://www.ycombinator.com/companies/posthaven",
@@ -2682,7 +2705,6 @@
     "firstSeen": "2026-12-04",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Blog site.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   }

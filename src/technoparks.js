@@ -111,7 +111,7 @@ function shortName(legal, website = '') {
 
 // Sole traders are listed under their own name. A line that is only a person is left
 // out, and a person's name in front of or behind a company's is taken off.
-const FIRST_NAMES = new Set(`abdullah abdulsamet adem ahmet akin alev ali alper arda arif asli atakan ayhan ayse aysegul aytac baris batuhan berk berkay betul cuneyt davut erokan faik ganime hamide handan merdan sahap seyfettin beyza bilal bora bugra bulent burak burcu
+const FIRST_NAMES = new Set(`asaf ergin abdullah abdulsamet adem ahmet akin alev ali alper arda arif asli atakan ayhan ayse aysegul aytac baris batuhan berk berkay betul cuneyt davut erokan faik ganime hamide handan merdan sahap seyfettin beyza bilal bora bugra bulent burak burcu
 busra cagatay cagri can caner cem cemal cengiz cihan deniz derya dilek dogan duygu ebru eda elif emin emine emrah emre ender engin enes ercan erdal erdem eren ergin erhan erkan erol ersin ertugrul esra
 evren eyup fatih fatma ferhat feyza fikret furkan gizem gokce gokhan gul gulsah gurkan guven hakan hakki halil halit haluk hamza hande harun hasan hatice huseyin ibrahim ihsan ilhan ilker irem irfan ismail kaan kadir
 kamil kazim kemal kerem koray kubra kursat levent lutfiye mahmut mehmet melih melike melis meltem mert merve mesut metin moise mose muhammed muhammet muharrem muhittin murat murtaza musa mustafa mutlu necati

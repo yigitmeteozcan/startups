@@ -269,7 +269,9 @@
     },
     "id": "sosv-try-buy-fashion",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -312,7 +314,9 @@
     },
     "id": "sparklabs-doubleme",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -567,7 +571,9 @@
     },
     "id": "startupwiseguys-explodedview",
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -594,8 +600,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/overly",
+      "twitter": "https://x.com/overlyapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -604,7 +610,9 @@
     },
     "id": "startupwiseguys-overly",
     "country": "Latvia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -631,8 +639,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/captic-io",
+      "twitter": "https://x.com/capticio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -641,7 +649,9 @@
     },
     "id": "startupwiseguys-captic",
     "country": "Austria",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -668,7 +678,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/somareality",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -679,6 +689,9 @@
     "id": "startupwiseguys-soma-reality-gmbh",
     "country": "Austria",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@somareality.com",
     "rounds": [
       {
         "date": "2026-06-18",
@@ -877,7 +890,9 @@
     },
     "id": "startupwiseguys-10x-immersive",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -1195,6 +1210,86 @@
     },
     "id": "astanahub-tryverse",
     "country": "Azerbaijan",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-nika-optics",
+    "source": "aef",
+    "name": "Nika Optics",
+    "description": "Founded in July 2022, Nika Optics focuses on AR Volume Holographic Waveguide optical display devices. Based on Volume Holographic Waveguide technology, it is committed to continuously developing high-quality, consumer-grade AR optical products. Its main products include near-eye display waveguide devices and core automotive AR-HUD optical devices. The company has a professional R&D team.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/128",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AR/VR"
+    ],
+    "year": 2024,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2022,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Youcheng Du",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "miracleplus-gravityxr",
+    "source": "miracleplus",
+    "name": "GravityXR",
+    "description": "Chips for AR, VR and mixed-reality headsets. In Chinese: 万有引力.",
+    "logo": "",
+    "website": "https://www.gravityxr.com",
+    "sourceUrl": "https://www.miracleplus.com/en/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Semiconductors",
+      "AR/VR"
+    ],
+    "year": "",
+    "program": "MiraclePlus",
+    "programSlugs": [
+      "miracleplus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
     "alsoIn": []
   }
 ]

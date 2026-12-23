@@ -120,6 +120,7 @@
     "source": "yc",
     "name": "Rocketrip",
     "description": "Rocketrip cuts a company’s travel costs by incentivizing employees to spend less on their trips.",
+    "oneLiner": "Rocketrip helps companies save money on travel expenses by aligning…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/68f0dc07afa30d8d9567bca45465b77295c80321.png",
     "website": "http://rocketrip.com",
     "sourceUrl": "https://www.ycombinator.com/companies/rocketrip",
@@ -156,7 +157,6 @@
     "id": "yc-rocketrip",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Rocketrip helps companies save money on travel expenses by aligning…",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "tabhi.com"
@@ -226,12 +226,15 @@
       "title": "Announcing Checkr.org - Committed to Accelerating the Fair Chance Movement",
       "url": "https://www.linkedin.com/posts/yanisse_checkr-fairchance-future-activity-6863580155370201088-Jl8B/",
       "date": "2022-02-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "WorkLife",
     "description": "WorkLife is a web app that helps teams have more productive meetings.",
+    "oneLiner": "WorkLife is a SaaS application that helps teams have more effective…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://worklife.com",
     "sourceUrl": "https://www.ycombinator.com/companies/worklife",
@@ -294,7 +297,6 @@
       "500",
       "startx"
     ],
-    "oneLiner": "WorkLife is a SaaS application that helps teams have more effective…",
     "sameAs": [
       "500-worklife",
       "startx-worklife"
@@ -304,6 +306,7 @@
     "source": "yc",
     "name": "Confident LIMS",
     "description": "Confident LIMS is a leading Laboratory Information Management System (LIMS) serving high-throughput labs in regulated industries.",
+    "oneLiner": "Laboratory Information Management System (LIMS) serving…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/33dbffe2b04c05f3f81daf8f724a1ad65f7cd311.png",
     "website": "https://confidentlims.com",
     "sourceUrl": "https://www.ycombinator.com/companies/confident-lims",
@@ -358,9 +361,16 @@
     "extra": {},
     "id": "yc-confident-lims",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
     "founded": 2015,
-    "oneLiner": "Laboratory Information Management System (LIMS) serving…"
+    "sameAs": [
+      "startx-confident-cannabis"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@confidentlims.com"
   },
   {
     "source": "yc",
@@ -427,6 +437,7 @@
     "source": "yc",
     "name": "CareRev",
     "description": "CareRev is a technology platform empowering healthcare professionals to take control of their careers.",
+    "oneLiner": "Seamlessly connecting healthcare facilities and professionals through…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/065c0b2204b133ab1f8cc1cc930565f852af43b4.png",
     "website": "https://www.carerev.com",
     "sourceUrl": "https://www.ycombinator.com/companies/carerev",
@@ -486,7 +497,6 @@
     "alsoIn": [],
     "founded": 2015,
     "partner": "Jared Friedman",
-    "oneLiner": "Seamlessly connecting healthcare facilities and professionals through…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q122479082"
@@ -819,6 +829,7 @@
     "source": "yc",
     "name": "Apero Health",
     "description": "Modern medical billing. We help healthcare companies run their practices.",
+    "oneLiner": "Modern medical billing",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/705e0de4ecaf64fd045e93d2a914d7e5c725f2a9.png",
     "website": "https://www.aperohealth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/apero-health",
@@ -876,7 +887,6 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Garry Tan",
-    "oneLiner": "Modern medical billing",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -1219,7 +1229,10 @@
       "title": "CoreCare and Creative Solutions in Healthcare Launch Pre-Admit, the First AI-Powered Solution to Evaluate SNF Referrals in Under a Minute",
       "url": "https://finance.yahoo.com/news/corecare-creative-solutions-healthcare-launch-170700013.html",
       "date": "2025-04-27"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@corecare.ai"
   },
   {
     "source": "yc",
@@ -2544,6 +2557,7 @@
     "source": "yc",
     "name": "Rome AI",
     "description": "AI lab in San Francisco. We helped 80+ drivers earn up to 40% more by finding 10x more loads.",
+    "oneLiner": "AI lab in San Francisco",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b3ce533baa712c5f3600e9396283ebfae0b33da7.png",
     "website": "https://rome.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/rome-ai",
@@ -2593,7 +2607,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "oneLiner": "AI lab in San Francisco",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q141626529"
@@ -3080,6 +3093,7 @@
     "source": "yc",
     "name": "Plutto",
     "description": "Plutto is a supply-chain risk management and compliance platform for Latin America.",
+    "oneLiner": "Supply-chain risk management and compliance platform for Latin…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/73b6704b442fafacacd64a71fafe1899c3d11a6c.png",
     "website": "https://getplutto.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/plutto",
@@ -3143,7 +3157,6 @@
     ],
     "founded": 2022,
     "partner": "Brad Flora",
-    "oneLiner": "Supply-chain risk management and compliance platform for Latin…",
     "sameAs": [
       "platanus-plutto"
     ],
@@ -3350,7 +3363,10 @@
     "id": "yc-dashdive",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2023
+    "founded": 2023,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "rhombus.com"
   },
   {
     "source": "yc",
@@ -4074,6 +4090,7 @@
     "source": "yc",
     "name": "Serra",
     "description": "Your 24/7 AI Sourcer. Serra is an AI sourcer that fully automates candidate sourcing and outreach, finding ideal talent from LinkedIn, GitHub, Crunchbase, and your ATS.",
+    "oneLiner": "Your 24/7 AI Sourcer",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/57d670fdbee5d76264df1f401a8df996bf2097ac.png",
     "website": "https://www.serra.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/serra",
@@ -4131,8 +4148,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Jared Friedman",
-    "oneLiner": "Your 24/7 AI Sourcer"
+    "partner": "Jared Friedman"
   },
   {
     "source": "yc",
@@ -4540,6 +4556,7 @@
     "source": "yc",
     "name": "RadMate AI",
     "description": "We’re building the AI copilot for radiologists, powered by a foundational model for medical imaging.",
+    "oneLiner": "Copilot for radiologists",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3c98f937de28a21f554069f7c5f1175449869819.png",
     "website": "https://www.radmate.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/radmate-ai",
@@ -4598,8 +4615,7 @@
     "id": "yc-radmate-ai",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2023,
-    "oneLiner": "Copilot for radiologists"
+    "founded": 2023
   },
   {
     "source": "yc",
@@ -6993,6 +7009,7 @@
     "source": "yc",
     "name": "Slashy",
     "description": "Cursor for Email. Slashy works with Gmail, Google Workspace, Outlook.com, and Microsoft 365, on web, Mac, and iOS.",
+    "oneLiner": "Cursor for Email",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e6667cfdd83f59c43fda8940767ec6748fe44b96.png",
     "website": "https://www.slashy.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/slashy",
@@ -7051,7 +7068,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jared Friedman",
-    "oneLiner": "Cursor for Email",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9046,6 +9062,7 @@
     "source": "yc",
     "name": "Levocred AI",
     "description": "AI Workforce for lenders. Levocred AI build AI employees for lenders including credit funds, fintechs, credit unions & banks to automate operations like servicing/collections, underwriting, back-office tasks etc.",
+    "oneLiner": "AI Workforce for lenders",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4211252c17df7b0a89dc9c36ce49996bef59474d.png",
     "website": "https://levocred.com",
     "sourceUrl": "https://www.ycombinator.com/companies/levocred-ai",
@@ -9099,7 +9116,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Brad Flora",
-    "oneLiner": "AI Workforce for lenders",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@levocred.com"
@@ -9170,6 +9186,7 @@
     "source": "yc",
     "name": "hardware intelligence",
     "description": "make sense of silicon. Hardware Intelligence makes chip design tools to cut development by months.",
+    "oneLiner": "make sense of silicon",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3c2193e7412febe2e812491e1a73617bb09eb897.png",
     "website": "https://hardwareintelligence.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/hardware-intelligence",
@@ -9231,7 +9248,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jon Xu",
-    "oneLiner": "make sense of silicon",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -12114,7 +12130,9 @@
     },
     "id": "sosv-pandabus",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "sosv-barcoding-inc",
@@ -12161,7 +12179,10 @@
     "country": "United States",
     "alsoIn": [],
     "listed": false,
-    "delistedAt": "2026-12-22"
+    "delistedAt": "2026-12-22",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "decisionpt.com"
   },
   {
     "source": "parallel18",
@@ -12240,7 +12261,7 @@
   {
     "source": "parallel18",
     "name": "Aims Innovations",
-    "description": "",
+    "description": "Aims Innovations RMS helps you organize, track, and share your work in 1 unified workspace. Built for teams and solo users who want clarity and speed.",
     "logo": "",
     "website": "https://www.aimsinnovations.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -12272,7 +12293,9 @@
     },
     "id": "parallel18-aims-innovations",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -12354,7 +12377,7 @@
   {
     "source": "parallel18",
     "name": "Botcity",
-    "description": "",
+    "description": "Obtén un Chatbot conectado a un Contact Center para dar soporte a tus clientes, optimizar procesos e incrementar las ventas.",
     "logo": "",
     "website": "https://botcity.com.do",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -12386,12 +12409,14 @@
     },
     "id": "parallel18-botcity",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "CamOnApp",
-    "description": "",
+    "description": "Somos una compañía experta en soluciones de Realidad Aumentada y Virtual con más de 12 años de experiencia creando todo tipo de proyectos.",
     "logo": "",
     "website": "https://camonapp.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -12413,8 +12438,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/camonapp",
+      "twitter": "https://x.com/camon_xr",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12423,12 +12448,14 @@
     },
     "id": "parallel18-camonapp",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Campodata",
-    "description": "",
+    "description": "Agile, reliable field execution platform for the USA, Latin America & Puerto Rico. AI-powered route optimization, real-time pricing intelligence, and automated decision-making for retail, CPG, restaurants, and construction.",
     "logo": "",
     "website": "https://www.campodata.info/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -12450,7 +12477,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/campodata",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12460,12 +12487,16 @@
     },
     "id": "parallel18-campodata",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "campodata.com",
+    "contactEmail": "info@campodata.com"
   },
   {
     "source": "parallel18",
     "name": "Carbon Minus",
-    "description": "",
+    "description": "Empower your business with CarbonMinus's Energy Management and Sustainability Software. Optimize resources, cut costs, and drive environmental impact.",
     "logo": "",
     "website": "http://www.carbonminus.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -12497,7 +12528,9 @@
     },
     "id": "parallel18-carbon-minus",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -12534,12 +12567,14 @@
     },
     "id": "parallel18-ceyba",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Channel",
-    "description": "",
+    "description": "Channel’s AI powered, yet easy-to-use client acquisition platform makes running marketing campaigns as easy as owning a cactus.",
     "logo": "",
     "website": "https://trychannel.ai/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -12561,7 +12596,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/channelgrowth-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12571,7 +12606,9 @@
     },
     "id": "parallel18-channel",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -12613,7 +12650,7 @@
   {
     "source": "parallel18",
     "name": "Cincel",
-    "description": "",
+    "description": "Software de Firma Digital con validez legal en México (NOM-151) y Latinoamérica",
     "logo": "",
     "website": "https://www.cincel.digital/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -12635,8 +12672,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cincel-digitall",
+      "twitter": "https://x.com/CINCEL_it",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12644,8 +12681,11 @@
       "country": ""
     },
     "id": "parallel18-cincel",
-    "country": "",
-    "alsoIn": []
+    "country": "Mexico",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "parallel18",
@@ -12919,7 +12959,7 @@
   {
     "source": "parallel18",
     "name": "Figuro",
-    "description": "",
+    "description": "Capta prospectos, descubre qué otros seguros ofrecer a tus clientes y acompaña cada póliza de la cotización a la renovación con el CRM completo de Figuro.",
     "logo": "",
     "website": "https://figuro.la",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -12941,7 +12981,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/figuro",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12951,7 +12991,9 @@
     },
     "id": "parallel18-figuro",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -13642,7 +13684,7 @@
   {
     "source": "parallel18",
     "name": "Murmuratto",
-    "description": "",
+    "description": "Get 1% Better Everyday. Workflow software that drives Innovation + Operational Excellence for manufacturing and regulated industries.",
     "logo": "",
     "website": "https://murmuratto.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -13674,12 +13716,14 @@
     },
     "id": "parallel18-murmuratto",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Omnia",
-    "description": "",
+    "description": "Pronóstico, dotación y horarios conectados al costo, el precio y el margen de cada contrato, con la legislación laboral de cada país como restricción del modelo.",
     "logo": "",
     "website": "https://www.omniawfm.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -13711,7 +13755,9 @@
     },
     "id": "parallel18-omnia",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -16060,6 +16106,8 @@
     "sameAs": [
       "techstars-sorry-as-a-service"
     ],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2016-09-01",
@@ -16331,7 +16379,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/zelos-team-management",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -16341,7 +16389,10 @@
     },
     "id": "startupwiseguys-zelos",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "getzelos.com"
   },
   {
     "source": "startupwiseguys",
@@ -16463,7 +16514,10 @@
     },
     "id": "startupwiseguys-adact",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "optimove.com"
   },
   {
     "source": "startupwiseguys",
@@ -16622,7 +16676,9 @@
     },
     "id": "startupwiseguys-utilize",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -17063,8 +17119,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/licenseware",
+      "twitter": "https://x.com/licenseware",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17073,7 +17129,10 @@
     },
     "id": "startupwiseguys-licenseware",
     "country": "Romania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@licenseware.io"
   },
   {
     "source": "startupwiseguys",

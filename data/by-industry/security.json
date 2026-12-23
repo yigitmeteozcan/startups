@@ -492,10 +492,10 @@
     "extra": {},
     "id": "yc-meldium",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2012,
     "acquirer": "LogMeIn",
-    "acquiredSource": "https://www.ycombinator.com/companies/meldium"
+    "acquiredSource": "https://www.ycombinator.com/companies/meldium",
+    "alsoIn": [],
+    "founded": 2012
   },
   {
     "source": "yc",
@@ -612,6 +612,7 @@
     "source": "yc",
     "name": "Final",
     "description": "At Final, we are re-building the credit card from the ground up.",
+    "oneLiner": "A credit card that drastically reduces payment fraud and gives…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a9f9365e5ac7dcefbab5bfab9129637279050427.png",
     "website": "http://getfinal.com",
     "sourceUrl": "https://www.ycombinator.com/companies/final",
@@ -656,7 +657,6 @@
     "alsoIn": [
       "techstars"
     ],
-    "oneLiner": "A credit card that drastically reduces payment fraud and gives…",
     "sameAs": [
       "techstars-final"
     ],
@@ -719,12 +719,15 @@
     "extra": {},
     "id": "yc-smyte",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "CyberFend",
     "description": "Cyberfend offers a robust security solution to protect your web and mobile applications from sophisticated attacks and fraudulent activity.",
+    "oneLiner": "Cyberfend delivers robust, real-time web and mobile security by…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://cyberfend.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cyberfend",
@@ -766,11 +769,10 @@
     "extra": {},
     "id": "yc-cyberfend",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Akamai Technologies",
     "acquiredYear": 2016,
     "acquiredSource": "https://www.ycombinator.com/companies/cyberfend",
-    "oneLiner": "Cyberfend delivers robust, real-time web and mobile security by…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1001,6 +1003,7 @@
     "source": "yc",
     "name": "Appcanary",
     "description": "We monitor your servers, and notify you when you need to update.",
+    "oneLiner": "Appcanary tracks the dependencies you use in your apps and servers…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/812e3473cee76ddf3c226c05edc2883848c5fb14.png",
     "website": "http://appcanary.com",
     "sourceUrl": "https://www.ycombinator.com/companies/appcanary",
@@ -1052,7 +1055,6 @@
     "id": "yc-appcanary",
     "country": "Canada",
     "alsoIn": [],
-    "oneLiner": "Appcanary tracks the dependencies you use in your apps and servers…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1246,6 +1248,7 @@
     "source": "yc",
     "name": "Patchwork Security",
     "description": "Security patch notifications for servers. We’re taking everything we know as security engineers, automating it, and making it easy for everyone to use.",
+    "oneLiner": "Security patch notifications for servers. Build it, deploy it, and…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://patchworksecurity.com",
     "sourceUrl": "https://www.ycombinator.com/companies/patchwork-security",
@@ -1286,7 +1289,6 @@
     "id": "yc-patchwork-security",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Security patch notifications for servers. Build it, deploy it, and…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1426,6 +1428,7 @@
     "source": "yc",
     "name": "Metapacket",
     "description": "Metapacket is a proxy platform that detects & prevents malwares from exfiltration.",
+    "oneLiner": "Metapacket is the first selective web gateway that stops malware by…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.metapacket.com",
     "sourceUrl": "https://www.ycombinator.com/companies/metapacket",
@@ -1476,7 +1479,6 @@
     "id": "yc-metapacket",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Metapacket is the first selective web gateway that stops malware by…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1484,6 +1486,7 @@
     "source": "yc",
     "name": "Ambient.ai",
     "description": "Ambient.ai is a computer vision intelligence company transforming enterprise security operations to prevent security incidents before they happen.",
+    "oneLiner": "AI company transforming enterprise physical security to prevent…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/624d0ce6f387431048bed692cfded210ffc7d139.png",
     "website": "https://ambient.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/ambient-ai",
@@ -1542,7 +1545,6 @@
     ],
     "founded": 2017,
     "partner": "Jared Friedman",
-    "oneLiner": "AI company transforming enterprise physical security to prevent…",
     "sameAs": [
       "startx-ambient"
     ],
@@ -1844,6 +1846,7 @@
     "source": "yc",
     "name": "Vanta",
     "description": "Vanta: the trust infrastructure for YC companies.",
+    "oneLiner": "Vanta—the proven leader in automated compliance helping startups…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0660fb546ece5e50a895e790c299dcaaeeefad32.png",
     "website": "https://vanta.com",
     "sourceUrl": "https://www.ycombinator.com/companies/vanta",
@@ -1890,13 +1893,14 @@
     "alsoIn": [],
     "founded": 2018,
     "partner": "Jared Friedman",
-    "oneLiner": "Vanta—the proven leader in automated compliance helping startups…",
     "openRoles": 2,
     "latestNews": {
       "title": "Exclusive: Vanta hits $300 million ARR as ‘shadow AI’ explodes across corporate America | Fortune",
       "url": "https://fortune.com/2026/04/29/exclusive-vanta-arr-300-million-sequoia-shadow-ai-claude-cursor/",
       "date": "2026-04-29"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2005,6 +2009,7 @@
     "source": "yc",
     "name": "Hunter2",
     "description": "Hunter2 teaches modern appsec to engineering teams through interactive labs.",
+    "oneLiner": "Hunter2 trains engineering teams in application security through…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://hunter2.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hunter2",
@@ -2046,8 +2051,7 @@
     "extra": {},
     "id": "yc-hunter2",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Hunter2 trains engineering teams in application security through…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2330,7 +2334,10 @@
     "id": "yc-dyneti-technologies",
     "country": "United States",
     "alsoIn": [],
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@dyneti.com"
   },
   {
     "source": "yc",
@@ -3174,7 +3181,9 @@
       "title": "What's New: TrustClaw Consumer Onboarding",
       "url": "https://feedback.swif.ai/changelog/whats-new-trustclaw-consumer-onboarding",
       "date": "2026-06-23"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3835,6 +3844,7 @@
     "source": "yc",
     "name": "Rootly",
     "description": "Rootly is a modern on-call and incident management platform used by top YC companies like Dropbox, Lattice, Webflow, Faire, but also Figma, LinkedIn, NVIDIA and 100s more.",
+    "oneLiner": "AI-native on-call and incident response carefully crafted to help…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/458bec513b681478458c39da4795bf6502d09edb.png",
     "website": "https://rootly.com",
     "sourceUrl": "https://www.ycombinator.com/companies/rootly",
@@ -3892,7 +3902,6 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Brad Flora",
-    "oneLiner": "AI-native on-call and incident response carefully crafted to help…",
     "latestNews": {
       "title": "Incident response management platform Rootly secures $12M | TechCrunch",
       "url": "https://techcrunch.com/2023/08/10/incident-response-management-platform-rootly-secures-12m/",
@@ -4024,6 +4033,7 @@
     "source": "yc",
     "name": "Hyperbrowser",
     "description": "Web infra for AI agents. Hyperbrowser.ai is the internet infrastructure for AI agents.",
+    "oneLiner": "Web infra for AI agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f3b213c6492ebfd585bec4644b94f381db09e0e4.png",
     "website": "https://hyperbrowser.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/hyperbrowser",
@@ -4083,7 +4093,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Diana Hu",
-    "oneLiner": "Web infra for AI agents",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4394,6 +4403,7 @@
     "source": "yc",
     "name": "ContraForce",
     "description": "ContraForce delivers a first-of-its-kind Security Delivery Platform that automates security engineering, AI-operator workflows, and multi-tenant incident response for Service Providers and Teams.",
+    "oneLiner": "Security Delivery Platform to orchestrate AI agents for Service…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/432a4f78b4ff1733ad967eccea1a465f5a83c959.png",
     "website": "https://www.contraforce.com",
     "sourceUrl": "https://www.ycombinator.com/companies/contraforce",
@@ -4438,7 +4448,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "oneLiner": "Security Delivery Platform to orchestrate AI agents for Service…",
     "latestNews": {
       "title": "ContraForce Announces $2M Seed Investment from DataTribe | Business Wire",
       "url": "https://www.businesswire.com/news/home/20211221005065/en/ContraForce-Announces-2M-Seed-Investment-from-DataTribe",
@@ -5337,7 +5346,9 @@
       "title": "KPMG announces partnership with Reality Defender for deepfake detection",
       "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2023/deepfakes-real-threat.pdf",
       "date": "2023-11-21"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -5467,6 +5478,7 @@
     "source": "yc",
     "name": "Slauth.io",
     "description": "The IAM Policy Copilot. Slauth.io generates and rightsizes IAM policies in order to save engineering time and secure the organization.",
+    "oneLiner": "The IAM Policy Copilot",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/004f2f17d69c6a7d9b09c060c1c5711e24251d97.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/slauth-io",
@@ -5531,13 +5543,13 @@
     "country": "Israel",
     "alsoIn": [],
     "founded": 2022,
-    "partner": "Nicolas Dessaigne",
-    "oneLiner": "The IAM Policy Copilot"
+    "partner": "Nicolas Dessaigne"
   },
   {
     "source": "yc",
     "name": "Oneleet",
     "description": "Oneleet helps companies become secure and compliant through an all-in-one solution that combines automated tools and human expertise.",
+    "oneLiner": "YC's most popular security compliance platform (SOC 2, ISO 27001,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/35b93ab2671a1397037aa92e0703d5f6c2ec0fba.png",
     "website": "https://www.oneleet.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/oneleet",
@@ -5592,7 +5604,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
-    "oneLiner": "YC's most popular security compliance platform (SOC 2, ISO 27001,…",
     "openRoles": 9,
     "latestNews": {
       "title": "Oneleet raises $33M to shake up the world of security compliance | TechCrunch",
@@ -5762,6 +5773,7 @@
     "source": "yc",
     "name": "Blyss",
     "description": "End-to-end encrypted AI. Blyss is an AI model provider built on strong security guarantees.",
+    "oneLiner": "End-to-end encrypted AI.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a070a3276443496b8e98455f7edba47028991034.png",
     "website": "https://blyss.dev/",
     "sourceUrl": "https://www.ycombinator.com/companies/blyss",
@@ -5820,7 +5832,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Harj Taggar",
-    "oneLiner": "End-to-end encrypted AI.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@blyss.dev"
@@ -5941,12 +5952,12 @@
     "extra": {},
     "id": "yc-edgebit",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2022,
-    "partner": "Gustaf Alstromer",
     "acquirer": "FOSSA",
     "acquiredYear": 2025,
     "acquiredSource": "https://www.ycombinator.com/companies/edgebit",
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer",
     "latestNews": {
       "title": "FOSSA Acquires EdgeBit: From Scanning to Updating",
       "url": "https://fossa.com/blog/fossa-acquires-edgebit/",
@@ -6441,6 +6452,7 @@
     "source": "yc",
     "name": "Metalware",
     "description": "Firmware cybersecurity. Metalware is the first AI-native platform that finds security and reliability flaws in embedded systems across aerospace, defense, medical devices, critical infrastructure, and more.",
+    "oneLiner": "Firmware cybersecurity",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/17a2d106f9cdebdba12fd6e7d00d9e948e77f5be.png",
     "website": "https://www.metalware.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/metalware",
@@ -6500,7 +6512,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "oneLiner": "Firmware cybersecurity",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -6840,7 +6851,9 @@
       "title": "IBM's AI agent Bob easily duped to run malware: Researchers • The Register",
       "url": "https://www.theregister.com/2026/01/07/ibm_bob_vulnerability/",
       "date": "2026-01-07"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -7050,6 +7063,7 @@
     "source": "yc",
     "name": "Shiboleth",
     "description": "Shiboleth automates consumer lending compliance for financial institutions using AI.",
+    "oneLiner": "Shiboleth automates lending compliance for financial institutions…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cade08a222bcb94b59ffc828273ef1cdf70d6f84.png",
     "website": "https://www.shiboleth.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/shiboleth",
@@ -7101,7 +7115,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
-    "oneLiner": "Shiboleth automates lending compliance for financial institutions…",
     "openRoles": 1,
     "latestNews": {
       "title": "Shiboleth eyes bank-fintech compliance",
@@ -9299,6 +9312,7 @@
     "source": "yc",
     "name": "Tolmo",
     "description": "Tolmo is an agent-driven security platform that secures every layer — code, CI, cloud applications at the speed of AI changes.",
+    "oneLiner": "Tolmo is the AI security platform that secures every layer of cloud…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8b1fe60a254c3f83e0d218298337418aad753714.png",
     "website": "https://www.tolmo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tolmo",
@@ -9357,7 +9371,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Nicolas Dessaigne",
-    "oneLiner": "Tolmo is the AI security platform that secures every layer of cloud…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9892,6 +9905,7 @@
     "source": "yc",
     "name": "OneCLI",
     "description": "OneCLI is the vault for AI agents.",
+    "oneLiner": "The vault for AI agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e27780d9b15ce1d3fa816c41252545bb371d4ede.png",
     "website": "https://onecli.sh",
     "sourceUrl": "https://www.ycombinator.com/companies/onecli",
@@ -9950,7 +9964,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Brad Flora",
-    "oneLiner": "The vault for AI agents.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10343,6 +10356,7 @@
     "source": "yc",
     "name": "DeepMark",
     "description": "Caller ID for Voice AI. DeepMark is the authentication layer for AI voice.",
+    "oneLiner": "Caller ID for Voice AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4dfcb45ad1cf6b4da58c1a44a770eb98ac4ec79b.png",
     "website": "https://www.deepmark.me",
     "sourceUrl": "https://www.ycombinator.com/companies/deepmark",
@@ -10395,12 +10409,10 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Max Kolysh",
-    "oneLiner": "Caller ID for Voice AI",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-satorus-group",
     "source": "yc",
     "name": "Satorus Group",
     "description": "AI-powered intelligence investigations for risk and security",
@@ -10465,11 +10477,14 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-satorus-group",
     "firstSeen": "2026-12-23",
     "country": "United Kingdom",
     "alsoIn": [],
     "partner": "Jon Xu",
-    "newSince": "2026-12-23"
+    "newSince": "2026-12-23",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "yc-incandor",
@@ -10587,7 +10602,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eyediustr",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -10597,7 +10612,10 @@
     },
     "id": "itucekirdek-eyedius",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@eyedius.com"
   },
   {
     "source": "itucekirdek",

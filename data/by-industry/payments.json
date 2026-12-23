@@ -388,6 +388,7 @@
     "source": "yc",
     "name": "OrderAhead",
     "description": "Order ahead for pickup. OrderAhead is a mobile ordering and payments company that enables millions of users to order pickup from thousands of local merchants.",
+    "oneLiner": "Order ahead for pickup",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e334d62bafa0332695cbf9c8cdda90c9f097a691.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/orderahead",
@@ -450,8 +451,7 @@
     "id": "yc-orderahead",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012,
-    "oneLiner": "Order ahead for pickup"
+    "founded": 2012
   },
   {
     "source": "yc",
@@ -499,13 +499,13 @@
     "extra": {},
     "id": "yc-wepay",
     "country": "United States",
+    "acquirer": "JPMorgan Chase",
+    "acquiredYear": 2018,
+    "acquiredSource": "https://www.ycombinator.com/companies/wepay",
     "alsoIn": [
       "500"
     ],
     "founded": 2008,
-    "acquirer": "JPMorgan Chase",
-    "acquiredYear": 2018,
-    "acquiredSource": "https://www.ycombinator.com/companies/wepay",
     "sameAs": [
       "500-wepay"
     ],
@@ -519,6 +519,7 @@
     "source": "yc",
     "name": "Tipjoy",
     "description": "social micropayments. Tipjoy was a simple, social payments engine that allowed merchants to sell digital content and features, charities to raise money for causes, and individuals to give money to one another.",
+    "oneLiner": "social micropayments",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fd401f9e4467d016fa8fbbd5917f2e2d0039c429.png",
     "website": "http://tipjoy.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tipjoy",
@@ -571,13 +572,13 @@
     "id": "yc-tipjoy",
     "country": "",
     "alsoIn": [],
-    "founded": 2008,
-    "oneLiner": "social micropayments"
+    "founded": 2008
   },
   {
     "source": "yc",
     "name": "PayTango",
     "description": "Simple invoicing. PayTango is simple, modern invoicing.",
+    "oneLiner": "Simple invoicing",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/paytango",
@@ -619,13 +620,13 @@
     "extra": {},
     "id": "yc-paytango",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Simple invoicing"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Coin",
     "description": "Coin 2.0 smart payment device",
+    "oneLiner": "A mobile wallet that allows you to pay everywhere credit cards are…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/coin",
@@ -677,8 +678,7 @@
     "extra": {},
     "id": "yc-coin",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "A mobile wallet that allows you to pay everywhere credit cards are…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -744,11 +744,11 @@
     "extra": {},
     "id": "yc-standard-treasury",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2013,
     "acquirer": "Silicon Valley Bank",
     "acquiredYear": 2015,
-    "acquiredSource": "https://www.ycombinator.com/companies/standard-treasury"
+    "acquiredSource": "https://www.ycombinator.com/companies/standard-treasury",
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "source": "yc",
@@ -821,7 +821,9 @@
       "title": "Mastercard Expands Support of LatAm Real-Time Payments with Acquisition of Arcus",
       "url": "https://investor.mastercard.com/investor-news/investor-news-details/2021/Mastercard-Expands-Support-of-Latin-America-Real-Time-Payments-with-Acquisition-of-Arcus/default.aspx",
       "date": "2021-12-03"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -884,7 +886,10 @@
     "id": "yc-abacus",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "spend.emburse.com"
   },
   {
     "source": "yc",
@@ -1001,6 +1006,7 @@
     "source": "yc",
     "name": "Apto Payments",
     "description": "Apto Payments provides a white-label, turnkey solution to launch innovative, user-first, card programs.",
+    "oneLiner": "API platform for partners to issue branded debit and credit cards to…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/75e540aa00e6d4d7c686312ec0d7b3d44772f12e.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/apto-payments",
@@ -1053,8 +1059,7 @@
     "id": "yc-apto-payments",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014,
-    "oneLiner": "API platform for partners to issue branded debit and credit cards to…"
+    "founded": 2014
   },
   {
     "source": "yc",
@@ -1122,7 +1127,10 @@
     "extra": {},
     "id": "yc-payable",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "support.stripe.com"
   },
   {
     "source": "yc",
@@ -1177,6 +1185,7 @@
     "source": "yc",
     "name": "Final",
     "description": "At Final, we are re-building the credit card from the ground up.",
+    "oneLiner": "A credit card that drastically reduces payment fraud and gives…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a9f9365e5ac7dcefbab5bfab9129637279050427.png",
     "website": "http://getfinal.com",
     "sourceUrl": "https://www.ycombinator.com/companies/final",
@@ -1221,7 +1230,6 @@
     "alsoIn": [
       "techstars"
     ],
-    "oneLiner": "A credit card that drastically reduces payment fraud and gives…",
     "sameAs": [
       "techstars-final"
     ],
@@ -1287,6 +1295,7 @@
     "source": "yc",
     "name": "Moltin",
     "description": "Moltin is an API-first digital commerce solution that enables retailers to build distinctive shopping experiences and embed them into any consumer touchpoint.",
+    "oneLiner": "eCommerce building blocks through simple APIs for websites & apps.…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f839e103f7e1028b0f7e89364155b4822a02357c.png",
     "website": "https://moltin.com",
     "sourceUrl": "https://www.ycombinator.com/companies/moltin",
@@ -1338,8 +1347,7 @@
     "id": "yc-moltin",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013,
-    "oneLiner": "eCommerce building blocks through simple APIs for websites & apps.…"
+    "founded": 2013
   },
   {
     "source": "yc",
@@ -1843,6 +1851,7 @@
     "source": "yc",
     "name": "Hellobill",
     "description": "Hellobill is a 1-click solution that automatically downloads all your online PDF bills for your accountant.",
+    "oneLiner": "Hellobill aggregates all your business bills, automatically, every…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://hellobill.io",
     "sourceUrl": "https://www.ycombinator.com/companies/hellobill",
@@ -1894,8 +1903,7 @@
     "extra": {},
     "id": "yc-hellobill",
     "country": "",
-    "alsoIn": [],
-    "oneLiner": "Hellobill aggregates all your business bills, automatically, every…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1961,7 +1969,9 @@
       "title": "Flutterwave enables Google Pay for African Businesses",
       "url": "https://techcabal.com/2022/09/22/flutterwave-integrates-google-pay-into-payment-options/",
       "date": "2022-09-22"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2112,6 +2122,7 @@
     "source": "yc",
     "name": "Neema",
     "description": "Neema is an app that helps people manage their money as well as send money to other people.",
+    "oneLiner": "Neema is an app for unbanked workers, which provides a checking…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ecd84b6a5d3bf666dedd61c917ae719d2e4d7a7e.png",
     "website": "http://getneema.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/neema",
@@ -2155,7 +2166,6 @@
     "id": "yc-neema",
     "country": "Israel",
     "alsoIn": [],
-    "oneLiner": "Neema is an app for unbanked workers, which provides a checking…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2349,11 +2359,11 @@
     "extra": {},
     "id": "yc-lotuspay",
     "country": "India",
-    "alsoIn": [],
-    "founded": 2016,
     "acquirer": "Juspay",
     "acquiredYear": 2024,
     "acquiredSource": "https://www.ycombinator.com/companies/lotuspay",
+    "alsoIn": [],
+    "founded": 2016,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@lotuspay.com"
@@ -2557,7 +2567,9 @@
       "title": "Next Billion-Dollar Startups: This Kinder, Gentler Bill Collector Is Helping People Keep The Lights On",
       "url": "https://www.forbes.com/sites/amyfeldman/2024/08/14/this-kinder-gentler-bill-collector-is-helping-people-keep-the-lights-on-promise-phaedra-ellis-lamkins/",
       "date": "2024-08-14"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2934,7 +2946,9 @@
     "id": "yc-okcredit",
     "country": "India",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3053,7 +3067,9 @@
     "id": "yc-wave-wave-com",
     "country": "Senegal",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3164,7 +3180,10 @@
     "id": "yc-dyneti-technologies",
     "country": "United States",
     "alsoIn": [],
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@dyneti.com"
   },
   {
     "source": "yc",
@@ -3929,6 +3948,7 @@
     "source": "yc",
     "name": "Flux",
     "description": "Flux is building the payment network for alternative payments, with a focus on bringing acceptance of all BNPL options to on-site merchants so they can max their client's buying power.",
+    "oneLiner": "Flux is building the payment network for alternative payments in…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4f38739b0e1f431175c8487a6c712bb03a2548a2.png",
     "website": "http://paywithflux.com",
     "sourceUrl": "https://www.ycombinator.com/companies/flux",
@@ -3983,7 +4003,6 @@
     "country": "Mexico",
     "alsoIn": [],
     "founded": 2018,
-    "oneLiner": "Flux is building the payment network for alternative payments in…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "fluxqr.com"
@@ -4425,6 +4444,7 @@
     "source": "yc",
     "name": "goDutch",
     "description": "goDutch is a new-age fintech app that powers group payments for millennials.",
+    "oneLiner": "Group payments product which lets people pay together at any offline…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/139f3923e5b1264c5832c11db6a942d85eef67ba.png",
     "website": "https://godutchpay.in",
     "sourceUrl": "https://www.ycombinator.com/companies/godutch",
@@ -4481,13 +4501,13 @@
     "extra": {},
     "id": "yc-godutch",
     "country": "India",
-    "alsoIn": [],
-    "oneLiner": "Group payments product which lets people pay together at any offline…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "yBANQ",
     "description": "We are building a collections and reconciliation platform for MSME's in India.",
+    "oneLiner": "yBANQ is building a Bill.com for India to simplify collections and…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/adeafd73575a3d62a8377efcebb27aa13569f642.png",
     "website": "https://ybanq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ybanq",
@@ -4548,7 +4568,6 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2019,
-    "oneLiner": "yBANQ is building a Bill.com for India to simplify collections and…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@ybanq.com"
@@ -4557,6 +4576,7 @@
     "source": "yc",
     "name": "Swipe Technologies",
     "description": "We own and operate Float, a global b2b payments platform and Accounteer - a cloud accounting and bookkeeping platform for businesses and freelancers.",
+    "oneLiner": "Building modern payments, accounting and cashflow management tools…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/23d8644c277b8738f10d9091c7b0cf18a46e9836.png",
     "website": "https://getswipe.com",
     "sourceUrl": "https://www.ycombinator.com/companies/swipe-technologies",
@@ -4605,7 +4625,6 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2020,
-    "oneLiner": "Building modern payments, accounting and cashflow management tools…",
     "latestNews": {
       "title": "Ghanaian fintech Float raises $17M seed to power cash flow for commerce in Africa – TechCrunch",
       "url": "https://techcrunch.com/2022/01/17/ghanaian-fintech-float-raises-17m-seed-to-power-cash-flow-for-commerce-in-africa/",
@@ -5191,6 +5210,7 @@
     "source": "yc",
     "name": "BukuWarung",
     "description": "BukuWarung is SEA's fastest growing startup and we are building digital infrastructure for 60 million MSMEs in Indonesia.",
+    "oneLiner": "Accounting, Payments & Credit app for 60M micro-businesses in…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ea907a1b87549241f7b6d528f2704f3c3341d802.png",
     "website": "http://bukuwarung.com/app",
     "sourceUrl": "https://www.ycombinator.com/companies/bukuwarung",
@@ -5238,7 +5258,6 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Accounting, Payments & Credit app for 60M micro-businesses in…",
     "latestNews": {
       "title": "BukuWarung, a fintech for Indonesian MSMEs, scores $60M Series A led by Valar and Goodwater – TechCrunch",
       "url": "https://techcrunch.com/2021/06/09/bukuwarung-a-fintech-for-indonesian-msmes-scores-60m-series-a-led-by-valar-and-goodwater/",
@@ -5634,14 +5653,16 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/gerald-app",
-      "twitter": "",
+      "twitter": "https://x.com/joingerald",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/gerald"
     },
     "extra": {},
     "id": "yc-gerald-technologies-inc",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -6542,6 +6563,7 @@
     "source": "yc",
     "name": "Flux",
     "description": "We are building Flux- Flux is a Mobile App for merchants, freelancers, regular users(P2P) to make and accept payments from their customers anywhere in the world using crypto or fiat.",
+    "oneLiner": "Cross border Payments infrastructure for internet businesses and…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4a0fc23e62bbe4d36af07ab93903e299d59ef9e1.png",
     "website": "https://iflux.app",
     "sourceUrl": "https://www.ycombinator.com/companies/flux-2",
@@ -6607,7 +6629,6 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Brad Flora",
-    "oneLiner": "Cross border Payments infrastructure for internet businesses and…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -7058,6 +7079,7 @@
     "source": "yc",
     "name": "Forage",
     "description": "Payments powering people. Forage is a mission-driven payments company that helps businesses accept government benefits through a single, unified API.",
+    "oneLiner": "Payments powering people",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/23991b3eac1d06368b01c2f9ce5b893ba315f039.png",
     "website": "http://www.joinforage.com",
     "sourceUrl": "https://www.ycombinator.com/companies/forage-2",
@@ -7103,7 +7125,6 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Brad Flora",
-    "oneLiner": "Payments powering people",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -9483,12 +9504,15 @@
       "title": "Colombiana Mono levanta US$6 millones en tiempos difíciles para obtener capital",
       "url": "https://www.bloomberglinea.com/2022/06/17/colombiana-mono-levanta-us6-millones-en-tiempos-dificiles-para-obtener-capital/",
       "date": "2022-06-17"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Magic",
     "description": "Pay by Bank Platform. Magic is the next-generation platform for payments, loyalty, and rewards.",
+    "oneLiner": "Pay by Bank Platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7c07bd32af8c505350f6f299e82710d7ff784503.png",
     "website": "https://www.joinmagic.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/magic-2",
@@ -9531,8 +9555,7 @@
     "id": "yc-magic-joinmagic-com",
     "country": "",
     "alsoIn": [],
-    "founded": 2022,
-    "oneLiner": "Pay by Bank Platform"
+    "founded": 2022
   },
   {
     "source": "yc",
@@ -9654,7 +9677,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/givechariot",
-      "twitter": "",
+      "twitter": "https://x.com/ChariotGiving",
       "facebook": "",
       "crunchbase": ""
     },
@@ -9669,7 +9692,9 @@
       "title": "Our Investment in Chariot. At Maveron, we were at the frontlines… | by Maveron | Aug, 2024 | Medium",
       "url": "https://maveron.medium.com/our-investment-in-chariot-e356459cd15a",
       "date": "2024-08-09"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -10025,6 +10050,7 @@
     "source": "yc",
     "name": "Bridgecard",
     "description": "Card issuer for Africa. Bridgecard makes it easy for fintechs to issue MasterCard or Visa cards that work anywhere in the world.",
+    "oneLiner": "Card issuer for Africa",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c5e1b47cd7ecdbae56cbc14240cd9bee1aa76d22.png",
     "website": "https://bridgecard.cards",
     "sourceUrl": "https://www.ycombinator.com/companies/bridgecard",
@@ -10080,7 +10106,6 @@
     "country": "Nigeria",
     "alsoIn": [],
     "founded": 2021,
-    "oneLiner": "Card issuer for Africa",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10851,7 +10876,9 @@
       "title": "Exclusive: Nubank Alum Raises $14M For Colombia’s Palomma To Tackle Rent Payments, Landlord Financing",
       "url": "https://news.crunchbase.com/fintech/nubank-alum-colombia-startup-palomma-ai-rental-services/",
       "date": "2026-11-11"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -11585,6 +11612,7 @@
     "source": "yc",
     "name": "Capi Money",
     "description": "We’re on a mission to give businesses in emerging markets the same price and speed as we expect in the US and Europe.",
+    "oneLiner": "Helping businesses in emerging markets make pay their international…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/249f2d014e80e76b7160b87839d01124197e6690.png",
     "website": "https://www.capimoney.com",
     "sourceUrl": "https://www.ycombinator.com/companies/capi-money",
@@ -11637,7 +11665,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Pete Koomen",
-    "oneLiner": "Helping businesses in emerging markets make pay their international…",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -12308,7 +12335,9 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2024,
-    "partner": "Tom Blomfield"
+    "partner": "Tom Blomfield",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -12374,6 +12403,7 @@
     "source": "yc",
     "name": "Miden",
     "description": "Miden is building a modern infrastructure that facilitates the launch of card programs and various financial products for businesses in Sub-Sahran Africa.",
+    "oneLiner": "Card issuer processor and banking stack for businesses in Sub-…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8471337f6cd686658e82e47fb301dd81af79d869.png",
     "website": "http://www.miden.co",
     "sourceUrl": "https://www.ycombinator.com/companies/miden",
@@ -12430,7 +12460,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Tom Blomfield",
-    "oneLiner": "Card issuer processor and banking stack for businesses in Sub-…",
     "latestNews": {
       "title": "YC’s latest Demo Day shows fascinating wagers on healthcare, chip design, AI and",
       "url": "https://techcrunch.com/2024/04/04/ycs-latest-demo-day-shows-fascinating-wagers-on-healthcare-chip-design-ai-and-more/?_hsenc=p2ANqtz--tFaGiB4AT1JEp5k1Z93xSyPg4Kcp9vTGuqPHz7DMwSl1sbflSzi97W3pxmAFVIJ7RQPlZLS0R2r4nwHmV-SsgWls4ig&_hsmi=301405387",
@@ -14359,7 +14388,9 @@
     },
     "id": "500-postex",
     "country": "Pakistan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -15102,7 +15133,7 @@
     "description": "Provider of software platform designed to create e-commerce Websites. The company's software platform provides local support to its merchants and their changing needs at every stage, enabling merchants to succeed in their online business.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/017c6531-a0a4-4b90-a3b6-81832b6c42e1.png",
     "website": "https://shopgo.me",
-    "location": "British Virgin Islands",
+    "location": "Jordan",
     "region": "Africa",
     "subregion": "",
     "tags": [
@@ -15135,7 +15166,7 @@
       "country": "British Virgin Islands"
     },
     "id": "500-shopgo",
-    "country": "British Virgin Islands",
+    "country": "Jordan",
     "alsoIn": []
   },
   {
@@ -15230,7 +15261,10 @@
     },
     "id": "500-curlec",
     "country": "Malaysia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "razorpay.com"
   },
   {
     "source": "500",
@@ -15262,8 +15296,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/flywire",
+      "twitter": "https://x.com/flywire",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/flywireco"
     },
@@ -15273,6 +15307,8 @@
     "id": "500-flywire",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q97498233",
     "founded": 2009,
     "foundedVia": "Wikidata"
@@ -15491,8 +15527,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wallex",
+      "twitter": "https://x.com/wallexglobal",
       "facebook": "",
       "crunchbase": ""
     },
@@ -15501,7 +15537,9 @@
     },
     "id": "500-wallex",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",

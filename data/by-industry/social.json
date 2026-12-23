@@ -518,10 +518,10 @@
     "extra": {},
     "id": "yc-pagelever",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Unified",
     "acquiredYear": 2013,
     "acquiredSource": "https://www.ycombinator.com/companies/pagelever",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "unified.com"
@@ -719,10 +719,10 @@
     "extra": {},
     "id": "yc-glassmap",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Groupon",
     "acquiredYear": 2013,
-    "acquiredSource": "https://www.ycombinator.com/companies/glassmap"
+    "acquiredSource": "https://www.ycombinator.com/companies/glassmap",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -768,9 +768,9 @@
     "extra": {},
     "id": "yc-hungry-labs",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Snaplayer",
     "acquiredSource": "https://www.ycombinator.com/companies/hungry-labs",
+    "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1145,6 +1145,7 @@
     "source": "yc",
     "name": "Whereoscope",
     "description": "Whereoscope is a service designed to help parents keep know where their kids are.",
+    "oneLiner": "Location-aware smartphone application that enables parents to keep…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://whereoscope.com",
     "sourceUrl": "https://www.ycombinator.com/companies/whereoscope",
@@ -1194,7 +1195,6 @@
     "id": "yc-whereoscope",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Location-aware smartphone application that enables parents to keep…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1302,10 +1302,10 @@
     "extra": {},
     "id": "yc-bitplay",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Jive Software",
     "acquiredYear": 2013,
-    "acquiredSource": "https://www.ycombinator.com/companies/bitplay"
+    "acquiredSource": "https://www.ycombinator.com/companies/bitplay",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1416,11 +1416,11 @@
     "extra": {},
     "id": "yc-bump",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2009,
     "acquirer": "Google",
     "acquiredYear": 2013,
     "acquiredSource": "https://www.ycombinator.com/companies/bump",
+    "alsoIn": [],
+    "founded": 2009,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1428,6 +1428,7 @@
     "source": "yc",
     "name": "Fanchatter",
     "description": "FanChatter fuels your fans so they can promote you better than any ad ever could.",
+    "oneLiner": "FanChatter aggregates, amplifies and empowers fan content on every…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://fanchatter.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fanchatter",
@@ -1485,8 +1486,7 @@
     "extra": {},
     "id": "yc-fanchatter",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "FanChatter aggregates, amplifies and empowers fan content on every…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1941,6 +1941,7 @@
     "source": "yc",
     "name": "Slinkset",
     "description": "Votable lists. Slinkset is a white label social news platform that allows anyone to start a social news site and integrate it into their own website.",
+    "oneLiner": "Votable lists",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://slinkset.com",
     "sourceUrl": "https://www.ycombinator.com/companies/slinkset",
@@ -1994,7 +1995,6 @@
     "id": "yc-slinkset",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Votable lists",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2046,12 +2046,15 @@
     "extra": {},
     "id": "yc-socialbrowse",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Mixwit",
     "description": "Online mixtape service (create and share mixtapes). Mixwit describes itself as a combination of Slide and iTunes.",
+    "oneLiner": "Online mixtape service (create and share mixtapes). Launched as part…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://cloud.tv",
     "sourceUrl": "https://www.ycombinator.com/companies/mixwit",
@@ -2103,12 +2106,14 @@
     "id": "yc-mixwit",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Online mixtape service (create and share mixtapes). Launched as part…"
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Tipjoy",
     "description": "social micropayments. Tipjoy was a simple, social payments engine that allowed merchants to sell digital content and features, charities to raise money for causes, and individuals to give money to one another.",
+    "oneLiner": "social micropayments",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fd401f9e4467d016fa8fbbd5917f2e2d0039c429.png",
     "website": "http://tipjoy.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tipjoy",
@@ -2161,8 +2166,7 @@
     "id": "yc-tipjoy",
     "country": "",
     "alsoIn": [],
-    "founded": 2008,
-    "oneLiner": "social micropayments"
+    "founded": 2008
   },
   {
     "source": "yc",
@@ -2219,7 +2223,9 @@
     "extra": {},
     "id": "yc-deluux",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2384,7 +2390,10 @@
     "extra": {},
     "id": "yc-socialpicks",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@socialpicks.com"
   },
   {
     "source": "yc",
@@ -2654,11 +2663,11 @@
     "extra": {},
     "id": "yc-heysan",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2007,
     "acquirer": "Good Technology",
     "acquiredYear": 2009,
-    "acquiredSource": "https://www.ycombinator.com/companies/heysan"
+    "acquiredSource": "https://www.ycombinator.com/companies/heysan",
+    "alsoIn": [],
+    "founded": 2007
   },
   {
     "source": "yc",
@@ -2723,6 +2732,7 @@
     "source": "yc",
     "name": "Pollground",
     "description": "Online polls. Pollground allows you to easily create surveys and allow the “wisdom of the crowd” to answer your questions.",
+    "oneLiner": "Online polls.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://pollground.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pollground",
@@ -2766,7 +2776,6 @@
     "id": "yc-pollground",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Online polls.",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3251,6 +3260,7 @@
     "source": "yc",
     "name": "9gag",
     "description": "Make the world happier. 9GAG is the global cross-platform entertainment media network.",
+    "oneLiner": "Make the world happier.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/740a3abe05919cd6bb1c955dbff43d4c41dbb1d3.png",
     "website": "http://9gag.com",
     "sourceUrl": "https://www.ycombinator.com/companies/9gag",
@@ -3323,7 +3333,6 @@
       "500"
     ],
     "founded": 2007,
-    "oneLiner": "Make the world happier.",
     "sameAs": [
       "500-9gag"
     ],
@@ -3446,14 +3455,17 @@
     "extra": {},
     "id": "yc-datarank",
     "country": "United States",
+    "acquirer": "Simply Measured",
+    "acquiredSource": "https://www.ycombinator.com/companies/datarank",
     "alsoIn": [
       "500"
     ],
-    "acquirer": "Simply Measured",
-    "acquiredSource": "https://www.ycombinator.com/companies/datarank",
     "sameAs": [
       "500-ttagg"
     ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "sproutsocial.com",
     "wikidata": "Q16989160",
     "founded": 2011,
     "foundedVia": "Wikidata"
@@ -3519,6 +3531,7 @@
     "source": "yc",
     "name": "Dating Ring",
     "description": "In person matchmaking meets group dating. We do the work. We're a Y Combinator W'14 class.",
+    "oneLiner": "In person matchmaking meets group dating. We do the work. You go on…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.datingring.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/dating-ring",
@@ -3578,7 +3591,6 @@
     "id": "yc-dating-ring",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "In person matchmaking meets group dating. We do the work. You go on…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3586,6 +3598,7 @@
     "source": "yc",
     "name": "Whirlscape",
     "description": "Mobile keyboards + emoji + deep learning. We make Dango. Whirlscape high-tech startup with roots in human-computer interaction (HCI) and advanced machine learning/computational linguistics.",
+    "oneLiner": "Mobile keyboards + emoji + deep learning. We make Dango. We also made…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3cc04b8a638bb1593e2663d97582844316a033cb.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/whirlscape",
@@ -3637,8 +3650,7 @@
     "id": "yc-whirlscape",
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2014,
-    "oneLiner": "Mobile keyboards + emoji + deep learning. We make Dango. We also made…"
+    "founded": 2014
   },
   {
     "source": "yc",
@@ -3875,6 +3887,7 @@
     "source": "yc",
     "name": "YesGraph",
     "description": "YesGraph recommends exactly who a user should invite to an app. YesGraph helps your app grow by recommending exactly who a user should invite.",
+    "oneLiner": "YesGraph recommends exactly who a user should invite to an app. Our…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dc6c9e2e62ba10ebe658902fcc0753dfef241bd1.png",
     "website": "http://yesgraph.com",
     "sourceUrl": "https://www.ycombinator.com/companies/yesgraph",
@@ -3920,12 +3933,14 @@
     "id": "yc-yesgraph",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "YesGraph recommends exactly who a user should invite to an app. Our…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "eBrandvalue",
     "description": "eBrandValue has become a de facto forecaster of sales in many industries by accurately predicting and reporting the real-time sales, ROI, brand performance and market share-impact of brands in comparison to all of their competitors.",
+    "oneLiner": "Real-time Nielsen ratings for Brands.Accelerate marketing and product…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/41a94a4168bf63b028bc2035d751975b246395e8.png",
     "website": "https://www.ebrandvalue.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/ebrandvalue",
@@ -3975,7 +3990,6 @@
     "id": "yc-ebrandvalue",
     "country": "Turkey",
     "alsoIn": [],
-    "oneLiner": "Real-time Nielsen ratings for Brands.Accelerate marketing and product…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3983,6 +3997,7 @@
     "source": "yc",
     "name": "Pigeonly",
     "description": "Our technology cuts the cost of expensive prison calls by 80% and allows our customers to send their inmate printed photos, greeting cards, and more right from any cell phone, tablet, or computer.",
+    "oneLiner": "The affordable way to search, find & communicate with an incarcerated…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2d6146b59ed02efa52a8b7b68f1045640961f621.png",
     "website": "http://pigeonly.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pigeonly",
@@ -4044,7 +4059,6 @@
       "500"
     ],
     "founded": 2012,
-    "oneLiner": "The affordable way to search, find & communicate with an incarcerated…",
     "sameAs": [
       "500-pigeonly"
     ],
@@ -4055,6 +4069,7 @@
     "source": "yc",
     "name": "Priime",
     "description": "Priime's founding team of lifetime photographers are made up of Y Combinator alumni who are also seasoned developers and designers.",
+    "oneLiner": "Priime is a company dedicated to advancements in technology around…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d8c0c9c0757afc99617559c6402808a6e7d82e23.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/priime",
@@ -4125,8 +4140,7 @@
     "id": "yc-priime",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014,
-    "oneLiner": "Priime is a company dedicated to advancements in technology around…"
+    "founded": 2014
   },
   {
     "source": "yc",
@@ -4384,6 +4398,7 @@
     "source": "yc",
     "name": "Streamup",
     "description": "Streamup is a live streaming community for music. Streamup is a fun way to live stream music videos.",
+    "oneLiner": "Streamup is a live streaming community for music. We make it fun and…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9724677f33a5d5a8b626edc323d46e921d57875c.png",
     "website": "https://streamup.com",
     "sourceUrl": "https://www.ycombinator.com/companies/streamup",
@@ -4429,7 +4444,6 @@
     "id": "yc-streamup",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Streamup is a live streaming community for music. We make it fun and…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4437,6 +4451,7 @@
     "source": "yc",
     "name": "Looklive",
     "description": "Looklive is a community and marketplace for fashion. Looklive allows you to browse the style of your favorite celebrities and influencers and shop their looks.",
+    "oneLiner": "Looklive is a community and marketplace for fashion. Users browse…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5671a84b8181044e6ed4e95d3c2c6e4b521099a6.png",
     "website": "https://www.looklive.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/looklive",
@@ -4502,7 +4517,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "Looklive is a community and marketplace for fashion. Users browse…",
     "rounds": [
       {
         "date": "2015-09-01",
@@ -4520,6 +4534,7 @@
     "source": "yc",
     "name": "Fabric",
     "description": "Fabric is a personal location-based journal that catalogs experiences and interactions.",
+    "oneLiner": "Fabric is a personal location-based journal that catalogs experiences…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.fabric.me",
     "sourceUrl": "https://www.ycombinator.com/companies/fabric",
@@ -4570,13 +4585,13 @@
     "extra": {},
     "id": "yc-fabric",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Fabric is a personal location-based journal that catalogs experiences…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Coub",
     "description": "Coub is YouTube for video loops. Coub is a short looped video service.",
+    "oneLiner": "Coub is YouTube for video loops. You can take any video from YouTube,…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://coub.com",
     "sourceUrl": "https://www.ycombinator.com/companies/coub",
@@ -4620,7 +4635,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/coub",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/coub"
     },
@@ -4628,7 +4643,8 @@
     "id": "yc-coub",
     "country": "Russia",
     "alsoIn": [],
-    "oneLiner": "Coub is YouTube for video loops. You can take any video from YouTube,…",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2014-08-01",
@@ -4711,6 +4727,7 @@
     "source": "yc",
     "name": "Ready Education",
     "description": "Ready Education is building the mobile OS for higher education. Ready Education, the preferred choice of over 350 higher ed institutions, offers custom mobile app solutions that enable colleges and universities to personalize the student experience and support engagement.",
+    "oneLiner": "Ready Education is building the mobile OS for higher education. We…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.readyeducation.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ready-education",
@@ -4763,8 +4780,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ready-education",
+      "twitter": "https://x.com/readyeducation",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/oohlala-mobile"
     },
@@ -4772,7 +4789,8 @@
     "id": "yc-ready-education",
     "country": "Canada",
     "alsoIn": [],
-    "oneLiner": "Ready Education is building the mobile OS for higher education. We…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4848,6 +4866,7 @@
     "source": "yc",
     "name": "Tress",
     "description": "Tress is a social community for black women's hairstyles. Tress is a social community app to discover and share beautiful hairstyles.",
+    "oneLiner": "Tress is a social community for black women's hairstyles. We are…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/61e08d93ce5fec980afd6f6d59669b047e465389.png",
     "website": "https://www.tressapp.co",
     "sourceUrl": "https://www.ycombinator.com/companies/tress",
@@ -4904,8 +4923,7 @@
     "extra": {},
     "id": "yc-tress",
     "country": "Ghana",
-    "alsoIn": [],
-    "oneLiner": "Tress is a social community for black women's hairstyles. We are…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -5192,6 +5210,7 @@
     "source": "yc",
     "name": "Wildfire",
     "description": "Wildfire quickly grew beyond a campus safety tool to a social news app, which empowered people to spread the word quickly to their community when something significant happened nearby.",
+    "oneLiner": "Social news app",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/260fba8dd813bf45cecced28e82c66d0a56b180d.png",
     "website": "http://getwildfire.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/wildfire",
@@ -5243,7 +5262,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "Social news app",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5493,6 +5511,7 @@
     "source": "yc",
     "name": "Guggy",
     "description": "Guggy developed two innovative communication and creation products that reached global audiences.",
+    "oneLiner": "Guggy is building the messaging app of the future with real time,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fa28fb445c63a9acb4446010160b71d264986514.png",
     "website": "https://guggy.com",
     "sourceUrl": "https://www.ycombinator.com/companies/guggy",
@@ -5543,8 +5562,7 @@
     "extra": {},
     "id": "yc-guggy",
     "country": "Israel",
-    "alsoIn": [],
-    "oneLiner": "Guggy is building the messaging app of the future with real time,…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -5744,6 +5762,7 @@
     "source": "yc",
     "name": "Squad",
     "description": "Squad adds screen sharing to video chats so you can use any app with friends",
+    "oneLiner": "Squad is an app for live communities to have shared experiences…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/19a9dff8066f2bf839ae7e07c10b32a4bac944d1.png",
     "website": "http://squadapp.io",
     "sourceUrl": "https://www.ycombinator.com/companies/squad",
@@ -5793,7 +5812,6 @@
     "alsoIn": [
       "cdl"
     ],
-    "oneLiner": "Squad is an app for live communities to have shared experiences…",
     "sameAs": [
       "cdl-squad"
     ]
@@ -6022,9 +6040,9 @@
     "extra": {},
     "id": "yc-lowkey",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Niantic",
     "acquiredSource": "https://www.ycombinator.com/companies/lowkey",
+    "alsoIn": [],
     "latestNews": {
       "title": "Niantic buys gameplay recording app Lowkey to improve its in-game social experience – TechCrunch",
       "url": "https://techcrunch.com/2021/12/01/niantic-buys-gameplay-recording-app-lowkey-to-improve-its-in-game-social-experience/",
@@ -6101,6 +6119,7 @@
     "source": "yc",
     "name": "Pocket Worlds",
     "description": "We're the creators of Highrise, now featured in the iOS App Store with 50 million users and rapidly growing.",
+    "oneLiner": "Our platform enables creators to build experiences, games, and worlds…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cb33e87a2697a70c09d13511e8b5a86ca7d0ef84.png",
     "website": "https://pocketworlds.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pocket-worlds",
@@ -6158,7 +6177,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
-    "oneLiner": "Our platform enables creators to build experiences, games, and worlds…",
     "latestNews": {
       "title": "Pocket Worlds acquires Hotel Hideaway, expanding its social world ecosystem to over 80 million registered players - GamesBeat",
       "url": "https://gamesbeat.com/pocket-worlds-acquires-hotel-hideaway-expanding-its-social-world-ecosystem/",
@@ -6225,6 +6243,7 @@
     "source": "yc",
     "name": "Allo",
     "description": "Allo connects neighboring families to help them establish their local \"village\" for social and practical support.",
+    "oneLiner": "Allo is an app that helps neighboring families meet and help each…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6c874030e9d4a007e733955f5d821cc505392b10.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/allo",
@@ -6269,8 +6288,7 @@
     "extra": {},
     "id": "yc-allo",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Allo is an app that helps neighboring families meet and help each…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -6896,6 +6914,7 @@
     "source": "yc",
     "name": "Jamiphy",
     "description": "TikTok for Musicians. Jamiphy is the destination for live music.",
+    "oneLiner": "TikTok for Musicians",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9a989e6c7b77299d8e47c0afbbce8b8473904f5d.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/jamiphy",
@@ -6941,8 +6960,7 @@
     "extra": {},
     "id": "yc-jamiphy",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "TikTok for Musicians"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -7590,7 +7608,9 @@
       "title": "Hyper raises $3.6M from Amazon and more for its iPhone-based, VTuber-friendly avatar platform | TechCrunch",
       "url": "https://techcrunch.com/2023/06/12/hyper-raises-3-6m-from-amazon-and-more-for-its-iphone-based-vtuber-friendly-avatar-platform/",
       "date": "2023-06-12"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -8460,6 +8480,7 @@
     "source": "yc",
     "name": "Status",
     "description": "Sims but Social Media. Status allows users to live in immersive fantasy worlds through the familiar lens of social media.",
+    "oneLiner": "Sims but Social Media",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/66b261d06ec27d85efae10b1912e47d9eb0ee4c6.png",
     "website": "https://www.statusai.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/status",
@@ -8509,7 +8530,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Brad Flora",
-    "oneLiner": "Sims but Social Media",
     "latestNews": {
       "title": "Forget the feed: Status AI raises $17M to turn social media into interactive entertainment | TechCrunch",
       "url": "https://techcrunch.com/2026/05/19/gamified-social-media-network-status-announces-17m-funding-to-help-usher-in-new-era-of-social-networking/",
@@ -8732,7 +8752,10 @@
       "title": "Our 11 favorite companies from YC's S22 Demo Day: Part 1 • TechCrunch",
       "url": "https://techcrunch.com/2022/09/07/11-favorite-yc-demo-day-s22-startups/",
       "date": "2022-09-07"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "joinpana.com"
   },
   {
     "source": "yc",
@@ -9584,5 +9607,42 @@
     "delistedAt": "2026-11-20",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "zhenfund-rednote",
+    "source": "zhenfund",
+    "name": "rednote",
+    "description": "rednote is a Chinese social networking and e-commerce lifestyle platform that inspires people to discover and connect with diverse lifestyles. Users share experiences on topics like cosmetics, fashion, food, travel, entertainment, fitness, and childcare through photos, text, videos, and livestreaming. The platform integrates authentic user-generated content with commerce, making it a popular destination for lifestyle decisions.",
+    "logo": "",
+    "website": "https://www.xiaohongshu.com",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Social",
+      "E-commerce"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
   }
 ]

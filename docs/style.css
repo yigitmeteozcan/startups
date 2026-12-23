@@ -261,7 +261,7 @@ kbd { font: 500 11px/1.5 var(--mono); color: var(--text2); background: rgba(255,
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 32px; padding-top: 20px; }
 /* Small laptops: tighter rows, so that three startups are in view. */
 @media (min-width: 1101px) and (max-height: 880px) {
-  body { --above: 412px; --least: 292px; }
+  body { --above: 438px; --least: 282px; }
   .hero { padding-top: 12px; }
   .hero > .next { min-height: 32px; margin-bottom: 7px; } .hero > .next .next-list, .hero > .next .next-list a { height: 32px; }
   .hero > .search-one > * { padding-top: 7px; padding-bottom: 7px; min-height: 0; }
@@ -276,6 +276,8 @@ h1 { font-weight: 500; font-size: clamp(23px, 2.1vw, 30px); line-height: 1.12; l
 h1 .u { white-space: nowrap; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; text-underline-offset: 5px; text-decoration-skip-ink: none; }
 .what { margin: -8px 0 14px; font-size: 14px; line-height: 1.4; color: var(--text2); }
 .what b { font-weight: 500; color: var(--ink); }
+@media (min-width: 821px) { .what { white-space: nowrap; } }
+@media (max-width: 640px), (min-width: 821px) and (max-width: 1100px) { .what-more { display: none; } }
 .lede { font-size: 14px; line-height: 1.45; color: var(--text2); max-width: 78ch; margin: -6px 0 16px; }
 .lede .quiet { color: var(--label); }
 
@@ -323,7 +325,7 @@ input::placeholder { color: var(--quiet); }
 .next i, .next span { flex: none; }
 /* On a phone the question stands among the startups, not above them. */
 @media (max-width: 640px) { .hero > .quiz.quiz { display: none; } .list > .quiz { margin: 0; } }
-@media (max-width: 640px) { .next { overflow-x: auto; scrollbar-width: none; } .next a { padding: 0 11px; } .next-list { flex: none; flex-wrap: nowrap; } }
+@media (max-width: 640px) { .next { overflow-x: auto; scrollbar-width: none; } .next a { padding: 0 11px; } .next i { display: none; } .next-list { flex: none; flex-wrap: nowrap; } }
 
 /* One question from the daily game, right on the home page */
 .quiz { display: flex; align-items: center; gap: 14px; min-height: 40px; margin: 0 0 9px; padding: 4px 4px 4px 13px; background: var(--card); border: 1px solid var(--line2); font-size: 14px; }
@@ -373,10 +375,12 @@ body:has(.quiz:not([hidden])) { --ask: 51px; }
   .hero > .near.near { height: 32px; }
   .hero > .near .near-list { max-height: 26px; font-size: 12.5px; }
   .hero > .near .near-list a { padding: 3px 7px; }
+  .hero > .near .near-by { display: none; }
   .hero > .near .quiz-do .btn:not(.btn-ink) { display: none; }
 }
 @media (max-width: 640px) {
-  .hero > .near.near:not([hidden]) { display: flex; min-height: 0; padding: 4px 4px 4px 11px; gap: 9px; overflow-x: auto; scrollbar-width: none; }
+  .hero > .near.near { display: none; } /* among the startups, like the question */
+  .list > .near.near:not([hidden]) { display: flex; margin: 0; min-height: 0; padding: 4px 4px 4px 11px; gap: 9px; overflow-x: auto; scrollbar-width: none; }
   .near .near-list { flex: none; flex-wrap: nowrap; overflow: visible; }
   .near .quiz-head, .near .quiz-do { flex: none; white-space: nowrap; }
   .near .quiz-do .btn-ink { order: -1; }
@@ -836,6 +840,7 @@ a.gp-co:hover { border-color: var(--ink); }
 .mb-bell:hover, .mb-bell[aria-expanded="true"] { background: rgba(255, 255, 255, .5); }
 .mb-bell svg { width: 19px; height: 19px; }
 .bell-n { position: absolute; top: -3px; left: 17px; min-width: 17px; padding: 0 4px; border-radius: 9px; background: #d8332a; color: #fff; font: 600 10.5px/17px var(--sans); text-align: center; font-variant-numeric: tabular-nums; }
+.bell-n.is-dot { top: 1px; left: 19px; min-width: 9px; width: 9px; height: 9px; padding: 0; background: var(--accent); box-shadow: 0 0 0 2px var(--mb, #fff); }
 .bell-n[hidden] { display: none; }
 .news-box { position: fixed; z-index: 58; top: 42px; right: calc(var(--m) + 4px); width: min(440px, calc(100vw - 16px)); max-height: min(620px, calc(100dvh - 150px)); display: flex; flex-direction: column; background: var(--card); color: var(--ink); border: 1px solid var(--line2); box-shadow: 0 24px 60px rgba(6, 10, 60, .4); animation: notice .25s var(--ease); outline: 0; }
 .news-box header { display: flex; align-items: baseline; gap: 10px; padding: 13px 16px 10px; border-bottom: 1px solid var(--line); }
@@ -1044,7 +1049,7 @@ textarea::placeholder { color: var(--quiet); }
 .card-acts { float: right; display: flex; gap: 14px; margin-left: 14px; font-size: 13px; }
 .window, #results, .view-row { scroll-margin-top: 48px; }
 /* Ends above the dock on the first screen, so there is nothing to scroll past. */
-.window { display: flex; flex-direction: column; height: clamp(var(--least, 320px), calc(100vh - var(--above, 450px) - var(--strip, 0px) - var(--ask, 0px)), 1000px); background: var(--card); border: 1px solid var(--line2); border-radius: 12px; overflow: hidden; box-shadow: 0 18px 50px rgba(17, 19, 24, .13); margin-bottom: 8px; }
+.window { display: flex; flex-direction: column; height: clamp(var(--least, 320px), calc(100vh - var(--above, 464px) - var(--strip, 0px) - var(--ask, 0px)), 1000px); background: var(--card); border: 1px solid var(--line2); border-radius: 12px; overflow: hidden; box-shadow: 0 18px 50px rgba(17, 19, 24, .13); margin-bottom: 8px; }
 body:has(.found:not([hidden])) { --strip: 56px; }
 .window.is-full { position: fixed; z-index: 32; inset: 46px 10px 100px; height: auto; margin: 0; box-shadow: 0 0 0 100vmax rgba(13, 22, 112, .55), 0 30px 80px rgba(6, 10, 60, .5); }
 .win-bar { position: relative; display: flex; align-items: center; justify-content: flex-end; flex: none; min-height: 40px; padding: 0 10px; background: #f1f0ec; border-bottom: 1px solid var(--line); }
@@ -1361,6 +1366,9 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 .td-form small { font-size: 12.5px; color: var(--warn-t); }
 .td-form small:empty { display: none; }
 .td-form small.td-hint { color: var(--label); }
+.td-quiet p { margin: 8px 0 14px; font-size: 14px; }
+.td-quiet .btn { margin-top: 12px; }
+.td-quiet p + .btn { margin-top: 0; }
 .td-form select { flex: 1; width: 0; min-width: 0; padding: 9px 11px; border: 1px solid var(--line2); border-radius: 0; background: var(--card); color: var(--ink); font: inherit; }
 .td-starters { display: flex; flex-wrap: wrap; gap: 6px; }
 .td-starters[hidden] { display: none; }

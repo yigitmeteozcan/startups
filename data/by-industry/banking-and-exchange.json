@@ -120,16 +120,17 @@
     "extra": {},
     "id": "yc-standard-treasury",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2013,
     "acquirer": "Silicon Valley Bank",
     "acquiredYear": 2015,
-    "acquiredSource": "https://www.ycombinator.com/companies/standard-treasury"
+    "acquiredSource": "https://www.ycombinator.com/companies/standard-treasury",
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "source": "yc",
     "name": "Buttercoin",
     "description": "Bitcoin Marketplace. Buttercoin is an open source, high-volume digital trading engine used to arrange trades in an order book.",
+    "oneLiner": "Bitcoin Marketplace",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://buttercoin.com",
     "sourceUrl": "https://www.ycombinator.com/companies/buttercoin",
@@ -171,8 +172,7 @@
     "extra": {},
     "id": "yc-buttercoin",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Bitcoin Marketplace"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -245,7 +245,9 @@
       "title": "Mastercard Expands Support of LatAm Real-Time Payments with Acquisition of Arcus",
       "url": "https://investor.mastercard.com/investor-news/investor-news-details/2021/Mastercard-Expands-Support-of-Latin-America-Real-Time-Payments-with-Acquisition-of-Arcus/default.aspx",
       "date": "2021-12-03"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -318,6 +320,7 @@
     "source": "yc",
     "name": "Bitaccess",
     "description": "We make bitcoin simple. We make enterprise software for crypto.",
+    "oneLiner": "We make bitcoin simple.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c08fc941c091f26331f34ae8c8b4c5585da5e276.png",
     "website": "http://bitaccess.com",
     "sourceUrl": "https://www.ycombinator.com/companies/bitaccess",
@@ -387,7 +390,6 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2014,
-    "oneLiner": "We make bitcoin simple.",
     "latestNews": {
       "title": "Bitcoin Depot to Begin Trading on July 3rd on the Nasdaq Under Ticker Symbol BTM",
       "url": "https://www.globenewswire.com/news-release/2023/06/30/2698079/0/en/Bitcoin-Depot-and-GSR-II-Meteora-Acquisition-Corp-Announce-Closing-of-Business-Combination.html",
@@ -515,6 +517,8 @@
     "sameAs": [
       "plugandplay-sfox"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q114587135"
   },
   {
@@ -566,7 +570,9 @@
     "id": "yc-bankjoy",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -627,6 +633,7 @@
     "source": "yc",
     "name": "Serica",
     "description": "Serica is a commodities trading platform which connects investors to bitcoin-linked asset rights such as gold, silver, platinum & palladium assets tradeable on multiple digital money & precious metal exchanges.",
+    "oneLiner": "Financial payment and loan services for the Medical Cannabis and…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://sericapay.com",
     "sourceUrl": "https://www.ycombinator.com/companies/serica",
@@ -663,8 +670,7 @@
     "extra": {},
     "id": "yc-serica",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Financial payment and loan services for the Medical Cannabis and…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -896,7 +902,10 @@
     "id": "yc-lendsnap",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "isochron.cloud"
   },
   {
     "source": "yc",
@@ -1144,7 +1153,9 @@
       "title": "Proving that banking as a service is hotter than ever, Treasury Prime raises $40M Series C • TechCrunch",
       "url": "https://techcrunch.com/2023/02/01/proving-that-banking-as-a-service-is-hotter-than-ever-treasury-prime-raises-40m-series-c/",
       "date": "2023-02-01"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1275,6 +1286,7 @@
     "source": "yc",
     "name": "Alpha Vantage",
     "description": "Alpha Vantage provides enterprise-grade financial market data through a set of powerful and developer-friendly data APIs and spreadsheets.",
+    "oneLiner": "Developer-friendly and enterprise-grade APIs for financial market…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fccb7b1e6dbde25d668a442439b79122df4f20cd.png",
     "website": "https://www.alphavantage.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/alpha-vantage",
@@ -1331,7 +1343,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "Developer-friendly and enterprise-grade APIs for financial market…",
     "openRoles": 2,
     "latestNews": {
       "title": "The Best MCP Servers for Stock Market Data in 2026 | API.market",
@@ -2149,6 +2160,7 @@
     "source": "yc",
     "name": "CrowdForce",
     "description": "CrowdForce is an app that allows any local merchant in Africa, starting with Nigeria to become a bank branch within minutes.",
+    "oneLiner": "Crowdforce is an app that allows any local merchant in Africa,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c00ac45c4ecc358bf318c108ea808d78f3341459.png",
     "website": "https://crowdforce.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/crowdforce",
@@ -2200,7 +2212,6 @@
       "500"
     ],
     "founded": 2017,
-    "oneLiner": "Crowdforce is an app that allows any local merchant in Africa,…",
     "sameAs": [
       "500-crowdforce"
     ],
@@ -2522,7 +2533,9 @@
     "id": "yc-mozper",
     "country": "Mexico",
     "alsoIn": [],
-    "founded": 2019
+    "founded": 2019,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2734,6 +2747,7 @@
     "source": "yc",
     "name": "Finantier",
     "description": "Finantier is Plaid for Southeast Asia, providing the infrastructure and data products required by businesses to build the next generation of financial services.",
+    "oneLiner": "Plaid for Southeast Asia",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3082aaa191a19f354ad6279b75ef9892a36877a5.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/finantier",
@@ -2790,7 +2804,6 @@
     "country": "Singapore",
     "alsoIn": [],
     "founded": 2020,
-    "oneLiner": "Plaid for Southeast Asia",
     "latestNews": {
       "title": "Tech in Asia - Connecting Asia's startup ecosystem",
       "url": "https://www.techinasia.com/finantiers-valuatuon-jumps-over38m-east-ventures-coled-seed-round",
@@ -3021,7 +3034,9 @@
     "id": "yc-broad",
     "country": "United Kingdom",
     "alsoIn": [],
-    "founded": 2019
+    "founded": 2019,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3744,7 +3759,10 @@
       "title": "Our 11 favorite companies from YC's S22 Demo Day: Part 1 • TechCrunch",
       "url": "https://techcrunch.com/2022/09/07/11-favorite-yc-demo-day-s22-startups/",
       "date": "2022-09-07"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "joinpana.com"
   },
   {
     "source": "yc",
@@ -4416,6 +4434,7 @@
     "source": "yc",
     "name": "Fenrock AI",
     "description": "AI agents for banks. We're building the Legora for traditional financial services, working closely with US bank CEOs to transform their businesses.",
+    "oneLiner": "AI agents for banks",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/49628c649d0cbcd7910ecb380ad944b7613d8242.png",
     "website": "https://fenrock.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/fenrock-ai",
@@ -4474,7 +4493,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jon Xu",
-    "oneLiner": "AI agents for banks",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"

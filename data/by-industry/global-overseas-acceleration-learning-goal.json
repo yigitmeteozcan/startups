@@ -66,7 +66,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/myprotectify",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -78,7 +78,9 @@
     },
     "id": "plugandplay-myprotectify",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -989,7 +991,7 @@
     "description": "By utilizing AI and other cutting-edge technologies, GBB aims to address the challenges of long timelines, high costs, and low success rates in drug development.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/r55bmt1xeamgrjlxuzbl?Expires=1754020728&Signature=MXLg6bgbFe8mM2jzcm8R8O8P~obAYLQZXmE~cHge8RZShUoZBdbVVb49Y3O7x2Kv8vVXcbUdOrqU2jCfM4S5jf46BT3YfI7vskREznLMgXfjXEp0JLRpa4zElMY3TaPl3SXMubXRC8Pmh3gc5VzcjKF5AD~qddNktENDgXt4LeG0k92IMmqdXsz2BAJOCBGcTqyOPVTst8RH4zRhALjCGDjs063elEESXhJkge24t3H7W09AsD9~r2CUHGSf3HjHE0RPlzjkS-gxpzzgXU~NTS-aORs4nhfXfjmQhb44b4wg~4-chbAUl6USv8AP2GkGv0oojmsZoSJXatV9uP0tXA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://greatbay-bio.com/",
-    "location": "China",
+    "location": "Hong Kong",
     "region": "Asia",
     "subregion": "",
     "tags": [
@@ -1004,7 +1006,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kingsley Leung",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Chen",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1017,8 +1030,14 @@
       "country": "China"
     },
     "id": "plugandplay-great-bay-bio",
-    "country": "China",
-    "alsoIn": []
+    "country": "Hong Kong",
+    "alsoIn": [
+      "aef"
+    ],
+    "sameAs": [
+      "aef-great-bay-bio"
+    ],
+    "foundersFrom": "aef-great-bay-bio"
   },
   {
     "source": "plugandplay",
@@ -1056,6 +1075,9 @@
     "id": "plugandplay-axiology",
     "country": "Lithuania",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "axiology.com",
     "rounds": [
       {
         "date": "2026-02-04",
@@ -1163,7 +1185,9 @@
     },
     "id": "plugandplay-scheme-verge",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -1205,7 +1229,9 @@
     ],
     "sameAs": [
       "jstartup-pirika-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -1269,7 +1295,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/biodata-bank",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1281,7 +1307,9 @@
     },
     "id": "plugandplay-biodata-bank",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -1345,8 +1373,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/prodronejp",
+      "twitter": "https://x.com/prodronejp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1357,7 +1385,9 @@
     },
     "id": "plugandplay-prodrone",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -1676,7 +1706,10 @@
     },
     "id": "plugandplay-toraru-co",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@toraru.co.jp"
   },
   {
     "source": "plugandplay",
@@ -2428,7 +2461,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/crosshubkr",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2440,7 +2473,11 @@
     },
     "id": "plugandplay-crosshub",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "crosshub.ai",
+    "contactEmail": "contact@crosshub.kr"
   },
   {
     "source": "plugandplay",

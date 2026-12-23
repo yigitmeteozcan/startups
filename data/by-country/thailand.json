@@ -857,7 +857,12 @@
     },
     "id": "500-getlinks",
     "country": "Thailand",
-    "alsoIn": [],
+    "alsoIn": [
+      "aef"
+    ],
+    "sameAs": [
+      "aef-getlinks"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1847,7 +1852,9 @@
     },
     "id": "500-vonder",
     "country": "Thailand",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -1998,8 +2005,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/skootar",
+      "twitter": "https://x.com/skootar_beyond",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2008,7 +2015,10 @@
     },
     "id": "500-skootar",
     "country": "Thailand",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@skootar.com"
   },
   {
     "source": "500",
@@ -2147,7 +2157,9 @@
     "country": "Thailand",
     "alsoIn": [],
     "listed": false,
-    "delistedAt": "2026-12-17"
+    "delistedAt": "2026-12-17",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "500-giztix",
@@ -2494,5 +2506,63 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
+  },
+  {
+    "id": "aef-getlinks",
+    "source": "aef",
+    "name": "GetLinks",
+    "description": "GetLinks has over 500,000 profiles on the platform, consisting of the 3 D’s (Developer, Designer and Digital Marketer), and work with over 3,000 companies across the region. GetLinks is proudly funded by some of the world’s most prestigious venture capitalists , and angel investors. We are the first Thai-based company to receive funding from 500 Startups in Silicon Valley, having graduated from 500 Startups Accelerator Batch 15. GetLinks is also backed by Japanese-based Cyberagent Ventures as well as Hong Kong-based Wellesley and Axis Capital Partners.",
+    "logo": "",
+    "website": "http://getlinks.co",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/15",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS"
+    ],
+    "year": 2018,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2015,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Polpat Songthamjitti",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Pichaya Srifar",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Keenan Kwok",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/getlinks",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Thailand"
+    },
+    "country": "Thailand",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-getlinks"
+    ]
   }
 ]

@@ -103,6 +103,7 @@
     "source": "yc",
     "name": "Terravion",
     "description": "TerrAvion provides high revisit rate aerial imagery for agriculture.",
+    "oneLiner": "Real time Google Earth for agriculture -- imagery collected weekly…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://terravion.com",
     "sourceUrl": "https://www.ycombinator.com/companies/terravion",
@@ -146,13 +147,13 @@
     "extra": {},
     "id": "yc-terravion",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Real time Google Earth for agriculture -- imagery collected weekly…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "TAXA Biotechnologies",
     "description": "We provide access to protein engineering, DNA assembly, transient experiments and stable transformation as a service.",
+    "oneLiner": "We enable cheaper, faster, and better genetic engineering of plants.…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/taxa-biotechnologies",
@@ -202,7 +203,6 @@
     "id": "yc-taxa-biotechnologies",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We enable cheaper, faster, and better genetic engineering of plants.…",
     "milestones": [
       {
         "kind": "eu",
@@ -276,12 +276,16 @@
     "id": "yc-tule",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "help.cropx.com"
   },
   {
     "source": "yc",
     "name": "GrubMarket",
     "description": "GrubMarket is the AI-powered technology enabler and digital transformer of American Food Supply Chain industry.",
+    "oneLiner": "AI-powered technology enabler and digital transformer of American…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a10cd6dd027a6f9927f0c0574be6404d3ed0c014.png",
     "website": "http://grubmarket.com",
     "sourceUrl": "https://www.ycombinator.com/companies/grubmarket",
@@ -328,17 +332,19 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2014,
-    "oneLiner": "AI-powered technology enabler and digital transformer of American…",
     "latestNews": {
       "title": "GrubMarket raises $50M at $3.5B+ valuation to build AI for the $1 trillion food-distribution industry | TechCrunch",
       "url": "https://techcrunch.com/2025/03/18/grubmarket-raises-50m-at-a-3-5b-valuation-to-build-ai-for-the-1-trillion-food-distribution-industry/",
       "date": "2025-03-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Thrive Agritech",
     "description": "Thrive Agritech designs and manufactures advanced lighting fixtures for indoor agriculture.",
+    "oneLiner": "We design and manufacture energy efficient LED lighting fixtures for…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/36ed02c8fd97dc887a62befb811f54de6a64ba08.png",
     "website": "http://www.thriveagritech.com",
     "sourceUrl": "https://www.ycombinator.com/companies/thrive-agritech",
@@ -386,7 +392,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "We design and manufacture energy efficient LED lighting fixtures for…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@thriveagritech.com"
   },
   {
     "source": "yc",
@@ -685,6 +693,7 @@
     "source": "yc",
     "name": "Cowlar",
     "description": "Cowlar, a fitbit for dairy cows provides data as a service to help dairy producers optimize operations and improve herd health.",
+    "oneLiner": "Fitbit for dairy cows. Farms use cowlar's alerts & recommendations to…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.cowlar.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cowlar",
@@ -735,7 +744,6 @@
     "id": "yc-cowlar",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Fitbit for dairy cows. Farms use cowlar's alerts & recommendations to…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1088,6 +1096,7 @@
     "source": "yc",
     "name": "Ovipost",
     "description": "Automated insect farming. Ovipost builds automated insect farms.",
+    "oneLiner": "Automated insect farming",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e02035f8a52b75f92fad791bafe6e88fb705655d.png",
     "website": "https://ovipost.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ovipost",
@@ -1145,7 +1154,8 @@
     "id": "yc-ovipost",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Automated insect farming"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2895,7 +2905,9 @@
     },
     "id": "sparklabs-treeplanet",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -2938,7 +2950,10 @@
     },
     "id": "sparklabs-a-impact",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@aimpact.kr"
   },
   {
     "source": "cdl",
@@ -3935,8 +3950,11 @@
       "country": ""
     },
     "id": "cdl-revo-bio-chem-ltd",
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -3963,8 +3981,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/root-applied-sciences",
+      "twitter": "https://x.com/RootAppliedSci",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3972,8 +3990,12 @@
       "country": ""
     },
     "id": "cdl-root-applied-sciences",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@rootappliedsciences.com"
   },
   {
     "source": "cdl",
@@ -4253,7 +4275,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Agranimo",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4262,7 +4284,9 @@
     },
     "id": "parallel18-agranimo-intelag",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -4486,7 +4510,9 @@
     },
     "id": "parallel18-cafe-la-finca",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -5035,7 +5061,7 @@
   {
     "source": "parallel18",
     "name": "My Healthy WOE (Vita Plena)",
-    "description": "",
+    "description": "Somos una tienda ubicada en San Juan, Puerto Rico dedicada a la venta de alimentos sin azúcar y bajos en carbohidratos. Puedes ordenar online en www.vitaplena.pr, bajar nuestra App: Vitaplena.",
     "logo": "",
     "website": "https://www.vitaplena.pr/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -5058,7 +5084,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/myhealthywoe",
       "facebook": "",
       "crunchbase": ""
     },
@@ -5067,7 +5093,9 @@
     },
     "id": "parallel18-my-healthy-woe-vita-plena",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -5834,6 +5862,9 @@
     "id": "startupwiseguys-heavy-finance",
     "country": "Lithuania",
     "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "finance.insoil.com",
     "rounds": [
       {
         "date": "2024-01-23",
@@ -5980,7 +6011,9 @@
     "sameAs": [
       "sosv-nature-preserve"
     ],
-    "foundersFrom": "sosv-nature-preserve"
+    "foundersFrom": "sosv-nature-preserve",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",

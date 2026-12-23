@@ -3,6 +3,7 @@
     "source": "yc",
     "name": "Medigram",
     "description": "Our team has built the solution for this.",
+    "oneLiner": "We are making a HIPAA-compliant, Groupme app for doctors to…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://medigram.com",
     "sourceUrl": "https://www.ycombinator.com/companies/medigram",
@@ -63,7 +64,6 @@
     "alsoIn": [
       "startx"
     ],
-    "oneLiner": "We are making a HIPAA-compliant, Groupme app for doctors to…",
     "sameAs": [
       "startx-medigram"
     ],
@@ -74,6 +74,7 @@
     "source": "yc",
     "name": "Medmonk",
     "description": "Medmonk is a technology platform that helps fight non-adherence.",
+    "oneLiner": "A tool for pharmacists to find funding for patients who are unable to…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://medmonk.com",
     "sourceUrl": "https://www.ycombinator.com/companies/medmonk",
@@ -122,7 +123,6 @@
     "id": "yc-medmonk",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "A tool for pharmacists to find funding for patients who are unable to…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@medmonk.com"
@@ -495,7 +495,9 @@
     ],
     "sameAs": [
       "startx-humandx"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -713,15 +715,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/medisas",
+      "twitter": "https://x.com/medisashq",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/medisas"
     },
     "extra": {},
     "id": "yc-medisas",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -863,7 +867,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/simplyinsured",
       "twitter": "https://x.com/simplyinsured",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/simplyinsured",
@@ -874,12 +878,15 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
-    "openRoles": 4
+    "openRoles": 4,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "CrowdMed",
     "description": "CrowdMed is an innovative healthcare startup harnessing the wisdom of crowds to help solve complicated medical cases more quickly and efficiently.",
+    "oneLiner": "CrowdMed harnesses the wisdom of crowds to solve difficult medical…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c17deab73292015be62a5d49331aa6dd3156d844.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/crowdmed",
@@ -924,13 +931,13 @@
     "id": "yc-crowdmed",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012,
-    "oneLiner": "CrowdMed harnesses the wisdom of crowds to solve difficult medical…"
+    "founded": 2012
   },
   {
     "source": "yc",
     "name": "Watsi",
     "description": "We’re building technology to finance universal healthcare by crowdfunding surgeries and providing coverage for primary care.",
+    "oneLiner": "Watsi is the first global crowdfunding platform for medical…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/032dd510315da8e9725ccf64425c7a8d798fd100.png",
     "website": "https://watsi.org",
     "sourceUrl": "https://www.ycombinator.com/companies/watsi",
@@ -984,13 +991,13 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2011,
-    "oneLiner": "Watsi is the first global crowdfunding platform for medical…",
     "wikidata": "Q7974772"
   },
   {
     "source": "yc",
     "name": "7cups",
     "description": "7 Cups of Tea is an on-demand emotional health and well-being service.",
+    "oneLiner": "7 Cups is an emotional support service that matches up people that…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://7cups.com",
     "sourceUrl": "https://www.ycombinator.com/companies/7cups",
@@ -1033,7 +1040,6 @@
     "id": "yc-7cups",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "7 Cups is an emotional support service that matches up people that…",
     "wikidata": "Q22041498",
     "founded": 2013,
     "foundedVia": "Wikidata"
@@ -1091,7 +1097,9 @@
     "extra": {},
     "id": "yc-amulyte",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1143,6 +1151,7 @@
     "source": "yc",
     "name": "Weilos",
     "description": "Weight loss coaching. Weilos is a safe community for people to share their fitness updates to inspire others and receive support.",
+    "oneLiner": "Weight loss coaching.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://weilos.com",
     "sourceUrl": "https://www.ycombinator.com/companies/weilos",
@@ -1186,7 +1195,9 @@
     "id": "yc-weilos",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Weight loss coaching."
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "weightwatchers.com"
   },
   {
     "source": "yc",
@@ -1254,7 +1265,9 @@
       "title": "CareMessage recognized as a 2026 Fierce 50 Honoree",
       "url": "https://www.fiercepharma.com/fierce-50/caremessage",
       "date": "2026-09-01"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1409,6 +1422,7 @@
     "source": "yc",
     "name": "TAXA Biotechnologies",
     "description": "We provide access to protein engineering, DNA assembly, transient experiments and stable transformation as a service.",
+    "oneLiner": "We enable cheaper, faster, and better genetic engineering of plants.…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/taxa-biotechnologies",
@@ -1458,7 +1472,6 @@
     "id": "yc-taxa-biotechnologies",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We enable cheaper, faster, and better genetic engineering of plants.…",
     "milestones": [
       {
         "kind": "eu",
@@ -1705,6 +1718,7 @@
     "source": "yc",
     "name": "In Your Corner",
     "description": "In Your Corner is a marketplace for online counseling and coaching services.",
+    "oneLiner": "We've transformed traditional therapy into an experience that is…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/in-your-corner",
@@ -1761,8 +1775,7 @@
     "extra": {},
     "id": "yc-in-your-corner",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "We've transformed traditional therapy into an experience that is…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1843,6 +1856,9 @@
       "url": "https://www.forbes.com/sites/saibala/2024/09/17/exclusive-google-cloud--ginkgo-bioworks-partner-to-launch-new-protein-llm-and-api/",
       "date": "2024-09-17"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ginkgo.bio",
     "milestones": [
       {
         "kind": "eu",
@@ -1903,7 +1919,9 @@
     "id": "yc-one-codex",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2030,7 +2048,9 @@
     "id": "yc-qventus",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012
+    "founded": 2012,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2153,7 +2173,9 @@
       "title": "EXCLUSIVE: Akido Labs Raises $60 Million for AI Assistant for Doctors",
       "url": "https://www.newcomer.co/p/exclusive-akido-labs-raises-60-million",
       "date": "2025-05-16"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2231,7 +2253,9 @@
     ],
     "sameAs": [
       "cdl-atomwise"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2284,6 +2308,7 @@
     "source": "yc",
     "name": "Shift Labs",
     "description": "Makers of simple, affordable medical devices. Shift Labs makes medical devices that place technology and design on equal footing to create affordable solutions.",
+    "oneLiner": "Makers of simple, affordable medical devices. Our award-winning…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2246133183bed9d3422eac6444861816329babc9.png",
     "website": "http://shiftlabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/shift-labs",
@@ -2328,7 +2353,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
-    "oneLiner": "Makers of simple, affordable medical devices. Our award-winning…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@shiftlabs.com"
   },
   {
     "source": "yc",
@@ -2394,7 +2421,9 @@
       "title": "Tempo Move Is an Actually Affordable Smart Home Gym",
       "url": "https://gizmodo.com/tempos-new-smart-home-gym-is-actually-affordable-1847962563",
       "date": "2021-11-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2517,7 +2546,9 @@
     "founded": 2014,
     "sameAs": [
       "startx-industrial-microbes"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2771,6 +2802,7 @@
     "source": "yc",
     "name": "Wink Health",
     "description": "The digital sleep clinic. Wink Health is a simple and effective way to get treatment for sleep apnea online.",
+    "oneLiner": "The digital sleep clinic",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://winkhealth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/wink-health",
@@ -2822,7 +2854,6 @@
     "id": "yc-wink-health",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "The digital sleep clinic",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2887,6 +2918,7 @@
     "source": "yc",
     "name": "Lully",
     "description": "We create innovative, thoughtfully-designed, clinically-proven consumer products to help children, and their families, sleep better.",
+    "oneLiner": "Lully is developing an under-the-mattress technology that precisely…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3dccd9733589a8183a0d3d6488678781eec47b9d.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/lully",
@@ -2937,8 +2969,7 @@
     "extra": {},
     "id": "yc-lully",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Lully is developing an under-the-mattress technology that precisely…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -3136,6 +3167,7 @@
     "source": "yc",
     "name": "Serica",
     "description": "Serica is a commodities trading platform which connects investors to bitcoin-linked asset rights such as gold, silver, platinum & palladium assets tradeable on multiple digital money & precious metal exchanges.",
+    "oneLiner": "Financial payment and loan services for the Medical Cannabis and…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://sericapay.com",
     "sourceUrl": "https://www.ycombinator.com/companies/serica",
@@ -3172,8 +3204,7 @@
     "extra": {},
     "id": "yc-serica",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Financial payment and loan services for the Medical Cannabis and…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -3226,6 +3257,7 @@
     "source": "yc",
     "name": "CareLedger",
     "description": "CareLedger helps employers find the best priced quality healthcare for their employees in their area.",
+    "oneLiner": "CareLedger helps companies save money on healthcare expenses by…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://careledger.com",
     "sourceUrl": "https://www.ycombinator.com/companies/careledger",
@@ -3284,8 +3316,7 @@
     "extra": {},
     "id": "yc-careledger",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "CareLedger helps companies save money on healthcare expenses by…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -3346,7 +3377,9 @@
     "id": "yc-stitch-health",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3399,6 +3432,9 @@
       "url": "https://www.ft.com/content/0006ae3f-7064-4aa6-98cd-8912f544acc5",
       "date": "2022-10-31"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vergelabs.com",
     "milestones": [
       {
         "kind": "trial",
@@ -3479,6 +3515,9 @@
       "url": "https://bodyport.com/2022/08/09/bodyport-receives-fda-clearance-for-the-bodyport-cardiac-scale-2/",
       "date": "2022-08-09"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@bodyport.com",
     "milestones": [
       {
         "kind": "trial",
@@ -3553,15 +3592,19 @@
     },
     "extra": {},
     "id": "yc-circle-medical",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "founded": 2015,
-    "openRoles": 3
+    "openRoles": 3,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "yc",
     "name": "zPREDICTA",
     "description": "zPREDICTA is developing organ-specific, physiologically-relevant 3D cell culture models providing a 1-to-1 reconstruction of human tissues.",
+    "oneLiner": "Patient-derived 3D tissue reconstruction models for preclinical…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/02c9913df4688a7af8c4ac4519928e3912a7a8d4.png",
     "website": "http://zpredicta.com",
     "sourceUrl": "https://www.ycombinator.com/companies/zpredicta",
@@ -3608,12 +3651,14 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2014,
-    "oneLiner": "Patient-derived 3D tissue reconstruction models for preclinical…",
     "latestNews": {
       "title": "Predictive Oncology Acquires zPREDICTA, Inc.",
       "url": "https://www.globenewswire.com/news-release/2021/12/01/2344122/37244/en/Predictive-Oncology-Acquires-zPREDICTA-Inc.html",
       "date": "2021-12-01"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "7sisters.ru"
   },
   {
     "source": "yc",
@@ -3733,6 +3778,7 @@
     "source": "yc",
     "name": "Klarismo",
     "description": "Klarismo turns your body into an interactive experience. Our software converts a user’s full body magnetic resonance scan (MRI) into a 3D virtual model of their body in the cloud.",
+    "oneLiner": "Klarismo turns your body into an interactive experience. We built a…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9b735035a5d3492fb1057eb5b35bd5b80ee018df.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/klarismo",
@@ -3779,8 +3825,7 @@
     "id": "yc-klarismo",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014,
-    "oneLiner": "Klarismo turns your body into an interactive experience. We built a…"
+    "founded": 2014
   },
   {
     "source": "yc",
@@ -3893,6 +3938,9 @@
     "alsoIn": [],
     "founded": 2016,
     "openRoles": 3,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@isonohealth.com",
     "wikidata": "Q43895716",
     "milestones": [
       {
@@ -4392,6 +4440,7 @@
     "source": "yc",
     "name": "Anchor Health",
     "description": "Anchor Health is a software, hardware, and operating solutions for distributed health care networks and providers.",
+    "oneLiner": "Modernizing home health care agencies with software, hardware, and…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://anchorhealth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/anchor-health",
@@ -4439,8 +4488,7 @@
     "extra": {},
     "id": "yc-anchor-health",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Modernizing home health care agencies with software, hardware, and…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -4658,12 +4706,13 @@
     "alsoIn": [],
     "founded": 2015,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "PhysioHealth",
     "description": "PhysioHealth is an enterprise health and wellness management platform that rewards your employees for living healthy and decreases your healthcare costs.",
+    "oneLiner": "An enterprise health benefits platform that rewards employees for…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.physioh.com",
     "sourceUrl": "https://www.ycombinator.com/companies/physiohealth",
@@ -4713,13 +4762,13 @@
     "extra": {},
     "id": "yc-physiohealth",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "An enterprise health benefits platform that rewards employees for…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Lygos",
     "description": "Lygos ultimately concluded through two strategic sales (DOD-funded organization, BioMADE and other strategic acquirers).",
+    "oneLiner": "Lygos (W16) built and commercialized sustainable, high-performance…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.lygos.com",
     "sourceUrl": "https://www.ycombinator.com/companies/lygos",
@@ -4775,7 +4824,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2011,
-    "oneLiner": "Lygos (W16) built and commercialized sustainable, high-performance…",
     "latestNews": {
       "title": "Lygos and Ginkgo Bioworks Announce Partnership to Optimize Production of Biobased Specialty Chemicals - Lygos",
       "url": "https://lygos.com/lygos-and-ginkgo-bioworks-announce-partnership-to-optimize-production-of-biobased-specialty-chemicals/",
@@ -4873,6 +4921,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2014,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@perlara.com",
     "milestones": [
       {
         "kind": "grant",
@@ -5106,6 +5157,7 @@
     "source": "yc",
     "name": "CareRev",
     "description": "CareRev is a technology platform empowering healthcare professionals to take control of their careers.",
+    "oneLiner": "Seamlessly connecting healthcare facilities and professionals through…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/065c0b2204b133ab1f8cc1cc930565f852af43b4.png",
     "website": "https://www.carerev.com",
     "sourceUrl": "https://www.ycombinator.com/companies/carerev",
@@ -5165,7 +5217,6 @@
     "alsoIn": [],
     "founded": 2015,
     "partner": "Jared Friedman",
-    "oneLiner": "Seamlessly connecting healthcare facilities and professionals through…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q122479082"
@@ -5271,6 +5322,7 @@
     "source": "yc",
     "name": "Shield Bio",
     "description": "Shield Bio is a precision medicine company with a",
+    "oneLiner": "Bringing 3rd generation, nanopore sequencing to healthcare to solve…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://shieldbio.com",
     "sourceUrl": "https://www.ycombinator.com/companies/shield-bio",
@@ -5318,8 +5370,7 @@
     "extra": {},
     "id": "yc-shield-bio",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Bringing 3rd generation, nanopore sequencing to healthcare to solve…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -5461,6 +5512,7 @@
     "source": "yc",
     "name": "Sage Care",
     "description": "Get care at home for mom or dad from trusted professionals in their neighbourhood.",
+    "oneLiner": "Get care at home for mom or dad from trusted professionals in their…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.getsagecare.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sage-care",
@@ -5501,8 +5553,7 @@
     "extra": {},
     "id": "yc-sage-care-getsagecare-com",
     "country": "Canada",
-    "alsoIn": [],
-    "oneLiner": "Get care at home for mom or dad from trusted professionals in their…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -5605,6 +5656,8 @@
     "id": "yc-synvivia",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "grant",
@@ -5662,7 +5715,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/athelas",
-      "twitter": "",
+      "twitter": "https://x.com/athelas",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/athelas",
       "github": "https://github.com/getathelas"
@@ -5678,6 +5731,8 @@
       "url": "https://www.youtube.com/watch?v=p9qa1IO0Jsw",
       "date": "2025-10-29"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "fda",
@@ -5743,7 +5798,9 @@
     "id": "yc-emote",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2016
+    "founded": 2016,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -5936,6 +5993,7 @@
     "source": "yc",
     "name": "BloomAPI",
     "description": "BloomAPI helps doctors share clinical data. BloomAPI simplifies how medical records are transferred.",
+    "oneLiner": "BloomAPI helps doctors share clinical data. Today most healthcare…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7f697734ebe385de9d01d90449a8595c6e8c1362.png",
     "website": "https://www.bloomtext.com",
     "sourceUrl": "https://www.ycombinator.com/companies/bloomapi",
@@ -5989,7 +6047,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "BloomAPI helps doctors share clinical data. Today most healthcare…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6139,6 +6196,7 @@
     "source": "yc",
     "name": "Clipboard",
     "description": "Every shift, Covered. We do this by connecting professionals with the workplaces that need amazing workers, helping people achieve financial stability for themselves and their families all across the U.S.",
+    "oneLiner": "Every shift, Covered.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2faf8d8d822c59f1eac78a6bce3d6ba75c760df7.png",
     "website": "https://www.clipboardworks.com/careers",
     "sourceUrl": "https://www.ycombinator.com/companies/clipboard",
@@ -6192,7 +6250,6 @@
     "alsoIn": [],
     "founded": 2016,
     "partner": "Garry Tan",
-    "oneLiner": "Every shift, Covered.",
     "openRoles": 32,
     "latestNews": {
       "title": "Clipboard Health, which matches health workers with facilities, raises $80M – TechCrunch",
@@ -6306,6 +6363,7 @@
     "source": "yc",
     "name": "Mednet",
     "description": "Mednet helps doctors answer their toughest clinical questions — blending AI, medical literature, and real-world physician expertise.",
+    "oneLiner": "Mednet helps doctors answer their toughest clinical questions —…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0f87063bea379185eb403bf77343185532b0b26a.png",
     "website": "https://www.themednet.org",
     "sourceUrl": "https://www.ycombinator.com/companies/mednet",
@@ -6364,7 +6422,6 @@
     "alsoIn": [],
     "founded": 2014,
     "partner": "Jared Friedman",
-    "oneLiner": "Mednet helps doctors answer their toughest clinical questions —…",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -6457,6 +6514,7 @@
     "source": "yc",
     "name": "AlemHealth",
     "description": "AlemHealth connects hospitals and diagnostic centres in emerging markets to a global network of diagnostic imaging services.",
+    "oneLiner": "AI Radiologist in a Box - We provide a vertically integrated AI…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/48fa317046a8258e93fd5a9fb962f92a1dd83daf.png",
     "website": "https://www.alemhealth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/alemhealth",
@@ -6509,7 +6567,6 @@
     "id": "yc-alemhealth",
     "country": "Singapore",
     "alsoIn": [],
-    "oneLiner": "AI Radiologist in a Box - We provide a vertically integrated AI…",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -6748,6 +6805,7 @@
     "source": "yc",
     "name": "Delee",
     "description": "Delee is a medical device company that developed a blood-testing device for early diagnosis of cancer and treatment monitoring through the isolation and analysis of the circulating tumor cells.",
+    "oneLiner": "Blood testing device for early diagnosis of cancer and treatment…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/badd1b077ec76be8053aae9a5daf9d6f1afd8d56.png",
     "website": "http://www.delee.bio",
     "sourceUrl": "https://www.ycombinator.com/companies/delee",
@@ -6810,7 +6868,6 @@
       "startx"
     ],
     "founded": 2017,
-    "oneLiner": "Blood testing device for early diagnosis of cancer and treatment…",
     "sameAs": [
       "startx-delee-corp"
     ],
@@ -7012,6 +7069,7 @@
     "source": "yc",
     "name": "Sigma Genetics",
     "description": "Sigma Genetics develops devices that can deliver DNA, RNA, and other charged molecules into cells by using magnetic fields.",
+    "oneLiner": "Sigma Genetics is a biotechnology company that is building…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3d163f0758d535d9b800f2a88bdefffc73c5bbe2.png",
     "website": "http://www.sigmagenetics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sigma-genetics",
@@ -7073,7 +7131,6 @@
     "id": "yc-sigma-genetics",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Sigma Genetics is a biotechnology company that is building…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -7458,6 +7515,7 @@
     "source": "yc",
     "name": "Caelum Health",
     "description": "Caelum Health is replacing drugs with software. Caelum Health treats chronic digestive diseases with digital therapeutics.",
+    "oneLiner": "Caelum Health is replacing drugs with software. We use behavioral…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://caelumhealth.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/caelum-health",
@@ -7505,8 +7563,7 @@
     "extra": {},
     "id": "yc-caelum-health",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Caelum Health is replacing drugs with software. We use behavioral…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -7965,6 +8022,7 @@
     "source": "yc",
     "name": "Cambridge Cancer Genomics",
     "description": "We build the software to enable data-driven precision oncology and systematically develop data-driven biomarkers indicative of treatment response.",
+    "oneLiner": "CCG.ai empowers clinicians to make personalised treatment strategies…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/53b0518d38ef7cc187360951dee976ad809db1d9.png",
     "website": "http://ccg.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/cambridge-cancer-genomics",
@@ -8023,7 +8081,6 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "CCG.ai empowers clinicians to make personalised treatment strategies…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q64027570"
@@ -8032,6 +8089,7 @@
     "source": "yc",
     "name": "Modern Fertility",
     "description": "We're a women’s health company making personalized reproductive health information more accessible, earlier in life.",
+    "oneLiner": "At-home fertility test for women who aren't ready for kids right now…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b80c9ee16644141e27cf06459324dccdc7fd94bf.png",
     "website": "https://www.modernfertility.com",
     "sourceUrl": "https://www.ycombinator.com/companies/modern-fertility",
@@ -8085,7 +8143,6 @@
     "acquirer": "Ro",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "At-home fertility test for women who aren't ready for kids right now…",
     "latestNews": {
       "title": "Health Care Start-Up Ro to Acquire Modern Fertility - The New York Times",
       "url": "https://www.nytimes.com/2021/05/19/business/modern-fertility-ro-roman.html",
@@ -8637,6 +8694,7 @@
     "source": "yc",
     "name": "onederful",
     "description": "Dental Insurance API. Onederful is an API for dental insurance.",
+    "oneLiner": "Dental Insurance API",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/415f38a87a17fc0cfa4d081aff6eac5f9f09d510.png",
     "website": "http://www.onederful.co",
     "sourceUrl": "https://www.ycombinator.com/companies/onederful",
@@ -8681,12 +8739,14 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "Dental Insurance API",
     "latestNews": {
       "title": "Vyne Dental Acquires Dental Plan Eligibility Software Maker Onederful",
       "url": "https://www.prnewswire.com/news-releases/vyne-dental-acquires-dental-plan-eligibility-software-maker-onederful-301443979.html",
       "date": "2021-12-14"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vynedental.com"
   },
   {
     "source": "yc",
@@ -8777,7 +8837,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tradewind-bioscience",
       "twitter": "https://x.com/tradewindbio",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/tradewind-bioscience"
@@ -8786,7 +8846,9 @@
     "id": "yc-tradewind-bioscience",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -8908,6 +8970,9 @@
       "url": "https://techcrunch.com/2022/07/19/persephone-puts-poop-to-work-to-explore-and-heal-your-gut-microbiome/",
       "date": "2022-07-19"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "persephone.bio",
     "milestones": [
       {
         "kind": "trial",
@@ -9050,6 +9115,7 @@
     "source": "yc",
     "name": "Dear Brightly",
     "description": "Dear Brightly offers prescription skin products online.",
+    "oneLiner": "Dear Brightly makes personalized prescription skincare products,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c32d165d91cfa6f986d3b77764a91c313b23744b.png",
     "website": "https://www.dearbrightly.com",
     "sourceUrl": "https://www.ycombinator.com/companies/dear-brightly",
@@ -9103,7 +9169,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
-    "oneLiner": "Dear Brightly makes personalized prescription skincare products,…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -9292,7 +9359,9 @@
     "id": "yc-psylaris",
     "country": "Netherlands",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -9357,7 +9426,9 @@
       "title": "YC-backed Pelago, a virtual clinic for addiction treatment, raises $58M Series C | TechCrunch",
       "url": "https://techcrunch.com/2024/03/28/yc-backed-pelago-a-virtual-clinic-for-addiction-treatment-raises-58m-series-c/",
       "date": "2024-03-28"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -9429,7 +9500,10 @@
       "title": "Memora Health nabs $30M to scale up complex care management solution",
       "url": "https://www.fiercehealthcare.com/health-tech/memora-health-nabs-30m-scale-complex-care-management-solution",
       "date": "2023-04-20"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@memorahealth.com"
   },
   {
     "source": "yc",
@@ -9606,7 +9680,9 @@
     "id": "yc-archform",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -9807,11 +9883,11 @@
     "extra": {},
     "id": "yc-tarjimly-acquired",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2017,
     "acquirer": "CLEAR Global",
     "acquiredYear": 2025,
     "acquiredSource": "https://www.ycombinator.com/companies/tarjimly-acquired",
+    "alsoIn": [],
+    "founded": 2017,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10091,9 +10167,14 @@
     "extra": {},
     "id": "yc-curebase",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
     "founded": 2017,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "startx-curebase"
+    ],
     "latestNews": {
       "title": "Meet Two New Additions to the Curebase Advisory Team | Curebase News",
       "url": "https://www.curebase.ai/resources/news/meet-two-new-additions-to-the-curebase-advisory-team",
@@ -10155,6 +10236,7 @@
     "source": "yc",
     "name": "C16 Biosciences",
     "description": "C16 Biosciences is decarbonizing consumer products supply chains by producing next-generation ingredients.",
+    "oneLiner": "Next-gen ingredients to decarbonize consumer products, starting w/…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c1ec14e5944503b574c2783312bcb19bad730fc.png",
     "website": "https://www.c16bio.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/c16-biosciences",
@@ -10214,7 +10296,6 @@
       "plugandplay"
     ],
     "founded": 2018,
-    "oneLiner": "Next-gen ingredients to decarbonize consumer products, starting w/…",
     "sameAs": [
       "plugandplay-c16-biosciences"
     ],
@@ -10591,6 +10672,7 @@
     "source": "yc",
     "name": "Rebellyous Foods",
     "description": "Rebellyous Foods is a food manufacturing technology and production company defined solely to catapult meat alternative production toward price parity with animal-based meat.",
+    "oneLiner": "Rebellyous Foods is a food manufacturing technology and production…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fa274e976e92095b797b9e82efa82ff1863ea237.png",
     "website": "https://rebellyous.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/rebellyous-foods",
@@ -10641,7 +10723,6 @@
     "alsoIn": [],
     "founded": 2017,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Rebellyous Foods is a food manufacturing technology and production…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -11279,6 +11360,7 @@
     "source": "yc",
     "name": "HeyDoctor",
     "description": "We are a team of doctors, developers, lawyers, designers, and more working to try to fix it.",
+    "oneLiner": "HeyDoctor provides online primary care (like refilling birth control,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c51a4292c8ee46fff30d7035682e6a1c5761f58d.png",
     "website": "https://heydoctor.com",
     "sourceUrl": "https://www.ycombinator.com/companies/heydoctor",
@@ -11331,8 +11413,7 @@
     "extra": {},
     "id": "yc-heydoctor",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "HeyDoctor provides online primary care (like refilling birth control,…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -11787,6 +11868,7 @@
     "source": "yc",
     "name": "dNovo",
     "description": "The cure for hair loss. At dNovo, we are curing hair loss by creating new hair, de novo.",
+    "oneLiner": "The cure for hair loss.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/22ea7b2ff1e1af9ded028f1c3a9d1ad91f17021f.png",
     "website": "http://dnovobio.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/dnovo",
@@ -11831,12 +11913,14 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
-    "oneLiner": "The cure for hair loss.",
     "latestNews": {
       "title": "Hope for your hairline may be coming as biotech startups try to reverse balding | Fortune",
       "url": "https://fortune.com/2022/01/18/hope-for-your-hairline-may-be-coming-as-biotech-startups-try-to-reverse-balding/",
       "date": "2022-02-07"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "founders@dnovobio.com"
   },
   {
     "source": "yc",
@@ -11897,6 +11981,7 @@
     "source": "yc",
     "name": "Perception Biosystems",
     "description": "Perception Biosystems is democratizing gene therapy through lab automation.",
+    "oneLiner": "Democratizing gene therapy by reinventing its manufacturing and…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6725a216e652408a9448418d0067920052e512a2.png",
     "website": "https://www.perception.bio",
     "sourceUrl": "https://www.ycombinator.com/companies/perception-biosystems",
@@ -11943,8 +12028,7 @@
     "extra": {},
     "id": "yc-perception-biosystems",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Democratizing gene therapy by reinventing its manufacturing and…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -12062,7 +12146,10 @@
     "founded": 2018,
     "sameAs": [
       "startx-dorian-therapeutics"
-    ]
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "altoslabs.com"
   },
   {
     "source": "yc",
@@ -12477,7 +12564,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/centaur-labs",
-      "twitter": "",
+      "twitter": "https://x.com/centaurlabs",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12491,12 +12578,15 @@
       "title": "Gamifying medical data labeling to advance AI | MIT News | Massachusetts Institute of Technology",
       "url": "https://news.mit.edu/2023/gamifying-medical-data-labeling-ai-0628",
       "date": "2023-06-28"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "BrainKey",
     "description": "Brain Longevity. BrainKey is an AI-driven digital healthcare company with a mission to create a world free from dementia.",
+    "oneLiner": "Brain Longevity",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37ef137c0b25704bcbf6c8a2e9e8910944567fe6.png",
     "website": "https://www.brainkey.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/brainkey",
@@ -12549,7 +12639,6 @@
       "startx"
     ],
     "founded": 2018,
-    "oneLiner": "Brain Longevity",
     "sameAs": [
       "startx-brainkey"
     ],
@@ -12565,6 +12654,7 @@
     "source": "yc",
     "name": "MedCrypt",
     "description": "MedCrypt has developed a security toolkit that allows medical device developers to focus on diagnosing and treating disease, while ensuring their devices comply with security regulations and best practices.",
+    "oneLiner": "MedCrypt gives medical device vendors cybersecurity features in a few…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f83d9fea6258d4ade4828219ac97951e9aabc969.png",
     "website": "https://www.medcrypt.co",
     "sourceUrl": "https://www.ycombinator.com/companies/medcrypt",
@@ -12616,7 +12706,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
-    "oneLiner": "MedCrypt gives medical device vendors cybersecurity features in a few…",
     "latestNews": {
       "title": "MedCrypt lands $25M injection to secure vulnerable medical devices • TechCrunch",
       "url": "https://techcrunch.com/2022/11/01/medcrypt-security-medical-device/",
@@ -13128,6 +13217,7 @@
     "source": "yc",
     "name": "PNOĒ",
     "description": "PNOĒ changed that through the first easy-to-use clinical-grade breath analysis device, proprietary software package, and dedicated metabolic expert support.",
+    "oneLiner": "Enabling health professionals to prescribe clinical-grade wellness…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/pnoe",
@@ -13182,7 +13272,6 @@
     "alsoIn": [],
     "founded": 2016,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Enabling health professionals to prescribe clinical-grade wellness…",
     "openRoles": 1
   },
   {
@@ -13854,6 +13943,7 @@
     "source": "yc",
     "name": "YourChoice Therapeutics",
     "description": "YourChoice Therapeutics is revolutionizing the global contraceptive market.",
+    "oneLiner": "YourChoice therapeutics is revolutionizing the contraceptive market…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5ee153812f550aed3a1d617decff16839415814f.png",
     "website": "http://ychoicetx.com",
     "sourceUrl": "https://www.ycombinator.com/companies/yourchoice-therapeutics",
@@ -13903,7 +13993,6 @@
     "id": "yc-yourchoice-therapeutics",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "YourChoice therapeutics is revolutionizing the contraceptive market…",
     "latestNews": {
       "title": "YourChoice’s non-hormonal male birth control is safe so far",
       "url": "https://www.fiercebiotech.com/research/no-hormones-no-problem-yourchoices-first-its-kind-male-birth-control-safe-men-so-far",
@@ -14051,6 +14140,7 @@
     "source": "yc",
     "name": "Apero Health",
     "description": "Modern medical billing. We help healthcare companies run their practices.",
+    "oneLiner": "Modern medical billing",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/705e0de4ecaf64fd045e93d2a914d7e5c725f2a9.png",
     "website": "https://www.aperohealth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/apero-health",
@@ -14108,7 +14198,6 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Garry Tan",
-    "oneLiner": "Modern medical billing",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -14417,12 +14506,12 @@
     "extra": {},
     "id": "yc-voyage-biomedical",
     "country": "United States",
+    "acquirer": "Penumbra",
+    "acquiredSource": "https://www.ycombinator.com/companies/voyage-biomedical",
     "alsoIn": [
       "cdl"
     ],
     "founded": 2018,
-    "acquirer": "Penumbra",
-    "acquiredSource": "https://www.ycombinator.com/companies/voyage-biomedical",
     "sameAs": [
       "cdl-voyage-biomedical"
     ]
@@ -15111,6 +15200,7 @@
     "source": "yc",
     "name": "Arpeggio Bio",
     "description": "Arpeggio Bio is a pioneering pharmaceutical company that develops drugs targeting transcription factors using AI and high-throughput RNA-sequencing.",
+    "oneLiner": "Arpeggio Bio develops drugs targeting transcription factors using AI…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/254b79d146cf6fc4b70498fed074d6743d577e13.png",
     "website": "http://www.arpeggiobio.com",
     "sourceUrl": "https://www.ycombinator.com/companies/arpeggio-bio",
@@ -15158,13 +15248,13 @@
     "id": "yc-arpeggio-bio",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2018,
-    "oneLiner": "Arpeggio Bio develops drugs targeting transcription factors using AI…"
+    "founded": 2018
   },
   {
     "source": "yc",
     "name": "Kern Systems",
     "description": "Using DNA to store data. We are pioneering new approaches to synthesizing DNA for data storage with enzymes and custom digital codecs.",
+    "oneLiner": "Using DNA to store data.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/960f475f7529b916c176fbf83565873d60242a91.png",
     "website": "https://www.kernsystems.com",
     "sourceUrl": "https://www.ycombinator.com/companies/kern-systems",
@@ -15211,7 +15301,6 @@
     "id": "yc-kern-systems",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Using DNA to store data.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -15720,6 +15809,7 @@
     "source": "yc",
     "name": "Volumetric",
     "description": "Volumetric is a recognized world leader in building living multicellular tissues, with a focus on replicating discrete functions of the human body for basic mechanistic biology, laboratory testing and screening, and drug development.",
+    "oneLiner": "Volumetric builds living multicellular tissues with a focus on the…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://volumetricbio.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/volumetric",
@@ -15773,7 +15863,6 @@
     "country": "United States",
     "acquirer": "3D Systems",
     "alsoIn": [],
-    "oneLiner": "Volumetric builds living multicellular tissues with a focus on the…",
     "latestNews": {
       "title": "3D Systems to expand bioprinting program after buying Volumetric Biotechnologies for $400M - 3D Printing Industry",
       "url": "https://3dprintingindustry.com/news/3d-systems-to-expand-bioprinting-program-after-buying-volumetric-biotechnologies-for-400m-198608/",
@@ -16989,7 +17078,8 @@
   {
     "source": "yc",
     "name": "PostEra",
-    "description": "PostEra is building an AI-first biotech. We use Proton, our AI platform for medicinal chemistry, to discover and develop new medicines for patients.",
+    "description": "PostEra is building an AI-first biotech. PostEra is building a modern 21st century biopharma.",
+    "oneLiner": "PostEra is building an AI-first biotech. We use Proton, our AI…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6f01f8ef89abde929fff3e9924c177906b679828.png",
     "website": "https://postera.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/postera",
@@ -17049,7 +17139,6 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Jared Friedman",
-    "oneLiner": "PostEra is building an AI-first biotech. We use Proton, our AI…",
     "latestNews": {
       "title": "Pfizer extends AI drug discovery pact with PostEra, adding ADCs to deal",
       "url": "https://endpts.com/pfizer-extends-ai-drug-discovery-pact-with-postera-adding-adcs-to-deal/",
@@ -17373,6 +17462,7 @@
     "source": "yc",
     "name": "Breathe Well-being",
     "description": "Breathe Well-being helps people prevent or manage chronic lifestyle diseases by losing weight through its digital therapeutics program (weight-loss clinic in a cloud, think Noom for India).",
+    "oneLiner": "A digital well-being program to help people prevent or manage chronic…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/926cbc556ca37dc16d59342ee434e8dcc1d391b4.png",
     "website": "http://www.breathewellbeing.in",
     "sourceUrl": "https://www.ycombinator.com/companies/breathe-well-being",
@@ -17430,7 +17520,6 @@
     "id": "yc-breathe-well-being",
     "country": "India",
     "alsoIn": [],
-    "oneLiner": "A digital well-being program to help people prevent or manage chronic…",
     "latestNews": {
       "title": "This Y Combinator-backed healthcare startup aims to help prevent and reverse Type 2 diabetes",
       "url": "https://yourstory.com/2021/10/y-combinator-healthcare-startup-breathe-well-being-diabetes/amp",
@@ -17738,10 +17827,10 @@
     "extra": {},
     "id": "yc-sayana",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2018,
     "acquirer": "Headspace Health",
     "acquiredSource": "https://www.ycombinator.com/companies/sayana",
+    "alsoIn": [],
+    "founded": 2018,
     "latestNews": {
       "title": "Headspace Health acquires AI-powered mental health and wellness company Sayana – TechCrunch",
       "url": "https://techcrunch.com/2022/01/12/headspace-health-acquires-ai-powered-mental-health-and-wellness-company-sayana/",
@@ -17936,6 +18025,7 @@
     "source": "yc",
     "name": "Equator Therapeutics",
     "description": "We are developing a drug to increase metabolism and burn calories without exercise.",
+    "oneLiner": "We are developing a drug to burn calories and increase metabolism…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2c3115ee7654ff0be36a7d764f8dd7f98b178d2e.png",
     "website": "https://equatortherapeutics.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/equator-therapeutics",
@@ -17990,7 +18080,6 @@
     "id": "yc-equator-therapeutics",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We are developing a drug to burn calories and increase metabolism…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "milestones": [
@@ -18016,6 +18105,7 @@
     "source": "yc",
     "name": "Menten AI",
     "description": "Menten AI designs protein drugs and enzymes using quantum computing and machine learning.",
+    "oneLiner": "Menten AI designs peptide and protein therapeutics using quantum…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/43efdb0c86614e744393f6e6d327d93e3d19486e.png",
     "website": "http://menten.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/menten-ai",
@@ -18074,7 +18164,6 @@
     "alsoIn": [
       "cdl"
     ],
-    "oneLiner": "Menten AI designs peptide and protein therapeutics using quantum…",
     "sameAs": [
       "cdl-menten"
     ],
@@ -18604,7 +18693,10 @@
       "title": "Known Medicine is using machine learning to cure cancer",
       "url": "https://www.utahbusiness.com/known-medicine-is-using-machine-learning-to-cure-cancer/",
       "date": "2023-03-28"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@knownmed.com"
   },
   {
     "source": "yc",
@@ -18682,6 +18774,8 @@
       "url": "https://www.bloomberg.com/news/articles/2025-03-27/lilly-expands-digital-health-site-to-include-alzheimer-s-disease",
       "date": "2025-03-26"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "grant",
@@ -18889,7 +18983,10 @@
       "title": "CoreCare and Creative Solutions in Healthcare Launch Pre-Admit, the First AI-Powered Solution to Evaluate SNF Referrals in Under a Minute",
       "url": "https://finance.yahoo.com/news/corecare-creative-solutions-healthcare-launch-170700013.html",
       "date": "2025-04-27"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@corecare.ai"
   },
   {
     "source": "yc",
@@ -18953,7 +19050,9 @@
       "title": "Lucia Huang: Destigmatizing Mental Health - UCSF Rosenman Institute",
       "url": "https://rosenmaninstitute.org/podcasts/lucia-huang-escaping-the-train-tracks/",
       "date": "2023-01-31"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -19078,6 +19177,7 @@
     "source": "yc",
     "name": "Vitable Health",
     "description": "We are a team of engineers, clinicians, and operators rethinking healthcare for startups and and SMB's. We make it simple for startups to offer ICHRA with built in direct primary care, including free virtual visits, over 1,000 prescriptions, and 40+ lab tests.",
+    "oneLiner": "Affordable care via ICHRA and primary care with visits, meds, labs…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6a49208a47123d840f5ecfa9005f670137f18e98.png",
     "website": "https://vitablehealth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/vitable-health",
@@ -19125,13 +19225,14 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Aaron Epstein",
-    "oneLiner": "Affordable care via ICHRA and primary care with visits, meds, labs…",
     "openRoles": 2,
     "latestNews": {
       "title": "Here's the Pitch Deck Startup Vitable Health Used to Raise $16 Million - Business Insider",
       "url": "https://www.businessinsider.com/pitch-deck-vitable-health-raise-16-million-2024-7",
       "date": "2024-07-19"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -19269,6 +19370,8 @@
       "url": "https://www.foodnavigator-usa.com/Article/2021/10/05/Kingdom-Supercultures-raises-25m-to-expand-Non-GMO-suite-of-microbes-to-unlock-new-flavors-textures-and-functionalities-in-food-beverage",
       "date": "2021-10-05"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "trial",
@@ -19308,6 +19411,7 @@
     "source": "yc",
     "name": "Liyfe",
     "description": "Liyfe remote symptom management platform utilizes Artificial Intelligence (AI) to automate oncology nurse triage pathways and high-risk patient detection.",
+    "oneLiner": "Digital Nurse to Automate Symptom Assessment and Risk…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/77bd0bcda1ec82be3903a0e749713dba6f55a076.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/liyfe",
@@ -19352,8 +19456,7 @@
     "id": "yc-liyfe",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2020,
-    "oneLiner": "Digital Nurse to Automate Symptom Assessment and Risk…"
+    "founded": 2020
   },
   {
     "source": "yc",
@@ -19544,6 +19647,7 @@
     "source": "yc",
     "name": "Pardes Biosciences",
     "description": "We break viruses. We make oral drugs to treat and prevent viral infections - like COVID-19.",
+    "oneLiner": "We break viruses",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7a90b132bd3ef57761690e68c3355e7471e2abf7.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/pardes-bio",
@@ -19590,7 +19694,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
-    "oneLiner": "We break viruses",
     "latestNews": {
       "title": "Pardes Biosciences nets $199 million in COVID-19 pill race - Los Angeles Times",
       "url": "https://www.latimes.com/business/story/2021-12-28/carlsbads-pardes-biosciences-nets-199m-in-spac-deal-to-keep-pace-in-the-covid-19-pill-race",
@@ -19652,11 +19755,11 @@
     "extra": {},
     "id": "yc-lume-uselume-com",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2019,
     "acquirer": "Vivian Health",
     "acquiredYear": 2022,
-    "acquiredSource": "https://www.ycombinator.com/companies/lume"
+    "acquiredSource": "https://www.ycombinator.com/companies/lume",
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "source": "yc",
@@ -19937,7 +20040,10 @@
     "id": "yc-rarebird",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2020
+    "founded": 2020,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "drinkneucaff.com"
   },
   {
     "source": "yc",
@@ -20078,6 +20184,7 @@
     "source": "yc",
     "name": "Gilgamesh Pharmaceuticals",
     "description": "We have a disciplined focus on developing innovative new chemical entities (NCEs) leveraging a unique combination of medicinal chemistry, intellectual property strategy, neuroscience & neurobiology, and drug development expertise.",
+    "oneLiner": "Gilgamesh Pharmaceuticals, a Clinical stage biotechnology company…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/22862a35e633350fc6345c3ab3f594a54629f1b2.png",
     "website": "https://www.gilgameshpharmaceutical.com",
     "sourceUrl": "https://www.ycombinator.com/companies/gilgamesh-pharmaceuticals",
@@ -20139,7 +20246,6 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Jared Friedman",
-    "oneLiner": "Gilgamesh Pharmaceuticals, a Clinical stage biotechnology company…",
     "latestNews": {
       "title": "AbbVie inks $1.2B deal to buy Gilgamesh's psychedelic program",
       "url": "https://www.fiercebiotech.com/biotech/abbvie-tunes-gilgameshs-story-inking-12b-deal-psychedelic-program",
@@ -20275,7 +20381,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sernabio",
-      "twitter": "",
+      "twitter": "https://x.com/serna_bio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -20284,7 +20390,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -20340,7 +20448,9 @@
     "id": "yc-trestle-biotherapeutics",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2020
+    "founded": 2020,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -20463,7 +20573,9 @@
       "title": "Microsoft leads MedMe’s $3.4 million CAD seed round to help pharmacies expand beyond retail | BetaKit",
       "url": "https://betakit.com/microsoft-leads-medmes-3-4-million-cad-seed-round-to-help-pharmacies-expand-beyond-retail/",
       "date": "2022-03-17"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -20510,7 +20622,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lionpose",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -20519,7 +20631,9 @@
     "id": "yc-lion-pose",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2021
+    "founded": 2021,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -20656,7 +20770,9 @@
       "title": "Nourish raises $100M, plans to expand care model with physicians",
       "url": "https://www.fiercehealthcare.com/finance/nourish-raises-100m-plans-expand-care-model-physicians",
       "date": "2026-05-19"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -20785,7 +20901,9 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2019,
-    "partner": "Nicolas Dessaigne"
+    "partner": "Nicolas Dessaigne",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -20854,7 +20972,9 @@
       "title": "How Wyndly Grew an Allergy Business on Reddit and YouTube",
       "url": "https://www.inc.com/ali-donaldson/wyndly-health-multimillion-dollar-allergy-business-reddit-youtube/91220299",
       "date": "2025-08-12"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -21935,7 +22055,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/inpharmd",
       "twitter": "https://x.com/inpharmd",
       "facebook": "https://www.facebook.com/inpharmd",
       "crunchbase": ""
@@ -21950,7 +22070,9 @@
       "title": "Exclusive: InpharmD seeds $6M for on-demand drug info",
       "url": "https://inpharmd.com/blogs/exclusive-inpharmd-seeds-6m-for-on-demand-drug-info",
       "date": "2023-12-11"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -22083,7 +22205,9 @@
       "title": "Phoenix secures equity funding from Valspring, venture debt from CIBC for prescription drug service geared to men | BetaKit",
       "url": "https://betakit.com/phoenix-secures-equity-funding-from-valspring-venture-debt-from-cibc-for-prescription-drug-service-geared-to-men/",
       "date": "2025-03-13"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -23350,6 +23474,7 @@
     "source": "yc",
     "name": "Legion Health",
     "description": "Legion Health is building autonomous medical care, starting with psychiatry.",
+    "oneLiner": "Autonomous medical care",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d3ae3f109ad60ca8a6a5c6055ffa946a4d30cd38.png",
     "website": "https://legionhealth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/legion-health",
@@ -23414,7 +23539,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Garry Tan",
-    "oneLiner": "Autonomous medical care",
     "openRoles": 154,
     "latestNews": {
       "title": "Legion Health raises $17M Series A for insurer-covered virtual psychiatry",
@@ -23976,7 +24100,9 @@
       "title": "Accelerating Organoid Adoption Set to Transform Cancer Drugs",
       "url": "https://www.genengnews.com/topics/drug-discovery/accelerating-organoid-adoption-set-to-transform-cancer-drugs/",
       "date": "2026-04-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -24128,6 +24254,7 @@
     "source": "yc",
     "name": "V-Flow Medical",
     "description": "V-Flow medical has developed a trio of products that target the root cause of chronic pelvic pain, allowing millions of women to avoid opioid use and restart living a normal, pain free life.",
+    "oneLiner": "Transforming the lives of millions of women suffering from chronic…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a4a2e2f2139d9baa80f30d05c72feb1978ae5906.png",
     "website": "https://www.vflowmedicalinc.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/v-flow-medical-inc",
@@ -24197,8 +24324,7 @@
     "id": "yc-v-flow-medical",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2019,
-    "oneLiner": "Transforming the lives of millions of women suffering from chronic…"
+    "founded": 2019
   },
   {
     "source": "yc",
@@ -26188,6 +26314,7 @@
     "source": "yc",
     "name": "Genomelink",
     "description": "Genomelink is a DNA App Store.",
+    "oneLiner": "DNA App Store",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/61c755cb25ac9262366c90a49a285fcd2783647e.png",
     "website": "https://genomelink.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/genomelink",
@@ -26247,7 +26374,6 @@
     ],
     "founded": 2017,
     "partner": "Jared Friedman",
-    "oneLiner": "DNA App Store",
     "sameAs": [
       "500-awakens",
       "startx-genomelink",
@@ -27954,6 +28080,7 @@
     "source": "yc",
     "name": "Mederva",
     "description": "Longevity for the 99%. Mederva is bringing AI-enabled healthspan care to primary care.",
+    "oneLiner": "Longevity for the 99%.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1beab1ed6c93966e61bb46b319be09173e8b5be0.png",
     "website": "https://medervahealth.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/mederva",
@@ -28011,7 +28138,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "oneLiner": "Longevity for the 99%.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -28356,6 +28482,7 @@
     "source": "yc",
     "name": "Selia",
     "description": "Selia Connects individuals and certified psychologists and psychiatrists with an online platform for one-on-one therapy delivered via video call.",
+    "oneLiner": "Selia is an online platform connecting individuals with top-quality…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0bf48f1a543251dca694dfed07e03b9fc49d3474.png",
     "website": "https://www.selia.co",
     "sourceUrl": "https://www.ycombinator.com/companies/selia",
@@ -28406,7 +28533,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "oneLiner": "Selia is an online platform connecting individuals with top-quality…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q142197233"
@@ -29685,6 +29811,7 @@
     "source": "yc",
     "name": "LunaJoy Health",
     "description": "We integrate intelligent automation with specialized clinical services to deliver scalable, life-stage-specific care—from adolescence to pregnancy, postpartum, infertility, miscarriage, perimenopause, and aging.",
+    "oneLiner": "AI-powered scalable infrastructure + mental health services, starting…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/759f8f57cd9cb1f3fd5e256bd1b9d89778775581.png",
     "website": "http://HelloLunaJoy.com",
     "sourceUrl": "https://www.ycombinator.com/companies/lunajoy-health",
@@ -29741,7 +29868,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
-    "oneLiner": "AI-powered scalable infrastructure + mental health services, starting…",
     "openRoles": 3,
     "latestNews": {
       "title": "LunaJoy Health Adds $4.2M in Funding; Launches ‘LunaCare’ for Women’s Mental Health",
@@ -31013,6 +31139,9 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@eugittx.com",
     "milestones": [
       {
         "kind": "grant",
@@ -31139,6 +31268,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "grant",
@@ -31245,6 +31376,7 @@
     "source": "yc",
     "name": "Dr. Treat",
     "description": "“One Medical for pets.”. Dr. Treat is a tech enabled modern veterinary care company offering virtual and in-clinic services to pet parents.",
+    "oneLiner": "“One Medical for pets.”",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d32db90d7196c1ce3567ce75271b6314a38a8b22.png",
     "website": "https://www.drtreat.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/dr-treat",
@@ -31311,7 +31443,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Jared Friedman",
-    "oneLiner": "“One Medical for pets.”",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "drtreat.co"
@@ -32293,6 +32424,7 @@
     "source": "yc",
     "name": "Lavo Life Sciences",
     "description": "AI for drug formulation. Lavo Life Sciences runs simulations of drug molecules on computers.",
+    "oneLiner": "AI for drug formulation",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/590ccfba5d4f0f97ed00fd962f2fdea307dbea2f.png",
     "website": "https://www.lavo.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/lavo-life-sciences",
@@ -32356,7 +32488,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "oneLiner": "AI for drug formulation",
     "countryVia": "grant",
     "milestones": [
       {
@@ -32583,7 +32714,9 @@
     "founded": 2022,
     "sameAs": [
       "cdl-guardian-bio"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -32706,7 +32839,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@miracleml.com"
   },
   {
     "source": "yc",
@@ -33044,6 +33180,7 @@
     "source": "yc",
     "name": "Scanbase",
     "description": "Scanbase makes it easy for medical companies to convert photos of rapid diagnostic tests into results.",
+    "oneLiner": "The API for Diagnostic Test Analysis (COVID-19, FLU, RSV, STD,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c9177f461ffabba1796fab772ec9f376ad91bf4e.png",
     "website": "https://www.scanbase.com",
     "sourceUrl": "https://www.ycombinator.com/companies/scanbase",
@@ -33103,7 +33240,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Tom Blomfield",
-    "oneLiner": "The API for Diagnostic Test Analysis (COVID-19, FLU, RSV, STD,…",
     "latestNews": {
       "title": "Y Combinator’s Most Recent Winter 2023 Batch Shows A Shift To AI, DevTools And B2B",
       "url": "https://news.crunchbase.com/venture/y-combinator-winter-2023-shift-ai-devtools-b2b/",
@@ -35283,6 +35419,7 @@
     "source": "yc",
     "name": "Fortuna Health",
     "description": "TurboTax for Medicaid. Our platform creates value as the middleware layer for the $800B Medicaid ecosystem.",
+    "oneLiner": "TurboTax for Medicaid",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d0f365057ccae10a0cfaf730387d65ea55aede28.png",
     "website": "https://fortunahealth.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/fortuna-health",
@@ -35343,7 +35480,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Garry Tan",
-    "oneLiner": "TurboTax for Medicaid",
     "openRoles": 3,
     "latestNews": {
       "title": "Exclusive: Medicaid navigator Fortuna Health inks $4M seed joined by John Legend",
@@ -36368,6 +36504,7 @@
     "source": "yc",
     "name": "RadMate AI",
     "description": "We’re building the AI copilot for radiologists, powered by a foundational model for medical imaging.",
+    "oneLiner": "Copilot for radiologists",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3c98f937de28a21f554069f7c5f1175449869819.png",
     "website": "https://www.radmate.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/radmate-ai",
@@ -36426,8 +36563,7 @@
     "id": "yc-radmate-ai",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2023,
-    "oneLiner": "Copilot for radiologists"
+    "founded": 2023
   },
   {
     "source": "yc",
@@ -36801,6 +36937,7 @@
     "source": "yc",
     "name": "Mango Health",
     "description": "AI Therapy for OCD. Mango Health is building the market-leading AI Guide for OCD.",
+    "oneLiner": "AI Therapy for OCD",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e7bf41149065e310ebb8e2e20ade6302ae5d9a50.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/mango-health",
@@ -36854,8 +36991,7 @@
     "id": "yc-mango-health",
     "country": "",
     "alsoIn": [],
-    "founded": 2023,
-    "oneLiner": "AI Therapy for OCD"
+    "founded": 2023
   },
   {
     "source": "yc",
@@ -37270,6 +37406,7 @@
     "source": "yc",
     "name": "Attunement",
     "description": "Attunement extracts, reconciles, and structures behavioral health records from any source, giving operators, clinicians, and AI systems a single, accurate picture of the patient.",
+    "oneLiner": "Attunement turns fragmented behavioral health records into structured…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/167203f3b5d690947159f8db21fd55fc9e145e72.png",
     "website": "http://attunement.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/attunement",
@@ -37318,7 +37455,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "oneLiner": "Attunement turns fragmented behavioral health records into structured…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "attunementclinical.com"
@@ -37447,7 +37583,9 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Jared Friedman",
-    "openRoles": 9
+    "openRoles": 9,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -37646,6 +37784,8 @@
       "url": "https://tech.eu/2026/03/19/parallel-raises-20m-to-scale-ai-solutions-for-hospital-administration/",
       "date": "2026-03-18"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-03-19",
@@ -37738,7 +37878,9 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2024,
-    "partner": "Tom Blomfield"
+    "partner": "Tom Blomfield",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -37855,6 +37997,7 @@
     "source": "yc",
     "name": "Opencall",
     "description": "Practice admin run by AI. OpenCall makes medical practices more profitable and enables owners and operators of their rollups to hit their KPIs.",
+    "oneLiner": "Practice admin run by AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/41e58d6b3e2399554a397da9ec33195fe091ac9e.png",
     "website": "https://opencall.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/opencall",
@@ -37916,7 +38059,6 @@
     "country": "",
     "alsoIn": [],
     "founded": 2022,
-    "oneLiner": "Practice admin run by AI",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -37989,6 +38131,7 @@
     "source": "yc",
     "name": "Ligo Biosciences",
     "description": "Enzyme design models. We are building the next generation of deep-learning models for enzyme design to slash the cost of chemical manufacturing.",
+    "oneLiner": "Enzyme design models.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bd381079ddb420940e9b57512009e6b5bc73e27a.png",
     "website": "https://www.ligo.bio",
     "sourceUrl": "https://www.ycombinator.com/companies/ligo-biosciences",
@@ -38057,7 +38200,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Diana Hu",
-    "oneLiner": "Enzyme design models.",
     "latestNews": {
       "title": "Show HN: An open-source implementation of AlphaFold3 | Hacker News",
       "url": "https://news.ycombinator.com/item?id=41448439",
@@ -39494,6 +39636,7 @@
     "source": "yc",
     "name": "Kopra Bio",
     "description": "Kopra Bio makes genetically engineered viruses that teach your immune system to kill cancer using tech we developed at UCSF.",
+    "oneLiner": "Genetically engineered viruses that teach your immune system to kill…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/acdb0c2a3124d9e5717a63d0231af9b6f7447919.png",
     "website": "https://kopra.bio",
     "sourceUrl": "https://www.ycombinator.com/companies/kopra-bio",
@@ -39546,7 +39689,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Ankit Gupta",
-    "oneLiner": "Genetically engineered viruses that teach your immune system to kill…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -41888,6 +42030,7 @@
     "source": "yc",
     "name": "Trapeze",
     "description": "AI-native Zocdoc. Trapeze empowers doctors to answer patient calls 24/7 with our voice agents clones of their best call center reps and receptionists.",
+    "oneLiner": "AI-native Zocdoc",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/899619e92df1f3c424bc3715e6b996ecc554d4a1.png",
     "website": "https://www.trapezehealth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/trapeze",
@@ -41941,7 +42084,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jon Xu",
-    "oneLiner": "AI-native Zocdoc",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -42547,6 +42689,7 @@
     "source": "yc",
     "name": "Playgent",
     "description": "Sandboxes for AI agents. Playgent provides infrastructure to create high-fidelity sandbox environments for AI agents.",
+    "oneLiner": "Sandboxes for AI agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5ad8d62052816b9ab3349fc92ba2137b2b1edb02.png",
     "website": "https://useplaygent.com",
     "sourceUrl": "https://www.ycombinator.com/companies/playgent",
@@ -42604,7 +42747,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tyler Bosmeny",
-    "oneLiner": "Sandboxes for AI agents",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -44410,6 +44552,7 @@
     "source": "yc",
     "name": "Clara",
     "description": "AI primary care doctor. Our mission at Clara is to add one billion years of healthspan to humanity.",
+    "oneLiner": "AI primary care doctor",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9ab52625ae85ffe0da16a13dee9f82eaa1e7c33f.png",
     "website": "http://askclara.com",
     "sourceUrl": "https://www.ycombinator.com/companies/clara-2",
@@ -44472,7 +44615,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Garry Tan",
-    "oneLiner": "AI primary care doctor",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -44665,6 +44807,7 @@
     "source": "yc",
     "name": "Docura Health",
     "description": "AI-Native Med-Legal Firm. Docura Health reduces settlement time in workers’ compensation cases by automating medical record review, chronologies, and report drafting with AI.",
+    "oneLiner": "AI-Native Med-Legal Firm",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fcf719c51dea2161bc0d4cdea73a80b7a6c917f9.png",
     "website": "https://docurahealth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/docura-health",
@@ -44709,7 +44852,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Diana Hu",
-    "oneLiner": "AI-Native Med-Legal Firm",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -45501,6 +45643,7 @@
     "source": "yc",
     "name": "Klarify",
     "description": "AI Agent for Therapists. Klarify handles every job a therapist does other than the therapy itself, from clinical notes and treatment plans to insurance claims and finding new clients.",
+    "oneLiner": "AI Agent for Therapists",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b1e276eff7f94fc1f97bb94df15769f7ec1b4fef.png",
     "website": "https://www.klarify.ca/",
     "sourceUrl": "https://www.ycombinator.com/companies/klarify",
@@ -45553,7 +45696,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Andrew Miklas",
-    "oneLiner": "AI Agent for Therapists",
     "latestNews": {
       "title": "The crisis behind the mental health crisis: therapist operational overload",
       "url": "https://www.dallasnews.com/opinion/commentary/article/therapy-overload-mental-health-counselors-22320633.php",
@@ -47074,6 +47216,7 @@
     "source": "yc",
     "name": "Elite",
     "description": "Healthcare AI. Elite builds AI voice agents that run the front office for healthcare practices.",
+    "oneLiner": "Healthcare AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/950a2e88427ff9cd0ec85f5da8c2e8bd7d8333df.png",
     "website": "https://elitehq.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/elite",
@@ -47132,7 +47275,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
-    "oneLiner": "Healthcare AI",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "elitecompany.co",
@@ -47198,6 +47340,7 @@
     "source": "yc",
     "name": "Omanta",
     "description": "A research lab for one. Omanta is a personalized research lab for patients who have exhausted standard options, want to prepare proactively for recurrence, or are living with an unresolved diagnosis.",
+    "oneLiner": "A research lab for one",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ae1812a6e6a806880355a25e542d3970bd58deb5.png",
     "website": "https://omanta.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/omanta",
@@ -47256,7 +47399,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Diana Hu",
-    "oneLiner": "A research lab for one",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -47385,6 +47527,7 @@
     "source": "yc",
     "name": "Lumeria",
     "description": "Oura Ring for Skin. Our software then reads that history, connects flare-ups to causes you'd never suspect, and matches products to what your own data shows works.",
+    "oneLiner": "Oura Ring for Skin",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5911b0640b4a7b63825ae466fa73c1fc1b24c0a3.png",
     "website": "https://lumeria.com",
     "sourceUrl": "https://www.ycombinator.com/companies/lumeria",
@@ -47443,7 +47586,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Tyler Bosmeny",
-    "oneLiner": "Oura Ring for Skin",
     "latestNews": {
       "title": "HER HUSTLE EXCLUSIVE: Meet the YC Female Founders Building the “Oura Ring for Your Skin”",
       "url": "https://www.herhustle.telilabs.com/p/her-hustle-exclusive-meet-the-yc",
@@ -51709,7 +51851,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/paubox",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -51719,7 +51861,9 @@
     },
     "id": "500-paubox",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -52986,7 +53130,9 @@
     ],
     "sameAs": [
       "yc-l"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -53065,8 +53211,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/life360",
+      "twitter": "https://x.com/life360",
       "facebook": "",
       "crunchbase": ""
     },
@@ -53082,7 +53228,9 @@
     "sameAs": [
       "plugandplay-life360",
       "startx-life-360"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -53176,7 +53324,10 @@
     },
     "id": "500-cakehealth",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "dualdiagnosis.org"
   },
   {
     "source": "500",
@@ -53270,7 +53421,9 @@
     },
     "id": "500-meddy",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -53317,7 +53470,10 @@
     },
     "id": "500-betterdoctor",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "betterdoctor.questanalytics.com"
   },
   {
     "source": "500",
@@ -53426,7 +53582,9 @@
     },
     "id": "500-baker-technologies",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -53473,7 +53631,10 @@
     },
     "id": "500-inofab",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "inofab.health"
   },
   {
     "source": "500",
@@ -53830,7 +53991,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/mightytext",
       "facebook": "",
       "crunchbase": ""
     },
@@ -53843,7 +54004,9 @@
     "delistedAt": "2026-12-17",
     "sameAs": [
       "500-mightyvoice"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "500-kuraseru",
@@ -62262,6 +62425,9 @@
     "id": "sosv-xn-health",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@xn-health.com",
     "milestones": [
       {
         "kind": "grant",
@@ -63675,7 +63841,9 @@
     },
     "id": "sparklabs-onesoftdigm",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -63718,7 +63886,9 @@
     },
     "id": "sparklabs-piquant",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -63803,7 +63973,10 @@
     },
     "id": "sparklabs-curiochips",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@qureator.com"
   },
   {
     "source": "sparklabs",
@@ -63846,7 +64019,9 @@
     },
     "id": "sparklabs-genecast",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -64178,7 +64353,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/i-lab-s",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -64188,7 +64363,15 @@
     },
     "id": "startupwiseguys-s-lab",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-s-lab"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "s-lab.bio"
   },
   {
     "source": "startupwiseguys",
@@ -64295,8 +64478,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/map-my-crop",
+      "twitter": "https://x.com/mapmycrop",
       "facebook": "",
       "crunchbase": ""
     },
@@ -64305,7 +64488,10 @@
     },
     "id": "startupwiseguys-map-my-crop",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@mapmycrop.com"
   },
   {
     "source": "startupwiseguys",
@@ -64553,7 +64739,9 @@
     },
     "id": "startupwiseguys-supliful",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "baobab",
@@ -64616,7 +64804,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/drugstoreng",
       "facebook": "",
       "crunchbase": ""
     },
@@ -64625,7 +64813,10 @@
     },
     "id": "baobab-drugstore-ng",
     "country": "Nigeria",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@drugstore.ng"
   },
   {
     "source": "baobab",
@@ -64855,6 +65046,504 @@
     },
     "id": "startupchile-ortherapy",
     "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-aitrasound-medical",
+    "source": "aef",
+    "name": "Aitrasound Medical",
+    "description": "Aitrasound Medical Group was established in 2012 and focused on creating innovative 3D medical ultrasound imaging equipment solutions. It is an innovative company focusing on medical imaging equipment research and development, production, marketing and sales. Scolioscan is the world’s first and the only ultrasound scoliosis assessment system, and it has more than 26 clusters of patents,total number of patents over 100.",
+    "logo": "",
+    "website": "http://www.scolioscan.com/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/119",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2023,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2012,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "ZHENG Yongping",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "HAN Mingzhu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-clinicone",
+    "source": "aef",
+    "name": "ClinicOne",
+    "description": "ClinicOne is a one-stop healthcare and medical diagnostic platform for precise medication, seamless patient journey and AI-powered health record management, developed in preparation for the new generation of smart clinics. ClinicOne is the HKAI LAB acceleratee.",
+    "logo": "",
+    "website": "http://www.ATG.ai",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/64",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare"
+    ],
+    "year": 2019,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Lam Chi Man",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Henry Wong",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ron Tam",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ding Lam",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniel Yang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-biomed-technology",
+    "source": "aef",
+    "name": "BioMed Technology",
+    "description": "Established in Sept 2018, BioMed was founded by a dedicated team of medical specialists, university professors, scientific researchers and healthcare professionals, pioneering the provision of gut microbiome-based intervention for wellness and disease prevention. BioMed is committed to promoting knowledge and practice of personalised microbiome health management based on a body of science which has been built over the past decade for the benefit of reducing or even preventing certain conditions or diseases.",
+    "logo": "",
+    "website": "http://biomed.hk",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/118",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": "",
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2018,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Vincent Tsang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-echox-technology",
+    "source": "aef",
+    "name": "EchoX Technology",
+    "description": "EchoX Technology Limited is a Hong Kong-based startup that aims to make ultrasound imaging an accessible and ubiquitous tool for the medical industry to solve common and everyday problems in healthcare. The founding team consists of experts in different fields, including medical imaging analysis and deep learning, mathematical algorithms, optimization and ultrasound imaging techniques.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/66",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare"
+    ],
+    "year": 2019,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Sun Xiao Fei",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Guo Weiwei",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Li Dan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-geneditbio",
+    "source": "aef",
+    "name": "GenEditBio",
+    "description": "We are a clinical-stage biotechnology startup company specializing in CRISPR-based precision genome editing medicine. We focus on delivering affordable one-and-done in-body “DNA surgery” for genetic diseases with unmet needs.",
+    "logo": "",
+    "website": "https://www.geneditbio.com/home",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/134",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare"
+    ],
+    "year": 2024,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Zongli ZHENG",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Tian ZHU",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-gense-technologies",
+    "source": "aef",
+    "name": "Gense Technologies",
+    "description": "Gense offers an affordable and portable self-help medical imaging device for in-depth health monitoring and preventive screening at home and clinics. The device targets some of the costliest diseases’ early detection and chronic disease monitoring, specifically in lung, liver, kidney and more Developed as a home-based medical imaging modality to assist telemedicine, the imaging scan can be self-administrable by users without any medical training. It is also powered by cloud-based machine learning algorithms to generate screening results in real-time.",
+    "logo": "",
+    "website": "http://www.gensetechnologies.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/108",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": "",
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2017,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Pak Heng Justin CHAN",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Russell Wade CHAN",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Chung San WONG",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-panopticai",
+    "source": "aef",
+    "name": "PanopticAI",
+    "description": "At PanopticAI, we innovate to empower everyone to take charge of their health—especially the lower income brackets and other vulnerable segments across the globe—for a safe, healthy and productive environment in every city, workplace and home. To this end, we are building cutting-edge solutions that are globally recognised for innovation, scientific achievement and accuracy. Our goal is to be universally trusted as the go-to option by businesses as well as consumers looking to reach their full health potential.",
+    "logo": "",
+    "website": "http://www.panoptic.ai",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/115",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2022,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2020,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kyle Wong",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nick Chin",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Teric Chan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Richard So",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-prenetics",
+    "source": "aef",
+    "name": "Prenetics",
+    "description": "Prenetics is the leading genetics testing and digital health company in Southeast Asia that has rapidly expanded its footprint globally, with the most recent acquisition of Europe-based consumer genetics testing startup, DNAFit. At Prenetics, our mission is to help people lead healthier, more active lives by empowering them with personalized, predictive, and preventive measures using the latest proven innovations in DNA and mobile technology.",
+    "logo": "",
+    "website": "http://www.prenetics.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/11",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2014,
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Danny Yeung",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Lawrence Tzang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/prenetics",
+      "twitter": "https://x.com/prenetics",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/prenetics"
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-prenetics"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q50040534"
+  },
+  {
+    "id": "zhenfund-waterdrop",
+    "source": "zhenfund",
+    "name": "Waterdrop",
+    "description": "Waterdrop Inc. is a technology platform for insurance and healthcare services. Its Waterdrop Insurance Marketplace connects insurers and consumers through online insurance brokerage, while Waterdrop Medical Crowdfunding helps patients with serious illnesses and their families seek support for medical expenses.",
+    "logo": "",
+    "website": "https://www.waterdrop-inc.com/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Healthcare"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-synyi",
+    "source": "zhenfund",
+    "name": "Synyi",
+    "description": "Synyi, a Chinese smart hospital solution provider, received investments from ZhenFund in its seed and subsequent funding rounds since 2016. The company is committed to providing professional and efficient data-driven and intelligent new infrastructure solutions for hospitals. Synyi's smart hospital solution features data integration and governance, intelligent research, intelligent clinical care, and intelligent management, all with complete intellectual property rights.",
+    "logo": "",
+    "website": "https://www.synyi.com/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
     "alsoIn": []
   },
   {
@@ -67101,7 +67790,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/dermagnostix",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -67127,7 +67816,10 @@
     "id": "eic-dermagnostix",
     "sameAs": [
       "cdl-dermagnostix"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@dermagnostix.com"
   },
   {
     "source": "eic",
@@ -67891,7 +68583,7 @@
     "name": "Carbo Culture",
     "description": "CARBONCAPS - Efficient and verifiable carbon removal with ecosystem co-benefits.",
     "logo": "",
-    "website": "",
+    "website": "https://www.carboculture.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/190108904",
     "location": "Helsinki, Finland",
     "region": "",
@@ -67912,8 +68604,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/carbo-culture",
+      "twitter": "https://x.com/carboculture",
       "facebook": "",
       "crunchbase": ""
     },
@@ -67932,8 +68624,16 @@
       }
     ],
     "country": "Finland",
-    "alsoIn": [],
-    "id": "eic-carbo-culture"
+    "alsoIn": [
+      "startx"
+    ],
+    "id": "eic-carbo-culture",
+    "sameAs": [
+      "startx-carbo-culture"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@carboculture.com"
   },
   {
     "source": "eic",
@@ -76712,7 +77412,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/leydenlabs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -76735,6 +77435,9 @@
     "alsoIn": [],
     "id": "eic-leyden-labs",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@leydenlabs.com",
     "rounds": [
       {
         "date": "2026-06-25",
@@ -79171,7 +79874,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Agendia",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/agendia"
     },
@@ -79192,6 +79895,8 @@
     "country": "Netherlands",
     "alsoIn": [],
     "id": "eic-agendia",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q30284525",
     "founded": 2003,
     "foundedVia": "Wikidata",
@@ -79533,6 +80238,8 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-bcb",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -79828,8 +80535,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/consultech-gmbh",
+      "twitter": "https://x.com/Consultech_GmbH",
       "facebook": "",
       "crunchbase": ""
     },
@@ -79850,6 +80557,9 @@
     "country": "Germany",
     "alsoIn": [],
     "id": "eic-consultech-technologieberatung",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "office@consultech.de",
     "milestones": [
       {
         "kind": "eu",
@@ -80295,8 +81005,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/memed-dx",
+      "twitter": "https://x.com/memeddx",
       "facebook": "",
       "crunchbase": ""
     },
@@ -80324,6 +81034,8 @@
     "country": "Israel",
     "alsoIn": [],
     "id": "eic-memed-diagnostics",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "trial",
@@ -82962,8 +83674,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/optomedplc",
+      "twitter": "https://x.com/OptomedOyj",
       "facebook": "",
       "crunchbase": ""
     },
@@ -82983,7 +83695,9 @@
     ],
     "country": "Finland",
     "alsoIn": [],
-    "id": "eic-optomed"
+    "id": "eic-optomed",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -84808,8 +85522,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/avia-gis",
+      "twitter": "https://x.com/aviagis",
       "facebook": "",
       "crunchbase": ""
     },
@@ -84830,6 +85544,8 @@
     "country": "Belgium",
     "alsoIn": [],
     "id": "eic-avia-gis",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -87763,6 +88479,8 @@
     "country": "Israel",
     "alsoIn": [],
     "id": "eic-regentis-biomaterials",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q30260681",
     "founded": 2004,
     "foundedVia": "Wikidata",

@@ -254,7 +254,9 @@ function repairCompany(c) {
   out.logo = fixLogo(c.logo, c.source);
   out.social = repairSocial(c.social || {}, out.website);
   // Its LinkedIn, X or Crunchbase page is not its website.
-  if (['linkedin', 'twitter', 'crunchbase'].includes(readSocial(out.website))) out.website = '';
+  if (['linkedin', 'twitter', 'crunchbase'].includes(readSocial(out.website)) || /^https?:\/\/(?:www\.)?(?:x|twitter|facebook|linkedin|instagram|google)\.com\/?$/i.test(out.website)) out.website = '';
+  // Nor is the profile of the person who runs it; the link is kept under its name.
+  if (PERSON.test(out.website)) { if (!out.social.person && !(c.founders || []).some((f) => PERSON.test(f.linkedin || ''))) out.social.person = out.website; out.website = ''; }
   const notes = [...(c.teamNotes || [])];
   out.founders = repairFounders(c.founders, c.source, notes);
   if (notes.length) out.teamNotes = notes;
@@ -490,7 +492,7 @@ function shareFacts(companies) {
 // Where the portfolio doesn't say the country, the ending of the website often
 // does. Only endings that were right for at least nine in ten of the startups
 // whose country is known (.it, .fr or .id are too often just a nice name).
-const ENDINGS = { ca: 'Canada', uk: 'United Kingdom', de: 'Germany', jp: 'Japan', au: 'Australia', kr: 'South Korea', cl: 'Chile', ch: 'Switzerland', tr: 'Turkey', mx: 'Mexico', nl: 'Netherlands', dk: 'Denmark' };
+const ENDINGS = { ca: 'Canada', uk: 'United Kingdom', de: 'Germany', jp: 'Japan', au: 'Australia', kr: 'South Korea', cl: 'Chile', ch: 'Switzerland', tr: 'Turkey', mx: 'Mexico', nl: 'Netherlands', dk: 'Denmark', cn: 'China', hk: 'Hong Kong', sg: 'Singapore', br: 'Brazil', us: 'United States' };
 function countryOfSite(website) {
   const d = domainOf(website);
   return (d && !SHARED_HOSTS.has(d) && ENDINGS[d.split('.').pop()]) || '';

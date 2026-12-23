@@ -59,13 +59,13 @@
     "extra": {},
     "id": "yc-42floors",
     "country": "United States",
+    "acquirer": "Knotel",
+    "acquiredYear": 2018,
+    "acquiredSource": "https://www.ycombinator.com/companies/42floors",
     "alsoIn": [
       "500"
     ],
     "founded": 2011,
-    "acquirer": "Knotel",
-    "acquiredYear": 2018,
-    "acquiredSource": "https://www.ycombinator.com/companies/42floors",
     "sameAs": [
       "500-42-floors"
     ]
@@ -74,6 +74,7 @@
     "source": "yc",
     "name": "Rentobo",
     "description": "The easiest way to find a tenant. Rentobo is a new tool built for landlords, managers, and agents of all sizes to simplify the process of finding and signing a new tenant for your rental property.",
+    "oneLiner": "The easiest way to find a tenant. Rentobo is a tool that makes it…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://rentobo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/rentobo",
@@ -140,8 +141,7 @@
     "extra": {},
     "id": "yc-rentobo",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "The easiest way to find a tenant. Rentobo is a tool that makes it…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -332,6 +332,7 @@
     "source": "yc",
     "name": "Movity",
     "description": "Real estate data visualization. Movity.com surfaces geodata (crime, noise, pricing, etc) to help home buyers make better decisions.",
+    "oneLiner": "Real estate data visualization. Sold to Trulia Dec…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/movity",
@@ -394,10 +395,9 @@
     "extra": {},
     "id": "yc-movity",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Trulia",
     "acquiredSource": "https://www.ycombinator.com/companies/movity",
-    "oneLiner": "Real estate data visualization. Sold to Trulia Dec…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -459,6 +459,7 @@
     "source": "yc",
     "name": "BuildZoom",
     "description": "BuildZoom is a better way to remodel.",
+    "oneLiner": "BuildZoom is a better way to remodel. We connect homeowners to the…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fa4cae75b1ea33cb97e24469d7bae5435b230e2f.png",
     "website": "https://www.buildzoom.com",
     "sourceUrl": "https://www.ycombinator.com/companies/buildzoom",
@@ -510,8 +511,7 @@
     "id": "yc-buildzoom",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013,
-    "oneLiner": "BuildZoom is a better way to remodel. We connect homeowners to the…"
+    "founded": 2013
   },
   {
     "source": "yc",
@@ -568,7 +568,10 @@
     "id": "yc-realcrowd",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "trinityinvestors.com"
   },
   {
     "source": "yc",
@@ -705,7 +708,9 @@
     "extra": {},
     "id": "yc-cribspot",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -769,11 +774,11 @@
     "extra": {},
     "id": "yc-open-listings",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2015,
     "acquirer": "Opendoor",
     "acquiredYear": 2018,
-    "acquiredSource": "https://www.ycombinator.com/companies/open-listings"
+    "acquiredSource": "https://www.ycombinator.com/companies/open-listings",
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "source": "yc",
@@ -817,7 +822,10 @@
     "extra": {},
     "id": "yc-quantierra",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@quantierra.com"
   },
   {
     "source": "yc",
@@ -943,6 +951,7 @@
     "source": "yc",
     "name": "Starcity",
     "description": "Starcity was one of the largest co-living brands.",
+    "oneLiner": "Starcity was one of the largest co-living brands. Exit to Common in…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/573d2b808f8f09ef46ab8547f94821c886a32647.png",
     "website": "https://starcity.com",
     "sourceUrl": "https://www.ycombinator.com/companies/starcity",
@@ -1013,8 +1022,7 @@
     "id": "yc-starcity",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2016,
-    "oneLiner": "Starcity was one of the largest co-living brands. Exit to Common in…"
+    "founded": 2016
   },
   {
     "source": "yc",
@@ -1363,7 +1371,10 @@
     "id": "yc-naborly",
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2016
+    "founded": 2016,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "singlekey.com"
   },
   {
     "source": "yc",
@@ -1421,6 +1432,7 @@
     "source": "yc",
     "name": "ZiffyHomes",
     "description": "ZiffyHomes is a living solace for young professionals with beautiful living spaces, vibrant community, excellent services and full time support to all our customers.",
+    "oneLiner": "ZiffyHomes is managed corporate housing for white collar employees in…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7dd61e2b44bb90e6f9b4169365ff16e3a68009d4.png",
     "website": "https://www.ziffyhomes.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/ziffyhomes",
@@ -1474,7 +1486,6 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2016,
-    "oneLiner": "ZiffyHomes is managed corporate housing for white collar employees in…",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -1540,12 +1551,15 @@
       "title": "Culdesac | Culdesac - Announcing our $30M Series A",
       "url": "https://culdesac.com/blog/post/announcing-our-30m-series-a",
       "date": "2022-01-20"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Hutsy",
     "description": "Home Buying on Autopilot. Hutsy is a new way to buy a home for the modern home buyer.",
+    "oneLiner": "Home Buying on Autopilot",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d5f984daf01843ad24f9bdb200e128b031fe3cb.png",
     "website": "http://www.hutsy.co",
     "sourceUrl": "https://www.ycombinator.com/companies/hutsy",
@@ -1594,12 +1608,15 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
-    "oneLiner": "Home Buying on Autopilot"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@hutsy.co"
   },
   {
     "source": "yc",
     "name": "Accept.inc (formerly BoardRE)",
     "description": "We act as an intermediary buyer of a home, using our cash to buy homes for the 80% of homebuyers who need and qualify for a mortgage.",
+    "oneLiner": "BoardRE is a new type of mortgage company that upgrades any offer…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.accept.inc",
     "sourceUrl": "https://www.ycombinator.com/companies/accept-inc",
@@ -1658,7 +1675,6 @@
     "id": "yc-accept-inc-formerly-boardre",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "BoardRE is a new type of mortgage company that upgrades any offer…",
     "latestNews": {
       "title": "Amid real estate tech industry layoffs, HomeLight raises $60M and acquires lending startup Accept.inc – TechCrunch",
       "url": "https://techcrunch.com/2022/06/16/while-other-real-estate-tech-companies-are-laying-off-homelight-raises-60m-more-and-acquires-lending-startup-accept-inc/",
@@ -3082,11 +3098,11 @@
     "extra": {},
     "id": "yc-hoai",
     "country": "United States",
-    "alsoIn": [],
-    "partner": "Aaron Epstein",
     "acquirer": "Vantaca",
     "acquiredYear": 2024,
     "acquiredSource": "https://www.ycombinator.com/companies/hoai",
+    "alsoIn": [],
+    "partner": "Aaron Epstein",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3159,6 +3175,7 @@
     "source": "yc",
     "name": "Trusty",
     "description": "Limitless Real Estate. Trusty is an agent-to-agent matchmaking network that searches every home, regardless of whether it's on the market.",
+    "oneLiner": "Limitless Real Estate",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a59458e8f506838724f8360325fccbc3925e3cff.png",
     "website": "https://trustyhomes.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/trusty",
@@ -3214,7 +3231,6 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Aaron Epstein",
-    "oneLiner": "Limitless Real Estate",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3878,6 +3894,7 @@
     "source": "yc",
     "name": "Cobblestone",
     "description": "We're building software to help institutional landlords reduce delinquency starting with fraud reduction.",
+    "oneLiner": "Delinquency reduction and automation software for institutional…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6cf240361cd25bc54d8ed95f6708c9750de6531f.png",
     "website": "https://getcobblestone.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cobblestone",
@@ -3933,7 +3950,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
-    "oneLiner": "Delinquency reduction and automation software for institutional…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4187,6 +4203,7 @@
     "source": "yc",
     "name": "Foundation",
     "description": "Shopify for Homebuilders. Foundation is the buyer experience platform for homebuilders.",
+    "oneLiner": "Shopify for Homebuilders",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9dd20033ab143f980f73115add9045604e7e9b6b.png",
     "website": "https://buildwithfoundation.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/foundation-2",
@@ -4243,7 +4260,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Garry Tan",
-    "oneLiner": "Shopify for Homebuilders",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4251,6 +4267,7 @@
     "source": "yc",
     "name": "Goldbridge",
     "description": "Ramp for Real Estate. Goldbridge is building the financial operating system for the largest asset class in the world – real estate.",
+    "oneLiner": "Ramp for Real Estate",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d6bc2a399aaabb43bac34995b9a37125e0e1426.png",
     "website": "https://www.goldbridgebanking.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/goldbridge",
@@ -4313,7 +4330,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "David Lieb",
-    "oneLiner": "Ramp for Real Estate",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "trygoldbridge.com"
@@ -5014,6 +5030,7 @@
     "source": "yc",
     "name": "Spotlight Realty",
     "description": "We are a full-service sell-side residential brokerage that lists and markets your properties.",
+    "oneLiner": "AI powered brokerage reducing residential rental commissions in NYC…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/677917fd980b1f33bfa85125a5b4023b60d9fa41.png",
     "website": "https://www.spotlight.realty",
     "sourceUrl": "https://www.ycombinator.com/companies/spotlight-realty",
@@ -5073,7 +5090,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jared Friedman",
-    "oneLiner": "AI powered brokerage reducing residential rental commissions in NYC…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5575,7 +5591,10 @@
     },
     "id": "500-99-co",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@99.co"
   },
   {
     "source": "500",
@@ -5612,8 +5631,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/9fin",
+      "twitter": "https://x.com/9finHQ",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/9fin"
     },
@@ -5628,6 +5647,9 @@
     "sameAs": [
       "seedcamp-9fin"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "team@9fin.com",
     "rounds": [
       {
         "date": "2026-03-31",
@@ -6053,9 +6075,11 @@
     "id": "500-butlr-technologies",
     "country": "United States",
     "alsoIn": [
+      "plugandplay",
       "sosv"
     ],
     "sameAs": [
+      "plugandplay-butlr-io",
       "sosv-butlr"
     ],
     "websiteStatus": "ok",
@@ -7936,8 +7960,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/plum-fintech",
+      "twitter": "https://x.com/withplum",
       "facebook": "",
       "crunchbase": ""
     },
@@ -7947,6 +7971,8 @@
     "id": "500-plum",
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-04-14",
@@ -8034,7 +8060,10 @@
     },
     "id": "500-common",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@porchlighthomes.com"
   },
   {
     "source": "500",
@@ -9271,7 +9300,10 @@
     },
     "id": "500-navut",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "m.betlesene467.com"
   },
   {
     "source": "500",
@@ -9319,7 +9351,9 @@
     },
     "id": "500-ibillionaire",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -9897,8 +9931,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/propiedades-com",
+      "twitter": "https://x.com/propiedadescom",
       "facebook": "",
       "crunchbase": ""
     },
@@ -9907,7 +9941,9 @@
     },
     "id": "500-okol",
     "country": "Mexico",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -9954,8 +9990,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/storefront",
+      "twitter": "https://x.com/Storefront",
       "facebook": "",
       "crunchbase": ""
     },
@@ -9964,7 +10000,9 @@
     },
     "id": "500-storefront",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -10012,7 +10050,10 @@
     },
     "id": "500-seed-cx",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "zerohash.com"
   },
   {
     "source": "500",
@@ -10202,7 +10243,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/homeday-gmbh",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -10213,6 +10254,8 @@
     "id": "500-homeday",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2020-06-15",
@@ -10571,7 +10614,9 @@
     },
     "id": "500-reesio",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -11892,7 +11937,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rendin-co",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -11903,6 +11948,9 @@
     "id": "startupwiseguys-rendin",
     "country": "Estonia",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "rendin.ee",
     "rounds": [
       {
         "date": "2024-03-20",
@@ -12069,6 +12117,238 @@
     },
     "id": "astanahub-yume",
     "country": "Kazakhstan",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-arical",
+    "source": "aef",
+    "name": "Arical",
+    "description": "Arical Global Property Intelligence Platform helps families and investors find liveable and investible overseas properties. Arical Liveability Index (ALI) continuously integrates important property and location data to quantify the living quality of properties for sale to match buyer expectations.",
+    "logo": "",
+    "website": "http://www.arical.ai",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/63",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Real Estate"
+    ],
+    "year": 2018,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Clement Tien",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-avaron-technologies",
+    "source": "aef",
+    "name": "Avaron Technologies",
+    "description": "Avaron offers AI-powered turnkey product solutions for Smart Building and Smart Mobility applications. Utilizing green technologies and a proprietary Smart Neural Optical Sensing Network, the solutions measure a wide range of parameters with enhanced sensitivity to accomplish effective predictive monitoring of mission-critical components used in elevators, escalators, air-conditioners and fire detection.",
+    "logo": "",
+    "website": "http://www.avarontechs.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/75",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "IoT",
+      "Real Estate"
+    ],
+    "year": 2020,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "H.Y. Tam",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jonathan Chee",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-isbim",
+    "source": "aef",
+    "name": "isBIM",
+    "description": "A Digital-Built Leader Since 2010 isBIM is a construction technology leader that offers a wide spectrum of digital-build solutions, backed by MTR Lab, a wholly owned subsidiary of MTR Corporation, Gobi Partners GBA, the sole general partner (GP) of the Alibaba Hong Kong Entrepreneurs Fund (AEF) as well as the AEF Greater Bay Area Fund (AEF GBA Fund), and C Cheng Holdings Limited (HKEX Stock Code: 1486).",
+    "logo": "",
+    "website": "http://www.isbim.com.hk/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/122",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Real Estate",
+      "SaaS"
+    ],
+    "year": 2022,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2010,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Elvis Li",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-pokeguide",
+    "source": "aef",
+    "name": "Pokeguide",
+    "description": "Pokeguide Limited provides a geographical smart city solution for the general public, consumer brands, shopping malls and merchants. The Pokeguide app was launched in several major cities in the world with hundreds of thousands of downloads, serving users with AI and VR technologies, making it a widely acclaimed app across cities.",
+    "logo": "",
+    "website": "http://www.pokeguide.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/68",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Real Estate"
+    ],
+    "year": 2019,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Brian Hui",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Andre Hui",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ian Fung",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-raspect",
+    "source": "aef",
+    "name": "RaSpect",
+    "description": "RaSpect is an AI deep tech company for smart city solution, with a vision to create a safer, smarter and greener society through AI inspection, IoT sensing and predictive maintenance technology solutions. RaSpect builds patented safety AI technology especially for smart buildings and smart infrastructure. RaSpect offers AI SaaS solutions as well as AI services for property owners, property management companies and government.",
+    "logo": "",
+    "website": "https://raspect.ai",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/69",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Real Estate"
+    ],
+    "year": 2018,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Harris Sun Chi Chun",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
     "alsoIn": []
   }
 ]

@@ -79,6 +79,7 @@
     "source": "yc",
     "name": "Sigma Genetics",
     "description": "Sigma Genetics develops devices that can deliver DNA, RNA, and other charged molecules into cells by using magnetic fields.",
+    "oneLiner": "Sigma Genetics is a biotechnology company that is building…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3d163f0758d535d9b800f2a88bdefffc73c5bbe2.png",
     "website": "http://www.sigmagenetics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sigma-genetics",
@@ -140,7 +141,6 @@
     "id": "yc-sigma-genetics",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Sigma Genetics is a biotechnology company that is building…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -357,7 +357,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tradewind-bioscience",
       "twitter": "https://x.com/tradewindbio",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/tradewind-bioscience"
@@ -366,7 +366,9 @@
     "id": "yc-tradewind-bioscience",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -430,6 +432,9 @@
       "url": "https://techcrunch.com/2022/07/19/persephone-puts-poop-to-work-to-explore-and-heal-your-gut-microbiome/",
       "date": "2022-07-19"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "persephone.bio",
     "milestones": [
       {
         "kind": "trial",
@@ -642,6 +647,7 @@
     "source": "yc",
     "name": "dNovo",
     "description": "The cure for hair loss. At dNovo, we are curing hair loss by creating new hair, de novo.",
+    "oneLiner": "The cure for hair loss.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/22ea7b2ff1e1af9ded028f1c3a9d1ad91f17021f.png",
     "website": "http://dnovobio.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/dnovo",
@@ -686,17 +692,20 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
-    "oneLiner": "The cure for hair loss.",
     "latestNews": {
       "title": "Hope for your hairline may be coming as biotech startups try to reverse balding | Fortune",
       "url": "https://fortune.com/2022/01/18/hope-for-your-hairline-may-be-coming-as-biotech-startups-try-to-reverse-balding/",
       "date": "2022-02-07"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "founders@dnovobio.com"
   },
   {
     "source": "yc",
     "name": "Perception Biosystems",
     "description": "Perception Biosystems is democratizing gene therapy through lab automation.",
+    "oneLiner": "Democratizing gene therapy by reinventing its manufacturing and…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6725a216e652408a9448418d0067920052e512a2.png",
     "website": "https://www.perception.bio",
     "sourceUrl": "https://www.ycombinator.com/companies/perception-biosystems",
@@ -743,8 +752,7 @@
     "extra": {},
     "id": "yc-perception-biosystems",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Democratizing gene therapy by reinventing its manufacturing and…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -804,7 +812,10 @@
     "founded": 2018,
     "sameAs": [
       "startx-dorian-therapeutics"
-    ]
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "altoslabs.com"
   },
   {
     "source": "yc",
@@ -1415,6 +1426,7 @@
     "source": "yc",
     "name": "YourChoice Therapeutics",
     "description": "YourChoice Therapeutics is revolutionizing the global contraceptive market.",
+    "oneLiner": "YourChoice therapeutics is revolutionizing the contraceptive market…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5ee153812f550aed3a1d617decff16839415814f.png",
     "website": "http://ychoicetx.com",
     "sourceUrl": "https://www.ycombinator.com/companies/yourchoice-therapeutics",
@@ -1464,7 +1476,6 @@
     "id": "yc-yourchoice-therapeutics",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "YourChoice therapeutics is revolutionizing the contraceptive market…",
     "latestNews": {
       "title": "YourChoice’s non-hormonal male birth control is safe so far",
       "url": "https://www.fiercebiotech.com/research/no-hormones-no-problem-yourchoices-first-its-kind-male-birth-control-safe-men-so-far",
@@ -2024,6 +2035,7 @@
     "source": "yc",
     "name": "Equator Therapeutics",
     "description": "We are developing a drug to increase metabolism and burn calories without exercise.",
+    "oneLiner": "We are developing a drug to burn calories and increase metabolism…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2c3115ee7654ff0be36a7d764f8dd7f98b178d2e.png",
     "website": "https://equatortherapeutics.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/equator-therapeutics",
@@ -2078,7 +2090,6 @@
     "id": "yc-equator-therapeutics",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We are developing a drug to burn calories and increase metabolism…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "milestones": [
@@ -2364,6 +2375,7 @@
     "source": "yc",
     "name": "Pardes Biosciences",
     "description": "We break viruses. We make oral drugs to treat and prevent viral infections - like COVID-19.",
+    "oneLiner": "We break viruses",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7a90b132bd3ef57761690e68c3355e7471e2abf7.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/pardes-bio",
@@ -2410,7 +2422,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
-    "oneLiner": "We break viruses",
     "latestNews": {
       "title": "Pardes Biosciences nets $199 million in COVID-19 pill race - Los Angeles Times",
       "url": "https://www.latimes.com/business/story/2021-12-28/carlsbads-pardes-biosciences-nets-199m-in-spac-deal-to-keep-pace-in-the-covid-19-pill-race",
@@ -2421,6 +2432,7 @@
     "source": "yc",
     "name": "Gilgamesh Pharmaceuticals",
     "description": "We have a disciplined focus on developing innovative new chemical entities (NCEs) leveraging a unique combination of medicinal chemistry, intellectual property strategy, neuroscience & neurobiology, and drug development expertise.",
+    "oneLiner": "Gilgamesh Pharmaceuticals, a Clinical stage biotechnology company…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/22862a35e633350fc6345c3ab3f594a54629f1b2.png",
     "website": "https://www.gilgameshpharmaceutical.com",
     "sourceUrl": "https://www.ycombinator.com/companies/gilgamesh-pharmaceuticals",
@@ -2482,7 +2494,6 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Jared Friedman",
-    "oneLiner": "Gilgamesh Pharmaceuticals, a Clinical stage biotechnology company…",
     "latestNews": {
       "title": "AbbVie inks $1.2B deal to buy Gilgamesh's psychedelic program",
       "url": "https://www.fiercebiotech.com/biotech/abbvie-tunes-gilgameshs-story-inking-12b-deal-psychedelic-program",
@@ -2546,7 +2557,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sernabio",
-      "twitter": "",
+      "twitter": "https://x.com/serna_bio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2555,7 +2566,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4008,6 +4021,9 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@eugittx.com",
     "milestones": [
       {
         "kind": "grant",
@@ -4072,6 +4088,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "grant",
@@ -4369,7 +4387,9 @@
     "founded": 2022,
     "sameAs": [
       "cdl-guardian-bio"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -5199,6 +5219,7 @@
     "source": "yc",
     "name": "Kopra Bio",
     "description": "Kopra Bio makes genetically engineered viruses that teach your immune system to kill cancer using tech we developed at UCSF.",
+    "oneLiner": "Genetically engineered viruses that teach your immune system to kill…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/acdb0c2a3124d9e5717a63d0231af9b6f7447919.png",
     "website": "https://kopra.bio",
     "sourceUrl": "https://www.ycombinator.com/companies/kopra-bio",
@@ -5251,7 +5272,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Ankit Gupta",
-    "oneLiner": "Genetically engineered viruses that teach your immune system to kill…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -7526,6 +7546,8 @@
     "sameAs": [
       "cdl-qv-bioelectronics-ltd"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-01-22",
@@ -9084,7 +9106,9 @@
     },
     "id": "sosv-cell-reserves-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -9138,7 +9162,10 @@
     },
     "id": "sosv-vemico-ltd",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@vemico.co.uk"
   },
   {
     "source": "sosv",

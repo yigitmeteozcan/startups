@@ -4244,7 +4244,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/capoom",
-      "twitter": "",
+      "twitter": "https://x.com/capoom_inc",
       "facebook": "",
       "crunchbase": "https://crunchbase.com/organization/capoom"
     },
@@ -4255,7 +4255,10 @@
     },
     "id": "techstars-capoom",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@capoom.com"
   },
   {
     "source": "techstars",
@@ -5593,7 +5596,9 @@
     },
     "id": "techstars-dynepic",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "techstars-hosta-a-i",
@@ -5755,12 +5760,15 @@
       "title": "Constructing a new user experience with VR | Meta for Work",
       "url": "https://forwork.meta.com/us/blog/constructing-a-new-user-experience-with-vr/",
       "date": "2023-09-23"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Sketchbox",
     "description": "Wordpress for AR & VR. Sketchbox is like WordPress for VR training simulations, we’ve built the underlying infrastructure that makes creating and updating VR training simulations fast.",
+    "oneLiner": "Wordpress for AR & VR",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2df5faaf3a1b84d44ea388d53291a399c7f6c297.png",
     "website": "https://www.sketchbox3d.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sketchbox",
@@ -5814,7 +5822,6 @@
     "id": "yc-sketchbox",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Wordpress for AR & VR",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5868,7 +5875,9 @@
     "id": "yc-supermedium",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -6490,6 +6499,7 @@
     "source": "yc",
     "name": "Moving Atoms",
     "description": "AI Scan to BIM. Moving Atoms turns laser scans into editable BIM with AI.",
+    "oneLiner": "AI Scan to BIM",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ee4bd602221f77fc05dda940b7202523dd2b9d10.png",
     "website": "https://movingatoms.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/moving-atoms",
@@ -6555,7 +6565,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Brad Flora",
-    "oneLiner": "AI Scan to BIM",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   }

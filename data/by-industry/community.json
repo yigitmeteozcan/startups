@@ -131,6 +131,7 @@
     "source": "yc",
     "name": "1000Memories",
     "description": "Memorial sites. 1000memories is the new shoebox for your old photos.",
+    "oneLiner": "Memorial sites.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://ancestry.com",
     "sourceUrl": "https://www.ycombinator.com/companies/1000memories",
@@ -191,8 +192,7 @@
     "extra": {},
     "id": "yc-1000memories",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Memorial sites."
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -247,6 +247,8 @@
     "id": "yc-disqus",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q473503",
     "founded": 2007,
     "foundedVia": "Wikidata"
@@ -323,11 +325,11 @@
     "extra": {},
     "id": "yc-heysan",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2007,
     "acquirer": "Good Technology",
     "acquiredYear": 2009,
-    "acquiredSource": "https://www.ycombinator.com/companies/heysan"
+    "acquiredSource": "https://www.ycombinator.com/companies/heysan",
+    "alsoIn": [],
+    "founded": 2007
   },
   {
     "source": "yc",
@@ -729,7 +731,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/school/leadersintech",
       "twitter": "",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/innerspace-2"
@@ -737,12 +739,16 @@
     "extra": {},
     "id": "yc-leaders-in-tech",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@leadersintech.org"
   },
   {
     "source": "yc",
     "name": "UpLabs",
     "description": "UpLabs is a website for designers and developers to find and share resources to build apps and sites.",
+    "oneLiner": "UpLabs is the #1 marketplace for designers & developers to find…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f1f8b11558dca2b1d7e6fded4f473315eb25268f.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/uplabs",
@@ -795,8 +801,7 @@
     "id": "yc-uplabs",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2016,
-    "oneLiner": "UpLabs is the #1 marketplace for designers & developers to find…"
+    "founded": 2016
   },
   {
     "source": "yc",
@@ -900,7 +905,9 @@
     "id": "yc-devcolor",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -962,12 +969,16 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@womenwhocode.com",
     "wikidata": "Q20819929"
   },
   {
     "source": "yc",
     "name": "Tress",
     "description": "Tress is a social community for black women's hairstyles. Tress is a social community app to discover and share beautiful hairstyles.",
+    "oneLiner": "Tress is a social community for black women's hairstyles. We are…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/61e08d93ce5fec980afd6f6d59669b047e465389.png",
     "website": "https://www.tressapp.co",
     "sourceUrl": "https://www.ycombinator.com/companies/tress",
@@ -1024,8 +1035,7 @@
     "extra": {},
     "id": "yc-tress",
     "country": "Ghana",
-    "alsoIn": [],
-    "oneLiner": "Tress is a social community for black women's hairstyles. We are…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1281,6 +1291,7 @@
     "source": "yc",
     "name": "Allo",
     "description": "Allo connects neighboring families to help them establish their local \"village\" for social and practical support.",
+    "oneLiner": "Allo is an app that helps neighboring families meet and help each…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6c874030e9d4a007e733955f5d821cc505392b10.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/allo",
@@ -1325,8 +1336,7 @@
     "extra": {},
     "id": "yc-allo",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Allo is an app that helps neighboring families meet and help each…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1499,7 +1509,9 @@
     "id": "yc-comradery",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1630,6 +1642,7 @@
     "source": "yc",
     "name": "KubeSail",
     "description": "The Self-Hosting Company. KubeSail is the home hosting company.",
+    "oneLiner": "The Self-Hosting Company",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c2e3a8f4929a9f756478ae9c2bd3b24c02489411.png",
     "website": "https://kubesail.com",
     "sourceUrl": "https://www.ycombinator.com/companies/kubesail",
@@ -1686,7 +1699,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
-    "oneLiner": "The Self-Hosting Company",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2252,6 +2264,7 @@
     "source": "yc",
     "name": "Finary",
     "description": "Discord for investing. Finary makes investing social by bringing together your portfolio and friends.",
+    "oneLiner": "Discord for investing.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8c174ec40251cd80b3cda15dbc6a6d4656e32186.png",
     "website": "https://about.finary.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/finary",
@@ -2325,8 +2338,7 @@
     "id": "yc-finary",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2020,
-    "oneLiner": "Discord for investing."
+    "founded": 2020
   },
   {
     "source": "yc",
@@ -3190,6 +3202,7 @@
     "source": "yc",
     "name": "Quest",
     "description": "Audio career advice. Quest is a Q&A app where experts answer questions in short audio clips.",
+    "oneLiner": "Audio career advice",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/827232df906ec6a636d71bc1ef5836dd4518ae2b.png",
     "website": "http://gaal.co/quest",
     "sourceUrl": "https://www.ycombinator.com/companies/quest",
@@ -3244,7 +3257,6 @@
     "country": "Netherlands",
     "alsoIn": [],
     "founded": 2018,
-    "oneLiner": "Audio career advice",
     "latestNews": {
       "title": "Say hello to Quest, the career Q&A audio app backed by Y Combinator",
       "url": "https://sifted.eu/articles/quest-audio-app/",
@@ -3365,11 +3377,11 @@
     "extra": {},
     "id": "yc-hoai",
     "country": "United States",
-    "alsoIn": [],
-    "partner": "Aaron Epstein",
     "acquirer": "Vantaca",
     "acquiredYear": 2024,
     "acquiredSource": "https://www.ycombinator.com/companies/hoai",
+    "alsoIn": [],
+    "partner": "Aaron Epstein",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3735,7 +3747,9 @@
     },
     "id": "sparklabs-better-monday-korea",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",

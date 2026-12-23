@@ -110,7 +110,7 @@ test('Alchemist and YC extra fields', () => {
 });
 
 test('html helpers', () => {
-  assert.equal(decodeHtml('Caf&eacute; &amp; &#8216;x&#x2019; &bogus;'), 'Caf&eacute; & ‘x’ &bogus;');
+  assert.equal(decodeHtml('Caf&eacute; &amp; &#8216;x&#x2019; &bogus;'), 'Café & ‘x’ &bogus;');
   assert.equal(htmlText('<p>a &lt;b&gt;</p>\n<span> c </span>'), 'a <b> c');
 });
 

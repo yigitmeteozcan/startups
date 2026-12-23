@@ -239,6 +239,7 @@
     "source": "yc",
     "name": "DemocracyOS",
     "description": "DemocracyOS is an online space for deliberation and voting on political proposals.",
+    "oneLiner": "Online space for deliberation, policy making and democratic…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/74f22bc34079364b8ce68dc36391a903a1d478b2.png",
     "website": "http://www.democracyos.org",
     "sourceUrl": "https://www.ycombinator.com/companies/democracyos",
@@ -283,8 +284,7 @@
     "extra": {},
     "id": "yc-democracyos",
     "country": "Argentina",
-    "alsoIn": [],
-    "oneLiner": "Online space for deliberation, policy making and democratic…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -806,7 +806,9 @@
       "title": "Esta startup argentina ya vale más de US$ 150 millones y marcó un hito en USA - Forbes Argentina",
       "url": "https://www.forbesargentina.com/negocios/esta-startup-argentina-ya-vale-mas-us-150-millones-marco-hito-usa-n21408",
       "date": "2022-09-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1166,6 +1168,7 @@
     "source": "yc",
     "name": "Wibond",
     "description": "Affirm for LATAM. We integrate directly into the purchase flow of online merchants, and we offer consumers a credit, when they have already made up their mind that they want to acquire a specific product.",
+    "oneLiner": "Affirm for LATAM",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3f8aca33bbbc7f098e6884aaf05d63f57bdae220.png",
     "website": "https://www.wibond.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/wibond",
@@ -1221,7 +1224,6 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Diana Hu",
-    "oneLiner": "Affirm for LATAM",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1564,7 +1566,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/alquilatucancha/",
-      "twitter": "",
+      "twitter": "https://x.com/atcsportsio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2409,7 +2411,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/brandtrack",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2420,7 +2422,10 @@
     "country": "Argentina",
     "alsoIn": [],
     "listed": false,
-    "delistedAt": "2026-12-17"
+    "delistedAt": "2026-12-17",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "brandtrack.ai"
   },
   {
     "id": "500-ecomexperts",
@@ -2469,7 +2474,9 @@
     "delistedAt": "2026-12-17",
     "sameAs": [
       "parallel18-ecomexperts"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "500-media-lab-lookea",
@@ -2963,7 +2970,12 @@
     },
     "id": "plugandplay-m4life",
     "country": "Argentina",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-m4life"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3897,8 +3909,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/xcapit",
+      "twitter": "https://x.com/xcapit_",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3907,7 +3919,9 @@
     },
     "id": "founderinstitute-xcapit",
     "country": "Argentina",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "founderinstitute",
@@ -4011,6 +4025,50 @@
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "giraffe.bio",
     "contactEmail": "hello@giraffe.bio"
+  },
+  {
+    "source": "cdl",
+    "name": "M4LIFE",
+    "description": "M4Life is an ag-biotech company creating bio-trained microbial products that restore soils and boost crop resilience. Globally, over one-third of soils are degraded, and climate change accelerates this process through salinization, drought, and extreme weather, calling for scalable, sustainable solutions. M4Life’s market-ready solutions, Bio.R and Bio.C, have shown 10–25% yield gains and 40x ROI in 100+ field trials, and unlike conventional inoculants, M4Life’s elite strains are evolved to perform under salinity, drought, and nutrient stress.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/07/my4life-cdl-.jpg",
+    "website": "http://microbesforlife.com",
+    "sourceUrl": "https://creativedestructionlab.com/companies/m4life/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2025,
+    "program": "Creative Destruction Lab Paris",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/m4lifeok",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-m4life",
+    "country": "Argentina",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-m4life"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "m4life.bio"
   },
   {
     "source": "cdl",
@@ -4138,7 +4196,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/alquilatucancha/",
-      "twitter": "",
+      "twitter": "https://x.com/atcsportsio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4153,7 +4211,9 @@
     "sameAs": [
       "500-atc-alquila-tu-cancha"
     ],
-    "foundersFrom": "500-atc-alquila-tu-cancha"
+    "foundersFrom": "500-atc-alquila-tu-cancha",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -4202,7 +4262,9 @@
     "sameAs": [
       "500-ecomexperts"
     ],
-    "foundersFrom": "500-ecomexperts"
+    "foundersFrom": "500-ecomexperts",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -4595,17 +4657,17 @@
   },
   {
     "source": "platanus",
-    "name": "Bircle",
-    "description": "AI agents that collect payments, sell and answer customers.",
+    "name": "Morfy",
+    "description": "App and social marketplace that shows all the food places of a city and saves money on every visit.",
     "logo": "",
-    "website": "https://bircle.ai/",
-    "sourceUrl": "https://platan.us/startups/bircle",
+    "website": "https://morfy.app/",
+    "sourceUrl": "https://platan.us/startups/morfy",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [],
-    "year": 2022,
-    "program": "Platanus 2022-2",
+    "year": 2023,
+    "program": "Platanus 2023-2",
     "programSlugs": [
       "platanus"
     ],
@@ -4615,21 +4677,20 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/bircleai",
-      "twitter": "https://x.com/BircleAI",
+      "linkedin": "https://www.linkedin.com/company/morfyapp",
+      "twitter": "https://x.com/morfyapp",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": "Argentina"
     },
-    "id": "platanus-bircle",
+    "id": "platanus-morfy",
     "country": "Argentina",
-    "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
+    "descriptionOriginal": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida.",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "founders@bircle.ai"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -4668,17 +4729,17 @@
   },
   {
     "source": "platanus",
-    "name": "Morfy",
-    "description": "App and social marketplace that shows all the food places of a city and saves money on every visit.",
+    "name": "Unifyr",
+    "description": "Data platform that connects all of a company’s tools and builds dashboards in a few clicks with AI, with benchmarks against the market.",
     "logo": "",
-    "website": "https://morfy.app/",
-    "sourceUrl": "https://platan.us/startups/morfy",
+    "website": "https://unifyr.ai",
+    "sourceUrl": "https://platan.us/startups/payhaus",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [],
-    "year": 2023,
-    "program": "Platanus 2023-2",
+    "year": 2021,
+    "program": "Platanus 2021-2",
     "programSlugs": [
       "platanus"
     ],
@@ -4688,7 +4749,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unifyr",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4696,10 +4757,13 @@
     "extra": {
       "country": "Argentina"
     },
-    "id": "platanus-morfy",
+    "id": "platanus-unifyr",
     "country": "Argentina",
-    "descriptionOriginal": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida.",
-    "alsoIn": []
+    "descriptionOriginal": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más.",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "unifyr.com"
   },
   {
     "source": "platanus",
@@ -4738,6 +4802,44 @@
   },
   {
     "source": "platanus",
+    "name": "Bircle",
+    "description": "AI agents that collect payments, sell and answer customers.",
+    "logo": "",
+    "website": "https://bircle.ai/",
+    "sourceUrl": "https://platan.us/startups/bircle",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bircleai",
+      "twitter": "https://x.com/BircleAI",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-bircle",
+    "country": "Argentina",
+    "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "founders@bircle.ai"
+  },
+  {
+    "source": "platanus",
     "name": "Sendmage",
     "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
     "logo": "",
@@ -4769,41 +4871,6 @@
     "id": "platanus-sendmage",
     "country": "Argentina",
     "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Unifyr",
-    "description": "Data platform that connects all of a company’s tools and builds dashboards in a few clicks with AI, with benchmarks against the market.",
-    "logo": "",
-    "website": "https://unifyr.ai",
-    "sourceUrl": "https://platan.us/startups/payhaus",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-unifyr",
-    "country": "Argentina",
-    "descriptionOriginal": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más.",
     "alsoIn": []
   }
 ]

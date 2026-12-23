@@ -3,6 +3,7 @@
     "source": "yc",
     "name": "Keychain Logistics",
     "description": "Keychain Logistics is a software marketplace that directly connects companies shipping products with independent semi-truck owner-operators.",
+    "oneLiner": "Software that connects the supply side of companies that ship product…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://keychainlogistics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/keychain-logistics",
@@ -57,7 +58,6 @@
     "id": "yc-keychain-logistics",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Software that connects the supply side of companies that ship product…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -110,7 +110,9 @@
     "extra": {},
     "id": "yc-cheetah",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -275,6 +277,8 @@
       "url": "https://www.businesswire.com/news/home/20261118748771/en/EasyPost-the-Leading-Shipping-AI-and-API-Platform-for-Modern-Commerce-to-Go-Public-on-Nasdaq-Through-Business-Combination-with-American-Drive-Acquisition-Company",
       "date": "2026-11-18"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q115360214",
     "founded": 2012,
     "foundedVia": "Wikidata"
@@ -518,6 +522,8 @@
       "url": "https://techcrunch.com/2021/06/29/shipbob-nabs-200m-at-a-1b-valuation-to-help-e-commerce-companies-run-logistics-like-amazons/",
       "date": "2021-06-29"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q39054083"
   },
   {
@@ -657,7 +663,10 @@
     "founded": 2013,
     "sameAs": [
       "500-cleanly"
-    ]
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "bynext.co"
   },
   {
     "source": "yc",
@@ -837,6 +846,7 @@
     "source": "yc",
     "name": "Shotput",
     "description": "We're trusted to simplify e-commerce and logistics by building the necessary tools for companies to improve their operations.",
+    "oneLiner": "Shotput (S15) develops AI and robotics to completely automate…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5485038f7b525cb9b25bb96164bd20b909d775c7.png",
     "website": "http://theshotput.com",
     "sourceUrl": "https://www.ycombinator.com/companies/shotput",
@@ -892,8 +902,7 @@
     "id": "yc-shotput",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014,
-    "oneLiner": "Shotput (S15) develops AI and robotics to completely automate…"
+    "founded": 2014
   },
   {
     "source": "yc",
@@ -1079,12 +1088,15 @@
     "id": "yc-golorry",
     "country": "India",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Envyl",
     "description": "Envyl is an affordable and fast international peer to peer delivery.",
+    "oneLiner": "Envyl enables a fast, reliable and cost effective peer to peer…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.envyl.com",
     "sourceUrl": "https://www.ycombinator.com/companies/envyl",
@@ -1138,8 +1150,7 @@
     "extra": {},
     "id": "yc-envyl",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Envyl enables a fast, reliable and cost effective peer to peer…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1259,6 +1270,7 @@
     "source": "yc",
     "name": "Symple",
     "description": "Last mile logistics for delivery & service teams. Symple is building a logistics platform for field service & delivery teams.",
+    "oneLiner": "Last mile logistics for delivery & service teams. We bring real-time…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.getsymple.com",
     "sourceUrl": "https://www.ycombinator.com/companies/symple",
@@ -1303,8 +1315,7 @@
     "extra": {},
     "id": "yc-symple",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Last mile logistics for delivery & service teams. We bring real-time…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1501,6 +1512,7 @@
     "source": "yc",
     "name": "Solve",
     "description": "Solve (YCS17) provides airport fast track, customs, and concierge services in over 470 airports worldwide.",
+    "oneLiner": "We save travelers hours by meeting them at their arrival gate,…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.solve.com",
     "sourceUrl": "https://www.ycombinator.com/companies/solve",
@@ -1545,7 +1557,6 @@
     "id": "yc-solve",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We save travelers hours by meeting them at their arrival gate,…",
     "latestNews": {
       "title": "Solve Intelligence helps attorneys draft patents for IP analysis and generation | TechCrunch",
       "url": "https://techcrunch.com/2023/11/28/solve-intelligences-ai-solution-helps-attorneys-draft-patents-for-ip-analysis-and-generation/",
@@ -2233,6 +2244,7 @@
     "source": "yc",
     "name": "Switchboard",
     "description": "Technology for Trucking. Switchboard uses real-time data obtained by Switchboard devices installed on commercial vehicles to provide visibility and reporting on freight location, routing availability, and other related data important to manage freight movement across North America.",
+    "oneLiner": "Technology for Trucking",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dfaf68c602e9d13793a1ce6bf58310eff1ce2121.png",
     "website": "https://www.onswitchboard.com",
     "sourceUrl": "https://www.ycombinator.com/companies/switchboard",
@@ -2278,7 +2290,6 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "Technology for Trucking",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2638,6 +2649,7 @@
     "source": "yc",
     "name": "Trella",
     "description": "Trella is a platform that connects shippers to carriers. Trella is a technology platform that connects shippers to carriers.",
+    "oneLiner": "Trella is a platform that connects shippers to carriers. Trella…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cc0392a6dc28d30c2289f39323355c013d2df608.png",
     "website": "https://www.trella.app/",
     "sourceUrl": "https://www.ycombinator.com/companies/trella",
@@ -2695,7 +2707,6 @@
     "country": "Egypt",
     "alsoIn": [],
     "founded": 2019,
-    "oneLiner": "Trella is a platform that connects shippers to carriers. Trella…",
     "latestNews": {
       "title": "Maersk VC co-leads funding round in Egyptian start-up Trella | Reuters",
       "url": "https://www.reuters.com/business/finance/maersk-vc-co-leads-funding-round-egyptian-start-up-trella-2021-06-21/",
@@ -3481,7 +3492,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/arnata",
-      "twitter": "",
+      "twitter": "https://x.com/arnataai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3489,7 +3500,10 @@
     "id": "yc-arnata",
     "country": "United States",
     "alsoIn": [],
-    "partner": "Brad Flora"
+    "partner": "Brad Flora",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@arnata.com"
   },
   {
     "source": "yc",
@@ -3918,7 +3932,9 @@
     "id": "yc-flextock",
     "country": "Egypt",
     "alsoIn": [],
-    "founded": 2020
+    "founded": 2020,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3986,7 +4002,9 @@
       "title": "Esta startup argentina ya vale más de US$ 150 millones y marcó un hito en USA - Forbes Argentina",
       "url": "https://www.forbesargentina.com/negocios/esta-startup-argentina-ya-vale-mas-us-150-millones-marco-hito-usa-n21408",
       "date": "2022-09-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4336,6 +4354,7 @@
     "source": "yc",
     "name": "Drivingforce",
     "description": "Drivingforce is building “Rippling for trucking”, an all-in-one workforce management solution for the trucking industry.",
+    "oneLiner": "Rippling for trucking",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fabc1eea159b033eedc3f4aa05730c1c4b7dd5a5.png",
     "website": "https://www.drivingforce.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/drivingforce",
@@ -4391,7 +4410,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Rippling for trucking",
     "latestNews": {
       "title": "Y Combinator Company Exits Stealth Mode",
       "url": "https://www.freightcaviar.com/y-combinator-company-exits-stealth-mode/",
@@ -5627,7 +5645,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/trackstarhq",
-      "twitter": "",
+      "twitter": "https://x.com/trackstarhq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -5636,7 +5654,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "partner": "Aaron Epstein"
+    "partner": "Aaron Epstein",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -8632,6 +8652,7 @@
     "source": "yc",
     "name": "Aviern",
     "description": "Aviern makes unmanned cargo airplanes for commercial operations and defense logistics.",
+    "oneLiner": "Unmanned cargo airplanes",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/302621a8b92887e1cdfce4c15b8a8d39e2dcdddf.png",
     "website": "https://aviern.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/aviern",
@@ -8688,7 +8709,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Aaron Epstein",
-    "oneLiner": "Unmanned cargo airplanes",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@aviern.com"
@@ -12086,7 +12106,9 @@
     },
     "id": "parallel18-let-sfuel",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -13155,6 +13177,146 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "aef-nextsmartship",
+    "source": "aef",
+    "name": "NextSmartShip",
+    "description": "Shenzhen Smart Cloud Warehouse Logistics Technology Co., Ltd. (NextSmartShip) is a global leading logistics line integration platform focused on technology, dedicated to helping DTC brands of different sizes grow into the next phenomenal brand. Since 2019, Zhixuan Cloud Warehouse has helped thousands of domestic and overseas DTC brands, including startups, achieve extraordinary growth through professional, stable, and cost-effective logistics services. Currently, the company sends out more than 1 million packages per year.",
+    "logo": "",
+    "website": "http://www.nextsmartship.com/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/117",
+    "location": "Shenzhen, China",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics"
+    ],
+    "year": 2023,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "William Yu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-gogox",
+    "source": "aef",
+    "name": "GOGOX",
+    "description": "Established in 2013, GOGOX is the first app-based platform for delivering goods in Asia, which is dedicated in offering excellent delivery service through innovative technology. Since then, GOGOX has extended its service to various platforms. The company connects individuals and businesses directly to millions of drivers for their real-time delivery needs, and redefines the everyday delivery experience by providing a convenient and efficient service.",
+    "logo": "",
+    "website": "http://www.gogox.com/hk/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/2",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics"
+    ],
+    "year": 2016,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2013,
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Steven Lam",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Reeve kwan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nick Tang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-pickupp",
+    "source": "aef",
+    "name": "Pickupp",
+    "description": "Pickupp is a fast growing logistics optimization platform offering the most efficient, dynamic, low-cost solutions for merchants with delivery needs. Pickupp is specialised in providing on-demand, 4-hour, or same-day door-to-door delivery service with a diverse supply network. Pickupp's uniqueness lies in the highly optimized batching & chaining technology, we provide tailored last-mile service for both bulk & ad-hoc deliveries.",
+    "logo": "",
+    "website": "http://hk.pickupp.io/en/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/49",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics"
+    ],
+    "year": 2018,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2016,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Pang Tsi Fung Crystal",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
   },
   {
     "source": "eic",

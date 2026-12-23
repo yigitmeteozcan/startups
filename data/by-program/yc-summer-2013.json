@@ -3,6 +3,7 @@
     "source": "yc",
     "name": "7cups",
     "description": "7 Cups of Tea is an on-demand emotional health and well-being service.",
+    "oneLiner": "7 Cups is an emotional support service that matches up people that…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://7cups.com",
     "sourceUrl": "https://www.ycombinator.com/companies/7cups",
@@ -45,7 +46,6 @@
     "id": "yc-7cups",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "7 Cups is an emotional support service that matches up people that…",
     "wikidata": "Q22041498",
     "founded": 2013,
     "foundedVia": "Wikidata"
@@ -96,10 +96,12 @@
     "extra": {},
     "id": "yc-urx",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Pinterest",
     "acquiredYear": 2016,
-    "acquiredSource": "https://www.ycombinator.com/companies/urx"
+    "acquiredSource": "https://www.ycombinator.com/companies/urx",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -229,6 +231,7 @@
     "source": "yc",
     "name": "Apptimize",
     "description": "Apptimize enables organizations to enhance their native iOS and Android apps to create amazing user experiences, improving acquisition, engagement, and retention.",
+    "oneLiner": "Apptimize lets mobile teams innovate faster to create an amazing user…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/119667c7c238a5fe3c85b285cc57d325cf5f7957.png",
     "website": "http://apptimize.com",
     "sourceUrl": "https://www.ycombinator.com/companies/apptimize",
@@ -274,10 +277,12 @@
       "startx"
     ],
     "founded": 2013,
-    "oneLiner": "Apptimize lets mobile teams innovate faster to create an amazing user…",
     "sameAs": [
       "startx-apptimize"
-    ]
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "airship.com"
   },
   {
     "source": "yc",
@@ -326,6 +331,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q63165412"
   },
   {
@@ -392,11 +399,11 @@
     "extra": {},
     "id": "yc-standard-treasury",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2013,
     "acquirer": "Silicon Valley Bank",
     "acquiredYear": 2015,
-    "acquiredSource": "https://www.ycombinator.com/companies/standard-treasury"
+    "acquiredSource": "https://www.ycombinator.com/companies/standard-treasury",
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "source": "yc",
@@ -521,7 +528,9 @@
     "extra": {},
     "id": "yc-stackmachine",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -581,6 +590,7 @@
     "source": "yc",
     "name": "Buttercoin",
     "description": "Bitcoin Marketplace. Buttercoin is an open source, high-volume digital trading engine used to arrange trades in an order book.",
+    "oneLiner": "Bitcoin Marketplace",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://buttercoin.com",
     "sourceUrl": "https://www.ycombinator.com/companies/buttercoin",
@@ -622,8 +632,7 @@
     "extra": {},
     "id": "yc-buttercoin",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Bitcoin Marketplace"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -671,14 +680,17 @@
     "extra": {},
     "id": "yc-coreos",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Red Hat",
     "acquiredSource": "https://www.ycombinator.com/companies/coreos",
+    "alsoIn": [],
     "latestNews": {
       "title": "Red Hat acquires CoreOS for $250 million to double down on Kubernetes | VentureBeat",
       "url": "https://venturebeat.com/business/red-hat-acquires-coreos-for-250-million-to-double-down-on-kubernetes/",
       "date": "2018-01-30"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "redhat.com"
   },
   {
     "source": "yc",
@@ -733,7 +745,9 @@
     "extra": {},
     "id": "yc-crowdery",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -778,7 +792,9 @@
     "extra": {},
     "id": "yc-gocomm",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -902,6 +918,8 @@
       "url": "https://www.businesswire.com/news/home/20261118748771/en/EasyPost-the-Leading-Shipping-AI-and-API-Platform-for-Modern-Commerce-to-Go-Public-on-Nasdaq-Through-Business-Combination-with-American-Drive-Acquisition-Company",
       "date": "2026-11-18"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q115360214",
     "founded": 2012,
     "foundedVia": "Wikidata"
@@ -952,7 +970,10 @@
     "id": "yc-simplelegal",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "onit.com"
   },
   {
     "source": "yc",
@@ -1020,12 +1041,15 @@
       "title": "Estimote launches wearables for workplace-level contact tracing",
       "url": "https://techcrunch.com/2020/04/02/estimote-launches-wearables-for-workplace-level-contact-tracing-for-covid-19/",
       "date": "2020-04-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Floobits",
     "description": "Floobits lets you use native text editors to collaborate on code in real-time.",
+    "oneLiner": "Real-time collaborative editing in the browser with support for…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/floobits",
@@ -1066,8 +1090,7 @@
     "extra": {},
     "id": "yc-floobits",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Real-time collaborative editing in the browser with support for…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1286,7 +1309,9 @@
     "extra": {},
     "id": "yc-cratejoy",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1397,12 +1422,16 @@
       "title": "Thomson Reuters buys Casetext, an AI legal tech startup, for $650M in cash | TechCrunch",
       "url": "https://techcrunch.com/2023/06/26/thomson-reuters-buys-casetext-an-ai-legal-tech-startup-for-650m-in-cash/",
       "date": "2023-06-26"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "thomsonreuters.com"
   },
   {
     "source": "yc",
     "name": "Layer By Layer",
     "description": "Acquired by MakerBot in February 2014. Layer By Layer is an online marketplace for the buying, selling, and sharing of printable 3D designs.",
+    "oneLiner": "Acquired by MakerBot in February 2014. A marketplace for 3D…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://layerbylayer.com",
     "sourceUrl": "https://www.ycombinator.com/companies/layer-by-layer",
@@ -1464,11 +1493,10 @@
     "extra": {},
     "id": "yc-layer-by-layer",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "MakerBot",
     "acquiredYear": 2014,
     "acquiredSource": "https://www.ycombinator.com/companies/layer-by-layer",
-    "oneLiner": "Acquired by MakerBot in February 2014. A marketplace for 3D…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1666,6 +1694,8 @@
     "country": "Germany",
     "alsoIn": [],
     "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2018-01-01",
@@ -1776,6 +1806,7 @@
     "source": "yc",
     "name": "One Month",
     "description": "One Month is an accelerated learning platform.",
+    "oneLiner": "One Month's affordable online bootcamps teach people how to code in…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cb795f4d206814372388c1af8f7e40384ccb424f.png",
     "website": "http://onemonth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/one-month",
@@ -1831,7 +1862,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
-    "oneLiner": "One Month's affordable online bootcamps teach people how to code in…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1884,7 +1916,9 @@
       "title": "Panorama raises $60M in General Atlantic-led Series C to help schools better understand students – TechCrunch",
       "url": "https://techcrunch.com/2021/09/02/panorama-raises-60m-in-general_atlantic-led-series-c/",
       "date": "2021-09-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1936,6 +1970,7 @@
     "source": "yc",
     "name": "Lob",
     "description": "Lob provides the building blocks for developers to automate the offline world.",
+    "oneLiner": "Lob is the only automation platform that transforms direct mail into…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/400c96e59ec9e937535827fdd7b324a248dec955.png",
     "website": "http://lob.com",
     "sourceUrl": "https://www.ycombinator.com/companies/lob",
@@ -1979,7 +2014,8 @@
     "id": "yc-lob",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Lob is the only automation platform that transforms direct mail into…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2034,7 +2070,9 @@
     "extra": {},
     "id": "yc-amulyte",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2091,12 +2129,16 @@
     "id": "yc-realcrowd",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "trinityinvestors.com"
   },
   {
     "source": "yc",
     "name": "Reebee",
     "description": "Flyer app. Reebee is the best way to browse and distribute flyers.",
+    "oneLiner": "Flyer app.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://reebee.com",
     "sourceUrl": "https://www.ycombinator.com/companies/reebee",
@@ -2148,7 +2190,9 @@
     "id": "yc-reebee",
     "country": "Canada",
     "alsoIn": [],
-    "oneLiner": "Flyer app."
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "flipp.com"
   },
   {
     "source": "yc",
@@ -2221,7 +2265,9 @@
       "title": "Mastercard Expands Support of LatAm Real-Time Payments with Acquisition of Arcus",
       "url": "https://investor.mastercard.com/investor-news/investor-news-details/2021/Mastercard-Expands-Support-of-Latin-America-Real-Time-Payments-with-Acquisition-of-Arcus/default.aspx",
       "date": "2021-12-03"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2344,12 +2390,15 @@
     "extra": {},
     "id": "yc-bop-fm",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Butter Systems",
     "description": "Butter Systems lets customers at restaurants order food/drink on demand at the table, using a dedicated tablet or their own mobile device.",
+    "oneLiner": "Replacing the paper restaurant menu with an interactive experience at…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/butter-systems",
@@ -2399,8 +2448,7 @@
     "extra": {},
     "id": "yc-butter-systems",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Replacing the paper restaurant menu with an interactive experience at…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2459,11 +2507,14 @@
     "extra": {},
     "id": "yc-statuspage",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2012,
     "acquirer": "Atlassian",
     "acquiredYear": 2016,
-    "acquiredSource": "https://www.ycombinator.com/companies/statuspage"
+    "acquiredSource": "https://www.ycombinator.com/companies/statuspage",
+    "alsoIn": [],
+    "founded": 2012,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "atlassian.com"
   },
   {
     "source": "yc",
@@ -2661,14 +2712,17 @@
     "extra": {},
     "id": "yc-datarank",
     "country": "United States",
+    "acquirer": "Simply Measured",
+    "acquiredSource": "https://www.ycombinator.com/companies/datarank",
     "alsoIn": [
       "500"
     ],
-    "acquirer": "Simply Measured",
-    "acquiredSource": "https://www.ycombinator.com/companies/datarank",
     "sameAs": [
       "500-ttagg"
     ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "sproutsocial.com",
     "wikidata": "Q16989160",
     "founded": 2011,
     "foundedVia": "Wikidata"
@@ -2677,6 +2731,7 @@
     "source": "yc",
     "name": "Kivo",
     "description": "Git for Documents. Kivo is a plugin that makes it incredibly easy to edit a document with other people.",
+    "oneLiner": "Git for Documents",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://kivo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/kivo",
@@ -2734,8 +2789,7 @@
     "extra": {},
     "id": "yc-kivo",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Git for Documents"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2807,6 +2861,7 @@
     "source": "yc",
     "name": "Weilos",
     "description": "Weight loss coaching. Weilos is a safe community for people to share their fitness updates to inspire others and receive support.",
+    "oneLiner": "Weight loss coaching.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://weilos.com",
     "sourceUrl": "https://www.ycombinator.com/companies/weilos",
@@ -2850,7 +2905,9 @@
     "id": "yc-weilos",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Weight loss coaching."
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "weightwatchers.com"
   },
   {
     "source": "yc",
@@ -3009,6 +3066,8 @@
     "extra": {},
     "id": "yc-echo-locker",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

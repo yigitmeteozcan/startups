@@ -62,7 +62,7 @@
   let filtered = [];
   let page = 0;
   const selected = new Set();
-  const quiz = document.getElementById("quiz");
+  const quiz = document.getElementById("quiz"), near = document.getElementById("near");
   const flags = { isUnicorn: false, isExit: false, isBCorp: false, hasFounders: false, isHiring: false, isNew: false, isFunded: false, isRaising: false };
   // "New" = just joined its accelerator and first listed within NEW_DAYS of the
   // data date. Old companies that were only listed late have no `newSince`.
@@ -256,6 +256,7 @@
   }
 
   let counter = null; // docs/count.js: the number that moves
+  const amount = (n, less) => (counter ? counter.amount(n, less) : n.toLocaleString("en"));
   function renderStats(s) {
     const startups = s?.startups ?? StartupFind.once(companies).length;
     if (counter) counter.total(startups); else counter = window.StartupCount.make(h, startups);
@@ -475,6 +476,7 @@
   // ── URL state (shareable links, back button) ────────────────────────────────
   function readUrl() {
     const p = new URLSearchParams(location.search);
+    if (matchMedia("(max-width: 640px)").matches) $("q").placeholder = "Search, or paste a list…";
     $("q").value = p.get("q") || "";
     for (const id of SELECTS) {
       const v = p.get(id) || "";
@@ -581,8 +583,11 @@
       // The full list has the same first page: leave what somebody is reading.
     } else if (slice.length) {
       const cards = window.Tips.between(["more", "scout", "note", "sheet"], slice.map(card));
-      // On a phone the daily question comes after three startups, not before them.
-      if (quiz && !quiz.hidden && page === 0 && !place && !selected.size && cards.length > 3 && matchMedia("(max-width: 640px)").matches) cards.splice(3, 0, quiz);
+      // On a phone the visitor's market and the daily question come after some
+      // startups, not before them.
+      if (page === 0 && !place && !selected.size && matchMedia("(max-width: 640px)").matches) {
+        [near, quiz].filter((e) => e && !e.hidden).forEach((e, i) => { if (cards.length > 3 + 5 * i) cards.splice(3 + 5 * i, 0, e); });
+      }
       list.replaceChildren(...cards);
     } else {
       list.replaceChildren(h("div", { class: "loading" }, partial ? "One moment" : !state().q && "No matches.", emptyText()));
@@ -621,6 +626,7 @@
       emptyText,
       until: () => (partial ? everything : null),
       onPipe: (c) => { selected.clear(); selected.add(c.__uid); updateToolbar(); $("btn-pipe").click(); $("pipe").addEventListener("close", () => { selected.clear(); updateToolbar(); }, { once: true }); },
+      amount,
       onOpen: (c, byHand) => {
         if (byHand || openId) openId = c ? c.id : "";
         if (!byHand) return;
@@ -634,7 +640,7 @@
     if (!openId && pushed) { pushed = false; inbox.close(); }
     $("inbox").hidden = false;
     const n = total();
-    inbox.show(filtered, n === null ? box : `${box} · ${n.toLocaleString("en")}`, openId && !typed && (!inbox.current || inbox.current.id !== openId) ? openId : "", typed);
+    inbox.show(filtered, n === null ? [box] : [`${box} · `, amount(n, passedHidden)], openId && !typed && (!inbox.current || inbox.current.id !== openId) ? openId : "", typed);
   }
 
   // YC lists open roles at <company page>/jobs.
@@ -786,7 +792,7 @@
     if (n > 0) label.replaceChildren(h("b", {}, n.toLocaleString("en")), ` ${n === 1 ? "company" : "companies"} selected`);
     else label.textContent = "Select all on page";
     const all = total();
-    $("count").textContent = all === null ? `Searching ${partial.startups.toLocaleString("en")} startups…` : `${plural(all, "startup", "startups")}${passedHidden ? `, ${passedHidden.toLocaleString("en")} you passed on hidden` : ""}`;
+    $("count").replaceChildren(...(all === null ? [`Searching ${partial.startups.toLocaleString("en")} startups…`] : [amount(all, passedHidden), ` ${all === 1 ? "startup" : "startups"}${passedHidden ? `, ${passedHidden.toLocaleString("en")} you passed on hidden` : ""}`]));
     $("cb-all").disabled = Boolean(partial);
     $("bar").classList.toggle("is-asked", asked() && $("found").hidden);
     if (n > 0) showTools(true);

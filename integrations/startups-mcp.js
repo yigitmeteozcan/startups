@@ -344,7 +344,8 @@ modules["match.js"] = (module, exports, load) => {
     cdl: "creative destruction lab|cdl", startx: "startx", parallel18: "parallel ?18", era: "era nyc|entrepreneurs roundtable",
     seedcamp: "seedcamp", startmate: "startmate", startupwiseguys: "startup wise ?guys", jstartup: "j-startup|jstartup",
     iterative: "iterative(?: vc)", surge: "peak xv|surge accelerator", astanahub: "astana ?hub|silkway accelerator", platanus: "platanus",
-    baobab: "baobab", startupchile: "start-?up chile", villageglobal: "village global", foundersfactory: "founders factory", eic: "eic accelerator|european innovation council|sme instrument",
+    baobab: "baobab", startupchile: "start-?up chile", villageglobal: "village global", foundersfactory: "founders factory",
+    aef: "alibaba (?:hong kong )?entrepreneurs? fund|alibaba hk", zhenfund: "zhen ?fund", miracleplus: "miracle ?plus|yc china", eic: "eic accelerator|european innovation council|sme instrument",
   };
   const ACCELERATOR_NAMES = {
     yc: "Y Combinator", techstars: "Techstars", antler: "Antler", 500: "500 Global", ef: "Entrepreneur First", alchemist: "Alchemist", plugandplay: "Plug and Play",
@@ -352,7 +353,8 @@ modules["match.js"] = (module, exports, load) => {
     cdl: "Creative Destruction Lab", startx: "StartX", parallel18: "parallel18", era: "ERA",
     seedcamp: "Seedcamp", startmate: "Startmate", startupwiseguys: "Startup Wise Guys", jstartup: "J-Startup",
     iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
-    baobab: "Baobab Network", startupchile: "Start-Up Chile", villageglobal: "Village Global", foundersfactory: "Founders Factory", eic: "EIC Accelerator (EU)",
+    baobab: "Baobab Network", startupchile: "Start-Up Chile", villageglobal: "Village Global", foundersfactory: "Founders Factory",
+    aef: "Alibaba Entrepreneurs Fund (HK)", zhenfund: "ZhenFund", miracleplus: "MiraclePlus", eic: "EIC Accelerator (EU)",
   };
   // Whatever comes in (a link, a form, the API), only known values come out.
   // What a startup's year means: these accelerators publish when it was founded,
@@ -1153,10 +1155,16 @@ modules["note.js"] = (module, exports, load) => {
 
   // The names it had before, each once: "Presto (E la Carte)" and "E la Carte"
   // are one old name, and the current name is none.
+  const BEFORE = /^(.{2,}?)\s*\((?:formerly|previously|former|prev|fka|f\.?\s?\/?k\.?\s?\/?a|was|ex)\b[^)]*\)\s*$/i;
+  // "Luciq (formerly Instabug)" is shown as Luciq, with the old name beside it.
+  function today(c) {
+    const m = (c.formerNames || []).length ? BEFORE.exec(c.name) : null;
+    return m ? m[1] : c.name;
+  }
   function formerNames(c) {
     // "XGenomes Corp." is not what XGenomes was called before.
     const key = (s) => M.fold(s).replace(/[\s,]+(?:inc|corp|corporation|co|ltd|llc|limited|gmbh|company)\.?$/i, "").replace(/[^\p{L}\p{N}]+/gu, "");
-    const seen = new Set([key(c.name), ""]);
+    const seen = new Set([key(c.name), key(today(c)), ""]);
     const out = [];
     for (const n of c.formerNames || []) {
       const [, before, inside] = /^([^(]*)(?:\(([^)]*)\)?)?/.exec(n);
@@ -1170,7 +1178,7 @@ modules["note.js"] = (module, exports, load) => {
     return out;
   }
 
-  return { signals, moving, stepText, formerNames, facts, team, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
+  return { signals, moving, stepText, today, formerNames, facts, team, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
 });
 };
 
@@ -1291,7 +1299,7 @@ const TOOLS = [
   {
     name: 'search_startups',
     title: 'Search startups',
-    description: 'Search over 31,000 startups backed by 29 accelerators worldwide, among them Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, SOSV, Alchemist, a16z speedrun, Creative Destruction Lab, StartX, Seedcamp, Startmate, SparkLabs, Astana Hub, Baobab Network and İTÜ Çekirdek. Combine words with filters. For "which startups fit this fund", use match_thesis instead.',
+    description: 'Search over 31,000 startups backed by 32 accelerators worldwide, among them Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, SOSV, Alchemist, a16z speedrun, Creative Destruction Lab, StartX, Seedcamp, Startmate, SparkLabs, Astana Hub, Baobab Network and İTÜ Çekirdek. Combine words with filters. For "which startups fit this fund", use match_thesis instead.',
     input: {
       query: str('Words that must appear in the name, description, tags or founders, e.g. "payroll" or "Collison"'),
       accelerator: str('One or more, comma-separated: "Y Combinator, Antler"'),

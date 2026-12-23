@@ -23,7 +23,14 @@
     const num = h("span", {}), up = h("i", { class: "stat-up", hidden: true });
     const box = h("div", { class: "stat stat-count" }, h("b", {}, num, up), h("span", {}, "startups"));
     let growth = { startups }, shown = 0, running = false;
-    const put = (n) => { shown = n; num.textContent = n.toLocaleString("en"); };
+    const put = (n) => {
+      shown = n;
+      num.textContent = n.toLocaleString("en");
+      for (const e of document.querySelectorAll("[data-total]")) e.textContent = (n - e.dataset.total).toLocaleString("en");
+    };
+    // The same number elsewhere on the page moves along, also with `less` of them
+    // hidden by the visitor; any other stays as it is.
+    const amount = (n, less = 0) => (n + less === growth.startups ? h("span", { "data-total": String(less), "aria-live": "off" }, (shown - less).toLocaleString("en")) : n.toLocaleString("en"));
     const still = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     function run(from, to) {
@@ -50,7 +57,7 @@
       growth = next;
       up.hidden = !(next.week > 0);
       up.textContent = `+${Number(next.week || 0).toLocaleString("en")}`;
-      up.title = `${Number(next.week || 0).toLocaleString("en")} startups added in the last seven days`;
+      up.title = `${Number(next.week || 0).toLocaleString("en")} startups added in the last seven days. What the last update brought is counted in over the three hours after it.`;
       const n = paced(next);
       if (first && next.week > 0) run(Math.max(0, n - next.week), n);
       else tick();
@@ -58,7 +65,7 @@
     put(startups);
     setInterval(tick, 1000);
     addEventListener("growth", (e) => grow(e.detail));
-    return { box, grow, total: (n) => { if (n > 0 && n !== growth.startups) { growth = { ...growth, startups: n }; tick(); } } };
+    return { box, grow, amount, total: (n) => { if (n > 0 && n !== growth.startups) { growth = { ...growth, startups: n }; tick(); } } };
   }
 
   return { paced, make, PACE };

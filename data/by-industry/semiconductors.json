@@ -972,6 +972,7 @@
     "source": "yc",
     "name": "Standard Machines",
     "description": "Automating Chip Design. We're a new kind of chip company focused on autonomy.",
+    "oneLiner": "Automating Chip Design",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/20aa62fc0a930e7bfdba7047f185bab421afd2b2.png",
     "website": "https://standardmachines.com",
     "sourceUrl": "https://www.ycombinator.com/companies/standard-machines",
@@ -1016,7 +1017,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Ankit Gupta",
-    "oneLiner": "Automating Chip Design",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1149,6 +1149,7 @@
     "source": "yc",
     "name": "hardware intelligence",
     "description": "make sense of silicon. Hardware Intelligence makes chip design tools to cut development by months.",
+    "oneLiner": "make sense of silicon",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3c2193e7412febe2e812491e1a73617bb09eb897.png",
     "website": "https://hardwareintelligence.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/hardware-intelligence",
@@ -1210,7 +1211,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jon Xu",
-    "oneLiner": "make sense of silicon",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1288,6 +1288,7 @@
     "source": "yc",
     "name": "Archgen Labs",
     "description": "Archgen Labs builds AI-powered chip design tools for the next generation of 3D semiconductors.",
+    "oneLiner": "AI native chip design to stack transistors in 3D to build 40% faster…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/859bb4acfd797a8066a3332a29dbfc4ee42fcb0e.png",
     "website": "https://www.archgenlabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/archgen-labs",
@@ -1347,7 +1348,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Kulveer Taggar",
-    "oneLiner": "AI native chip design to stack transistors in 3D to build 40% faster…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1525,7 +1525,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/nagoyastartup",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1536,7 +1536,9 @@
     },
     "id": "plugandplay-nagoya-startup-news",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -1699,6 +1701,359 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "aef-atom-semiconductor",
+    "source": "aef",
+    "name": "Atom Semiconductor",
+    "description": "Atom Semiconductor is an IC design company specialising in analog signal-chain integrated chips originated from HKUST and with headquarters in Hong Kong Science Park. Currently, Atom has established itself both in Hong Kong and in Shenzhen, where they have highly technical teams to address customers’ demands. After years of cutting-edge research at HKUST, Atom has accumulated a wide range of tools, technologies and patents that allows them to design ICs that meet the highest international standards.",
+    "logo": "",
+    "website": "http://www.atom-semiconductor.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/92",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Semiconductors"
+    ],
+    "year": 2020,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2020,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "George Yuan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-efinix",
+    "source": "aef",
+    "name": "Efinix",
+    "description": "Sammy Cheung and Tony Ngai, two seasoned FPGA industry practitioners, both with 25+ experience in Silicon Valley and originating from Hong Kong, founded Efinix in 2012 to build a new, unique and flexible FPGA architecture. The resulting Quantum Fabric uses a proprietary routing technology to deliver significant price, power and density improvements over traditional FPGA technologies. Powered by the Quantum Fabric, Efinix Trion FPGAs deliver a 4X Power-Performance-Area advantage and are driving the future in emerging markets such as edge compute.",
+    "logo": "",
+    "website": "http://www.efinixinc.com/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/51",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Semiconductors"
+    ],
+    "year": 2018,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2012,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Sammy Cheung",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Tony Ngai",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-horizon-robotics",
+    "source": "zhenfund",
+    "name": "Horizon Robotics",
+    "description": "Horizon Robotics is a leading provider of Smart Driving solutions for passenger vehicles, empowered by its proprietary software and hardware technologies. The company develops artificial intelligence (AI) chips used in self-driving cars and advanced driver assistance systems (ADAS).",
+    "logo": "",
+    "website": "https://www.horizon.auto/en/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Robotics",
+      "Transportation",
+      "Semiconductors"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-metax",
+    "source": "zhenfund",
+    "name": "MetaX",
+    "description": "MetaX is an early project invested by ZhenFund in 2020, and the company is committed to providing high-performance GPU chips and solutions for heterogeneous computing. MetaX has established close cooperative relations with mainstream artificial intelligence enterprises, server OEM manufacturers, big data centers, scientific computing centers, Internet operators, institutions of higher learning and other target customers, deeply integrating the research and development of GPU core technology with the domestic application market, and fully promoting the construction of upstream and downstream…",
+    "logo": "",
+    "website": "https://www.metax-tech.com/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Semiconductors"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-lightelligence",
+    "source": "zhenfund",
+    "name": "Lightelligence",
+    "description": "Lightelligence is an angel project invested by ZhenFund in 2017. It is the world's first artificial intelligence chip company with light computing as its core. The team is currently fully developing technologies related to optical chips, including chip design, core algorithms, transmission, and peripherals. In April 2019, Lightelligence officially released the world's first photonic chip prototype board, successfully integrating the entire photonic computing system, which occupied half of the laboratory at the time, into a conventional-sized board.",
+    "logo": "",
+    "website": "https://www.xztech.ai/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Semiconductors"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-enflame",
+    "source": "zhenfund",
+    "name": "Enflame",
+    "description": "Founded in 2018, Enflame Technology is a leading Chinese AI chip company specializing in the development and commercialization of cloud-based AI training and inference chips. The company has developed four generations of proprietary chip architectures and five AI chips, building a comprehensive product portfolio spanning AI chips, accelerator cards, intelligent computing systems and clusters, as well as software platforms. Its products have been deployed at scale in major internet and AI applications, providing computing infrastructure for large model training, inference, and AI data centers.",
+    "logo": "",
+    "website": "https://www.enflame-tech.com",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Semiconductors"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "miracleplus-gravityxr",
+    "source": "miracleplus",
+    "name": "GravityXR",
+    "description": "Chips for AR, VR and mixed-reality headsets. In Chinese: 万有引力.",
+    "logo": "",
+    "website": "https://www.gravityxr.com",
+    "sourceUrl": "https://www.miracleplus.com/en/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Semiconductors",
+      "AR/VR"
+    ],
+    "year": "",
+    "program": "MiraclePlus",
+    "programSlugs": [
+      "miracleplus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "miracleplus-xingyun-integrated-circuit",
+    "source": "miracleplus",
+    "name": "Xingyun Integrated Circuit",
+    "description": "GPUs for running large AI models. In Chinese: 行云.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.miracleplus.com/en/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Semiconductors"
+    ],
+    "year": "",
+    "program": "MiraclePlus",
+    "programSlugs": [
+      "miracleplus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "miracleplus-reexen-technology",
+    "source": "miracleplus",
+    "name": "Reexen Technology",
+    "description": "Low-power chips that sense and compute in one place. In Chinese: 九天睿芯.",
+    "logo": "",
+    "website": "https://www.reexen.com",
+    "sourceUrl": "https://www.miracleplus.com/en/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Semiconductors",
+      "IoT"
+    ],
+    "year": "",
+    "program": "MiraclePlus",
+    "programSlugs": [
+      "miracleplus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
   },
   {
     "source": "eic",

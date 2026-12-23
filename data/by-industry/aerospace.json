@@ -64,6 +64,7 @@
     "source": "yc",
     "name": "Reebeez",
     "description": "Reebeez creates powerful microengines for UAVs. Reebeez develops efficient solid-state thermoelectrophotovoltaic microengines for UAVs that achieve flight times and payloads unrivaled by batteries and fuel cells.",
+    "oneLiner": "Reebeez creates powerful microengines for UAVs. With a 2hr + flight…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.reebeez.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/reebeez",
@@ -113,8 +114,7 @@
     "extra": {},
     "id": "yc-reebeez",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Reebeez creates powerful microengines for UAVs. With a 2hr + flight…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -874,6 +874,7 @@
     "source": "yc",
     "name": "Quindar",
     "description": "Infrastructure for Space. Quindar is a web app used by satellite owners to analyze, test and operate their constellation.",
+    "oneLiner": "Infrastructure for Space",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bab55689155fe5f27aa4e87f73ddcae81fde5f8b.png",
     "website": "https://www.quindar.space",
     "sourceUrl": "https://www.ycombinator.com/companies/quindar",
@@ -960,7 +961,6 @@
     ],
     "founded": 2022,
     "partner": "Harj Taggar",
-    "oneLiner": "Infrastructure for Space",
     "sameAs": [
       "cdl-quindar"
     ],
@@ -1286,6 +1286,7 @@
     "source": "yc",
     "name": "Navier AI",
     "description": "Navier AI is building the first Agent-Driven Engineering platform.",
+    "oneLiner": "Agent-Driven Engineering",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/013b05510174120a0b1551eb38a764500bbd5525.png",
     "website": "http://navier.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/navier-ai",
@@ -1345,7 +1346,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
-    "oneLiner": "Agent-Driven Engineering",
     "latestNews": {
       "title": "AI engineering startup Navier raises $5.6M seed for hardware design",
       "url": "https://www.axios.com/pro/enterprise-software-deals/2025/12/15/navier-ai-engineering-hardware-design",
@@ -1506,6 +1506,7 @@
     "source": "yc",
     "name": "Spaceium Inc",
     "description": "In-Space Refueling. We have secured $86.1 million in binding commercial contracts and have an additional $230 million in the pipeline.",
+    "oneLiner": "In-Space Refueling",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0afea0e3a81a3c4895401d9a1e4f5620a04a076b.png",
     "website": "https://spaceium.com",
     "sourceUrl": "https://www.ycombinator.com/companies/spaceium-inc",
@@ -1560,7 +1561,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Brad Flora",
-    "oneLiner": "In-Space Refueling",
     "openRoles": 1,
     "latestNews": {
       "title": "Y Combinator grad Spaceium raises oversubscribed $6.3M for space re-fueling | TechCrunch",
@@ -1948,6 +1948,7 @@
     "source": "yc",
     "name": "Enhanced Radar",
     "description": "AI systems for aviation. Enhanced Radar is building systems to deliver safety and efficiency to aviation organizations",
+    "oneLiner": "AI systems for aviation",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e10734051ac91f13f36d26eb75fc983d06a0c0f6.png",
     "website": "https://www.enhancedradar.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/enhanced-radar",
@@ -2005,7 +2006,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Garry Tan",
-    "oneLiner": "AI systems for aviation",
     "latestNews": {
       "title": "United Airlines Ventures Backs Startup Enhanced Radar",
       "url": "https://www.flyingmag.com/united-airlines-startup-enhanced-radar/",
@@ -2018,6 +2018,7 @@
     "source": "yc",
     "name": "Reditus Space",
     "description": "We are making reusable satellites for zero-g manufacturing & Hypersonic Technology Development.",
+    "oneLiner": "Reusable Satellites",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f567bf243e624ac80b841cec50ec05ef7e87c1ac.png",
     "website": "https://www.reditus.space/",
     "sourceUrl": "https://www.ycombinator.com/companies/reditus-space",
@@ -2076,7 +2077,6 @@
     ],
     "founded": 2024,
     "partner": "Tyler Bosmeny",
-    "oneLiner": "Reusable Satellites",
     "sameAs": [
       "antler-reditus-space",
       "cdl-reditus-space"
@@ -3358,6 +3358,7 @@
     "source": "yc",
     "name": "Aviern",
     "description": "Aviern makes unmanned cargo airplanes for commercial operations and defense logistics.",
+    "oneLiner": "Unmanned cargo airplanes",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/302621a8b92887e1cdfce4c15b8a8d39e2dcdddf.png",
     "website": "https://aviern.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/aviern",
@@ -3414,7 +3415,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Aaron Epstein",
-    "oneLiner": "Unmanned cargo airplanes",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@aviern.com"
@@ -4103,8 +4103,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/copernic-space",
+      "twitter": "https://x.com/CopernicSpace",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4113,7 +4113,10 @@
     },
     "id": "startupwiseguys-copernic-space",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "office@copernicspace.com"
   },
   {
     "source": "jstartup",
@@ -4139,8 +4142,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/arkedge-space-inc",
+      "twitter": "https://x.com/ArkEdgeSpace",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4149,7 +4152,9 @@
     },
     "id": "jstartup-arkedge-space-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -4499,7 +4504,9 @@
     },
     "id": "jstartup-letara-ltd",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -4525,7 +4532,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/orbital-lasers",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4535,7 +4542,9 @@
     },
     "id": "jstartup-orbital-lasers-co-ltd",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -4938,7 +4947,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/polar-star-space",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4948,7 +4957,9 @@
     },
     "id": "jstartup-polar-star-space-co-ltd",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",

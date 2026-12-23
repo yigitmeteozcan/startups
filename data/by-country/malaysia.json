@@ -138,6 +138,7 @@
     "source": "yc",
     "name": "borong",
     "description": "Our mission is to help local independent retailers find their best-sellers investors by matching them with the right supplier and brands.",
+    "oneLiner": "borong is a SaaS-enabled marketplace that connects brands like…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7e0a53df0e6800e9f647ef8fda11608026855e1d.png",
     "website": "https://www.borong.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/borong",
@@ -187,7 +188,6 @@
     "alsoIn": [],
     "founded": 2017,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "borong is a SaaS-enabled marketplace that connects brands like…",
     "openRoles": 2,
     "latestNews": {
       "title": "YC alum Dropee, a Malaysia B2B wholesale platform, lands $7M Series A – TechCrunch",
@@ -4194,7 +4194,9 @@
     },
     "id": "500-virtualtech-frontier",
     "country": "Malaysia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -4305,7 +4307,10 @@
     },
     "id": "500-curlec",
     "country": "Malaysia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "razorpay.com"
   },
   {
     "source": "500",
@@ -4461,8 +4466,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hataglobal",
+      "twitter": "https://x.com/hataglobal",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4473,7 +4478,9 @@
     },
     "id": "plugandplay-hata",
     "country": "Malaysia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -4675,6 +4682,57 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "sosv",
+    "name": "Piktochart",
+    "description": "Creating data stories and making information beautiful",
+    "logo": "https://res.cloudinary.com/sosv-development/image/upload/v1781222509/cssk8dbawmpxcdwwzpx1.png?_a=BACMTiGT",
+    "website": "http://piktochart.com",
+    "sourceUrl": "https://sosv.com/company/piktochart/",
+    "location": "Malaysia",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS"
+    ],
+    "year": 2011,
+    "program": "Orbit Startups - Chinaccelerator 02",
+    "programSlugs": [
+      "sosv"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "stage": "Pre-Seed",
+    "founders": [
+      {
+        "name": "Andrea Zaggia",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/andreazaggia",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522908664/pskja8zh4hzcm2vhy6yg.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Ai Ching Goh",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/gohaiching",
+        "twitter": "https://twitter.com/acgoh",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522908662/praj159jupe4wy3pswc2.jpg?_a=BACMTiGT"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/piktochart",
+      "twitter": "https://twitter.com/piktochart",
+      "facebook": "https://facebook.com/Piktochart",
+      "crunchbase": "https://www.crunchbase.com/organization/piktochart"
+    },
+    "extra": {
+      "country": "Cayman Islands"
+    },
+    "id": "sosv-piktochart",
+    "country": "Malaysia",
+    "alsoIn": []
   },
   {
     "source": "founderinstitute",

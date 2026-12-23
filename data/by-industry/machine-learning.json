@@ -3,6 +3,7 @@
     "source": "yc",
     "name": "Marft",
     "description": "Marft creates embeddable machine learning models for application developers.",
+    "oneLiner": "Marft creates embeddable machine learning models for application…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://marft.com",
     "sourceUrl": "https://www.ycombinator.com/companies/marft",
@@ -38,7 +39,6 @@
     "id": "yc-marft",
     "country": "",
     "alsoIn": [],
-    "oneLiner": "Marft creates embeddable machine learning models for application…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -184,6 +184,7 @@
     "source": "yc",
     "name": "Directed Edge",
     "description": "Product recommendations. Directed Edge delivers Amazon-like \"People who bought this also bought...\" and \"We think you'd also like\"-style recommendations to other sites, using existing data being collected such as purchase or click histories.",
+    "oneLiner": "Product recommendations.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://directededge.com",
     "sourceUrl": "https://www.ycombinator.com/companies/directed-edge",
@@ -220,7 +221,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/directededge",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/directed-edge",
       "github": "https://github.com/directededge"
@@ -229,7 +230,8 @@
     "id": "yc-directed-edge",
     "country": "Germany",
     "alsoIn": [],
-    "oneLiner": "Product recommendations.",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2009-06-01",
@@ -244,6 +246,7 @@
     "source": "yc",
     "name": "Cruise",
     "description": "Self-driving cars will help save lives, reimagine cities, redefine time in transit, and restore freedom of movement for individuals who live in dense urban settings.",
+    "oneLiner": "Self-driving cars.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b9aae9ad065dcf8b7a07d47b45a0667c6953810b.png",
     "website": "http://getcruise.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cruise",
@@ -298,12 +301,11 @@
     "extra": {},
     "id": "yc-cruise",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2013,
     "acquirer": "General Motors",
     "acquiredYear": 2016,
     "acquiredSource": "https://www.ycombinator.com/companies/cruise",
-    "oneLiner": "Self-driving cars.",
+    "alsoIn": [],
+    "founded": 2013,
     "latestNews": {
       "title": "Cruise's CEO says self-driving cars will soon take over roads | Fortune",
       "url": "https://fortune.com/2023/03/16/gm-cruise-kyle-vogt-driverless-cars-autonomous-vehicles/",
@@ -315,6 +317,7 @@
     "source": "yc",
     "name": "Theorem",
     "description": "The mission of Theorem is to make credit safe and available. Theorem conducts independent underwriting of consumer loans originated by banks, credit cards companies and other lenders.",
+    "oneLiner": "The mission of Theorem is to make credit safe and available. We use…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a07fab3a68d06eb74f5105810d2d86f8ba404c4d.png",
     "website": "http://theoremlp.com",
     "sourceUrl": "https://www.ycombinator.com/companies/theorem",
@@ -370,7 +373,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
-    "oneLiner": "The mission of Theorem is to make credit safe and available. We use…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -378,6 +380,7 @@
     "source": "yc",
     "name": "Liftigniter",
     "description": "LiftIgniter uses cutting edge data science to help publishers and retailers optimize their websites and mobile apps in real-time.",
+    "oneLiner": "Machine Learning personalization for dynamic digital properties -…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://liftigniter.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/liftigniter",
@@ -432,7 +435,6 @@
     "id": "yc-liftigniter",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Machine Learning personalization for dynamic digital properties -…",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "paradium.ai"
@@ -441,6 +443,7 @@
     "source": "yc",
     "name": "MTailor",
     "description": "MTailor is an ipad or iphone service for men to capture their shirt size dimensions and have tailor made shirts made and delivered.",
+    "oneLiner": "Get measured by your phone in under 30 seconds for perfect fitting…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ed1836376602c7f94a02b0049a5258986172b1ac.png",
     "website": "http://mtailor.com",
     "sourceUrl": "https://www.ycombinator.com/companies/mtailor",
@@ -486,8 +489,7 @@
     "id": "yc-mtailor",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012,
-    "oneLiner": "Get measured by your phone in under 30 seconds for perfect fitting…"
+    "founded": 2012
   },
   {
     "source": "yc",
@@ -673,12 +675,16 @@
     "id": "yc-tule",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "help.cropx.com"
   },
   {
     "source": "yc",
     "name": "Pomello",
     "description": "Pomello maps your organizational culture on a team-by-team basis, and integrates with your existing recruiting process to allow you to find the candidates most likely to thrive within your organization.",
+    "oneLiner": "Analytics software that helps companies measure organizational…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://pomello.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pomello",
@@ -731,7 +737,6 @@
       "alchemist"
     ],
     "founded": 2014,
-    "oneLiner": "Analytics software that helps companies measure organizational…",
     "sameAs": [
       "alchemist-pomello"
     ]
@@ -801,6 +806,7 @@
     "source": "yc",
     "name": "Paperspace",
     "description": "Paperspace is a cloud computing company creating simple and scalable accelerated computing applications.",
+    "oneLiner": "Paperspace is a cloud platform for building and scaling AI…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/71d8fe724bf62445db1e2f76ff63e411c7f74f2c.png",
     "website": "https://www.paperspace.com",
     "sourceUrl": "https://www.ycombinator.com/companies/paperspace",
@@ -856,12 +862,13 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "Paperspace is a cloud platform for building and scaling AI…",
     "latestNews": {
       "title": "DigitalOcean acquires cloud computing startup Paperspace for $111M in cash | TechCrunch",
       "url": "https://techcrunch.com/2023/07/06/digitalocean-acquires-cloud-computing-startup-paperspace-for-111m-in-cash/",
       "date": "2023-07-06"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q97575651"
   },
   {
@@ -928,7 +935,9 @@
       "title": "Tempo Move Is an Actually Affordable Smart Home Gym",
       "url": "https://gizmodo.com/tempos-new-smart-home-gym-is-actually-affordable-1847962563",
       "date": "2021-11-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -987,15 +996,16 @@
     "extra": {},
     "id": "yc-yhat",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2013,
     "acquirer": "Alteryx",
-    "acquiredSource": "https://www.ycombinator.com/companies/yhat"
+    "acquiredSource": "https://www.ycombinator.com/companies/yhat",
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "source": "yc",
     "name": "SigOpt",
     "description": "SigOpt is the optimization platform that amplifies your research.",
+    "oneLiner": "SigOpt is an Optimization-as-a-Service platform that seamlessly tunes…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8587155629554384fccbdcf060b0568e458358d4.png",
     "website": "https://sigopt.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sigopt",
@@ -1040,7 +1050,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2014,
-    "oneLiner": "SigOpt is an Optimization-as-a-Service platform that seamlessly tunes…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "sigopt.org"
@@ -1302,6 +1311,7 @@
     "source": "yc",
     "name": "NeoWize",
     "description": "NeoWize changes the way we look at machine learning and deep learning.",
+    "oneLiner": "NeoWize created a new type of machine learning algorithm and uses it…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a44843d10a15e36161da09c06259a4bf0bc995f2.png",
     "website": "http://www.neowize.com",
     "sourceUrl": "https://www.ycombinator.com/companies/neowize",
@@ -1360,8 +1370,7 @@
     "extra": {},
     "id": "yc-neowize",
     "country": "Israel",
-    "alsoIn": [],
-    "oneLiner": "NeoWize created a new type of machine learning algorithm and uses it…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1490,7 +1499,9 @@
       "title": "NVIDIA's new, open Nemotron 3.5 Super VL with post-training beats Claude Opus 5, GPT-6.1 Sol on specialized task benchmarks",
       "url": "https://venturebeat.com/technology/nvidias-new-open-nemotron-3-5-super-vl-with-post-training-beats-claude-opus-5-gpt-6-1-sol-on-specialized-task-benchmarks",
       "date": "2026-10-15"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1555,6 +1566,7 @@
     "source": "yc",
     "name": "Cowlar",
     "description": "Cowlar, a fitbit for dairy cows provides data as a service to help dairy producers optimize operations and improve herd health.",
+    "oneLiner": "Fitbit for dairy cows. Farms use cowlar's alerts & recommendations to…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.cowlar.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cowlar",
@@ -1605,7 +1617,6 @@
     "id": "yc-cowlar",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Fitbit for dairy cows. Farms use cowlar's alerts & recommendations to…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2055,6 +2066,7 @@
     "source": "yc",
     "name": "Headstart",
     "description": "Headstart (YC S17) uses Machine Learning technology to help employers identify the best-suited talent in the shortest period of time.",
+    "oneLiner": "Headstart uses Machine Learning to help companies decide on who to…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ac3d6ebaf0dfdd9434b6a3dd78182d498f7b6587.png",
     "website": "https://www.headstart.io",
     "sourceUrl": "https://www.ycombinator.com/companies/headstart",
@@ -2107,7 +2119,6 @@
     "id": "yc-headstart",
     "country": "United Kingdom",
     "alsoIn": [],
-    "oneLiner": "Headstart uses Machine Learning to help companies decide on who to…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2506,12 +2517,16 @@
       "title": "Multicoin Capital leads $60M investment in Delphia to give retail investors edge against hedge funds – TechCrunch",
       "url": "https://techcrunch.com/2022/06/08/multicoin-capital-leads-60m-investment-in-delphia-to-give-retail-investors-edge-against-hedge-funds/",
       "date": "2022-06-08"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "tilt.now"
   },
   {
     "source": "yc",
     "name": "Voicery",
     "description": "Voicery synthesizes the most realistic human voices using deep neural networks.",
+    "oneLiner": "Automated voice acting and emotive speech synthesis with deep neural…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d304f1473be86d423a2e762c1011d2016d56c04b.png",
     "website": "http://www.voicery.com",
     "sourceUrl": "https://www.ycombinator.com/companies/voicery",
@@ -2558,7 +2573,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "Automated voice acting and emotive speech synthesis with deep neural…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2688,6 +2702,7 @@
     "source": "yc",
     "name": "Phiar",
     "description": "Our mission is to enhance driving safety, facilitate more intuitive wayfinding, and connect drivers with their surrounding environments.",
+    "oneLiner": "We are developing a revolutionary AI-powered augmented reality…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bb16323014c9e8250a467c58cc43f377d1919cf9.png",
     "website": "https://www.phiar.net",
     "sourceUrl": "https://www.ycombinator.com/companies/phiar",
@@ -2738,7 +2753,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "We are developing a revolutionary AI-powered augmented reality…",
     "latestNews": {
       "title": "Google acquires Taiwanese-founded AI startup Phiar, strengthening their ambition for the automotive business | Meet Global",
       "url": "https://meet-global.bnext.com.tw/articles/view/47794",
@@ -2928,7 +2942,10 @@
       "title": "Shelf Engine’s CEO On Disruptive Innovation Without Disruptive Adoption And The AI-Driven Future Of Grocery Retail",
       "url": "https://www.forbes.com/sites/aparnadhinakaran/2022/01/27/shelf-engines-ceo-on-disruptive-innovation-without-disruptive-adoption-and-the-ai-driven-future-of-grocery-retail/?sh=7a49c15f720c",
       "date": "2022-01-27"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "gocrisp.com"
   },
   {
     "source": "yc",
@@ -3229,6 +3246,7 @@
     "source": "yc",
     "name": "AXDRAFT",
     "description": "AXDRAFT analyzes patterns in your legal documents and transforms drafting process from erroneous and time consuming copy and paste to a mistake-free simple Q&A. The average time to draft a document with AXDRAFT is less than 4 minutes.",
+    "oneLiner": "AXDRAFT helps corporations draft, negotiate and approve documents 10x…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/95bd3baee270d1b082340a1d56709977638c161c.png",
     "website": "https://axdraft.com",
     "sourceUrl": "https://www.ycombinator.com/companies/axdraft",
@@ -3285,7 +3303,6 @@
     "country": "Ukraine",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "AXDRAFT helps corporations draft, negotiate and approve documents 10x…",
     "rounds": [
       {
         "date": "2019-04-01",
@@ -4382,7 +4399,8 @@
   {
     "source": "yc",
     "name": "PostEra",
-    "description": "PostEra is building an AI-first biotech. We use Proton, our AI platform for medicinal chemistry, to discover and develop new medicines for patients.",
+    "description": "PostEra is building an AI-first biotech. PostEra is building a modern 21st century biopharma.",
+    "oneLiner": "PostEra is building an AI-first biotech. We use Proton, our AI…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6f01f8ef89abde929fff3e9924c177906b679828.png",
     "website": "https://postera.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/postera",
@@ -4442,7 +4460,6 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Jared Friedman",
-    "oneLiner": "PostEra is building an AI-first biotech. We use Proton, our AI…",
     "latestNews": {
       "title": "Pfizer extends AI drug discovery pact with PostEra, adding ADCs to deal",
       "url": "https://endpts.com/pfizer-extends-ai-drug-discovery-pact-with-postera-adding-adcs-to-deal/",
@@ -4626,6 +4643,7 @@
     "source": "yc",
     "name": "Oda",
     "description": "Oda is an AI agent for home design.",
+    "oneLiner": "AI Agent for Home Design",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b282b3863a1e15b0e08e9b79cf5ac972840f5523.png",
     "website": "https://www.odastudio.ai/?ref=yc",
     "sourceUrl": "https://www.ycombinator.com/companies/oda",
@@ -4683,7 +4701,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
-    "oneLiner": "AI Agent for Home Design",
     "latestNews": {
       "title": "Y Combinator and MIT Startup Oda Studio Raises $2.8M for AI-powered Photo Enhancement Solutions",
       "url": "https://finance.yahoo.com/news/y-combinator-mit-startup-oda-153000561.html",
@@ -5085,7 +5102,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hypotenuse-ai",
-      "twitter": "",
+      "twitter": "https://x.com/hypotenuseai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -5100,7 +5117,9 @@
       "title": "Hypotenuse AI's Joshua Wong believes AI can be humanised",
       "url": "https://www.thepeakmagazine.com.sg/interviews/hypotenuse-ai-joshua-wong/",
       "date": "2023-06-06"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -6075,7 +6094,10 @@
     "id": "yc-invoid",
     "country": "India",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "bureau.id"
   },
   {
     "source": "yc",
@@ -7512,6 +7534,7 @@
     "source": "yc",
     "name": "Spoken",
     "description": "Never overpay online. Spoken is a website where users compare buying options for the exact same product across multiple stores.",
+    "oneLiner": "Never overpay online",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fb68ef89a464af9a6400e5fd08ed7a7f92342b66.png",
     "website": "http://www.spoken.io",
     "sourceUrl": "https://www.ycombinator.com/companies/spoken",
@@ -7574,7 +7597,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Never overpay online",
     "latestNews": {
       "title": "Why do retailers white label certain products? - Marketplace",
       "url": "https://www.marketplace.org/2024/10/01/white-label-retailers-furniture-decor-home-online-shopping-e-commerce/",
@@ -8737,6 +8759,7 @@
     "source": "yc",
     "name": "Toko",
     "description": "AI English Tutor. Toko helps English learners in East Asia achieve speaking fluency.",
+    "oneLiner": "AI English Tutor",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/27e4f86a5dfe2f9b052160388e2aeeacf844e019.png",
     "website": "https://tokotutor.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/toko",
@@ -8783,7 +8806,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "oneLiner": "AI English Tutor",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@tokotutor.com"
@@ -9020,6 +9042,7 @@
     "source": "yc",
     "name": "PINA",
     "description": "WealthFront of Indonesia. At PINA, we are designing and building the future of personal finance with a mission to help everyone achieve financial freedom by providing products and advice that make complicated financial decisions simple and relevant.",
+    "oneLiner": "WealthFront of Indonesia",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a3371ff710a135af2d2ac975d4af1b4b7ff5df24.png",
     "website": "https://pina.id",
     "sourceUrl": "https://www.ycombinator.com/companies/pina",
@@ -9088,7 +9111,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "WealthFront of Indonesia",
     "latestNews": {
       "title": "PINA offers wealth management for Indonesia’s growing middle- to upper-class – TechCrunch",
       "url": "https://techcrunch.com/2022/07/03/pina-offers-wealth-management-for-indonesias-growing-middle-to-upper-class/",
@@ -9162,6 +9184,7 @@
     "source": "yc",
     "name": "Ploomber",
     "description": "Heroku for AI. We are building a cloud platform to help companies deploy and scale AI applications.",
+    "oneLiner": "Heroku for AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b5abaea13a47b9e7cb04c8d183b6a2056824f626.png",
     "website": "https://ploomber.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/ploomber",
@@ -9218,8 +9241,7 @@
     "id": "yc-ploomber",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2022,
-    "oneLiner": "Heroku for AI"
+    "founded": 2022
   },
   {
     "source": "yc",
@@ -9823,6 +9845,7 @@
     "source": "yc",
     "name": "Lavo Life Sciences",
     "description": "AI for drug formulation. Lavo Life Sciences runs simulations of drug molecules on computers.",
+    "oneLiner": "AI for drug formulation",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/590ccfba5d4f0f97ed00fd962f2fdea307dbea2f.png",
     "website": "https://www.lavo.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/lavo-life-sciences",
@@ -9886,7 +9909,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "oneLiner": "AI for drug formulation",
     "countryVia": "grant",
     "milestones": [
       {
@@ -10243,6 +10265,7 @@
     "source": "yc",
     "name": "Scanbase",
     "description": "Scanbase makes it easy for medical companies to convert photos of rapid diagnostic tests into results.",
+    "oneLiner": "The API for Diagnostic Test Analysis (COVID-19, FLU, RSV, STD,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c9177f461ffabba1796fab772ec9f376ad91bf4e.png",
     "website": "https://www.scanbase.com",
     "sourceUrl": "https://www.ycombinator.com/companies/scanbase",
@@ -10302,7 +10325,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Tom Blomfield",
-    "oneLiner": "The API for Diagnostic Test Analysis (COVID-19, FLU, RSV, STD,…",
     "latestNews": {
       "title": "Y Combinator’s Most Recent Winter 2023 Batch Shows A Shift To AI, DevTools And B2B",
       "url": "https://news.crunchbase.com/venture/y-combinator-winter-2023-shift-ai-devtools-b2b/",
@@ -11092,6 +11114,7 @@
     "source": "yc",
     "name": "Casca",
     "description": "Make Banking Magical. Casca is building AGI for Banking.",
+    "oneLiner": "Make Banking Magical",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/db0a05cec73fa1efa5d096d33cfcc210c8930955.png",
     "website": "https://www.cascading.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/casca",
@@ -11145,7 +11168,6 @@
     ],
     "founded": 2023,
     "partner": "Jared Friedman",
-    "oneLiner": "Make Banking Magical",
     "sameAs": [
       "plugandplay-cascading-ai"
     ],
@@ -11984,7 +12006,9 @@
       "title": "Respan raises $5M to bring proactive observability to AI agents - SiliconANGLE",
       "url": "https://siliconangle.com/2026/03/18/respan-raises-5m-bring-proactive-observability-ai-agents/",
       "date": "2026-03-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -14413,6 +14437,7 @@
     "source": "yc",
     "name": "Spotlight Realty",
     "description": "We are a full-service sell-side residential brokerage that lists and markets your properties.",
+    "oneLiner": "AI powered brokerage reducing residential rental commissions in NYC…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/677917fd980b1f33bfa85125a5b4023b60d9fa41.png",
     "website": "https://www.spotlight.realty",
     "sourceUrl": "https://www.ycombinator.com/companies/spotlight-realty",
@@ -14472,7 +14497,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jared Friedman",
-    "oneLiner": "AI powered brokerage reducing residential rental commissions in NYC…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -14559,6 +14583,7 @@
     "source": "yc",
     "name": "Hyperspell",
     "description": "Hyperspell is your Company Brain.",
+    "oneLiner": "Your Company Brain",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4149c6afc651c9770fc182e08dde776e24f88554.png",
     "website": "https://hyperspell.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hyperspell",
@@ -14616,7 +14641,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Tom Blomfield",
-    "oneLiner": "Your Company Brain",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -15147,6 +15171,7 @@
     "source": "yc",
     "name": "PerfectBit, Inc.",
     "description": "Robotics. We train manipulation and control policies that hold up outside the lab, in the unstructured environments where real tasks actually happen.",
+    "oneLiner": "Robotics",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/900c210e3f57ee42221dbb5ea21f81418b553e70.png",
     "website": "https://perfectbit.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/perfectbit-inc",
@@ -15205,7 +15230,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Garry Tan",
-    "oneLiner": "Robotics",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -17232,8 +17256,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bannerboo",
+      "twitter": "https://x.com/BannerbooTeam",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17242,7 +17266,9 @@
     },
     "id": "startupwiseguys-bannerboo",
     "country": "Ukraine",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",

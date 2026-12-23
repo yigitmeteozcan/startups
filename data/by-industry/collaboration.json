@@ -51,6 +51,7 @@
     "source": "yc",
     "name": "Pixelapse",
     "description": "Github for designers. Pixelapse is the best place to share designs and work together.",
+    "oneLiner": "Github for designers. We automatically keep track of revisions of…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a0301ab22e915e9c1a21ace954bf9ffe1ca78ff4.png",
     "website": "http://pixelapse.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pixelapse",
@@ -104,7 +105,6 @@
     "alsoIn": [
       "startx"
     ],
-    "oneLiner": "Github for designers. We automatically keep track of revisions of…",
     "sameAs": [
       "startx-pixelapse"
     ],
@@ -229,15 +229,16 @@
     "extra": {},
     "id": "yc-stypi",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Salesforce",
     "acquiredYear": 2012,
-    "acquiredSource": "https://www.ycombinator.com/companies/stypi"
+    "acquiredSource": "https://www.ycombinator.com/companies/stypi",
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Draft",
     "description": "Making Draft. Draft is a streamlined online word processor with version control.",
+    "oneLiner": "Making Draft. Super simple version control and collaboration for…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://draftin.com",
     "sourceUrl": "https://www.ycombinator.com/companies/draft",
@@ -285,13 +286,13 @@
     "id": "yc-draft",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011,
-    "oneLiner": "Making Draft. Super simple version control and collaboration for…"
+    "founded": 2011
   },
   {
     "source": "yc",
     "name": "Siasto",
     "description": "Siasto is a collaboration and project management tool that integrates into Google Apps, Gmail, Google Drive, GCal, box, and Dropbox.",
+    "oneLiner": "Siasto is a collaboration tool designed for SMBs who use Google Apps,…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://siasto.com",
     "sourceUrl": "https://www.ycombinator.com/companies/siasto",
@@ -337,7 +338,6 @@
     "id": "yc-siasto",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Siasto is a collaboration tool designed for SMBs who use Google Apps,…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -473,7 +473,9 @@
     "extra": {},
     "id": "yc-jamglue",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -540,6 +542,7 @@
     "source": "yc",
     "name": "Screenhero",
     "description": "Screenhero lets you screen share any application with anyone, no matter where they are.",
+    "oneLiner": "Collaborative Screen Sharing — you each get your own mouse, and…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://screenhero.com",
     "sourceUrl": "https://www.ycombinator.com/companies/screenhero",
@@ -610,7 +613,6 @@
     "country": "United States",
     "acquirer": "Slack",
     "alsoIn": [],
-    "oneLiner": "Collaborative Screen Sharing — you each get your own mouse, and…",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "slack.com"
@@ -619,6 +621,7 @@
     "source": "yc",
     "name": "Floobits",
     "description": "Floobits lets you use native text editors to collaborate on code in real-time.",
+    "oneLiner": "Real-time collaborative editing in the browser with support for…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/floobits",
@@ -659,13 +662,13 @@
     "extra": {},
     "id": "yc-floobits",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Real-time collaborative editing in the browser with support for…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "WorkLife",
     "description": "WorkLife is a web app that helps teams have more productive meetings.",
+    "oneLiner": "WorkLife is a SaaS application that helps teams have more effective…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://worklife.com",
     "sourceUrl": "https://www.ycombinator.com/companies/worklife",
@@ -728,7 +731,6 @@
       "500",
       "startx"
     ],
-    "oneLiner": "WorkLife is a SaaS application that helps teams have more effective…",
     "sameAs": [
       "500-worklife",
       "startx-worklife"
@@ -801,7 +803,9 @@
       "title": "Constructing a new user experience with VR | Meta for Work",
       "url": "https://forwork.meta.com/us/blog/constructing-a-new-user-experience-with-vr/",
       "date": "2023-09-23"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -966,6 +970,7 @@
     "source": "yc",
     "name": "CodeStream",
     "description": "CodeStream's IDE plugins take the pain out of code reviews.",
+    "oneLiner": "CodeStream is a Developer Collaboration Platform designed to…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/162cbcf64286492bd4d396c89184015bac491ca1.png",
     "website": "http://codestream.com",
     "sourceUrl": "https://www.ycombinator.com/companies/codestream",
@@ -1013,7 +1018,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "CodeStream is a Developer Collaboration Platform designed to…",
     "latestNews": {
       "title": "NewRelic acquires CodeStream to provide chat in developer environments, inks Microsoft IDE partnership – TechCrunch",
       "url": "https://techcrunch.com/2021/10/21/newrelic-acquires-codestream-to-provide-chat-in-developer-environments-inks-microsoft-ide-partnership/",
@@ -1686,6 +1690,7 @@
     "source": "yc",
     "name": "Clay",
     "description": "Figma for 3D design. We build software to allow anyone, anywhere to create in 3D together.",
+    "oneLiner": "Figma for 3D design",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8243d2f2fa29fe31546cfa66de73ef784343eeb7.png",
     "website": "https://clay3d.io",
     "sourceUrl": "https://www.ycombinator.com/companies/clay",
@@ -1741,8 +1746,7 @@
     "id": "yc-clay",
     "country": "",
     "alsoIn": [],
-    "founded": 2021,
-    "oneLiner": "Figma for 3D design"
+    "founded": 2021
   },
   {
     "source": "yc",
@@ -1986,6 +1990,7 @@
     "source": "yc",
     "name": "Ozone",
     "description": "Figma for video. Ozone is the world’s first collaborative video editor in the cloud.",
+    "oneLiner": "Figma for video",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/91e83d954beb45df9be14abf04cf2403d8a8572c.png",
     "website": "https://ozone.pro",
     "sourceUrl": "https://www.ycombinator.com/companies/ozone",
@@ -2033,7 +2038,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "oneLiner": "Figma for video",
     "latestNews": {
       "title": "Ozone raises $7.1M to scale its AI-powered collaborative video editor in the cloud | TechCrunch",
       "url": "https://techcrunch.com/2023/11/08/ozone-raises-7-1m-to-scale-its-ai-powered-collaborative-video-editor/",
@@ -2496,6 +2500,7 @@
     "source": "yc",
     "name": "Sorted",
     "description": "Instant SaaS management. Sorted provides visibility to admins in 2 minutes without sacrificing employee flexibility.",
+    "oneLiner": "Instant SaaS management",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/12cc8fc655f814db94872047b9f30cc7991aede8.png",
     "website": "https://sorted-lp.webflow.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/sorted",
@@ -2552,7 +2557,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Jared Friedman",
-    "oneLiner": "Instant SaaS management",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },

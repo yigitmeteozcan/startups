@@ -120,7 +120,7 @@
       last = d;
       out.push(row(i));
     }
-    if (!items.length) out.push(h("div", { class: "loading" }, "Nothing here in the last 30 days.", h("small", {}, "Follow a wider thesis, or look at everything.")));
+    if (!items.length) out.push(quiet());
     if (items.length > shown) {
       const more = h("button", { type: "button", class: "btn td-more" }, `Show ${Math.min(STEP, items.length - shown)} more`);
       more.addEventListener("click", () => { shown += STEP; draw(); });
@@ -151,12 +151,28 @@
     box = `t:${p}`;
     draw();
   }
+  // No news this month: the startups that are there already, one tap away. For a
+  // country with its name, its number and the newest of them.
+  function quiet() {
+    const mine = Fo.get().theses;
+    const p = box.startsWith("t:") ? box.slice(2) : box === "you" && mine.length === 1 ? mine[0] : "";
+    const t = p && M.fromParam(p);
+    const country = t && t.places.length === 1 && p === M.toParam(M.fromParam(`in.${t.places[0]}`)) ? t.places[0] : "";
+    const there = country && lands[country];
+    const link = p && h("a", { class: "btn", href: country ? `./?${new URLSearchParams({ country })}` : `thesis.html?${new URLSearchParams({ thesis: p })}` }, there ? `See the ${there.startups.toLocaleString("en")} startups from ${country} →` : "See the startups that fit →");
+    return h("div", { class: "loading td-quiet" }, country ? `No news from ${country} in the last 30 days.` : "Nothing here in the last 30 days.",
+      there && there.young && h("p", {}, "Newest there: ", there.young.flatMap((c, i) => [i ? ", " : "", h("a", { href: `startup.html?${new URLSearchParams({ id: c.id })}` }, c.name)])),
+      link || h("small", {}, "Follow a wider thesis, or look at everything."));
+  }
+  let lands = {};
   // Every country with startups or rounds in the data, their own first.
   window.UI.everywhere().then((all) => {
+    lands = all;
     const names = Object.keys(all);
     const option = (c) => h("option", { value: c }, `${c} (${all[c].startups.toLocaleString("en")})`);
     $("country").append(...(all[here] ? [option(here)] : []), ...names.filter((c) => c !== here).map(option));
     $("f-country").hidden = !names.length;
+    draw();
   });
   $("f-country").addEventListener("submit", (e) => {
     e.preventDefault();

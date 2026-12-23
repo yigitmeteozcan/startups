@@ -115,11 +115,14 @@
     "extra": {},
     "id": "yc-statuspage",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2012,
     "acquirer": "Atlassian",
     "acquiredYear": 2016,
-    "acquiredSource": "https://www.ycombinator.com/companies/statuspage"
+    "acquiredSource": "https://www.ycombinator.com/companies/statuspage",
+    "alsoIn": [],
+    "founded": 2012,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "atlassian.com"
   },
   {
     "source": "yc",
@@ -186,6 +189,7 @@
     "source": "yc",
     "name": "Appcanary",
     "description": "We monitor your servers, and notify you when you need to update.",
+    "oneLiner": "Appcanary tracks the dependencies you use in your apps and servers…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/812e3473cee76ddf3c226c05edc2883848c5fb14.png",
     "website": "http://appcanary.com",
     "sourceUrl": "https://www.ycombinator.com/companies/appcanary",
@@ -237,7 +241,6 @@
     "id": "yc-appcanary",
     "country": "Canada",
     "alsoIn": [],
-    "oneLiner": "Appcanary tracks the dependencies you use in your apps and servers…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -352,12 +355,12 @@
     "extra": {},
     "id": "yc-keep",
     "country": "Israel",
-    "alsoIn": [],
-    "founded": 2023,
-    "partner": "Aaron Epstein",
     "acquirer": "Elastic",
     "acquiredYear": 2025,
     "acquiredSource": "https://www.ycombinator.com/companies/keep",
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Aaron Epstein",
     "latestNews": {
       "title": "Elastic - Elastic Completes Acquisition of Keep",
       "url": "https://ir.elastic.co/news/news-details/2025/Elastic-Completes-Acquisition-of-Keep/default.aspx",
@@ -370,6 +373,7 @@
     "source": "yc",
     "name": "highlight.io",
     "description": "highlight.io is the open source, full-stack monitoring platform.",
+    "oneLiner": "The open source, fullstack monitoring platform: stop guessing why…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0d4301601e4f70936655aa2574a0bf0a798fe1bd.png",
     "website": "https://www.highlight.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/highlight-io",
@@ -430,7 +434,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
-    "oneLiner": "The open source, fullstack monitoring platform: stop guessing why…",
     "latestNews": {
       "title": "Highlight launches full-stack application monitoring platform, raises $8M | VentureBeat",
       "url": "https://venturebeat.com/programming-development/highlight-launches-full-stack-application-monitoring-platform-raises-8m/",
@@ -575,7 +578,9 @@
       "title": "Respan raises $5M to bring proactive observability to AI agents - SiliconANGLE",
       "url": "https://siliconangle.com/2026/03/18/respan-raises-5m-bring-proactive-observability-ai-agents/",
       "date": "2026-03-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -925,6 +930,7 @@
     "source": "yc",
     "name": "Control Seat",
     "description": "AI that runs factories. Control Seat builds the hardware and software that helps industrial teams see, understand, and run their operations.",
+    "oneLiner": "AI that runs factories.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c9fbf6b23216653c383d7f0caea2def1b673a3a5.png",
     "website": "https://www.controlseat.com",
     "sourceUrl": "https://www.ycombinator.com/companies/control-seat",
@@ -982,7 +988,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jared Friedman",
-    "oneLiner": "AI that runs factories.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@controlseat.com"

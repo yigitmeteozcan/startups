@@ -72,9 +72,9 @@
     "extra": {},
     "id": "yc-loom",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Dropbox",
-    "acquiredSource": "https://www.ycombinator.com/companies/loom"
+    "acquiredSource": "https://www.ycombinator.com/companies/loom",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -266,6 +266,7 @@
     "source": "yc",
     "name": "LaunchHear",
     "description": "LaunchHear is a way for bloggers to get early review copies of new products.",
+    "oneLiner": "LaunchHear was a startup attempting to make PR scale in the same way…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/launchhear",
@@ -317,13 +318,13 @@
     "extra": {},
     "id": "yc-launchhear",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "LaunchHear was a startup attempting to make PR scale in the same way…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Slinkset",
     "description": "Votable lists. Slinkset is a white label social news platform that allows anyone to start a social news site and integrate it into their own website.",
+    "oneLiner": "Votable lists",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://slinkset.com",
     "sourceUrl": "https://www.ycombinator.com/companies/slinkset",
@@ -377,7 +378,6 @@
     "id": "yc-slinkset",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Votable lists",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -427,10 +427,10 @@
     "extra": {},
     "id": "yc-omnisio",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Google",
     "acquiredYear": 2008,
-    "acquiredSource": "https://www.ycombinator.com/companies/omnisio"
+    "acquiredSource": "https://www.ycombinator.com/companies/omnisio",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -610,6 +610,7 @@
     "source": "yc",
     "name": "Svbtle",
     "description": "A publishing platform designed to work the same way your brain does.",
+    "oneLiner": "A publishing platform.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e95820162990dcc07b2965037e9232015b67bd64.png",
     "website": "https://svbtle.com",
     "sourceUrl": "https://www.ycombinator.com/companies/svbtle",
@@ -654,7 +655,6 @@
     "id": "yc-svbtle",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "A publishing platform.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -705,10 +705,10 @@
     "extra": {},
     "id": "yc-vidpresso",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2013,
     "acquirer": "Facebook",
-    "acquiredSource": "https://www.ycombinator.com/companies/vidpresso"
+    "acquiredSource": "https://www.ycombinator.com/companies/vidpresso",
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "source": "yc",
@@ -765,6 +765,7 @@
     "source": "yc",
     "name": "Tech in Asia",
     "description": "Tech in Asia (YC W15) is the largest English-language technology media company that focuses on Asia.",
+    "oneLiner": "Tech in Asia (YC W15) is the largest English-language technology…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/054014714327c1ca4a89093ff488ef0e91f04649.png",
     "website": "http://techinasia.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tech-in-asia",
@@ -814,13 +815,13 @@
     "id": "yc-tech-in-asia",
     "country": "Singapore",
     "alsoIn": [],
-    "founded": 2011,
-    "oneLiner": "Tech in Asia (YC W15) is the largest English-language technology…"
+    "founded": 2011
   },
   {
     "source": "yc",
     "name": "Blitz Esports",
     "description": "Blitz Esports is a tech and media startup focused on bridging the gap between esports fandom and personal gameplay.",
+    "oneLiner": "Blitz breaks down the complex world of esports and offers new…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://blitzesports.com",
     "sourceUrl": "https://www.ycombinator.com/companies/blitz-esports",
@@ -872,8 +873,7 @@
     "extra": {},
     "id": "yc-blitz-esports",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Blitz breaks down the complex world of esports and offers new…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1010,12 +1010,16 @@
       "url": "https://www.nytimes.com/2022/01/06/business/new-york-times-the-athletic.html",
       "date": "2022-01-06"
     },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "nytimes.com",
     "wikidata": "Q39087006"
   },
   {
     "source": "yc",
     "name": "Breaker",
     "description": "A podcast company. Breaker is a podcast listening and discovery application.",
+    "oneLiner": "A podcast company.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0de1ada3b980a4a08329c7a36f155e659b1b377c.png",
     "website": "https://www.breaker.audio",
     "sourceUrl": "https://www.ycombinator.com/companies/breaker",
@@ -1062,13 +1066,13 @@
     "id": "yc-breaker",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2016,
-    "oneLiner": "A podcast company."
+    "founded": 2016
   },
   {
     "source": "yc",
     "name": "Audm",
     "description": "Audm is a mobile app that turns long-form print journalism into professionally narrated digital audio.",
+    "oneLiner": "Audm is a subscription service providing mini-audiobooks —…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/08af81b6a3d390826e292425721b229750993e4c.png",
     "website": "https://www.audm.com",
     "sourceUrl": "https://www.ycombinator.com/companies/audm",
@@ -1121,7 +1125,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "Audm is a subscription service providing mini-audiobooks —…",
     "wikidata": "Q115136826"
   },
   {
@@ -1931,6 +1934,7 @@
     "source": "yc",
     "name": "Shortbread",
     "description": "Read romance comics. Shortbread app is Netflix for romance comics built by a team of women writers, artists and engineers.",
+    "oneLiner": "Read romance comics.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/078f1845141c235e73d8a7d865841150d50fcf92.png",
     "website": "https://www.shortbread.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/shortbread",
@@ -1989,7 +1993,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
-    "oneLiner": "Read romance comics.",
     "latestNews": {
       "title": "Our favorite startups from YC's Winter 2023 Demo Day — Part 1 | TechCrunch",
       "url": "https://techcrunch.com/2023/04/05/y-combinator-demo-day-favorites-part-one/",
@@ -2494,6 +2497,7 @@
     "source": "yc",
     "name": "Koyal",
     "description": "The AI Film Company. Koyal is an AI research lab purpose-built for filmmaking.",
+    "oneLiner": "The AI Film Company",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0d6be5eec5520358437374d48ae33d4a26eadd56.png",
     "website": "https://koyal.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/koyal",
@@ -2552,7 +2556,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Nicolas Dessaigne",
-    "oneLiner": "The AI Film Company",
     "openRoles": 1,
     "latestNews": {
       "title": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking",
@@ -3387,6 +3390,8 @@
     "id": "sosv-silicon-republic",
     "country": "Ireland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q62615175",
     "founded": 2001,
     "foundedVia": "Wikidata"
@@ -5264,7 +5269,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/alquilatucancha/",
-      "twitter": "",
+      "twitter": "https://x.com/atcsportsio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -5279,7 +5284,9 @@
     "sameAs": [
       "500-atc-alquila-tu-cancha"
     ],
-    "foundersFrom": "500-atc-alquila-tu-cancha"
+    "foundersFrom": "500-atc-alquila-tu-cancha",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -5355,7 +5362,10 @@
     },
     "id": "parallel18-buzzly",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "adle.ai"
   },
   {
     "source": "parallel18",
@@ -5549,7 +5559,7 @@
   {
     "source": "parallel18",
     "name": "Mana-T Studios",
-    "description": "",
+    "description": "Mana-T Studios is a 2D and 3D animation and production services. Passion is our fuel and story is everything! Over 20 years of experience, Our focus is delivering the best work in a cost - effective way to our clients. Makers of Puerto Rico's 1st animated series!",
     "logo": "",
     "website": "https://www.manatstudios.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -5572,7 +5582,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/ManaTStudios",
       "facebook": "",
       "crunchbase": ""
     },
@@ -5581,7 +5591,9 @@
     },
     "id": "parallel18-mana-t-studios",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -6046,6 +6058,241 @@
     },
     "id": "foundersfactory-vidsy",
     "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-buzzy",
+    "source": "aef",
+    "name": "Buzzy",
+    "description": "Creati AI (now “Buzzy”) is an AI-powered video creation and editing platform that helps creators, SMB merchants, and marketing teams produce high-quality short-form videos through natural language. The platform brings together video ideation, generation, editing, and iteration into a unified workflow, reducing the need for complex production tools or repetitive manual work. By making AI-driven video creation more accessible and mobile-first, Buzzy enables users to create and optimize content more efficiently for social media, e-commerce, and digital marketing use cases.",
+    "logo": "",
+    "website": "http://www.buzzy.now/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/154",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Media"
+    ],
+    "year": 2026,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2021,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ella Zhang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-forkast",
+    "source": "aef",
+    "name": "Forkast",
+    "description": "Founded in 2018, Forkast.News is a digital media platform covering all things blockchain and emerging technology at the intersection of business, economy, and finance. From Asia, to the world. Led by former Bloomberg TV anchor Angie Lau, Forkast.News is an authority in this space and has interviewed a number of blockchain leaders such as Vitalik Buterin, Joseph Lubin, CZ, Roger Ver, Tim Draper, and have partnered with some organizations like OECD, World Economic Forum, IBM, EY, and more -- to elevate conversations about blockchain and emerging tech.",
+    "logo": "",
+    "website": "http://www.forkast.news",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/95",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media"
+    ],
+    "year": 2021,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2018,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Angie Lau",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sarah Chang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-lexi",
+    "source": "aef",
+    "name": "Lexi",
+    "description": "Lexi is an AI-powered business assistant designed to help small and micro business grow through smarter advertising and streamlined operations. By combining data-driven insights with an intuitive user experience, Lexi empowers entrepreneurs to manage their marketing with ease-saving time, reducing cost, and improving performance across social media platforms. Lexi supports business through two stages: 1. Smart Ad Assistant-helping users create, launch, and optimise social media ads based on their goals. 2.",
+    "logo": "",
+    "website": "https://lexilexi.ai/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/140",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media"
+    ],
+    "year": 2024,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2024,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Zhenyu Guo",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-daydaycook",
+    "source": "aef",
+    "name": "DayDayCook",
+    "description": "Established in 2012, DayDayCook is a multimedia platform that strives to share the love of cooking and support a healthy lifestyle, by providing recipes, videos, cooking classes and products like sauces, honey tea and Ready-To-Eat dish pack. DayDayCook aims to bring the fun of cooking into everyone’s daily life and become the first choice of those seeking culinary inspiration. DayDayCook is now one of the most popular lifestyle and cooking content providers in Hong Kong and China.",
+    "logo": "",
+    "website": "http://daydaycook.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/1",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media"
+    ],
+    "year": 2016,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2012,
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Norma Chu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-daydaycook"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "aef-socialface",
+    "source": "aef",
+    "name": "SocialFace",
+    "description": "Platinum Black’s SocialFace is an intelligent platform that supports social events held in the Greater Bay Area of China. It uses advanced technologies such as big data analysis and artificial intelligence algorithms to help event organizers and attendees improve social networking efficiency and quality. Three core functions of SocialFace include intelligent AI reports, instant photo album sharing, and smart network recommendations.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/55",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Media"
+    ],
+    "year": 2018,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2018,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Geyang CHAI",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Cheung Pak Ming",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
     "alsoIn": []
   }
 ]

@@ -137,6 +137,7 @@
     "source": "yc",
     "name": "Upverter",
     "description": "The future of hardware design. Upverter is social making.",
+    "oneLiner": "The future of hardware design. A marketplace for hardware engineering…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://upverter.com",
     "sourceUrl": "https://www.ycombinator.com/companies/upverter",
@@ -179,7 +180,6 @@
     "id": "yc-upverter",
     "country": "Canada",
     "alsoIn": [],
-    "oneLiner": "The future of hardware design. A marketplace for hardware engineering…",
     "wikidata": "Q22909568",
     "founded": 2011,
     "foundedVia": "Wikidata"
@@ -260,6 +260,7 @@
     "source": "yc",
     "name": "Double Robotics",
     "description": "Telepresence robots. Double Robotics is the creator of Double, the world’s leading telepresence robot.",
+    "oneLiner": "Telepresence robots",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://doublerobotics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/double-robotics",
@@ -310,7 +311,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
-    "oneLiner": "Telepresence robots",
     "wikidata": "Q3037479"
   },
   {
@@ -495,6 +495,7 @@
     "source": "yc",
     "name": "Logiblock",
     "description": "Logiblock makes electronic product development faster for startups and established firms alike.",
+    "oneLiner": "Logiblock engineers electronics and development tools to dramatically…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://logiblock.com",
     "sourceUrl": "https://www.ycombinator.com/companies/logiblock",
@@ -538,7 +539,6 @@
     "id": "yc-logiblock",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Logiblock engineers electronics and development tools to dramatically…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -620,6 +620,8 @@
     "country": "Germany",
     "alsoIn": [],
     "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2018-01-01",
@@ -714,6 +716,7 @@
     "source": "yc",
     "name": "Doblet",
     "description": "Doblet solves the phone battery problem. Doblet is the world’s first network of batteries on demand for charging phones everywhere.",
+    "oneLiner": "Doblet solves the phone battery problem. We're building the first…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://doblet.com",
     "sourceUrl": "https://www.ycombinator.com/companies/doblet",
@@ -765,7 +768,6 @@
     "id": "yc-doblet",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Doblet solves the phone battery problem. We're building the first…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -826,12 +828,16 @@
     "extra": {},
     "id": "yc-replenish",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@getreplenish.com"
   },
   {
     "source": "yc",
     "name": "Shift Labs",
     "description": "Makers of simple, affordable medical devices. Shift Labs makes medical devices that place technology and design on equal footing to create affordable solutions.",
+    "oneLiner": "Makers of simple, affordable medical devices. Our award-winning…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2246133183bed9d3422eac6444861816329babc9.png",
     "website": "http://shiftlabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/shift-labs",
@@ -876,7 +882,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
-    "oneLiner": "Makers of simple, affordable medical devices. Our award-winning…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@shiftlabs.com"
   },
   {
     "source": "yc",
@@ -941,12 +949,16 @@
       "title": "Mashgin Hits $1.5 Billion Valuation With AI-Powered Self-Checkout System",
       "url": "https://www.forbes.com/sites/rashishrivastava/2022/05/09/mashgin-hits-15-billion-valuation-with-ai-powered-self-checkout-system/?sh=4a389369176a",
       "date": "2022-05-09"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@mashgin.com"
   },
   {
     "source": "yc",
     "name": "teaBOT",
     "description": "A robot that makes tea! teaBOT offers an amenity-as-a-services to offices and showrooms.",
+    "oneLiner": "A robot that makes tea!",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/505488f8533d6ad0f763f2073cd9f12607094ea9.png",
     "website": "http://teaBOT.com",
     "sourceUrl": "https://www.ycombinator.com/companies/teabot",
@@ -994,7 +1006,6 @@
       "cdl"
     ],
     "founded": 2013,
-    "oneLiner": "A robot that makes tea!",
     "sameAs": [
       "cdl-teabot"
     ],
@@ -1071,6 +1082,7 @@
     "source": "yc",
     "name": "Reduced Energy Microsystems",
     "description": "Reduced Energy Microsystems is building the most power-efficient silicon for embedded computer vision to bring visual intelligence to a whole new range of devices.",
+    "oneLiner": "Building the lowest-power silicon for embedded deep learning and…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://remicro.com",
     "sourceUrl": "https://www.ycombinator.com/companies/reduced-energy-microsystems",
@@ -1128,8 +1140,7 @@
     "extra": {},
     "id": "yc-reduced-energy-microsystems",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Building the lowest-power silicon for embedded deep learning and…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1356,6 +1367,8 @@
       "url": "https://techcrunch.com/2026/03/04/eight-sleep-raises-50m-at-1-5b-valuation/",
       "date": "2026-03-04"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q43080154",
     "milestones": [
       {
@@ -1429,6 +1442,7 @@
     "source": "yc",
     "name": "Petcube",
     "description": "Petcube is a company reimagining pet care, and using technology to keep people connected with their pets.",
+    "oneLiner": "Petcube is on the mission to improve lives of pets and pet owners…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4465bafb8a4cbc6c32c43f81430c3a0b42fecf0f.png",
     "website": "http://petcube.com",
     "sourceUrl": "https://www.ycombinator.com/companies/petcube",
@@ -1489,7 +1503,6 @@
       "sosv"
     ],
     "founded": 2012,
-    "oneLiner": "Petcube is on the mission to improve lives of pets and pet owners…",
     "sameAs": [
       "sosv-petcube"
     ],
@@ -1670,6 +1683,7 @@
     "source": "yc",
     "name": "SmartSite",
     "description": "SmartSite makes active mitigation of health and safety risks automatic, and helps companies comply with regulation.",
+    "oneLiner": "Smartsite is a hardware device to protect workers from health risks…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.smartsitesafety.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/smartsite",
@@ -1711,8 +1725,7 @@
     "extra": {},
     "id": "yc-smartsite",
     "country": "United Kingdom",
-    "alsoIn": [],
-    "oneLiner": "Smartsite is a hardware device to protect workers from health risks…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1950,11 +1963,11 @@
     "extra": {},
     "id": "yc-proxy",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2016,
     "acquirer": "Oura",
     "acquiredYear": 2023,
     "acquiredSource": "https://www.ycombinator.com/companies/proxy",
+    "alsoIn": [],
+    "founded": 2016,
     "latestNews": {
       "title": "ŌURA ring make to buy Digital Identity Startup Proxy",
       "url": "https://www.bloomberg.com/news/articles/2023-05-09/oura-ring-maker-to-buy-digital-identification-startup-proxy",
@@ -2533,6 +2546,7 @@
     "source": "yc",
     "name": "Zendar",
     "description": "Zendar develops high-definition radar for autonomous vehicles.",
+    "oneLiner": "We make high definition radar allowing self-driving cars to see in…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8e99074d8ec6a536a46c9e9d49930a0170197bb1.png",
     "website": "http://www.zendar.io",
     "sourceUrl": "https://www.ycombinator.com/companies/zendar",
@@ -2589,7 +2603,6 @@
       "plugandplay"
     ],
     "founded": 2017,
-    "oneLiner": "We make high definition radar allowing self-driving cars to see in…",
     "sameAs": [
       "plugandplay-zendar"
     ],
@@ -2789,7 +2802,9 @@
       "title": "How RoboGPT Is Making Robotic Arms Affordable For SMEs - Forbes India",
       "url": "https://www.forbesindia.com/article/innovation/how-robogpt-is-making-robotic-arms-affordable-for-smes/89065/1",
       "date": "2023-10-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3159,6 +3174,7 @@
     "source": "yc",
     "name": "Intelline",
     "description": "Intelline makes fuel agnostic engines for practical, clean, and low-cost industrial power.",
+    "oneLiner": "Intelline makes the world's most efficient fuel agnostic engines for…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/00d76c09d68459b13ffc2910fece040246c89806.png",
     "website": "https://www.intelline.ca/",
     "sourceUrl": "https://www.ycombinator.com/companies/intelline",
@@ -3213,7 +3229,6 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "Intelline makes the world's most efficient fuel agnostic engines for…",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -3532,12 +3547,12 @@
     "extra": {},
     "id": "yc-voyage-biomedical",
     "country": "United States",
+    "acquirer": "Penumbra",
+    "acquiredSource": "https://www.ycombinator.com/companies/voyage-biomedical",
     "alsoIn": [
       "cdl"
     ],
     "founded": 2018,
-    "acquirer": "Penumbra",
-    "acquiredSource": "https://www.ycombinator.com/companies/voyage-biomedical",
     "sameAs": [
       "cdl-voyage-biomedical"
     ]
@@ -3856,6 +3871,7 @@
     "source": "yc",
     "name": "KubeSail",
     "description": "The Self-Hosting Company. KubeSail is the home hosting company.",
+    "oneLiner": "The Self-Hosting Company",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c2e3a8f4929a9f756478ae9c2bd3b24c02489411.png",
     "website": "https://kubesail.com",
     "sourceUrl": "https://www.ycombinator.com/companies/kubesail",
@@ -3912,7 +3928,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
-    "oneLiner": "The Self-Hosting Company",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4182,6 +4197,7 @@
     "source": "yc",
     "name": "RoboTire",
     "description": "ROBOTIRE will bring manufacturing-level automation to vehicle servicing.",
+    "oneLiner": "Robotire is automating vehicle maintenance for today and future…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/07e8ffa81c10eb2269c2c3a93e56b98e17f2aef9.png",
     "website": "http://www.robotire.com",
     "sourceUrl": "https://www.ycombinator.com/companies/robotire",
@@ -4238,7 +4254,6 @@
     "id": "yc-robotire",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Robotire is automating vehicle maintenance for today and future…",
     "latestNews": {
       "title": "VIDEO: Arlington Discount Tire uses tire-changing robot to help speed process",
       "url": "https://www.dallasnews.com/video/2023/03/03/video-arlington-discount-tire-uses-tire-changing-robot-to-help-speed-process/",
@@ -4434,6 +4449,7 @@
     "source": "yc",
     "name": "Ready",
     "description": "Ready builds AI-ready enclosures to ensure AI delivers what people need, when and where they need it.",
+    "oneLiner": "Ensuring AI delivers what people need, when and where they need it,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1ac7d4d42d82d2423bb634e41e990a6d65348212.png",
     "website": "https://ready.net",
     "sourceUrl": "https://www.ycombinator.com/companies/ready",
@@ -4489,7 +4505,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
-    "oneLiner": "Ensuring AI delivers what people need, when and where they need it,…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4830,7 +4845,9 @@
     "id": "yc-aurabeat",
     "country": "Hong Kong",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4892,7 +4909,9 @@
       "title": "Bengaluru bike rental startup Tilt raises $125,000 from Y Combinator",
       "url": "https://yourstory.com/2021/03/funding-alert-bengaluru-bike-rental-startup-tilt-y-combinator/amp",
       "date": "2021-03-21"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4950,7 +4969,10 @@
     "id": "yc-greaseboss",
     "country": "Australia",
     "alsoIn": [],
-    "founded": 2020
+    "founded": 2020,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "greaseboss.io"
   },
   {
     "source": "yc",
@@ -5533,6 +5555,7 @@
     "source": "yc",
     "name": "Hubble Network",
     "description": "Bluetooth to Space. Our mission in life is to get a billion devices connected to the network and unlock a new era of human-machine collaboration.",
+    "oneLiner": "Bluetooth to Space",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/aefe4f7726442a9f955d83b27dd66013c7a0b1a5.png",
     "website": "https://hubble.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hubble-network",
@@ -5593,7 +5616,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Diana Hu",
-    "oneLiner": "Bluetooth to Space",
     "latestNews": {
       "title": "Hubble Network Raises $200 Million, Hits Unicorn Status for Space Bluetooth - Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-09-23/startup-hubble-reaches-unicorn-status-for-space-based-bluetooth",
@@ -5666,6 +5688,7 @@
     "source": "yc",
     "name": "Fleetzero",
     "description": "Making all ships robots. Fleetzero builds robot ships to deliver cargo for customers.",
+    "oneLiner": "Making all ships robots.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/72afaac30b2857360fd2c20810a8d2c00083b39a.png",
     "website": "https://www.fleetzero.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fleetzero",
@@ -5721,7 +5744,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Making all ships robots.",
     "latestNews": {
       "title": "Fleetzero begins its search for the first giant ship to convert to battery power – TechCrunch",
       "url": "https://techcrunch.com/2022/06/30/fleetzero-begins-its-search-for-the-first-giant-ship-to-convert-to-battery-power/",
@@ -6255,7 +6277,10 @@
       "title": "AirMyne taps geothermal energy to scale direct air carbon capture | TechCrunch",
       "url": "https://techcrunch.com/2024/03/20/airmyne-seed-round/",
       "date": "2024-03-20"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@airmyne.com"
   },
   {
     "source": "yc",
@@ -6512,6 +6537,7 @@
     "source": "yc",
     "name": "Metalware",
     "description": "Firmware cybersecurity. Metalware is the first AI-native platform that finds security and reliability flaws in embedded systems across aerospace, defense, medical devices, critical infrastructure, and more.",
+    "oneLiner": "Firmware cybersecurity",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/17a2d106f9cdebdba12fd6e7d00d9e948e77f5be.png",
     "website": "https://www.metalware.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/metalware",
@@ -6571,7 +6597,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "oneLiner": "Firmware cybersecurity",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -7283,6 +7308,7 @@
     "source": "yc",
     "name": "Enhanced Radar",
     "description": "AI systems for aviation. Enhanced Radar is building systems to deliver safety and efficiency to aviation organizations",
+    "oneLiner": "AI systems for aviation",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e10734051ac91f13f36d26eb75fc983d06a0c0f6.png",
     "website": "https://www.enhancedradar.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/enhanced-radar",
@@ -7340,7 +7366,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Garry Tan",
-    "oneLiner": "AI systems for aviation",
     "latestNews": {
       "title": "United Airlines Ventures Backs Startup Enhanced Radar",
       "url": "https://www.flyingmag.com/united-airlines-startup-enhanced-radar/",
@@ -7866,6 +7891,7 @@
     "source": "yc",
     "name": "Almond",
     "description": "America's robot factory. We build robots for physical AI.",
+    "oneLiner": "America's robot factory",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37312e12dc6f12e2470a531052ec0e30ee697a75.png",
     "website": "https://almond.bot/",
     "sourceUrl": "https://www.ycombinator.com/companies/almond-2",
@@ -7924,7 +7950,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "David Lieb",
-    "oneLiner": "America's robot factory",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -8596,6 +8621,7 @@
     "source": "yc",
     "name": "SigmanticAI",
     "description": "SigmanticAI is building an AI-native hardware development assistant that automates the entire RTL design flow, from natural language to synthesizable HDL and testbenches, inside a seamless VSCode fork.",
+    "oneLiner": "The Cursor for Chip Design - Delivering Silicon-Ready Chip Designs…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/551c81e2cf1198e6431c7a170e74ee43deff6f61.png",
     "website": "https://www.sigmanticai.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sigmanticai",
@@ -8653,7 +8679,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Diana Hu",
-    "oneLiner": "The Cursor for Chip Design - Delivering Silicon-Ready Chip Designs…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@sigmanticai.com"
@@ -8662,6 +8687,7 @@
     "source": "yc",
     "name": "Flywheel AI",
     "description": "Waymo for excavators. Flywheel AI converts any existing excavators for contractors to enable remote ops to increase safety and productivity, and use robotics context dataset to train autonomous policies.",
+    "oneLiner": "Waymo for excavators",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/20c7285daed594e49818c41dd7e677796b8e4b61.png",
     "website": "https://useflywheel.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/flywheel-ai",
@@ -8709,8 +8735,7 @@
     "country": "Singapore",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Ankit Gupta",
-    "oneLiner": "Waymo for excavators"
+    "partner": "Ankit Gupta"
   },
   {
     "source": "yc",
@@ -9173,6 +9198,7 @@
     "source": "yc",
     "name": "Lightberry",
     "description": "Robots with soul. We build brains for robots.",
+    "oneLiner": "Robots with soul",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e293e7e459ca366271fd5317cd8af37ed2cd6625.png",
     "website": "https://lightberry.com",
     "sourceUrl": "https://www.ycombinator.com/companies/lightberry",
@@ -9230,7 +9256,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Garry Tan",
-    "oneLiner": "Robots with soul",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -9965,6 +9990,7 @@
     "source": "yc",
     "name": "Edgerun",
     "description": "Edgerun builds military exoskeletons.",
+    "oneLiner": "Military exoskeletons",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8fb84bc8b7f8d02b776dec7685bbaf102fdadf1c.png",
     "website": "https://edgerun.com",
     "sourceUrl": "https://www.ycombinator.com/companies/edgerun",
@@ -10016,7 +10042,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Tyler Bosmeny",
-    "oneLiner": "Military exoskeletons",
     "openRoles": 6,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -11125,6 +11150,7 @@
     "source": "yc",
     "name": "Robocurve",
     "description": "Evals for robots. Robocurve builds open-source tools and independent benchmarks to measure how well robots can do real-world jobs.",
+    "oneLiner": "Evals for robots",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1cfdafb2f71eef92d986496e842d5218b330742b.png",
     "website": "https://robocurve.org",
     "sourceUrl": "https://www.ycombinator.com/companies/robocurve",
@@ -11179,7 +11205,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Ankit Gupta",
-    "oneLiner": "Evals for robots",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -11187,6 +11212,7 @@
     "source": "yc",
     "name": "hardware intelligence",
     "description": "make sense of silicon. Hardware Intelligence makes chip design tools to cut development by months.",
+    "oneLiner": "make sense of silicon",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3c2193e7412febe2e812491e1a73617bb09eb897.png",
     "website": "https://hardwareintelligence.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/hardware-intelligence",
@@ -11248,7 +11274,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jon Xu",
-    "oneLiner": "make sense of silicon",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -12268,6 +12293,7 @@
     "source": "yc",
     "name": "Archgen Labs",
     "description": "Archgen Labs builds AI-powered chip design tools for the next generation of 3D semiconductors.",
+    "oneLiner": "AI native chip design to stack transistors in 3D to build 40% faster…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/859bb4acfd797a8066a3332a29dbfc4ee42fcb0e.png",
     "website": "https://www.archgenlabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/archgen-labs",
@@ -12327,7 +12353,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Kulveer Taggar",
-    "oneLiner": "AI native chip design to stack transistors in 3D to build 40% faster…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -13425,6 +13450,7 @@
     "source": "yc",
     "name": "HIRO Industries",
     "description": "HIRO Industries builds affordable, easy-to-use robots for real work.",
+    "oneLiner": "We’re building an American robotics platform, starting with Origin,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2e0c2c89eb8bcf5a06953ea5523edc986f1b286a.png",
     "website": "https://hiroindustries.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hiro-industries",
@@ -13482,7 +13508,6 @@
     "alsoIn": [],
     "partner": "Gustaf Alstromer",
     "newSince": "2026-11-19",
-    "oneLiner": "We’re building an American robotics platform, starting with Origin,…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@hiroindustries.com"
@@ -14658,7 +14683,10 @@
     },
     "id": "sparklabs-gint",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "gintcorp.com"
   },
   {
     "source": "sparklabs",
@@ -15738,6 +15766,9 @@
     "sameAs": [
       "eic-skeleton-technologies-skeletontech-com"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@skeletontech.com",
     "rounds": [
       {
         "date": "2026-10-14",
@@ -15927,5 +15958,117 @@
         "url": "https://cordis.europa.eu/project/id/652411"
       }
     ]
+  },
+  {
+    "id": "miracleplus-paxini",
+    "source": "miracleplus",
+    "name": "PaXini",
+    "description": "Tactile sensors, dexterous hands and humanoid robots that feel what they touch. In Chinese: 帕西尼.",
+    "logo": "",
+    "website": "https://paxini.com",
+    "sourceUrl": "https://www.miracleplus.com/en/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Hardware"
+    ],
+    "year": "",
+    "program": "MiraclePlus",
+    "programSlugs": [
+      "miracleplus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "miracleplus-direct-drive-tech",
+    "source": "miracleplus",
+    "name": "Direct Drive Tech",
+    "description": "Direct-drive motors and the robots built on them, on wheels and legs. In Chinese: 本末科技.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.miracleplus.com/en/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Hardware"
+    ],
+    "year": "",
+    "program": "MiraclePlus",
+    "programSlugs": [
+      "miracleplus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "miracleplus-hypershell",
+    "source": "miracleplus",
+    "name": "Hypershell",
+    "description": "Powered exoskeletons for hiking, running and cycling. In Chinese: 极壳科技.",
+    "logo": "",
+    "website": "https://hypershell.tech",
+    "sourceUrl": "https://www.miracleplus.com/en/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Consumer",
+      "Hardware"
+    ],
+    "year": "",
+    "program": "MiraclePlus",
+    "programSlugs": [
+      "miracleplus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
   }
 ]

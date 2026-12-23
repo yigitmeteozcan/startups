@@ -3,6 +3,7 @@
     "source": "yc",
     "name": "Hublo",
     "description": "Hublo is making data-driven marketing simpler. Hublo (www.hublo.com) is making data-driven marketing simpler.",
+    "oneLiner": "Hublo is making data-driven marketing simpler. It's a super simple…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/hublo",
@@ -58,8 +59,7 @@
     "extra": {},
     "id": "yc-hublo",
     "country": "France",
-    "alsoIn": [],
-    "oneLiner": "Hublo is making data-driven marketing simpler. It's a super simple…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -97,7 +97,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bayes-impact",
       "twitter": "https://x.com/bayesimpact",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/bayes-impact",
@@ -106,12 +106,15 @@
     "extra": {},
     "id": "yc-bayes-impact",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Afrostream",
     "description": "Afrostream brings you the best black shows, films, web series and more, streaming online anytime, anywhere.",
+    "oneLiner": "AFROSTREAM is Netflix for African-American and African content…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/23bac7bdf8fa6ab458a9ef96ac2eb95deda6eb0a.png",
     "website": "http://afrostream.tv",
     "sourceUrl": "https://www.ycombinator.com/companies/afrostream",
@@ -167,7 +170,6 @@
     "country": "France",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "AFROSTREAM is Netflix for African-American and African content…",
     "rounds": [
       {
         "date": "2015-10-01",
@@ -239,7 +241,10 @@
     "id": "yc-bulldozair",
     "country": "France",
     "alsoIn": [],
-    "founded": 2012
+    "founded": 2012,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "mezzoteam.fr"
   },
   {
     "source": "yc",
@@ -306,6 +311,7 @@
     "source": "yc",
     "name": "Anasen",
     "description": "Anasen is an app that makes data analysis easy and accessible to non-technical business users.",
+    "oneLiner": "Anasen is an app that makes data analysis easy and accessible to…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b0d81b4192a51bc8d9cde2242ed434d6e025cd23.png",
     "website": "http://www.anasen.com",
     "sourceUrl": "https://www.ycombinator.com/companies/anasen",
@@ -360,7 +366,6 @@
       "eic"
     ],
     "founded": 2014,
-    "oneLiner": "Anasen is an app that makes data analysis easy and accessible to…",
     "sameAs": [
       "eic-anasen"
     ],
@@ -695,6 +700,7 @@
     "source": "yc",
     "name": "LabelFlow",
     "description": "At LabelFlow, we build GitHub for visual data.",
+    "oneLiner": "GitHub for visual data",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/799423cdb14bc1fbe4eb1d647eedf74d0a22e8c7.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/labelflow",
@@ -758,8 +764,7 @@
     "id": "yc-labelflow",
     "country": "France",
     "alsoIn": [],
-    "founded": 2018,
-    "oneLiner": "GitHub for visual data"
+    "founded": 2018
   },
   {
     "source": "yc",
@@ -889,12 +894,12 @@
     "extra": {},
     "id": "yc-data-mechanics",
     "country": "France",
-    "alsoIn": [],
-    "founded": 2019,
-    "partner": "Gustaf Alstromer",
     "acquirer": "NetApp",
     "acquiredYear": 2021,
-    "acquiredSource": "https://www.ycombinator.com/companies/data-mechanics"
+    "acquiredSource": "https://www.ycombinator.com/companies/data-mechanics",
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer"
   },
   {
     "source": "yc",
@@ -4066,6 +4071,8 @@
       "url": "https://tech.eu/2026/03/19/parallel-raises-20m-to-scale-ai-solutions-for-hospital-administration/",
       "date": "2026-03-18"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-03-19",

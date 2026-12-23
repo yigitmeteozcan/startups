@@ -127,6 +127,7 @@
     "source": "yc",
     "name": "Lavo Life Sciences",
     "description": "AI for drug formulation. Lavo Life Sciences runs simulations of drug molecules on computers.",
+    "oneLiner": "AI for drug formulation",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/590ccfba5d4f0f97ed00fd962f2fdea307dbea2f.png",
     "website": "https://www.lavo.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/lavo-life-sciences",
@@ -190,7 +191,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "oneLiner": "AI for drug formulation",
     "countryVia": "grant",
     "milestones": [
       {
@@ -207,6 +207,7 @@
     "source": "yc",
     "name": "Chima",
     "description": "Chima solves for this through a sleek, interoperable layer before the standard generative AI models are applied.",
+    "oneLiner": "Building infrastructure tools to help large companies customize their…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/73b01925c3fe10e55b7ea30eed61c9a2d82f29d3.png",
     "website": "https://www.withchima.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/chima",
@@ -257,7 +258,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "oneLiner": "Building infrastructure tools to help large companies customize their…",
     "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -773,12 +773,12 @@
     "extra": {},
     "id": "yc-stackai",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2023,
-    "partner": "Nicolas Dessaigne",
     "acquirer": "Asana",
     "acquiredYear": 2026,
     "acquiredSource": "https://www.ycombinator.com/companies/stackai",
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Nicolas Dessaigne",
     "latestNews": {
       "title": "Asana acquires no-code agent-builder StackAI | TechCrunch",
       "url": "https://techcrunch.com/2026/05/28/asana-acquires-no-code-agent-builder-stack-ai/",
@@ -908,6 +908,7 @@
     "source": "yc",
     "name": "Finn",
     "description": "AI Wealth Manager. Finn is your personal wealth manager that knows your money, plans ahead, and gets things done.",
+    "oneLiner": "AI Wealth Manager",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9ac74ef17515332715cf66cdf6fe361837c44011.png",
     "website": "https://getfinn.us/",
     "sourceUrl": "https://www.ycombinator.com/companies/finn",
@@ -958,7 +959,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "AI Wealth Manager",
     "openRoles": 1,
     "latestNews": {
       "title": "Finvest app will have you invested in US Treasury Bills in minutes | TechCrunch",
@@ -1020,12 +1020,16 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@miracleml.com"
   },
   {
     "source": "yc",
     "name": "Blyss",
     "description": "End-to-end encrypted AI. Blyss is an AI model provider built on strong security guarantees.",
+    "oneLiner": "End-to-end encrypted AI.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a070a3276443496b8e98455f7edba47028991034.png",
     "website": "https://blyss.dev/",
     "sourceUrl": "https://www.ycombinator.com/companies/blyss",
@@ -1084,7 +1088,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Harj Taggar",
-    "oneLiner": "End-to-end encrypted AI.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@blyss.dev"
@@ -1232,6 +1235,7 @@
     "source": "yc",
     "name": "Linum",
     "description": "type text, dream video. Linum builds generative video models.",
+    "oneLiner": "type text, dream video",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dfa8ece84ef2c7a7d1d679ee7a41f9d4e488ac86.png",
     "website": "https://www.linum.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/linum",
@@ -1288,7 +1292,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Jared Friedman",
-    "oneLiner": "type text, dream video",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1296,6 +1299,7 @@
     "source": "yc",
     "name": "Cardinal",
     "description": "Your AI product backlog. Cardinal is an opinionated feature backlog.",
+    "oneLiner": "Your AI product backlog",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b5d014c36052bdd4a69088606fa34d3acd89ab7a.png",
     "website": "http://cardinalapp.io",
     "sourceUrl": "https://www.ycombinator.com/companies/cardinal",
@@ -1351,8 +1355,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Aaron Epstein",
-    "oneLiner": "Your AI product backlog"
+    "partner": "Aaron Epstein"
   },
   {
     "source": "yc",
@@ -2008,7 +2011,10 @@
     "id": "yc-layup",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2022
+    "founded": 2022,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@layuplabs.ai"
   },
   {
     "source": "yc",
@@ -2393,7 +2399,10 @@
     "id": "yc-pigeon-pigeondocuments-com",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2022
+    "founded": 2022,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "pigeonfollowups.com"
   },
   {
     "source": "yc",
@@ -2938,7 +2947,10 @@
     "id": "yc-dashdive",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2023
+    "founded": 2023,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "rhombus.com"
   },
   {
     "source": "yc",
@@ -3108,7 +3120,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/trackstarhq",
-      "twitter": "",
+      "twitter": "https://x.com/trackstarhq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3117,7 +3129,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "partner": "Aaron Epstein"
+    "partner": "Aaron Epstein",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3177,7 +3191,9 @@
     "country": "",
     "alsoIn": [],
     "founded": 2022,
-    "partner": "Diana Hu"
+    "partner": "Diana Hu",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3453,7 +3469,9 @@
       "title": "Exclusive: Nubank Alum Raises $14M For Colombia’s Palomma To Tackle Rent Payments, Landlord Financing",
       "url": "https://news.crunchbase.com/fintech/nubank-alum-colombia-startup-palomma-ai-rental-services/",
       "date": "2026-11-11"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3950,7 +3968,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4256,6 +4276,7 @@
     "source": "yc",
     "name": "Salient",
     "description": "AI Servicing for Lenders. Salient is an AI workflow automation tool for lenders.",
+    "oneLiner": "AI Servicing for Lenders",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f78d48c4c1feae2f8495a8a4df57cd2b6fe14153.png",
     "website": "https://www.trysalient.com",
     "sourceUrl": "https://www.ycombinator.com/companies/salient",
@@ -4313,7 +4334,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
-    "oneLiner": "AI Servicing for Lenders",
     "openRoles": 9,
     "latestNews": {
       "title": "How Salient, an AI loan processing startup valued at $500M, grew ARR to $25M",
@@ -4378,12 +4398,12 @@
     "extra": {},
     "id": "yc-edgebit",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2022,
-    "partner": "Gustaf Alstromer",
     "acquirer": "FOSSA",
     "acquiredYear": 2025,
     "acquiredSource": "https://www.ycombinator.com/companies/edgebit",
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer",
     "latestNews": {
       "title": "FOSSA Acquires EdgeBit: From Scanning to Updating",
       "url": "https://fossa.com/blog/fossa-acquires-edgebit/",
@@ -4600,6 +4620,7 @@
     "source": "yc",
     "name": "Omnistrate",
     "description": "Omnistrate helps software companies to build their own private-label control plane to deliver your product as vendor-hosted SaaS, inside customer cloud accounts/VPCs/Kubernetes clusters, on-premises, in air-gapped environments, and through cloud marketplaces.",
+    "oneLiner": "Build your control plane to deploy your product in your customer VPC…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/428feb2a5e495458be88abd1793ebca289d4798b.png",
     "website": "http://www.omnistrate.com",
     "sourceUrl": "https://www.ycombinator.com/companies/omnistrate",
@@ -4654,7 +4675,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
-    "oneLiner": "Build your control plane to deploy your product in your customer VPC…",
     "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -5496,6 +5516,7 @@
     "source": "yc",
     "name": "Scanbase",
     "description": "Scanbase makes it easy for medical companies to convert photos of rapid diagnostic tests into results.",
+    "oneLiner": "The API for Diagnostic Test Analysis (COVID-19, FLU, RSV, STD,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c9177f461ffabba1796fab772ec9f376ad91bf4e.png",
     "website": "https://www.scanbase.com",
     "sourceUrl": "https://www.ycombinator.com/companies/scanbase",
@@ -5555,7 +5576,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Tom Blomfield",
-    "oneLiner": "The API for Diagnostic Test Analysis (COVID-19, FLU, RSV, STD,…",
     "latestNews": {
       "title": "Y Combinator’s Most Recent Winter 2023 Batch Shows A Shift To AI, DevTools And B2B",
       "url": "https://news.crunchbase.com/venture/y-combinator-winter-2023-shift-ai-devtools-b2b/",
@@ -6606,6 +6626,7 @@
     "source": "yc",
     "name": "Cobblestone",
     "description": "We're building software to help institutional landlords reduce delinquency starting with fraud reduction.",
+    "oneLiner": "Delinquency reduction and automation software for institutional…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6cf240361cd25bc54d8ed95f6708c9750de6531f.png",
     "website": "https://getcobblestone.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cobblestone",
@@ -6661,7 +6682,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
-    "oneLiner": "Delinquency reduction and automation software for institutional…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10370,6 +10390,7 @@
     "source": "yc",
     "name": "Shortbread",
     "description": "Read romance comics. Shortbread app is Netflix for romance comics built by a team of women writers, artists and engineers.",
+    "oneLiner": "Read romance comics.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/078f1845141c235e73d8a7d865841150d50fcf92.png",
     "website": "https://www.shortbread.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/shortbread",
@@ -10428,7 +10449,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
-    "oneLiner": "Read romance comics.",
     "latestNews": {
       "title": "Our favorite startups from YC's Winter 2023 Demo Day — Part 1 | TechCrunch",
       "url": "https://techcrunch.com/2023/04/05/y-combinator-demo-day-favorites-part-one/",
@@ -10441,6 +10461,7 @@
     "source": "yc",
     "name": "Onshore",
     "description": "AI for corporate tax. Onshore uses AI to prepare corporate R&D tax credits.",
+    "oneLiner": "AI for corporate tax",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/05c5d6fcfdd95bdf07f580b5df18a19dab5e5843.png",
     "website": "https://onshore.com",
     "sourceUrl": "https://www.ycombinator.com/companies/onshore",
@@ -10488,7 +10509,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Tom Blomfield",
-    "oneLiner": "AI for corporate tax",
     "latestNews": {
       "title": "SPRX Series A",
       "url": "https://www.sprx.tax/post/announcing-our-series-a",
@@ -11528,6 +11548,7 @@
     "source": "yc",
     "name": "Vendah",
     "description": "Vendah is building a marketplace that connects digital-first beauty brands to a network of individual sellers across Brazil, powered by embedded microcredit.",
+    "oneLiner": "Vendah is building a Faire-style marketplace for LATAM’s +50M…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ad5862d29bcc7cc0ab3ae533342705aa27636764.png",
     "website": "https://vendah.com.br/",
     "sourceUrl": "https://www.ycombinator.com/companies/vendah",
@@ -11595,7 +11616,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Tom Blomfield",
-    "oneLiner": "Vendah is building a Faire-style marketplace for LATAM’s +50M…",
     "openRoles": 1,
     "latestNews": {
       "title": "Vendah levanta seed de R$ 12 milhões com Y Combinator",
@@ -11731,6 +11751,7 @@
     "source": "yc",
     "name": "Fastgen",
     "description": "Webflow for the Backend. Fastgen is a low-code API and workflow builder with an integrated Postgres DB.",
+    "oneLiner": "Webflow for the Backend",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e3d017d6b2932b5d62965a60b41ea099e46ea0c1.png",
     "website": "https://fastgen.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fastgen",
@@ -11794,8 +11815,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Gustaf Alstromer",
-    "oneLiner": "Webflow for the Backend"
+    "partner": "Gustaf Alstromer"
   },
   {
     "source": "yc",
@@ -13447,12 +13467,12 @@
     "extra": {},
     "id": "yc-keep",
     "country": "Israel",
-    "alsoIn": [],
-    "founded": 2023,
-    "partner": "Aaron Epstein",
     "acquirer": "Elastic",
     "acquiredYear": 2025,
     "acquiredSource": "https://www.ycombinator.com/companies/keep",
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Aaron Epstein",
     "latestNews": {
       "title": "Elastic - Elastic Completes Acquisition of Keep",
       "url": "https://ir.elastic.co/news/news-details/2025/Elastic-Completes-Acquisition-of-Keep/default.aspx",
@@ -13834,6 +13854,7 @@
     "source": "yc",
     "name": "Sorted",
     "description": "Instant SaaS management. Sorted provides visibility to admins in 2 minutes without sacrificing employee flexibility.",
+    "oneLiner": "Instant SaaS management",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/12cc8fc655f814db94872047b9f30cc7991aede8.png",
     "website": "https://sorted-lp.webflow.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/sorted",
@@ -13890,7 +13911,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Jared Friedman",
-    "oneLiner": "Instant SaaS management",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14217,6 +14237,7 @@
     "source": "yc",
     "name": "Dill",
     "description": "Dill is the leading credit-to-cash platform purpose-built for construction suppliers, including plumbing, HVAC, electrical, industrial, and building material distributors.",
+    "oneLiner": "Dill is the leading credit-to-cash platform for construction…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6354365dd8a078eedfebf117d50c6ac01a2401b6.png",
     "website": "https://usedill.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/dill",
@@ -14262,7 +14283,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Brad Flora",
-    "oneLiner": "Dill is the leading credit-to-cash platform for construction…",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -14470,6 +14490,7 @@
     "source": "yc",
     "name": "Decohere",
     "description": "Decohere is building product and infrastructure for real-time generative AI.",
+    "oneLiner": "Real-time generative AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c8b52d23619be197ec836547295f0d1ac0bf36b9.png",
     "website": "https://decohere.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/decohere",
@@ -14529,7 +14550,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Diana Hu",
-    "oneLiner": "Real-time generative AI",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "decohere.co"
@@ -14538,6 +14558,7 @@
     "source": "yc",
     "name": "Resend",
     "description": "Email for developers. Resend is the new email API for developers.",
+    "oneLiner": "Email for developers",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6ae1f42156169b5811f9a7efe6cce76305167d38.png",
     "website": "https://resend.com",
     "sourceUrl": "https://www.ycombinator.com/companies/resend",
@@ -14595,7 +14616,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
-    "oneLiner": "Email for developers",
     "latestNews": {
       "title": "Resend raises $18M Series A",
       "url": "https://resend.com/blog/series-a",
@@ -15724,6 +15744,7 @@
     "source": "yc",
     "name": "highlight.io",
     "description": "highlight.io is the open source, full-stack monitoring platform.",
+    "oneLiner": "The open source, fullstack monitoring platform: stop guessing why…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0d4301601e4f70936655aa2574a0bf0a798fe1bd.png",
     "website": "https://www.highlight.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/highlight-io",
@@ -15784,7 +15805,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
-    "oneLiner": "The open source, fullstack monitoring platform: stop guessing why…",
     "latestNews": {
       "title": "Highlight launches full-stack application monitoring platform, raises $8M | VentureBeat",
       "url": "https://venturebeat.com/programming-development/highlight-launches-full-stack-application-monitoring-platform-raises-8m/",
@@ -16264,6 +16284,7 @@
     "source": "yc",
     "name": "Metal",
     "description": "The AI context platform for private capital. Metal is the context platform for private capital.",
+    "oneLiner": "The AI context platform for private capital. Everything your firm…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0bdcc8475801e999a95ad750970c80614d23f5c4.png",
     "website": "https://metal.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/metal",
@@ -16330,7 +16351,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Aaron Epstein",
-    "oneLiner": "The AI context platform for private capital. Everything your firm…",
     "openRoles": 1,
     "latestNews": {
       "title": "Metal Raises $5M from Base10 Partners to Transform Private Market Investing with AI",
@@ -16828,7 +16848,8 @@
   {
     "source": "yc",
     "name": "Scout",
-    "description": "Scout is an AI news aggregator and daily briefing app built around your role, your industry, and your city.",
+    "description": "Scout features 10 minute long generative podcasts that update you about your industry and interests while you are at the gym or in the car.",
+    "oneLiner": "Scout is an AI news aggregator that turns your role, industry, and…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/62066a9f835dfb54435fdb72d9510ec33510d68f.png",
     "website": "https://thedailyscout.com",
     "sourceUrl": "https://www.ycombinator.com/companies/thedailyscout",
@@ -16886,7 +16907,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Aaron Epstein",
-    "oneLiner": "Scout is an AI news aggregator that turns your role, industry, and…",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -18016,6 +18036,7 @@
     "source": "yc",
     "name": "Vaero",
     "description": "AI for Human Writing. Vaero's AI produces the most human sounding writing in the world.",
+    "oneLiner": "AI for Human Writing",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e8880a43b4d78bdcd9007972307a7188143b601c.png",
     "website": "https://vaero.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/vaero",
@@ -18061,7 +18082,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
-    "oneLiner": "AI for Human Writing",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "vaero.co"

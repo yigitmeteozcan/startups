@@ -61,6 +61,7 @@
     "source": "yc",
     "name": "Flutter",
     "description": "Flutter is recreating the magic of seeing someone in real-life for the first time, on your phone.",
+    "oneLiner": "Flutter combined computer vision technology with the built-in webcams…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://flutterapp.com",
     "sourceUrl": "https://www.ycombinator.com/companies/flutter",
@@ -112,7 +113,6 @@
     "id": "yc-flutter",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Flutter combined computer vision technology with the built-in webcams…",
     "wikidata": "Q5462981",
     "founded": 2010,
     "foundedVia": "Wikidata"
@@ -121,6 +121,7 @@
     "source": "yc",
     "name": "SimplyListed",
     "description": "Sell your stuff. SimplyListed makes it really easy for people to sell their stuff.",
+    "oneLiner": "Sell your stuff.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/simplylisted",
@@ -165,8 +166,7 @@
     "id": "yc-simplylisted",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011,
-    "oneLiner": "Sell your stuff."
+    "founded": 2011
   },
   {
     "source": "yc",
@@ -474,7 +474,10 @@
       "title": "Mashgin Hits $1.5 Billion Valuation With AI-Powered Self-Checkout System",
       "url": "https://www.forbes.com/sites/rashishrivastava/2022/05/09/mashgin-hits-15-billion-valuation-with-ai-powered-self-checkout-system/?sh=4a389369176a",
       "date": "2022-05-09"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@mashgin.com"
   },
   {
     "source": "yc",
@@ -546,6 +549,7 @@
     "source": "yc",
     "name": "Reduced Energy Microsystems",
     "description": "Reduced Energy Microsystems is building the most power-efficient silicon for embedded computer vision to bring visual intelligence to a whole new range of devices.",
+    "oneLiner": "Building the lowest-power silicon for embedded deep learning and…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://remicro.com",
     "sourceUrl": "https://www.ycombinator.com/companies/reduced-energy-microsystems",
@@ -603,8 +607,7 @@
     "extra": {},
     "id": "yc-reduced-energy-microsystems",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Building the lowest-power silicon for embedded deep learning and…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -950,6 +953,7 @@
     "source": "yc",
     "name": "Ambient.ai",
     "description": "Ambient.ai is a computer vision intelligence company transforming enterprise security operations to prevent security incidents before they happen.",
+    "oneLiner": "AI company transforming enterprise physical security to prevent…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/624d0ce6f387431048bed692cfded210ffc7d139.png",
     "website": "https://ambient.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/ambient-ai",
@@ -1008,7 +1012,6 @@
     ],
     "founded": 2017,
     "partner": "Jared Friedman",
-    "oneLiner": "AI company transforming enterprise physical security to prevent…",
     "sameAs": [
       "startx-ambient"
     ],
@@ -1338,6 +1341,7 @@
     "source": "yc",
     "name": "LabelFlow",
     "description": "At LabelFlow, we build GitHub for visual data.",
+    "oneLiner": "GitHub for visual data",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/799423cdb14bc1fbe4eb1d647eedf74d0a22e8c7.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/labelflow",
@@ -1401,8 +1405,7 @@
     "id": "yc-labelflow",
     "country": "France",
     "alsoIn": [],
-    "founded": 2018,
-    "oneLiner": "GitHub for visual data"
+    "founded": 2018
   },
   {
     "source": "yc",
@@ -1464,7 +1467,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/overview-ai",
-      "twitter": "",
+      "twitter": "https://x.com/overview_ai",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/overview-ai"
     },
@@ -1474,7 +1477,10 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Brad Flora",
-    "openRoles": 13
+    "openRoles": 13,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@overview.ai"
   },
   {
     "source": "yc",
@@ -1643,13 +1649,13 @@
     "extra": {},
     "id": "yc-allure-systems",
     "country": "United States",
+    "acquirer": "Farfetch",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.ycombinator.com/companies/allure-systems",
     "alsoIn": [
       "iterative"
     ],
     "founded": 2017,
-    "acquirer": "Farfetch",
-    "acquiredYear": 2021,
-    "acquiredSource": "https://www.ycombinator.com/companies/allure-systems",
     "sameAs": [
       "iterative-allure-systems"
     ]
@@ -1726,6 +1732,7 @@
     "source": "yc",
     "name": "Taiv",
     "description": "Taiv puts business TVs on autopilot, automatically switching between cable, our own streaming channels, digital signage, and trivia.",
+    "oneLiner": "AI-powered tech that makes business TV smarter, engaging, and…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/86c32f1abe7d2cba987238d8fbcc9048fc815dfe.png",
     "website": "https://taiv.tv",
     "sourceUrl": "https://www.ycombinator.com/companies/taiv",
@@ -1785,7 +1792,6 @@
     "alsoIn": [],
     "founded": 2018,
     "partner": "Jared Friedman",
-    "oneLiner": "AI-powered tech that makes business TV smarter, engaging, and…",
     "openRoles": 20,
     "latestNews": {
       "title": "Ad Tech Companies Are Trying To Make CTV Out-Of-Home Happen | AdExchanger",
@@ -1897,6 +1903,7 @@
     "source": "yc",
     "name": "Oda",
     "description": "Oda is an AI agent for home design.",
+    "oneLiner": "AI Agent for Home Design",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b282b3863a1e15b0e08e9b79cf5ac972840f5523.png",
     "website": "https://www.odastudio.ai/?ref=yc",
     "sourceUrl": "https://www.ycombinator.com/companies/oda",
@@ -1954,7 +1961,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
-    "oneLiner": "AI Agent for Home Design",
     "latestNews": {
       "title": "Y Combinator and MIT Startup Oda Studio Raises $2.8M for AI-powered Photo Enhancement Solutions",
       "url": "https://finance.yahoo.com/news/y-combinator-mit-startup-oda-153000561.html",
@@ -2105,6 +2111,7 @@
     "source": "yc",
     "name": "Hellometer",
     "description": "Making fast food faster. Hellometer helps fast food owners' grow same store sales using security cameras to improve customer wait times.",
+    "oneLiner": "Making fast food faster",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a6ce1063846053edd4d35f8feec4badb3dc82dd8.png",
     "website": "https://hellometer.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/hellometer",
@@ -2149,7 +2156,6 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Brad Flora",
-    "oneLiner": "Making fast food faster",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -3105,6 +3111,7 @@
     "source": "yc",
     "name": "Scanbase",
     "description": "Scanbase makes it easy for medical companies to convert photos of rapid diagnostic tests into results.",
+    "oneLiner": "The API for Diagnostic Test Analysis (COVID-19, FLU, RSV, STD,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c9177f461ffabba1796fab772ec9f376ad91bf4e.png",
     "website": "https://www.scanbase.com",
     "sourceUrl": "https://www.ycombinator.com/companies/scanbase",
@@ -3164,7 +3171,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Tom Blomfield",
-    "oneLiner": "The API for Diagnostic Test Analysis (COVID-19, FLU, RSV, STD,…",
     "latestNews": {
       "title": "Y Combinator’s Most Recent Winter 2023 Batch Shows A Shift To AI, DevTools And B2B",
       "url": "https://news.crunchbase.com/venture/y-combinator-winter-2023-shift-ai-devtools-b2b/",
@@ -3558,7 +3564,9 @@
       "title": "Respan raises $5M to bring proactive observability to AI agents - SiliconANGLE",
       "url": "https://siliconangle.com/2026/03/18/respan-raises-5m-bring-proactive-observability-ai-agents/",
       "date": "2026-03-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",

@@ -3,6 +3,7 @@
     "source": "yc",
     "name": "Genius",
     "description": "Music Intelligence. Genius is the world's biggest encyclopedia of music.",
+    "oneLiner": "Music Intelligence",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/22f70a1747582c2bb1d490082ec34e1607eca028.png",
     "website": "https://genius.com",
     "sourceUrl": "https://www.ycombinator.com/companies/genius",
@@ -52,7 +53,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2009,
-    "oneLiner": "Music Intelligence",
     "wikidata": "Q1009217"
   },
   {
@@ -187,6 +187,7 @@
     "source": "yc",
     "name": "Popcuts",
     "description": "Popcuts is a unique online music store.",
+    "oneLiner": "Popcuts is an online music store where fans participate in the…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://popcuts.com",
     "sourceUrl": "https://www.ycombinator.com/companies/popcuts",
@@ -230,13 +231,13 @@
     "extra": {},
     "id": "yc-popcuts",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Popcuts is an online music store where fans participate in the…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Mixwit",
     "description": "Online mixtape service (create and share mixtapes). Mixwit describes itself as a combination of Slide and iTunes.",
+    "oneLiner": "Online mixtape service (create and share mixtapes). Launched as part…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://cloud.tv",
     "sourceUrl": "https://www.ycombinator.com/companies/mixwit",
@@ -288,12 +289,14 @@
     "id": "yc-mixwit",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Online mixtape service (create and share mixtapes). Launched as part…"
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Reble",
     "description": "P2P Music Sharing. Reble offers a software download, only for windows, that allows users to stream music from your friends who also have installed Reble.",
+    "oneLiner": "P2P Music Sharing",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://reble.fm",
     "sourceUrl": "https://www.ycombinator.com/companies/reble",
@@ -338,8 +341,7 @@
     "id": "yc-reble",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2006,
-    "oneLiner": "P2P Music Sharing"
+    "founded": 2006
   },
   {
     "source": "yc",
@@ -413,7 +415,9 @@
     "extra": {},
     "id": "yc-jamglue",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -480,6 +484,7 @@
     "source": "yc",
     "name": "BeatDeck",
     "description": "Music, Metrics... Meritocracy. Beatdeck is a big data music analytics platform.",
+    "oneLiner": "Music, Metrics... Meritocracy. (Upload Music, Connect your Social…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://beatdeck.com",
     "sourceUrl": "https://www.ycombinator.com/companies/beatdeck",
@@ -523,7 +528,6 @@
     "id": "yc-beatdeck",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Music, Metrics... Meritocracy. (Upload Music, Connect your Social…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -581,12 +585,15 @@
     "extra": {},
     "id": "yc-bop-fm",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Magic Instruments",
     "description": "Magic Instruments (YC W2016 and Highway1 F2015) is the maker of the MI Guitar.",
+    "oneLiner": "Magic Instruments makes a high-tech guitar that is easier and more…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/magic-instruments",
@@ -646,8 +653,7 @@
     "extra": {},
     "id": "yc-magic-instruments",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Magic Instruments makes a high-tech guitar that is easier and more…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -779,6 +785,7 @@
     "source": "yc",
     "name": "Jamiphy",
     "description": "TikTok for Musicians. Jamiphy is the destination for live music.",
+    "oneLiner": "TikTok for Musicians",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9a989e6c7b77299d8e47c0afbbce8b8473904f5d.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/jamiphy",
@@ -824,8 +831,7 @@
     "extra": {},
     "id": "yc-jamiphy",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "TikTok for Musicians"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1105,6 +1111,7 @@
     "source": "yc",
     "name": "Treblo",
     "description": "Create hit songs with AI. Treblo is an AI music editor that turns prompts, lyrics, or melodies into full songs in any style.",
+    "oneLiner": "Create hit songs with AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/06f5522b7fa85084b0dbcbf4b215da1780123f6f.png",
     "website": "https://treblo.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/treblo",
@@ -1164,7 +1171,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
-    "oneLiner": "Create hit songs with AI",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

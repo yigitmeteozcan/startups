@@ -1633,7 +1633,10 @@
     },
     "id": "techstars-ordercube",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@ordercube.de"
   },
   {
     "source": "techstars",
@@ -2017,7 +2020,10 @@
     },
     "id": "techstars-1-cp",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "1-click-procurement.com"
   },
   {
     "source": "techstars",
@@ -3357,7 +3363,10 @@
     },
     "id": "techstars-krater",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "braiins.com"
   },
   {
     "source": "techstars",
@@ -3394,6 +3403,9 @@
     "id": "techstars-kodex-ai",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cube.global",
     "rounds": [
       {
         "date": "2023-10-11",
@@ -3447,7 +3459,10 @@
     },
     "id": "techstars-pleno",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "tunhemsbygden.se"
   },
   {
     "source": "techstars",
@@ -3540,7 +3555,10 @@
     },
     "id": "techstars-hotelhero",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "hotelminder.com"
   },
   {
     "source": "techstars",
@@ -3576,7 +3594,10 @@
     },
     "id": "techstars-airtime",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@airtimeux.com"
   },
   {
     "source": "techstars",
@@ -4728,6 +4749,7 @@
     "source": "yc",
     "name": "Directed Edge",
     "description": "Product recommendations. Directed Edge delivers Amazon-like \"People who bought this also bought...\" and \"We think you'd also like\"-style recommendations to other sites, using existing data being collected such as purchase or click histories.",
+    "oneLiner": "Product recommendations.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://directededge.com",
     "sourceUrl": "https://www.ycombinator.com/companies/directed-edge",
@@ -4764,7 +4786,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/directededge",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/directed-edge",
       "github": "https://github.com/directededge"
@@ -4773,7 +4795,8 @@
     "id": "yc-directed-edge",
     "country": "Germany",
     "alsoIn": [],
-    "oneLiner": "Product recommendations.",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2009-06-01",
@@ -4862,6 +4885,8 @@
     "country": "Germany",
     "alsoIn": [],
     "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2018-01-01",
@@ -5585,6 +5610,8 @@
       "url": "https://www.linkedin.com/posts/julian-lindinger-82a4489b_the-whole-team-at-powerus-is-extremely-excited-activity-6937314227661496320-nuCu",
       "date": "2022-05-31"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2023-09-20",
@@ -5910,6 +5937,7 @@
     "source": "yc",
     "name": "GetDot",
     "description": "Your AI Data Analyst. Our mission is to help everybody in an organization to take data-driven decisions, by democratizing access to trusted high-quality data and metrics.",
+    "oneLiner": "Your AI Data Analyst",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a36b7c96b74a0599b17814e9f0a758e676fd706a.png",
     "website": "https://getdot.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/getdot",
@@ -5974,7 +6002,6 @@
     "country": "Germany",
     "alsoIn": [],
     "founded": 2021,
-    "oneLiner": "Your AI Data Analyst",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -7945,6 +7972,7 @@
     "source": "yc",
     "name": "PandasAI",
     "description": "PandasAI is an open-source library for conversational data analysis.",
+    "oneLiner": "PandasAI is an open-source conversational data analysis platform with…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6eea04f473e3424dc0c2177031cb6829296ee867.png",
     "website": "https://pandas-ai.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pandasai",
@@ -7992,7 +8020,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
-    "oneLiner": "PandasAI is an open-source conversational data analysis platform with…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -8360,6 +8387,7 @@
     "source": "yc",
     "name": "telli",
     "description": "intelligent interactions. telli is building AI to run customer-facing operations",
+    "oneLiner": "intelligent interactions",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2e1426d41215c31809f119de16c9c2c0de86a8f7.png",
     "website": "https://telli.com",
     "sourceUrl": "https://www.ycombinator.com/companies/telli",
@@ -8417,7 +8445,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
-    "oneLiner": "intelligent interactions",
     "openRoles": 15,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -9853,6 +9880,7 @@
     "source": "yc",
     "name": "Ontora",
     "description": "Ontora is an AI Agent that speaks to every employee in a company to map how work actually gets done and identify bottlenecks.",
+    "oneLiner": "AI agents that speak to every employee to hand undocumented knowledge…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/51ba58b94e0a45c3a3cc270067fe72dcf1f9027e.png",
     "website": "https://ontora.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ontora",
@@ -9917,7 +9945,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Tom Blomfield",
-    "oneLiner": "AI agents that speak to every employee to hand undocumented knowledge…",
     "latestNews": {
       "title": "Y Combinator P26: Ontora KI-Agenten, Verborgenes Wissen – Ieon Iwanowitsch, Maximilian Arnold, David Korn",
       "url": "https://startup-insider.com/podcast/y-combinator-p26-zwei-monate-alt-ki-agenten-weltweiter-inbound-ieon-iwanowitsch-maximilian-arnold-david-korn/",
@@ -11941,7 +11968,10 @@
     ],
     "sameAs": [
       "techstars-myfavorito"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "team@myfavorito.com"
   },
   {
     "source": "500",
@@ -12033,7 +12063,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/zenjob",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12044,6 +12074,8 @@
     "id": "500-zenjob",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-02-01",
@@ -12219,7 +12251,10 @@
     },
     "id": "500-theamazeapp",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@theamazeapp.com"
   },
   {
     "source": "500",
@@ -12303,7 +12338,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/homeday-gmbh",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12314,6 +12349,8 @@
     "id": "500-homeday",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2020-06-15",
@@ -17328,6 +17365,8 @@
     "id": "plugandplay-hypatos",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2022-01-11",
@@ -17471,7 +17510,9 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-idnow-idnow-de"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -17593,7 +17634,9 @@
     },
     "id": "plugandplay-instaff-jobs-gmbh",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -18409,7 +18452,9 @@
     },
     "id": "plugandplay-pnpai-co",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19370,7 +19415,9 @@
     },
     "id": "plugandplay-matterway",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19721,7 +19768,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/myprotectify",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -19733,7 +19780,9 @@
     },
     "id": "plugandplay-myprotectify",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -22132,8 +22181,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bioweg",
+      "twitter": "https://x.com/bioweg_ug",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22148,6 +22197,8 @@
     "sameAs": [
       "eic-bioweg"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-23",
@@ -22388,7 +22439,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/dermagnostix",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -22403,7 +22454,10 @@
     ],
     "sameAs": [
       "eic-dermagnostix"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@dermagnostix.com"
   },
   {
     "source": "cdl",
@@ -22717,7 +22771,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/get-mika",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -22728,6 +22782,9 @@
     "id": "cdl-mika",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@getmika.de",
     "rounds": [
       {
         "date": "2026-09-23",
@@ -23029,7 +23086,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pacifico-biolabs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23040,6 +23097,10 @@
     "id": "cdl-pacifico-biolabs-gmbh",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "pacifico.bio",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2026-05-27",
@@ -23258,6 +23319,8 @@
     "sameAs": [
       "eic-pixel-photonics"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-04-10",
@@ -23594,6 +23657,46 @@
   },
   {
     "source": "cdl",
+    "name": "QTAS",
+    "description": "QTAS is developing a new platform for detecting and sorting rare cells. The first use case is a liquid biopsy platform that uses quantum sensing-based magnetic resonance detection of circulating tumor cells (CTCs) directly in whole blood without the need for sample enrichment. This approach addresses the clinical challenge of monitoring response to cancer treatments in real-time, a process that currently relies on 3–6 months of imaging and the detection of surrogate biomarkers.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/09/QTAS.png",
+    "website": "https://qtas.io",
+    "sourceUrl": "https://creativedestructionlab.com/companies/qtas/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cancer"
+    ],
+    "year": 2025,
+    "program": "Creative Destruction Lab Global",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/qtasgmbh",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-qtas",
+    "country": "Germany",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "qtas.com",
+    "countryVia": "website"
+  },
+  {
+    "source": "cdl",
     "name": "Quantistry",
     "description": "Quantistry provides a cloud-based simulation platform for enterprises in the chemical and materials sectors, integrating atomistic simulations and AI into their R&D processes. Their solution allows customers to easily perform complex molecular and materials simulations, eliminating the need for costly high-performance computing systems, multiple software packages, and specialized teams. Additionally, it reduces the need for physical lab experiments, accelerating development by up to 100x and reducing costs by up to 100x.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/Quantistry-CDL.jpg",
@@ -23717,7 +23820,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/recalm",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23728,6 +23831,10 @@
     "id": "cdl-recalm",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@recalm.com",
     "rounds": [
       {
         "date": "2025-03-25",
@@ -24069,7 +24176,10 @@
     },
     "id": "startx-wearable-life-science",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "antelope-shop.com"
   },
   {
     "source": "seedcamp",
@@ -25028,7 +25138,9 @@
     },
     "id": "startupwiseguys-synapze",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -26492,8 +26604,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bioweg",
+      "twitter": "https://x.com/bioweg_ug",
       "facebook": "",
       "crunchbase": ""
     },
@@ -26519,6 +26631,8 @@
     "sameAs": [
       "cdl-bioweg"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-23",
@@ -26862,7 +26976,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/dermagnostix",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26888,7 +27002,10 @@
     "id": "eic-dermagnostix",
     "sameAs": [
       "cdl-dermagnostix"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@dermagnostix.com"
   },
   {
     "source": "eic",
@@ -33231,6 +33348,8 @@
       "cdl-pixel-photonics"
     ],
     "websiteFrom": "cdl-pixel-photonics",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-04-10",
@@ -34311,8 +34430,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/consultech-gmbh",
+      "twitter": "https://x.com/Consultech_GmbH",
       "facebook": "",
       "crunchbase": ""
     },
@@ -34333,6 +34452,9 @@
     "country": "Germany",
     "alsoIn": [],
     "id": "eic-consultech-technologieberatung",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "office@consultech.de",
     "milestones": [
       {
         "kind": "eu",

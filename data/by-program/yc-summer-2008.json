@@ -181,6 +181,7 @@
     "source": "yc",
     "name": "Cloudant",
     "description": "NoSQL Database-aaS. Acquired by IBM in 2014. Cloudant's distributed database-as-a-service (DBaaS) allows developers of fast-growing web and mobile apps to focus on building and improving their products, instead of worrying about scaling and managing their databases on their own.",
+    "oneLiner": "NoSQL Database-aaS. Acquired by IBM in 2014. Now IBM Cloud Data…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://cloudant.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cloudant",
@@ -236,11 +237,13 @@
     "extra": {},
     "id": "yc-cloudant",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "IBM",
     "acquiredYear": 2014,
     "acquiredSource": "https://www.ycombinator.com/companies/cloudant",
-    "oneLiner": "NoSQL Database-aaS. Acquired by IBM in 2014. Now IBM Cloud Data…",
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ibm.com",
     "wikidata": "Q5135721",
     "founded": 2008,
     "foundedVia": "Wikidata"
@@ -457,7 +460,9 @@
     "extra": {},
     "id": "yc-co2stats",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -498,10 +503,10 @@
     "extra": {},
     "id": "yc-justspotted",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Google",
     "acquiredYear": 2011,
-    "acquiredSource": "https://www.ycombinator.com/companies/justspotted"
+    "acquiredSource": "https://www.ycombinator.com/companies/justspotted",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -617,13 +622,13 @@
     "extra": {},
     "id": "yc-backtype",
     "country": "United States",
+    "acquirer": "Twitter",
+    "acquiredYear": 2011,
+    "acquiredSource": "https://www.ycombinator.com/companies/backtype",
     "alsoIn": [
       "500"
     ],
     "founded": 2008,
-    "acquirer": "Twitter",
-    "acquiredYear": 2011,
-    "acquiredSource": "https://www.ycombinator.com/companies/backtype",
     "sameAs": [
       "500-backtype"
     ],
@@ -883,7 +888,9 @@
     "id": "yc-claimspotting",
     "country": "",
     "alsoIn": [],
-    "founded": 2008
+    "founded": 2008,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -979,6 +986,7 @@
     "source": "yc",
     "name": "Popcuts",
     "description": "Popcuts is a unique online music store.",
+    "oneLiner": "Popcuts is an online music store where fans participate in the…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://popcuts.com",
     "sourceUrl": "https://www.ycombinator.com/companies/popcuts",
@@ -1022,8 +1030,7 @@
     "extra": {},
     "id": "yc-popcuts",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Popcuts is an online music store where fans participate in the…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1178,6 +1185,7 @@
     "source": "yc",
     "name": "Slinkset",
     "description": "Votable lists. Slinkset is a white label social news platform that allows anyone to start a social news site and integrate it into their own website.",
+    "oneLiner": "Votable lists",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://slinkset.com",
     "sourceUrl": "https://www.ycombinator.com/companies/slinkset",
@@ -1231,7 +1239,6 @@
     "id": "yc-slinkset",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Votable lists",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   }

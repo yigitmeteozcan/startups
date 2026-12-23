@@ -4,12 +4,12 @@ _Auto-generated from the dataset on 2026-12-23._
 
 | Metric | Count |
 |---|---|
-| Startups | **29,448** |
-| Portfolio entries (a startup in two accelerators has two) | **31,268** |
-| 🦄 Unicorns ($1B+) | **239** |
-| 💰 Exits | **3218** |
+| Startups | **29,549** |
+| Portfolio entries (a startup in two accelerators has two) | **31,397** |
+| 🦄 Unicorns ($1B+) | **242** |
+| 💰 Exits | **3230** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **23,975** |
+| 👤 Founder profiles | **24,150** |
 | Current session | **0** |
 
 ## By source
@@ -20,7 +20,7 @@ _Auto-generated from the dataset on 2026-12-23._
 | plugandplay | 5,668 |
 | techstars | 5,208 |
 | 500 | 2,244 |
-| eic | 2,213 |
+| eic | 2,214 |
 | cdl | 1,923 |
 | antler | 1,119 |
 | startx | 876 |
@@ -41,10 +41,13 @@ _Auto-generated from the dataset on 2026-12-23._
 | astanahub | 122 |
 | founderinstitute | 101 |
 | platanus | 93 |
+| aef | 84 |
 | baobab | 62 |
 | villageglobal | 54 |
+| zhenfund | 32 |
 | foundersfactory | 29 |
 | startupchile | 20 |
+| miracleplus | 12 |
 
 ## Companies by first session year
 
@@ -68,33 +71,33 @@ _Auto-generated from the dataset on 2026-12-23._
 2013  █████░░░░░░░░░░░░░░░░░░░░░░░ 411
 2014  ██████░░░░░░░░░░░░░░░░░░░░░░ 560
 2015  ████████████░░░░░░░░░░░░░░░░ 1040
-2016  █████████████░░░░░░░░░░░░░░░ 1137
-2017  ███████████████░░░░░░░░░░░░░ 1294
-2018  █████████████████░░░░░░░░░░░ 1449
-2019  ████████████████████░░░░░░░░ 1716
-2020  █████████████████████░░░░░░░ 1780
-2021  ██████████████████████░░░░░░ 1939
-2022  ████████████████████████████ 2390
-2023  ████████████████████████████ 2426
-2024  ████████████████████████████ 2389
+2016  █████████████░░░░░░░░░░░░░░░ 1143
+2017  ███████████████░░░░░░░░░░░░░ 1302
+2018  █████████████████░░░░░░░░░░░ 1463
+2019  ████████████████████░░░░░░░░ 1728
+2020  █████████████████████░░░░░░░ 1789
+2021  ██████████████████████░░░░░░ 1946
+2022  ████████████████████████████ 2397
+2023  ████████████████████████████ 2432
+2024  ████████████████████████████ 2399
 2025  ██████████████████████░░░░░░ 1898
-2026  █████████████████░░░░░░░░░░░ 1469
+2026  █████████████████░░░░░░░░░░░ 1473
 2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 39
 ```
 
 ## Top countries
-1. **United States** — 12853
+1. **United States** — 12914
 2. **Japan** — 3129
-3. **United Kingdom** — 1566
-4. **Canada** — 1150
-5. **Germany** — 694
+3. **United Kingdom** — 1569
+4. **Canada** — 1171
+5. **Germany** — 695
 6. **France** — 669
 7. **India** — 567
-8. **Singapore** — 524
-9. **Spain** — 450
-10. **Israel** — 382
+8. **Singapore** — 529
+9. **Spain** — 451
+10. **Israel** — 383
 11. **South Korea** — 370
-12. **Australia** — 332
+12. **Australia** — 334
 13. **Netherlands** — 315
 14. **Italy** — 307
 15. **Turkey** — 286
@@ -103,7 +106,7 @@ _Auto-generated from the dataset on 2026-12-23._
 1. **Tokyo** — 2880
 2. **Silicon Valley** — 1600
 3. **New York City** — 410
-4. **London** — 347
+4. **London** — 348
 5. **San Francisco** — 184
 6. **Paris** — 174
 7. **Los Angeles** — 139
@@ -122,7 +125,7 @@ _Auto-generated from the dataset on 2026-12-23._
 3. **SME Instrument Phase 2** — 1150
 4. **Antler** — 1119
 5. **StartX** — 876
-6. **EIC Accelerator** — 776
+6. **EIC Accelerator** — 777
 7. **Entrepreneur First** — 546
 8. **Creative Destruction Lab Toronto** — 496
 9. **parallel18** — 456
@@ -134,24 +137,24 @@ _Auto-generated from the dataset on 2026-12-23._
 15. **Techstars New York City Accelerator** — 279
 
 ## Top industries
-1. **Fintech** — 3199
-2. **AI** — 2713
-3. **SaaS** — 2037
+1. **Fintech** — 3216
+2. **AI** — 2766
+3. **SaaS** — 2048
 4. **Artificial intelligence and machine learning** — 1685
-5. **Healthcare** — 1495
-6. **Consumer** — 1309
+5. **Healthcare** — 1505
+6. **Consumer** — 1314
 7. **Mobile** — 1165
-8. **Climate** — 920
+8. **Climate** — 921
 9. **Health** — 907
 10. **Developer Tools** — 797
-11. **Infrastructure** — 788
-12. **Manufacturing** — 765
+11. **Infrastructure** — 790
+12. **Manufacturing** — 768
 13. **Industrials** — 721
 14. **Health & Longevity** — 660
 15. **Engineering, Product and Design** — 641
 16. **Energy** — 618
-17. **Robotics** — 602
-18. **E-commerce** — 583
+17. **Robotics** — 616
+18. **E-commerce** — 590
 19. **Healthtech** — 563
 20. **Insurtech** — 558
 

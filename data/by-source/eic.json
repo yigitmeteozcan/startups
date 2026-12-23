@@ -7753,8 +7753,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bioweg",
+      "twitter": "https://x.com/bioweg_ug",
       "facebook": "",
       "crunchbase": ""
     },
@@ -7780,6 +7780,8 @@
     "sameAs": [
       "cdl-bioweg"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-23",
@@ -9646,7 +9648,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/dermagnostix",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9672,7 +9674,10 @@
     "id": "eic-dermagnostix",
     "sameAs": [
       "cdl-dermagnostix"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@dermagnostix.com"
   },
   {
     "source": "eic",
@@ -12442,7 +12447,7 @@
     "name": "Carbo Culture",
     "description": "CARBONCAPS - Efficient and verifiable carbon removal with ecosystem co-benefits.",
     "logo": "",
-    "website": "",
+    "website": "https://www.carboculture.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/190108904",
     "location": "Helsinki, Finland",
     "region": "",
@@ -12463,8 +12468,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/carbo-culture",
+      "twitter": "https://x.com/carboculture",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12483,8 +12488,16 @@
       }
     ],
     "country": "Finland",
-    "alsoIn": [],
-    "id": "eic-carbo-culture"
+    "alsoIn": [
+      "startx"
+    ],
+    "id": "eic-carbo-culture",
+    "sameAs": [
+      "startx-carbo-culture"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@carboculture.com"
   },
   {
     "source": "eic",
@@ -44216,7 +44229,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/leydenlabs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -44239,6 +44252,9 @@
     "alsoIn": [],
     "id": "eic-leyden-labs",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@leydenlabs.com",
     "rounds": [
       {
         "date": "2026-06-25",
@@ -50651,6 +50667,8 @@
       "cdl-pixel-photonics"
     ],
     "websiteFrom": "cdl-pixel-photonics",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-04-10",
@@ -51350,11 +51368,12 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
+    "id": "eic-recurvia",
     "source": "eic",
-    "name": "Inephany",
-    "description": "Paramorph is an advanced AI optimisation technology developed by Inephany to improve neural network training efficiency and efficacy.",
+    "name": "Recurvia",
+    "description": "Revolutionising Neural Network Training with Intelligent Hyperparameter Control",
     "logo": "",
-    "website": "https://www.inephany.com/",
+    "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/101330944",
     "location": "London, United Kingdom",
     "region": "",
@@ -51395,22 +51414,8 @@
     ],
     "country": "United Kingdom",
     "alsoIn": [],
-    "id": "eic-inephany",
-    "websiteVia": "Tech.eu",
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "recurvia.ai",
-    "rounds": [
-      {
-        "date": "2025-04-16",
-        "stage": "Pre-Seed",
-        "amountEur": 1937472,
-        "investors": [
-          "Amadeus Capital Partners"
-        ],
-        "url": "https://funding.tech.eu/deals/CF6D712F-F938-4B50-A1B1-28CF97A0F80B"
-      }
-    ]
+    "firstSeen": "2026-12-23",
+    "newSince": "2026-12-23"
   },
   {
     "source": "eic",
@@ -55327,7 +55332,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/stam-s-r-l",
       "twitter": "",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/stam"
@@ -55349,6 +55354,8 @@
     "country": "Italy",
     "alsoIn": [],
     "id": "eic-stam",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q30285541",
     "founded": 1997,
     "foundedVia": "Wikidata",
@@ -58486,7 +58493,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Agendia",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/agendia"
     },
@@ -58507,6 +58514,8 @@
     "country": "Netherlands",
     "alsoIn": [],
     "id": "eic-agendia",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q30284525",
     "founded": 2003,
     "foundedVia": "Wikidata",
@@ -58703,7 +58712,10 @@
     ],
     "country": "United Kingdom",
     "alsoIn": [],
-    "id": "eic-skymark-packaging-international"
+    "id": "eic-skymark-packaging-international",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "interflexgroup.com"
   },
   {
     "source": "eic",
@@ -59704,7 +59716,9 @@
     ],
     "country": "Norway",
     "alsoIn": [],
-    "id": "eic-polewall"
+    "id": "eic-polewall",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -60021,6 +60035,8 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-bcb",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -61195,8 +61211,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/graphenea",
+      "twitter": "https://x.com/graphenea",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/graphenea"
     },
@@ -61217,6 +61233,8 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-graphenea",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q30295189",
     "founded": 2010,
     "foundedVia": "Wikidata",
@@ -61640,8 +61658,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/consultech-gmbh",
+      "twitter": "https://x.com/Consultech_GmbH",
       "facebook": "",
       "crunchbase": ""
     },
@@ -61662,6 +61680,9 @@
     "country": "Germany",
     "alsoIn": [],
     "id": "eic-consultech-technologieberatung",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "office@consultech.de",
     "milestones": [
       {
         "kind": "eu",
@@ -62422,8 +62443,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/altek-europe-limited",
+      "twitter": "https://x.com/AltekGroup",
       "facebook": "",
       "crunchbase": ""
     },
@@ -62444,6 +62465,8 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "id": "eic-altek-europe",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -63323,6 +63346,8 @@
     "country": "Hungary",
     "alsoIn": [],
     "id": "eic-slot-consulting",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -64120,7 +64145,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/gtec-medical-engineering",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -64142,6 +64167,8 @@
     "country": "Austria",
     "alsoIn": [],
     "id": "eic-g-tec",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -65855,8 +65882,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/memed-dx",
+      "twitter": "https://x.com/memeddx",
       "facebook": "",
       "crunchbase": ""
     },
@@ -65884,6 +65911,8 @@
     "country": "Israel",
     "alsoIn": [],
     "id": "eic-memed-diagnostics",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "trial",
@@ -66407,7 +66436,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/soltigua",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -66429,6 +66458,9 @@
     "country": "Italy",
     "alsoIn": [],
     "id": "eic-soltigua",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@soltigua.com",
     "milestones": [
       {
         "kind": "eu",
@@ -68735,6 +68767,9 @@
     "sameAs": [
       "startupwiseguys-skeleton-technologies"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@skeletontech.com",
     "rounds": [
       {
         "date": "2026-10-14",
@@ -86729,8 +86764,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/optomedplc",
+      "twitter": "https://x.com/OptomedOyj",
       "facebook": "",
       "crunchbase": ""
     },
@@ -86750,7 +86785,9 @@
     ],
     "country": "Finland",
     "alsoIn": [],
-    "id": "eic-optomed"
+    "id": "eic-optomed",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -99141,8 +99178,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/avia-gis",
+      "twitter": "https://x.com/aviagis",
       "facebook": "",
       "crunchbase": ""
     },
@@ -99163,6 +99200,8 @@
     "country": "Belgium",
     "alsoIn": [],
     "id": "eic-avia-gis",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -101489,7 +101528,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/3e",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -101511,6 +101550,8 @@
     "country": "Belgium",
     "alsoIn": [],
     "id": "eic-3e",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -104024,7 +104065,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eirecomposites-teo",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -104046,6 +104087,8 @@
     "country": "Ireland",
     "alsoIn": [],
     "id": "eic-eirecomposites-teoranta",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -104294,7 +104337,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/dafo-brand-ab",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -104316,6 +104359,8 @@
     "country": "Sweden",
     "alsoIn": [],
     "id": "eic-dafo-brand",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -105872,7 +105917,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/elcogen",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -105894,6 +105939,8 @@
     "country": "Estonia",
     "alsoIn": [],
     "id": "eic-aktsiaselts-elcogen",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -109118,8 +109165,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mimetas",
+      "twitter": "https://x.com/mimetas_3d",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/mimetas"
     },
@@ -109140,6 +109187,8 @@
     "country": "Netherlands",
     "alsoIn": [],
     "id": "eic-mimetas",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-08-10",
@@ -114328,6 +114377,8 @@
     "country": "Israel",
     "alsoIn": [],
     "id": "eic-regentis-biomaterials",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q30260681",
     "founded": 2004,
     "foundedVia": "Wikidata",
@@ -116897,8 +116948,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/minesto",
+      "twitter": "https://x.com/MinestoAB",
       "facebook": "",
       "crunchbase": ""
     },
@@ -116919,6 +116970,8 @@
     "country": "Sweden",
     "alsoIn": [],
     "id": "eic-min",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -144349,5 +144402,70 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-sileane"
+  },
+  {
+    "source": "eic",
+    "name": "Inephany",
+    "description": "Paramorph is an advanced AI optimisation technology developed by Inephany to improve neural network training efficiency and efficacy.",
+    "logo": "",
+    "website": "https://www.inephany.com/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101330944",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Climate"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "London",
+      "country": "United Kingdom",
+      "eicId": "867846585"
+    },
+    "grants": [
+      {
+        "date": "2026-07-28",
+        "amountEur": 2441695,
+        "program": "EIC Accelerator",
+        "project": "Paramorph",
+        "url": "https://cordis.europa.eu/project/id/101330944"
+      }
+    ],
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "id": "eic-inephany",
+    "listed": false,
+    "delistedAt": "2026-12-23",
+    "websiteVia": "Tech.eu",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "recurvia.ai",
+    "rounds": [
+      {
+        "date": "2025-04-16",
+        "stage": "Pre-Seed",
+        "amountEur": 1937472,
+        "investors": [
+          "Amadeus Capital Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/CF6D712F-F938-4B50-A1B1-28CF97A0F80B"
+      }
+    ]
   }
 ]

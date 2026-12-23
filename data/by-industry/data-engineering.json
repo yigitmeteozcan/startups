@@ -102,13 +102,13 @@
     "extra": {},
     "id": "yc-backtype",
     "country": "United States",
+    "acquirer": "Twitter",
+    "acquiredYear": 2011,
+    "acquiredSource": "https://www.ycombinator.com/companies/backtype",
     "alsoIn": [
       "500"
     ],
     "founded": 2008,
-    "acquirer": "Twitter",
-    "acquiredYear": 2011,
-    "acquiredSource": "https://www.ycombinator.com/companies/backtype",
     "sameAs": [
       "500-backtype"
     ],
@@ -235,6 +235,8 @@
       "url": "https://techcrunch.com/2024/06/04/fivetran-launches-a-managed-data-lake-service/",
       "date": "2024-06-04"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q109827378"
   },
   {
@@ -339,7 +341,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mezmo",
       "twitter": "https://x.com/mezmo",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/logdna"
@@ -353,7 +355,9 @@
       "title": "LogDNA raises $50M to bring 'full power' of observability data to security | VentureBeat",
       "url": "https://venturebeat.com/2021/12/06/logdna-raises-50m-to-bring-full-power-of-observability-data-to-security/",
       "date": "2021-12-06"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -412,10 +416,10 @@
     "extra": {},
     "id": "yc-yhat",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2013,
     "acquirer": "Alteryx",
-    "acquiredSource": "https://www.ycombinator.com/companies/yhat"
+    "acquiredSource": "https://www.ycombinator.com/companies/yhat",
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "source": "yc",
@@ -615,6 +619,7 @@
     "source": "yc",
     "name": "LabelFlow",
     "description": "At LabelFlow, we build GitHub for visual data.",
+    "oneLiner": "GitHub for visual data",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/799423cdb14bc1fbe4eb1d647eedf74d0a22e8c7.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/labelflow",
@@ -678,8 +683,7 @@
     "id": "yc-labelflow",
     "country": "France",
     "alsoIn": [],
-    "founded": 2018,
-    "oneLiner": "GitHub for visual data"
+    "founded": 2018
   },
   {
     "source": "yc",
@@ -742,6 +746,7 @@
     "source": "yc",
     "name": "Datamode",
     "description": "We're building a tool to help data engineers diagnose problems in their data pipelines.",
+    "oneLiner": "Datamode (datamode.com) is a tool for engineers to instantly diagnose…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/028000b4921cd21235c9b7b837cd86a36f92a101.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/datamode",
@@ -783,8 +788,7 @@
     "extra": {},
     "id": "yc-datamode",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Datamode (datamode.com) is a tool for engineers to instantly diagnose…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -855,6 +859,7 @@
     "source": "yc",
     "name": "Narrator",
     "description": "Narrator is an end-to-end platform built on top of the data standard, the Activity Schema and starting at $500/mo.",
+    "oneLiner": "The only platform that can prep data to answer EVERY question you…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/18139ce5e1ad199f99ea66921af1fd68a63f6e95.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/narrator",
@@ -924,7 +929,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "The only platform that can prep data to answer EVERY question you…",
     "latestNews": {
       "title": "Narrator raises $6.2M for a new approach to data modelling that replaces star schema – TechCrunch",
       "url": "https://techcrunch.com/2020/09/17/narrator-raises-6-2m-for-a-new-approach-to-data-modelling-that-replaces-star-schema/",
@@ -1053,10 +1057,10 @@
     "extra": {},
     "id": "yc-embrace",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2016,
     "acquirer": "Palo Alto Networks",
     "acquiredSource": "https://www.ycombinator.com/companies/embrace",
+    "alsoIn": [],
+    "founded": 2016,
     "latestNews": {
       "title": "Palo Alto Networks to Extend Leading Observability Platform with Innovative Digital Experience Monitoring - Palo Alto Networks",
       "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-extend-leading-observability-platform",
@@ -1119,12 +1123,12 @@
     "extra": {},
     "id": "yc-data-mechanics",
     "country": "France",
-    "alsoIn": [],
-    "founded": 2019,
-    "partner": "Gustaf Alstromer",
     "acquirer": "NetApp",
     "acquiredYear": 2021,
-    "acquiredSource": "https://www.ycombinator.com/companies/data-mechanics"
+    "acquiredSource": "https://www.ycombinator.com/companies/data-mechanics",
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer"
   },
   {
     "source": "yc",
@@ -1637,10 +1641,10 @@
     "extra": {},
     "id": "yc-jitsu",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2020,
     "acquirer": "Helium Ventures",
     "acquiredSource": "https://www.ycombinator.com/companies/jitsu",
+    "alsoIn": [],
+    "founded": 2020,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2394,7 +2398,9 @@
     "id": "yc-platypus",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2019
+    "founded": 2019,
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3063,6 +3069,7 @@
     "source": "yc",
     "name": "Sieve",
     "description": "The multimodal data lab. Sieve builds the data and environments frontier AI labs use to train the next generation of multimodal systems.",
+    "oneLiner": "The multimodal data lab",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b247c36fd7cd016d5bb505d32429cd07b9acfcbb.png",
     "website": "https://sievedata.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/sieve",
@@ -3120,7 +3127,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Diana Hu",
-    "oneLiner": "The multimodal data lab",
     "openRoles": 8,
     "latestNews": {
       "title": "Sieve's Video AI API Beta and ~$4M Raise | Sieve Blog - Video AI | Sieve",
@@ -4332,6 +4338,7 @@
     "source": "yc",
     "name": "MovingLake",
     "description": "Realtime Data Connectors. MovingLake is Fivetran for event-driven architectures.",
+    "oneLiner": "Realtime Data Connectors",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ca7dff480b4b49f376fc3b90d1adc3c17872277f.png",
     "website": "https://movinglake.com",
     "sourceUrl": "https://www.ycombinator.com/companies/movinglake",
@@ -4393,7 +4400,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
-    "oneLiner": "Realtime Data Connectors",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6260,6 +6266,7 @@
     "source": "yc",
     "name": "Hyperspell",
     "description": "Hyperspell is your Company Brain.",
+    "oneLiner": "Your Company Brain",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4149c6afc651c9770fc182e08dde776e24f88554.png",
     "website": "https://hyperspell.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hyperspell",
@@ -6317,7 +6324,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Tom Blomfield",
-    "oneLiner": "Your Company Brain",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"

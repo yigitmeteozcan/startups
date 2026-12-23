@@ -3,6 +3,7 @@
     "source": "yc",
     "name": "Caviar",
     "description": "Uber for food. Caviar delivers the best restaurants.",
+    "oneLiner": "Uber for food.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/77d6d536a06ef265d073aef319db0800b6b5bda6.png",
     "website": "http://trycaviar.com",
     "sourceUrl": "https://www.ycombinator.com/companies/caviar",
@@ -69,8 +70,7 @@
     "extra": {},
     "id": "yc-caviar",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Uber for food."
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -529,7 +529,10 @@
     "founded": 2013,
     "sameAs": [
       "500-cleanly"
-    ]
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "bynext.co"
   },
   {
     "source": "yc",
@@ -587,6 +590,7 @@
     "source": "yc",
     "name": "Envyl",
     "description": "Envyl is an affordable and fast international peer to peer delivery.",
+    "oneLiner": "Envyl enables a fast, reliable and cost effective peer to peer…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.envyl.com",
     "sourceUrl": "https://www.ycombinator.com/companies/envyl",
@@ -640,8 +644,7 @@
     "extra": {},
     "id": "yc-envyl",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Envyl enables a fast, reliable and cost effective peer to peer…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -716,7 +719,10 @@
       "title": "Colombian on-demand delivery startup Rappi raises ‘over’ $500M at a $5.25B valuation – TechCrunch",
       "url": "https://techcrunch.com/2021/07/19/colombian-on-demand-delivery-startup-rappi-raises-over-500m-at-a-5-25b-valuation/",
       "date": "2021-07-19"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "rappi.com.mx"
   },
   {
     "source": "yc",
@@ -783,6 +789,7 @@
     "source": "yc",
     "name": "Symple",
     "description": "Last mile logistics for delivery & service teams. Symple is building a logistics platform for field service & delivery teams.",
+    "oneLiner": "Last mile logistics for delivery & service teams. We bring real-time…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.getsymple.com",
     "sourceUrl": "https://www.ycombinator.com/companies/symple",
@@ -827,8 +834,7 @@
     "extra": {},
     "id": "yc-symple",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Last mile logistics for delivery & service teams. We bring real-time…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -939,10 +945,10 @@
     "extra": {},
     "id": "yc-supr-daily",
     "country": "India",
-    "alsoIn": [],
-    "founded": 2016,
     "acquirer": "Swiggy",
-    "acquiredSource": "https://www.ycombinator.com/companies/supr-daily"
+    "acquiredSource": "https://www.ycombinator.com/companies/supr-daily",
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "source": "yc",
@@ -2082,7 +2088,9 @@
     "id": "yc-unfurl",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2019
+    "founded": 2019,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3626,7 +3634,11 @@
       "Clean Kitchen"
     ],
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "yummybox.ee",
+    "contactEmail": "info@yummybox.ee"
   },
   {
     "source": "startupwiseguys",
@@ -3651,7 +3663,7 @@
       "startupwiseguys"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
@@ -3666,7 +3678,12 @@
     },
     "id": "startupwiseguys-bolt",
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
+    "sameAs": [
+      "startx-bolt"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [

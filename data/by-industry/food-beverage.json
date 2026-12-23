@@ -361,7 +361,10 @@
     "extra": {},
     "id": "yc-replenish",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@getreplenish.com"
   },
   {
     "source": "yc",
@@ -624,6 +627,7 @@
     "source": "yc",
     "name": "Haywheel",
     "description": "Haywheel is an artisan food marketplace for restaurants and specialty food stores.",
+    "oneLiner": "Haywheel is an artisan food marketplace for restaurants and specialty…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.haywheel.com",
     "sourceUrl": "https://www.ycombinator.com/companies/haywheel",
@@ -674,8 +678,7 @@
     "extra": {},
     "id": "yc-haywheel",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Haywheel is an artisan food marketplace for restaurants and specialty…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -857,6 +860,7 @@
     "source": "yc",
     "name": "Mylk Guys",
     "description": "Amazon for Vegans. We are a national vegan specialty store.",
+    "oneLiner": "Amazon for Vegans",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ba5aba95e2650735ce66141f5a8e408c53f4f7c3.png",
     "website": "http://www.mylkguys.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/mylk-guys",
@@ -909,7 +913,6 @@
     "id": "yc-mylk-guys",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Amazon for Vegans",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -917,6 +920,7 @@
     "source": "yc",
     "name": "The Buttermilk Company",
     "description": "Instant, fresh ethnic food that actually taste homemade. The Buttermilk Company is a direct-to-consumer business focused on bringing authentic and simple recipes from different cuisines to an American audience.",
+    "oneLiner": "Instant, fresh ethnic food that actually taste homemade. We're…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/the-buttermilk-company",
@@ -960,8 +964,7 @@
     "extra": {},
     "id": "yc-the-buttermilk-company",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Instant, fresh ethnic food that actually taste homemade. We're…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -3041,7 +3044,10 @@
     "sameAs": [
       "yc-rappi"
     ],
-    "foundersFrom": "yc-rappi"
+    "foundersFrom": "yc-rappi",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "rappi.com.mx"
   },
   {
     "source": "plugandplay",
@@ -3463,7 +3469,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jianxiong Xiao",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -3477,7 +3489,15 @@
     },
     "id": "plugandplay-autox",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "aef",
+      "zhenfund"
+    ],
+    "sameAs": [
+      "aef-autox",
+      "zhenfund-autox"
+    ],
+    "foundersFrom": "aef-autox",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4106,7 +4126,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/babylon-micro-farms",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4118,7 +4138,9 @@
     },
     "id": "plugandplay-babylon-micro-farms-inc",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -4155,7 +4177,9 @@
     },
     "id": "plugandplay-merapi-tani",
     "country": "Indonesia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -6262,7 +6286,10 @@
     },
     "id": "plugandplay-plasticfri",
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "grale.com"
   },
   {
     "source": "plugandplay",
@@ -8121,8 +8148,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bitbiome",
+      "twitter": "https://x.com/bit_Biome",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8133,7 +8160,10 @@
     },
     "id": "plugandplay-bitbiome-bitbiome-bio",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "plugandplay-bitbiome-bitbiome-co-jp"
+    ]
   },
   {
     "source": "plugandplay",
@@ -8366,7 +8396,10 @@
     },
     "id": "plugandplay-tippsy-inc",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "palateproject.co"
   },
   {
     "source": "plugandplay",
@@ -8826,7 +8859,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/SeaVegetableCo1",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8837,7 +8870,9 @@
     },
     "id": "plugandplay-sea-vegetable-company",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -9625,7 +9660,9 @@
     "sameAs": [
       "500-pocket-menu"
     ],
-    "foundersFrom": "500-pocket-menu"
+    "foundersFrom": "500-pocket-menu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -9782,7 +9819,9 @@
     },
     "id": "plugandplay-alphatech",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -9819,7 +9858,9 @@
     },
     "id": "plugandplay-frd-japan",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -9856,7 +9897,9 @@
     },
     "id": "plugandplay-taberumo",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -10470,7 +10513,10 @@
     "alsoIn": [],
     "sameAs": [
       "plugandplay-pie-systems-pievat-com"
-    ]
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "pievat.com"
   },
   {
     "source": "plugandplay",

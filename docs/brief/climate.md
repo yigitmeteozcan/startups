@@ -1,6 +1,6 @@
 # Startup brief: Climate & energy
 
-Updated 2026-12-23 07:55 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 09:36 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -24,7 +24,7 @@ Nothing new.
 
 ## New startups in accelerators
 
-Nothing new.
+- 2026-12-23: **Recurvia** (London, United Kingdom, EIC Accelerator (EU)): Revolutionising Neural Network Training with Intelligent Hyperparameter Control [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-recurvia)
 
 ## May raise next (our estimate, not news)
 

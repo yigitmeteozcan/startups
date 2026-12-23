@@ -68,7 +68,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
-    "openRoles": 2
+    "openRoles": 2,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -359,6 +361,8 @@
       "url": "https://techcrunch.com/2023/02/13/influxdata-lands-51m-to-grow-its-time-series-database-offerings",
       "date": "2023-02-13"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q110705768"
   },
   {
@@ -407,14 +411,17 @@
     "extra": {},
     "id": "yc-coreos",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Red Hat",
     "acquiredSource": "https://www.ycombinator.com/companies/coreos",
+    "alsoIn": [],
     "latestNews": {
       "title": "Red Hat acquires CoreOS for $250 million to double down on Kubernetes | VentureBeat",
       "url": "https://venturebeat.com/business/red-hat-acquires-coreos-for-250-million-to-double-down-on-kubernetes/",
       "date": "2018-01-30"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "redhat.com"
   },
   {
     "source": "yc",
@@ -596,7 +603,9 @@
     "extra": {},
     "id": "yc-sails-co",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -658,7 +667,9 @@
       "title": "GitLab shares climb on higher 3Q revenue, outlook boost",
       "url": "https://www.marketwatch.com/story/gitlab-shares-climb-on-higher-3q-revenue-outlook-boost-0cc2cc51",
       "date": "2026-12-01"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -914,6 +925,7 @@
     "source": "yc",
     "name": "CodeStream",
     "description": "CodeStream's IDE plugins take the pain out of code reviews.",
+    "oneLiner": "CodeStream is a Developer Collaboration Platform designed to…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/162cbcf64286492bd4d396c89184015bac491ca1.png",
     "website": "http://codestream.com",
     "sourceUrl": "https://www.ycombinator.com/companies/codestream",
@@ -961,7 +973,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "CodeStream is a Developer Collaboration Platform designed to…",
     "latestNews": {
       "title": "NewRelic acquires CodeStream to provide chat in developer environments, inks Microsoft IDE partnership – TechCrunch",
       "url": "https://techcrunch.com/2021/10/21/newrelic-acquires-codestream-to-provide-chat-in-developer-environments-inks-microsoft-ide-partnership/",
@@ -1338,10 +1349,10 @@
     "extra": {},
     "id": "yc-embrace",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2016,
     "acquirer": "Palo Alto Networks",
     "acquiredSource": "https://www.ycombinator.com/companies/embrace",
+    "alsoIn": [],
+    "founded": 2016,
     "latestNews": {
       "title": "Palo Alto Networks to Extend Leading Observability Platform with Innovative Digital Experience Monitoring - Palo Alto Networks",
       "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-extend-leading-observability-platform",
@@ -1482,12 +1493,12 @@
     "extra": {},
     "id": "yc-data-mechanics",
     "country": "France",
-    "alsoIn": [],
-    "founded": 2019,
-    "partner": "Gustaf Alstromer",
     "acquirer": "NetApp",
     "acquiredYear": 2021,
-    "acquiredSource": "https://www.ycombinator.com/companies/data-mechanics"
+    "acquiredSource": "https://www.ycombinator.com/companies/data-mechanics",
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer"
   },
   {
     "source": "yc",
@@ -2192,10 +2203,10 @@
     "extra": {},
     "id": "yc-jitsu",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2020,
     "acquirer": "Helium Ventures",
     "acquiredSource": "https://www.ycombinator.com/companies/jitsu",
+    "alsoIn": [],
+    "founded": 2020,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2324,6 +2335,8 @@
       "url": "https://www.lightdash.com/blogpost/lightdash-raises-series-a",
       "date": "2024-10-08"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-10-08",
@@ -2361,6 +2374,7 @@
     "source": "yc",
     "name": "Shuttle",
     "description": "Build Backends. Fast. We are open source community-driven and loved by thousands of engineers.",
+    "oneLiner": "Build Backends. Fast.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c189cabb560e9c254a44aff2d8e3ff94ea9d36e.png",
     "website": "https://www.shuttle.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/shuttle",
@@ -2423,7 +2437,6 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Brad Flora",
-    "oneLiner": "Build Backends. Fast.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2712,6 +2725,7 @@
     "source": "yc",
     "name": "Mito",
     "description": "Cursor for data analysis. Mito is Cursor for data science.",
+    "oneLiner": "Cursor for data analysis",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f1806ed31ccae256cd4739f203e4b05a30a49eea.png",
     "website": "http://trymito.io",
     "sourceUrl": "https://www.ycombinator.com/companies/mito",
@@ -2771,7 +2785,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
-    "oneLiner": "Cursor for data analysis",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3070,10 +3083,10 @@
     "extra": {},
     "id": "yc-laudspeaker",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2021,
     "acquirer": "PostHog",
-    "acquiredSource": "https://www.ycombinator.com/companies/laudspeaker"
+    "acquiredSource": "https://www.ycombinator.com/companies/laudspeaker",
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "source": "yc",
@@ -3213,7 +3226,10 @@
       "title": "Grafana acquires Pyroscope and merges it with its Phlare continuous profiling database | TechCrunch",
       "url": "https://techcrunch.com/2023/03/15/grafana-acquires-pyroscope-and-merges-it-with-its-phlare-continuous-profiling-database/",
       "date": "2023-03-15"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "grafana.com"
   },
   {
     "source": "yc",
@@ -4697,6 +4713,7 @@
     "source": "yc",
     "name": "Beam",
     "description": "AI-Native Cloud Platform. Beam is cloud platform for AI inference, sandboxes, and agents.",
+    "oneLiner": "AI-Native Cloud Platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cf7324872fe6b37d7579334928f7018d2099483b.png",
     "website": "https://beam.cloud",
     "sourceUrl": "https://www.ycombinator.com/companies/beam",
@@ -4755,7 +4772,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "oneLiner": "AI-Native Cloud Platform",
     "openRoles": 11,
     "latestNews": {
       "title": "Slai makes intelligent choices around machine learning setups for developers – TechCrunch",
@@ -5215,7 +5231,9 @@
       "title": "ClickHouse Acquires HyperDX to Accelerate the Future of Open-Source Observability - HyperDX Blog",
       "url": "https://www.hyperdx.io/blog/clickhouse-acquires-hyperdx-to-accelerate-the-future-of-open-source-observability",
       "date": "2025-03-13"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -5344,7 +5362,9 @@
     "id": "yc-dittofeed",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2022
+    "founded": 2022,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -6790,12 +6810,12 @@
     "extra": {},
     "id": "yc-keep",
     "country": "Israel",
-    "alsoIn": [],
-    "founded": 2023,
-    "partner": "Aaron Epstein",
     "acquirer": "Elastic",
     "acquiredYear": 2025,
     "acquiredSource": "https://www.ycombinator.com/companies/keep",
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Aaron Epstein",
     "latestNews": {
       "title": "Elastic - Elastic Completes Acquisition of Keep",
       "url": "https://ir.elastic.co/news/news-details/2025/Elastic-Completes-Acquisition-of-Keep/default.aspx",
@@ -7241,6 +7261,7 @@
     "source": "yc",
     "name": "highlight.io",
     "description": "highlight.io is the open source, full-stack monitoring platform.",
+    "oneLiner": "The open source, fullstack monitoring platform: stop guessing why…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0d4301601e4f70936655aa2574a0bf0a798fe1bd.png",
     "website": "https://www.highlight.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/highlight-io",
@@ -7301,7 +7322,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
-    "oneLiner": "The open source, fullstack monitoring platform: stop guessing why…",
     "latestNews": {
       "title": "Highlight launches full-stack application monitoring platform, raises $8M | VentureBeat",
       "url": "https://venturebeat.com/programming-development/highlight-launches-full-stack-application-monitoring-platform-raises-8m/",
@@ -7869,6 +7889,7 @@
     "source": "yc",
     "name": "Khoj",
     "description": "AI for humans. Khoj is an applied artificial intelligence company.",
+    "oneLiner": "AI for humans",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/34c0b5b2907cbf1aeb1fbc4283f0011a8b58c86b.png",
     "website": "https://khoj.dev/",
     "sourceUrl": "https://www.ycombinator.com/companies/khoj",
@@ -7925,7 +7946,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "oneLiner": "AI for humans",
     "latestNews": {
       "title": "Show HN: Khoj - Chat Offline with your Second Brain using Llama 2 | Hacker News",
       "url": "https://news.ycombinator.com/item?id=36933452",
@@ -8230,6 +8250,7 @@
     "source": "yc",
     "name": "Onyx",
     "description": "Open Source AI Chat. Onyx is the open source chat UI connected to your company’s docs, apps, and people.",
+    "oneLiner": "Open Source AI Chat",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/def9ae8f0c06685a28e8184b828d9de7e1232ad3.png",
     "website": "https://www.onyx.app/",
     "sourceUrl": "https://www.ycombinator.com/companies/onyx",
@@ -8282,7 +8303,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
-    "oneLiner": "Open Source AI Chat",
     "latestNews": {
       "title": "This Pitch Deck Landed AI Agent Startup Onyx a $10 Million Seed Round - Business Insider",
       "url": "https://www.businessinsider.com/pitch-deck-ai-agent-startup-onyx-seed-round-2025-3",
@@ -8759,7 +8779,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Harj Taggar"
+    "partner": "Harj Taggar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -8825,7 +8847,9 @@
       "title": "Respan raises $5M to bring proactive observability to AI agents - SiliconANGLE",
       "url": "https://siliconangle.com/2026/03/18/respan-raises-5m-bring-proactive-observability-ai-agents/",
       "date": "2026-03-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -8892,7 +8916,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Nicolas Dessaigne"
+    "partner": "Nicolas Dessaigne",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -11216,7 +11242,8 @@
   {
     "source": "yc",
     "name": "RunAnywhere",
-    "description": "Inference research at the frontier. We make frontier open models faster and cheaper on Wally. Our engineers write the kernels and engines that run open models on every chip we touch, from data-center GPUs and AWS Trainium to phones and laptops.",
+    "description": "RunAnywhere does inference research at the frontier.",
+    "oneLiner": "Inference research at the frontier. Faster, cheaper frontier models…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/361f4cc73d27e788a8d1f92355ba04c3d71218ee.png",
     "website": "https://www.runanywhere.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/runanywhere",
@@ -11273,7 +11300,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Diana Hu",
-    "oneLiner": "Inference research at the frontier. Faster, cheaper frontier models…",
     "latestNews": {
       "title": "MetalRT brings the first unified AI inference engine to Apple Silicon",
       "url": "https://www.msn.com/en-us/news/other/metalrt-brings-the-first-unified-ai-inference-engine-to-apple-silicon/ar-AA1YLTt1",
@@ -11714,6 +11740,7 @@
     "source": "yc",
     "name": "OneCLI",
     "description": "OneCLI is the vault for AI agents.",
+    "oneLiner": "The vault for AI agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e27780d9b15ce1d3fa816c41252545bb371d4ede.png",
     "website": "https://onecli.sh",
     "sourceUrl": "https://www.ycombinator.com/companies/onecli",
@@ -11772,7 +11799,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Brad Flora",
-    "oneLiner": "The vault for AI agents.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -11780,6 +11806,7 @@
     "source": "yc",
     "name": "Robocurve",
     "description": "Evals for robots. Robocurve builds open-source tools and independent benchmarks to measure how well robots can do real-world jobs.",
+    "oneLiner": "Evals for robots",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1cfdafb2f71eef92d986496e842d5218b330742b.png",
     "website": "https://robocurve.org",
     "sourceUrl": "https://www.ycombinator.com/companies/robocurve",
@@ -11834,7 +11861,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Ankit Gupta",
-    "oneLiner": "Evals for robots",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

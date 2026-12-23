@@ -228,11 +228,28 @@ window.UI = (() => {
 
   // The country somebody is in, by the clock of their computer, or the one they
   // picked: their own market comes first. Nothing is looked up or sent.
-  const ZONES = { Istanbul: "Turkey", London: "United Kingdom", Belfast: "United Kingdom", Berlin: "Germany", Busingen: "Germany", Paris: "France", Madrid: "Spain", Canary: "Spain", Ceuta: "Spain", Rome: "Italy", Amsterdam: "Netherlands", Brussels: "Belgium", Vienna: "Austria", Zurich: "Switzerland", Stockholm: "Sweden", Oslo: "Norway", Copenhagen: "Denmark", Helsinki: "Finland", Dublin: "Ireland", Lisbon: "Portugal", Madeira: "Portugal", Azores: "Portugal", Warsaw: "Poland", Prague: "Czechia", Budapest: "Hungary", Bucharest: "Romania", Sofia: "Bulgaria", Athens: "Greece", Tallinn: "Estonia", Riga: "Latvia", Vilnius: "Lithuania", Kiev: "Ukraine", Kyiv: "Ukraine", Zagreb: "Croatia", Ljubljana: "Slovenia", Bratislava: "Slovakia", Belgrade: "Serbia", Luxembourg: "Luxembourg", Malta: "Malta", Nicosia: "Cyprus", Jerusalem: "Israel", Reykjavik: "Iceland" };
+  const ZONES = Object.fromEntries(Object.entries({
+    Turkey: "Istanbul", "United Kingdom": "London Belfast", Germany: "Berlin Busingen", France: "Paris", Spain: "Madrid Canary Ceuta", Italy: "Rome",
+    Netherlands: "Amsterdam", Belgium: "Brussels", Austria: "Vienna", Switzerland: "Zurich", Sweden: "Stockholm", Norway: "Oslo",
+    Denmark: "Copenhagen", Finland: "Helsinki", Ireland: "Dublin", Portugal: "Lisbon Madeira Azores", Poland: "Warsaw", Czechia: "Prague",
+    Hungary: "Budapest", Romania: "Bucharest", Bulgaria: "Sofia", Greece: "Athens", Estonia: "Tallinn", Latvia: "Riga",
+    Lithuania: "Vilnius", Ukraine: "Kiev Kyiv", Croatia: "Zagreb", Slovenia: "Ljubljana", Slovakia: "Bratislava", Serbia: "Belgrade",
+    Luxembourg: "Luxembourg", Malta: "Malta", Cyprus: "Nicosia Famagusta", Israel: "Jerusalem Tel_Aviv", Iceland: "Reykjavik", "United States": "New_York Detroit Chicago Denver Boise Phoenix Los_Angeles Anchorage Honolulu Indianapolis Louisville",
+    Canada: "Toronto Montreal Vancouver Edmonton Winnipeg Regina Halifax St_Johns", Mexico: "Mexico_City Monterrey Tijuana Cancun Hermosillo Merida", "Puerto Rico": "Puerto_Rico", Panama: "Panama", Brazil: "Sao_Paulo Fortaleza Recife Bahia Manaus Belem Cuiaba Campo_Grande", Argentina: "Buenos_Aires Cordoba Mendoza",
+    Chile: "Santiago", Colombia: "Bogota", Peru: "Lima", Uruguay: "Montevideo", Ecuador: "Guayaquil", China: "Shanghai Urumqi",
+    "Hong Kong": "Hong_Kong", Taiwan: "Taipei", Singapore: "Singapore", Japan: "Tokyo", "South Korea": "Seoul", India: "Kolkata Calcutta",
+    Pakistan: "Karachi", Bangladesh: "Dhaka", Indonesia: "Jakarta Makassar", Malaysia: "Kuala_Lumpur", Thailand: "Bangkok", Vietnam: "Ho_Chi_Minh Saigon",
+    Philippines: "Manila", Mongolia: "Ulaanbaatar", Kazakhstan: "Almaty Aqtobe Qyzylorda", Uzbekistan: "Tashkent Samarkand", Kyrgyzstan: "Bishkek", Azerbaijan: "Baku",
+    Georgia: "Tbilisi", Armenia: "Yerevan", "United Arab Emirates": "Dubai", "Saudi Arabia": "Riyadh", Kuwait: "Kuwait", Bahrain: "Bahrain",
+    Jordan: "Amman", Lebanon: "Beirut", Egypt: "Cairo", Morocco: "Casablanca", Nigeria: "Lagos", Kenya: "Nairobi",
+    Ghana: "Accra", "South Africa": "Johannesburg", Uganda: "Kampala", Tanzania: "Dar_es_Salaam", Ethiopia: "Addis_Ababa", Cameroon: "Douala",
+    Senegal: "Dakar", Australia: "Sydney Melbourne Brisbane Perth Adelaide Hobart Darwin", "New Zealand": "Auckland",
+  }).flatMap(([country, cities]) => cities.split(" ").map((city) => [city, country])));
   const clock = (() => { try { const z = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; return z === "Turkey" ? z : ZONES[z.split("/").pop()] || ""; } catch (_) { return ""; } })();
 
   const PICKED = "startups:country";
-  const here = (() => { try { return localStorage.getItem(PICKED) || clock; } catch (_) { return clock; } })();
+  const picked = (() => { try { return localStorage.getItem(PICKED) || ""; } catch (_) { return ""; } })();
+  const here = picked || clock;
   const pickCountry = (c) => { try { localStorage.setItem(PICKED, c); } catch (_) { /* for this page only */ } };
 
   // Who just raised where (docs/near.json, next to the pages), read once a page.
@@ -322,5 +339,5 @@ window.UI = (() => {
     el.replaceChildren(btn("← Prev", page - 1, page === 0), h("span", { class: "page-of" }, `Page ${page + 1} of ${pages.toLocaleString("en")}`), btn("Next →", page + 1, page >= pages - 1));
   }
 
-  return { $, h, safeUrl, extLink, getJson, euros, joined, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, menu, shareMenu, here, clock, pickCountry, everywhere, near, SITE, DAY };
+  return { $, h, safeUrl, extLink, getJson, euros, joined, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, menu, shareMenu, here, picked, clock, pickCountry, everywhere, near, SITE, DAY };
 })();

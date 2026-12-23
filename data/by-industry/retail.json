@@ -304,6 +304,7 @@
     "source": "yc",
     "name": "Talkable",
     "description": "Online store referrals. Talkable (formerly Curebit) helps online stores increase revenue through referrals by turning existing customers into marketers.",
+    "oneLiner": "Online store referrals.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/32c3e67d3146d4db5470d6b6731cf422c4c9a2c0.png",
     "website": "http://talkable.com",
     "sourceUrl": "https://www.ycombinator.com/companies/talkable",
@@ -352,7 +353,6 @@
     "alsoIn": [
       "500"
     ],
-    "oneLiner": "Online store referrals.",
     "sameAs": [
       "500-talkable"
     ],
@@ -554,9 +554,9 @@
     "extra": {},
     "id": "yc-talkbin",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Google",
-    "acquiredSource": "https://www.ycombinator.com/companies/talkbin"
+    "acquiredSource": "https://www.ycombinator.com/companies/talkbin",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -788,7 +788,9 @@
     "extra": {},
     "id": "yc-fabricly",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -900,7 +902,9 @@
     "id": "yc-olark",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2009
+    "founded": 2009,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1010,6 +1014,7 @@
     "source": "yc",
     "name": "Celery",
     "description": "Celery is a platform for pre-orders (www.trycelery.com). Celery emerged from Y Combinator in 2012 with one goal: to help you sell your great ideas, better.",
+    "oneLiner": "Celery is a platform for pre-orders (www.trycelery.com). Accept…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://trycelery.com",
     "sourceUrl": "https://www.ycombinator.com/companies/celery",
@@ -1071,8 +1076,7 @@
     "extra": {},
     "id": "yc-celery",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Celery is a platform for pre-orders (www.trycelery.com). Accept…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1230,7 +1234,9 @@
     "extra": {},
     "id": "yc-cheetah",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1296,6 +1302,7 @@
     "source": "yc",
     "name": "BeatDeck",
     "description": "Music, Metrics... Meritocracy. Beatdeck is a big data music analytics platform.",
+    "oneLiner": "Music, Metrics... Meritocracy. (Upload Music, Connect your Social…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://beatdeck.com",
     "sourceUrl": "https://www.ycombinator.com/companies/beatdeck",
@@ -1339,7 +1346,6 @@
     "id": "yc-beatdeck",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Music, Metrics... Meritocracy. (Upload Music, Connect your Social…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1451,7 +1457,10 @@
     "extra": {},
     "id": "yc-teespring",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "amazecommerce.com"
   },
   {
     "source": "yc",
@@ -1562,7 +1571,9 @@
     "extra": {},
     "id": "yc-crowdery",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1614,7 +1625,9 @@
     "extra": {},
     "id": "yc-cratejoy",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1678,6 +1691,7 @@
     "source": "yc",
     "name": "Butter Systems",
     "description": "Butter Systems lets customers at restaurants order food/drink on demand at the table, using a dedicated tablet or their own mobile device.",
+    "oneLiner": "Replacing the paper restaurant menu with an interactive experience at…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/butter-systems",
@@ -1727,8 +1741,7 @@
     "extra": {},
     "id": "yc-butter-systems",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Replacing the paper restaurant menu with an interactive experience at…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1781,12 +1794,15 @@
     "founded": 2014,
     "sameAs": [
       "500-42"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Two Tap",
     "description": "Two Tap is the first e-commerce gateway built to make online shopping experiences seamless across the entire web.",
+    "oneLiner": "Two Tap connects retailers to companies that want to sell their…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://twotap.com",
     "sourceUrl": "https://www.ycombinator.com/companies/two-tap",
@@ -1838,8 +1854,7 @@
     "id": "yc-two-tap",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013,
-    "oneLiner": "Two Tap connects retailers to companies that want to sell their…"
+    "founded": 2013
   },
   {
     "source": "yc",
@@ -2151,7 +2166,10 @@
     "extra": {},
     "id": "yc-bizzy",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "twilio.com"
   },
   {
     "source": "yc",
@@ -2212,6 +2230,7 @@
     "source": "yc",
     "name": "Mobydish",
     "description": "MobyDish, a tech-enabled service, allowing anyone to place a catering order online in less than 3min to feed people from 10 to 1,000 people.",
+    "oneLiner": "MobyDish, a tech-enabled service, allowing anyone to place a catering…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a1eda5fbe5161f15b09714a408c3288e4f948adf.png",
     "website": "https://www.mobydish.com",
     "sourceUrl": "https://www.ycombinator.com/companies/mobydish",
@@ -2259,8 +2278,7 @@
     "id": "yc-mobydish",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014,
-    "oneLiner": "MobyDish, a tech-enabled service, allowing anyone to place a catering…"
+    "founded": 2014
   },
   {
     "source": "yc",
@@ -2316,12 +2334,15 @@
     "extra": {},
     "id": "yc-rare-door",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Dealyze",
     "description": "Dealyze is an in-store digital custom rewards and referral program with automated marketing tools for small businesses that is proven to bring back customers.",
+    "oneLiner": "Dealyze helps national retailers build exceptional customer and…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1374fe13d174c148fb1387b6b1974226f5411900.png",
     "website": "http://dealyze.com",
     "sourceUrl": "https://www.ycombinator.com/companies/dealyze",
@@ -2373,7 +2394,6 @@
     "id": "yc-dealyze",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Dealyze helps national retailers build exceptional customer and…",
     "rounds": [
       {
         "date": "2014-10-01",
@@ -2467,6 +2487,7 @@
     "source": "yc",
     "name": "Moltin",
     "description": "Moltin is an API-first digital commerce solution that enables retailers to build distinctive shopping experiences and embed them into any consumer touchpoint.",
+    "oneLiner": "eCommerce building blocks through simple APIs for websites & apps.…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f839e103f7e1028b0f7e89364155b4822a02357c.png",
     "website": "https://moltin.com",
     "sourceUrl": "https://www.ycombinator.com/companies/moltin",
@@ -2518,8 +2539,7 @@
     "id": "yc-moltin",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013,
-    "oneLiner": "eCommerce building blocks through simple APIs for websites & apps.…"
+    "founded": 2013
   },
   {
     "source": "yc",
@@ -2584,12 +2604,16 @@
       "title": "Mashgin Hits $1.5 Billion Valuation With AI-Powered Self-Checkout System",
       "url": "https://www.forbes.com/sites/rashishrivastava/2022/05/09/mashgin-hits-15-billion-valuation-with-ai-powered-self-checkout-system/?sh=4a389369176a",
       "date": "2022-05-09"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@mashgin.com"
   },
   {
     "source": "yc",
     "name": "Branch8",
     "description": "Branch8 offers e-commerce sellers access to a single platform that lets them list their products across a wide swath of e-commerce sites.",
+    "oneLiner": "Branch8 helps sellers to list and manage products on e-commerce…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8406b479dfebaf22cad2cd5f8b799ff051fe87e1.png",
     "website": "https://www.branch8.com",
     "sourceUrl": "https://www.ycombinator.com/companies/branch8",
@@ -2635,7 +2659,8 @@
     "id": "yc-branch8",
     "country": "Hong Kong",
     "alsoIn": [],
-    "oneLiner": "Branch8 helps sellers to list and manage products on e-commerce…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2683,7 +2708,9 @@
     "extra": {},
     "id": "yc-bistrobot",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3014,6 +3041,7 @@
     "source": "yc",
     "name": "flexEngage",
     "description": "flexEngage helps retailers personalize post-purchase communications, like receipts, to better engage their most committed customers and drive additional sales.",
+    "oneLiner": "Dynamic transactional communications for physical stores to help…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.flexengage.com",
     "sourceUrl": "https://www.ycombinator.com/companies/flexengage",
@@ -3063,8 +3091,7 @@
     "extra": {},
     "id": "yc-flexengage",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Dynamic transactional communications for physical stores to help…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -3124,6 +3151,7 @@
     "source": "yc",
     "name": "Selfycart",
     "description": "Selfycart is working towards a world where there are no lines, and no wait, to checkout.",
+    "oneLiner": "Selfycart - let's grocery shoppers scan items and checkout on their…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.selfycart.com",
     "sourceUrl": "https://www.ycombinator.com/companies/selfycart",
@@ -3171,7 +3199,8 @@
     "id": "yc-selfycart",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Selfycart - let's grocery shoppers scan items and checkout on their…"
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3315,6 +3344,7 @@
     "source": "yc",
     "name": "Haywheel",
     "description": "Haywheel is an artisan food marketplace for restaurants and specialty food stores.",
+    "oneLiner": "Haywheel is an artisan food marketplace for restaurants and specialty…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.haywheel.com",
     "sourceUrl": "https://www.ycombinator.com/companies/haywheel",
@@ -3365,8 +3395,7 @@
     "extra": {},
     "id": "yc-haywheel",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Haywheel is an artisan food marketplace for restaurants and specialty…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -3424,6 +3453,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q142278261"
   },
   {
@@ -3490,12 +3521,15 @@
       "title": "Havenly acquires Burrow",
       "url": "https://businessofhome.com/articles/havenly-acquires-burrow",
       "date": "2024-10-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "NeoWize",
     "description": "NeoWize changes the way we look at machine learning and deep learning.",
+    "oneLiner": "NeoWize created a new type of machine learning algorithm and uses it…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a44843d10a15e36161da09c06259a4bf0bc995f2.png",
     "website": "http://www.neowize.com",
     "sourceUrl": "https://www.ycombinator.com/companies/neowize",
@@ -3554,8 +3588,7 @@
     "extra": {},
     "id": "yc-neowize",
     "country": "Israel",
-    "alsoIn": [],
-    "oneLiner": "NeoWize created a new type of machine learning algorithm and uses it…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -3616,6 +3649,8 @@
       "url": "https://www.cnbctv18.com/business/meesho-mega-blockbuster-sale-opens-with-nearly-75-pc-order-growth-on-day-1-20009071.htm",
       "date": "2026-10-10"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q55622683"
   },
   {
@@ -3804,6 +3839,7 @@
     "source": "yc",
     "name": "AutoHub",
     "description": "AutoHub is a marketplace for automotive wholesale transactions.",
+    "oneLiner": "We help dealerships appraise vehicle trade-ins more efficiently…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.autohub.io",
     "sourceUrl": "https://www.ycombinator.com/companies/autohub",
@@ -3851,7 +3887,6 @@
     "id": "yc-autohub",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We help dealerships appraise vehicle trade-ins more efficiently…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -4107,7 +4142,9 @@
     "founded": 2017,
     "sameAs": [
       "500-meitre"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4266,7 +4303,10 @@
       "title": "Shelf Engine’s CEO On Disruptive Innovation Without Disruptive Adoption And The AI-Driven Future Of Grocery Retail",
       "url": "https://www.forbes.com/sites/aparnadhinakaran/2022/01/27/shelf-engines-ceo-on-disruptive-innovation-without-disruptive-adoption-and-the-ai-driven-future-of-grocery-retail/?sh=7a49c15f720c",
       "date": "2022-01-27"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "gocrisp.com"
   },
   {
     "source": "yc",
@@ -4562,13 +4602,13 @@
     "extra": {},
     "id": "yc-allure-systems",
     "country": "United States",
+    "acquirer": "Farfetch",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.ycombinator.com/companies/allure-systems",
     "alsoIn": [
       "iterative"
     ],
     "founded": 2017,
-    "acquirer": "Farfetch",
-    "acquiredYear": 2021,
-    "acquiredSource": "https://www.ycombinator.com/companies/allure-systems",
     "sameAs": [
       "iterative-allure-systems"
     ]
@@ -4808,6 +4848,7 @@
     "source": "yc",
     "name": "Eze",
     "description": "Eze is your all-in-one hub for IT asset management, procurement, and recovery.",
+    "oneLiner": "The easiest way to track, buy, and sell your company’s tech — all in…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/928742dd0ca5d162febb2be4f4103878aab7ce52.png",
     "website": "https://www.ezeit.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/eze",
@@ -4859,7 +4900,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "The easiest way to track, buy, and sell your company’s tech — all in…",
     "openRoles": 4,
     "latestNews": {
       "title": "Eze wants to be the “Amazon” for second-hand smartphones",
@@ -5387,6 +5427,7 @@
     "source": "yc",
     "name": "borong",
     "description": "Our mission is to help local independent retailers find their best-sellers investors by matching them with the right supplier and brands.",
+    "oneLiner": "borong is a SaaS-enabled marketplace that connects brands like…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7e0a53df0e6800e9f647ef8fda11608026855e1d.png",
     "website": "https://www.borong.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/borong",
@@ -5436,7 +5477,6 @@
     "alsoIn": [],
     "founded": 2017,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "borong is a SaaS-enabled marketplace that connects brands like…",
     "openRoles": 2,
     "latestNews": {
       "title": "YC alum Dropee, a Malaysia B2B wholesale platform, lands $7M Series A – TechCrunch",
@@ -5630,6 +5670,7 @@
     "source": "yc",
     "name": "Hellometer",
     "description": "Making fast food faster. Hellometer helps fast food owners' grow same store sales using security cameras to improve customer wait times.",
+    "oneLiner": "Making fast food faster",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a6ce1063846053edd4d35f8feec4badb3dc82dd8.png",
     "website": "https://hellometer.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/hellometer",
@@ -5674,7 +5715,6 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Brad Flora",
-    "oneLiner": "Making fast food faster",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -6187,6 +6227,7 @@
     "source": "yc",
     "name": "Avocado",
     "description": "AI-Native Restaurant POS. Avocado is a modern point-of-sale system for restaurants, powered by a built-in AI agent.",
+    "oneLiner": "AI-Native Restaurant POS",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ee598c4bd559ee64f6fb65373d9e54f75eda4260.png",
     "website": "https://avocadopos.com",
     "sourceUrl": "https://www.ycombinator.com/companies/avocado",
@@ -6246,7 +6287,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
-    "oneLiner": "AI-Native Restaurant POS",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@avocadopos.com"
@@ -6308,6 +6348,7 @@
     "source": "yc",
     "name": "Seer",
     "description": "Sell beyond the store. Seer helps retail salespeople create and send personalized shoppable Lookbooks to their customers via email and sms.",
+    "oneLiner": "Sell beyond the store.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/673469ddd9e13fcf8fa33e841fd41e73a1d6133d.png",
     "website": "https://www.helloseer.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/seer",
@@ -6363,7 +6404,6 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Brad Flora",
-    "oneLiner": "Sell beyond the store.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6585,6 +6625,7 @@
     "source": "yc",
     "name": "Soco",
     "description": "Visual AI shopping. Soco: You talk to it, it brings you hundreds of products.",
+    "oneLiner": "Visual AI shopping",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/48360413020d2b744e8c5f969d2f31d5390b1957.png",
     "website": "https://socosearch.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/soco",
@@ -6634,8 +6675,7 @@
     "id": "yc-soco",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2021,
-    "oneLiner": "Visual AI shopping"
+    "founded": 2021
   },
   {
     "source": "yc",
@@ -7397,6 +7437,7 @@
     "source": "yc",
     "name": "CrediBook",
     "description": "Faire for Indonesia. CrediBook digitizes the MSMEs' supply chain, from wholesale to retail, through online wholesale and bookkeeping operation system.",
+    "oneLiner": "Faire for Indonesia",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/eb805ecba168243d2e3eea815c494ceb319e9267.png",
     "website": "https://credibook.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/credibook",
@@ -7456,7 +7497,6 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Faire for Indonesia",
     "latestNews": {
       "title": "Indonesian bookkeeping startup CrediBook scores $8.1m in Series A funding",
       "url": "https://asiatechdaily.com/indonesian-bookkeeping-startup-credibook-scores-8-1m-in-series-a-funding/",
@@ -9356,7 +9396,9 @@
     ],
     "sameAs": [
       "yc-42"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -10433,7 +10475,9 @@
     },
     "id": "parallel18-barber-medics",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -10507,7 +10551,10 @@
     },
     "id": "parallel18-caban-systems",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cabanenergy.com"
   },
   {
     "source": "parallel18",
@@ -10664,7 +10711,9 @@
     },
     "id": "parallel18-fit-and-fresh",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -10816,12 +10865,14 @@
     },
     "id": "parallel18-medrabiotech",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "Molcajete Foods",
-    "description": "",
+    "description": "Visit our store! Welcome to the family! For over 100 years in our family, all that was left was to share it with you all! A secret family recipe for the best corn tortillas. Made with natural ingredients, with no gluten or preservatives, and full of our grandma’s love. Tortilla Chips Our tortilla chips are […]",
     "logo": "",
     "website": "https://tortillasdonalola.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -10853,12 +10904,14 @@
     },
     "id": "parallel18-molcajete-foods",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
     "name": "MuchoGusto",
-    "description": "",
+    "description": "Mucho Gusto is the first Puerto Rican brand to offer handcrafted vegan and gluten-free ice cream, creating an inclusive dessert culture for all to enjoy.",
     "logo": "",
     "website": "https://www.muchogustopr.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -10889,8 +10942,11 @@
       "country": ""
     },
     "id": "parallel18-muchogusto",
-    "country": "",
-    "alsoIn": []
+    "country": "Puerto Rico",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "parallel18",
@@ -11229,7 +11285,7 @@
       "country": ""
     },
     "id": "parallel18-umbo",
-    "country": "",
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -11858,7 +11914,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/goramp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -11868,7 +11924,10 @@
     },
     "id": "startupwiseguys-goramp",
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "goramp.com"
   },
   {
     "source": "startupwiseguys",
@@ -11949,7 +12008,10 @@
     },
     "id": "startupwiseguys-adact",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "optimove.com"
   },
   {
     "source": "startupwiseguys",
@@ -12071,7 +12133,11 @@
     },
     "id": "startupwiseguys-fjordhub",
     "country": "Latvia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "fjord.lv",
+    "contactEmail": "sales@fjordhub.com"
   },
   {
     "source": "startupwiseguys",
@@ -12109,7 +12175,9 @@
     },
     "id": "startupwiseguys-multiorders",
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -12178,7 +12246,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/dserve",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12188,7 +12256,9 @@
     },
     "id": "startupwiseguys-dserve",
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -12228,7 +12298,10 @@
     },
     "id": "startupwiseguys-ocoya",
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ocoya.com"
   },
   {
     "source": "startupwiseguys",
@@ -12257,8 +12330,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/botspacehq",
+      "twitter": "https://x.com/botspaceHQ",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12267,7 +12340,9 @@
     },
     "id": "startupwiseguys-botspace",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -12309,6 +12384,8 @@
     "id": "startupwiseguys-heybooster",
     "country": "Estonia",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-04-30",
@@ -12369,7 +12446,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/calton-io",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12379,7 +12456,9 @@
     },
     "id": "startupwiseguys-calton",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -12408,7 +12487,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/roundabout-pro",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12418,7 +12497,9 @@
     },
     "id": "startupwiseguys-roundabout",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -12498,7 +12579,9 @@
     },
     "id": "startupwiseguys-ideal-rent",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -12536,7 +12619,10 @@
     },
     "id": "startupwiseguys-sentric",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@sentric.it"
   },
   {
     "source": "startupwiseguys",
@@ -12634,7 +12720,9 @@
     },
     "id": "startupwiseguys-anyflexo-ou",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -13022,7 +13110,11 @@
       "Clean Kitchen"
     ],
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "yummybox.ee",
+    "contactEmail": "info@yummybox.ee"
   },
   {
     "source": "startupwiseguys",
@@ -13089,7 +13181,7 @@
       "startupwiseguys"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
@@ -13104,7 +13196,12 @@
     },
     "id": "startupwiseguys-bolt",
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
+    "sameAs": [
+      "startx-bolt"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -13247,7 +13344,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/montonio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -13257,7 +13354,9 @@
     },
     "id": "startupwiseguys-montonio",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "astanahub",

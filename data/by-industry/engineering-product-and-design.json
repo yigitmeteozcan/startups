@@ -68,6 +68,7 @@
     "source": "yc",
     "name": "Marft",
     "description": "Marft creates embeddable machine learning models for application developers.",
+    "oneLiner": "Marft creates embeddable machine learning models for application…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://marft.com",
     "sourceUrl": "https://www.ycombinator.com/companies/marft",
@@ -103,7 +104,6 @@
     "id": "yc-marft",
     "country": "",
     "alsoIn": [],
-    "oneLiner": "Marft creates embeddable machine learning models for application…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -111,6 +111,7 @@
     "source": "yc",
     "name": "Pixelapse",
     "description": "Github for designers. Pixelapse is the best place to share designs and work together.",
+    "oneLiner": "Github for designers. We automatically keep track of revisions of…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a0301ab22e915e9c1a21ace954bf9ffe1ca78ff4.png",
     "website": "http://pixelapse.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pixelapse",
@@ -164,7 +165,6 @@
     "alsoIn": [
       "startx"
     ],
-    "oneLiner": "Github for designers. We automatically keep track of revisions of…",
     "sameAs": [
       "startx-pixelapse"
     ],
@@ -365,6 +365,7 @@
     "source": "yc",
     "name": "Flutter",
     "description": "Flutter is recreating the magic of seeing someone in real-life for the first time, on your phone.",
+    "oneLiner": "Flutter combined computer vision technology with the built-in webcams…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://flutterapp.com",
     "sourceUrl": "https://www.ycombinator.com/companies/flutter",
@@ -416,7 +417,6 @@
     "id": "yc-flutter",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Flutter combined computer vision technology with the built-in webcams…",
     "wikidata": "Q5462981",
     "founded": 2010,
     "foundedVia": "Wikidata"
@@ -482,6 +482,7 @@
     "source": "yc",
     "name": "Clutch",
     "description": "Clutch.io builds tools for mobile application developers.",
+    "oneLiner": "An easy to integrate library for native iOS applications designed to…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/clutch",
@@ -522,8 +523,7 @@
     "extra": {},
     "id": "yc-clutch",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "An easy to integrate library for native iOS applications designed to…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -580,6 +580,7 @@
     "source": "yc",
     "name": "Upverter",
     "description": "The future of hardware design. Upverter is social making.",
+    "oneLiner": "The future of hardware design. A marketplace for hardware engineering…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://upverter.com",
     "sourceUrl": "https://www.ycombinator.com/companies/upverter",
@@ -622,7 +623,6 @@
     "id": "yc-upverter",
     "country": "Canada",
     "alsoIn": [],
-    "oneLiner": "The future of hardware design. A marketplace for hardware engineering…",
     "wikidata": "Q22909568",
     "founded": 2011,
     "foundedVia": "Wikidata"
@@ -631,6 +631,7 @@
     "source": "yc",
     "name": "Tumult",
     "description": "Tumult is building the next generation of apps for web design. Tumult Inc. makes the next generation of designer tools to produce beautiful web content.",
+    "oneLiner": "Tumult is building the next generation of apps for web design. Our…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/038ada3122c667c742307aeaf1a4000eec26a423.png",
     "website": "https://tumult.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tumult",
@@ -677,7 +678,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2010,
-    "oneLiner": "Tumult is building the next generation of apps for web design. Our…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -685,6 +685,7 @@
     "source": "yc",
     "name": "Mailgun",
     "description": "Email API service. Mailgun is a developer-focused email delivery platform that empowers companies to send, receive, and track transactional and marketing emails through an API.",
+    "oneLiner": "Email API service.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://mailgun.net",
     "sourceUrl": "https://www.ycombinator.com/companies/mailgun",
@@ -739,7 +740,6 @@
     "id": "yc-mailgun",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Email API service.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "mailgun.com"
@@ -1178,6 +1178,8 @@
       "url": "https://techcrunch.com/2020/09/03/episerver-acquires-optimizely/",
       "date": "2020-09-03"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q17073302",
     "founded": 2010,
     "foundedVia": "Wikidata"
@@ -1323,7 +1325,10 @@
     "extra": {},
     "id": "yc-nudgepad",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "azure.microsoft.com"
   },
   {
     "source": "yc",
@@ -1422,12 +1427,15 @@
     "extra": {},
     "id": "yc-co2stats",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Trigger",
     "description": "Better PhoneGap. Trigger makes the $15Bn mobile application market accessible by web developers.",
+    "oneLiner": "Better PhoneGap.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://trigger.io",
     "sourceUrl": "https://www.ycombinator.com/companies/trigger",
@@ -1478,7 +1486,6 @@
     "alsoIn": [
       "500"
     ],
-    "oneLiner": "Better PhoneGap.",
     "sameAs": [
       "500-webmynd"
     ]
@@ -1641,6 +1648,8 @@
     "id": "yc-disqus",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q473503",
     "founded": 2007,
     "foundedVia": "Wikidata"
@@ -1792,7 +1801,9 @@
     "extra": {},
     "id": "yc-eivod",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1912,6 +1923,7 @@
     "source": "yc",
     "name": "DataNitro",
     "description": "We speed up Excel. DataNitro integrates Excel with Python.",
+    "oneLiner": "We speed up Excel.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://datanitro.com",
     "sourceUrl": "https://www.ycombinator.com/companies/datanitro",
@@ -1961,8 +1973,7 @@
     "extra": {},
     "id": "yc-datanitro",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "We speed up Excel."
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2037,6 +2048,7 @@
     "source": "yc",
     "name": "Easel",
     "description": "Easel is a visual design tool built for the web. Easel was borne out of our frustration with the current state of design tools.",
+    "oneLiner": "Easel is a visual design tool built for the web. Since the web is…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://easel.io",
     "sourceUrl": "https://www.ycombinator.com/companies/easel",
@@ -2086,8 +2098,7 @@
     "extra": {},
     "id": "yc-easel",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Easel is a visual design tool built for the web. Since the web is…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2205,6 +2216,7 @@
     "source": "yc",
     "name": "Scoutzie",
     "description": "Scoutzie is a curated community for the best mobile designers. Scoutzie is the best way to find the right designer for your project.",
+    "oneLiner": "Scoutzie is a curated community for the best mobile designers. If…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://scoutzie.com",
     "sourceUrl": "https://www.ycombinator.com/companies/scoutzie",
@@ -2249,7 +2261,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/scoutzie",
       "twitter": "",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/scoutzie"
@@ -2258,7 +2270,9 @@
     "id": "yc-scoutzie",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Scoutzie is a curated community for the best mobile designers. If…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@scoutzie.com"
   },
   {
     "source": "yc",
@@ -2476,15 +2490,18 @@
     "extra": {},
     "id": "yc-urx",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Pinterest",
     "acquiredYear": 2016,
-    "acquiredSource": "https://www.ycombinator.com/companies/urx"
+    "acquiredSource": "https://www.ycombinator.com/companies/urx",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Apptimize",
     "description": "Apptimize enables organizations to enhance their native iOS and Android apps to create amazing user experiences, improving acquisition, engagement, and retention.",
+    "oneLiner": "Apptimize lets mobile teams innovate faster to create an amazing user…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/119667c7c238a5fe3c85b285cc57d325cf5f7957.png",
     "website": "http://apptimize.com",
     "sourceUrl": "https://www.ycombinator.com/companies/apptimize",
@@ -2530,15 +2547,18 @@
       "startx"
     ],
     "founded": 2013,
-    "oneLiner": "Apptimize lets mobile teams innovate faster to create an amazing user…",
     "sameAs": [
       "startx-apptimize"
-    ]
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "airship.com"
   },
   {
     "source": "yc",
     "name": "Floobits",
     "description": "Floobits lets you use native text editors to collaborate on code in real-time.",
+    "oneLiner": "Real-time collaborative editing in the browser with support for…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/floobits",
@@ -2579,8 +2599,7 @@
     "extra": {},
     "id": "yc-floobits",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Real-time collaborative editing in the browser with support for…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2752,11 +2771,14 @@
     "extra": {},
     "id": "yc-statuspage",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2012,
     "acquirer": "Atlassian",
     "acquiredYear": 2016,
-    "acquiredSource": "https://www.ycombinator.com/companies/statuspage"
+    "acquiredSource": "https://www.ycombinator.com/companies/statuspage",
+    "alsoIn": [],
+    "founded": 2012,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "atlassian.com"
   },
   {
     "source": "yc",
@@ -2809,6 +2831,7 @@
     "source": "yc",
     "name": "Kimono Labs",
     "description": "Create APIs where they don't exist. Kimono Labs lets people turn websites into structured APIs from their browsers in seconds.",
+    "oneLiner": "Create APIs where they don't exist. With kimono you can quickly…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://kimonolabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/kimono-labs",
@@ -2849,8 +2872,7 @@
     "extra": {},
     "id": "yc-kimono-labs",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Create APIs where they don't exist. With kimono you can quickly…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2978,6 +3000,7 @@
     "source": "yc",
     "name": "Wit.ai",
     "description": "Wit.ai is an API that makes it easy for developers to build applications and devices that you can talk to.",
+    "oneLiner": "Natural Language for Developers --Wit is an API that makes it easy…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9a24800a3244c11aac600b6958821d920becd8ea.png",
     "website": "http://wit.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/wit-ai",
@@ -3038,7 +3061,6 @@
     "id": "yc-wit-ai",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Natural Language for Developers --Wit is an API that makes it easy…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3157,6 +3179,7 @@
     "source": "yc",
     "name": "AirPair",
     "description": "AirPair is an extensive network of experts with deep knowledge across many technology stacks and solutions.",
+    "oneLiner": "Instant access to the world's best software experts via video chat…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://airpair.com",
     "sourceUrl": "https://www.ycombinator.com/companies/airpair",
@@ -3213,7 +3236,6 @@
     "id": "yc-airpair",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Instant access to the world's best software experts via video chat…",
     "wikidata": "Q21233412"
   },
   {
@@ -3341,6 +3363,7 @@
     "source": "yc",
     "name": "Roost",
     "description": "Web push notifications. Roost is the first to provide push notifications for websites.",
+    "oneLiner": "Web push notifications.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://goroost.com",
     "sourceUrl": "https://www.ycombinator.com/companies/roost",
@@ -3380,13 +3403,13 @@
     "extra": {},
     "id": "yc-roost",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Web push notifications."
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Cognito",
     "description": "Cognito is the highest converting ID verification system on the market.",
+    "oneLiner": "Frictionless, modern identity verification that starts with just a…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a1000d5d5bee5c940de394e0841af070cfa6e903.png",
     "website": "https://cognitohq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cognito",
@@ -3450,12 +3473,14 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
-    "oneLiner": "Frictionless, modern identity verification that starts with just a…",
     "latestNews": {
       "title": "Plaid buys Cognito as it moves beyond merely connecting accounts – TechCrunch",
       "url": "https://techcrunch.com/2022/01/20/plaid-buys-cognito-to-bolster-its-feature-set-as-it-moves-beyond-simply-connecting-accounts/",
       "date": "2022-01-20"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@cognitohq.com"
   },
   {
     "source": "yc",
@@ -3509,12 +3534,16 @@
     "extra": {},
     "id": "yc-omniref",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "500errors.com"
   },
   {
     "source": "yc",
     "name": "Paperspace",
     "description": "Paperspace is a cloud computing company creating simple and scalable accelerated computing applications.",
+    "oneLiner": "Paperspace is a cloud platform for building and scaling AI…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/71d8fe724bf62445db1e2f76ff63e411c7f74f2c.png",
     "website": "https://www.paperspace.com",
     "sourceUrl": "https://www.ycombinator.com/companies/paperspace",
@@ -3570,12 +3599,13 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "Paperspace is a cloud platform for building and scaling AI…",
     "latestNews": {
       "title": "DigitalOcean acquires cloud computing startup Paperspace for $111M in cash | TechCrunch",
       "url": "https://techcrunch.com/2023/07/06/digitalocean-acquires-cloud-computing-startup-paperspace-for-111m-in-cash/",
       "date": "2023-07-06"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q97575651"
   },
   {
@@ -3624,7 +3654,9 @@
     "id": "yc-readme",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3693,7 +3725,9 @@
     "extra": {},
     "id": "yc-sails-co",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3752,10 +3786,10 @@
     "extra": {},
     "id": "yc-yhat",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2013,
     "acquirer": "Alteryx",
-    "acquiredSource": "https://www.ycombinator.com/companies/yhat"
+    "acquiredSource": "https://www.ycombinator.com/companies/yhat",
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "source": "yc",
@@ -3817,12 +3851,15 @@
       "title": "GitLab shares climb on higher 3Q revenue, outlook boost",
       "url": "https://www.marketwatch.com/story/gitlab-shares-climb-on-higher-3q-revenue-outlook-boost-0cc2cc51",
       "date": "2026-12-01"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "SigOpt",
     "description": "SigOpt is the optimization platform that amplifies your research.",
+    "oneLiner": "SigOpt is an Optimization-as-a-Service platform that seamlessly tunes…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8587155629554384fccbdcf060b0568e458358d4.png",
     "website": "https://sigopt.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sigopt",
@@ -3867,7 +3904,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2014,
-    "oneLiner": "SigOpt is an Optimization-as-a-Service platform that seamlessly tunes…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "sigopt.org"
@@ -4245,6 +4281,7 @@
     "source": "yc",
     "name": "Chatfuel",
     "description": "We are the largest platform for building bots on Facebook Messenger.",
+    "oneLiner": "Platform to easily create chatbots to engage with audiences on…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5fd8bcf8d9a9b759b820215a29ca5d614328aac4.png",
     "website": "http://chatfuel.com",
     "sourceUrl": "https://www.ycombinator.com/companies/chatfuel",
@@ -4296,7 +4333,6 @@
     "alsoIn": [
       "500"
     ],
-    "oneLiner": "Platform to easily create chatbots to engage with audiences on…",
     "sameAs": [
       "500-catnip"
     ],
@@ -4377,6 +4413,7 @@
     "source": "yc",
     "name": "UpLabs",
     "description": "UpLabs is a website for designers and developers to find and share resources to build apps and sites.",
+    "oneLiner": "UpLabs is the #1 marketplace for designers & developers to find…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f1f8b11558dca2b1d7e6fded4f473315eb25268f.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/uplabs",
@@ -4429,8 +4466,7 @@
     "id": "yc-uplabs",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2016,
-    "oneLiner": "UpLabs is the #1 marketplace for designers & developers to find…"
+    "founded": 2016
   },
   {
     "source": "yc",
@@ -4607,6 +4643,7 @@
     "source": "yc",
     "name": "Pathmind",
     "description": "Pathmind helps industrial engineers and simulation modelers achieve 10-20% gains in performance for industrial operations, supply chains and mining.",
+    "oneLiner": "Pathmind helps industrial engineers and simulation modelers achieve…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6f25b083ae5853d0fb4e5eee2ce6794565ac6775.png",
     "website": "https://pathmind.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pathmind",
@@ -4647,7 +4684,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2014,
-    "oneLiner": "Pathmind helps industrial engineers and simulation modelers achieve…",
     "latestNews": {
       "title": "Deep reinforcement learning will transform manufacturing as we know it – TechCrunch",
       "url": "https://techcrunch.com/2021/06/17/deep-reinforcement-learning-will-transform-manufacturing-as-we-know-it/",
@@ -4788,11 +4824,11 @@
     "extra": {},
     "id": "yc-gitprime",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2014,
     "acquirer": "Pluralsight",
     "acquiredYear": 2019,
-    "acquiredSource": "https://www.ycombinator.com/companies/gitprime"
+    "acquiredSource": "https://www.ycombinator.com/companies/gitprime",
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "source": "yc",
@@ -4946,7 +4982,9 @@
       "title": "NVIDIA's new, open Nemotron 3.5 Super VL with post-training beats Claude Opus 5, GPT-6.1 Sol on specialized task benchmarks",
       "url": "https://venturebeat.com/technology/nvidias-new-open-nemotron-3-5-super-vl-with-post-training-beats-claude-opus-5-gpt-6-1-sol-on-specialized-task-benchmarks",
       "date": "2026-10-15"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -5101,6 +5139,7 @@
     "source": "yc",
     "name": "Scaphold.io",
     "description": "The Universal API. We’re convinced that it’s the future of APIs and we want to make it readily accessible to everyone else.",
+    "oneLiner": "The Universal API",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://scaphold.io",
     "sourceUrl": "https://www.ycombinator.com/companies/scaphold-io",
@@ -5149,7 +5188,6 @@
     "id": "yc-scaphold-io",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "The Universal API",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5284,6 +5322,7 @@
     "source": "yc",
     "name": "Sixty",
     "description": "Sixty is the fastest way to get on demand web app help.",
+    "oneLiner": "On demand web app help",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3fd41605fa44214a528c098a1a0d2e1fcf2982d4.png",
     "website": "https://usesixty.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/sixty",
@@ -5327,8 +5366,7 @@
     "id": "yc-sixty",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015,
-    "oneLiner": "On demand web app help"
+    "founded": 2015
   },
   {
     "source": "yc",
@@ -5652,6 +5690,7 @@
     "source": "yc",
     "name": "CodeStream",
     "description": "CodeStream's IDE plugins take the pain out of code reviews.",
+    "oneLiner": "CodeStream is a Developer Collaboration Platform designed to…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/162cbcf64286492bd4d396c89184015bac491ca1.png",
     "website": "http://codestream.com",
     "sourceUrl": "https://www.ycombinator.com/companies/codestream",
@@ -5699,7 +5738,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "CodeStream is a Developer Collaboration Platform designed to…",
     "latestNews": {
       "title": "NewRelic acquires CodeStream to provide chat in developer environments, inks Microsoft IDE partnership – TechCrunch",
       "url": "https://techcrunch.com/2021/10/21/newrelic-acquires-codestream-to-provide-chat-in-developer-environments-inks-microsoft-ide-partnership/",
@@ -5810,7 +5848,9 @@
     "id": "yc-draftbit",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -5963,7 +6003,9 @@
     "extra": {},
     "id": "yc-miru-miruhome-com",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -6032,6 +6074,7 @@
     "source": "yc",
     "name": "Pagedraw",
     "description": "Pagedraw is a platform for productionizing designs into code. Pagedraw turns UI drawings into code, bringing your app's look to life, and ready to deploy to production",
+    "oneLiner": "Pagedraw is a platform for productionizing designs into code. Thanks…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d3bf96698ab83d289203f5d057793a42c2bf6e4.png",
     "website": "https://pagedraw.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/pagedraw",
@@ -6083,7 +6126,6 @@
     "id": "yc-pagedraw",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Pagedraw is a platform for productionizing designs into code. Thanks…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6091,6 +6133,7 @@
     "source": "yc",
     "name": "Voicery",
     "description": "Voicery synthesizes the most realistic human voices using deep neural networks.",
+    "oneLiner": "Automated voice acting and emotive speech synthesis with deep neural…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d304f1473be86d423a2e762c1011d2016d56c04b.png",
     "website": "http://www.voicery.com",
     "sourceUrl": "https://www.ycombinator.com/companies/voicery",
@@ -6137,7 +6180,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "Automated voice acting and emotive speech synthesis with deep neural…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6824,6 +6866,7 @@
     "source": "yc",
     "name": "LabelFlow",
     "description": "At LabelFlow, we build GitHub for visual data.",
+    "oneLiner": "GitHub for visual data",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/799423cdb14bc1fbe4eb1d647eedf74d0a22e8c7.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/labelflow",
@@ -6887,8 +6930,7 @@
     "id": "yc-labelflow",
     "country": "France",
     "alsoIn": [],
-    "founded": 2018,
-    "oneLiner": "GitHub for visual data"
+    "founded": 2018
   },
   {
     "source": "yc",
@@ -6944,11 +6986,11 @@
     "extra": {},
     "id": "yc-onegraph",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2018,
     "acquirer": "Netlify",
     "acquiredYear": 2021,
-    "acquiredSource": "https://www.ycombinator.com/companies/onegraph"
+    "acquiredSource": "https://www.ycombinator.com/companies/onegraph",
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "source": "yc",
@@ -7015,6 +7057,7 @@
     "source": "yc",
     "name": "JuziBot",
     "description": "JuziBot's products have been known to improve the sales experience for one million sales professionals on a daily basis.",
+    "oneLiner": "Intercom for WeChat, help companies to acquire, engage, retain…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f06ad45b7f49712e329e6cfd50db0616164f6ce0.png",
     "website": "https://www.juzibot.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/juzibot",
@@ -7080,7 +7123,6 @@
       "plugandplay"
     ],
     "founded": 2019,
-    "oneLiner": "Intercom for WeChat, help companies to acquire, engage, retain…",
     "sameAs": [
       "plugandplay-juzi-bot"
     ],
@@ -7201,7 +7243,9 @@
     "id": "yc-ultralight",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -8070,6 +8114,7 @@
     "source": "yc",
     "name": "Datamode",
     "description": "We're building a tool to help data engineers diagnose problems in their data pipelines.",
+    "oneLiner": "Datamode (datamode.com) is a tool for engineers to instantly diagnose…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/028000b4921cd21235c9b7b837cd86a36f92a101.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/datamode",
@@ -8111,8 +8156,7 @@
     "extra": {},
     "id": "yc-datamode",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Datamode (datamode.com) is a tool for engineers to instantly diagnose…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -8233,6 +8277,7 @@
     "source": "yc",
     "name": "PopSQL",
     "description": "SQL editor for teams. PopSQL solves this by creating a beautiful, fun way to write SQL, visualize data, and share results.",
+    "oneLiner": "SQL editor for teams",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/79a599a24d933d5f21dc134891224337e7ef167a.png",
     "website": "https://popsql.com",
     "sourceUrl": "https://www.ycombinator.com/companies/popsql",
@@ -8280,7 +8325,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "SQL editor for teams",
     "latestNews": {
       "title": "Building the Best PostgreSQL GUI: PopSQL Joins Timescale",
       "url": "https://www.timescale.com/blog/best-postgresql-gui-popsql-joins-timescale/",
@@ -8707,10 +8751,10 @@
     "extra": {},
     "id": "yc-embrace",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2016,
     "acquirer": "Palo Alto Networks",
     "acquiredSource": "https://www.ycombinator.com/companies/embrace",
+    "alsoIn": [],
+    "founded": 2016,
     "latestNews": {
       "title": "Palo Alto Networks to Extend Leading Observability Platform with Innovative Digital Experience Monitoring - Palo Alto Networks",
       "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-extend-leading-observability-platform",
@@ -10915,6 +10959,7 @@
     "source": "yc",
     "name": "Seam",
     "description": "API for IoT Devices. Seam lets developers connect and control 3rd-party connected devices like door locks, thermostats, and more.",
+    "oneLiner": "API for IoT Devices",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dbd6b903d554c68c4aa51a62e4ba89b6e7fdd13c.png",
     "website": "https://seam.co",
     "sourceUrl": "https://www.ycombinator.com/companies/seam",
@@ -10973,8 +11018,9 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "API for IoT Devices",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -11097,7 +11143,9 @@
     "id": "yc-queue",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2021
+    "founded": 2021,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -12153,6 +12201,7 @@
     "source": "yc",
     "name": "Clay",
     "description": "Figma for 3D design. We build software to allow anyone, anywhere to create in 3D together.",
+    "oneLiner": "Figma for 3D design",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8243d2f2fa29fe31546cfa66de73ef784343eeb7.png",
     "website": "https://clay3d.io",
     "sourceUrl": "https://www.ycombinator.com/companies/clay",
@@ -12208,8 +12257,7 @@
     "id": "yc-clay",
     "country": "",
     "alsoIn": [],
-    "founded": 2021,
-    "oneLiner": "Figma for 3D design"
+    "founded": 2021
   },
   {
     "source": "yc",
@@ -12803,7 +12851,10 @@
       "title": "Grafana acquires Pyroscope and merges it with its Phlare continuous profiling database | TechCrunch",
       "url": "https://techcrunch.com/2023/03/15/grafana-acquires-pyroscope-and-merges-it-with-its-phlare-continuous-profiling-database/",
       "date": "2023-03-15"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "grafana.com"
   },
   {
     "source": "yc",
@@ -12871,7 +12922,10 @@
       "title": "How To Avoid The Software Delays Holding Your Business Back",
       "url": "https://www.forbes.com/sites/davidprosser/2023/12/14/how-to-avoid-the-software-delays-holding-your-business-back",
       "date": "2023-12-14"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@usehaystack.io"
   },
   {
     "source": "yc",
@@ -13015,6 +13069,7 @@
     "source": "yc",
     "name": "Codeball",
     "description": "AI-Powered Code Review. Codeball finds bugs in your Pull Requests, lets you ship faster and with higher confidence.",
+    "oneLiner": "AI-Powered Code Review",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7d62c585a9fe59e3c1219d6a92a0309a2fee857d.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/codeball",
@@ -13071,8 +13126,7 @@
     "id": "yc-codeball",
     "country": "Sweden",
     "alsoIn": [],
-    "founded": 2020,
-    "oneLiner": "AI-Powered Code Review"
+    "founded": 2020
   },
   {
     "source": "yc",
@@ -14497,6 +14551,7 @@
     "source": "yc",
     "name": "MobileBoost",
     "description": "AI SDET for mobile apps. MobileBoost is an AI SDET for iOS and Android apps.",
+    "oneLiner": "AI SDET for mobile apps",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4fdfe6ee3e3551142b62a5144a0c5d6494e9c0ac.png",
     "website": "https://www.mobileboost.io/yc",
     "sourceUrl": "https://www.ycombinator.com/companies/mobileboost",
@@ -14554,7 +14609,6 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "AI SDET for mobile apps",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -15569,6 +15623,7 @@
     "source": "yc",
     "name": "Aviator",
     "description": "Aviator builds the workflow tools engineering teams use to ship with AI agents, from review to merge to release.",
+    "oneLiner": "Code review, merge queue and releases for teams shipping with AI…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/678a075ba845be1f92622449400b609811c48c31.png",
     "website": "https://aviator.co",
     "sourceUrl": "https://www.ycombinator.com/companies/aviator",
@@ -15618,7 +15673,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "oneLiner": "Code review, merge queue and releases for teams shipping with AI…",
     "openRoles": 4,
     "latestNews": {
       "title": "Announcing our $2.3 million seed round by Ankit Jain on Aviator",
@@ -15712,6 +15766,7 @@
     "source": "yc",
     "name": "Pelm",
     "description": "Plaid for utilities. Pelm is building an API that allows companies to access their user's energy data from utilities.",
+    "oneLiner": "Plaid for utilities",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ec1571f3246ed5e45247c5142d50e87d795561c5.png",
     "website": "https://www.pelm.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pelm",
@@ -15761,7 +15816,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Plaid for utilities",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -17087,6 +17141,7 @@
     "source": "yc",
     "name": "Ploomber",
     "description": "Heroku for AI. We are building a cloud platform to help companies deploy and scale AI applications.",
+    "oneLiner": "Heroku for AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b5abaea13a47b9e7cb04c8d183b6a2056824f626.png",
     "website": "https://ploomber.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/ploomber",
@@ -17143,8 +17198,7 @@
     "id": "yc-ploomber",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2022,
-    "oneLiner": "Heroku for AI"
+    "founded": 2022
   },
   {
     "source": "yc",
@@ -17540,7 +17594,9 @@
       "title": "Announcing our $8m Series Seed - Massdriver Blog",
       "url": "https://blog.massdriver.cloud/posts/announcing-our-series-seed-round/",
       "date": "2023-08-22"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -17589,7 +17645,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/instant_db",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17603,7 +17659,10 @@
       "title": "The Instant team joins OpenAI",
       "url": "https://www.instantdb.com/essays/instant_team_joins_openai",
       "date": "2026-08-21"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@instantdb.com"
   },
   {
     "source": "yc",
@@ -17672,7 +17731,9 @@
       "title": "ClickHouse Acquires HyperDX to Accelerate the Future of Open-Source Observability - HyperDX Blog",
       "url": "https://www.hyperdx.io/blog/clickhouse-acquires-hyperdx-to-accelerate-the-future-of-open-source-observability",
       "date": "2025-03-13"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -17805,6 +17866,7 @@
     "source": "yc",
     "name": "Impractical",
     "description": "Impractical is your team's autonomous motion designer - trained off of hours of motion design courses, examples - built to ship stunning videos while your team ships features.",
+    "oneLiner": "Your autonomous motion designer that turns every feature into a…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/496a25e4233f08a9c98a89b4cb57a9e0a977427e.png",
     "website": "https://impractical.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/impractical",
@@ -17864,7 +17926,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Harj Taggar",
-    "oneLiner": "Your autonomous motion designer that turns every feature into a…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "team@impractical.ai"
@@ -18413,6 +18474,7 @@
     "source": "yc",
     "name": "MovingLake",
     "description": "Realtime Data Connectors. MovingLake is Fivetran for event-driven architectures.",
+    "oneLiner": "Realtime Data Connectors",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ca7dff480b4b49f376fc3b90d1adc3c17872277f.png",
     "website": "https://movinglake.com",
     "sourceUrl": "https://www.ycombinator.com/companies/movinglake",
@@ -18474,7 +18536,6 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
-    "oneLiner": "Realtime Data Connectors",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -18782,6 +18843,7 @@
     "source": "yc",
     "name": "Cardinal",
     "description": "Your AI product backlog. Cardinal is an opinionated feature backlog.",
+    "oneLiner": "Your AI product backlog",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b5d014c36052bdd4a69088606fa34d3acd89ab7a.png",
     "website": "http://cardinalapp.io",
     "sourceUrl": "https://www.ycombinator.com/companies/cardinal",
@@ -18837,8 +18899,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Aaron Epstein",
-    "oneLiner": "Your AI product backlog"
+    "partner": "Aaron Epstein"
   },
   {
     "source": "yc",
@@ -19267,7 +19328,10 @@
     "id": "yc-dashdive",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2023
+    "founded": 2023,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "rhombus.com"
   },
   {
     "source": "yc",
@@ -19523,7 +19587,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -20765,6 +20831,7 @@
     "source": "yc",
     "name": "Fastgen",
     "description": "Webflow for the Backend. Fastgen is a low-code API and workflow builder with an integrated Postgres DB.",
+    "oneLiner": "Webflow for the Backend",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e3d017d6b2932b5d62965a60b41ea099e46ea0c1.png",
     "website": "https://fastgen.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fastgen",
@@ -20828,8 +20895,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Gustaf Alstromer",
-    "oneLiner": "Webflow for the Backend"
+    "partner": "Gustaf Alstromer"
   },
   {
     "source": "yc",
@@ -21037,12 +21103,12 @@
     "extra": {},
     "id": "yc-keep",
     "country": "Israel",
-    "alsoIn": [],
-    "founded": 2023,
-    "partner": "Aaron Epstein",
     "acquirer": "Elastic",
     "acquiredYear": 2025,
     "acquiredSource": "https://www.ycombinator.com/companies/keep",
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Aaron Epstein",
     "latestNews": {
       "title": "Elastic - Elastic Completes Acquisition of Keep",
       "url": "https://ir.elastic.co/news/news-details/2025/Elastic-Completes-Acquisition-of-Keep/default.aspx",
@@ -21098,6 +21164,7 @@
     "source": "yc",
     "name": "Resend",
     "description": "Email for developers. Resend is the new email API for developers.",
+    "oneLiner": "Email for developers",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6ae1f42156169b5811f9a7efe6cce76305167d38.png",
     "website": "https://resend.com",
     "sourceUrl": "https://www.ycombinator.com/companies/resend",
@@ -21155,7 +21222,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
-    "oneLiner": "Email for developers",
     "latestNews": {
       "title": "Resend raises $18M Series A",
       "url": "https://resend.com/blog/series-a",
@@ -21383,6 +21449,7 @@
     "source": "yc",
     "name": "highlight.io",
     "description": "highlight.io is the open source, full-stack monitoring platform.",
+    "oneLiner": "The open source, fullstack monitoring platform: stop guessing why…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0d4301601e4f70936655aa2574a0bf0a798fe1bd.png",
     "website": "https://www.highlight.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/highlight-io",
@@ -21443,7 +21510,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
-    "oneLiner": "The open source, fullstack monitoring platform: stop guessing why…",
     "latestNews": {
       "title": "Highlight launches full-stack application monitoring platform, raises $8M | VentureBeat",
       "url": "https://venturebeat.com/programming-development/highlight-launches-full-stack-application-monitoring-platform-raises-8m/",
@@ -22718,11 +22784,11 @@
     "extra": {},
     "id": "yc-continue",
     "country": "United States",
+    "acquirer": "Cursor",
+    "acquiredSource": "https://www.ycombinator.com/companies/continue",
     "alsoIn": [],
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
-    "acquirer": "Cursor",
-    "acquiredSource": "https://www.ycombinator.com/companies/continue",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -23819,7 +23885,7 @@
   {
     "source": "yc",
     "name": "Stitch Technologies",
-    "description": "",
+    "description": "Stitch turns any React library into drag-and-drop widgets, so internal tools and product frontends get built in hours, not sprints.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9a179ac34a5ab0366ecb80a5a4abbd3ccc101dbe.png",
     "website": "https://www.stitch.tech",
     "sourceUrl": "https://www.ycombinator.com/companies/stitch-technologies",
@@ -24468,6 +24534,7 @@
     "source": "yc",
     "name": "Leaping",
     "description": "Automate bug resolution. Leaping autonomously root causes bugs and generates tested code fixes.",
+    "oneLiner": "Automate bug resolution",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b6b960c84359670b3c32683c8b87f56d98570344.png",
     "website": "https://www.leaping.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/leaping",
@@ -24516,7 +24583,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "oneLiner": "Automate bug resolution",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -24693,7 +24759,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Harj Taggar"
+    "partner": "Harj Taggar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -24944,7 +25012,10 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Harj Taggar"
+    "partner": "Harj Taggar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@toolify.sh"
   },
   {
     "source": "yc",
@@ -25006,7 +25077,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -25067,7 +25140,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -26136,6 +26211,7 @@
     "source": "yc",
     "name": "Spur",
     "description": "Spur runs specialized agents against the real product the way a customer would use it: functional, visual, content, native iOS and Android on real devices, and accessibility and compliance.",
+    "oneLiner": "Spur is the validation infrastructure enterprises use to ship at the…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5b63801706e3874e4f1017433f3c6a3ce0dddbca.png",
     "website": "https://www.spurtest.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/spur",
@@ -26189,7 +26265,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Jared Friedman",
-    "oneLiner": "Spur is the validation infrastructure enterprises use to ship at the…",
     "openRoles": 3,
     "latestNews": {
       "title": "YC Alumni Spur Just Raised $4.5M for Their AI Agent Qa Startup - Business Insider",
@@ -26269,6 +26344,7 @@
     "source": "yc",
     "name": "Latted",
     "description": "Automated Content Engine. Latted is an all-in one tool to generate and edit professional AI video projects.",
+    "oneLiner": "Automated Content Engine",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9b29e2d502cf6d25b0468bc3a78f72aad18346f8.png",
     "website": "https://latted.com",
     "sourceUrl": "https://www.ycombinator.com/companies/latted",
@@ -26326,7 +26402,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Harj Taggar",
-    "oneLiner": "Automated Content Engine",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -26447,6 +26522,7 @@
     "source": "yc",
     "name": "Reprompt",
     "description": "Reprompt builds AI Agents for Location-- Mapping companies like Radar and TomTom use our agents to get live information about a point of interest or business that keeps their maps up to date.",
+    "oneLiner": "AI Agents for Location",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/83c6310c2d3b5627d5902a01cf1ed1fe7a00b53c.png",
     "website": "https://repromptai.com",
     "sourceUrl": "https://www.ycombinator.com/companies/reprompt",
@@ -26503,7 +26579,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "AI Agents for Location",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -27455,6 +27530,7 @@
     "source": "yc",
     "name": "Hyrex",
     "description": "The COLD Task Framework. Hyrex is a task orchestration framework that uses PostgreSQL (or Hyrex Cloud) as a durable task queue.",
+    "oneLiner": "The COLD Task Framework",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c33003b33c54f32f641d1dd6956b58f331c3842d.png",
     "website": "https://www.hyrex.io",
     "sourceUrl": "https://www.ycombinator.com/companies/hyrex",
@@ -27512,8 +27588,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "partner": "Brad Flora",
-    "oneLiner": "The COLD Task Framework"
+    "partner": "Brad Flora"
   },
   {
     "source": "yc",
@@ -27926,6 +28001,7 @@
     "source": "yc",
     "name": "Aluna",
     "description": "Data for biomedical AI. We work with health organizations, to build curated datasets and evals for health AI.",
+    "oneLiner": "Data for biomedical AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/22ca86b49c410bca80db8c2184748994b96230ae.png",
     "website": "https://alunadata.com",
     "sourceUrl": "https://www.ycombinator.com/companies/aluna",
@@ -27987,8 +28063,7 @@
     "id": "yc-aluna",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2024,
-    "oneLiner": "Data for biomedical AI"
+    "founded": 2024
   },
   {
     "source": "yc",
@@ -28589,6 +28664,7 @@
     "source": "yc",
     "name": "Helium",
     "description": "Helium is building self-improving software — AI that continuously experiments on key moments in the user funnel to boost revenue.",
+    "oneLiner": "Self Improving Software",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/46d487203d596b97a146790985b19ea2f9776e5e.png",
     "website": "https://tryhelium.com",
     "sourceUrl": "https://www.ycombinator.com/companies/helium",
@@ -28644,7 +28720,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "David Lieb",
-    "oneLiner": "Self Improving Software",
     "openRoles": 7,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -28717,6 +28792,7 @@
     "source": "yc",
     "name": "Polymet",
     "description": "AI Product Designer. Polymet uses AI to help non-designers create production-ready designs and front-end code.",
+    "oneLiner": "AI Product Designer",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9b83146cb0e374a41a184f24deaad8d74f27ad10.png",
     "website": "https://polymet.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/polymet",
@@ -28762,7 +28838,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
-    "oneLiner": "AI Product Designer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@polymet.ai"
@@ -29683,6 +29758,7 @@
     "source": "yc",
     "name": "Freebuff",
     "description": "The free coding agent. We're making consumer agent products completely free, using the best open source models, and funded by ads.",
+    "oneLiner": "The free coding agent",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/75a10846675d9542c49737fd455547758618fbb4.png",
     "website": "https://freebuff.com",
     "sourceUrl": "https://www.ycombinator.com/companies/freebuff",
@@ -29757,7 +29833,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "oneLiner": "The free coding agent",
     "openRoles": 8,
     "latestNews": {
       "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
@@ -29892,6 +29967,7 @@
     "source": "yc",
     "name": "Alex",
     "description": "The Cursor for Xcode. Alex is a sidebar app that works directly with Xcode, and has the same Cmd+L, Cmd+K, and Apply Code commands as Cursor.",
+    "oneLiner": "The Cursor for Xcode",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/211bbe719ecb6e8800789a12c674df98b2a1fb49.png",
     "website": "https://alexcodes.app",
     "sourceUrl": "https://www.ycombinator.com/companies/alex",
@@ -29936,7 +30012,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "David Lieb",
-    "oneLiner": "The Cursor for Xcode",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -30014,6 +30089,7 @@
     "source": "yc",
     "name": "Surge",
     "description": "Surge is Stripe for telephony.",
+    "oneLiner": "Stripe for telephony",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1f4a489f75647f08676e6de181d0f4d27016b18f.png",
     "website": "https://surge.app",
     "sourceUrl": "https://www.ycombinator.com/companies/surge",
@@ -30071,7 +30147,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "oneLiner": "Stripe for telephony",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "sales@surge.app"
@@ -30274,6 +30349,7 @@
     "source": "yc",
     "name": "Partcl",
     "description": "Design a chip in minutes. Partcl modernizes chip design automation with physics-informed models powered by GPU acceleration.",
+    "oneLiner": "Design a chip in minutes",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3854a114899cbd01548be14b47a9169f22c776a0.png",
     "website": "https://partcl.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/partcl",
@@ -30328,7 +30404,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tom Blomfield",
-    "oneLiner": "Design a chip in minutes",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -30402,6 +30477,7 @@
     "source": "yc",
     "name": "Subtrace",
     "description": "Subtrace is a zero-code network tracer.",
+    "oneLiner": "Zero code network tracer",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e806fda08a2985d5611237545c62cc046d58b489.png",
     "website": "https://subtrace.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/subtrace",
@@ -30454,7 +30530,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Brad Flora",
-    "oneLiner": "Zero code network tracer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -30525,6 +30600,7 @@
     "source": "yc",
     "name": "Dexto",
     "description": "AWS for AI Agents. Dexto makes it easy for developers to integrate AI agents into any software application.",
+    "oneLiner": "AWS for AI Agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/151976ce07fb22bf59209dda8531a283a9eeda58.png",
     "website": "https://www.dexto.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/dexto",
@@ -30584,7 +30660,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Harj Taggar",
-    "oneLiner": "AWS for AI Agents",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@dexto.ai"
@@ -31046,6 +31121,7 @@
     "source": "yc",
     "name": "Stillwind",
     "description": "PCB component librarian. Stillwind is a fractional librarian for startups.",
+    "oneLiner": "PCB component librarian",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c1b36aa3102c0461123d8bc84ffc46b58b33f3a9.png",
     "website": "https://stillwind.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/stillwind",
@@ -31112,7 +31188,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "PCB component librarian",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@stillwind.ai"
@@ -32350,6 +32425,7 @@
     "source": "yc",
     "name": "Method",
     "description": "Agents that improve. Method turns repeated work into workflows your coding agent can run, check, and improve.",
+    "oneLiner": "Agents that improve",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9706bbce9dc3489f8db897884b3967bde457e6ca.png",
     "website": "https://withmethod.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/method",
@@ -32401,7 +32477,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Pete Koomen",
-    "oneLiner": "Agents that improve",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -32586,6 +32661,7 @@
     "source": "yc",
     "name": "Freesolo",
     "description": "Product Native Models. Freesolo works with companies to encode user-trajectory knowledge into specialized models that outperform the state of the art at much lower latency and cost.",
+    "oneLiner": "Product Native Models",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/45d118ce06f810c00f7b1f3105cf4f7906bd0d55.png",
     "website": "https://freesolo.co",
     "sourceUrl": "https://www.ycombinator.com/companies/freesolo",
@@ -32644,7 +32720,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Pete Koomen",
-    "oneLiner": "Product Native Models",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -33135,6 +33210,7 @@
     "source": "yc",
     "name": "StarSling",
     "description": "Self-improving CI. StarSling Runners continuously improve your CI to make it up to 10x faster and 13x cheaper.",
+    "oneLiner": "Self-improving CI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fae29a98d132c4b435b336dbb5d6cf4a1aaf5de7.png",
     "website": "https://starsling.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/starsling",
@@ -33191,7 +33267,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tom Blomfield",
-    "oneLiner": "Self-improving CI",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@starsling.dev"
@@ -33723,6 +33798,7 @@
     "source": "yc",
     "name": "Wafer",
     "description": "AI that makes AI fast. Wafer builds AI agents that work as autonomous performance engineers, optimizing GPU kernels for AI inference.",
+    "oneLiner": "AI that makes AI fast",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d73d3d68555ca97a0b7fa88945cb6c577d872c4c.png",
     "website": "https://www.wafer.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/wafer",
@@ -33780,7 +33856,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jared Friedman",
-    "oneLiner": "AI that makes AI fast",
     "latestNews": {
       "title": "Building AI That Optimizes AI - YouTube",
       "url": "https://www.youtube.com/watch?v=7JoqmM5EPXo&t=9s",
@@ -33793,6 +33868,7 @@
     "source": "yc",
     "name": "Panels",
     "description": "Audio Data for AI Labs. Panels is an audio data platform that delivers high-quality speech datasets from vetted, diverse contributors to power training and evaluation of foundational voice models.",
+    "oneLiner": "Audio Data for AI Labs",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f6701ac45e2897f58f58412507e74dbdbfa60235.png",
     "website": "https://www.usepanels.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/panels",
@@ -33836,7 +33912,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tyler Bosmeny",
-    "oneLiner": "Audio Data for AI Labs",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -34481,6 +34556,7 @@
     "source": "yc",
     "name": "SigmanticAI",
     "description": "SigmanticAI is building an AI-native hardware development assistant that automates the entire RTL design flow, from natural language to synthesizable HDL and testbenches, inside a seamless VSCode fork.",
+    "oneLiner": "The Cursor for Chip Design - Delivering Silicon-Ready Chip Designs…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/551c81e2cf1198e6431c7a170e74ee43deff6f61.png",
     "website": "https://www.sigmanticai.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sigmanticai",
@@ -34538,7 +34614,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Diana Hu",
-    "oneLiner": "The Cursor for Chip Design - Delivering Silicon-Ready Chip Designs…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@sigmanticai.com"
@@ -35601,6 +35676,7 @@
     "source": "yc",
     "name": "Radius",
     "description": "The super-app for work. Radius brings your apps, projects, and AI agents together in one app for macOS.",
+    "oneLiner": "The super-app for work",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d11338a776cf1f1ae3c4d2b3992f4c81149ee901.png",
     "website": "https://radius.computer/",
     "sourceUrl": "https://www.ycombinator.com/companies/radiusbrowser",
@@ -35664,7 +35740,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Aaron Epstein",
-    "oneLiner": "The super-app for work",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -35989,6 +36064,7 @@
     "source": "yc",
     "name": "Fastshot",
     "description": "Lovable for mobile apps. Fastshot is a no-code mobile development platform.",
+    "oneLiner": "Lovable for mobile apps",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bac15cb365c68f8004b888ffdda5946e5ec65b76.png",
     "website": "https://www.fastshot.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/fastshot",
@@ -36045,7 +36121,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tom Blomfield",
-    "oneLiner": "Lovable for mobile apps",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -36793,6 +36868,7 @@
     "source": "yc",
     "name": "SideKit",
     "description": "SideKit is a consumer app studio that makes Island, a different kind of screen time app.",
+    "oneLiner": "Consumer app studio.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3f92328a175964c6444951d5ecf374ac25667dab.png",
     "website": "https://appsidekit.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sidekit",
@@ -36851,7 +36927,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Diana Hu",
-    "oneLiner": "Consumer app studio.",
     "latestNews": {
       "title": "Island is a new screen-time app that turns staying off your phone into a game | TechCrunch",
       "url": "https://techcrunch.com/2026/11/16/island-is-a-new-screen-time-app-that-turns-staying-off-your-phone-into-a-game/",
@@ -38799,6 +38874,7 @@
     "source": "yc",
     "name": "Click",
     "description": "Click is the Managed Agents API you can use with any model.",
+    "oneLiner": "Managed Agents API",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1ed30d715c1d9c492a56975e2eb6c95ba888810e.png",
     "website": "https://www.useclick.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/click",
@@ -38848,7 +38924,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Harshita Arora",
-    "oneLiner": "Managed Agents API",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -39117,6 +39192,7 @@
     "source": "yc",
     "name": "hardware intelligence",
     "description": "make sense of silicon. Hardware Intelligence makes chip design tools to cut development by months.",
+    "oneLiner": "make sense of silicon",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3c2193e7412febe2e812491e1a73617bb09eb897.png",
     "website": "https://hardwareintelligence.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/hardware-intelligence",
@@ -39178,7 +39254,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jon Xu",
-    "oneLiner": "make sense of silicon",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -39573,6 +39648,7 @@
     "source": "yc",
     "name": "Letter",
     "description": "Websites for agents. Letter enables agents to directly talk to your website.",
+    "oneLiner": "Websites for agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/985a805d4eb99117d692168d6f76176f317eafbd.png",
     "website": "https://letter.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/letter-dev",
@@ -39614,7 +39690,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Christopher Golda",
-    "oneLiner": "Websites for agents",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

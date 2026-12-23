@@ -188,6 +188,7 @@
     "source": "yc",
     "name": "Logiblock",
     "description": "Logiblock makes electronic product development faster for startups and established firms alike.",
+    "oneLiner": "Logiblock engineers electronics and development tools to dramatically…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://logiblock.com",
     "sourceUrl": "https://www.ycombinator.com/companies/logiblock",
@@ -231,7 +232,6 @@
     "id": "yc-logiblock",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Logiblock engineers electronics and development tools to dramatically…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -301,7 +301,9 @@
       "title": "Estimote launches wearables for workplace-level contact tracing",
       "url": "https://techcrunch.com/2020/04/02/estimote-launches-wearables-for-workplace-level-contact-tracing-for-covid-19/",
       "date": "2020-04-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -513,7 +515,10 @@
     "id": "yc-tule",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "help.cropx.com"
   },
   {
     "source": "yc",
@@ -575,6 +580,7 @@
     "source": "yc",
     "name": "Ravti",
     "description": "Ravti makes HVAC easier for the Real Estate world.",
+    "oneLiner": "Software to track, manage, and procure HVAC for commercial real…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/66e0fea4fc9748fe38cfb9eaf723a6a488b0c372.png",
     "website": "http://ravti.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ravti",
@@ -628,13 +634,13 @@
     "id": "yc-ravti",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014,
-    "oneLiner": "Software to track, manage, and procure HVAC for commercial real…"
+    "founded": 2014
   },
   {
     "source": "yc",
     "name": "Bluesmart",
     "description": "Bluesmart is a global travel company that became famous for creating the world's first smart connected luggage.",
+    "oneLiner": "Bluesmart makes smart luggage powered by an app to empower people to…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://bluesmart.com",
     "sourceUrl": "https://www.ycombinator.com/companies/bluesmart",
@@ -678,12 +684,14 @@
     "id": "yc-bluesmart",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Bluesmart makes smart luggage powered by an app to empower people to…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Vanhawks",
     "description": "Our product is the Valour, a connected, carbon fibre, commuter bicycle with built in GPS, blind-spot sensors, integrated front and back lights, and more.",
+    "oneLiner": "We are making the smart carbon fibre commuting bike and platform for…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://vanhawks.com",
     "sourceUrl": "https://www.ycombinator.com/companies/vanhawks",
@@ -739,8 +747,7 @@
     "extra": {},
     "id": "yc-vanhawks",
     "country": "Canada",
-    "alsoIn": [],
-    "oneLiner": "We are making the smart carbon fibre commuting bike and platform for…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -796,6 +803,7 @@
     "source": "yc",
     "name": "Deako",
     "description": "Deako believes that everyone should be able to enjoy the wonderful experiences of smart lighting, regardless of their budget.",
+    "oneLiner": "We make beautiful connected light switches that allow you to control…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.deako.com",
     "sourceUrl": "https://www.ycombinator.com/companies/deako",
@@ -840,7 +848,6 @@
     "id": "yc-deako",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We make beautiful connected light switches that allow you to control…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -848,6 +855,7 @@
     "source": "yc",
     "name": "Carbic",
     "description": "We are a sensor company that aims to accurately capture the behavior of high throughput fluid systems.",
+    "oneLiner": "using ultrasonics + ml to analyze fluid behavior at infrastructure…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/21c3986cf5375618111e8e0dd2fe8e1f0a784f09.png",
     "website": "http://carbic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/carbic",
@@ -905,13 +913,13 @@
     "id": "yc-carbic",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015,
-    "oneLiner": "using ultrasonics + ml to analyze fluid behavior at infrastructure…"
+    "founded": 2015
   },
   {
     "source": "yc",
     "name": "Techmate",
     "description": "A technology concierge for your home. Techmate offers simple, on-demand tech support for small businesses and startups.",
+    "oneLiner": "A technology concierge for your home. We provide on-demand support…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2bc820b7e98988bb1dd51d0e58395430c0d3e94d.png",
     "website": "https://www.techmate.com",
     "sourceUrl": "https://www.ycombinator.com/companies/techmate",
@@ -973,12 +981,13 @@
       "era",
       "startx"
     ],
-    "oneLiner": "A technology concierge for your home. We provide on-demand support…",
     "sameAs": [
       "500-techmate",
       "startx-techmate",
       "era-techmate"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1101,12 +1110,15 @@
       "title": "Validere Raises $43MM to Scale Its All-in-One Commodity Management Platform | Business Wire",
       "url": "https://www.businesswire.com/news/home/20220315005349/en/Validere-Raises-43MM-to-Scale-Its-All-in-One-Commodity-Management-Platform/",
       "date": "2022-03-15"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Cowlar",
     "description": "Cowlar, a fitbit for dairy cows provides data as a service to help dairy producers optimize operations and improve herd health.",
+    "oneLiner": "Fitbit for dairy cows. Farms use cowlar's alerts & recommendations to…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.cowlar.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cowlar",
@@ -1157,7 +1169,6 @@
     "id": "yc-cowlar",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Fitbit for dairy cows. Farms use cowlar's alerts & recommendations to…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1800,7 +1811,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/overview-ai",
-      "twitter": "",
+      "twitter": "https://x.com/overview_ai",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/overview-ai"
     },
@@ -1810,7 +1821,10 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Brad Flora",
-    "openRoles": 13
+    "openRoles": 13,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@overview.ai"
   },
   {
     "source": "yc",
@@ -1856,15 +1870,18 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bottomless",
+      "twitter": "https://x.com/bottomless",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/bottomless"
     },
     "extra": {},
     "id": "yc-bottomless",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@bottomless.com"
   },
   {
     "source": "yc",
@@ -1914,9 +1931,9 @@
     "extra": {},
     "id": "yc-doorport",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Alarm.com",
-    "acquiredSource": "https://www.ycombinator.com/companies/doorport"
+    "acquiredSource": "https://www.ycombinator.com/companies/doorport",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2116,6 +2133,7 @@
     "source": "yc",
     "name": "Seam",
     "description": "API for IoT Devices. Seam lets developers connect and control 3rd-party connected devices like door locks, thermostats, and more.",
+    "oneLiner": "API for IoT Devices",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dbd6b903d554c68c4aa51a62e4ba89b6e7fdd13c.png",
     "website": "https://seam.co",
     "sourceUrl": "https://www.ycombinator.com/companies/seam",
@@ -2174,8 +2192,9 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "API for IoT Devices",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -2289,8 +2308,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/gaiiasoftware",
+      "twitter": "https://x.com/gaiia_software",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2304,7 +2323,10 @@
       "title": "Fast-growing gaiia raises $22.5M more for its internet provider operating system - SiliconANGLE",
       "url": "https://siliconangle.com/2026/12/01/fast-growing-gaiia-raises-22-5m-more-for-its-internet-provider-operating-system/",
       "date": "2026-12-01"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@gaiia.com"
   },
   {
     "source": "yc",
@@ -2430,7 +2452,10 @@
     "id": "yc-greaseboss",
     "country": "Australia",
     "alsoIn": [],
-    "founded": 2020
+    "founded": 2020,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "greaseboss.io"
   },
   {
     "source": "yc",
@@ -2488,6 +2513,7 @@
     "source": "yc",
     "name": "Hubble Network",
     "description": "Bluetooth to Space. Our mission in life is to get a billion devices connected to the network and unlock a new era of human-machine collaboration.",
+    "oneLiner": "Bluetooth to Space",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/aefe4f7726442a9f955d83b27dd66013c7a0b1a5.png",
     "website": "https://hubble.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hubble-network",
@@ -2548,7 +2574,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Diana Hu",
-    "oneLiner": "Bluetooth to Space",
     "latestNews": {
       "title": "Hubble Network Raises $200 Million, Hits Unicorn Status for Space Bluetooth - Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-09-23/startup-hubble-reaches-unicorn-status-for-space-based-bluetooth",
@@ -3390,7 +3415,9 @@
     },
     "id": "jstartup-arum-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -3426,7 +3453,9 @@
     },
     "id": "jstartup-integral-geometry-science-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -3587,7 +3616,9 @@
     },
     "id": "jstartup-commune-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -3666,7 +3697,9 @@
     },
     "id": "jstartup-quando-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -4383,7 +4416,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/pixiedusttech",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4397,7 +4430,9 @@
     ],
     "sameAs": [
       "plugandplay-pixie-dust-technologies-inc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "jstartup",
@@ -4788,8 +4823,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/revcomm",
+      "twitter": "https://x.com/revcomm_inc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4803,6 +4838,207 @@
     ],
     "sameAs": [
       "plugandplay-revcomm"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "revcomm.com"
+  },
+  {
+    "id": "aef-avaron-technologies",
+    "source": "aef",
+    "name": "Avaron Technologies",
+    "description": "Avaron offers AI-powered turnkey product solutions for Smart Building and Smart Mobility applications. Utilizing green technologies and a proprietary Smart Neural Optical Sensing Network, the solutions measure a wide range of parameters with enhanced sensitivity to accomplish effective predictive monitoring of mission-critical components used in elevators, escalators, air-conditioners and fire detection.",
+    "logo": "",
+    "website": "http://www.avarontechs.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/75",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "IoT",
+      "Real Estate"
+    ],
+    "year": 2020,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "H.Y. Tam",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jonathan Chee",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-my-joy-plus-technology",
+    "source": "aef",
+    "name": "My Joy Plus Technology",
+    "description": "“My Joy +” is a smart home system specially designed for the elderly. With different sensors and own developed AI, the system analyzes user's living habit and helps user detect early symptoms of diseases such as dementia, stroke, depression for timely follow-up and treatment.",
+    "logo": "",
+    "website": "http://www.myjoyplus.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/67",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "IoT"
+    ],
+    "year": 2019,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Billy Tang",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Celia Leung",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Vanson Leung",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Aries Lee",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-origami-labs",
+    "source": "aef",
+    "name": "Origami Labs",
+    "description": "Origami Labs was the maker OFLO System, a communication device designed to connect frontline and back office, increasing team’s efficiency and guest experience for all businesses in need. The idea began with Kevin's (our CEO) father. Kevin grew up with his visually-impaired father and watched him use screen-free alternatives to interact with technology. Inspired by the principles of inclusive design, the team experimented with ways to make interacting with phones screen-free.",
+    "logo": "",
+    "website": "http://orii.io",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/7",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "IoT"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2015,
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kevin Johan Wong",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Marcus Leung-Shea",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Emile Chan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "miracleplus-reexen-technology",
+    "source": "miracleplus",
+    "name": "Reexen Technology",
+    "description": "Low-power chips that sense and compute in one place. In Chinese: 九天睿芯.",
+    "logo": "",
+    "website": "https://www.reexen.com",
+    "sourceUrl": "https://www.miracleplus.com/en/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Semiconductors",
+      "IoT"
+    ],
+    "year": "",
+    "program": "MiraclePlus",
+    "programSlugs": [
+      "miracleplus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
   }
 ]

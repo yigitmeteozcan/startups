@@ -44,10 +44,10 @@
     "extra": {},
     "id": "yc-embark",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Apple",
     "acquiredYear": 2013,
-    "acquiredSource": "https://www.ycombinator.com/companies/embark"
+    "acquiredSource": "https://www.ycombinator.com/companies/embark",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -100,6 +100,7 @@
     "source": "yc",
     "name": "Remix",
     "description": "Remix’s mission is to help build more livable cities.",
+    "oneLiner": "We’re building a platform to empower cities to plan the best possible…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d61c2a371b31c9e15555407e966ec3992500d5d0.png",
     "website": "https://www.remix.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/remix",
@@ -170,15 +171,18 @@
       "500"
     ],
     "founded": 2014,
-    "oneLiner": "We’re building a platform to empower cities to plan the best possible…",
     "sameAs": [
       "500-remix"
-    ]
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ridewithvia.com"
   },
   {
     "source": "yc",
     "name": "Vanhawks",
     "description": "Our product is the Valour, a connected, carbon fibre, commuter bicycle with built in GPS, blind-spot sensors, integrated front and back lights, and more.",
+    "oneLiner": "We are making the smart carbon fibre commuting bike and platform for…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://vanhawks.com",
     "sourceUrl": "https://www.ycombinator.com/companies/vanhawks",
@@ -234,13 +238,13 @@
     "extra": {},
     "id": "yc-vanhawks",
     "country": "Canada",
-    "alsoIn": [],
-    "oneLiner": "We are making the smart carbon fibre commuting bike and platform for…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Chariot",
     "description": "We envision cities where every commuter takes Chariot to work and home — regardless of income or location — which is why we prioritize affordability and flexibility as we expand.",
+    "oneLiner": "The world's first private mass transit service providing a commuting…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3bd3a05afc7a1aab41b19b06d5022dcd6fc20afb.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/chariot",
@@ -282,8 +286,7 @@
     "extra": {},
     "id": "yc-chariot",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "The world's first private mass transit service providing a commuting…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -355,6 +358,7 @@
     "source": "yc",
     "name": "MagicBus",
     "description": "We make vanpool simple. Our mission is to take cars off the road by making it safe and easy to vanpool in the post Covid world.",
+    "oneLiner": "We make vanpool simple.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/42c5e78689fec00c14ce2b4bb21977a7d3dbc702.png",
     "website": "http://www.magicbus.io",
     "sourceUrl": "https://www.ycombinator.com/companies/magicbus",
@@ -414,7 +418,6 @@
     "id": "yc-magicbus",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We make vanpool simple.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -819,6 +822,7 @@
     "source": "yc",
     "name": "WheelStreet",
     "description": "Wheelstreet is India's first bike rental platform offering more than 1900 two-wheelers on rent including scooters, commuter bikes, sports bikes, super bikes and premium bikes.",
+    "oneLiner": "WheelStreet is a Motorbike rental marketplace that connects…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b74d32e12dc0532725502f65534cf69abf4a4479.png",
     "website": "https://www.wheelstreet.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/wheelstreet",
@@ -869,7 +873,6 @@
     "id": "yc-wheelstreet",
     "country": "India",
     "alsoIn": [],
-    "oneLiner": "WheelStreet is a Motorbike rental marketplace that connects…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1535,6 +1538,7 @@
     "source": "yc",
     "name": "Fleetzero",
     "description": "Making all ships robots. Fleetzero builds robot ships to deliver cargo for customers.",
+    "oneLiner": "Making all ships robots.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/72afaac30b2857360fd2c20810a8d2c00083b39a.png",
     "website": "https://www.fleetzero.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fleetzero",
@@ -1590,7 +1594,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Making all ships robots.",
     "latestNews": {
       "title": "Fleetzero begins its search for the first giant ship to convert to battery power – TechCrunch",
       "url": "https://techcrunch.com/2022/06/30/fleetzero-begins-its-search-for-the-first-giant-ship-to-convert-to-battery-power/",
@@ -2296,11 +2299,11 @@
     "extra": {},
     "id": "yc-curo",
     "country": "United States",
+    "acquirer": "Inspiration Mobility Group",
+    "acquiredSource": "https://www.ycombinator.com/companies/curo",
     "alsoIn": [],
     "founded": 2023,
     "partner": "Pete Koomen",
-    "acquirer": "Inspiration Mobility Group",
-    "acquiredSource": "https://www.ycombinator.com/companies/curo",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3152,7 +3155,9 @@
     },
     "id": "parallel18-let-sfuel",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "parallel18",
@@ -3649,8 +3654,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/chrgnetwork",
+      "twitter": "https://x.com/chrgnetwork",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3659,7 +3664,9 @@
     },
     "id": "startupwiseguys-chrg-network",
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -3690,7 +3697,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/goramp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3700,7 +3707,10 @@
     },
     "id": "startupwiseguys-goramp",
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "goramp.com"
   },
   {
     "source": "startupwiseguys",
@@ -3738,7 +3748,9 @@
     },
     "id": "startupwiseguys-karrycar",
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -3763,7 +3775,7 @@
       "startupwiseguys"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
@@ -3778,7 +3790,12 @@
     },
     "id": "startupwiseguys-bolt",
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
+    "sameAs": [
+      "startx-bolt"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -3893,5 +3910,336 @@
     "wikidata": "Q20529164",
     "founded": 2013,
     "foundedVia": "Wikidata"
+  },
+  {
+    "id": "aef-autox",
+    "source": "aef",
+    "name": "AutoX",
+    "description": "AutoX is a full-stack L4 autonomous driving company founded in 2016 by Jianxiong Xiao (a.k.a. Professor X), a world renowned A.I. scientist and former Princeton Professor pioneering in computer vision, 3D deep learning, and autonomous driving. We are building the most cutting-edge A.I. engine to create a safe and reliable self-driving driving technology for mass deployment. In 2019, AutoX launched the first Robo-taxi service available to the public in California. In 2018, AutoX has launched the world's first autonomous delivery service in California. Our xUrban system is the first A.I.",
+    "logo": "",
+    "website": "http://www.autox.ai",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/57",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Transportation"
+    ],
+    "year": 2019,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2016,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jianxiong Xiao",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "plugandplay",
+      "zhenfund"
+    ],
+    "sameAs": [
+      "plugandplay-autox",
+      "zhenfund-autox"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "zhenfund-horizon-robotics",
+    "source": "zhenfund",
+    "name": "Horizon Robotics",
+    "description": "Horizon Robotics is a leading provider of Smart Driving solutions for passenger vehicles, empowered by its proprietary software and hardware technologies. The company develops artificial intelligence (AI) chips used in self-driving cars and advanced driver assistance systems (ADAS).",
+    "logo": "",
+    "website": "https://www.horizon.auto/en/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Robotics",
+      "Transportation",
+      "Semiconductors"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-momenta",
+    "source": "zhenfund",
+    "name": "Momenta",
+    "description": "Momenta is a leading autonomous driving technology company that develops intelligent driving technologies, focusing on deep-learning-based software in perception, HD semantic mapping, and data-driven path planning. They aim to reshape the future of mobility.",
+    "logo": "",
+    "website": "https://www.momenta.cn/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Transportation"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-nuro",
+    "source": "zhenfund",
+    "name": "Nuro",
+    "description": "Nuro is an American robotics company that specializes in developing autonomous driving technology. Its mission is to make autonomy accessible to all by building an AI-first self-driving system, the Nuro Driver™, which can be licensed to automakers and mobility providers. The company also develops and operates autonomous delivery vehicles for various commercial services.",
+    "logo": "",
+    "website": "https://www.nuro.ai/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Robotics",
+      "Transportation"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-autox",
+    "source": "zhenfund",
+    "name": "AutoX",
+    "description": "AutoX is a company building hardware and software integrated technology for autonomous vehicles. Its self-driving car technology, AutoX AI driver, can drive different vehicles such as sedans, SUVs, trucks, and electric vehicles. They aim to accelerate the advent of fully driverless cars and have tested self-driving vehicles in busy metropolitan areas.",
+    "logo": "",
+    "website": "https://www.autox.ai/zh/index.html",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Transportation"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jianxiong Xiao",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "aef",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-autox",
+      "aef-autox"
+    ],
+    "foundersFrom": "aef-autox",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "zhenfund-uisee",
+    "source": "zhenfund",
+    "name": "UISEE",
+    "description": "UISEE is a leading Chinese autonomous driving company committed to providing AI driving service for all industries and all scenarios, building AI drivers that empower a new ecology of mobility and logistics.",
+    "logo": "",
+    "website": "https://www.uisee.com/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Transportation"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-ehang",
+    "source": "zhenfund",
+    "name": "EHang",
+    "description": "EHang (Nasdaq: EH) is the world's leading urban air mobility (\"UAM\") technology platform company. Its mission is to enable safe, autonomous, and eco-friendly air mobility accessible to everyone. EHang provides customers in various industries with unmanned aerial vehicle (\"UAV\") systems and solutions: air mobility (including human transportation and logistics), smart city management, and aerial media solutions.",
+    "logo": "",
+    "website": "https://www.ehang.com/cn/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Transportation"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "zhenfund-niu-technologies",
+    "source": "zhenfund",
+    "name": "NIU Technologies",
+    "description": "NIU Technologies is a smart urban mobility brand that designs, develops and sells electric bicycles, motorcycles and kick-scooters. Combining its in-house lithium battery power system with connected technology, NIU offers convenient, environmentally friendly vehicles for everyday travel.",
+    "logo": "",
+    "website": "https://global.niu.com/",
+    "sourceUrl": "https://www.zhenfund.com/en/company",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Transportation"
+    ],
+    "year": "",
+    "program": "ZhenFund",
+    "programSlugs": [
+      "zhenfund"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "China"
+    },
+    "country": "China",
+    "alsoIn": []
   }
 ]

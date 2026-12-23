@@ -59,13 +59,13 @@
     "extra": {},
     "id": "yc-42floors",
     "country": "United States",
+    "acquirer": "Knotel",
+    "acquiredYear": 2018,
+    "acquiredSource": "https://www.ycombinator.com/companies/42floors",
     "alsoIn": [
       "500"
     ],
     "founded": 2011,
-    "acquirer": "Knotel",
-    "acquiredYear": 2018,
-    "acquiredSource": "https://www.ycombinator.com/companies/42floors",
     "sameAs": [
       "500-42-floors"
     ]
@@ -220,6 +220,7 @@
     "source": "yc",
     "name": "Rentobo",
     "description": "The easiest way to find a tenant. Rentobo is a new tool built for landlords, managers, and agents of all sizes to simplify the process of finding and signing a new tenant for your rental property.",
+    "oneLiner": "The easiest way to find a tenant. Rentobo is a tool that makes it…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://rentobo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/rentobo",
@@ -286,8 +287,7 @@
     "extra": {},
     "id": "yc-rentobo",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "The easiest way to find a tenant. Rentobo is a tool that makes it…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -478,6 +478,7 @@
     "source": "yc",
     "name": "Movity",
     "description": "Real estate data visualization. Movity.com surfaces geodata (crime, noise, pricing, etc) to help home buyers make better decisions.",
+    "oneLiner": "Real estate data visualization. Sold to Trulia Dec…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/movity",
@@ -540,10 +541,9 @@
     "extra": {},
     "id": "yc-movity",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Trulia",
     "acquiredSource": "https://www.ycombinator.com/companies/movity",
-    "oneLiner": "Real estate data visualization. Sold to Trulia Dec…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -664,6 +664,7 @@
     "source": "yc",
     "name": "Wattvision",
     "description": "Sensors and software for energy tracking. Wattvision offers a simple idea: Monitor your energy consumption in realtime from the web.",
+    "oneLiner": "Sensors and software for energy tracking. Like 'fitbit' for your…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2a004a5ad1f98a7b8df8b18dc5438fe0e6b22acd.png",
     "website": "http://www.wattvision.com",
     "sourceUrl": "https://www.ycombinator.com/companies/wattvision",
@@ -709,7 +710,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2009,
-    "oneLiner": "Sensors and software for energy tracking. Like 'fitbit' for your…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -822,12 +822,16 @@
     "id": "yc-realcrowd",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "trinityinvestors.com"
   },
   {
     "source": "yc",
     "name": "Snapdocs",
     "description": "digital mortgage closing. We're building digital infrastructure and workflow tools to connect the many parties involved in real estate transactions.",
+    "oneLiner": "digital mortgage closing",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c7da56bebc37ff80b767431aa81d082980d4c1a.png",
     "website": "http://snapdocs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/snapdocs",
@@ -876,7 +880,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2014,
-    "oneLiner": "digital mortgage closing",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -974,6 +977,7 @@
     "source": "yc",
     "name": "Ravti",
     "description": "Ravti makes HVAC easier for the Real Estate world.",
+    "oneLiner": "Software to track, manage, and procure HVAC for commercial real…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/66e0fea4fc9748fe38cfb9eaf723a6a488b0c372.png",
     "website": "http://ravti.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ravti",
@@ -1027,8 +1031,7 @@
     "id": "yc-ravti",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014,
-    "oneLiner": "Software to track, manage, and procure HVAC for commercial real…"
+    "founded": 2014
   },
   {
     "source": "yc",
@@ -1099,7 +1102,9 @@
     "extra": {},
     "id": "yc-cribspot",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1163,11 +1168,11 @@
     "extra": {},
     "id": "yc-open-listings",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2015,
     "acquirer": "Opendoor",
     "acquiredYear": 2018,
-    "acquiredSource": "https://www.ycombinator.com/companies/open-listings"
+    "acquiredSource": "https://www.ycombinator.com/companies/open-listings",
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "source": "yc",
@@ -1217,7 +1222,10 @@
     "id": "yc-buildscience",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@buildscience.com"
   },
   {
     "source": "yc",
@@ -1286,7 +1294,9 @@
       "title": "Constructing a new user experience with VR | Meta for Work",
       "url": "https://forwork.meta.com/us/blog/constructing-a-new-user-experience-with-vr/",
       "date": "2023-09-23"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -1330,7 +1340,10 @@
     "extra": {},
     "id": "yc-quantierra",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@quantierra.com"
   },
   {
     "source": "yc",
@@ -1477,12 +1490,15 @@
       "title": "How an 11-Foot-Tall 3-D Printer Is Helping to Create a Community - The New York Times",
       "url": "https://www.nytimes.com/2021/09/28/business/3D-printing-homes.html",
       "date": "2021-09-28"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Vernox",
     "description": "Production planning software for construction teams. vernox is a streamlined production planning system for construction projects",
+    "oneLiner": "Production planning software for construction teams. Like Asana or…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.vernox.io",
     "sourceUrl": "https://www.ycombinator.com/companies/vernox",
@@ -1523,8 +1539,7 @@
     "extra": {},
     "id": "yc-vernox",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Production planning software for construction teams. Like Asana or…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1587,12 +1602,15 @@
     "id": "yc-tenant-turner",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Start Closing",
     "description": "Start Closing is the best project and customer tracking tool for the restoration roofing industry.",
+    "oneLiner": "Start Closing is changing the way homeowners and contractors interact…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.startclosing.com",
     "sourceUrl": "https://www.ycombinator.com/companies/start-closing",
@@ -1636,7 +1654,6 @@
     "id": "yc-start-closing",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Start Closing is changing the way homeowners and contractors interact…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1644,6 +1661,7 @@
     "source": "yc",
     "name": "Monthli",
     "description": "Monthli is the first marketplace for homeowner associations. Monthli is a SaaS platform which powers Homeowner Associations to more easily run their business operations.",
+    "oneLiner": "Monthli is the first marketplace for homeowner associations. We…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.monthli.com",
     "sourceUrl": "https://www.ycombinator.com/companies/monthli",
@@ -1698,7 +1716,6 @@
     "id": "yc-monthli",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Monthli is the first marketplace for homeowner associations. We…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1774,6 +1791,7 @@
     "source": "yc",
     "name": "SmartSite",
     "description": "SmartSite makes active mitigation of health and safety risks automatic, and helps companies comply with regulation.",
+    "oneLiner": "Smartsite is a hardware device to protect workers from health risks…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.smartsitesafety.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/smartsite",
@@ -1815,8 +1833,7 @@
     "extra": {},
     "id": "yc-smartsite",
     "country": "United Kingdom",
-    "alsoIn": [],
-    "oneLiner": "Smartsite is a hardware device to protect workers from health risks…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1875,12 +1892,16 @@
     "id": "yc-bulldozair",
     "country": "France",
     "alsoIn": [],
-    "founded": 2012
+    "founded": 2012,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "mezzoteam.fr"
   },
   {
     "source": "yc",
     "name": "Innov8",
     "description": "We provide Premium workspaces (Managed Private Offices and Coworking Spaces).",
+    "oneLiner": "We provide co-working offices to startups, freelancers and SMEs in…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/70e85c5b6755f0cbabfe164e07441fcafcfab9de.png",
     "website": "http://www.innov8.work",
     "sourceUrl": "https://www.ycombinator.com/companies/innov8",
@@ -1936,7 +1957,6 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "We provide co-working offices to startups, freelancers and SMEs in…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@innov8.work"
@@ -1945,6 +1965,7 @@
     "source": "yc",
     "name": "Starcity",
     "description": "Starcity was one of the largest co-living brands.",
+    "oneLiner": "Starcity was one of the largest co-living brands. Exit to Common in…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/573d2b808f8f09ef46ab8547f94821c886a32647.png",
     "website": "https://starcity.com",
     "sourceUrl": "https://www.ycombinator.com/companies/starcity",
@@ -2015,8 +2036,7 @@
     "id": "yc-starcity",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2016,
-    "oneLiner": "Starcity was one of the largest co-living brands. Exit to Common in…"
+    "founded": 2016
   },
   {
     "source": "yc",
@@ -2805,7 +2825,10 @@
     "id": "yc-naborly",
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2016
+    "founded": 2016,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "singlekey.com"
   },
   {
     "source": "yc",
@@ -2924,6 +2947,7 @@
     "source": "yc",
     "name": "ZiffyHomes",
     "description": "ZiffyHomes is a living solace for young professionals with beautiful living spaces, vibrant community, excellent services and full time support to all our customers.",
+    "oneLiner": "ZiffyHomes is managed corporate housing for white collar employees in…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7dd61e2b44bb90e6f9b4169365ff16e3a68009d4.png",
     "website": "https://www.ziffyhomes.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/ziffyhomes",
@@ -2977,7 +3001,6 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2016,
-    "oneLiner": "ZiffyHomes is managed corporate housing for white collar employees in…",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -3043,7 +3066,9 @@
       "title": "Culdesac | Culdesac - Announcing our $30M Series A",
       "url": "https://culdesac.com/blog/post/announcing-our-30m-series-a",
       "date": "2022-01-20"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -3178,6 +3203,7 @@
     "source": "yc",
     "name": "Hutsy",
     "description": "Home Buying on Autopilot. Hutsy is a new way to buy a home for the modern home buyer.",
+    "oneLiner": "Home Buying on Autopilot",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d5f984daf01843ad24f9bdb200e128b031fe3cb.png",
     "website": "http://www.hutsy.co",
     "sourceUrl": "https://www.ycombinator.com/companies/hutsy",
@@ -3226,7 +3252,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
-    "oneLiner": "Home Buying on Autopilot"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@hutsy.co"
   },
   {
     "source": "yc",
@@ -3276,9 +3304,9 @@
     "extra": {},
     "id": "yc-doorport",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Alarm.com",
-    "acquiredSource": "https://www.ycombinator.com/companies/doorport"
+    "acquiredSource": "https://www.ycombinator.com/companies/doorport",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -4515,6 +4543,7 @@
     "source": "yc",
     "name": "Hent",
     "description": "Hent is helping land lot developers to better manage their sales receivables and streamline their processes by securing access to capital and connecting all the stakeholders involved.",
+    "oneLiner": "Hent is helping land lot developers to better manage their sales…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/92008358c093464b00e54b3939faf8232ef1dabe.png",
     "website": "http://www.hent.com.br",
     "sourceUrl": "https://www.ycombinator.com/companies/hent",
@@ -4568,7 +4597,6 @@
     "country": "Brazil",
     "alsoIn": [],
     "founded": 2019,
-    "oneLiner": "Hent is helping land lot developers to better manage their sales…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5173,7 +5201,10 @@
       "title": "Somos Internet Raises $40M Series B To Expand To Mexico City",
       "url": "https://www.upstartsmedia.com/p/somos-internet-raises-40-million",
       "date": "2026-03-31"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "somosinternet.com"
   },
   {
     "source": "yc",
@@ -5780,6 +5811,7 @@
     "source": "yc",
     "name": "TigerEye",
     "description": "AI for Construction. TigerEye eliminates bullsh*t so construction professionals can focus",
+    "oneLiner": "AI for Construction",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cb773861a8ee7d9c8f9ea1ad72eeeb3cc4a2283e.png",
     "website": "http://tigereye.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/tigereye",
@@ -5832,7 +5864,6 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Garry Tan",
-    "oneLiner": "AI for Construction",
     "latestNews": {
       "title": "TigerEye releases open-source DuckDB.dart to simplify data-intensive application development - SiliconANGLE",
       "url": "https://siliconangle.com/2024/08/15/tigereye-releases-open-source-duckdb-dart-simplify-data-intensive-application-development/",
@@ -6506,6 +6537,7 @@
     "source": "yc",
     "name": "Trusty",
     "description": "Limitless Real Estate. Trusty is an agent-to-agent matchmaking network that searches every home, regardless of whether it's on the market.",
+    "oneLiner": "Limitless Real Estate",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a59458e8f506838724f8360325fccbc3925e3cff.png",
     "website": "https://trustyhomes.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/trusty",
@@ -6561,7 +6593,6 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Aaron Epstein",
-    "oneLiner": "Limitless Real Estate",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6815,7 +6846,9 @@
       "title": "Albiware Closes $2.5M Seed Round, Led by Takeoff Capital - C & R",
       "url": "https://candrmagazine.com/albiware-closes-2-5m-seed-round-led-by-takeoff-capital/",
       "date": "2022-08-25"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -7438,12 +7471,15 @@
       "title": "Exclusive: Nubank Alum Raises $14M For Colombia’s Palomma To Tackle Rent Payments, Landlord Financing",
       "url": "https://news.crunchbase.com/fintech/nubank-alum-colombia-startup-palomma-ai-rental-services/",
       "date": "2026-11-11"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Cobblestone",
     "description": "We're building software to help institutional landlords reduce delinquency starting with fraud reduction.",
+    "oneLiner": "Delinquency reduction and automation software for institutional…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6cf240361cd25bc54d8ed95f6708c9750de6531f.png",
     "website": "https://getcobblestone.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cobblestone",
@@ -7499,7 +7535,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
-    "oneLiner": "Delinquency reduction and automation software for institutional…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -7902,6 +7937,7 @@
     "source": "yc",
     "name": "Foundation",
     "description": "Shopify for Homebuilders. Foundation is the buyer experience platform for homebuilders.",
+    "oneLiner": "Shopify for Homebuilders",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9dd20033ab143f980f73115add9045604e7e9b6b.png",
     "website": "https://buildwithfoundation.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/foundation-2",
@@ -7958,7 +7994,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Garry Tan",
-    "oneLiner": "Shopify for Homebuilders",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -8039,6 +8074,7 @@
     "source": "yc",
     "name": "Goldbridge",
     "description": "Ramp for Real Estate. Goldbridge is building the financial operating system for the largest asset class in the world – real estate.",
+    "oneLiner": "Ramp for Real Estate",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d6bc2a399aaabb43bac34995b9a37125e0e1426.png",
     "website": "https://www.goldbridgebanking.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/goldbridge",
@@ -8101,7 +8137,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "David Lieb",
-    "oneLiner": "Ramp for Real Estate",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "trygoldbridge.com"
@@ -8239,6 +8274,7 @@
     "source": "yc",
     "name": "InspectMind AI",
     "description": "We find the gaps, savings and change orders that would otherwise show up in the field.",
+    "oneLiner": "AI that catches costly errors in construction plans before they're…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/380201f9cadb6a3d51cb0328080b2378d425269f.png",
     "website": "https://www.inspectmind.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/inspectmind-ai",
@@ -8285,7 +8321,6 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Pete Koomen",
-    "oneLiner": "AI that catches costly errors in construction plans before they're…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -8731,6 +8766,7 @@
     "source": "yc",
     "name": "ArchiLabs",
     "description": "AI Data Center Design. ArchiLabs is building the data center project OS.",
+    "oneLiner": "AI Data Center Design",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fb2a3cdbbb6f4b0b97cc737484c96197f2cb06a5.png",
     "website": "https://archilabs.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/archilabs",
@@ -8785,7 +8821,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
-    "oneLiner": "AI Data Center Design",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -9158,6 +9193,7 @@
     "source": "yc",
     "name": "Spotlight Realty",
     "description": "We are a full-service sell-side residential brokerage that lists and markets your properties.",
+    "oneLiner": "AI powered brokerage reducing residential rental commissions in NYC…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/677917fd980b1f33bfa85125a5b4023b60d9fa41.png",
     "website": "https://www.spotlight.realty",
     "sourceUrl": "https://www.ycombinator.com/companies/spotlight-realty",
@@ -9217,7 +9253,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jared Friedman",
-    "oneLiner": "AI powered brokerage reducing residential rental commissions in NYC…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9747,6 +9782,7 @@
     "source": "yc",
     "name": "Rudus",
     "description": "AI Takeoffs for Concrete. Rudus is an AI-powered takeoff and estimation platform enabling concrete contractors to win 3x more projects yearly.",
+    "oneLiner": "AI Takeoffs for Concrete",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/407f4a93871730524968180bcf20dd23fc9ce7b2.png",
     "website": "http://rudus.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/rudus",
@@ -9802,7 +9838,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "David Lieb",
-    "oneLiner": "AI Takeoffs for Concrete",
     "openRoles": 4,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -10134,6 +10169,7 @@
     "source": "yc",
     "name": "Vestris",
     "description": "The FICO score for homes. Vestris gives every property a risk assessment, like a credit score for homes, so lenders know what they're lending against and homeowners know where their property stands.",
+    "oneLiner": "The FICO score for homes",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e17d90c0a32a27bdb75bac6bb8a2ca4e0ad1646d.png",
     "website": "https://vestris.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/vestris",
@@ -10189,7 +10225,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
-    "oneLiner": "The FICO score for homes",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@vestris.ai"
@@ -10511,7 +10546,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-sesa",
     "source": "yc",
     "name": "SESA",
     "description": "AI requirements management for construction",
@@ -10580,12 +10614,15 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-sesa",
     "firstSeen": "2026-12-23",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
-    "newSince": "2026-12-23"
+    "newSince": "2026-12-23",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "yc-bidflow",

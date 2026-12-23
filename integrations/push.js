@@ -57,6 +57,9 @@ const SOURCE_LABELS = {
   startupchile: "Start-Up Chile",
   villageglobal: "Village Global",
   foundersfactory: "Founders Factory",
+  aef: "Alibaba Entrepreneurs Fund (HK)",
+  zhenfund: "ZhenFund",
+  miracleplus: "MiraclePlus",
   eic: "EIC Accelerator (EU)",
 };
 const STATUS = { active: "Active", inactive: "Inactive", acquired: "Acquired", public: "Public" };

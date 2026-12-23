@@ -2783,7 +2783,10 @@
     },
     "id": "techstars-playpower-labs",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@playpowerlabs.com"
   },
   {
     "source": "techstars",
@@ -2820,7 +2823,9 @@
     },
     "id": "techstars-checkio",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -2855,7 +2860,9 @@
     },
     "id": "techstars-sqord",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -3001,7 +3008,9 @@
     },
     "id": "techstars-talio-labs",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -3075,6 +3084,8 @@
     "id": "techstars-qunb",
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2013-02-01",
@@ -3173,7 +3184,10 @@
     },
     "id": "techstars-inside-social",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "sproutsocial.com"
   },
   {
     "source": "techstars",
@@ -3294,7 +3308,9 @@
     },
     "id": "techstars-pathful",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -3333,7 +3349,9 @@
     },
     "id": "techstars-klooff",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -4383,7 +4401,9 @@
     },
     "id": "techstars-panopen",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -5309,6 +5329,7 @@
     "source": "yc",
     "name": "StyleUP",
     "description": "StyleUp brings effortless joy to getting dressed with daily, weather-appropriate advice tailored to suit your life and style.",
+    "oneLiner": "StyleUp brings effortless joy to getting dressed with daily,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0b9e6ef382c45610608bd2bdb72d905cd6a41486.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/styleup",
@@ -5360,8 +5381,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
-    "partner": "Jared Friedman",
-    "oneLiner": "StyleUp brings effortless joy to getting dressed with daily,…"
+    "partner": "Jared Friedman"
   },
   {
     "source": "yc",
@@ -5428,6 +5448,7 @@
     "source": "yc",
     "name": "Screenhero",
     "description": "Screenhero lets you screen share any application with anyone, no matter where they are.",
+    "oneLiner": "Collaborative Screen Sharing — you each get your own mouse, and…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://screenhero.com",
     "sourceUrl": "https://www.ycombinator.com/companies/screenhero",
@@ -5498,7 +5519,6 @@
     "country": "United States",
     "acquirer": "Slack",
     "alsoIn": [],
-    "oneLiner": "Collaborative Screen Sharing — you each get your own mouse, and…",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "slack.com"
@@ -5738,6 +5758,7 @@
     "source": "yc",
     "name": "PayTango",
     "description": "Simple invoicing. PayTango is simple, modern invoicing.",
+    "oneLiner": "Simple invoicing",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/paytango",
@@ -5779,13 +5800,13 @@
     "extra": {},
     "id": "yc-paytango",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Simple invoicing"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "VaycayHero",
     "description": "VaycayHero takes the hassle out of booking vacation rentals.",
+    "oneLiner": "VaycayHero is a marketplace of professionally managed vacation…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a3ed8ebe374e674c6e6ada00d5e688a2f0309455.png",
     "website": "https://www.vaycayhero.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/vaycayhero",
@@ -5837,7 +5858,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2011,
-    "oneLiner": "VaycayHero is a marketplace of professionally managed vacation…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5845,6 +5865,7 @@
     "source": "yc",
     "name": "BuildZoom",
     "description": "BuildZoom is a better way to remodel.",
+    "oneLiner": "BuildZoom is a better way to remodel. We connect homeowners to the…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fa4cae75b1ea33cb97e24469d7bae5435b230e2f.png",
     "website": "https://www.buildzoom.com",
     "sourceUrl": "https://www.ycombinator.com/companies/buildzoom",
@@ -5896,8 +5917,7 @@
     "id": "yc-buildzoom",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013,
-    "oneLiner": "BuildZoom is a better way to remodel. We connect homeowners to the…"
+    "founded": 2013
   },
   {
     "source": "yc",
@@ -6076,6 +6096,8 @@
       "url": "https://techcrunch.com/2024/06/04/fivetran-launches-a-managed-data-lake-service/",
       "date": "2024-06-04"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q109827378"
   },
   {
@@ -6281,7 +6303,9 @@
     "extra": {},
     "id": "yc-cheetah",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -6320,15 +6344,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/medisas",
+      "twitter": "https://x.com/medisashq",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/medisas"
     },
     "extra": {},
     "id": "yc-medisas",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -6483,6 +6509,8 @@
       "url": "https://techcrunch.com/2023/02/13/influxdata-lands-51m-to-grow-its-time-series-database-offerings",
       "date": "2023-02-13"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q110705768"
   },
   {
@@ -6594,7 +6622,9 @@
     "extra": {},
     "id": "yc-lollipuff",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -6718,15 +6748,16 @@
     "extra": {},
     "id": "yc-meldium",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2012,
     "acquirer": "LogMeIn",
-    "acquiredSource": "https://www.ycombinator.com/companies/meldium"
+    "acquiredSource": "https://www.ycombinator.com/companies/meldium",
+    "alsoIn": [],
+    "founded": 2012
   },
   {
     "source": "yc",
     "name": "BeatDeck",
     "description": "Music, Metrics... Meritocracy. Beatdeck is a big data music analytics platform.",
+    "oneLiner": "Music, Metrics... Meritocracy. (Upload Music, Connect your Social…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://beatdeck.com",
     "sourceUrl": "https://www.ycombinator.com/companies/beatdeck",
@@ -6770,7 +6801,6 @@
     "id": "yc-beatdeck",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Music, Metrics... Meritocracy. (Upload Music, Connect your Social…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6941,7 +6971,9 @@
       "title": "Heap raises $110M to automate analytics for digital experiences | VentureBeat",
       "url": "https://venturebeat.com/2021/12/07/heap-raises-110-to-automate-analytics-for-digital-experiences/",
       "date": "2021-12-07"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -7033,7 +7065,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/simplyinsured",
       "twitter": "https://x.com/simplyinsured",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/simplyinsured",
@@ -7044,12 +7076,15 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
-    "openRoles": 4
+    "openRoles": 4,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "FlightCar",
     "description": "FlightCar is the Airbnb of Car Rentals at Airports. We make it convenient and enjoyable for anyone to experience traveling in an original way at a great value.",
+    "oneLiner": "FlightCar is the Airbnb of Car Rentals at Airports. We allow people…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/flightcar",
@@ -7100,13 +7135,13 @@
     "extra": {},
     "id": "yc-flightcar",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "FlightCar is the Airbnb of Car Rentals at Airports. We allow people…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "CrowdMed",
     "description": "CrowdMed is an innovative healthcare startup harnessing the wisdom of crowds to help solve complicated medical cases more quickly and efficiently.",
+    "oneLiner": "CrowdMed harnesses the wisdom of crowds to solve difficult medical…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c17deab73292015be62a5d49331aa6dd3156d844.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/crowdmed",
@@ -7151,8 +7186,7 @@
     "id": "yc-crowdmed",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012,
-    "oneLiner": "CrowdMed harnesses the wisdom of crowds to solve difficult medical…"
+    "founded": 2012
   },
   {
     "source": "yc",
@@ -7227,6 +7261,7 @@
     "source": "yc",
     "name": "Coin",
     "description": "Coin 2.0 smart payment device",
+    "oneLiner": "A mobile wallet that allows you to pay everywhere credit cards are…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/coin",
@@ -7278,13 +7313,13 @@
     "extra": {},
     "id": "yc-coin",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "A mobile wallet that allows you to pay everywhere credit cards are…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Wevorce",
     "description": "Wevorce is fixing divorce by ensuring kids come first, costs stay affordable, and the transition is appropriately paced, so that couples can focus on parenting, not fighting.",
+    "oneLiner": "Changing divorce for good by making it a way less horrible experience…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://wevorce.com",
     "sourceUrl": "https://www.ycombinator.com/companies/wevorce",
@@ -7332,7 +7367,6 @@
     "alsoIn": [
       "500"
     ],
-    "oneLiner": "Changing divorce for good by making it a way less horrible experience…",
     "sameAs": [
       "500-wevorce"
     ]
@@ -7401,7 +7435,9 @@
     "id": "yc-kalibrr",
     "country": "Philippines",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -7464,6 +7500,9 @@
       "url": "https://www.marketwatch.com/story/trinet-to-expand-hr-cloud-software-business-by-acquiring-zenefits-11640296211",
       "date": "2022-12-20"
     },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "trinet.com",
     "wikidata": "Q20155991",
     "founded": 2013,
     "foundedVia": "Wikidata"
@@ -7550,6 +7589,7 @@
     "source": "yc",
     "name": "Logiblock",
     "description": "Logiblock makes electronic product development faster for startups and established firms alike.",
+    "oneLiner": "Logiblock engineers electronics and development tools to dramatically…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://logiblock.com",
     "sourceUrl": "https://www.ycombinator.com/companies/logiblock",
@@ -7593,7 +7633,6 @@
     "id": "yc-logiblock",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Logiblock engineers electronics and development tools to dramatically…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -7705,12 +7744,16 @@
     "extra": {},
     "id": "yc-teespring",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "amazecommerce.com"
   },
   {
     "source": "yc",
     "name": "Airware",
     "description": "Airware offers commercial drone solutions, enabling enterprises to take full advantage of aerial data for any business application.",
+    "oneLiner": "Airware provides end-to-end solutions that enable enterprises to…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://airware.com",
     "sourceUrl": "https://www.ycombinator.com/companies/airware",
@@ -7765,7 +7808,6 @@
     "id": "yc-airware",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Airware provides end-to-end solutions that enable enterprises to…",
     "wikidata": "Q16970586",
     "founded": 2010,
     "foundedVia": "Wikidata"
@@ -7884,6 +7926,7 @@
     "source": "yc",
     "name": "Watsi",
     "description": "We’re building technology to finance universal healthcare by crowdfunding surgeries and providing coverage for primary care.",
+    "oneLiner": "Watsi is the first global crowdfunding platform for medical…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/032dd510315da8e9725ccf64425c7a8d798fd100.png",
     "website": "https://watsi.org",
     "sourceUrl": "https://www.ycombinator.com/companies/watsi",
@@ -7937,13 +7980,13 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2011,
-    "oneLiner": "Watsi is the first global crowdfunding platform for medical…",
     "wikidata": "Q7974772"
   },
   {
     "source": "yc",
     "name": "7cups",
     "description": "7 Cups of Tea is an on-demand emotional health and well-being service.",
+    "oneLiner": "7 Cups is an emotional support service that matches up people that…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://7cups.com",
     "sourceUrl": "https://www.ycombinator.com/companies/7cups",
@@ -7986,7 +8029,6 @@
     "id": "yc-7cups",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "7 Cups is an emotional support service that matches up people that…",
     "wikidata": "Q22041498",
     "founded": 2013,
     "foundedVia": "Wikidata"
@@ -8037,10 +8079,12 @@
     "extra": {},
     "id": "yc-urx",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Pinterest",
     "acquiredYear": 2016,
-    "acquiredSource": "https://www.ycombinator.com/companies/urx"
+    "acquiredSource": "https://www.ycombinator.com/companies/urx",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -8170,6 +8214,7 @@
     "source": "yc",
     "name": "Apptimize",
     "description": "Apptimize enables organizations to enhance their native iOS and Android apps to create amazing user experiences, improving acquisition, engagement, and retention.",
+    "oneLiner": "Apptimize lets mobile teams innovate faster to create an amazing user…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/119667c7c238a5fe3c85b285cc57d325cf5f7957.png",
     "website": "http://apptimize.com",
     "sourceUrl": "https://www.ycombinator.com/companies/apptimize",
@@ -8215,10 +8260,12 @@
       "startx"
     ],
     "founded": 2013,
-    "oneLiner": "Apptimize lets mobile teams innovate faster to create an amazing user…",
     "sameAs": [
       "startx-apptimize"
-    ]
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "airship.com"
   },
   {
     "source": "yc",
@@ -8267,6 +8314,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q63165412"
   },
   {
@@ -8333,11 +8382,11 @@
     "extra": {},
     "id": "yc-standard-treasury",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2013,
     "acquirer": "Silicon Valley Bank",
     "acquiredYear": 2015,
-    "acquiredSource": "https://www.ycombinator.com/companies/standard-treasury"
+    "acquiredSource": "https://www.ycombinator.com/companies/standard-treasury",
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "source": "yc",
@@ -8462,7 +8511,9 @@
     "extra": {},
     "id": "yc-stackmachine",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -8522,6 +8573,7 @@
     "source": "yc",
     "name": "Buttercoin",
     "description": "Bitcoin Marketplace. Buttercoin is an open source, high-volume digital trading engine used to arrange trades in an order book.",
+    "oneLiner": "Bitcoin Marketplace",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://buttercoin.com",
     "sourceUrl": "https://www.ycombinator.com/companies/buttercoin",
@@ -8563,8 +8615,7 @@
     "extra": {},
     "id": "yc-buttercoin",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Bitcoin Marketplace"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -8612,14 +8663,17 @@
     "extra": {},
     "id": "yc-coreos",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "Red Hat",
     "acquiredSource": "https://www.ycombinator.com/companies/coreos",
+    "alsoIn": [],
     "latestNews": {
       "title": "Red Hat acquires CoreOS for $250 million to double down on Kubernetes | VentureBeat",
       "url": "https://venturebeat.com/business/red-hat-acquires-coreos-for-250-million-to-double-down-on-kubernetes/",
       "date": "2018-01-30"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "redhat.com"
   },
   {
     "source": "yc",
@@ -8674,7 +8728,9 @@
     "extra": {},
     "id": "yc-crowdery",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -8719,7 +8775,9 @@
     "extra": {},
     "id": "yc-gocomm",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -8843,6 +8901,8 @@
       "url": "https://www.businesswire.com/news/home/20261118748771/en/EasyPost-the-Leading-Shipping-AI-and-API-Platform-for-Modern-Commerce-to-Go-Public-on-Nasdaq-Through-Business-Combination-with-American-Drive-Acquisition-Company",
       "date": "2026-11-18"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q115360214",
     "founded": 2012,
     "foundedVia": "Wikidata"
@@ -8893,7 +8953,10 @@
     "id": "yc-simplelegal",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "onit.com"
   },
   {
     "source": "yc",
@@ -8961,12 +9024,15 @@
       "title": "Estimote launches wearables for workplace-level contact tracing",
       "url": "https://techcrunch.com/2020/04/02/estimote-launches-wearables-for-workplace-level-contact-tracing-for-covid-19/",
       "date": "2020-04-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Floobits",
     "description": "Floobits lets you use native text editors to collaborate on code in real-time.",
+    "oneLiner": "Real-time collaborative editing in the browser with support for…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/floobits",
@@ -9007,8 +9073,7 @@
     "extra": {},
     "id": "yc-floobits",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Real-time collaborative editing in the browser with support for…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -9227,7 +9292,9 @@
     "extra": {},
     "id": "yc-cratejoy",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -9338,12 +9405,16 @@
       "title": "Thomson Reuters buys Casetext, an AI legal tech startup, for $650M in cash | TechCrunch",
       "url": "https://techcrunch.com/2023/06/26/thomson-reuters-buys-casetext-an-ai-legal-tech-startup-for-650m-in-cash/",
       "date": "2023-06-26"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "thomsonreuters.com"
   },
   {
     "source": "yc",
     "name": "Layer By Layer",
     "description": "Acquired by MakerBot in February 2014. Layer By Layer is an online marketplace for the buying, selling, and sharing of printable 3D designs.",
+    "oneLiner": "Acquired by MakerBot in February 2014. A marketplace for 3D…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://layerbylayer.com",
     "sourceUrl": "https://www.ycombinator.com/companies/layer-by-layer",
@@ -9405,11 +9476,10 @@
     "extra": {},
     "id": "yc-layer-by-layer",
     "country": "United States",
-    "alsoIn": [],
     "acquirer": "MakerBot",
     "acquiredYear": 2014,
     "acquiredSource": "https://www.ycombinator.com/companies/layer-by-layer",
-    "oneLiner": "Acquired by MakerBot in February 2014. A marketplace for 3D…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -9607,6 +9677,8 @@
     "country": "Germany",
     "alsoIn": [],
     "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2018-01-01",
@@ -9717,6 +9789,7 @@
     "source": "yc",
     "name": "One Month",
     "description": "One Month is an accelerated learning platform.",
+    "oneLiner": "One Month's affordable online bootcamps teach people how to code in…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cb795f4d206814372388c1af8f7e40384ccb424f.png",
     "website": "http://onemonth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/one-month",
@@ -9772,7 +9845,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
-    "oneLiner": "One Month's affordable online bootcamps teach people how to code in…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -9825,7 +9899,9 @@
       "title": "Panorama raises $60M in General Atlantic-led Series C to help schools better understand students – TechCrunch",
       "url": "https://techcrunch.com/2021/09/02/panorama-raises-60m-in-general_atlantic-led-series-c/",
       "date": "2021-09-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -9877,6 +9953,7 @@
     "source": "yc",
     "name": "Lob",
     "description": "Lob provides the building blocks for developers to automate the offline world.",
+    "oneLiner": "Lob is the only automation platform that transforms direct mail into…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/400c96e59ec9e937535827fdd7b324a248dec955.png",
     "website": "http://lob.com",
     "sourceUrl": "https://www.ycombinator.com/companies/lob",
@@ -9920,7 +9997,8 @@
     "id": "yc-lob",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Lob is the only automation platform that transforms direct mail into…"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -9975,7 +10053,9 @@
     "extra": {},
     "id": "yc-amulyte",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -10032,12 +10112,16 @@
     "id": "yc-realcrowd",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "trinityinvestors.com"
   },
   {
     "source": "yc",
     "name": "Reebee",
     "description": "Flyer app. Reebee is the best way to browse and distribute flyers.",
+    "oneLiner": "Flyer app.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://reebee.com",
     "sourceUrl": "https://www.ycombinator.com/companies/reebee",
@@ -10089,7 +10173,9 @@
     "id": "yc-reebee",
     "country": "Canada",
     "alsoIn": [],
-    "oneLiner": "Flyer app."
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "flipp.com"
   },
   {
     "source": "yc",
@@ -10162,7 +10248,9 @@
       "title": "Mastercard Expands Support of LatAm Real-Time Payments with Acquisition of Arcus",
       "url": "https://investor.mastercard.com/investor-news/investor-news-details/2021/Mastercard-Expands-Support-of-Latin-America-Real-Time-Payments-with-Acquisition-of-Arcus/default.aspx",
       "date": "2021-12-03"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -10285,12 +10373,15 @@
     "extra": {},
     "id": "yc-bop-fm",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Butter Systems",
     "description": "Butter Systems lets customers at restaurants order food/drink on demand at the table, using a dedicated tablet or their own mobile device.",
+    "oneLiner": "Replacing the paper restaurant menu with an interactive experience at…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/butter-systems",
@@ -10340,8 +10431,7 @@
     "extra": {},
     "id": "yc-butter-systems",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Replacing the paper restaurant menu with an interactive experience at…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -10400,11 +10490,14 @@
     "extra": {},
     "id": "yc-statuspage",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2012,
     "acquirer": "Atlassian",
     "acquiredYear": 2016,
-    "acquiredSource": "https://www.ycombinator.com/companies/statuspage"
+    "acquiredSource": "https://www.ycombinator.com/companies/statuspage",
+    "alsoIn": [],
+    "founded": 2012,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "atlassian.com"
   },
   {
     "source": "yc",
@@ -10602,14 +10695,17 @@
     "extra": {},
     "id": "yc-datarank",
     "country": "United States",
+    "acquirer": "Simply Measured",
+    "acquiredSource": "https://www.ycombinator.com/companies/datarank",
     "alsoIn": [
       "500"
     ],
-    "acquirer": "Simply Measured",
-    "acquiredSource": "https://www.ycombinator.com/companies/datarank",
     "sameAs": [
       "500-ttagg"
     ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "sproutsocial.com",
     "wikidata": "Q16989160",
     "founded": 2011,
     "foundedVia": "Wikidata"
@@ -10618,6 +10714,7 @@
     "source": "yc",
     "name": "Kivo",
     "description": "Git for Documents. Kivo is a plugin that makes it incredibly easy to edit a document with other people.",
+    "oneLiner": "Git for Documents",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://kivo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/kivo",
@@ -10675,8 +10772,7 @@
     "extra": {},
     "id": "yc-kivo",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Git for Documents"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -10748,6 +10844,7 @@
     "source": "yc",
     "name": "Weilos",
     "description": "Weight loss coaching. Weilos is a safe community for people to share their fitness updates to inspire others and receive support.",
+    "oneLiner": "Weight loss coaching.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://weilos.com",
     "sourceUrl": "https://www.ycombinator.com/companies/weilos",
@@ -10791,7 +10888,9 @@
     "id": "yc-weilos",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Weight loss coaching."
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "weightwatchers.com"
   },
   {
     "source": "yc",
@@ -10950,12 +11049,15 @@
     "extra": {},
     "id": "yc-echo-locker",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Posthaven",
     "description": "Blog site. Posthaven is a importer for your Posterous blogs.",
+    "oneLiner": "Blog site.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dadfd893cb8a2bb5204d99ca26213f9c31bc5378.png",
     "website": "http://posthaven.com",
     "sourceUrl": "https://www.ycombinator.com/companies/posthaven",
@@ -11000,7 +11102,6 @@
     "firstSeen": "2026-12-04",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Blog site.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -11761,7 +11862,10 @@
     },
     "id": "500-dsco",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "rithum.com"
   },
   {
     "source": "500",
@@ -13323,6 +13427,8 @@
       "plugandplay-whill",
       "jstartup-whill-inc"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q109594863",
     "founded": 2012,
     "foundedVia": "Wikidata"
@@ -13552,7 +13658,9 @@
     },
     "id": "500-little-eye",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -13599,7 +13707,9 @@
     },
     "id": "500-milk-and-honey",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -13698,7 +13808,9 @@
     },
     "id": "500-sunrise-atelier",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -13746,6 +13858,9 @@
     "id": "500-iconfinder",
     "country": "Denmark",
     "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "magnific.com",
     "rounds": [
       {
         "date": "2012-06-01",
@@ -13811,7 +13926,10 @@
     },
     "id": "500-vlta",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "joltcharge.com"
   },
   {
     "source": "500",
@@ -13876,7 +13994,7 @@
     "description": "Provider of software platform designed to create e-commerce Websites. The company's software platform provides local support to its merchants and their changing needs at every stage, enabling merchants to succeed in their online business.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/017c6531-a0a4-4b90-a3b6-81832b6c42e1.png",
     "website": "https://shopgo.me",
-    "location": "British Virgin Islands",
+    "location": "Jordan",
     "region": "Africa",
     "subregion": "",
     "tags": [
@@ -13909,7 +14027,7 @@
       "country": "British Virgin Islands"
     },
     "id": "500-shopgo",
-    "country": "British Virgin Islands",
+    "country": "Jordan",
     "alsoIn": []
   },
   {
@@ -14026,7 +14144,10 @@
     },
     "id": "500-boomtrain",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "zetaglobal.com"
   },
   {
     "source": "500",
@@ -14121,8 +14242,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/adespresso",
+      "twitter": "https://x.com/AdEspresso",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/adespresso"
     },
@@ -14132,6 +14253,8 @@
     "id": "500-adespresso",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q140460132",
     "founded": 2013,
     "foundedVia": "Wikidata"
@@ -14322,7 +14445,9 @@
     },
     "id": "500-dropsuite",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -14463,7 +14588,10 @@
     },
     "id": "500-betterdoctor",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "betterdoctor.questanalytics.com"
   },
   {
     "source": "500",
@@ -14557,8 +14685,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/storefront",
+      "twitter": "https://x.com/Storefront",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14567,7 +14695,9 @@
     },
     "id": "500-storefront",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -14652,7 +14782,10 @@
     },
     "id": "500-playcez",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "thebajaunlimited.com"
   },
   {
     "source": "500",
@@ -14694,7 +14827,10 @@
     },
     "id": "500-walkerco",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "getbevel.com"
   },
   {
     "source": "500",
@@ -14830,7 +14966,10 @@
     },
     "id": "500-greply",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "frontdoorhome.com"
   },
   {
     "source": "500",
@@ -14862,8 +15001,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pressable",
+      "twitter": "https://x.com/Pressable",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14872,7 +15011,10 @@
     },
     "id": "500-zippykid",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@pressable.com"
   },
   {
     "source": "500",
@@ -14920,6 +15062,9 @@
     "id": "500-skygiraffe",
     "country": "Israel",
     "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "servicenow.com",
     "rounds": [
       {
         "date": "2016-08-01",
@@ -15006,7 +15151,9 @@
     },
     "id": "500-popapp",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -15053,7 +15200,9 @@
     },
     "id": "500-olset",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -15085,7 +15234,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wiser",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -15095,7 +15244,9 @@
     },
     "id": "500-wiser",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -15239,6 +15390,8 @@
     "id": "500-figs",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q55611365",
     "founded": 2013,
     "foundedVia": "Wikidata"
@@ -15531,7 +15684,9 @@
     },
     "id": "500-binpress",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -15588,7 +15743,9 @@
     },
     "id": "500-reesio",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -15677,7 +15834,9 @@
     },
     "id": "500-divshot",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -15724,7 +15883,9 @@
     },
     "id": "500-epic",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -17196,7 +17357,9 @@
     },
     "id": "sosv-magellan-life-sciences",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -18745,7 +18908,9 @@
     },
     "id": "sparklabs-lockin-company",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -20152,10 +20317,11 @@
       "country": ""
     },
     "id": "seedcamp-satago",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "contactEmail": "hello@satago.com"
   },
   {

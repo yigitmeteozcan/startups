@@ -29,7 +29,9 @@ function nearby(companies, rounds, now = Date.now()) {
     const startups = F.once(there.get(country) || []);
     const late = list.filter((r) => r.date >= since).sort((a, b) => (b.amountEur || 0) - (a.amountEur || 0) || (a.date < b.date ? 1 : -1));
     const once = late.filter((r, i) => late.findIndex((x) => x.company === r.company) === i);
-    if (once.length < 2) once.length = 0; // one round is no market
+    // One round is no market, and eight in the United States are no picture of it:
+    // the list of rounds is mostly European.
+    if (once.length < 2 || list.length * 20 < startups.length) once.length = 0;
     if (!once.length && startups.length < FEW) continue;
     const young = once.length ? [] : startups.filter((c) => c.website && c.description && c.listed !== false && !['inactive', 'acquired', 'public'].includes(c.status) && !c.isExit)
       .sort((a, b) => (Number(b.year) || 0) - (Number(a.year) || 0) || String(b.newSince || '').localeCompare(String(a.newSince || '')) || (a.name < b.name ? -1 : 1)).slice(0, SHOW);
@@ -38,7 +40,7 @@ function nearby(companies, rounds, now = Date.now()) {
       startups: startups.length,
       newest: once.map((r) => r.date).sort().pop() || young.map((c) => c.id).join(' '),
       latest: once.slice(0, SHOW).map((r) => ({ company: r.company, eur: r.amountEur || 0, date: r.date, from: (r.investors || [])[0] || '' })),
-      ...(young.length ? { young: young.map((c) => ({ id: c.id, name: c.name, year: Number(c.year) || 0 })) } : {}),
+      ...(young.length ? { young: young.map((c) => ({ id: c.id, name: c.name, from: c.source })) } : {}),
     };
   }
   return out;

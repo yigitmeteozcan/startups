@@ -1820,7 +1820,12 @@
     },
     "id": "techstars-valence-discovery",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-valence-discovery"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "valencelabs.com"
@@ -4252,7 +4257,9 @@
     },
     "id": "techstars-geopipe",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -4396,6 +4403,8 @@
     "id": "techstars-kelahealth",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q43895778",
     "founded": 2016,
     "foundedVia": "Wikidata"
@@ -4815,7 +4824,9 @@
     },
     "id": "techstars-kinometrix",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -5465,7 +5476,10 @@
     },
     "id": "techstars-enjoyhq",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "usertesting.com"
   },
   {
     "source": "techstars",
@@ -7301,7 +7315,10 @@
     },
     "id": "techstars-blue-navy-recovery",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "claimio.com"
   },
   {
     "source": "techstars",
@@ -7469,6 +7486,8 @@
     "id": "techstars-vectech",
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "grant",
@@ -11855,7 +11874,10 @@
     },
     "id": "techstars-honey-to-cocoa",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "honeytococoa.ai"
   },
   {
     "source": "techstars",
@@ -12098,7 +12120,9 @@
     },
     "id": "techstars-duck",
     "country": "Kenya",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -12138,7 +12162,9 @@
     },
     "id": "techstars-druid-learning",
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -12172,7 +12198,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/capoom",
-      "twitter": "",
+      "twitter": "https://x.com/capoom_inc",
       "facebook": "",
       "crunchbase": "https://crunchbase.com/organization/capoom"
     },
@@ -12183,7 +12209,10 @@
     },
     "id": "techstars-capoom",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@capoom.com"
   },
   {
     "source": "techstars",
@@ -12221,7 +12250,10 @@
     },
     "id": "techstars-compliable",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ic360.io"
   },
   {
     "source": "techstars",
@@ -13160,7 +13192,9 @@
     },
     "id": "techstars-ripa-ai",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -13199,7 +13233,9 @@
     },
     "id": "techstars-plainr-io",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -13806,6 +13842,7 @@
     "source": "yc",
     "name": "Amiato",
     "description": "The BI bridge for unstructured data. Amiato's real-time integration service moves your data to where it's",
+    "oneLiner": "The BI bridge for unstructured data. We automatically bridge the gap…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://noudata.com",
     "sourceUrl": "https://www.ycombinator.com/companies/amiato",
@@ -13850,8 +13887,7 @@
     "extra": {},
     "id": "yc-amiato",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "The BI bridge for unstructured data. We automatically bridge the gap…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -13908,6 +13944,7 @@
     "source": "yc",
     "name": "Mattermark",
     "description": "Mattermark collects and organizes comprehensive information on the world’s fastest growing companies.",
+    "oneLiner": "Big Data Meets Startup Investing The best tool for tracking and…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://mattermark.com",
     "sourceUrl": "https://www.ycombinator.com/companies/mattermark",
@@ -13962,8 +13999,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mattermark",
+      "twitter": "https://x.com/mattermark",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/mattermark"
     },
@@ -13973,10 +14010,11 @@
     "alsoIn": [
       "500"
     ],
-    "oneLiner": "Big Data Meets Startup Investing The best tool for tracking and…",
     "sameAs": [
       "500-referly"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -14112,6 +14150,7 @@
     "source": "yc",
     "name": "Terark",
     "description": "Terark built a new storage engine for Database and Data Systems.",
+    "oneLiner": "Fastest Storage Engine with the Best Compression, we enables direct…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.terark.com",
     "sourceUrl": "https://www.ycombinator.com/companies/terark",
@@ -14159,13 +14198,13 @@
     "extra": {},
     "id": "yc-terark",
     "country": "China",
-    "alsoIn": [],
-    "oneLiner": "Fastest Storage Engine with the Best Compression, we enables direct…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "Narrator",
     "description": "Narrator is an end-to-end platform built on top of the data standard, the Activity Schema and starting at $500/mo.",
+    "oneLiner": "The only platform that can prep data to answer EVERY question you…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/18139ce5e1ad199f99ea66921af1fd68a63f6e95.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/narrator",
@@ -14235,7 +14274,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "The only platform that can prep data to answer EVERY question you…",
     "latestNews": {
       "title": "Narrator raises $6.2M for a new approach to data modelling that replaces star schema – TechCrunch",
       "url": "https://techcrunch.com/2020/09/17/narrator-raises-6-2m-for-a-new-approach-to-data-modelling-that-replaces-star-schema/",
@@ -14623,12 +14661,12 @@
     "extra": {},
     "id": "yc-deasy-labs",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2023,
-    "partner": "Nicolas Dessaigne",
     "acquirer": "Collibra",
     "acquiredYear": 2025,
     "acquiredSource": "https://www.ycombinator.com/companies/deasy-labs",
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Nicolas Dessaigne",
     "latestNews": {
       "title": "Data governance platform Deasie raises $2.9 million in seed funding - Business Leader News",
       "url": "https://www.businessleader.co.uk/deasie-raises-2-9-million-seed-funding/",
@@ -15041,6 +15079,7 @@
     "source": "yc",
     "name": "AfterQuery",
     "description": "AfterQuery is an applied research lab curating data solutions for frontier foundation model development.",
+    "oneLiner": "Applied research lab curating data solutions for foundation model…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b63e52a3ec831660a5917dbb85f52cfd61f714e9.png",
     "website": "https://afterquery.com",
     "sourceUrl": "https://www.ycombinator.com/companies/afterquery",
@@ -15099,7 +15138,6 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Gustaf Alstromer",
-    "oneLiner": "Applied research lab curating data solutions for foundation model…",
     "openRoles": 11,
     "latestNews": {
       "title": "AfterQuery Becomes YC’s Fastest Unicorn At $3.2 Billion",

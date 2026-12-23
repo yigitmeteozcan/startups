@@ -33,7 +33,7 @@ window.Inbox = (() => {
     function drawBoxes() {
       let group = "";
       boxes.replaceChildren(...hooks.boxes().flatMap((b) => {
-        const btn = h("button", { type: "button", class: "box", "aria-pressed": String(b.on), dataset: { box: b.id || "all" } }, h("span", {}, b.label), b.count != null && h("small", {}, b.count.toLocaleString("en")));
+        const btn = h("button", { type: "button", class: "box", "aria-pressed": String(b.on), dataset: { box: b.id || "all" } }, h("span", {}, b.label), b.count != null && h("small", {}, b.id ? b.count.toLocaleString("en") : hooks.amount(b.count)));
         btn.addEventListener("click", () => hooks.onBox(b.id));
         const head = b.group && b.group !== group ? [h("span", { class: "boxes-label" }, b.group)] : [];
         group = b.group || group;
@@ -115,8 +115,8 @@ window.Inbox = (() => {
       const top = list.scrollTop;
       const kept = items.length > 0 && Math.abs(newItems.length - items.length) <= 1;
       items = newItems;
-      name = label;
-      title.textContent = name;
+      title.replaceChildren(...label);
+      name = title.textContent;
       drawBoxes();
       const keep = drawn;
       drawn = 0;

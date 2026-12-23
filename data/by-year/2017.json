@@ -3366,7 +3366,12 @@
     },
     "id": "techstars-brainspec",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-brainspec"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "partnerships@brainspecmed.com"
@@ -3840,7 +3845,9 @@
     },
     "id": "techstars-geopipe",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -5143,7 +5150,9 @@
     },
     "id": "techstars-wisnio",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -5179,7 +5188,10 @@
     },
     "id": "techstars-ordercube",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@ordercube.de"
   },
   {
     "source": "techstars",
@@ -5214,7 +5226,10 @@
     },
     "id": "techstars-daitum",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@daitum.com"
   },
   {
     "source": "techstars",
@@ -5248,7 +5263,10 @@
     },
     "id": "techstars-courtsdesk",
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "courtsdatasolutions.com"
   },
   {
     "source": "techstars",
@@ -5359,7 +5377,10 @@
     },
     "id": "techstars-bean-usebean-com",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "doubledata.com"
   },
   {
     "source": "techstars",
@@ -6058,7 +6079,9 @@
     },
     "id": "techstars-moquality",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -6514,7 +6537,10 @@
     },
     "id": "techstars-omelas",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "omelas.io"
   },
   {
     "source": "techstars",
@@ -7564,7 +7590,9 @@
     },
     "id": "techstars-apostrophe",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -7599,7 +7627,9 @@
     },
     "id": "techstars-salaryo",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -7636,7 +7666,10 @@
     },
     "id": "techstars-prospectify",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "buyyoutubesubscribers.in"
   },
   {
     "source": "techstars",
@@ -7782,7 +7815,10 @@
     },
     "id": "techstars-twine",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cpohq.com"
   },
   {
     "source": "techstars",
@@ -10409,7 +10445,9 @@
     },
     "id": "techstars-playfull",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -12106,6 +12144,7 @@
     "source": "yc",
     "name": "Tizeti",
     "description": "ISP for Africa. Tizeti provides broadband internet services to densely populated urban centers in Africa.",
+    "oneLiner": "ISP for Africa",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/60b8c9049781514a899127e43df42c016ba7e206.png",
     "website": "http://www.tizeti.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tizeti",
@@ -12153,7 +12192,6 @@
     "id": "yc-tizeti",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "ISP for Africa",
     "latestNews": {
       "title": "Nigerian Solar-Based Internet Provider Tizeti Seeks IPO, $50 Million - Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2022-09-01/nigerian-solar-based-internet-provider-seeks-ipo-50-million",
@@ -12296,6 +12334,7 @@
     "source": "yc",
     "name": "Cowlar",
     "description": "Cowlar, a fitbit for dairy cows provides data as a service to help dairy producers optimize operations and improve herd health.",
+    "oneLiner": "Fitbit for dairy cows. Farms use cowlar's alerts & recommendations to…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.cowlar.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cowlar",
@@ -12346,7 +12385,6 @@
     "id": "yc-cowlar",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Fitbit for dairy cows. Farms use cowlar's alerts & recommendations to…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -12354,6 +12392,7 @@
     "source": "yc",
     "name": "Scribe",
     "description": "Scribe is an AI-Powered Sales Assistant for your inside sales team, that you can hire in <10 minutes.",
+    "oneLiner": "Scribe is an AI based Sales Development Representative that you can…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://tryscribe.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/scribe",
@@ -12406,7 +12445,6 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2016,
-    "oneLiner": "Scribe is an AI based Sales Development Representative that you can…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -13070,6 +13108,7 @@
     "source": "yc",
     "name": "BloomAPI",
     "description": "BloomAPI helps doctors share clinical data. BloomAPI simplifies how medical records are transferred.",
+    "oneLiner": "BloomAPI helps doctors share clinical data. Today most healthcare…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7f697734ebe385de9d01d90449a8595c6e8c1362.png",
     "website": "https://www.bloomtext.com",
     "sourceUrl": "https://www.ycombinator.com/companies/bloomapi",
@@ -13123,7 +13162,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "BloomAPI helps doctors share clinical data. Today most healthcare…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -13586,6 +13624,7 @@
     "source": "yc",
     "name": "Scaphold.io",
     "description": "The Universal API. We’re convinced that it’s the future of APIs and we want to make it readily accessible to everyone else.",
+    "oneLiner": "The Universal API",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://scaphold.io",
     "sourceUrl": "https://www.ycombinator.com/companies/scaphold-io",
@@ -13634,7 +13673,6 @@
     "id": "yc-scaphold-io",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "The Universal API",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -13642,6 +13680,7 @@
     "source": "yc",
     "name": "Cartcam",
     "description": "Cartcam is an app for opinionated, deal-seeking shoppers. Cartcam is a shopping platform that gives people discounts for creating short video reviews.",
+    "oneLiner": "Cartcam is an app for opinionated, deal-seeking shoppers. It gives…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.cartcam.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cartcam",
@@ -13688,8 +13727,7 @@
     "extra": {},
     "id": "yc-cartcam",
     "country": "",
-    "alsoIn": [],
-    "oneLiner": "Cartcam is an app for opinionated, deal-seeking shoppers. It gives…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -13923,6 +13961,7 @@
     "source": "yc",
     "name": "Tress",
     "description": "Tress is a social community for black women's hairstyles. Tress is a social community app to discover and share beautiful hairstyles.",
+    "oneLiner": "Tress is a social community for black women's hairstyles. We are…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/61e08d93ce5fec980afd6f6d59669b047e465389.png",
     "website": "https://www.tressapp.co",
     "sourceUrl": "https://www.ycombinator.com/companies/tress",
@@ -13979,13 +14018,13 @@
     "extra": {},
     "id": "yc-tress",
     "country": "Ghana",
-    "alsoIn": [],
-    "oneLiner": "Tress is a social community for black women's hairstyles. We are…"
+    "alsoIn": []
   },
   {
     "source": "yc",
     "name": "The Essential",
     "description": "E-commerce 2.0. The Essential is a factory-direct ecommerce company.",
+    "oneLiner": "E-commerce 2.0",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/45582b16a5d938bbad091f36c2df3206414b1b7e.png",
     "website": "http://www.theessential.com",
     "sourceUrl": "https://www.ycombinator.com/companies/the-essential",
@@ -14035,7 +14074,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
-    "oneLiner": "E-commerce 2.0",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -14154,6 +14192,7 @@
     "source": "yc",
     "name": "Fiix",
     "description": "Fiix offers auto repair services for its clients.",
+    "oneLiner": "Fiix sends expert auto mechanics to your home, so you don’t have to…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.fiix.io",
     "sourceUrl": "https://www.ycombinator.com/companies/fiix",
@@ -14208,8 +14247,7 @@
     "extra": {},
     "id": "yc-fiix",
     "country": "Canada",
-    "alsoIn": [],
-    "oneLiner": "Fiix sends expert auto mechanics to your home, so you don’t have to…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -14271,6 +14309,7 @@
     "source": "yc",
     "name": "Clipboard",
     "description": "Every shift, Covered. We do this by connecting professionals with the workplaces that need amazing workers, helping people achieve financial stability for themselves and their families all across the U.S.",
+    "oneLiner": "Every shift, Covered.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2faf8d8d822c59f1eac78a6bce3d6ba75c760df7.png",
     "website": "https://www.clipboardworks.com/careers",
     "sourceUrl": "https://www.ycombinator.com/companies/clipboard",
@@ -14324,7 +14363,6 @@
     "alsoIn": [],
     "founded": 2016,
     "partner": "Garry Tan",
-    "oneLiner": "Every shift, Covered.",
     "openRoles": 32,
     "latestNews": {
       "title": "Clipboard Health, which matches health workers with facilities, raises $80M – TechCrunch",
@@ -14682,6 +14720,7 @@
     "source": "yc",
     "name": "Ambient.ai",
     "description": "Ambient.ai is a computer vision intelligence company transforming enterprise security operations to prevent security incidents before they happen.",
+    "oneLiner": "AI company transforming enterprise physical security to prevent…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/624d0ce6f387431048bed692cfded210ffc7d139.png",
     "website": "https://ambient.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/ambient-ai",
@@ -14740,7 +14779,6 @@
     ],
     "founded": 2017,
     "partner": "Jared Friedman",
-    "oneLiner": "AI company transforming enterprise physical security to prevent…",
     "sameAs": [
       "startx-ambient"
     ],
@@ -14827,6 +14865,7 @@
     "source": "yc",
     "name": "Penny",
     "description": "Penny is a personal finance app that helps you track your income and spending.",
+    "oneLiner": "Penny makes keeping track of your finances as easy as having a…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.pennyapp.io",
     "sourceUrl": "https://www.ycombinator.com/companies/penny",
@@ -14880,7 +14919,6 @@
     "id": "yc-penny",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Penny makes keeping track of your finances as easy as having a…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -15152,6 +15190,7 @@
     "source": "yc",
     "name": "Mednet",
     "description": "Mednet helps doctors answer their toughest clinical questions — blending AI, medical literature, and real-world physician expertise.",
+    "oneLiner": "Mednet helps doctors answer their toughest clinical questions —…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0f87063bea379185eb403bf77343185532b0b26a.png",
     "website": "https://www.themednet.org",
     "sourceUrl": "https://www.ycombinator.com/companies/mednet",
@@ -15210,7 +15249,6 @@
     "alsoIn": [],
     "founded": 2014,
     "partner": "Jared Friedman",
-    "oneLiner": "Mednet helps doctors answer their toughest clinical questions —…",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -15597,6 +15635,7 @@
     "source": "yc",
     "name": "Hivy",
     "description": "An end-to-end platform for office management. Hivy is a task management tool for office operations teams and helpdesk system for employees.",
+    "oneLiner": "An end-to-end platform for office management. We enable office…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9ac80c2fbef11d5fbf4a6cb2ab737b0446b9a57c.png",
     "website": "https://hivyapp.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hivy",
@@ -15644,12 +15683,11 @@
     "extra": {},
     "id": "yc-hivy",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2016,
     "acquirer": "Managed by Q",
     "acquiredYear": 2017,
     "acquiredSource": "https://www.ycombinator.com/companies/hivy",
-    "oneLiner": "An end-to-end platform for office management. We enable office…",
+    "alsoIn": [],
+    "founded": 2016,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -15802,6 +15840,7 @@
     "source": "yc",
     "name": "Neema",
     "description": "Neema is an app that helps people manage their money as well as send money to other people.",
+    "oneLiner": "Neema is an app for unbanked workers, which provides a checking…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ecd84b6a5d3bf666dedd61c917ae719d2e4d7a7e.png",
     "website": "http://getneema.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/neema",
@@ -15845,7 +15884,6 @@
     "id": "yc-neema",
     "country": "Israel",
     "alsoIn": [],
-    "oneLiner": "Neema is an app for unbanked workers, which provides a checking…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -15853,6 +15891,7 @@
     "source": "yc",
     "name": "AlemHealth",
     "description": "AlemHealth connects hospitals and diagnostic centres in emerging markets to a global network of diagnostic imaging services.",
+    "oneLiner": "AI Radiologist in a Box - We provide a vertically integrated AI…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/48fa317046a8258e93fd5a9fb962f92a1dd83daf.png",
     "website": "https://www.alemhealth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/alemhealth",
@@ -15905,7 +15944,6 @@
     "id": "yc-alemhealth",
     "country": "Singapore",
     "alsoIn": [],
-    "oneLiner": "AI Radiologist in a Box - We provide a vertically integrated AI…",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -15914,6 +15952,7 @@
     "source": "yc",
     "name": "FastJVM",
     "description": "Making the JVM faster. FastJVM analyzes JVM bytecode and applies provably safe optimizations such as automatic parallelization.",
+    "oneLiner": "Making the JVM faster",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d20c1dd1d05527f51041212802e5e737587823ff.png",
     "website": "https://fastjvm.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fastjvm",
@@ -15970,7 +16009,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
-    "oneLiner": "Making the JVM faster",
     "latestNews": {
       "title": "How Inboxbooster Plans To Keep Your Emails Out Of The Spam Folder",
       "url": "https://www.forbes.com/sites/davidprosser/2023/04/18/how-inboxbooster-plans-to-keep-your-emails-out-of-the-spam-folder/",
@@ -16028,10 +16066,10 @@
     "extra": {},
     "id": "yc-supr-daily",
     "country": "India",
-    "alsoIn": [],
-    "founded": 2016,
     "acquirer": "Swiggy",
-    "acquiredSource": "https://www.ycombinator.com/companies/supr-daily"
+    "acquiredSource": "https://www.ycombinator.com/companies/supr-daily",
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "source": "yc",
@@ -16161,6 +16199,7 @@
     "source": "yc",
     "name": "WaystoCap",
     "description": "We are Alibaba of Africa. WaystoCap takes the pain out of working internationally for businesses all over the African continent, improving their ability to trade.",
+    "oneLiner": "We are Alibaba of Africa. We are building a marketplace for African…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/08707f6c6b2d9cf414a1e48065c876db689f59bd.png",
     "website": "https://waystocap.com",
     "sourceUrl": "https://www.ycombinator.com/companies/waystocap",
@@ -16220,7 +16259,6 @@
       "500"
     ],
     "founded": 2016,
-    "oneLiner": "We are Alibaba of Africa. We are building a marketplace for African…",
     "sameAs": [
       "500-waystocap"
     ],
@@ -16880,6 +16918,7 @@
     "source": "yc",
     "name": "Breaker",
     "description": "A podcast company. Breaker is a podcast listening and discovery application.",
+    "oneLiner": "A podcast company.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0de1ada3b980a4a08329c7a36f155e659b1b377c.png",
     "website": "https://www.breaker.audio",
     "sourceUrl": "https://www.ycombinator.com/companies/breaker",
@@ -16926,8 +16965,7 @@
     "id": "yc-breaker",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2016,
-    "oneLiner": "A podcast company."
+    "founded": 2016
   },
   {
     "source": "yc",
@@ -17146,6 +17184,7 @@
     "source": "yc",
     "name": "ZipX",
     "description": "We were faced with bad alternatives such as overpriced grocery stores, or expensive package forwarding companies.",
+    "oneLiner": "We allow anyone in South East Asia to instantly order any product…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ac1a9b419c6e0296d9979a3dfcc7b192613d95ea.png",
     "website": "https://zipx.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/zipx",
@@ -17202,7 +17241,6 @@
     "id": "yc-zipx",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We allow anyone in South East Asia to instantly order any product…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -17282,6 +17320,7 @@
     "source": "yc",
     "name": "Delee",
     "description": "Delee is a medical device company that developed a blood-testing device for early diagnosis of cancer and treatment monitoring through the isolation and analysis of the circulating tumor cells.",
+    "oneLiner": "Blood testing device for early diagnosis of cancer and treatment…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/badd1b077ec76be8053aae9a5daf9d6f1afd8d56.png",
     "website": "http://www.delee.bio",
     "sourceUrl": "https://www.ycombinator.com/companies/delee",
@@ -17344,7 +17383,6 @@
       "startx"
     ],
     "founded": 2017,
-    "oneLiner": "Blood testing device for early diagnosis of cancer and treatment…",
     "sameAs": [
       "startx-delee-corp"
     ],
@@ -17520,6 +17558,7 @@
     "source": "yc",
     "name": "Terark",
     "description": "Terark built a new storage engine for Database and Data Systems.",
+    "oneLiner": "Fastest Storage Engine with the Best Compression, we enables direct…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.terark.com",
     "sourceUrl": "https://www.ycombinator.com/companies/terark",
@@ -17567,8 +17606,7 @@
     "extra": {},
     "id": "yc-terark",
     "country": "China",
-    "alsoIn": [],
-    "oneLiner": "Fastest Storage Engine with the Best Compression, we enables direct…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -17835,6 +17873,7 @@
     "source": "yc",
     "name": "SourceBeacon",
     "description": "SourceBeacon is an on-demand procurement concierge for sourcing products from China.",
+    "oneLiner": "SourceBeacon is an on-demand procurement concierge for sourcing…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.sourcebeacon.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sourcebeacon",
@@ -17881,7 +17920,6 @@
     "id": "yc-sourcebeacon",
     "country": "",
     "alsoIn": [],
-    "oneLiner": "SourceBeacon is an on-demand procurement concierge for sourcing…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -18072,6 +18110,7 @@
     "source": "yc",
     "name": "Anasen",
     "description": "Anasen is an app that makes data analysis easy and accessible to non-technical business users.",
+    "oneLiner": "Anasen is an app that makes data analysis easy and accessible to…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b0d81b4192a51bc8d9cde2242ed434d6e025cd23.png",
     "website": "http://www.anasen.com",
     "sourceUrl": "https://www.ycombinator.com/companies/anasen",
@@ -18126,7 +18165,6 @@
       "eic"
     ],
     "founded": 2014,
-    "oneLiner": "Anasen is an app that makes data analysis easy and accessible to…",
     "sameAs": [
       "eic-anasen"
     ],
@@ -18691,6 +18729,7 @@
     "source": "yc",
     "name": "ScopeAI",
     "description": "ScopeAI automates the process of communicating user insights to product and operation teams.",
+    "oneLiner": "Automatically extract valuable insights from customer service…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2ef928ade4bf8ee9ed7a1a6f031e860f272f0a2b.png",
     "website": "https://www.getscopeai.com",
     "sourceUrl": "https://www.ycombinator.com/companies/scopeai",
@@ -18744,7 +18783,6 @@
     "id": "yc-scopeai",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Automatically extract valuable insights from customer service…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -18858,13 +18896,13 @@
     "extra": {},
     "id": "yc-humi",
     "country": "Canada",
+    "acquirer": "Employment Hero",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.ycombinator.com/companies/humi",
     "alsoIn": [
       "500"
     ],
     "founded": 2016,
-    "acquirer": "Employment Hero",
-    "acquiredYear": 2025,
-    "acquiredSource": "https://www.ycombinator.com/companies/humi",
     "sameAs": [
       "500-humi-ca"
     ],
@@ -19000,6 +19038,7 @@
     "source": "yc",
     "name": "Elucd",
     "description": "Elucd is a GovTech company that provides cities with near real-time understanding of how citizens feel about their government.",
+    "oneLiner": "Polling through mobile ads to enable governments to make better…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0d7af849f56673d1fd654adceda7972212533a20.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/elucd",
@@ -19050,13 +19089,13 @@
     "id": "yc-elucd",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2016,
-    "oneLiner": "Polling through mobile ads to enable governments to make better…"
+    "founded": 2016
   },
   {
     "source": "yc",
     "name": "Passerine Aircraft",
     "description": "Passerine Aircraft develops electric-powered aircraft that can attain flight speed using a jumping mechanism.",
+    "oneLiner": "Passerine Aircraft is building the next generation of dronesWe are…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c95842a8ebd992360790565045dc0b9949e8dea8.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/passerine-aircraft",
@@ -19098,8 +19137,7 @@
     "extra": {},
     "id": "yc-passerine-aircraft",
     "country": "South Africa",
-    "alsoIn": [],
-    "oneLiner": "Passerine Aircraft is building the next generation of dronesWe are…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -19178,6 +19216,7 @@
     "source": "yc",
     "name": "Sigma Genetics",
     "description": "Sigma Genetics develops devices that can deliver DNA, RNA, and other charged molecules into cells by using magnetic fields.",
+    "oneLiner": "Sigma Genetics is a biotechnology company that is building…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3d163f0758d535d9b800f2a88bdefffc73c5bbe2.png",
     "website": "http://www.sigmagenetics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sigma-genetics",
@@ -19239,7 +19278,6 @@
     "id": "yc-sigma-genetics",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Sigma Genetics is a biotechnology company that is building…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -19408,6 +19446,7 @@
     "source": "yc",
     "name": "Sunfolding",
     "description": "Sunfolding builds next generation infrastructure for solar farms. Sunfolding designs, manufactures and sells balance of system products that offer cost and performance breakthroughs to stakeholders across the solar industry.",
+    "oneLiner": "Sunfolding builds next generation infrastructure for solar farms. By…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d2a2011cd8d88972eec582c9fa98805864f2373f.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/sunfolding",
@@ -19451,8 +19490,7 @@
     "extra": {},
     "id": "yc-sunfolding",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Sunfolding builds next generation infrastructure for solar farms. By…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -19582,6 +19620,7 @@
     "source": "yc",
     "name": "AutoHub",
     "description": "AutoHub is a marketplace for automotive wholesale transactions.",
+    "oneLiner": "We help dealerships appraise vehicle trade-ins more efficiently…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.autohub.io",
     "sourceUrl": "https://www.ycombinator.com/companies/autohub",
@@ -19629,7 +19668,6 @@
     "id": "yc-autohub",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We help dealerships appraise vehicle trade-ins more efficiently…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -19691,6 +19729,7 @@
     "source": "yc",
     "name": "Audm",
     "description": "Audm is a mobile app that turns long-form print journalism into professionally narrated digital audio.",
+    "oneLiner": "Audm is a subscription service providing mini-audiobooks —…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/08af81b6a3d390826e292425721b229750993e4c.png",
     "website": "https://www.audm.com",
     "sourceUrl": "https://www.ycombinator.com/companies/audm",
@@ -19743,7 +19782,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "Audm is a subscription service providing mini-audiobooks —…",
     "wikidata": "Q115136826"
   },
   {
@@ -20306,6 +20344,7 @@
     "source": "yc",
     "name": "Fat Llama",
     "description": "Fat Llama is a peer-to-peer rental marketplace which allows people to rent spare items to others nearby, fully insured.",
+    "oneLiner": "Fat Llama is the first fully insured peer-to-peer rental marketplace.…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cacf8d9bcbb73491020dec66593dc1caf7a26073.png",
     "website": "https://fatllama.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fat-llama",
@@ -20367,7 +20406,6 @@
     "country": "United Kingdom",
     "acquirer": "Hygglo",
     "alsoIn": [],
-    "oneLiner": "Fat Llama is the first fully insured peer-to-peer rental marketplace.…",
     "latestNews": {
       "title": "‘A cricket bat to the face’: The story of one startup’s 'gruelling' road to acquisition | Sifted",
       "url": "https://sifted.eu/articles/fat-llama-acquisition/",
@@ -20525,6 +20563,7 @@
     "source": "yc",
     "name": "Pathrise",
     "description": "YC for your career. Pathrise is a career accelerator where you don't pay unless you land a job.",
+    "oneLiner": "YC for your career",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a74b87209f0fef292c8365d6ab6e926fb4c740c6.png",
     "website": "https://www.pathrise.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pathrise",
@@ -20579,8 +20618,7 @@
     "id": "yc-pathrise",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017,
-    "oneLiner": "YC for your career"
+    "founded": 2017
   },
   {
     "source": "yc",
@@ -20936,6 +20974,7 @@
     "source": "yc",
     "name": "Sixty",
     "description": "Sixty is the fastest way to get on demand web app help.",
+    "oneLiner": "On demand web app help",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3fd41605fa44214a528c098a1a0d2e1fcf2982d4.png",
     "website": "https://usesixty.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/sixty",
@@ -20979,8 +21018,7 @@
     "id": "yc-sixty",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015,
-    "oneLiner": "On demand web app help"
+    "founded": 2015
   },
   {
     "source": "yc",
@@ -21448,6 +21486,7 @@
     "source": "yc",
     "name": "Value Voting",
     "description": "Value Voting develops political targeting software for advocacy groups.",
+    "oneLiner": "Platform to defeat political extremism through strategic primary…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.valuevoting.com",
     "sourceUrl": "https://www.ycombinator.com/companies/value-voting",
@@ -21496,7 +21535,6 @@
     "id": "yc-value-voting",
     "country": "",
     "alsoIn": [],
-    "oneLiner": "Platform to defeat political extremism through strategic primary…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -21565,6 +21603,7 @@
     "source": "yc",
     "name": "Mystro",
     "description": "Mystro is an automation app that makes on-demand drivers up to 30% more money.",
+    "oneLiner": "Mystro is an app that makes rideshare drivers up to 30% more money by…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.mystrodriver.com",
     "sourceUrl": "https://www.ycombinator.com/companies/mystro",
@@ -21613,7 +21652,6 @@
     "id": "yc-mystro",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "Mystro is an app that makes rideshare drivers up to 30% more money by…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -21621,6 +21659,7 @@
     "source": "yc",
     "name": "Solve",
     "description": "Solve (YCS17) provides airport fast track, customs, and concierge services in over 470 airports worldwide.",
+    "oneLiner": "We save travelers hours by meeting them at their arrival gate,…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.solve.com",
     "sourceUrl": "https://www.ycombinator.com/companies/solve",
@@ -21665,7 +21704,6 @@
     "id": "yc-solve",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We save travelers hours by meeting them at their arrival gate,…",
     "latestNews": {
       "title": "Solve Intelligence helps attorneys draft patents for IP analysis and generation | TechCrunch",
       "url": "https://techcrunch.com/2023/11/28/solve-intelligences-ai-solution-helps-attorneys-draft-patents-for-ip-analysis-and-generation/",
@@ -21833,6 +21871,7 @@
     "source": "yc",
     "name": "Prelim",
     "description": "Build better banking. At Prelim, we are on a mission to revolutionize the way financial institutions onboard new customers.",
+    "oneLiner": "Build better banking",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c27234ed03e90c2a18c23ce1e2d6616a17be34b.png",
     "website": "https://prelim.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/prelim",
@@ -21887,7 +21926,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "Build better banking",
     "openRoles": 7,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -21960,6 +21998,7 @@
     "source": "yc",
     "name": "Wildfire",
     "description": "Wildfire quickly grew beyond a campus safety tool to a social news app, which empowered people to spread the word quickly to their community when something significant happened nearby.",
+    "oneLiner": "Social news app",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/260fba8dd813bf45cecced28e82c66d0a56b180d.png",
     "website": "http://getwildfire.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/wildfire",
@@ -22011,7 +22050,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "Social news app",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -22140,6 +22178,7 @@
     "source": "yc",
     "name": "Caelum Health",
     "description": "Caelum Health is replacing drugs with software. Caelum Health treats chronic digestive diseases with digital therapeutics.",
+    "oneLiner": "Caelum Health is replacing drugs with software. We use behavioral…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://caelumhealth.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/caelum-health",
@@ -22187,8 +22226,7 @@
     "extra": {},
     "id": "yc-caelum-health",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "Caelum Health is replacing drugs with software. We use behavioral…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -22520,6 +22558,7 @@
     "source": "yc",
     "name": "RideAlong",
     "description": "RideAlong is a software tool that gives patrol officers key information about people with mental illness at the scene—everything from tailored de-escalation techniques to personalized service referral options.",
+    "oneLiner": "We save lives by giving police and health workers key info to safely…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.getridealong.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ridealong",
@@ -22562,8 +22601,7 @@
     "extra": {},
     "id": "yc-ridealong",
     "country": "United States",
-    "alsoIn": [],
-    "oneLiner": "We save lives by giving police and health workers key info to safely…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -22854,7 +22892,10 @@
     "extra": {},
     "id": "yc-indivio",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "epicbuzzer.com"
   },
   {
     "source": "yc",
@@ -23046,6 +23087,7 @@
     "source": "yc",
     "name": "Surematics",
     "description": "Surematics is helping commercial insurance brokers structure complicated deals online.",
+    "oneLiner": "We help commercial insurance brokers structure complicated…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.surematics.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/surematics",
@@ -23088,7 +23130,6 @@
     "id": "yc-surematics",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "We help commercial insurance brokers structure complicated…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -23997,6 +24038,7 @@
     "source": "yc",
     "name": "WATERFX",
     "description": "Our mission is to use technology to develop a new source of fresh water and make access to water affordable and abundant for every human being on the planet.",
+    "oneLiner": "The world's first 100% sustainable water provider (aka alternative…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/057f67420dcdeb51981d4cda67b81fbfec2c2de2.png",
     "website": "http://www.wacomet.com",
     "sourceUrl": "https://www.ycombinator.com/companies/waterfx",
@@ -24045,7 +24087,6 @@
     "id": "yc-waterfx",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "The world's first 100% sustainable water provider (aka alternative…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -24249,11 +24290,11 @@
     "extra": {},
     "id": "yc-lotuspay",
     "country": "India",
-    "alsoIn": [],
-    "founded": 2016,
     "acquirer": "Juspay",
     "acquiredYear": 2024,
     "acquiredSource": "https://www.ycombinator.com/companies/lotuspay",
+    "alsoIn": [],
+    "founded": 2016,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@lotuspay.com"
@@ -24615,6 +24656,7 @@
     "source": "yc",
     "name": "Headstart",
     "description": "Headstart (YC S17) uses Machine Learning technology to help employers identify the best-suited talent in the shortest period of time.",
+    "oneLiner": "Headstart uses Machine Learning to help companies decide on who to…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ac3d6ebaf0dfdd9434b6a3dd78182d498f7b6587.png",
     "website": "https://www.headstart.io",
     "sourceUrl": "https://www.ycombinator.com/companies/headstart",
@@ -24667,7 +24709,6 @@
     "id": "yc-headstart",
     "country": "United Kingdom",
     "alsoIn": [],
-    "oneLiner": "Headstart uses Machine Learning to help companies decide on who to…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -24675,6 +24716,7 @@
     "source": "yc",
     "name": "Guggy",
     "description": "Guggy developed two innovative communication and creation products that reached global audiences.",
+    "oneLiner": "Guggy is building the messaging app of the future with real time,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fa28fb445c63a9acb4446010160b71d264986514.png",
     "website": "https://guggy.com",
     "sourceUrl": "https://www.ycombinator.com/companies/guggy",
@@ -24725,8 +24767,7 @@
     "extra": {},
     "id": "yc-guggy",
     "country": "Israel",
-    "alsoIn": [],
-    "oneLiner": "Guggy is building the messaging app of the future with real time,…"
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -24969,6 +25010,7 @@
     "source": "yc",
     "name": "Zendar",
     "description": "Zendar develops high-definition radar for autonomous vehicles.",
+    "oneLiner": "We make high definition radar allowing self-driving cars to see in…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8e99074d8ec6a536a46c9e9d49930a0170197bb1.png",
     "website": "http://www.zendar.io",
     "sourceUrl": "https://www.ycombinator.com/companies/zendar",
@@ -25025,7 +25067,6 @@
       "plugandplay"
     ],
     "founded": 2017,
-    "oneLiner": "We make high definition radar allowing self-driving cars to see in…",
     "sameAs": [
       "plugandplay-zendar"
     ],
@@ -25116,6 +25157,7 @@
     "source": "yc",
     "name": "Cambridge Cancer Genomics",
     "description": "We build the software to enable data-driven precision oncology and systematically develop data-driven biomarkers indicative of treatment response.",
+    "oneLiner": "CCG.ai empowers clinicians to make personalised treatment strategies…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/53b0518d38ef7cc187360951dee976ad809db1d9.png",
     "website": "http://ccg.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/cambridge-cancer-genomics",
@@ -25174,7 +25216,6 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2015,
-    "oneLiner": "CCG.ai empowers clinicians to make personalised treatment strategies…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q64027570"
@@ -25242,6 +25283,7 @@
     "source": "yc",
     "name": "Modern Fertility",
     "description": "We're a women’s health company making personalized reproductive health information more accessible, earlier in life.",
+    "oneLiner": "At-home fertility test for women who aren't ready for kids right now…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b80c9ee16644141e27cf06459324dccdc7fd94bf.png",
     "website": "https://www.modernfertility.com",
     "sourceUrl": "https://www.ycombinator.com/companies/modern-fertility",
@@ -25295,7 +25337,6 @@
     "acquirer": "Ro",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "At-home fertility test for women who aren't ready for kids right now…",
     "latestNews": {
       "title": "Health Care Start-Up Ro to Acquire Modern Fertility - The New York Times",
       "url": "https://www.nytimes.com/2021/05/19/business/modern-fertility-ro-roman.html",
@@ -25917,6 +25958,7 @@
     "source": "yc",
     "name": "10 By 10",
     "description": "10by10 is a marketplace to instantly match qualified candidates with companies by pooling candidates across recruitment agencies.",
+    "oneLiner": "10by10 is a unique marketplace in the recruiting agency industry for…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0f3baff26589296bfbecd152fe3a887fd60a04b0.png",
     "website": "https://10by10.io",
     "sourceUrl": "https://www.ycombinator.com/companies/10-by-10",
@@ -25967,7 +26009,6 @@
     "id": "yc-10-by-10",
     "country": "United States",
     "alsoIn": [],
-    "oneLiner": "10by10 is a unique marketplace in the recruiting agency industry for…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -26038,6 +26079,7 @@
     "source": "yc",
     "name": "Thematic",
     "description": "Customer intelligence for Enterprise CX teams. Thematic is the customer intelligence layer for enterprise CX.",
+    "oneLiner": "Customer intelligence for Enterprise CX teams. The grounded…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9fdfd6d76b44b6fa6fbb40a4e9c99072a13924b8.png",
     "website": "http://www.getthematic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/thematic",
@@ -26089,7 +26131,6 @@
     "country": "New Zealand",
     "alsoIn": [],
     "founded": 2017,
-    "oneLiner": "Customer intelligence for Enterprise CX teams. The grounded…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@getthematic.com"
@@ -26098,6 +26139,7 @@
     "source": "yc",
     "name": "FollowUpThen",
     "description": "FollowUpThen is a personal assistant that sends you exactly what you need at exactly the right moment to get something done.",
+    "oneLiner": "FollowUpThen is an email-based personal assistant that sends you…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/793024bcad049e570384ad1ef56b89ad94fe10db.png",
     "website": "https://www.followupthen.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/followupthen",
@@ -26147,7 +26189,6 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2010,
-    "oneLiner": "FollowUpThen is an email-based personal assistant that sends you…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -26155,6 +26196,7 @@
     "source": "yc",
     "name": "NextDrop",
     "description": "NextDrop is the water marketplace for urban India. NextDrop is a for-profit enterprise with a social mission- we want to rid the world of its water problems.",
+    "oneLiner": "NextDrop is the water marketplace for urban India. We connect water…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/67360132b1680f560e9b085055d4bff122269265.png",
     "website": "https://thenextdrop.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/nextdrop",
@@ -26207,7 +26249,6 @@
     "id": "yc-nextdrop",
     "country": "India",
     "alsoIn": [],
-    "oneLiner": "NextDrop is the water marketplace for urban India. We connect water…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -26296,6 +26337,7 @@
     "source": "yc",
     "name": "WheelStreet",
     "description": "Wheelstreet is India's first bike rental platform offering more than 1900 two-wheelers on rent including scooters, commuter bikes, sports bikes, super bikes and premium bikes.",
+    "oneLiner": "WheelStreet is a Motorbike rental marketplace that connects…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b74d32e12dc0532725502f65534cf69abf4a4479.png",
     "website": "https://www.wheelstreet.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/wheelstreet",
@@ -26346,7 +26388,6 @@
     "id": "yc-wheelstreet",
     "country": "India",
     "alsoIn": [],
-    "oneLiner": "WheelStreet is a Motorbike rental marketplace that connects…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -26567,8 +26608,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/9fin",
+      "twitter": "https://x.com/9finHQ",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/9fin"
     },
@@ -26583,6 +26624,9 @@
     "sameAs": [
       "seedcamp-9fin"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "team@9fin.com",
     "rounds": [
       {
         "date": "2026-03-31",
@@ -26689,7 +26733,9 @@
     },
     "id": "500-aa-audience",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -28614,6 +28660,8 @@
     "id": "500-eventxtra",
     "country": "Hong Kong",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q101054129",
     "founded": 2012,
     "foundedVia": "Wikidata"
@@ -33247,7 +33295,10 @@
     },
     "id": "500-smile-identity",
     "country": "Nigeria",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "smile.id"
   },
   {
     "source": "500",
@@ -35155,7 +35206,10 @@
     },
     "id": "500-navut",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "m.betlesene467.com"
   },
   {
     "source": "500",
@@ -35257,7 +35311,9 @@
     },
     "id": "500-haawk",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -35337,7 +35393,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/chatterresearch",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -35347,7 +35403,10 @@
     },
     "id": "500-chatter-research",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@chatterresearch.com"
   },
   {
     "source": "500",
@@ -35518,7 +35577,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/revermoto",
       "facebook": "",
       "crunchbase": ""
     },
@@ -35527,7 +35586,9 @@
     },
     "id": "500-rever-moto",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -35621,7 +35682,9 @@
     },
     "id": "500-meddy",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -35658,8 +35721,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/trueface.ai",
+      "twitter": "https://x.com/Trueface_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -35673,7 +35736,9 @@
     ],
     "sameAs": [
       "parallel18-chui-true-face-ai"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -35825,7 +35890,10 @@
     },
     "id": "500-prolaera",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "lcvista.com"
   },
   {
     "source": "500",
@@ -35958,8 +36026,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/propiedades-com",
+      "twitter": "https://x.com/propiedadescom",
       "facebook": "",
       "crunchbase": ""
     },
@@ -35968,7 +36036,9 @@
     },
     "id": "500-okol",
     "country": "Mexico",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -36010,7 +36080,10 @@
     },
     "id": "500-attendease",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "eventupplanner.com"
   },
   {
     "source": "500",
@@ -36225,7 +36298,9 @@
     },
     "id": "500-texel",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -36383,6 +36458,9 @@
     "id": "500-prodsmart",
     "country": "Portugal",
     "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "autodesk.com",
     "rounds": [
       {
         "date": "2018-01-01",
@@ -36474,7 +36552,10 @@
     },
     "id": "500-inofab",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "inofab.health"
   },
   {
     "source": "500",
@@ -36511,8 +36592,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wallex",
+      "twitter": "https://x.com/wallexglobal",
       "facebook": "",
       "crunchbase": ""
     },
@@ -36521,7 +36602,9 @@
     },
     "id": "500-wallex",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -36558,7 +36641,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/homeday-gmbh",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -36569,6 +36652,8 @@
     "id": "500-homeday",
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2020-06-15",
@@ -36648,7 +36733,10 @@
     },
     "id": "500-hyphen",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "betterworks.com"
   },
   {
     "source": "500",
@@ -36706,7 +36794,10 @@
     },
     "id": "500-peoplise",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "logo.com.tr"
   },
   {
     "source": "500",
@@ -37142,7 +37233,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/botsociety",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -37152,7 +37243,9 @@
     },
     "id": "500-botsociety",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -37205,7 +37298,10 @@
     },
     "id": "500-obie",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "seismic.com"
   },
   {
     "source": "500",
@@ -37369,7 +37465,9 @@
     "country": "Colombia",
     "alsoIn": [],
     "listed": false,
-    "delistedAt": "2026-12-17"
+    "delistedAt": "2026-12-17",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "500-cadence",
@@ -37422,6 +37520,8 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-17",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q141433779",
     "founded": 2014,
     "foundedVia": "Wikidata"
@@ -37469,7 +37569,9 @@
     "country": "Thailand",
     "alsoIn": [],
     "listed": false,
-    "delistedAt": "2026-12-17"
+    "delistedAt": "2026-12-17",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "500-media-lab-lookea",
@@ -44632,7 +44734,9 @@
     },
     "id": "sosv-valanx-biotech",
     "country": "Austria",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -44744,7 +44848,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ingestai/",
-      "twitter": "",
+      "twitter": "https://x.com/Hello_Ingest",
       "facebook": "",
       "crunchbase": ""
     },
@@ -44753,7 +44857,9 @@
     },
     "id": "sosv-ingest-ai",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sosv",
@@ -45164,7 +45270,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/allganize",
       "twitter": "",
       "facebook": "https://www.facebook.com/allganize/",
       "crunchbase": ""
@@ -45174,7 +45280,9 @@
     },
     "id": "sparklabs-allganize",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -45350,7 +45458,9 @@
     },
     "id": "sparklabs-peopet",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -45442,7 +45552,9 @@
     },
     "id": "sparklabs-swatchon",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -45526,7 +45638,9 @@
     },
     "id": "sparklabs-careerday",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "sparklabs",
@@ -45942,7 +46056,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/biomerenewables",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -45952,7 +46066,11 @@
     },
     "id": "cdl-biomerenewables",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "biomerenewables.com",
+    "contactEmail": "info@biomerenewables.com"
   },
   {
     "source": "cdl",
@@ -45978,7 +46096,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/black-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -45993,7 +46111,9 @@
     ],
     "sameAs": [
       "startmate-black-ai"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -46029,7 +46149,9 @@
     },
     "id": "cdl-blue-mesa-health",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -46099,7 +46221,10 @@
     },
     "id": "cdl-boxcat",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@boxc.at"
   },
   {
     "source": "cdl",
@@ -47756,7 +47881,11 @@
     },
     "id": "cdl-jaza",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "jaza.com",
+    "contactEmail": "info@jazaenergy.com"
   },
   {
     "source": "cdl",
@@ -47822,7 +47951,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kognitivspark",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -47832,7 +47961,9 @@
     },
     "id": "cdl-kognitiv-spark",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -47901,8 +48032,12 @@
       "country": ""
     },
     "id": "cdl-labscubed",
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@labscubed.com"
   },
   {
     "source": "cdl",
@@ -47982,7 +48117,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lumiqlearn",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -47992,7 +48127,9 @@
     },
     "id": "cdl-lumiq",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -48100,7 +48237,10 @@
     },
     "id": "cdl-mekonos",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "blackstarbeer.com"
   },
   {
     "source": "cdl",
@@ -48136,7 +48276,9 @@
     },
     "id": "cdl-mesentech",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -48954,7 +49096,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rewattpower",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -48963,8 +49105,12 @@
       "country": ""
     },
     "id": "cdl-rewatt-power",
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@rewattpower.com"
   },
   {
     "source": "cdl",
@@ -49003,7 +49149,9 @@
     ],
     "sameAs": [
       "techstars-routific"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -49078,7 +49226,9 @@
     ],
     "sameAs": [
       "techstars-salient-energy"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -49105,7 +49255,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Savormetrics",
       "facebook": "",
       "crunchbase": ""
     },
@@ -49114,7 +49264,9 @@
     },
     "id": "cdl-savormetrics",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -51481,8 +51633,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/9fin",
+      "twitter": "https://x.com/9finHQ",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/9fin"
     },
@@ -51498,6 +51650,9 @@
       "500-9fin"
     ],
     "foundersFrom": "500-9fin",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "team@9fin.com",
     "rounds": [
       {
         "date": "2026-03-31",
@@ -51743,7 +51898,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/black-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -51758,7 +51913,9 @@
     ],
     "sameAs": [
       "cdl-black-ai"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startmate",
@@ -52875,6 +53032,385 @@
         "url": "https://funding.tech.eu/deals/2676B8E8-70CD-4F31-9738-842582D41975"
       }
     ]
+  },
+  {
+    "id": "aef-aqumon",
+    "source": "aef",
+    "name": "Aqumon",
+    "description": "AQUMON is a leading startup in the FinTech space. Through our algorithm-based robo (investment) advisor, we are able to provide intelligent, automated and tailor-made investment portfolio management services directly to Hong Kong investors. Since our launch, we have partnered with 60+ financial institutional, including ChinaAMC, BOCI and CMB Wing Lung Bank. AQUMON is one of the first robo advisors in Hong Kong to be fully licensed by the Securities and Futures Commission of Hong Kong and the U.S. Securities and Exchange Commission.",
+    "logo": "",
+    "website": "http://www.aqumon.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/9",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2015,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kelvin Lei",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Don Huang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-qooapp",
+    "source": "aef",
+    "name": "QooApp",
+    "description": "QooApp is a professional platform specializing in anime games and otaku cultures. Our goals are to create a virtual haven for all ACG lovers to discover new games and series and share the things that they love with kindred spirits around the world. QooApp is not only a game store but also a media platform, a game publisher, an offline event organizer, and most of all, an active online community that evolves according to gamers’ needs, creating new dimensions breaking gaming experiences for gamers across the world.",
+    "logo": "",
+    "website": "http://www.qoo-app.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/14",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2014,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Stephen Po",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Lisa Chen",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-qupital",
+    "source": "aef",
+    "name": "Qupital",
+    "description": "As a leading e-commerce financing platform in Asia, Qupital aims to provide different e-commerce sellers with financing solutions that are lower cost and more efficient and easier to apply through the empowerment of financial technology. Qupital enables e-commerce clients to connect to professional investors through the platform for financing transactions. On the one hand, it allows e-commerce merchants to gain access to financing.",
+    "logo": "",
+    "website": "http://qupital.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/8",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2016,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Andy Chan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Winston Wong",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-welab",
+    "source": "aef",
+    "name": "WeLab",
+    "description": "WeLab is a leading fintech company in Asia with one of the first virtual banks established in Hong Kong. WeLab provides financial services by creating seamless digital experiences to over 42 million users across Hong Kong, Mainland China, and Indonesia. WeLab was named in a KPMG-sponsored report as one of the top 100 FinTech companies in the world – #23 globally and #6 in China. WeLab was ranked #1 as the “2020 Growth Champions of the Greater Bay Area” in a report by SCMP.",
+    "logo": "",
+    "website": "http://WeLab.co",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/13",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2013,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Simon Loong",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-gobee-bike",
+    "source": "aef",
+    "name": "Gobee Bike",
+    "description": "Founded in March 2017, Gobee Bike was the first dockless bike-sharing platform in Hong Kong. The platform allowed users to avail of publicly available bikes provided by Gobee; bikes were unlocked via the Gobee mobile app, and could be ridden and returned to any publicly designated bike parking location in Hong Kong.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/80",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2017,
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-hyphen-group",
+    "source": "aef",
+    "name": "Hyphen Group",
+    "description": "Hyphen Group is Asia’s leading personal finance management platform. The Group helps people across Asia save money and make better choices about personal finance with comprehensive, free and independent online comparison and management tools for insurance, credit cards, personal loans and other financial products. Hyphen Group partners with the leading financial institutions in Asia to compare over 2,500 products.",
+    "logo": "",
+    "website": "http://www.hyphengroup.io/",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/10",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2014,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Sam Allen",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-origami-labs",
+    "source": "aef",
+    "name": "Origami Labs",
+    "description": "Origami Labs was the maker OFLO System, a communication device designed to connect frontline and back office, increasing team’s efficiency and guest experience for all businesses in need. The idea began with Kevin's (our CEO) father. Kevin grew up with his visually-impaired father and watched him use screen-free alternatives to interact with technology. Inspired by the principles of inclusive design, the team experimented with ways to make interacting with phones screen-free.",
+    "logo": "",
+    "website": "http://orii.io",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/7",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "IoT"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2015,
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kevin Johan Wong",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Marcus Leung-Shea",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Emile Chan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "aef-prenetics",
+    "source": "aef",
+    "name": "Prenetics",
+    "description": "Prenetics is the leading genetics testing and digital health company in Southeast Asia that has rapidly expanded its footprint globally, with the most recent acquisition of Europe-based consumer genetics testing startup, DNAFit. At Prenetics, our mission is to help people lead healthier, more active lives by empowering them with personalized, predictive, and preventive measures using the latest proven innovations in DNA and mobile technology.",
+    "logo": "",
+    "website": "http://www.prenetics.com",
+    "sourceUrl": "https://www.ent-fund.org/en/portfolio/hk/details/11",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2017,
+    "program": "Alibaba Hong Kong Entrepreneurs Fund",
+    "programSlugs": [
+      "aef"
+    ],
+    "founded": 2014,
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Danny Yeung",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Lawrence Tzang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/prenetics",
+      "twitter": "https://x.com/prenetics",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/prenetics"
+    },
+    "extra": {
+      "country": "Hong Kong"
+    },
+    "country": "Hong Kong",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-prenetics"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q50040534"
   },
   {
     "source": "eic",
@@ -59811,8 +60347,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/optomedplc",
+      "twitter": "https://x.com/OptomedOyj",
       "facebook": "",
       "crunchbase": ""
     },
@@ -59832,7 +60368,9 @@
     ],
     "country": "Finland",
     "alsoIn": [],
-    "id": "eic-optomed"
+    "id": "eic-optomed",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
