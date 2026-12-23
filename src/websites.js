@@ -89,7 +89,7 @@ async function visit(start, { fetchFn = fetch, lookup = defaultLookup, timeoutMs
     try {
       res = await fetchFn(url.href, { headers: HEADERS, redirect: 'manual', signal });
     } catch (err) {
-      const code = (err.cause && err.cause.code) || err.code || err.name;
+      const code = err.name === 'TimeoutError' ? 'timeout' : (err.cause && err.cause.code) || err.code || err.name;
       throw new SiteError(DOWN_CODES.has(code) ? 'down' : 'unknown', code);
     }
     const to = res.status >= 300 && res.status < 400 && res.headers.get('location');
@@ -147,7 +147,7 @@ function robotsAllow(text, pathname = '/') {
 const PARKING_HOSTS = /(^|\.)(sedo|sedoparking|hugedomains|dan|afternic|bodis|parkingcrew|above|undeveloped|atom|squadhelp|brandbucket|domainmarket|buydomains|namebright|domains\.godaddy|perfectdomain|parklogic|efty|dynadot|spaceship|markmonitor|hostinger|gandi|networksolutions)\.(com|net|io)$/i;
 const PARKED = /domain (name )?(is|may be|might be) (available )?for (sale|purchase)|buy this domain|this domain (is|has been) (parked|registered at)|parked free,? courtesy of|this (web ?page|domain) is parked|inquire about this domain|make an offer on this domain|future home of something quite cool|location\.href\s*=\s*["']\/lander|sedoparking|parkingcrew|domain for sale|domain name has been registered|domain name registration and reservation|currently parked by/i;
 // An old domain that a betting site or a domain seller has picked up since.
-const TAKEN_PAGE = /slot gacor|situs (slot|judi|toto|togel|resmi)|\btogel\b|nhà cái|nha cai|bahis site|deneme bonusu|xoilac|soi kèo|judi (online|bola)|trực tiếp bóng đá|link vào \S+ mới nhất|taraftarium|selçuksports|canlı bahis|bahis siteleri|online casinos?\b|casino bonus|sportsbooks accepting|betting (?:sites|tips)|\bgacor\b|\bmaxwin\b|main game online|anti (?:down|rungkad)|\bRTP (?:live|slot)|คาสิโน|สล็อต|บาคาร่า|หวย|แทงบอล|เว็บตรง|彩票|体彩|福彩|飞艇|博彩|棋牌|娱乐城|百家乐|казино|букмекер|(?:wow|diablo 4|warcraft) (?:guides|and (?:world|diablo))|boost(?:ing)? guides?.{0,60}(?:achievements|leveling)|cryptocurrency analytics.{0,60}informed decisions/i;
+const TAKEN_PAGE = /slot gacor|situs (slot|judi|toto|togel|resmi)|\btogel\b|nhà cái|nha cai|bahis site|deneme bonusu|xoilac|soi kèo|judi (online|bola)|trực tiếp bóng đá|link vào \S+ mới nhất|taraftarium|selçuksports|canlı bahis|bahis siteleri|online casinos?\b|casino bonus|sportsbooks accepting|betting (?:sites|tips)|\bgacor\b|\bmaxwin\b|main game online|anti (?:down|rungkad)|\bRTP (?:live|slot)|คาสิโน|สล็อต|บาคาร่า|หวย|แทงบอล|เว็บตรง|伟德|victor ?1946|彩票|体彩|福彩|飞艇|博彩|棋牌|娱乐城|百家乐|казино|букмекер|(?:wow|diablo 4|warcraft) (?:guides|and (?:world|diablo))|boost(?:ing)? guides?.{0,60}(?:achievements|leveling)|cryptocurrency analytics.{0,60}informed decisions/i;
 // Read one by one: the page is about another subject than the startup (games,
 // bets, coins), or the address now leads to an unrelated shop or club.
 const TAKEN_SITES = new Set(['sleektext.com', 'omlet.me', 'nightingaleapp.com', 'everybodydancenow.org', 'vocate.me', 'neptuneffs.com', 'gumusdeposu.com', 'decorworld.com.tw', 'lantermancoalition.org']);
@@ -174,6 +174,30 @@ function metaDescription(html) {
     if (name === 'og:description') og = cleanText(attr(tag, 'content')).replace(/\s+/g, ' ');
   }
   return og;
+}
+
+// Pages without a description: what the title says besides the name ("Acme | Robots
+// for farms"), and the first real paragraph. Without mail addresses and phone numbers.
+const COMPANY_FORM = /(^|\s)(a\.?\s?ş\.?|ltd\.?|şti\.?|inc\.?|llc|gmbh|limited|anonim|şirketi|sanayi|ticaret|san\.|tic\.)(\s|$)/i;
+const NOT_ABOUT = /cookie|çerez|kvkk|javascript|browser|tarayıcı|lorem ipsum|subscribe|newsletter|bülten|all rights reserved|tüm hakları|sign ?up|log ?in|giriş yap|sepet|wordpress|template|copyright|©|404|not found|coming soon|yapım aşama|under construction/i;
+function headline(html, title, names) {
+  const own = (t) => { const x = letters(t); return x.length < 3 || names.some((n) => n.length > 2 && (n.includes(x) || (x.includes(n) && x.length < n.length + 8))); };
+  const og = (html.match(/<meta\b[^>]*og:title[^>]*>/i) || [''])[0];
+  for (const text of [title, og ? cleanText(attr(og, 'content')) : '']) {
+    const rest = String(text || '').split(/\s+[|–—•·:-]\s+|\s*[|•]\s*|:\s+/).map((t) => t.trim()).filter((t) => t && !own(t) && !/^(home|homepage|index|main|welcome|ana ?sayfa|hoş ?geldiniz)$/i.test(t));
+    const best = rest.sort((a, b) => b.length - a.length)[0] || '';
+    if (best.length >= 20 && best.split(/\s+/).length >= 3 && !COMPANY_FORM.test(best) && !NOT_ABOUT.test(best)) return best.slice(0, 200);
+  }
+  return '';
+}
+function firstWords(html) {
+  const body = html.replace(/<(script|style|noscript|nav|header|footer|form|select|svg|template)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ');
+  for (const [, inner] of body.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)) {
+    const text = cleanText(inner.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
+    if (text.length < 60 || text.split(' ').length < 9 || NOT_ABOUT.test(text) || /@|\+?\d[\d\s()-]{8,}/.test(text)) continue;
+    return text.slice(0, 300);
+  }
+  return '';
 }
 
 const MAILBOX = ['info', 'hello', 'contact', 'hi', 'team', 'contactus', 'office', 'hey', 'enquiries', 'inquiries', 'enquiry', 'general', 'mail', 'founders', 'sales', 'business', 'partnerships'];
@@ -247,11 +271,25 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
     if (out.s === 'ok') {
       const text = want.description ? metaDescription(html) : '';
       if (text.length >= 20) out.d = text.slice(0, 400);
+      else if (want.description) {
+        out.h = headline(html, title, want.names || []);
+        const p = firstWords(html);
+        if (p) out.p = p;
+      }
     }
     return out;
   } catch (err) {
     return { s: err.kind || 'unknown', why: String(err.message || '').slice(0, 40) };
   }
+}
+
+// An old "http://" address whose server only answers on https: asked there too.
+const NO_ANSWER = /^(timeout|UND_ERR_CONNECT_TIMEOUT|UND_ERR_HEADERS_TIMEOUT|ECONNRESET|ECONNREFUSED|UND_ERR_SOCKET)$/;
+async function checkEither(url, opts) {
+  const first = await checkSite(url, opts);
+  if (!/^http:/i.test(url) || !['unknown', 'down'].includes(first.s) || !NO_ANSWER.test(first.why)) return first;
+  const second = await checkSite(url.replace(/^http:/i, 'https:'), opts);
+  return ['ok', 'moved', 'parked'].includes(second.s) ? second : first;
 }
 
 // ── Which sites, and when ─────────────────────────────────────────────────────
@@ -287,12 +325,15 @@ function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDa
   const never = sites.filter((s) => !state[s.domain]).sort((a, b) => Number(b.want.description) - Number(a.want.description));
   const failing = sites.filter((s) => state[s.domain] && state[s.domain].bad && state[s.domain].s !== 'down' && age(s.domain) >= RETRY_DAYS);
   const old = sites.filter((s) => state[s.domain] && !failing.includes(s) && age(s.domain) >= refreshDays).sort((a, b) => age(b.domain) - age(a.domain));
+  // Read before we also looked at titles, or before we also tried https.
+  const again = sites.filter((s) => { const r = state[s.domain]; return r && !failing.includes(s) && ((r.s === 'ok' && s.want.description && r.d === undefined && r.h === undefined) || (r.s === 'unknown' && r.why === '23')); })
+    .sort((a, b) => Number(state[a.domain].why === '23') - Number(state[b.domain].why === '23') || Number(/^https/i.test(a.url)) - Number(/^https/i.test(b.url)));
   // Startups of which nobody says the country, and as a test of what we read a
   // number of those whose country is known.
   const unread = sites.filter((s) => state[s.domain] && ['ok', 'moved'].includes(state[s.domain].s) && state[s.domain].c === undefined && !failing.includes(s) && !old.includes(s));
   const placeless = unread.filter((s) => s.want.place);
   const proof = unread.filter((s) => !s.want.place).sort((a, b) => spread(a.domain) - spread(b.domain)).slice(0, placeless.length ? Math.min(400, Math.ceil(batch / 10)) : 0);
-  return [...failing, ...never, ...proof, ...placeless, ...old].slice(0, batch);
+  return [...new Set([...failing, ...never, ...again, ...proof, ...placeless, ...old])].slice(0, batch);
 }
 
 // One failed visit can be bad luck. A site is down after failing twice, at
@@ -307,7 +348,7 @@ function remember(prev, result, now = Date.now()) {
   if (result.s === 'unknown' && prev && prev.s !== 'unknown') return { ...prev, at, why: result.why }; // blocked today: keep what we knew
   const next = { at, ...result };
   // Links seen before stay when the page shows none today.
-  if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd']) if (!next[k] && prev[k]) next[k] = prev[k];
+  if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd', 'h', 'p']) if (!next[k] && prev[k]) next[k] = prev[k];
   if (result.s === 'ok' && prev && prev.c && !next.c) Object.assign(next, { c: prev.c, cf: prev.cf });
   // Seen again with the same answer: noted here (`n`), without a new day in
   // every file the startup is in. That day is then at most four weeks old.
@@ -315,7 +356,7 @@ function remember(prev, result, now = Date.now()) {
   return next;
 }
 
-async function checkWebsites(companies, state, { batch, concurrency = 40, budgetMs = 40 * 60 * 1000, now = Date.now(), check = checkSite, log = console.log } = {}) {
+async function checkWebsites(companies, state, { batch, concurrency = 40, budgetMs = 40 * 60 * 1000, now = Date.now(), check = checkEither, log = console.log } = {}) {
   const todo = pickSites(companies, state, { batch, now });
   const until = Date.now() + budgetMs;
   const stats = { checked: 0 };
@@ -413,4 +454,4 @@ function saveWebsites(rootDir, state) {
   fs.writeFileSync(file, `{\n${Object.keys(state).sort().map((k) => `${JSON.stringify(k)}:${JSON.stringify(state[k])}`).join(',\n')}\n}\n`);
 }
 
-module.exports = { opensAt, checkSite, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
+module.exports = { opensAt, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };

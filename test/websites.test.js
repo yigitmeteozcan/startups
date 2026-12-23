@@ -97,7 +97,7 @@ test('a site is down only after failing twice, days apart', () => {
 });
 
 test('failing sites first, then never checked, then the oldest', async () => {
-  const list = ['a', 'b', 'c', 'd', 'e'].map((x) => company({ id: x, name: x, website: `https://${x}.io` }));
+  const list = ['a', 'b', 'c', 'd', 'e'].map((x) => company({ id: x, name: x, website: `https://${x}.io`, description: 'Makes things for people' }));
   list.push(company({ id: 'li', website: 'https://www.linkedin.com/company/x' }), company({ id: 'none', website: '' }));
   const state = { 'a.io': { at: '2026-12-01', s: 'ok' }, 'b.io': { at: '2026-11-20', s: 'ok' }, 'c.io': { at: '2026-12-19', s: 'ok', bad: '2026-12-19' }, 'd.io': { at: '2026-12-20', s: 'ok' } };
   assert.deepEqual(pickSites(list, state, { now: NOW }).map((s) => s.domain), ['c.io', 'e.io', 'd.io', 'b.io', 'a.io'], 'd.io: open, its country not read yet');
@@ -237,4 +237,35 @@ test('the same answer again keeps the published day for four weeks', () => {
   assert.equal(remember(again, { s: 'ok' }, d('2027-01-05')).n, undefined);
   const list = [company({ id: 'a', website: 'https://acme.io', country: 'Turkey', description: 'Text' })];
   assert.equal(pickSites(list, { 'acme.io': { ...again, c: 'Turkey' } }, { now: d('2026-12-20'), refreshDays: 14 }).length, 0, 'counted from the last look');
+});
+
+test('an old http address is asked on https too, when it does not answer', async () => {
+  const { checkEither } = require('../src/websites');
+  const asked = [];
+  const late = () => { throw Object.assign(new Error('late'), { name: 'TimeoutError', code: 23 }); };
+  const opts = { lookup: async () => ['93.184.216.34'], fetchFn: async (url) => {
+    asked.push(url);
+    if (url.startsWith('http:')) return late();
+    if (url.endsWith('/robots.txt')) return new Response('', { status: 404 });
+    return new Response('<title>Acme</title><meta name="description" content="Acme builds robots for small farms.">', { headers: { 'content-type': 'text/html' } });
+  } };
+  const r = await checkEither('http://acme.io/', { ...opts, want: { description: true } });
+  assert.equal(r.s, 'ok');
+  assert.equal(r.d, 'Acme builds robots for small farms.');
+  assert.deepEqual(asked, ['http://acme.io/robots.txt', 'http://acme.io/', 'https://acme.io/robots.txt', 'https://acme.io/']);
+  const dead = await checkEither('http://acme.io/', { ...opts, fetchFn: late });
+  assert.deepEqual([dead.s, dead.why], ['unknown', 'timeout'], 'and says so in words');
+});
+
+test('a page without a description: its title and first paragraph are kept', async () => {
+  const { headline, firstWords } = require('../src/websites');
+  assert.equal(headline('', 'Acme | Robots for small farms', ['acme']), 'Robots for small farms');
+  assert.equal(headline('<meta property="og:title" content="Payment software for hotels - Beta">', 'Beta', ['beta']), 'Payment software for hotels');
+  for (const t of ['Acme', 'Ana Sayfa - Helo Teknoloji Girişim A.Ş.', 'Home', 'Welcome to nginx', 'Acme Robots']) assert.equal(headline('', t, ['acme', 'helo']), '', t);
+  assert.equal(firstWords('<header><p>Call us today and one of our friendly people will help you out with everything</p></header><p>We use cookies to give you the best experience on our website, please accept them.</p><p>Write to ada@acme.io or call +90 212 555 44 33 and we will answer you as soon as we can.</p><p>Acme builds <b>small robots</b> that pull weeds on organic farms in Turkey and Spain.</p>'),
+    'Acme builds small robots that pull weeds on organic farms in Turkey and Spain.');
+  const site = (s, more = {}) => ({ at: '2026-12-20', c: '', ...s, ...more });
+  const list = ['a', 'b', 'c', 'd'].map((x) => company({ id: x, name: x, website: `https://${x}.io`, description: '' }));
+  const state = { 'a.io': site({ s: 'ok' }), 'b.io': site({ s: 'ok', h: '' }), 'c.io': site({ s: 'unknown', why: '23' }), 'd.io': site({ s: 'unknown', why: 'timeout' }) };
+  assert.deepEqual(pickSites(list, state, { now: Date.parse('2026-12-23') }).map((s) => s.domain), ['a.io', 'c.io'], 'looked at again once');
 });
