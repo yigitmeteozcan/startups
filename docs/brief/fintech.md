@@ -1,6 +1,6 @@
 # Startup brief: Fintech
 
-Updated 2026-12-24 01:23 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 02:48 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -40,17 +40,17 @@ Nothing new.
 
 - **Salient** (United States): grew from 40 to 90 people (about 1 in 698 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-salient)
 - **Routable** (United States): npm downloads up 61% in a week, to 144,817: [jest-scss-transform](https://www.npmjs.com/package/jest-scss-transform) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-routable)
-- **Freya** (Turkey): #482 on Hugging Face’s trending models: [freyavoice/miskal-en](https://huggingface.co/freyavoice/miskal-en) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freya)
-- **fal**: #771 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
+- **Freya** (Turkey): #571 on Hugging Face’s trending models: [freyavoice/miskal-en](https://huggingface.co/freyavoice/miskal-en) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freya)
+- **fal**: #770 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
 - **Atomic** (United States): grew from 25 to 70 people (about 1 in 429 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-atomic)
 - **Finku** (Indonesia): started hiring on 2026-12-16, 3 open jobs. AI powered personal finance app for Indonesia [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-finku)
 - **Fernstone** (United States): started hiring on 2026-12-19, 2 open jobs. AI-native insurance brokerage. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-fernstone)
 - **Fintoc** (Chile): grew from 60 to 120 people (about 1 in 349 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-fintoc)
 - **Rovi Health** (United States): grew from 3 to 10 people (about 1 in 315 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rovi-health)
 - **Healia** (United States): grew from 15 to 50 people (about 1 in 286 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-healia)
-- **TIKR**: 5 points on Hacker News for [$Ant Stock Rises More Than 10% Despite the 'DeClaude' Boycott](https://news.ycombinator.com/item?id=51026406) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=startx-tikr)
 - **Domu Technology** (United States): grew from 50 to 95 people (about 1 in 233 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-domu-technology-inc)
-- And 19 more: https://yigitmeteozcan.github.io/startups/movers.html
+- **TIKR**: 5 points on Hacker News for [$Ant Stock Rises More Than 10% Despite the 'DeClaude' Boycott](https://news.ycombinator.com/item?id=51026406) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=startx-tikr)
+- And 20 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

@@ -1,6 +1,6 @@
 # Startup brief: Everything
 
-Updated 2026-12-24 01:23 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 02:48 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -82,18 +82,18 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 ## On the move this week (attention, not quality)
 
 - **Coval** (United States): grew from 10 to 25 people (about 1 in 395 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-coval)
-- **OpenCode** (Canada): +7,301 GitHub stars in 11 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
-- **Mistral** (France): 3744 points on Hacker News for [Mistral 5 Nano and Flash](https://news.ycombinator.com/item?id=50940325) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-mistral)
-- **Unsloth AI** (United States): #8 on Hugging Face’s trending models: [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-unsloth-ai)
+- **OpenCode** (Canada): +7,603 GitHub stars in 12 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
+- **Mistral** (France): 3753 points on Hacker News for [Mistral 5 Nano and Flash](https://news.ycombinator.com/item?id=50940325) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-mistral)
+- **Unsloth AI** (United States): #7 on Hugging Face’s trending models: [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-unsloth-ai)
 - **Dexto** (United States): npm downloads up 1515% in a week, to 40,363: [@dexto/agent-management](https://www.npmjs.com/package/@dexto/agent-management) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-dexto)
-- **Parallel** (France): started hiring on 2026-12-10, 11 open jobs. AI agents that run hospitals' hardest workflows [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
-- **Paper Instruments** (United States): grew from 3 to 5 people (about 1 in 65 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-paper-instruments)
-- **PostHog** (United States): +776 GitHub stars in 14 days for [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-posthog)
-- **Anthropic** (United States): 2905 points on Hacker News for [Opus 5.6 and Sonnet 5.6](https://news.ycombinator.com/item?id=50995718) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=indexventures-anthropic)
-- **Magnitude** (United States): #103 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
-- **RevenueCat** (United States): npm downloads up 27% in a week, to 2,290,923: [@revenuecat/purchases-js](https://www.npmjs.com/package/@revenuecat/purchases-js) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-revenuecat)
 - **Swif.ai UEM** (United States): started hiring on 2026-12-16, 9 open jobs. Manage every device. Govern every AI agent. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-swif-ai-uem)
-- And 314 more: https://yigitmeteozcan.github.io/startups/movers.html
+- **Paper Instruments** (United States): grew from 3 to 5 people (about 1 in 65 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-paper-instruments)
+- **PostHog** (United States): +777 GitHub stars in 15 days for [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-posthog)
+- **Anthropic** (United States): 2905 points on Hacker News for [Opus 5.6 and Sonnet 5.6](https://news.ycombinator.com/item?id=50995718) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=indexventures-anthropic)
+- **Magnitude** (United States): #105 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
+- **RevenueCat** (United States): npm downloads up 27% in a week, to 2,290,923: [@revenuecat/purchases-js](https://www.npmjs.com/package/@revenuecat/purchases-js) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-revenuecat)
+- **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
+- And 313 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
