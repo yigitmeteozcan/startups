@@ -20,14 +20,14 @@
 <link rel="canonical" href="https://yigitmeteozcan.github.io/startups/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Paperfinch Lite" />
-<meta property="og:title" content="Find startups before they raise: 36,000+ from 42 accelerators and funds, free" />
+<meta property="og:title" content="36,000+ startups, one click to Excel. Free, no sign-up" />
 <meta property="og:description" content="Search, filter and export the portfolios of 42 accelerators and funds worldwide: Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Seedcamp, Creative Destruction Lab, Startmate, Astana Hub and more. Free JSON / CSV / Excel API, updated daily." />
 <meta property="og:url" content="https://yigitmeteozcan.github.io/startups/" />
 <meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-preview.png" />
 <meta property="og:image:width" content="1280" />
 <meta property="og:image:height" content="640" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Find startups before they raise: 36,000+ from 42 accelerators and funds, free" />
+<meta name="twitter:title" content="36,000+ startups, one click to Excel. Free, no sign-up" />
 <meta name="twitter:description" content="The portfolios of 42 accelerators and funds worldwide, from YC and Techstars to Seedcamp, Startmate and ZhenFund — searchable, filterable, exportable. Free open API." />
 <meta name="twitter:image" content="https://yigitmeteozcan.github.io/startups/social-preview.png" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -47,7 +47,6 @@
 <script src="regions.js" defer></script>
 <script src="live.js" defer></script>
 <script src="count.js" defer></script>
-<script src="near.js" defer></script>
 <script src="pipeline.js" defer></script>
 <script src="basket.js" defer></script>
 <script src="export.js" defer></script>
@@ -84,39 +83,31 @@
 </div>
 <aside class="live" id="live" aria-label="Latest changes"></aside>
 <div class="sheet">
-<span class="fold" aria-hidden="true"></span>
 <header class="wrap hero">
-  <h1>Find startups <span class="u">before they raise.</span></h1>
-  <p class="what" id="what">For investors: startups from Y Combinator, Techstars and <span id="what-n">40</span> more accelerators and funds. <b>Free, no sign-up.</b></p>
-  <div class="stats" id="stats" aria-label="Dataset totals"></div>
+  <h1><span id="how-many">36,000+</span> startups, <span class="u">one click to Excel.</span></h1>
+  <p class="what" id="what">From Y Combinator, Techstars and <span id="what-n">40</span> more accelerators and funds, with their founders. <b>Free, no sign-up.</b></p>
 
-  <nav class="next" id="odds" aria-label="May raise next"><a class="next-ask" href="raise.html?phase=early">Who raises next?</a></nav>
-  <div class="quiz near" id="near" role="group" aria-label="Just raised near you" hidden></div>
-
-  <div class="search-row search-one">
+  <div class="search-row ask-row" id="ask-row">
     <label class="sr-only" for="q">Search companies</label>
-    <input type="search" id="q" placeholder="Search names, founders, industries, or paste a list…" autocomplete="off" />
-    <button type="button" class="btn filters-btn on-all" id="filters-btn" aria-expanded="false" aria-controls="filters">
-      Filters <span class="pill" id="filters-count" hidden></span>
+    <input type="search" id="q" placeholder="Search a name, a founder, an industry…" title="Or paste a list of names" autocomplete="off" />
+    <select id="country" aria-label="Country"><option value="">All countries</option></select>
+    <select id="industry" aria-label="Industry"><option value="">All industries</option></select>
+    <button type="button" class="btn tune-btn" id="filters-btn" aria-expanded="false" aria-controls="filters" title="More filters, views and your pipeline">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg>
+      <span class="sr-only">More filters and views</span> <span class="pill" id="filters-count" hidden></span>
     </button>
+    <button type="button" class="btn btn-go" id="btn-export" disabled aria-haspopup="dialog" title="Excel, CSV, JSON or copy, with the columns you want">Export</button>
   </div>
 
   <div class="filters fold-up" id="filters">
+    <div class="picks" id="picks" role="group" aria-labelledby="picks-ask"><b id="picks-ask">What do you back?</b></div>
     <div class="field">
       <label for="source">Source</label>
       <select id="source"><option value="">All sources</option></select>
     </div>
     <div class="field">
-      <label for="country">Country</label>
-      <select id="country"><option value="">All countries</option></select>
-    </div>
-    <div class="field">
       <label for="region">Region</label>
       <select id="region"><option value="">All regions</option></select>
-    </div>
-    <div class="field">
-      <label for="industry">Industry</label>
-      <select id="industry"><option value="">All industries</option></select>
     </div>
     <div class="field" id="status-field">
       <label for="status">Status</label>
@@ -151,21 +142,23 @@
       <button type="button" class="toggle" data-flag="isRaising" aria-pressed="false" hidden title="Our estimate, from the rounds before">May raise soon</button>
       <button type="button" class="btn btn-link" id="reset">Reset filters</button>
     </div>
+    <div class="more-row" id="more-row">
+      <div class="view-switch" id="views" role="group" aria-label="View">
+        <button type="button" class="seg" id="view-inbox" aria-pressed="false">Inbox</button>
+        <button type="button" class="seg" id="view-list" aria-pressed="true">List</button>
+        <button type="button" class="seg" id="view-globe" aria-pressed="false">Globe</button>
+      </div>
+      <button type="button" class="btn" id="btn-pipe" disabled aria-haspopup="dialog">Add to pipeline</button>
+    </div>
   </div>
 
-  <div class="picks" id="picks" role="group" aria-labelledby="picks-ask"><b id="picks-ask">What do you back?</b></div>
   <div class="found" id="found" hidden></div>
 </header>
 
 <main class="wrap">
   <div class="since-at" id="since"></div>
   <div class="bar" id="bar">
-  <div class="view-row">
-    <div class="view-switch" role="group" aria-label="View">
-      <button type="button" class="seg" id="view-inbox" aria-pressed="false">Inbox</button>
-      <button type="button" class="seg" id="view-list" aria-pressed="true">List</button>
-      <button type="button" class="seg" id="view-globe" aria-pressed="false">Globe</button>
-    </div>
+  <div class="view-row" id="view-row">
     <button type="button" class="place-pill" id="place-pill" hidden aria-label="Clear location filter"></button>
     <div class="thesis-pill" id="thesis-pill" hidden>
       <a id="thesis-text" href="thesis.html" title="Change this thesis"></a>
@@ -176,7 +169,6 @@
       <button type="button" id="ids-clear" aria-label="Leave this shared list">✕</button>
     </div>
     <button type="button" class="btn btn-sm" id="ids-save" hidden>Save all</button>
-    <button type="button" class="btn btn-sm btn-tools" id="btn-tools" aria-expanded="false" aria-controls="tools">Select, export</button>
   </div>
 
   <div class="toolbar" id="tools">
@@ -189,8 +181,6 @@
     <div class="toolbar-actions">
       <button type="button" class="btn" id="btn-share" hidden>Copy link to this list</button>
       <button type="button" class="btn" id="btn-mail" hidden title="Opens your own mail app with the list filled in">Email list</button>
-      <button type="button" class="btn btn-ink" id="btn-pipe" disabled aria-haspopup="dialog"><span class="hide-sm">Add to</span><span class="cap">pipeline</span></button>
-      <button type="button" class="btn" id="btn-export" disabled aria-haspopup="dialog" title="Excel, CSV, JSON or copy, with the columns you want">Export</button>
     </div>
   </div>
   </div>
@@ -254,6 +244,7 @@
 </dialog>
 
 <footer class="wrap">
+  <div class="stats" id="stats" aria-label="Dataset totals"></div>
   <div class="about">
     <p>Startups from Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, Alchemist, SOSV (HAX, IndieBio), a16z speedrun, SparkLabs, Founder Institute, İTÜ Çekirdek, Creative Destruction Lab, StartX, parallel18, ERA, Seedcamp, Startmate, Startup Wise Guys, J-Startup, Iterative, Surge, Astana Hub, Platanus, Baobab Network, Start-Up Chile, Village Global, Founders Factory, Alibaba Entrepreneurs Fund, ZhenFund and MiraclePlus, in one place, with founders, industries, countries and exits.</p>
     <p>Free and open: <a href="https://github.com/yigitmeteozcan/startups">JSON, CSV and Excel API</a>, updated daily.</p>

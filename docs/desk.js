@@ -50,9 +50,9 @@
   // Most of the technoparks are in Turkey: near the front for people there, further back for others.
   const parks = links.findIndex((a) => a.getAttribute("href") === "parks.html");
   if (parks > 2 && window.UI.clock === "Turkey") links.splice(2, 0, ...links.splice(parks, 1));
-  // Fifteen icons at once say nothing to somebody new. The bar starts with these,
+  // Fifteen icons at once say nothing to somebody new. The bar starts with these four,
   // the rest is behind "More"; a section somebody has opened stays, as on a Mac.
-  const CORE = ["today.html", "./", "raise.html", "movers.html", "scout.html", "alumni.html", "investors.html", "funding.html", "parks.html"];
+  const CORE = ["./", "raise.html", "funding.html", "parks.html"];
   const KEY = "dock";
   const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (_) { return {}; } };
   const write = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (_) { /* then only for this page */ } };
@@ -124,6 +124,7 @@
       if (badge) todayApp.append(badge);
     };
     if (!Fo.following()) { show(0); return; }
+    todayApp.hidden = false; // somebody who follows something has a page to come back to
     load("feed.json").then((feed) => show(Fo.current(feed).you.unread)).catch(() => {});
   }
   addEventListener("follow", count);

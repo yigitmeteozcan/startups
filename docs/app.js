@@ -87,7 +87,6 @@
     },
   });
   const selected = pick.set;
-  const near = document.getElementById("near");
   const flags = { isUnicorn: false, isExit: false, isBCorp: false, hasFounders: false, isHiring: false, isNew: false, isFunded: false, isRaising: false };
   // "New" = just joined its accelerator and first listed within NEW_DAYS of the
   // data date. Old companies that were only listed late have no `newSince`.
@@ -195,18 +194,16 @@
     partial = first;
     take(first.companies);
     renderStats(first);
-    takeOdds(first);
+    takeGrowth(first);
     boxCounts = first.boxes;
     readUrl();
     ready = true;
     apply({ keepPage: true });
     showView(view);
   }
-  function takeOdds(first) {
+  function takeGrowth(first) {
     if (counter) counter.grow(first.growth);
     else growth = first.growth;
-    odds = { "": first.next, ...Object.fromEntries(first.picks.map((p) => [p.id, p.next])) };
-    renderNext();
   }
   let growth = null; // of the number of startups, when it is here before the number
   let arrived;
@@ -219,8 +216,8 @@
         const first = await Promise.race([fetch("first.json").then((r) => (r.ok ? r.json() : null)).catch(() => null), new Promise((r) => { setTimeout(r, 4000); })]);
         if (first && Array.isArray(first.companies) && first.companies.length) openFirst(first);
       }
-      // A link to one startup or a search shows the odds too.
-      if (!odds) fetch("first.json").then((r) => r.json()).then((first) => { if (!odds) takeOdds(first); }).catch(() => { $("odds").hidden = !odds; });
+      // A link to one startup or a search has the moving number too.
+      if (!growth && !counter) fetch("first.json").then((r) => r.json()).then((first) => { if (!partial) takeGrowth(first); }).catch(() => { /* then it stands still */ });
       const [all, stats] = await Promise.all([getJson("list.json"), getJson("stats.json").catch(() => null)]);
       if (!all || !Array.isArray(all.rows)) throw new Error("Unexpected data format");
       const early = partial;
@@ -244,7 +241,7 @@
       if (place || view === "globe") await ensureGeo().catch(() => {});
       apply({ keepPage: true, same: Boolean(early) });
       if (!early || view === "globe") showView(view);
-      if (thesis && !early) document.querySelector(".view-row").scrollIntoView({ block: "start" });
+      if (thesis && !early) $("bar").scrollIntoView({ block: "start" });
       // "Add to pipeline" on the thesis page lands here with ?pipe=1.
       if (new URLSearchParams(location.search).get("pipe") === "1") {
         writeUrl(false);
@@ -256,26 +253,6 @@
       if (partial) { UI.toast("Only the newest startups are here", `The full list didn’t load: ${problem}`); return; }
       $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the dataset.", h("small", {}, problem)));
     }
-  }
-
-  // The best odds of a new round: something to look at while the list arrives,
-  // and in the sector somebody picks.
-  const SECTOR = { ai: "AI", fintech: "Fintech", health: "Healthtech", robotics: "Robotics", saas: "Software", climate: "Cleantech" }; // as raise.html calls them
-  let odds = null; // { "": [...], ai: [...] }
-  function renderNext(picked = []) {
-    if (!odds) return;
-    const one = picked.length === 1 ? picked[0] : "";
-    const some = picked.some((id) => (odds[id] || []).length); // no such sector in the rounds: the list for all
-    const list = some ? picked.flatMap((id) => odds[id] || []).sort((a, b) => b.chance - a.chance).filter((x, i, all) => all.findIndex((y) => y.company === x.company) === i).slice(0, 5) : odds[""];
-    const label = one && some && PICKS.find(([id]) => id === one);
-    $("odds").replaceChildren(
-      h("a", { class: "next-ask", href: "raise.html?phase=early", title: "Our estimate for startups after a pre-seed or seed round, tested on the past" }, label ? `Next in ${label[1]}?` : "Who raises next?"),
-      h("div", { class: "next-list" }, (list || []).map((x) => {
-        return h("a", { href: `raise.html?q=${encodeURIComponent(x.company)}`, title: `${x.company}${x.country ? `, ${x.country}` : ""}: ${x.chance}% chance of a new round within six months, ${x.times} times the usual. Our estimate` },
-          h("b", {}, x.company), h("span", {}, `${x.times}× odds`));
-      })),
-      h("a", { class: "next-all", href: `raise.html?${new URLSearchParams({ phase: "early", ...(SECTOR[one] ? { sector: SECTOR[one] } : {}) })}` }, "See all →"));
-    $("odds").hidden = !list || !list.length;
   }
 
   let counter = null; // docs/count.js: the number that moves
@@ -293,6 +270,7 @@
       stat(s?.founders ?? companies.reduce((n, c) => n + (c.foundersFrom ? 0 : (c.founders || []).length), 0), "founder profiles"),
       stat(s?.accelerators || Object.keys(s?.bySource || {}).length || new Set(companies.map((c) => c.source)).size, "accelerators and funds"),
     );
+    $("how-many").replaceChildren(amount(startups));
     $("what-n").textContent = Math.max(1, (s?.accelerators || Object.keys(s?.bySource || {}).length || 42) - 2);
     if (s?.generatedAt) $("updated").textContent = `Updated ${s.generatedAt.slice(0, 10)} · `;
     const asOf = Date.parse(s?.generatedAt || "") || Date.now();
@@ -417,7 +395,7 @@
     const pages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
     if (!keepPage) page = 0;
     page = Math.min(Math.max(0, page), pages - 1);
-    const n = activeFilterCount();
+    const n = activeFilterCount() - (s.country ? 1 : 0) - (s.industry ? 1 : 0); // those two are in sight
     $("filters-count").hidden = n === 0;
     $("filters-count").textContent = String(n);
     const pill = $("place-pill");
@@ -513,7 +491,7 @@
   // ── URL state (shareable links, back button) ────────────────────────────────
   function readUrl() {
     const p = new URLSearchParams(location.search);
-    if (matchMedia("(max-width: 640px)").matches) $("q").placeholder = "Search, or paste a list…";
+    if (matchMedia("(max-width: 640px)").matches) $("q").placeholder = "Search a name, a founder…";
     $("q").value = p.get("q") || "";
     for (const id of SELECTS) {
       const v = p.get(id) || "";
@@ -626,10 +604,6 @@
       // The full list has the same first page: leave what somebody is reading.
     } else if (slice.length) {
       const cards = window.Tips.between(["byhand", "more", "before", "bench", "scout", "note", "sheet"], slice.map(card));
-      // On a phone the visitor's market comes after some startups, not before them.
-      if (page === 0 && !place && !selected.size && matchMedia("(max-width: 640px)").matches) {
-        if (near && !near.hidden && cards.length > 3) cards.splice(3, 0, near);
-      }
       list.replaceChildren(...cards);
     } else {
       list.replaceChildren(h("div", { class: "loading" }, partial ? "One moment" : !state().q && "No matches.", emptyText()));
@@ -682,7 +656,7 @@
       onTick: (c) => pick.toggle(c),
       onClose: () => $("view-list").click(),
       // The toolbar is under the window then, so its Export comes along.
-      onFull: (on) => (on ? inbox.acts : document.querySelector("#tools .toolbar-actions")).append($("btn-export")),
+      onFull: (on) => (on ? inbox.acts : $("ask-row")).append($("btn-export")),
       amount,
       onOpen: (c, byHand) => {
         if (byHand || openId) openId = c ? c.id : "";
@@ -860,17 +834,12 @@
     $("btn-share").title = filtered.length > SHARE_MAX ? `A link holds up to ${SHARE_MAX} startups` : "Anyone with the link sees these startups";
     const hasData = !partial && (n > 0 || filtered.length > 0);
     $("btn-pipe").disabled = !hasData;
-    $("btn-export").disabled = $("btn-tools").disabled = !hasData;
-    $("btn-tools").textContent = view !== "inbox" ? "Select, export" : n > 0 ? `Export ${n.toLocaleString("en")}` : "Export"; // the inbox has its boxes in the window
-    $("btn-export").replaceChildren(h("span", {}, "Export", ...(!hasData ? [] : n > 0 ? [` ${(n + pick.others()).toLocaleString("en")} selected`] : filtered.length > 1 ? [" all ", amount(filtered.length, passedHidden)] : [])));
+    $("btn-export").disabled = !hasData;
+    $("btn-export").replaceChildren(h("span", {}, "Export", ...(!hasData ? [] : n > 0 ? [` ${(n + pick.others()).toLocaleString("en")} selected`] : filtered.length > 1 ? [" ", amount(filtered.length, passedHidden)] : [])));
     const scope = n > 0 ? `${n.toLocaleString("en")} selected` : `all ${filtered.length.toLocaleString("en")} shown`;
     $("btn-pipe").title = `Send ${scope} to Google Sheets, Airtable, Notion or monday.com`;
     $("btn-export").title = `Excel, CSV, JSON or copy: ${scope}, with the columns you want`;
   }
-
-  // On a phone the downloads wait behind one button, so the startups come first.
-  function showTools(open) { $("bar").classList.toggle("tools-open", open); $("btn-tools").setAttribute("aria-expanded", String(open)); }
-  $("btn-tools").addEventListener("click", () => { if (view === "inbox") $("btn-export").click(); else showTools(!$("bar").classList.contains("tools-open")); });
 
   // ── "What do you back?" ─────────────────────────────────────────────────────
   // One tap instead of a form: a thesis with only sectors in it. The answer says
@@ -901,7 +870,6 @@
   function drawPicks(t) {
     for (const b of $("picks").querySelectorAll("[data-pick]")) b.setAttribute("aria-pressed", String(t.themes.includes(b.dataset.pick)));
     const on = onlyPicks(t);
-    renderNext(on ? t.themes : []);
     $("found").hidden = !on;
     const names = on ? t.themes.map((id) => PICKS.find(([x]) => x === id)[1]) : [];
     const what = names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1)}` : names[0] || "";
@@ -986,7 +954,7 @@
   ];
   const firstLine = (s) => { const t = String(s || "").replace(/\s+/g, " ").trim(), m = /^.{20,160}?[.!?](?=\s|$)/.exec(t); return m ? m[0] : t.length > 160 ? `${t.slice(0, 157).replace(/\s+\S*$/, "")}…` : t; };
   $("btn-export").addEventListener("click", () => (selected.size ? pick.exportAll(exportHere) : exportHere()));
-  const exportHere = () => window.Export.open(exportWhat());
+  const exportHere = () => window.Export.open({ ...exportWhat(), now: !selected.size });
   // What changes about a startup after somebody downloaded it: a round, a sale, the end.
   const roundDay = (c) => ((c.rounds || [])[0] || {}).date || "";
   const exportWhat = () => ({
@@ -1574,6 +1542,8 @@
     $("results").hidden = view !== "list";
     $("inbox").hidden = view !== "inbox";
     $("list-tools").hidden = view === "globe";
+    // The way back is in sight only for somebody who left the usual view.
+    $(view === (matchMedia("(max-width: 900px)").matches ? "list" : "inbox") ? "more-row" : "view-row").prepend($("views"));
     if (view !== "inbox" && inbox) { inbox.leave(); $("tools").prepend($("list-tools")); }
     if (view !== was) render(); else renderPager();
     if (view === "globe") {
@@ -1664,7 +1634,7 @@
     apply();
     writeUrl(true);
   });
-  const showFilters = (open) => { $("filters").classList.toggle("open", open); $("filters-btn").setAttribute("aria-expanded", String(open)); };
+  const showFilters = (open) => { $("filters").classList.toggle("open", open); $("bar").classList.toggle("tools-open", open); $("filters-btn").setAttribute("aria-expanded", String(open)); };
   $("filters-btn").addEventListener("click", () => showFilters(!$("filters").classList.contains("open")));
 
   load();

@@ -323,7 +323,7 @@
       cols.querySelectorAll("[data-only]").forEach((l) => { l.hidden = !perPerson; });
       each.checked = perPerson;
       summary.replaceChildren("Choose the columns ", h("span", {}, `${c.length} of ${o.columns.filter((x) => perPerson || !x[3]).length}`));
-      sub.textContent = c.length ? `${count(list.length)}${r !== list.length ? `, ${count(r, "row", "rows")}` : ""}, ${count(c.length, "column", "columns")}.` : "Tick at least one column.";
+      sub.textContent = c.length ? `${o.now ? "Something else? Choose it here: " : ""}${count(list.length)}${r !== list.length ? `, ${count(r, "row", "rows")}` : ""}, ${count(c.length, "column", "columns")}.` : "Tick at least one column.";
       make.forEach((b) => { b.disabled = !c.length || !list.length; });
       if (!quiet) { said.textContent = ""; said.className = "exp-said"; }
       keep(o.page, { preset, own: [...own], perPerson });
@@ -332,7 +332,7 @@
 
     const dialog = h("dialog", { class: "pipe exp", "aria-labelledby": "exp-title" },
       button("✕", "pipe-x", () => dialog.close(), { "aria-label": "Close" }),
-      h("h2", { id: "exp-title" }, "Export"), sub,
+      h("h2", { id: "exp-title" }, o.now ? "Your Excel" : "Export"), o.now && said, sub,
       step(1, `Which ${many}?`),
       h("div", { class: "exp-row" },
         h("div", { class: "view-switch", role: "group", "aria-label": `Which ${many}` },
@@ -350,13 +350,15 @@
       look,
       step(3, "Download or copy"),
       h("div", { class: "pipe-tools", role: "group", "aria-label": "Format" }, make),
-      said,
+      !o.now && said,
       o.send && h("p", { class: "exp-send" }, "Or ", button(o.send.label, "link-btn", () => { const list = items(); dialog.close(); o.send.run(list); })));
     dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
     dialog.addEventListener("close", () => dialog.remove());
     document.body.append(dialog);
     draw();
     dialog.showModal();
+    // One click is one file: Excel with the columns chosen last time. The window is for other wishes.
+    if (o.now) { said.textContent = `Making your file: ${count(items().length)}…`; run(make[0], () => file("xlsx")); }
     return dialog;
   }
 
