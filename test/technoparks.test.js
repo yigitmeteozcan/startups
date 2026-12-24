@@ -358,7 +358,7 @@ test('technoparks: the parks added in December 2026', () => {
   assert.deepEqual(P.osmaniye('<h5 class="card-title">Acme</h5><a href="https://acme.com">Web</a>'), [{ legal: 'Acme', site: 'https://acme.com' }]);
   assert.deepEqual(P.itu1773('<h3 class="firma-title">Acme A.Ş. (Ali Veli)</h3>'), [{ legal: 'Acme A.Ş.' }]);
   const hand = require('../src/data/parks-by-hand.json');
-  for (const id of ['aksaray', 'gtu', 'gaosb']) assert.ok(hand[id].split(';').every((x) => /^[^|]{2,}(\|[a-z0-9.-]+\.[a-z]{2,})?$/.test(x)), id);
+  for (const id of ['aksaray', 'gtu', 'gaosb', 'bogazici']) assert.ok(hand[id].split(';').every((x) => /^[^|]{2,}(\|[a-z0-9.-]+\.[a-z]{2,})?$/.test(x)), id);
 });
 
 test('technoparks: a person who trades alone is no line, a brand beside the name stays', () => {

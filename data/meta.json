@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:14:21.118Z",
+  "generatedAt": "2026-12-24T22:30:08.444Z",
   "sources": [
     {
       "name": "500",
@@ -495,11 +495,11 @@
       "note": "Independent AI startups from the open list awesome-ai-startups (CC0), newest first."
     },
     "technoparks": {
-      "count": 11238,
-      "parks": 82,
+      "count": 11303,
+      "parks": 83,
       "turkey": {
-        "count": 10909,
-        "parks": 78
+        "count": 10974,
+        "parks": 79
       },
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/technoparks.json",
       "note": "Companies with an office in technoparks in Turkey and the US, from the parks’ own lists (`parks[].country`); one its park’s list lacks has `foundAt`, with the open source that gives it an address there, and a park with `partial` publishes no list. Not startups of an accelerator, and not counted among them. `raised` is the newest funding round under the same name in the same country (Tech.eu Funding Explorer, CC BY 4.0). `patents`: linked open EP data, European Patent Office (CC BY 4.0)"

@@ -33,6 +33,7 @@ const PARKS = [
   ['gtu', /\bgtu\b|gebze teknik|gebze technical/],
   ['marmara', /tubitak|marmatek|martek|marmara tekno/],
   ['kocaeli', /kocaeli univ|yenikoy|basiskele/],
+  ['bogazici', /bogazici (?:universitesi |university )?tekno|(?:kandilli|rasathane).{0,60}tekno|tekno.{0,60}(?:kandilli|rasathane)/],
   ['istanbul', /tek(?:no|no )?park istanbul|teknopark ?(?:blv|bul)|istanbul teknopark|technopark istanbul|(?:pendik|kurtkoy).{0,80}tekno|tekno.{0,80}(?:pendik|kurtkoy)/],
   ['odtu', /\bodtu\b|o\.d\.t\.u|orta dogu teknik|\bmetu\b|middle east technical|ihsan dogramaci|280 ?\/? ?g\b/],
   ['hacettepe', /hacettepe|beytepe/],

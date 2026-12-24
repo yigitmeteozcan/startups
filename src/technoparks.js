@@ -551,13 +551,13 @@ const PARKS = [
   { id: 'osmaniye', name: 'Osmaniye Teknopark', city: 'Osmaniye', url: 'https://osmaniyeteknopark.com.tr/firmalar.php', read: async (get) => parse.osmaniye(await get('https://osmaniyeteknopark.com.tr/firmalar.php')) },
   { id: 'gaosb', name: 'Gaziantep OSB Teknokent', city: 'Gaziantep', url: 'https://osbteknokent.com.tr/firmalar/', read: async () => byHand(BY_HAND.gaosb) },
   { id: 'aksaray', name: 'Aksaray Teknopark', city: 'Aksaray', url: 'https://www.aksarayteknopark.com/firmalarimiz-2/', read: async () => byHand(BY_HAND.aksaray) },
+  { id: 'bogazici', name: 'Boğaziçi Teknopark', city: 'Istanbul', url: 'https://bogaziciteknopark.com/firmalarimiz', read: async () => byHand(BY_HAND.bogazici) },
   { id: 'gtu', name: 'GTÜ Teknopark', city: 'Kocaeli', url: 'https://gtuteknopark.com/', read: async () => byHand(BY_HAND.gtu) },
   // Parks that publish no list: only the companies other open sources place there
   // (src/park-found.js). `partial`, so that nobody takes them for the whole park.
   { id: 'trabzon', name: 'Trabzon Teknokent', city: 'Trabzon', url: '', partial: true },
   { id: 'sakarya', name: 'Sakarya Teknokent', city: 'Sakarya', url: '', partial: true },
   { id: 'goller', name: 'Göller Bölgesi Teknokenti', city: 'Isparta', url: '', partial: true },
-  { id: 'bogazici', name: 'Boğaziçi Teknopark', city: 'Istanbul', url: '', partial: true },
   { id: 'trakya', name: 'Trakya Teknopark', city: 'Edirne', url: '', partial: true },
   { id: 'dicle', name: 'Dicle Teknokent', city: 'Diyarbakır', url: '', partial: true },
   { id: 'sanliurfa', name: 'Şanlıurfa Teknokent', city: 'Şanlıurfa', url: '', partial: true },
@@ -631,7 +631,7 @@ function entry(parkId, raw, seenAt) {
   return { name, legalName, sector: sector || sectorFromName(legalName), sectorFrom: sector ? 'park' : 'name', website, founded: raw.founded || null, team: raw.team || null, incubator: Boolean(raw.incubator), parks: [parkId], addedAt: seenAt };
 }
 // One firm, written in ways no rule would join.
-const SAME_FIRM = { snibilisimteknolojileri: 'snibilisimteknoloji', archtechnology: 'archteknoloji', prientesoftwareyazilim: 'priente', kftbilisim: 'kftbilisimsistemleri', i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
+const SAME_FIRM = { artificaxtechnologies: 'artificaxbilisim', gisoft: 'baldembilisim', snibilisimteknolojileri: 'snibilisimteknoloji', archtechnology: 'archteknoloji', prientesoftwareyazilim: 'priente', kftbilisim: 'kftbilisimsistemleri', i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
   zenithfpv: 'zenithteknikenerji', krontech: 'kron', kronteknoloji: 'kron',
   // Found by eye on 24 December 2026: the same rare name, or the same website, in two parks.
   mitronaelektronikveyazilimteknolojileri: 'mitrona', siyesoyazilimteknolojileri: 'siyeso', efilliyazilim: 'efilli', daysoftbilisimmuhendislikelektronik: 'daysoft', daysoftmuhendislikveteknoloji: 'daysoft',
