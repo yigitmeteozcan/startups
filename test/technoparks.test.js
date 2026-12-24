@@ -360,3 +360,16 @@ test('technoparks: Kadir Has, one heading a company, other headings are none', (
   assert.deepEqual(T.parse.silivri(h('Acme Games', '<p>x</p><span>Detaylı Bilgi</span>') + h('İletişim', '<p>y</p>')), [{ legal: 'Acme Games' }]);
   assert.equal(T.entry('silivri', { legal: 'Meryem Bilginer-Brainy Tech' }, 'x').name, 'Brainy Tech');
 });
+
+test('technoparks: OSTİM, DEPARK, and the cards that were passed over before', () => {
+  const P = T.parse;
+  assert.deepEqual(P.ostim('<a href="https://ostimteknopark.com.tr/tr/company/firmalar-119/acme"><img><span class="title">ACME A.Ş.</span></a>'), [{ page: 'https://ostimteknopark.com.tr/tr/company/firmalar-119/acme', legal: 'ACME A.Ş.' }]);
+  const contact = '<h3>İletişim Bilgileri</h3><ul><li><a target="_blank" href="tel:312"></a></li><li><a target="_blank" href="https://team@acme.com"></a></li><li><a target="_blank" href="https://acme.com"></a></li></ul>';
+  assert.deepEqual(P.ostimPage(contact), { site: 'https://acme.com' });
+  assert.deepEqual(P.depark('<div class="firma-card" data-sektor="yazılım, finans" data-websitesi="https://acme.com"><h3 class="firma-title">ACME A.Ş.</h3></div>'), [{ legal: 'ACME A.Ş.', sector: 'yazılım', site: 'https://acme.com' }]);
+  assert.equal(P.osmaniye('<h6 class="card-title fw-semibold">Acme</h6>')[0].legal, 'Acme');
+  assert.equal(P.medeniyet('<h3 class="premium-modal-box-modal-title">Acme A.Ş.</h3><p>Logo</p>')[0].legal, 'Acme A.Ş.');
+  assert.equal(T.entry('ostim', { legal: 'ALİ VELİ ŞAHIS ŞİRKETİ' }, 'x'), null);
+  assert.equal(T.entry('ulutek', { legal: 'Can Yılmaz FindPhoto' }, 'x').name, 'FindPhoto');
+  assert.equal(T.entry('depark', { legal: 'TAMER AKÇAY VE ORTAKLARI BİLİŞİM SİSTEMLERİ KOLL. ŞTİ.' }, 'x'), null);
+});
