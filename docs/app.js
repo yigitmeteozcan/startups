@@ -192,7 +192,7 @@
   }
   function openFirst(first) {
     partial = first;
-    take(first.companies);
+    take(StartupFind.atHome(first.companies, UI.here, first.generatedAt));
     renderStats(first);
     takeGrowth(first);
     boxCounts = first.boxes;
@@ -225,7 +225,7 @@
       const listed = Whole.open(all);
       if (early) { const had = new Map(early.companies.map((c) => [c.id, c])); for (const c of listed) Whole.fill(c, had.get(c.id)); }
       await breathe();
-      const order = StartupFind.freshest(listed, stats && stats.generatedAt);
+      const order = StartupFind.atHome(StartupFind.freshest(listed, stats && stats.generatedAt), UI.here, stats && stats.generatedAt);
       await breathe();
       partial = null;
       take(order);
@@ -271,7 +271,7 @@
       stat(s?.accelerators || Object.keys(s?.bySource || {}).length || new Set(companies.map((c) => c.source)).size, "accelerators and funds"),
     );
     $("how-many").replaceChildren(amount(startups));
-    $("what-n").textContent = Math.max(1, (s?.accelerators || Object.keys(s?.bySource || {}).length || 42) - 2);
+    $("what-n").textContent = s?.accelerators || Object.keys(s?.bySource || {}).length || 42;
     if (s?.generatedAt) $("updated").textContent = `Updated ${s.generatedAt.slice(0, 10)} · `;
     const asOf = Date.parse(s?.generatedAt || "") || Date.now();
     newCutoff = new Date(asOf - NEW_DAYS * 86400000).toISOString().slice(0, 10);
@@ -460,7 +460,7 @@
       all > 0 && h("p", {}, btn(`Look in all startups (${all.toLocaleString("en")})`, () => { const q = s.q; $("reset").click(); search(q); }, "btn")),
       meant.length > 0 && h("div", { class: "nothing-row" }, h("span", {}, "Did you mean"), meant.map((c) => btn(c.name, () => search(c.name)))),
       wider.length > 0 && h("div", { class: "nothing-row" }, h("span", {}, "One word less"), wider.map(([q, n]) => btn(`${q} (${n.toLocaleString("en")})`, () => search(q)))),
-      h("small", {}, `Here are the startups of ${new Set(companies.map((c) => c.source)).size} accelerators and funds. `, h("a", { href: missing, target: "_blank", rel: "noopener" }, "One is missing?"), " Or look in ", h("a", { href: "projects.html" }, "early projects"), "."));
+      h("small", {}, `Here are the startups of ${new Set(companies.map((c) => c.source)).size} accelerators and funds. `, h("a", { href: missing, target: "_blank", rel: "noopener" }, "One is missing? Tell us on GitHub"), " Or look in ", h("a", { href: "projects.html" }, "early projects"), "."));
   }
 
   // Someone who prefers the list gets the list next time; phones start with it.

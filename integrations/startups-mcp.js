@@ -873,13 +873,13 @@ modules["find.js"] = (module, exports, load) => {
   }
 
   // ── What somebody sees first ────────────────────────────────────────────────
-  // Not the famous ones from 2012: first those with a reason to call now, before
-  // a round is announced: it just joined an accelerator, it grows fast for its
-  // size, or its odds of raising are well above the usual. One of each in turn.
-  // Then who just raised, then the newest cohorts, one accelerator after the
-  // other so that no single one fills the screen. Startups we
-  // know too little about stand behind the complete ones; closed, sold and
-  // delisted ones come last. Nothing is left out.
+  // Not the famous ones from 2012, and not one accelerator's newest batch: those
+  // with a reason to call now, one kind after the other (just joined, just raised,
+  // likely to raise, growing fast), with the newest cohorts of the whole world in
+  // between. Each time the one whose country and accelerator were seen least in the
+  // rows above. Then the other cohorts of the last three years, one accelerator after
+  // the other, and the older ones, newest first. Startups we know too little about stand behind the complete ones; closed,
+  // sold and delisted ones come last. Nothing is left out.
   const FRESH = 90; // days
   const LIKELY = 1.8; // times the usual odds
   const soon = (c) => Boolean(c.raiseSoon && c.raiseSoon.phase === "early" && c.raiseSoon.times >= LIKELY);
@@ -905,15 +905,83 @@ modules["find.js"] = (module, exports, load) => {
       return { c, why, since: since >= cut ? since : "", group: since >= cut ? 1e6 : (over ? -1e5 : 0) + (told && c.country ? 1e4 : told ? 5e3 : 0) + year, turn: 0 };
     });
     rows.sort((a, b) => b.group - a.group || (a.since < b.since ? 1 : a.since > b.since ? -1 : 0));
-    const line = { new: rows.filter((r) => r.why === "new"), rise: rows.filter((r) => r.why === "rise").sort((a, b) => a.c.rise.n - b.c.rise.n), soon: rows.filter((r) => r.why === "soon").sort((a, b) => b.c.raiseSoon.times - a.c.raiseSoon.times) };
-    Object.values(line).forEach((list, k) => list.forEach((r, i) => { r.group = 2e6 - i * 3 - k; }));
+    const kind = (why) => rows.filter((r) => r.why === why);
+    const recent = (r) => r.group >= 1e4 && r.group < 1e6 && (r.c.year ? r.group > 1e4 + young : Number(r.c.founded) > young);
+    const lanes = {
+      new: kind("new"),
+      raised: rows.filter((r) => r.since && r.why === ""),
+      soon: kind("soon").sort((x, y) => y.c.raiseSoon.times - x.c.raiseSoon.times),
+      rise: kind("rise").sort((x, y) => x.c.rise.n - y.c.rise.n),
+      // Every country once, and within a country every accelerator once. A list without
+      // dates (İTÜ Çekirdek) counts by the year the startup itself was founded.
+      world: inTurn(inTurn(rows.filter((r) => !r.why && !r.since && recent(r)), (r) => `${r.c.country}|${r.c.source}`), (r) => r.c.country),
+    };
+    const first = mixed(lanes);
+    const picked = new Set(first), rest = rows.filter((r) => !picked.has(r));
+    const next = inTurn(inTurn(rest.filter(recent), (r) => `${r.c.source}|${r.c.country}`), (r) => r.c.source), late = rest.filter((r) => !recent(r));
     const turns = new Map();
-    for (const r of rows) {
+    for (const r of late) {
       const key = `${r.group}|${r.c.source}`;
       r.turn = turns.get(key) || 0;
       turns.set(key, r.turn + 1);
     }
-    return rows.sort((a, b) => b.group - a.group || a.turn - b.turn).map((r) => r.c);
+    return first.concat(next, late.sort((a, b) => b.group - a.group || a.turn - b.turn)).map((r) => r.c);
+  }
+  // One of each `of` after the other: every one once, then every one again.
+  function inTurn(rows, of) {
+    const seen = new Map();
+    const turn = new Map(rows.map((r) => { const k = of(r), n = seen.get(k) || 0; seen.set(k, n + 1); return [r, n]; }));
+    return [...rows].sort((a, b) => turn.get(a) - turn.get(b));
+  }
+  const ROUND = ["raised", "world", "new", "raised", "soon", "world", "rise"];
+  const LOOK = 60;  // how far down a lane it looks for another country or accelerator
+  const BACK = 12;  // the rows above that count, about one screen
+  const ENOUGH = 4; // the same accelerator twice among them
+  function mixed(lanes) {
+    const out = [], ids = new Set(), left = {};
+    for (const k of Object.keys(lanes)) left[k] = [...lanes[k]];
+    // It ends with the reasons to call; the rest of the world follows by cohort.
+    for (let had = -1, patient = true; ["new", "raised", "soon", "rise"].some((k) => left[k].length); patient = out.length > had) {
+      had = out.length;
+      for (const k of ROUND) {
+        const list = left[k], above = out.slice(-BACK);
+        let best = -1, least = Infinity;
+        for (let i = 0; i < Math.min(list.length, LOOK); i++) {
+          const c = list[i].c;
+          let cost = i / LOOK;
+          for (const { c: x } of above) cost += (x.source === c.source ? 2 : 0) + (c.country && x.country === c.country ? 1.5 : 0) + (c.country ? 0 : 0.2);
+          if (cost < least) { least = cost; best = i; }
+        }
+        if (best < 0 || (patient && least >= ENOUGH)) continue; // a kind with only more of the same waits its turn
+        const [r] = list.splice(best, 1);
+        if (ids.has(r.c.id)) continue; // the same startup in another portfolio, see once()
+        for (const id of [r.c.id, ...(r.c.sameAs || [])]) ids.add(id);
+        out.push(r);
+      }
+    }
+    return out;
+  }
+
+  // The visitor's own market among the first ones: every sixth row is a startup from
+  // there that raised or joined within a year. For the countries whose startups stand
+  // far down otherwise, because their accelerators' lists give no dates.
+  const HOMES = ["Turkey"];
+  const HOME_ROWS = 10; // so many of them are moved up
+  function homeOf(companies, country, asOf) {
+    const cut = new Date(new Date(asOf || Date.now()) - 365 * 86400000).toISOString().slice(0, 10);
+    const day = (c) => [c.newSince || "", (((c.rounds || [])[0]) || {}).date || ""].sort().pop();
+    const seen = new Set();
+    return companies.filter((c) => c.country === country && c.listed !== false && !c.isExit && !OVER.has(c.status) && c.description && c.website && day(c) >= cut)
+      .sort((a, b) => (day(a) < day(b) ? 1 : day(a) > day(b) ? -1 : a.id < b.id ? -1 : 1))
+      .filter((c) => !seen.has(c.id) && [c.id, ...(c.sameAs || [])].every((id) => seen.add(id)))
+      .slice(0, HOME_ROWS);
+  }
+  function atHome(order, country, asOf) {
+    const own = HOMES.includes(country) ? homeOf(order, country, asOf) : [];
+    if (!own.length) return order;
+    const moved = new Set(own), out = order.filter((c) => !moved.has(c));
+    own.forEach((c, i) => out.splice(1 + i * 6, 0, c));
+    return out;
   }
 
   // A startup in two portfolios has two records (`sameAs`): the first one in the
@@ -940,7 +1008,7 @@ modules["find.js"] = (module, exports, load) => {
     return Object.keys(M.ACCELERATOR_NAMES).filter((s) => String(id).startsWith(`${s}-`)).sort((a, b) => b.length - a.length)[0] || "";
   }
 
-  return { build, open, cut, words, sourceOf, siteOf, apart, closeness, namedFirst, meant, wanted, holds, batch, backersAs, leftAs, raisedAs, freshest, reason, fitting, once, PICKS, FIELDS };
+  return { build, open, cut, words, sourceOf, siteOf, apart, closeness, namedFirst, meant, wanted, holds, batch, backersAs, leftAs, raisedAs, freshest, atHome, homeOf, HOMES, reason, fitting, once, PICKS, FIELDS };
 });
 };
 

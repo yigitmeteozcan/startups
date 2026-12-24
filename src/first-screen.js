@@ -29,6 +29,7 @@ function firstScreen(all, generatedAt, raise, rises = new Map()) {
   const works = new Map(young.map((x) => [x, new Set(M.themesOf(x.sectors))]));
   const likely = (theme) => young.filter((x) => !theme || works.get(x).has(theme)).slice(0, NEXT).map(({ company, country, chance, times }) => ({ company, country, chance, times }));
   const kept = new Map(F.once(order).slice(0, FIRST).map((c) => [c.id, c]));
+  for (const country of F.HOMES) for (const c of F.homeOf(order, country, generatedAt)) kept.set(c.id, c);
   const picks = F.PICKS.map(([id, label]) => {
     const hits = F.once(F.fitting(order, { themes: [id] }, now));
     for (const c of hits.slice(0, PER_PICK)) kept.set(c.id, c);

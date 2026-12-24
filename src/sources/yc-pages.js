@@ -91,7 +91,7 @@ function companyDetails(html, { now = new Date() } = {}) {
 
   const seen = new Set();
   const news = (Array.isArray(props.newsItems) ? props.newsItems : [])
-    .map((n) => ({ title: collapseSpaces(n && n.title), url: webUrl(n && n.url), date: isoDate(n && n.date) }))
+    .map((n) => ({ title: collapseSpaces(n && n.title), url: withoutTracking(webUrl(n && n.url)), date: isoDate(n && n.date) }))
     .filter((n) => n.title && n.url && n.date && n.date <= today && !seen.has(n.url) && seen.add(n.url))
     .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
   if (news.length) out.news = news.slice(0, 5);
