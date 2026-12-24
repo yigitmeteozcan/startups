@@ -66,6 +66,22 @@ test('founders from the news: each with its article, matched with our records an
   assert.deepEqual([d.places[0].founders, d.places[0].startups, d.places[0].hiring, d.places[0].country, d.places[0].source], [2, 2, 1, 'Turkey', 'News']);
 });
 
+test('a job after the startup, or of unclear order, makes nobody an ex', () => {
+  const read = (bio, o) => workedAt(bio, 'Acme', o).map((a) => `${a.slug}${a.unsure ? '?' : ''}`).join(', ');
+  const sold = { gone: true, year: 2016 };
+  for (const [bio, o, want] of [
+    ['Currently at Slack.', {}, 'slack?'],
+    ['Previously at Stripe, now at Google.', {}, 'google?, stripe'],
+    ['AI at Stripe.', sold, 'stripe?'],
+    ['AI at Stripe.', {}, 'stripe'],
+    ['Before starting Acme I worked at Stripe.', sold, 'stripe'],
+    ['Co-founder of Acme, ex-Stripe.', sold, 'stripe'],
+    ['Ex-Stripe engineer.', { gone: true, year: 2023 }, 'stripe'],
+  ]) assert.equal(read(bio, o).split(', ').sort().join(', '), want, bio);
+  const d = alumni([{ id: 'x', name: 'Acme', source: 'yc', year: 2016, country: 'France', status: 'acquired', description: 'Maps', founders: [{ name: 'Ann', bio: 'AI at Stripe.', linkedin: 'https://www.linkedin.com/in/ann' }] }]);
+  assert.deepEqual([d.places.length, d.people[0].thin, d.people[0].later], [0, true, [{ slug: 'stripe', said: 'AI at Stripe.' }]], 'kept in the file, counted nowhere');
+});
+
 test('the list from the news: every place is known, every startup has its article', () => {
   const press = require('../src/data/mafias.json');
   const slugs = new Set(PLACES.map((p) => p.slug));

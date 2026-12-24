@@ -86,11 +86,13 @@
   // One country's own companies, and the startups of the people who left each of them.
   // A startup that others have left in turn leads on to its own line.
   const local = (c) => [...placeOf.values()].filter((p) => p.country === c);
+  const lands = () => [...new Set([...placeOf.values()].map((p) => p.country).filter(Boolean))].sort((a, b) => local(b).length - local(a).length || (a < b ? -1 : 1));
   function family() {
     for (const id of ["results", "btn-select", "picks", "count"]) $(id).hidden = Boolean(tree);
     $("local").hidden = Boolean(tree) || !land;
     $("tree").hidden = !tree;
     $("btn-tree").setAttribute("aria-pressed", String(Boolean(tree)));
+    $("btn-tree").textContent = `${tree || land || "Turkey"}: family tree`;
     if (!tree) return;
     $("pager").hidden = $("place").hidden = true;
     const all = new Set(), slugOf = new Map(local(tree).map((p) => [fold(p.name), p.slug]));
@@ -101,7 +103,10 @@
     }).filter((r) => r.startups.length).sort((a, b) => b.startups.length - a.startups.length || b.them.length - a.them.length || (a.p.name < b.p.name ? -1 : 1));
     $("btn-share").disabled = !rows.length;
     const next = (x) => { const s = slugOf.get(fold(x.startup)); return s && rows.some((r) => r.p.slug === s) ? s : ""; };
+    // Any country with at least two companies that people left has a tree of its own.
+    const others = lands().filter((c) => c === tree || local(c).length > 1);
     $("tree").replaceChildren(
+      others.length > 1 && h("div", { class: "picks", role: "group", "aria-label": "Country of the tree" }, others.map((c) => h("button", { type: "button", class: "toggle", "data-tree": c, "aria-pressed": String(c === tree) }, `${c} `, h("small", {}, String(local(c).length))))),
       h("p", { class: "ft-lede" }, h("b", {}, `${rows.length} companies from ${tree}, ${all.size} startups`), " by the people who left them. Click a name for its founders and the article that says so."),
       ...rows.map(({ p, them, startups }) => h("div", { class: "ft-row", id: `ft-${p.slug}` },
         h("div", { class: "ft-from" }, h("button", { type: "button", class: "al-place", "data-from": p.slug }, brief(p.slug)), h("small", {}, `${startups.length} ${startups.length === 1 ? "startup" : "startups"} · ${them.length} ${them.length === 1 ? "founder" : "founders"}`)),
@@ -176,11 +181,10 @@
   $("from").addEventListener("change", () => { tree = ""; from = $("from").value; apply(); });
   $("country").addEventListener("change", () => { tree = ""; apply(); });
   document.addEventListener("click", (e) => {
-    const b = e.target instanceof Element && e.target.closest("[data-from], [data-when], [data-startup], #btn-tree");
+    const b = e.target instanceof Element && e.target.closest("[data-from], [data-when], [data-startup], [data-tree], #btn-tree");
     if (!b || !data) return;
-    if (b.id === "btn-tree") [tree, from, $("q").value] = [tree ? "" : land, "", ""];
-    else tree = "";
-    if (b.id === "btn-tree") { apply(); return; }
+    if (b.id === "btn-tree" || b.dataset.tree) { [tree, from, $("q").value] = [b.dataset.tree || (tree ? "" : land), "", ""]; apply(); return; }
+    tree = "";
     if ("startup" in b.dataset) { [from, when, $("q").value] = ["", "", b.dataset.startup]; scrollTo({ top: 0 }); }
     else if ("when" in b.dataset) when = b.dataset.when;
     else {
@@ -201,12 +205,11 @@
     const button = (s) => h("button", { type: "button", class: "toggle", "data-from": s, "aria-pressed": "false" }, `${brief(s)} `, h("small", {}, n(placeOf.get(s).founders)));
     $("picks").replaceChildren(h("b", {}, "Ex-"), ...PICKS.filter((s) => placeOf.has(s)).map(button));
     // Local names: first for a visitor from there, second for everybody else.
-    const lands = [...new Set(d.places.map((p) => p.country).filter(Boolean))], most = (c) => d.places.filter((p) => p.country === c).length;
-    land = most(here) >= 2 ? here : lands.sort((a, b) => most(b) - most(a))[0];
+    const most = (c) => d.places.filter((p) => p.country === c).length;
+    land = most(here) >= 2 ? here : lands().sort((a, b) => most(b) - most(a))[0];
     if (land) {
       $("local").replaceChildren(h("b", {}, land), ...d.places.filter((p) => p.country === land).slice(0, 8).map((p) => button(p.slug)));
       if (land === here) $("picks").before($("local"));
-      $("btn-tree").textContent = `${land}: family tree`;
       $("btn-tree").hidden = false;
     }
     const per = new Map();

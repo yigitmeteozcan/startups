@@ -56,7 +56,7 @@ const PLACES = [
   ['tiktok', 'TikTok (ByteDance)', 'TikTok|ByteDance|Bytedance'],
   ['reddit', 'Reddit', 'Reddit'],
   ['netflix', 'Netflix', 'Netflix'],
-  ['spotify', 'Spotify', 'Spotify'],
+  ['spotify', 'Spotify', 'Spotify', 'Sweden'],
   ['dropbox', 'Dropbox', 'Dropbox'],
   ['salesforce', 'Salesforce', 'Salesforce'],
   ['shopify', 'Shopify', 'Shopify'],
@@ -111,7 +111,7 @@ const PLACES = [
   ['walmart', 'Walmart', 'Walmart'],
   ['revolut', 'Revolut', 'Revolut', 'United Kingdom'],
   ['n26', 'N26', 'N26', 'Germany'],
-  ['rappi', 'Rappi', 'Rappi'],
+  ['rappi', 'Rappi', 'Rappi', 'Colombia'],
   ['delivery-hero', 'Delivery Hero', 'Delivery Hero', 'Germany'],
   ['cern', 'CERN', 'CERN'],
   ['lockheed-martin', 'Lockheed Martin', 'Lockheed(?: Martin)?'],
@@ -155,6 +155,7 @@ const PLACES = [
   ['pepsico', 'PepsiCo', 'Pepsi[Cc]o'],
   ['udemy', 'Udemy', 'Udemy'],
   ['klarna', 'Klarna', 'Klarna', 'Sweden'],
+  ['wolt', 'Wolt', 'Wolt', 'Finland'],
   ['wise', 'Wise', 'Transfer[Ww]ise|Wise', 'United Kingdom'],
   ['monzo', 'Monzo', 'Monzo', 'United Kingdom'],
   ['deliveroo', 'Deliveroo', 'Deliveroo', 'United Kingdom'],
@@ -304,9 +305,28 @@ const ANCHOR = new RegExp("(?:\\b(?:at|from working at|joined|left|worked (?:for
 const AFTER = /^\s?(?:alum(?:ni|nus|na)?\b|veteran\b|\((?:19|20)\d\d|engineer\b|PM\b|employee\b)/;
 
 // The same words in a sentence that means something else.
-const NOT = /\b(?:turn(?:ed|ing) down|reject(?:ed|ing)|declin(?:ed|ing)|offers? (?:from|at)|incoming|customers?|clients?|sold (?:\S+ ){0,6}to|selling (?:\S+ ){0,3}to|acqui(?:red|hired|sition|hire)|bought by|exit(?:ed)? to|investors?|invest(?:ed|ing)|backed|funded by|raised|partner(?:ed|ing|s|ships?)? with|compet\w+|budget for|consult(?:ed|ing)? (?:for|with)|contract(?:ed|ing) (?:for|with)|built for|advis(?:ed|or|ing)|sponsored|featured|award|grant from|scholar\w*|fellow\w*|hackathon|saved|ecosystem|integrat\w+|spoke|speaker|talks? at|present(?:ed|ing) at|users? at|used (?:by|at)|teams at|recruit\w+|deployed at|adopted|founders? of|(?:for|to) companies|programs? at|accelerat\w+|bypassed)\b|founder[\w/&, -]{0,12}(?:@|\bat)\s*$/i;
+const NOT = /\b(?:turn(?:ed|ing) down|reject(?:ed|ing)|declin(?:ed|ing)|offers? (?:from|at)|incoming|customers?|clients?|sold (?:\S+ ){0,6}to|selling (?:\S+ ){0,3}to|acqui(?:red|hired|sition|hire)|bought by|exit(?:ed)? to|investors?|invest(?:ed|ing)|backed|funded by|raised|partner(?:ed|ing|s|ships?)? with|compet\w+|budget for|consult(?:ed|ing)? (?:for|with)|contract(?:ed|ing) (?:for|with)|built for|advis(?:ed|or|ing)|sponsored|featured|award|grant from|scholar\w*|fellow\w*|hackathon|saved|ecosystem|integrat\w+|spoke|speaker|talks? at|present(?:ed|ing) at|users? at|used (?:by|at)|teams at|recruit\w+|deployed at|adopted|founders? of|(?:for|to) companies|programs? at|accelerat\w+|bypassed|in use)\b|founder[\w/&, -]{0,12}(?:@|\bat)\s*$/i;
 // About customers or pupils, however long the list of names behind it is.
 const THEIRS = /\b(?:trusted by|worked with (?:companies|clients|brands|customers)|installed|(?:get|got|find|land(?:ed)?) jobs)\b/i;
+// Works there now: joined after the startup, or never left. "(now Meta)" and "now part of" are about the company.
+const NOW = /\b(?:currently|current|(?<!\bbuy )now|presently)\b(?! (?:part of|owned by|called|known))/i;
+const PAST = /\b(?:ex\b|former|formerly|prev|previous|previously|prior|before|past|earlier|used to|alum\w*|after|was|were|spent|led|built|left|ran|grew|did|held|wrote|began|stints?|\w+ed)\b/i;
+// The last "ex-" or "former": what stands before it ("Co-founder of Acme") says nothing about the job behind it.
+const EX = /(?:^|[\s,(|&@+])(?:[Ee]x[- @]|[Ff]ormer(?:ly)?\b)(?!.*(?:^|[\s,(|&@+])(?:[Ee]x[- @]|[Ff]ormer(?:ly)?\b))/;
+const EARLY = /\b(?:start(?:ed|ing)?|began|beginning) (?:my|his|her|their)\b[^.]{0,25}\bcareer\b|\bfirst job\b|\b(?:out of|after) (?:college|school|university|graduat\w+)\b/i;
+const FOUNDED = '(?:co-?)?found(?:ing|ed)?|start(?:ing|ed)?(?! (?:as|out|my|his|her|their)\\b)|creat(?:ing|ed)|launch(?:ing|ed)|build(?:ing)?|entrepreneur\\w*|enroll\\w*|YC';
+
+// A startup that was sold or closed leaves its founder free to take a job: "AI at
+// Stripe" may be where they went, not where they came from. There, the job counts
+// only if the words put it before the startup.
+function cameFirst(bio, line, at, startup, year) {
+  const own = startup ? startup.replace(/ \(.*/, '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&') : '(?!)';
+  if (EARLY.test(line) || new RegExp(`\\b(?:before|prior to|following|leaving|left|quit)\\b[^.;]{0,90}\\b(?:${FOUNDED}|${own})(?!\\w)`, 'i').test(line)) return true;
+  if (year >= 2021 && PAST.test(line)) return true; // the line was written when the startup began
+  // "Co-founder of Acme, ex-Stripe": the startup is the title, the job comes behind it.
+  const all = cleaned(bio), name = all.search(new RegExp(`(?<!\\w)${own}(?!\\w)`)), job = all.indexOf(line) + at;
+  return name >= 0 && name < job && !/\b(?:ex|former\w*|prev\w*|past|earlier|sold|(?:co-?)?founded|started)\b[^.]{0,40}$/i.test(all.slice(0, name)) && PAST.test(all.slice(name, job).replace(/\bfounded\b/gi, ''));
+}
 const INTERN = /\bintern(?:ed|s|ing|ship|ships)?\b/i;
 
 const cleaned = (s) => String(s || '').replace(/\s+/g, ' ').trim();
@@ -314,26 +334,31 @@ const plain = (s) => cleaned(s).toLowerCase().replace(/[^a-z0-9]/g, '');
 // Sentences, lines and the bars of "CEO @ Acme | ex-Stripe". "Sr." and "Prev." don't end one.
 const sentences = (bio) => String(bio || '').split(/\n+|\s[|•·]\s|(?<=[^\s.]{3}[.!?])(?<!\b(?:Prev|prev|Sr|Jr|Dr|Inc|Ltd|fmr|vs|etc)\.)\s+(?=[A-Z0-9@"'(])/).map(cleaned).filter(Boolean);
 
-// [{ slug, said, intern }] for one founder's line about himself or herself.
-function workedAt(bio, startup = '') {
+// [{ slug, said, intern, unsure }] for one founder's line about himself or herself.
+// `unsure`: they work or worked there, but the words do not put it before the startup.
+function workedAt(bio, startup = '', { gone = false, year = 0 } = {}) {
   const out = new Map();
   for (const line of sentences(bio)) {
     for (const { slug, name, re } of PLACES) {
       if (!re) continue;
-      if (out.has(slug) && !out.get(slug).intern) continue;
+      if (out.has(slug) && !out.get(slug).intern && !out.get(slug).unsure) continue;
       if (startup && [plain(name), slug].includes(plain(startup))) continue; // the startup itself
       for (const m of line.matchAll(re)) {
         const before = line.slice(0, m.index), after = line.slice(m.index + m[0].length);
         if (!ANCHOR.test(before) && !AFTER.test(after)) continue;
         // Only the part of the sentence this name stands in: "sold to X; before that at Y".
-        const part = before.slice(Math.max(before.lastIndexOf(';'), before.lastIndexOf(' where '), before.search(/\b(?:[Bb]efore that|[Pp]reviously|[Pp]rior to|[Ee]arlier)\b(?!.*\b(?:[Bb]efore that|[Pp]reviously|[Pp]rior to|[Ee]arlier)\b)/), 0));
+        const part = before.slice(Math.max(before.lastIndexOf(';'), before.lastIndexOf(' where '), before.search(/\b(?:[Bb]efore that|[Pp]reviously|[Pp]rior to|[Ee]arlier)\b(?!.*\b(?:[Bb]efore that|[Pp]reviously|[Pp]rior to|[Ee]arlier)\b)/), before.search(EX), 0));
         if (NOT.test(part.slice(-110)) || THEIRS.test(part) || /^\s?(?:customers?|founders?|investors?|backed|fellow|scholar|for startups|ventures\b|(?:\S+ ){0,2}(?:hackathon|competition|accelerator|award|challenge|cup)\b|i\/o\b)/i.test(after) || /^\s?creator\b/i.test(after)) continue;
         const intern = /^[^,;.]{0,40}\bintern\b/i.test(after) || INTERN.test(part.slice(-70)) || /^\s?(?:[-–:]\s?)?(?:\([^)]*)?intern/i.test(after);
-        if (out.has(slug) && intern) continue;
+        if (out.has(slug) && intern && !out.get(slug).unsure) continue;
+        const last = [...before.matchAll(/\b(?:previously|prior|before|earlier|former(?:ly)?|ex|prev|past)\b/gi)].pop();
+        const now = NOW.test(before.replace(/\(now [^)]*\)/gi, '').slice(-110)) && !(last && NOW.test(before.slice(0, last.index)) && !NOW.test(before.slice(last.index).replace(/\(now [^)]*\)/gi, '')));
+        const unsure = !intern && (now || /^[^.;|(]{0,40}\((?:(?:19|20)\d\d\s?[-–]\s?)?(?:current|now\)|present)/i.test(after) || (gone && !cameFirst(bio, line, m.index, startup, year)));
+        if (out.has(slug) && unsure) continue;
         const from = Math.max(0, m.index - 90), to = m.index + m[0].length + 60;
         const said = `${from ? '…' : ''}${line.slice(from ? line.indexOf(' ', from) + 1 : 0, to >= line.length ? undefined : line.lastIndexOf(' ', to))}${to >= line.length ? '' : '…'}`;
-        out.set(slug, { slug, said, ...(intern ? { intern: true } : {}) });
-        break;
+        out.set(slug, { slug, said, ...(intern ? { intern: true } : {}), ...(unsure ? { unsure: true } : {}) });
+        if (!unsure) break;
       }
     }
   }
@@ -359,9 +384,11 @@ function onePerPerson(people) {
       if (i < 0) first.at.push(a);
       else if ((first.at[i].intern && !a.intern) || (first.at[i].team && !a.team)) first.at[i] = a;
     }
+    for (const a of p.later || []) if (!(first.later || []).some((x) => x.slug === a.slug)) (first.later ||= []).push(a);
   }
   // Their own earlier startup is no place they worked at.
-  return [...by.values()].map((p) => (p.also ? { ...p, at: p.at.filter((a) => !p.also.some((x) => plain(x.startup) === a.slug)) } : p)).filter((p) => p.at.length);
+  for (const p of by.values()) if (p.later) { p.later = p.later.filter((a) => !p.at.some((x) => x.slug === a.slug)); if (!p.later.length) delete p.later; }
+  return [...by.values()].map((p) => (p.also ? { ...p, at: p.at.filter((a) => !p.also.some((x) => plain(x.startup) === a.slug)) } : p)).filter((p) => p.at.length || p.later);
 }
 
 const newest = (rounds) => (rounds || []).filter((r) => r.date).sort((a, b) => (a.date < b.date ? 1 : -1));
@@ -400,7 +427,7 @@ function fromNews(companies, funding, press) {
 
 // Enough to act on: what the startup does, since when, where, and a page about the
 // founder. The page shows only these; the others stay in the file, marked `thin`.
-const isFull = (p) => Boolean(p.what && p.year && p.country && (p.linkedin || p.by));
+const isFull = (p) => Boolean(p.at.length && p.what && p.year && p.country && (p.linkedin || p.by));
 
 // Everybody of whom it is known, newest startups first.
 function alumni(companies, { funding = [], press = { startups: [], places: {} } } = {}) {
@@ -415,8 +442,9 @@ function alumni(companies, { funding = [], press = { startups: [], places: {} } 
       if (seen.has(key)) continue;
       seen.add(key);
       read++;
-      const at = workedAt(f.bio, c.name);
-      if (at.length) found.push({ name: f.name, ...(f.linkedin ? { linkedin: f.linkedin } : {}), id: c.id, startup: c.name, what: short(c.description), year: Number(c.year) || null, ...(c.country ? { country: c.country } : {}), ...(over(c) ? { over: over(c) } : {}), at, ...facts(c, c.rounds) });
+      const read1 = workedAt(f.bio, c.name, { gone: ['Closed', 'Acquired'].includes(over(c)), year: Number(c.year) || 0 });
+      const at = read1.filter((a) => !a.unsure), later = read1.filter((a) => a.unsure).map(({ slug, said }) => ({ slug, said }));
+      if (read1.length) found.push({ name: f.name, ...(f.linkedin ? { linkedin: f.linkedin } : {}), id: c.id, startup: c.name, what: short(c.description), year: Number(c.year) || null, ...(c.country ? { country: c.country } : {}), ...(over(c) ? { over: over(c) } : {}), at, ...(later.length ? { later } : {}), ...facts(c, c.rounds) });
     }
   }
   found.sort((a, b) => (b.year || 0) - (a.year || 0) || (a.startup < b.startup ? -1 : a.startup > b.startup ? 1 : 0));
