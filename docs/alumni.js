@@ -52,6 +52,7 @@
     $("who").textContent = from ? brief(from) : "a big name";
     for (const b of document.querySelectorAll(".picks [data-from]")) b.setAttribute("aria-pressed", String(b.dataset.from === from));
     for (const b of document.querySelectorAll("[data-when]")) b.setAttribute("aria-pressed", String(b.dataset.when === when));
+    if (from && ![...$("from").options].some((o) => o.value === from)) $("from").append(h("option", { value: from }, `${nameOf(from)} (${placeOf.get(from).founders})`));
     $("from").value = from;
     const interns = from ? list.filter(internAt).length : 0, all = list.length - interns;
     about();
@@ -152,9 +153,10 @@
 
   getJson("alumni.json").then((d) => {
     // Only founders of whom the whole line is known, and companies that at least three left.
+    // The others have a name on the cards and a link of their own, not a line in the menu.
+    for (const p of d.places) placeOf.set(p.slug, p);
     data = { ...d, people: d.people.filter((x) => !x.thin), places: d.places.filter((p) => p.founders >= 3) };
     d = data;
-    for (const p of d.places) placeOf.set(p.slug, p);
     $("lede").replaceChildren(h("span", {}, h("b", {}, n(d.people.length)), ` founders by where they worked before, each with the proof. `, h("a", { href: "#how" }, "How it is read")));
     const button = (s) => h("button", { type: "button", class: "toggle", "data-from": s, "aria-pressed": "false" }, `${brief(s)} `, h("small", {}, n(placeOf.get(s).founders)));
     $("picks").replaceChildren(h("b", {}, "Ex-"), ...PICKS.filter((s) => placeOf.has(s)).map(button));
