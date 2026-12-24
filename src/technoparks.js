@@ -213,7 +213,7 @@ function siteOf(value) {
   let u;
   try { u = new URL(/^https?:\/\//i.test(text) ? text : `https://${text}`); } catch (_) { return ''; }
   const host = u.hostname.replace(/^www\./, '').toLowerCase();
-  if (!/^https?:$/.test(u.protocol) || u.username || !/\.[a-z]{2,}$/.test(host) || SHARED_HOSTS.has(host) || /teknopark|teknokent|bilisimvadisi|cyberpark|technoscope/.test(host)) return '';
+  if (!/^https?:$/.test(u.protocol) || u.username || !/\.[a-z]{2,}$/.test(host) || SHARED_HOSTS.has(host) || /(^|\.)(linkedin|facebook|instagram|twitter|youtube)\.com$/.test(host) || /teknopark|teknokent|bilisimvadisi|cyberpark|technoscope/.test(host)) return '';
   return `${u.protocol}//${u.hostname}${u.pathname === '/' ? '' : u.pathname}`;
 }
 
@@ -619,6 +619,18 @@ function entry(parkId, raw, seenAt) {
 }
 // One firm, written in ways no rule would join.
 const SAME_FIRM = { kftbilisim: 'kftbilisimsistemleri', i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
+  // Found by eye on 24 December 2026: the same rare name, or the same website, in two parks.
+  mitronaelektronikveyazilimteknolojileri: 'mitrona', siyesoyazilimteknolojileri: 'siyeso', efilliyazilim: 'efilli', daysoftbilisimmuhendislikelektronik: 'daysoft', daysoftmuhendislikveteknoloji: 'daysoft',
+  apolloiotyazilim: 'apolloiot', apolloiotyazilimveenerjiteknolojileri: 'apolloiot', bistratejikyazilim: 'bistratejik', bilsatekyazilimveteknoloji: 'bilsatek', ctechbilisimteknolojileri: 'ctech',
+  crealabteknolojimuhendislikhizmetleri: 'crealab', damalinkbilisimdanismanlik: 'damalinkbilisim', definexdanismanlik: 'definex', digitallencybilisimhizmetleri: 'digitallency', dnextteknoloji: 'dnext',
+  enocabilgiteknolojivedanismanlik: 'enoca', enocabilgiteknolojilerivedanismanlik: 'enoca', enocabilgiteknolojilerivedan: 'enoca', ibtechuluslararasibilisimveiletisimteknargedandestek: 'ibtech',
+  ibtechuluslararasibilisimveiletisimteknolojileriarastirmagelistirmedanismanlikdestek: 'ibtech', manusyazilimmakinaelektronikdanismanlikmuhendislik: 'manus', manusyazilimmakinaelektronikdanmuh: 'manus',
+  memsiscevreteknolojileriarastirmavegelistirme: 'memsis', memsiscevreteknolojileriarge: 'memsis', mobileitmteknolojihizmetleri: 'mobileitm', niceyebilisimteknolojileridanorganizasyon: 'niceyebilisim',
+  retechfinfinansalcozumlerbilisim: 'retechfinfinansalcozumler', roofstacksyazilim: 'roofstacks', scimindteknolojiyazilimegitimvedanismanlik: 'scimindteknoloji', sfaargeveozelsaglikhiz: 'sfaarge',
+  sfaargeveozelsaglikhizmetleri: 'sfaarge', smartiksyazilim: 'smartiks', tringleteknolojiyazilimvedanismanlik: 'tringle', veribelyaz: 'veribelyazilim', veriusteknoloji: 'verius', vollyazilimdan: 'voll',
+  vollyazilimegitimvedanismanlikhizmetleri: 'voll', nuevoyazilimcozumleri: 'nuevo', aceacademyteknoloji: 'aceacademy', turkiyepetrolrafineleri: 'tupras', tekromteknoloji: 'tsoft',
+  bosphorusendustriyelyazilimcozumleri: 'bosphorusiss', bosphorusissyazilimcozumleri: 'bosphorusiss', kibdijitalsaglikteknolojileri: 'kendineiyibak', bmtechbilisimteknolojileri: 'bmtech',
+  nutracorescienceargedanismanlik: 'nutracorescience', ponsteknoloji: 'pons', ozneyazilimteknolojilerisaglikveegitimhizmetleri: 'ozneyazilim',
   // Teknopark İstanbul in Turkish and in English.
   dasalaerospacetechnologies: 'dasalhavacilikteknolojileri', taacaerospacetechnologies: 'taachavacilikteknolojileri', egaelektronikguvenlikaltyapisi: 'ega', asistbilgiteknolojileri: 'asist', obssteknoloji: 'obss', idenfit: 'globmeidenfit',
   seftgemiinsaat: 'seftmuhendislik', turkishjapaneseuniversityofscienceandtechnology: 'turkjaponbilimveteknolojiuniversitesi', fevturkiye: 'fevtrotomotivveenerjiarastirmavemuhendislik', altinay: 'altinaysavunmateknolojileri', anayurttechnology: 'anayurtteknoloji',
@@ -854,7 +866,9 @@ function addFound(data, firms) {
   for (const f of firms) {
     const e = known.has(f.park) && entry(f.park, { legal: f.legal, site: f.site }, f.proof.seen);
     if (!e || !e.name || e.name.length < 2) continue;
-    let c = active.find(e);
+    // "Mitrona Elektronik ve Yazılım", where the park itself lists "Mitrona".
+    const brand = bare(e.name.split(' ')[0]);
+    let c = active.find(e) || (brand.length > 4 && home.find((x) => !x.leftAt && x.parks.includes(f.park) && bare(x.name) === brand));
     if (!c) {
       const left = gone.find(e);
       if (left && !(f.proof.seen > left.leftAt)) continue; // its park took it off the list later
