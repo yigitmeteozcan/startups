@@ -11,7 +11,7 @@
 // comes from its own home page (src/websites.js).
 //
 // Read once a week, one page a second. Parks whose rules or robots.txt say no
-// (Trabzon Teknokent, ATAP, Sakarya, Trakya), or that forbid copying in their
+// (Trabzon Teknokent, Sakarya, Trakya), or that forbid copying in their
 // footer (Çorum, Zonguldak), are left out.
 
 const fs = require('fs');
@@ -396,6 +396,17 @@ const parse = {
     const at = (icon) => clean((m[3].match(new RegExp(`${icon}"></i>\\s*</span>\\s*<span class="elementor-icon-list-text">([\\s\\S]*?)</span>`)) || [])[1]);
     return { page: m[1], legal: m[2], sector: at('fa-building'), site: at('icon-cursor') };
   }),
+  // Both lists also carry people, phones and e-mails: none of that is read.
+  teknoparkAnkara: (json, sectors) => {
+    const field = new Map((sectors ? JSON.parse(sectors).data : []).map((x) => [x.Id, x.Adi]));
+    const now = new Date().toISOString().slice(0, 10);
+    return JSON.parse(json).data.map((c) => ({ legal: clean(c.Unvan), site: /[a-z0-9]\.[a-z]/i.test(c.Websitesi || '') ? c.Websitesi : '', sector: field.get(c.AnaSektorTanimi_Id), founded: Number(String(c.KurulusTarihi || '').slice(0, 4)) || null, incubator: Boolean(c.KuluckaBaslangicTarihi) && String(c.KuluckaBitisTarihi || '9999').slice(0, 10) >= now }));
+  },
+  atap: (json) => JSON.parse(json).Items.filter((c) => c.IsActive !== false).map((c) => {
+    const parts = clean(c.Name).split(/\s+\/\s+/);
+    const person = parts.length > 1 && bare(parts[parts.length - 1]) === bare(clean(c.Executive));
+    return { legal: person ? parts.slice(0, -1).join(' / ') : clean(c.Name), site: c.Website, founded: Number(c.EstablishedYear) || null, incubator: /kuluçka/i.test(c.Sector || '') };
+  }),
   depark: (html) => String(html).split('<div class="firma-card"').slice(1).map((card) => ({ legal: clean((card.match(/<h3 class="firma-title">([^<]*)/) || [])[1]), sector: (card.match(/data-sektor="([^",]*)/) || [])[1], site: (card.match(/data-websitesi="([^"]*)"/) || [])[1] })),
   ostim: (html) => all(/<a href="(https:\/\/ostimteknopark\.com\.tr\/tr\/company\/firmalar-119\/[^"]+)">[\s\S]*?<span class="title">([\s\S]*?)<\/span>/g, html).map((m) => ({ page: m[1], legal: clean(m[2]) })),
   // Phone and e-mail stand in the same list and are not read.
@@ -464,6 +475,8 @@ const PARKS = [
     for (let n = 2; n <= last; n++) out.push(...parse.depark(JSON.parse(await get('https://www.depark.com/wp-admin/admin-ajax.php', { action: 'firmalar_get_posts', nonce, paged: n, posts_per_page: 12, search: '', sektor: '' })).data.html));
     return out;
   } },
+  { id: 'teknopark-ankara', name: 'Teknopark Ankara', city: 'Ankara', url: 'https://www.teknoparkankara.com.tr/firmalar', read: async (get) => parse.teknoparkAnkara(await get('https://app-tweb.teknoparkankara.com.tr/public/firma-istatistikleri/firmalar?lang=tr'), await get('https://app-tweb.teknoparkankara.com.tr/public/firma-istatistikleri/sektorler?lang=tr')) },
+  { id: 'atap', name: 'ATAP Eskişehir', city: 'Eskişehir', url: 'https://atap.com.tr/firmalar', read: async (get) => parse.atap(await get('https://atap.com.tr/api/PortalCompanies/GetFilteredData', '{"first":0,"rows":5000}')) },
   { id: 'ostim', name: 'OSTİM Teknopark', city: 'Ankara', url: 'https://ostimteknopark.com.tr/tr/firmalar-119', read: async (get) => parse.ostim(await get('https://ostimteknopark.com.tr/tr/firmalar-119')), page: (c) => c.page, detail: parse.ostimPage },
   { id: 'biruni', name: 'Biruni Teknopark', city: 'Istanbul', url: 'https://biruniteknopark.com/en/Firm/Firms', read: async (get) => parse.biruni(await get('https://biruniteknopark.com/en/Firm/Firms')), page: (c) => c.page, detail: parse.biruniPage },
   { id: 'manisa', name: 'Manisa Teknokent', city: 'Manisa', url: 'https://manisateknokent.com.tr/tr/firmalar', read: (get) => lists([['https://manisateknokent.com.tr/en/companies'], ['https://manisateknokent.com.tr/tr/firmalar']], get, parse.manisa) },
@@ -550,11 +563,16 @@ function brandOf(legal, website) {
 const BRAND = {
   'Ahmet Korkmaz Parametryc': 'Parametryc', 'Can Yılmaz FindPhoto': 'FindPhoto', 'Mahmut GÜLERCE Eticsoft': 'Eticsoft', 'HALİL KAYADUMAN A2I-Lab': 'A2I-Lab', 'ALİ YAŞAR YİĞİT SİRYUS TEKNOLOJİ': 'Siryus Teknoloji',
   'Hamide GÜBBÜK Akademi Tropik': 'Akademi Tropik', 'Aytuğ Boyacı Platobilgi': 'Platobilgi', 'ÖZGÜR ENTEGRASYON': 'Özgür Entegrasyon', 'Taksimatik Abdullah Beyaz Hüseyin Beyaz Kollektif Şirketi': 'Taksimatik', 'Netmera Kaan Bingöl Ahmet Başaran Kollektif Şirketi': 'Netmera',
+  'LÜTFULLAH SESKİR LUMENCIUM': 'Lumencium',
+  'Sözüm Doğan': 'Futerodesign', 'ABDURRAHMAN TEKİR': 'Applobby', 'Seyid Fehmi DİLTEMİZ / SFD Mühendislik': 'SFD Mühendislik', 'İsmail AYAZ A-Yazılım Danışmanlık': 'A-Yazılım Danışmanlık', 'Erdem Kaya Patent ve Danışmanlık A.Ş.': 'Erdem Kaya Patent ve Danışmanlık A.Ş.',
   'PWR TEK Mehmet Uzun ve Ortakları Kollektif Şirketi': 'PWR TEK', Kolektif360: 'Kolektif360', 'KOLEKTİF HOUSE': 'Kolektif House',
 };
+// A person alone, with a first name that is a word of its own too, and lines a park wrote to try its form.
+const NOT_A_FIRM = new Set(['Erdim Sertoğlu', 'Gökay Gök', 'Arslan Ünal', 'Şakir Çataltepe', 'Metehan Danışman', 'Deneme Test', 'Test için'].map(bare));
 const BRANDS = new Map(Object.entries(BRAND).map(([k, v]) => [bare(k), v]));
 function entry(parkId, raw, seenAt) {
   const website = siteOf(raw.site);
+  if (NOT_A_FIRM.has(bare(clean(raw.legal)))) return null;
   if (/(^|\s)şah[ıi]s (şirketi|firması)/i.test(clean(raw.legal).replace(/İ/g, 'i').replace(/I/g, 'ı').toLocaleLowerCase('tr'))) return null;
   const legal = (BRANDS.get(bare(clean(raw.legal))) || clean(raw.legal)).replace(/(\p{Ll})(Yazılım|Bilişim)/gu, '$1 $2');
   const legalName = (BRANDS.get(bare(clean(raw.legal))) || withoutPeople(legal) || brandOf(legal, website) || (legal.match(/\(([^()]{5,})\)$/) || [])[1] || '').replace(/^\(([^()]*)\)$/, '$1');
@@ -650,7 +668,7 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
   const earlier = bySide(before.companies.filter((c) => !c.mergedInto), finder);
   const pause = (url) => new Promise((r) => setTimeout(r, /technoscope/.test(url) ? wait * 3 : /cummingsresearchpark|researchparkfau/.test(url) ? wait * 10 : wait)); // a small server; what a robots.txt asks for
   const get = async (url, form) => {
-    const res = await fetchFn(url, form ? { method: 'POST', body: new URLSearchParams(form), headers: HEADERS } : { headers: HEADERS });
+    const res = await fetchFn(url, form ? { method: 'POST', body: typeof form === 'string' ? form : new URLSearchParams(form), headers: typeof form === 'string' ? { ...HEADERS, 'content-type': 'application/json' } : HEADERS } : { headers: HEADERS });
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${new URL(url).pathname}`);
     const text = await res.text();
     await pause(url);

@@ -373,3 +373,13 @@ test('technoparks: OSTİM, DEPARK, and the cards that were passed over before', 
   assert.equal(T.entry('ulutek', { legal: 'Can Yılmaz FindPhoto' }, 'x').name, 'FindPhoto');
   assert.equal(T.entry('depark', { legal: 'TAMER AKÇAY VE ORTAKLARI BİLİŞİM SİSTEMLERİ KOLL. ŞTİ.' }, 'x'), null);
 });
+
+test('technoparks: Teknopark Ankara and ATAP, companies only', () => {
+  const P = T.parse;
+  const list = JSON.stringify({ data: [{ Unvan: 'ACME A.Ş.', FirmaEmail: 'ali@acme.com', Websitesi: 'http://acme.com', KurulusTarihi: '2017-11-03 00:00:00.000', AnaSektorTanimi_Id: 24, KuluckaBaslangicTarihi: '2017-11-13 00:00:00.000', KuluckaBitisTarihi: '2020-10-01 00:00:00.000' }] });
+  assert.deepEqual(P.teknoparkAnkara(list, '{"data":[{"Id":24,"Adi":"Yazılım"}]}'), [{ legal: 'ACME A.Ş.', site: 'http://acme.com', sector: 'Yazılım', founded: 2017, incubator: false }]);
+  const atap = JSON.stringify({ Items: [{ Name: 'Acme Robotics / Ali VELİ', Executive: 'Ali VELİ', Phone: '555', Email: 'ali@acme.com', Website: 'www.acme.com', EstablishedYear: 2026, Sector: 'TGB Firması', IsActive: true }] });
+  assert.deepEqual(P.atap(atap), [{ legal: 'Acme Robotics', site: 'www.acme.com', founded: 2026, incubator: false }]);
+  assert.equal(T.entry('atap', { legal: 'Deneme Test' }, 'x'), null);
+  assert.equal(T.entry('atap', { legal: 'Seyid Fehmi DİLTEMİZ / SFD Mühendislik' }, 'x').name, 'SFD Mühendislik');
+});
