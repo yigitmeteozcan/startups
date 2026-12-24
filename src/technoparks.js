@@ -634,7 +634,8 @@ const SAME_FIRM = { kftbilisim: 'kftbilisimsistemleri', i2ibilisimdanismanliktek
   // Teknopark İstanbul in Turkish and in English.
   dasalaerospacetechnologies: 'dasalhavacilikteknolojileri', taacaerospacetechnologies: 'taachavacilikteknolojileri', egaelektronikguvenlikaltyapisi: 'ega', asistbilgiteknolojileri: 'asist', obssteknoloji: 'obss', idenfit: 'globmeidenfit',
   seftgemiinsaat: 'seftmuhendislik', turkishjapaneseuniversityofscienceandtechnology: 'turkjaponbilimveteknolojiuniversitesi', fevturkiye: 'fevtrotomotivveenerjiarastirmavemuhendislik', altinay: 'altinaysavunmateknolojileri', anayurttechnology: 'anayurtteknoloji',
-  avitekavionictechnologyindtrade: 'avitekaviyonikteknoloji', legnamedicaltechnologies: 'legnamedikalteknolojileri', pavelsisavionictechnologyproductiontrade: 'pavelsisaviyonikteknolojiuretim', sahaistanbulsavunmahavacilikveuzaykumelenmesi: 'sahaistanbul', gelecekmuhendislik: 'gelecekyazilimmuhendislikmedvearasge' };
+  avitekavionictechnologyindtrade: 'avitekaviyonikteknoloji', legnamedicaltechnologies: 'legnamedikalteknolojileri', pavelsisavionictechnologyproductiontrade: 'pavelsisaviyonikteknolojiuretim', sahaistanbulsavunmahavacilikveuzaykumelenmesi: 'sahaistanbul', gelecekmuhendislik: 'gelecekyazilimmuhendislikmedvearasge',
+  mesebilisimyazilimmekatronikegitim: 'mesebilisimyazilim', waytogoyazilimvedanismanlikhizmetleri: 'waytogo' };
 const longKey = (c) => { const k = bare(withoutForm(c.legalName)); return SAME_FIRM[k] || (/^softtechyazilimteknolojileri/.test(k) ? 'softtechyazilimteknolojileri' : k); };
 const firstWord = (c) => bare(c.name.split(' ')[0]);
 function finder(list) {
