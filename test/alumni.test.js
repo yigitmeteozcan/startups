@@ -66,6 +66,14 @@ test('founders from the news: each with its article, matched with our records an
   assert.deepEqual([d.places[0].founders, d.places[0].startups, d.places[0].hiring, d.places[0].country, d.places[0].source], [2, 2, 1, 'Turkey', 'News']);
 });
 
+test('the best known startups of a place: only those that came from it, first founder first', () => {
+  const one = (startup, year, slug, more) => ({ startup, top: true, year, country: 'United States', what: 'x', source: 'News', url: 'https://news.example/a', website: 'https://a.example', at: [slug], said: 'Worked there.', people: [{ name: 'Ann' }], ...more });
+  const d = alumni([], { press: { places: {}, startups: [one('Later', 2023, 'openai'), one('Rockets', 2002, 'paypal', { people: [{ name: 'Ann' }, { name: 'Bob' }] }), one('Small', 2024, 'paypal', { top: false })] } });
+  const known = (slug) => d.places.find((p) => p.slug === slug).known.map((k) => `${k.startup}: ${k.who.join('+')}`);
+  assert.deepEqual([known('paypal'), known('openai')], [['Rockets: Ann+Bob'], ['Later: Ann']], 'Ann worked at both, but Rockets came from PayPal');
+  assert.ok(d.people.every((p) => !('top' in p)));
+});
+
 test('a job after the startup, or of unclear order, makes nobody an ex', () => {
   const read = (bio, o) => workedAt(bio, 'Acme', o).map((a) => `${a.slug}${a.unsure ? '?' : ''}`).join(', ');
   const sold = { gone: true, year: 2016 };

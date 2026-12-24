@@ -84,6 +84,24 @@ test('unread: one line, everything, and what arrives afterwards', () => {
 });
 
 test('a broken or empty stored value is an empty list', () => {
-  for (const raw of [null, 5, 'x', [], { theses: 'a', investors: [1, null], since: 'yesterday', read: {} }]) assert.deepEqual(F.clean(raw), { theses: [], investors: [], since: '', read: [] });
+  for (const raw of [null, 5, 'x', [], { theses: 'a', investors: [1, null], since: 'yesterday', read: {} }]) assert.deepEqual(F.clean(raw), { theses: [], investors: [], places: [], since: '', read: [] });
   assert.equal(F.boxes([], F.clean(null), { now }).you.unread, 0);
+});
+
+test('following a founder mafia: what happens to the startups of people who left', () => {
+  const alumni = [
+    { name: 'A', id: 'yc-old', startup: 'Old Co', country: 'Germany', at: [{ slug: 'stripe' }, { slug: 'google', intern: true }] },
+    { name: 'B', startup: 'Solar GmbH', country: 'Germany', at: [{ slug: 'n26' }] },
+    { name: 'C', id: 'yc-acme', startup: 'Acme', country: 'Türkiye', at: [{ slug: 'stripe' }], thin: true },
+  ];
+  const { items } = buildFeed({ ...input, alumni });
+  const left = Object.fromEntries(items.filter((i) => i.left).map((i) => [i.id, i.left.join()]));
+  assert.deepEqual([left['r-R2'], left['r-R1'], left['s-yc-acme'], Object.keys(left).length], ['stripe', 'n26', undefined, 3], 'the round and the story of Old Co, the round of a startup in no portfolio; no interns, nobody who is not counted');
+  const state = F.clean({ places: ['stripe:Stripe', 'stripe:Stripe', 'no name', 'n26:N26'] });
+  assert.deepEqual(state.places, ['stripe:Stripe', 'n26:N26']);
+  const { list, you, why } = F.boxes(items, state, { now });
+  assert.deepEqual(list.map((b) => [b.name, b.items.length]), [['Ex-Stripe', 2], ['Ex-N26', 1]]);
+  assert.equal(you.items.length, 3);
+  assert.deepEqual(why.get('r-R2'), ['Founder left Stripe']);
+  assert.deepEqual(F.clean({ investors: ['X'] }).places, [], 'a list kept before mafias could be followed');
 });

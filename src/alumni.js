@@ -379,7 +379,7 @@ function onePerPerson(people) {
     const first = by.get(key);
     if (!first) { by.set(key, p); continue; }
     const same = (x) => (x.id && p.id ? x.id === p.id : plain(x.startup) === plain(p.startup));
-    if (!same(first) && !(first.also || []).some(same)) (first.also ||= []).push({ ...(p.id ? { id: p.id } : {}), startup: p.startup, year: p.year });
+    if (!same(first) && !(first.also || []).some(same)) (first.also ||= []).push({ ...(p.id ? { id: p.id } : {}), startup: p.startup, year: p.year, ...(!p.id && p.website ? { website: p.website } : {}) });
     for (const a of p.at) {
       const i = first.at.findIndex((x) => x.slug === a.slug);
       if (i < 0) first.at.push(a);
@@ -406,6 +406,9 @@ function facts(c, rounds) {
 
 const fold = (s) => cleaned(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ı/g, 'i').replace(/[^a-z0-9]/g, '');
 
+// One that everybody knows: worth a billion, or on a stock exchange.
+const isTop = (c) => Boolean(c && over(c) !== 'Closed' && (c.isUnicorn || over(c) === 'Public'));
+
 // Founders from the news, one line for each. `team`: the article says it of the
 // founders together, not of this one.
 function fromNews(companies, funding, press) {
@@ -414,7 +417,7 @@ function fromNews(companies, funding, press) {
   for (const s of press.startups) {
     const c = s.id && byId.get(s.id);
     const rounds = c && c.rounds && c.rounds.length ? c.rounds : funding.filter((r) => fold(r.company) === fold(s.funding || s.startup) && (!r.country || r.country === s.country));
-    const row = { startup: c ? c.name : s.startup, ...(c ? { id: c.id } : {}), what: s.what, year: s.year || null, ...(s.country ? { country: s.country } : {}), ...((c && over(c)) || s.over ? { over: (c && over(c)) || s.over } : {}) };
+    const row = { ...(s.top || isTop(c) ? { top: true } : {}), startup: c ? c.name : s.startup, ...(c ? { id: c.id } : {}), what: s.what, year: s.year || null, ...(s.country ? { country: s.country } : {}), ...((c && over(c)) || s.over ? { over: (c && over(c)) || s.over } : {}) };
     const more = { ...facts({ ...(c || {}), website: s.website || (c && c.website) }, rounds), by: { name: s.source, url: s.url } };
     const known = c ? c.founders || [] : [];
     const team = (Array.isArray(s.team) ? s.team : s.team ? known.map((f) => f.name) : []).map((name) => ({ name, team: true }));
@@ -434,7 +437,7 @@ function applyNews(companies, press = PRESS) {
     if (!first) continue;
     for (const c of [first, ...(first.sameAs || []).map((id) => byId.get(id)).filter(Boolean)]) {
       if (!c.country && s.country) { c.country = s.country; c.countryVia = 'news'; }
-      if (!(c.founders || []).length && c.source !== 'yc' && (s.people || []).length) { c.founders = s.people.map((p) => ({ name: p.name, role: 'Founder', linkedin: '' })); c.foundersVia = 'news'; }
+      if (!(c.founders || []).length && c.source !== 'yc' && (s.people || []).length) { c.founders = (s.founders || s.people.map((p) => p.name)).map((name) => ({ name, role: 'Founder', linkedin: '' })); c.foundersVia = 'news'; }
     }
   }
   return companies;
@@ -459,11 +462,21 @@ function alumni(companies, { funding = [], press = { startups: [], places: {} } 
       read++;
       const read1 = workedAt(f.bio, c.name, { gone: ['Closed', 'Acquired'].includes(over(c)), year: Number(c.year) || 0 });
       const at = read1.filter((a) => !a.unsure), later = read1.filter((a) => a.unsure).map(({ slug, said }) => ({ slug, said }));
-      if (read1.length) found.push({ name: f.name, ...(f.linkedin ? { linkedin: f.linkedin } : {}), id: c.id, startup: c.name, what: short(c.description), year: Number(c.year) || null, ...(c.country ? { country: c.country } : {}), ...(over(c) ? { over: over(c) } : {}), at, ...(later.length ? { later } : {}), ...facts(c, c.rounds) });
+      if (read1.length) found.push({ ...(isTop(c) ? { top: true } : {}), name: f.name, ...(f.linkedin ? { linkedin: f.linkedin } : {}), id: c.id, startup: c.name, what: short(c.description), year: Number(c.year) || null, ...(c.country ? { country: c.country } : {}), ...(over(c) ? { over: over(c) } : {}), at, ...(later.length ? { later } : {}), ...facts(c, c.rounds) });
     }
   }
   found.sort((a, b) => (b.year || 0) - (a.year || 0) || (a.startup < b.startup ? -1 : a.startup > b.startup ? 1 : 0));
-  const everybody = onePerPerson(found).map((p) => (isFull(p) ? p : { ...p, thin: true })), people = everybody.filter((p) => !p.thin);
+  // Before a person's startups become one line: SpaceX came from PayPal, not from OpenAI.
+  const best = new Map();
+  for (const p of found.filter((x) => x.top && isFull(x))) {
+    for (const { slug } of p.at.filter((a) => !a.intern)) {
+      if (!best.has(slug)) best.set(slug, []);
+      const same = best.get(slug).find((x) => plain(x.startup) === plain(p.startup));
+      if (same) { if (!same.who.includes(p.name)) same.who.push(p.name); }
+      else best.get(slug).push({ startup: p.startup, year: p.year, ...(p.id ? { id: p.id } : { website: p.website }), who: [p.name] });
+    }
+  }
+  const everybody = onePerPerson(found.map(({ top, ...p }) => p)).map((p) => (isFull(p) ? p : { ...p, thin: true })), people = everybody.filter((p) => !p.thin);
   const places = PLACES.map(({ slug, name, country }) => {
     const from = (test) => people.filter((p) => p.at.some((x) => x.slug === slug && test(x)));
     const them = from((x) => !x.intern), startups = new Map(them.map((p) => [p.id || plain(p.startup), p]));
@@ -472,6 +485,7 @@ function alumni(companies, { funding = [], press = { startups: [], places: {} } 
       slug, name, ...(country ? { country } : {}),
       founders: them.length, startups: startups.size, interns: from((x) => x.intern).length,
       hiring: [...startups.values()].filter((p) => p.hiring).length, over: [...startups.values()].filter((p) => p.over).length,
+      ...(best.has(slug) ? { known: best.get(slug).sort((a, b) => a.year - b.year).slice(0, 6) } : {}),
       ...(said.about ? { about: said.about, source: said.source, url: said.url } : {}),
     };
   }).filter((p) => p.founders).sort((a, b) => b.founders - a.founders || (a.name < b.name ? -1 : 1));

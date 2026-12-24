@@ -381,7 +381,7 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "public",
+    "status": "acquired",
     "teamSize": 201,
     "isHiring": false,
     "stage": "Growth",
@@ -404,6 +404,9 @@
     "id": "yc-matterport",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "CoStar Group",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://matterport.com/news/costar-group-completes-acquisition-of-matterport-ushering-in-a-new-era-of-3d",
     "latestNews": {
       "title": "Y Combinator alum Matterport is being bought by real estate juggernaut Costar at a 212% premium | TechCrunch",
       "url": "https://techcrunch.com/2024/04/23/matterport-costar-deal/",
@@ -8884,7 +8887,7 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "acquired",
+    "status": "public",
     "teamSize": 2000,
     "isHiring": false,
     "stage": "Early",
@@ -81345,7 +81348,7 @@
     "programSlugs": [
       "northzone"
     ],
-    "status": "public",
+    "status": "acquired",
     "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
@@ -81362,6 +81365,9 @@
     },
     "country": "Norway",
     "alsoIn": [],
+    "acquirer": "Kistefos",
+    "acquiredYear": 2019,
+    "acquiredSource": "https://www.telecompaper.com/nieuws/nextgentel-agrees-buy-out-offer-from-25-shareholder-kistefos--1280685",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q11991280",
@@ -83087,7 +83093,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
@@ -83095,7 +83101,8 @@
     "sameAs": [
       "a16z-pinterest"
     ],
-    "foundersFrom": "a16z-pinterest"
+    "foundersFrom": "a16z-pinterest",
+    "countryVia": "news"
   },
   {
     "id": "svangel-polymarket",
@@ -83197,7 +83204,7 @@
       "a16z",
       "yc"
     ],
-    "status": "acquired",
+    "status": "public",
     "sameAs": [
       "yc-reddit",
       "500-reddit",

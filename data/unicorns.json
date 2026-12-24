@@ -100,10 +100,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "status": "public",
     "sameAs": [
       "a16z-digitalocean"
     ],
-    "status": "public",
     "foundersFrom": "a16z-digitalocean",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -1486,7 +1486,7 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "public",
+    "status": "acquired",
     "teamSize": 201,
     "isHiring": false,
     "stage": "Growth",
@@ -1509,6 +1509,9 @@
     "id": "yc-matterport",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "CoStar Group",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://matterport.com/news/costar-group-completes-acquisition-of-matterport-ushering-in-a-new-era-of-3d",
     "latestNews": {
       "title": "Y Combinator alum Matterport is being bought by real estate juggernaut Costar at a 212% premium | TechCrunch",
       "url": "https://techcrunch.com/2024/04/23/matterport-costar-deal/",
@@ -2420,7 +2423,7 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "acquired",
+    "status": "public",
     "teamSize": 2000,
     "isHiring": false,
     "stage": "Early",
@@ -4963,7 +4966,7 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "public",
+    "status": "acquired",
     "teamSize": 300,
     "isHiring": false,
     "stage": "Growth",
@@ -5004,6 +5007,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
+    "acquirer": "Applied Intuition",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://www.sec.gov/Archives/edgar/data/1827980/000110465923086614/tm2322401d1_8k.htm",
     "latestNews": {
       "title": "Applied Intuition to buy autonomous trucking SPAC Embark for $71M | TechCrunch",
       "url": "https://techcrunch.com/2023/05/25/applied-intuition-to-buy-autonomous-trucking-spac-embark-for-71m/",
@@ -10970,10 +10976,10 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "public",
     "sameAs": [
       "yc-billiontoone"
     ],
-    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -11650,12 +11656,12 @@
       "svangel",
       "yc"
     ],
+    "status": "public",
     "sameAs": [
       "yc-reddit",
       "a16z-reddit",
       "svangel-reddit"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q111759432",
@@ -14761,11 +14767,11 @@
     "alsoIn": [
       "khosla"
     ],
+    "status": "public",
     "tagsVia": "description",
     "sameAs": [
       "khosla-guardant-health"
     ],
-    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q53308751",
@@ -16201,7 +16207,7 @@
   {
     "source": "startx",
     "name": "Bolt",
-    "description": "Bolt is the smartest way to move around in your city",
+    "description": "One-click checkout for online shops",
     "logo": "https://startx.com/system/companies/logos/000/000/280/medium/Bolt.png?1548978030",
     "website": "http://bolt.com",
     "sourceUrl": "https://startx.com/companies",
@@ -16209,7 +16215,8 @@
     "region": "",
     "subregion": "",
     "tags": [
-      "Mobility"
+      "Fintech",
+      "E-commerce"
     ],
     "year": "",
     "program": "StartX",
@@ -16231,126 +16238,12 @@
       "country": ""
     },
     "id": "startx-bolt",
-    "country": "Estonia",
-    "alsoIn": [
-      "startupwiseguys"
-    ],
+    "country": "United States",
+    "alsoIn": [],
     "tagsVia": "description",
-    "sameAs": [
-      "startupwiseguys-bolt"
-    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "bolt.eu",
-    "rounds": [
-      {
-        "date": "2024-05-03",
-        "stage": "Debt",
-        "amountEur": 220000000,
-        "investors": [],
-        "url": "https://funding.tech.eu/deals/D2AFDAAE-C54F-417C-BAD4-EFE4528F3CA6"
-      },
-      {
-        "date": "2023-10-19",
-        "stage": "",
-        "amountEur": null,
-        "investors": [
-          "Siena Secondary Fund"
-        ],
-        "url": "https://funding.tech.eu/deals/5C02BC72-17B2-4453-8523-49B2812DFCA0"
-      },
-      {
-        "date": "2022-01-11",
-        "stage": "Series D+",
-        "amountEur": 628000000,
-        "investors": [
-          "D1 Capital Partners",
-          "Fidelity Management and Research Company",
-          "G Squared",
-          "Ghisallo",
-          "Owl Rock",
-          "Sequoia Capital",
-          "Tekne Capital",
-          "Whale Rock Capital"
-        ],
-        "url": "https://funding.tech.eu/deals/7E18CD03-0FCA-4643-BF67-8CCC314C9FFB"
-      },
-      {
-        "date": "2021-08-02",
-        "stage": "Series D+",
-        "amountEur": 600000000,
-        "investors": [
-          "D1 Capital Partners",
-          "G Squared",
-          "Ghisallo",
-          "Naya Capital",
-          "​​Sequoia Capital",
-          "Tekne Capital"
-        ],
-        "url": "https://funding.tech.eu/deals/46A620F3-8AC8-4E47-B4A7-E00B5AB22033"
-      },
-      {
-        "date": "2021-03-04",
-        "stage": "Debt",
-        "amountEur": 20000000,
-        "investors": [
-          "International Finance Corporation"
-        ],
-        "url": "https://funding.tech.eu/deals/16088A9B-D741-4A81-F6DB-08D91092C887"
-      },
-      {
-        "date": "2020-12-16",
-        "stage": "Series D+",
-        "amountEur": 148270181,
-        "investors": [
-          "D1 Capital Partners"
-        ],
-        "url": "https://funding.tech.eu/deals/14D568FC-3A33-4A49-F6DA-08D91092C887"
-      },
-      {
-        "date": "2020-05-26",
-        "stage": "Debt",
-        "amountEur": 100000000,
-        "investors": [
-          "Naya Capital"
-        ],
-        "url": "https://funding.tech.eu/deals/2C9460FE-4061-45B7-F6D9-08D91092C887"
-      },
-      {
-        "date": "2020-01-16",
-        "stage": "",
-        "amountEur": 50000000,
-        "investors": [
-          "European Investment Bank (EIB)"
-        ],
-        "url": "https://funding.tech.eu/deals/4B0DD9E2-3C27-4681-F6D8-08D91092C887"
-      },
-      {
-        "date": "2019-07-01",
-        "stage": "Series C",
-        "amountEur": 60000000,
-        "investors": [],
-        "url": "https://funding.tech.eu/deals/E8429B37-C838-41B2-F6D7-08D91092C887"
-      },
-      {
-        "date": "2017-10-17",
-        "stage": "",
-        "amountEur": 3000000,
-        "investors": [
-          "Seedrs"
-        ],
-        "url": "https://funding.tech.eu/deals/9117D2C6-C0FF-4617-F6D6-08D91092C887"
-      },
-      {
-        "date": "2015-12-01",
-        "stage": "Seed",
-        "amountEur": 1000000,
-        "investors": [
-          "Leapfunder"
-        ],
-        "url": "https://funding.tech.eu/deals/33C3AD38-E7A3-4158-B2AF-5EC7E6717EE6"
-      }
-    ],
     "wikidata": "Q55447451",
     "founded": 2014,
     "foundedVia": "Wikidata"
@@ -16792,12 +16685,7 @@
     },
     "id": "startupwiseguys-bolt",
     "country": "Estonia",
-    "alsoIn": [
-      "startx"
-    ],
-    "sameAs": [
-      "startx-bolt"
-    ],
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -24693,18 +24581,19 @@
     "founders": [
       {
         "name": "Alex Bouaziz",
-        "role": "Founder",
-        "linkedin": ""
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/alexbouaziz/",
+        "twitter": "https://twitter.com/bouazizalex",
+        "bio": "Alex Bouaziz is the co-founder and CEO of Deel, the payroll and HR platform for global teams. In 2019, he co-founded Deel with Shuo Wang, driven by the belief that talent shouldn’t be limited by geography. Alex takes a hands-on approach to leadership, staying closely involved with customers and product development, with an emphasis on speed, feedback, and solving complex problems through simple, practical solutions.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/766d1d8510a838c331c7c5c9df9a4ee5402ceab4.jpg"
       },
       {
         "name": "Shuo Wang",
-        "role": "Founder",
-        "linkedin": ""
-      },
-      {
-        "name": "Philippe Bouaziz",
-        "role": "Founder",
-        "linkedin": ""
+        "role": "Founder/CRO",
+        "linkedin": "https://www.linkedin.com/in/shuo-wang-848a8956/",
+        "twitter": "https://twitter.com/shuooo",
+        "bio": "Shuo Wang is the co-founder and CRO of Deel, the payroll and HR platform for global teams. In 2019, she co-founded Deel with Alex Bouaziz, drawing on experience with the challenges of working across borders. Shuo has helped scale Deel’s global revenue organization, combining an analytical, systems-oriented mindset with a strong focus on customer needs, speed, and disciplined execution. Before Deel, she co-founded Aeris Cleantec, an air-purification technology company later acquired by iRobot.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4f6881a708f16e33da651d198db92dfb74c0a663.jpg"
       }
     ],
     "social": {
@@ -24725,7 +24614,7 @@
       "yc-deel",
       "a16z-deel"
     ],
-    "foundersFrom": "a16z-deel",
+    "foundersFrom": "yc-deel",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -26661,7 +26550,7 @@
       "a16z",
       "yc"
     ],
-    "status": "acquired",
+    "status": "public",
     "sameAs": [
       "yc-reddit",
       "500-reddit",
@@ -26697,19 +26586,16 @@
     "isCurrentSession": false,
     "founders": [
       {
+        "name": "Haya Abdalla",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/haya-odeh-b0725928",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c40460890d1512dcad6880d2febec2b99d2064af.jpg"
+      },
+      {
         "name": "Amjad Masad",
         "role": "Founder",
-        "linkedin": ""
-      },
-      {
-        "name": "Faris Masad",
-        "role": "Founder",
-        "linkedin": ""
-      },
-      {
-        "name": "Haya Odeh",
-        "role": "Founder",
-        "linkedin": ""
+        "linkedin": "https://www.linkedin.com/in/amjadmasad",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a663b1f59151c44dba2255074ac5736fc5c8b97.jpg"
       }
     ],
     "social": {
@@ -26731,7 +26617,7 @@
       "yc-replit",
       "a16z-replit"
     ],
-    "foundersFrom": "a16z-replit",
+    "foundersFrom": "yc-replit",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -27343,44 +27229,18 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "John Collison",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "Patrick Collison",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/patrickcollison/",
+        "twitter": "https://twitter.com/patrickc",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6f6304b166bb539a6d36c760d3c07ceb36bcf77e.jpg"
       },
       {
-        "name": "Sarah Heck",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Belen Rodriguez",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Daniel A Casellas Abdala",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Samantha Quist",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Christian Henning",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Pablo Garza",
-        "role": "",
-        "linkedin": ""
+        "name": "John Collison",
+        "role": "Founder/President",
+        "linkedin": "https://www.linkedin.com/in/johnbcollison/",
+        "twitter": "https://twitter.com/collision",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/da7d48371e52712926a04985f20d0edc66d5a642.jpg"
       }
     ],
     "social": {
@@ -27406,7 +27266,7 @@
       "a16z-stripe",
       "khosla-stripe"
     ],
-    "foundersFrom": "500-stripe",
+    "foundersFrom": "yc-stripe",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q7624104",
@@ -29492,44 +29352,18 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "John Collison",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "Patrick Collison",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/patrickcollison/",
+        "twitter": "https://twitter.com/patrickc",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6f6304b166bb539a6d36c760d3c07ceb36bcf77e.jpg"
       },
       {
-        "name": "Sarah Heck",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Belen Rodriguez",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Daniel A Casellas Abdala",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Samantha Quist",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Christian Henning",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Pablo Garza",
-        "role": "",
-        "linkedin": ""
+        "name": "John Collison",
+        "role": "Founder/President",
+        "linkedin": "https://www.linkedin.com/in/johnbcollison/",
+        "twitter": "https://twitter.com/collision",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/da7d48371e52712926a04985f20d0edc66d5a642.jpg"
       }
     ],
     "social": {
@@ -29555,7 +29389,7 @@
       "a16z-stripe",
       "svangel-stripe"
     ],
-    "foundersFrom": "500-stripe",
+    "foundersFrom": "yc-stripe",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q7624104",

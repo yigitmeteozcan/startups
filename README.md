@@ -1,7 +1,7 @@
 <h1 align="center">Startup Portfolios API</h1>
 
 <p align="center">
-  <b>The free, open API for 36,294 startups backed by the world's top accelerators and funds.</b><br>
+  <b>The free, open API for 36,296 startups backed by the world's top accelerators and funds.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
   Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network · Start-Up Chile · Village Global · Founders Factory · Alibaba Entrepreneurs Fund · ZhenFund · MiraclePlus · EIC Accelerator · imec.istart · Barcelona &amp; Catalonia Startup Hub · US SBIR awards<br>
   Andreessen Horowitz · Index Ventures · Khosla Ventures · Kima Ventures · Northzone · Point Nine · SV Angel<br>
@@ -96,7 +96,7 @@ Raising instead? [Investors](https://yigitmeteozcan.github.io/startups/investors
 
 ### 🕴️ Find founders by where they worked before
 
-[The startup mafia directory](https://yigitmeteozcan.github.io/startups/alumni.html) lists 2,450 founders who worked at 209 companies like [Palantir](https://yigitmeteozcan.github.io/startups/alumni.html?from=palantir), [Stripe](https://yigitmeteozcan.github.io/startups/alumni.html?from=stripe), [OpenAI](https://yigitmeteozcan.github.io/startups/alumni.html?from=openai) or [Revolut](https://yigitmeteozcan.github.io/startups/alumni.html?from=revolut), and at Turkey's best known ones, like [Peak](https://yigitmeteozcan.github.io/startups/alumni.html?from=peak), [Dream Games](https://yigitmeteozcan.github.io/startups/alumni.html?from=dream-games) and [Yemeksepeti](https://yigitmeteozcan.github.io/startups/alumni.html?from=yemeksepeti). Each comes with the startup, its last known round, LinkedIn and the proof: what founders write about themselves (almost all of them at Y Combinator), or the news article that says so. The job has to come before the startup, and only proven ones are counted, so the real numbers are higher. [Turkey's family tree](https://yigitmeteozcan.github.io/startups/alumni.html?tree=Turkey) shows who came out of which company. Data: [`alumni.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json).
+[The startup mafia directory](https://yigitmeteozcan.github.io/startups/alumni.html) lists 2,454 founders who worked at 208 companies like [Palantir](https://yigitmeteozcan.github.io/startups/alumni.html?from=palantir), [Stripe](https://yigitmeteozcan.github.io/startups/alumni.html?from=stripe), [OpenAI](https://yigitmeteozcan.github.io/startups/alumni.html?from=openai) or [Revolut](https://yigitmeteozcan.github.io/startups/alumni.html?from=revolut), and at Turkey's best known ones, like [Peak](https://yigitmeteozcan.github.io/startups/alumni.html?from=peak), [Dream Games](https://yigitmeteozcan.github.io/startups/alumni.html?from=dream-games) and [Yemeksepeti](https://yigitmeteozcan.github.io/startups/alumni.html?from=yemeksepeti). Each comes with the startup, its last known round, LinkedIn and the proof: what founders write about themselves (almost all of them at Y Combinator), or the news article that says so. The job has to come before the startup, and only proven ones are counted, so the real numbers are higher. [Turkey's family tree](https://yigitmeteozcan.github.io/startups/alumni.html?tree=Turkey) shows who came out of which company. Data: [`alumni.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json).
 
 ### 📡 See who may raise next
 
@@ -134,8 +134,8 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | 32 | 1.7% | 2 | 42 | Canada | 2012–2025 | 315 |
 | [Antler](https://www.antler.co/portfolio) | 1,119 | 4 | 0.4% | 2 | 31 | United States | 2018–2026 | 9 |
 | [Kima Ventures](https://www.kimaventures.com/portfolio) | 1,015 | 58 | 5.7% | 7 | 30 | France | — | 27 |
-| [Andreessen Horowitz](https://a16z.com/portfolio/) | 900 | 209 | 23.2% | 52 | 22 | United States | — | 732 |
-| [StartX](https://startx.com/companies) | 876 | 44 | 5.0% | 4 | 19 | United States | — | 11 |
+| [Andreessen Horowitz](https://a16z.com/portfolio/) | 900 | 209 | 23.2% | 52 | 22 | United States | — | 734 |
+| [StartX](https://startx.com/companies) | 876 | 44 | 5.0% | 4 | 18 | United States | — | 11 |
 | [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | 47 | 5.9% | 5 | 51 | United States | 1990–2026 | 1,632 |
 | [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | 7 | 1.3% | 0 | 8 | United Kingdom | 2014–2026 | 1,049 |
 | [parallel18](https://parallel18.com/startup-directory/) | 527 | 7 | 1.3% | 0 | 18 | Puerto Rico | — | 0 |
@@ -173,11 +173,11 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 
 > Last updated: **2026-12-24**
 
-- **36,294** startups across **42** portfolio sources, in 39,254 records: a startup that went through two accelerators has one for each, linked by `sameAs`
+- **36,296** startups across **42** portfolio sources, in 39,254 records: a startup that went through two accelerators has one for each, linked by `sameAs`
 - **701** accelerator programs / cohorts
 - **839** industry verticals
 - **126** countries · **104** world regions, across **31** cohort years
-- 🦄 **236** unicorns · 💰 **3,375** exits · 🌱 **29** B Corps · 👤 **25,251** founder profiles
+- 🦄 **237** unicorns · 💰 **3,375** exits · 🌱 **29** B Corps · 👤 **25,253** founder profiles
 - 📦 **194** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
 
 ### Source freshness
@@ -430,7 +430,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Founders who worked at companies like Palantir, Stripe or Google, with the words it was read from | [`alumni.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json) |
 | Open jobs at YC companies: title, place, salary, link | [`jobs.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/jobs.json) |
 | Press coverage of YC companies, newest first | [`news.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/news.json) |
-| Everything new in the last 30 days in one list: startups, rounds, press, calls, each with the time it was added | [`feed.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/feed.json) |
+| Everything new in the last 30 days in one list: startups, rounds, press, calls, each with the time it was added, and the big names its founders left (`left`) | [`feed.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/feed.json) |
 | Companies in technoparks in Turkey and the US | [`technoparks.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/technoparks.json) |
 | Digest of the last 7 and 30 days, with a text ready to post | [`weekly.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/weekly.json) |
 | What changed in the last 7 days, as shown in the live bar | [`live.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/live.json) |
@@ -544,7 +544,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Industry | Companies | API |
 |---|---|---|
 | AI | 4598 | [`by-industry/ai.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ai.json) |
-| Fintech | 3511 | [`by-industry/fintech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/fintech.json) |
+| Fintech | 3512 | [`by-industry/fintech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/fintech.json) |
 | SaaS | 2451 | [`by-industry/saas.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/saas.json) |
 | Healthcare | 1898 | [`by-industry/healthcare.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/healthcare.json) |
 | Artificial intelligence and machine learning | 1686 | [`by-industry/artificial-intelligence-and-machine-learning.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/artificial-intelligence-and-machine-learning.json) |
@@ -552,7 +552,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Mobile | 1249 | [`by-industry/mobile.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/mobile.json) |
 | Data | 1249 | [`by-industry/data.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/data.json) |
 | Healthtech | 1197 | [`by-industry/healthtech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/healthtech.json) |
-| E-commerce | 1094 | [`by-industry/e-commerce.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/e-commerce.json) |
+| E-commerce | 1095 | [`by-industry/e-commerce.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/e-commerce.json) |
 | Climate | 1028 | [`by-industry/climate.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/climate.json) |
 | Health | 962 | [`by-industry/health.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/health.json) |
 | Developer Tools | 937 | [`by-industry/developer-tools.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/developer-tools.json) |
@@ -584,7 +584,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Automation | 441 | [`by-industry/automation.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/automation.json) |
 | Brand & Retail | 439 | [`by-industry/brand-retail.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/brand-retail.json) |
 | Enterprise Software & SaaS | 433 | [`by-industry/enterprise-software-saas.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/enterprise-software-saas.json) |
-| Mobility | 428 | [`by-industry/mobility.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/mobility.json) |
+| Mobility | 427 | [`by-industry/mobility.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/mobility.json) |
 | Cleantech | 423 | [`by-industry/cleantech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/cleantech.json) |
 | Mobility & Physical AI | 420 | [`by-industry/mobility-physical-ai.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/mobility-physical-ai.json) |
 | Big Data | 418 | [`by-industry/big-data.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/big-data.json) |
@@ -1506,7 +1506,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 
 | Country | Companies | API |
 |---|---|---|
-| United States | 16186 | [`by-country/united-states.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json) |
+| United States | 16190 | [`by-country/united-states.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json) |
 | Japan | 3135 | [`by-country/japan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/japan.json) |
 | Spain | 2939 | [`by-country/spain.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/spain.json) |
 | United Kingdom | 1760 | [`by-country/united-kingdom.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-kingdom.json) |
@@ -1531,7 +1531,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Finland | 169 | [`by-country/finland.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/finland.json) |
 | Nigeria | 158 | [`by-country/nigeria.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/nigeria.json) |
 | China | 155 | [`by-country/china.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/china.json) |
-| Estonia | 151 | [`by-country/estonia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/estonia.json) |
+| Estonia | 150 | [`by-country/estonia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/estonia.json) |
 | Switzerland | 147 | [`by-country/switzerland.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/switzerland.json) |
 | Brazil | 143 | [`by-country/brazil.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/brazil.json) |
 | Indonesia | 139 | [`by-country/indonesia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/indonesia.json) |

@@ -1,5 +1,5 @@
 "use strict";
-// What somebody follows (fund theses, investors, their saved startups) and what
+// What somebody follows (fund theses, investors, founder mafias, their saved startups) and what
 // is new about it, from data/feed.json. The first part is plain logic, shared
 // with the tests; the second keeps the list in this browser only: nothing about
 // it is sent anywhere.
@@ -10,7 +10,7 @@
 })(typeof self !== "undefined" ? self : this, (M, UI) => {
   const DAY = 86400000;
   const WINDOW = 7; // days that count as new until somebody marks them as read
-  const empty = () => ({ theses: [], investors: [], since: "", read: [] });
+  const empty = () => ({ theses: [], investors: [], places: [], since: "", read: [] });
 
   function clean(raw) {
     const s = empty();
@@ -18,6 +18,7 @@
     const texts = (l) => (Array.isArray(l) ? l.filter((x) => typeof x === "string" && x) : []);
     s.theses = [...new Set(texts(raw.theses).map((p) => M.toParam(M.fromParam(p))).filter(Boolean))].slice(0, 20);
     s.investors = [...new Set(texts(raw.investors))].slice(0, 100);
+    s.places = [...new Set(texts(raw.places).filter((x) => /^[a-z0-9-]+:./.test(x)))].slice(0, 100); // "stripe:Stripe"
     s.since = /^\d{4}-\d\d-\d\dT/.test(raw.since || "") ? raw.since : "";
     s.read = texts(raw.read).slice(-3000);
     return s;
@@ -64,6 +65,10 @@
       const key = M.fold(name);
       box(`i:${name}`, "investor", name, `${name} invested`, (i) => [...(i.investors || []), ...(i.alsoWritten || [])].some((x) => M.fold(x) === key));
     }
+    for (const p of state.places) {
+      const slug = p.slice(0, p.indexOf(":")), name = p.slice(slug.length + 1);
+      box(`p:${p}`, "place", `Ex-${name}`, `Founder left ${name}`, (i) => (i.left || []).includes(slug));
+    }
     const mine = new Set(saved);
     if (mine.size) box("saved", "saved", "Saved startups", "You saved it", (i) => i.kind !== "startup" && mine.has(i.startup));
     const all = items.filter((i) => why.has(i.id));
@@ -85,7 +90,7 @@
   }
   addEventListener("storage", (e) => { if (e.key === KEY || e.key === null) { read(); say(); } });
 
-  const listOf = { thesis: "theses", investor: "investors" };
+  const listOf = { thesis: "theses", investor: "investors", place: "places" };
   const keyOf = (kind, key) => (kind === "thesis" ? M.toParam(M.fromParam(key)) : key);
   const has = (kind, key) => get()[listOf[kind]].includes(keyOf(kind, key));
   function set(kind, key, on) {
@@ -101,20 +106,22 @@
   // way through the CDN must still show up as new.
   const markAll = (feed) => { get().since = newest(feed.items) || state.since; state.read = []; write(); };
 
-  const following = () => get().theses.length + state.investors.length > 0 || UI.marks.count("saved") > 0;
+  const following = () => get().theses.length + state.investors.length + state.places.length > 0 || UI.marks.count("saved") > 0;
   const current = (feed) => boxes(feed.items, get(), { saved: UI.marks.list("saved") });
 
   addEventListener("follow", () => document.querySelectorAll(".follow-btn").forEach((b) => b.draw()));
 
-  // "Follow" / "Following" for a thesis or an investor.
+  // "Follow" / "Following" for a thesis, an investor or a founder mafia.
+  const SAY = { thesis: "Follow this thesis", place: "Follow this mafia" };
+  const THEN = { thesis: () => "New startups and rounds that fit show up under Today.", investor: (name) => `New rounds with ${name} show up under Today.`, place: (name) => `The next startup, round or story of somebody who left ${name} shows up under Today.` };
   function button(kind, key, name, cls = "btn btn-sm") {
     const b = UI.h("button", { type: "button", class: `${cls} follow-btn` });
-    const draw = () => { const on = has(kind, key()); b.textContent = on ? "Following" : kind === "thesis" ? "Follow this thesis" : "Follow"; b.setAttribute("aria-pressed", String(on)); b.setAttribute("aria-label", `${b.textContent}${kind === "investor" ? `: ${name}` : ""}`); };
+    const draw = () => { const on = has(kind, key()); b.textContent = on ? "Following" : SAY[kind] || "Follow"; b.setAttribute("aria-pressed", String(on)); b.setAttribute("aria-label", `${b.textContent}${kind === "thesis" ? "" : `: ${name}`}`); };
     draw();
     b.addEventListener("click", () => {
       const on = !has(kind, key());
       set(kind, key(), on);
-      if (on) UI.toast("Following", kind === "thesis" ? "New startups and rounds that fit show up under Today." : `New rounds with ${name} show up under Today.`, { label: "See Today", run: () => UI.visit("today.html") });
+      if (on) UI.toast("Following", THEN[kind](name), { label: "See Today", run: () => UI.visit("today.html") });
     });
     b.draw = draw;
     return b;

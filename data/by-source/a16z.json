@@ -2058,7 +2058,7 @@
     "programSlugs": [
       "a16z"
     ],
-    "status": "public",
+    "status": "acquired",
     "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
@@ -2091,6 +2091,9 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "IBM",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://newsroom.ibm.com/2023-08-10-IBM-Completes-Acquisition-of-Apptio-Inc",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "ibm.com",
@@ -14140,7 +14143,7 @@
     "programSlugs": [
       "a16z"
     ],
-    "status": "public",
+    "status": "acquired",
     "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14163,6 +14166,9 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "SanDisk",
+    "acquiredYear": 2014,
+    "acquiredSource": "https://businesswire.com/news/home/20140723005673/en/SanDisk-Completes-Acquisition-of-Fusion-io",
     "wikidata": "Q1475349",
     "countryVia": "Wikidata",
     "founded": 2006,
@@ -17494,7 +17500,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kevin Systrom",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mike Krieger",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -17504,8 +17521,10 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "countryVia": "news",
+    "foundersVia": "news"
   },
   {
     "id": "a16z-instart",
@@ -27540,13 +27559,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "svangel"
     ],
     "sameAs": [
       "svangel-pinterest"
-    ]
+    ],
+    "countryVia": "news"
   },
   {
     "id": "a16z-pixate",
@@ -33522,7 +33542,7 @@
     "programSlugs": [
       "a16z"
     ],
-    "status": "public",
+    "status": "acquired",
     "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
@@ -33562,6 +33582,9 @@
     "alsoIn": [
       "svangel"
     ],
+    "acquirer": "Salesforce",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://investor.salesforce.com/news/news-details/2021/Salesforce-Completes-Acquisition-of-Slack/default.aspx",
     "sameAs": [
       "svangel-slack"
     ],
@@ -41822,7 +41845,7 @@
     "programSlugs": [
       "a16z"
     ],
-    "status": "public",
+    "status": "acquired",
     "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
@@ -41850,6 +41873,9 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Liberty Interactive",
+    "acquiredYear": 2015,
+    "acquiredSource": "https://www.sec.gov/Archives/edgar/data/0001355096/000135509615000035/lint-20151007ex99149dec6.htm",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",

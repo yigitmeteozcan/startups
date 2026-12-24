@@ -6,7 +6,7 @@
   const { $, h, extLink, getJson, iso, today, fmt, euros, fold, pager, shareMenu, marks, here, SITE } = window.UI;
   const PER_PAGE = 25;
   // The names VCs ask for first; all others are in the list next to the search.
-  const PICKS = ["palantir", "stripe", "spacex", "openai", "google", "tesla", "airbnb", "uber", "nvidia", "mckinsey"];
+  const PICKS = ["palantir", "stripe", "spacex", "openai", "paypal", "google", "tesla", "airbnb", "uber", "nvidia", "mckinsey"];
   const LATELY = new Date().getFullYear() - 1;
   let data = null, list = [], page = 0, from = "", when = "", tree = "", land = "";
   const placeOf = new Map();
@@ -77,9 +77,10 @@
     const known = [...new Map(data.people.filter((x) => x.round && x.round.eur && x.at.some((a) => a.slug === from && !a.intern)).map((x) => [x.startup, x])).values()].sort((a, b) => b.round.eur - a.round.eur);
     const figure = (v, what) => h("span", {}, h("b", {}, n(v)), ` ${what}`);
     el.replaceChildren(...[
-      h("p", { class: "al-nums" }, figure(p.founders, p.founders === 1 ? "founder" : "founders"), figure(p.startups, p.startups === 1 ? "startup" : "startups"), p.hiring > 0 && figure(p.hiring, "hiring now"), p.over > 0 && figure(p.over, "sold, public or closed")),
+      h("div", { class: "al-top" }, h("p", { class: "al-nums" }, figure(p.founders, p.founders === 1 ? "founder" : "founders"), figure(p.startups, p.startups === 1 ? "startup" : "startups"), p.hiring > 0 && figure(p.hiring, "hiring now"), p.over > 0 && figure(p.over, "sold, public or closed")), window.Follow.button("place", () => `${p.slug}:${brief(p.slug)}`, brief(p.slug))),
       p.about && h("p", {}, p.about, " ", extLink(p.url, p.source)),
-      known.length > 1 && h("p", {}, "Largest last rounds: ", known.slice(0, 3).flatMap((x, i) => [i ? ", " : "", `${x.startup} ${euros(x.round.eur)}`]), "."),
+      p.known && h("p", { class: "al-known" }, h("b", {}, "Best known: "), p.known.flatMap((x, i) => [i ? ", " : "", x.id ? h("a", { href: profile(x) }, x.startup) : x.website ? extLink(x.website, x.startup) : x.startup, ` (${x.who[0]}${x.who.length > 1 ? ` +${x.who.length - 1}` : ""})`]), "."),
+      known.length > 1 && !(p.known && p.known.length > 2) && h("p", {}, "Largest last rounds: ", known.slice(0, 3).flatMap((x, i) => [i ? ", " : "", `${x.startup} ${euros(x.round.eur)}`]), "."),
     ].filter(Boolean));
   }
 
@@ -159,7 +160,9 @@
       const top = local(tree).sort((a, b) => b.startups - a.startups).slice(0, 5).map((p) => `• ${brief(p.slug)}: ${p.startups} ${p.startups === 1 ? "startup" : "startups"}`).join("\n");
       return void shareMenu($("btn-share"), { url: `${SITE}alumni.html?${params()}`, text: `The startup family tree of ${tree}: who came out of which company, each with its proof.\n\n${top}` });
     }
-    const lines = list.slice(0, 5).map((x) => `• ${x.name}: ${x.startup}${x.year ? ` (${x.year})` : ""}`).join("\n");
+    // Names that people know first, then the newest.
+    const best = from && !when && !$("q").value.trim() && !$("country").value ? placeOf.get(from).known || [] : [];
+    const lines = [...best.map((x) => ({ ...x, name: x.who[0] })), ...list.filter((x) => !best.some((y) => y.startup === x.startup))].slice(0, 5).map((x) => `• ${x.name}: ${x.startup}${x.year ? ` (${x.year})` : ""}`).join("\n");
     shareMenu($("btn-share"), {
       url: `${SITE}alumni.html${params().size ? `?${params()}` : ""}`,
       text: `${from ? `The ${brief(from)} mafia` : "Founder mafias"}: ${n(list.length)} founders who worked ${from ? "there" : "at companies like Palantir, Stripe or Google"}${when ? ", with a startup from the last two years" : ""}.\n\n${lines}`,

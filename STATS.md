@@ -4,12 +4,12 @@ _Auto-generated from the dataset on 2026-12-24._
 
 | Metric | Count |
 |---|---|
-| Startups | **36,294** |
+| Startups | **36,296** |
 | Portfolio entries (a startup in two accelerators has two) | **39,254** |
 | 🦄 Unicorns ($1B+) | **415** |
 | 💰 Exits | **3821** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **25,251** |
+| 👤 Founder profiles | **25,253** |
 | Current session | **0** |
 
 ## By source
@@ -96,7 +96,7 @@ _Auto-generated from the dataset on 2026-12-24._
 ```
 
 ## Top countries
-1. **United States** — 16186
+1. **United States** — 16190
 2. **Japan** — 3135
 3. **Spain** — 2939
 4. **United Kingdom** — 1760
@@ -148,7 +148,7 @@ _Auto-generated from the dataset on 2026-12-24._
 
 ## Top industries
 1. **AI** — 4598
-2. **Fintech** — 3511
+2. **Fintech** — 3512
 3. **SaaS** — 2451
 4. **Healthcare** — 1898
 5. **Artificial intelligence and machine learning** — 1686
@@ -156,7 +156,7 @@ _Auto-generated from the dataset on 2026-12-24._
 7. **Mobile** — 1249
 8. **Data** — 1249
 9. **Healthtech** — 1197
-10. **E-commerce** — 1094
+10. **E-commerce** — 1095
 11. **Climate** — 1028
 12. **Health** — 962
 13. **Developer Tools** — 937

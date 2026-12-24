@@ -34219,11 +34219,14 @@
       "country": ""
     },
     "id": "startx-lucira-health",
-    "status": "public",
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
+    "acquirer": "Pfizer",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://www.genomeweb.com/business-news/pfizer-buys-lucira-health-364m-through-bankruptcy-auction",
     "sameAs": [
       "yc-lucira-health"
     ],
@@ -42054,24 +42057,27 @@
     "isCurrentSession": false,
     "founders": [
       {
+        "name": "Rafael Ferreira",
+        "role": "Founder/CMO",
+        "linkedin": "https://www.linkedin.com/in/rafafferreira",
+        "twitter": "https://twitter.com/rafafferreira1",
+        "bio": "Co-founded and helped build Labdoor from the ground up, transforming it into one of the largest supplement review websites in the world. Worked as an Art Director for several agencies, helping deliver impactful work for global brands like Warner Bros., Proctor & Gamble, Johnson & Johnson, STP, HTH, DHL, Phillip Morris, and others. Two-time shortlist nominated for the Webby Awards.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c9435b2bfa2531f2512fe41ec9e606470f978a57.jpg"
+      },
+      {
         "name": "Helton Souza",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/heltonsouza/",
+        "bio": "CTO and Head of the Labdoor Certifications Program.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/930cbe3c0abd315caeec22bebf96142476cbec66.jpg"
       },
       {
         "name": "Neil Thanedar",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Tercio Junker",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Rafael Ferreira",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder/Chairman",
+        "linkedin": "https://www.linkedin.com/in/thanedar",
+        "twitter": "https://twitter.com/NeilThanedar",
+        "bio": "Founding CEO of Labdoor (W15), Avomeen (acq. 2016), and Air to All (501(c)3 nonprofit). Now: Launching new startup, angel investing, advising politicians, writing book.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ab91eaa40476c54ca77b7fa28f3e0607f18b105b.jpg"
       }
     ],
     "social": {
@@ -42092,7 +42098,7 @@
       "yc-labdoor",
       "500-labdoor"
     ],
-    "foundersFrom": "500-labdoor",
+    "foundersFrom": "yc-labdoor",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q39054513"

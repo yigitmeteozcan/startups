@@ -2670,18 +2670,19 @@
     "founders": [
       {
         "name": "Alex Bouaziz",
-        "role": "Founder",
-        "linkedin": ""
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/alexbouaziz/",
+        "twitter": "https://twitter.com/bouazizalex",
+        "bio": "Alex Bouaziz is the co-founder and CEO of Deel, the payroll and HR platform for global teams. In 2019, he co-founded Deel with Shuo Wang, driven by the belief that talent shouldn’t be limited by geography. Alex takes a hands-on approach to leadership, staying closely involved with customers and product development, with an emphasis on speed, feedback, and solving complex problems through simple, practical solutions.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/766d1d8510a838c331c7c5c9df9a4ee5402ceab4.jpg"
       },
       {
         "name": "Shuo Wang",
-        "role": "Founder",
-        "linkedin": ""
-      },
-      {
-        "name": "Philippe Bouaziz",
-        "role": "Founder",
-        "linkedin": ""
+        "role": "Founder/CRO",
+        "linkedin": "https://www.linkedin.com/in/shuo-wang-848a8956/",
+        "twitter": "https://twitter.com/shuooo",
+        "bio": "Shuo Wang is the co-founder and CRO of Deel, the payroll and HR platform for global teams. In 2019, she co-founded Deel with Alex Bouaziz, drawing on experience with the challenges of working across borders. Shuo has helped scale Deel’s global revenue organization, combining an analytical, systems-oriented mindset with a strong focus on customer needs, speed, and disciplined execution. Before Deel, she co-founded Aeris Cleantec, an air-purification technology company later acquired by iRobot.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4f6881a708f16e33da651d198db92dfb74c0a663.jpg"
       }
     ],
     "social": {
@@ -2702,7 +2703,7 @@
       "yc-deel",
       "a16z-deel"
     ],
-    "foundersFrom": "a16z-deel",
+    "foundersFrom": "yc-deel",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5594,17 +5595,16 @@
       {
         "name": "Jose Bethancourt",
         "role": "Founder",
-        "linkedin": ""
+        "linkedin": "https://linkedin.com/in/josebethancourt",
+        "twitter": "https://twitter.com/josebet1",
+        "bio": "Co-Founder & CEO @ Method. 2x Founder (1 exit!). Previously at Foreflight and Clover. Studied Computer Science and Business at UT Austin.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ea1e12698689d91ca4b2a99a131508fab805281b.jpg"
       },
       {
-        "name": "Marco del Carmen",
+        "name": "Jesus Marco del Carmen",
         "role": "Founder",
-        "linkedin": ""
-      },
-      {
-        "name": "Mit Shah",
-        "role": "Founder",
-        "linkedin": ""
+        "linkedin": "https://www.linkedin.com/in/jmdelcarmen/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6598509f3c73a03abc53053b2a38f579285da70.jpg"
       }
     ],
     "social": {
@@ -5626,7 +5626,7 @@
       "yc-method-financial",
       "a16z-method"
     ],
-    "foundersFrom": "a16z-method",
+    "foundersFrom": "yc-method-financial",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6887,7 +6887,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
@@ -6895,7 +6895,8 @@
     "sameAs": [
       "a16z-pinterest"
     ],
-    "foundersFrom": "a16z-pinterest"
+    "foundersFrom": "a16z-pinterest",
+    "countryVia": "news"
   },
   {
     "id": "svangel-polymarket",
@@ -6997,7 +6998,7 @@
       "a16z",
       "yc"
     ],
-    "status": "acquired",
+    "status": "public",
     "sameAs": [
       "yc-reddit",
       "500-reddit",
@@ -7069,19 +7070,16 @@
     "isCurrentSession": false,
     "founders": [
       {
+        "name": "Haya Abdalla",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/haya-odeh-b0725928",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c40460890d1512dcad6880d2febec2b99d2064af.jpg"
+      },
+      {
         "name": "Amjad Masad",
         "role": "Founder",
-        "linkedin": ""
-      },
-      {
-        "name": "Faris Masad",
-        "role": "Founder",
-        "linkedin": ""
-      },
-      {
-        "name": "Haya Odeh",
-        "role": "Founder",
-        "linkedin": ""
+        "linkedin": "https://www.linkedin.com/in/amjadmasad",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a663b1f59151c44dba2255074ac5736fc5c8b97.jpg"
       }
     ],
     "social": {
@@ -7103,7 +7101,7 @@
       "yc-replit",
       "a16z-replit"
     ],
-    "foundersFrom": "a16z-replit",
+    "foundersFrom": "yc-replit",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -7863,7 +7861,10 @@
     "alsoIn": [
       "a16z"
     ],
-    "status": "public",
+    "status": "acquired",
+    "acquirer": "Salesforce",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://investor.salesforce.com/news/news-details/2021/Salesforce-Completes-Acquisition-of-Slack/default.aspx",
     "sameAs": [
       "a16z-slack"
     ],
@@ -8247,44 +8248,18 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "John Collison",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "Patrick Collison",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/patrickcollison/",
+        "twitter": "https://twitter.com/patrickc",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6f6304b166bb539a6d36c760d3c07ceb36bcf77e.jpg"
       },
       {
-        "name": "Sarah Heck",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Belen Rodriguez",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Daniel A Casellas Abdala",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Samantha Quist",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Christian Henning",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Pablo Garza",
-        "role": "",
-        "linkedin": ""
+        "name": "John Collison",
+        "role": "Founder/President",
+        "linkedin": "https://www.linkedin.com/in/johnbcollison/",
+        "twitter": "https://twitter.com/collision",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/da7d48371e52712926a04985f20d0edc66d5a642.jpg"
       }
     ],
     "social": {
@@ -8310,7 +8285,7 @@
       "a16z-stripe",
       "khosla-stripe"
     ],
-    "foundersFrom": "500-stripe",
+    "foundersFrom": "yc-stripe",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q7624104",

@@ -265,6 +265,7 @@ kbd { font: 500 11px/1.5 var(--mono); color: var(--text2); background: rgba(255,
 .al-place-card a { color: var(--accent-ink); }
 .al-nums { display: flex; flex-wrap: wrap; gap: 2px 18px; color: var(--ink); }
 .al-nums b { font-weight: 600; }
+.al-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 18px; }
 .al-said { margin: 0 0 8px; padding-left: 11px; border-left: 2px solid var(--line2); font-size: 13.5px; color: var(--ink); overflow-wrap: anywhere; }
 .chip-btn { border: 0; font: inherit; font-size: 12.5px; cursor: pointer; }
 .chip-btn:hover, .al-place:hover { color: var(--accent-ink); }

@@ -577,7 +577,10 @@ function shareFacts(companies) {
     const lender = (c, all) => all.find((o) => nameKey(o) === nameKey(c)) || all.find((o) => lends(o, c));
     const texts = list.filter((c) => c.description).sort((a, b) => b.description.length - a.description.length);
     const sites = list.filter((c) => c.website && !SHARED_HOSTS.has(domainOf(c.website)) && !readSocial(c.website));
-    const team = list.filter((c) => (c.founders || []).length).sort((a, b) => b.founders.length - a.founders.length)[0];
+    // Y Combinator's founders are checked and have their profiles; a list of six and
+    // more in another portfolio often has early employees in it (Stripe: eight).
+    const trust = (c) => (c.source === 'yc' && c.founders.length > 1 ? 9 : c.founders.length > 5 ? 0 : c.founders.length);
+    const team = list.filter((c) => (c.founders || []).length).sort((a, b) => trust(b) - trust(a))[0];
     for (const c of list) {
       if (exit && !c.isExit && !c.status) {
         c.isExit = true;

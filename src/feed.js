@@ -19,7 +19,20 @@ const slim = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !==
 // The address of a story without what is added to follow its readers.
 const story = (url) => String(url || '').split(/[?#]/)[0];
 
-function buildFeed({ companies = [], rounds = [], events = [], news = [], raises = [], filings = [], previous = null, now = new Date() }) {
+// Which of the big names the founders of a startup left (alumni.json), by the
+// startup's id, or by name and country when it is in no portfolio.
+const plain = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+function leftFrom(people) {
+  const by = new Map();
+  for (const p of people) {
+    if (p.thin) continue;
+    const key = p.id || `${plain(p.startup)}|${p.country}`;
+    by.set(key, [...new Set([...(by.get(key) || []), ...p.at.filter((a) => !a.intern).map((a) => a.slug)])]);
+  }
+  return (i) => (i.kind === 'call' ? [] : by.get(i.startup) || by.get(`${plain(i.title)}|${i.country}`) || []);
+}
+
+function buildFeed({ companies = [], rounds = [], events = [], news = [], raises = [], filings = [], alumni = [], previous = null, now = new Date() }) {
   const today = day(now);
   const since = day(now.getTime() - (DAYS - 1) * 86400000);
   const recent = (d) => d >= since && d <= today;
@@ -59,6 +72,7 @@ function buildFeed({ companies = [], rounds = [], events = [], news = [], raises
 
   // The first feed can't know when things were added: their own date stands in.
   const before = previous && Array.isArray(previous.items) ? new Map(previous.items.map((i) => [i.id, i.added])) : null;
+  const left = leftFrom(alumni);
   const stamp = `${now.toISOString().slice(0, 16)}Z`;
   const seen = new Set();
   const out = [];
@@ -66,7 +80,7 @@ function buildFeed({ companies = [], rounds = [], events = [], news = [], raises
     if (seen.has(i.id)) continue;
     seen.add(i.id);
     const { id, kind, date, ...rest } = i;
-    out.push({ id, kind, date, added: before ? before.get(id) || stamp : `${date}T06:00Z`, ...rest });
+    out.push({ id, kind, date, added: before ? before.get(id) || stamp : `${date}T06:00Z`, ...rest, ...(left(i).length ? { left: left(i) } : {}) });
   }
   // Newest day first; within a day rounds by size, then press, startups and calls.
   const RANK = { round: 0, news: 1, startup: 2, call: 3 };
@@ -80,7 +94,7 @@ const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(f
 // One line per item, so the daily change in git is only what is new.
 function writeFeed(dataDir, input) {
   const file = path.join(dataDir, 'feed.json');
-  const feed = buildFeed({ previous: readJson(file, null), raises: readJson(path.join(dataDir, 'raises.json'), []), filings: readJson(path.join(dataDir, 'filings.json'), []), ...input });
+  const feed = buildFeed({ previous: readJson(file, null), raises: readJson(path.join(dataDir, 'raises.json'), []), filings: readJson(path.join(dataDir, 'filings.json'), []), alumni: readJson(path.join(dataDir, 'alumni.json'), {}).people || [], ...input });
   fs.writeFileSync(file, `{"days":${feed.days},"items":[\n${feed.items.map((i) => JSON.stringify(i)).join(',\n')}\n]}\n`);
   return feed;
 }

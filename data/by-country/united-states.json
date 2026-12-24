@@ -100,10 +100,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "status": "public",
     "sameAs": [
       "a16z-digitalocean"
     ],
-    "status": "public",
     "foundersFrom": "a16z-digitalocean",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -142845,7 +142845,7 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "public",
+    "status": "acquired",
     "teamSize": 201,
     "isHiring": false,
     "stage": "Growth",
@@ -142868,6 +142868,9 @@
     "id": "yc-matterport",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "CoStar Group",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://matterport.com/news/costar-group-completes-acquisition-of-matterport-ushering-in-a-new-era-of-3d",
     "latestNews": {
       "title": "Y Combinator alum Matterport is being bought by real estate juggernaut Costar at a 212% premium | TechCrunch",
       "url": "https://techcrunch.com/2024/04/23/matterport-costar-deal/",
@@ -160807,7 +160810,7 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "acquired",
+    "status": "public",
     "teamSize": 2000,
     "isHiring": false,
     "stage": "Early",
@@ -181255,7 +181258,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "public",
+    "status": "acquired",
     "teamSize": 43,
     "isHiring": false,
     "stage": "Growth",
@@ -181282,6 +181285,9 @@
     "alsoIn": [
       "startx"
     ],
+    "acquirer": "Pfizer",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://www.genomeweb.com/business-news/pfizer-buys-lucira-health-364m-through-bankruptcy-auction",
     "sameAs": [
       "startx-lucira-health"
     ]
@@ -189124,7 +189130,7 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "public",
+    "status": "acquired",
     "teamSize": 300,
     "isHiring": false,
     "stage": "Growth",
@@ -189165,6 +189171,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
+    "acquirer": "Applied Intuition",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://www.sec.gov/Archives/edgar/data/1827980/000110465923086614/tm2322401d1_8k.htm",
     "latestNews": {
       "title": "Applied Intuition to buy autonomous trucking SPAC Embark for $71M | TechCrunch",
       "url": "https://techcrunch.com/2023/05/25/applied-intuition-to-buy-autonomous-trucking-spac-embark-for-71m/",
@@ -256753,7 +256762,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "public",
+    "status": "acquired",
     "teamSize": 2,
     "isHiring": false,
     "stage": "Early",
@@ -256778,6 +256787,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
+    "acquirer": "MediPacific (Foresite Capital)",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://www.biospace.com/pardes-biosciences-announces-closing-of-tender-offer",
     "latestNews": {
       "title": "Pardes Biosciences nets $199 million in COVID-19 pill race - Los Angeles Times",
       "url": "https://www.latimes.com/business/story/2021-12-28/carlsbads-pardes-biosciences-nets-199m-in-spac-deal-to-keep-pace-in-the-covid-19-pill-race",
@@ -464159,10 +464171,10 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "public",
     "sameAs": [
       "yc-billiontoone"
     ],
-    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -484544,12 +484556,12 @@
       "svangel",
       "yc"
     ],
+    "status": "public",
     "sameAs": [
       "yc-reddit",
       "a16z-reddit",
       "svangel-reddit"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q111759432",
@@ -573126,11 +573138,11 @@
     "alsoIn": [
       "khosla"
     ],
+    "status": "public",
     "tagsVia": "description",
     "sameAs": [
       "khosla-guardant-health"
     ],
-    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q53308751",
@@ -659992,6 +660004,50 @@
   },
   {
     "source": "startx",
+    "name": "Bolt",
+    "description": "One-click checkout for online shops",
+    "logo": "https://startx.com/system/companies/logos/000/000/280/medium/Bolt.png?1548978030",
+    "website": "http://bolt.com",
+    "sourceUrl": "https://startx.com/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "E-commerce"
+    ],
+    "year": "",
+    "program": "StartX",
+    "programSlugs": [
+      "startx"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bolt-com",
+      "twitter": "https://x.com/Boltapp",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/bolt-inc"
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "startx-bolt",
+    "country": "United States",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "bolt.eu",
+    "wikidata": "Q55447451",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "source": "startx",
     "name": "Boosted Boards",
     "description": "Simple, fun, and fast electric vehicles.",
     "logo": "",
@@ -662930,23 +662986,18 @@
     "founders": [
       {
         "name": "Tomohiro Takano",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tomohiro-takano-a0b3662a/",
+        "twitter": "https://twitter.com/mr3tiago",
+        "bio": "Co-founder and CEO at Genomelink",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b57e7174e18f97f73416543e552dda0b7aa5faf6.jpg"
       },
       {
         "name": "Kensuke Numakura",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Takamasa Kudo",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Yuta Matsuda",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/knmkr/",
+        "bio": "Co-Founder and CTO of Genomelink",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/92f6bf3c1b5f449db093449aead28ed83d77983f.jpg"
       }
     ],
     "social": {
@@ -662972,7 +663023,7 @@
       "500-awakens",
       "jstartup-genomelink-awakens-inc-delaware-the-u-s"
     ],
-    "foundersFrom": "500-awakens",
+    "foundersFrom": "yc-genomelink",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@genomelink.io"
@@ -665209,11 +665260,14 @@
       "country": ""
     },
     "id": "startx-lucira-health",
-    "status": "public",
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
+    "acquirer": "Pfizer",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://www.genomeweb.com/business-news/pfizer-buys-lucira-health-364m-through-bankruptcy-auction",
     "sameAs": [
       "yc-lucira-health"
     ],
@@ -738372,12 +738426,7 @@
     },
     "teamSize": 9,
     "country": "United States",
-    "alsoIn": [
-      "techstars"
-    ],
-    "sameAs": [
-      "techstars-atlas-ai"
-    ],
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -788099,24 +788148,27 @@
     "isCurrentSession": false,
     "founders": [
       {
+        "name": "Rafael Ferreira",
+        "role": "Founder/CMO",
+        "linkedin": "https://www.linkedin.com/in/rafafferreira",
+        "twitter": "https://twitter.com/rafafferreira1",
+        "bio": "Co-founded and helped build Labdoor from the ground up, transforming it into one of the largest supplement review websites in the world. Worked as an Art Director for several agencies, helping deliver impactful work for global brands like Warner Bros., Proctor & Gamble, Johnson & Johnson, STP, HTH, DHL, Phillip Morris, and others. Two-time shortlist nominated for the Webby Awards.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c9435b2bfa2531f2512fe41ec9e606470f978a57.jpg"
+      },
+      {
         "name": "Helton Souza",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/heltonsouza/",
+        "bio": "CTO and Head of the Labdoor Certifications Program.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/930cbe3c0abd315caeec22bebf96142476cbec66.jpg"
       },
       {
         "name": "Neil Thanedar",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Tercio Junker",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Rafael Ferreira",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder/Chairman",
+        "linkedin": "https://www.linkedin.com/in/thanedar",
+        "twitter": "https://twitter.com/NeilThanedar",
+        "bio": "Founding CEO of Labdoor (W15), Avomeen (acq. 2016), and Air to All (501(c)3 nonprofit). Now: Launching new startup, angel investing, advising politicians, writing book.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ab91eaa40476c54ca77b7fa28f3e0607f18b105b.jpg"
       }
     ],
     "social": {
@@ -788137,7 +788189,7 @@
       "yc-labdoor",
       "500-labdoor"
     ],
-    "foundersFrom": "500-labdoor",
+    "foundersFrom": "yc-labdoor",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q39054513"
@@ -796828,7 +796880,7 @@
     "programSlugs": [
       "a16z"
     ],
-    "status": "public",
+    "status": "acquired",
     "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
@@ -796861,6 +796913,9 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "IBM",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://newsroom.ibm.com/2023-08-10-IBM-Completes-Acquisition-of-Apptio-Inc",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "ibm.com",
@@ -802693,7 +802748,7 @@
     "programSlugs": [
       "a16z"
     ],
-    "status": "public",
+    "status": "acquired",
     "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
@@ -802716,6 +802771,9 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "SanDisk",
+    "acquiredYear": 2014,
+    "acquiredSource": "https://businesswire.com/news/home/20140723005673/en/SanDisk-Completes-Acquisition-of-Fusion-io",
     "wikidata": "Q1475349",
     "countryVia": "Wikidata",
     "founded": 2006,
@@ -804334,6 +804392,54 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q22909236"
+  },
+  {
+    "id": "a16z-instagram",
+    "source": "a16z",
+    "name": "Instagram",
+    "description": "",
+    "logo": "",
+    "website": "https://instagram.com",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kevin Systrom",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mike Krieger",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "countryVia": "news",
+    "foundersVia": "news"
   },
   {
     "id": "a16z-jeeves",
@@ -808427,6 +808533,63 @@
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
     "wikidata": "Q122196662"
+  },
+  {
+    "id": "a16z-pinterest",
+    "source": "a16z",
+    "name": "Pinterest",
+    "description": "",
+    "logo": "",
+    "website": "https://pinterest.com",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ben Silbermann",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Paul Sciarra",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Evan Sharp",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://twitter.com/pinterestbiz",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "svangel"
+    ],
+    "sameAs": [
+      "svangel-pinterest"
+    ],
+    "countryVia": "news"
   },
   {
     "id": "a16z-pixate",
@@ -814886,7 +815049,7 @@
     "programSlugs": [
       "a16z"
     ],
-    "status": "public",
+    "status": "acquired",
     "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
@@ -814914,6 +815077,9 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Liberty Interactive",
+    "acquiredYear": 2015,
+    "acquiredSource": "https://www.sec.gov/Archives/edgar/data/0001355096/000135509615000035/lint-20151007ex99149dec6.htm",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -825328,18 +825494,19 @@
     "founders": [
       {
         "name": "Alex Bouaziz",
-        "role": "Founder",
-        "linkedin": ""
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/alexbouaziz/",
+        "twitter": "https://twitter.com/bouazizalex",
+        "bio": "Alex Bouaziz is the co-founder and CEO of Deel, the payroll and HR platform for global teams. In 2019, he co-founded Deel with Shuo Wang, driven by the belief that talent shouldn’t be limited by geography. Alex takes a hands-on approach to leadership, staying closely involved with customers and product development, with an emphasis on speed, feedback, and solving complex problems through simple, practical solutions.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/766d1d8510a838c331c7c5c9df9a4ee5402ceab4.jpg"
       },
       {
         "name": "Shuo Wang",
-        "role": "Founder",
-        "linkedin": ""
-      },
-      {
-        "name": "Philippe Bouaziz",
-        "role": "Founder",
-        "linkedin": ""
+        "role": "Founder/CRO",
+        "linkedin": "https://www.linkedin.com/in/shuo-wang-848a8956/",
+        "twitter": "https://twitter.com/shuooo",
+        "bio": "Shuo Wang is the co-founder and CRO of Deel, the payroll and HR platform for global teams. In 2019, she co-founded Deel with Alex Bouaziz, drawing on experience with the challenges of working across borders. Shuo has helped scale Deel’s global revenue organization, combining an analytical, systems-oriented mindset with a strong focus on customer needs, speed, and disciplined execution. Before Deel, she co-founded Aeris Cleantec, an air-purification technology company later acquired by iRobot.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4f6881a708f16e33da651d198db92dfb74c0a663.jpg"
       }
     ],
     "social": {
@@ -825360,7 +825527,7 @@
       "yc-deel",
       "a16z-deel"
     ],
-    "foundersFrom": "a16z-deel",
+    "foundersFrom": "yc-deel",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -827404,17 +827571,16 @@
       {
         "name": "Jose Bethancourt",
         "role": "Founder",
-        "linkedin": ""
+        "linkedin": "https://linkedin.com/in/josebethancourt",
+        "twitter": "https://twitter.com/josebet1",
+        "bio": "Co-Founder & CEO @ Method. 2x Founder (1 exit!). Previously at Foreflight and Clover. Studied Computer Science and Business at UT Austin.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ea1e12698689d91ca4b2a99a131508fab805281b.jpg"
       },
       {
-        "name": "Marco del Carmen",
+        "name": "Jesus Marco del Carmen",
         "role": "Founder",
-        "linkedin": ""
-      },
-      {
-        "name": "Mit Shah",
-        "role": "Founder",
-        "linkedin": ""
+        "linkedin": "https://www.linkedin.com/in/jmdelcarmen/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6598509f3c73a03abc53053b2a38f579285da70.jpg"
       }
     ],
     "social": {
@@ -827436,7 +827602,7 @@
       "yc-method-financial",
       "a16z-method"
     ],
-    "foundersFrom": "a16z-method",
+    "foundersFrom": "yc-method-financial",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -828268,6 +828434,66 @@
     "contactEmail": "info@pilot.com"
   },
   {
+    "id": "svangel-pinterest",
+    "source": "svangel",
+    "name": "Pinterest",
+    "description": "",
+    "logo": "",
+    "website": "https://www.pinterest.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ben Silbermann",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Paul Sciarra",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Evan Sharp",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://twitter.com/pinterestbiz",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "public",
+    "sameAs": [
+      "a16z-pinterest"
+    ],
+    "foundersFrom": "a16z-pinterest",
+    "countryVia": "news"
+  },
+  {
     "id": "svangel-reddit",
     "source": "svangel",
     "name": "Reddit",
@@ -828317,7 +828543,7 @@
       "a16z",
       "yc"
     ],
-    "status": "acquired",
+    "status": "public",
     "sameAs": [
       "yc-reddit",
       "500-reddit",
@@ -828353,19 +828579,16 @@
     "isCurrentSession": false,
     "founders": [
       {
+        "name": "Haya Abdalla",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/haya-odeh-b0725928",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c40460890d1512dcad6880d2febec2b99d2064af.jpg"
+      },
+      {
         "name": "Amjad Masad",
         "role": "Founder",
-        "linkedin": ""
-      },
-      {
-        "name": "Faris Masad",
-        "role": "Founder",
-        "linkedin": ""
-      },
-      {
-        "name": "Haya Odeh",
-        "role": "Founder",
-        "linkedin": ""
+        "linkedin": "https://www.linkedin.com/in/amjadmasad",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a663b1f59151c44dba2255074ac5736fc5c8b97.jpg"
       }
     ],
     "social": {
@@ -828387,7 +828610,7 @@
       "yc-replit",
       "a16z-replit"
     ],
-    "foundersFrom": "a16z-replit",
+    "foundersFrom": "yc-replit",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -829088,44 +829311,18 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "John Collison",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "Patrick Collison",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/patrickcollison/",
+        "twitter": "https://twitter.com/patrickc",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6f6304b166bb539a6d36c760d3c07ceb36bcf77e.jpg"
       },
       {
-        "name": "Sarah Heck",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Belen Rodriguez",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Daniel A Casellas Abdala",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Samantha Quist",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Christian Henning",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Pablo Garza",
-        "role": "",
-        "linkedin": ""
+        "name": "John Collison",
+        "role": "Founder/President",
+        "linkedin": "https://www.linkedin.com/in/johnbcollison/",
+        "twitter": "https://twitter.com/collision",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/da7d48371e52712926a04985f20d0edc66d5a642.jpg"
       }
     ],
     "social": {
@@ -829151,7 +829348,7 @@
       "a16z-stripe",
       "khosla-stripe"
     ],
-    "foundersFrom": "500-stripe",
+    "foundersFrom": "yc-stripe",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q7624104",
@@ -833109,44 +833306,18 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "John Collison",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "Patrick Collison",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/patrickcollison/",
+        "twitter": "https://twitter.com/patrickc",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6f6304b166bb539a6d36c760d3c07ceb36bcf77e.jpg"
       },
       {
-        "name": "Sarah Heck",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Belen Rodriguez",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Daniel A Casellas Abdala",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Samantha Quist",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Christian Henning",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Pablo Garza",
-        "role": "",
-        "linkedin": ""
+        "name": "John Collison",
+        "role": "Founder/President",
+        "linkedin": "https://www.linkedin.com/in/johnbcollison/",
+        "twitter": "https://twitter.com/collision",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/da7d48371e52712926a04985f20d0edc66d5a642.jpg"
       }
     ],
     "social": {
@@ -833172,7 +833343,7 @@
       "a16z-stripe",
       "svangel-stripe"
     ],
-    "foundersFrom": "500-stripe",
+    "foundersFrom": "yc-stripe",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q7624104",

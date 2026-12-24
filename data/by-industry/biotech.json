@@ -3609,7 +3609,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "public",
+    "status": "acquired",
     "teamSize": 2,
     "isHiring": false,
     "stage": "Early",
@@ -3634,6 +3634,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
+    "acquirer": "MediPacific (Foresite Capital)",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://www.biospace.com/pardes-biosciences-announces-closing-of-tender-offer",
     "latestNews": {
       "title": "Pardes Biosciences nets $199 million in COVID-19 pill race - Los Angeles Times",
       "url": "https://www.latimes.com/business/story/2021-12-28/carlsbads-pardes-biosciences-nets-199m-in-spac-deal-to-keep-pace-in-the-covid-19-pill-race",
@@ -11775,11 +11778,11 @@
     "alsoIn": [
       "khosla"
     ],
+    "status": "public",
     "tagsVia": "description",
     "sameAs": [
       "khosla-guardant-health"
     ],
-    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q53308751",
@@ -13685,23 +13688,18 @@
     "founders": [
       {
         "name": "Tomohiro Takano",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tomohiro-takano-a0b3662a/",
+        "twitter": "https://twitter.com/mr3tiago",
+        "bio": "Co-founder and CEO at Genomelink",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b57e7174e18f97f73416543e552dda0b7aa5faf6.jpg"
       },
       {
         "name": "Kensuke Numakura",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Takamasa Kudo",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Yuta Matsuda",
-        "role": "",
-        "linkedin": ""
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/knmkr/",
+        "bio": "Co-Founder and CTO of Genomelink",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/92f6bf3c1b5f449db093449aead28ed83d77983f.jpg"
       }
     ],
     "social": {
@@ -13727,7 +13725,7 @@
       "500-awakens",
       "jstartup-genomelink-awakens-inc-delaware-the-u-s"
     ],
-    "foundersFrom": "500-awakens",
+    "foundersFrom": "yc-genomelink",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@genomelink.io"

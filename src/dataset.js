@@ -572,12 +572,12 @@ function writeDataset(
   const funds = writeFunds(base, funding);
   writeRaised(base, funding);
   writeDigest(base, { companies, rounds: funding, events });
+  const alumni = writeAlumni(base, companies, funding); // the feed says who came from where
   writeFeed(base, { companies, rounds: funding, events, news });
   writeSearchIndex(base, companies);
   writeTrends(base, { companies, rounds: funding });
   writeBenchmarks(base, { rounds: funding, past: readPast(path.dirname(base)) });
   writeLeads(base);
-  const alumni = writeAlumni(base, companies, funding);
   // Only for the dataset the site reads, not for one written elsewhere.
   if (base === path.resolve(rootDir, 'data')) {
     writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt, raise, lastly, rises);

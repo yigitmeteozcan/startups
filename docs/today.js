@@ -78,7 +78,7 @@
     const item = (b) => {
       const btn = h("button", { type: "button", class: "box", "aria-pressed": String(b.id === now.id) }, h("span", {}, b.name), h("small", { class: b.unread ? "is-unread" : "" }, (b.unread || b.items.length).toLocaleString("en")), b.unread > 0 && h("span", { class: "sr-only" }, " new"));
       btn.addEventListener("click", () => { box = b.id; shown = STEP; draw(); });
-      if (!["thesis", "investor"].includes(b.kind)) return btn;
+      if (!["thesis", "investor", "place"].includes(b.kind)) return btn;
       const x = h("button", { type: "button", class: "td-x", "aria-label": `Stop following ${b.name}` }, "×");
       const key = b.id.slice(2);
       x.addEventListener("click", () => {
@@ -88,7 +88,7 @@
       return h("div", { class: "td-box" }, btn, x);
     };
     const group = (label, kinds) => { const l = view.list.filter((b) => kinds.includes(b.kind)); return l.length ? [h("span", { class: "boxes-label" }, label), ...l.map(item)] : []; };
-    $("lists").replaceChildren(...(view.list.length ? [item(view.you)] : []), item(everything()), ...group("Theses", ["thesis"]), ...group("Investors", ["investor"]), ...group("Startups", ["saved"]));
+    $("lists").replaceChildren(...(view.list.length ? [item(view.you)] : []), item(everything()), ...group("Theses", ["thesis"]), ...group("Investors", ["investor"]), ...group("Founder mafias", ["place"]), ...group("Startups", ["saved"]));
     $("starters").hidden = view.list.some((b) => b.kind === "thesis");
   }
 
@@ -189,6 +189,8 @@
     const t = p && M.fromParam(p);
     const country = t && t.places.length === 1 && p === M.toParam(M.fromParam(`in.${t.places[0]}`)) ? t.places[0] : "";
     const there = country && lands[country];
+    const left = box.startsWith("p:") && box.slice(2).split(":");
+    if (left) return h("div", { class: "loading td-quiet" }, `Nobody who left ${left[1]} was in the news in the last 30 days.`, h("a", { class: "btn", href: `alumni.html?${new URLSearchParams({ from: left[0] })}` }, `See everybody who left ${left[1]} →`));
     const link = p && h("a", { class: "btn", href: country ? `./?${new URLSearchParams({ country })}` : `thesis.html?${new URLSearchParams({ thesis: p })}` }, there ? `See the ${there.startups.toLocaleString("en")} startups from ${country} →` : "See the startups that fit →");
     return h("div", { class: "loading td-quiet" }, country ? `No news from ${country} in the last 30 days.` : "Nothing here in the last 30 days.",
       there && there.young && h("p", {}, "Newest there: ", there.young.flatMap((c, i) => [i ? ", " : "", h("a", { href: `startup.html?${new URLSearchParams({ id: c.id })}` }, c.name)])),
