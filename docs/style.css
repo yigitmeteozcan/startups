@@ -1367,7 +1367,7 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 @media (max-width: 1240px) { .mb-find span { display: none; } .mb-side { gap: 10px; } }
 @media (max-width: 1290px) { .menubar .mb-nav { gap: 0; } .menubar .mb-nav a { padding: 5px 4px; font-size: 13px; } }
 /* All of them are in the dock below, and under "What’s inside" with a sentence each: twice the same names is a lot to read for somebody new. */
-.has-dock .mb-nav a:not([href="./"], [href="raise.html"], [href="investors.html"], [href="alumni.html"], [aria-current]) { display: none; }
+.has-dock .mb-nav a:not([href="./"], [href="parks.html"], [href="alumni.html"], [href="funding.html"], [aria-current]) { display: none; }
 /* No room for all: the last ones wrap out of sight, never the open page. */
 .has-dock .mb-nav { flex-wrap: wrap; height: 32px; overflow: hidden; align-content: flex-start; }
 .has-dock .mb-nav a[aria-current] { order: -1; }

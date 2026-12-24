@@ -50,11 +50,11 @@
   // Most of the technoparks are in Turkey: near the front for people there, further back for others.
   const parks = links.findIndex((a) => a.getAttribute("href") === "parks.html");
   if (parks > 2 && window.UI.clock === "Turkey") links.splice(2, 0, ...links.splice(parks, 1));
-  // Fifteen icons at once say nothing to somebody new. The bar starts with these four,
+  // All icons at once say nothing to somebody new. The bar starts with these four,
   // the rest is behind "More"; a section somebody has opened stays, as on a Mac.
   const CORE = ["./", "parks.html", "funding.html", "alumni.html"];
   // Pages that are in no menu any more; they open from a link, a startup or a search.
-  const OFF = ["investors.html", "raise.html", "events.html"];
+  const OFF = ["investors.html", "raise.html", "events.html", "movers.html", "projects.html", "scout.html", "trends.html"];
   const KEY = "dock";
   const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (_) { return {}; } };
   const write = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (_) { /* then only for this page */ } };
@@ -72,11 +72,11 @@
     h("span", { class: "tile tile-pf" }, h("span", { class: "pf-mark", "aria-hidden": "true" })), h("span", { class: "app-name" }, "Full one")));
   document.body.append(dock);
 
-  // Fifteen sections are a lot for somebody new: one window says what each is for.
+  // Several sections are a lot for somebody new: one window says what each is for.
   const GROUPS = [
-    ["Find startups", ["./", "projects.html", "alumni.html", "parks.html", "thesis.html"]],
-    ["See what moves", ["today.html", "funding.html", "movers.html", "trends.html"]],
-    ["Save time", ["check.html", "scout.html"]],
+    ["Find startups", ["./", "parks.html", "alumni.html"]],
+    ["See what moves", ["funding.html", "today.html"]],
+    ["Save time", ["check.html", "thesis.html"]],
   ];
   let inside = null;
   function showInside() {
@@ -157,7 +157,6 @@
   const GITHUB = "https://github.com/yigitmeteozcan/startups";
   const PLACES = [
     ["Today: what is new for you", "today.html", "today new feed following follow news unread inbox alerts"],
-    ["Independent AI startups", "projects.html?list=indie", "indie independent ai startups bootstrapped pre-seed list new products solo founder"],
     ["Make a post about your market: picture and text", "funding.html?recap=year", "post linkedin twitter x share picture recap year review market report country newsletter"],
     ["Every morning: your ChatGPT or Claude reads you the news", "today.html?morning=all", "every morning daily automation automate schedule task agent chatgpt gpt claude ai brief news digest email"],
     ["Your saved startups", "./?list=saved", "saved shortlist list starred favourites mine"],
@@ -172,7 +171,6 @@
     ["Startups on a map", "./?view=map", "map globe world places cities"],
     ["Technoparks on a map", "parks.html?view=map", "map technopark teknopark harita cities"],
     ["Scouting Engine: find startups and founders with your own AI", "scout.html", "scouting engine scout find founders startups early hidden ai chatgpt claude prompt md file"],
-    ["Hacker News launches", "projects.html?list=launches", "hacker news hn show launches launch products new"],
     ["Early projects: hackathon winners and finalists", "projects.html", "early projects hackathon winners finalists underrated hidden leads github builders side projects"],
     ["Match a fund thesis", "thesis.html", "thesis match fit fund"],
     ["Turkish founder mafias: ex-Peak, ex-Getir, ex-Akbank", "alumni.html", "founder mafias mafia mafya alumni ex former worked at left turkey turkish türkiye peak dream games getir trendyol akbank iyzico rollic good job games codeway gittigidiyor yemeksepeti opsgenie"],
