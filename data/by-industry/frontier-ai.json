@@ -1,6 +1,5 @@
 [
   {
-    "id": "pointnine-anthropic",
     "source": "pointnine",
     "name": "Anthropic",
     "description": "Anthropic builds Claude, a family of frontier AI models used by consumers, developers, and enterprises, and does the underlying research on making highly capable systems interpretable, reliable, and steerable.",
@@ -74,6 +73,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "pointnine-anthropic",
     "country": "United States",
     "alsoIn": [
       "indexventures",
@@ -83,6 +83,7 @@
       "indexventures-anthropic",
       "svangel-anthropic"
     ],
+    "foundersFrom": "indexventures-anthropic",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -134,11 +135,9 @@
     ],
     "wikidata": "Q116758847",
     "founded": 2021,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "foundedVia": "Wikidata"
   },
   {
-    "id": "pointnine-eradrive",
     "source": "pointnine",
     "name": "EraDrive",
     "description": "EraDrive delivers compact, AI-powered self-driving modules that bring autonomy to any spacecraft, enabling onboard navigation, control, collision avoidance, and visual awareness in orbit.",
@@ -171,6 +170,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "pointnine-eradrive",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -178,7 +178,6 @@
     "contactEmail": "info@eradrive.space"
   },
   {
-    "id": "pointnine-f13",
     "source": "pointnine",
     "name": "F13",
     "description": "F13 is a Berlin-based AI lab training models that natively generate vector graphics: precise, editable charts, diagrams, maps and infographics with correct proportions, accurate data and exact layouts.",
@@ -210,6 +209,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "pointnine-f13",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -233,7 +233,6 @@
     ]
   },
   {
-    "id": "pointnine-forithmus",
     "source": "pointnine",
     "name": "Forithmus",
     "description": "Forithmus uses proprietary datasets to builds foundation models for medical imaging.",
@@ -266,6 +265,7 @@
     "extra": {
       "country": "Switzerland"
     },
+    "id": "pointnine-forithmus",
     "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -288,7 +288,6 @@
     ]
   },
   {
-    "id": "pointnine-odyssey",
     "source": "pointnine",
     "name": "Odyssey",
     "description": "Odyssey is an AI research lab building world models — systems that learn the physics, causality, and dynamics of the real world well enough to generate video you can move through and interact with in real time. Its Odyssey-2 model streams minutes-long, explorable simulations from a single text or image prompt.",
@@ -321,6 +320,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "pointnine-odyssey",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -328,7 +328,6 @@
     "websiteMovedTo": "odyssey.systems"
   },
   {
-    "id": "pointnine-poolside",
     "source": "pointnine",
     "name": "Poolside",
     "description": "Poolside is a frontier lab building the most capable foundation models, agents, and enterprise systems to deploy them, starting with software development. Founded by Eiso Kant (founder of Athenian, a P9 portfolio company) and former GitHub CTO Jason Warner.",
@@ -366,6 +365,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "pointnine-poolside",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -406,7 +406,6 @@
     }
   },
   {
-    "id": "pointnine-sensmore",
     "source": "pointnine",
     "name": "Sensmore",
     "description": "Sensmore pioneers embodied AI and vision-based localization (VLAM) for heavy machinery in mining, construction, and related industries. The company retrofits off-highway vehicles with full-stack autonomy, enabling them to perceive, plan, and operate safely and efficiently in the world’s harshest environments.",
@@ -450,6 +449,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "pointnine-sensmore",
     "country": "Germany",
     "alsoIn": [
       "cdl",
@@ -479,7 +479,6 @@
     ]
   },
   {
-    "id": "pointnine-sereact",
     "source": "pointnine",
     "name": "Sereact",
     "description": "Sereact develops VLA AI that acts as a production-ready brain for robots, enabling zero-shot autonomy in real-world warehouses and industrial settings. Its system lets robots see, reason, and manipulate varied items across arms, mobile manipulators, and more.",
@@ -512,6 +511,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "pointnine-sereact",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -583,7 +583,6 @@
     ]
   },
   {
-    "id": "pointnine-vercept",
     "source": "pointnine",
     "name": "Vercept",
     "description": "Founded by world-class AI researchers in Seattle, Vercept is training a foundational model for how computers use computers. Its product, Vy, lets you command your machine with natural language, navigating apps, content, and context seamlessly.",
@@ -616,6 +615,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "pointnine-vercept",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",

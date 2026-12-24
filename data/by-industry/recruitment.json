@@ -39,7 +39,6 @@
     "alsoIn": []
   },
   {
-    "id": "indexventures-adzuna",
     "source": "indexventures",
     "name": "Adzuna",
     "description": "We search thousands of job sites so that you don't have to. Discover job vacancies in your local area and across the US now!",
@@ -78,13 +77,13 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "indexventures-adzuna",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-beamery",
     "source": "indexventures",
     "name": "Beamery",
     "description": "Software for finding, hiring and keeping talent.",
@@ -137,6 +136,8 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "founded": 2012,
+    "id": "indexventures-beamery",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -207,13 +208,9 @@
         "url": "https://funding.tech.eu/deals/014F232C-089C-4125-D040-08D91092C887"
       }
     ],
-    "wikidata": "Q116675044",
-    "founded": 2012,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q116675044"
   },
   {
-    "id": "indexventures-lever",
     "source": "indexventures",
     "name": "Lever",
     "description": "Talent Acquisition Suite that combines ATS + Talent CRM",
@@ -275,26 +272,24 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [
-      "yc"
-    ],
+    "founded": 2012,
     "status": "acquired",
+    "id": "indexventures-lever",
+    "country": "United States",
     "acquirer": "Employ",
     "acquiredYear": 2022,
     "acquiredSource": "https://en.wikipedia.org/wiki/Lever_(company)",
+    "alsoIn": [
+      "yc"
+    ],
     "sameAs": [
       "yc-lever"
     ],
-    "foundersFrom": "yc-lever",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q22077774",
-    "founded": 2012,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q22077774"
   },
   {
-    "id": "indexventures-stack-overflow",
     "source": "indexventures",
     "name": "Stack Overflow",
     "description": "Questions and answers for programmers.",
@@ -342,20 +337,19 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [
-      "a16z"
-    ],
+    "founded": 2008,
     "status": "acquired",
+    "id": "indexventures-stack-overflow",
+    "country": "United States",
     "acquirer": "Prosus",
     "acquiredYear": 2021,
     "acquiredSource": "https://www.prosus.com/news-insights/group-updates/2021/prosus-to-acquire-stack-overflow",
+    "alsoIn": [
+      "a16z"
+    ],
     "sameAs": [
       "a16z-stack-overflow"
     ],
-    "foundersFrom": "a16z-stack-overflow",
-    "wikidata": "Q549037",
-    "founded": 2008,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q549037"
   }
 ]

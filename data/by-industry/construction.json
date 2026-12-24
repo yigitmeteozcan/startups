@@ -550,10 +550,10 @@
     "alsoIn": [
       "kima"
     ],
-    "founded": 2012,
     "sameAs": [
       "kima-bulldozair"
     ],
+    "founded": 2012,
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "mezzoteam.fr"
@@ -677,10 +677,10 @@
     "alsoIn": [
       "pointnine"
     ],
-    "founded": 2016,
     "sameAs": [
       "pointnine-upcodes"
     ],
+    "founded": 2016,
     "latestNews": {
       "title": "UpCodes launches Copilot, an AI-based research assistant for building codes | TechCrunch",
       "url": "https://techcrunch.com/2023/05/30/upcodes-copilot-series-a",
@@ -814,10 +814,10 @@
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2017,
     "sameAs": [
       "plugandplay-mighty-buildings"
     ],
+    "founded": 2017,
     "latestNews": {
       "title": "Mighty Buildings raises $52M to build 3D-printed prefab homes | TechCrunch",
       "url": "https://techcrunch.com/2023/09/12/mighty-buildings-raises-52m-to-build-3d-printed-prefab-homes/",
@@ -4037,11 +4037,11 @@
     "alsoIn": [
       "cdl"
     ],
-    "founded": 2023,
-    "partner": "Tom Blomfield",
     "sameAs": [
       "cdl-draftaid"
     ],
+    "founded": 2023,
+    "partner": "Tom Blomfield",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4845,11 +4845,11 @@
     "alsoIn": [
       "northzone"
     ],
-    "founded": 2025,
-    "partner": "Pete Koomen",
     "sameAs": [
       "northzone-brickanta"
     ],
+    "founded": 2025,
+    "partner": "Pete Koomen",
     "openRoles": 20,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -4868,13 +4868,7 @@
         ],
         "url": "https://funding.tech.eu/deals/C4C902EE-B144-47BB-A7A9-95D749BB74BA"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -5152,11 +5146,11 @@
     "firstSeen": "2026-12-19",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2025,
-    "partner": "Jared Friedman",
     "sameAs": [
       "yc-sparkles"
     ],
+    "founded": 2025,
+    "partner": "Jared Friedman",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5561,11 +5555,11 @@
     "alsoIn": [
       "startmate"
     ],
-    "founded": 2026,
-    "partner": "Gustaf Alstromer",
     "sameAs": [
       "startmate-alloovium"
     ],
+    "founded": 2026,
+    "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6110,9 +6104,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
-    "newSince": "2026-12-23",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "newSince": "2026-12-23"
   },
   {
     "id": "yc-bidflow",
@@ -7621,7 +7615,6 @@
     "alsoIn": []
   },
   {
-    "id": "catalonia-additive-spaces",
     "source": "catalonia",
     "name": "Additive Spaces",
     "description": "ADDITIVE SPACES works for developing a new constructive system, based on additive manufacturing technology, automated, efficient, flexible and sustainable, which will be applicable to any building project. To achieve this, ADDITIVE SPACES conducts research and development in the 3 key areas of additive manufacturing: New printable materials with high performance and low environmental impact, computational design and 3D printing hardware.",
@@ -7644,7 +7637,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7660,13 +7652,14 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2022,
+    "id": "catalonia-additive-spaces",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-advancing",
     "source": "catalonia",
     "name": "Advancing",
     "description": "Advancing is the first fintech solution applied to the proptech sector that offers landlords the possibility of receiving immediately 12 months of their rents in advance, while protecting them against default payments from their tenants. We rely on partnerships through real estate agents to commercialize our product, which costs 12% of the annual rent and gives us a profit margin of around 17%. our human capital and backend are our main resources to carry out our activity.",
@@ -7687,7 +7680,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7723,6 +7715,8 @@
       ]
     },
     "teamSize": 6,
+    "founded": 2018,
+    "id": "catalonia-advancing",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7758,7 +7752,6 @@
     ]
   },
   {
-    "id": "catalonia-aiball",
     "source": "catalonia",
     "name": "Aiball",
     "description": "AIBALL is an AI-powered sports technology company that transforms padel courts into smart courts using cameras and computer vision. Our platform provides automated match statistics, performance analysis, personalized insights, and video highlights to enhance the player experience and help clubs grow.",
@@ -7780,7 +7773,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7796,13 +7788,14 @@
       "country": "Spain"
     },
     "teamSize": 12,
+    "founded": 2023,
+    "id": "catalonia-aiball",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-akiles",
     "source": "catalonia",
     "name": "Akiles",
     "description": "Akiles builds Cloud Access Control infrastructure. We design our own hardware, firmware and software: devices installed at doors and gates (controllers, pinpads, NFC readers, smart locks) and a cloud platform and app to manage access remotely and in real time. Users open with their smartphone, PIN code or NFC card, and admins manage permissions, schedules and automations with no keys. We serve hotels, tourist apartments, coworkings, offices, buildings, industry, retail, parkings and homes.",
@@ -7830,7 +7823,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7865,6 +7857,8 @@
       ]
     },
     "teamSize": 20,
+    "founded": 2018,
+    "id": "catalonia-akiles",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7897,7 +7891,6 @@
     ]
   },
   {
-    "id": "catalonia-aldara",
     "source": "catalonia",
     "name": "Aldara",
     "description": "Aldara provides an efficient, transparent, and proactive service, giving property owners in the community all the necessary information in real-time and resolving issues promptly.",
@@ -7917,7 +7910,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7963,6 +7955,8 @@
       ]
     },
     "teamSize": 25,
+    "founded": 2022,
+    "id": "catalonia-aldara",
     "country": "Spain",
     "alsoIn": [
       "yc"
@@ -7970,7 +7964,6 @@
     "sameAs": [
       "yc-aldara"
     ],
-    "foundersFrom": "yc-aldara",
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -7990,7 +7983,6 @@
     ]
   },
   {
-    "id": "catalonia-alertasubastas",
     "source": "catalonia",
     "name": "AlertaSubastas",
     "description": "AlertaSubastas is a service that provides daily email notifications of public auctions in Spain, including judicial, notarial, tax agency, and social security auctions",
@@ -8012,7 +8004,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8028,13 +8019,14 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2016,
+    "id": "catalonia-alertasubastas",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-allwize",
     "source": "catalonia",
     "name": "Allwize",
     "description": "Their goal is to finally give power to cities to become truly smart or they say, wize. For this purpose they have created the simplest iot applications for end users that do not want to bother with technicalities.",
@@ -8056,7 +8048,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8071,6 +8062,8 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2017,
+    "id": "catalonia-allwize",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -8078,7 +8071,6 @@
     "websiteMovedTo": "marc5259.wixsite.com"
   },
   {
-    "id": "catalonia-alted",
     "source": "catalonia",
     "name": "Alted",
     "description": "Alted® is a productisation platform for circular materials. We turn waste-derived materials into certified, design-led, ready-to-install architectural products and bring them to market through specialised distributors. Our first product, Alted® H01, is a wall and ceiling cladding made from paper waste, already installed in brand spaces such as BCG and Netflix. We are accelerating the transition towards circular construction.",
@@ -8102,7 +8094,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8118,13 +8109,14 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2023,
+    "id": "catalonia-alted",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-amelia",
     "source": "catalonia",
     "name": "Amelia",
     "description": "Amelia develops technology that digitalises and automates quality control of pile driving in utility-scale solar PV plant construction. Its solution combines the Hincator field device with a cloud software platform to inspect, geolocate and document every pile, helping developers and EPC contractors cut inspection time and costs while improving traceability, safety and quality. Amelia already operates in more than 15 countries.",
@@ -8154,7 +8146,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8183,6 +8174,8 @@
       ]
     },
     "teamSize": 40,
+    "founded": 2022,
+    "id": "catalonia-amelia",
     "country": "Spain",
     "alsoIn": [],
     "sameAs": [
@@ -8211,7 +8204,6 @@
     ]
   },
   {
-    "id": "catalonia-amelia-lab",
     "source": "catalonia",
     "name": "Amelia Lab",
     "description": "Amelia is a Catalan technology company that digitalises and automates quality control of pile driving in the construction of utility-scale solar photovoltaic plants. Its Hincator device and cloud platform capture and analyse field data in real time, replacing manual inspection. With a Hardware-as-a-Service subscription model, Amelia works with clients in Europe, the Americas, the Middle East, Africa and Australia.",
@@ -8240,7 +8232,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8256,6 +8247,8 @@
       "country": "Spain"
     },
     "teamSize": 40,
+    "founded": 2020,
+    "id": "catalonia-amelia-lab",
     "country": "Spain",
     "alsoIn": [],
     "sameAs": [
@@ -8284,7 +8277,6 @@
     ]
   },
   {
-    "id": "catalonia-amonton",
     "source": "catalonia",
     "name": "Amonton",
     "description": "Bring Unbuilt Properties to Life. We quickly get your architectural projects to the top of real estate listings, helping to sell them in less than a week.",
@@ -8304,7 +8296,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8319,13 +8310,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2023,
+    "id": "catalonia-amonton",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-amtec",
     "source": "catalonia",
     "name": "Amtec",
     "description": "Testing and consulting services of advanced lightweight materials. Composite materials and adhesives.",
@@ -8361,13 +8353,13 @@
       "country": "Spain"
     },
     "teamSize": 12,
+    "id": "catalonia-amtec",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-aqui-tu-reforma",
     "source": "catalonia",
     "name": "Aquí TU Reforma",
     "description": "We are selecting housing reform entrepreneurs who are decided to grow their business and be part of the housing renovation revolution.",
@@ -8389,7 +8381,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8440,6 +8431,8 @@
       ]
     },
     "teamSize": 25,
+    "founded": 2018,
+    "id": "catalonia-aqui-tu-reforma",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8494,7 +8487,6 @@
     ]
   },
   {
-    "id": "catalonia-architectural-facilities-design-sl",
     "source": "catalonia",
     "name": "Architectural Facilities Design",
     "description": "LUV Studio provides architecture and interior design services for high-end residential, hospitality, real-estate and corporate projects. The studio designs villas, apartments, hotels, developments, offices and large-scale spaces with a contemporary luxury approach focused on lifestyle, precision and value creation.",
@@ -8514,7 +8506,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8529,6 +8520,8 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2022,
+    "id": "catalonia-architectural-facilities-design-sl",
     "country": "Spain",
     "alsoIn": [],
     "sameAs": [
@@ -8539,7 +8532,6 @@
     "nameOriginal": "Architectural Facilities Design SL"
   },
   {
-    "id": "catalonia-aridditive",
     "source": "catalonia",
     "name": "Aridditive",
     "description": "Aridditive develops and commercializes proprietary 3D printing technology for sustainable construction. We offer a Manufacturing-as-a-Service model that allows the production of customized concrete elements without molds, reducing delivery times from weeks to days. Our technology enables up to 70% material savings and significant CO2 reduction through efficient design, local production, and full traceability of manufacturing and sustainability parameters.",
@@ -8564,7 +8556,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8580,6 +8571,8 @@
       "country": "Spain"
     },
     "teamSize": 10,
+    "founded": 2023,
+    "id": "catalonia-aridditive",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8599,7 +8592,6 @@
     ]
   },
   {
-    "id": "catalonia-arspect",
     "source": "catalonia",
     "name": "Arspect",
     "description": "At Arspect we help companies and hospitals convey their social and corporate values through the rental of contemporary art from local emerging artists as well as artists with other capacities.",
@@ -8640,13 +8632,13 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "id": "catalonia-arspect",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-aticco",
     "source": "catalonia",
     "name": "Aticco",
     "description": "Workspaces, events, services",
@@ -8694,6 +8686,7 @@
       ]
     },
     "teamSize": 33,
+    "id": "catalonia-aticco",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8713,7 +8706,6 @@
     ]
   },
   {
-    "id": "catalonia-atika-rooms-s-l",
     "source": "catalonia",
     "name": "Atika Rooms",
     "description": "Atika Rooms is an online room rental platform intended to connect and offer assistance to tenants and landlords.",
@@ -8735,7 +8727,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8751,6 +8742,8 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2022,
+    "id": "catalonia-atika-rooms-s-l",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8758,7 +8751,6 @@
     "nameOriginal": "Atika Rooms S.L."
   },
   {
-    "id": "catalonia-avuxi",
     "source": "catalonia",
     "name": "Avuxi",
     "description": "Avuxi analyzes geo-tagged bigdata from multiple sources to help uncover the social highlights of any place in the world, instantly visualizing what areas are popular for what, who and when. mission: to give every company or person the power to truly understand location to make better decisions.",
@@ -8780,7 +8772,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8806,6 +8797,8 @@
       ]
     },
     "teamSize": 5,
+    "founded": 2017,
+    "id": "catalonia-avuxi",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8825,7 +8818,6 @@
     ]
   },
   {
-    "id": "catalonia-ayudavets",
     "source": "catalonia",
     "name": "Ayudavets",
     "description": "They are veterinarians specializing in the sale of veterinary clinics and veterinary management.",
@@ -8846,7 +8838,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8862,13 +8853,14 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2021,
+    "id": "catalonia-ayudavets",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-b-resol",
     "source": "catalonia",
     "name": "B-Resol",
     "description": "Bcn resol is a technology startup with a social impact that provides two alert channel solutions with multiple synergies between them: ? co-resol: ethical channelinnovativerapid customization and implementationeasy and attractive to usein accordance with eu directive 2019/1937 ? b-resol: alert channel for educationalsportsleisuresocial action centers... that allows them to receive and manage internally as soon as possible notices (bullyingcyberbullyingsexual harassmenttcas)",
@@ -8897,7 +8889,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8914,13 +8905,14 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2016,
+    "id": "catalonia-b-resol",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-balize-balize-com",
     "source": "catalonia",
     "name": "Balize",
     "description": "balize has developed an investment model in real estate assets through a blockchain-based technology platform that facilitates the investment process in high-yield assets. Users can start investing with a ticket of 10000 with the advantage of diversifying their portfolio and reducing operational and intermediary costs. This model allows them to achieve returns without assuming the burdens and access limitations that it implies.",
@@ -8942,7 +8934,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8958,6 +8949,8 @@
       "country": "Spain"
     },
     "teamSize": 14,
+    "founded": 2024,
+    "id": "catalonia-balize-balize-com",
     "country": "Spain",
     "alsoIn": [],
     "sameAs": [
@@ -8978,7 +8971,6 @@
     ]
   },
   {
-    "id": "catalonia-betipo",
     "source": "catalonia",
     "name": "Betipo",
     "description": "Betipo is a system that connects and digitizes real estate assets, centralizing the management of investment funds, servicers, real estate agencies, and mortgage advisors via a CRM.",
@@ -8999,7 +8991,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9014,11 +9005,12 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2023,
+    "id": "catalonia-betipo",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-bilemon",
     "source": "catalonia",
     "name": "Bilemon",
     "description": "Bilemon is an AI powered BI SaaS developed for Hospitality, designed to achieve profitability. Powered by AI and data analysis, from cost automation to revenue integration, it maximizes profitability and offers valuable decision support. BiLemon enhances profitability, optimizes time, and improves work quality, efficiently scaling and controlling the business. It delivers real-time business intelligence, resolves information fragmentation for informed decisions, and simplifies management",
@@ -9042,7 +9034,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9058,13 +9049,14 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2024,
+    "id": "catalonia-bilemon",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-bitbitbla-com",
     "source": "catalonia",
     "name": "Bitbitbla.COM",
     "description": "We develop an agentic voice AI platform for IoT that brings real-time conversational intelligence to physical devices. Combining proprietary ESP32 firmware with low-latency WebSocket streaming, our cloud dashboard orchestrates agents, MCP tools, and APIs. We transform natural voice into structured JSON payloads and webhooks to trigger hardware outputs and cloud workflows, turning voice into the primary frontend for connected devices.",
@@ -9103,7 +9095,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9119,6 +9110,8 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2025,
+    "id": "catalonia-bitbitbla-com",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9126,7 +9119,6 @@
     "contactEmail": "hello@bitbitbla.com"
   },
   {
-    "id": "catalonia-brickbro",
     "source": "catalonia",
     "name": "Brickbro",
     "description": "Brickbro is a leading PropTech platform transforming commercial real estate through data, automation, and AI. We help property owners, investors, brokers, and businesses discover opportunities, value assets, and close deals faster and more transparently. By digitalizing transactions and leveraging proprietary technology, we simplify processes, improve decision-making, and drive efficiency across the commercial real estate ecosystem.",
@@ -9148,7 +9140,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9186,6 +9177,8 @@
       ]
     },
     "teamSize": 51,
+    "founded": 2019,
+    "id": "catalonia-brickbro",
     "country": "Spain",
     "alsoIn": [
       "plugandplay"
@@ -9226,7 +9219,6 @@
     ]
   },
   {
-    "id": "catalonia-buildis",
     "source": "catalonia",
     "name": "Buildis",
     "description": "Buildis provides an integrated construction management platform that centralizes budgeting, procurement, subcontractor management, project execution, contracts and financial monitoring. Its software combines ERP integrations, workflow automation and AI-powered assistance to improve collaboration, provide real-time visibility into project costs and profitability, and reduce administrative inefficiencies across construction projects.",
@@ -9248,7 +9240,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9264,13 +9255,14 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2026,
+    "id": "catalonia-buildis",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-buildlovers",
     "source": "catalonia",
     "name": "Buildlovers",
     "description": "BUILDLOVERS is a management platform for all real estate self-promotion processes with industrialized construction. The company manages the financial planning, manages the search and sales of the plot and builds the single-family home with industrialized construction.",
@@ -9295,7 +9287,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9319,6 +9310,8 @@
       ]
     },
     "teamSize": 6,
+    "founded": 2022,
+    "id": "catalonia-buildlovers",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9336,7 +9329,6 @@
     ]
   },
   {
-    "id": "catalonia-buscoresi",
     "source": "catalonia",
     "name": "Buscoresi",
     "description": "Primer buscador de residencias y colegios mayores online.",
@@ -9361,7 +9353,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9393,6 +9384,8 @@
       ]
     },
     "teamSize": 11,
+    "founded": 2021,
+    "id": "catalonia-buscoresi",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -9420,7 +9413,6 @@
     "wikidata": "Q116443744"
   },
   {
-    "id": "catalonia-cactus",
     "source": "catalonia",
     "name": "Cactus",
     "description": "Sustainable IoT Engineering Services and IT consultation services.",
@@ -9473,7 +9465,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9489,15 +9480,16 @@
       "country": "Spain"
     },
     "teamSize": 11,
+    "founded": 2021,
+    "id": "catalonia-cactus",
     "country": "Spain",
-    "alsoIn": [],
     "notStartup": "services",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@cactusiot.com"
   },
   {
-    "id": "catalonia-censeo",
     "source": "catalonia",
     "name": "Smart Care Technology",
     "description": "Smart Care Technology develops hardware and software to monitor vital signs and environmental conditions. Its sensor devices track temperature, lighting, air quality and physiology to optimise energy use and alert users to health anomalies, transmitting data securely to a unified platform for personalized care.",
@@ -9525,7 +9517,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9541,12 +9532,13 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2017,
+    "id": "catalonia-censeo",
     "country": "Spain",
     "alsoIn": [],
     "nameOriginal": "Censeo"
   },
   {
-    "id": "catalonia-ciudadela",
     "source": "catalonia",
     "name": "Ciudadela",
     "description": "At Ciudadela, we are the first digital property management platform, offering transparency, instantaneity and security",
@@ -9568,7 +9560,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9584,6 +9575,8 @@
       "country": "Spain"
     },
     "teamSize": 62,
+    "founded": 2020,
+    "id": "catalonia-ciudadela",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9608,7 +9601,6 @@
     ]
   },
   {
-    "id": "catalonia-clic-for-rent",
     "source": "catalonia",
     "name": "Clic for Rent",
     "description": "The main objective of clic for rent is to simplify the professional or amateur management of rental properties.clic for rent offers to any owner or manager of rent properties a helpful platform to simplify all the management process from drafting the rental contract to the revision of monthly rents or the claim of a receipt.",
@@ -9628,7 +9620,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9643,13 +9634,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2017,
+    "id": "catalonia-clic-for-rent",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-clikalia",
     "source": "catalonia",
     "name": "Clikalia",
     "description": "Clikalia allows customer to sell their houses in less than 7 days and offers buyers fully renovated and ready to move homes.",
@@ -9671,7 +9663,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9715,6 +9706,8 @@
       ]
     },
     "teamSize": 319,
+    "founded": 2017,
+    "id": "catalonia-clikalia",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9759,7 +9752,6 @@
     ]
   },
   {
-    "id": "catalonia-coeli",
     "source": "catalonia",
     "name": "Coeli",
     "description": "Coeli is a cloud-based platform for cultural institutions (SaaS). We offer solutions for collections management, cataloging, digital assets and publishing your collections online with a committed team that supports you at every step.",
@@ -9785,7 +9777,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9801,11 +9792,12 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2017,
+    "id": "catalonia-coeli",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-col-lab",
     "source": "catalonia",
     "name": "COL·LAB",
     "description": "Cohousing lab sccl is a housing cooperative that promotes sustainable and affordable housing, developed in a participatory manner with the cooperative members.",
@@ -9826,7 +9818,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9841,11 +9832,12 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2017,
+    "id": "catalonia-col-lab",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-compropiso",
     "source": "catalonia",
     "name": "Compropiso",
     "description": "Compropiso is formed by a network of experts with more than 20 years of experience in the sale of floors and in the management of indivis and inheritances. Tell us what you need and we will help you with custom solutions. (Ibuyer)",
@@ -9867,7 +9859,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9883,6 +9874,8 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2016,
+    "id": "catalonia-compropiso",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9890,7 +9883,6 @@
     "contactEmail": "info@compropiso.com"
   },
   {
-    "id": "catalonia-constrallianz",
     "source": "catalonia",
     "name": "Constrallianz",
     "description": "In Constrallianz we have created a collaborative platform that digitizes construction management from beginning to end. We integrate in a single environment functions of ERP CRM and BIM + GIS technologies. We connect to subcontractor contractors and optional address through unique and traceable information in real time. We reduce risks we improve efficiency and ensure transparency in each project. All our technology is proper except for the integration of already consolidated advanced models.",
@@ -9913,7 +9905,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9929,13 +9920,14 @@
       "country": "Spain"
     },
     "teamSize": 10,
+    "founded": 2025,
+    "id": "catalonia-constrallianz",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-construlinker",
     "source": "catalonia",
     "name": "ConstruLinker",
     "description": "ConstruLinker operates a digital platform designed to connect companies and professionals in the construction, hospitality and related sectors. The company focuses on the design, development, operation and management of technology-enabled intermediation platforms that facilitate access to specialized professionals and sector services.",
@@ -9955,7 +9947,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9970,13 +9961,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2026,
+    "id": "catalonia-construlinker",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-convivalis",
     "source": "catalonia",
     "name": "Convivalis",
     "description": "UtopicsSocial SL is a non-profit social enterprise that promotes entrepreneurial projects in various sectors to solve social problems with scalable innovative solutions. Convivalis SL, in the housing sector, promotes a new cohousing model to revitalize municipalities, avoiding speculation and the institutionalization of older people. In addition to social entrepreneurs and collaborators, UtopicsSocial has a Council with advisors committed to the project.",
@@ -9996,7 +9988,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10011,11 +10002,12 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2022,
+    "id": "catalonia-convivalis",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-daysk",
     "source": "catalonia",
     "name": "Daysk",
     "description": "One app to connect people, spaces & services From desk booking and meeting room management to tenant experience and workplace analytics. Daysk gives office teams and property managers one platform to run smarter, more connected workplaces.",
@@ -10045,7 +10037,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10061,13 +10052,14 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2016,
+    "id": "catalonia-daysk",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-de-piso-en-piso",
     "source": "catalonia",
     "name": "DE Piso en Piso",
     "description": "The company operates an online marketplace offering affordable room rentals in exchange for social tasks, promoting social inclusion and support for vulnerable groups. It manages private and social flats, optimizing occupancy while ensuring coexistence and measuring social impact through collaboration with social entities.",
@@ -10088,7 +10080,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10104,13 +10095,14 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2016,
+    "id": "catalonia-de-piso-en-piso",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-decotherapy",
     "source": "catalonia",
     "name": "Decotherapy",
     "description": "Decotherapy is the leading online interior design platform in Spain. We have a network of interior designers, decorators, architects and home stagers throughout the national territory. Through the digitalization of services we offer closed budgets, without surprises, for stays and totally adapted to all types of pockets and needs.",
@@ -10134,7 +10126,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10150,13 +10141,14 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2017,
+    "id": "catalonia-decotherapy",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-denvelops-architectural-skins",
     "source": "catalonia",
     "name": "Denvelops Architectural Skins",
     "description": "Following the lean construction philosophy denvelops is a company focused on desing and off-site production of architectural skins for facades, pergolas, walls and ceilings. For this, denvelops has a technical team that assists during the initial design, development and construction phase of the project, a factory that assembles and prepares the delivery, and a construction management team that advises the installers during the installation phase of the system.",
@@ -10182,7 +10174,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10198,13 +10189,14 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2018,
+    "id": "catalonia-denvelops-architectural-skins",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-departiculares-com",
     "source": "catalonia",
     "name": "Departiculares.COM",
     "description": "Departiculares tracks daily the largest rental and sale portals in spain, takes care of filtering all the apartments of individuals, eliminates the real estate, and analyzes the most important information",
@@ -10225,7 +10217,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10240,11 +10231,12 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2020,
+    "id": "catalonia-departiculares-com",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-diip-ai",
     "source": "catalonia",
     "name": "Diip AI",
     "description": "We are an AI startup focused on the construction industry. Our product, Budquo, is an AI-powered solution designed to help contractors generate bills of quantities (BOQs) more efficiently than ever before. In addition, we are developing other innovative software solutions that enhance productivity, sustainability, and overall efficiency across the sector.",
@@ -10268,7 +10260,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10284,6 +10275,8 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2023,
+    "id": "catalonia-diip-ai",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10291,7 +10284,6 @@
     "contactEmail": "info@diipai.io"
   },
   {
-    "id": "catalonia-dpp-textile-clovalue",
     "source": "catalonia",
     "name": "DPP-Textile/ Clovalue",
     "description": "World Movement Promotor (WMPSL) is developing DPP-Textile, a Digital Product Passport for textile garments: each item gets a unique code and QR link giving mobile access, without an app, to structured data on composition, traceability and technical parameters, supporting EU sustainability and transparency requirements. The company is also engaged in real-estate development.",
@@ -10329,7 +10321,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10345,11 +10336,12 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2021,
+    "id": "catalonia-dpp-textile-clovalue",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-dribia",
     "source": "catalonia",
     "name": "Dribia",
     "description": "Data innovation studio based in Barcelona. With more than 45 data scientists and 10 years of experience, we provide tailored end2end, on demand solutions to business problems using data science and artificial intelligence.",
@@ -10415,6 +10407,7 @@
       "country": "Spain"
     },
     "teamSize": 47,
+    "id": "catalonia-dribia",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10423,7 +10416,6 @@
     "wikidata": "Q115776462"
   },
   {
-    "id": "catalonia-echoflicks",
     "source": "catalonia",
     "name": "Echoflicks",
     "description": "Echoflicks is an AI-powered storytelling platform that turns existing photos and videos into professionally produced short films. Its AI filmmaker, Felix, automates scripting, narration, music, animation and editing. For consumers, it brings memories to life through WhatsApp. For real estate, it transforms property listings into cinematic, agent-led films designed for social media and property portals.",
@@ -10449,7 +10441,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10466,6 +10457,8 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2025,
+    "id": "catalonia-echoflicks",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10473,7 +10466,6 @@
     "contactEmail": "hello@echoflicks.com"
   },
   {
-    "id": "catalonia-ecopen",
     "source": "catalonia",
     "name": "EcoPen",
     "description": "EcoPen Construye provides residential construction, installation and maintenance services, with additional activities in commercial distribution, import-export and real estate. Based on available public information, the company is positioned in construction and property-related activities, while its brand communication also references an innovative polyhedral construction system.",
@@ -10493,7 +10485,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10508,13 +10499,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2025,
+    "id": "catalonia-ecopen",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-enso-co-living",
     "source": "catalonia",
     "name": "Enso CO-Living",
     "description": "Enso is a visionary co-living community focusing on personal and professional growth. It simplifies living from room search to key handover, emphasizing shared spaces for social interaction. Committed to sustainability, Enso promotes eco-friendly practices, offering a stress-free lifestyle that allows members to focus on what truly matters.",
@@ -10534,7 +10526,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10588,6 +10579,8 @@
       ]
     },
     "teamSize": 23,
+    "founded": 2019,
+    "id": "catalonia-enso-co-living",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10640,7 +10633,6 @@
     ]
   },
   {
-    "id": "catalonia-entercoliving",
     "source": "catalonia",
     "name": "Entercoliving",
     "description": "Enter Coliving is a coliving company based in Barcelona, offering shared apartments and rooms for digital nomads, students, and professionals, with a focus on building community.",
@@ -10662,7 +10654,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10677,13 +10668,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2018,
+    "id": "catalonia-entercoliving",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-equito",
     "source": "catalonia",
     "name": "Equito",
     "description": "Since 2021, Equito has been redefining real estate through tokenization, turning property into a liquid, borderless asset class. With over ?39M in assets under management and a track record that includes funding a full building in under 24 hours, we?re building the global exchange for tokenized real estate, where anyone can invest in fractions of properties worldwide.",
@@ -10709,7 +10701,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10749,6 +10740,8 @@
       ]
     },
     "teamSize": 39,
+    "founded": 2021,
+    "id": "catalonia-equito",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10789,7 +10782,6 @@
     ]
   },
   {
-    "id": "catalonia-fencia",
     "source": "catalonia",
     "name": "Fencia",
     "description": "Fencia offers access to real estate auctions, credit trading, and investment opportunities, bringing transparency and innovation to the sector for secure, efficient investments.",
@@ -10809,7 +10801,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10824,13 +10815,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2023,
+    "id": "catalonia-fencia",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-fexer",
     "source": "catalonia",
     "name": "Fexer",
     "description": "FEXER is a service that allows businesses to easily create, customize, and integrate interactive financial calculators and simulators as web applications into any environment, designed to guide users through complex processes and significantly increase lead generation and commercial conversion.",
@@ -10857,7 +10849,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10872,13 +10863,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2020,
+    "id": "catalonia-fexer",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-findspo",
     "source": "catalonia",
     "name": "Findspo",
     "description": "Findspo is a Catalan DeepTech company developing AI-powered GovTech for human mobility, demographic resilience, climate adaptation and territorial intelligence.",
@@ -10910,7 +10902,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10926,13 +10917,14 @@
       "country": "Spain"
     },
     "teamSize": 18,
+    "founded": 2021,
+    "id": "catalonia-findspo",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-fixenova",
     "source": "catalonia",
     "name": "Fixenova",
     "description": "A company that allows the user to leave the maintenance of their home in their hands. With his services, he can help the client to paint the kitchen to give it a new color until taking a locksmith to his house if he forgot the keys. Fixenova wants to be part of the solution. It has qualified professionals who will be able to help the user to repair any breakdown (plumbers, locksmiths, electricians, painters and much more).",
@@ -10952,7 +10944,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10968,11 +10959,12 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2021,
+    "id": "catalonia-fixenova",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-fixit360",
     "source": "catalonia",
     "name": "Fixit360",
     "description": "Fixit360 is a Sant Cugat del Vallès-based ConTech and PropTech startup developing an all-in-one 360º SaaS ecosystem to unify and digitalize the construction, renovation, and maintenance industry. The platform connects tradespeople, construction companies, material suppliers, property managers, and homeowners in a single secure environment, leveling the playing field so local SMEs and freelancers can compete with large corporations based on work quality rather than marketing budgets.",
@@ -10995,7 +10987,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11011,13 +11002,14 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2024,
+    "id": "catalonia-fixit360",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-flatfit-app",
     "source": "catalonia",
     "name": "Flatfit App",
     "description": "The real state industry by definition focuses mainly on the physical space. Flatfit is changing this by putting people first. Flatfit revolutionises how the rental industry connects people. It's a social platform based on flatmate matching. Flatfit tells you the percentage of compatibility with your future flatmates and at the same time, we help landlords fin their ideal tenants according to their preferences.",
@@ -11040,7 +11032,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11056,11 +11047,12 @@
       "country": "Spain"
     },
     "teamSize": 25,
+    "founded": 2017,
+    "id": "catalonia-flatfit-app",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-floorfy",
     "source": "catalonia",
     "name": "Floorfy",
     "description": "Floorfy technology helps real estate professionals (portalsagenciesbrokers and funds) digitizing and accelerating the commercial transaction process through virtual experiences. Enabling them to automatically create content like 3d virtual toursdimensioned floor planshd picturescommercial videos; and engage with clients through private video calls and live streaming events (open-house module).",
@@ -11087,7 +11079,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11127,6 +11118,8 @@
       ]
     },
     "teamSize": 17,
+    "founded": 2016,
+    "id": "catalonia-floorfy",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11163,7 +11156,6 @@
     ]
   },
   {
-    "id": "catalonia-geo-kinesia",
     "source": "catalonia",
     "name": "GEO Kinesia",
     "description": "Geokinesia is a remote sensing technology company based in barcelona. We investigate ground and objects deformation using interferometry technology. We work in mining, oil & gas, civil engineering, construction, environmental, governmental and other sectors.",
@@ -11201,6 +11193,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "id": "catalonia-geo-kinesia",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11208,7 +11201,6 @@
     "contactEmail": "info@geokinesia.com"
   },
   {
-    "id": "catalonia-go-popup",
     "source": "catalonia",
     "name": "Go__Popup",
     "description": "Go-PopUp is the leading international marketplace for renting temporary stores, offering a wide range of venues, so companies, agencies and brands can spread awareness of their product",
@@ -11234,7 +11226,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11261,6 +11252,8 @@
       ]
     },
     "teamSize": 3,
+    "founded": 2024,
+    "id": "catalonia-go-popup",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11282,7 +11275,6 @@
     ]
   },
   {
-    "id": "catalonia-haaus",
     "source": "catalonia",
     "name": "Haaus",
     "description": "We provide access to shared and flexible accommodation with everything included under the Housing as a Service (HaaS) model thanks to technology sustainability and service vocation. We connect people with each other while making life easier for them to get the best out of themselves. Company founded in Barcelona in 2022 with an international vocation.",
@@ -11313,7 +11305,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11329,13 +11320,14 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2022,
+    "id": "catalonia-haaus",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-habemus-pro",
     "source": "catalonia",
     "name": "Habemus Pro",
     "description": "Habemus Rent, trading as Habemus Pro, is a digital concierge service for landlords. Its app insures properties, manages tenants and handles unforeseen events through an automated system. By digitizing property management and reducing intermediaries, it makes renting more secure and cost-efficient.",
@@ -11357,7 +11349,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11373,11 +11364,12 @@
       "country": "Spain"
     },
     "teamSize": 17,
+    "founded": 2019,
+    "id": "catalonia-habemus-pro",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-habitacion-com",
     "source": "catalonia",
     "name": "Habitacion.COM",
     "description": "We offer young people the opportunity to buy a room (our product) for roughly the same monthly cost they would typically spend on rent (e.g. 400/month). After five years they could accumulate up to 35000 in value which they can then use as a down payment for a mortgage or to reach other financial goals. We address the lack of access to homeownership and the difficulty young people face in building savings especially in a housing market with high purchase prices and expensive rents.",
@@ -11425,6 +11417,7 @@
       ]
     },
     "teamSize": 21,
+    "id": "catalonia-habitacion-com",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11460,7 +11453,6 @@
     ]
   },
   {
-    "id": "catalonia-her-roomies",
     "source": "catalonia",
     "name": "Her roomies",
     "description": "The first and only platform for renting rooms, flats, co-living rooms and student residences, designed and focused on her. Her roomies goes beyond being a standard rental portal, by creating a women-focused rental community and ecosystem.",
@@ -11496,11 +11488,11 @@
     "extra": {
       "country": "Spain"
     },
+    "id": "catalonia-her-roomies",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-hi-homie-hihomie-es",
     "source": "catalonia",
     "name": "HI Homie",
     "description": "Hihomie is the first digital real estate that calculates the sales of margins of properties.",
@@ -11538,6 +11530,7 @@
       "country": "Spain"
     },
     "teamSize": 12,
+    "id": "catalonia-hi-homie-hihomie-es",
     "country": "Spain",
     "alsoIn": [],
     "sameAs": [
@@ -11548,7 +11541,6 @@
     "contactEmail": "info@hihomie.es"
   },
   {
-    "id": "catalonia-hi-homie-hihomie-es-2",
     "source": "catalonia",
     "name": "HI Homie",
     "description": "Provides fixed-fee real-estate brokerage, mortgage advisory and property-management services; public startup references also describe it as a digital real-estate marketplace.",
@@ -11569,7 +11561,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11584,6 +11575,8 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2025,
+    "id": "catalonia-hi-homie-hihomie-es-2",
     "country": "Spain",
     "alsoIn": [],
     "sameAs": [
@@ -11594,7 +11587,6 @@
     "contactEmail": "info@hihomie.es"
   },
   {
-    "id": "catalonia-holaconcepto",
     "source": "catalonia",
     "name": "Holaconcepto",
     "description": "HOLACONCEPTO is a service-first company operating at the intersection of design, renovation, and digital infrastructure. They work with residential and commercial spaces, treating renovation not as a creative improvisation, but as a managed process - with defined scope, budget range, responsibilities, and timelines.",
@@ -11616,7 +11608,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11632,6 +11623,8 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2024,
+    "id": "catalonia-holaconcepto",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11639,7 +11632,6 @@
     "contactEmail": "info@holaconcepto.es"
   },
   {
-    "id": "catalonia-holahome",
     "source": "catalonia",
     "name": "Holahome",
     "description": "The real estate sector in spain has evolved very little, over the last few decades, in spite of the great advances in technology. It is a traditional sector where digital impact has only partially arrived, holahome is the solution. Holahome is a new app capable of bringing together and keeping an eye on all processes related to property renting in a comfortable, quick and simple way; and, most importantly, always at hand.",
@@ -11660,7 +11652,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11686,6 +11677,8 @@
       ]
     },
     "teamSize": 1,
+    "founded": 2018,
+    "id": "catalonia-holahome",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "parked",
@@ -11705,7 +11698,6 @@
     ]
   },
   {
-    "id": "catalonia-home-fetch",
     "source": "catalonia",
     "name": "Home fetch",
     "description": "Home fetch is re-shaping the real estate industry, offering an all-round solution which transforms the expensive and time-consuming method of buying, selling, and renting property, into a fast, low-cost and simple method.",
@@ -11728,7 +11720,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11743,11 +11734,12 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2020,
+    "id": "catalonia-home-fetch",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-housfy",
     "source": "catalonia",
     "name": "Housfy",
     "description": "Housfy is the end-to-end home platform leader in Spain, becoming the marketplace for all the services around the home",
@@ -11769,7 +11761,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11850,6 +11841,8 @@
       ]
     },
     "teamSize": 297,
+    "founded": 2017,
+    "id": "catalonia-housfy",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11939,7 +11932,6 @@
     ]
   },
   {
-    "id": "catalonia-houzit",
     "source": "catalonia",
     "name": "Houzit",
     "description": "Houzit is a leading proptech in the sector. They are in Barcelona, Madrid, Malaga and Valencia.",
@@ -11960,7 +11952,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11976,13 +11967,14 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2022,
+    "id": "catalonia-houzit",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-icrowdhouse",
     "source": "catalonia",
     "name": "iCrowdhouse",
     "description": "iCrowdhouse is a Crowdfunding Platform authorized by the CNMV that offers a 100% digital environment where developers seeking alternative financing to banks can create their own recurring investment club to develop their real estate projects. It also establishes quick, transparent, and secure communication with their investors.",
@@ -12002,7 +11994,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12018,6 +12009,8 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2016,
+    "id": "catalonia-icrowdhouse",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -12025,7 +12018,6 @@
     "websiteMovedTo": "sodacrowd.com"
   },
   {
-    "id": "catalonia-inveslar",
     "source": "catalonia",
     "name": "Inveslar",
     "description": "Inveslar is an online real estate investment web platform that makes real estate investment available to everyone.",
@@ -12046,7 +12038,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12062,6 +12053,8 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2016,
+    "id": "catalonia-inveslar",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12069,7 +12062,6 @@
     "contactEmail": "info@inveslar.com"
   },
   {
-    "id": "catalonia-inviertis",
     "source": "catalonia",
     "name": "Inviertis",
     "description": "Inviertis is a platform that simplifies real estate investment to allow the investor not to worry about the entire process and management. The platform is composed of a marketplace for rented properties ready to invest that allows investors to make fast and informed decisionsminimizing risk and increasing profitability and a comprehensive management software and a set of services and products allow the investor to leave his investment in our hands in a semi-automatic management tool.",
@@ -12092,7 +12084,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12108,6 +12099,8 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2019,
+    "id": "catalonia-inviertis",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12115,7 +12108,6 @@
     "contactEmail": "info@inviertispro.com"
   },
   {
-    "id": "catalonia-janvi-espais-sl",
     "source": "catalonia",
     "name": "Janvi Espais",
     "description": "We connect companies with storage capacity and tailor-made logistics services with those who need them. JANVI Logistics is a marketplace that helps companies with temporary or recurring storage needs to achieve it through the idle space left over from other companies on a flexible way and only paying for the space and time occupied. In this way we also manage to make profitable the idle spaces of our collaborators.",
@@ -12141,7 +12133,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12157,6 +12148,8 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2023,
+    "id": "catalonia-janvi-espais-sl",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12164,7 +12157,6 @@
     "nameOriginal": "Janvi Espais SL"
   },
   {
-    "id": "catalonia-jotavirtual",
     "source": "catalonia",
     "name": "Jotavirtual",
     "description": "We digitize real spaces and turn them into interactive virtual environments accessible from mobile, desktop or VR headsets. These environments allow teams to be trained, facilities to be showcased and processes to be explained in a visual and practical way, without interrupting daily operations or requiring complex equipment.",
@@ -12192,7 +12184,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12208,13 +12199,14 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2024,
+    "id": "catalonia-jotavirtual",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-joum",
     "source": "catalonia",
     "name": "Joum",
     "description": "Joum transforms abandoned urban spaces into modern, personalized homes for contemporary professionals, with technology and comfort tailored to modern living needs.",
@@ -12234,7 +12226,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12249,6 +12240,8 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2023,
+    "id": "catalonia-joum",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12256,7 +12249,6 @@
     "contactEmail": "info@joum.es"
   },
   {
-    "id": "catalonia-json2video",
     "source": "catalonia",
     "name": "JSON2Video",
     "description": "JSON2Video operates a video creation API that automates production of ads, social media videos, product videos, real-estate videos, e-learning content and media assets at scale. The platform enables developers and teams to generate videos programmatically using templates, variables, text-to-speech, captions, visual elements and no-code workflow integrations.",
@@ -12284,7 +12276,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12300,13 +12291,14 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2025,
+    "id": "catalonia-json2video",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-kaizten",
     "source": "catalonia",
     "name": "Kaizten",
     "description": "Startup providing big data, business intelligence, optimization, and simulation solutions.",
@@ -12339,7 +12331,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12355,6 +12346,8 @@
       "country": "Spain"
     },
     "teamSize": 23,
+    "founded": 2023,
+    "id": "catalonia-kaizten",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12362,7 +12355,6 @@
     "contactEmail": "info@kaizten.com"
   },
   {
-    "id": "catalonia-kalma",
     "source": "catalonia",
     "name": "Kalma",
     "description": "Kalma facilitates the conversion of home equity into post-retirement liquidity, allowing homeowners to enjoy a fulfilling life without giving up their home and lifestyle.",
@@ -12386,7 +12378,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12412,6 +12403,8 @@
       ]
     },
     "teamSize": 3,
+    "founded": 2023,
+    "id": "catalonia-kalma",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12432,7 +12425,6 @@
     ]
   },
   {
-    "id": "catalonia-kasiky",
     "source": "catalonia",
     "name": "Kasiky",
     "description": "Kasiky eliminates the commissions that the real estate agents remain for the management of the rental and digitalization contracts throughout the process from the contact to the formalization of the contract with digital signature and the execution of the monthly fees, also promoting transparency according to a system valuation",
@@ -12454,7 +12446,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12470,11 +12461,12 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2019,
+    "id": "catalonia-kasiky",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-keep",
     "source": "catalonia",
     "name": "Keep",
     "description": "Keep is the sustainable construction company specialized in designing and building quality homes that have a low impact on the environment.",
@@ -12494,7 +12486,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12509,11 +12500,12 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2022,
+    "id": "catalonia-keep",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-keonus",
     "source": "catalonia",
     "name": "Keonus",
     "description": "KEONUS develops modular intelligence departments that automate the research, monitoring and analysis of external data. Squads of specialized AI agents do the work, using proprietary methodology, data infrastructure and predictive models, and adapt to different industries. The flagship product focuses on urban, real estate and business expansion analytics. Complex data intelligence, once reserved for governments and highly specialized organizations, now within reach of companies.",
@@ -12537,7 +12529,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12553,6 +12544,8 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2025,
+    "id": "catalonia-keonus",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12560,7 +12553,6 @@
     "contactEmail": "contact@keonus.com"
   },
   {
-    "id": "catalonia-kloutit",
     "source": "catalonia",
     "name": "Kloutit",
     "description": "Kloutit offers its clients software that automates the management of chargebacks received from their customers. With Kloutit businesses spend 95% less time defending these cases while significantly increasing their success rates by 5.5 times.",
@@ -12586,7 +12578,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12602,6 +12593,8 @@
       "country": "Spain"
     },
     "teamSize": 16,
+    "founded": 2024,
+    "id": "catalonia-kloutit",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12627,7 +12620,6 @@
     ]
   },
   {
-    "id": "catalonia-localcheck",
     "source": "catalonia",
     "name": "LocalCheck",
     "description": "LocalCheck provides a property intelligence platform that helps entrepreneurs, real estate agencies and businesses assess the suitability of commercial premises for specific economic activities. Its solution combines urban planning regulations, permitted land uses and location intelligence with official data sources to streamline preliminary feasibility assessments and reduce uncertainty in commercial real estate decisions.",
@@ -12650,7 +12642,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12667,13 +12658,14 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2025,
+    "id": "catalonia-localcheck",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-lorum4re",
     "source": "catalonia",
     "name": "Lorum4RE",
     "description": "We are a SAP Business ByDesign partner in implementing Lorum4RE, an ERP software designed to enhance internal management and achieve greater efficiency in real estate operations.",
@@ -12694,7 +12686,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12710,13 +12701,14 @@
       "country": "Spain"
     },
     "teamSize": 9,
+    "founded": 2021,
+    "id": "catalonia-lorum4re",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-luini-creations",
     "source": "catalonia",
     "name": "Luini Creations",
     "description": "Boutique software development focused on business, processes and data. We operates with a focus on digital sovereignty, privacy and data protection. We combine programming, data processing, process analysis and automation, to help SMEs and organizations. Our solutions have a systemic, scalable and multilateral approach, oriented towards business operations and user experience, designed to be an integral part of the organization's digital ecosystem. For us, technology's goal is to ease daily life",
@@ -12750,7 +12742,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12766,13 +12757,14 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2017,
+    "id": "catalonia-luini-creations",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-lupo-rooms",
     "source": "catalonia",
     "name": "Lupo Rooms",
     "description": "Lupo Rooms operates a digital student accommodation marketplace that connects students with verified rooms and residences across multiple European cities. The platform supports property discovery, booking requests, protected payments, rental contracts and landlord verification, helping students secure accommodation remotely while giving property owners access to qualified student demand.",
@@ -12793,7 +12785,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12809,6 +12800,8 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2026,
+    "id": "catalonia-lupo-rooms",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12816,7 +12809,6 @@
     "contactEmail": "info@luporooms.com"
   },
   {
-    "id": "catalonia-luv",
     "source": "catalonia",
     "name": "LUV",
     "description": "LUV Group is a global high-end design group delivering excellence across the entire value chain of architecture, interior design and lifestyle-driven development",
@@ -12837,7 +12829,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12852,6 +12843,8 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2022,
+    "id": "catalonia-luv",
     "country": "Spain",
     "alsoIn": [],
     "sameAs": [
@@ -12861,7 +12854,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-matteria",
     "source": "catalonia",
     "name": "Matteria_",
     "description": "We are an independent company that conceptualizes and executes solutions aimed at business competitiveness and sustainability. We work mainly in the areas of strategy, innovation, marketing and communication, digital business, customer experience and sustainability.",
@@ -12887,7 +12879,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12903,13 +12894,14 @@
       "country": "Spain"
     },
     "teamSize": 13,
+    "founded": 2022,
+    "id": "catalonia-matteria",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-meeting-lawyers",
     "source": "catalonia",
     "name": "Meeting lawyers",
     "description": "At Meeting lawyers we bring lawyers to phone of your clients providing them a digital and instant legal assistance through an App. Why do I say digital and instant? Because everything happens within a digital platform (app or web) and the first interaction between the lawyers and the user happens within less than 2 minutes from the moment the lawyer receives the legal consultation.",
@@ -12934,7 +12926,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12950,6 +12941,8 @@
       "country": "Spain"
     },
     "teamSize": 10,
+    "founded": 2021,
+    "id": "catalonia-meeting-lawyers",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12957,7 +12950,6 @@
     "contactEmail": "info@meetinglawyers.com"
   },
   {
-    "id": "catalonia-meetreal",
     "source": "catalonia",
     "name": "Meetreal",
     "description": "Through the website that this company has developed, the user will find in seconds the best space for their event or audiovisual production. If the user is looking for a place for an event, meeting or production in barcelona, madrid or valencia, they will find it here and everything 100% online.",
@@ -12980,7 +12972,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13004,6 +12995,8 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2020,
+    "id": "catalonia-meetreal",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -13019,7 +13012,6 @@
     ]
   },
   {
-    "id": "catalonia-merlex-business-s-l",
     "source": "catalonia",
     "name": "Hausum",
     "description": "Hausum is a Barcelona-based proptech company specializing in independent technical property inspections and real estate advisory services. The company combines professional architectural expertise with proprietary digital technology to assess the condition of residential and commercial properties before purchase. Its services include identifying structural defects, moisture issues, faulty installations, and hidden damages, providing detailed technical reports with photographic evidence and estimated repair costs.",
@@ -13042,7 +13034,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13058,6 +13049,8 @@
       "country": "Spain"
     },
     "teamSize": 7,
+    "founded": 2021,
+    "id": "catalonia-merlex-business-s-l",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13077,7 +13070,6 @@
     ]
   },
   {
-    "id": "catalonia-mr-hu1",
     "source": "catalonia",
     "name": "MR.HÚ1",
     "description": "The company wants to help keep people connected. Through a fre app you can stay connected to your neighbors, exchange favors and keep up to date with everything that happens around you, all without leaving home.",
@@ -13101,7 +13093,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13116,11 +13107,12 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2021,
+    "id": "catalonia-mr-hu1",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-myllox",
     "source": "catalonia",
     "name": "Myllox",
     "description": "Myllox is a digital technology company that has developed its own platform to industrialize the creation of digital solutions. It automates administrative processes and helps businesses?especially SMEs?save time and reduce costs. With a strong commitment to equity, sustainability, and the SDGs, the company applies its tech to high-impact areas such as SME digitalization, energy efficiency, and real estate services.",
@@ -13147,7 +13139,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13163,13 +13154,14 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2023,
+    "id": "catalonia-myllox",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-nester",
     "source": "catalonia",
     "name": "Nester",
     "description": "Nester is redefining a 3 trillion market with the most automated and user-friendly real estate property management software, combining top-notch technology, a superlative user experience, and the most comprehensive platform in the industry. At the intersection of proptech and fintech, Nester makes property management easy and scalable for everyone",
@@ -13249,6 +13241,7 @@
       ]
     },
     "teamSize": 8,
+    "id": "catalonia-nester",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13282,13 +13275,12 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 8,
       "times": 1.6,
       "phase": "early"
     }
   },
   {
-    "id": "catalonia-neurafy",
     "source": "catalonia",
     "name": "Neurafy",
     "description": "They develop your most innovative products. At Neurafy, they help you transform your ideas into real products, guiding you from the initial technological consultation to manufacturing, including the prototyping phase.",
@@ -13335,7 +13327,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13351,13 +13342,14 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2017,
+    "id": "catalonia-neurafy",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-nomade-nation",
     "source": "catalonia",
     "name": "Nomade Nation",
     "description": "Nomade vans is a company that seeks to be a leader in sustainable vacation mobility through the creation of campervan vans with sustainable wood handmade.",
@@ -13380,7 +13372,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13433,6 +13424,8 @@
       ]
     },
     "teamSize": 8,
+    "founded": 2022,
+    "id": "catalonia-nomade-nation",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13490,7 +13483,6 @@
     ]
   },
   {
-    "id": "catalonia-nutual",
     "source": "catalonia",
     "name": "Nutual",
     "description": "Nutual is a proptech company specializing in innovative real estate solutions and asset management. By combining technology, market expertise and a personalized approach, Nutual helps property owners and investors unlock the value of residential assets, optimize their real estate portfolios and manage properties efficiently, providing flexible solutions tailored to their financial and operational needs.",
@@ -13513,7 +13505,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13529,11 +13520,12 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2021,
+    "id": "catalonia-nutual",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-okify",
     "source": "catalonia",
     "name": "Okify",
     "description": "We help tenants, realtors and owners to have everything ready when they enter the home",
@@ -13554,7 +13546,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13581,6 +13572,8 @@
       ]
     },
     "teamSize": 14,
+    "founded": 2020,
+    "id": "catalonia-okify",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13600,7 +13593,6 @@
     ]
   },
   {
-    "id": "catalonia-omniqo",
     "source": "catalonia",
     "name": "Omniqo",
     "description": "OMNIQO is a Visual-tech Partner in Commercial Real Estate (CRE) Proptech. We transform visual content into strategic digital assets using our VISUAL, VIRTUAL, REAL approach. Our core value lies in asset digitization and space virtualization, accelerating commercial decisions, due diligence, and operational efficiency for institutional B2B clients (funds, investors, developers, and agencies).",
@@ -13624,7 +13616,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13640,13 +13631,14 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2021,
+    "id": "catalonia-omniqo",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-onepro",
     "source": "catalonia",
     "name": "Onepro",
     "description": "Provide technology-enabled real estate services for property sales, purchases and rentals. The company combines mobile-based property management with valuation, legal advisory and transaction support to offer a more transparent and guided experience for owners, buyers and tenants.",
@@ -13666,7 +13658,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13681,13 +13672,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2022,
+    "id": "catalonia-onepro",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-openteca-sl",
     "source": "catalonia",
     "name": "Openteca",
     "description": "Openteca is mortgage infrastructure. A Banco de España-registered mortgage credit intermediary, it offers its technology and banking network in two versions: OpenAPI, for prescribers (real estate agencies, advisors) who refer clients while Openteca manages the whole mortgage; and OpenICI, a SaaS platform for independent mortgage brokers to run their own business. Its bank-matching engine and API connections with banks (CaixaBank, Sabadell, ING...) digitise and speed up the mortgage process.",
@@ -13711,7 +13703,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13727,6 +13718,8 @@
       "country": "Spain"
     },
     "teamSize": 18,
+    "founded": 2021,
+    "id": "catalonia-openteca-sl",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13734,7 +13727,6 @@
     "nameOriginal": "Openteca SL"
   },
   {
-    "id": "catalonia-orpheus",
     "source": "catalonia",
     "name": "Orpheus",
     "description": "Orpheus is a B2B SaaS and IoT platform that provides workplace intelligence. Using proprietary sensors and analytics software, it reveals how offices are truly utilised, giving finance, HR and facility managers data to optimise real estate portfolios, cut operating costs and enhance employee wellbeing. The platform removes blind spots and enables evidence-based decisions about workspace.",
@@ -13757,7 +13749,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13773,12 +13764,13 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2018,
+    "id": "catalonia-orpheus",
     "country": "Spain",
     "alsoIn": [],
     "wikidata": "Q141777094"
   },
   {
-    "id": "catalonia-pailap",
     "source": "catalonia",
     "name": "Pailap",
     "description": "Platform that allows individuals to rent spaces of their property to third parties who need to store things.",
@@ -13798,7 +13790,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13813,13 +13804,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2021,
+    "id": "catalonia-pailap",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-palablockchain",
     "source": "catalonia",
     "name": "Palablockchain",
     "description": "Pala Blockchain is proud to be part of the Mana Tech Incubation Program in the United States and the Draper Founder House both of which support cutting-edge startups. We were also selected for the newly launched Google for Startups Web3 Program designed to accelerate innovation in blockchain technology. Our headquarters are located in the Innovation Park of Buenos Aires where we have developed and patented our proprietary technology and business model. Additionally we have established ground",
@@ -13840,7 +13832,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13856,13 +13847,14 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2024,
+    "id": "catalonia-palablockchain",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-palma-coliving",
     "source": "catalonia",
     "name": "Palma Coliving",
     "description": "Coliving brand for digital nomads and remote workers, offering residences in several European cities, providing spaces to live and work in a community environme",
@@ -13884,7 +13876,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13900,11 +13891,12 @@
       "country": "Spain"
     },
     "teamSize": 10,
+    "founded": 2020,
+    "id": "catalonia-palma-coliving",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-pantherviews",
     "source": "catalonia",
     "name": "Pantherviews",
     "description": "Pantherviews, S.L. (Caldes de Montbui, Barcelona) is a technical company with two areas. Pantherviews Academy offers online technical training on its Moodle campus, geared towards SEPE accreditation. Pantherviews Engineering carries out engineering and product development, both in-house and for clients: design and development of large batteries for marine applications, embedded systems, networks, software and firmware processes, and technical documentation for energy storage.",
@@ -13937,7 +13929,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13953,6 +13944,8 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2025,
+    "id": "catalonia-pantherviews",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13960,7 +13953,6 @@
     "contactEmail": "hello@pantherviews.com"
   },
   {
-    "id": "catalonia-parc-sharing",
     "source": "catalonia",
     "name": "Parc Sharing",
     "description": "Design, development and software commercialization for the intelligent management of parking places",
@@ -13980,7 +13972,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14004,6 +13995,8 @@
       ]
     },
     "teamSize": 4,
+    "founded": 2017,
+    "id": "catalonia-parc-sharing",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "parked",
@@ -14021,7 +14014,6 @@
     ]
   },
   {
-    "id": "catalonia-payli",
     "source": "catalonia",
     "name": "Payli",
     "description": "A software platform that optimizes real estate transactions, focusing on long-term rentals, tenant screening, contract generation, and partner services.",
@@ -14044,7 +14036,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14071,6 +14062,8 @@
       ]
     },
     "teamSize": 6,
+    "founded": 2023,
+    "id": "catalonia-payli",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14092,7 +14085,6 @@
     ]
   },
   {
-    "id": "catalonia-pedra",
     "source": "catalonia",
     "name": "Pedra",
     "description": "Pedra is a SaaS platform that enables real estate professionals to generate stunning visualizations of real estate properties using AI. We're innovating by making high-quality staging fast affordable and accessible to everyone in the property industry.",
@@ -14115,7 +14107,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14131,6 +14122,8 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2024,
+    "id": "catalonia-pedra",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14138,7 +14131,6 @@
     "websiteMovedTo": "pedra.ai"
   },
   {
-    "id": "catalonia-pixeldreams",
     "source": "catalonia",
     "name": "Pixeldreams",
     "description": "Pixeldreams is a Communication and Marketing Agency specialized in the application of Information and Communication Technologies (ICT).We carry out custom projects for all types of companies, being specialists in 3D visualization using: 3D Animation, Augmented Reality and Virtual Reality. We help companies to be more competitive and drive their growth in the ICT sector by researching and developing new high value-added 3D products and services.",
@@ -14186,7 +14178,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14202,14 +14193,15 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2018,
+    "id": "catalonia-pixeldreams",
     "country": "Spain",
-    "alsoIn": [],
     "notStartup": "services",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-powerbim",
     "source": "catalonia",
     "name": "Powerbim",
     "description": "POWERBIM is a DIGITAL TWIN Platform that links digital models of buildings and infrastructures with static and dynamic databases to manage the life cycle of the assets, from the design and construction phase to the use and operations phase, avoiding the loss of information throughout the process, monitoring, simulating results and improving the behavior of the assets in as many aspects as the asset or infrastructure has data.",
@@ -14232,7 +14224,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14248,13 +14239,14 @@
       "country": "Spain"
     },
     "teamSize": 10,
+    "founded": 2022,
+    "id": "catalonia-powerbim",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-properfy",
     "source": "catalonia",
     "name": "Properfy",
     "description": "An online real estate agency that helps you sell your house under the best conditions",
@@ -14276,7 +14268,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14291,13 +14282,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2023,
+    "id": "catalonia-properfy",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-propify",
     "source": "catalonia",
     "name": "Propify",
     "description": "Propify is a rental property management platform that wants to empower landlords to be able to self manage their property rentals portfolio on a click of a button. By doing so, we're giving a great peace of mind, comfort, and time saving to landlords, at the same time that they can save in estate agents, and property managers, which at the end means less costs to landlords, and lower prices to tenants.",
@@ -14318,7 +14310,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14334,11 +14325,12 @@
       "country": "Spain"
     },
     "teamSize": 10,
+    "founded": 2018,
+    "id": "catalonia-propify",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-psquared",
     "source": "catalonia",
     "name": "Psquared",
     "description": "Plugnplay Studio invests in and manages urban real estate for rental. The company acquires, renovates and promotes properties, aiming to build value through strategic development and leasing. Its activities focus on optimizing rental income while contributing to urban regeneration.",
@@ -14359,7 +14351,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14403,6 +14394,8 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2019,
+    "id": "catalonia-psquared",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14435,7 +14428,6 @@
     ]
   },
   {
-    "id": "catalonia-pure-tech",
     "source": "catalonia",
     "name": "Pure.Tech",
     "description": "PURE.TECH develops advanced, nature-based material technology designed to purify the air. We formulate and integrate functional additives into surfaces, polymers, textiles, and building materials to actively absorb and neutralize key greenhouse gases and harmful pollutants (CO2, NOx, VOCs). Our scalable solutions transform everyday materials into active air purifiers, accelerating decarbonization across architecture, design, and manufacturing.",
@@ -14462,7 +14454,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14478,6 +14469,8 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2023,
+    "id": "catalonia-pure-tech",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14485,7 +14478,6 @@
     "contactEmail": "info@pure.tech"
   },
   {
-    "id": "catalonia-qoob",
     "source": "catalonia",
     "name": "Qoob",
     "description": "Qoob is a micro-mobility platform that combines a parking & charging station with an iot technology that helps solve the challenges of this new mobility by: protecting vehicles & belongings from possible theft/vandalism providing its own universal charging system that allows charging all types of vehicles offering a wide range of services (for both building managers and vehicle owners) through our app. these services address the main needs of micro-mobility vehiclesfrom parking to remote repairs.",
@@ -14511,7 +14503,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14527,13 +14518,14 @@
       "country": "Spain"
     },
     "teamSize": 11,
+    "founded": 2019,
+    "id": "catalonia-qoob",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-realy",
     "source": "catalonia",
     "name": "Realy",
     "description": "REALY is a property transformation and sales company focused on maximizing property value, accelerating sales, and promoting sustainability by recycling and renewing spaces. Our services range from virtual renovations and property brokerage to turnkey project sales, construction management, and license applications.",
@@ -14559,7 +14551,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14575,13 +14566,14 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2019,
+    "id": "catalonia-realy",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-recubik-carteleria-digital",
     "source": "catalonia",
     "name": "Recubik - Cartelería Digital",
     "description": "Professional Manufacturer and developer of digital signage software and hardware. Recubik is a experienced integrator of digital signage (dynamic advertising screens) cloud software that allows the display of advertising content on a screen installed in your business or company. We offer customised developments for all types of sectors, including real estate, hospitality, manufacturing. With Recubik you can manage your own content remotely from any location allowing absolute control of then.",
@@ -14633,13 +14625,13 @@
       "country": "Spain"
     },
     "teamSize": 13,
+    "id": "catalonia-recubik-carteleria-digital",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-redkey-app",
     "source": "catalonia",
     "name": "Redkey.App",
     "description": "We have developed an innovative logistic technology based on a secure flow to receive/collect keep and eventually deliver back to its owner their keys. Our purpose is to offer this new secure service to citizens to save their car home shop...keys so they can claim them back anytime and anywhere all managed thought their mobile smart phone.",
@@ -14660,7 +14652,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14676,13 +14667,14 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2021,
+    "id": "catalonia-redkey-app",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-rentuos",
     "source": "catalonia",
     "name": "Rentuos",
     "description": "Rentuos is a company that guarantees a fixed timely income to landlords from the first dayregardless of void periods or rent arrears.",
@@ -14705,7 +14697,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14721,6 +14712,8 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2017,
+    "id": "catalonia-rentuos",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14728,7 +14721,6 @@
     "wikidata": "Q141492406"
   },
   {
-    "id": "catalonia-revivack",
     "source": "catalonia",
     "name": "Revivack",
     "description": "Revivack is a circular economy technology platform that helps companies turn unused products and materials into valuable resources. Using technology and AI, it identifies recovery, reuse and recycling opportunities, connects businesses with suitable solutions, facilitates the management of collection routes and material movements, and provides traceability and documented evidence through its Circular Pass.",
@@ -14773,13 +14765,13 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "id": "catalonia-revivack",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-saalg-geomechanics",
     "source": "catalonia",
     "name": "Saalg geomechanics",
     "description": "Saalg geomechanics has developed daarwin, the only software that combines sophisticated numerical tools with monitoring data in real time during construction to reduce geotechnical uncertainties. This new technology allows your company to predict the evolution of construction and optimize the project; minimizing risk, saving time and maximizing the profit of construction.",
@@ -14802,7 +14794,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14844,6 +14835,8 @@
       ]
     },
     "teamSize": 23,
+    "founded": 2016,
+    "id": "catalonia-saalg-geomechanics",
     "country": "Spain",
     "alsoIn": [
       "eic"
@@ -14885,7 +14878,6 @@
     ]
   },
   {
-    "id": "catalonia-scandraw",
     "source": "catalonia",
     "name": "Scandraw",
     "description": "Scandraw is a heritage-focused PropTech company specializing in advanced 3D laser scanning photogrammetry and digital modeling for the documentation analysis and management of architectural heritage. We create high-precision digital twins and provide technical consultancy to architects institutions and cultural organizations.",
@@ -14909,7 +14901,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14926,11 +14917,12 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2024,
+    "id": "catalonia-scandraw",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-sensorikalab",
     "source": "catalonia",
     "name": "Sensorikalab",
     "description": "Sensorika Lab Innovation offers structural durability assessment and maintenance services for civil works and buildings. The company evaluates corrosion in reinforced concrete structures using non-destructive techniques and provides on-site inspection, materials evaluation, reinforcement assessment and remote monitoring solutions. They also deliver consultancy on intervention planning and proactive maintenance, helping to ensure structural safety and extend service life of constructions.",
@@ -14951,7 +14943,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14968,13 +14959,14 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2022,
+    "id": "catalonia-sensorikalab",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-sharplaunch-llc",
     "source": "catalonia",
     "name": "Sharplaunch",
     "description": "Sharplaunch is a powerful all-in-one commercial real estate marketing software that helps building ownersbrokers and asset managers streamline property marketing.",
@@ -14995,7 +14987,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15019,6 +15010,8 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2016,
+    "id": "catalonia-sharplaunch-llc",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15037,7 +15030,6 @@
     ]
   },
   {
-    "id": "catalonia-sitandplug",
     "source": "catalonia",
     "name": "Sitandplug",
     "description": "Sitandplug is a marketplace connecting enterprise workplace needs with numerous on-demand flex office.",
@@ -15057,7 +15049,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15073,13 +15064,14 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2019,
+    "id": "catalonia-sitandplug",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-skaleops",
     "source": "catalonia",
     "name": "SkaleOps",
     "description": "SkaleOps is a Barcelona-based technology and international business consultancy helping European companies expand into Latin American markets. We provide e-commerce and marketplace solutions, systems integration, process automation, logistics, fulfillment, and local commercial operations. Combining technology with hands-on international expertise, we help businesses enter new markets, reduce operational risks, and scale efficiently without requiring an initial local infrastructure.",
@@ -15147,14 +15139,14 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "id": "catalonia-skaleops",
     "country": "Spain",
-    "alsoIn": [],
     "notStartup": "services",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-softqrate",
     "source": "catalonia",
     "name": "SoftQrate",
     "description": "SoftQrate Building Quality provides software quality assurance and certification services for the construction industry. It develops digital tools to monitor project compliance, evaluate performance and ensure that building materials and processes meet rigorous standards, helping firms deliver reliable structures.",
@@ -15175,7 +15167,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15192,13 +15183,14 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2024,
+    "id": "catalonia-softqrate",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-solarmente",
     "source": "catalonia",
     "name": "Solarmente",
     "description": "Solarmente is a climate tech startup based in Barcelona. We integrate solar, battery, home electrification and energy management in one package for homeowners. They can pay upfront or thought our monthly subscription.",
@@ -15226,7 +15218,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15282,6 +15273,8 @@
       ]
     },
     "teamSize": 25,
+    "founded": 2019,
+    "id": "catalonia-solarmente",
     "country": "Spain",
     "alsoIn": [
       "plugandplay",
@@ -15291,7 +15284,6 @@
       "yc-solarmente",
       "plugandplay-solarmente"
     ],
-    "foundersFrom": "yc-solarmente",
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -15333,7 +15325,6 @@
     ]
   },
   {
-    "id": "catalonia-somosenlace",
     "source": "catalonia",
     "name": "SomosEnlace",
     "description": "SomosEnlace connects technology companies with the real estate sector, helping proptechs and fintechs understand real estate needs and assisting real estate firms in adopting tech innovation.",
@@ -15355,7 +15346,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15370,13 +15360,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2023,
+    "id": "catalonia-somosenlace",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-stockcrowd",
     "source": "catalonia",
     "name": "Stockcrowd",
     "description": "We turn a financial need for a specific project into a crowdfunding campaign that is embedded in the digital channels of the organisation (web, blog, networks). The people of the organisation participate in the campaign, providing the necessary funds to make the intended project possible. We turn the websites of organisations into their own bank.",
@@ -15399,7 +15390,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15435,6 +15425,8 @@
       ]
     },
     "teamSize": 19,
+    "founded": 2017,
+    "id": "catalonia-stockcrowd",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -15468,7 +15460,6 @@
     ]
   },
   {
-    "id": "catalonia-strato-analytics",
     "source": "catalonia",
     "name": "Strato Analytics",
     "description": "We offer location intelligence studies to sme within retailfood & services sectors so they can validate the viability of their business idea at a certain location.",
@@ -15490,7 +15481,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15506,11 +15496,12 @@
       "country": "Spain"
     },
     "teamSize": 7,
+    "founded": 2018,
+    "id": "catalonia-strato-analytics",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-sustein-material",
     "source": "catalonia",
     "name": "Sustein Material",
     "description": "SUSTEIN changes the status quo of healthcare waste by transforming them into new materials for architecture and design. We re-design the linear healthcare waste management into a circular economy. Connecting Healthcare & Construction we complement two different business models while solving many pains at once for everyone involved in the operational chain.",
@@ -15550,6 +15541,7 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "id": "catalonia-sustein-material",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15557,7 +15549,6 @@
     "contactEmail": "info@susteinmaterial.com"
   },
   {
-    "id": "catalonia-sustonica",
     "source": "catalonia",
     "name": "Sustonica",
     "description": "Sustonica evaluates and recognises the sustainability level of tourist accommodations. It analyses energy, water, waste and local impact and offers clear certification that helps managers demonstrate good practices, gain visibility and run more responsible operations. The goal is to promote responsible tourism and guide improvements.",
@@ -15588,7 +15579,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15604,11 +15594,12 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2022,
+    "id": "catalonia-sustonica",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-tasker-army",
     "source": "catalonia",
     "name": "Tasker Army",
     "description": "We develop and commercialize AI-powered software solutions and digital platforms, combining data, automation, and engineering to improve business performance. Our work includes the design, development, operation, and maintenance of web applications, together with ongoing technical support. We help organizations streamline processes, make better decisions, and scale through innovative, data-driven technology.",
@@ -15664,13 +15655,13 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "id": "catalonia-tasker-army",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-techtiva",
     "source": "catalonia",
     "name": "Techtiva",
     "description": "We digitize construction, providing tools and technologies to optimize processes and control costs.",
@@ -15695,7 +15686,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15711,13 +15701,14 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2022,
+    "id": "catalonia-techtiva",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-topbrokers-io",
     "source": "catalonia",
     "name": "Topbrokers.IO",
     "description": "Topbrokers offers a wide portfolio of real estate and financing services.",
@@ -15739,7 +15730,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15755,13 +15745,14 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2021,
+    "id": "catalonia-topbrokers-io",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-tornadoinnovations",
     "source": "catalonia",
     "name": "Tornadoinnovations",
     "description": "Develops security devices using cutting edge technology that enables remote monitoring and control of assets without relying on power or Wi-Fi with years of battery life.",
@@ -15783,7 +15774,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15799,11 +15789,12 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2024,
+    "id": "catalonia-tornadoinnovations",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-tracedat",
     "source": "catalonia",
     "name": "TraceDat",
     "description": "TraceDat provides automated access to vehicles, property and mercantile registries and processes data with AI. Integrating with management software, it automates low-value tasks, improves competitiveness and accelerates operations. The platform helps clients comply with national rental regulations and supports expansion departments and other business units.",
@@ -15832,7 +15823,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15848,6 +15838,8 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2020,
+    "id": "catalonia-tracedat",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15855,7 +15847,6 @@
     "contactEmail": "info@tracedat.com"
   },
   {
-    "id": "catalonia-trioteca",
     "source": "catalonia",
     "name": "Trioteca",
     "description": "Trioteca is the most accessible, attractive and relevant end-to-end online mortgage platform.",
@@ -15877,7 +15868,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15913,6 +15903,8 @@
       ]
     },
     "teamSize": 85,
+    "founded": 2018,
+    "id": "catalonia-trioteca",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15945,7 +15937,6 @@
     ]
   },
   {
-    "id": "catalonia-true-data-labs",
     "source": "catalonia",
     "name": "True Data Labs",
     "description": "True Data Labs (TDL) develops infrastructure for verifying data at its source and generating verifiable evidence from digital sources. It enables businesses and institutions to validate identity, income, employment and other attributes, streamlining compliance, risk assessment and decision-making processes.",
@@ -15972,7 +15963,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15988,13 +15978,14 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2023,
+    "id": "catalonia-true-data-labs",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-truhoo",
     "source": "catalonia",
     "name": "Truhoo",
     "description": "In Truhoo we work on facilitating that people make better decisions on the choice of their homes using new technologies, such as virtual tours, and redesigning the search process. The objective is to include all the things we want to know to allow users to find the house and the neighborhood that goes with their lifestyle.",
@@ -16016,7 +16007,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16031,11 +16021,12 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2019,
+    "id": "catalonia-truhoo",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-uap",
     "source": "catalonia",
     "name": "UAP",
     "description": "UAP is a company that creates solutions for the need to have optimal air quality in any space. UAP systems eliminate all kinds of pollutants in the air protecting any environment. Thanks to patented technology, we transform polluted air into healthy air. Our solution is based on fluid dynamics and pollutant capture through physical and chemical filters. The sectors in which we work are: hospital industry, retail and mobility.",
@@ -16065,7 +16056,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16081,11 +16071,12 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2018,
+    "id": "catalonia-uap",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-ukio",
     "source": "catalonia",
     "name": "Ukio",
     "description": "Ukio's mission is to empower people to immerse themselves in new places by having a home wherever they go. We do this by disrupting the traditional residential real estate market by providing furnished and serviced apartments for stays of one month or more.",
@@ -16106,7 +16097,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16130,6 +16120,8 @@
       ]
     },
     "teamSize": 299,
+    "founded": 2020,
+    "id": "catalonia-ukio",
     "country": "Spain",
     "alsoIn": [
       "kima"
@@ -16150,7 +16142,6 @@
     ]
   },
   {
-    "id": "catalonia-ulbios",
     "source": "catalonia",
     "name": "Ulbios",
     "description": "Ulbios Techsens is a disruptive solution that responds to the Legionella risk assessment according to the EU Directive on the quality of water for human consumption 2020/2184 with the implementation of a combination of high technology sensors and biosensors which perform a reading of variables and their mathematical correlation in real time generating data and intelligent analysis for the projection of the predictive model through Ulbios Platform automatic reporting service.",
@@ -16173,7 +16164,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16189,6 +16179,8 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2021,
+    "id": "catalonia-ulbios",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -16196,7 +16188,6 @@
     "contactEmail": "info@ulbios.com"
   },
   {
-    "id": "catalonia-urbix",
     "source": "catalonia",
     "name": "Urbix",
     "description": "We provide a software (saas) for property managers exploit their data and return them value with data analytics.",
@@ -16219,7 +16210,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16235,11 +16225,12 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2021,
+    "id": "catalonia-urbix",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-virtualage",
     "source": "catalonia",
     "name": "Virtualage",
     "description": "Virtualage develops 3d, ar and vr solutions and experiences for a wide range of companies.",
@@ -16266,7 +16257,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16282,13 +16272,14 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2017,
+    "id": "catalonia-virtualage",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-virtualmike",
     "source": "catalonia",
     "name": "Virtualmike",
     "description": "Virtual Mike develops artificial intelligence software for the legal analysis of real estate and land. Starting from a cadastral reference, it generates due diligence reports that gather and interpret land registry, cadastral, tax, urban planning and environmental information, always from official sources. It offers three report levels, a legal copilot and contract generation. Clients: individuals, real estate agencies, law firms, developers, family offices and financial institutions.",
@@ -16313,7 +16304,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16340,16 +16330,16 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2023,
+    "id": "catalonia-virtualmike",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@virtualmike.ai",
-    "wikidata": "Q141182417",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q141182417"
   },
   {
-    "id": "catalonia-viver",
     "source": "catalonia",
     "name": "Viver",
     "description": "They turn room rentals into a sophisticated and enjoyable experience",
@@ -16369,7 +16359,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16385,13 +16374,14 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2023,
+    "id": "catalonia-viver",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-wabilon",
     "source": "catalonia",
     "name": "Wabilon",
     "description": "Wabilon provides an AI-powered platform that automates and accelerates the processing of urban-planning and construction permits. The platform supports municipal technicians, architects and sector professionals by validating project documentation, checking regulatory compliance and generating traceable reports linked to applicable legal and technical requirements.",
@@ -16412,7 +16402,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16427,6 +16416,8 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2025,
+    "id": "catalonia-wabilon",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -16434,7 +16425,6 @@
     "contactEmail": "info@wabilon.com"
   },
   {
-    "id": "catalonia-wallinvent",
     "source": "catalonia",
     "name": "Wallinvent",
     "description": "Wallinvent is an innovative ConstructionTech startup specialized in the design industrial manufacturing and commercialization of modular demountable wall systems. Its patented technology enables walls to be assembled without works dust or tools making them reusable customizable and sustainable while maintaining the technical and acoustic performance of traditional partitions. The company integrates circular economy principles with solutions designed for disassembly and reused materials.",
@@ -16461,7 +16451,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16478,6 +16467,8 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2024,
+    "id": "catalonia-wallinvent",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -16485,7 +16476,6 @@
     "contactEmail": "info@wallinvent.com"
   },
   {
-    "id": "catalonia-wolorent",
     "source": "catalonia",
     "name": "Wolorent",
     "description": "The rental platform for new generations of owners and tenants. Change the way you rent and live the experience.",
@@ -16506,7 +16496,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16543,6 +16532,8 @@
       ]
     },
     "teamSize": 27,
+    "founded": 2019,
+    "id": "catalonia-wolorent",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -16574,7 +16565,6 @@
     ]
   },
   {
-    "id": "catalonia-yutopias-systems",
     "source": "catalonia",
     "name": "Yutopias Systems",
     "description": "Our core business is monetizing an open innovation program by adapting and adopting our platform's mockups and PoCs with the goal of developing an MVP that addresses the internal challenges of our early adopters (construction companies developers and designers). At the same time these partners become distributors inviting their suppliers and customers to collaborate on construction projects through AB360.",
@@ -16598,7 +16588,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16614,13 +16603,14 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2023,
+    "id": "catalonia-yutopias-systems",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-011h",
     "source": "catalonia",
     "name": "011H",
     "description": "011h is a new-generation construction company. The first of its kind, the firm is revolutionising the sector through technology to create intelligent, high quality, healthy and sustainable buildings. Founded in 2020, its mission is to accelerate the world's transition to sustainable building development. Its way of working not only means the buildings created are more sustainable, efficient and environmental friendly, but also results in cheaper costs, shorter execution times, and reliable.",
@@ -16642,7 +16632,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16711,6 +16700,8 @@
       ]
     },
     "teamSize": 80,
+    "founded": 2020,
+    "id": "catalonia-011h",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -16769,7 +16760,6 @@
     ]
   },
   {
-    "id": "catalonia-300-000km-s",
     "source": "catalonia",
     "name": "300.000KM/S",
     "description": "trescientosmil (www.300000kms.net) is an award-winning urban think-tank at the intersection of arts, science, and technology. We combine urban research, data analytics, and strategic foresight to diagnose territorial challenges, envision desirable futures, and support data-driven policymaking. Working with leading public authorities and urban actors worldwide, we help shape more inclusive, fair, healthy, and prosperous cities and territories.",
@@ -16811,13 +16801,13 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "id": "catalonia-300-000km-s",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-4dmovin",
     "source": "catalonia",
     "name": "4DMovIn",
     "description": "4DMovIn transforms the real estate sector through technology, offering a collaborative platform to optimize internal and external processes, modernizing the industry for better efficiency and reputation.",
@@ -16838,7 +16828,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16853,13 +16842,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2023,
+    "id": "catalonia-4dmovin",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-permipro",
     "source": "imec",
     "name": "Permipro",
     "description": "Discover the potential of every plot.",
@@ -16894,6 +16884,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-permipro",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -16901,7 +16892,6 @@
     "contactEmail": "info@permipro.be"
   },
   {
-    "id": "imec-punchlister",
     "source": "imec",
     "name": "Punchlister",
     "description": "You run the job site. We do the admin.",
@@ -16935,6 +16925,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-punchlister",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -16942,7 +16933,6 @@
     "contactEmail": "hello@punchlister.ai"
   },
   {
-    "id": "imec-monytr",
     "source": "imec",
     "name": "Monytr",
     "description": "Every machine, watched over.",
@@ -16976,11 +16966,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-monytr",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-bimprofit",
     "source": "imec",
     "name": "BIMPROFIT",
     "description": "Model Less. Deliver More. Build Smarter.",
@@ -17014,11 +17004,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-bimprofit",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-contracto",
     "source": "imec",
     "name": "Contracto",
     "description": "Contract analysis for Construction",
@@ -17053,6 +17043,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-contracto",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -17060,7 +17051,6 @@
     "contactEmail": "hello@contracto-software.com"
   },
   {
-    "id": "imec-common-sense-robotics",
     "source": "imec",
     "name": "Common Sense Robotics",
     "description": "Affordable automation for manual touch labor",
@@ -17094,13 +17084,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-common-sense-robotics",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-bimefy",
     "source": "imec",
     "name": "Bimefy",
     "description": "Making construction more efficient through data",
@@ -17135,13 +17125,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-bimefy",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-reqcon",
     "source": "imec",
     "name": "ReqCon",
     "description": "Your AI-powered copilot for construction",
@@ -17175,6 +17165,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-reqcon",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -17182,7 +17173,6 @@
     "contactEmail": "info@reqcon.ai"
   },
   {
-    "id": "imec-toolmaster",
     "source": "imec",
     "name": "Toolmaster",
     "description": "The #1 software tool for architects, EPB reporters, safety coordinators, engineering firms and inspection companies.",
@@ -17215,6 +17205,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-toolmaster",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -17222,7 +17213,6 @@
     "websiteMovedTo": "toolmaster.be"
   },
   {
-    "id": "imec-novio-sound",
     "source": "imec",
     "name": "Novio Sound",
     "description": "Novio Sound introduces a revolutionary hearing device to instantly filter out the noise and undesired sounds. Whether in conversation, at work, or travelling, experience clarity like never before.",
@@ -17258,13 +17248,13 @@
     "extra": {
       "country": "Netherlands"
     },
+    "id": "imec-novio-sound",
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-enfoil",
     "source": "imec",
     "name": "Enfoil",
     "description": "EnFoil (B2B) blends in the manufacturing process and supply chain of its customers to enable integrated PV",
@@ -17297,13 +17287,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-enfoil",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-calqi",
     "source": "imec",
     "name": "Calqi",
     "description": "Calqi brings collaboration and transparency to construction teams.",
@@ -17337,13 +17327,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-calqi",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-herontrack",
     "source": "imec",
     "name": "Herontrack",
     "description": "Tracking and Automatic inventory solution for tools and small equipment in construction industry",
@@ -17376,13 +17366,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-herontrack",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-rentaga",
     "source": "imec",
     "name": "Rentaga",
     "description": "B2B comparison and booking of construction rental equipment.",
@@ -17416,13 +17406,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-rentaga",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-mosatherm",
     "source": "imec",
     "name": "mosatherm",
     "description": "A clever, demand-driven electrical underfloor heating system for all kinds of buildings",
@@ -17456,6 +17446,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-mosatherm",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -17463,7 +17454,6 @@
     "contactEmail": "info@mosatherm.com"
   },
   {
-    "id": "imec-prixo",
     "source": "imec",
     "name": "Prixo",
     "description": "Plan - Manage - Save time",
@@ -17501,13 +17491,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-prixo",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-sewermapper",
     "source": "imec",
     "name": "Sewermapper",
     "description": "Offering the best Smart infrastructure inspection solutions",
@@ -17541,13 +17531,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-sewermapper",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-optibuild",
     "source": "imec",
     "name": "OptiBuild",
     "description": "Make it possible to build energy neutral buildings in a cost effective way.",
@@ -17580,11 +17570,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-optibuild",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-buildeye",
     "source": "imec",
     "name": "BuildEye",
     "description": "Keeping an eye on your construction project",
@@ -17616,6 +17606,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-buildeye",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",

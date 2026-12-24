@@ -1,44 +1,6 @@
 [
   {
     "source": "platanus",
-    "name": "TuShop",
-    "description": "E-commerce for shops on Instagram.",
-    "logo": "",
-    "website": "https://tushop.cl",
-    "sourceUrl": "https://platan.us/startups/tushop",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "E-commerce"
-    ],
-    "year": 2021,
-    "program": "Platanus 2021-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-tushop",
-    "country": "Chile",
-    "descriptionOriginal": "E-commerce para tiendas de Instagram.",
-    "alsoIn": [],
-    "tagsVia": "description"
-  },
-  {
-    "source": "platanus",
     "name": "Con Yappa",
     "description": "A savings account that can win prizes drawn at random: the more you save, the better the chances.",
     "logo": "",
@@ -72,21 +34,21 @@
     "id": "platanus-con-yappa",
     "country": "Chile",
     "descriptionOriginal": "Cuenta de ahorro con la que puedes ganar premios sorteados al azar. Mientras más ahorras, más probabilidades de ganar.",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "platanus",
-    "name": "Cacttus",
-    "description": "Software based insurance for LATAM's pet, car and home owners, powered by user data and statistics. Our company enables consumers to purchase insurance online and resolve claims in minutes, without intermediaries",
+    "name": "TuShop",
+    "description": "E-commerce for shops on Instagram.",
     "logo": "",
-    "website": "https://cacttus.cl",
-    "sourceUrl": "https://platan.us/startups/cacttus",
+    "website": "https://tushop.cl",
+    "sourceUrl": "https://platan.us/startups/tushop",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Insurtech"
+      "E-commerce"
     ],
     "year": 2021,
     "program": "Platanus 2021-1",
@@ -107,12 +69,11 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-cacttus",
+    "id": "platanus-tushop",
     "country": "Chile",
-    "alsoIn": [],
+    "descriptionOriginal": "E-commerce para tiendas de Instagram.",
     "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -171,10 +132,10 @@
     },
     "id": "platanus-toku",
     "country": "Chile",
+    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "yc-toku"
     ],
@@ -192,6 +153,45 @@
         "by": "contxto.com"
       }
     ]
+  },
+  {
+    "source": "platanus",
+    "name": "Cacttus",
+    "description": "Software based insurance for LATAM's pet, car and home owners, powered by user data and statistics. Our company enables consumers to purchase insurance online and resolve claims in minutes, without intermediaries",
+    "logo": "",
+    "website": "https://cacttus.cl",
+    "sourceUrl": "https://platan.us/startups/cacttus",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Insurtech"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-cacttus",
+    "country": "Chile",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -243,10 +243,10 @@
     },
     "id": "platanus-examedi",
     "country": "Chile",
+    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "yc-examedi"
     ],

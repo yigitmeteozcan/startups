@@ -1,6 +1,5 @@
 [
   {
-    "id": "indexventures-datadog",
     "source": "indexventures",
     "name": "Datadog",
     "description": "See inside any stack, any app, at any scale, anywhere.",
@@ -36,19 +35,16 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2010,
+    "status": "public",
+    "id": "indexventures-datadog",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q16248637",
-    "founded": 2010,
-    "foundedVia": "Wikidata",
-    "status": "public",
-    "stock": "Nasdaq: DDOG",
-    "statusVia": "Wikidata"
+    "wikidata": "Q16248637"
   },
   {
-    "id": "indexventures-kong",
     "source": "indexventures",
     "name": "Kong",
     "description": "From APIs to AI, Kong is the fabric of modern connectivity. Centralize LLM access, automate API workflows, and secure your digital ecosystem at scale.",
@@ -97,6 +93,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-kong",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -104,7 +101,6 @@
     "sameAs": [
       "a16z-kong"
     ],
-    "foundersFrom": "a16z-kong",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   }

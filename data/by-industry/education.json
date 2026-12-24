@@ -34,8 +34,8 @@
     },
     "id": "techstars-school-space",
     "country": "United Kingdom",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -75,46 +75,10 @@
     },
     "id": "techstars-surflab",
     "country": "Australia",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "techstars",
-    "name": "CreatorBox",
-    "description": "CreatorBox is a group of passionate parents, and educational technologists, who have come together to with one goal.",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/53ecf8cd6745166ab4000003/original/creatorbox.png",
-    "website": "",
-    "location": "New York City, New York, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Education"
-    ],
-    "year": 2014,
-    "program": "Kaplan EdTech Accelerator, powered by Techstars",
-    "programSlugs": [],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/creatorbox",
-      "twitter": "https://twitter.com/CreatorBoxes",
-      "facebook": "https://facebook.com/CreatorBoxes",
-      "crunchbase": "https://crunchbase.com/organization/creatorbox"
-    },
-    "extra": {
-      "city": "New York City",
-      "state_province": "New York",
-      "country": "United States"
-    },
-    "id": "techstars-creatorbox",
-    "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
   },
   {
     "source": "techstars",
@@ -149,8 +113,8 @@
     },
     "id": "techstars-smarton-learning-solutions",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -185,8 +149,44 @@
     },
     "id": "techstars-rekode-education",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "CreatorBox",
+    "description": "CreatorBox is a group of passionate parents, and educational technologists, who have come together to with one goal.",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/53ecf8cd6745166ab4000003/original/creatorbox.png",
+    "website": "",
+    "location": "New York City, New York, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Education"
+    ],
+    "year": 2014,
+    "program": "Kaplan EdTech Accelerator, powered by Techstars",
+    "programSlugs": [],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/creatorbox",
+      "twitter": "https://twitter.com/CreatorBoxes",
+      "facebook": "https://facebook.com/CreatorBoxes",
+      "crunchbase": "https://crunchbase.com/organization/creatorbox"
+    },
+    "extra": {
+      "city": "New York City",
+      "state_province": "New York",
+      "country": "United States"
+    },
+    "id": "techstars-creatorbox",
+    "country": "United States",
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -426,10 +426,10 @@
     "alsoIn": [
       "indexventures"
     ],
-    "founded": 2011,
     "sameAs": [
       "indexventures-codecademy"
     ],
+    "founded": 2011,
     "latestNews": {
       "title": "Skillsoft Strikes $525 Million Deal to Acquire Ed-Tech Rival Codecademy - WSJ",
       "url": "https://www.wsj.com/articles/skillsoft-strikes-525-million-deal-to-acquire-ed-tech-rival-codecademy-11640178188",
@@ -1003,10 +1003,10 @@
     "alsoIn": [
       "500"
     ],
-    "founded": 2012,
     "sameAs": [
       "500-yealthy"
     ],
+    "founded": 2012,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q24040096"
@@ -1178,10 +1178,10 @@
     "alsoIn": [
       "500"
     ],
-    "founded": 2011,
     "sameAs": [
       "500-studyedge"
-    ]
+    ],
+    "founded": 2011
   },
   {
     "source": "yc",
@@ -1688,10 +1688,10 @@
     "alsoIn": [
       "a16z"
     ],
-    "founded": 2013,
     "sameAs": [
       "a16z-codecombat"
     ],
+    "founded": 2013,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q25024981"
@@ -1961,10 +1961,10 @@
     "alsoIn": [
       "500"
     ],
-    "founded": 2014,
     "sameAs": [
       "500-platzi"
     ],
+    "founded": 2014,
     "latestNews": {
       "title": "Interview on LatAm's female founders with Juliane Butty, Director of Startups at Platzi - LatamList",
       "url": "https://latamlist.com/interview-on-latams-female-founders-with-juliane-butty-director-of-startups-at-platzi/",
@@ -2447,7 +2447,7 @@
     "isCurrentSession": false,
     "status": "inactive",
     "teamSize": 25,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "nonprofit": true,
     "founders": [
@@ -2794,10 +2794,10 @@
     "alsoIn": [
       "500"
     ],
-    "founded": 2014,
     "sameAs": [
       "500-jumpcut"
-    ]
+    ],
+    "founded": 2014
   },
   {
     "source": "yc",
@@ -3417,10 +3417,10 @@
     "alsoIn": [
       "500"
     ],
-    "founded": 2013,
     "sameAs": [
       "500-button"
     ],
+    "founded": 2013,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3834,10 +3834,10 @@
     "alsoIn": [
       "cdl"
     ],
-    "founded": 2018,
     "sameAs": [
       "cdl-sharpestminds"
-    ]
+    ],
+    "founded": 2018
   },
   {
     "source": "yc",
@@ -6237,11 +6237,11 @@
     "alsoIn": [
       "startx"
     ],
-    "founded": 2018,
-    "partner": "Jared Friedman",
     "sameAs": [
       "startx-tappity-inc"
     ],
+    "founded": 2018,
+    "partner": "Jared Friedman",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6771,10 +6771,10 @@
     "alsoIn": [
       "kima"
     ],
-    "founded": 2021,
     "sameAs": [
       "kima-alinea"
     ],
+    "founded": 2021,
     "openRoles": 2,
     "latestNews": {
       "title": "App uses AI to help Gen Z navigate wealth management - CBS New York",
@@ -7029,10 +7029,10 @@
     "alsoIn": [
       "seedcamp"
     ],
-    "founded": 2020,
     "sameAs": [
       "seedcamp-manara"
     ],
+    "founded": 2020,
     "latestNews": {
       "title": "The Palestine community that helps aspiring techies start a career with Google, Meta | Al Arabiya English",
       "url": "https://english.alarabiya.net/features/2022/06/08/The-Palestine-community-that-helps-aspiring-techies-start-a-career-with-Google-Meta",
@@ -7378,11 +7378,11 @@
       "eic",
       "startupwiseguys"
     ],
-    "founded": 2020,
     "sameAs": [
       "startupwiseguys-turing-college",
       "eic-turing-college"
     ],
+    "founded": 2020,
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -7949,10 +7949,10 @@
     "alsoIn": [
       "ef"
     ],
-    "founded": 2020,
     "sameAs": [
       "ef-strive"
     ],
+    "founded": 2020,
     "openRoles": 3,
     "latestNews": {
       "title": "Strive gets backing from Y Combinator to show kids that coding is fun • TechCrunch",
@@ -8703,10 +8703,10 @@
     "alsoIn": [
       "500"
     ],
-    "founded": 2020,
     "sameAs": [
       "500-pandai"
     ],
+    "founded": 2020,
     "latestNews": {
       "title": "Tech in Asia - Connecting Asia's startup ecosystem",
       "url": "https://www.techinasia.com/pandai-seed-funding",
@@ -9694,11 +9694,11 @@
     "alsoIn": [
       "startx"
     ],
-    "founded": 2022,
-    "partner": "Jared Friedman",
     "sameAs": [
       "startx-taro"
-    ]
+    ],
+    "founded": 2022,
+    "partner": "Jared Friedman"
   },
   {
     "source": "yc",
@@ -10498,11 +10498,11 @@
     "alsoIn": [
       "kima"
     ],
-    "founded": 2024,
-    "partner": "Tom Blomfield",
     "sameAs": [
       "kima-educato"
     ],
+    "founded": 2024,
+    "partner": "Tom Blomfield",
     "openRoles": 6,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -10899,11 +10899,11 @@
     "alsoIn": [
       "kima"
     ],
-    "founded": 2025,
-    "partner": "Gustaf Alstromer",
     "sameAs": [
       "kima-excellence-ai"
     ],
+    "founded": 2025,
+    "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -11869,9 +11869,9 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Brad Flora",
-    "newSince": "2026-12-03",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "newSince": "2026-12-03"
   },
   {
     "source": "500",
@@ -19345,8 +19345,8 @@
     },
     "id": "founderinstitute-udemy",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "wikidata": "Q7877165",
     "founded": 2010,
     "foundedVia": "Wikidata"
@@ -19393,8 +19393,8 @@
     "country": "Brazil",
     "acquirer": "Vivadí",
     "acquiredYear": 2021,
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -19437,8 +19437,8 @@
     },
     "id": "founderinstitute-tespire",
     "country": "Nigeria",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "founderinstitute",
@@ -19480,8 +19480,8 @@
     },
     "id": "founderinstitute-kangarootime",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -19528,10 +19528,10 @@
     "country": "United States",
     "acquirer": "Degreed",
     "acquiredYear": 2018,
+    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-pathgather"
     ]
@@ -19575,8 +19575,8 @@
     },
     "id": "founderinstitute-lessonbee",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -19614,8 +19614,7 @@
     },
     "id": "cdl-blabla",
     "country": "China",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": []
   },
   {
     "source": "cdl",
@@ -19801,8 +19800,8 @@
     },
     "id": "startx-classowl",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -19840,8 +19839,8 @@
     },
     "id": "startx-codehs",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -19883,8 +19882,8 @@
     },
     "id": "startx-create-learn",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -19944,10 +19943,10 @@
     },
     "id": "startx-elsa",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "sosv"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "sosv-elsa"
     ],
@@ -19990,8 +19989,8 @@
     },
     "id": "startx-kinedu",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@kinedu.com"
@@ -20030,8 +20029,8 @@
     },
     "id": "startx-magical-microbes",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -20081,10 +20080,10 @@
     },
     "id": "startx-motion-math",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "500-motion-math"
     ],
@@ -20124,8 +20123,8 @@
     },
     "id": "startx-nearpod",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -20164,8 +20163,8 @@
     },
     "id": "startx-novoed",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -20204,8 +20203,8 @@
     },
     "id": "startx-ortho-bullets",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -20245,8 +20244,8 @@
     },
     "id": "startx-parsnip",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@parsnip.ai"
@@ -20285,8 +20284,8 @@
     },
     "id": "startx-pencil-spaces",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -20324,8 +20323,8 @@
     },
     "id": "startx-piper",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hi@playpiper.com"
@@ -20364,8 +20363,8 @@
     },
     "id": "startx-playposit",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -20403,8 +20402,8 @@
     },
     "id": "startx-plusplus",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -20454,10 +20453,10 @@
     },
     "id": "startx-polygence",
     "country": "",
+    "tagsVia": "description",
     "alsoIn": [
       "aef"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "aef-polygence"
     ],
@@ -20514,10 +20513,10 @@
     },
     "id": "startx-tappity-inc",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "yc-tappity"
     ],
@@ -20560,8 +20559,8 @@
     },
     "id": "startx-teachfx",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -20600,8 +20599,8 @@
     },
     "id": "startx-trustexam-ai",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@trustexam.ai"
@@ -23128,6 +23127,86 @@
   },
   {
     "source": "platanus",
+    "name": "LarnU",
+    "description": "A mobile and web app to learn programming in an easy, playful way, five minutes a day, plus a gamified bootcamp for students who want to be hired as full-stack developers.",
+    "logo": "",
+    "website": "https://www.larnu.com/",
+    "sourceUrl": "https://platan.us/startups/larnu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-larnu",
+    "country": "Chile",
+    "descriptionOriginal": "LarnU es una aplicación móvil y web en la cual aprenderás a programar de forma fácil y divertida. Esto lo logramos con nuestra metodología gamificada y efectiva de tan solo 5 minutos al día. Además contamos con un Bootcamp gamificado para los estudiantes que quieran convertirse en full stack developers y ser contratados.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Konstruedu",
+    "description": "Online training in new technologies for engineering, construction and architecture professionals across Latin America.",
+    "logo": "",
+    "website": "https://konstruedu.com/es/",
+    "sourceUrl": "https://platan.us/startups/konstruedu-com",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/konstruedu",
+      "twitter": "https://x.com/konstruedu",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Peru"
+    },
+    "id": "platanus-konstruedu",
+    "country": "Peru",
+    "descriptionOriginal": "Konstruedu.com es una plataforma de educación online que forma a profesionales de la ingeniería, construcción y arquitectura de todo LATAM con las nuevas tecnologías del sector.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
     "name": "Salduu",
     "description": "profe.social is a social network for teachers: they share resources and experiences, get feedback on their own work and learn best practices from teachers around the world.",
     "logo": "",
@@ -23177,95 +23256,15 @@
     "id": "platanus-salduu",
     "country": "Chile",
     "descriptionOriginal": "profe.social es una red social para profesores que buscan enriquecer su experiencia educativa a través de la colaboración con otros profesores. Comparte recursos y experiencias educativas para inspirar y ayudar a otros profesores de la comunidad, pero también para poder recibir feedback sobre tu propio trabajo. Conecta con profesores de todo el mundo para conocer mejores prácticas y llevarlas a tu sala de clases.",
+    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "500-salduu-profe-social"
     ],
     "foundersFrom": "500-salduu-profe-social",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Konstruedu",
-    "description": "Online training in new technologies for engineering, construction and architecture professionals across Latin America.",
-    "logo": "",
-    "website": "https://konstruedu.com/es/",
-    "sourceUrl": "https://platan.us/startups/konstruedu-com",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Education"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/konstruedu",
-      "twitter": "https://x.com/konstruedu",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Peru"
-    },
-    "id": "platanus-konstruedu",
-    "country": "Peru",
-    "descriptionOriginal": "Konstruedu.com es una plataforma de educación online que forma a profesionales de la ingeniería, construcción y arquitectura de todo LATAM con las nuevas tecnologías del sector.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "LarnU",
-    "description": "A mobile and web app to learn programming in an easy, playful way, five minutes a day, plus a gamified bootcamp for students who want to be hired as full-stack developers.",
-    "logo": "",
-    "website": "https://www.larnu.com/",
-    "sourceUrl": "https://platan.us/startups/larnu",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Education"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-larnu",
-    "country": "Chile",
-    "descriptionOriginal": "LarnU es una aplicación móvil y web en la cual aprenderás a programar de forma fácil y divertida. Esto lo logramos con nuestra metodología gamificada y efectiva de tan solo 5 minutos al día. Además contamos con un Bootcamp gamificado para los estudiantes que quieran convertirse en full stack developers y ser contratados.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
@@ -23303,8 +23302,8 @@
     "id": "platanus-pulso-escolar",
     "country": "Chile",
     "descriptionOriginal": "Plataforma con encuestas y sociogramas para medir y gestionar clima escolar, aprendizaje socioemocional, experiencia de aprendizaje y otros temas clave",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -23326,7 +23325,6 @@
     "programSlugs": [
       "startupchile"
     ],
-    "status": "inactive",
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23341,6 +23339,7 @@
     "extra": {
       "country": ""
     },
+    "status": "inactive",
     "id": "startupchile-timplus",
     "country": "",
     "alsoIn": []
@@ -23524,7 +23523,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23550,6 +23548,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2019,
     "id": "aef-polygence",
     "country": "",
     "alsoIn": [
@@ -23607,7 +23606,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-accredible",
     "source": "kima",
     "name": "Accredible",
     "description": "Course certificates for the information age",
@@ -23639,11 +23637,11 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-accredible",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "kima-alinea",
     "source": "kima",
     "name": "Alinea",
     "description": "Next gen investing app",
@@ -23694,6 +23692,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-alinea",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -23718,7 +23717,6 @@
     ]
   },
   {
-    "id": "kima-arcads",
     "source": "kima",
     "name": "Arcads",
     "description": "Helping growth teams craft winning ads",
@@ -23753,6 +23751,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-arcads",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -23772,7 +23771,6 @@
     ]
   },
   {
-    "id": "kima-blify",
     "source": "kima",
     "name": "Blify",
     "description": "AI native Learning Operating System",
@@ -23805,6 +23803,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-blify",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -23825,7 +23824,6 @@
     ]
   },
   {
-    "id": "kima-cleo-labs",
     "source": "kima",
     "name": "Cleo Labs",
     "description": "AI for product compliance",
@@ -23860,6 +23858,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-cleo-labs",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -23890,7 +23889,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "kima-designlab",
     "source": "kima",
     "name": "DesignLab",
     "description": "The best way to learn in-demand creative skills online",
@@ -23922,6 +23920,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-designlab",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -23934,7 +23933,6 @@
     "websiteMovedTo": "designlab.com"
   },
   {
-    "id": "kima-ed-ai",
     "source": "kima",
     "name": "Ed.ai",
     "description": "AI Assistant for teachers",
@@ -23967,6 +23965,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-ed-ai",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -23986,7 +23985,6 @@
     ]
   },
   {
-    "id": "kima-educato",
     "source": "kima",
     "name": "Educato",
     "description": "Educato is a YC-backed EdTech startup on a mission to make exam prep more accessible, engaging, and effective for students worldwide—whether it’s the medical residency exam in Romania 🇷🇴 or bar exams in the US 🇺🇸.",
@@ -24038,6 +24036,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-educato",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -24051,7 +24050,6 @@
     "websiteMovedTo": "educato.com"
   },
   {
-    "id": "kima-fifty",
     "source": "kima",
     "name": "Fifty",
     "description": "Your individual performance assistant.",
@@ -24084,11 +24082,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-fifty",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-flat-io",
     "source": "kima",
     "name": "Flat.io",
     "description": "The online collaborative music score editor",
@@ -24121,13 +24119,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-flat-io",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-klassroom",
     "source": "kima",
     "name": "Klassroom",
     "description": "Parent-Teacher Communication Reinvented",
@@ -24160,13 +24158,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-klassroom",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-klaxoon",
     "source": "kima",
     "name": "Klaxoon",
     "description": "Klaxoon is a collection of great ideas that facilitate interactivity within a group.",
@@ -24198,6 +24196,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-klaxoon",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -24207,7 +24206,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "kima-koalya",
     "source": "kima",
     "name": "Koalya",
     "description": "Koalya is a coordination platform that brings together families, professionals (schools, after-school and independent) and care organisations around children and adults with a disability, to simplify their path and ease exchanges between everyone involved.",
@@ -24244,14 +24242,14 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-koalya",
     "country": "France",
-    "alsoIn": [],
     "descriptionOriginal": "Koalya est une plateforme de coordination qui réunit familles, professionnels (écoles, périscolaires et libéraux)et structures médico-sociales autour des enfants et adultes porteurs d'un handicap, pour simplifier leur parcours et fluidifier les échanges entre tous les acteurs.",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-lablabee",
     "source": "kima",
     "name": "Lablabee",
     "description": "LabLabee is making learning and practicing Telco Cloud more accessible, affordable, and attainable. LabLabee was born out of our identification of one of the challenges Telcos face when making their inevitable transition to the cloud, a challenge they encounter when upskilling their teams and getting them ready for the shift, which is the lack of chance to practice. Our solution helps Telcos effectively upskill their engineers without costing them infinite time and resources because we provide hands-on Telco Cloud labs in the most in-demand technologies like 5G, OpenStack, OpenRAN, and more.",
@@ -24296,6 +24294,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-lablabee",
     "country": "France",
     "alsoIn": [
       "500"
@@ -24339,7 +24338,6 @@
     ]
   },
   {
-    "id": "kima-lalilo",
     "source": "kima",
     "name": "Lalilo",
     "description": "Empowering K-6 teachers with AI to personalize learning",
@@ -24371,13 +24369,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-lalilo",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-l-autre-ecole",
     "source": "kima",
     "name": "L'Autre Ecole",
     "description": "Reinventing education",
@@ -24409,11 +24407,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-l-autre-ecole",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-lifeaz",
     "source": "kima",
     "name": "Lifeaz",
     "description": "Lifeaz gives to citizens, companies and entire cities the power to save lives through the perfect combination of 1st Aid digital training and a new generation of smart connected defibrillators.",
@@ -24447,6 +24445,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-lifeaz",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -24472,7 +24471,6 @@
     ]
   },
   {
-    "id": "kima-lift",
     "source": "kima",
     "name": "Lift",
     "description": "Lift helps organizations educate teens on mental health, relationships and other key life challenges.",
@@ -24504,13 +24502,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-lift",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-meltingspot",
     "source": "kima",
     "name": "MeltingSpot",
     "description": "MeltingSpot is an AI Coach that lives inside your software. MeltingSpot guides, trains, and answers your users' questions proactively, in real time and directly inside the tools they use every day. No documentation hunting. Faster onboarding. Higher Adoption.",
@@ -24545,13 +24543,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-meltingspot",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-mercateam",
     "source": "kima",
     "name": "Mercateam",
     "description": "Mercateam is the first collaborative tool that helps plants track the skills, training and affection of operators. Our goal is to help the field and support functions meet the challenges of Industry 4.0.",
@@ -24585,13 +24583,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-mercateam",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-my-job-glasses",
     "source": "kima",
     "name": "My Job Glasses",
     "description": "My Job Glasses is the first meeting platform between students and professionals that shapes the future of recruitment for young people",
@@ -24626,11 +24624,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-my-job-glasses",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-ornikar",
     "source": "kima",
     "name": "Ornikar",
     "description": "Ornikar is the first french online driving school",
@@ -24664,11 +24662,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-ornikar",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-promethee",
     "source": "kima",
     "name": "Promethee",
     "description": "Software that build augmented humans by turning work into a game.",
@@ -24703,13 +24701,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-promethee",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-revyze",
     "source": "kima",
     "name": "Revyze",
     "description": "Revyze is the tiktok of education. Its a community powered platform of videos and quizzes made by students for students. Our mission is to democratize access to high quality education to everyone.",
@@ -24743,6 +24741,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-revyze",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -24767,7 +24766,6 @@
     ]
   },
   {
-    "id": "kima-schoolmouv",
     "source": "kima",
     "name": "Schoolmouv",
     "description": "Video lessons, lesson sheets and quizzes for French pupils from the age of 14 to the final year of school.",
@@ -24799,15 +24797,15 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-schoolmouv",
     "country": "France",
-    "alsoIn": [],
     "descriptionOriginal": "De la 3e à la terminale accède à des cours vidéo, fiche de cours et quiz",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@schoolmouv.fr"
   },
   {
-    "id": "kima-simundia",
     "source": "kima",
     "name": "Simundia",
     "description": "Democratize access to professional coaching.",
@@ -24841,6 +24839,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-simundia",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -24848,7 +24847,6 @@
     "contactEmail": "contact@simundia.com"
   },
   {
-    "id": "kima-tangent-apps",
     "source": "kima",
     "name": "Tangent Apps",
     "description": "We make mobile apps on iOS and Android in education / religion / entertainment. Aiming to build the Zynga of consumer mobile apps",
@@ -24884,11 +24882,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-tangent-apps",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-tokidos",
     "source": "kima",
     "name": "Tokidos",
     "description": "Tokidos builds the first screen-free interactive gaming and audio console for kids 3 to 8!",
@@ -24925,6 +24923,7 @@
     "extra": {
       "country": "Canada"
     },
+    "id": "kima-tokidos",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -24932,7 +24931,6 @@
     "contactEmail": "hello@tokidos.com"
   },
   {
-    "id": "indexventures-applyboard-inc",
     "source": "indexventures",
     "name": "ApplyBoard",
     "description": "Provider of online education services intended to empower students around the world to access education. The company's platform automates and streamlines the educational application process by connecting students and recruitment agencies with post-secondary institutions, enabling students from all around the world to apply to universities in North America without any hassles.",
@@ -24970,6 +24968,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-applyboard-inc",
     "country": "Canada",
     "alsoIn": [
       "500",
@@ -24979,14 +24978,12 @@
       "500-applyboard",
       "plugandplay-applyboard"
     ],
-    "foundersFrom": "500-applyboard",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "ApplyBoard Inc.",
     "wikidata": "Q107241954"
   },
   {
-    "id": "indexventures-class-companion",
     "source": "indexventures",
     "name": "Class Companion",
     "description": "Give every student 1:1 instruction with AI tutoring, instant feedback, and instant grading. Increase learning outcomes and engagement. Supports a range of subjects K-12. Free for teachers with paid school & district plans.",
@@ -25018,6 +25015,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-class-companion",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -25025,7 +25023,6 @@
     "countryVia": "known"
   },
   {
-    "id": "indexventures-codecademy",
     "source": "indexventures",
     "name": "Codecademy",
     "description": "The leading online learning platform for technical skills.",
@@ -25066,26 +25063,24 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [
-      "yc"
-    ],
+    "founded": 2011,
     "status": "acquired",
+    "id": "indexventures-codecademy",
+    "country": "United States",
     "acquirer": "Skillsoft",
     "acquiredYear": 2022,
     "acquiredSource": "https://en.wikipedia.org/wiki/Codecademy",
+    "alsoIn": [
+      "yc"
+    ],
     "sameAs": [
       "yc-codecademy"
     ],
-    "foundersFrom": "yc-codecademy",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q2154085",
-    "founded": 2011,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q2154085"
   },
   {
-    "id": "indexventures-prodigy-finance",
     "source": "indexventures",
     "name": "Prodigy Finance",
     "description": "Join the Fall 2027 waitlist for a Prodigy Finance loan. No collateral or co-signer for international students studying a master's in the US, UK, Germany and more.",
@@ -25121,6 +25116,7 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "indexventures-prodigy-finance",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -25128,7 +25124,6 @@
     "contactEmail": "info@prodigyfinance.com"
   },
   {
-    "id": "indexventures-seedcamp",
     "source": "indexventures",
     "name": "Seedcamp",
     "description": "By Your Side from Day One",
@@ -25162,16 +25157,15 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "founded": 2007,
+    "id": "indexventures-seedcamp",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q7445656",
-    "founded": 2007,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q7445656"
   },
   {
-    "id": "indexventures-tiney",
     "source": "indexventures",
     "name": "Tiney",
     "description": "Find a warm, safe local childminder near you with tiney, the UK’s Ofsted-registered childminder agency. Quality-assured childcare and a brilliant start in the early years.",
@@ -25205,6 +25199,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-tiney",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",

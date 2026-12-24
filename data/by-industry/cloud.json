@@ -36,7 +36,6 @@
     "alsoIn": []
   },
   {
-    "id": "indexventures-ciphercloud",
     "source": "indexventures",
     "name": "CipherCloud",
     "description": "Security for company data in cloud apps.",
@@ -79,25 +78,23 @@
     "extra": {
       "country": ""
     },
-    "country": "United States",
-    "alsoIn": [
-      "a16z"
-    ],
+    "founded": 2010,
     "status": "acquired",
+    "id": "indexventures-ciphercloud",
+    "country": "United States",
     "acquirer": "Lookout",
     "acquiredYear": 2021,
     "acquiredSource": "https://en.wikipedia.org/wiki/CipherCloud",
+    "alsoIn": [
+      "a16z"
+    ],
     "sameAs": [
       "a16z-ciphercloud"
     ],
-    "foundersFrom": "a16z-ciphercloud",
     "wikidata": "Q5121261",
-    "countryVia": "Wikidata",
-    "founded": 2010,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
-    "id": "indexventures-safetyculture",
     "source": "indexventures",
     "name": "Mitti",
     "description": "Checklists and inspections for safer workplaces.",
@@ -136,6 +133,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-safetyculture",
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",

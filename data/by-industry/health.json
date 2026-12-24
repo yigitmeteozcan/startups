@@ -9247,7 +9247,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 15,
-      "times": 2.9,
+      "times": 2.8,
       "phase": "later"
     }
   },
@@ -25414,6 +25414,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2018,
     "id": "cdl-cellfe",
     "country": "United States",
     "alsoIn": [],
@@ -25421,8 +25422,6 @@
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
     "wikidata": "Q141670213",
-    "founded": 2018,
-    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "grant",
@@ -25511,14 +25510,13 @@
     "extra": {
       "country": ""
     },
+    "founded": 2012,
     "id": "cdl-coastal-genomics-inc",
     "country": "Canada",
     "alsoIn": [],
     "nameOriginal": "Coastal Genomics Inc.",
     "wikidata": "Q142275925",
-    "countryVia": "Wikidata",
-    "founded": 2012,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -26506,6 +26504,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2014,
     "id": "cdl-fluidai-formerly-nerv-technology",
     "formerNames": [
       "NERv Technology"
@@ -26517,12 +26516,9 @@
     "sameAs": [
       "sosv-fluidai"
     ],
-    "foundersFrom": "sosv-fluidai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q141670293",
-    "founded": 2014,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q141670293"
   },
   {
     "source": "cdl",
@@ -27296,8 +27292,7 @@
     "sameAs": [
       "yc-innovein",
       "startx-innovein"
-    ],
-    "foundersFrom": "yc-innovein"
+    ]
   },
   {
     "source": "cdl",
@@ -28288,15 +28283,14 @@
     "extra": {
       "country": ""
     },
+    "founded": 2012,
     "id": "cdl-managinglife",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q142250151",
-    "countryVia": "Wikidata",
-    "founded": 2012,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -28330,14 +28324,13 @@
     "extra": {
       "country": ""
     },
+    "founded": 2016,
     "id": "cdl-mediphage-bioceuticals",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q142249456",
-    "founded": 2016,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q142249456"
   },
   {
     "source": "cdl",
@@ -29578,15 +29571,14 @@
     "extra": {
       "country": ""
     },
+    "founded": 2019,
     "id": "cdl-organo-therapeutics",
     "country": "Luxembourg",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q141669029",
-    "countryVia": "Wikidata",
-    "founded": 2019,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -31985,13 +31977,7 @@
         "status": "recruiting",
         "url": "https://clinicaltrials.gov/study/NCT07792317"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "cdl",
@@ -40890,7 +40876,6 @@
     "alsoIn": []
   },
   {
-    "id": "kima-alan",
     "source": "kima",
     "name": "Alan",
     "description": "First digital health insurance company in France",
@@ -40923,6 +40908,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-alan",
     "country": "France",
     "alsoIn": [
       "indexventures"
@@ -40938,7 +40924,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "kima-ambler",
     "source": "kima",
     "name": "Ambler",
     "description": "Ambler connects medical transportation prescribers to ambulance companies",
@@ -40971,6 +40956,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-ambler",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -40978,7 +40964,6 @@
     "websiteMovedTo": "amblea.fr"
   },
   {
-    "id": "kima-asterism-kirha",
     "source": "kima",
     "name": "Kirha",
     "description": "AI agents infrastructure for regulated industries (Pharma / Healthcare)",
@@ -41014,6 +40999,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-asterism-kirha",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -41021,7 +41007,6 @@
     "nameOriginal": "Asterism (Kirha)"
   },
   {
-    "id": "kima-brink-therapeutics",
     "source": "kima",
     "name": "Brink Therapeutics",
     "description": "Making gene insertion programmable",
@@ -41054,6 +41039,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-brink-therapeutics",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -41061,7 +41047,6 @@
     "contactEmail": "contact@brinktx.com"
   },
   {
-    "id": "kima-cera",
     "source": "kima",
     "name": "Cera",
     "description": "Technology-enabled home care",
@@ -41093,6 +41078,7 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "kima-cera",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -41149,7 +41135,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "kima-cible",
     "source": "kima",
     "name": "Cible",
     "description": "Unique integrated player in aesthetic medicine",
@@ -41181,11 +41166,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-cible",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-cuure",
     "source": "kima",
     "name": "Cuure",
     "description": "Cuure is personalized food supplements subscription company",
@@ -41220,6 +41205,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-cuure",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -41227,7 +41213,6 @@
     "websiteMovedTo": "cuure.com"
   },
   {
-    "id": "kima-dermascan",
     "source": "kima",
     "name": "Dermascan",
     "description": "With DermaScan, we envision a world where skin cancer is detected at an early stage, giving everyone the best chance of receiving optimal treatment. Our mission is to create healthcare spaces dedicated to skin cancer screening. We believe that technological advances can significantly improve access to care for patients while providing healthcare professionals with ideal working conditions.",
@@ -41260,13 +41245,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-dermascan",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-faks",
     "source": "kima",
     "name": "Faks",
     "description": "Faks is an app that improves relationships between pharmacies & their suppliers",
@@ -41299,6 +41284,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-faks",
     "country": "France",
     "alsoIn": [
       "seedcamp"
@@ -41310,7 +41296,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-feed",
     "source": "kima",
     "name": "Feed",
     "description": "Parisian foodtech aimed at designing nutritionally perfect meals, in formats suited to active people.",
@@ -41344,13 +41329,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-feed",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-follow",
     "source": "kima",
     "name": "Follow",
     "description": "Patient follow up software for doctors",
@@ -41385,11 +41370,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-follow",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-fraiche",
     "source": "kima",
     "name": "Fraîche",
     "description": "We are reinventing \"fast casual\" with smart-fridges refilled every day with ultra-fresh, sustainable, healthy & nutritious food.",
@@ -41422,13 +41407,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-fraiche",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-givesurance",
     "source": "kima",
     "name": "Givesurance",
     "description": "Funding paltform helping to donate to any charity through existing insurance payment.",
@@ -41461,6 +41446,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-givesurance",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -41468,7 +41454,6 @@
     "websiteMovedTo": "givesurance.com"
   },
   {
-    "id": "kima-gleamer",
     "source": "kima",
     "name": "Gleamer",
     "description": "Gleamer develops an AI-powered software to enhance radiologists’ productivity. Our software is able to detect and characterize abnormalities through standard X-rays, and generate a report that radiologist can validate, in a few clicks.",
@@ -41502,6 +41487,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-gleamer",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -41559,7 +41545,6 @@
     ]
   },
   {
-    "id": "kima-gymlib",
     "source": "kima",
     "name": "Gymlib",
     "description": "Booking for sport : 1 pass to access unlimited fitness class. Le pass Navigo du sport.",
@@ -41592,18 +41577,18 @@
     "extra": {
       "country": "France"
     },
-    "country": "France",
-    "alsoIn": [],
+    "id": "kima-gymlib",
     "status": "acquired",
+    "country": "France",
     "acquirer": "EGYM",
     "acquiredYear": 2022,
     "acquiredSource": "https://egym.com/us/blog/gymlib",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "fr.egym-wellpass.com"
   },
   {
-    "id": "kima-hastko",
     "source": "kima",
     "name": "Hastko",
     "description": "Le corewear de sport dédié aux sportives. From Chamonix Mont-Blanc",
@@ -41638,13 +41623,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-hastko",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-honestica",
     "source": "kima",
     "name": "Lifen",
     "description": "The first centralized digital platform for healthcare in France",
@@ -41677,6 +41662,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-honestica",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -41685,7 +41671,6 @@
     "nameOriginal": "Honestica"
   },
   {
-    "id": "kima-implicity",
     "source": "kima",
     "name": "Implicity",
     "description": "Cloud platform for remote healthcare monitoring of patients",
@@ -41718,6 +41703,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-implicity",
     "country": "France",
     "alsoIn": [
       "eic"
@@ -41778,7 +41764,6 @@
     ]
   },
   {
-    "id": "kima-inato",
     "source": "kima",
     "name": "Inato",
     "description": "SaaS platform specialized in recruitment prediction for clinical trials",
@@ -41811,13 +41796,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-inato",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-inteeth",
     "source": "kima",
     "name": "Inteeth",
     "description": "We believe in democratizing excellence in orthodontics",
@@ -41851,6 +41836,7 @@
     "extra": {
       "country": "Switzerland"
     },
+    "id": "kima-inteeth",
     "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -41858,7 +41844,6 @@
     "contactEmail": "info@inteeth.com"
   },
   {
-    "id": "kima-kaelio",
     "source": "kima",
     "name": "Kaelio",
     "description": "AI operating system for healthcare organizations",
@@ -41906,6 +41891,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-kaelio",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -41918,7 +41904,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-kando",
     "source": "kima",
     "name": "Kando",
     "description": "La plateforme intelligente des environnements de soins",
@@ -41952,13 +41937,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "kima-kando",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-kesako",
     "source": "kima",
     "name": "kesako",
     "description": "next-generation hearing brand",
@@ -41991,13 +41976,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-kesako",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-kiro",
     "source": "kima",
     "name": "Kiro",
     "description": "AI for clinical biology",
@@ -42032,13 +42017,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-kiro",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-koalya",
     "source": "kima",
     "name": "Koalya",
     "description": "Koalya is a coordination platform that brings together families, professionals (schools, after-school and independent) and care organisations around children and adults with a disability, to simplify their path and ease exchanges between everyone involved.",
@@ -42075,14 +42060,14 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-koalya",
     "country": "France",
-    "alsoIn": [],
     "descriptionOriginal": "Koalya est une plateforme de coordination qui réunit familles, professionnels (écoles, périscolaires et libéraux)et structures médico-sociales autour des enfants et adultes porteurs d'un handicap, pour simplifier leur parcours et fluidifier les échanges entre tous les acteurs.",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-labdoor",
     "source": "kima",
     "name": "Labdoor",
     "description": "Report cards for pharmaceuticals, supplements, and cosmetics",
@@ -42138,6 +42123,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-labdoor",
     "country": "United States",
     "alsoIn": [
       "500",
@@ -42153,7 +42139,6 @@
     "wikidata": "Q39054513"
   },
   {
-    "id": "kima-la-fraise",
     "source": "kima",
     "name": "La Fraise",
     "description": "La Fraise is an AI agent designed to bring dentists and patients closer together. It optimizes practice organization, improves care understanding and follow-up, simplifies financial management, and automates recurring tasks. With a comprehensive analysis of practice activity, La Fraise provides a clear view of performance and helps reduce treatment abandonment.",
@@ -42186,6 +42171,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-la-fraise",
     "country": "France",
     "alsoIn": [
       "seedcamp"
@@ -42197,7 +42183,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-lifeaz",
     "source": "kima",
     "name": "Lifeaz",
     "description": "Lifeaz gives to citizens, companies and entire cities the power to save lives through the perfect combination of 1st Aid digital training and a new generation of smart connected defibrillators.",
@@ -42231,6 +42216,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-lifeaz",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -42256,7 +42242,6 @@
     ]
   },
   {
-    "id": "kima-louise",
     "source": "kima",
     "name": "Louise",
     "description": "Enabling fertility professionals to deliver more life, from the first doubt to the last attempt.",
@@ -42289,13 +42274,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-louise",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-madeformed",
     "source": "kima",
     "name": "Madeformed",
     "description": "organise medical ressources easily",
@@ -42328,13 +42313,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-madeformed",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-medgo",
     "source": "kima",
     "name": "Hublo",
     "description": "Staff management SaaS for healthcare facilities",
@@ -42367,6 +42352,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-medgo",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -42376,7 +42362,6 @@
     "nameOriginal": "medGo"
   },
   {
-    "id": "kima-medici",
     "source": "kima",
     "name": "Livewell",
     "description": "DTC online pharmacy for Canada.",
@@ -42409,19 +42394,19 @@
     "extra": {
       "country": "Canada"
     },
-    "country": "Canada",
-    "alsoIn": [],
+    "id": "kima-medici",
     "status": "acquired",
+    "country": "Canada",
     "acquirer": "Hims & Hers",
     "acquiredYear": 2025,
     "acquiredSource": "https://www.fasken.com/en/experience/2025/12/himshers-completed-the-acquisition-of-livewell",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "forhers.ca",
     "nameOriginal": "Medici"
   },
   {
-    "id": "kima-moona-health",
     "source": "kima",
     "name": "Moona Health",
     "description": "Clinical sleep care, covered by insurance",
@@ -42466,6 +42451,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-moona-health",
     "country": "United States",
     "alsoIn": [
       "speedrun"
@@ -42479,7 +42465,6 @@
     "contactEmail": "hello@moona.health"
   },
   {
-    "id": "kima-nurra-health",
     "source": "kima",
     "name": "Nurra Health",
     "description": "Nurra is the dedicated care assistant who listens to you, crafts a personalized care plan with you, and fights to get you the care you need.",
@@ -42511,6 +42496,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-nurra-health",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -42518,7 +42504,6 @@
     "contactEmail": "hi@nurra.me"
   },
   {
-    "id": "kima-omnidoc",
     "source": "kima",
     "name": "Omnidoc",
     "description": "OmniDoc is a platform that connects healthcare providers to top specialists",
@@ -42550,6 +42535,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-omnidoc",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -42570,7 +42556,6 @@
     ]
   },
   {
-    "id": "kima-opal",
     "source": "kima",
     "name": "Opal",
     "description": "Digital wellbeing app",
@@ -42604,11 +42589,11 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-opal",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "kima-paloma",
     "source": "kima",
     "name": "Paloma",
     "description": "Paloma Health is a D2C Healthcare startup and the first digital medical practice helping hypothyroid patients better manage and treat their chronic condition.",
@@ -42640,13 +42625,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-paloma",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-papills",
     "source": "kima",
     "name": "Papills",
     "description": "Papills is the first French brand of supplements that melt on your tongue: natural, vegan strips that help you feel calm by day and sleep well at night, with no pills to swallow and no water needed, just a few seconds of a simple little ritual.",
@@ -42680,13 +42665,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-papills",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-parsley-health",
     "source": "kima",
     "name": "Parsley Health",
     "description": "High-tech primary care for the next generation",
@@ -42718,13 +42703,13 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "kima-parsley-health",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-pulse-protocol",
     "source": "kima",
     "name": "Pulse Protocol",
     "description": "Platform enabling doctors to manage and grow their medical travel businesses",
@@ -42758,13 +42743,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-pulse-protocol",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-qunomedical",
     "source": "kima",
     "name": "Qunomedical",
     "description": "High quality treatments, abroad and at home",
@@ -42807,6 +42792,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "kima-qunomedical",
     "country": "Germany",
     "alsoIn": [
       "500"
@@ -42819,7 +42805,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "kima-rainpath",
     "source": "kima",
     "name": "RainPath",
     "description": "RainPath builds AI-native software for pathology labs. Our cloud LIS, LabOS, runs the lab from test order to signed report, and our AI models turn slides into virtual stains and treatment-response predictions.",
@@ -42853,13 +42838,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-rainpath",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-ray-studios",
     "source": "kima",
     "name": "Ray studios",
     "description": "The right place for the wrong tattoo",
@@ -42892,6 +42877,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-ray-studios",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -42934,7 +42920,6 @@
     ]
   },
   {
-    "id": "kima-resolve-stroke",
     "source": "kima",
     "name": "Resolve Stroke",
     "description": "Resolve Stroke's mission is to accelerate diagnosis by providing key information to the doctor at the patient's bedside. To achieve this, Resolve Stroke draws on more than a decade of fundamental research and ultrasound digitization to capture key data previously unexploited by traditional medical ultrasound imaging. Resolve Stroke's initial aim is to extend the role of imaging to neuroimaging.",
@@ -42967,13 +42952,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-resolve-stroke",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-serom-labs",
     "source": "kima",
     "name": "Serom Labs",
     "description": "All in one health supplements for women",
@@ -43006,13 +42991,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-serom-labs",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-smash",
     "source": "kima",
     "name": "Noa",
     "description": "Smash is building the world’s leading health and wellness app publisher by empowering influencers and creators to launch AI-powered, high-retention fitness and wellness experiences. Harnessing the creator economy, Smash transforms social influence into engaging, branded wellness apps on a global scale.",
@@ -43046,6 +43031,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-smash",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -43055,7 +43041,6 @@
     "nameOriginal": "Smash"
   },
   {
-    "id": "kima-synapse",
     "source": "kima",
     "name": "Synapse",
     "description": "AI-assisted therapeutic platform for doctors & patients",
@@ -43088,13 +43073,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-synapse",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-twentyeight",
     "source": "kima",
     "name": "Twentyeight",
     "description": "Improving access to reproductive and sexual health",
@@ -43127,6 +43112,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-twentyeight",
     "country": "United States",
     "alsoIn": [
       "startx"
@@ -43138,7 +43124,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-tychobio",
     "source": "kima",
     "name": "Tychobio",
     "description": "Solving RNA therapeutics",
@@ -43171,11 +43156,11 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-tychobio",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "kima-unveil",
     "source": "kima",
     "name": "UNVEIL",
     "description": "20-300 nm nanoparticle characterization (concentration, mass, size) for biologics (viral vectors, Lipid Nanoparticles, Extracellular Vesicles, Phages) in 5 min using only 5µL",
@@ -43209,13 +43194,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-unveil",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-urgence-docteurs",
     "source": "kima",
     "name": "Urgence Docteurs",
     "description": "Get a doctor house call on-demand and on your schedule !",
@@ -43247,13 +43232,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-urgence-docteurs",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-vera-health",
     "source": "kima",
     "name": "Vera Health",
     "description": "Accelerating evidence-based medicine.",
@@ -43302,6 +43287,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-vera-health",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -43326,7 +43312,6 @@
     ]
   },
   {
-    "id": "kima-weward",
     "source": "kima",
     "name": "WeWard",
     "description": "The app that already motivates 4 million people to walk everyday.",
@@ -43365,6 +43350,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-weward",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -43372,7 +43358,6 @@
     "websiteMovedTo": "wewardapp.com"
   },
   {
-    "id": "kima-zentist",
     "source": "kima",
     "name": "Zentist",
     "description": "Online platform to help patients find and finance dental procedures.",
@@ -43415,6 +43400,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-zentist",
     "country": "United States",
     "alsoIn": [
       "500",
@@ -43429,7 +43415,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "indexventures-deepscribe",
     "source": "indexventures",
     "name": "DeepScribe",
     "description": "DeepScribe can produce comprehensive EHR notes to medical documentation standards, insurance coding standards, and of course your standards.",
@@ -43462,6 +43447,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-deepscribe",
     "country": "United States",
     "alsoIn": [
       "plugandplay"

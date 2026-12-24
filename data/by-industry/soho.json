@@ -1,6 +1,5 @@
 [
   {
-    "id": "indexventures-linktree",
     "source": "indexventures",
     "name": "Linktree",
     "description": "One link that holds all your links.",
@@ -38,12 +37,12 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-linktree",
     "country": "Australia",
     "alsoIn": [],
     "countryVia": "known"
   },
   {
-    "id": "indexventures-moo",
     "source": "indexventures",
     "name": "MOO",
     "description": "Online printing services to create high-quality business cards, stickers, postcards, and more. Professional custom printing by MOO, the best online print shop.",
@@ -81,13 +80,13 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "indexventures-moo",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-squarespace",
     "source": "indexventures",
     "name": "Squarespace",
     "description": "Create a website and grow your business with a free Squarespace trial. Start with customizable website templates, AI website builder tools, or a domain name.",
@@ -124,12 +123,13 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "id": "indexventures-squarespace",
+    "country": "United States",
     "acquirer": "Permira",
     "acquiredYear": 2024,
     "acquiredSource": "https://www.permira.com/news-and-insights/announcements/permira-completes-acquisition-of-squarespace",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q7582097"

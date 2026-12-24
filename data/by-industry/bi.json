@@ -1,6 +1,5 @@
 [
   {
-    "id": "indexventures-collibra",
     "source": "indexventures",
     "name": "Collibra",
     "description": "Collibra is the Enterprise AI Control Plane. Built over eighteen years of ontology engineering, it governs context and control across any data, any model, any agent — for AI leaders who need certainty at the speed of AI.",
@@ -39,6 +38,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "indexventures-collibra",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -48,7 +48,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "indexventures-factual",
     "source": "indexventures",
     "name": "Factual",
     "description": "Location data for marketing and apps.",
@@ -93,24 +92,22 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2007,
+    "status": "acquired",
+    "id": "indexventures-factual",
     "country": "United States",
     "alsoIn": [
       "a16z"
     ],
-    "status": "acquired",
     "sameAs": [
       "a16z-factual"
     ],
-    "foundersFrom": "a16z-factual",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "foursquare.com",
-    "wikidata": "Q5428815",
-    "founded": 2007,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q5428815"
   },
   {
-    "id": "indexventures-metromile",
     "source": "indexventures",
     "name": "Metromile",
     "description": "Car insurance priced by the mile.",
@@ -149,16 +146,16 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "id": "indexventures-metromile",
+    "country": "United States",
     "acquirer": "Lemonade",
     "acquiredYear": 2022,
     "acquiredSource": "https://www.sec.gov/Archives/edgar/data/1691421/000169142123000032/lmnd-20221231.htm",
+    "alsoIn": [],
     "wikidata": "Q20714597"
   },
   {
-    "id": "indexventures-novus",
     "source": "indexventures",
     "name": "Novus",
     "description": "Industry-leading performance attribution, risk management, and reporting suite for the institutional investor. Serving both managers and allocators, Novus helps you achieve your investment potential with multi-asset class coverage, deep analytics, and the ability to collaborate across teams.",
@@ -194,6 +191,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-novus",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",

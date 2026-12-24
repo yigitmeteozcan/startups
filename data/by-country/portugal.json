@@ -1046,43 +1046,6 @@
   },
   {
     "source": "techstars",
-    "name": "Attentive.us",
-    "description": "AI Assistant for Sales teams",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/5ddbb50ba36c116b6900000a/original/logo_1_verm_150ppi-03_white.png",
-    "website": "",
-    "location": "Braga, Portugal",
-    "region": "Europe",
-    "subregion": "Southern Europe",
-    "tags": [
-      "Marketing tech",
-      "Technology, media and telecommunications"
-    ],
-    "year": 2017,
-    "program": "Techstars Boulder Accelerator",
-    "programSlugs": [
-      "boulder"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/attentive",
-      "twitter": "https://twitter.com/attentiveus",
-      "facebook": "https://facebook.com/attentiveus",
-      "crunchbase": "https://crunchbase.com/organization/attentive-us"
-    },
-    "extra": {
-      "city": "Braga",
-      "country": "Portugal"
-    },
-    "id": "techstars-attentive-us",
-    "country": "Portugal",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
     "name": "Rely.io",
     "description": "Rely.io is the most comprehensive Site Reliability Engineering (SRE) platform designed to help software teams monitor and optimize software reliability, without sacrificing innovation and new feature development.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/60ba1a38261d17000705dc7b/original/techstars_detech.png",
@@ -1116,6 +1079,43 @@
       "country": "Portugal"
     },
     "id": "techstars-rely-io",
+    "country": "Portugal",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "Attentive.us",
+    "description": "AI Assistant for Sales teams",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/5ddbb50ba36c116b6900000a/original/logo_1_verm_150ppi-03_white.png",
+    "website": "",
+    "location": "Braga, Portugal",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "tags": [
+      "Marketing tech",
+      "Technology, media and telecommunications"
+    ],
+    "year": 2017,
+    "program": "Techstars Boulder Accelerator",
+    "programSlugs": [
+      "boulder"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/attentive",
+      "twitter": "https://twitter.com/attentiveus",
+      "facebook": "https://facebook.com/attentiveus",
+      "crunchbase": "https://crunchbase.com/organization/attentive-us"
+    },
+    "extra": {
+      "city": "Braga",
+      "country": "Portugal"
+    },
+    "id": "techstars-attentive-us",
     "country": "Portugal",
     "alsoIn": []
   },
@@ -2430,8 +2430,8 @@
     },
     "id": "founderinstitute-climber-rms",
     "country": "Portugal",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -2723,7 +2723,6 @@
     "alsoIn": []
   },
   {
-    "id": "kima-rauva",
     "source": "kima",
     "name": "Rauva",
     "description": "Rauva offers a streamlined, all-in-one platform for managing business finances, starting companies, and accessing expert accounting services in Portugal.",
@@ -2753,13 +2752,13 @@
     "extra": {
       "country": "Portugal"
     },
+    "id": "kima-rauva",
     "country": "Portugal",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-scoreplay",
     "source": "kima",
     "name": "ScorePlay",
     "description": "Automatically classify, distribute and monetize your media assets",
@@ -2795,6 +2794,7 @@
     "extra": {
       "country": "Portugal"
     },
+    "id": "kima-scoreplay",
     "country": "Portugal",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2868,7 +2868,6 @@
     }
   },
   {
-    "id": "pointnine-athenian",
     "source": "pointnine",
     "name": "Athenian",
     "description": "Athenian was an engineering insights platform that helped software teams improve delivery by turning GitHub, Jira, and CI/CD data into actionable metrics and workflows. Acquired by the Linux Foundation.",
@@ -2901,11 +2900,11 @@
     "extra": {
       "country": "Portugal"
     },
+    "id": "pointnine-athenian",
     "country": "Portugal",
     "alsoIn": []
   },
   {
-    "id": "khosla-sword-health",
     "source": "khosla",
     "name": "Sword Health",
     "description": "Freeing the world from pain",
@@ -2935,6 +2934,7 @@
     "extra": {
       "country": ""
     },
+    "id": "khosla-sword-health",
     "country": "Portugal",
     "alsoIn": [
       "eic"

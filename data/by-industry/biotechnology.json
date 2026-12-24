@@ -674,10 +674,10 @@
     "alsoIn": [
       "startx"
     ],
-    "founded": 2022,
     "sameAs": [
       "startx-alixia"
     ],
+    "founded": 2022,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@alixia.com"
@@ -1630,12 +1630,12 @@
     },
     "id": "ef-spore-bio",
     "country": "France",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "eic",
       "kima",
       "plugandplay"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "plugandplay-spore-biotechnologies",
       "kima-spore-bio",
@@ -1792,10 +1792,10 @@
     },
     "id": "ef-genomines",
     "country": "France",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "cdl"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "cdl-genomines"
     ],
@@ -1871,8 +1871,8 @@
     },
     "id": "ef-faircraft",
     "country": "France",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -1939,8 +1939,8 @@
     },
     "id": "ef-la-vie",
     "country": "France",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -2060,10 +2060,10 @@
     },
     "id": "ef-syntetica",
     "country": "France",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "eic"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-syntetica"
     ],
@@ -2202,10 +2202,10 @@
     },
     "id": "ef-level-zero-health",
     "country": "United Kingdom",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "sosv"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "sosv-level-zero-health"
     ],
@@ -2325,8 +2325,8 @@
     },
     "id": "ef-pact",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -3068,8 +3068,8 @@
     },
     "id": "ef-level-nine",
     "country": "Germany",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@levelninelabs.com",
@@ -3131,8 +3131,8 @@
     },
     "id": "ef-biographica",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -3905,8 +3905,8 @@
     },
     "id": "ef-polari-labs",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -5449,7 +5449,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-abcdx",
     "source": "catalonia",
     "name": "ABCDx",
     "description": "ABCDx is a company that discovers and develops diagnostic tools transforming care for patients with brain injuries. ABCDx's devices help the healthcare professionals in the triage, diagnosis and treatment decision process at the point of care for patients presenting with potential brain injury from stroke and trauma to post-injury complications and patient outcome.",
@@ -5484,6 +5483,7 @@
     "extra": {
       "country": "Spain"
     },
+    "id": "catalonia-abcdx",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5491,7 +5491,6 @@
     "contactEmail": "info@abcdx.ch"
   },
   {
-    "id": "catalonia-accure-therapeutics",
     "source": "catalonia",
     "name": "Accure therapeutics",
     "description": "Accure therapeutics is a translational medicine engine dedicated to neuroscience developing disease-modifying drugs (i.e. able to slow-down or stop disease progression) to treat patients suffering from central nervous system diseases. Our experienced team is able to move pre-clinical drug candidates to mid-stage clinical trials and define clear journey to achieve high societal and economic impact. In 2022 we obtained our first business proof of concept with the licensing of act-01 to oculis.",
@@ -5511,7 +5510,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -5549,6 +5547,8 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2020,
+    "id": "catalonia-accure-therapeutics",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -5574,7 +5574,6 @@
     ]
   },
   {
-    "id": "catalonia-adacyte-therapeutics",
     "source": "catalonia",
     "name": "Adacyte Therapeutics",
     "description": "Adacyte Therapeutics is a pioneering company committed to the development and commercialization of unique and innovative therapeutic solutions for the treatment of complex diseases.",
@@ -5609,11 +5608,11 @@
       "country": "Spain"
     },
     "teamSize": 14,
+    "id": "catalonia-adacyte-therapeutics",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-admit",
     "source": "catalonia",
     "name": "ADmit",
     "description": "ADmit therapeutics is a company that has developed the MAP-AD Test, an IVD that provides a prognosis of progression from MCI to AD dementia. Our IVD is based on the analysis of blood mitochondrial methylcytosines using Next Generation Sequencing techniques and a machine learning approach, providing a prognosis which is not dependent on the b-amyloid or tau determination. The MAP-AD Test has obtained the CE IVDR mark, and the laboratory has the certifications CAP & CLIA.",
@@ -5635,7 +5634,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -5651,13 +5649,14 @@
       "country": "Spain"
     },
     "teamSize": 10,
+    "founded": 2017,
+    "id": "catalonia-admit",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-adn-institut",
     "source": "catalonia",
     "name": "ADN Institut",
     "description": "ADN Institut is a Sant Cugat del Vallès-based healthcare and genetic diagnostics center specializing in personalized genetic testing, clinical analysis, and genetic counseling. The company provides diagnostic solutions for hereditary diseases, reproductive health, hereditary cancer, cardiovascular conditions, nutritional genetics, and microbiome-related disorders. Its services include DNA relationship testing, prenatal and carrier screening, pharmacogenetic analysis, and comprehensive genetic risk assessments.",
@@ -5676,7 +5675,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -5692,11 +5690,12 @@
       "country": "Spain"
     },
     "teamSize": 20,
+    "founded": 2019,
+    "id": "catalonia-adn-institut",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-affirma-biotech",
     "source": "catalonia",
     "name": "Affirma Biotech",
     "description": "This company is developing new products to overcome the challenge of chronic and multidrug-resistant infections. Antimicrobial resistance (amr) has been defined by the world health organization as one of the ten major global threats to public health facing humanity.",
@@ -5716,7 +5715,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -5742,6 +5740,8 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2020,
+    "id": "catalonia-affirma-biotech",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -5759,7 +5759,6 @@
     ]
   },
   {
-    "id": "catalonia-ahead-therapeutics",
     "source": "catalonia",
     "name": "Ahead Therapeutics",
     "description": "Ahead Therapeutics is a biotech company that uses a proprietary technology to develop a treatment for different auto-immune disorders. Ahead Therapeutics has developed an innovative solution based on the use of liposomes containing autoantigens.",
@@ -5778,7 +5777,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -5804,6 +5802,8 @@
       ]
     },
     "teamSize": 13,
+    "founded": 2017,
+    "id": "catalonia-ahead-therapeutics",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -5821,7 +5821,6 @@
     ]
   },
   {
-    "id": "catalonia-albajuna-therapeutics",
     "source": "catalonia",
     "name": "Albajuna Therapeutics",
     "description": "The IrsiCaixa AIDS Research Institute is an international landmark and leading centre for research into the eradication of HIV/AIDS and related diseases. IrsiCaixa researchers also tackle other biomedical challenges, such as those associated with the microbiome and emerging infectious diseases.",
@@ -5841,7 +5840,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -5867,6 +5865,8 @@
       ]
     },
     "teamSize": 3,
+    "founded": 2016,
+    "id": "catalonia-albajuna-therapeutics",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -5884,7 +5884,6 @@
     ]
   },
   {
-    "id": "catalonia-algabrava",
     "source": "catalonia",
     "name": "Algabrava",
     "description": "Algabrava S.L. is a Catalonia-based biotechnology SME specializing in the cultivation, processing and biotech application of marine macroalgae, mainly Ulva ohnoi and other native species. We combine indoor (RAS) and offshore (IMTA) aquaculture with proprietary protocols for reproduction, clonal selection and biomass stabilization, producing high-quality raw materials for the nutraceutical, cosmetic, biomedical and sustainable food industries.",
@@ -5914,7 +5913,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -5930,6 +5928,8 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2019,
+    "id": "catalonia-algabrava",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5937,7 +5937,6 @@
     "contactEmail": "info@algabrava.com"
   },
   {
-    "id": "catalonia-algaemicalcarbon",
     "source": "catalonia",
     "name": "Algaemicalcarbon",
     "description": "Provides services to reduce industrial carbon footprints by transforming CO emissions into high-value biomass using microalgae biotechnology & AI.",
@@ -5967,7 +5966,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -5983,11 +5981,12 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2023,
+    "id": "catalonia-algaemicalcarbon",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-algaktiv",
     "source": "catalonia",
     "name": "Algaktiv",
     "description": "ALGAKTIV creates sustainable skincare ingredients derived from microalgae, transforming natural compounds into active cosmetic ingredients for responsible brands.",
@@ -6006,7 +6005,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -6022,11 +6020,12 @@
       "country": "Spain"
     },
     "teamSize": 15,
+    "founded": 2019,
+    "id": "catalonia-algaktiv",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-alganova-biotech",
     "source": "catalonia",
     "name": "AlgaNova Biotech",
     "description": "AlgaNova Biotech is a biotechnology startup developing innovative, sustainable solutions from microalgae. Through advanced biotechnological processes, we transform microalgal biomass into high-value products, primarily agricultural biostimulants that enhance crop growth and resilience to abiotic stress. We also explore applications in functional nutrition, promoting a local and circular bioeconomy.",
@@ -6050,7 +6049,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -6066,11 +6064,12 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2026,
+    "id": "catalonia-alganova-biotech",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-algemy",
     "source": "catalonia",
     "name": "Algemy",
     "description": "Develop license and integrate unique patented processes for optimal valorisation of microalgae. Ensure ingredients are aligned with market needs through intense customer development and partnering with early adopters. Objectively measure the environmental sustainability and the health promoting effects of the ingredients. SER a trusted supplier of natural sustainable and healthy ingredients from microalgae.",
@@ -6091,7 +6090,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -6107,11 +6105,12 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2021,
+    "id": "catalonia-algemy",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-allox",
     "source": "catalonia",
     "name": "Allox",
     "description": "A spin-off from the Centre for Genomic Regulation (CRG), Allostery Exploration Technologies leverages mutagenesis, high-throughput phenotyping, and biophysical modeling to identify allosteric switches in proteins, with the goal of advancing drug development and biotechnology.",
@@ -6178,6 +6177,7 @@
       ]
     },
     "teamSize": 16,
+    "id": "catalonia-allox",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -6222,7 +6222,6 @@
     ]
   },
   {
-    "id": "catalonia-alterna-therapeutics",
     "source": "catalonia",
     "name": "Alterna Therapeutics",
     "description": "Alterna Therapeutics is a biotechnology company developing precision RNA-based therapies for diseases associated with abnormal RNA splicing. Originating from research at the Centre for Genomic Regulation, the company uses splice-switching antisense oligonucleotides to redirect RNA processing, aiming to restore functional protein production or suppress harmful proteins without modifying DNA.",
@@ -6242,7 +6241,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -6258,11 +6256,12 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2026,
+    "id": "catalonia-alterna-therapeutics",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-amira-therapeutics",
     "source": "catalonia",
     "name": "Amira Therapeutics",
     "description": "Amira Therapeutics is a biotechnology company developing innovative therapies for rare and aggressive cancers, particularly soft tissue sarcomas and pediatric brain tumors. Its drug candidates act on molecular pathways involved in tumor growth and progression. The company focuses on advancing promising preclinical candidates toward clinical development to address significant unmet medical needs and expand treatment options for patients.",
@@ -6282,7 +6281,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -6298,13 +6296,14 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2021,
+    "id": "catalonia-amira-therapeutics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-anais-medical",
     "source": "catalonia",
     "name": "Anais medical",
     "description": "Anais medical is an innovative solution that offers a complete toolkit to train in all invasive procedures regarding vascular access care. The project's goal is to improve patient care and reduce the risk of complications by providing a set of highly realistic simulators, which allow different safe techniques to be perfected.",
@@ -6324,7 +6323,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -6349,6 +6347,8 @@
         }
       ]
     },
+    "founded": 2021,
+    "id": "catalonia-anais-medical",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -6368,7 +6368,6 @@
     ]
   },
   {
-    "id": "catalonia-aniling",
     "source": "catalonia",
     "name": "Aniling",
     "description": "Aniling revolutionizes precision medicine with GEUS, a cutting-edge technology enabling high-quality analysis of genomic and epigenomic biomarkers. Our CE-marked products are designed for clinical applications, refined in collaboration with European experts and industry leaders. We focus on validating GEUS in real-world diagnostics, targeting leukemia, colorectal cancer, and liquid biopsy applications.",
@@ -6392,7 +6391,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2014,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -6408,13 +6406,14 @@
       "country": "Spain"
     },
     "teamSize": 10,
+    "founded": 2014,
+    "id": "catalonia-aniling",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-aortyx",
     "source": "catalonia",
     "name": "Aortyx",
     "description": "Aortyx revolutionizes the field of aortic implants with its innovative family of biomimetic, bioresorbable endovascular patches that are deployed via a specialized aortic catheter. The patches are designed to promote natural repair of the aorta, adhering to the vessel wall and integrating with native tissue. By providing a safer and more effective alternative to traditional surgery, Aortyx changes the paradigm to save the lives of aortic diseases patients.",
@@ -6481,6 +6480,7 @@
       ]
     },
     "teamSize": 26,
+    "id": "catalonia-aortyx",
     "country": "Spain",
     "alsoIn": [
       "eic"
@@ -6542,7 +6542,6 @@
     ]
   },
   {
-    "id": "catalonia-aptadel-therapeutics",
     "source": "catalonia",
     "name": "Aptadel therapeutics",
     "description": "Aptadel therapeutics is a biotech company developing RNA-based therapies to treat cancer. Our platform is based on Aptamers as a therapueitc and specific delivery-tool of anti-tumoural agents.",
@@ -6563,7 +6562,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -6595,6 +6593,8 @@
       ]
     },
     "teamSize": 7,
+    "founded": 2020,
+    "id": "catalonia-aptadel-therapeutics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -6624,7 +6624,6 @@
     ]
   },
   {
-    "id": "catalonia-atg-therapeutics",
     "source": "catalonia",
     "name": "AtG Therapeutics",
     "description": "AtG Therapeutics is a pre-clinical stage drug development company specialised in the discovery of targets of tumor adaptation vulnerabilities and the development of therapeutics and biomarkers to treat advanced cancer.",
@@ -6646,7 +6645,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -6674,6 +6672,8 @@
       ]
     },
     "teamSize": 9,
+    "founded": 2022,
+    "id": "catalonia-atg-therapeutics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -6695,7 +6695,6 @@
     ]
   },
   {
-    "id": "catalonia-avatar-cognition",
     "source": "catalonia",
     "name": "Avatar Cognition",
     "description": "Avatar Cognition (Trobant.AI) is a Barcelona-based frontier AI company that has developed and patented Synthetic Cognition, a new bio-inspired paradigm for machine intelligence. Unlike black-box models, it learns from minimal data, reasons at scale and explains every prediction. We apply it to translational medicine, helping pharma, biotech and hospitals discover biomarkers and predict which patients will respond to a treatment, with state-of-the-art, fully explainable results.",
@@ -6722,7 +6721,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -6748,6 +6746,8 @@
       ]
     },
     "teamSize": 9,
+    "founded": 2018,
+    "id": "catalonia-avatar-cognition",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -6767,7 +6767,6 @@
     ]
   },
   {
-    "id": "catalonia-b-zeos",
     "source": "catalonia",
     "name": "B'zeos",
     "description": "B'ZEOS is a biotechnology company that focuses on material formulation and compounding to develop novel seaweed-based packaging, to serve as a sustainable alternative to conventional fossil-based plastics.",
@@ -6791,7 +6790,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -6807,6 +6805,8 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2021,
+    "id": "catalonia-b-zeos",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -6825,7 +6825,6 @@
     ]
   },
   {
-    "id": "catalonia-bavel",
     "source": "catalonia",
     "name": "Bavel",
     "description": "The infrastructure layer for global health data economy Secure, interoperable, and AI insight-ready. Transforming health data into Real-World Evidence We operate a Real World Evidence and healthcare data exchange platform that runs fully inside hospital firewalls. We harmonize and de-identify clinical data for governed research, enable faster insights, and support generative AI on multimodal datasets. Researchers and pharma work inside private Virtual Research Rooms.",
@@ -6865,6 +6864,7 @@
       "country": "Spain"
     },
     "teamSize": 10,
+    "id": "catalonia-bavel",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -6872,7 +6872,6 @@
     "contactEmail": "info@bavel.health"
   },
   {
-    "id": "catalonia-bechained",
     "source": "catalonia",
     "name": "BeChained",
     "description": "BeChained AI reduces operational costs in manufacturing, by building Physics-Informed Digital Twins (with LLM+RAG) to rapidly digitize complex industrial assets (through ingesting schematics and telemetry). Powered by Reinforcement Learning, our platform executes real-time, closed-loop process optimization across heavy manufacturing & bio/chemical production?cutting energy use, scrap & downtime while boosting yield & OEE without risking operational safety.",
@@ -6911,7 +6910,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -6927,6 +6925,8 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2020,
+    "id": "catalonia-bechained",
     "country": "Spain",
     "alsoIn": [
       "techstars"
@@ -6938,7 +6938,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-becrit",
     "source": "catalonia",
     "name": "Becrit",
     "description": "The insect is a super-protein food that will help save the world. Under this motivation becrit was born, with the objective of introducing a new super-protein food and beneficial against the climate change in the western culture.",
@@ -6958,7 +6957,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -6973,13 +6971,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2019,
+    "id": "catalonia-becrit",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-bioduct-s-l",
     "source": "catalonia",
     "name": "Bioduct",
     "description": "Manufacture of ventilation and air conditioning ducts; fungicidal, biocidal and bactericidal treatment based on biocidal paint with nanoparticles and UV-C lights.",
@@ -6999,7 +6998,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7015,12 +7013,13 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2020,
+    "id": "catalonia-bioduct-s-l",
     "country": "Spain",
     "alsoIn": [],
     "nameOriginal": "Bioduct S.L."
   },
   {
-    "id": "catalonia-bioeclosion",
     "source": "catalonia",
     "name": "BioEclosion",
     "description": "BioEclosion develops rapid, portable in vitro diagnostic solutions for use at the point of need. Its Eclosense platform combines an electronic reader with single-use cartridges to detect biomarkers in human, veterinary and environmental health. Applications include maternal and neonatal infections, infectious diseases, Alzheimer?s disease, animal health and water monitoring.",
@@ -7047,7 +7046,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7073,6 +7071,8 @@
       ]
     },
     "teamSize": 7,
+    "founded": 2016,
+    "id": "catalonia-bioeclosion",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7092,7 +7092,6 @@
     ]
   },
   {
-    "id": "catalonia-biofreshtec",
     "source": "catalonia",
     "name": "Biofreshtec.",
     "description": "Company that developed and patented a new technology allowing the freezing, cooling or heating of any space to the desired jit temperature-controlled environment with only a small initial charge, and allowing several days of autonomy.",
@@ -7112,7 +7111,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7128,6 +7126,8 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2017,
+    "id": "catalonia-biofreshtec",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7135,7 +7135,6 @@
     "contactEmail": "info@biofresh.tech"
   },
   {
-    "id": "catalonia-biointaxis",
     "source": "catalonia",
     "name": "Biointaxis",
     "description": "Biointaxis SL, a biotechnology company created in 2018, focuses its activity on scientific and technical research that leads to the discovery and development of therapeutic products treatments and new genomic technologies for rare neurological diseases. The company is a spin-off of the Germans Trias I Pujol Research Institute (IGTP) and the pharmaceutical company Gentec S.A. in Badalona (Barcelona). The company currently develops a gene therapy treatment for Friedreich's Ataxia.",
@@ -7156,7 +7155,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7191,6 +7189,8 @@
       ]
     },
     "teamSize": 8,
+    "founded": 2018,
+    "id": "catalonia-biointaxis",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7234,7 +7234,6 @@
     ]
   },
   {
-    "id": "catalonia-biom",
     "source": "catalonia",
     "name": "Biom",
     "description": "BIOM (BioInspired Materials) is a biotechnology company developing innovative biological technologies that transform scientific knowledge into solutions for a more sustainable, productive and resilient agriculture. Through its biotechnology platform, BIOM focuses on two strategic areas: 1) the development of biological solutions for the control of plant diseases and 2) technologies that improve the performance, stability and efficiency of microbial products used in agriculture.",
@@ -7255,7 +7254,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7290,13 +7288,14 @@
       ]
     },
     "teamSize": 5,
+    "founded": 2019,
+    "id": "catalonia-biom",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-biophenolics",
     "source": "catalonia",
     "name": "Biophenolics",
     "description": "Biophenolics enters the agro-food-biotechnological category. Its activity consists in the development of innovative nutraceutical products with a scientific basis using different food ingredients and incorporating especially polyphenols but also vitamins minerals and other plant extracts for the improvement of the health and well-being.",
@@ -7318,7 +7317,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7334,13 +7332,14 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2021,
+    "id": "catalonia-biophenolics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-biopolimeros-naturales",
     "source": "catalonia",
     "name": "Biopolimeros Naturales",
     "description": "Manufacture of biopolymers of plant/mineral origin for different industries (manufacturing of paints, bioadhesives for cardboard and the agricultural sector and textile sector).",
@@ -7364,7 +7363,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7381,13 +7379,14 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2019,
+    "id": "catalonia-biopolimeros-naturales",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-biotech-tricopharming",
     "source": "catalonia",
     "name": "Biotech Tricopharming",
     "description": "We use plant trichomes as natural biofactories to increase the therapeutic potential of medicinal plants",
@@ -7407,7 +7406,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7423,13 +7421,14 @@
       "country": "Spain"
     },
     "teamSize": 11,
+    "founded": 2018,
+    "id": "catalonia-biotech-tricopharming",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-blauver",
     "source": "catalonia",
     "name": "Blauver",
     "description": "Blauver Foods is a company dedicated to spirulina production an elaborated products from it",
@@ -7452,7 +7451,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7468,6 +7466,8 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2022,
+    "id": "catalonia-blauver",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7475,7 +7475,6 @@
     "contactEmail": "info@blauver.com"
   },
   {
-    "id": "catalonia-blb",
     "source": "catalonia",
     "name": "BLB",
     "description": "Blb is a contract research organization that aims to contribute with pharmaceutical partners to ultimately accelerate the development of new treatments for patients with liver disease.",
@@ -7494,7 +7493,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7510,13 +7508,14 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2017,
+    "id": "catalonia-blb",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-blueberry-dx",
     "source": "catalonia",
     "name": "Blueberry Dx",
     "description": "Blueberry Dx offers a disruptive portfolio of minimally invasive diagnostic tests for the prevention, early detection and diagnostic confirmation of cancer. All tests are based on routine blood and urine analyses and powered by proprietary machine learning algorithms, enabling results with unprecedented accuracy ratios. Solutions are backed by peer-reviewed publications in leading journals as JCO, Annals of Oncology and JTO, and presented at top-tier conferences as ASCO, WCLC and ESMO.",
@@ -7542,7 +7541,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7558,11 +7556,12 @@
       "country": "Spain"
     },
     "teamSize": 13,
+    "founded": 2019,
+    "id": "catalonia-blueberry-dx",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-bluegreen-vision-s-l",
     "source": "catalonia",
     "name": "Bluegreen Vision",
     "description": "BlueGreen Vision develops environmental biotechnology and digital solutions to regenerate marine ecosystems in port environments. Through BlueGreen Regeneration, we restore sediment quality, biodiversity and ecosystem health. BlueGreen Data provides real-time environmental monitoring and data intelligence. Together, these solutions help ports and maritime operators improve water quality, reduce pollution, demonstrate measurable impact and meet ESG requirements.",
@@ -7591,7 +7590,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7607,12 +7605,13 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2024,
+    "id": "catalonia-bluegreen-vision-s-l",
     "country": "Spain",
     "alsoIn": [],
     "nameOriginal": "Bluegreen Vision S.L."
   },
   {
-    "id": "catalonia-blueoceanutrition",
     "source": "catalonia",
     "name": "Blueoceanutrition",
     "description": "Specializes in solutions for Nutrition, Health, and Sustainable Lifestyle.",
@@ -7631,7 +7630,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7646,6 +7644,8 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2019,
+    "id": "catalonia-blueoceanutrition",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -7653,7 +7653,6 @@
     "websiteMovedTo": "amar81.com"
   },
   {
-    "id": "catalonia-brainfocus-labs",
     "source": "catalonia",
     "name": "Brainfocus Labs",
     "description": "BrainFocus iEEG is a cloud-based software that improves the diagnostic process with a variety of quantitative and visualisation tools, highlighting seizure patterns that remain invisible to the human eye.",
@@ -7675,7 +7674,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7691,6 +7689,8 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2023,
+    "id": "catalonia-brainfocus-labs",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7698,7 +7698,6 @@
     "contactEmail": "info@brainfocus.tech"
   },
   {
-    "id": "catalonia-brainomega",
     "source": "catalonia",
     "name": "BrainOmega",
     "description": "BrainOmega operates a generative AI-native drug discovery platform for oncology, helping pharma, biotech and research teams test more cancer biology in less time and generate defensible predictions for drug and vaccine discovery. The platform combines cancer-tuned AI models, candidate scoring, confidence outputs and audit-ready decision traceability to accelerate early-stage therapeutic discovery.",
@@ -7720,7 +7719,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7736,6 +7734,8 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2026,
+    "id": "catalonia-brainomega",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7743,7 +7743,6 @@
     "contactEmail": "contact@brainomega.ai"
   },
   {
-    "id": "catalonia-bsure-medical",
     "source": "catalonia",
     "name": "Bsure Medical",
     "description": "Research, development and commercialization of genetic tests to determine a genetic predisposition for serious late onset immune mediated adverse reactions to treatments with foreign body implants. A first DNA test to predict complications with dermal fillers was launched in europe. A second DNA test was launched in Spain in the third quarter of 2025, to predicts ASIA symptoms, serious adverse immune reactions to breast implant. Beginning of 2026 it is planned to validate for Dental implants.",
@@ -7765,7 +7764,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7780,6 +7778,8 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2021,
+    "id": "catalonia-bsure-medical",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7787,7 +7787,6 @@
     "contactEmail": "info@bsuremedical.com"
   },
   {
-    "id": "catalonia-bytc-byotic",
     "source": "catalonia",
     "name": "Bytc Byotic",
     "description": "BYTC BYOTIC is the platform to transform your R&D into a real product. We connect our clients with key actors to revalue products in the market, catalyzing projects innovators in the field of health and biotechnology.",
@@ -7809,7 +7808,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7825,11 +7823,12 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2020,
+    "id": "catalonia-bytc-byotic",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-canamedics-labs",
     "source": "catalonia",
     "name": "Canamedics Labs",
     "description": "Canamedics Labs' goal is to develop and provide pharmaceutical grade cannabis solutions for the treatment of patients with chronic pain and other ailments.",
@@ -7849,7 +7848,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7865,13 +7863,14 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2019,
+    "id": "catalonia-canamedics-labs",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-cannabity",
     "source": "catalonia",
     "name": "Cannabity",
     "description": "Cannabity is dedicated to the manufacture and sale of oils and other CBD products.",
@@ -7891,7 +7890,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7906,11 +7904,12 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2018,
+    "id": "catalonia-cannabity",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-cebiotex",
     "source": "catalonia",
     "name": "Cebiotex",
     "description": "Cebiotex is an innovative clinical stage biotechnology start-up with the current mission to provide solutions to patients with cancer, both adult and paediatric through its CEBIOTEX Technological Platform patented at international level. First drug, CEB-01, in Ph1/2, is the first pharmaceutical product for Soft Tissue Sarcomas (STS) local control after tumour removal that covers an unmet oncological need by helping surgeons to obtain optimal results in their surgical interventions.",
@@ -7930,7 +7929,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2015,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7971,6 +7969,8 @@
       ]
     },
     "teamSize": 5,
+    "founded": 2015,
+    "id": "catalonia-cebiotex",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -8008,7 +8008,6 @@
     ]
   },
   {
-    "id": "catalonia-cellflow",
     "source": "catalonia",
     "name": "CellFlow",
     "description": "CellFlow is a medtech startup based at the University of Barcelona?s StartUB! incubator. We develop single-use microfluidic devices that use gravity to separate whole blood into plasma and other fractions without centrifugation, pumps or electronics. Our technology is designed for blood sample preparation in regenerative medicine and point-of-care diagnostics.",
@@ -8029,7 +8028,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8045,13 +8043,14 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2023,
+    "id": "catalonia-cellflow",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-chromessence",
     "source": "catalonia",
     "name": "Chromessence",
     "description": "Chromessence is a testing and R+D lab for the essential oil and aromatics industry. Highly involved in the development of new technologies for authentication, chemical characterization and standardization. We support your fragrances, oils and natural product oils development, transferring our know-how and using the state-of-the-art in chromatography and chemical analysis.",
@@ -8070,7 +8069,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8086,13 +8084,14 @@
       "country": "Spain"
     },
     "teamSize": 9,
+    "founded": 2019,
+    "id": "catalonia-chromessence",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-colorsensing",
     "source": "catalonia",
     "name": "Colorsensing",
     "description": "The first affordable smart label for non-invasive food quality control with on-demand digital scanning, enhancing safety, traceability, and waste reduction across the supply chain. We help packaged food manufacturers cut down food waste and increase their profitability thanks to a digital multiparametric and cost-effective smart label that recovers information about food quality and safety anytime and anywhere just by taking a picture.",
@@ -8117,7 +8116,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8133,11 +8131,12 @@
       "country": "Spain"
     },
     "teamSize": 7,
+    "founded": 2018,
+    "id": "catalonia-colorsensing",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-connecta-therapeutics",
     "source": "catalonia",
     "name": "CONNECTA therapeutics",
     "description": "CONNECTA therapeutics is a clinical stage biotechnology company committed to developing new therapies for CNS disorders without current treatment options. Our leading program CTH120 is a first-in-class NCE for the treatment of neuroplasticity-mediated disorders where social behaviour and cognition are particularly affected. The first indication for CTH120 is Fragile x syndrome, the most common inherited cause of intellectual disability and a major unmet need.",
@@ -8157,7 +8156,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8208,6 +8206,8 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2019,
+    "id": "catalonia-connecta-therapeutics",
     "country": "Spain",
     "alsoIn": [
       "eic"
@@ -8282,7 +8282,6 @@
     ]
   },
   {
-    "id": "catalonia-connecthink",
     "source": "catalonia",
     "name": "Connecthink",
     "description": "Connecthink develops GenInContext (GIC), an enterprise AI platform that transforms fragmented data and documents into governed knowledge through cognitive digital twins, knowledge graphs and GraphRAG. GIC enables organisations to build reliable, explainable and traceable AI assistants and agents, with multi-LLM support and integration with existing systems. Its applications span public administration, healthcare, industry and other knowledge-intensive sectors.",
@@ -8327,7 +8326,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8344,11 +8342,12 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2016,
+    "id": "catalonia-connecthink",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-cosymbio-labs",
     "source": "catalonia",
     "name": "Cosymbio Labs",
     "description": "Cosymbio provides collaborative laboratory spaces and specialised equipment for life science companies. By offering fully managed labs, it eliminates the need for clients to invest in and run their own facilities. Flexible configurations allow the space to adapt to growing requirements, accelerating research and innovation.",
@@ -8383,7 +8382,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8399,13 +8397,14 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2023,
+    "id": "catalonia-cosymbio-labs",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-d-sight",
     "source": "catalonia",
     "name": "D-Sight",
     "description": "D-Sight is a clinical-stage spin-off company from Vall d'Hebron Hospital (Barcelona, Spain) developing the first topical neuroprotective treatment for early-stage diabetic retinopathy (DR), an area with no approved therapeutic options today. Our pipeline also includes an expansion program in glaucoma, offering a platform approach to neurodegenerative eye diseases with high unmet medical needs and growing global incidence.",
@@ -8424,7 +8423,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8458,6 +8456,8 @@
       ]
     },
     "teamSize": 5,
+    "founded": 2023,
+    "id": "catalonia-d-sight",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -8486,7 +8486,6 @@
     ]
   },
   {
-    "id": "catalonia-dekapenta",
     "source": "catalonia",
     "name": "Dekapenta",
     "description": "Dekapenta is a CRO offering analytical services to the pharmaceutical industry, focusing on precision and efficiency to support drug development.",
@@ -8505,7 +8504,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8521,13 +8519,14 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2022,
+    "id": "catalonia-dekapenta",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-delbios-pharmaceuticals",
     "source": "catalonia",
     "name": "Delbios Pharmaceuticals",
     "description": "Delbios Pharmaceuticals advances nanomedicine-based pharmaceutical assets from advanced preclinical development into clinical stages. The company focuses on translating academic nanotechnology research into therapeutic products, acquiring and developing patent-licensed nanomedicines and preparing them for subsequent out-licensing to pharmaceutical companies.",
@@ -8546,7 +8545,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8562,13 +8560,14 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2024,
+    "id": "catalonia-delbios-pharmaceuticals",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-devshealth",
     "source": "catalonia",
     "name": "Devshealth",
     "description": "Leverages a deep-tech platform to develop early-stage treatments for infectious diseases, with a focus on licensing molecules during preclinical stages.",
@@ -8590,7 +8589,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8606,11 +8604,12 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2021,
+    "id": "catalonia-devshealth",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-disrupttherapeutics",
     "source": "catalonia",
     "name": "Disrupttherapeutics",
     "description": "Disrupt Therapeutics is a biotechnology company focused on the development of innovative treatments for cannabis use disorder and for reducing the cognitive side effects associated with cannabinoid consumption. The company develops oral drug candidates designed to selectively modulate specific receptor interactions in the central nervous system linked to addiction and memory impairment. By targeting these molecular mechanisms, its therapies aim to reduce addictive behaviour while preserving cognitive function, and to enable safer therapeutic use of cannabinoids in areas such as chronic pain.",
@@ -8630,7 +8629,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8645,6 +8643,8 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2023,
+    "id": "catalonia-disrupttherapeutics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8652,7 +8652,6 @@
     "contactEmail": "info@disrupttherapeutics.com"
   },
   {
-    "id": "catalonia-dryox-health",
     "source": "catalonia",
     "name": "Dryox Health",
     "description": "Skin disorders should not affect people's daily life. We provide ultimate solutions for skin disorders to millions of people that suffer from dermatological diseases that greatly impair their daily life.",
@@ -8672,7 +8671,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8688,6 +8686,8 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2018,
+    "id": "catalonia-dryox-health",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8695,7 +8695,6 @@
     "contactEmail": "info@dryoxhealth.com"
   },
   {
-    "id": "catalonia-elem",
     "source": "catalonia",
     "name": "Elem",
     "description": "ELEM is a biomedical simulation technology company that creates virtual humans and virtual trials technology for the therapeutics industry. Harnessing patient modeling and supercomputer power to generate unparalleled new medical evidence from unbiased virtual humans trials to de-risk innovation, reducing animal testing, eliminating the biases of human testing, optimising real clinical trials and taking pioneering steps towards precision and personalised medicine.",
@@ -8719,7 +8718,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8745,6 +8743,8 @@
       ]
     },
     "teamSize": 25,
+    "founded": 2018,
+    "id": "catalonia-elem",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8764,7 +8764,6 @@
     ]
   },
   {
-    "id": "catalonia-endolipid",
     "source": "catalonia",
     "name": "Endolipid",
     "description": "Company dedicated to innovation in Transforming reserch in medicine, developing a drug to reduce ectopic fat accumulation. Endolipid is developing products to treat MASLD/MASH",
@@ -8787,7 +8786,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8813,6 +8811,8 @@
       ]
     },
     "teamSize": 4,
+    "founded": 2021,
+    "id": "catalonia-endolipid",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8832,7 +8832,6 @@
     ]
   },
   {
-    "id": "catalonia-eoxsense",
     "source": "catalonia",
     "name": "EoxSense",
     "description": "EoxSense: Peak Performance Through Your Sweat Self-powered biosensors. Real-time sweat analysis. AI-driven insights on lactate, glucose, and biomarkers. Non-invasive. Cloud-connected. For athletes and optimizers who demand clarity on their performance. The future of biohacking starts with what your body already tells you.",
@@ -8883,6 +8882,7 @@
       ]
     },
     "teamSize": 2,
+    "id": "catalonia-eoxsense",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8902,7 +8902,6 @@
     ]
   },
   {
-    "id": "catalonia-esencia-foods",
     "source": "catalonia",
     "name": "Esencia Foods",
     "description": "Esencia Foods builds a mycelium solid state fermentation platform to create the food of the future: unique #texture by producing a 3-dimensional biomass naturality with 2 ingredients only and price leadership",
@@ -8927,7 +8926,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8954,6 +8952,8 @@
       ]
     },
     "teamSize": 5,
+    "founded": 2023,
+    "id": "catalonia-esencia-foods",
     "country": "Spain",
     "alsoIn": [
       "plugandplay"
@@ -8978,7 +8978,6 @@
     ]
   },
   {
-    "id": "catalonia-fawe",
     "source": "catalonia",
     "name": "Fawe",
     "description": "FAWE is a Barcelona-based skincare and beauty brand developing science-backed dermocosmetic products that combine natural ingredients, neurocosmetic innovation, and emotional well-being. The company specializes in functional facial skincare formulations designed to support skin comfort, hydration, balance, and natural radiance while promoting a holistic approach to everyday self-care. Its product portfolio includes facial treatments and sun protection solutions formulated with nature-derived active ingredients, antioxidants, and microbiome-friendly components.",
@@ -8999,7 +8998,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9015,13 +9013,14 @@
       "country": "Spain"
     },
     "teamSize": 10,
+    "founded": 2025,
+    "id": "catalonia-fawe",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-fecundis",
     "source": "catalonia",
     "name": "Fecundis",
     "description": "A biotech company developing faster, cheaper and more successful fertility treatments.",
@@ -9042,7 +9041,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9069,6 +9067,8 @@
         }
       ]
     },
+    "founded": 2022,
+    "id": "catalonia-fecundis",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9088,7 +9088,6 @@
     ]
   },
   {
-    "id": "catalonia-fertile-chip",
     "source": "catalonia",
     "name": "Fertile Chip",
     "description": "Fertil Iberica is developing several new products and services for human reproductive treatments",
@@ -9107,7 +9106,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9123,6 +9121,8 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2017,
+    "id": "catalonia-fertile-chip",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9130,7 +9130,6 @@
     "contactEmail": "info@fertiliberica.es"
   },
   {
-    "id": "catalonia-fingerclik",
     "source": "catalonia",
     "name": "Fingerclik",
     "description": "Fingerclik SL is a pioneering company in cosmetic innovation, developing La Perla Cosmética, an advanced encapsulation system for skincare. Its single-dose, biodegradable, zero-waste capsules are designed to provide precise application while enhancing the user's sensory experience. The technology, based on inverse spherification, allows customization of sizes and formulations, ensuring sustainability and high quality. Fingerclik focuses on innovative solutions aligned with the ODS.",
@@ -9151,7 +9150,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9168,13 +9166,14 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2017,
+    "id": "catalonia-fingerclik",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-flavii",
     "source": "catalonia",
     "name": "Flavii",
     "description": "Flavii Therapeutics is a University of Barcelona spin-off founded in 2025, developing epigenetic therapies for central nervous system disorders. Its lead asset, FLAV-27, is a first-in-class, selective G9a inhibitor with promising preclinical results in Alzheimer?s, Huntington?s and neurodevelopmental disorders. Flavii aims to advance FLAV-27 towards first-in-human studies and establish licensing and co-development partnerships with the pharmaceutical industry.",
@@ -9193,7 +9192,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9210,13 +9208,14 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2025,
+    "id": "catalonia-flavii",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-flomics",
     "source": "catalonia",
     "name": "Flomics",
     "description": "Flomics is developing a multi-purpose liquid biopsy, dynamic and capable of detecting multiple complex diseases, such as cancer, even before the first symptoms appear. Our blood-test combines optimized plasma cell-free RNA (cfRNA) profiling, based on Next-generation sequencing (NGS), with state-of-the-art machine learning data analysis implemented in the cloud to detect warning signs in an accurate, fast and minimally invasive way, before it?s too late. Everything out of a standard blood sample.",
@@ -9239,7 +9238,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9282,6 +9280,8 @@
       ]
     },
     "teamSize": 21,
+    "founded": 2018,
+    "id": "catalonia-flomics",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -9322,7 +9322,6 @@
     ]
   },
   {
-    "id": "catalonia-freeox-biotech",
     "source": "catalonia",
     "name": "Freeox biotech",
     "description": "Freeox biotech is an innovative company focused on developing medicines addressed to reduce the effects of the oxidative stress in the organism and especially those related to the neurological and cardiovascular system such as stroke.",
@@ -9341,7 +9340,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9367,6 +9365,8 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2017,
+    "id": "catalonia-freeox-biotech",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9386,7 +9386,6 @@
     ]
   },
   {
-    "id": "catalonia-gat-biosciences",
     "source": "catalonia",
     "name": "Gat Biosciences",
     "description": "Gat Biosciences is a Biotech developing the next generation of ORAL, affordable and sustainable biopharmaceuticals employing microalgae as green and cost-efficient biofactories. First product line: a new class of antibodies of enhanced stability in the harsh intestinal space opening new therapeutic alternatives for chronic intestinal inflammatory and infectious diseases. We are converting traditional injected biological blockbuster into oral pills: much more convenient and safe therapies.",
@@ -9411,7 +9410,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9427,11 +9425,12 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2019,
+    "id": "catalonia-gat-biosciences",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-gate2brain",
     "source": "catalonia",
     "name": "Gate2Brain",
     "description": "Gate2Brain develops a peptide-based drug delivery platform that enables the non-invasive transport of therapeutics across the blood-brain barrier. Its first product, G2B-002, is a novel therapy for pediatric brain tumors with intact BBB, such as DIPG and pGBM. The company also partners with pharma to apply its technology to other CNS diseases.",
@@ -9450,7 +9449,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9490,6 +9488,8 @@
       ]
     },
     "teamSize": 12,
+    "founded": 2020,
+    "id": "catalonia-gate2brain",
     "country": "Spain",
     "alsoIn": [
       "eic"
@@ -9550,7 +9550,6 @@
     ]
   },
   {
-    "id": "catalonia-gemma-s-dream-barcelona",
     "source": "catalonia",
     "name": "Gems Beauty Lab",
     "description": "Gems Beauty Lab, created by beauty veteran Gemma Prudencio, reimagines skincare through science, personalization and holistic wellness. The brand formulates high-tech serums and boosters with potent active ingredients and offers bespoke treatments that combine emotional well-being and sustainable self-care.",
@@ -9574,7 +9573,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9590,6 +9588,8 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2016,
+    "id": "catalonia-gemma-s-dream-barcelona",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9597,7 +9597,6 @@
     "nameOriginal": "Gemma's Dream Barcelona"
   },
   {
-    "id": "catalonia-goo-apps",
     "source": "catalonia",
     "name": "GOO Apps",
     "description": "GooApps specializes in designing and developing innovative, user-centered mobile applications for healthcare, wellness, and sports. With over 15 years of experience in mHealth, we integrate Artificial Intelligence (AI), Machine Learning (ML), and AR/VR to create transformative apps. Our expertise includes certified medical software, data security, UX/UI design, and regulatory compliance, helping clients drive digital transformation and enhance user engagement.",
@@ -9653,13 +9652,13 @@
       "country": "Spain"
     },
     "teamSize": 13,
+    "id": "catalonia-goo-apps",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-grillco",
     "source": "catalonia",
     "name": "Grillco",
     "description": "VPM INSETS, S.L. is an innovative food company focused on sustainability. We offer a revolutionary solution to the challenges of unsustainable food systems by producing and commercializing crickets as a protein source. Our products are natural, and environmentally friendly, providing a healthy and sustainable alternative. We are committed to creating high-quality, sustainable foods that help shape a better future for our planet.",
@@ -9683,7 +9682,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9699,13 +9697,14 @@
       "country": "Spain"
     },
     "teamSize": 14,
+    "founded": 2023,
+    "id": "catalonia-grillco",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-gyala-therapeutics",
     "source": "catalonia",
     "name": "Gyala Therapeutics",
     "description": "Gyala Therapeutics is a clinical-stage company developing a CAR T cell product against CD84, a novel target overexpressed in several hematological malignancies. We are currently testing our lead asset GYA01 in a Phase I/II clinical trial in AML and T-ALL patients.",
@@ -9724,7 +9723,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9760,6 +9758,8 @@
       ]
     },
     "teamSize": 7,
+    "founded": 2020,
+    "id": "catalonia-gyala-therapeutics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9792,7 +9792,6 @@
     ]
   },
   {
-    "id": "catalonia-hemostatics",
     "source": "catalonia",
     "name": "Hemostatics",
     "description": "A cima spinoff company dedicated to research on the reduction of disabling and life-threatening bleeding conditions. Its proprietary technology aims to address unmet medical needs by using an innovative mechanism of action to inhibit fibrinolysis.",
@@ -9811,7 +9810,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9827,13 +9825,14 @@
       "country": "Spain"
     },
     "teamSize": 11,
+    "founded": 2020,
+    "id": "catalonia-hemostatics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-heura-foods",
     "source": "catalonia",
     "name": "Heura Foods",
     "description": "Throughout innovative plant-based protein products we deliver options with the same experience of meat but with the benefits of vegetables. We are seducing traditional meat consumers to choose a more sustainable and healthy option without having to renounce to an appealing organoleptic experience. our product, named heura, is a creation that represents a new generation of plant-based protein products by using innovative techniques based on moisturized extrusion process to achieve meaty textures.",
@@ -9854,7 +9853,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9941,6 +9939,8 @@
       ]
     },
     "teamSize": 97,
+    "founded": 2017,
+    "id": "catalonia-heura-foods",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10038,7 +10038,6 @@
     ]
   },
   {
-    "id": "catalonia-huella-cafe",
     "source": "catalonia",
     "name": "Huella Café",
     "description": "Huella Café sources and commercializes specialty coffee microlots for European roasters while building Seed2Cup, an agrigenomic intelligence platform for varietal verification, genetic traceability and future sensory prediction in green coffee. The company combines origin-based coffee sourcing, EU logistics and science-backed traceability to improve trust, differentiation and market access across the specialty coffee value chain",
@@ -10062,7 +10061,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10078,13 +10076,14 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2025,
+    "id": "catalonia-huella-cafe",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-iberinsect",
     "source": "catalonia",
     "name": "Iberinsect",
     "description": "We are a biotechnology company focus to the production and research of products derived from Tenebrio Molitor. We want to respond to the future challenges that will arise in the agriculture and livestock sector, as well as in the petfood sector. With our own technology and a highly qualified team, our mission focuses on making accessible a healthy, nutritional and sustainable food alternative, preserving natural resources and reducing our environmental print.",
@@ -10111,7 +10110,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10127,6 +10125,8 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2020,
+    "id": "catalonia-iberinsect",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10134,7 +10134,6 @@
     "contactEmail": "info@iberinsect.com"
   },
   {
-    "id": "catalonia-idp-pharma-idp-pharma-com",
     "source": "catalonia",
     "name": "IDP Pharma",
     "description": "IDP Pharma is a clinical stage company that develops first-in-class medicines (new chemical entities) directed to a novel class of therapeutic targets, intrinsically disordered proteins (IDPs). We are currently focused on exploiting new mechanisms of action to treat cancer diseases.",
@@ -10153,7 +10152,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2015,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10184,6 +10182,8 @@
       ]
     },
     "teamSize": 4,
+    "founded": 2015,
+    "id": "catalonia-idp-pharma-idp-pharma-com",
     "country": "Spain",
     "alsoIn": [],
     "sameAs": [
@@ -10213,7 +10213,6 @@
     ]
   },
   {
-    "id": "catalonia-idp-pharma-idp-pharma-com-2",
     "source": "catalonia",
     "name": "IDP-Pharma",
     "description": "IDP Pharma develops first-in-class medicines that directly target a novel class of therapeutic targets known as intrinsically disordered proteins. The companys proprietary platform enables the design of small molecules capable of inhibiting or degrading these proteins, which were historically considered undruggable.",
@@ -10263,6 +10262,7 @@
         }
       ]
     },
+    "id": "catalonia-idp-pharma-idp-pharma-com-2",
     "country": "Spain",
     "alsoIn": [],
     "sameAs": [
@@ -10292,7 +10292,6 @@
     ]
   },
   {
-    "id": "catalonia-ilerlab-biotech",
     "source": "catalonia",
     "name": "Ilerlab Biotech",
     "description": "iLerlab is a materials science startup developing high-performance, compostable cellulose-based films for sustainable food packaging and advanced applications. Its technology combines green chemistry, electrochemistry, and materials engineering to create flexible packaging materials with tailored barrier properties against moisture, grease, and oxygen. The company also provides sustainable materials consulting, experimental validation, prototyping, and industrial co-development services.",
@@ -10317,7 +10316,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10334,6 +10332,8 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2026,
+    "id": "catalonia-ilerlab-biotech",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10341,7 +10341,6 @@
     "contactEmail": "info@ilerlab.com"
   },
   {
-    "id": "catalonia-imidomics",
     "source": "catalonia",
     "name": "Imidomics",
     "description": "Discovering and developing the next generation of medicines for immune-mediated inflammatory diseases (IMIDs).",
@@ -10390,6 +10389,7 @@
         }
       ]
     },
+    "id": "catalonia-imidomics",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -10410,7 +10410,6 @@
     ]
   },
   {
-    "id": "catalonia-innervapharma",
     "source": "catalonia",
     "name": "Innervapharma",
     "description": "Innerva Pharma develops innovative therapies to treat ocular pain using non-invasive methods that improve comfort for individuals with eye surface disorders.",
@@ -10429,7 +10428,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10454,6 +10452,8 @@
         }
       ]
     },
+    "founded": 2021,
+    "id": "catalonia-innervapharma",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10473,7 +10473,6 @@
     ]
   },
   {
-    "id": "catalonia-kintsugi",
     "source": "catalonia",
     "name": "Kintsugi",
     "description": "It is a barcelona based preclinical-stage biopharmaceutical company focused on the development of innovative therapies targeting er stress for the treatment of nash and other pathologies.",
@@ -10492,7 +10491,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10533,6 +10531,8 @@
       ]
     },
     "teamSize": 6,
+    "founded": 2020,
+    "id": "catalonia-kintsugi",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10562,7 +10562,6 @@
     ]
   },
   {
-    "id": "catalonia-koa-biotech",
     "source": "catalonia",
     "name": "KOA Biotech",
     "description": "We are developing a disease monitoring tool for fish farmers across the globe, powered by an on-site hardware and AI tools to improve disease prediction & anticipation. The product consists of: - Autonomous hardware for sample automation - Core biosensing technology to monitor the presence of pathogenic microorganisms in fish tanks - App to keep track of disease outbreaks Early pathogen detection represents a great advantage towards preventing an outbreak.",
@@ -10590,7 +10589,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10618,6 +10616,8 @@
       ]
     },
     "teamSize": 11,
+    "founded": 2021,
+    "id": "catalonia-koa-biotech",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10637,7 +10637,6 @@
     ]
   },
   {
-    "id": "catalonia-kvasar",
     "source": "catalonia",
     "name": "Kvasar",
     "description": "KVASAR Technologies develops AI-powered software products and digital solutions. Our portfolio includes Health Data Space Connector, supporting the European Health Data Space (EHDS) through secure, interoperable health data exchange; Prometheus, an AI-powered research agent for scientific discovery; and KVASAR Agile Management, a platform for scaling Agile organisations.",
@@ -10664,7 +10663,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10681,6 +10679,8 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2022,
+    "id": "catalonia-kvasar",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10688,7 +10688,6 @@
     "contactEmail": "info@kvasar.tech"
   },
   {
-    "id": "catalonia-lamixtura-natural-skincare",
     "source": "catalonia",
     "name": "Lamixtura Natural Skincare",
     "description": "Lamixtura brings dermocosmetic innovation to the natural skincare arena. Our formulations take care of every skin need, including those of sensitive or problem skin. 100% natural and deeply respectful with our planet, Eco-design is at the forefront of Lamixtura, we create sustainable formulations (palm free, vegan). Since our launch in May 2020, we are working with a growing number of b2b partners both in Spain and Germany, and selected pharmacies in Spain. We also sell dtc through our website.",
@@ -10708,7 +10707,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10724,13 +10722,14 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2019,
+    "id": "catalonia-lamixtura-natural-skincare",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-leukos-biotech",
     "source": "catalonia",
     "name": "Leukos Biotech",
     "description": "We are developing a novel, patented small molecule with a first in class mechanism of action for a broad range of indications in oncology, We are already in clinical stage (phase Ib) with the support of our international partner AOP-Health and from the Spanish Government thanks to a CPP2021 grant in collaboration with VHIO.",
@@ -10749,7 +10748,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2015,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10775,6 +10773,8 @@
       ]
     },
     "teamSize": 4,
+    "founded": 2015,
+    "id": "catalonia-leukos-biotech",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10794,7 +10794,6 @@
     ]
   },
   {
-    "id": "catalonia-livefresh",
     "source": "catalonia",
     "name": "Livefresh",
     "description": "Live Fresh has developed different products to regulate the sensation of temperature with multiple applications. It can be applied directly to the body or to different surfaces. Live Fresh products for heat absorption provide a sustained comfort temperature in all areas of our lives, and are also sustainable, reusable and have a negative carbon footprint, thus contributing to the better balance of our planet.",
@@ -10823,7 +10822,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10838,6 +10836,8 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2022,
+    "id": "catalonia-livefresh",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10845,7 +10845,6 @@
     "contactEmail": "contact@livefresh.org"
   },
   {
-    "id": "catalonia-loop-dx",
     "source": "catalonia",
     "name": "Loop DX",
     "description": "Loop Diagnostics focuses on pioneering rapid diagnostic solutions for critical care, primarily targeting bloodstream infections and sepsis management. Our flagship product, SeptiLoop is a IVDR regulared CE mark product, uses immune activity biomarkers to distinguish bacterial infections, offering healthcare providers a crucial tool for timely and accurate clinical decisions.",
@@ -10870,7 +10869,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10904,6 +10902,8 @@
       ]
     },
     "teamSize": 8,
+    "founded": 2018,
+    "id": "catalonia-loop-dx",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10934,7 +10934,6 @@
     ]
   },
   {
-    "id": "catalonia-madeofgenes",
     "source": "catalonia",
     "name": "Madeofgenes",
     "description": "Made of Genes is a precision health company made to optimize performance for elite sport and high-performance teams. It connects fragmented multimodal data into one secure platform, Performance Hub. It unifies internal and external load into a Digital Twin, a longitudinal view of each athlete. Built with explainable AI and sex-differentiated models from the design stage.",
@@ -10958,7 +10957,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10974,13 +10972,14 @@
       "country": "Spain"
     },
     "teamSize": 12,
+    "founded": 2023,
+    "id": "catalonia-madeofgenes",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-medypsi",
     "source": "catalonia",
     "name": "Medypsi",
     "description": "On-line courses to sell",
@@ -11000,7 +10999,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11017,11 +11015,12 @@
       "country": "Spain"
     },
     "teamSize": 11,
+    "founded": 2020,
+    "id": "catalonia-medypsi",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-mefood-omics",
     "source": "catalonia",
     "name": "Mefood Omics",
     "description": "Healthtech company focused on personalized nutrition, combining advanced omics sciences (nutrigenomics) with AI and data science. We provide individuals and healthcare professionals with tailored dietary plans based on genetic, metabolic, and lifestyle data to improve health outcomes. Through our app/platform, we integrate scientific insights and user preferences, creating a unique ecosystem that empowers users and professionals in delivering evidence-based, customized nutritional solutions.",
@@ -11051,7 +11050,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11067,13 +11065,14 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2020,
+    "id": "catalonia-mefood-omics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-methinks-software",
     "source": "catalonia",
     "name": "Methinks Software",
     "description": "Methinks? Vision: to provide universal and timely diagnosis for life-saving treatments worldwide. Our first focus is on stroke, the major cause of disability and second cause of death. Our AI product is CE Mark. It accelerates time-to-treatment in any hospital based on the simplest medical imaging (non-contrast CT scan). In stroke, ?time is brain?: Every minute increases risks of disability or death.",
@@ -11099,7 +11098,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11133,6 +11131,8 @@
       ]
     },
     "teamSize": 21,
+    "founded": 2016,
+    "id": "catalonia-methinks-software",
     "country": "Spain",
     "alsoIn": [
       "eic"
@@ -11202,7 +11202,6 @@
     ]
   },
   {
-    "id": "catalonia-microo",
     "source": "catalonia",
     "name": "Microo",
     "description": "In Microo we add Microo Gel, a mixture of enzymes, to already market-available detergents in order to eliminate the microplastics released from clothing in laundry, during the wash itself, in a clean environmentally-friendly manner. Laundry constitutes more than a third of all primary microplastics emissions, and with Microo Gel we can achieve clean laundry, and prevent the health menace that these particles suppose.",
@@ -11225,7 +11224,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11241,11 +11239,12 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2022,
+    "id": "catalonia-microo",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-mitlab",
     "source": "catalonia",
     "name": "Mitlab",
     "description": "MITLAB is a company that is committed to innovation and technological development within the agri-food, cosmetic and pharmaceutical sectors",
@@ -11266,7 +11265,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11282,13 +11280,14 @@
       "country": "Spain"
     },
     "teamSize": 14,
+    "founded": 2020,
+    "id": "catalonia-mitlab",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-molecular-gate",
     "source": "catalonia",
     "name": "Molecular Gate",
     "description": "Molecular Gate develops advanced anti-counterfeiting technology based on nanomaterials and printed optical labels. Their proprietary Polargram labelling system embeds molecular-scale structures in packaging that remain invisible to the naked eye but reveal hidden, colour-shifting authentication patterns when viewed under polarised light or common LCD screens.",
@@ -11307,7 +11306,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11334,6 +11332,8 @@
       ]
     },
     "teamSize": 3,
+    "founded": 2022,
+    "id": "catalonia-molecular-gate",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11355,7 +11355,6 @@
     ]
   },
   {
-    "id": "catalonia-muvity",
     "source": "catalonia",
     "name": "Muvity",
     "description": "Muvity develops telerehabilitation technology and digital therapeutic solutions for healthcare providers and patients. Its platform uses video game-based rehabilitation to improve patient adherence, motivation, and treatment outcomes.",
@@ -11393,13 +11392,13 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "id": "catalonia-muvity",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-nano1health",
     "source": "catalonia",
     "name": "Nano1Health",
     "description": "Nano1Health is the genomic R&D partner for companion-animal health. Its team of veterinarians, geneticists and bioinformaticians discovers and develops genetic biomarkers end-to-end, delivering drug-resistance assays licensed to veterinary reference laboratories and microbiome studies for the animal-health industry.",
@@ -11423,7 +11422,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11439,6 +11437,8 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2020,
+    "id": "catalonia-nano1health",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11446,7 +11446,6 @@
     "contactEmail": "info@nano1health.com"
   },
   {
-    "id": "catalonia-nanobots-tx",
     "source": "catalonia",
     "name": "Nanobots TX",
     "description": "A deeptech company developing MotionTx, a platform for delivering therapeutics that penetrate tissues more effectively, enhancing drug targeting and accumulation.",
@@ -11500,6 +11499,7 @@
       ]
     },
     "teamSize": 7,
+    "id": "catalonia-nanobots-tx",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11531,7 +11531,6 @@
     ]
   },
   {
-    "id": "catalonia-nanodecal",
     "source": "catalonia",
     "name": "Nanodecal",
     "description": "Development of an in vitro diagnostic (IVD) kit to diagnose bacterial lung infections at the point of care.",
@@ -11552,7 +11551,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11568,13 +11566,14 @@
       "country": "Spain"
     },
     "teamSize": 7,
+    "founded": 2022,
+    "id": "catalonia-nanodecal",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-nanoligent",
     "source": "catalonia",
     "name": "Nanoligent",
     "description": "Research, development, manufacture and marketing of drugs and health products and the provision of technical consulting services related to these",
@@ -11647,6 +11646,7 @@
       ]
     },
     "teamSize": 5,
+    "id": "catalonia-nanoligent",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11688,7 +11688,6 @@
     ]
   },
   {
-    "id": "catalonia-nawicosmetics",
     "source": "catalonia",
     "name": "Nawicosmetics",
     "description": "Nawi Cosmetics operates in the skincare and cosmetics sector, producing and selling natural, sustainable, and inclusive products. Nawi focuses on conscious consumers, especially within the LGBTQ+ community, and is committed to ethical, transparent, and community-centered skincare solutions.",
@@ -11709,7 +11708,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11725,6 +11723,8 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2024,
+    "id": "catalonia-nawicosmetics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11732,7 +11732,6 @@
     "contactEmail": "hello@nawicosmetics.com"
   },
   {
-    "id": "catalonia-nema-health",
     "source": "catalonia",
     "name": "Nema-Health",
     "description": "Helping survivors find lasting peace from trauma and PTSD.",
@@ -11752,7 +11751,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11780,6 +11778,8 @@
         }
       ]
     },
+    "founded": 2024,
+    "id": "catalonia-nema-health",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11802,7 +11802,6 @@
     ]
   },
   {
-    "id": "catalonia-nextreef",
     "source": "catalonia",
     "name": "NextReef",
     "description": "NextReef Ecosystems is a BlueTech company and IQS spin-off that develops technologies to integrate biodiversity into marine infrastructure. We combine low-impact bioreceptive materials, bio-inspired designs, marine restoration systems and advanced monitoring tools. Our strength lies in delivering end-to-end solutions, from R&D and product development to manufacturing, installation and environmental monitoring, enabling scalable and site-adapted projects.",
@@ -11831,7 +11830,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11847,6 +11845,8 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2025,
+    "id": "catalonia-nextreef",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11854,7 +11854,6 @@
     "contactEmail": "contact@nextreefecosystems.com"
   },
   {
-    "id": "catalonia-nocturna",
     "source": "catalonia",
     "name": "NoctuRNA",
     "description": "NoctuRNA develops first-in-class non-coding circular RNA therapeutics that disrupt disease-causing RNA structures. Its patented platform combines AI-guided design and high-yield manufacturing, with lead assets for C9orf72-ALS, myotonic dystrophy Type 1(DM1) and applications in infectious diseases.",
@@ -11875,7 +11874,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11891,13 +11889,14 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2022,
+    "id": "catalonia-nocturna",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-novameat",
     "source": "catalonia",
     "name": "Novameat",
     "description": "Novameat is a deep-tech foodtech company from Barcelona that has patented a micro-extrusion technology to create plant-based products in pulled format, with fibres that mimic animal muscle and the juiciness and bite of slow-cooked meat. They are clean label: free from common allergens such as soy or gluten, and free from additives. We already sell five finished vegan products and offer the industry (B2B) a high-protein ingredient for hybrid and plant-based products.",
@@ -11928,7 +11927,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11982,6 +11980,8 @@
       ]
     },
     "teamSize": 42,
+    "founded": 2018,
+    "id": "catalonia-novameat",
     "country": "Spain",
     "alsoIn": [
       "eic"
@@ -12044,7 +12044,6 @@
     ]
   },
   {
-    "id": "catalonia-nuage-therapeutics",
     "source": "catalonia",
     "name": "Nuage Therapeutics",
     "description": "Nuage Therapeutics is pioneering a new frontier in drug discovery, unlocking the druggability of intrinsically disordered proteins (IDPs) to deliver a new wave of transformative therapies. Nuage has developed a novel set of tools that enables the reconstitution of IDPs in a transiently druggable form that renders them amenable to small molecule drug discovery. Our mission is to usher in a new wave of transformational precision therapies for aggressive cancers with limited treatment options.",
@@ -12065,7 +12064,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12118,6 +12116,8 @@
       ]
     },
     "teamSize": 20,
+    "founded": 2021,
+    "id": "catalonia-nuage-therapeutics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12162,7 +12162,6 @@
     ]
   },
   {
-    "id": "catalonia-ocean-ecostructures",
     "source": "catalonia",
     "name": "Ocean Ecostructures",
     "description": "OCEAN ECOSTRUCTURES provides solutions to restore marine life, helping to offset the impact of human activities.",
@@ -12184,7 +12183,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12239,6 +12237,8 @@
       ]
     },
     "teamSize": 18,
+    "founded": 2018,
+    "id": "catalonia-ocean-ecostructures",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12279,12 +12279,11 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.6,
+      "times": 1.7,
       "phase": "early"
     }
   },
   {
-    "id": "catalonia-olobion",
     "source": "catalonia",
     "name": "OloBion",
     "description": "OloBion is a research-based laboratory specializing in multi-omics services for private companies and academia. Our services harness state-of-the-art mass spectrometry technology enhanced by the power of Artificial Intelligence to serve our partners across diverse sectors such as biotech, health, pharma, personal care, agriculture, or food production. Our mission is to uncover the chemistry underlying biological processes, products, and technology, enabling innovation and discovery.",
@@ -12316,7 +12315,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12332,13 +12330,14 @@
       "country": "Spain"
     },
     "teamSize": 12,
+    "founded": 2020,
+    "id": "catalonia-olobion",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-omica-biomed",
     "source": "catalonia",
     "name": "Omica Biomed",
     "description": "Genetic analysis created by veterinarians for the personalized care of your pets.",
@@ -12357,7 +12356,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12373,6 +12371,8 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2022,
+    "id": "catalonia-omica-biomed",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12380,7 +12380,6 @@
     "contactEmail": "info@omicabiomed.com"
   },
   {
-    "id": "catalonia-ona-therapeutics",
     "source": "catalonia",
     "name": "Ona therapeutics",
     "description": "Ona therapeutics is a biotech companyspin-off of icrea and irb specialized in unravelling novel biology to design biopharmaceuticals attacking advanced cancer",
@@ -12400,7 +12399,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12443,6 +12441,8 @@
       ]
     },
     "teamSize": 22,
+    "founded": 2019,
+    "id": "catalonia-ona-therapeutics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12477,7 +12477,6 @@
     ]
   },
   {
-    "id": "catalonia-oncoheroes",
     "source": "catalonia",
     "name": "Oncoheroes",
     "description": "A life science company exclusively focused on finding cures for childhood cancer byidentifying and developing the most promising projects to create new treatmentsand drugs.",
@@ -12497,7 +12496,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12513,6 +12511,8 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2018,
+    "id": "catalonia-oncoheroes",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12520,7 +12520,6 @@
     "contactEmail": "contact@oncoheroes.com"
   },
   {
-    "id": "catalonia-onecareai",
     "source": "catalonia",
     "name": "Onecareai",
     "description": "Onecareai is a spin-off of Barcelona Supercomputing Center (BSC) that develops artificial intelligence technology to evaluate the molecular risk of suffering a stroke from a simple electrocardiogram (ECG) without the need for genetic analysis. Technology identifies digital biomarkers in ECG patterns and integrates them into the Innostroke platform that does doctors and hospitals a personalized and economic prevention tool.",
@@ -12543,7 +12542,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12559,6 +12557,8 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2025,
+    "id": "catalonia-onecareai",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12566,7 +12566,6 @@
     "contactEmail": "info@onecareai.com"
   },
   {
-    "id": "catalonia-onechain-immunotherapeutics",
     "source": "catalonia",
     "name": "Onechain immunotherapeutics",
     "description": "Onechain immunotherapeutics is a spin-off of the Josep Carreras Leukemia Research Institute and ICREA, which aims to develop car-t candidates against different antigens as a treatment against hematological neoplasms, based on the research of dr. Pablo Menéndez.",
@@ -12586,7 +12585,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12617,6 +12615,8 @@
       ]
     },
     "teamSize": 15,
+    "founded": 2020,
+    "id": "catalonia-onechain-immunotherapeutics",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -12639,7 +12639,6 @@
     ]
   },
   {
-    "id": "catalonia-oniria-therapeutics",
     "source": "catalonia",
     "name": "Oniria therapeutics",
     "description": "Oniria therapeutics is a biotech company focused on the development of first-in-class drugs in the field of precision oncology and focused on cancer persistence.",
@@ -12659,7 +12658,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12699,6 +12697,8 @@
       ]
     },
     "teamSize": 13,
+    "founded": 2021,
+    "id": "catalonia-oniria-therapeutics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12736,7 +12736,6 @@
     ]
   },
   {
-    "id": "catalonia-organaid-holdings-s-l",
     "source": "catalonia",
     "name": "Organaid Holdings",
     "description": "OrganAID is a lab-based biotech initiative dedicated to provide personalized drug efficiency predictions by using a propietary multi-step AI analysis (selection-toxicity-efficacy) in patient-derived organoids",
@@ -12757,7 +12756,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12774,6 +12772,8 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2025,
+    "id": "catalonia-organaid-holdings-s-l",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12782,7 +12782,6 @@
     "nameOriginal": "Organaid Holdings S.L."
   },
   {
-    "id": "catalonia-orikine-bio",
     "source": "catalonia",
     "name": "Orikine Bio",
     "description": "Orikine Bio is a pioneer biotech companyin the field of tailored cytokines for the treatment of immune-mediated disorders.",
@@ -12801,7 +12800,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12837,6 +12835,8 @@
         }
       ]
     },
+    "founded": 2022,
+    "id": "catalonia-orikine-bio",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12871,7 +12871,6 @@
     ]
   },
   {
-    "id": "catalonia-oriva-therapeutics",
     "source": "catalonia",
     "name": "Oriva Therapeutics",
     "description": "Oriva Therapeutics is a clinical-stage women's health biotechnology company focused on advancing first-in-class and best-in-class therapies for chronic gynecological diseases with high unmet medical need. The company is developing therapeutic programs for endometriosis and uterine fibroids based on innovative chemistry and clinically advanced assets.",
@@ -12890,7 +12889,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12906,11 +12904,12 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2025,
+    "id": "catalonia-oriva-therapeutics",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-oxyco",
     "source": "catalonia",
     "name": "Oxyco",
     "description": "Oxyco innovates in melanin production through a biocatalytic process, offering a vegan, sustainable alternative for various industries, including food, cosmetics, and nanotech. Their technology, centred on scalability and cost reduction, aims to meet diverse market demands, establishing a new standard in pigment solutions.",
@@ -12939,7 +12938,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12955,13 +12953,14 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2022,
+    "id": "catalonia-oxyco",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-paperdrop",
     "source": "catalonia",
     "name": "Paperdrop",
     "description": "Rapid diagnostic tests based on paper microfluidics",
@@ -12980,7 +12979,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12996,11 +12994,12 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2016,
+    "id": "catalonia-paperdrop",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-perdigo-medical",
     "source": "catalonia",
     "name": "Perdigó Medical",
     "description": "Perdigó Medical is THE specialist medical device development partner for compliant market ready medical devices. Our multidisciplinary team works across mechanics, electronics, usability, DfM and more to serve the medical technology, pharmaceutical and biotech sectors. We are ISO 13485 certified by SGS. From startups to industry leaders, we partner with innovators across the globe.",
@@ -13021,7 +13020,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13038,6 +13036,8 @@
       "country": "Spain"
     },
     "teamSize": 13,
+    "founded": 2021,
+    "id": "catalonia-perdigo-medical",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13045,7 +13045,6 @@
     "contactEmail": "info@perdigo.com"
   },
   {
-    "id": "catalonia-phoenix-foods",
     "source": "catalonia",
     "name": "Phoenix Foods",
     "description": "At Phoenix Foods we want to reduce the food footprint, revaluing local by-products, closing the normal cycle of organic waste and providing a new way of feeding animals and plants.",
@@ -13067,7 +13066,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13095,6 +13093,8 @@
       ]
     },
     "teamSize": 1,
+    "founded": 2023,
+    "id": "catalonia-phoenix-foods",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13112,7 +13112,6 @@
     ]
   },
   {
-    "id": "catalonia-planet-biotech",
     "source": "catalonia",
     "name": "Planet-Biotech",
     "description": "Develops biostimulants designed to protect crops from the adverse effects of drought and heat, enhancing agricultural resilience.",
@@ -13131,7 +13130,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13147,6 +13145,8 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2022,
+    "id": "catalonia-planet-biotech",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13154,7 +13154,6 @@
     "contactEmail": "info@planet-biotech.com"
   },
   {
-    "id": "catalonia-plasmongel",
     "source": "catalonia",
     "name": "Plasmongel",
     "description": "PlasmOnCo is a biotechnology spin-off from the Universitat Politècnica de Catalunya developing localized cancer therapies based on cold plasma and injectable biomaterials. Its technology is designed to selectively target residual malignant cells following surgical removal of solid tumors while preserving healthy tissue, with the aim of reducing cancer recurrence and complementing existing oncological treatments.",
@@ -13173,7 +13172,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13189,6 +13187,8 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2026,
+    "id": "catalonia-plasmongel",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13196,7 +13196,6 @@
     "contactEmail": "contact@plasmonco.com"
   },
   {
-    "id": "catalonia-point-pressure-sura",
     "source": "catalonia",
     "name": "Point Pressure Sura",
     "description": "We provides a wearable device mimicking physical therapy that helps stroke patients achieve more limb mobility and reach therapeutic objectives sooner.",
@@ -13218,7 +13217,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13234,13 +13232,14 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2022,
+    "id": "catalonia-point-pressure-sura",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-polar-nanopharma",
     "source": "catalonia",
     "name": "Polar NanoPharma",
     "description": "Polar NanoPharma is a biotechnology company specializing in the development of nanomedicines for cancer treatment. Through our patented platform of smart polymeric nanocapsules, we develop advanced drug encapsulation and controlled-release systems aimed at improving therapeutic efficacy and reducing toxicity. We also provide formulation development and encapsulation services to pharmaceutical and biotechnology companies.",
@@ -13261,7 +13260,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13277,6 +13275,8 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2024,
+    "id": "catalonia-polar-nanopharma",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13284,7 +13284,6 @@
     "contactEmail": "contact@mail.polarnanopharma.com"
   },
   {
-    "id": "catalonia-poseidona",
     "source": "catalonia",
     "name": "Poseidona",
     "description": "POSEIDONA develops and markets sustainable seaweed-based ingredients, particularly proteins, for the food, nutraceutical and cosmetics industries. Its B2B model combines direct sales with licensing and royalties.",
@@ -13313,7 +13312,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13351,6 +13349,8 @@
       ]
     },
     "teamSize": 5,
+    "founded": 2022,
+    "id": "catalonia-poseidona",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13385,7 +13385,6 @@
     ]
   },
   {
-    "id": "catalonia-proecoway",
     "source": "catalonia",
     "name": "Proecoway",
     "description": "Proecoway drives innovative, ecological and profitable solutions for the circular economy in hospitality and education, through technologies such as SOUJI (on-site transformation of used cooking oil into detergent), CEGA (an amphibious electro-generating cell that produces 24/7 electricity from humid soils or saline environments without depending on weather conditions) and the Energy Plant Educativa, a modular renewables platform that brings sustainability and STEM learning into the classroom",
@@ -13425,7 +13424,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13441,6 +13439,8 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2020,
+    "id": "catalonia-proecoway",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13448,7 +13448,6 @@
     "contactEmail": "info@proecoway.com"
   },
   {
-    "id": "catalonia-projecte-orbita",
     "source": "catalonia",
     "name": "Projecte Òrbita",
     "description": "Develop and commercialize tools to detect and intervene on special learning needs.",
@@ -13469,7 +13468,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13485,6 +13483,8 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2016,
+    "id": "catalonia-projecte-orbita",
     "country": "Spain",
     "alsoIn": [],
     "sameAs": [
@@ -13492,7 +13492,6 @@
     ]
   },
   {
-    "id": "catalonia-prokrea-bcn",
     "source": "catalonia",
     "name": "Prokrea BCN",
     "description": "Fertility specialists.",
@@ -13511,7 +13510,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2014,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13526,13 +13524,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2014,
+    "id": "catalonia-prokrea-bcn",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-qrem",
     "source": "catalonia",
     "name": "Qrem",
     "description": "Qrems activity is to promote the standardization and scalability of autologous regenerative therapies, making available to HCP Lab-in-a-Box bioengineering systems to carry out these therapies in their own offices in an easy and closed way Qrem Cytokine, the company's first product, automates and standardizes the production of an Autologous Cytokine-Rich Serum (ACRS) from the patient's blood HCPs can treat various indications requiring tissue repair or regeneration by locally injecting the ACRS",
@@ -13553,7 +13552,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13569,11 +13567,12 @@
       "country": "Spain"
     },
     "teamSize": 7,
+    "founded": 2016,
+    "id": "catalonia-qrem",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-qualud",
     "source": "catalonia",
     "name": "Qualud",
     "description": "Qualud is a Catalan health-tech company delivering end-to-end digital health projects for hospitals, clinicians and patients: consultancy, UX/UI design, software development and AI integration. We specialise in interoperability (HL7 FHIR), regulatory compliance for medical device software (MDR, AI Act, GDPR, EHDS) and ethical AI. Combining science, design and technology, we build secure, user-centred platforms that deliver personalised, efficient and compassionate care.",
@@ -13618,13 +13617,13 @@
       "country": "Spain"
     },
     "teamSize": 25,
+    "id": "catalonia-qualud",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-readycell",
     "source": "catalonia",
     "name": "MedTech Barcelona",
     "description": "MedTech Barcelona is a biotechnology company specializing in the development and commercialization of advanced in vitro cell-based solutions for pharmaceutical research, drug discovery, and preclinical testing. Owned by Leitat, the company develops ready-to-use cell culture assays, customized cellular models, and proprietary room-temperature cell transportation technologies to support drug efficacy, toxicity, permeability, and transporter studies.",
@@ -13643,7 +13642,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13659,6 +13657,8 @@
       "country": "Spain"
     },
     "teamSize": 7,
+    "founded": 2024,
+    "id": "catalonia-readycell",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13666,7 +13666,6 @@
     "nameOriginal": "Readycell"
   },
   {
-    "id": "catalonia-real-deal-milk",
     "source": "catalonia",
     "name": "Real Deal Milk",
     "description": "We are developing sustainable ways to produce dairy products through precision fermentation while reducing the dairy industry's environmental and animal welfare impact.",
@@ -13690,7 +13689,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13714,6 +13712,8 @@
       ]
     },
     "teamSize": 6,
+    "founded": 2021,
+    "id": "catalonia-real-deal-milk",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13731,7 +13731,6 @@
     ]
   },
   {
-    "id": "catalonia-reconversion-circular",
     "source": "catalonia",
     "name": "Reconversion Circular",
     "description": "Manufacture circular biodegradable biomaterials made from coffee, avocado and other organic by-products for textile, fashion and leather-goods applications. The company transforms urban waste streams into scalable material systems for designers and brands seeking lower-impact, vegan and circular alternatives.",
@@ -13756,7 +13755,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13772,13 +13770,14 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2025,
+    "id": "catalonia-reconversion-circular",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-redbeat",
     "source": "catalonia",
     "name": "Redbeat",
     "description": "Detection and precision medicine with AI for cardiology.",
@@ -13802,7 +13801,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13818,11 +13816,12 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2023,
+    "id": "catalonia-redbeat",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-renalyse-creatsens-com",
     "source": "catalonia",
     "name": "CreatSens Health",
     "description": "CreatSens Health S.L is a spin-off from Universitat Rovira i Virgili (URV) working on improving the management of chronic kidney disease (CKD) by delivering diagnostic tools to help the healthcare system and better manage the information generated in the primary care centers, doctor's office or patient's home.",
@@ -13843,7 +13842,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13870,6 +13868,8 @@
         }
       ]
     },
+    "founded": 2017,
+    "id": "catalonia-renalyse-creatsens-com",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13892,7 +13892,6 @@
     ]
   },
   {
-    "id": "catalonia-retinset",
     "source": "catalonia",
     "name": "Retinset",
     "description": "Retinset is a company that have developed an eyedrop able to reach the retina to treat neurodegenerative pathologies. We are currently testing its efficacy in a phase II clinical trial.",
@@ -13911,7 +13910,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2014,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13927,6 +13925,8 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2014,
+    "id": "catalonia-retinset",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13934,7 +13934,6 @@
     "contactEmail": "info@retinset.com"
   },
   {
-    "id": "catalonia-ridu",
     "source": "catalonia",
     "name": "Ridu",
     "description": "Design Development and marketing of innovative tools for hair care. Ridu Professional Hairbrush S.L. He has created and patented a revolutionary tool (Ridu RD-1) that improves the racing technique of hair, providing control and tension simultaneously. We are aimed at both professionals in the sector and private users.",
@@ -13953,7 +13952,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13969,11 +13967,12 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2024,
+    "id": "catalonia-ridu",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-rimbarlat",
     "source": "catalonia",
     "name": "Rimbarlat",
     "description": "Regenerative medicine for sports muscle injuries",
@@ -14028,6 +14027,7 @@
         }
       ]
     },
+    "id": "catalonia-rimbarlat",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14058,7 +14058,6 @@
     ]
   },
   {
-    "id": "catalonia-roka-smart-uv",
     "source": "catalonia",
     "name": "Roka Furadada",
     "description": "Roka Furadada is a Deep Tech start-up with the mission to reduce the incidence of skin cancer and other skin diseases related to UV radiation through research, development, production and sales of highly efficient active ingredients, with low toxicological and environmental impact.",
@@ -14081,7 +14080,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14116,6 +14114,8 @@
       ]
     },
     "teamSize": 19,
+    "founded": 2019,
+    "id": "catalonia-roka-smart-uv",
     "country": "Spain",
     "alsoIn": [
       "eic"
@@ -14161,7 +14161,6 @@
     ]
   },
   {
-    "id": "catalonia-segleclinical",
     "source": "catalonia",
     "name": "Segleclinical",
     "description": "SEGLE is a biotech cosmetic brand offering multi-action serums to prevent and treat aging signs using effective biotechnological ingredients.",
@@ -14180,7 +14179,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14196,11 +14194,12 @@
       "country": "Spain"
     },
     "teamSize": 10,
+    "founded": 2016,
+    "id": "catalonia-segleclinical",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-sensing-solutions",
     "source": "catalonia",
     "name": "Sensing Solutions",
     "description": "Sens Solutions offers a DAAS service with its own technology and software for businesses. B2B. With an annual subscription for the detection of bacteria in water and identification in air in real time, preventing bacterial outbreaks and/or nosocomial infections.",
@@ -14226,7 +14225,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14242,13 +14240,14 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2016,
+    "id": "catalonia-sensing-solutions",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-sepsia-therapeutics",
     "source": "catalonia",
     "name": "Sepsia Therapeutics",
     "description": "Development of drugs against sepsis based on human scavenger receptor biology.",
@@ -14269,7 +14268,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14285,13 +14283,14 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2018,
+    "id": "catalonia-sepsia-therapeutics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-seqera-labs",
     "source": "catalonia",
     "name": "Seqera Labs",
     "description": "Seqera empowers scientists to solve today's most complex and important challenges from pioneering innovative therapeutics to unveiling the secrets of the universe. The journey began with Nextflow, an open software that helps over 100,000 global scientists analyze and process data, with more power and flexibility than ever before. Seqera equips scientists with modern software development tools to conduct science faster, on larger datasets, and with more confidence.",
@@ -14316,7 +14315,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14357,6 +14355,8 @@
       ]
     },
     "teamSize": 80,
+    "founded": 2018,
+    "id": "catalonia-seqera-labs",
     "country": "Spain",
     "alsoIn": [
       "cdl"
@@ -14400,7 +14400,6 @@
     "wikidata": "Q64358613"
   },
   {
-    "id": "catalonia-seritech",
     "source": "catalonia",
     "name": "Seritech",
     "description": "Innovative health and skin care.",
@@ -14422,7 +14421,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14446,6 +14444,8 @@
       ]
     },
     "teamSize": 5,
+    "founded": 2020,
+    "id": "catalonia-seritech",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -14461,7 +14461,6 @@
     ]
   },
   {
-    "id": "catalonia-shield4heart",
     "source": "catalonia",
     "name": "SHIELD4HEART",
     "description": "To become a worldwide solution for reducing the ischemic damage after an acute myocardial infarction (AMI), ischemic stroke or transplanted organ by providing an innovative and breakthrough treatment through a process of innovation, research and development, driven by a desire to improve the quality of patients? lives.",
@@ -14480,7 +14479,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14496,6 +14494,8 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2021,
+    "id": "catalonia-shield4heart",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14503,7 +14503,6 @@
     "contactEmail": "info@ivestatin.com"
   },
   {
-    "id": "catalonia-skabio",
     "source": "catalonia",
     "name": "Asderco",
     "description": "Asderco has developped an innovative product portfolio for skin related diseases (both common and rare diseases) with its own trademarks and uses the exclusive commercial rights to market these products in Europe, America and Asia. Asderco selects the optimal manufacturing, logistics and regulatory solutions / pathways for each product to offer these products as soon as possible to the patients.",
@@ -14524,7 +14523,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14540,6 +14538,8 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2017,
+    "id": "catalonia-skabio",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14547,7 +14547,6 @@
     "nameOriginal": "Skabio"
   },
   {
-    "id": "catalonia-solitek",
     "source": "catalonia",
     "name": "Solitek",
     "description": "Solitek brings a new concept in solid state development: crystallization, polymorphism, cocrystals, salt selection, preformulation and solubility studies. Combining an excellent understanding of the diversity of the solid form landscape exhibited by small molecule organic compounds with experience and practical know-how, Solitek can increase your chances of success, while reducing the overall cost of development.",
@@ -14572,7 +14571,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14588,6 +14586,8 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2021,
+    "id": "catalonia-solitek",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14595,7 +14595,6 @@
     "contactEmail": "info@solitekpharma.com"
   },
   {
-    "id": "catalonia-south-hemp",
     "source": "catalonia",
     "name": "South Hemp",
     "description": "Development of sustainable raw materials from industrial hemp for the cosmetics and others industries (bio-additives from nano-cellulose).",
@@ -14634,11 +14633,11 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "id": "catalonia-south-hemp",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-stalicla",
     "source": "catalonia",
     "name": "Stalicla",
     "description": "Stalicla R&D S.L. (STALICLA DDS) combines systems biology based and AI-driven analyses of multi-omics and clinical data from patients to identify clinically actionable subgroups and to develop tailored precision medicine treatments for patients with neurodevelopmental and neuropsychiatric disorders.",
@@ -14662,7 +14661,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14678,6 +14676,8 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2018,
+    "id": "catalonia-stalicla",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14702,7 +14702,6 @@
     ]
   },
   {
-    "id": "catalonia-succipro",
     "source": "catalonia",
     "name": "Succipro",
     "description": "Early development of novel first-in-class drug therapies for inflammatory and metabolic disorders.",
@@ -14721,7 +14720,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14737,13 +14735,14 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2022,
+    "id": "catalonia-succipro",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-sweanty",
     "source": "catalonia",
     "name": "Sweanty",
     "description": "Sweanty, a spin-off of the CSIC, prevents thermal stress using patented sweat analysis technology and personalised hydration plans. Its SweatTracker sensor and proprietary software enable precise protocols in occupational health and sports. Certified for industrial use, Sweanty's mission is to protect health and performance in heat or high-intensity conditions.",
@@ -14767,7 +14766,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14783,13 +14781,14 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2021,
+    "id": "catalonia-sweanty",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-telarapharma",
     "source": "catalonia",
     "name": "Telarapharma",
     "description": "Telara Pharma is a biotech company dedicated to developing new therapies for eye diseases. Its lead programme is developing an innovative, neuroprotective topical treatment for glaucoma based on cilastatin, aimed at protecting retinal ganglion cells, reducing neuroinflammation and preserving vision.",
@@ -14809,7 +14808,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14835,6 +14833,8 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2020,
+    "id": "catalonia-telarapharma",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14855,7 +14855,6 @@
     ]
   },
   {
-    "id": "catalonia-the-fetal-liquid-incubator",
     "source": "catalonia",
     "name": "The Fetal Liquid Incubator",
     "description": "fetaLife Technologies is a medtech spin-off from Sant Joan de Déu Hospital, Hospital Clínic, and Universitat de Barcelona, developing a Fetal Liquid Incubator: a technology designed to support extremely premature babies (22?26 weeks), whose organs are not yet ready to function outside the womb. Our vision is to give them more time to develop in a womb-like environment, improving survival, reducing serious long-term complications, and improving quality of life for both babies and their families.",
@@ -14877,7 +14876,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14893,6 +14891,8 @@
       "country": "Spain"
     },
     "teamSize": 7,
+    "founded": 2025,
+    "id": "catalonia-the-fetal-liquid-incubator",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -14900,7 +14900,6 @@
     "contactEmail": "contact@fetalifetech.com"
   },
   {
-    "id": "catalonia-the-sampling-solutions",
     "source": "catalonia",
     "name": "The Sampling Solutions",
     "description": "We offer non-clinical and clinical sampling services, digitizing all the information from the sampling point through our tss application, encoding the samples with qr codes.",
@@ -14921,7 +14920,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14966,6 +14964,8 @@
       ]
     },
     "teamSize": 26,
+    "founded": 2019,
+    "id": "catalonia-the-sampling-solutions",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15008,7 +15008,6 @@
     ]
   },
   {
-    "id": "catalonia-the-smart-lollipop",
     "source": "catalonia",
     "name": "The Smart Lollipop",
     "description": "Revolutionizing the way of taking a medical test with the medical device, based in a smart candy, that analyzes saliva to detect disease",
@@ -15036,7 +15035,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15065,6 +15063,8 @@
       ]
     },
     "teamSize": 5,
+    "founded": 2020,
+    "id": "catalonia-the-smart-lollipop",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -15085,7 +15085,6 @@
     ]
   },
   {
-    "id": "catalonia-tirecat-health",
     "source": "catalonia",
     "name": "Tirecat Health",
     "description": "The main activity of Tirecat Health is the development, manufacturing, and distribution of bio-inspired polymer membranes for use in regenerative medicine. Tirecat Health develop materials that accelerate tissue regeneration (e.g., skin, in chronic wounds and burns). The technology uses catecholamines to provide strong bioadhesion in wet environments, acting as a scaffold with antimicrobial properties to prevent infection and speed up healing. Efforts are directed towards clinical validation.",
@@ -15112,7 +15111,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15138,6 +15136,8 @@
       ]
     },
     "teamSize": 3,
+    "founded": 2024,
+    "id": "catalonia-tirecat-health",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15157,7 +15157,6 @@
     ]
   },
   {
-    "id": "catalonia-tolemy-bio",
     "source": "catalonia",
     "name": "Tolemy Bio",
     "description": "Tolemy Bio is an AI-driven biomanufacturing company (UK parent with a Spanish subsidiary) building a 'control panel for the cell' to design and optimize cell-culture media and bioprocess conditions. We integrate multi-omics process data and metabolic modeling to program cell phenotype - initially for T-cell therapies and HEK293 systems-reducing R&D cycles and improving yield function (e.g. reduced exhaustion/senescence) and cost. The business combines a SaaS platform (data- model- optimize).",
@@ -15181,7 +15180,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15210,6 +15208,8 @@
       ]
     },
     "teamSize": 7,
+    "founded": 2025,
+    "id": "catalonia-tolemy-bio",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -15229,7 +15229,6 @@
     ]
   },
   {
-    "id": "catalonia-trinity-tek",
     "source": "catalonia",
     "name": "Trinity Tek",
     "description": "Trinity Tek is a global and cost competitive provider of Qvalitas Plvs Vltra Fetal Bovine Serum and related services to the worldwide life sciences industry.",
@@ -15264,13 +15263,13 @@
       "country": "Spain"
     },
     "teamSize": 7,
+    "id": "catalonia-trinity-tek",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-tritordeum-ddrr",
     "source": "catalonia",
     "name": "Vivagran",
     "description": "Vivagran is a consumer-driven cereal-based biotechnology company focused on developing and commercializing high-value branded cereals. We do breeding produce seed/grains and grant licenses for the commercial exploitation of our proprietary crops.",
@@ -15291,7 +15290,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15316,6 +15314,8 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2021,
+    "id": "catalonia-tritordeum-ddrr",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15334,7 +15334,6 @@
     ]
   },
   {
-    "id": "catalonia-uap",
     "source": "catalonia",
     "name": "UAP",
     "description": "UAP is a company that creates solutions for the need to have optimal air quality in any space. UAP systems eliminate all kinds of pollutants in the air protecting any environment. Thanks to patented technology, we transform polluted air into healthy air. Our solution is based on fluid dynamics and pollutant capture through physical and chemical filters. The sectors in which we work are: hospital industry, retail and mobility.",
@@ -15364,7 +15363,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15380,11 +15378,12 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2018,
+    "id": "catalonia-uap",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-undara-bio",
     "source": "catalonia",
     "name": "Undara Bio",
     "description": "Undara Bio is a biotechnology company pioneering the development of next-generation cellular immunotherapies to address the key challenges associated with the treatment of solid tumors.",
@@ -15403,7 +15402,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15431,6 +15429,8 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2026,
+    "id": "catalonia-undara-bio",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15452,7 +15452,6 @@
     ]
   },
   {
-    "id": "catalonia-violet-pharmaceuticals",
     "source": "catalonia",
     "name": "Violet Pharmaceuticals",
     "description": "Violet Pharmaceuticals advances first-in-class mRNA therapies for metastatic cancer, designed to enhance immunotherapy effectiveness by increasing antigen presentation and turning immune-resistant \"cold\" tumors into more responsive \"hot\" tumors. The company operates as a biotech spin-off focused on translating patented cancer biology research into therapeutic assets for oncology applications.",
@@ -15471,7 +15470,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15486,13 +15484,14 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2025,
+    "id": "catalonia-violet-pharmaceuticals",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-zecardio-therapeutics",
     "source": "catalonia",
     "name": "Zecardio therapeutics",
     "description": "Zecardio therapeutics (zecardiotx) is a pharma company that will change the way we discover cardiovascular drugs.",
@@ -15511,7 +15510,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15527,13 +15525,14 @@
       "country": "Spain"
     },
     "teamSize": 10,
+    "founded": 2019,
+    "id": "catalonia-zecardio-therapeutics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "catalonia-zooxyeld-by-4mediks",
     "source": "catalonia",
     "name": "Zooxyeld by 4MEDIKS",
     "description": "Purchase, manufacturing, storage, commercialization and mediation in the sale of antiseptics, desinfectants, biocides, health products.",
@@ -15555,7 +15554,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15571,6 +15569,8 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2022,
+    "id": "catalonia-zooxyeld-by-4mediks",
     "country": "Spain",
     "alsoIn": [],
     "sameAs": [
@@ -15581,7 +15581,6 @@
     "contactEmail": "info@4mediks.com"
   },
   {
-    "id": "catalonia-zymvol-biomodeling-sl",
     "source": "catalonia",
     "name": "Zymvol Biomodeling",
     "description": "Zymvol Biomodeling SL is a privately owned biotech company specialized in computer-driven enzyme discovery and engineering, assisting companies in early stage enzyme development, in particular, the discovery and optimization of industrial enzymes. The company's vision is to catalyze the replacement of unsustainable chemical processes, which often use expensive and contaminating metal catalysts, by clean and sustainable biocatalysts.",
@@ -15607,7 +15606,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15642,6 +15640,8 @@
       ]
     },
     "teamSize": 19,
+    "founded": 2017,
+    "id": "catalonia-zymvol-biomodeling-sl",
     "country": "Spain",
     "alsoIn": [
       "eic"
@@ -15744,7 +15744,6 @@
     ]
   },
   {
-    "id": "catalonia-zyrcular-foods",
     "source": "catalonia",
     "name": "Zyrcular Foods",
     "description": "Development, production and distribution of alternative protein foods.",
@@ -15779,11 +15778,11 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "id": "catalonia-zyrcular-foods",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-avida-biotech",
     "source": "catalonia",
     "name": "Àvida Biotech",
     "description": "We are developing vaccines and therapies for infectious diseases, with a focus on neglected and emerging diseases.",
@@ -15804,7 +15803,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15820,11 +15818,12 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2016,
+    "id": "catalonia-avida-biotech",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "catalonia-3dthinks",
     "source": "catalonia",
     "name": "3DTHINKS",
     "description": "We have developed TalX the first inclusive messenger app that uses AI and other inclusive communication systems to make the communication, affordable, scalable and easy to use. We are developing an electrochemical sensor to detect cortisol in saliva, a non-invasive method for monitoring stress and related health conditions.",
@@ -15854,7 +15853,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15870,6 +15868,8 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2022,
+    "id": "catalonia-3dthinks",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15877,7 +15877,6 @@
     "contactEmail": "info@3dthinks.com"
   },
   {
-    "id": "catalonia-4-clinical-trials-sl",
     "source": "catalonia",
     "name": "4 Clinical Trials SL.",
     "description": "Clinical investigation for pharma, biotech and medical devices for industry.",
@@ -15898,7 +15897,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15913,6 +15911,8 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2016,
+    "id": "catalonia-4-clinical-trials-sl",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15920,7 +15920,6 @@
     "contactEmail": "info@4clinicaltrials.es"
   },
   {
-    "id": "catalonia-4bluetech",
     "source": "catalonia",
     "name": "4BlueTech",
     "description": "4BlueTech is redefining CO? capture with a patented modular system that absorbs 99.98% CO? from flue gas emissions. Powered by AI-optimized microalgae cultivation, our modular, low-maintenance units enable fast decarbonization + blockchain traceable carbon credit generation. Backed by scientists, investors, and the Catalan & Finnish government, we help industries reach net zero?sustainably and at scale. Contact us to build the future together.",
@@ -15963,6 +15962,7 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "id": "catalonia-4bluetech",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -15970,7 +15970,6 @@
     "wikidata": "Q141970130"
   },
   {
-    "id": "catalonia-5c-logistics",
     "source": "catalonia",
     "name": "5C Logistics",
     "description": "Its main functions are: operate, covering the main logistics hubs in Spain and the rest of the world, create a long-term partnership, implement a specialized and cost-effective logistics bridge and improve import and export capabilities. Advice on choosing the ideal means of transport, highlighting the importance of optimising logistics operations.",
@@ -15995,7 +15994,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16011,6 +16009,8 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2021,
+    "id": "catalonia-5c-logistics",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",

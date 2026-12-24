@@ -2449,10 +2449,10 @@
     },
     "id": "startx-carbo-culture",
     "country": "Finland",
+    "tagsVia": "description",
     "alsoIn": [
       "eic"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "eic-carbo-culture"
     ],
@@ -2665,7 +2665,6 @@
     "contactEmail": "hi@selectam.io"
   },
   {
-    "id": "indexventures-bit-odd",
     "source": "indexventures",
     "name": "BIT ODD",
     "description": "Hand-crafted games from Helsinki, Finland. Jeux faits à la main, fabriqué à Helsinki, Finlande.",
@@ -2698,9 +2697,9 @@
     "extra": {
       "country": "Finland"
     },
+    "id": "indexventures-bit-odd",
     "country": "Finland",
     "alsoIn": [],
-    "descriptionOriginal": "Hand-crafted games from Helsinki, Finland. Jeux faits à la main, fabriqué à Helsinki, Finlande. ヘルシンキ、フィンランドの厳選された職人達によって生み出されたゲーム",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -2730,7 +2729,6 @@
     ]
   },
   {
-    "id": "northzone-happyornot",
     "source": "northzone",
     "name": "HappyOrNot",
     "description": "Commercialising Innovative Disruptive Solution for Improving Human Resources Management and Practices",
@@ -2773,6 +2771,8 @@
     "extra": {
       "country": "Finland"
     },
+    "founded": 2009,
+    "id": "northzone-happyornot",
     "country": "Finland",
     "alsoIn": [
       "eic"
@@ -2782,13 +2782,9 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q48972993",
-    "founded": 2009,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q48972993"
   },
   {
-    "id": "northzone-seriously",
     "source": "northzone",
     "name": "Seriously",
     "description": "Mobile game studio behind Best Fiends.",
@@ -2821,17 +2817,16 @@
     "extra": {
       "country": "Finland"
     },
+    "founded": 2013,
+    "id": "northzone-seriously",
     "country": "Finland",
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "bestfiends.com",
-    "wikidata": "Q66777838",
-    "founded": 2013,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q66777838"
   },
   {
-    "id": "northzone-zervant",
     "source": "northzone",
     "name": "Zervant",
     "description": "Our invoicing software grows with you. Start with a free Zervant account and upgrade at any time to gain access to more features. Powerful, intuitive invoicing.",
@@ -2864,16 +2859,15 @@
     "extra": {
       "country": "Finland"
     },
+    "founded": 2009,
+    "id": "northzone-zervant",
     "country": "Finland",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q14566782",
-    "founded": 2009,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q14566782"
   },
   {
-    "id": "pointnine-stealth",
     "source": "pointnine",
     "name": "Stealth",
     "description": "Modular hardware and software for robots. Not announced yet.",
@@ -2906,11 +2900,11 @@
     "extra": {
       "country": "Finland"
     },
+    "id": "pointnine-stealth",
     "country": "Finland",
     "alsoIn": []
   },
   {
-    "id": "pointnine-yogaia",
     "source": "pointnine",
     "name": "Yogaia",
     "description": "Yogaia is an online wellness platform offering live and on-demand yoga, Pilates, strength, and mindfulness classes you can join from anywhere. Founded in Finland in 2013, it pioneered live, interactive sessions with optional camera-on feedback to bring studio energy home.",
@@ -2942,6 +2936,7 @@
     "extra": {
       "country": "Finland"
     },
+    "id": "pointnine-yogaia",
     "country": "Finland",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -4563,7 +4558,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 8,
       "times": 1.6,
       "phase": "early"
     }
@@ -7321,12 +7316,12 @@
     "sameAs": [
       "northzone-happyornot"
     ],
+    "foundersFrom": "northzone-happyornot",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q48972993",
     "founded": 2009,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "foundedVia": "Wikidata"
   },
   {
     "source": "eic",

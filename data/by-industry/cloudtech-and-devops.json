@@ -49,11 +49,11 @@
       "country": "United States"
     },
     "id": "techstars-digitalocean",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "a16z"
     ],
-    "status": "public",
     "sameAs": [
       "a16z-digitalocean"
     ],
@@ -314,7 +314,7 @@
     "foundersVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
+      "chance": 9,
       "times": 1.8,
       "phase": "later"
     }
@@ -3160,8 +3160,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -4953,301 +4953,6 @@
   },
   {
     "source": "techstars",
-    "name": "Devver",
-    "description": "Ruby testing tools",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/5359/5e2a/a9f4/89dc/2400/0007/original/devver.jpg",
-    "website": "",
-    "location": "Boulder, Colorado, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Cloudtech and DevOps",
-      "Fintech"
-    ],
-    "year": 2008,
-    "program": "Techstars Boulder Accelerator",
-    "programSlugs": [
-      "boulder"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/devver-inc.",
-      "twitter": "https://twitter.com/devver",
-      "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/devver"
-    },
-    "extra": {
-      "city": "Boulder",
-      "state_province": "Colorado",
-      "country": "United States"
-    },
-    "id": "techstars-devver",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "Devpass",
-    "description": "AI tool that elevates tech team's skills by simulating coding scenarios.",
-    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_824a32ef63c8b724b61551485.jpeg",
-    "website": "",
-    "location": "São Paulo, São Paulo, Brazil",
-    "region": "Americas",
-    "subregion": "South America",
-    "tags": [
-      "Cloudtech and DevOps"
-    ],
-    "year": 2023,
-    "program": "Techstars Miami powered by J.P. Morgan",
-    "programSlugs": [
-      "miami-jp-morgan"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/devpasstech",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/devpass"
-    },
-    "extra": {
-      "city": "São Paulo",
-      "state_province": "São Paulo",
-      "country": "Brazil"
-    },
-    "id": "techstars-devpass",
-    "country": "Brazil",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "Data Everywhere",
-    "description": "Share data securely between spreadsheets",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/53f2415dbd2979ee77000005/original/Data_Everywhere_Icon_V1_600_600_square.png",
-    "website": "",
-    "location": "Chicago, Illinois, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Cloudtech and DevOps"
-    ],
-    "year": 2014,
-    "program": "Techstars Chicago City Accelerator",
-    "programSlugs": [],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/3530070",
-      "twitter": "https://twitter.com/dataeverywhere",
-      "facebook": "https://facebook.com/dataeverywhere",
-      "crunchbase": "https://crunchbase.com/organization/data-everywhere"
-    },
-    "extra": {
-      "city": "Chicago",
-      "state_province": "Illinois",
-      "country": "United States"
-    },
-    "id": "techstars-data-everywhere",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "Cucumber Tony",
-    "description": "Using Machine Learning to Solve WiFi Problems",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/589ef4ab9c66a90a2b000186/original/cucumber-sq.png",
-    "website": "",
-    "location": "London, United Kingdom",
-    "region": "Europe",
-    "subregion": "Western Europe",
-    "tags": [
-      "Artificial intelligence and machine learning",
-      "Cloudtech and DevOps",
-      "Internet of Things",
-      "Mobile"
-    ],
-    "year": 2017,
-    "program": "Techstars Berlin Accelerator",
-    "programSlugs": [
-      "berlin"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/cucumber-tony",
-      "twitter": "https://twitter.com/cucumbertony",
-      "facebook": "https://facebook.com/cucumbertony/",
-      "crunchbase": "https://crunchbase.com/organization/cucumber-tony-limited"
-    },
-    "extra": {
-      "city": "London",
-      "country": "United Kingdom"
-    },
-    "id": "techstars-cucumber-tony",
-    "country": "United Kingdom",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "ByteNite",
-    "description": "ByteNite empowers busy developer teams with a fully-managed serverless container platform, streamlining cloud infrastructure to save 50% in time and cost. Our solution accelerates processes across AI inference, ETL, and more, enhancing performance and efficiency.",
-    "logo": "https://images.crunchbase.com/image/upload/t_cb-default-original/blzvv4alpojsnnggnv0s",
-    "website": "https://bytenite.com",
-    "location": "Oakland, California, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Cloudtech and DevOps"
-    ],
-    "year": 2024,
-    "program": "Techstars San Francisco",
-    "programSlugs": [],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/bytenite",
-      "twitter": "https://twitter.com/bytenite2",
-      "facebook": "https://facebook.com/bytenite2",
-      "crunchbase": "https://crunchbase.com/organization/bytenite"
-    },
-    "extra": {
-      "city": "Oakland",
-      "state_province": "California",
-      "country": "United States"
-    },
-    "id": "techstars-bytenite",
-    "country": "United States",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "techstars",
-    "name": "Buglance DMCC",
-    "description": "We are a crowd testing company, we connect software testers with software development companies all over the world. We test mobile apps, games, and websites.",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/5d02d20534a60d13ae000025/original/Buglance-01.png",
-    "website": "",
-    "location": "Dubai, United Arab Emirates",
-    "region": "Middle East",
-    "subregion": "Middle East",
-    "tags": [
-      "Cloudtech and DevOps",
-      "Mobile"
-    ],
-    "year": 2019,
-    "program": "Techstars Dubai Accelerator in Partnership with GINCO",
-    "programSlugs": [],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/13307743",
-      "twitter": "",
-      "facebook": "https://facebook.com/buglance",
-      "crunchbase": "https://crunchbase.com/organization/buglance"
-    },
-    "extra": {
-      "city": "Dubai",
-      "country": "United Arab Emirates"
-    },
-    "id": "techstars-buglance-dmcc",
-    "country": "United Arab Emirates",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "Astronuts",
-    "description": "AI for code reviews and error logs with real time resolutions so that developers can focus on building rather than fixing.",
-    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_69de33eac9640f31216455949.png",
-    "website": "",
-    "location": "Miami, Florida, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Cloudtech and DevOps"
-    ],
-    "year": 2024,
-    "program": "Techstars Miami powered by J.P. Morgan",
-    "programSlugs": [
-      "miami-jp-morgan"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/astronuts-platform",
-      "twitter": "https://twitter.com/goAstronuts",
-      "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/astronuts"
-    },
-    "extra": {
-      "city": "Miami",
-      "state_province": "Florida",
-      "country": "United States"
-    },
-    "id": "techstars-astronuts",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "8base",
-    "description": "Generative AI software development platform and services company.",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/5de28590a36c11772c000011/original/8base_Logo.png",
-    "website": "",
-    "location": "Coral Gables, Florida, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Cloudtech and DevOps"
-    ],
-    "year": 2019,
-    "program": "Techstars Austin Accelerator",
-    "programSlugs": [
-      "austin"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/8base",
-      "twitter": "https://twitter.com/8base",
-      "facebook": "https://facebook.com/8baseApp/",
-      "crunchbase": "https://crunchbase.com/organization/8base-2"
-    },
-    "extra": {
-      "city": "Coral Gables",
-      "state_province": "Florida",
-      "country": "United States"
-    },
-    "id": "techstars-8base",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
     "name": "Watermelon",
     "description": "Their app comments on your code review with business logic context. Helps users learn code 10x faster",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_b48bc22c393120bcdea39b056.jpeg",
@@ -5900,6 +5605,301 @@
       "country": "United States"
     },
     "id": "techstars-factor-io",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "Devver",
+    "description": "Ruby testing tools",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/5359/5e2a/a9f4/89dc/2400/0007/original/devver.jpg",
+    "website": "",
+    "location": "Boulder, Colorado, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Cloudtech and DevOps",
+      "Fintech"
+    ],
+    "year": 2008,
+    "program": "Techstars Boulder Accelerator",
+    "programSlugs": [
+      "boulder"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/devver-inc.",
+      "twitter": "https://twitter.com/devver",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/devver"
+    },
+    "extra": {
+      "city": "Boulder",
+      "state_province": "Colorado",
+      "country": "United States"
+    },
+    "id": "techstars-devver",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "Devpass",
+    "description": "AI tool that elevates tech team's skills by simulating coding scenarios.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_824a32ef63c8b724b61551485.jpeg",
+    "website": "",
+    "location": "São Paulo, São Paulo, Brazil",
+    "region": "Americas",
+    "subregion": "South America",
+    "tags": [
+      "Cloudtech and DevOps"
+    ],
+    "year": 2023,
+    "program": "Techstars Miami powered by J.P. Morgan",
+    "programSlugs": [
+      "miami-jp-morgan"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/devpasstech",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/devpass"
+    },
+    "extra": {
+      "city": "São Paulo",
+      "state_province": "São Paulo",
+      "country": "Brazil"
+    },
+    "id": "techstars-devpass",
+    "country": "Brazil",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "Data Everywhere",
+    "description": "Share data securely between spreadsheets",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/53f2415dbd2979ee77000005/original/Data_Everywhere_Icon_V1_600_600_square.png",
+    "website": "",
+    "location": "Chicago, Illinois, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Cloudtech and DevOps"
+    ],
+    "year": 2014,
+    "program": "Techstars Chicago City Accelerator",
+    "programSlugs": [],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/3530070",
+      "twitter": "https://twitter.com/dataeverywhere",
+      "facebook": "https://facebook.com/dataeverywhere",
+      "crunchbase": "https://crunchbase.com/organization/data-everywhere"
+    },
+    "extra": {
+      "city": "Chicago",
+      "state_province": "Illinois",
+      "country": "United States"
+    },
+    "id": "techstars-data-everywhere",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "Cucumber Tony",
+    "description": "Using Machine Learning to Solve WiFi Problems",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/589ef4ab9c66a90a2b000186/original/cucumber-sq.png",
+    "website": "",
+    "location": "London, United Kingdom",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "tags": [
+      "Artificial intelligence and machine learning",
+      "Cloudtech and DevOps",
+      "Internet of Things",
+      "Mobile"
+    ],
+    "year": 2017,
+    "program": "Techstars Berlin Accelerator",
+    "programSlugs": [
+      "berlin"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/cucumber-tony",
+      "twitter": "https://twitter.com/cucumbertony",
+      "facebook": "https://facebook.com/cucumbertony/",
+      "crunchbase": "https://crunchbase.com/organization/cucumber-tony-limited"
+    },
+    "extra": {
+      "city": "London",
+      "country": "United Kingdom"
+    },
+    "id": "techstars-cucumber-tony",
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "ByteNite",
+    "description": "ByteNite empowers busy developer teams with a fully-managed serverless container platform, streamlining cloud infrastructure to save 50% in time and cost. Our solution accelerates processes across AI inference, ETL, and more, enhancing performance and efficiency.",
+    "logo": "https://images.crunchbase.com/image/upload/t_cb-default-original/blzvv4alpojsnnggnv0s",
+    "website": "https://bytenite.com",
+    "location": "Oakland, California, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Cloudtech and DevOps"
+    ],
+    "year": 2024,
+    "program": "Techstars San Francisco",
+    "programSlugs": [],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/bytenite",
+      "twitter": "https://twitter.com/bytenite2",
+      "facebook": "https://facebook.com/bytenite2",
+      "crunchbase": "https://crunchbase.com/organization/bytenite"
+    },
+    "extra": {
+      "city": "Oakland",
+      "state_province": "California",
+      "country": "United States"
+    },
+    "id": "techstars-bytenite",
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "techstars",
+    "name": "Buglance DMCC",
+    "description": "We are a crowd testing company, we connect software testers with software development companies all over the world. We test mobile apps, games, and websites.",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/5d02d20534a60d13ae000025/original/Buglance-01.png",
+    "website": "",
+    "location": "Dubai, United Arab Emirates",
+    "region": "Middle East",
+    "subregion": "Middle East",
+    "tags": [
+      "Cloudtech and DevOps",
+      "Mobile"
+    ],
+    "year": 2019,
+    "program": "Techstars Dubai Accelerator in Partnership with GINCO",
+    "programSlugs": [],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/13307743",
+      "twitter": "",
+      "facebook": "https://facebook.com/buglance",
+      "crunchbase": "https://crunchbase.com/organization/buglance"
+    },
+    "extra": {
+      "city": "Dubai",
+      "country": "United Arab Emirates"
+    },
+    "id": "techstars-buglance-dmcc",
+    "country": "United Arab Emirates",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "Astronuts",
+    "description": "AI for code reviews and error logs with real time resolutions so that developers can focus on building rather than fixing.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_69de33eac9640f31216455949.png",
+    "website": "",
+    "location": "Miami, Florida, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Cloudtech and DevOps"
+    ],
+    "year": 2024,
+    "program": "Techstars Miami powered by J.P. Morgan",
+    "programSlugs": [
+      "miami-jp-morgan"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/astronuts-platform",
+      "twitter": "https://twitter.com/goAstronuts",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/astronuts"
+    },
+    "extra": {
+      "city": "Miami",
+      "state_province": "Florida",
+      "country": "United States"
+    },
+    "id": "techstars-astronuts",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "8base",
+    "description": "Generative AI software development platform and services company.",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/5de28590a36c11772c000011/original/8base_Logo.png",
+    "website": "",
+    "location": "Coral Gables, Florida, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Cloudtech and DevOps"
+    ],
+    "year": 2019,
+    "program": "Techstars Austin Accelerator",
+    "programSlugs": [
+      "austin"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/8base",
+      "twitter": "https://twitter.com/8base",
+      "facebook": "https://facebook.com/8baseApp/",
+      "crunchbase": "https://crunchbase.com/organization/8base-2"
+    },
+    "extra": {
+      "city": "Coral Gables",
+      "state_province": "Florida",
+      "country": "United States"
+    },
+    "id": "techstars-8base",
     "country": "United States",
     "alsoIn": []
   }

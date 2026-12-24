@@ -443,7 +443,6 @@
     "programSlugs": [
       "startupchile"
     ],
-    "status": "inactive",
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -458,6 +457,7 @@
     "extra": {
       "country": ""
     },
+    "status": "inactive",
     "id": "startupchile-timplus",
     "country": "",
     "alsoIn": []
@@ -814,20 +814,17 @@
     "extra": {
       "country": ""
     },
+    "founded": 2015,
     "id": "startupchile-notco",
     "country": "Chile",
-    "descriptionOriginal": "Es un gran y exitoso exponente de nuestro país que innovó en el consumo de alimentos de origen animal, entregando distintas opciones basadas en inteligencia artificial.",
     "alsoIn": [
       "sosv"
     ],
     "sameAs": [
       "sosv-notco"
     ],
-    "foundersFrom": "sosv-notco",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q101609467",
-    "founded": 2015,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q101609467"
   }
 ]

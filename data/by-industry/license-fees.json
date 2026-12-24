@@ -1,6 +1,5 @@
 [
   {
-    "id": "indexventures-adyen",
     "source": "indexventures",
     "name": "Adyen",
     "description": "Run payments, manage your data, and offer financial products in one platform. Adyen is purpose-built for the world's leading businesses.",
@@ -46,20 +45,16 @@
     "extra": {
       "country": "Netherlands"
     },
+    "founded": 2006,
+    "status": "public",
+    "id": "indexventures-adyen",
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q4686934",
-    "founded": 2006,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata",
-    "status": "public",
-    "stock": "Amsterdam Stock Exchange: ADYEN",
-    "statusVia": "Wikidata"
+    "wikidata": "Q4686934"
   },
   {
-    "id": "indexventures-credit-benchmark",
     "source": "indexventures",
     "name": "Credit Benchmark",
     "description": "Credit Benchmark consensus data delivers forward-looking credit analytics to enhance risk management, portfolio monitoring, and regulatory compliance.",
@@ -92,16 +87,15 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "founded": 2012,
+    "id": "indexventures-credit-benchmark",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q22101890",
-    "founded": 2012,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q22101890"
   },
   {
-    "id": "indexventures-factual",
     "source": "indexventures",
     "name": "Factual",
     "description": "Location data for marketing and apps.",
@@ -146,24 +140,22 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2007,
+    "status": "acquired",
+    "id": "indexventures-factual",
     "country": "United States",
     "alsoIn": [
       "a16z"
     ],
-    "status": "acquired",
     "sameAs": [
       "a16z-factual"
     ],
-    "foundersFrom": "a16z-factual",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "foursquare.com",
-    "wikidata": "Q5428815",
-    "founded": 2007,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q5428815"
   },
   {
-    "id": "indexventures-flatfair",
     "source": "indexventures",
     "name": "flatfair",
     "description": "Streamline tenancy deposits with our all-in-one platform to reduce admin while offering more choice to tenants and double protection for landlords, at no extra cost.",
@@ -196,6 +188,7 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "indexventures-flatfair",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -203,7 +196,6 @@
     "contactEmail": "sales@flatfair.co.uk"
   },
   {
-    "id": "indexventures-motive",
     "source": "indexventures",
     "name": "Motive",
     "description": "Dashcams, GPS and software for truck fleets (was KeepTruckin).",
@@ -237,6 +229,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-motive",
     "country": "United States",
     "alsoIn": []
   }

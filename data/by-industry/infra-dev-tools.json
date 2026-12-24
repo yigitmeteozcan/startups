@@ -1,6 +1,5 @@
 [
   {
-    "id": "pointnine-algolia",
     "source": "pointnine",
     "name": "Algolia",
     "description": "Founded in 2012, Algolia is an API-first AI search and discovery platform combining keyword and vector search to deliver fast, relevant experiences at scale. Point Nine co-led the company’s seed round in 2013.",
@@ -51,6 +50,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "pointnine-algolia",
     "country": "France",
     "alsoIn": [
       "500",
@@ -106,7 +106,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "pointnine-athenian",
     "source": "pointnine",
     "name": "Athenian",
     "description": "Athenian was an engineering insights platform that helped software teams improve delivery by turning GitHub, Jira, and CI/CD data into actionable metrics and workflows. Acquired by the Linux Foundation.",
@@ -139,11 +138,11 @@
     "extra": {
       "country": "Portugal"
     },
+    "id": "pointnine-athenian",
     "country": "Portugal",
     "alsoIn": []
   },
   {
-    "id": "pointnine-bearer",
     "source": "pointnine",
     "name": "Bearer",
     "description": "Founded to secure modern, data-driven software, Bearer offered a CLI-first code scanner for API discovery, data leak prevention, and OWASP-class issues with easy CI/CD integration. The company was acquired by Cycode in 2024.",
@@ -176,13 +175,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "pointnine-bearer",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "pointnine-chainalysis",
     "source": "pointnine",
     "name": "Chainalysis",
     "description": "Founded in 2014, Chainalysis maps blockchain activity to real‑world entities so organizations can detect and prevent crypto crime, recover funds, and meet AML requirements. Its investigation, risk, and compliance products are trusted by law enforcement, regulators, and exchanges globally.",
@@ -215,6 +214,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "pointnine-chainalysis",
     "country": "United States",
     "alsoIn": [
       "svangel",
@@ -242,7 +242,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "pointnine-contentful",
     "source": "pointnine",
     "name": "Contentful",
     "description": "Founded in Berlin in 2012, Contentful pioneered the API-first, headless CMS. Today, Contentful is the leading composable content platform that lets teams create, manage, and deliver digital content across websites, apps, and any channel via APIs.",
@@ -275,6 +274,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "pointnine-contentful",
     "country": "Germany",
     "alsoIn": [],
     "wikidata": "Q18348837",
@@ -282,7 +282,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "pointnine-e2e",
     "source": "pointnine",
     "name": "e2e",
     "description": "e2e (formerly TesterArmy) is an open-source, AI-native testing framework that lets developers and AI coding agents create, run, and maintain automated end-to-end tests for web and mobile apps, handling staging environments, auth/SSO, and self-healing tests without manual QA.",
@@ -331,6 +330,7 @@
     "extra": {
       "country": "Poland"
     },
+    "id": "pointnine-e2e",
     "country": "Poland",
     "alsoIn": [
       "yc"
@@ -353,7 +353,6 @@
     ]
   },
   {
-    "id": "pointnine-gitbook",
     "source": "pointnine",
     "name": "GitBook",
     "description": "Founded in 2014 in Lyon, GitBook is a leading platform for technical documentation and knowledge bases. With Markdown-first editing, Git integrations, and built-in AI tools, it helps teams share and maintain accurate, discoverable documentation at scale.",
@@ -385,6 +384,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "pointnine-gitbook",
     "country": "France",
     "alsoIn": [
       "kima"
@@ -399,7 +399,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "pointnine-hull",
     "source": "pointnine",
     "name": "Hull",
     "description": "Hull was a real-time customer data platform that unified, synchronized, and enriched customer profiles across tools to power marketing and sales operations. The company was acquired by MessageBird.",
@@ -432,6 +431,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "pointnine-hull",
     "country": "France",
     "alsoIn": [
       "kima",
@@ -445,7 +445,6 @@
     "websiteCheckedAt": "2026-12-24"
   },
   {
-    "id": "pointnine-incident-io",
     "source": "pointnine",
     "name": "incident.io",
     "description": "incident.io is a modern incident management platform that brings alerting, on-call, incident response, status pages, and post-incident reviews together – right inside Slack and Teams.",
@@ -477,6 +476,7 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "pointnine-incident-io",
     "country": "United Kingdom",
     "alsoIn": [
       "indexventures"
@@ -535,7 +535,6 @@
     }
   },
   {
-    "id": "pointnine-junction",
     "source": "pointnine",
     "name": "Junction",
     "description": "Junction (formerly Vital) is a healthcare infrastructure platform that unifies lab testing and wearable device data through a single API. It streamlines ordering, results, and device connectivity with automated workflows and real-time updates.",
@@ -577,6 +576,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "pointnine-junction",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -601,7 +601,6 @@
     ]
   },
   {
-    "id": "pointnine-kaiko",
     "source": "pointnine",
     "name": "Kaiko",
     "description": "Kaiko delivers high-quality, regulatory-grade crypto market data, pricing, reference rates, indices, and monitoring tools for institutions, exchanges, and fintechs.",
@@ -634,6 +633,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "pointnine-kaiko",
     "country": "France",
     "alsoIn": [
       "kima"
@@ -706,7 +706,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "pointnine-mambu",
     "source": "pointnine",
     "name": "Mambu",
     "description": "Mambu is a cloud-native, composable core banking platform that enables banks, lenders, and fintechs to build, launch, and scale deposits, lending, and payment products quickly. Founded in 2011 and headquartered in Amsterdam, it serves customers worldwide.",
@@ -739,6 +738,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "pointnine-mambu",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -748,7 +748,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "pointnine-mason",
     "source": "pointnine",
     "name": "Mason",
     "description": "Mason was a feature-building platform that enabled product teams to design, build, and deploy front-end features together without full app releases. Positioned as “front-end as a service,” the company ceased operations in September 2019.",
@@ -780,13 +779,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "pointnine-mason",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "pointnine-modern-relay",
     "source": "pointnine",
     "name": "Modern Relay",
     "description": "Modern Relay gives enterprises a shared memory for their AI agents: a versioned context graph that unifies company knowledge and coordinates agents on customer-owned infrastructure.",
@@ -818,6 +817,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "pointnine-modern-relay",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -845,7 +845,6 @@
     ]
   },
   {
-    "id": "pointnine-rerun",
     "source": "pointnine",
     "name": "rerun",
     "description": "Rerun builds the data stack for Physical AI, with an open-source SDK and viewer to log, sync, and visualize multimodal data from robotics and computer vision in real time. Teams use Rerun to debug, explore, and share interactive views locally or at scale.",
@@ -878,6 +877,7 @@
     "extra": {
       "country": "Sweden"
     },
+    "id": "pointnine-rerun",
     "country": "Sweden",
     "alsoIn": [
       "seedcamp"
@@ -928,7 +928,6 @@
     }
   },
   {
-    "id": "pointnine-server-density",
     "source": "pointnine",
     "name": "Server Density",
     "description": "Server Density was a SaaS platform for monitoring servers, websites, and cloud infrastructure. Founded in 2009 and acquired by StackPath in 2018, Server Density was one of Christoph’s angel investments prior to Point Nine.",
@@ -961,13 +960,13 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "pointnine-server-density",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "pointnine-soda",
     "source": "pointnine",
     "name": "Soda",
     "description": "Soda is a data quality and observability platform that helps data and AI teams test, monitor, and prevent issues across pipelines in real time. Built for modern data stacks, Soda blends automated checks with collaborative workflows to deliver trusted, production-grade data.",
@@ -999,6 +998,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "pointnine-soda",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1029,7 +1029,6 @@
     ]
   },
   {
-    "id": "pointnine-sqreen",
     "source": "pointnine",
     "name": "Sqreen",
     "description": "Founded in 2015, Sqreen built developer-friendly AppSec, combining in-app monitoring and protection to surface vulnerabilities and stop attacks in real time. The company was acquired by Datadog in 2021; Point Nine was an early backer.",
@@ -1071,6 +1070,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "pointnine-sqreen",
     "country": "France",
     "alsoIn": [
       "kima",
@@ -1083,7 +1083,6 @@
     "foundersFrom": "yc-sqreen"
   },
   {
-    "id": "pointnine-superannotate",
     "source": "pointnine",
     "name": "SuperAnnotate",
     "description": "SuperAnnotate is an end-to-end data platform for multimodal AI that unifies dataset creation, curation, labeling, and quality management with model evaluation and fine-tuning. Teams use it to accelerate computer vision and GenAI workflows, deliver better models, and manage data at scale.",
@@ -1115,6 +1114,7 @@
     "extra": {
       "country": "Armenia"
     },
+    "id": "pointnine-superannotate",
     "country": "Armenia",
     "alsoIn": [
       "plugandplay"
@@ -1126,7 +1126,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "pointnine-tenderly",
     "source": "pointnine",
     "name": "Tenderly",
     "description": "Tenderly is a full‑stack Web3 infrastructure and developer platform for EVM chains, combining high‑performance Node RPC and a Web3 Gateway with Virtual TestNets, transaction simulation, debugging, monitoring, and alerting to help teams build, ship, and scale dapps with end‑to‑end observability.",
@@ -1159,6 +1158,7 @@
     "extra": {
       "country": "Serbia"
     },
+    "id": "pointnine-tenderly",
     "country": "Serbia",
     "alsoIn": [],
     "wikidata": "Q140448286",
@@ -1166,7 +1166,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "pointnine-zenaton",
     "source": "pointnine",
     "name": "Zenaton",
     "description": "Zenaton was a developer-focused workflow orchestration platform that automated and supervised complex business processes, handling retries and powering event-driven background jobs with simple code across workers and queues.",
@@ -1199,6 +1198,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "pointnine-zenaton",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -1206,7 +1206,6 @@
     "websiteMovedTo": "gillesbarbier.dev"
   },
   {
-    "id": "pointnine-zenml",
     "source": "pointnine",
     "name": "ZenML",
     "description": "ZenML is an open-source MLOps and LLMOps framework that helps teams build reproducible, production-ready ML pipelines across any stack. Its code-first, pipeline-centric approach integrates with popular tools, and a managed cloud adds collaboration, governance, and enterprise support.",
@@ -1238,13 +1237,13 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "pointnine-zenml",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "pointnine-zype",
     "source": "pointnine",
     "name": "Zype",
     "description": "Zype provides an API-first video infrastructure solution that lets media companies manage, monetize, and distribute video content across web, mobile, and other platforms.",
@@ -1277,6 +1276,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "pointnine-zype",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",

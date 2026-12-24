@@ -1454,11 +1454,11 @@
     "alsoIn": [
       "parallel18"
     ],
-    "founded": 2022,
-    "partner": "Brad Flora",
     "sameAs": [
       "parallel18-wallbit"
     ],
+    "founded": 2022,
+    "partner": "Brad Flora",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -3947,8 +3947,8 @@
     },
     "id": "founderinstitute-xcapit",
     "country": "Argentina",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -3975,12 +3975,12 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Leandro Rosenthal",
+        "name": "Alex Vaisberg",
         "role": "",
         "linkedin": ""
       },
       {
-        "name": "Alex Vaisberg",
+        "name": "Leandro Rosenthal",
         "role": "",
         "linkedin": ""
       }
@@ -3996,8 +3996,8 @@
     },
     "id": "founderinstitute-klouser",
     "country": "Argentina",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "cdl",
@@ -4634,8 +4634,8 @@
     },
     "id": "parallel18-zenrise",
     "country": "Argentina",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -4695,19 +4695,20 @@
   },
   {
     "source": "platanus",
-    "name": "Tu Mejor Amigo",
-    "description": "Pet services by subscription, starting with dog walks.",
+    "name": "Sendmage",
+    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
     "logo": "",
-    "website": "https://www.tumejoramigo.com.mx/",
-    "sourceUrl": "https://platan.us/startups/tu-mejor-amigo",
+    "website": "https://sendmage.com",
+    "sourceUrl": "https://platan.us/startups/sendmage",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Consumer"
+      "AI",
+      "Sales"
     ],
     "year": 2023,
-    "program": "Platanus 2023-1",
+    "program": "Platanus 2023-2",
     "programSlugs": [
       "platanus"
     ],
@@ -4725,11 +4726,11 @@
     "extra": {
       "country": "Argentina"
     },
-    "id": "platanus-tu-mejor-amigo",
+    "id": "platanus-sendmage",
     "country": "Argentina",
-    "descriptionOriginal": "Tu Mejor Amigo es una suscripción de servicios para mascotas. Empezando con paseos para perros, nuestra visión es incorporar nuevas soluciones para todos los servicios en la industria.",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -4767,52 +4768,11 @@
     "id": "platanus-bircle",
     "country": "Argentina",
     "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "founders@bircle.ai"
-  },
-  {
-    "source": "platanus",
-    "name": "Unifyr",
-    "description": "Data platform that connects all of a company’s tools and builds dashboards in a few clicks with AI, with benchmarks against the market.",
-    "logo": "",
-    "website": "https://unifyr.ai",
-    "sourceUrl": "https://platan.us/startups/payhaus",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Analytics"
-    ],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/unifyr",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-unifyr",
-    "country": "Argentina",
-    "descriptionOriginal": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "unifyr.com"
   },
   {
     "source": "platanus",
@@ -4850,8 +4810,8 @@
     "id": "platanus-elcerokm",
     "country": "Argentina",
     "descriptionOriginal": "El Cero Km es un marketplace de autos nuevos que conecta a compradores con concesionarios oficiales en LATAM. Digitalizamos la experiencia de compra de autos para el comprador de hoy, abordando la transparencia de precios y stock, reduciendo costos para los concesionarios y empoderando a los compradores.",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -4889,27 +4849,26 @@
     "id": "platanus-morfy",
     "country": "Argentina",
     "descriptionOriginal": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida.",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
-    "name": "Sendmage",
-    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
+    "name": "Tu Mejor Amigo",
+    "description": "Pet services by subscription, starting with dog walks.",
     "logo": "",
-    "website": "https://sendmage.com",
-    "sourceUrl": "https://platan.us/startups/sendmage",
+    "website": "https://www.tumejoramigo.com.mx/",
+    "sourceUrl": "https://platan.us/startups/tu-mejor-amigo",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "AI",
-      "Sales"
+      "Consumer"
     ],
     "year": 2023,
-    "program": "Platanus 2023-2",
+    "program": "Platanus 2023-1",
     "programSlugs": [
       "platanus"
     ],
@@ -4927,14 +4886,54 @@
     "extra": {
       "country": "Argentina"
     },
-    "id": "platanus-sendmage",
+    "id": "platanus-tu-mejor-amigo",
     "country": "Argentina",
-    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "descriptionOriginal": "Tu Mejor Amigo es una suscripción de servicios para mascotas. Empezando con paseos para perros, nuestra visión es incorporar nuevas soluciones para todos los servicios en la industria.",
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
-    "id": "a16z-tapi",
+    "source": "platanus",
+    "name": "Unifyr",
+    "description": "Data platform that connects all of a company’s tools and builds dashboards in a few clicks with AI, with benchmarks against the market.",
+    "logo": "",
+    "website": "https://unifyr.ai",
+    "sourceUrl": "https://platan.us/startups/payhaus",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Analytics"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/unifyr",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-unifyr",
+    "country": "Argentina",
+    "descriptionOriginal": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "unifyr.com"
+  },
+  {
     "source": "a16z",
     "name": "Tapi",
     "description": "Tapi is a fintech firm that helps and supports companies provide simple and regional payment solutions.",
@@ -4964,6 +4963,7 @@
     "extra": {
       "country": ""
     },
+    "id": "a16z-tapi",
     "country": "Argentina",
     "alsoIn": [
       "plugandplay"
@@ -4975,7 +4975,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "indexventures-pomelo",
     "source": "indexventures",
     "name": "Pomelo",
     "description": "Tecnología para emisión, procesamiento y gestión de tarjetas de crédito, débito y prepago en América Latina.",
@@ -5008,6 +5007,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-pomelo",
     "country": "Argentina",
     "alsoIn": [],
     "websiteStatus": "ok",

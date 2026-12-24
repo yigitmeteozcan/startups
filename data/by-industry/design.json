@@ -258,10 +258,10 @@
     "alsoIn": [
       "a16z"
     ],
-    "founded": 2012,
     "sameAs": [
       "a16z-pixate"
     ],
+    "founded": 2012,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1017,11 +1017,11 @@
     "alsoIn": [
       "cdl"
     ],
-    "founded": 2023,
-    "partner": "Tom Blomfield",
     "sameAs": [
       "cdl-draftaid"
     ],
+    "founded": 2023,
+    "partner": "Tom Blomfield",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1526,12 +1526,12 @@
     "alsoIn": [
       "indexventures"
     ],
-    "founded": 2025,
-    "partner": "Ankit Gupta",
     "sameAs": [
       "yc-design-arena",
       "indexventures-intelligence"
     ],
+    "founded": 2025,
+    "partner": "Ankit Gupta",
     "latestNews": {
       "title": "DesignArena creators raise $7.9 million to bring taste to AI models | TechCrunch",
       "url": "https://techcrunch.com/2026/08/03/designarena-creators-raise-7-9-million-to-bring-taste-to-ai-models/",
@@ -1737,11 +1737,11 @@
     "alsoIn": [
       "kima"
     ],
-    "founded": 2025,
-    "partner": "Garry Tan",
     "sameAs": [
       "kima-lightberry"
     ],
+    "founded": 2025,
+    "partner": "Garry Tan",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -2591,7 +2591,6 @@
     "nameOriginal": "3DVieweronline LTD"
   },
   {
-    "id": "indexventures-figma",
     "source": "indexventures",
     "name": "Figma",
     "description": "Figma is the canvas where design, code, and AI come together. From first idea to shipped product — go from concept to production with your whole team, in one place.",
@@ -2640,22 +2639,21 @@
     "extra": {
       "country": "United States"
     },
+    "status": "public",
+    "id": "indexventures-figma",
     "country": "United States",
     "alsoIn": [
       "a16z",
       "svangel"
     ],
-    "status": "public",
     "sameAs": [
       "a16z-figma",
       "svangel-figma"
     ],
-    "foundersFrom": "a16z-figma",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-typeform",
     "source": "indexventures",
     "name": "Typeform",
     "description": "Typeform, founded in Barcelona in 2012, helps businesses collect insights and leads through beautifully designed, conversational forms, surveys, and quizzes. Today, Typeform has evolved into an AI-powered engagement platform, where users can build and edit interactive forms instantly using natural language prompts.",
@@ -2694,6 +2692,8 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2012,
+    "id": "indexventures-typeform",
     "country": "Spain",
     "alsoIn": [
       "pointnine"
@@ -2701,11 +2701,8 @@
     "sameAs": [
       "pointnine-typeform"
     ],
-    "websiteFrom": "pointnine-typeform",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q24910393",
-    "founded": 2012,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q24910393"
   }
 ]
