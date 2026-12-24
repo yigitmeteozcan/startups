@@ -466,3 +466,9 @@ test('the spelling of a name taken from a page leaves its marks and dashes behin
   assert.equal(spelled('AMEZAY', ['Amezay™ builds tools']), 'Amezay');
   assert.equal(spelled('Stream Delta', ['StreamDelta - Advanced IT']), 'Stream Delta');
 });
+
+test('no advert for betting or drugs in the text of a park company', () => {
+  const { companies } = require('../data/technoparks.json');
+  const advert = /bukmach|\bbahis|\bcasino|superbet|güncel giriş|\bcialis\b|viagra|казин|ставк|купить/i;
+  for (const c of companies) assert.ok(!advert.test(`${c.description || ''} ${c.descriptionOriginal || ''}`), c.id);
+});

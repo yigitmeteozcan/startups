@@ -343,7 +343,7 @@ test('the words of a betting page never become the text of a startup, the name a
 
 test('a site taken over by a casino, a poker room or a hacker is no longer the startup\'s', () => {
   const run = (r, description = 'Fibers for filters and sensors.', website = 'https://acme.io') => { const c = { id: 'x-a', source: 'x', name: 'Acme Fibers', website, description, extra: {} }; applyWebsites([c], { [website.slice(8)]: { at: '2026-12-24', s: 'ok', ...r } }); return c; };
-  for (const t of ['Casinos online nuevos en España', 'Casino Sin Registro 2026', 'Kasyno internetowe | Polskie Kasyna', 'Mejores Casas de Apuestas Deportivas', 'HARGATOTO : Markas Pusat', 'MAHJONG333: Mengenal', 'KOIN148 ✗ Mengulik', 'HACKED BY SOMEBODY', 'Best Sweepstakes Casinos', 'Domain Registered at Safenames']) assert.equal(run({ t }).websiteStatus, 'parked', t);
+  for (const t of ['Casinos online nuevos en España', 'Casino Sin Registro 2026', 'Kasyno internetowe | Polskie Kasyna', 'Mejores Casas de Apuestas Deportivas', 'Casino utan BankID 2026', 'Top UK Casinos Not on GamStop', 'Fast Withdrawal Casinos Australia', 'Брюгге купить Марихуану', 'HARGATOTO : Markas Pusat', 'MAHJONG333: Mengenal', 'KOIN148 ✗ Mengulik', 'HACKED BY SOMEBODY', 'Best Sweepstakes Casinos', 'Domain Registered at Safenames']) assert.equal(run({ t }).websiteStatus, 'parked', t);
   assert.equal(run({ x: 'https://x.com/vavada_eu' }).websiteStatus, 'parked', 'the account at the foot of the page');
   assert.equal(run({ x: 'https://x.com/acmefibers' }).websiteStatus, 'ok');
   for (const t of ['Sporttrade: a marketplace for sports betting', 'Clubs Poker, an online poker network', 'Mahjong Friends: a game for four', 'Toto, smart bathrooms']) assert.equal(run({ t }).websiteStatus, 'ok', t);
