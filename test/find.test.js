@@ -235,3 +235,13 @@ test('an investor typed into the search is told apart from a startup', () => {
   assert.deepEqual(F.backersAs(rows, 'seed'), [], 'a word that starts many names is a topic');
   assert.deepEqual(F.backersAs(rows, 'AI'), []);
 });
+
+test('a former employer typed into the box finds the founders who left it', () => {
+  const rows = [['peak', 'Peak', 36], ['dream-games', 'Dream Games', 14], ['good-job-games', 'Good Job Games', 10], ['meta', 'Meta (Facebook)', 183], ['google', 'Google', 255], ['google-x', 'Google X', 4]];
+  assert.deepEqual(F.leftAs(rows, 'Peak'), [{ slug: 'peak', name: 'Peak', founders: 36 }]);
+  assert.equal(F.leftAs(rows, 'dream')[0].slug, 'dream-games');
+  assert.equal(F.leftAs(rows, 'facebook')[0].slug, 'meta');
+  assert.equal(F.leftAs(rows, 'google')[0].slug, 'google', 'the one with exactly this name');
+  assert.deepEqual(F.leftAs(rows, 'peakflo'), []);
+  assert.deepEqual(F.leftAs(rows, 'go'), []);
+});

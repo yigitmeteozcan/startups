@@ -427,7 +427,6 @@ body:has(.quiz:not([hidden])) { --ask: 51px; }
 @media (max-width: 640px) {
   .view-row.parks-row { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -14px; padding-right: 14px; }
   .view-row.parks-row > * { flex: none; }
-  .view-row.parks-row .btn-csv { display: none; }
   .view-row.parks-row .count { order: -1; margin: 0; }
 }
 
@@ -1661,6 +1660,8 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 .td-bar .seg small { font: 400 11.5px/1 var(--mono); opacity: .7; }
 .td-bar .seg:disabled { opacity: .45; cursor: default; }
 .td-day { margin: 26px 0 0; padding-bottom: 8px; border-bottom: 1px solid var(--line2); font-size: 20px; font-weight: 500; letter-spacing: -0.03em; }
+.td-rest { display: block; width: 100%; padding: 12px 0; border: 0; border-bottom: 1px solid var(--line); background: none; font: inherit; font-size: 14px; text-align: left; color: var(--accent-ink); cursor: pointer; }
+.td-rest:hover { text-decoration: underline; }
 .td-item { position: relative; display: grid; grid-template-columns: 92px minmax(0, 1fr) auto; gap: 4px 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .td-item.is-new::before { content: ""; position: absolute; left: -16px; top: 20px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
 .td-kind { padding-top: 2px; font-size: 12.5px; color: var(--label); }
@@ -1966,7 +1967,9 @@ table.ck { width: 100%; border-collapse: collapse; background: var(--card); bord
   .slim { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-right: -14px; padding-right: 14px; gap: 8px; }
   .slim::-webkit-scrollbar { display: none; }
   .slim > *, .slim .toolbar-actions > * { flex: none; }
-  .slim .toolbar-actions, .slim .toolbar-left { display: flex; flex-wrap: nowrap; width: auto; gap: 8px; }
+  .slim .toolbar-actions, .slim .toolbar-left { display: contents; }
+  /* Export stays in sight at the end of the line, the other buttons slide under it. */
+  .slim #btn-export, .parks-row #btn-export { position: sticky; right: 14px; z-index: 1; padding: 8px 12px; font-size: 13px; white-space: nowrap; box-shadow: 0 0 0 6px var(--paper), 24px 0 0 6px var(--paper); }
   .slim .view-switch { width: auto; overflow: visible; }
   .slim .row-end { margin-left: 0; }
   .search-row:has(> select:only-of-type) { flex-wrap: nowrap; }

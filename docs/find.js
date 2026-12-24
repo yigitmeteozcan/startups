@@ -142,6 +142,16 @@
     return [...same, ...(begins.length <= 3 ? begins : [])].slice(0, limit).map(([name, rounds, last]) => ({ name, rounds, last }));
   }
 
+  // data/alumni-names.json: former employers, [code, name, founders]. Somebody who
+  // types "Peak" also wants the people who left it.
+  function leftAs(rows, query, limit = 1) {
+    const q = M.fold(query).replace(/\s+/g, " ").trim(), t = tight(q);
+    if (t.length < 3) return [];
+    const same = rows.filter(([slug, name]) => tight(name) === t || slug === q);
+    const begins = same.length ? [] : rows.filter(([, name]) => M.fold(name).split(/[^\p{L}\p{N}]+/u).some((w) => w === q || (t.length > 3 && w.startsWith(q))));
+    return [...same, ...(begins.length <= 2 ? begins : [])].slice(0, limit).map(([slug, name, founders]) => ({ slug, name, founders }));
+  }
+
   // data/raised.json: startups with a known round that are in none of the
   // portfolios, [name, date of the last round, euros, stage, country]. "mistral"
   // finds Mistral AI: the whole name, or its first word.
@@ -300,5 +310,5 @@
     return Object.keys(M.ACCELERATOR_NAMES).filter((s) => String(id).startsWith(`${s}-`)).sort((a, b) => b.length - a.length)[0] || "";
   }
 
-  return { build, open, cut, words, sourceOf, siteOf, apart, closeness, namedFirst, meant, wanted, holds, batch, backersAs, raisedAs, freshest, reason, fitting, once, PICKS, FIELDS };
+  return { build, open, cut, words, sourceOf, siteOf, apart, closeness, namedFirst, meant, wanted, holds, batch, backersAs, leftAs, raisedAs, freshest, reason, fitting, once, PICKS, FIELDS };
 });

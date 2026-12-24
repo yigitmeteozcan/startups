@@ -296,9 +296,9 @@
     const places = placeItems(q);
     const all = item(`Search startups for “${q.slice(0, 60)}”`, "Names, descriptions, founders and industries", `./?${new URLSearchParams({ q })}`, "Search");
     if (!options.length || !list.querySelector("[data-found]")) show([...theses, ...places, all], "Loading names…");
-    let index, funds;
+    let index, funds, left;
     try {
-      [index, funds] = await Promise.all([load("search.json", F.open), load("funds.json").catch(() => [])]);
+      [index, funds, left] = await Promise.all([load("search.json", F.open), load("funds.json").catch(() => []), load("alumni-names.json").catch(() => [])]);
     } catch (_) {
       if (mine === turn) { show([...theses, ...places, all], "Couldn’t load the names. Check your connection."); ready(); }
       return;
@@ -312,7 +312,8 @@
     const names = (f) => [f.name, ...(f.alsoWritten || [])].map(M.fold);
     const funders = key.length < 2 ? [] : funds.filter((f) => names(f).some((n) => n.startsWith(key) || n.includes(` ${key}`))).slice(0, 3)
       .map((f) => item(f.name, `${f.rounds} rounds in Europe since 2024`, `investors.html?${new URLSearchParams({ q: f.name })}`, "Investor"));
-    show(named ? [...rows, ...funders, ...theses, ...places, all] : [...theses, ...funders, ...places, ...rows, all]);
+    const mafia = F.leftAs(left, q).map((p) => item(`Founders who left ${p.name}`, `${p.founders.toLocaleString("en")} with ${p.founders === 1 ? "a startup of their own" : "startups of their own"}, each with the proof`, `alumni.html?${new URLSearchParams({ from: p.slug })}`, "Mafia"));
+    show(named ? [...rows.slice(0, 1), ...mafia, ...rows.slice(1), ...funders, ...theses, ...places, all] : [...theses, ...mafia, ...funders, ...places, ...rows, all]);
     ready();
   }
 

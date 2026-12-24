@@ -12,6 +12,9 @@
   const here = window.UI.here;
   const STARTERS = [...(here ? [`Startups in ${here}`, `Seed in ${here}`] : []), "AI in the United States", "Seed fintech in Europe", "Climate in Germany", "Health in the United Kingdom"];
   const STEP = 60;
+  const FEW = 4;     // of each kind a day, in the list of everything
+  const NOUN = { startup: "new startups", round: "rounds", news: "stories", call: "open calls" };
+  const opened = new Set(); // "2026-12-23 round": days shown whole
 
   let feed = null;
   let view = null;   // Follow.current(feed)
@@ -88,6 +91,31 @@
     $("starters").hidden = view.list.some((b) => b.kind === "thesis");
   }
 
+  // Forty rounds in one day is a wall: the largest few of each kind, the visitor's
+  // own country first, and a line that opens the others.
+  function short(items) {
+    const days = new Map();
+    for (const i of items) {
+      const key = `${i.added.slice(0, 10)} ${i.kind}`;
+      if (!days.has(key)) days.set(key, []);
+      days.get(key).push(i);
+    }
+    return [...days].flatMap(([key, l]) => {
+      const near = [...l.filter((i) => here && i.country === here), ...l.filter((i) => !here || i.country !== here)];
+      return opened.has(key) || l.length <= FEW + 1 ? near : [...near.slice(0, FEW), { rest: l.length - FEW, key, kind: l[0].kind, added: l[0].added, next: near[FEW].id }];
+    });
+  }
+  function restButton({ rest, key, kind: k, next }) {
+    const b = h("button", { type: "button", class: "td-rest" }, `${rest.toLocaleString("en")} more ${NOUN[k]} that day`);
+    b.addEventListener("click", () => {
+      opened.add(key);
+      draw();
+      const a = [...document.querySelectorAll("#results .td-item")].find((x) => x.dataset.id === next)?.querySelector("a");
+      if (a) a.focus({ preventScroll: true });
+    });
+    return b;
+  }
+
   function draw() {
     if (!feed) return;
     view = Fo.current(feed);
@@ -112,17 +140,18 @@
     $("read").hidden = !n;
     $("mail").disabled = !items.length;
 
+    const lines = box === "all" && !kind ? short(items) : items;
     const out = [];
     let last = "";
-    for (const i of items.slice(0, shown)) {
+    for (const i of lines.slice(0, shown)) {
       const d = dayName(i.added);
       if (d !== last) out.push(h("h2", { class: "td-day" }, d));
       last = d;
-      out.push(row(i));
+      out.push(i.rest ? restButton(i) : row(i));
     }
     if (!items.length) out.push(quiet());
-    if (items.length > shown) {
-      const more = h("button", { type: "button", class: "btn td-more" }, `Show ${Math.min(STEP, items.length - shown)} more`);
+    if (lines.length > shown) {
+      const more = h("button", { type: "button", class: "btn td-more" }, `Show ${Math.min(STEP, lines.length - shown)} more`);
       more.addEventListener("click", () => { shown += STEP; draw(); });
       out.push(more);
     }

@@ -580,6 +580,19 @@ function matchRounds(companies, rounds) {
 const EMPTY_PAGE = /\{\{|resm[iîİ] web ?sitesi$|^bluehost\b|\bwordpress [\w ]*theme|yapım aşama|under construction|coming soon|wordpress theme|lorem ipsum|just another wordpress/i;
 // "… Book a demo." at the end of a home page's text is for its customers.
 const CALL = /([.!?…])\s+(?:[Gg]et [Ss]tarted|[Bb]ook a (?:demo|call)|[Rr]equest a (?:demo|quote)|[Ss]tart your free trial|[Tt]ry (?:it|for) free|[Ss]ign up|[Cc]ontact us|[Ll]earn more|[Cc]lick (?:here|now)|(?:[Ee]xplore|[Dd]iscover)(?! (?:\p{Lu}|a )))(?!\p{L})(?:(?![.!?] ).)*$/u;
+// "Read more" and its Turkish twin, left at the end of a teaser.
+const MORE = /\s*(?:\.{3}|…)?\s*(?:Read more|Devamını oku|Okumaya devam et)\b.*$/i;
+// A text cut in the middle: it ends with the last whole sentence, or says that it goes on.
+// "Voice AI for enterprises" has no full stop either, and is whole.
+const ENDS = /[.!?…)”"'’]$/;
+function whole(text) {
+  const t = text.replace(MORE, '').replace(/\s*(?:\[…\]|\[\.{3}\]|\.{3})$/, '…').replace(/\s+[-–—|:]$/, '');
+  if (ENDS.test(t) && !t.endsWith('…')) return t;
+  const ends = [...t.matchAll(/[\p{Ll}\d)”"]{2}[.!?](?=\s+[\p{Lu}\d“"])/gu)].map((m) => m.index + m[0].length);
+  const at = ends.length ? ends[ends.length - 1] : 0;
+  if (at >= 40) return t.slice(0, at);
+  return t.length >= 350 || /[,;]$/.test(t) ? `${t.slice(0, t.length >= 350 ? t.lastIndexOf(' ') : undefined).replace(/[\s,;:–-]+$/, '')}…` : t;
+}
 function aboutText(text, id) {
   if (EMPTY_PAGE.test(text || '') && !(TEXTS[id] || {}).en) return '';
   return String(text || '').replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '').replace(/(\+90|\b0)[\s(]*[2-58]\d\d[\s)]*\d{3}[\s-]*\d{2}[\s-]*\d{2}\b/g, '').replace(/\s+/g, ' ').trim().replace(CALL, '$1').trim();
@@ -607,9 +620,9 @@ function told(id, about, texts = TEXTS) {
   const note = texts[id];
   // A line of ours for a site that says nothing about itself: only while it says nothing.
   if (note && note.en && !note.was && !about) return { description: note.en };
-  if (!note || !about.startsWith(note.was)) return about ? { description: about } : {};
+  if (!note || !about.startsWith(note.was)) return about ? { description: whole(about) } : {};
   if (note.drop) return {};
-  if (!note.en) return { description: about };
+  if (!note.en) return { description: whole(about) };
   // `alone`: the page's own text names a person, so only our line is kept.
   return { description: note.en, ...(note.alone ? {} : { descriptionOriginal: about }) };
 }
@@ -698,4 +711,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { marketOf, told, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
+module.exports = { marketOf, told, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };

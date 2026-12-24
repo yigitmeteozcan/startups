@@ -421,6 +421,8 @@ function writeAlumni(dir, companies, funding = []) {
   const data = alumni(companies, { funding, press: PRESS });
   const text = `{"read":${data.read},\n"places":${JSON.stringify(data.places)},\n"people":[\n${data.people.map((p) => JSON.stringify(p)).join(',\n')}\n]}\n`;
   fs.writeFileSync(path.join(dir, 'alumni.json'), text);
+  // The search box needs only the names: 6 KB instead of a megabyte.
+  fs.writeFileSync(path.join(dir, 'alumni-names.json'), `[\n${data.places.map((p) => JSON.stringify([p.slug, p.name, p.founders])).join(',\n')}\n]\n`);
   return data;
 }
 

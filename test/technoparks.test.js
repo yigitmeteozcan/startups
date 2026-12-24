@@ -261,6 +261,14 @@ test('technoparks: an old firm in the incubator is not young, sales lines go, th
   assert.equal(T.aboutText('A game studio. Discover our team and our game.'), 'A game studio.');
   assert.equal(T.aboutText('A game studio. Discover Chained Wheels, our driving game.'), 'A game studio. Discover Chained Wheels, our driving game.');
   assert.equal(T.aboutText('Get started free'), 'Get started free', 'never the whole text');
+  // Cut in the middle by the site or by us: the last whole sentence, or a sign that it goes on.
+  assert.equal(T.whole('A crafting game studio from Istanbul since 2019. It will be on Steam in Early Access … Okumaya devam et "The game is'), 'A crafting game studio from Istanbul since 2019.');
+  assert.equal(T.whole('We make games with small teams, and publish the games of our partner studios. Currently, we […]'), 'We make games with small teams, and publish the games of our partner studios.');
+  assert.equal(T.whole('Voice AI for Enterprises'), 'Voice AI for Enterprises', 'a line without a full stop is whole');
+  assert.equal(T.whole('Doing what is right for the Soldier, Sailor,'), 'Doing what is right for the Soldier, Sailor…');
+  assert.match(T.whole('word '.repeat(79) + 'enduranc'), /word…$/);
+  const about = 'Saha satış ve perakende uygulamaları yazılımı. Daha fazlası için bize';
+  assert.equal(T.told('x', about, { x: { was: about.slice(0, 60), en: 'Software for field sales and retail.' } }).description, 'Software for field sales and retail.', 'our line still belongs to the page');
   assert.deepEqual(T.sectorOfRound({}, { sector: 'Software', sectorFrom: 'park' }, { sectors: ['Cleantech'] }), { sector: 'Energy & Climate', sectorFrom: 'funding' });
   assert.deepEqual(T.sectorOfRound({ sector: 'Aerospace', sectorFrom: 'website' }, {}, { sectors: ['Cleantech'] }), {});
   assert.deepEqual(T.sectorOfRound({}, { sector: 'Software', sectorFrom: 'website' }, { sectors: ['Fintech'] }), {});

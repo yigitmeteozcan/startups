@@ -514,7 +514,7 @@
     if ($("btn-select")) pick.chooser($("btn-select"));
     const sync = pick.sync;
     // The button says what it takes: the whole list, or what is ticked.
-    function name() { const n = o.list().length, t = pick.set.size && pick.set.size + pick.others(); $("btn-export").textContent = t ? `Export ${nf(t)} selected` : n > 1 ? `Export all ${nf(n)}` : "Export"; }
+    function name() { const n = o.list().length, t = pick.set.size && pick.set.size + pick.others(); $("btn-export").replaceChildren(...(t ? [`Export ${nf(t)}`, h("span", { class: "hide-sm" }, " selected")] : n > 1 ? ["Export", h("span", { class: "hide-sm" }, ` all ${nf(n)}`)] : ["Export"])); }
     // The line about the last download, once the whole list is there.
     const line = h("div", { class: "since-at" });
     $("results").before(line);
