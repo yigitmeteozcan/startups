@@ -16,7 +16,7 @@ const page = (title, body) => `<html><head><title>${title}</title><script>var x 
 test('find sites: the addresses a name could have, the likely ones first', () => {
   const list = addresses(firm('AYTECH İNOVASYON BİLİŞİM TEKNOLOJİLERİ SAN. VE TİC. LTD. ŞTİ.', 'Aytech İnovasyon'));
   assert.deepEqual(list.slice(0, 4), ['aytechinovasyon.com.tr', 'aytechinovasyon.com', 'aytech.com.tr', 'aytech.com']);
-  assert.ok(list.includes('aytechbilisim.com.tr') && list.includes('aytechteknoloji.com') && list.length < 40);
+  assert.ok(list.includes('aytechbilisim.com.tr') && list.includes('aytechteknoloji.com') && list.length < 50);
   assert.deepEqual(addresses(firm('Bilişim Bilgisayar Ltd. Şti.', 'Bilişim Bilgisayar')), [], 'nothing of its own in the name');
 });
 
@@ -78,7 +78,9 @@ test('find sites: opens the contact page when only the name is on the first, ski
   const hit = await findSite(c, PARKS, { exists, opened });
   assert.deepEqual([hit.url, hit.by], ['https://galerkin.com.tr/', 'name']);
   assert.equal(asked.length, 3);
-  assert.equal(await findSite(c, PARKS, { exists, opened: async (u) => (/iletisim/.test(u) ? null : opened(u)) }), null, 'no proof, no website');
+  const maybe = [];
+  assert.equal(await findSite(c, PARKS, { exists, maybe, opened: async (u) => (/iletisim/.test(u) ? null : opened(u)) }), null, 'no proof, no website');
+  assert.deepEqual(maybe.map((m) => m[0]), ['https://galerkin.com.tr/'], 'kept for a person to read');
 });
 
 test('find sites: the whole name in the city of its park, on its own address', () => {
@@ -109,7 +111,7 @@ test('find sites: asks once, remembers a no, and asks again after three months',
   const state = {};
   const now = Date.parse('2026-12-23');
   assert.deepEqual(await findSites(data, state, { now, find: async () => null }), { looked: 1, found: 0, left: 0 });
-  assert.deepEqual(state, { 1: { at: '2026-12-23', v: 2 } });
+  assert.deepEqual(state, { 1: { at: '2026-12-23', v: 3 } });
   assert.equal((await findSites(data, state, { now: now + 30 * 86400000, find: async () => ({ url: 'x' }) })).looked, 0);
   assert.equal((await findSites(data, state, { now: now + 91 * 86400000, find: async () => ({ url: 'https://a.com/', by: 'name', said: 'a b ltd' }) })).found, 1);
   assert.equal(state[1].url, 'https://a.com/');

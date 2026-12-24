@@ -12,7 +12,9 @@
 // Answers are kept in data/_state/park-sites.json, one line a company, also when
 // nothing was found, with the words that were the proof (`said`). `v` is the way it was
 // looked for (LOOK): a "no" from an earlier way is asked once more. `was`: the park's
-// link is dead, and this is where the company is now.
+// link is dead, and this is where the company is now. `maybe`: a page on an address of
+// that name, without a proof whose it is, and what it calls itself: never used as a
+// website, only read by a person.
 //
 //   "tp-aytech-inovasyon": { "at": "2026-12-23", "url": "https://...", "by": "name", "said": "..." }
 //
@@ -28,7 +30,7 @@ const { withoutForm } = require('./technoparks');
 
 const FILE = path.join('data', '_state', 'park-sites.json');
 const AGAIN_DAYS = 90;
-const LOOK = 2; // 2: also the about and KVKK pages, pages drawn by a script, and `town`
+const LOOK = 3; // 2: also the about and KVKK pages, pages drawn by a script, and `town`; 3: more addresses, and `maybe`
 const day = (d) => new Date(d).toISOString().slice(0, 10);
 
 const fold = (s) => String(s || '').toLocaleLowerCase('tr').replace(/ı/g, 'i').normalize('NFKD').replace(/\p{M}/gu, '');
@@ -46,7 +48,9 @@ const PLACES = /^(istanbul|ankara|izmir|turkiye|turkey)$/; // too many companies
 // ── Addresses to try ──────────────────────────────────────────────────────────
 const TAILS = { yazilim: ['yazilim', 'software', 'soft'], teknoloj: ['teknoloji', 'tech', 'tek'], bilisim: ['bilisim'], bilgi: ['bt'], muhendis: ['muhendislik'], oyun: ['games'], savunma: ['savunma'], arge: ['arge'], arastirma: ['arge'], saglik: ['saglik'], elektronik: ['elektronik'], danisman: ['danismanlik'], otomasyon: ['otomasyon'], enerji: ['enerji'], biyo: ['bio', 'biotech'], robot: ['robotik'], makin: ['makina'], grup: ['grup', 'group'] };
 const MAIN = ['com.tr', 'com'];
-const MORE = ['net', 'tr', 'ai', 'io', 'tech', 'co', 'app', 'org'];
+const MORE = ['net', 'tr', 'ai', 'io', 'tech', 'co', 'app', 'org', 'dev', 'net.tr', 'info'];
+// What a young company puts before or after its name when the name alone is taken.
+const EXTRA = { oyun: ['studio', 'studios'], game: ['studio', 'studios'], yapay: ['ai'], yazilim: ['app', 'labs', 'hq'], teknoloj: ['ai', 'labs', 'tr', 'global'], biyo: ['biyoteknoloji', 'pharma', 'med'], medikal: ['medikal', 'medical', 'med'], tasarim: ['tasarim', 'design'], tarim: ['tarim', 'agro'], kimya: ['kimya'], havacilik: ['havacilik', 'aero', 'aviation'], enerji: ['energy'], robot: ['robotics'], muhendis: ['engineering', 'eng'], elektronik: ['electronics'] };
 function namesOf(c) {
   const all = words(withoutForm(c.legalName)).filter((w) => !JOIN.test(w));
   return { all, own: all.filter((w) => !KIND.test(w)) };
@@ -57,8 +61,9 @@ function addresses(c) {
   const brand = own.slice(0, 3).join('');
   const plain = [...new Set([words(c.name).join(''), brand, all.slice(0, 2).join('')])].filter((l) => l.length >= 3 && l.length <= 40);
   const tails = [...new Set(all.flatMap((w) => Object.keys(TAILS).filter((k) => w.startsWith(k)).flatMap((k) => TAILS[k])))];
+  const extra = [...new Set(all.flatMap((w) => Object.keys(EXTRA).filter((k) => w.startsWith(k)).flatMap((k) => EXTRA[k])))].map((t) => brand + t).filter((l) => l.length <= 40);
   const long = [...tails.map((t) => brand + t), ...(own.length > 1 && own[0].length > 4 ? [own[0]] : []), ...(own.length > 1 ? [own.slice(0, 3).join('-')] : [])].filter((l) => l.length <= 40 && !plain.includes(l));
-  return [...new Set([...plain.flatMap((l) => MAIN.map((t) => `${l}.${t}`)), ...[...new Set(long)].flatMap((l) => MAIN.map((t) => `${l}.${t}`)), ...plain.slice(0, 2).flatMap((l) => MORE.map((t) => `${l}.${t}`))])];
+  return [...new Set([...plain.flatMap((l) => MAIN.map((t) => `${l}.${t}`)), ...[...new Set(long)].flatMap((l) => MAIN.map((t) => `${l}.${t}`)), ...plain.slice(0, 2).flatMap((l) => MORE.map((t) => `${l}.${t}`)), ...extra.flatMap((l) => [`${l}.com`, `${l}.com.tr`])])];
 }
 
 // ── Whose page is it? ─────────────────────────────────────────────────────────
@@ -88,7 +93,7 @@ function registered(all, page) {
 const PARK_WORDS = {
   odtu: /odtu|metutech/, bilkent: /cyberpark|bilkent/, ari: /ari teknokent|itu ari|itu teknokent/, ytu: /yildiz tekno|ytu tekno|yildiz teknik/, istanbul: /teknopark istanbul|kurtkoy|pendik/, izmir: /teknopark izmir|iztek|urla/, gosb: /gosb/, erciyes: /erciyes/, ankara: /teknopark ankara|ivedik/,
   entertech: /entertech|avcilar/, hacettepe: /hacettepe|beytepe/, antalya: /antalya teknokent|akdeniz universitesi|antalya/, ulutek: /ulutek|uludag/, mersin: /mersin|technoscope/, 'bilisim-kocaeli': /bilisim vadisi|muallimkoy|gebze/, 'bilisim-izmir': /bilisim vadisi/, 'bilisim-istanbul': /bilisim vadisi/,
-  biruni: /biruni/, medeniyet: /medeniyet/, dijital: /dijitalpark/, budotek: /budotek|dudullu/, zaim: /zaim/, 'marmara-uni': /marmara universitesi/, teknopol: /teknopol/, 'itu-1773': /1773/, gazi: /gazi teknopark|gazi universitesi/, gtu: /gtu|gebze teknik/, ege: /ege teknopark|ege universitesi/, bilimpark: /bilimpark/, 'konya-innopark': /innopark/, gaosb: /gaosb|gaziantep osb/,
+  bogazici: /bogazici/, biruni: /biruni/, medeniyet: /medeniyet/, dijital: /dijitalpark/, budotek: /budotek|dudullu/, zaim: /zaim/, 'marmara-uni': /marmara universitesi/, teknopol: /teknopol/, 'itu-1773': /1773/, gazi: /gazi teknopark|gazi universitesi/, gtu: /gtu|gebze teknik/, ege: /ege teknopark|ege universitesi/, bilimpark: /bilimpark/, 'konya-innopark': /innopark/, gaosb: /gaosb|gaziantep osb/,
 };
 const ANY_PARK = /teknopark|teknokent|technopark|teknoloji gelistirme bolgesi|\btgb\b|bilisim vadisi|cyberpark/;
 const HERE = /\bturkiye\b|\bturkey\b|\bistanbul\b|\bankara\b|\bizmir\b/;
@@ -138,7 +143,7 @@ async function open(url, opts) {
   } catch (_) { return null; }
 }
 const titleOf = (html) => pageText((/<title[^>]*>([\s\S]{0,300}?)<\/title>/i.exec(html) || [])[1] || '').trim();
-async function findSite(c, parks, { exists = defaultExists, opened = open, tries = 7, ...opts } = {}) {
+async function findSite(c, parks, { exists = defaultExists, opened = open, tries = 9, maybe = [], ...opts } = {}) {
   let left = tries;
   const dead = c.website ? baseDomain(domainOf(c.website)) : '';
   for (const host of addresses(c)) {
@@ -159,6 +164,8 @@ async function findSite(c, parks, { exists = defaultExists, opened = open, tries
     // A page drawn by a script says nothing at all, so there the usual addresses are asked.
     const { own } = namesOf(c), text = words(pageText(home.html)).join('');
     if (text.length > 200 && !text.includes(own.join(''))) continue;
+    const about = pageText((/<meta[^>]+name=["']description["'][^>]*content="([^"]{0,300})/i.exec(home.html) || [])[1] || '').trim();
+    if (HERE.test(fold(pageText(home.html))) || /\.tr$/.test(at) || /[ğışİ]/.test(title + about)) maybe.push([site, `${title} — ${about}`.replace(/\s+/g, ' ').replace(/\S+@\S+|\+?\d[\d ()-]{8,}/g, '').slice(0, 170)]);
     for (const next of seatPages(home.html, home.url).slice(0, 3)) {
       if (!robotsAllow(home.rules || '', new URL(next).pathname)) continue;
       const page = await opened(next, opts);
@@ -181,8 +188,9 @@ async function findSites(data, state, { batch = 1700, concurrency = 50, budgetMs
   async function worker() {
     while (next < todo.length && Date.now() < until) {
       const c = todo[next++];
-      const hit = await find(c, parks).catch(() => null);
-      state[c.id] = { at: day(now), v: LOOK, ...(hit || {}), ...(hit && c.website ? { was: domainOf(c.website) } : {}) };
+      const maybe = [];
+      const hit = await find(c, parks, { maybe }).catch(() => null);
+      state[c.id] = { at: day(now), v: LOOK, ...(hit || {}), ...(hit && c.website ? { was: domainOf(c.website) } : {}), ...(!hit && maybe.length ? { maybe: maybe.slice(0, 3) } : {}) };
       stats.looked++;
       if (hit) stats.found++;
       if (stats.looked % 250 === 0) log(`   ${stats.looked} of ${todo.length} park companies looked up, ${stats.found} websites found`);
