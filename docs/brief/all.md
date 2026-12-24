@@ -1,6 +1,6 @@
 # Startup brief: Everything
 
-Updated 2026-12-24 02:48 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 03:32 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -83,17 +83,17 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 - **Coval** (United States): grew from 10 to 25 people (about 1 in 395 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-coval)
 - **OpenCode** (Canada): +7,603 GitHub stars in 12 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
-- **Mistral** (France): 3753 points on Hacker News for [Mistral 5 Nano and Flash](https://news.ycombinator.com/item?id=50940325) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-mistral)
+- **Mistral** (France): 3756 points on Hacker News for [Mistral 5 Nano and Flash](https://news.ycombinator.com/item?id=50940325) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-mistral)
 - **Unsloth AI** (United States): #7 on Hugging Face’s trending models: [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-unsloth-ai)
 - **Dexto** (United States): npm downloads up 1515% in a week, to 40,363: [@dexto/agent-management](https://www.npmjs.com/package/@dexto/agent-management) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-dexto)
+- **Taskade** (United States): asks for people on Hacker News, for the first time in a year: AI Forward Deployed Engineer, Full Stack Engineer, Front-end Engineer, Product Designer, Product Growth, Community /… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-taskade)
 - **Swif.ai UEM** (United States): started hiring on 2026-12-16, 9 open jobs. Manage every device. Govern every AI agent. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-swif-ai-uem)
 - **Paper Instruments** (United States): grew from 3 to 5 people (about 1 in 65 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-paper-instruments)
 - **PostHog** (United States): +777 GitHub stars in 15 days for [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-posthog)
 - **Anthropic** (United States): 2905 points on Hacker News for [Opus 5.6 and Sonnet 5.6](https://news.ycombinator.com/item?id=50995718) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=indexventures-anthropic)
 - **Magnitude** (United States): #105 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
 - **RevenueCat** (United States): npm downloads up 27% in a week, to 2,290,923: [@revenuecat/purchases-js](https://www.npmjs.com/package/@revenuecat/purchases-js) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-revenuecat)
-- **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
-- And 313 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 341 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
@@ -115,12 +115,12 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Scenar**: Winner — Best Use of AI at AppFusion. Android incident-reporting prototype with human-verified AI extraction and an offline-safe fallback. [website](https://ibrahimsalman.me/Projects/projects.html#scenar) · [project](https://github.com/Ibrahim2709-raaz/scenar)
 - And 139 more: https://yigitmeteozcan.github.io/startups/projects.html
 
-## Deadlines and hackathons in the next three weeks
+## Demo days, events and deadlines in the next three weeks
 
 - starts 2026-12-26: **Godawari Hacks 2.0** (Itahari, Nepal), for high school students [details](https://hack.godawari.edu.np/)
 - starts 2026-12-26: **NextGen STEM Hackathon** (online), for high school students [details](https://www.nextgenstem.xyz/)
-- apply by 2026-12-31: **BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)**, for startups and smes [details](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46908840)
+- apply by 2026-12-31: **BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)**, for startups and SMEs [details](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46908840)
+- apply by 2027-01-06: **TÜSİAD Bu Gençlikte İŞ Var! 2026–2027** (Turkey), for young founders [details](https://bugenclikteisvar.com/)
 - starts 2027-01-08: **checkpoint 1 — games for good** (online), for high school students [details](https://checkpointhacks.org/)
 - starts 2027-01-09: **AI Conf Asia** (Kathmandu, Nepal) [details](https://aiconf.asia/)
-- starts 2027-01-11: **M365 Con** [details](https://m365con.net/)
-- And 4 more: https://yigitmeteozcan.github.io/startups/events.html
+- And 6 more: https://yigitmeteozcan.github.io/startups/events.html

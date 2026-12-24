@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:33:07.045Z",
+  "generatedAt": "2026-12-24T03:42:59.535Z",
   "sources": [
     {
       "name": "500",
@@ -383,7 +383,7 @@
   "cdn": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data",
   "raw": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data",
   "total": 39254,
-  "startups": 36316,
+  "startups": 36317,
   "endpoints": {
     "all": {
       "count": 39254,
@@ -445,7 +445,7 @@
       "note": "Rounds outside Tech.eu, most of them in the United States: who, how much, which round and the address of the story. With month: true only the month is known"
     },
     "events": {
-      "count": 105,
+      "count": 147,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/events.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv"
     },
@@ -474,9 +474,9 @@
       "note": "Horizon Europe and Horizon 2020 projects these startups take part in, with the money each one gets. Matched by us: by number for EIC startups, on name, country and field for all others"
     },
     "movers": {
-      "count": 353,
+      "count": 379,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/movers.json",
-      "note": "Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, FDA clearances and new clinical studies; counted several times a day"
+      "note": "Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, asking for people in \"Who is hiring?\", FDA clearances and new clinical studies; counted several times a day"
     },
     "game": {
       "count": 30,
@@ -500,12 +500,12 @@
       "note": "Products shown on Hacker News that sound like a company, in the makers’ own words"
     },
     "funds": {
-      "count": 2367,
+      "count": 2362,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/funds.json",
       "credit": "Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu"
     },
     "investors": {
-      "count": 454,
+      "count": 478,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/investors.json",
       "credit": "Counted from Tech.eu Funding Explorer rounds and exits (CC BY 4.0), https://funding.tech.eu; homes from Wikidata (CC0) or the investors’ own websites",
       "note": "The investors whose record is complete, with all their rounds in Europe, exits and best funded startups"
@@ -531,8 +531,8 @@
       "note": "Our estimate of who raises next, with how earlier ones did. Not investment advice"
     },
     "alumni": {
-      "count": 2137,
-      "places": 159,
+      "count": 2289,
+      "places": 209,
       "read": 9725,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json",
       "note": "Founders who worked at companies like Palantir, Stripe or Google, read from what they write about themselves on their accelerator’s page, with the words it was read from; for companies outside the US, like Peak, Careem or Klarna, also from startup news, with the article (`by`); `thin` marks founders of whom the startup’s text, year, country or profile is not known, they are not counted"
@@ -5867,7 +5867,7 @@
       {
         "name": "United Kingdom",
         "slug": "united-kingdom",
-        "count": 1760,
+        "count": 1759,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-kingdom.json"
       },
       {
@@ -6817,7 +6817,7 @@
       {
         "name": "Education",
         "slug": "education",
-        "count": 492,
+        "count": 491,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/education.json"
       },
       {

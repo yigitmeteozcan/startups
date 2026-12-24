@@ -1,6 +1,6 @@
 # Community events
 
-Hackathons, competitions, funding calls and accelerator deadlines added by people. They show up on the [Hackathons & calls](https://yigitmeteozcan.github.io/startups/events.html) page and in [`data/events.json`](../data/events.json) after the next update (a few hours).
+Hackathons, competitions, funding calls and accelerator deadlines added by people. They show up on the [Demo days & calls](https://yigitmeteozcan.github.io/startups/events.html) page and in [`data/events.json`](../data/events.json) after the next update (a few hours).
 
 **Easiest:** [open an issue](https://github.com/yigitmeteozcan/startups/issues/new?template=add-event.yml).
 

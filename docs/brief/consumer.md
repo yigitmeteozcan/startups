@@ -1,6 +1,6 @@
 # Startup brief: Consumer
 
-Updated 2026-12-24 02:48 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 03:32 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -41,14 +41,14 @@ Nothing new.
 - **T3 Chat** (United States): +85 GitHub stars in 3 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
 - **fal**: #770 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
 - **Atomic** (United States): grew from 25 to 70 people (about 1 in 429 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-atomic)
+- **Paramark** (United States): asks for people on Hacker News: Software Engineer (L4) · San Francisco HYBRID (3 days/wk) or REMOTE (US) · $199K–$249K + equity [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-paramark)
 - **Rovi Health** (United States): grew from 3 to 10 people (about 1 in 315 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rovi-health)
 - **Prana** (United States): grew from 4 to 7 people (about 1 in 87 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
 - **Freebuff** (United States): +37 GitHub stars in 2 days for [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff): Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freebuff)
+- **Pango** (Sweden): asks for people on Hacker News: Founding Engineer (Full-stack) · Stockholm, Sweden · Hybrid · Visa sponsorship possible [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-pango)
 - **Jinko** (France): started hiring on 2026-12-16, 2 open jobs. Travel Search & Booking Infrastructure for AI agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-jinko)
 - **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
-- **ShapeScale** (United States): started hiring on 2026-12-19, 1 open jobs. 3D body scanner for clinics, med spas, and gyms. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-shapescale)
-- **Rainbow** (United States): npm downloads up 8% in a week, to 230,068: [@rainbow-me/rainbowkit](https://www.npmjs.com/package/@rainbow-me/rainbowkit) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rainbow)
-- And 24 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 26 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
@@ -64,7 +64,7 @@ Nothing new.
 - **Ai Fitness Ultra**: AI Fitness Ultra — BMI-based fitness, nutrition modeling, workout planner, and progress tracking platform (HITAM First-Year Hackathon Winner). [website](https://vimalpandey2303-pixel.github.io/ai-fitness-ultra/) · [project](https://github.com/vimalpandey2303-pixel/ai-fitness-ultra)
 - And 3 more: https://yigitmeteozcan.github.io/startups/projects.html
 
-## Deadlines and hackathons in the next three weeks
+## Demo days, events and deadlines in the next three weeks
 
-- apply by 2026-12-31: **BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)**, for startups and smes [details](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46908840)
+- apply by 2026-12-31: **BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)**, for startups and SMEs [details](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46908840)
 - starts 2027-01-08: **checkpoint 1 — games for good** (online), for high school students [details](https://checkpointhacks.org/)

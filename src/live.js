@@ -50,7 +50,7 @@ const LINE = {
   }),
   event: (e) => ({
     type: 'event', date: e.deadline || e.start, country: e.country, count: 1,
-    text: e.deadline ? `${e.name}: apply by ${e.deadline}` : `${e.name}${e.city ? ` in ${e.city}` : ' (online)'} starts ${e.start}`,
+    text: e.deadline ? `${e.name}: apply by ${e.deadline}` : `${e.name}${e.city && !e.name.includes(e.city) ? ` in ${e.city}` : e.mode === 'online' ? ' (online)' : ''} ${e.type === 'demo-day' ? 'is on' : 'starts'} ${e.start}`,
     url: `events.html?q=${encodeURIComponent(e.name)}`,
   }),
   raise: (x, today) => ({
@@ -76,6 +76,7 @@ const RISE = {
   team: (s) => `grew from ${n(s.from)} to ${n(s.to)} people`,
   jobs: (s) => `has ${n(s.to)} open jobs, ${s.from ? n(s.from) : 'none'} a month ago`,
   hiring: (s) => (s.roles ? `began to hire: ${n(s.roles)} open ${s.roles === 1 ? 'job' : 'jobs'}` : 'began to hire'),
+  asks: () => 'looks for people on Hacker News, for the first time in a year',
   stars: (s) => `got ${n(s.gain)} GitHub stars ${s.days < 1 ? 'today' : `in ${s.days} ${s.days === 1 ? 'day' : 'days'}`}`,
   downloads: (s) => `is installed ${n(s.week)} times a week on npm, usually ${n(s.usual)}`,
   talk: (s) => `is on Hacker News, ${n(s.points)} points: ${s.title}`,
@@ -138,7 +139,14 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
     .filter((e) => e.name.length <= 70 && !forSchool(e)) // the bar is one line
     .filter((e) => (e.deadline ? e.deadline >= today && e.deadline <= soon : e.start >= today && e.start <= soon))
     .sort((a, b) => (lastDay(a) < lastDay(b) ? -1 : 1));
-  const pick = [...next.filter((e) => e.type !== 'hackathon' && e.type !== 'conference').sort((a, b) => (b.budgetEur || 0) - (a.budgetEur || 0)).slice(0, 4), ...next.filter((e) => e.type === 'hackathon').slice(0, 3), ...next.filter((e) => e.type === 'conference' && e.city).slice(0, 2)];
+  const kind = (...types) => next.filter((e) => types.includes(e.type));
+  const pick = [
+    ...kind('demo-day', 'summit').slice(0, 3),
+    ...kind('accelerator', 'competition').slice(0, 3),
+    ...kind('funding-call').sort((a, b) => (b.budgetEur || 0) - (a.budgetEur || 0)).slice(0, 4),
+    ...kind('hackathon').slice(0, 3),
+    ...kind('conference').filter((e) => e.city).slice(0, 2),
+  ];
   const upcoming = pick.map(LINE.event);
 
   // Startups with the best odds of a new round, in our own portfolios first.

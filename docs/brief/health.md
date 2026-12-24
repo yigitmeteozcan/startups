@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-24 02:48 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 03:32 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -49,6 +49,7 @@ Nothing new.
 ## On the move this week (attention, not quality)
 
 - **Prana** (United States): started hiring on 2026-12-17, 5 open jobs. An AI primary care doctor in your pocket [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
+- **Marker Learning**: asks for people on Hacker News: Senior Full-Stack Engineer (Frontend-Leaning) · Remote, US only · $180k–$220k [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-marker-learning)
 - **Parallel** (France): grew from 15 to 40 people (about 1 in 143 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
 - **Asteroid** (United States): +52 GitHub stars in 24 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
 - **Morphik** (United States): 27 points on Hacker News for [How we moved 80% of our AI workload to a 4B model](https://news.ycombinator.com/item?id=50955200) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-morphik)
@@ -58,9 +59,8 @@ Nothing new.
 - **Novelcare** (United States): grew from 5 to 12 people (about 1 in 121 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-novelcare)
 - **Prana** (United States): grew from 4 to 7 people (about 1 in 87 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
 - **Healia** (United States): grew from 15 to 50 people (about 1 in 286 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-healia)
-- **Exin Therapeutics** (United States): started hiring on 2026-12-22, 1 open jobs. Agentic platform for predictive neuro drug discovery [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-exin-therapeutics)
-- **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
-- And 11 more: https://yigitmeteozcan.github.io/startups/movers.html
+- **Tandem Health** (Sweden): asks for people on Hacker News: Engineers, Designers, PMs · On-site in Stockholm, Sweden [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=northzone-tandem-health)
+- And 13 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
@@ -76,6 +76,6 @@ Nothing new.
 - **ClauseWise**: AI decoder for Indian health insurance: risk-scores policy PDFs, recommends plans and drafts Ombudsman petitions for rejected claims, with PII redaction before every LLM call. Runner-up, MVPM Hackathon 2026. [project](https://github.com/r-utuja/ClauseWise)
 - And 2 more: https://yigitmeteozcan.github.io/startups/projects.html
 
-## Deadlines and hackathons in the next three weeks
+## Demo days, events and deadlines in the next three weeks
 
 Nothing new.

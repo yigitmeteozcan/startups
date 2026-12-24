@@ -6,7 +6,8 @@
 //
 // data/_state/investor-sites.json: { "pointnine": { "at": "2026-12-23", "ok": 1 } }
 //   ok 1: the site names both. ok 0: it doesn't. Without ok: it didn't open.
-// One request for robots.txt and at most three pages per investor, once a month.
+// The last page tried is the privacy or terms page: the law asks for the address there.
+// One request for robots.txt and at most four pages per investor, once a month.
 
 const fs = require('fs');
 const path = require('path');
@@ -17,10 +18,11 @@ const FILE = path.join('data', '_state', 'investor-sites.json');
 const LIST = require('./data/investor-homes.json').investors;
 const AGAIN = 30, RETRY = 3; // days
 const DAY = 86400000;
+const READS_MORE = '2026-12-24'; // since then one more page is read: a "no" from before is asked again
 
 // How a city is written on its own investors' websites.
 const CITY = {
-  Munich: ['München', 'Muenchen'], Cologne: ['Köln', 'Koeln'], Vienna: ['Wien'], Zurich: ['Zürich', 'Zuerich'], Milan: ['Milano'], Rome: ['Roma'], Turin: ['Torino'], Naples: ['Napoli'],
+  Munich: ['München', 'Muenchen'], 'St. Pölten': ['St.Pölten', 'Sankt Pölten', 'St. Poelten'], Münster: ['Muenster'], Cologne: ['Köln', 'Koeln'], Vienna: ['Wien'], Zurich: ['Zürich', 'Zuerich'], Milan: ['Milano'], Rome: ['Roma'], Turin: ['Torino'], Naples: ['Napoli'],
   Prague: ['Praha'], Copenhagen: ['København', 'Kobenhavn'], Lisbon: ['Lisboa'], Warsaw: ['Warszawa'], Brussels: ['Bruxelles', 'Brussel'], Antwerp: ['Antwerpen'], Ghent: ['Gent'], Leuven: ['Louvain'],
   Liège: ['Luik'], Geneva: ['Genève', 'Genf'], Basel: ['Bâle'], Athens: ['Athína', 'Αθήνα'], Gothenburg: ['Göteborg'], Bucharest: ['București'], 'The Hague': ['Den Haag', "'s-Gravenhage"],
   Kyiv: ['Kiev'], 'St. Gallen': ['St.Gallen', 'Sankt Gallen'], Nuremberg: ['Nürnberg'], Porto: ['Oporto'], 'San Sebastián': ['Donostia'], Luxembourg: ['Luxemburg'], 'Newcastle upon Tyne': ['Newcastle'], 'Las Palmas': ['Gran Canaria'],
@@ -46,6 +48,34 @@ function names(html, url, name) {
 }
 const inCity = (html, city) => { const text = seen(html) + structured(html); return [city, ...(CITY[city] || [])].some((c) => text.includes(words(c))); };
 
+const POLICY = /^(privacy([-_](policy|notice|statement))?|data[-_]protection|datenschutz(erklaerung|erklärung)?|politique[-_]de[-_]confidentialite|politica[-_]de[-_]privacidad|(informativa[-_])?privacy[-_]policy|terms([-_](of[-_](use|service)|and[-_]conditions))?|terms[-_]conditions|legal|legal[-_]information|disclaimer|cookie[-_]policy|cookies)$/;
+// The first link of that kind on the site itself, the privacy page before the others.
+function policyPage(html, home) {
+  let best = null;
+  for (const m of html.matchAll(/<a\b[^>]*?\shref\s*=\s*["']([^"'#?]+)/gi)) {
+    let u;
+    try { u = new URL(m[1].replace(/&amp;/g, '&'), home); } catch (_) { continue; }
+    if (!/^https?:$/.test(u.protocol) || u.hostname.replace(/^www\./, '') !== new URL(home).hostname.replace(/^www\./, '')) continue;
+    const last = plain(u.pathname).replace(/\/+$/, '').split('/').pop().replace(/\.(html?|php|aspx?)$/, '');
+    const rank = POLICY.test(last) ? (/^(privacy|datens|politi|informativa|data)/.test(last) ? 0 : 1) : -1;
+    if (rank >= 0 && (!best || rank < best.rank)) best = { rank, url: u.href };
+  }
+  return best ? best.url : '';
+}
+
+// A policy also names the city of the data protection office: there the city counts
+// only right beside the investor's own name.
+function besideName(html, { name, city }) {
+  const text = seen(html), own = called(name);
+  return [city, ...(CITY[city] || [])].map(words).some((c) => {
+    for (let i = text.indexOf(c); i >= 0; i = text.indexOf(c, i + 1)) {
+      const around = text.slice(Math.max(0, i - 160), i + c.length + 40);
+      if (own.every((w) => around.includes(` ${w} `))) return true;
+    }
+    return false;
+  });
+}
+
 // -> { ok: 1 } both said, { ok: 0 } read but not said, {} not read.
 async function look(x, { open = visit, read = readText, opts = {} } = {}) {
   const get = async (url) => {
@@ -60,14 +90,16 @@ async function look(x, { open = visit, read = readText, opts = {} } = {}) {
     const home = await get(x.website);
     if (!home) return {};
     let named = names(home.html, home.at, x.name), city = inCity(home.html, x.city);
-    for (const order of [[0, 1, 2], [1, 2, 0]]) {
+    const seenPages = new Set([home.at]);
+    for (const find of [(h, at) => addressPage(h, at, [0, 1, 2]), (h, at) => addressPage(h, at, [1, 2, 0]), policyPage]) {
       if (named && city) break;
-      const next = addressPage(home.html, home.at, order);
-      if (!next || !allowed(next)) continue;
+      const next = find(home.html, home.at);
+      if (!next || seenPages.has(next) || !allowed(next)) continue;
+      seenPages.add(next);
       const page = await get(next).catch(() => null);
       if (!page) continue;
       named = named || names(page.html, page.at, x.name);
-      city = city || inCity(page.html, x.city);
+      city = city || (find === policyPage ? besideName(page.html, x) : inCity(page.html, x.city));
     }
     return { ok: named && city ? 1 : 0 };
   } catch (_) { return {}; }
@@ -81,7 +113,7 @@ function save(root, state) {
 
 async function checkInvestors(state, { list = LIST, batch = 700, concurrency = 20, budgetMs = 10 * 60 * 1000, now = Date.now(), check = look } = {}) {
   const today = new Date(now).toISOString().slice(0, 10), start = Date.now();
-  const due = list.map((x) => ({ x, k: investorKey(x.name) })).filter(({ k }) => !state[k] || (now - Date.parse(state[k].at)) / DAY >= ('ok' in state[k] ? AGAIN : RETRY)).slice(0, batch);
+  const due = list.map((x) => ({ x, k: investorKey(x.name) })).filter(({ k }) => !state[k] || (state[k].ok === 0 && state[k].at < READS_MORE) || (now - Date.parse(state[k].at)) / DAY >= ('ok' in state[k] ? AGAIN : RETRY)).slice(0, batch);
   const stats = { checked: 0, ok: 0, no: 0, closed: 0, known: 0 };
   let i = 0;
   await Promise.all(Array.from({ length: Math.min(concurrency, due.length) }, async () => {

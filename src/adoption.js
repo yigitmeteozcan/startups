@@ -117,6 +117,8 @@ async function updateDownloads({ rootDir, owners, repos, facts, most, now, fetch
   fs.writeFileSync(file, `{\n${Object.keys(state).sort().map((k) => `${JSON.stringify(k)}:${JSON.stringify(state[k])}`).join(',\n')}\n}\n`);
   if (!names.length) { if (stop) throw stop; return { rows: [], watched: 0, asked }; }
   const counts = await readDownloads(names, { fetchFn, now, pause });
+  // Nobody downloaded anything in a week: npm didn't answer, and the last list is better than none.
+  if (!(counts.size ?? Object.keys(counts).length)) throw stop || new Error('no answer from npm');
   return { rows: downloadRows(state, owners, counts, facts, most), watched: names.length, asked };
 }
 

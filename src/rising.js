@@ -11,6 +11,7 @@
 //   jobs       more open jobs than before, or began to hire
 //   stars      their code on GitHub
 //   downloads  their npm package against its own last four weeks, not against one
+//   asks       looks for people on Hacker News, for the first time in a year
 //   talk       Hacker News      models  Hugging Face      health  FDA, studies
 //
 // Left out: unicorns, exits, teams over 150, code with over 15,000 stars before,
@@ -132,10 +133,14 @@ function rising({ companies, lists, teams, stars = {}, owners = new Map(), watch
   const began = (lists.hiring || []).filter((x) => !(found.get(x.id) || []).some((s) => s.kind === 'jobs'));
   for (const x of began) add(x.id, 'hiring', Math.max(4, Math.round((watched.hiring || 1000) / began.length / 3)), { since: x.since, roles: x.roles || 0, url: x.jobsUrl });
 
+  // A first post in a year, next to all who posted this month.
+  const firsts = (lists.asks || []).filter((x) => x.first);
+  for (const x of firsts) if (!(found.get(x.id) || []).some((s) => /^(jobs|hiring)$/.test(s.kind))) add(x.id, 'asks', Math.max(24, Math.min(64, Math.round((4 * lists.asks.length) / firsts.length))), { since: x.since, wants: x.wants, url: x.url });
+
   const rows = [...found].map(([id, signals]) => {
     signals.sort((a, b) => b.oneIn - a.oneIn);
     // Jobs and people are nearly the same news: the weaker of the two counts for a third.
-    const kin = signals.filter((s) => /^(team|jobs|hiring)$/.test(s.kind));
+    const kin = signals.filter((s) => /^(team|jobs|hiring|asks)$/.test(s.kind));
     const score = signals.reduce((n, s) => n + bits(s.oneIn) * (kin.indexOf(s) > 0 ? 0.33 : 1), 0);
     return { id, score, signals };
   }).filter((r) => r.score >= 4.5);
@@ -151,6 +156,7 @@ const SAID = {
   team: (s) => `Team ${num(s.from)} → ${num(s.to)}`,
   jobs: (s) => `${num(s.to)} open jobs`,
   hiring: () => 'Began to hire',
+  asks: () => 'Hiring, first post in a year',
   stars: (s) => `+${num(s.gain)} GitHub stars`,
   downloads: (s) => `Downloads ${num(s.usual)} → ${num(s.week)}`,
   talk: (s) => `${num(s.points)} points on HN`,

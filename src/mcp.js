@@ -371,9 +371,9 @@ const TOOLS = [
   },
   {
     name: 'open_calls',
-    title: 'Hackathons and funding calls',
-    description: 'Upcoming hackathons, competitions and public funding calls for startups, soonest first.',
-    input: { type: { type: 'string', enum: ['hackathon', 'funding-call'], description: 'Leave out for both' }, query: str('Words in the name or summary'), country: str('Country or region'), online: bool('Only online events'), limit: LIMIT, offset: OFFSET },
+    title: 'Demo days, startup events and calls',
+    description: 'Upcoming accelerator demo days (Y Combinator, Techstars, a16z speedrun), startup and investor events, application deadlines, public funding calls and hackathons, soonest first.',
+    input: { type: { type: 'string', enum: ['demo-day', 'summit', 'accelerator', 'competition', 'funding-call', 'hackathon', 'conference'], description: 'Leave out for all; "summit" is an event for startups and investors, "conference" one for developers' }, query: str('Words in the name or summary'), country: str('Country or region'), online: bool('Only online events'), limit: LIMIT, offset: OFFSET },
     async run(a, load) {
       const today = new Date().toISOString().slice(0, 10);
       const places = placesOf(a.country);

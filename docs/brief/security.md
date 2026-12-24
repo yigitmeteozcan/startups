@@ -1,6 +1,6 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-24 02:48 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 03:32 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -36,7 +36,9 @@ Nothing new.
 
 - **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
 - **AICE** (France): grew from 2 to 10 people (about 1 in 504 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-aice)
+- **SentiLink** (United States): asks for people on Hacker News: Engineering & Data Science · REMOTE, HYBRID, and ONSITE (UNITED STATES ONLY) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=startx-sentilink)
 - **WAR on the Rocks Media** (United States): 17 points on Hacker News for ["Thirty Days, Not Years": Shortening Workforce Training Pipelines](https://news.ycombinator.com/item?id=50941186) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=sbir-war-on-the-rocks-media)
+- **SpruceID** (United States): asks for people on Hacker News: REMOTE (US-Based Preferred) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-spruceid)
 - **Abliteration.ai** (United States): 5 points on Hacker News for [Arlen-1: the best less-restricted model for long-horizon work](https://news.ycombinator.com/item?id=51028569) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=speedrun-abliteration-ai)
 - **Applied Electrodynamics** (United States): started hiring on 2026-12-18, 1 open jobs. A new kind of camera that can see through walls. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-applied-electrodynamics-inc)
 - **Silmaril** (United States): started hiring on 2026-12-11, 1 open jobs. AI security that self-improves [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-silmaril)
@@ -56,6 +58,6 @@ Nothing new.
 - **ADIS**: AI Disaster Intelligence System. Turns drone photos into a ranked road-clearing order, with human review. 2nd place, Public Sector track, 2026 SAS Hackathon. [project](https://github.com/Dave-Domingo/ADIS)
 - **TwinProof**: Wi-Fi evil-twin detector on the Arduino UNO Q with three receivers, an explainable evidence engine and a certificate-checking canary. Team project; Top 25 finalist, Qualcomm Arduino UNO Q National Hackathon 2026. [project](https://github.com/singh-2512/TwinProof)
 
-## Deadlines and hackathons in the next three weeks
+## Demo days, events and deadlines in the next three weeks
 
 Nothing new.

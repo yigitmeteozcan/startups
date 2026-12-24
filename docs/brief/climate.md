@@ -1,6 +1,6 @@
 # Startup brief: Climate & energy
 
-Updated 2026-12-24 01:23 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 03:32 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -33,12 +33,16 @@ Nothing new.
 - **Fuse Energy** (London, United Kingdom): 21% chance of a new round within 6 months, 3.9 times the usual. Last: Series B, €25M, 2026-06-04. [source](https://funding.tech.eu/deals/3E535B2C-365D-44C3-AA78-9F9FC27BEE50)
 - **Sunly** (Tallinn, Estonia): 18% chance of a new round within 6 months, 3.3 times the usual. Last: a round, €85M, 2025-08-05. [source](https://funding.tech.eu/deals/C7231DFB-2920-4718-A849-FFDDFE17F73E)
 - **Voltfang** (Aachen, Germany): 17% chance of a new round within 6 months, 3.1 times the usual. Last: Series B, €15M, 2025-06-12. [source](https://funding.tech.eu/deals/80441C00-7DC4-45E8-A647-2B6F6C6CC04F)
-- And 53 more: https://yigitmeteozcan.github.io/startups/raise.html
+- And 54 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 
+- **Watershed**: asks for people on Hacker News, for the first time in a year: AI engineers (senior/staff) · London, Onsite, 4 days/week [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=svangel-watershed)
+- **Sluicebox.ai** (United States): asks for people on Hacker News, for the first time in a year: Senior AI Product Engineer · REMOTE (US) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=antler-sluicebox-ai)
 - **Talos** (United States): started hiring on 2026-12-22, 2 open jobs. Predictive maintenance for critical grid infrastructure. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-talos)
+- **Enveritas** (United States): asks for people on Hacker News: Backend Software Engineer · Remote (Global) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-enveritas)
 - **Zephyr Fusion** (United States): grew from 2 to 8 people (about 1 in 280 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-zephyr-fusion)
+- **Shepherd** (United States): asks for people on Hacker News: ONSITE · San Francisco, CA & New York City, NY [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-shepherd-shepherdinsurance-com)
 - **Verno** (United States): started hiring on 2026-12-23. AI that executes engineering for chip fabs, energy, and power plants [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-verno)
 
 ## Launched on Hacker News
@@ -52,6 +56,6 @@ Nothing new.
 - **Khet uz Zaman NASA Space Apps Challenge 2026 Global Nominee**: Built in under 48 hours, Khet-uz-Zaman is a Global Nominee of NASA's Space Apps Challenge 2026, its global hackathon. It helps farmers in Pakistan, India, Bangladesh and the USA plan smarter with crop plans, climate… [website](https://khet-uz-zaman.netlify.app/) · [project](https://github.com/muntahaaatir/Khet-uz-Zaman---NASA-Space-Apps-Challenge-2026-Global-Nominee)
 - **Datacenter Hackathon**: 🥉 3rd place, datacenter challenge @ STUHI x Tampere Hackathon (Oct 2026). A 3D interactive web game simulating datacenter energy management, built with React, Express & SQLite. [website](https://datacenter-hackathon.vercel.app/) · [project](https://github.com/sheharanayanananda/datacenter-hackathon)
 
-## Deadlines and hackathons in the next three weeks
+## Demo days, events and deadlines in the next three weeks
 
 Nothing new.

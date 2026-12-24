@@ -19,6 +19,7 @@
     team: (s) => [`Team ${n(s.from)} → ${n(s.to)}`, `seen ${fmt(s.since, { year: undefined })}`],
     jobs: (s) => [`${n(s.to)} open jobs`, s.from ? `${n(s.from)} a month ago` : "none a month ago"],
     hiring: (s) => ["Began to hire", [s.roles > 0 && `${n(s.roles)} ${s.roles === 1 ? "job" : "jobs"}`, fmt(s.since, { year: undefined })].filter(Boolean).join(", "), s.url],
+    asks: (s) => ["Asks for people on Hacker News", "for the first time in a year", s.url],
     stars: (s) => [`+${n(s.gain)} GitHub stars`, days(s.days), s.url],
     downloads: (s) => [`${n(s.week)} npm downloads a week`, `usually ${n(s.usual)}`, s.url],
     talk: (s) => [`${n(s.points)} points on Hacker News`, s.title, s.url],
@@ -73,8 +74,10 @@
       none: "Nobody was talked about this week.",
     },
     {
-      id: "hiring", title: "Started hiring", sub: () => `First seen looking for people in the last ${data.days.hiring} days`,
-      row: (x) => ({ up: x.roles ? n(x.roles) : "New", unit: x.roles ? (x.roles === 1 ? "open job" : "open jobs") : "hiring", text: x.about, foot: [safeUrl(x.jobsUrl) && extLink(x.jobsUrl, "Jobs"), x.team && `team of ${n(x.team)}`, `since ${fmt(x.since, { year: undefined })}`] }),
+      id: "hiring", title: "Hiring", sub: () => `New in the last ${data.days.hiring} days, or asking for people on Hacker News this month`,
+      // Those who never asked before in a year come first, then new ones by jobs, then the regulars.
+      list: () => [...(data.asks || []).filter((x) => x.first), ...(data.hiring || []), ...(data.asks || []).filter((x) => !x.first)],
+      row: (x) => (x.of ? { up: x.first ? "First" : `${n(x.months)}×`, unit: x.first ? "post in a year" : `in ${n(x.of)} months`, text: x.wants || x.about, foot: [extLink(x.url, "Post on Hacker News"), `since ${fmt(x.since, { year: undefined })}`] } : { up: x.roles ? n(x.roles) : "New", unit: x.roles ? (x.roles === 1 ? "open job" : "open jobs") : "hiring", text: x.about, foot: [safeUrl(x.jobsUrl) && extLink(x.jobsUrl, "Jobs"), x.team && `team of ${n(x.team)}`, `since ${fmt(x.since, { year: undefined })}`] }),
       none: "Nobody new this week.",
     },
     {
@@ -111,7 +114,7 @@
 
   function render() {
     $("results").replaceChildren(...BOARDS.map((b) => {
-      const list = (data[b.id] || []).filter((x) => !small || !(x.unicorn || x.exit));
+      const list = (b.list ? b.list() : data[b.id] || []).filter((x) => !small || !(x.unicorn || x.exit));
       const shown = open.has(b.id) ? list : list.slice(0, FIRST);
       const more = list.length > shown.length && h("button", { type: "button", class: "btn mv-more" }, `All ${n(list.length)}`);
       if (more) more.addEventListener("click", () => { open.add(b.id); render(); });

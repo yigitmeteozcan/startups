@@ -90,7 +90,7 @@
     const mine = new Set([c.id, ...(c.sameAs || [])]);
     const of = (list) => (list || []).find((x) => mine.has(x.id));
     const rise = of(movers && movers.rising), team = rise && rise.signals.find((s) => s.kind === "team");
-    const star = of(movers && movers.stars), talk = of(movers && movers.talk), hire = of(movers && movers.hiring), npm = of(movers && movers.downloads), hub = of(movers && movers.models);
+    const star = of(movers && movers.stars), talk = of(movers && movers.talk), hire = of(movers && movers.hiring), asks = of(movers && movers.asks), npm = of(movers && movers.downloads), hub = of(movers && movers.models);
     return [
       team && { text: `Team grew from ${team.from} to ${team.to} people, seen on ${Number(team.since.slice(8))} ${month(team.since)}`, url: "" },
       star && { text: `+${star.gain.toLocaleString("en-US")} GitHub stars ${star.days < 1 ? "today" : star.days === 1 ? "since yesterday" : `in ${star.days} days`}`, url: star.repoUrl },
@@ -98,6 +98,7 @@
       npm && { text: `npm downloads up ${npm.percent}% in a week, to ${npm.week.toLocaleString("en-US")}`, url: npm.packageUrl },
       hub && { text: `#${hub.rank} on Hugging Face’s trending ${hub.what}s`, url: hub.itemUrl },
       hire && { text: `Started hiring on ${Number(hire.since.slice(8))} ${month(hire.since)}`, url: "" },
+      asks && { text: `Asks for people on Hacker News${asks.first ? ", for the first time in a year" : ""}${asks.wants ? `: ${asks.wants}` : ""}`, url: asks.url },
     ].filter(Boolean);
   }
 

@@ -325,3 +325,19 @@ test('an investor card: habits counted from its rounds', () => {
   assert.equal(f.startups, 4);
   assert.equal(funds.find((x) => x.name === 'Accel').home.country, 'United States');
 });
+
+test('dates of organisers: complete, in order, with a page to check, and first over the conference list', () => {
+  const { OFFICIAL, isOfficial, parseOfficial, TYPES } = require('../src/events');
+  const day = /^20\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/;
+  assert.equal(new Set(OFFICIAL.map((e) => e.id)).size, OFFICIAL.length, 'one id each');
+  for (const e of OFFICIAL) {
+    assert.ok(TYPES.includes(e.type) && e.name && e.source, e.id);
+    assert.match(e.url, /^https:\/\//, e.id);
+    for (const k of ['start', 'end', 'deadline']) assert.ok(!e[k] || (day.test(e[k]) && !Number.isNaN(Date.parse(e[k]))), `${e.id} ${k}`);
+    assert.ok((e.start || e.deadline) && e.start <= e.end && day.test(e.checked), e.id);
+  }
+  const mine = parseOfficial([{ type: 'summit', name: 'Acme Summit 2027', url: 'https://acme.io', by: 'Acme', start: '2027-05-04', checked: '2026-12-24' }]);
+  assert.deepEqual([mine[0].id, mine[0].end, mine[0].mode], ['official-acme-summit-2027-2027-05', '2027-05-04', '']);
+  assert.ok(isOfficial({ name: 'Acme Summit', start: '2027-05-05' }, mine));
+  assert.ok(!isOfficial({ name: 'Acme Summit', start: '2028-05-05' }, mine), 'the year after is another event');
+});

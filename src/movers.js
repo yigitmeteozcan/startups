@@ -5,6 +5,8 @@
 //   talk       stories about them on Hacker News in the last week, by points
 //   hiring     they began to look for people in the last two weeks, by the day
 //              their accelerator's page first said so
+//   asks       they ask for people in this month's "Who is hiring?" thread on
+//              Hacker News (src/hiring-threads.js)
 //   downloads  their packages on npm, this week against the last (src/adoption.js)
 //   models     what of theirs trends on Hugging Face (src/adoption.js)
 //   health     cleared by the FDA, or a new clinical study (src/milestones.js)
@@ -25,6 +27,7 @@ const { domainOf } = require('./data/unicorns');
 const { SHARED_HOSTS } = require('./shared-hosts');
 const { updateDownloads, readModels } = require('./adoption');
 const { healthRows } = require('./milestones');
+const { readAsks } = require('./hiring-threads');
 const { rising, keepTeams } = require('./rising');
 const { once } = require('../docs/find.js');
 
@@ -202,7 +205,7 @@ const toState = (o) => `{\n${Object.keys(o).sort().map((k) => `${JSON.stringify(
 
 function writeMovers(rootDir, data, { stars, hiring, teams }) {
   const file = path.join(rootDir, 'data', 'movers.json'), stateFile = path.join(rootDir, 'data', '_state', 'movers.json');
-  const LISTS = ['rising', 'stars', 'talk', 'hiring', 'downloads', 'models', 'health'];
+  const LISTS = ['rising', 'stars', 'talk', 'hiring', 'asks', 'downloads', 'models', 'health'];
   const lists = LISTS.map((k) => `${JSON.stringify(k)}: [\n${data[k].map((x) => JSON.stringify(x)).join(',\n')}\n]`);
   const head = Object.fromEntries(Object.entries(data).filter(([k]) => !LISTS.includes(k)));
   fs.writeFileSync(file, `{\n${Object.entries(head).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n')},\n${lists.join(',\n')}\n}\n`);
@@ -223,11 +226,12 @@ async function updateMovers({ rootDir, companies, now = Date.now(), fetchFn = fe
   const sites = websites(listed);
   const starred = Object.entries(state.stars).sort((a, b) => b[1].at(-1)[1] - a[1].at(-1)[1]).map(([name]) => name);
   const quiet = (what) => (err) => { log(`::warning::${what} were not updated: ${err.message}`); return null; };
-  const [repos, talk, npm, models] = await Promise.all([
+  const [repos, talk, npm, models, asks] = await Promise.all([
     readStars([...owners.keys()], { fetchFn, token, wait }).catch(quiet('GitHub stars')),
     readTalk(sites, { fetchFn, now }).catch(quiet('Hacker News stories')),
     before.downloadsOn === today ? null : updateDownloads({ rootDir, owners, repos: starred, facts, most: MOST, now, fetchFn, ...(wait ? {} : { pause: 0 }) }).catch(quiet('npm downloads')), // npm counts once a day
     readModels({ owners, sites, facts, most: MOST, fetchFn }).catch(quiet('Hugging Face models')),
+    readAsks({ rootDir, sites, facts, most: MOST, now, fetchFn }).catch(quiet('Hacker News job posts')),
   ]);
   const hiring = keepHiring(listed, state.hiring, now);
   const stars = repos ? keepStars(repos, state.stars, now) : state.stars;
@@ -238,6 +242,7 @@ async function updateMovers({ rootDir, companies, now = Date.now(), fetchFn = fe
     stars: repos ? starRows(repos, stars, owners, now) : before.stars || [],
     talk: talk || before.talk || [],
     hiring: hiringRows(listed, hiring, now),
+    asks: asks || before.asks || [],
     downloadsOn: npm ? today : before.downloadsOn || '',
     downloads: npm ? npm.rows : before.downloads || [],
     models: models || before.models || [],
@@ -246,7 +251,7 @@ async function updateMovers({ rootDir, companies, now = Date.now(), fetchFn = fe
   const teams = keepTeams(listed.filter((c) => c.source === 'yc'), state.teams, now);
   data.rising = rising({ companies: listed, lists: data, teams, stars, owners, watched: data.watched, now }).map((r) => ({ ...facts(byId.get(r.id)), team: Number(byId.get(r.id).teamSize) || null, ...r }));
   writeMovers(rootDir, data, { stars, hiring, teams });
-  log(`   Movers: ${data.rising.length} rising, ${data.stars.length} on GitHub (${data.watched.repositories} repositories watched), ${data.talk.length} on Hacker News, ${data.hiring.length} started hiring, ${data.downloads.length} on npm, ${data.models.length} on Hugging Face, ${data.health.length} in medicine.`);
+  log(`   Movers: ${data.rising.length} rising, ${data.stars.length} on GitHub (${data.watched.repositories} repositories watched), ${data.talk.length} on Hacker News, ${data.hiring.length} started hiring, ${data.asks.length} ask for people on Hacker News, ${data.downloads.length} on npm, ${data.models.length} on Hugging Face, ${data.health.length} in medicine.`);
   return data;
 }
 

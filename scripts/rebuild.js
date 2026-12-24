@@ -12,6 +12,9 @@ const { loadFunding, saveFunding } = require('../src/funding');
 
 async function main() {
   const root = path.resolve(__dirname, '..');
+  const all = path.join(root, 'data', 'all.json');
+  const ids = () => new Set(JSON.parse(fs.readFileSync(all, 'utf8')).map((c) => c.id));
+  const before = ids();
   const { companies } = await gatherAll({ sources: DEFAULT_SOURCES, offline: true, onLog: () => {} });
   if (companies.length === 0) throw new Error('data/all.json is empty or missing.');
 
@@ -21,6 +24,11 @@ async function main() {
   // sourceStatus omitted: each source's status / lastLiveFetch carries over
   // unchanged from the existing meta.json.
   const stats = writeDataset(companies, { rootDir: root });
+  // A correction that leaves a record without a website and a text makes it look
+  // like an empty line, and those are dropped: say so, a company never goes missing.
+  const after = ids();
+  const gone = [...before].filter((id) => !after.has(id));
+  if (gone.length) throw new Error(`${gone.length} companies went missing (${gone.slice(0, 5).join(', ')}). Bring back data/all.json and give them a website or a text.`);
   // 7 MB that git can't make smaller, a third of the repository's history: the
   // daily build writes it on Mondays, this one only when asked to.
   const xlsx = path.join(root, 'data', 'all.xlsx');

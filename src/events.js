@@ -1,4 +1,4 @@
-// Hackathons, competitions and funding calls -> data/events.json.
+// Demo days, startup events, deadlines, hackathons and funding calls -> data/events.json.
 //
 // Only sources that allow reuse:
 //   hackclub   Hack Club Hackathons API (credit + link required)
@@ -8,6 +8,8 @@
 //   conf       tech-conferences/conference-data on GitHub (MIT), the topics where
 //              founders and engineers meet
 //   community  community/events.json in this repository (issues / pull requests)
+//   official   src/data/official-events.json: dates of demo days, accelerators and
+//              startup events, each looked up on the organiser's own page
 //
 // Devpost and MLH are left out on purpose: their terms don't allow it.
 //
@@ -38,7 +40,7 @@ const httpUrl = (u) => {
 };
 const clip = (s, n) => (s.length <= n ? s : `${s.slice(0, n).replace(/\s+\S*$/, '')}…`);
 
-const TYPES = ['hackathon', 'competition', 'funding-call', 'accelerator', 'conference'];
+const TYPES = ['demo-day', 'summit', 'accelerator', 'competition', 'funding-call', 'hackathon', 'conference'];
 const MODES = ['online', 'in-person', 'hybrid'];
 
 // "Hà Đông" is fine; names with stray combining marks ("Īṭahari̇̄") lose theirs.
@@ -237,6 +239,34 @@ function parseCommunity(rows) {
   return { events, problems };
 }
 
+// ── src/data/official-events.json ────────────────────────────────────────────
+
+// Kept by hand: the name of the organiser (`by`), the page with the date and the
+// day it was looked up (`checked`). What the page doesn't say is left empty.
+const officialId = (e) => `official-${slugify(e.name)}-${(e.start || e.deadline).slice(0, 7)}`;
+const parseOfficial = (rows) => rows.map((e) => ({
+  id: officialId(e),
+  type: e.type,
+  name: e.name,
+  summary: e.summary || '',
+  start: e.start || '',
+  end: e.end || e.start || '',
+  deadline: e.deadline || '',
+  mode: e.mode || '',
+  city: e.city || '',
+  country: e.country || '',
+  audience: e.audience || '',
+  budgetEur: null,
+  url: httpUrl(e.url),
+  source: e.by,
+  sourceUrl: httpUrl(e.url),
+  checked: e.checked,
+}));
+const OFFICIAL = parseOfficial(require('./data/official-events.json'));
+// The same event in the list of conferences: the organiser's own dates win.
+const words = (s) => slugify(clean(s)).replace(/-?\b20\d\d\b/g, '');
+const isOfficial = (e, list = OFFICIAL) => list.some((o) => words(o.name) === words(e.name) && (o.start || '').slice(0, 4) === (e.start || '').slice(0, 4));
+
 // ── Merge ────────────────────────────────────────────────────────────────────
 
 // The date an event stops being "upcoming".
@@ -308,11 +338,13 @@ async function updateEvents({ rootDir, now = new Date(), fetchFn = fetchWithTime
   const community = parseCommunity(readJson(path.join(rootDir, 'community', 'events.json'), []));
   for (const p of community.problems) log(`::warning::community/events.json ${p}`);
   // A community entry that was edited or removed must not linger.
-  events = mergeEvents(events.filter((e) => e.source !== 'Community'), community.events.map((e) => ({ ...e, firstSeen: undefined })), today)
-    .map((e) => (e.source === 'Community' ? { ...e, firstSeen: (readJson(file, []).find((x) => x.id === e.id) || {}).firstSeen || today } : e));
+  // The same goes for a date we corrected ourselves.
+  const ours = (e) => e.source === 'Community' || e.id.startsWith('official-');
+  events = mergeEvents(events.filter((e) => !ours(e)), [...community.events, ...OFFICIAL].map((e) => ({ ...e, firstSeen: undefined })), today)
+    .map((e) => (ours(e) ? { ...e, firstSeen: (readJson(file, []).find((x) => x.id === e.id) || {}).firstSeen || today } : e));
   for (const [name, run] of [['Hack Club', () => fetchHackClub(fetchFn)], ['EU Funding & Tenders', () => fetchEu(fetchFn, today)], ['Conference', () => fetchConferences(fetchFn, today)]]) {
     try {
-      const fresh = await run();
+      const fresh = (await run()).filter((e) => !isOfficial(e));
       if (!fresh.length) throw new Error('no events returned');
       events = mergeEvents(events, fresh, today);
     } catch (err) {
@@ -326,4 +358,4 @@ async function updateEvents({ rootDir, now = new Date(), fetchFn = fetchWithTime
   return events;
 }
 
-module.exports = { updateEvents, parseHackClub, parseEuCall, parseConferences, parseCommunity, mergeEvents, toEventsCsv, lastDay, TYPES, MODES };
+module.exports = { updateEvents, parseHackClub, parseEuCall, parseConferences, parseCommunity, parseOfficial, isOfficial, OFFICIAL, mergeEvents, toEventsCsv, lastDay, TYPES, MODES };

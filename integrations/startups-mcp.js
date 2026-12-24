@@ -1028,7 +1028,7 @@ modules["note.js"] = (module, exports, load) => {
     const mine = new Set([c.id, ...(c.sameAs || [])]);
     const of = (list) => (list || []).find((x) => mine.has(x.id));
     const rise = of(movers && movers.rising), team = rise && rise.signals.find((s) => s.kind === "team");
-    const star = of(movers && movers.stars), talk = of(movers && movers.talk), hire = of(movers && movers.hiring), npm = of(movers && movers.downloads), hub = of(movers && movers.models);
+    const star = of(movers && movers.stars), talk = of(movers && movers.talk), hire = of(movers && movers.hiring), asks = of(movers && movers.asks), npm = of(movers && movers.downloads), hub = of(movers && movers.models);
     return [
       team && { text: `Team grew from ${team.from} to ${team.to} people, seen on ${Number(team.since.slice(8))} ${month(team.since)}`, url: "" },
       star && { text: `+${star.gain.toLocaleString("en-US")} GitHub stars ${star.days < 1 ? "today" : star.days === 1 ? "since yesterday" : `in ${star.days} days`}`, url: star.repoUrl },
@@ -1036,6 +1036,7 @@ modules["note.js"] = (module, exports, load) => {
       npm && { text: `npm downloads up ${npm.percent}% in a week, to ${npm.week.toLocaleString("en-US")}`, url: npm.packageUrl },
       hub && { text: `#${hub.rank} on Hugging Face’s trending ${hub.what}s`, url: hub.itemUrl },
       hire && { text: `Started hiring on ${Number(hire.since.slice(8))} ${month(hire.since)}`, url: "" },
+      asks && { text: `Asks for people on Hacker News${asks.first ? ", for the first time in a year" : ""}${asks.wants ? `: ${asks.wants}` : ""}`, url: asks.url },
     ].filter(Boolean);
   }
 
@@ -1698,9 +1699,9 @@ const TOOLS = [
   },
   {
     name: 'open_calls',
-    title: 'Hackathons and funding calls',
-    description: 'Upcoming hackathons, competitions and public funding calls for startups, soonest first.',
-    input: { type: { type: 'string', enum: ['hackathon', 'funding-call'], description: 'Leave out for both' }, query: str('Words in the name or summary'), country: str('Country or region'), online: bool('Only online events'), limit: LIMIT, offset: OFFSET },
+    title: 'Demo days, startup events and calls',
+    description: 'Upcoming accelerator demo days (Y Combinator, Techstars, a16z speedrun), startup and investor events, application deadlines, public funding calls and hackathons, soonest first.',
+    input: { type: { type: 'string', enum: ['demo-day', 'summit', 'accelerator', 'competition', 'funding-call', 'hackathon', 'conference'], description: 'Leave out for all; "summit" is an event for startups and investors, "conference" one for developers' }, query: str('Words in the name or summary'), country: str('Country or region'), online: bool('Only online events'), limit: LIMIT, offset: OFFSET },
     async run(a, load) {
       const today = new Date().toISOString().slice(0, 10);
       const places = placesOf(a.country);

@@ -1,6 +1,6 @@
 # Startup brief: Deep tech
 
-Updated 2026-12-24 02:48 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 03:32 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -36,11 +36,12 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **AlixLabs** (Lund, Sweden): 18% chance of a new round within 6 months, 3.4 times the usual. Last: Series A, €15M, 2026-04-17. [source](https://funding.tech.eu/deals/ED593C7A-8718-46EB-B0C7-E6B4E0941A40)
 - **THEKER** (Barcelona, Spain): 18% chance of a new round within 6 months, 3.4 times the usual. Last: Series A, €74M, 2026-06-11. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=catalonia-theker) · [source](https://funding.tech.eu/deals/11CF0383-EF52-4743-B583-5CEF8A50EE4C)
 - **Hades Mining** (Munich, Germany): 18% chance of a new round within 6 months, 3.3 times the usual. Last: Seed, €15M, 2026-02-13. [source](https://funding.tech.eu/deals/78933796-60AA-4E77-B89D-1AB16B94ED5E)
-- And 49 more: https://yigitmeteozcan.github.io/startups/raise.html
+- And 48 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 
 - **Magnitude** (United States): #105 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
+- **Tutor Intelligence** (United States): asks for people on Hacker News, for the first time in a year: Multiple Roles · Boston - Watertown, MA · ONSITE [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-tutor-intelligence)
 - **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
 - **RMFG** (United States): grew from 9 to 25 people (about 1 in 526 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rmfg)
 - **Inversion Space** (United States): grew from 28 to 100 people (about 1 in 858 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-inversion-space)
@@ -48,11 +49,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Cactus Compute** (United States): #404 on Hugging Face’s trending models: [Cactus-Compute/mirage](https://huggingface.co/Cactus-Compute/mirage) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-cactus-compute)
 - **AICE** (France): grew from 2 to 10 people (about 1 in 504 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-aice)
 - **Magnitude** (United States): +397 GitHub stars in 2 days for [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude): Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
+- **Relativity Space** (United States): asks for people on Hacker News: Software Engineers, Factory Platform (I, II, Senior, Staff) · On-site (Long Beach, CA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-relativity-space)
 - **Asteroid** (United States): +52 GitHub stars in 24 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
 - **Talos** (United States): started hiring on 2026-12-22, 2 open jobs. Predictive maintenance for critical grid infrastructure. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-talos)
-- **SE3 Labs** (United States): #510 on Hugging Face’s trending datasets: [se3labs/real-robodojo-eval-gpt-6-3-astra-zeroshot](https://huggingface.co/datasets/se3labs/real-robodojo-eval-gpt-6-3-astra-zeroshot) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-se3-labs)
-- **EmbeDL** (Sweden): #376 on Hugging Face’s trending apps: [embedl/hfviewer](https://huggingface.co/spaces/embedl/hfviewer) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-embedl)
-- And 22 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 27 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
@@ -68,6 +68,6 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Mframa**: Mframa — Know your air, Accra. Real-time PM2.5 protection for Accra, Ghana: live air quality from 85 OpenAQ sensors, +1h offline-station nowcasting (bake-off winner, ACC 0.705), exposure tracking Android companion,… [project](https://github.com/qsxcv20/mframa)
 - And 14 more: https://yigitmeteozcan.github.io/startups/projects.html
 
-## Deadlines and hackathons in the next three weeks
+## Demo days, events and deadlines in the next three weeks
 
 Nothing new.

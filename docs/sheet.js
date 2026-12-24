@@ -8,7 +8,7 @@
   const { pack, unpack, xlsx, toGoogle, GOOGLE_ID, LINK_MAX } = window.Export;
   const NOTES = "My notes";
   const LIVE = [
-    ["New startups, every day", "new.csv"], ["Startups that are hiring", "hiring.csv"], ["Hackathons, competitions and calls", "events.csv"],
+    ["New startups, every day", "new.csv"], ["Startups that are hiring", "hiring.csv"], ["Demo days, events and deadlines", "events.csv"],
   ];
   const nf = (n) => n.toLocaleString("en");
   let data = null, sorted = "", timer = 0;

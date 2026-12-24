@@ -31,7 +31,8 @@ const PROFILES = {
   twitter: [/(?:twitter|x)\.com\/(?:#!\/)?@?(\w{1,15})\/?(?:[?#]|$)/i, (m) => (/^(home|share|intent|search|i)$/i.test(m[1]) ? '' : `https://x.com/${m[1]}`)],
   crunchbase: [/crunchbase\.com\/(organization|company)\/([^/?#\s]+)/i, (m) => `https://www.crunchbase.com/organization/${m[2].toLowerCase()}`],
   github: [/github\.com\/(?:orgs\/)?([\w-]+)/i, (m) => `https://github.com/${m[1]}`],
-  facebook: [/facebook\.com\/((?!sharer|pages\/?$|profile\.php\/?$)[^?#\s]+)/i, (m) => `https://www.facebook.com/${m[1].replace(/\/+$/, '')}`],
+  // On "profile.php?id=61586231414913" the number is the address; without it the link leads nowhere.
+  facebook: [/facebook\.com\/((?:profile\.php\?(?:[^#\s]*&)?id=\d+)|(?!sharer|pages\/?$|profile\.php)[^?#\s]+)/i, (m) => `https://www.facebook.com/${m[1].replace(/\?.*\b(id=\d+)$/, '?$1').replace(/\/+$/, '')}`],
 };
 function profile(kind, url) {
   const [re, make] = PROFILES[kind];

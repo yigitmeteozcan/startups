@@ -115,3 +115,11 @@ test('a word typed twice is one word, a degree sign is one', () => {
   assert.equal(cleanText('Stable at 4 &deg;C'), 'Stable at 4 °C');
   assert.equal(cleanText('All that that says is to top up a A-team'), 'All that that says is to top up a A-team');
 });
+
+test('a Facebook page known by its number keeps the number', () => {
+  const { profile } = require('../src/sources/yc-pages');
+  assert.equal(profile('facebook', 'https://www.facebook.com/profile.php?id=61586231414913'), 'https://www.facebook.com/profile.php?id=61586231414913');
+  assert.equal(profile('facebook', 'https://www.facebook.com/profile.php?sk=about&id=615&x=1'), 'https://www.facebook.com/profile.php?id=615');
+  assert.equal(profile('facebook', 'https://www.facebook.com/profile.php'), '');
+  assert.equal(profile('facebook', 'https://facebook.com/acme/?ref=x'), 'https://www.facebook.com/acme');
+});

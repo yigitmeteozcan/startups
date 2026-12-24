@@ -153,23 +153,29 @@ const PARKING_HOSTS = /(^|\.)(sedo|sedoparking|hugedomains|dan|afternic|bodis|pa
 // is often a sales partner's or a branch's.
 const weakPlace = (r) => (r.cf === 'reg' && r.c === 'Singapore') || Boolean(r.q && r.cf === 'tel');
 
-const PARKED = /domain (name )?(is|may be|might be) (available )?for (sale|purchase)|buy this domain|this domain (is|has been) (parked|registered at)|parked free,? courtesy of|this (web ?page|domain) is parked|inquire about this domain|make an offer on this domain|future home of something quite cool|location\.href\s*=\s*["']\/lander|sedoparking|parkingcrew|domain for sale|domain name has been registered|domain name registration and reservation|currently parked by|domain intercepted by|namebright - coming soon|registered (?:&|&amp;|and) protected by markmonitor|hosted by doteasy|build a free website - network solutions/i;
+const PARKED = /domain (name )?(is|may be|might be) (available )?for (sale|purchase)|buy this domain|this domain (is|has been) (parked|registered at)|parked free,? courtesy of|this (web ?page|domain) is parked|inquire about this domain|make an offer on this domain|future home of something quite cool|location\.href\s*=\s*["']\/lander|sedoparking|parkingcrew|domain for sale|domain name has been registered|domain name registration and reservation|currently parked by|domain intercepted by|namebright - coming soon|registered (?:&|&amp;|and) protected by markmonitor|hosted by doteasy|build a free website - network solutions|domain registered at safenames|domain im kundenauftrag registriert|^cloudflare registrar$/i;
 // An old domain that a betting site or a domain seller has picked up since.
-const TAKEN_PAGE = /slot gacor|\bbong88\b|\b(?:bom|mdg|egp)88\b|\bsocolive\b|trực tuyến bóng đá|situs game online|\bdaftar [a-z]{2,6}\d{2,3}\b|crypto (?:casino|gambling)|bat[·.]?365|bet365|投注|EXOTOTO|slot online|online[ -]casinos?\b|\bcasinos? (?:apps for|game:|in canada|uk - login)|real money (?:casino|pokies)|no deposit (?:bonus|offers)|pokies online|poker trực tuyến|spy apps\b|소액결제 현금화|slots · fishing|\bSIAP\d\d|\bKOKO\d{3}|situs (slot|judi|toto|togel|resmi)|\btogel\b|nhà cái|nha cai|bahis site|deneme bonusu|xoilac|soi kèo|judi (online|bola)|trực tiếp bóng đá|link vào \S+ mới nhất|taraftarium|selçuksports|canlı bahis|bahis siteleri|casino bonus|sportsbooks accepting|betting (?:sites|tips)|\bgacor\b|\bmaxwin\b|main game online|anti (?:down|rungkad)|\bRTP (?:live|slot)|คาสิโน|สล็อต|บาคาร่า|หวย|แทงบอล|เว็บตรง|伟德|victor ?1946|彩票|体彩|福彩|飞艇|博彩|棋牌|娱乐城|百家乐|казино|букмекер|(?:wow|diablo 4|warcraft) (?:guides|and (?:world|diablo))|boost(?:ing)? guides?.{0,60}(?:achievements|leveling)|cryptocurrency analytics.{0,60}informed decisions/i;
+const TAKEN_PAGE = /slot gacor|\bcasinos? (?:online|sin (?:registro|licencia|verificaci[oó]n)|en directo)|\bkasyno\b|\bkasyna\b|tragaperras|apuestas deportivas|casas de apuestas|sweepstakes casinos?|online slots for real money|chicken road (?:game|juego)|\b1win\b|bandar toto|\b\w+toto\s*:|\bmahjong\d{2,}|\bkoin\d{2,}|\bacak\d{2}\b|mk体育|体育官方|mesas en directo|aviator shortlist|hacked by |\bbong88\b|\b(?:bom|mdg|egp)88\b|\bsocolive\b|trực tuyến bóng đá|situs game online|\bdaftar [a-z]{2,6}\d{2,3}\b|crypto (?:casino|gambling)|bat[·.]?365|bet365|投注|EXOTOTO|slot online|online[ -]casinos?\b|\bcasinos? (?:apps for|game:|in canada|uk - login)|real money (?:casino|pokies)|no deposit (?:bonus|offers)|pokies online|poker trực tuyến|spy apps\b|소액결제 현금화|slots · fishing|\bSIAP\d\d|\bKOKO\d{3}|situs (slot|judi|toto|togel|resmi)|\btogel\b|nhà cái|nha cai|bahis site|deneme bonusu|xoilac|soi kèo|judi (online|bola)|trực tiếp bóng đá|link vào \S+ mới nhất|taraftarium|selçuksports|canlı bahis|bahis siteleri|casino bonus|sportsbooks accepting|betting (?:sites|tips)|\bgacor\b|\bmaxwin\b|main game online|anti (?:down|rungkad)|\bRTP (?:live|slot)|คาสิโน|สล็อต|บาคาร่า|หวย|แทงบอล|เว็บตรง|伟德|victor ?1946|彩票|体彩|福彩|飞艇|博彩|棋牌|娱乐城|百家乐|казино|букмекер|(?:wow|diablo 4|warcraft) (?:guides|and (?:world|diablo))|boost(?:ing)? guides?.{0,60}(?:achievements|leveling)|cryptocurrency analytics.{0,60}informed decisions/i;
 // Read one by one: the page is about another subject than the startup (games,
 // bets, coins), or the address now leads to an unrelated shop or club.
-const TAKEN_SITES = new Set(['sleektext.com', 'omlet.me', 'nightingaleapp.com', 'everybodydancenow.org', 'vocate.me', 'neptuneffs.com', 'gumusdeposu.com', 'decorworld.com.tw', 'lantermancoalition.org', 'uplette.com', 'littleeye.co', 'yacob.com', 'zenneatech.com', 'kyunano.jp', 'moquality.com', 'mentio.ca', 'vetsoncall.pet', 'checkgoodsapp.com', '7sisters.ru', 'zarpra.it.com', 'accesinternet.ca', 'getcorral.com', 'zestcancer.com']);
+const TAKEN_SITES = new Set(['sleektext.com', 'omlet.me', 'nightingaleapp.com', 'everybodydancenow.org', 'vocate.me', 'neptuneffs.com', 'gumusdeposu.com', 'decorworld.com.tw', 'lantermancoalition.org', 'uplette.com', 'littleeye.co', 'yacob.com', 'zenneatech.com', 'kyunano.jp', 'moquality.com', 'mentio.ca', 'vetsoncall.pet', 'checkgoodsapp.com', '7sisters.ru', 'zarpra.it.com', 'accesinternet.ca', 'getcorral.com', 'zestcancer.com',
+  // Another firm's text or shop: insurance leads, webinars, a buying guide, a coin game.
+  'suyana.finance', 'exchangerobotics.com', 'scorebeyond.com', 'orbiton.space', 'resource-fiber.com', 'advancedmems.com',
+  // The page belongs to somebody whose only link is a T-shirt shop or a poker room.
+  'navut.com', 'brikorobotics.com', 'compilot.ai', 'zipdial.com']);
+// The X account of a betting site at the foot of the page gives a new owner away.
+const TAKEN_ACCOUNT = /\/(?:vavada|pin_?88|mahjong\d|1win|mostbet)\w*$/i;
 // Not clear whose words these are: the address stays, the text is not taken over.
-const UNSURE_SITES = new Set(['solarunion.com', 'modewalk.com']);
+const UNSURE_SITES = new Set(['solarunion.com', 'modewalk.com', 'classowl.com', 'xpfounders.com', 'h2o.solar']);
 // Says nothing about the company.
-const EMPTY_TEXT = /\{\{|\blorem ipsum\b|\bwebflow template\b|^made with softr\b|^web ?site created using\b|^this site was generated with\b|\bwordpress [\w ]*theme\b|^bluehost\b|^(?:https?:\/\/\S+|.{0,60}\bresm[iîİ] web ?sitesi\W*|.{0,40}\blanding page|welcome to (?:the official (?:corporate )?website|our (?:website|site))\b.{0,60}|now onboarding by invitation only|sign ?up (?:for|to) .{0,40}newsletter.*|there is always a chance to win\.?|(?:home|index|untitled|coming soon|just another wordpress site)\W*)$/i;
+const EMPTY_TEXT = /\{\{|\blorem ipsum\b|\bwebflow template\b|^made with softr\b|^web ?site created using\b|^this site was generated with\b|\bwordpress [\w ]*theme\b|\bbootstrap \d [\w ]*theme\b|^bluehost\b|^(?:https?:\/\/\S+|.{0,60}\bresm[iîİ] web ?sitesi\W*|.{0,40}\blanding page|welcome to (?:the official (?:corporate )?website|our (?:website|site))\b.{0,60}|now onboarding by invitation only|sign ?up (?:for|to) .{0,40}newsletter.*|there is always a chance to win\.?|(?:home|index|untitled|coming soon|just another wordpress site)\W*)$/i;
 // A press article or another company's news page, given as the website.
 const NEWS_PAGE = /^https?:\/\/(?:newsroom|news|press|blog)\.|\/(?:newsroom|news|press(?:-releases?)?|blog|articles?|20[12]\d)\//i;
 const TAKEN_HOST = /togel|socolive|cakhia|nhacai|xoilac|^situs|bahis|casino|xbet|\d{2,}bet|bet\d{2,}|(jun|ee|new|kl)\d{2,}|\d{2,}phut|soikeo|sunwin|\d{3}batman|fortunerabbit|(^|\.)(dropcatch|namebrokers|expireddomains|dan|sedo|afternic|hugedomains)\.com$|^forsale\./i;
 // A page on a service everybody uses says nothing about who owns the startup.
 const ANYBODY = /^(google|accounts\.google|github|linkedin|messenger|facebook|instagram|wellfound|ycombinator|apps\.apple|play\.google|startengine|storymaps\.arcgis|app\.youform|mysharetribe)\.com$|(^|\.)(my\.canva\.site|imweb\.me|cloudflareaccess\.com|godaddysites\.com|azure-api\.net|vercel\.app|netlify\.app|webflow\.io|framer\.website|pages\.dev|website\.builders)$/i;
 // The page a web server shows before anybody has put a site there.
-const BLANK = /^(welcome to nginx|apache2? (debian|ubuntu|centos)|domain default page|default (web site )?page|test page for|iis windows|it works!|index of \/|sorry, the website has been stopped|hello world!?$|my blog\b.{0,5}my wordpress blog|nexcess$|under construction - awesome site in the making)/i;
+const BLANK = /^(welcome to nginx|apache2? (debian|ubuntu|centos)|domain default page|default (web site )?page|test page for|iis windows|it works!|index of \/|sorry, the website has been stopped|hello world!?$|my blog\b.{0,5}my wordpress blog|nexcess$|under construction - awesome site in the making|welcome — coming soon$|site ready$|your website title$|this site is under development)/i;
 const CLOSED = /account (has been )?suspended|this site has been suspended|website (is )?no longer available|this shop is unavailable|site not found|there isn.t a github pages site here|project not found|no such app|domain not claimed|page isn.t (connected|available)|store is unavailable/i;
 const CHALLENGE = /just a moment|attention required|checking your browser|verify you are (a )?human|access denied|captcha/i;
 
@@ -544,7 +550,7 @@ function applyWebsites(companies, state) {
     for (const k of ['websiteStatus', 'websiteCheckedAt', 'websiteMovedTo', 'contactEmail']) delete c[k];
     const r = own.has(c) && state[own.get(c)];
     if (!r || !['ok', 'moved', 'parked', 'down'].includes(r.s)) continue;
-    let status = TAKEN_SITES.has(own.get(c)) || TAKEN_SITES.has(r.to) || TAKEN_PAGE.test(`${r.t || ''} ${r.d || ''} ${r.p || ''}`) || PARKED.test(r.t || '') || PARKED.test(r.d || '') ? 'parked' : BLANK.test(r.t || '') ? 'down' : r.s;
+    let status = TAKEN_SITES.has(own.get(c)) || TAKEN_SITES.has(r.to) || TAKEN_ACCOUNT.test(r.x || '') || TAKEN_PAGE.test(`${r.t || ''} ${r.d || ''} ${r.p || ''}`) || PARKED.test(r.t || '') || PARKED.test(r.d || '') ? 'parked' : BLANK.test(r.t || '') ? 'down' : r.s;
     if (status === 'moved') {
       if (sameStartup(r.to, c)) status = 'ok';
       else if (TAKEN_HOST.test(r.to)) status = 'parked';
@@ -552,7 +558,8 @@ function applyWebsites(companies, state) {
     }
     c.websiteStatus = status;
     // What the new owner of the address says was never about this startup.
-    if (status === 'parked' && TAKEN_PAGE.test(c.description || '')) c.description = awardText((c.extra || {}).award);
+    const theirs = c.description && r.d && c.description.slice(0, 60) === r.d.slice(0, 60);
+    if (status === 'parked' ? theirs || TAKEN_PAGE.test(c.description || '') : theirs && UNSURE_SITES.has(own.get(c))) c.description = awardText((c.extra || {}).award);
     c.websiteCheckedAt = r.at;
     count.status++;
     if (r.to && status !== 'parked') c.websiteMovedTo = r.to;

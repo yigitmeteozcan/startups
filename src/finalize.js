@@ -251,6 +251,8 @@ const foldName = (s) => { let t = String(s || ''); try { t = decodeURIComponent(
 // A post about the startup (often its launch) is not its page either.
 const POST = /linkedin\.com\/(?:posts|feed)\/|(?:twitter|x)\.com\/\w+\/status\/\d+/i;
 
+const MAKERS = /(?:linkedin\.com\/company|facebook\.com|(?:twitter|x)\.com)\/(wix|figma|vercel|framer|webflow|squarespace|shopify|wordpress|godaddy|twitter|techcrunch)\/?$/i;
+
 function repairSocial(social, website) {
   const out = { ...social, linkedin: '', twitter: '', facebook: '', crunchbase: '' };
   let links = Object.keys(NETWORKS).map((k) => [k, addHttps(social[k])]).filter(([, v]) => v);
@@ -265,6 +267,16 @@ function repairSocial(social, website) {
   // A list of organisations or a search is nobody's page.
   if (/github\.com\/(?:organizations|orgs|settings|login)?\/?$/i.test(out.github || '')) delete out.github;
   if (/facebook\.com\/search\//i.test(out.facebook)) out.facebook = '';
+  // "profile.php" without its number, a share button, a sign-in page.
+  if (/facebook\.com\/(?:profile\.php\/?(?:$|\?(?!.*\bid=\d))|sharer\b|dialog\/)/i.test(out.facebook)) out.facebook = '';
+  if (/(?:twitter|x)\.com\/(?:login|signup|intent)\b/i.test(out.twitter)) out.twitter = '';
+  // The accounts of the tool a website was made with stay in its template.
+  for (const k of ['linkedin', 'twitter', 'facebook']) {
+    const tool = MAKERS.exec(out[k] || '');
+    if (tool && !domainOf(website || '').startsWith(tool[1].toLowerCase().slice(0, 5))) out[k] = '';
+  }
+  // The page a company manages itself on opens for nobody else.
+  out.linkedin = out.linkedin.replace(/(linkedin\.com\/(?:company|school|showcase)\/[^/?#]+)\/(?:about|admin|home|posts|mycompany|people|life|jobs|verification|https:)(?:[/?#].*)?$/i, '$1/');
   return out;
 }
 

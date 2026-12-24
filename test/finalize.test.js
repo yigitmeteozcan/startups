@@ -211,3 +211,17 @@ test('links lose where somebody clicked them, and nothing else', () => {
     ['https://acme.dev/?page=2', 'https://acme.dev/?page=2'], ['', ''],
   ]) assert.equal(plainLink(from), to);
 });
+
+test('links that open nothing, or the page of the tool a site was made with, are left out', () => {
+  const { finalizeCompanies } = require('../src/finalize');
+  const social = (s, website = 'https://acme.io') => finalizeCompanies([{ id: 'yc-acme', source: 'yc', name: 'Acme', website, founders: [], tags: [], social: { linkedin: '', twitter: '', facebook: '', crunchbase: '', ...s } }])[0].social;
+  assert.equal(social({ facebook: 'https://www.facebook.com/profile.php' }).facebook, '');
+  assert.equal(social({ facebook: 'https://www.facebook.com/profile.php?id=61586231414913' }).facebook, 'https://www.facebook.com/profile.php?id=61586231414913');
+  assert.equal(social({ facebook: 'https://facebook.com/sharer.php' }).facebook, '');
+  assert.equal(social({ facebook: 'https://facebook.com/sharekolibree' }).facebook, 'https://facebook.com/sharekolibree');
+  assert.equal(social({ twitter: 'https://twitter.com/login' }).twitter, '');
+  assert.equal(social({ twitter: 'https://twitter.com/wix' }).twitter, '');
+  assert.equal(social({ twitter: 'https://twitter.com/figma' }, 'https://figma.com').twitter, 'https://twitter.com/figma');
+  assert.equal(social({ linkedin: 'https://www.linkedin.com/company/acme/admin/dashboard/' }).linkedin, 'https://www.linkedin.com/company/acme/');
+  assert.equal(social({ linkedin: 'https://www.linkedin.com/company/acme' }).linkedin, 'https://www.linkedin.com/company/acme');
+});

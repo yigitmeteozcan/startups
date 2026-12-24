@@ -99,6 +99,7 @@ function sections({ companies = [], rounds = [], events = [], launches = [], pro
         [(movers || {}).talk, (x) => `${x.points} points on Hacker News for ${link(x.stories[0].title, x.stories[0].url)}`],
         [(movers || {}).models, (x) => `#${x.rank} on Hugging Face’s trending ${x.what}s: ${link(x.item, x.itemUrl)}`],
         [(movers || {}).downloads, (x) => `npm downloads up ${x.percent}% in a week, to ${x.week.toLocaleString('en-US')}: ${link(x.package, x.packageUrl)}`],
+        [(movers || {}).asks, (x) => `asks for people on Hacker News${x.first ? ', for the first time in a year' : ''}${x.wants ? `: ${flat(x.wants)}` : ''}`],
         [(movers || {}).hiring, (x) => `started hiring on ${x.since}${x.roles ? `, ${x.roles} open jobs` : ''}${x.about ? `. ${flat(x.about)}` : ''}`],
       ].map(([list, say]) => { const x = (list || [])[i]; return x && { themes: themesOf(`${((byId.get(x.id) || {}).tags || []).join(', ')}. ${x.about}`), text: `**${flat(x.company, 80)}**${x.country ? ` (${x.country})` : ''}: ${say(x)} ${link('startup page', page(x.id))}` }; }).filter(Boolean)).flat(),
     },
@@ -115,10 +116,10 @@ function sections({ companies = [], rounds = [], events = [], launches = [], pro
       })),
     },
     {
-      id: 'events', title: 'Deadlines and hackathons in the next three weeks', more: 'events.html',
+      id: 'events', title: 'Demo days, events and deadlines in the next three weeks', more: 'events.html',
       list: events.filter((e) => { const d = e.deadline || e.start; return d >= today && d <= day(now.getTime() + 21 * DAY); }).sort((a, b) => ((a.deadline || a.start) < (b.deadline || b.start) ? -1 : 1)).map((e) => ({
         themes: themesOf(`${e.name}. ${e.summary || ''}`),
-        text: `${e.deadline ? `apply by ${e.deadline}` : `starts ${e.start}`}: **${flat(e.name, 140)}**${e.city || e.country ? ` (${place(e)})` : e.type === 'hackathon' ? ' (online)' : ''}${e.audience ? `, for ${e.audience.toLowerCase()}` : ''} ${link('details', e.url)}`,
+        text: `${e.deadline ? `apply by ${e.deadline}` : `starts ${e.start}`}: **${flat(e.name, 140)}**${e.city || e.country ? ` (${place(e)})` : e.type === 'hackathon' ? ' (online)' : ''}${e.audience ? `, for ${e.audience[0].toLowerCase()}${e.audience.slice(1)}` : ''} ${link('details', e.url)}`,
       })),
     },
   ];

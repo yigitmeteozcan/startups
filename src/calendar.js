@@ -25,7 +25,7 @@ function writeCalendars(rootDir, events, generatedAt) {
     fs.writeFileSync(to, text);
   };
   for (const e of coming) write(C.file(e), C.ics([e], { stamp }));
-  write(C.ALL, C.ics(coming, { name: 'Startup hackathons and calls', stamp }));
+  write(C.ALL, C.ics(coming, { name: 'Startup demo days, events and deadlines', stamp }));
   return coming.length;
 }
 

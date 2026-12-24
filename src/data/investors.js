@@ -69,6 +69,14 @@ const KNOWN_AS = [
   [/^curiosity( vc)?$/, 'curiosityvc'],
   [/^alumni ventures( group)?$/, 'alumniventures'],
   [/^macquarie capital( venture capital)?$/, 'macquariecapital'],
+  // The same portfolio under two names, never both in one round (December 2026).
+  [/^parkwalk( advisors)?$/, 'parkwalkadvisors'],
+  [/\buki2s\b|^(the )?uk innovation (and|&) science seed fund/, 'uki2s'],
+  [/^auxxo( female catalyst fund)?$/, 'auxxo'],
+  [/^avp$|^axa venture partners/, 'axaventurepartners'], // renamed
+  [/^graduate (ventures|entrepreneur)\b/, 'graduateentrepreneur'], // renamed in November 2025
+  [/^dff( ventures)?$|^dutch founders fund/, 'dutchfoundersfund'], // renamed
+  [/^bosch ventures$|^robert bosch venture capital/, 'robertboschventurecapital'], // renamed; not Bosch itself
   [/^(energy transition fund rotterdam|rotterdam energy transition fund)/, 'energytransitionfundrotterdam'],
 ];
 

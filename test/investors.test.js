@@ -34,6 +34,9 @@ test('the site of an investor has to name it and its city', async () => {
   assert.deepEqual(await H.look(x, site({ '/': '<title>Domain for sale</title><p>München</p>' })), { ok: 0 });
   assert.deepEqual(await H.look(x, site({ '/': '<title>Acme</title> München', '/robots.txt': 'User-agent: *\nDisallow: /' })), {}, 'it asked not to be read');
   assert.deepEqual(await H.look(x, site({})), {});
+  // The privacy page has the address too, but also the city of the data protection office.
+  assert.deepEqual(await H.look(x, site({ '/': '<title>Acme</title><a href="/privacy-policy">Privacy</a>', '/privacy-policy': '<p>Acme Ventures GmbH, Leopoldstr. 1, 80802 München</p>' })), { ok: 1 });
+  assert.deepEqual(await H.look(x, site({ '/': '<title>Acme</title><a href="/privacy-policy">Privacy</a>', '/privacy-policy': `<p>Acme cares.</p>${'<p>Your rights are yours to use.</p>'.repeat(9)}<p>The office in München answers complaints.</p>` })), { ok: 0 });
 });
 
 test('a site that is closed for a day does not take back what it said', async () => {

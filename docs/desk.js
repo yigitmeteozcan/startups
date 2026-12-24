@@ -183,7 +183,7 @@
     ["Investors and what they back", "investors.html", "investors funds vc backers"],
     ["Funding rounds in Europe", "funding.html", "funding rounds deals raised europe"],
     ["US startups with a new grant", "funding.html?in=us", "us usa america grants sbir sttr nsf seed fund deep tech raised"],
-    ["Hackathons, competitions and calls", "events.html", "hackathons events competitions grants calls deadlines apply"],
+    ["Demo days, startup events and deadlines", "events.html", "demo day days yc techstars speedrun summit web summit slush vivatech take off webrazzi hackathons events competitions grants calls deadlines apply"],
     ["Companies in technoparks", "parks.html", "technoparks teknopark teknokent technopark turkey turkish companies odtü itü arı yıldız bilişim vadisi gosb erciyes izmir r&d"],
     ["Research parks in the US", "parks.html?country=United+States", "technoparks usa america illinois cummings huntsville florida research park incubator companies"],
     ["Young companies in Turkey’s technoparks", "parks.html?country=Turkey&young=1", "teknopark teknokent incubator kuluçka young startups turkey"],

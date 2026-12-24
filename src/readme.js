@@ -118,7 +118,7 @@ function renderReadme(meta, stats) {
   <a href="${SITE}funding.html"><b>💶 Funding rounds</b></a><br>
   ${nProjects ? `<a href="${SITE}projects.html"><b>🌱 Early projects</b></a> ·
   ` : ''}<a href="${SITE}scout.html"><b>🧭 Scouting Engine</b></a> ·
-  <a href="${SITE}events.html"><b>🏁 Hackathons &amp; calls</b></a> ·
+  <a href="${SITE}events.html"><b>🏁 Demo days &amp; calls</b></a> ·
   <a href="${SITE}trends.html"><b>📈 Trends</b></a> ·
   ${nMovers ? `<a href="${SITE}movers.html"><b>🚀 Movers</b></a> ·
   ` : ''}<a href="${SITE}alumni.html"><b>🕴️ Founder mafias</b></a> ·
@@ -349,9 +349,9 @@ The dataset has the startups that are already in a portfolio. To find the ones t
 - Nothing is sent until you press send, and the file never sends a message for you.
 - Don't trust it? The page has a second button that asks your AI to explain the file without following it.
 
-${nEvents ? `## 🏁 Hackathons, conferences and funding calls
+${nEvents ? `## 🏁 Demo days, startup events and deadlines
 
-Upcoming [hackathons, conferences and funding calls](${SITE}events.html) sorted by deadline, each with a draft for your Google, Outlook or Apple calendar, or [all of them at once](${SITE}events.html). They come from [Hack Club Hackathons](https://hackathons.hackclub.com/) (for high school students), the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/), the open [conference list](https://github.com/tech-conferences/conference-data) (MIT) and [the community](community/README.md). [Add yours](${GH}/issues/new?template=add-event.yml).
+The next [demo days, startup events and deadlines](${SITE}events.html) by date: Y Combinator, Techstars and a16z speedrun demo days, Web Summit, 4YFN, VivaTech, Take Off İstanbul and others, each looked up on the organiser's own page, next to open funding calls and hackathons. Each comes with a draft for your Google, Outlook or Apple calendar, or [all of them at once](${SITE}events.html). The rest comes from [Hack Club Hackathons](https://hackathons.hackclub.com/) (for high school students), the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/), the open [conference list](https://github.com/tech-conferences/conference-data) (MIT) and [the community](community/README.md). [Add yours](${GH}/issues/new?template=add-event.yml).
 
 ` : ''}## 🔌 Push startups into your pipeline
 
