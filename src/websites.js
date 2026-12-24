@@ -230,6 +230,8 @@ function whatItDoes(html, max = 700) {
   const body = html.replace(/<(script|style|noscript|nav|header|footer|form|select|svg|template)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ');
   const said = [metaDescription(html), ...[...html.matchAll(/"description"\s*:\s*"((?:[^"\\]|\\.){30,600})"/g)].slice(0, 2).map((m) => { try { return cleanText(JSON.parse(`"${m[1]}"`)); } catch (_) { return ''; } })];
   for (const [, , inner] of body.matchAll(/<(h[1-3]|p|li|dd|blockquote)\b[^>]*>([\s\S]*?)<\/\1>/gi)) said.push(plainText(inner));
+  // A page builder writes its text in boxes, not in paragraphs: read only where nothing else speaks.
+  if (!said.some((t) => t && t.length >= 18 && DOES.test(t) && !NOT_ABOUT.test(t))) for (const [, inner] of body.matchAll(/<(?:div|span|h[4-6]|td|strong|section)\b[^>]*>((?:[^<]|<(?:br|b|strong|em|i|span)\b[^>]*>|<\/(?:b|strong|em|i|span)>){30,900})<\//gi)) said.push(plainText(inner));
   const out = [];
   let size = 0;
   for (const text of said) for (const line of text.split(/(?<=[.!?])(?<!(?:^|[\s(])(?:[Dd]r|[Pp]rof|[Dd]oç|[Ss]an|[Tt]ic|[Ll]td|[Şş]ti)\.)\s+(?=[\p{Lu}\d“"])/u)) {
@@ -343,6 +345,8 @@ function onlyProfile(html, kind) {
 
 // How we look for a technopark on a site. Sites looked at in an earlier way are asked again.
 const SEAT_LOOK = 2;
+// The same for what a company does: a site that said nothing to an earlier way of reading.
+const DEEP_LOOK = 2;
 
 // The page of a site that is likely to carry its address, linked from the home page.
 const ADDRESS_PAGES = [
@@ -479,7 +483,9 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
     if (want.deep && out.s === 'ok') {
       const { names, page: offer } = menuOf(html, url);
       const parts = [whatItDoes(html, 500)];
-      for (const next of [...new Set([addressPage(html, url, [2]), offer].filter((u) => u && u !== url))]) {
+      // A menu drawn by a script shows no links: then the two usual pages about the company.
+      const about = addressPage(html, url, [2]), usual = about || offer || parts[0] ? [] : ['/hakkimizda', '/about'].map((p) => new URL(p, url).href);
+      for (const next of [...new Set([about, offer, ...usual].filter((u) => u && u !== url))]) {
         if (!robotsAllow(rules, new URL(next).pathname)) continue;
         try {
           const page = await visit(next, opts);
@@ -489,6 +495,7 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
       }
       out.a = [...new Set(parts.flatMap((p) => p.split(' / ')).filter(Boolean))].join(' / ').slice(0, 1100);
       if (names) out.pr = names;
+      if (!out.a) out.av = DEEP_LOOK;
     }
     // Kept for a site that moved too: it may be the same startup under a new name.
     const li = onlyProfile(html, 'linkedin');
@@ -584,7 +591,7 @@ function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDa
   const failing = sites.filter((s) => state[s.domain] && state[s.domain].bad && state[s.domain].s !== 'down' && age(s.domain) >= RETRY_DAYS);
   const old = sites.filter((s) => state[s.domain] && !failing.includes(s) && age(s.domain) >= refreshDays).sort((a, b) => age(b.domain) - age(a.domain));
   // Read before we also looked at titles, or before we also tried https.
-  const again = sites.filter((s) => { const r = state[s.domain]; return r && !failing.includes(s) && ((r.s === 'ok' && ((s.want.description && r.d === undefined && r.h === undefined) || (s.want.called && r.nm === undefined))) || (r.s === 'ok' && s.want.founded && (r.f === undefined || (r.f && !r.fs))) || (s.want.park === 'new' && r.pt !== SEAT_LOOK && ((r.s === 'ok' && !r.pk && r.pv !== SEAT_LOOK) || (r.s === 'unknown' && !r.bad))) || (r.s === 'unknown' && r.why === '23') || (s.want.deep && ((r.s === 'ok' && r.a === undefined) || (r.s !== 'ok' && !r.tried)))); })
+  const again = sites.filter((s) => { const r = state[s.domain]; return r && !failing.includes(s) && ((r.s === 'ok' && ((s.want.description && r.d === undefined && r.h === undefined) || (s.want.called && r.nm === undefined))) || (r.s === 'ok' && s.want.founded && (r.f === undefined || (r.f && !r.fs))) || (s.want.park === 'new' && r.pt !== SEAT_LOOK && ((r.s === 'ok' && !r.pk && r.pv !== SEAT_LOOK) || (r.s === 'unknown' && !r.bad))) || (r.s === 'unknown' && r.why === '23') || (s.want.deep && ((r.s === 'ok' && (r.a === undefined || (!r.a && r.av !== DEEP_LOOK))) || (r.s !== 'ok' && !r.tried)))); })
     .sort((a, b) => Number(state[a.domain].why === '23') - Number(state[b.domain].why === '23') || Number(/^https/i.test(a.url)) - Number(/^https/i.test(b.url)));
   // Startups of which nobody says the country, and as a test of what we read a
   // number of those whose country is known.

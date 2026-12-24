@@ -191,6 +191,7 @@ test('technoparks: the lines written by hand are complete and carry no contact d
     assert.ok(!t.site || t.site === 'other' || (/^https?:\/\/[^\s/]+\.[a-z]{2,}(\/\S*)?$/.test(t.site) && t.src), id);
     assert.ok(!t.src || (/^https:\/\/\S+$/.test(t.src) && (t.en || t.site) && (t.site || (!t.was && !t.drop))), id); // with `site`, the page that gives the address
     assert.ok(!t.deal || /^https:\/\/funding\.tech\.eu\/deals\/[0-9A-F-]{36}$/.test(t.deal), id);
+    assert.ok(!t.foundedSrc || (t.founded && /^https:\/\/\S+$/.test(t.foundedSrc)), id);
     assert.ok(!t.kind || ['institution', 'service'].includes(t.kind), id);
     if (t.en) assert.match(t.en, /^[^@]{5,170}[.!]$/, id);
     assert.doesNotMatch(t.en || '', /\+90|\b0\d{3} \d{3}/, id);

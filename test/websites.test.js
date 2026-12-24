@@ -372,7 +372,7 @@ test('a technopark company without a line: its about and product pages are read 
   const list = [company({ id: 'm', name: 'm', website: 'https://m.io', description: '', atPark: true, noLine: true, country: 'Turkey' })];
   const at = (more) => ({ 'm.io': { at: '2026-12-20', c: 'Turkey', h: '', f: 0, ...more } });
   const next = (more) => pickSites(list, at(more), { now: Date.parse('2026-12-23') }).length;
-  assert.deepEqual([next({ s: 'ok' }), next({ s: 'ok', a: '' }), next({ s: 'unknown', why: 'timeout' }), next({ s: 'unknown', why: 'timeout', tried: 1 })], [1, 0, 1, 0], 'read in depth once');
+  assert.deepEqual([next({ s: 'ok' }), next({ s: 'ok', a: '', av: 2 }), next({ s: 'unknown', why: 'timeout' }), next({ s: 'unknown', why: 'timeout', tried: 1 })], [1, 0, 1, 0], 'read in depth once');
 });
 
 test('the technopark in the address of a Turkish company is read from its home page or its contact page', async () => {
@@ -395,4 +395,18 @@ test('a company asked about its technopark in an earlier way is asked again, onc
   const list = [company({ id: 'm', name: 'm', website: 'https://m.io', atPark: true, newToParks: true, country: 'Turkey', description: 'We make robots.' })];
   const asked = (r) => pickSites(list, { 'm.io': { at: '2026-12-20', c: 'Turkey', f: 0, nm: '', ...r } }, { now: Date.parse('2026-12-23') }).length;
   assert.deepEqual([asked({ s: 'ok', pk: '' }), asked({ s: 'ok', pk: '', pv: 2 }), asked({ s: 'ok', pk: 'ytu' }), asked({ s: 'unknown', why: 'timeout' }), asked({ s: 'unknown', why: 'timeout', pt: 2 }), asked({ s: 'ok', pk: '', pt: 2 })], [1, 0, 0, 1, 0, 0]);
+});
+
+test('a technopark company whose page is all boxes, or has no menu to follow, is still read', async () => {
+  const want = { deep: true, description: true };
+  const boxes = await look({ 'https://acme.io/': html('<div class="a"><div><span>Fabrikalar için titreşim ölçen <b>kablosuz sensörler</b> geliştiriyoruz.</span></div></div><div>Çerez politikamız ve tüm hizmet koşulları burada yer alır.</div>') }, 'https://acme.io/', want);
+  assert.equal(boxes.a, 'Fabrikalar için titreşim ölçen kablosuz sensörler geliştiriyoruz.');
+  assert.equal(boxes.av, undefined);
+  const drawn = await look({ 'https://acme.io/': html('<div id="root"></div>'), 'https://acme.io/hakkimizda': html('<p>Hastaneler için görüntü analiz yazılımı geliştiriyoruz.</p>') }, 'https://acme.io/', want);
+  assert.equal(drawn.a, 'Hastaneler için görüntü analiz yazılımı geliştiriyoruz.');
+  const silent = await look({ 'https://acme.io/': html('<div id="root"></div>') }, 'https://acme.io/', want);
+  assert.deepEqual([silent.a, silent.av], ['', 2]);
+  const list = [{ id: '1', name: 'Acme', website: 'https://acme.io', country: 'Turkey', atPark: true, noLine: true, description: '' }];
+  const was = (r) => pickSites(list, { 'acme.io': { at: '2026-12-20', s: 'ok', h: '', f: 0, pk: '', ...r } }, { now: Date.parse('2026-12-24') }).length;
+  assert.deepEqual([was({ a: '' }), was({ a: '', av: 2 }), was({ a: 'Text.' })], [1, 0, 0]);
 });

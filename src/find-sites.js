@@ -46,7 +46,7 @@ const PLACES = /^(istanbul|ankara|izmir|turkiye|turkey)$/; // too many companies
 // ── Addresses to try ──────────────────────────────────────────────────────────
 const TAILS = { yazilim: ['yazilim', 'software', 'soft'], teknoloj: ['teknoloji', 'tech', 'tek'], bilisim: ['bilisim'], bilgi: ['bt'], muhendis: ['muhendislik'], oyun: ['games'], savunma: ['savunma'], arge: ['arge'], arastirma: ['arge'], saglik: ['saglik'], elektronik: ['elektronik'], danisman: ['danismanlik'], otomasyon: ['otomasyon'], enerji: ['enerji'], biyo: ['bio', 'biotech'], robot: ['robotik'], makin: ['makina'], grup: ['grup', 'group'] };
 const MAIN = ['com.tr', 'com'];
-const MORE = ['net', 'ai', 'io', 'tech', 'co'];
+const MORE = ['net', 'tr', 'ai', 'io', 'tech', 'co', 'app', 'org'];
 function namesOf(c) {
   const all = words(withoutForm(c.legalName)).filter((w) => !JOIN.test(w));
   return { all, own: all.filter((w) => !KIND.test(w)) };
