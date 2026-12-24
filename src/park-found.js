@@ -13,7 +13,7 @@ const siteState = (websites, url) => { const s = websites[domainOf(url)]; return
 // A register gives the name, seldom the website: src/find-sites.js looks for that, and
 // keeps the answer under this id in data/_state/park-sites.json.
 const askId = (name) => `ask-${slugify(name)}`;
-const candidates = (sites = {}, ask = ASK) => ask.map(([name, site]) => ({ id: askId(name), name, legalName: name, parks: [], website: site || (sites[askId(name)] || {}).url || '' }));
+const candidates = (sites = {}, ask = ASK) => ask.map(([name, site, at]) => ({ id: askId(name), name, legalName: name, parks: [], website: site || (sites[askId(name)] || {}).url || '', ...(at ? { at } : {}) }));
 
 // One line per company and park: { park, legal, site, proof: { park, by, seen, url } }.
 function foundFirms(websites = {}, startups = [], firms = FOUND, sites = {}, ask = ASK) {
@@ -37,6 +37,6 @@ function foundFirms(websites = {}, startups = [], firms = FOUND, sites = {}, ask
 }
 
 // For the website check: the ones that wait for a word from their own website.
-const waiting = (sites = {}, firms = FOUND, ask = ASK) => [...firms.filter((f) => !f.seen && f.site), ...candidates(sites, ask).filter((c) => c.website).map((c) => ({ name: c.name, site: c.website }))].map((f, i) => ({ id: `found-${i}`, name: f.name.split(' ').slice(0, 2).join(' '), website: f.site, description: '', country: 'Turkey', atPark: true, newToParks: true, social: {} }));
+const waiting = (sites = {}, firms = FOUND, ask = ASK) => [...firms.filter((f) => !f.seen && f.site), ...candidates(sites, ask).filter((c) => c.website).map((c) => ({ name: c.name, site: c.website, at: c.at }))].map((f, i) => ({ id: `found-${i}`, name: f.name.split(' ').slice(0, 2).join(' '), website: f.site, description: '', country: 'Turkey', atPark: true, newToParks: true, ...(f.at ? { addressAt: f.at } : {}), social: {} }));
 
 module.exports = { foundFirms, waiting, candidates };

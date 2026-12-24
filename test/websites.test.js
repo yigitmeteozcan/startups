@@ -267,7 +267,7 @@ test('the same answer again keeps the published day for four weeks', () => {
   assert.equal(remember(again, { s: 'ok' }, d('2027-01-05')).at, '2027-01-05');
   assert.equal(remember(again, { s: 'ok' }, d('2027-01-05')).n, undefined);
   const list = [company({ id: 'a', website: 'https://acme.io', country: 'Turkey', description: 'Text' })];
-  assert.equal(pickSites(list, { 'acme.io': { ...again, c: 'Turkey', pk: '' } }, { now: d('2026-12-20'), refreshDays: 14 }).length, 0, 'counted from the last look');
+  assert.equal(pickSites(list, { 'acme.io': { ...again, c: 'Turkey', pk: '', pv: 2 } }, { now: d('2026-12-20'), refreshDays: 14 }).length, 0, 'counted from the last look');
   assert.equal(pickSites(list, { 'acme.io': { ...again, c: 'Turkey' } }, { now: d('2026-12-20'), refreshDays: 14 }).length, 1, 'its address was not read for a technopark yet');
 });
 
@@ -382,4 +382,17 @@ test('the technopark in the address of a Turkish company is read from its home p
   assert.equal(r.pk, 'ytu');
   assert.equal((await look({ 'https://acme.io/': home }, 'https://acme.io/', { park: 'new' })).pk, '', 'looked, and none named');
   assert.equal((await look({ 'https://acme.io/': home })).pk, undefined, 'nobody asked');
+  // A menu with other words for "contact", one drawn by a script, a page we were told of, and an address only search engines see.
+  const read = async (pages, more = {}) => (await look(pages, 'https://acme.io/', { park: 'new', ...more })).pk;
+  assert.equal(await read({ 'https://acme.io/': '<a href="/bize-ulasin">Bize ulaşın</a>', 'https://acme.io/bize-ulasin': contact }), 'ytu');
+  assert.equal(await read({ 'https://acme.io/': '<title>Acme</title><div id="app"></div>', 'https://acme.io/iletisim': contact }), 'ytu');
+  assert.equal(await read({ 'https://acme.io/': '<title>Acme</title>', 'https://acme.io/ofis-3': contact }, { at: 'https://acme.io/ofis-3' }), 'ytu');
+  assert.equal(await read({ 'https://acme.io/': '<title>Acme</title><script type="application/ld+json">{"address":{"streetAddress":"Y\\u0131ld\\u0131z Teknopark B1 Blok No: 12","addressLocality":"Esenler"}}</script>' }), 'ytu');
+  assert.equal((await look({ 'https://acme.io/': home, 'https://acme.io/iletisim': contact }, 'https://acme.io/', { park: 'known' })).pv, undefined);
+});
+
+test('a company asked about its technopark in an earlier way is asked again, once', () => {
+  const list = [company({ id: 'm', name: 'm', website: 'https://m.io', atPark: true, newToParks: true, country: 'Turkey', description: 'We make robots.' })];
+  const asked = (r) => pickSites(list, { 'm.io': { at: '2026-12-20', c: 'Turkey', f: 0, nm: '', ...r } }, { now: Date.parse('2026-12-23') }).length;
+  assert.deepEqual([asked({ s: 'ok', pk: '' }), asked({ s: 'ok', pk: '', pv: 2 }), asked({ s: 'ok', pk: 'ytu' }), asked({ s: 'unknown', why: 'timeout' }), asked({ s: 'unknown', why: 'timeout', pt: 2 }), asked({ s: 'ok', pk: '', pt: 2 })], [1, 0, 0, 1, 0, 0]);
 });

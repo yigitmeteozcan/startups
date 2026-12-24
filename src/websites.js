@@ -341,6 +341,9 @@ function onlyProfile(html, kind) {
   return found.size === 1 ? [...found.values()][0] : '';
 }
 
+// How we look for a technopark on a site. Sites looked at in an earlier way are asked again.
+const SEAT_LOOK = 2;
+
 // The page of a site that is likely to carry its address, linked from the home page.
 const ADDRESS_PAGES = [
   /^(contact|contacts|contact[-_]?us|get[-_]in[-_]touch|kontakt|contacto|contactanos|contato|contatti|nous-contacter|iletisim)$/,
@@ -358,6 +361,37 @@ function addressPage(html, home, order = [0, 1, 2]) {
     if (rank >= 0 && (!best || rank < best.rank)) best = { rank, url: u.href };
   }
   return best ? best.url : '';
+}
+
+// A company that may sit in a technopark: every page of its site that could give the
+// address, best first. "/iletisim-2", "/bize-ulasin" and "/kvkk-aydinlatma-metni" count too,
+// and a menu drawn by a script shows no links, so then the two usual addresses are tried.
+const SEAT_PAGES = [/iletisim|contact|kontakt|ulas[iı]n|bize-?ulas|irtibat/, /hakk[iı](mizda|nda)|about|kurumsal|biz-?kimiz|impressum|imprint/, /kvkk|aydinlatma|gizlilik|kisisel-?veri/];
+const SEAT_READS = 4;
+function seatPages(html, home, hint = '') {
+  const own = baseDomain(new URL(home).hostname), found = SEAT_PAGES.map(() => []);
+  for (const m of html.matchAll(/<a\b[^>]*?\shref\s*=\s*["']([^"'#?]+)/gi)) {
+    let u;
+    try { u = new URL(m[1].replace(/&amp;/g, '&'), home); } catch (_) { continue; }
+    if (!/^https?:$/.test(u.protocol) || baseDomain(u.hostname) !== own || /\.(pdf|docx?|jpe?g|png|webp)$/i.test(u.pathname)) continue;
+    const last = decodeURIComponentSafe(u.pathname).toLocaleLowerCase('tr').replace(/\/+$/, '').split('/').pop().normalize('NFKD').replace(/\p{M}/gu, '').replace(/ı/g, 'i');
+    const rank = SEAT_PAGES.findIndex((re) => re.test(last));
+    if (rank >= 0) found[rank].push(u.href);
+  }
+  const usual = found[0].length ? [] : ['/iletisim', '/contact'].map((p) => new URL(p, home).href);
+  const first = found.flatMap((list) => list.slice(0, 1));
+  return [...new Set([...(hint ? [hint] : []), ...found[0].slice(0, 2), ...usual, ...first])].filter((u) => u !== home).slice(0, SEAT_READS);
+}
+
+// The park in the address a page shows, or in the address it only tells search engines.
+function seatOf(html) {
+  const seen = parksIn(textOf(html));
+  if (seen.length) return seen;
+  const told = [];
+  for (const [, ld] of html.matchAll(/<script\b[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    for (const [, s] of ld.matchAll(/"(?:streetAddress|addressLocality|addressRegion|postalCode)"\s*:\s*("(?:[^"\\]|\\.)*")/g)) { try { told.push(JSON.parse(s)); } catch (_) { /* not an address */ } }
+  }
+  return told.length ? parksIn(told.join(', ')) : [];
 }
 
 // Looks at one website. `want.description`: also keep the page's description.
@@ -397,15 +431,17 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
       if (brand(host) !== brand(from)) out.s = 'moved';
     }
     let place = placeOf(html, host);
-    let seat = want.park ? parksIn(textOf(html)) : [];
+    let seat = want.park ? seatOf(html) : [];
+    const read = new Set([url]);
     if (!place && want.place && out.s === 'ok' && res.ok) {
       const next = addressPage(html, url);
       out.q = 1;
+      if (next) read.add(next);
       if (next && robotsAllow(rules, new URL(next).pathname)) {
         try {
           const page = await visit(next, opts);
           const there = new URL(page.url).hostname;
-          if (page.res.ok && baseDomain(there) === baseDomain(host) && /html|^$/i.test(page.res.headers.get('content-type') || '')) { const text = await readText(page.res); place = placeOf(text, there); if (want.park && !seat.length) seat = parksIn(textOf(text)); }
+          if (page.res.ok && baseDomain(there) === baseDomain(host) && /html|^$/i.test(page.res.headers.get('content-type') || '')) { const text = await readText(page.res); place = placeOf(text, there); if (want.park && !seat.length) seat = seatOf(text); }
           else if (page.res.body) page.res.body.cancel().catch(() => {});
         } catch (_) { /* then the home page is all we have */ }
       }
@@ -414,15 +450,19 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
     else if (want.place) out.c = '';
     // Which technopark the address on its own page stands in ('' for none).
     if (want.park && out.s === 'ok') {
-      const next = !seat.length && !out.q && addressPage(html, url);
-      if (next && robotsAllow(rules, new URL(next).pathname)) {
+      const next = want.park === 'new' ? seatPages(html, url, want.at) : out.q ? [] : [addressPage(html, url)].filter(Boolean);
+      for (const one of next) {
+        if (seat.length) break;
+        if (read.has(one) || !robotsAllow(rules, new URL(one).pathname)) continue;
+        read.add(one);
         try {
-          const page = await visit(next, opts);
-          if (page.res.ok && baseDomain(new URL(page.url).hostname) === baseDomain(host) && /html|^$/i.test(page.res.headers.get('content-type') || '')) seat = parksIn(textOf(await readText(page.res)));
+          const page = await visit(one, opts);
+          if (page.res.ok && baseDomain(new URL(page.url).hostname) === baseDomain(host) && /html|^$/i.test(page.res.headers.get('content-type') || '')) seat = seatOf(await readText(page.res));
           else if (page.res.body) page.res.body.cancel().catch(() => {});
-        } catch (_) { /* then the home page is all we have */ }
+        } catch (_) { /* then the other pages are all we have */ }
       }
       out.pk = seat.join(' ');
+      if (want.park === 'new') out.pv = SEAT_LOOK;
     }
     if (want.founded && out.s === 'ok') {
       const note = ({ year, said: words }) => { out.f = year; if (year) out.fs = withoutNames(words, want.names || []); };
@@ -486,10 +526,11 @@ function otherWays(url, why) {
 }
 async function checkEither(url, opts = {}) {
   const deep = opts.want && opts.want.deep;
-  const all = deep ? { timeoutMs: 30000, ...opts } : opts;
+  const patient = deep || (opts.want && opts.want.park === 'new');
+  const all = patient ? { timeoutMs: 30000, ...opts } : opts;
   const first = await checkSite(url, all);
   if (!['unknown', 'down'].includes(first.s)) return first;
-  const ways = [...(/^http:/i.test(url) && NO_ANSWER.test(first.why) ? [url.replace(/^http:/i, 'https:')] : []), ...(deep ? otherWays(url, first.why) : [])];
+  const ways = [...(/^http:/i.test(url) && NO_ANSWER.test(first.why) ? [url.replace(/^http:/i, 'https:')] : []), ...(patient ? otherWays(url, first.why) : [])];
   for (const way of ways) {
     const second = await checkSite(way, all);
     if (['ok', 'moved', 'parked'].includes(second.s)) return second;
@@ -527,7 +568,7 @@ function sitesOf(companies) {
     if (new Set(list.map((c) => c.name.toLowerCase())).size > 3) continue;
     const url = list.map((c) => c.website).sort((a, b) => a.length - b.length)[0];
     const names = [...new Set([...list.flatMap((c) => c.name.split(/\s+/).slice(0, 1).concat(c.name).map(letters)), letters(brand(domain))])].filter((n) => n.length > 2);
-    out.push({ domain, url, want: { description: list.some(wantsText), place: list.some((c) => !c.country || c.countryVia), names, ...(list.some((c) => c.atPark) ? { founded: true } : {}), ...(list.some((c) => c.country === 'Turkey') ? { park: list.some((c) => c.atPark && !c.newToParks) ? 'known' : 'new' } : {}), ...(list.some((c) => c.atPark && c.noLine) ? { deep: true } : {}), ...(list.some((c) => c.atPark || c.nameOriginal || likeAddress(c, domain)) ? {} : { called: list.map((c) => bare(c.name)) }) }, list });
+    out.push({ domain, url, want: { description: list.some(wantsText), place: list.some((c) => !c.country || c.countryVia), names, ...(list.some((c) => c.atPark) ? { founded: true } : {}), ...(list.some((c) => c.country === 'Turkey') ? { park: list.some((c) => c.atPark && !c.newToParks) ? 'known' : 'new' } : {}), ...(list.some((c) => c.addressAt) ? { at: list.find((c) => c.addressAt).addressAt } : {}), ...(list.some((c) => c.atPark && c.noLine) ? { deep: true } : {}), ...(list.some((c) => c.atPark || c.nameOriginal || likeAddress(c, domain)) ? {} : { called: list.map((c) => bare(c.name)) }) }, list });
   }
   return out;
 }
@@ -543,7 +584,7 @@ function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDa
   const failing = sites.filter((s) => state[s.domain] && state[s.domain].bad && state[s.domain].s !== 'down' && age(s.domain) >= RETRY_DAYS);
   const old = sites.filter((s) => state[s.domain] && !failing.includes(s) && age(s.domain) >= refreshDays).sort((a, b) => age(b.domain) - age(a.domain));
   // Read before we also looked at titles, or before we also tried https.
-  const again = sites.filter((s) => { const r = state[s.domain]; return r && !failing.includes(s) && ((r.s === 'ok' && ((s.want.description && r.d === undefined && r.h === undefined) || (s.want.called && r.nm === undefined))) || (r.s === 'ok' && s.want.founded && (r.f === undefined || (r.f && !r.fs))) || (r.s === 'ok' && s.want.park === 'new' && r.pk === undefined) || (r.s === 'unknown' && r.why === '23') || (s.want.deep && ((r.s === 'ok' && r.a === undefined) || (r.s !== 'ok' && !r.tried)))); })
+  const again = sites.filter((s) => { const r = state[s.domain]; return r && !failing.includes(s) && ((r.s === 'ok' && ((s.want.description && r.d === undefined && r.h === undefined) || (s.want.called && r.nm === undefined))) || (r.s === 'ok' && s.want.founded && (r.f === undefined || (r.f && !r.fs))) || (s.want.park === 'new' && r.pt !== SEAT_LOOK && ((r.s === 'ok' && !r.pk && r.pv !== SEAT_LOOK) || (r.s === 'unknown' && !r.bad))) || (r.s === 'unknown' && r.why === '23') || (s.want.deep && ((r.s === 'ok' && r.a === undefined) || (r.s !== 'ok' && !r.tried)))); })
     .sort((a, b) => Number(state[a.domain].why === '23') - Number(state[b.domain].why === '23') || Number(/^https/i.test(a.url)) - Number(/^https/i.test(b.url)));
   // Startups of which nobody says the country, and as a test of what we read a
   // number of those whose country is known.
@@ -588,6 +629,7 @@ async function checkWebsites(companies, state, { batch, concurrency = 40, budget
       const site = todo[next++];
       const result = await check(site.url, { want: site.want });
       state[site.domain] = remember(state[site.domain], result, now);
+      if (site.want.park === 'new' && result.s !== 'ok') state[site.domain].pt = SEAT_LOOK; // asked patiently once
       if (site.want.deep) state[site.domain].tried = 1; // read in depth once, also when it did not open
       stats.checked++;
       stats[result.s] = (stats[result.s] || 0) + 1;
@@ -686,4 +728,4 @@ function saveWebsites(rootDir, state) {
 
 const isTaken = (text) => PARKED.test(text) || TAKEN_PAGE.test(text) || CLOSED.test(text.slice(0, 400)) || BLANK.test(text);
 
-module.exports = { whatItDoes, menuOf, otherWays, ownName, visit, readText, isTaken, foundedIn, withoutNames, MAILBOX, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
+module.exports = { whatItDoes, menuOf, otherWays, ownName, seatPages, seatOf, visit, readText, isTaken, foundedIn, withoutNames, MAILBOX, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };

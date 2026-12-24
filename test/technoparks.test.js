@@ -437,7 +437,7 @@ test('technoparks: every company added by hand has its proof, and nobody\'s name
   const ids = new Set(T.PARKS.map((p) => p.id));
   for (const f of firms) {
     assert.ok(ids.has(f.park), f.name);
-    assert.ok(['register', 'eu', 'paper', 'member', 'incubator', 'news'].includes(f.by), f.name);
+    assert.ok(['register', 'eu', 'paper', 'member', 'incubator', 'news', 'site'].includes(f.by), f.name);
     assert.ok(f.seen ? /^20\d\d-\d\d-\d\d$/.test(f.seen) && f.seen <= '2026-12-31' && /^https:/.test(f.url) : /^https?:\/\//.test(f.site), f.name);
     assert.deepEqual(Object.keys(f).filter((k) => !['park', 'name', 'by', 'seen', 'url', 'site'].includes(k)), [], f.name);
   }
@@ -494,7 +494,7 @@ test('technoparks: a company from an open register counts only once its own webs
   const said = { 'pusula.test': { s: 'ok', at: '2026-12-24', pk: 'ytu' }, 'deniz.test': { s: 'ok', at: '2026-12-24' }, 'ova.test': { s: 'down', at: '2026-12-24', pk: 'ari' } };
   assert.deepEqual(foundFirms(said, [], [], sites, ask), [{ park: 'ytu', legal: 'Pusula Yazılım A.Ş.', site: 'https://pusula.test/', proof: { park: 'ytu', by: 'site', seen: '2026-12-24', url: 'https://pusula.test/' } }]);
   const real = require('../src/data/park-candidates.json').firms;
-  assert.ok(real.every(([name, site, ...rest]) => name.length > 1 && !rest.length && (site === undefined || /^https?:\/\//.test(site))));
+  assert.ok(real.every(([name, site, at, ...rest]) => name.length > 1 && !rest.length && (site === undefined || /^https?:\/\//.test(site)) && (at === undefined || new URL(at).hostname.replace(/^www\./, '') === new URL(site).hostname.replace(/^www\./, ''))));
 });
 
 test('technoparks: every park stands somewhere on the map, in its own country', () => {
