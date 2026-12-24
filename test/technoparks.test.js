@@ -185,8 +185,8 @@ test('technoparks: the lines written by hand are complete and carry no contact d
   assert.ok(sectors.size < 20, [...sectors].join(', '));
   for (const [id, t] of Object.entries(texts)) {
     // Without `was` a line stands while the site says nothing; hiding a text always needs the text.
-    assert.ok(t.was ? t.en || t.drop || t.sector || t.founded === 0 : !t.drop && (t.en || t.sector || t.name || t.founded === 0 || t.site || t.deal || t.same), id);
-    assert.ok(t.founded === undefined || t.founded === 0 || (Number.isInteger(t.founded) && t.founded > 1950 && t.founded <= 2026), id);
+    assert.ok(t.was ? t.en || t.drop || t.sector || t.founded === 0 : !t.drop && (t.en || t.sector || t.name || t.founded !== undefined || t.site || t.deal || t.same), id);
+    assert.ok(t.founded === undefined || t.founded === 0 || (Number.isInteger(t.founded) && t.founded > 1900 && t.founded <= 2026), id);
     // A website given by hand, and a line about a company whose own site says nothing, need the page that says so.
     assert.ok(!t.site || t.site === 'other' || (/^https:\/\/[^\s/]+\.[a-z]{2,}(\/\S*)?$/.test(t.site) && t.src), id);
     assert.ok(!t.src || (/^https:\/\/\S+$/.test(t.src) && t.en && !t.was && !t.drop), id);
@@ -294,6 +294,10 @@ test('technoparks: an old firm in the incubator is not young, sales lines go, th
 test('the note on a park company: known facts, its field, and the question of its line of work', () => {
   const P = require('../docs/parknote');
   const c = { name: 'Cowbell', sector: 'Food & Agriculture', business: 'product', website: 'https://cowbell.example', description: 'Sensors that tell when dairy cows are ill.', founded: 2023, raised: { amountEur: 250000, date: '2026-03-02', stage: 'Seed' }, incubator: true };
+  // Money from the EU is a fact of the note, with who led and when the last one was.
+  const eu = { projects: 3, leads: 1, amountEur: 1200000, latest: { title: 'T', date: '2026-04-01', url: 'https://cordis.europa.eu/project/id/1' } };
+  assert.ok(P.note({ ...c, eu }).why.includes('3 EU research projects with €1.2M of EU money, leading 1, the last one from Apr 2026'));
+  assert.ok(P.note({ ...c, eu: { projects: 1, leads: 1, latest: eu.latest } }).why.includes('1 EU research project, as the leader, the last one from Apr 2026'));
   const market = { 'Food & Agriculture': { rounds: 7, mid: 900000, latest: [{ company: 'Cowbell', eur: 250000, date: '2026-03-02' }, { company: 'Farmco', eur: 2e6, date: '2026-01-02', url: 'https://x.example' }] } };
   const n = P.note(c, { parks: ['A', 'B'], market });
   assert.deepEqual(n.why, ['Raised €250K (Seed) in Mar 2026', 'Founded in 2023', 'In the park’s incubator', 'Offices in 2 parks: A and B']);

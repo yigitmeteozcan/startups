@@ -65,6 +65,16 @@ test('one startup by id and by name', async () => {
   assert.match(await text('get_startup', { startup: 'qqzzxx' }), /No startup called/);
 });
 
+test('technopark companies: a list of their own, by park, city and what they do', async () => {
+  const parks = require('../data/technoparks.json'), odtu = parks.companies.filter((c) => !c.mergedInto && !c.kind && !c.leftAt && c.parks.includes('odtu')).length;
+  assert.match(await text('technopark_companies', { park: 'odtü', limit: 1 }), new RegExp(`of ${odtu.toLocaleString('en-US')}; `));
+  const eu = await text('technopark_companies', { country: 'Turkey', only: ['eu', 'product'], limit: 5 });
+  assert.match(eu, /own product.*\n(?:.*\n)*? {2}\d+ EU research projects?.*cordis\.europa\.eu/);
+  assert.match(eu, /CORDIS, © European Union/);
+  assert.match(await text('technopark_companies', { query: 'havelsan' }), /\*\*Havelsan\*\* \(Teknopark İstanbul/);
+  assert.match((await ask('tools/call', { name: 'technopark_companies', arguments: { park: 'Nowhere Park' } })).result.content[0].text, /There is: ODTÜ/);
+});
+
 test('thesis, investors, rounds, news, calls and trends answer with their source', async () => {
   const fit = await text('match_thesis', { thesis: 'Seed-stage fintech in Turkey, no crypto', limit: 5 });
   assert.match(fit, /^Read as: .*Fintech.*Turkey.*not Crypto/);

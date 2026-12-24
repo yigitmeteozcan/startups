@@ -102,6 +102,7 @@
   function note(c, { parks = [], market = {}, accelerator = "", turkey = true } = {}) {
     const why = [], m = market[c.sector];
     if (c.raised) why.push(`${c.raised.amountEur ? `Raised ${money(c.raised.amountEur)}` : "Raised a round"}${c.raised.stage ? ` (${c.raised.stage})` : ""} in ${month(c.raised.date)}`);
+    if (c.eu) why.push(`${c.eu.projects} EU research ${c.eu.projects === 1 ? "project" : "projects"}${c.eu.amountEur ? ` with ${money(c.eu.amountEur)} of EU money` : ""}${c.eu.leads ? `, ${c.eu.leads === c.eu.projects ? "as the leader" : `leading ${c.eu.leads}`}` : ""}, the last one from ${month(c.eu.latest.date)}`);
     if (accelerator) why.push(`Picked by ${accelerator}`);
     if (c.founded) why.push(`Founded in ${c.founded}${c.foundedFrom ? ", as its website says" : ""}`);
     if (c.incubator) why.push("In the park’s incubator");

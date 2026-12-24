@@ -12,6 +12,7 @@
     product: (c) => c.business === "product",
     young: (c) => c.young,
     raised: (c) => Boolean(c.raised),
+    eu: (c) => Boolean(c.eu),
     known: (c) => Boolean(c.companyId),
     saved: (c) => marks.has("parks", c.id),
   };
@@ -36,11 +37,12 @@
   const az = (a, b) => a.name.localeCompare(b.name, "tr");
   const YEAR_AGO = new Date(Date.now() - 365 * window.UI.DAY).toISOString().slice(0, 10);
   // Young and funded first, if they say what they do; then the ones with something to look at: picked by an accelerator, a team, a website.
-  const worth = (c) => (c.kind ? -60 : 0) + ({ product: 10, services: -30, large: -40, investor: -30 }[c.business] ?? (full(c) ? -12 : 0)) + (c.corporate ? -20 : 0) + (c.young ? 20 : 0) + (c.raised ? (c.raised.date > YEAR_AGO ? 24 : 12) : 0) + (c.companyId ? 6 : 0) + (c.team >= 5 ? 3 : 0) + (c.founded >= 2023 ? 2 : 0) + (c.description ? 13 : 0) + (opens(c) ? 2 : 0) + (c.sector ? 1 : 0);
+  const worth = (c) => (c.kind ? -60 : 0) + ({ product: 10, services: -30, large: -40, investor: -30 }[c.business] ?? (full(c) ? -12 : 0)) + (c.corporate ? -20 : 0) + (c.young ? 20 : 0) + (c.raised ? (c.raised.date > YEAR_AGO ? 24 : 12) : 0) + (c.companyId ? 6 : 0) + (c.eu ? 4 : 0) + (c.team >= 5 ? 3 : 0) + (c.founded >= 2023 ? 2 : 0) + (c.description ? 13 : 0) + (opens(c) ? 2 : 0) + (c.sector ? 1 : 0);
   const SORTS = { "": (a, b) => worth(b) - worth(a) || az(a, b), name: az, founded: (a, b) => (b.founded || 0) - (a.founded || 0) || az(a, b), team: (a, b) => (b.team || 0) - (a.team || 0) || az(a, b), raised: (a, b) => (b.raised ? b.raised.date : "").localeCompare(a.raised ? a.raised.date : "") || az(a, b) };
 
   const month = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en", { month: "short", year: "numeric", timeZone: "UTC" });
   const raisedText = (r) => `${r.amountEur ? `Raised ${euros(r.amountEur)}` : "Raised"}, ${month(r.date)}`;
+  const euText = (e) => `${e.projects} EU ${e.projects === 1 ? "project" : "projects"}${e.amountEur ? `, ${euros(e.amountEur)}` : ""}`;
   const SELLS = { services: "services", large: "part of a large company", investor: "investor" };
   function badge(c) {
     if (c.incubator) return h("span", { class: "badge b-uni", title: "The park lists it in its incubator" }, "in the incubator");
@@ -53,7 +55,7 @@
   function mail(c) {
     return { subject: `Technopark company: ${c.name}`, body: [
       c.description || "", c.description ? "" : null, c.legalName !== c.name ? c.legalName : null, `At ${parkNames(c).join(" and ")}, ${cities(c)}`,
-      c.sector && `Sector: ${c.sector}`, c.founded && `Founded: ${c.founded}`, c.team && `Team: ${c.team} people`, c.raised && raisedText(c.raised), c.website && `Website: ${c.website}`, "",
+      c.sector && `Sector: ${c.sector}`, c.founded && `Founded: ${c.founded}`, c.team && `Team: ${c.team} people`, c.raised && raisedText(c.raised), c.eu && euText(c.eu), c.website && `Website: ${c.website}`, "",
       `Found on ${location.origin}${location.pathname}?${new URLSearchParams({ q: c.name })}`,
     ].filter((l) => l !== null && l !== undefined && l !== false && l !== 0).join("\n") };
   }
@@ -105,6 +107,8 @@
           extLink(c.twitter, "X", { class: "chip" }),
           c.contactEmail && emailButton(`Write to ${c.contactEmail}`, () => hello(c), "chip chip-mail", { title: "The general address on its own website" }),
           c.sector && h("span", { class: "chip chip-src" }, c.sector),
+          c.eu && extLink(c.eu.latest.url, euText(c.eu), { class: "chip", title: `EU research money, on CORDIS. The latest: ${c.eu.latest.title}` }),
+          c.source && extLink(c.source, "Source", { class: "chip", title: "The page this line is from" }),
           c.companyId && h("a", { class: "chip chip-uni", href: `startup.html?${new URLSearchParams({ id: c.companyId })}` }, `Also in ${other || "a portfolio"} →`),
           h("span", {}, [parkNames(c).join(" and "), !c.incubator && c.young ? "" : c.founded && `since ${c.founded}`, c.team && `${c.team.toLocaleString("en")} ${c.team === 1 ? "person" : "people"}`, c.leftAt && "no longer listed"].filter(Boolean).join(" · ")))),
       h("div", { class: "event-act" }, full(c) && noteBtn(c), saveBtn(c), emailButton("Email it", () => mail(c))));
@@ -185,10 +189,10 @@
       ["Name", (c) => c.name, "Company"], ["Registered name", (c) => c.legalName, "Company"], ["Park", (c) => parkNames(c).join("; "), "Park"], ["City", cities, "Park"], ["Country", country, "Park"],
       ["Sector", (c) => c.sector, "Company"], ["Sells", (c) => ({ product: "own product", ...SELLS }[c.business] || ""), "Company"], ["Website", (c) => c.website, "Links"], ["Founded", (c) => c.founded, "Company"], ["Team", (c) => c.team, "Company"],
       ["In the incubator", (c) => (c.incubator ? "yes" : ""), "Park"], ["Last raised", (c) => c.raised && c.raised.date, "Money"], ["Amount (EUR)", (c) => c.raised && c.raised.amountEur, "Money"],
-      ["Rounds since 2024", (c) => c.raised && c.raised.rounds, "Money"], ["LinkedIn", (c) => c.linkedin, "Links"], ["X", (c) => c.twitter, "Links"], ["Description", (c) => c.description, "Company"], ["In their words", (c) => c.descriptionOriginal, "Company"], ["Analyst note", (c) => (full(c) ? note(c, { parks: parkNames(c), market: landsOf(c).includes("Turkey") ? market : {}, turkey: landsOf(c).includes("Turkey") }).text : ""), "Company"],
+      ["Rounds since 2024", (c) => c.raised && c.raised.rounds, "Money"], ["EU projects", (c) => c.eu && c.eu.projects, "Money"], ["EU money (EUR)", (c) => c.eu && c.eu.amountEur, "Money"], ["Latest EU project", (c) => c.eu && c.eu.latest.url, "Money"], ["LinkedIn", (c) => c.linkedin, "Links"], ["X", (c) => c.twitter, "Links"], ["Description", (c) => c.description, "Company"], ["In their words", (c) => c.descriptionOriginal, "Company"], ["Source of the description", (c) => c.source, "Links"], ["Analyst note", (c) => (full(c) ? note(c, { parks: parkNames(c), market: landsOf(c).includes("Turkey") ? market : {}, turkey: landsOf(c).includes("Turkey") }).text : ""), "Company"],
       ["Accelerator", (c) => c.companyId && (NAMES[c.companyId.split("-")[0]] || ""), "Park"], ["ID", (c) => c.id, "Company"],
     ],
-    presets: [["short", "Short list", ["Name", "Description", "Sector", "Website", "City", "Founded", "LinkedIn"]], ["money", "Money", ["Name", "Website", "Sector", "Founded", "Team", "Last raised", "Amount (EUR)", "Rounds since 2024"]]],
+    presets: [["short", "Short list", ["Name", "Description", "Sector", "Website", "City", "Founded", "LinkedIn"]], ["money", "Money", ["Name", "Website", "Sector", "Founded", "Team", "Last raised", "Amount (EUR)", "Rounds since 2024", "EU projects", "EU money (EUR)"]]],
     line: (c) => [c.name, [c.description || c.sector, c.website].filter(Boolean).join(" ")].filter(Boolean).join(": "),
     links: [["Only the websites", (c) => [c.website]], ["Only the LinkedIn pages", (c) => [c.linkedin]]],
   });
