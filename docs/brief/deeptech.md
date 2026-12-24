@@ -1,6 +1,6 @@
 # Startup brief: Deep tech
 
-Updated 2026-12-24 07:11 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 10:39 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked, and Form D filings with the SEC. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -18,7 +18,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## US startups that reported a round to the SEC and are in no headline we know (last 10 days)
 
-Nothing new.
+- 2026-12-21: **Tutor Intelligence** (Watertown, Massachusetts) sold $79M, 8 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-tutor-intelligence) · [filing](https://www.sec.gov/Archives/edgar/data/1893758/000189375826000002/xslFormDX01/primary_doc.xml)
+- 2026-12-15: **Beacon Photonics** (Arlington, Virginia) sold $22M, 15 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=startx-beacon-photonics) · [filing](https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/xslFormDX01/primary_doc.xml)
+- 2026-12-22: **Zeitview** (San Diego, California) sold $15M of $30M offered, 19 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-zeitview) · [filing](https://www.sec.gov/Archives/edgar/data/1676896/000167689626000004/xslFormDX01/primary_doc.xml)
+- 2026-12-17: **Autofac Industries** (Kent, Washington) sold $4.1M of $4.6M offered, 15 investors. [filing](https://www.sec.gov/Archives/edgar/data/2168266/000216826626000002/xslFormDX01/primary_doc.xml)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -31,6 +34,7 @@ Nothing new.
 
 ## New startups in accelerators
 
+- 2026-12-24: **Mayter** (United States, Y Combinator): Robot-powered mechanic shops [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-mayter) · [website](https://Mayter.AI)
 - 2026-12-18: **Phase Robotics** (United States, Y Combinator): Small precision actuators for robot hands [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-phase-robotics) · [website](https://phaserobotics.cc)
 
 ## May raise next (our estimate, not news)
@@ -44,23 +48,24 @@ Nothing new.
 
 ## On the move this week (attention, not quality)
 
-- **Magnitude** (United States): #105 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
+- **Magnitude** (United States): #104 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
 - **Tutor Intelligence** (United States): asks for people on Hacker News, for the first time in a year: Multiple Roles · Boston - Watertown, MA · ONSITE [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-tutor-intelligence)
 - **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
 - **RMFG** (United States): grew from 9 to 25 people (about 1 in 526 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rmfg)
 - **Inversion Space** (United States): grew from 28 to 100 people (about 1 in 858 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-inversion-space)
 - **Constellation Space** (United States): started hiring on 2026-12-12, 4 open jobs. Physics-grounded autonomy for satellite link forecasts and fleet ops. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-constellation-space)
-- **Cactus Compute** (United States): #404 on Hugging Face’s trending models: [Cactus-Compute/mirage](https://huggingface.co/Cactus-Compute/mirage) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-cactus-compute)
-- **AICE** (France): grew from 2 to 10 people (about 1 in 504 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-aice)
-- **Magnitude** (United States): +397 GitHub stars in 2 days for [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude): Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
+- **Mayter** (United States): started hiring on 2026-12-24, 3 open jobs. Robot-powered mechanic shops [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-mayter)
+- **Cactus Compute** (United States): #441 on Hugging Face’s trending models: [Cactus-Compute/mirage](https://huggingface.co/Cactus-Compute/mirage) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-cactus-compute)
 - **Relativity Space** (United States): asks for people on Hacker News: Software Engineers, Factory Platform (I, II, Senior, Staff) · On-site (Long Beach, CA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-relativity-space)
+- **AICE** (France): grew from 2 to 10 people (about 1 in 504 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-aice)
+- **Magnitude** (United States): +490 GitHub stars in 2 days for [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude): Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
 - **Asteroid** (United States): +52 GitHub stars in 24 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
-- **Talos** (United States): started hiring on 2026-12-22, 2 open jobs. Predictive maintenance for critical grid infrastructure. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-talos)
 - And 27 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
 - 2026-12-17: **Dockazor**: A Mac app to run coding agents in parallel [website](https://www.dockazor.com/) · [discussion](https://news.ycombinator.com/item?id=50936654)
+- 2026-12-24: **Wikimile**: Pokémon Go for Wikipedia [website](https://wikimile.com/) · [discussion](https://news.ycombinator.com/item?id=51034656)
 
 ## Hackathon projects still being built
 
@@ -70,7 +75,7 @@ Nothing new.
 - **Sightline**: Finds missing people in search-and-rescue drone photos, ranks the photos for human review, and keeps a Bayesian map of where to search next. Won Best Use of Technology for Social Good at BCS Hackathon 2026. [website](https://sightline-iota-sandy.vercel.app/) · [project](https://github.com/Drivera0/sightline)
 - **Qscope**: Qiskit simulator that locates drift in a four-qubit chain using Bayesian experiment selection. Georgia Tech Quantum Hackathon winner. [website](https://dobromiriiliev.github.io/#project-qscope) · [project](https://github.com/dobromiriiliev/qscope)
 - **Mframa**: Mframa — Know your air, Accra. Real-time PM2.5 protection for Accra, Ghana: live air quality from 85 OpenAQ sensors, +1h offline-station nowcasting (bake-off winner, ACC 0.705), exposure tracking Android companion,… [project](https://github.com/qsxcv20/mframa)
-- And 14 more: https://yigitmeteozcan.github.io/startups/projects.html
+- And 15 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Demo days, events and deadlines in the next three weeks
 

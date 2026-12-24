@@ -282,8 +282,8 @@
     },
     "id": "500-being",
     "country": "Malaysia",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3077,7 +3077,7 @@
   },
   {
     "source": "500",
-    "name": "SendTime",
+    "name": "Splab",
     "description": "Developer of a scheduling automation tool designed to quickly and easily propose and coordinate team-level schedules. The company's tool offers an intuitive interface that allows users to check multiple schedules created by users in real time on one screen, enabling corporate sales and human resources teams to save a lot of time when setting up meetings with clients or interviews with candidates.",
     "logo": "https://founder-hub-public.s3.amazonaws.com/ea000bdc-fd0e-419b-9dc5-e40c573a728c.png",
     "website": "https://www.sendtime.io",
@@ -3119,8 +3119,16 @@
       "country": "South Korea"
     },
     "id": "500-splab",
+    "formerNames": [
+      "SendTime"
+    ],
     "country": "South Korea",
-    "alsoIn": [],
+    "alsoIn": [
+      "sparklabs"
+    ],
+    "sameAs": [
+      "sparklabs-splab"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@sendtime.io"
@@ -4331,8 +4339,8 @@
     },
     "id": "500-test-account-for-smoke-testing-by-shahroz",
     "country": "India",
-    "alsoIn": [],
-    "notStartup": "test"
+    "notStartup": "test",
+    "alsoIn": []
   },
   {
     "source": "500",
@@ -4438,8 +4446,8 @@
     },
     "id": "500-tapchief",
     "country": "India",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },

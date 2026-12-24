@@ -533,10 +533,10 @@
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2017,
     "sameAs": [
       "plugandplay-querypie"
     ],
+    "founded": 2017,
     "latestNews": {
       "title": "The Top 50 Software CEOs of 2024 | The Software Report",
       "url": "https://www.thesoftwarereport.com/the-top-50-software-ceos-of-2024/",
@@ -1071,10 +1071,10 @@
     "country": "South Korea",
     "alsoIn": [],
     "partner": "Ankit Gupta",
-    "newSince": "2026-12-09",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@sisyphuslabs.ai"
+    "contactEmail": "hello@sisyphuslabs.ai",
+    "newSince": "2026-12-09"
   },
   {
     "source": "antler",
@@ -5717,7 +5717,7 @@
   },
   {
     "source": "500",
-    "name": "SendTime",
+    "name": "Splab",
     "description": "Developer of a scheduling automation tool designed to quickly and easily propose and coordinate team-level schedules. The company's tool offers an intuitive interface that allows users to check multiple schedules created by users in real time on one screen, enabling corporate sales and human resources teams to save a lot of time when setting up meetings with clients or interviews with candidates.",
     "logo": "https://founder-hub-public.s3.amazonaws.com/ea000bdc-fd0e-419b-9dc5-e40c573a728c.png",
     "website": "https://www.sendtime.io",
@@ -5759,8 +5759,16 @@
       "country": "South Korea"
     },
     "id": "500-splab",
+    "formerNames": [
+      "SendTime"
+    ],
     "country": "South Korea",
-    "alsoIn": [],
+    "alsoIn": [
+      "sparklabs"
+    ],
+    "sameAs": [
+      "sparklabs-splab"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@sendtime.io"
@@ -14196,7 +14204,12 @@
     },
     "id": "sparklabs-splab",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-splab"
+    ]
   },
   {
     "source": "sparklabs",
@@ -16811,8 +16824,8 @@
     },
     "id": "startx-mediwhale-inc",
     "country": "South Korea",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "Mediwhale Inc.",

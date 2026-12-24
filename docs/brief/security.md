@@ -1,6 +1,6 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-24 07:11 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 10:39 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked, and Form D filings with the SEC. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -46,10 +46,10 @@ Nothing new.
 - **Abliteration.ai** (United States): 5 points on Hacker News for [Arlen-1: the best less-restricted model for long-horizon work](https://news.ycombinator.com/item?id=51028569) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=speedrun-abliteration-ai)
 - **Applied Electrodynamics** (United States): started hiring on 2026-12-18, 1 open jobs. A new kind of camera that can see through walls. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-applied-electrodynamics-inc)
 - **Silmaril** (United States): started hiring on 2026-12-11, 1 open jobs. AI security that self-improves [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-silmaril)
-- **Silmaril** (United States): grew from 2 to 4 people (about 1 in 72 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-silmaril)
 - **Quindar** (United States): grew from 57 to 91 people (about 1 in 175 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-quindar)
+- **Silmaril** (United States): grew from 2 to 4 people (about 1 in 70 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-silmaril)
 - **Probo** (United States): +5 GitHub stars in 2 days for [getprobo/probo](https://github.com/getprobo/probo): Open source solutions for SOC2, GDPR, and ISO27001 [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-probo)
-- **Tracecat** (United States): +3 GitHub stars in 2 days for [TracecatHQ/tracecat](https://github.com/TracecatHQ/tracecat): Open-source agentic security automation platform. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-tracecat)
+- **Tracecat** (United States): +5 GitHub stars in 2 days for [TracecatHQ/tracecat](https://github.com/TracecatHQ/tracecat): Open-source agentic security automation platform. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-tracecat)
 
 ## Launched on Hacker News
 
@@ -59,6 +59,7 @@ Nothing new.
 
 - **Claus For Alarm**: Claus for Alarm - a Connecticut College hackathon 1st place, "Best Game," for a winter-sports tower defense made in Godot 4.7. [project](https://github.com/quentin-drucker/claus-for-alarm)
 - **Ai Saas Software Showcase**: Commercial AI, React.js, MERN & MEAN Stack, Cybersecurity, SaaS & Enterprise Software Showcase by Syed Amir Hayat Kakakhel (LogicGigs) — SQLGuard AI, OmniCart MERN, CoreAxis MEAN ERP, MediPulse HMS, Tailor SaaS & Exam… [website](https://logicgigs.com/) · [project](https://github.com/ITSAAMI/ai-saas-software-showcase)
+- **PortaAberta HackathonTJPA**: Porta única de atendimento do TJPA: a IA entende o relato e regras auditáveis decidem o caminho. Finalista do Hackathon TJPA 2026 (9º entre 54 equipes) [project](https://github.com/Maykilovyz/PortaAberta-HackathonTJPA)
 - **ADIS**: AI Disaster Intelligence System. Turns drone photos into a ranked road-clearing order, with human review. 2nd place, Public Sector track, 2026 SAS Hackathon. [project](https://github.com/Dave-Domingo/ADIS)
 - **TwinProof**: Wi-Fi evil-twin detector on the Arduino UNO Q with three receivers, an explainable evidence engine and a certificate-checking canary. Team project; Top 25 finalist, Qualcomm Arduino UNO Q National Hackathon 2026. [project](https://github.com/singh-2512/TwinProof)
 

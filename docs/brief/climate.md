@@ -1,6 +1,6 @@
 # Startup brief: Climate & energy
 
-Updated 2026-12-24 07:11 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 10:39 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked, and Form D filings with the SEC. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -16,7 +16,8 @@ Nothing new.
 
 ## US startups that reported a round to the SEC and are in no headline we know (last 10 days)
 
-Nothing new.
+- 2026-12-22: **Zeitview** (San Diego, California) sold $15M of $30M offered, 19 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-zeitview) · [filing](https://www.sec.gov/Archives/edgar/data/1676896/000167689626000004/xslFormDX01/primary_doc.xml)
+- 2026-12-15: **Aunt Flow** (Columbus, Ohio) sold $1.1M of $5M offered, 20 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=techstars-aunt-flow) · [filing](https://www.sec.gov/Archives/edgar/data/1747282/000174728226000004/xslFormDX01/primary_doc.xml)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -41,7 +42,7 @@ Nothing new.
 
 ## On the move this week (attention, not quality)
 
-- **Watershed**: asks for people on Hacker News, for the first time in a year: AI engineers (senior/staff) · London, Onsite, 4 days/week [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=svangel-watershed)
+- **Watershed** (United States): asks for people on Hacker News, for the first time in a year: AI engineers (senior/staff) · London, Onsite, 4 days/week [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=svangel-watershed)
 - **Sluicebox.ai** (United States): asks for people on Hacker News, for the first time in a year: Senior AI Product Engineer · REMOTE (US) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=antler-sluicebox-ai)
 - **Talos** (United States): started hiring on 2026-12-22, 2 open jobs. Predictive maintenance for critical grid infrastructure. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-talos)
 - **Enveritas** (United States): asks for people on Hacker News: Backend Software Engineer · Remote (Global) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-enveritas)

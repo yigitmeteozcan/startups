@@ -3181,15 +3181,15 @@
     "extra": {},
     "id": "yc-sammy-labs",
     "country": "United Kingdom",
+    "tagsVia": "description",
     "alsoIn": [
       "antler"
     ],
-    "founded": 2024,
-    "partner": "Aaron Epstein",
-    "tagsVia": "description",
     "sameAs": [
       "antler-sammy"
     ],
+    "founded": 2024,
+    "partner": "Aaron Epstein",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3264,10 +3264,10 @@
     "extra": {},
     "id": "yc-stilta",
     "country": "Sweden",
+    "tagsVia": "description",
     "alsoIn": [],
     "founded": 2026,
     "partner": "Gustaf Alstromer",
-    "tagsVia": "description",
     "latestNews": {
       "title": "Stilta raises $10.5M from a16z and YC to help companies rediscover the patents they forgot they had | TechCrunch",
       "url": "https://techcrunch.com/2026/05/19/legal-tech-announced-stilta-announces-10m-seed-backed-by-yc-and-a16z-months-after-launch/",
@@ -3353,8 +3353,8 @@
     },
     "id": "500-governata",
     "country": "United Arab Emirates",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4337,8 +4337,8 @@
     },
     "id": "startx-legal-io",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q22080428",
@@ -5253,6 +5253,46 @@
   },
   {
     "source": "platanus",
+    "name": "Soyio",
+    "description": "Modular platform for complying with personal data law.",
+    "logo": "",
+    "website": "https://soyio.id/",
+    "sourceUrl": "https://soyio.id/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Legal tech"
+    ],
+    "year": "",
+    "program": "Platanus",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/soyio",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-soyio",
+    "country": "Chile",
+    "descriptionOriginal": "Soyio es una plataforma modular para cumplir con la ley de datos personales",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
     "name": "Magnar",
     "description": "Building the legal AI infrastructure for Latin America. It automates legal analysis, drafting and complex workflows for law firms, prosecutors and companies, trained on case law and official regulations.",
     "logo": "",
@@ -5287,48 +5327,8 @@
     "id": "platanus-magnar",
     "country": "Chile",
     "descriptionOriginal": "Magnar está construyendo la infraestructura de IA legal para Latinoamérica. Automatiza el análisis jurídico, la redacción de escritos y la ejecución de flujos legales complejos, permitiendo a estudios, fiscalías y empresas enfocarse en lo estratégico. Entrenado con jurisprudencia y normativa oficial, entrega respuestas confiables y seguras.",
-    "alsoIn": [],
     "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Soyio",
-    "description": "Modular platform for complying with personal data law.",
-    "logo": "",
-    "website": "https://soyio.id/",
-    "sourceUrl": "https://soyio.id/",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Legal tech"
-    ],
-    "year": "",
-    "program": "Platanus",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/soyio",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-soyio",
-    "country": "Chile",
-    "descriptionOriginal": "Soyio es una plataforma modular para cumplir con la ley de datos personales",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },

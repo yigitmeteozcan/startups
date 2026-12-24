@@ -5,18 +5,18 @@ _Auto-generated from the dataset on 2026-12-24._
 | Metric | Count |
 |---|---|
 | Startups | **36,289** |
-| Portfolio entries (a startup in two accelerators has two) | **39,254** |
+| Portfolio entries (a startup in two accelerators has two) | **39,255** |
 | 🦄 Unicorns ($1B+) | **415** |
 | 💰 Exits | **3833** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **25,253** |
+| 👤 Founder profiles | **25,255** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,469 |
+| yc | 6,470 |
 | plugandplay | 5,668 |
 | techstars | 5,208 |
 | catalonia | 2,465 |
@@ -92,19 +92,19 @@ _Auto-generated from the dataset on 2026-12-24._
 2024  █████████████████████████░░░ 2452
 2025  ████████████████████░░░░░░░░ 1939
 2026  ███████████████░░░░░░░░░░░░░ 1517
-2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 39
+2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 40
 ```
 
 ## Top countries
-1. **United States** — 16590
+1. **United States** — 16589
 2. **Japan** — 3135
 3. **Spain** — 2941
-4. **United Kingdom** — 1794
+4. **United Kingdom** — 1796
 5. **France** — 1341
 6. **Canada** — 1241
 7. **Germany** — 819
-8. **India** — 593
-9. **Singapore** — 530
+8. **India** — 594
+9. **Singapore** — 531
 10. **Belgium** — 442
 11. **Israel** — 405
 12. **Netherlands** — 376
@@ -147,12 +147,12 @@ _Auto-generated from the dataset on 2026-12-24._
 15. **imec.istart** — 396
 
 ## Top industries
-1. **AI** — 4598
+1. **AI** — 4599
 2. **Fintech** — 3512
 3. **SaaS** — 2451
 4. **Healthcare** — 1899
 5. **Artificial intelligence and machine learning** — 1686
-6. **Consumer** — 1426
+6. **Consumer** — 1427
 7. **Mobile** — 1249
 8. **Data** — 1249
 9. **Healthtech** — 1197
@@ -160,12 +160,12 @@ _Auto-generated from the dataset on 2026-12-24._
 11. **Climate** — 1028
 12. **Health** — 962
 13. **Developer Tools** — 937
-14. **Industrials** — 873
+14. **Industrials** — 874
 15. **B2B Software** — 843
 16. **Manufacturing** — 810
 17. **Infrastructure** — 800
 18. **Energy** — 789
-19. **Robotics** — 677
+19. **Robotics** — 678
 20. **Health & Longevity** — 660
 
 ## By region
@@ -177,23 +177,23 @@ _Auto-generated from the dataset on 2026-12-24._
 6. **EMEA** — 824
 7. **Middle East & Africa** — 284
 8. **South Asia** — 264
-9. **United Kingdom** — 228
-10. **Canada** — 218
-11. **India** — 218
+9. **United Kingdom** — 230
+10. **India** — 219
+11. **Canada** — 218
 12. **Latin America** — 163
 13. **Middle East** — 157
-14. **Unspecified** — 117
+14. **Unspecified** — 115
 15. **North Asia** — 110
 16. **Africa** — 107
 17. **Southeast Asia** — 93
 18. **France** — 83
 19. **Mexico** — 77
 20. **Oceania** — 74
-21. **Remote** — 74
-22. **Germany** — 74
+21. **Germany** — 74
+22. **Remote** — 73
 23. **Brazil** — 69
-24. **Singapore** — 53
-25. **Nigeria** — 44
+24. **Singapore** — 54
+25. **Nigeria** — 43
 26. **Israel** — 35
 27. **Indonesia** — 30
 28. **Colombia** — 28
@@ -210,7 +210,7 @@ _Auto-generated from the dataset on 2026-12-24._
 39. **Egypt** — 13
 40. **Australia & NZ** — 13
 41. **Pakistan** — 12
-42. **Kenya** — 10
+42. **Kenya** — 11
 43. **Ireland** — 8
 44. **Philippines** — 8
 45. **Malaysia** — 8
@@ -221,17 +221,17 @@ _Auto-generated from the dataset on 2026-12-24._
 50. **Poland** — 7
 51. **Slovenia** — 6
 52. **Turkey** — 6
-53. **Austria** — 5
-54. **Panama** — 5
-55. **Vietnam** — 5
-56. **Saudi Arabia** — 4
-57. **Ghana** — 3
-58. **Morocco** — 3
-59. **South Africa** — 3
-60. **New Zealand** — 3
-61. **Estonia** — 3
-62. **Belgium** — 3
-63. **Finland** — 3
+53. **Panama** — 5
+54. **Vietnam** — 5
+55. **Austria** — 4
+56. **Finland** — 4
+57. **Saudi Arabia** — 4
+58. **Ghana** — 3
+59. **Morocco** — 3
+60. **South Africa** — 3
+61. **New Zealand** — 3
+62. **Estonia** — 3
+63. **Belgium** — 3
 64. **East Asia** — 3
 65. **Japan** — 2
 66. **Portugal** — 2

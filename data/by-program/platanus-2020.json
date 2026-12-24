@@ -49,10 +49,10 @@
     },
     "id": "platanus-cardda",
     "country": "Chile",
+    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "yc-cardda"
     ],
@@ -62,16 +62,16 @@
   },
   {
     "source": "platanus",
-    "name": "Milla",
-    "description": "Simple management of your team’s travel.",
+    "name": "Reversso",
+    "description": "Software for e-commerce exchanges and returns. It connects shop platforms, reverse logistics and payments so that the process is self-service and automatic.",
     "logo": "",
-    "website": "https://www.milla.travel",
-    "sourceUrl": "https://platan.us/startups/milla",
+    "website": "https://reversso.com",
+    "sourceUrl": "https://platan.us/startups/reversso",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Travel"
+      "E-commerce"
     ],
     "year": 2020,
     "program": "Platanus 2020",
@@ -84,7 +84,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/reversso",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -92,11 +92,13 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-milla",
+    "id": "platanus-reversso",
     "country": "Chile",
-    "descriptionOriginal": "Gestiona los viajes de tu equipo de forma simple.",
+    "descriptionOriginal": "Software para cambios y devoluciones de ecommerce. Integramos plataformas de ecommerce, logística inversa y medios de pago para que el proceso sea auto-atendido y automatizado.",
+    "tagsVia": "description",
     "alsoIn": [],
-    "tagsVia": "description"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -150,11 +152,11 @@
     "id": "platanus-fintoc",
     "country": "Chile",
     "descriptionOriginal": "Pagos de banco a banco en tiempo real.",
+    "tagsVia": "description",
     "alsoIn": [
       "plugandplay",
       "yc"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "yc-fintoc",
       "plugandplay-fintoc"
@@ -176,16 +178,16 @@
   },
   {
     "source": "platanus",
-    "name": "Reversso",
-    "description": "Software for e-commerce exchanges and returns. It connects shop platforms, reverse logistics and payments so that the process is self-service and automatic.",
+    "name": "Milla",
+    "description": "Simple management of your team’s travel.",
     "logo": "",
-    "website": "https://reversso.com",
-    "sourceUrl": "https://platan.us/startups/reversso",
+    "website": "https://www.milla.travel",
+    "sourceUrl": "https://platan.us/startups/milla",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "E-commerce"
+      "Travel"
     ],
     "year": 2020,
     "program": "Platanus 2020",
@@ -198,7 +200,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/reversso",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -206,12 +208,10 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-reversso",
+    "id": "platanus-milla",
     "country": "Chile",
-    "descriptionOriginal": "Software para cambios y devoluciones de ecommerce. Integramos plataformas de ecommerce, logística inversa y medios de pago para que el proceso sea auto-atendido y automatizado.",
-    "alsoIn": [],
+    "descriptionOriginal": "Gestiona los viajes de tu equipo de forma simple.",
     "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "alsoIn": []
   }
 ]

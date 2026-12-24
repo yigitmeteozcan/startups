@@ -71,10 +71,10 @@
     "alsoIn": [
       "svangel"
     ],
-    "founded": 2011,
     "sameAs": [
       "svangel-gusto"
     ],
+    "founded": 2011,
     "latestNews": {
       "title": "Gusto’s path to $1 billion in revenue, milestone-by-milestone | Fortune",
       "url": "https://fortune.com/2026/05/07/gusto-one-billion-revenue/",
@@ -251,10 +251,10 @@
     "alsoIn": [
       "500"
     ],
-    "founded": 2015,
     "sameAs": [
       "500-qubiqle"
     ],
+    "founded": 2015,
     "latestNews": {
       "title": "FTV Capital Invests $160 Million in Plate IQ",
       "url": "https://www.wsj.com/articles/ftv-capital-invests-160-million-in-plate-iq-11636023601",
@@ -410,7 +410,8 @@
     "stage": "Growth",
     "formerNames": [
       "IQB Labs",
-      "IQBoxy"
+      "IQBoxy",
+      "Veryfi"
     ],
     "founders": [
       {
@@ -1190,10 +1191,10 @@
     "alsoIn": [
       "a16z"
     ],
-    "founded": 2019,
     "sameAs": [
       "a16z-kinter"
     ],
+    "founded": 2019,
     "latestNews": {
       "title": "She Raised $27 Million After Dropping Out Of Harvard And Built An eCommerce Software Company Now Serving Some Of The World’s Top Brands",
       "url": "https://www.forbes.com/sites/stevenli1/2022/03/01/she-raised-27-million-after-dropping-out-of-harvard-and-built-an-ecommerce-software-company-now-serving-some-of-the-worlds-top-brands/?sh=4c4dfa8339b1",
@@ -1535,11 +1536,11 @@
     "alsoIn": [
       "seedcamp"
     ],
-    "founded": 2021,
-    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "seedcamp-liveflow"
     ],
+    "founded": 2021,
+    "partner": "Nicolas Dessaigne",
     "openRoles": 3,
     "latestNews": {
       "title": "LiveFlow Introduces Flow, an AI-Native ERP for Established Businesses with Complex Operations",
@@ -2217,11 +2218,11 @@
     "alsoIn": [
       "a16z"
     ],
-    "founded": 2021,
-    "partner": "Aaron Epstein",
     "sameAs": [
       "a16z-sphere"
     ],
+    "founded": 2021,
+    "partner": "Aaron Epstein",
     "openRoles": 7,
     "latestNews": {
       "title": "Sphere: The Global Tax Compliance Platform",
@@ -3431,11 +3432,11 @@
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2023,
-    "partner": "Aaron Epstein",
     "sameAs": [
       "plugandplay-accend"
     ],
+    "founded": 2023,
+    "partner": "Aaron Epstein",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -3496,11 +3497,11 @@
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2023,
-    "partner": "Jared Friedman",
     "sameAs": [
       "plugandplay-cascading-ai"
     ],
+    "founded": 2023,
+    "partner": "Jared Friedman",
     "openRoles": 5,
     "latestNews": {
       "title": "Series A announcement",
@@ -4892,7 +4893,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -5173,12 +5174,12 @@
       "era",
       "plugandplay"
     ],
-    "founded": 2024,
-    "partner": "Garry Tan",
     "sameAs": [
       "plugandplay-keye",
       "era-keye"
     ],
+    "founded": 2024,
+    "partner": "Garry Tan",
     "openRoles": 2,
     "latestNews": {
       "title": "We Built the Diligence Platform We Wish We Had | Jul 29, 2025",
@@ -5680,7 +5681,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Inbox0",
@@ -6360,8 +6361,8 @@
   {
     "source": "yc",
     "name": "Zomma",
-    "description": "Backtested AI Agents for Financial Services",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/019855257e473ab4938156b12e16e4a3214a2f51.png",
+    "description": "Verified computer use for AI agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7865e33f564474b8e7bbaec1116df389bad125ac.png",
     "website": "https://zommalabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/zomma",
     "location": "San Francisco, CA, USA",
@@ -6946,11 +6947,11 @@
   },
   {
     "source": "yc",
-    "name": "Billow AI Labs",
+    "name": "Billow",
     "description": "AI-native Accounting Firm that's killing Deloitte",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2c42b391e7d2cf9beb71d20f5ce1ed2b4e77e77d.png",
     "website": "https://thebillow.ai/",
-    "sourceUrl": "https://www.ycombinator.com/companies/billow-ai-labs",
+    "sourceUrl": "https://www.ycombinator.com/companies/billow",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -6970,8 +6971,12 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
+    "teamSize": 5,
     "isHiring": false,
     "stage": "Early",
+    "formerNames": [
+      "Billow AI Labs"
+    ],
     "founders": [
       {
         "name": "Joanathan McIntosh",
@@ -6984,7 +6989,7 @@
       {
         "name": "Philip Moniaga",
         "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/philipmoniaga/",
+        "linkedin": "https://www.linkedin.com/in/philipmon",
         "bio": "Co-founder & CTO of Billow AI Labs. Phil (YC W22) had built Bloomberg’s finance \"brain\" data infra and co-founded/CTO of a trading platform ($1B+ in volume)",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0748bfa571fe070604aad2bc278c30312f1a1d5b.jpg"
       }
@@ -7034,7 +7039,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "AgriCore"
@@ -7053,11 +7058,11 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Andrew Miklas",
-    "newSince": "2026-11-19",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@avoutcapital.com"
+    "contactEmail": "hello@avoutcapital.com",
+    "newSince": "2026-11-19"
   },
   {
     "source": "yc",

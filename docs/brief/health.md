@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-24 07:11 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 10:39 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked, and Form D filings with the SEC. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -15,7 +15,15 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## US startups that reported a round to the SEC and are in no headline we know (last 10 days)
 
-Nothing new.
+- 2026-12-23: **Zenflow** (South San Francisco, California) sold $29M of $35M offered, 19 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-zenflow) · [filing](https://www.sec.gov/Archives/edgar/data/1718715/000123191926001776/xslFormDX01/primary_doc.xml)
+- 2026-12-15: **Aunt Flow** (Columbus, Ohio) sold $1.1M of $5M offered, 20 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=techstars-aunt-flow) · [filing](https://www.sec.gov/Archives/edgar/data/1747282/000174728226000004/xslFormDX01/primary_doc.xml)
+- 2026-12-17: **Vdyne** (Maple Grove, Minnesota) sold $105M of $177M offered, 22 investors. [filing](https://www.sec.gov/Archives/edgar/data/1758658/000175865826000003/xslFormDX01/primary_doc.xml)
+- 2026-12-18: **Rythm Health** (San Francisco, California) sold $62M, 13 investors. [filing](https://www.sec.gov/Archives/edgar/data/2069950/000112329226001703/xslFormDX01/primary_doc.xml)
+- 2026-12-21: **Nyra Medical** (Atlanta, Georgia) sold $47M of $78M offered, 10 investors. [filing](https://www.sec.gov/Archives/edgar/data/1955347/000195534726000003/xslFormDX01/primary_doc.xml)
+- 2026-12-18: **QurAlis** (Cambridge, Massachusetts) sold $41M of $87M offered, 26 investors. [filing](https://www.sec.gov/Archives/edgar/data/1811817/000092963826004746/xslFormDX01/primary_doc.xml)
+- 2026-12-23: **Kayak Therapeutics** (Austin, Texas) sold $38M of $39M offered, 143 investors. [filing](https://www.sec.gov/Archives/edgar/data/2088831/000208883126000003/xslFormDX01/primary_doc.xml)
+- 2026-12-15: **Federated Biologics** (Alexandria) sold $27M, 18 investors. [filing](https://www.sec.gov/Archives/edgar/data/2130284/000213028426000003/xslFormDX01/primary_doc.xml)
+- And 10 more: https://yigitmeteozcan.github.io/startups/funding.html?in=world&only=sec
 
 ## US startups that won a government grant (last 30 days)
 
@@ -57,14 +65,14 @@ Nothing new.
 - **Parallel** (France): grew from 15 to 40 people (about 1 in 143 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
 - **Asteroid** (United States): +52 GitHub stars in 24 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
 - **Morphik** (United States): 27 points on Hacker News for [How we moved 80% of our AI workload to a 4B model](https://news.ycombinator.com/item?id=50955200) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-morphik)
-- **Forithmus** (Switzerland): #185 on Hugging Face’s trending datasets: [Forithmus/MR-RATE](https://huggingface.co/datasets/Forithmus/MR-RATE) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=pointnine-forithmus)
-- **Raidium** (France): #502 on Hugging Face’s trending datasets: [raidium/LesionLoc-BodyCT](https://huggingface.co/datasets/raidium/LesionLoc-BodyCT) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-raidium)
+- **Forithmus** (Switzerland): #183 on Hugging Face’s trending datasets: [Forithmus/MR-RATE](https://huggingface.co/datasets/Forithmus/MR-RATE) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=pointnine-forithmus)
+- **Raidium** (France): #505 on Hugging Face’s trending datasets: [raidium/LesionLoc-BodyCT](https://huggingface.co/datasets/raidium/LesionLoc-BodyCT) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-raidium)
 - **Rovi Health** (United States): grew from 3 to 10 people (about 1 in 315 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rovi-health)
 - **Novelcare** (United States): grew from 5 to 12 people (about 1 in 121 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-novelcare)
-- **Prana** (United States): grew from 4 to 7 people (about 1 in 87 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
 - **Healia** (United States): grew from 15 to 50 people (about 1 in 286 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-healia)
-- **Tandem Health** (Sweden): asks for people on Hacker News: Engineers, Designers, PMs · On-site in Stockholm, Sweden [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=northzone-tandem-health)
-- And 13 more: https://yigitmeteozcan.github.io/startups/movers.html
+- **Prana** (United States): grew from 4 to 7 people (about 1 in 84 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
+- **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
+- And 12 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

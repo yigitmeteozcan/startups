@@ -1,6 +1,6 @@
 # Startup brief: Everything
 
-Updated 2026-12-24 07:12 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 10:39 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked, and Form D filings with the SEC. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -29,6 +29,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## New rounds in the US and the world, from headlines (last 14 days)
 
+- 2026-12-24: **Dreame** (China) raised $60M, Debt. [source](https://technode.com/2026/12/24/dreame-secures-approval-for-60-million-ifc-loan-to-expand-in-southeast-asia/)
 - 2026-12-22: **Apkudo** raised $105M. [source](https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech)
 - 2026-12-22: **Byzanlink** (United Arab Emirates) raised $4.7M, Seed. [source](https://www.wamda.com/2026/12/byzanlink-secures-4-7-million-automate-digital-asset-management)
 - 2026-12-22: **Kapital** (Mexico) raised $80M, Debt. [source](https://latamlist.com/kapital-secures-80m-in-debt-financing-from-fasanara-capital/)
@@ -38,12 +39,19 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-21: **Cyan Analytics** (Brazil) raised $355K. [source](https://latamlist.com/cyan-analytics-raises-355k-from-br-angels/)
 - 2026-12-21: **Galaxies** (Brazil) raised $4M, Seed. [source](https://latamlist.com/galaxies-raises-4m-in-a-seed-round/)
 - 2026-12-21: **QuamCore** raised $34M. [source](https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph)
-- 2026-12-19: **Moneymoon** (Saudi Arabia) raised $6M, Series A. [source](https://www.wamda.com/2026/12/saudi-arabia-moneymoon-raises-6-million-scale-p2p-lending)
-- And 16 more: https://yigitmeteozcan.github.io/startups/funding.html?in=world
+- And 17 more: https://yigitmeteozcan.github.io/startups/funding.html?in=world
 
 ## US startups that reported a round to the SEC and are in no headline we know (last 10 days)
 
-Nothing new.
+- 2026-12-21: **Tutor Intelligence** (Watertown, Massachusetts) sold $79M, 8 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-tutor-intelligence) · [filing](https://www.sec.gov/Archives/edgar/data/1893758/000189375826000002/xslFormDX01/primary_doc.xml)
+- 2026-12-18: **Electroflow Technologies** (San Bruno, California) sold $34M, 13 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=startx-electroflow-technologies) · [filing](https://www.sec.gov/Archives/edgar/data/2088806/000208880626000001/xslFormDX01/primary_doc.xml)
+- 2026-12-23: **Zenflow** (South San Francisco, California) sold $29M of $35M offered, 19 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-zenflow) · [filing](https://www.sec.gov/Archives/edgar/data/1718715/000123191926001776/xslFormDX01/primary_doc.xml)
+- 2026-12-15: **Beacon Photonics** (Arlington, Virginia) sold $22M, 15 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=startx-beacon-photonics) · [filing](https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/xslFormDX01/primary_doc.xml)
+- 2026-12-22: **Zeitview** (San Diego, California) sold $15M of $30M offered, 19 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-zeitview) · [filing](https://www.sec.gov/Archives/edgar/data/1676896/000167689626000004/xslFormDX01/primary_doc.xml)
+- 2026-12-21: **HOKALI** (San Francisco, California) sold $6.2M, 24 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-hokali) · [filing](https://www.sec.gov/Archives/edgar/data/2170717/000217071726000001/xslFormDX01/primary_doc.xml)
+- 2026-12-15: **Aunt Flow** (Columbus, Ohio) sold $1.1M of $5M offered, 20 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=techstars-aunt-flow) · [filing](https://www.sec.gov/Archives/edgar/data/1747282/000174728226000004/xslFormDX01/primary_doc.xml)
+- 2026-12-21: **Exa Labs** (San Francisco, California) sold $464M of $502M offered, 32 investors. [filing](https://www.sec.gov/Archives/edgar/data/2024864/000202486426000005/xslFormDX01/primary_doc.xml)
+- And 68 more: https://yigitmeteozcan.github.io/startups/funding.html?in=world&only=sec
 
 ## US startups that won a government grant (last 30 days)
 
@@ -67,6 +75,7 @@ Nothing new.
 
 ## New startups in accelerators
 
+- 2026-12-24: **Mayter** (United States, Y Combinator): Robot-powered mechanic shops [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-mayter) · [website](https://Mayter.AI)
 - 2026-12-23: **SESA** (United States, Y Combinator): AI requirements management for construction [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-sesa) · [website](https://www.usesesa.com/)
 - 2026-12-23: **Satorus Group** (United Kingdom, Y Combinator): AI-powered intelligence investigations for risk and security [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-satorus-group) · [website](https://www.satorusgroup.com/)
 - 2026-12-20: **microsandbox** (Y Combinator): a computer for AI agents, wherever you need it. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-microsandbox) · [website](https://microsandbox.dev)
@@ -86,18 +95,18 @@ Nothing new.
 ## On the move this week (attention, not quality)
 
 - **Coval** (United States): grew from 10 to 25 people (about 1 in 395 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-coval)
-- **OpenCode** (Canada): +7,603 GitHub stars in 12 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
-- **Mistral** (France): 3756 points on Hacker News for [Mistral 5 Nano and Flash](https://news.ycombinator.com/item?id=50940325) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-mistral)
+- **OpenCode** (Canada): +8,284 GitHub stars in 12 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
+- **Mistral** (France): 3771 points on Hacker News for [Mistral 5 Nano and Flash](https://news.ycombinator.com/item?id=50940325) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-mistral)
 - **Unsloth AI** (United States): #7 on Hugging Face’s trending models: [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-unsloth-ai)
-- **Dexto** (United States): npm downloads up 1515% in a week, to 40,363: [@dexto/agent-management](https://www.npmjs.com/package/@dexto/agent-management) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-dexto)
+- **RevenueCat** (United States): npm downloads up 36% in a week, to 2,495,333: [@revenuecat/purchases-js](https://www.npmjs.com/package/@revenuecat/purchases-js) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-revenuecat)
 - **Taskade** (United States): asks for people on Hacker News, for the first time in a year: AI Forward Deployed Engineer, Full Stack Engineer, Front-end Engineer, Product Designer, Product Growth, Community /… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-taskade)
 - **Swif.ai UEM** (United States): started hiring on 2026-12-16, 9 open jobs. Manage every device. Govern every AI agent. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-swif-ai-uem)
-- **Paper Instruments** (United States): grew from 3 to 5 people (about 1 in 65 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-paper-instruments)
-- **PostHog** (United States): +777 GitHub stars in 15 days for [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-posthog)
-- **Anthropic** (United States): 2905 points on Hacker News for [Opus 5.6 and Sonnet 5.6](https://news.ycombinator.com/item?id=50995718) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=indexventures-anthropic)
-- **Magnitude** (United States): #105 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
-- **RevenueCat** (United States): npm downloads up 27% in a week, to 2,290,923: [@revenuecat/purchases-js](https://www.npmjs.com/package/@revenuecat/purchases-js) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-revenuecat)
-- And 341 more: https://yigitmeteozcan.github.io/startups/movers.html
+- **Metorial** (United States): grew from 4 to 8 people (about 1 in 133 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-metorial)
+- **PostHog** (United States): +780 GitHub stars in 15 days for [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-posthog)
+- **Anthropic** (United States): 2908 points on Hacker News for [Opus 5.6 and Sonnet 5.6](https://news.ycombinator.com/item?id=50995718) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=indexventures-anthropic)
+- **Magnitude** (United States): #104 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
+- **Windmill** (France): npm downloads up 31% in a week, to 1,297,728: [windmill-client](https://www.npmjs.com/package/windmill-client) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-windmill)
+- And 337 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
@@ -107,7 +116,7 @@ Nothing new.
 - 2026-12-20: **lilt.work**: Self-hosted alternative to Muse and Claude Cowork [website](https://lilt.work/) · [discussion](https://news.ycombinator.com/item?id=50977707)
 - 2026-12-13: **NousViz**: An open-source BI tool you can self-host [website](https://nousviz.com/) · [discussion](https://news.ycombinator.com/item?id=50876522)
 - 2026-12-19: **arcglass.io**: Your Website Through a Buyer's Eyes [website](https://arcglass.io/review/) · [discussion](https://news.ycombinator.com/item?id=50967275)
-- And 6 more: https://yigitmeteozcan.github.io/startups/projects.html
+- And 7 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Hackathon projects still being built
 
@@ -117,7 +126,7 @@ Nothing new.
 - **CapacityBench**: CapacityBench evaluates whether agents can understand engineering tradeoffs, which matters for finding optimal config to cut idle GPU time and compute cost. Winner of Systems Track at 2026 Frontier AI Evals Hackathon [website](https://capacitybench.vercel.app/) · [project](https://github.com/leojqian/CapacityBench)
 - **Maverick**: Hands-free, camera-checked step guidance on smart glasses. 1st place, Worn hackathon. [project](https://github.com/jordanmahmood/Maverick)
 - **Scenar**: Winner — Best Use of AI at AppFusion. Android incident-reporting prototype with human-verified AI extraction and an offline-safe fallback. [website](https://ibrahimsalman.me/Projects/projects.html#scenar) · [project](https://github.com/Ibrahim2709-raaz/scenar)
-- And 139 more: https://yigitmeteozcan.github.io/startups/projects.html
+- And 142 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Demo days, events and deadlines in the next three weeks
 

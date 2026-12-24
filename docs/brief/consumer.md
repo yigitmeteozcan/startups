@@ -1,6 +1,6 @@
 # Startup brief: Consumer
 
-Updated 2026-12-24 07:12 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 10:39 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked, and Form D filings with the SEC. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -15,7 +15,9 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## US startups that reported a round to the SEC and are in no headline we know (last 10 days)
 
-Nothing new.
+- 2026-12-21: **HOKALI** (San Francisco, California) sold $6.2M, 24 investors. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-hokali) · [filing](https://www.sec.gov/Archives/edgar/data/2170717/000217071726000001/xslFormDX01/primary_doc.xml)
+- 2026-12-21: **Tops Foods** (Southlake, Texas) sold $38M of $38M offered, 32 investors. [filing](https://www.sec.gov/Archives/edgar/data/2169988/000216998826000001/xslFormDX01/primary_doc.xml)
+- 2026-12-15: **Margaux New York** (New York, New York) sold $5M of $10M offered, 27 investors. [filing](https://www.sec.gov/Archives/edgar/data/1670989/000167098926000005/xslFormDX01/primary_doc.xml)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -41,23 +43,23 @@ Nothing new.
 
 ## On the move this week (attention, not quality)
 
-- **ego** (United States): #109 on Hugging Face’s trending models: [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-ego)
+- **ego** (United States): #108 on Hugging Face’s trending models: [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-ego)
 - **Prana** (United States): started hiring on 2026-12-17, 5 open jobs. An AI primary care doctor in your pocket [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
-- **T3 Chat** (United States): +85 GitHub stars in 3 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
-- **fal**: #770 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
-- **Atomic** (United States): grew from 25 to 70 people (about 1 in 429 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-atomic)
+- **T3 Chat** (United States): +86 GitHub stars in 3 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
+- **Diffusion Studio** (Germany): +48 GitHub stars in 2 days for [diffusionstudio/fuji-drift](https://github.com/diffusionstudio/fuji-drift) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-diffusion-studio)
+- **fal** (United States): #683 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
+- **T3 Chat** (United States): npm downloads up 19% in a week, to 340,016: [@uploadthing/mime-types](https://www.npmjs.com/package/@uploadthing/mime-types) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
 - **Paramark** (United States): asks for people on Hacker News: Software Engineer (L4) · San Francisco HYBRID (3 days/wk) or REMOTE (US) · $199K–$249K + equity [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-paramark)
+- **Atomic** (United States): grew from 25 to 70 people (about 1 in 429 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-atomic)
 - **Rovi Health** (United States): grew from 3 to 10 people (about 1 in 315 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rovi-health)
-- **Prana** (United States): grew from 4 to 7 people (about 1 in 87 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
-- **Freebuff** (United States): +37 GitHub stars in 2 days for [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff): Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freebuff)
 - **Pango** (Sweden): asks for people on Hacker News: Founding Engineer (Full-stack) · Stockholm, Sweden · Hybrid · Visa sponsorship possible [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-pango)
+- **Freebuff** (United States): +43 GitHub stars in 2 days for [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff): Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freebuff)
 - **Jinko** (France): started hiring on 2026-12-16, 2 open jobs. Travel Search & Booking Infrastructure for AI agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-jinko)
-- **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
-- And 26 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 25 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
-Nothing new.
+- 2026-12-24: **Wikimile**: Pokémon Go for Wikipedia [website](https://wikimile.com/) · [discussion](https://news.ycombinator.com/item?id=51034656)
 
 ## Hackathon projects still being built
 
