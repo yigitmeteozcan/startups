@@ -1048,7 +1048,7 @@
         return { copied: false };
       },
       steps: ({ copied, made, opened }) => made
-        ? [["Look at the new tab: Google asks you once, then the sheet opens from your own Drive."]]
+        ? [["Look at the new tab: Google asks you first, then the filled sheet opens from your own Drive."]]
         : copied
         ? [opened ? ["A new sheet opened in your own Google account (or open your own sheet)."] : ["Open a ", ext("https://sheets.new", "new Google Sheet"), " or your own."], ["Click an empty cell and paste (Ctrl+V, or ⌘V on a Mac)."]]
         : [["Open a ", ext("https://sheets.new", "new Google Sheet"), "."], ["Choose File → Import → Upload and pick the file you just downloaded."]],
@@ -1154,7 +1154,7 @@
       const result = (await tool.run(data)) || {};
       const warning = tool.warn && tool.warn(data.length);
       $("pipe-steps").replaceChildren(
-        h("p", { class: "pipe-done" }, `${plural(data.length, "startup", "startups")} ${result.copied ? "copied" : "downloaded"}. Now, in ${tool.name}:`),
+        h("p", { class: "pipe-done" }, result.made ? `${plural(data.length, "startup", "startups")} on the way to your Google Drive:` : `${plural(data.length, "startup", "startups")} ${result.copied ? "copied" : "downloaded"}. Now, in ${tool.name}:`),
         h("ol", {}, tool.steps(result).map((parts) => h("li", {}, parts))),
         ...(warning ? [h("p", { class: "pipe-warn" }, warning)] : []),
         commandBlock(tool, data));

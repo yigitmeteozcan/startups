@@ -91,3 +91,10 @@ test('a list inside a link comes back as it was, and only as plain text of a fai
   await assert.rejects(Export.unpack(await Export.pack({ t: 'x', h: [], r: [] })));
   await assert.rejects(Export.unpack(await Export.pack({ t: 'x', d: '', h: ['A'], r: [['a'.repeat(5e6)]] })), /too big/);
 });
+
+test('Google Sheets: the public name of the site at Google, and never its secret', () => {
+  assert.match(Export.GOOGLE_ID, /^\d+-[a-z0-9]+\.apps\.googleusercontent\.com$/);
+  const { execFileSync } = require('node:child_process');
+  const found = (() => { try { return execFileSync('git', ['grep', '-lE', 'GOCSP' + 'X-[A-Za-z0-9_-]{10}', '--', 'docs', 'src', 'scripts', 'integrations', '.github'], { cwd: require('node:path').join(__dirname, '..'), encoding: 'utf8' }); } catch (_) { return ''; } })();
+  assert.equal(found, '');
+});

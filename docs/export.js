@@ -129,9 +129,9 @@
   // `also`: [[label, run]], other lists to go to. `parts`: [[label, items]], instead of "All in this list". `note`: a line under them.
   // ── Google Sheets ───────────────────────────────────────────────────────────
   // The site's name at Google, a public label and not a password: it only works
-  // from this address. Empty (and nothing else is needed): the list is copied and a new,
-  // empty sheet opens in the visitor's own Google account, to paste into (up to COPY_MAX rows).
-  const GOOGLE_ID = "";
+  // from this site's own addresses. Whoever runs a copy of this site elsewhere leaves it
+  // empty: then the list is copied and a new sheet opens to paste into (up to COPY_MAX rows).
+  const GOOGLE_ID = "996472946457-akhh9n63n61sv6k1m6fp663vjd5gpg8o.apps.googleusercontent.com";
   const GOOGLE_BOX = "google-sheets"; // the list waits here, in the browser, for google.html
 
   const PASTE = /Mac|iPhone|iPad/.test((root.navigator && root.navigator.platform) || "") ? "⌘V" : "Ctrl+V";
@@ -164,7 +164,7 @@
       await (await caches.open(GOOGLE_BOX)).put(id, new Response(file));
       tell({ list: id, name });
     } catch (err) { tell({ stop: err.message }); throw err; }
-    return "The new tab makes a Google Sheet in your own Drive. Google asks you once.";
+    return "The new tab makes a Google Sheet in your own Drive. Google asks you first. If it stops there, Excel and Copy work here as before.";
   }
 
   // ── What is new since your last download ────────────────────────────────────
