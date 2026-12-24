@@ -830,7 +830,11 @@ function withFound(data, found) {
     const read = /^https?:/.test((TEXTS[c.id] || {}).site || '') && TEXTS[c.id].site;
     const url = read || (hit && hit.url);
     if (read && c.website && !c.mergedInto) Object.assign(c, { website: read, websiteFrom: 'search' });
-    else if (!c.website && url && !c.mergedInto) Object.assign(c, { website: url, websiteFrom: 'search', ...(abroad(c) ? {} : { name: shortName(c.legalName, url) }) });
+    else if (!c.website && url && !c.mergedInto) {
+      const short = shortName(c.legalName, url);
+      // Shorter, never another one: a park may list the brand, "Finagotech", beside the registered name.
+      Object.assign(c, { website: url, websiteFrom: 'search', ...(!abroad(c) && bare(c.name).startsWith(bare(short)) ? { name: short } : {}) });
+    }
   }
   return data;
 }
@@ -919,7 +923,13 @@ function matchRounds(companies, rounds) {
 
 // What a company's home page says about it, without contact details, and nothing
 // at all when the page is still the template it was made from.
-const EMPTY_PAGE = /\{\{|resm[iîİ] web ?sitesi$|^bluehost\b|\bwordpress [\w ]*theme|yapım aşama|under construction|coming soon|wordpress theme|lorem ipsum|just another wordpress/i;
+const EMPTY_PAGE = /\{\{|resm[iîİ] web ?sitesi$|^bluehost\b|\bwordpress [\w ]*theme|yapım aşama|under construction|coming soon|wordpress theme|lorem ipsum|just another wordpress|premium park sayfas|domain has expired|markas[ıi] natro\b|(?:html5?|website|construction|joomla|services?) (?:html )?template|registered by \w*domain|web ?sitesi yenileniyor|welcome to your site|homepage of the website|company example description|^simple landing page|açıklama alanı$|ana sayfa açıklama|-{3,} text area|^privacy policy for|planlı bakım|^.{0,70}ho[şs] ?geldiniz[.!]?$|açıklamalar ve duyurular$|woocommerce theme|avada corporation|kurumsal (?:web )?(?:sitesi|sayfası)\S*$/i;
+// A page that says no more than who it is of: "Mirsis Bilgi Teknolojileri", "Anasayfa - Hetabil Yazılım".
+const NO_NEWS = new Set('anasayfa ana sayfa home homepage page website web site sitesi sayfasi kurumsal resmi hakkinda hosgeldiniz hos geldiniz welcome to e a ye ya na ne the of'.split(' '));
+function saysName(text, c) {
+  const own = bare(`${c.legalName} ${c.name}`);
+  return !text.split(/[^\p{L}\p{N}]+/u).some((w) => w && !own.includes(bare(w)) && !isForm(w) && !WORKS.has(bare(w)) && !NO_NEWS.has(bare(w)));
+}
 // "… Book a demo." at the end of a home page's text is for its customers.
 const CALL = /([.!?…])\s+(?:[Gg]et [Ss]tarted|[Bb]ook a (?:demo|call)|[Rr]equest a (?:demo|quote)|[Ss]tart your free trial|[Tt]ry (?:it|for) free|[Ss]ign up|[Cc]ontact us|[Ll]earn more|[Cc]lick (?:here|now)|(?:[Ee]xplore|[Dd]iscover)(?! (?:\p{Lu}|a )))(?!\p{L})(?:(?![.!?] ).)*$/u;
 // "Read more" and its Turkish twin, left at the end of a teaser.
@@ -945,10 +955,10 @@ function aboutText(text, id) {
 function spelled(name, texts) {
   const words = name.split(' ').length;
   for (const text of texts) {
-    const all = String(text || '').split(/[\s,;:|–—()“”"]+/).map((w) => w.replace(/[.'’!?]+$|['’].*$/g, '')).filter(Boolean);
+    const all = String(text || '').replace(/[™®©]/g, '').split(/[\s,;:|–—()“”"]+/).map((w) => w.replace(/[.'’!?]+$|['’].*$/g, '')).filter(Boolean);
     for (let i = 0; i + words <= all.length; i++) {
       const said = all.slice(i, i + words).join(' ');
-      if (bare(said) === bare(name) && said !== said.toLocaleUpperCase('tr') && said !== said.toUpperCase() && !/(^| )\p{Ll}/u.test(said) && !(/[çğışöü]/i.test(name) && !/[çğışöü]/i.test(said))) return said;
+      if (bare(said) === bare(name) && !/^\P{L}+$/u.test(all[i + words - 1].replace(/\d/g, 'x')) && said !== said.toLocaleUpperCase('tr') && said !== said.toUpperCase() && !/(^| )\p{Ll}/u.test(said) && !(/[çğışöü]/i.test(name) && !/[çğışöü]/i.test(said))) return said;
     }
   }
   return name;
@@ -1047,7 +1057,8 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
     // `same`: the startup here it is, where only one of the two gives a website.
     const twin = byId.get((TEXTS[c.id] || {}).same) || byDomain.get(domainOf(c.website));
     if (twin && !c.website && twin.website) Object.assign(c, { website: twin.website, websiteFrom: 'search' });
-    const about = aboutText((twin && twin.description) || s.description, c.id);
+    const text = aboutText((twin && twin.description) || s.description, c.id);
+    const about = text.length < 90 && !(TEXTS[c.id] || {}).was && saysName(text, c) ? '' : text;
     return {
       ...c,
       // Known by another name than the registered one: "Param", not "Turk Elektronik".

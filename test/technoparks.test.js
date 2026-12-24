@@ -454,3 +454,15 @@ test('technoparks: an address is read for its park, a mention of a park is not',
     ['Büyükdere Cad. No: 12 Kat: 3 Levent İstanbul', []],
   ]) assert.deepEqual(parksIn(text), want, text);
 });
+
+test('a page that is parked, unfinished or only a greeting says nothing about the company', () => {
+  const { aboutText } = require('../src/technoparks');
+  for (const text of ['{0} Alan adının premium park sayfasına göz atın.', 'This domain has expired. If you owned this domain, contact us.', 'Porto - Responsive HTML5 Template', 'This is the homepage of the website', 'Noda Bilişim Teknolojilerine Hoş Geldiniz.']) assert.equal(aboutText(text, 'tp-x'), '', text);
+  assert.match(aboutText('Akıllı sera sistemleri üretiyoruz.', 'tp-x'), /sera/);
+});
+
+test('the spelling of a name taken from a page leaves its marks and dashes behind', () => {
+  const { spelled } = require('../src/technoparks');
+  assert.equal(spelled('AMEZAY', ['Amezay™ builds tools']), 'Amezay');
+  assert.equal(spelled('Stream Delta', ['StreamDelta - Advanced IT']), 'Stream Delta');
+});
