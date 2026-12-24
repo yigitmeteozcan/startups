@@ -81,6 +81,45 @@
   },
   {
     "source": "techstars",
+    "name": "StockTouch",
+    "description": "Beautiful data visualization for finance",
+    "logo": "http://s3.amazonaws.com/techstars-uploads/images/image_files/5361/399a/b776/1035/b600/0008/original/StockTouch.jpg",
+    "website": "",
+    "location": "New York City, New York, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Fintech",
+      "Analytics"
+    ],
+    "year": 2012,
+    "program": "Techstars New York City Accelerator",
+    "programSlugs": [
+      "nyc"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://twitter.com/stocktouch",
+      "facebook": "https://facebook.com/stocktouch",
+      "crunchbase": "https://crunchbase.com/organization/stocktouch"
+    },
+    "extra": {
+      "city": "New York City",
+      "state_province": "New York",
+      "country": "United States"
+    },
+    "id": "techstars-stocktouch",
+    "country": "United States",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "source": "techstars",
     "name": "C-Log",
     "description": "C-LOG is a secure and digital platform pioneering data collaboration across the maritime industry. The platform focusing on enabling dynamic, transparent and secure data collaboration among stakeholders in the maritime industry. It reduces costs and in...",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5e0d7942a36c112046000085/original/logo-c-log-black-web.jpg",
@@ -155,45 +194,6 @@
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "techstars",
-    "name": "StockTouch",
-    "description": "Beautiful data visualization for finance",
-    "logo": "http://s3.amazonaws.com/techstars-uploads/images/image_files/5361/399a/b776/1035/b600/0008/original/StockTouch.jpg",
-    "website": "",
-    "location": "New York City, New York, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Fintech",
-      "Analytics"
-    ],
-    "year": 2012,
-    "program": "Techstars New York City Accelerator",
-    "programSlugs": [
-      "nyc"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "https://twitter.com/stocktouch",
-      "facebook": "https://facebook.com/stocktouch",
-      "crunchbase": "https://crunchbase.com/organization/stocktouch"
-    },
-    "extra": {
-      "city": "New York City",
-      "state_province": "New York",
-      "country": "United States"
-    },
-    "id": "techstars-stocktouch",
-    "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
   },
   {
     "source": "yc",
@@ -15369,7 +15369,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.7,
       "phase": "early"
     }
   },
@@ -19713,7 +19713,6 @@
     "id": "cdl-parsehub",
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -20749,16 +20748,14 @@
     "extra": {
       "country": ""
     },
+    "founded": 2019,
     "id": "surge-atlan",
     "country": "United States",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q137792087",
-    "countryVia": "Wikidata",
-    "founded": 2019,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
     "source": "surge",
@@ -21069,7 +21066,6 @@
     "alsoIn": []
   },
   {
-    "id": "indexventures-cockroach-labs",
     "source": "indexventures",
     "name": "Cockroach Labs",
     "description": "Cockroach Labs develops CockroachDB and Cockroach Continuum, an agentic database cloud-native, distributed SQL database designed for extreme resilience, seamless horizontal scaling, and global deployment.",
@@ -21112,6 +21108,8 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2014,
+    "id": "indexventures-cockroach-labs",
     "country": "United States",
     "alsoIn": [
       "svangel"
@@ -21121,13 +21119,9 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q20857873",
-    "founded": 2014,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q20857873"
   },
   {
-    "id": "indexventures-collibra",
     "source": "indexventures",
     "name": "Collibra",
     "description": "Collibra is the Enterprise AI Control Plane. Built over eighteen years of ontology engineering, it governs context and control across any data, any model, any agent — for AI leaders who need certainty at the speed of AI.",
@@ -21166,6 +21160,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "indexventures-collibra",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -21175,7 +21170,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "indexventures-datadog",
     "source": "indexventures",
     "name": "Datadog",
     "description": "See inside any stack, any app, at any scale, anywhere.",
@@ -21211,19 +21205,16 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2010,
+    "status": "public",
+    "id": "indexventures-datadog",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q16248637",
-    "founded": 2010,
-    "foundedVia": "Wikidata",
-    "status": "public",
-    "stock": "Nasdaq: DDOG",
-    "statusVia": "Wikidata"
+    "wikidata": "Q16248637"
   },
   {
-    "id": "indexventures-elementl",
     "source": "indexventures",
     "name": "Elementl",
     "description": "Maker of Dagster, which runs companies' data pipelines.",
@@ -21256,6 +21247,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-elementl",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -21264,7 +21256,6 @@
     "countryVia": "known"
   },
   {
-    "id": "indexventures-factual",
     "source": "indexventures",
     "name": "Factual",
     "description": "Location data for marketing and apps.",
@@ -21309,24 +21300,22 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2007,
+    "status": "acquired",
+    "id": "indexventures-factual",
     "country": "United States",
     "alsoIn": [
       "a16z"
     ],
-    "status": "acquired",
     "sameAs": [
       "a16z-factual"
     ],
-    "foundersFrom": "a16z-factual",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "foursquare.com",
-    "wikidata": "Q5428815",
-    "founded": 2007,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q5428815"
   },
   {
-    "id": "indexventures-intercom",
     "source": "indexventures",
     "name": "Intercom",
     "description": "Developer of a conversational relationship platform designed to create personal connections with customers. The company's platform helps businesses to browse their customers, view their social profiles, and reach out to them, enabling businesses to track and filter customer data and grow their business.",
@@ -21383,6 +21372,8 @@
     "extra": {
       "country": "Ireland"
     },
+    "founded": 2011,
+    "id": "indexventures-intercom",
     "country": "Ireland",
     "alsoIn": [
       "500"
@@ -21390,7 +21381,6 @@
     "sameAs": [
       "500-intercom"
     ],
-    "foundersFrom": "500-intercom",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -21405,12 +21395,9 @@
         "url": "https://funding.tech.eu/deals/A7DB4254-96F2-4268-CD34-08D91092C887"
       }
     ],
-    "wikidata": "Q48965215",
-    "founded": 2011,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q48965215"
   },
   {
-    "id": "indexventures-novus",
     "source": "indexventures",
     "name": "Novus",
     "description": "Industry-leading performance attribution, risk management, and reporting suite for the institutional investor. Serving both managers and allocators, Novus helps you achieve your investment potential with multi-asset class coverage, deep analytics, and the ability to collaborate across teams.",
@@ -21446,13 +21433,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-novus",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-robinhood",
     "source": "indexventures",
     "name": "Robinhood",
     "description": "Robinhood's vision is to enable each and every one of us to better manage his retirement plans.",
@@ -21498,25 +21485,23 @@
     "extra": {
       "country": ""
     },
+    "founded": 2013,
+    "status": "public",
+    "id": "indexventures-robinhood",
     "country": "Israel",
     "alsoIn": [
       "a16z",
       "techstars"
     ],
-    "status": "public",
     "sameAs": [
       "techstars-robinhood",
       "a16z-robinhood"
     ],
-    "foundersFrom": "a16z-robinhood",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q18155123",
-    "founded": 2013,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q18155123"
   },
   {
-    "id": "indexventures-safetyculture",
     "source": "indexventures",
     "name": "Mitti",
     "description": "Checklists and inspections for safer workplaces.",
@@ -21555,6 +21540,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-safetyculture",
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",

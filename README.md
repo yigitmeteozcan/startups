@@ -100,7 +100,7 @@ Raising instead? [Investors](https://yigitmeteozcan.github.io/startups/investors
 
 ### 📡 See who may raise next
 
-[Raise radar](https://yigitmeteozcan.github.io/startups/raise.html) ranks 7,020 European startups by the odds of a new round in the next 6 months. A machine learning model (boosted trees) learned them from 52,920 European rounds since the 1990s: the startup's own pace, the size and stage of the last round, how often other startups of its investors raised again, and how busy its sector and country are. Whoever raised in the last six months is left out, and startups before a Series A have a model of their own. We tested it on 13 days in the past, using only what was known that day: **17% of the top 100 raised within 6 months, against 5% of all; within a year 29%, against 10%**; of the startups before a Series A, 11% against 5%. The first list of every month is [kept unchanged](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-log.json), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [`raise.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise.json).
+[Raise radar](https://yigitmeteozcan.github.io/startups/raise.html) ranks 7,039 European startups by the odds of a new round in the next 6 months. A machine learning model (boosted trees) learned them from 52,921 European rounds since the 1990s: the startup's own pace, the size and stage of the last round, how often other startups of its investors raised again, and how busy its sector and country are. Whoever raised in the last six months is left out, and startups before a Series A have a model of their own. We tested it on 13 days in the past, using only what was known that day: **17% of the top 100 raised within 6 months, against 5% of all; within a year 29%, against 10%**; of the startups before a Series A, 11% against 5%. The first list of every month is [kept unchanged](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-log.json), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [`raise.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise.json).
 
 ### 📈 Is this round normal?
 
@@ -125,38 +125,38 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | Accelerator | Companies | Exits | Exit rate | Unicorns | Countries | Top country | Years | Founder profiles |
 |---|--:|--:|--:|--:|--:|---|---|--:|
 | [Y Combinator](https://www.ycombinator.com/companies) | 6,470 | 906 | 14.0% | 117 | 85 | United States | 2005–2027 | 12,218 |
-| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | 596 | 10.5% | 53 | 75 | Japan | — | 65 |
-| [Techstars](https://www.techstars.com/portfolio) | 5,208 | 661 | 12.7% | 27 | 83 | United States | 2007–2026 | 28 |
-| [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/list-of-startups) | 2,465 | 3 | 0.1% | 2 | 1 | Spain | — | 10 |
+| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | 596 | 10.5% | 53 | 75 | Japan | — | 61 |
+| [Techstars](https://www.techstars.com/portfolio) | 5,208 | 661 | 12.7% | 27 | 83 | United States | 2007–2026 | 25 |
+| [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/list-of-startups) | 2,465 | 3 | 0.1% | 2 | 1 | Spain | — | 41 |
 | [500 Global](https://500.co/portfolio) | 2,244 | 698 | 31.1% | 19 | 77 | United States | 2009–2026 | 5,209 |
-| [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | 2,214 | 5 | 0.2% | 0 | 35 | Spain | 2015–2026 | 16 |
+| [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | 2,214 | 5 | 0.2% | 0 | 35 | Spain | 2015–2026 | 13 |
 | [US SBIR awards](https://www.sbir.gov/awards) | 2,128 | 18 | 0.8% | 1 | 1 | United States | 2019–2023 | 21 |
-| [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | 32 | 1.7% | 2 | 42 | Canada | 2012–2025 | 315 |
+| [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | 32 | 1.7% | 2 | 42 | Canada | 2012–2025 | 344 |
 | [Antler](https://www.antler.co/portfolio) | 1,119 | 4 | 0.4% | 2 | 31 | United States | 2018–2026 | 9 |
 | [Kima Ventures](https://www.kimaventures.com/portfolio) | 1,015 | 58 | 5.7% | 7 | 30 | France | — | 27 |
-| [Andreessen Horowitz](https://a16z.com/portfolio/) | 900 | 213 | 23.7% | 52 | 27 | United States | — | 739 |
-| [StartX](https://startx.com/companies) | 876 | 44 | 5.0% | 4 | 20 | United States | — | 11 |
+| [Andreessen Horowitz](https://a16z.com/portfolio/) | 900 | 213 | 23.7% | 52 | 27 | United States | — | 729 |
+| [StartX](https://startx.com/companies) | 876 | 44 | 5.0% | 4 | 20 | United States | — | 9 |
 | [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | 47 | 5.9% | 5 | 51 | United States | 1990–2026 | 1,632 |
 | [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | 7 | 1.3% | 0 | 8 | United Kingdom | 2014–2026 | 1,049 |
 | [parallel18](https://parallel18.com/startup-directory/) | 527 | 7 | 1.3% | 0 | 18 | Puerto Rico | — | 0 |
 | [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | 74 | 14.4% | 3 | 35 | United States | 2012–2026 | 1,014 |
 | [imec.istart](https://www.imecistart.com/portfolio) | 396 | 53 | 13.4% | 0 | 4 | Belgium | 2008–2026 | 1 |
 | [ERA](https://www.eranyc.com/companies/) | 384 | 50 | 13.0% | 0 | 4 | United States | 2011–2026 | 774 |
-| [Index Ventures](https://www.indexventures.com/companies/) | 335 | 42 | 12.5% | 19 | 22 | United States | — | 65 |
-| [Seedcamp](https://seedcamp.com/our-companies/) | 326 | 15 | 4.6% | 2 | 26 | United Kingdom | 2007–2026 | 6 |
+| [Index Ventures](https://www.indexventures.com/companies/) | 335 | 42 | 12.5% | 19 | 22 | United States | — | 158 |
+| [Seedcamp](https://seedcamp.com/our-companies/) | 326 | 15 | 4.6% | 2 | 26 | United Kingdom | 2007–2026 | 4 |
 | [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | 1 | 0.3% | 0 | 12 | United States | 2018–2026 | 655 |
-| [Startmate](https://www.startmate.com/portfolio) | 317 | 8 | 2.5% | 0 | 5 | Australia | 2017–2026 | 394 |
+| [Startmate](https://www.startmate.com/portfolio) | 317 | 8 | 2.5% | 0 | 5 | Australia | 2017–2026 | 397 |
 | [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | 27 | 8.9% | 1 | 40 | Estonia | 2012–2023 | 4 |
-| [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | 29 | 10.9% | 0 | 1 | Japan | — | 34 |
+| [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | 29 | 10.9% | 0 | 1 | Japan | — | 39 |
 | [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | 0 | 0.0% | 0 | 6 | Turkey | — | 2 |
 | [Iterative](https://www.iterative.vc/companies) | 199 | 2 | 1.0% | 1 | 12 | Singapore | 2020–2026 | 0 |
-| [Point Nine](https://www.pointnine.com/all-companies) | 198 | 63 | 31.8% | 7 | 33 | Germany | 2008–2026 | 16 |
+| [Point Nine](https://www.pointnine.com/all-companies) | 198 | 63 | 31.8% | 7 | 33 | Germany | 2008–2026 | 3 |
 | [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | 31 | 16.6% | 0 | 6 | South Korea | 2000–2024 | 196 |
-| [SV Angel](https://svangel.com/portfolio) | 162 | 43 | 26.5% | 67 | 7 | United States | — | 66 |
+| [SV Angel](https://svangel.com/portfolio) | 162 | 43 | 26.5% | 67 | 7 | United States | — | 44 |
 | [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | 1 | 0.7% | 1 | 13 | India | — | 330 |
-| [Northzone](https://northzone.com/portfolio) | 143 | 44 | 30.8% | 2 | 17 | United States | — | 10 |
+| [Northzone](https://northzone.com/portfolio) | 143 | 44 | 30.8% | 2 | 17 | United States | — | 30 |
 | [Astana Hub](https://astanahub.com/en/) | 122 | 0 | 0.0% | 0 | 11 | Kazakhstan | 2022–2026 | 0 |
-| [Khosla Ventures](https://www.khoslaventures.com/portfolio) | 115 | 14 | 12.2% | 15 | 11 | United States | — | 33 |
+| [Khosla Ventures](https://www.khoslaventures.com/portfolio) | 115 | 14 | 12.2% | 15 | 11 | United States | — | 30 |
 | [Founder Institute](https://fi.co/graduates) | 101 | 20 | 19.8% | 2 | 33 | United States | — | 120 |
 | [Platanus](https://platan.us/portafolio) | 93 | 0 | 0.0% | 0 | 10 | Chile | 2020–2025 | 0 |
 | [Alibaba Entrepreneurs Fund (HK)](https://www.ent-fund.org/en/portfolio/hk) | 84 | 5 | 6.0% | 1 | 7 | Hong Kong | 2016–2026 | 175 |
@@ -164,7 +164,7 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [Village Global](https://www.villageglobal.com/portfolio) | 54 | 2 | 3.7% | 1 | 8 | United States | — | 25 |
 | [ZhenFund](https://www.zhenfund.com/en/company) | 32 | 6 | 18.8% | 1 | 4 | China | — | 6 |
 | [Founders Factory](https://foundersfactory.com/portfolio/) | 29 | 1 | 3.4% | 0 | 7 | United Kingdom | — | 0 |
-| [Start-Up Chile](https://startupchile.org/en/portfolio/) | 20 | 0 | 0.0% | 1 | 3 | Chile | — | 8 |
+| [Start-Up Chile](https://startupchile.org/en/portfolio/) | 20 | 0 | 0.0% | 1 | 3 | Chile | — | 11 |
 | [MiraclePlus](https://www.miracleplus.com/en/companies) | 12 | 0 | 0.0% | 0 | 1 | China | — | 0 |
 
 _Rates reflect what each accelerator publishes: some list every startup they have worked with, others only the ones they invested in, and exits / unicorns are only as complete as each source marks them. Treat this as a starting point, not a ranking._
@@ -177,8 +177,8 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 - **701** accelerator programs / cohorts
 - **839** industry verticals
 - **126** countries · **104** world regions, across **31** cohort years
-- 🦄 **237** unicorns · 💰 **3,387** exits · 🌱 **29** B Corps · 👤 **25,283** founder profiles
-- 📦 **194** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
+- 🦄 **237** unicorns · 💰 **3,387** exits · 🌱 **29** B Corps · 👤 **25,405** founder profiles
+- 📦 **195** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
 
 ### Source freshness
 
@@ -186,46 +186,46 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 |---|---|---|---|
 | [Y Combinator](https://www.ycombinator.com/companies) | 6,470 | ✅ live | 2026-12-24 |
 | [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ⚠️ cached | 2026-12-23 |
-| [Techstars](https://www.techstars.com/portfolio) | 5,208 | ✅ live | 2026-12-23 |
-| [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/list-of-startups) | 2,465 | ✅ live | 2026-12-23 |
+| [Techstars](https://www.techstars.com/portfolio) | 5,208 | ✅ live | 2026-12-24 |
+| [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/list-of-startups) | 2,465 | ✅ live | 2026-12-24 |
 | [500 Global](https://500.co/portfolio) | 2,244 | ✅ live | 2026-12-24 |
 | [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | 2,214 | ✅ live | 2026-12-24 |
-| [US SBIR awards](https://www.sbir.gov/awards) | 2,128 | ✅ live | 2026-12-23 |
-| [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | ✅ live | 2026-12-23 |
-| [Antler](https://www.antler.co/portfolio) | 1,119 | ✅ live | 2026-12-23 |
-| [Kima Ventures](https://www.kimaventures.com/portfolio) | 1,015 | ✅ live | 2026-12-23 |
-| [Andreessen Horowitz](https://a16z.com/portfolio/) | 900 | ✅ live | 2026-12-23 |
+| [US SBIR awards](https://www.sbir.gov/awards) | 2,128 | ✅ live | 2026-12-24 |
+| [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | ✅ live | 2026-12-24 |
+| [Antler](https://www.antler.co/portfolio) | 1,119 | ✅ live | 2026-12-24 |
+| [Kima Ventures](https://www.kimaventures.com/portfolio) | 1,015 | ✅ live | 2026-12-24 |
+| [Andreessen Horowitz](https://a16z.com/portfolio/) | 900 | ✅ live | 2026-12-24 |
 | [StartX](https://startx.com/companies) | 876 | ✅ live | 2026-12-24 |
-| [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | ✅ live | 2026-12-23 |
-| [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | ✅ live | 2026-12-23 |
-| [parallel18](https://parallel18.com/startup-directory/) | 527 | ✅ live | 2026-12-23 |
+| [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | ✅ live | 2026-12-24 |
+| [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | ✅ live | 2026-12-24 |
+| [parallel18](https://parallel18.com/startup-directory/) | 527 | ✅ live | 2026-12-24 |
 | [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | ⚠️ cached | 2026-12-16 |
-| [imec.istart](https://www.imecistart.com/portfolio) | 396 | ✅ live | 2026-12-23 |
+| [imec.istart](https://www.imecistart.com/portfolio) | 396 | ✅ live | 2026-12-24 |
 | [ERA](https://www.eranyc.com/companies/) | 384 | ✅ live | 2026-12-24 |
-| [Index Ventures](https://www.indexventures.com/companies/) | 335 | ⚠️ cached | unknown |
+| [Index Ventures](https://www.indexventures.com/companies/) | 335 | ✅ live | 2026-12-24 |
 | [Seedcamp](https://seedcamp.com/our-companies/) | 326 | ✅ live | 2026-12-24 |
-| [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | ✅ live | 2026-12-23 |
-| [Startmate](https://www.startmate.com/portfolio) | 317 | ✅ live | 2026-12-23 |
-| [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | ✅ live | 2026-12-23 |
-| [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | ✅ live | 2026-12-23 |
-| [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | ✅ live | 2026-12-23 |
+| [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | ✅ live | 2026-12-24 |
+| [Startmate](https://www.startmate.com/portfolio) | 317 | ✅ live | 2026-12-24 |
+| [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | ✅ live | 2026-12-24 |
+| [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | ✅ live | 2026-12-24 |
+| [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | ✅ live | 2026-12-24 |
 | [Iterative](https://www.iterative.vc/companies) | 199 | ⚠️ cached | 2026-12-23 |
-| [Point Nine](https://www.pointnine.com/all-companies) | 198 | ✅ live | 2026-12-23 |
-| [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | ✅ live | 2026-12-23 |
-| [SV Angel](https://svangel.com/portfolio) | 162 | ✅ live | 2026-12-23 |
-| [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | ✅ live | 2026-12-23 |
-| [Northzone](https://northzone.com/portfolio) | 143 | ✅ live | 2026-12-23 |
-| [Astana Hub](https://astanahub.com/en/) | 122 | ✅ live | 2026-12-23 |
-| [Khosla Ventures](https://www.khoslaventures.com/portfolio) | 115 | ✅ live | 2026-12-23 |
-| [Founder Institute](https://fi.co/graduates) | 101 | ✅ live | 2026-12-23 |
+| [Point Nine](https://www.pointnine.com/all-companies) | 198 | ✅ live | 2026-12-24 |
+| [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | ✅ live | 2026-12-24 |
+| [SV Angel](https://svangel.com/portfolio) | 162 | ✅ live | 2026-12-24 |
+| [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | ✅ live | 2026-12-24 |
+| [Northzone](https://northzone.com/portfolio) | 143 | ✅ live | 2026-12-24 |
+| [Astana Hub](https://astanahub.com/en/) | 122 | ✅ live | 2026-12-24 |
+| [Khosla Ventures](https://www.khoslaventures.com/portfolio) | 115 | ✅ live | 2026-12-24 |
+| [Founder Institute](https://fi.co/graduates) | 101 | ✅ live | 2026-12-24 |
 | [Platanus](https://platan.us/portafolio) | 93 | ✅ live | 2026-12-24 |
-| [Alibaba Entrepreneurs Fund (HK)](https://www.ent-fund.org/en/portfolio/hk) | 84 | ✅ live | 2026-12-23 |
-| [Baobab Network](https://thebaobabnetwork.com/portfolio) | 62 | ✅ live | 2026-12-23 |
+| [Alibaba Entrepreneurs Fund (HK)](https://www.ent-fund.org/en/portfolio/hk) | 84 | ✅ live | 2026-12-24 |
+| [Baobab Network](https://thebaobabnetwork.com/portfolio) | 62 | ✅ live | 2026-12-24 |
 | [Village Global](https://www.villageglobal.com/portfolio) | 54 | ✅ live | 2026-12-24 |
-| [ZhenFund](https://www.zhenfund.com/en/company) | 32 | ✅ live | 2026-12-23 |
-| [Founders Factory](https://foundersfactory.com/portfolio/) | 29 | ✅ live | 2026-12-23 |
-| [Start-Up Chile](https://startupchile.org/en/portfolio/) | 20 | ✅ live | 2026-12-23 |
-| [MiraclePlus](https://www.miracleplus.com/en/companies) | 12 | ✅ live | 2026-12-23 |
+| [ZhenFund](https://www.zhenfund.com/en/company) | 32 | ✅ live | 2026-12-24 |
+| [Founders Factory](https://foundersfactory.com/portfolio/) | 29 | ✅ live | 2026-12-24 |
+| [Start-Up Chile](https://startupchile.org/en/portfolio/) | 20 | ✅ live | 2026-12-24 |
+| [MiraclePlus](https://www.miracleplus.com/en/companies) | 12 | ✅ live | 2026-12-24 |
 
 _"cached" means the last live fetch failed or looked broken, so the previously committed records were kept rather than dropped._
 
@@ -286,7 +286,7 @@ print(meta["collections"]["by-industry"][:3])
 
 ## 💶 Funding rounds
 
-**10,820 European funding rounds since 2024**, refreshed several times a day from the [Tech.eu Funding Explorer](https://funding.tech.eu/) (CC BY 4.0). Rounds of companies in this dataset are linked to them, so you can go from *who just raised* to *who founded it and which accelerator backed it*.
+**10,821 European funding rounds since 2024**, refreshed several times a day from the [Tech.eu Funding Explorer](https://funding.tech.eu/) (CC BY 4.0). Rounds of companies in this dataset are linked to them, so you can go from *who just raised* to *who founded it and which accelerator backed it*.
 
 - **Browse** them on the [funding page](https://yigitmeteozcan.github.io/startups/funding.html): search by investor, filter by country, sector, stage and size, and export what you need. *Make a post* turns a country or sector into a [picture and a text](https://yigitmeteozcan.github.io/startups/funding.html?recap=year) for LinkedIn.
 - **Get them in Slack or a feed reader:** subscribe to [`funding.xml`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml) (in Slack with the RSS app: `/feed subscribe https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml`).
@@ -2167,8 +2167,8 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Startup Wise Guys Sustainability Copenhagen 2023 | 5 | [`by-program/startup-wise-guys-sustainability-copenhagen-2023.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startup-wise-guys-sustainability-copenhagen-2023.json) |
 | Startup Wise Guys XR 2023 | 5 | [`by-program/startup-wise-guys-xr-2023.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startup-wise-guys-xr-2023.json) |
 | Silkway Accelerator Batch 7 | 5 | [`by-program/silkway-accelerator-batch-7.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/silkway-accelerator-batch-7.json) |
-| Platanus 2021-2 | 5 | [`by-program/platanus-2021-2.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2021-2.json) |
 | Platanus 2021-1 | 5 | [`by-program/platanus-2021-1.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2021-1.json) |
+| Platanus 2021-2 | 5 | [`by-program/platanus-2021-2.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2021-2.json) |
 | Founder Catalyst in partnership with J.P. Morgan, Techstars Atlanta powered by Cox Enterprises | 4 | [`by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-atlanta-powered-by-cox-enterprises.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-atlanta-powered-by-cox-enterprises.json) |
 | USC and Techstars Accelerator, USC and Techstars University Catalyst | 4 | [`by-program/usc-and-techstars-accelerator-usc-and-techstars-university-catalyst.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/usc-and-techstars-accelerator-usc-and-techstars-university-catalyst.json) |
 | Founder Catalyst in partnership with J.P. Morgan, Techstars Impact powered by Cox Enterprises | 4 | [`by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-impact-powered-by-cox-enterprises.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-impact-powered-by-cox-enterprises.json) |

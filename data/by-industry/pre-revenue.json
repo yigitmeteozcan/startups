@@ -1,6 +1,5 @@
 [
   {
-    "id": "indexventures-citymapper",
     "source": "indexventures",
     "name": "Citymapper",
     "description": "The ultimate transport app - iPhone / Android / Web",
@@ -42,17 +41,15 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "founded": 2011,
+    "id": "indexventures-citymapper",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q23818238",
-    "founded": 2011,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q23818238"
   },
   {
-    "id": "indexventures-codecademy",
     "source": "indexventures",
     "name": "Codecademy",
     "description": "The leading online learning platform for technical skills.",
@@ -93,26 +90,24 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [
-      "yc"
-    ],
+    "founded": 2011,
     "status": "acquired",
+    "id": "indexventures-codecademy",
+    "country": "United States",
     "acquirer": "Skillsoft",
     "acquiredYear": 2022,
     "acquiredSource": "https://en.wikipedia.org/wiki/Codecademy",
+    "alsoIn": [
+      "yc"
+    ],
     "sameAs": [
       "yc-codecademy"
     ],
-    "foundersFrom": "yc-codecademy",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q2154085",
-    "founded": 2011,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q2154085"
   },
   {
-    "id": "indexventures-ubiquity6",
     "source": "indexventures",
     "name": "Ubiquity6",
     "description": "Ubiquity6 - Capture & Edit Reality",
@@ -146,6 +141,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-ubiquity6",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",

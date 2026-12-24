@@ -1084,42 +1084,6 @@
   },
   {
     "source": "techstars",
-    "name": "CALT Dynamics",
-    "description": "3D Printing, VR, Vertical Farming & More",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/5c17e23234a60d2eb8000004/original/Colour_HR_square.png",
-    "website": "",
-    "location": "Wicklow, Ireland",
-    "region": "Europe",
-    "subregion": "Western Europe",
-    "tags": [
-      "Virtual reality"
-    ],
-    "year": 2018,
-    "program": "STANLEY+Techstars Accelerator",
-    "programSlugs": [
-      "stanley"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/calt-dynamics",
-      "twitter": "https://twitter.com/CALT_Dynamics",
-      "facebook": "https://facebook.com/caltdynamics/",
-      "crunchbase": "https://crunchbase.com/organization/calt-dynamics"
-    },
-    "extra": {
-      "city": "Wicklow",
-      "country": "Ireland"
-    },
-    "id": "techstars-calt-dynamics",
-    "country": "Ireland",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
     "name": "SteadyBricks",
     "description": "Steadybricks is a cloud cost, and cloud-carbon-footprint reduction tool for fintechs and financial services.",
     "logo": "https://apimg.techstars.com/profiles/1667212542263_563854.png",
@@ -1515,6 +1479,42 @@
       "country": "Ireland"
     },
     "id": "techstars-grandpal",
+    "country": "Ireland",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "CALT Dynamics",
+    "description": "3D Printing, VR, Vertical Farming & More",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/5c17e23234a60d2eb8000004/original/Colour_HR_square.png",
+    "website": "",
+    "location": "Wicklow, Ireland",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "tags": [
+      "Virtual reality"
+    ],
+    "year": 2018,
+    "program": "STANLEY+Techstars Accelerator",
+    "programSlugs": [
+      "stanley"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/calt-dynamics",
+      "twitter": "https://twitter.com/CALT_Dynamics",
+      "facebook": "https://facebook.com/caltdynamics/",
+      "crunchbase": "https://crunchbase.com/organization/calt-dynamics"
+    },
+    "extra": {
+      "city": "Wicklow",
+      "country": "Ireland"
+    },
+    "id": "techstars-calt-dynamics",
     "country": "Ireland",
     "alsoIn": []
   },
@@ -2722,7 +2722,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 11,
-      "times": 2.1,
+      "times": 2,
       "phase": "a"
     }
   },
@@ -4604,7 +4604,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.9,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -4844,7 +4844,6 @@
     "contactEmail": "hello@talkpush.com"
   },
   {
-    "id": "kima-flexera",
     "source": "kima",
     "name": "Flexera",
     "description": "Flexera offers premium, foldable Pilates reformers for home use, complete with an app for guided workouts and personalized training experiences.",
@@ -4874,13 +4873,13 @@
     "extra": {
       "country": "Ireland"
     },
+    "id": "kima-flexera",
     "country": "Ireland",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-evervault",
     "source": "indexventures",
     "name": "evervault",
     "description": "Take control of your payments stack with Evervault's powerful encryption model, secure your data while maintaining full control and flexibility of your payment experience.",
@@ -4912,6 +4911,7 @@
     "extra": {
       "country": "Ireland"
     },
+    "id": "indexventures-evervault",
     "country": "Ireland",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -4949,7 +4949,6 @@
     ]
   },
   {
-    "id": "indexventures-fonoa",
     "source": "indexventures",
     "name": "Fonoa",
     "description": "Centralize indirect tax on one intelligent platform where AI executes, data stays consistent, and your experts steer every decision.",
@@ -4985,6 +4984,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-fonoa",
     "country": "Ireland",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5034,16 +5034,9 @@
         ],
         "url": "https://funding.tech.eu/deals/8DC3DF7D-A2FA-4797-AB42-E38D50BEB853"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    ]
   },
   {
-    "id": "indexventures-intercom",
     "source": "indexventures",
     "name": "Intercom",
     "description": "Developer of a conversational relationship platform designed to create personal connections with customers. The company's platform helps businesses to browse their customers, view their social profiles, and reach out to them, enabling businesses to track and filter customer data and grow their business.",
@@ -5100,6 +5093,8 @@
     "extra": {
       "country": "Ireland"
     },
+    "founded": 2011,
+    "id": "indexventures-intercom",
     "country": "Ireland",
     "alsoIn": [
       "500"
@@ -5107,7 +5102,6 @@
     "sameAs": [
       "500-intercom"
     ],
-    "foundersFrom": "500-intercom",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -5122,12 +5116,9 @@
         "url": "https://funding.tech.eu/deals/A7DB4254-96F2-4268-CD34-08D91092C887"
       }
     ],
-    "wikidata": "Q48965215",
-    "founded": 2011,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q48965215"
   },
   {
-    "id": "northzone-kota",
     "source": "northzone",
     "name": "Kota",
     "description": "Kota is building the operating system for global employee benefits, enabling companies and platforms to instantly embed and manage health, pension, and insurance products across markets through a fully integrated, API-driven infrastructure.",
@@ -5160,6 +5151,7 @@
     "extra": {
       "country": "Ireland"
     },
+    "id": "northzone-kota",
     "country": "Ireland",
     "alsoIn": [
       "plugandplay"
@@ -5216,12 +5208,11 @@
     "raiseSoon": {
       "months": 6,
       "chance": 11,
-      "times": 2.1,
+      "times": 2,
       "phase": "a"
     }
   },
   {
-    "id": "pointnine-rekord",
     "source": "pointnine",
     "name": "rekord",
     "description": "Rekord is an AI-native platform that enables financial institutions to design, scale, and monitor intelligent decision flows across underwriting, onboarding, compliance, and fraud. It unifies models, data, and policies to operationalize AI with guardrails and real-time observability.",
@@ -5253,6 +5244,7 @@
     "extra": {
       "country": "Ireland"
     },
+    "id": "pointnine-rekord",
     "country": "Ireland",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5599,7 +5591,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.9,
+      "times": 1.8,
       "phase": "later"
     }
   },

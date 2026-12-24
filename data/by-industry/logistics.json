@@ -14931,14 +14931,13 @@
     "extra": {
       "country": ""
     },
+    "founded": 2015,
     "id": "startmate-flirtey",
     "country": "",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q30643981",
-    "founded": 2015,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q30643981"
   },
   {
     "source": "iterative",
@@ -15971,6 +15970,44 @@
   },
   {
     "source": "platanus",
+    "name": "Movana",
+    "description": "Connects industrial companies with carriers for efficient, punctual transport.",
+    "logo": "",
+    "website": "https://www.movana.io/",
+    "sourceUrl": "https://platan.us/startups/movana",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-movana",
+    "country": "Mexico",
+    "descriptionOriginal": "Movana es una plataforma que conecta empresas industriales con operadores para un transporte eficiente y puntual",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "source": "platanus",
     "name": "Puente OS",
     "description": "Puente OS is the operating system for retail, ecommerce and logistics in LATAM. We own all five layers from — data, models, business-process, applications, and autonomous decisions — with a write back loop that makes each iteration smarter than the last. Business teams build internal apps and deploy AI agents that price dynamically, rebalance inventory, route orders and more — no IT. A proprietary taxonomy makes each new implementation faster than the last.",
     "logo": "",
@@ -16009,44 +16046,6 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "getpuente.com"
-  },
-  {
-    "source": "platanus",
-    "name": "Movana",
-    "description": "Connects industrial companies with carriers for efficient, punctual transport.",
-    "logo": "",
-    "website": "https://www.movana.io/",
-    "sourceUrl": "https://platan.us/startups/movana",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Logistics"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-movana",
-    "country": "Mexico",
-    "descriptionOriginal": "Movana es una plataforma que conecta empresas industriales con operadores para un transporte eficiente y puntual",
-    "alsoIn": [],
-    "tagsVia": "description"
   },
   {
     "source": "baobab",
@@ -16584,7 +16583,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16605,6 +16603,7 @@
     "extra": {
       "country": "China"
     },
+    "founded": 2019,
     "id": "aef-nextsmartship",
     "country": "China",
     "alsoIn": [],
@@ -16714,7 +16713,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-cargo-one",
     "source": "indexventures",
     "name": "cargo.one",
     "description": "cargo.one is a digital marketplace for booking and marketing air cargo capacity. Founded in 2017, it lets freight forwarders search, compare, and instantly book real-time rates across 60+ airlines, and is trusted by 20,000+ forwarders in 134 countries.",
@@ -16749,6 +16747,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "indexventures-cargo-one",
     "country": "Germany",
     "alsoIn": [
       "pointnine"
@@ -16790,7 +16789,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "later"
     }
   },

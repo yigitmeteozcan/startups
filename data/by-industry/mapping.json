@@ -1,6 +1,5 @@
 [
   {
-    "id": "indexventures-citymapper",
     "source": "indexventures",
     "name": "Citymapper",
     "description": "The ultimate transport app - iPhone / Android / Web",
@@ -42,17 +41,15 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "founded": 2011,
+    "id": "indexventures-citymapper",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q23818238",
-    "founded": 2011,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q23818238"
   },
   {
-    "id": "indexventures-factual",
     "source": "indexventures",
     "name": "Factual",
     "description": "Location data for marketing and apps.",
@@ -97,20 +94,19 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2007,
+    "status": "acquired",
+    "id": "indexventures-factual",
     "country": "United States",
     "alsoIn": [
       "a16z"
     ],
-    "status": "acquired",
     "sameAs": [
       "a16z-factual"
     ],
-    "foundersFrom": "a16z-factual",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "foursquare.com",
-    "wikidata": "Q5428815",
-    "founded": 2007,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q5428815"
   }
 ]

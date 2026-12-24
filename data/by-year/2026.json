@@ -14329,7 +14329,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
+      "chance": 13,
       "times": 2.3,
       "phase": "early"
     }
@@ -51567,7 +51567,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
+      "chance": 11,
       "times": 2.1,
       "phase": "early"
     }
@@ -63228,8 +63228,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.6,
+      "chance": 8,
+      "times": 1.5,
       "phase": "early"
     }
   },
@@ -76040,7 +76040,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.5,
+      "times": 1.6,
       "phase": "early"
     }
   },
@@ -79469,7 +79469,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "pointnine-aardaia",
     "source": "pointnine",
     "name": "Aardaia",
     "description": "Aardaia is pioneering a new era of crop domestication by turning wild plants into resilient crops for the 21st century. Its flagship crop, the aardaker, is a nitrogen-fixing, high-protein tuber that combines the yield of a potato with the protein density of a legume.",
@@ -79501,6 +79500,7 @@
     "extra": {
       "country": "Netherlands"
     },
+    "id": "pointnine-aardaia",
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -79525,7 +79525,6 @@
     ]
   },
   {
-    "id": "pointnine-anthropic",
     "source": "pointnine",
     "name": "Anthropic",
     "description": "Anthropic builds Claude, a family of frontier AI models used by consumers, developers, and enterprises, and does the underlying research on making highly capable systems interpretable, reliable, and steerable.",
@@ -79599,6 +79598,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "pointnine-anthropic",
     "country": "United States",
     "alsoIn": [
       "indexventures",
@@ -79608,6 +79608,7 @@
       "indexventures-anthropic",
       "svangel-anthropic"
     ],
+    "foundersFrom": "indexventures-anthropic",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -79659,11 +79660,9 @@
     ],
     "wikidata": "Q116758847",
     "founded": 2021,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "foundedVia": "Wikidata"
   },
   {
-    "id": "pointnine-e2e",
     "source": "pointnine",
     "name": "e2e",
     "description": "e2e (formerly TesterArmy) is an open-source, AI-native testing framework that lets developers and AI coding agents create, run, and maintain automated end-to-end tests for web and mobile apps, handling staging environments, auth/SSO, and self-healing tests without manual QA.",
@@ -79712,6 +79711,7 @@
     "extra": {
       "country": "Poland"
     },
+    "id": "pointnine-e2e",
     "country": "Poland",
     "alsoIn": [
       "yc"
@@ -79734,7 +79734,6 @@
     ]
   },
   {
-    "id": "pointnine-f13",
     "source": "pointnine",
     "name": "F13",
     "description": "F13 is a Berlin-based AI lab training models that natively generate vector graphics: precise, editable charts, diagrams, maps and infographics with correct proportions, accurate data and exact layouts.",
@@ -79766,6 +79765,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "pointnine-f13",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -79789,7 +79789,6 @@
     ]
   },
   {
-    "id": "pointnine-forithmus",
     "source": "pointnine",
     "name": "Forithmus",
     "description": "Forithmus uses proprietary datasets to builds foundation models for medical imaging.",
@@ -79822,6 +79821,7 @@
     "extra": {
       "country": "Switzerland"
     },
+    "id": "pointnine-forithmus",
     "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -79844,7 +79844,6 @@
     ]
   },
   {
-    "id": "pointnine-grubel",
     "source": "pointnine",
     "name": "grubel",
     "description": "grubel develops AI systems that adapt to the facts, documents, and requirements of individual legal matters, automating AI specialization for complex legal work.",
@@ -79876,6 +79875,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "pointnine-grubel",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -79902,7 +79902,6 @@
     ]
   },
   {
-    "id": "pointnine-odyssey",
     "source": "pointnine",
     "name": "Odyssey",
     "description": "Odyssey is an AI research lab building world models — systems that learn the physics, causality, and dynamics of the real world well enough to generate video you can move through and interact with in real time. Its Odyssey-2 model streams minutes-long, explorable simulations from a single text or image prompt.",
@@ -79935,6 +79934,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "pointnine-odyssey",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -79942,7 +79942,6 @@
     "websiteMovedTo": "odyssey.systems"
   },
   {
-    "id": "pointnine-recast-systems",
     "source": "pointnine",
     "name": "Recast Systems",
     "description": "Recast is a weather technology company building the next generation of cloud seeding. They combine biology, AI weather models, sensing hardware, and flight operations to make weather modification more effective, measurable, and scalable.",
@@ -79975,6 +79974,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "pointnine-recast-systems",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -79992,7 +79992,6 @@
     ]
   },
   {
-    "id": "pointnine-stealth",
     "source": "pointnine",
     "name": "Stealth",
     "description": "Modular hardware and software for robots. Not announced yet.",
@@ -80025,11 +80024,11 @@
     "extra": {
       "country": "Finland"
     },
+    "id": "pointnine-stealth",
     "country": "Finland",
     "alsoIn": []
   },
   {
-    "id": "imec-abnoba",
     "source": "imec",
     "name": "Abnoba",
     "description": "Computer vision for the recycling industry",
@@ -80062,6 +80061,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "imec-abnoba",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -80069,7 +80069,6 @@
     "contactEmail": "info@abnoba-systems.com"
   },
   {
-    "id": "imec-nanoar",
     "source": "imec",
     "name": "nanoAR",
     "description": "Where coatings reach their limits.",
@@ -80104,6 +80103,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "imec-nanoar",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -80111,7 +80111,6 @@
     "contactEmail": "info@nanoar-tech.com"
   },
   {
-    "id": "imec-ioncentric",
     "source": "imec",
     "name": "ioncentric",
     "description": "Predictive maintenance for batteries.",
@@ -80145,13 +80144,13 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "imec-ioncentric",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-livinglines",
     "source": "imec",
     "name": "LivingLines",
     "description": "Understanding mathematics. Making learning paths visible.",
@@ -80186,13 +80185,13 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "imec-livinglines",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-iubar-systems",
     "source": "imec",
     "name": "iubar systems",
     "description": "Laser beam deflection and modulation. Sub-micron precision. Macro speed.",
@@ -80226,6 +80225,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "imec-iubar-systems",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -80233,7 +80233,6 @@
     "contactEmail": "contact@iubarsystems.com"
   },
   {
-    "id": "imec-hefex-labs",
     "source": "imec",
     "name": "Hefex Labs",
     "description": "Pick & place, built for PCB prototyping",
@@ -80267,13 +80266,13 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "imec-hefex-labs",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-valento",
     "source": "imec",
     "name": "Valento",
     "description": "Which customers cost you margin next quarter?",
@@ -80308,6 +80307,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "imec-valento",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -80315,7 +80315,6 @@
     "contactEmail": "hello@valento.io"
   },
   {
-    "id": "imec-tivtav",
     "source": "imec",
     "name": "Tivtav",
     "description": "The help dental practices were missing.",
@@ -80350,13 +80349,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-tivtav",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-cortexio",
     "source": "imec",
     "name": "Cortexio",
     "description": "Solve problems. Improve processes. Keep work moving.",
@@ -80391,13 +80390,13 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "imec-cortexio",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-humans-in-the-loop",
     "source": "imec",
     "name": "Humans In The Loop",
     "description": "Virtual employees for SMEs.",
@@ -80432,13 +80431,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-humans-in-the-loop",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-goodshift",
     "source": "imec",
     "name": "Goodshift",
     "description": "Shaping high-impact careers with Clay.",
@@ -80473,13 +80472,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-goodshift",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-permipro",
     "source": "imec",
     "name": "Permipro",
     "description": "Discover the potential of every plot.",
@@ -80514,6 +80513,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-permipro",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -80521,7 +80521,6 @@
     "contactEmail": "info@permipro.be"
   },
   {
-    "id": "imec-stuntpony",
     "source": "imec",
     "name": "Stuntpony",
     "description": "Stuntpony is your navigator during the call, not after.",
@@ -80556,13 +80555,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-stuntpony",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-punchlister",
     "source": "imec",
     "name": "Punchlister",
     "description": "You run the job site. We do the admin.",
@@ -80596,6 +80595,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-punchlister",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -80603,7 +80603,6 @@
     "contactEmail": "hello@punchlister.ai"
   },
   {
-    "id": "imec-homy",
     "source": "imec",
     "name": "Homy",
     "description": "Agents work better with Homy.",
@@ -80637,6 +80636,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-homy",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -80644,7 +80644,6 @@
     "contactEmail": "info@tellhomy.be"
   },
   {
-    "id": "imec-restoboost",
     "source": "imec",
     "name": "Restoboost",
     "description": "We are building the first complete system that makes your restaurant run smoother every day and earn more.",
@@ -80679,6 +80678,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-restoboost",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -80686,7 +80686,6 @@
     "contactEmail": "hello@restoboost.com"
   },
   {
-    "id": "imec-gaffer",
     "source": "imec",
     "name": "Gaffer",
     "description": "Build winning combinations before they enter the pitch.",
@@ -80719,6 +80718,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-gaffer",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -80726,7 +80726,6 @@
     "contactEmail": "hello@gaffer.team"
   },
   {
-    "id": "imec-archer-summit",
     "source": "imec",
     "name": "Archer & Summit",
     "description": "AI the way you'd expect it, with the right context.",
@@ -80760,11 +80759,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-archer-summit",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-alia",
     "source": "imec",
     "name": "Alia",
     "description": "Emails get lost. WhatsApp gets replies.",
@@ -80798,11 +80797,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-alia",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-puray",
     "source": "imec",
     "name": "Puray",
     "description": "We bring the power of light to medical tubes.",
@@ -80836,11 +80835,11 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "imec-puray",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "imec-revividal",
     "source": "imec",
     "name": "Revividal",
     "description": "Revive your life",
@@ -80872,11 +80871,11 @@
     "extra": {
       "country": "Netherlands"
     },
+    "id": "imec-revividal",
     "country": "Netherlands",
     "alsoIn": []
   },
   {
-    "id": "imec-syntric-medical",
     "source": "imec",
     "name": "Syntric Medical",
     "description": "Re-imaging CT-guided interventions",
@@ -80908,11 +80907,11 @@
     "extra": {
       "country": "Netherlands"
     },
+    "id": "imec-syntric-medical",
     "country": "Netherlands",
     "alsoIn": []
   },
   {
-    "id": "imec-monytr",
     "source": "imec",
     "name": "Monytr",
     "description": "Every machine, watched over.",
@@ -80946,11 +80945,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-monytr",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-bimprofit",
     "source": "imec",
     "name": "BIMPROFIT",
     "description": "Model Less. Deliver More. Build Smarter.",
@@ -80984,11 +80983,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-bimprofit",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-taxeo",
     "source": "imec",
     "name": "Taxeo",
     "description": "Tax research with the depth you need, at the speed your clients expect.",
@@ -81021,13 +81020,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-taxeo",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-summo",
     "source": "imec",
     "name": "Summo",
     "description": "Quoting and rate intelligence for logistics companies.",
@@ -81062,13 +81061,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-summo",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-smashvision",
     "source": "imec",
     "name": "Smashvision",
     "description": "From raw video to real volleyball stats, automatically.",
@@ -81101,13 +81100,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-smashvision",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-pronect",
     "source": "imec",
     "name": "Pronect",
     "description": "Your guard's AI assistant. Reporting made natural",
@@ -81140,6 +81139,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-pronect",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -81148,7 +81148,6 @@
     "contactEmail": "info@pronect-it.com"
   },
   {
-    "id": "imec-hoobler",
     "source": "imec",
     "name": "Hoobler",
     "description": "Sell your home with Hoobler by your side.",
@@ -81181,6 +81180,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-hoobler",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -81188,7 +81188,6 @@
     "contactEmail": "hey@hoobler.be"
   },
   {
-    "id": "imec-hellotriangle",
     "source": "imec",
     "name": "HelloTriangle",
     "description": "The AI workspace for faster 3D engineering workflows",
@@ -81223,13 +81222,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-hellotriangle",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-flockscore",
     "source": "imec",
     "name": "Flockscore",
     "description": "FlockScore makes supplier performance transparent. Procurement teams can finally see how suppliers really deliver, across the ecosystem.",
@@ -81264,13 +81263,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-flockscore",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-constellate-proteomics",
     "source": "imec",
     "name": "Constellate Proteomics",
     "description": "Accelerate Antibody Cell Line Development",
@@ -81304,6 +81303,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-constellate-proteomics",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -81311,7 +81311,6 @@
     "contactEmail": "info@constellate.pro"
   },
   {
-    "id": "imec-cloudknife",
     "source": "imec",
     "name": "Cloudknife",
     "description": "Smarter cloud efficiency. Without losing control",
@@ -81345,11 +81344,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-cloudknife",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-caven",
     "source": "imec",
     "name": "Caven",
     "description": "Conversational intelligence for regulated professional service firms",
@@ -81383,13 +81382,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-caven",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-aortex",
     "source": "imec",
     "name": "Aortex",
     "description": "The next generation of Stentgrafts",
@@ -81423,6 +81422,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-aortex",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",

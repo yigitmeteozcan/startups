@@ -13092,7 +13092,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "indexventures-bitpay",
     "source": "indexventures",
     "name": "BitPay",
     "description": "BitPay is the best crypto app to pay with crypto and accept crypto payments. Create a wallet to buy, store, swap and spend securely. Register as a merchant to accept crypto payments lightning fast.",
@@ -13128,6 +13127,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-bitpay",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -13135,7 +13135,6 @@
     "countryVia": "known"
   },
   {
-    "id": "indexventures-cockroach-labs",
     "source": "indexventures",
     "name": "Cockroach Labs",
     "description": "Cockroach Labs develops CockroachDB and Cockroach Continuum, an agentic database cloud-native, distributed SQL database designed for extreme resilience, seamless horizontal scaling, and global deployment.",
@@ -13178,6 +13177,8 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2014,
+    "id": "indexventures-cockroach-labs",
     "country": "United States",
     "alsoIn": [
       "svangel"
@@ -13187,13 +13188,9 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q20857873",
-    "founded": 2014,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q20857873"
   },
   {
-    "id": "indexventures-codat",
     "source": "indexventures",
     "name": "Codat",
     "description": "Gives banks and lenders the business data of small companies.",
@@ -13228,13 +13225,13 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "indexventures-codat",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-confluent",
     "source": "indexventures",
     "name": "Confluent",
     "description": "Stream, connect, process, govern, and query real-time data with one unified, resilient, and open data streaming platform.",
@@ -13275,19 +13272,18 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "id": "indexventures-confluent",
+    "country": "United States",
     "acquirer": "IBM",
     "acquiredYear": 2026,
     "acquiredSource": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q94758727",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q94758727"
   },
   {
-    "id": "indexventures-kong",
     "source": "indexventures",
     "name": "Kong",
     "description": "From APIs to AI, Kong is the fabric of modern connectivity. Centralize LLM access, automate API workflows, and secure your digital ecosystem at scale.",
@@ -13336,6 +13332,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-kong",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -13343,12 +13340,10 @@
     "sameAs": [
       "a16z-kong"
     ],
-    "foundersFrom": "a16z-kong",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-lightning-ai",
     "source": "indexventures",
     "name": "Lightning AI",
     "description": "Build, train and deploy your own specialized models. On-demand GPUs, clusters, AI coding agents and enterprise-grade infrastructure.",
@@ -13381,6 +13376,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-lightning-ai",
     "country": "United States",
     "alsoIn": [
       "svangel"
@@ -13393,7 +13389,6 @@
     "contactEmail": "sales@lightning.ai"
   },
   {
-    "id": "indexventures-otterize",
     "source": "indexventures",
     "name": "Otterize",
     "description": "Sets which services may talk to each other straight from the code.",
@@ -13425,19 +13420,19 @@
     "extra": {
       "country": ""
     },
-    "country": "Israel",
-    "alsoIn": [],
     "status": "acquired",
+    "id": "indexventures-otterize",
+    "country": "Israel",
     "acquirer": "Cyera",
     "acquiredYear": 2025,
     "acquiredSource": "https://www.cyera.com/press-releases/cyera-acquires-otterize-a-platform-for-securing-cloud-native-non-human-identities-and-data-flows-to-expand-its-data-security-platform",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "cyera.com",
     "countryVia": "known"
   },
   {
-    "id": "indexventures-starburst",
     "source": "indexventures",
     "name": "Starburst",
     "description": "Starburst is the enterprise intelligence platform connecting governed enterprise data to AI agents and trusted answers, without unnecessary data movement.",
@@ -13530,6 +13525,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-starburst",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -13537,13 +13533,11 @@
     "sameAs": [
       "a16z-starburst"
     ],
-    "foundersFrom": "a16z-starburst",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "starburst.io"
   },
   {
-    "id": "indexventures-strapi",
     "source": "indexventures",
     "name": "Strapi",
     "description": "API creation made simple, secure and fast.",
@@ -13577,6 +13571,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "indexventures-strapi",
     "country": "France",
     "alsoIn": [
       "kima"

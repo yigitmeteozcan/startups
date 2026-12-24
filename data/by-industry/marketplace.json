@@ -28379,7 +28379,6 @@
     "id": "surge-buymed-thuocsi",
     "country": "Vietnam",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "known"
@@ -28534,20 +28533,20 @@
   },
   {
     "source": "platanus",
-    "name": "Onda",
-    "description": "Onda is a marketplace where people buy and sell over live video auctions. We take a 10% cut of each sale. Think of it as \"Twitch meets Ebay\". We're bringing a proven model to Latin America: Whatnot, our U.S equivalent, is valued at $3.7B (backed by A16z/DST/YC Continuity) and did $800M of GMV in 2022.",
+    "name": "ElCeroKm",
+    "description": "A marketplace for new cars that connects buyers with official dealers in Latin America. It makes prices and stock transparent and cuts costs for dealers.",
     "logo": "",
-    "website": "https://www.onda.lol",
-    "sourceUrl": "https://platan.us/startups/onda",
+    "website": "https://www.elcerokm.com",
+    "sourceUrl": "https://platan.us/startups/elcerokm",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "E-commerce",
+      "Mobility",
       "Marketplace"
     ],
     "year": 2024,
-    "program": "Platanus 2024-1",
+    "program": "Platanus 2024-2",
     "programSlugs": [
       "platanus"
     ],
@@ -28563,10 +28562,11 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Mexico"
+      "country": "Argentina"
     },
-    "id": "platanus-onda",
-    "country": "Mexico",
+    "id": "platanus-elcerokm",
+    "country": "Argentina",
+    "descriptionOriginal": "El Cero Km es un marketplace de autos nuevos que conecta a compradores con concesionarios oficiales en LATAM. Digitalizamos la experiencia de compra de autos para el comprador de hoy, abordando la transparencia de precios y stock, reduciendo costos para los concesionarios y empoderando a los compradores.",
     "alsoIn": [],
     "tagsVia": "description"
   },
@@ -28605,6 +28605,47 @@
     "id": "platanus-trutix",
     "country": "Colombia",
     "descriptionOriginal": "Trutix le permite a compradores y vendedores comerciar entradas para eventos, de forma segura, en el mercado secundario. Verificamos las entradas de los vendedores para que los compradores puedan comprarlas con 100% de garantía.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Morfy",
+    "description": "App and social marketplace that shows all the food places of a city and saves money on every visit.",
+    "logo": "",
+    "website": "https://morfy.app/",
+    "sourceUrl": "https://platan.us/startups/morfy",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech",
+      "Marketplace"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/morfyapp",
+      "twitter": "https://x.com/morfyapp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-morfy",
+    "country": "Argentina",
+    "descriptionOriginal": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida.",
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
@@ -28653,61 +28694,20 @@
   },
   {
     "source": "platanus",
-    "name": "Lokal",
-    "description": "A wholesale marketplace that brings local brands and shops together in one place, so that people in Latin America can buy what their community makes.",
+    "name": "Onda",
+    "description": "Onda is a marketplace where people buy and sell over live video auctions. We take a 10% cut of each sale. Think of it as \"Twitch meets Ebay\". We're bringing a proven model to Latin America: Whatnot, our U.S equivalent, is valued at $3.7B (backed by A16z/DST/YC Continuity) and did $800M of GMV in 2022.",
     "logo": "",
-    "website": "https://somoslokal.cl",
-    "sourceUrl": "https://platan.us/startups/lokal",
+    "website": "https://www.onda.lol",
+    "sourceUrl": "https://platan.us/startups/onda",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Marketplace",
-      "E-commerce"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-lokal",
-    "country": "Chile",
-    "descriptionOriginal": "En Lokal estamos convencidos de que el futuro del comercio es local. Nuestro objetivo es potenciar a los emprendedores locales para que persigan sus sueños, simplificando el proceso de venta y compra al por mayor, reuniendo marcas locales y tiendas en un solo lugar. De esta manera, construir un futuro donde todos en Latam puedan consumir productos creados por su comunidad, de manera sustentable y socialmente responsable.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "ElCeroKm",
-    "description": "A marketplace for new cars that connects buyers with official dealers in Latin America. It makes prices and stock transparent and cuts costs for dealers.",
-    "logo": "",
-    "website": "https://www.elcerokm.com",
-    "sourceUrl": "https://platan.us/startups/elcerokm",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Mobility",
+      "E-commerce",
       "Marketplace"
     ],
     "year": 2024,
-    "program": "Platanus 2024-2",
+    "program": "Platanus 2024-1",
     "programSlugs": [
       "platanus"
     ],
@@ -28723,11 +28723,10 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Argentina"
+      "country": "Mexico"
     },
-    "id": "platanus-elcerokm",
-    "country": "Argentina",
-    "descriptionOriginal": "El Cero Km es un marketplace de autos nuevos que conecta a compradores con concesionarios oficiales en LATAM. Digitalizamos la experiencia de compra de autos para el comprador de hoy, abordando la transparencia de precios y stock, reduciendo costos para los concesionarios y empoderando a los compradores.",
+    "id": "platanus-onda",
+    "country": "Mexico",
     "alsoIn": [],
     "tagsVia": "description"
   },
@@ -28771,20 +28770,20 @@
   },
   {
     "source": "platanus",
-    "name": "Morfy",
-    "description": "App and social marketplace that shows all the food places of a city and saves money on every visit.",
+    "name": "Lokal",
+    "description": "A wholesale marketplace that brings local brands and shops together in one place, so that people in Latin America can buy what their community makes.",
     "logo": "",
-    "website": "https://morfy.app/",
-    "sourceUrl": "https://platan.us/startups/morfy",
+    "website": "https://somoslokal.cl",
+    "sourceUrl": "https://platan.us/startups/lokal",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Foodtech",
-      "Marketplace"
+      "Marketplace",
+      "E-commerce"
     ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
+    "year": 2022,
+    "program": "Platanus 2022-2",
     "programSlugs": [
       "platanus"
     ],
@@ -28794,24 +28793,23 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/morfyapp",
-      "twitter": "https://x.com/morfyapp",
+      "linkedin": "",
+      "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Argentina"
+      "country": "Chile"
     },
-    "id": "platanus-morfy",
-    "country": "Argentina",
-    "descriptionOriginal": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida.",
+    "id": "platanus-lokal",
+    "country": "Chile",
+    "descriptionOriginal": "En Lokal estamos convencidos de que el futuro del comercio es local. Nuestro objetivo es potenciar a los emprendedores locales para que persigan sus sueños, simplificando el proceso de venta y compra al por mayor, reuniendo marcas locales y tiendas en un solo lugar. De esta manera, construir un futuro donde todos en Latam puedan consumir productos creados por su comunidad, de manera sustentable y socialmente responsable.",
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-10",
     "source": "kima",
     "name": "10%",
     "description": "10% is a brand-centric loyalty platform where consumers earn cashback by sharing their purchase data, finally monetizing what retailers have owned for decades. We collect deep, cross-retailer behavioral data at scale, help FMCG brands visualize it to uncover risks and opportunities, and activate it seamlessly through targeted, automated campaigns. It's a new direct-to-consumer growth engine for brands, powered by real-time insights and loyalty.",
@@ -28849,13 +28847,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-10",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-angellist",
     "source": "kima",
     "name": "AngelList",
     "description": "A platform for startups",
@@ -28908,6 +28906,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-angellist",
     "country": "United States",
     "alsoIn": [
       "500",
@@ -28920,7 +28919,6 @@
     "foundersFrom": "500-angellist"
   },
   {
-    "id": "kima-asterism-kirha",
     "source": "kima",
     "name": "Kirha",
     "description": "AI agents infrastructure for regulated industries (Pharma / Healthcare)",
@@ -28956,6 +28954,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-asterism-kirha",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -28963,7 +28962,6 @@
     "nameOriginal": "Asterism (Kirha)"
   },
   {
-    "id": "kima-barkibu",
     "source": "kima",
     "name": "Barkibu",
     "description": "Online veterinary marketplace",
@@ -28997,13 +28995,13 @@
     "extra": {
       "country": "Spain"
     },
+    "id": "kima-barkibu",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-bemo",
     "source": "kima",
     "name": "BeMo",
     "description": "Managed cloud-based solutions for unified communication and collaboration.",
@@ -29037,13 +29035,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-bemo",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-beycome",
     "source": "kima",
     "name": "Beycome",
     "description": "Beycome is the real estate alternative built for the people. We cut out middlemen and sky-high commissions and replace them with you — backed by our smart, badass technology. Because no one knows your home better than you. Sell, buy, and close on your terms. List for $99, close with a $99 title fee, and earn an average 2% credit when you buy. Our community closes a deal every 40 minutes, saves about $23,000 per transaction, and has already sold more than 18,000 homes — over $213M kept in people’s pockets. All online. You already do most of the work. With us, you finally get to keep the reward.",
@@ -29075,6 +29073,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-beycome",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -29085,7 +29084,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "kima-billdr",
     "source": "kima",
     "name": "Billdr",
     "description": "Billdr is a vertically integrated home renovation marketplace.",
@@ -29117,6 +29115,7 @@
     "extra": {
       "country": "Canada"
     },
+    "id": "kima-billdr",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -29124,7 +29123,6 @@
     "websiteMovedTo": "billdr.ai"
   },
   {
-    "id": "kima-bodyguard",
     "source": "kima",
     "name": "Bodyguard",
     "description": "Bodyguard offers unique AI technology that protects people and businesses from cyber-bullying.",
@@ -29160,6 +29158,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-bodyguard",
     "country": "France",
     "alsoIn": [
       "plugandplay"
@@ -29172,7 +29171,6 @@
     "wikidata": "Q140669040"
   },
   {
-    "id": "kima-bourse-aux-livres",
     "source": "kima",
     "name": "Bourse aux livres",
     "description": "The deposit-sale of the 21st century that gives books a second life.",
@@ -29209,13 +29207,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-bourse-aux-livres",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-brand-and-celebrities",
     "source": "kima",
     "name": "BRAND AND CELEBRITIES",
     "description": "The first automated software solutions for celebrity marketing",
@@ -29247,6 +29245,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-brand-and-celebrities",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -29254,7 +29253,6 @@
     "websiteMovedTo": "simoneetnelson.com"
   },
   {
-    "id": "kima-bsit",
     "source": "kima",
     "name": "Bsit",
     "description": "The best childcare solution in the whole Universe",
@@ -29286,13 +29284,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "kima-bsit",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-bubble",
     "source": "kima",
     "name": "Bubble",
     "description": "Bubble is a no-code tool that lets you build any web app without code.",
@@ -29332,6 +29330,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-bubble",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -29340,7 +29339,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "kima-cardnexus",
     "source": "kima",
     "name": "CardNexus",
     "description": "Marketplace & collection management tools for Trading Card Games",
@@ -29375,6 +29373,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-cardnexus",
     "country": "France",
     "alsoIn": [],
     "rounds": [
@@ -29395,7 +29394,6 @@
     ]
   },
   {
-    "id": "kima-check-visit",
     "source": "kima",
     "name": "Check & Visit",
     "description": "Check & Visit is a B2B services for property manager which allow them to collect, structure, update and stream their properties datas in order to accelerate the transition to more sustainable communities.",
@@ -29428,13 +29426,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-check-visit",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-choose",
     "source": "kima",
     "name": "Choose",
     "description": "Cool Brands, Cool Prices, Every Day",
@@ -29469,6 +29467,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-choose",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -29476,7 +29475,6 @@
     "contactEmail": "contact@appchoose.io"
   },
   {
-    "id": "kima-circle-medical",
     "source": "kima",
     "name": "Circle Medical",
     "description": "The doctor's office that comes to you, paid by insurance",
@@ -29525,6 +29523,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-circle-medical",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -29538,7 +29537,6 @@
     "websiteMovedTo": "circlemedical.com"
   },
   {
-    "id": "kima-citizen-plane",
     "source": "kima",
     "name": "Citizen Plane",
     "description": "CitizenPlane is a distressing tool for airline",
@@ -29571,13 +29569,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-citizen-plane",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-cobalt",
     "source": "kima",
     "name": "Cobalt",
     "description": "Crowdsourced Web Security",
@@ -29630,6 +29628,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-cobalt",
     "country": "United States",
     "alsoIn": [
       "500",
@@ -29649,7 +29648,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "kima-codersclan",
     "source": "kima",
     "name": "CodersClan",
     "description": "The easiest way to get code tasks done",
@@ -29681,11 +29679,11 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-codersclan",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "kima-collectiv-food",
     "source": "kima",
     "name": "Collectiv Food",
     "description": "We remove the middleman btw food and drink producers and restaurants",
@@ -29719,13 +29717,13 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "kima-collectiv-food",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-comet",
     "source": "kima",
     "name": "Comet",
     "description": "Comet seamlessly matches the best hard-skill freelancers with top companies.",
@@ -29758,11 +29756,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-comet",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-convargo",
     "source": "kima",
     "name": "Convargo",
     "description": "Platform connecting shippers with local carriers",
@@ -29794,13 +29792,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-convargo",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-costockage",
     "source": "kima",
     "name": "Costockage",
     "description": "AirBnB for physical storage",
@@ -29832,11 +29830,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-costockage",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-dawanda",
     "source": "kima",
     "name": "DaWanda",
     "description": "Market place through which professional artisans, artists, designers and ambitious individuals sell products they produced themselves",
@@ -29868,6 +29866,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "kima-dawanda",
     "country": "Germany",
     "alsoIn": [
       "pointnine"
@@ -29877,7 +29876,6 @@
     ]
   },
   {
-    "id": "kima-educato",
     "source": "kima",
     "name": "Educato",
     "description": "Educato is a YC-backed EdTech startup on a mission to make exam prep more accessible, engaging, and effective for students worldwide—whether it’s the medical residency exam in Romania 🇷🇴 or bar exams in the US 🇺🇸.",
@@ -29929,6 +29927,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-educato",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -29942,7 +29941,6 @@
     "websiteMovedTo": "educato.com"
   },
   {
-    "id": "kima-epicery",
     "source": "kima",
     "name": "Epicery",
     "description": "Groceries delivery from best local merchants",
@@ -29974,11 +29972,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-epicery",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-equityzen",
     "source": "kima",
     "name": "EquityZen",
     "description": "Private Markets for the Public // Pre-IPO Stock Marketplace",
@@ -30027,6 +30025,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-equityzen",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -30042,7 +30041,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "kima-fanbread",
     "source": "kima",
     "name": "FanBread",
     "description": "SquareSpace for YouTubers and Viners",
@@ -30080,6 +30078,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-fanbread",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -30090,7 +30089,6 @@
     "foundersFrom": "500-fanbread"
   },
   {
-    "id": "kima-flatlooker",
     "source": "kima",
     "name": "Manda",
     "description": "Digital native real estate agency",
@@ -30122,6 +30120,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-flatlooker",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -30131,7 +30130,6 @@
     "nameOriginal": "Flatlooker"
   },
   {
-    "id": "kima-fonts-ninja",
     "source": "kima",
     "name": "Fonts Ninja",
     "description": "Fonts Ninja is redefining the typography market. We're helping foundries sell and protect their font licenses and designers improve their font workflow and designing skills.",
@@ -30170,6 +30168,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-fonts-ninja",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -30180,7 +30179,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "kima-frontier-car-group",
     "source": "kima",
     "name": "Frontier Car Group",
     "description": "Marketplaces focused on emerging markets in the auto sector",
@@ -30212,11 +30210,11 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-frontier-car-group",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "kima-gens-de-confiance",
     "source": "kima",
     "name": "Gens de Confiance",
     "description": "Craigslist without scams (vetted and referred people only)",
@@ -30251,11 +30249,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-gens-de-confiance",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-gocater",
     "source": "kima",
     "name": "GoCater",
     "description": "Powering the B2B catering industry, online",
@@ -30288,13 +30286,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-gocater",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-gradible",
     "source": "kima",
     "name": "Gradible",
     "description": "Student loan repayment platform",
@@ -30342,6 +30340,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-gradible",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -30352,7 +30351,6 @@
     "foundersFrom": "500-swychd"
   },
   {
-    "id": "kima-groover",
     "source": "kima",
     "name": "Groover",
     "description": "Reinventing music promotion",
@@ -30385,6 +30383,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-groover",
     "country": "France",
     "alsoIn": [
       "techstars"
@@ -30434,7 +30433,6 @@
     ]
   },
   {
-    "id": "kima-gymlib",
     "source": "kima",
     "name": "Gymlib",
     "description": "Booking for sport : 1 pass to access unlimited fitness class. Le pass Navigo du sport.",
@@ -30467,18 +30465,18 @@
     "extra": {
       "country": "France"
     },
-    "country": "France",
-    "alsoIn": [],
+    "id": "kima-gymlib",
     "status": "acquired",
+    "country": "France",
     "acquirer": "EGYM",
     "acquiredYear": 2022,
     "acquiredSource": "https://egym.com/us/blog/gymlib",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "fr.egym-wellpass.com"
   },
   {
-    "id": "kima-heetch",
     "source": "kima",
     "name": "Heetch",
     "description": "Ride sharing at night",
@@ -30511,6 +30509,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-heetch",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -30520,7 +30519,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "kima-hitch",
     "source": "kima",
     "name": "Hitch",
     "description": "On-demand multi-pickup solution",
@@ -30552,13 +30550,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-hitch",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-holidog",
     "source": "kima",
     "name": "Holidog",
     "description": "Holidog, the online marketplace that matches dog owners in need of pet-care services with qualified pet caregivers.",
@@ -30590,13 +30588,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-holidog",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-homewings",
     "source": "kima",
     "name": "Homewings",
     "description": "Online interior design marketplace",
@@ -30628,11 +30626,11 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "kima-homewings",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "kima-homie",
     "source": "kima",
     "name": "Homie",
     "description": "On-demand service to find residential lettings",
@@ -30664,11 +30662,11 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "kima-homie",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "kima-imparfaite",
     "source": "kima",
     "name": "Imparfaite",
     "description": "Marketplace & online store for vintage clothes",
@@ -30702,11 +30700,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-imparfaite",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-initiativ",
     "source": "kima",
     "name": "Initiativ",
     "description": "Trade energy commodities on a digitally-native exchange: fast margining, low fees, plug & play.",
@@ -30740,6 +30738,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-initiativ",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -30763,7 +30762,6 @@
     ]
   },
   {
-    "id": "kima-jinka-ex-louer-agile",
     "source": "kima",
     "name": "Jinka",
     "description": "Jinka (ex LouerAgile) is the best app to rent or buy a home",
@@ -30795,6 +30793,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-jinka-ex-louer-agile",
     "formerNames": [
       "Louer Agile"
     ],
@@ -30809,7 +30808,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "kima-kactus",
     "source": "kima",
     "name": "Kactus",
     "description": "The best place to book a venue for your event.",
@@ -30841,6 +30839,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-kactus",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -30848,7 +30847,6 @@
     "contactEmail": "hello@kactus.com"
   },
   {
-    "id": "kima-kombo",
     "source": "kima",
     "name": "Kombo",
     "description": "Booking platform for trains, buses, carpooling or flights. Easy.",
@@ -30895,6 +30893,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-kombo",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -30905,7 +30904,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "kima-landis",
     "source": "kima",
     "name": "Landis",
     "description": "Landis allows investors to source and acquire portfolios of single family homes in the US. The company uses data science to automate the sourcing of off-market portfolios. It has also developed a matching algorithm that predicts which investors will submit the best bids on specific portfolios. The founders, Cyril and Tom, started the company when they were students at Stanford.",
@@ -30938,6 +30936,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-landis",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -30945,7 +30944,6 @@
     "websiteMovedTo": "landis.com"
   },
   {
-    "id": "kima-louve-invest",
     "source": "kima",
     "name": "Louve Invest",
     "description": "The best real estate investment platform",
@@ -30978,6 +30976,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-louve-invest",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -30985,7 +30984,6 @@
     "contactEmail": "contact@louveinvest.com"
   },
   {
-    "id": "kima-mati",
     "source": "kima",
     "name": "MetaMap",
     "description": "Identity Verification & Fraud Prevention | Instant, automated and on-demand",
@@ -31022,14 +31020,15 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [
-      "startx"
-    ],
+    "id": "kima-mati",
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Incode",
     "acquiredYear": 2024,
     "acquiredSource": "https://prnewswire.com/news-releases/incode-acquires-metamap-to-lead-the-future-of-identity-verification-302168820.html",
+    "alsoIn": [
+      "startx"
+    ],
     "sameAs": [
       "startx-metamap"
     ],
@@ -31039,7 +31038,6 @@
     "nameOriginal": "Mati"
   },
   {
-    "id": "kima-meero",
     "source": "kima",
     "name": "Meero",
     "description": "Disrupting the real-estate photography market (and already attacking other verticals) by automating the image post-processing to generate high definition, high quality architectural images and videos for real-estate listingss starting at 75 euros for 12 photos delivered within 24h.",
@@ -31071,11 +31069,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-meero",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-mobile-club",
     "source": "kima",
     "name": "Mobile Club",
     "description": "Smartphones renting",
@@ -31108,6 +31106,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-mobile-club",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -31138,7 +31137,6 @@
     ]
   },
   {
-    "id": "kima-monde-singulier",
     "source": "kima",
     "name": "Monde Singulier",
     "description": "Marketplace selling exclusive design pieces from the world's leading brands and designers.",
@@ -31171,6 +31169,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-monde-singulier",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -31178,7 +31177,6 @@
     "contactEmail": "contact@monde-singulier.com"
   },
   {
-    "id": "kima-muzzo",
     "source": "kima",
     "name": "Muzzo",
     "description": "Muzzo is a headhunter marketplace",
@@ -31210,13 +31208,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-muzzo",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-my-job-glasses",
     "source": "kima",
     "name": "My Job Glasses",
     "description": "My Job Glasses is the first meeting platform between students and professionals that shapes the future of recruitment for young people",
@@ -31251,11 +31249,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-my-job-glasses",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-numary",
     "source": "kima",
     "name": "Formance",
     "description": "Open Source Financial Ledger for Platforms & Fintechs",
@@ -31301,6 +31299,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-numary",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -31343,7 +31342,6 @@
     ]
   },
   {
-    "id": "kima-omny-ai",
     "source": "kima",
     "name": "Omny AI",
     "description": "AI that expands Amazon profits and simplifies operations",
@@ -31378,13 +31376,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-omny-ai",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-ornikar",
     "source": "kima",
     "name": "Ornikar",
     "description": "Ornikar is the first french online driving school",
@@ -31418,11 +31416,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-ornikar",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-outsite",
     "source": "kima",
     "name": "Outsite",
     "description": "Coworking/living membership in beautiful places globally",
@@ -31460,6 +31458,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-outsite",
     "country": "France",
     "alsoIn": [
       "500",
@@ -31474,7 +31473,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "kima-pony",
     "source": "kima",
     "name": "Pony",
     "description": "Decentralised micromobility",
@@ -31511,6 +31509,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-pony",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -31553,7 +31552,6 @@
     ]
   },
   {
-    "id": "kima-pulse-protocol",
     "source": "kima",
     "name": "Pulse Protocol",
     "description": "Platform enabling doctors to manage and grow their medical travel businesses",
@@ -31587,13 +31585,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-pulse-protocol",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-rebagg",
     "source": "kima",
     "name": "Rebagg",
     "description": "Designer Handbags Marketplace",
@@ -31628,6 +31626,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-rebagg",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -31635,7 +31634,6 @@
     "websiteMovedTo": "rebag.com"
   },
   {
-    "id": "kima-reedsy",
     "source": "kima",
     "name": "Reedsy",
     "description": "Connecting authors and publishers with the world's best editors, designers and marketers",
@@ -31667,6 +31665,7 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "kima-reedsy",
     "country": "United Kingdom",
     "alsoIn": [
       "eic",
@@ -31681,7 +31680,6 @@
     "wikidata": "Q65053507"
   },
   {
-    "id": "kima-reezocar",
     "source": "kima",
     "name": "Reezocar",
     "description": "Rechercher, expertiser et commander une voiture d'occasion en Europe",
@@ -31713,11 +31711,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-reezocar",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-repost-network",
     "source": "kima",
     "name": "Repost Network",
     "description": "Music Distribution and SoundCloud Monetization Network",
@@ -31749,11 +31747,11 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-repost-network",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "kima-revolugo",
     "source": "kima",
     "name": "Revolugo",
     "description": "Revolugo is the accommodation booking platform for events",
@@ -31787,13 +31785,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-revolugo",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-revyze",
     "source": "kima",
     "name": "Revyze",
     "description": "Revyze is the tiktok of education. Its a community powered platform of videos and quizzes made by students for students. Our mission is to democratize access to high quality education to everyone.",
@@ -31827,6 +31825,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-revyze",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -31851,7 +31850,6 @@
     ]
   },
   {
-    "id": "kima-rooster",
     "source": "kima",
     "name": "Rooster",
     "description": "The Pay It Forward Community",
@@ -31885,6 +31883,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-rooster",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -31893,7 +31892,6 @@
     "contactEmail": "hello@rooster.co"
   },
   {
-    "id": "kima-sawyer",
     "source": "kima",
     "name": "Sawyer",
     "description": "Kids classes booking made easy",
@@ -31925,11 +31923,11 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-sawyer",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "kima-scoreplay",
     "source": "kima",
     "name": "ScorePlay",
     "description": "Automatically classify, distribute and monetize your media assets",
@@ -31965,6 +31963,7 @@
     "extra": {
       "country": "Portugal"
     },
+    "id": "kima-scoreplay",
     "country": "Portugal",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -32038,7 +32037,6 @@
     }
   },
   {
-    "id": "kima-selency",
     "source": "kima",
     "name": "Selency",
     "description": "Community platform specialising in pre-owned furniture and decor items.",
@@ -32071,6 +32069,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-selency",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -32078,7 +32077,6 @@
     "websiteMovedTo": "selency.fr"
   },
   {
-    "id": "kima-shelf-com",
     "source": "kima",
     "name": "Shelf.com",
     "description": "Place to catalog your favorite things and discover great products from people who actually use them",
@@ -32110,13 +32108,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-shelf-com",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-side",
     "source": "kima",
     "name": "Side",
     "description": "Side takes care of everything when you need part-time workers: selection of vetted profiles, payment and admin handling",
@@ -32148,13 +32146,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-side",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-simundia",
     "source": "kima",
     "name": "Simundia",
     "description": "Democratize access to professional coaching.",
@@ -32188,6 +32186,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-simundia",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -32195,7 +32194,6 @@
     "contactEmail": "contact@simundia.com"
   },
   {
-    "id": "kima-sketchfab",
     "source": "kima",
     "name": "Sketchfab",
     "description": "The place to publish and find 3D models",
@@ -32233,6 +32231,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-sketchfab",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -32281,7 +32280,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "kima-smith",
     "source": "kima",
     "name": "Smith",
     "description": "Marketplace for home improvement",
@@ -32313,11 +32311,11 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-smith",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "kima-sneakmart",
     "source": "kima",
     "name": "Sneakmart",
     "description": "The 1st Streetwear community blurring the lines between Web2 and Web3",
@@ -32351,11 +32349,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-sneakmart",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-spacefill",
     "source": "kima",
     "name": "Spacefill",
     "description": "SpaceFill is building the European warehousing network",
@@ -32388,6 +32386,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-spacefill",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -32395,7 +32394,6 @@
     "websiteMovedTo": "spacefill.com"
   },
   {
-    "id": "kima-squire",
     "source": "kima",
     "name": "Squire",
     "description": "The best app to get barber shop services on your mobile device",
@@ -32441,6 +32439,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-squire",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -32453,7 +32452,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-staycation",
     "source": "kima",
     "name": "Staycation",
     "description": "Instant reboots in the best hotels near you.",
@@ -32486,13 +32484,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-staycation",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-stockoss",
     "source": "kima",
     "name": "Stockoss",
     "description": "All-in-one software to rule BtoB logistics",
@@ -32526,13 +32524,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-stockoss",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-storefront",
     "source": "kima",
     "name": "Storefront",
     "description": "The world's largest short-term retail marketplace: opening doors for every idea!",
@@ -32587,12 +32585,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-storefront",
+    "status": "acquired",
     "country": "France",
     "alsoIn": [
       "500",
       "pointnine"
     ],
-    "status": "acquired",
     "sameAs": [
       "500-storefront",
       "pointnine-storefront"
@@ -32605,7 +32604,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "kima-suiteness",
     "source": "kima",
     "name": "Suiteness",
     "description": "The booking platform for luxury hotel suites normally only available to celebrities and high-rollers",
@@ -32656,6 +32654,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-suiteness",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -32668,7 +32667,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "kima-take-make",
     "source": "kima",
     "name": "Take&Make",
     "description": "An online platform for DIY craft",
@@ -32700,13 +32698,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-take-make",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-touchmark",
     "source": "kima",
     "name": "Touchmark",
     "description": "Market for Reserved Inference",
@@ -32755,6 +32753,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-touchmark",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -32779,7 +32778,6 @@
     ]
   },
   {
-    "id": "kima-tracktor",
     "source": "kima",
     "name": "Soren",
     "description": "Tracktor is an online construction equipment rental marketplace. We simplify the procurement and logistics challenges of renting construction equipment",
@@ -32813,6 +32811,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-tracktor",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -32821,7 +32820,6 @@
     "nameOriginal": "Tracktor"
   },
   {
-    "id": "kima-travauxlib",
     "source": "kima",
     "name": "Travauxlib",
     "description": "The better way to know the price for your renovation and book the best builder online => Free Saas enabled Marketplace for big renovation projects",
@@ -32854,13 +32852,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-travauxlib",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-triplemint",
     "source": "kima",
     "name": "TripleMint",
     "description": "Data-driven real estate brokerage changing the way people buy, sell and rent homes.",
@@ -32892,11 +32890,11 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-triplemint",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "kima-trusk",
     "source": "kima",
     "name": "Trusk",
     "description": "Get a man (or 2) with a van from 5 to 25 m3 to carry on demand and transport your things anywhere downtown Paris and its region 24h/7d",
@@ -32928,13 +32926,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-trusk",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "kima-unifai",
     "source": "kima",
     "name": "Unifai",
     "description": "Unifai is an AI-powered Data Onboarding platform for retailers and retailtechs",
@@ -32971,11 +32969,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-unifai",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-upcall",
     "source": "kima",
     "name": "Upcall",
     "description": "Create outbound call campaigns in less than 5 minutes.",
@@ -33014,6 +33012,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "kima-upcall",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -33026,7 +33025,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "kima-venly",
     "source": "kima",
     "name": "Venly",
     "description": "Blockchain/Web3 technology provider delivering a suite of products for web2 developers and businesses.",
@@ -33065,6 +33063,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "kima-venly",
     "country": "Belgium",
     "alsoIn": [
       "plugandplay"
@@ -33105,7 +33104,6 @@
     ]
   },
   {
-    "id": "kima-vint",
     "source": "kima",
     "name": "Vint",
     "description": "Gym and fitness software made simple for trainers to connect with and keep track of clients",
@@ -33137,11 +33135,11 @@
     "extra": {
       "country": "Sweden"
     },
+    "id": "kima-vint",
     "country": "Sweden",
     "alsoIn": []
   },
   {
-    "id": "kima-vioo",
     "source": "kima",
     "name": "Vioo",
     "description": "Marketplace B2B for visual contant on-demand",
@@ -33179,6 +33177,7 @@
     "extra": {
       "country": "Mexico"
     },
+    "id": "kima-vioo",
     "country": "Mexico",
     "alsoIn": [
       "500"
@@ -33192,7 +33191,6 @@
     "websiteMovedTo": "vioo.com.mx"
   },
   {
-    "id": "kima-wavo",
     "source": "kima",
     "name": "Wavo",
     "description": "Accélérez votre croissance sans contrainte : zéro dette, zéro BFR",
@@ -33227,6 +33225,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-wavo",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -33261,7 +33260,6 @@
     ]
   },
   {
-    "id": "kima-wavy",
     "source": "kima",
     "name": "Wavy",
     "description": "Revolutionary POS beauty software",
@@ -33295,11 +33293,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-wavy",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "kima-weward",
     "source": "kima",
     "name": "WeWard",
     "description": "The app that already motivates 4 million people to walk everyday.",
@@ -33338,6 +33336,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-weward",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -33345,7 +33344,6 @@
     "websiteMovedTo": "wewardapp.com"
   },
   {
-    "id": "kima-younited",
     "source": "kima",
     "name": "Younited",
     "description": "N°1 online consumer lending platform in Continental Europe",
@@ -33378,6 +33376,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-younited",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -33385,7 +33384,6 @@
     "websiteMovedTo": "younited.com"
   },
   {
-    "id": "kima-youshould",
     "source": "kima",
     "name": "YouShould",
     "description": "Best bars and clubs in Paris, epic parties, funny stories!",
@@ -33428,6 +33426,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "kima-youshould",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -33439,7 +33438,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "indexventures-1stdibs",
     "source": "indexventures",
     "name": "1stdibs",
     "description": "The most beautiful things on earth. Shop antique furniture, fine jewelry, vintage fashion and art from top sellers around the world. Global shipping available.",
@@ -33483,17 +33481,15 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2001,
+    "id": "indexventures-1stdibs",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q85727745",
-    "founded": 2001,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q85727745"
   },
   {
-    "id": "indexventures-ankorstore",
     "source": "indexventures",
     "name": "Ankorstore",
     "description": "Wholesale marketplace where independent shops find brands.",
@@ -33527,11 +33523,11 @@
     "extra": {
       "country": "France"
     },
+    "id": "indexventures-ankorstore",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "indexventures-auxmoney",
     "source": "indexventures",
     "name": "Auxmoney",
     "description": "Online loans, quick and easy, also for the self-employed.",
@@ -33565,18 +33561,16 @@
     "extra": {
       "country": ""
     },
+    "founded": 2007,
+    "id": "indexventures-auxmoney",
     "country": "Germany",
     "alsoIn": [],
-    "descriptionOriginal": "Kredit. Einfach. Online. Das ist auxmoney. Schnell & einfach Geld leihen ✓ Auch für Selbständige ✓ Jetzt kostenlos Kredit anfragen",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q130711540",
-    "countryVia": "Wikidata",
-    "founded": 2007,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
-    "id": "indexventures-blablacar",
     "source": "indexventures",
     "name": "BlaBlaCar",
     "description": "BlaBlaCar is the world's leading community-based travel network. Bus or carpool, find the perfect ride from a wide range of destinations and routes at low prices.",
@@ -33626,6 +33620,8 @@
     "extra": {
       "country": "France"
     },
+    "founded": 2006,
+    "id": "indexventures-blablacar",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -33700,13 +33696,9 @@
         "url": "https://funding.tech.eu/deals/1C00B86F-0368-4448-F6B2-08D91092C887"
       }
     ],
-    "wikidata": "Q2905238",
-    "founded": 2006,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q2905238"
   },
   {
-    "id": "indexventures-cargo-one",
     "source": "indexventures",
     "name": "cargo.one",
     "description": "cargo.one is a digital marketplace for booking and marketing air cargo capacity. Founded in 2017, it lets freight forwarders search, compare, and instantly book real-time rates across 60+ airlines, and is trusted by 20,000+ forwarders in 134 countries.",
@@ -33741,6 +33733,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "indexventures-cargo-one",
     "country": "Germany",
     "alsoIn": [
       "pointnine"
@@ -33782,12 +33775,11 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "later"
     }
   },
   {
-    "id": "indexventures-deliveroo",
     "source": "indexventures",
     "name": "Deliveroo",
     "description": "From food to flowers, gifts to groceries, we bring the best of your neighbourhood to your door. All in as little as 30 minutes. Download our app or order online.",
@@ -33830,21 +33822,19 @@
     "extra": {
       "country": "United Kingdom"
     },
-    "country": "United Kingdom",
-    "alsoIn": [],
+    "founded": 2013,
     "status": "acquired",
+    "id": "indexventures-deliveroo",
+    "country": "United Kingdom",
     "acquirer": "DoorDash",
     "acquiredYear": 2025,
     "acquiredSource": "https://secure.businesswire.com/news/home/20251002060133/en/DoorDash-Completes-Acquisition-of-Deliveroo",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q22000919",
-    "founded": 2013,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q22000919"
   },
   {
-    "id": "indexventures-funding-circle",
     "source": "indexventures",
     "name": "Funding Circle",
     "description": "Help your business go further with the UK's no.1 platform for small business loans & finance. Borrow up to £750k and get a decision in as little as 5 minutes.",
@@ -33879,17 +33869,16 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "founded": 2010,
+    "status": "public",
+    "id": "indexventures-funding-circle",
     "country": "United Kingdom",
     "alsoIn": [],
-    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q5509024",
-    "founded": 2010,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q5509024"
   },
   {
-    "id": "indexventures-goat",
     "source": "indexventures",
     "name": "GOAT",
     "description": "Marketplace for sneakers and clothes, checked for fakes.",
@@ -33924,6 +33913,8 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2015,
+    "id": "indexventures-goat",
     "country": "United States",
     "alsoIn": [
       "svangel"
@@ -33931,12 +33922,9 @@
     "sameAs": [
       "svangel-goat"
     ],
-    "wikidata": "Q109544635",
-    "founded": 2015,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q109544635"
   },
   {
-    "id": "indexventures-good-eggs",
     "source": "indexventures",
     "name": "Good Eggs",
     "description": "Absurdly fresh groceries and meal-kits delivered same day.",
@@ -33972,13 +33960,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-good-eggs",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-justpark",
     "source": "indexventures",
     "name": "JustPark",
     "description": "Find parking, wherever and whenever you need it, online or via the JustPark app. Reserve a space at over 45,000 locations. Trusted by 10 million drivers.",
@@ -34012,16 +34000,15 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "founded": 2006,
+    "id": "indexventures-justpark",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q17143517",
-    "founded": 2006,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q17143517"
   },
   {
-    "id": "indexventures-kry-livi",
     "source": "indexventures",
     "name": "Kry",
     "description": "Kry helps you with your symptoms around the clock on your phone. If you need a physical examination, you quickly get an appointment at one of its health centres.",
@@ -34054,15 +34041,14 @@
     "extra": {
       "country": "Sweden"
     },
+    "id": "indexventures-kry-livi",
     "country": "Sweden",
     "alsoIn": [],
-    "descriptionOriginal": "Kry kan hjälpa dig med dina symptom dygnet runt via mobilen. Behöver du en fysisk undersökning får du snabbt en tid på en av våra vårdcentraler.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "KRY | LIVI"
   },
   {
-    "id": "indexventures-motorway",
     "source": "indexventures",
     "name": "Motorway",
     "description": "Sell your car the more money way. Fast and with 8,000 dealers ready to buy. Get home collection with fast payment, no hassle.",
@@ -34096,16 +34082,15 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "founded": 2017,
+    "id": "indexventures-motorway",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q85786471",
-    "founded": 2017,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q85786471"
   },
   {
-    "id": "indexventures-noths",
     "source": "indexventures",
     "name": "NOTHS",
     "description": "Discover thousands of unique finds at Not on The High Street. From gifts to homeware, they’re all made or sourced by the UK’s best small businesses.",
@@ -34144,13 +34129,13 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "indexventures-noths",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-openx",
     "source": "indexventures",
     "name": "OpenX",
     "description": "Discover the world of programmatic advertising and how it revolutionizes digital marketing. Explore strategies to maximize your ad spend with OpenX.",
@@ -34189,17 +34174,16 @@
     "extra": {
       "country": ""
     },
+    "founded": 2008,
+    "id": "indexventures-openx",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "wikidata": "Q7095918",
-    "founded": 2008,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q7095918"
   },
   {
-    "id": "indexventures-patreon",
     "source": "indexventures",
     "name": "Patreon",
     "description": "Fans pay their favorite creators every month.",
@@ -34247,6 +34231,8 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2013,
+    "id": "indexventures-patreon",
     "country": "United States",
     "alsoIn": [
       "startx",
@@ -34256,13 +34242,9 @@
       "startx-patreon",
       "svangel-patreon"
     ],
-    "wikidata": "Q15861362",
-    "founded": 2013,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q15861362"
   },
   {
-    "id": "indexventures-prodigy-finance",
     "source": "indexventures",
     "name": "Prodigy Finance",
     "description": "Join the Fall 2027 waitlist for a Prodigy Finance loan. No collateral or co-signer for international students studying a master's in the US, UK, Germany and more.",
@@ -34298,6 +34280,7 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "indexventures-prodigy-finance",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -34305,7 +34288,6 @@
     "contactEmail": "info@prodigyfinance.com"
   },
   {
-    "id": "indexventures-raisin",
     "source": "indexventures",
     "name": "Raisin",
     "description": "Earn more with Raisin. Compare top rates on savings & CD products. Open with as little as $1, unlock bonus offers, all with FDIC-member banks and NCUA-member credit unions.",
@@ -34338,16 +34320,15 @@
     "extra": {
       "country": "Germany"
     },
+    "founded": 2012,
+    "id": "indexventures-raisin",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q140839433",
-    "founded": 2012,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q140839433"
   },
   {
-    "id": "indexventures-science-exchange",
     "source": "indexventures",
     "name": "Science Exchange",
     "description": "Powering scientific outsourcing",
@@ -34389,20 +34370,19 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2011,
+    "status": "acquired",
+    "id": "indexventures-science-exchange",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "sameAs": [
       "yc-science-exchange"
     ],
-    "foundersFrom": "yc-science-exchange",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q7433515",
-    "founded": 2011,
-    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -34414,7 +34394,6 @@
     ]
   },
   {
-    "id": "indexventures-scoop",
     "source": "indexventures",
     "name": "Scoop",
     "description": "Once an app for carpooling to work, later planning for hybrid teams.",
@@ -34447,13 +34426,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-scoop",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-shapeways",
     "source": "indexventures",
     "name": "Shapeways",
     "description": "Seamless On Demand Production with 3D Printing, CNC Machining and many more - no MOQs. Agile enough for R&D; robust enough for production",
@@ -34502,23 +34481,21 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2007,
+    "status": "acquired",
+    "id": "indexventures-shapeways",
     "country": "United States",
     "alsoIn": [
       "a16z"
     ],
-    "status": "acquired",
     "sameAs": [
       "a16z-shapeways"
     ],
-    "foundersFrom": "a16z-shapeways",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q2748407",
-    "founded": 2007,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q2748407"
   },
   {
-    "id": "indexventures-tiney",
     "source": "indexventures",
     "name": "Tiney",
     "description": "Find a warm, safe local childminder near you with tiney, the UK’s Ofsted-registered childminder agency. Quality-assured childcare and a brilliant start in the early years.",
@@ -34552,6 +34529,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-tiney",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -34582,7 +34560,6 @@
     ]
   },
   {
-    "id": "indexventures-wise",
     "source": "indexventures",
     "name": "Wise",
     "description": "Send money abroad easily and quickly with low-cost transfers",
@@ -34628,6 +34605,9 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "founded": 2011,
+    "status": "public",
+    "id": "indexventures-wise",
     "country": "United Kingdom",
     "alsoIn": [
       "a16z",
@@ -34635,22 +34615,17 @@
       "seedcamp",
       "svangel"
     ],
-    "status": "public",
     "sameAs": [
       "seedcamp-wise",
       "kima-transferwise",
       "a16z-wise",
       "svangel-wise"
     ],
-    "foundersFrom": "a16z-wise",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q7833987",
-    "founded": 2011,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q7833987"
   },
   {
-    "id": "svangel-airbnb",
     "source": "svangel",
     "name": "Airbnb",
     "description": "Book accommodations around the world.",
@@ -34708,12 +34683,13 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-airbnb",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "a16z",
       "yc"
     ],
-    "status": "public",
     "sameAs": [
       "yc-airbnb",
       "a16z-airbnb"
@@ -34726,7 +34702,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-course-hero",
     "source": "svangel",
     "name": "Course Hero",
     "description": "Course Hero is an online learning platform with study resources that help students feel confident and prepared, from day one to graduation.",
@@ -34759,6 +34734,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-course-hero",
     "country": "United States",
     "alsoIn": [
       "plugandplay"
@@ -34771,7 +34747,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-doordash",
     "source": "svangel",
     "name": "DoorDash",
     "description": "Transforming the way we eat",
@@ -34823,12 +34798,13 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-doordash",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "khosla",
       "yc"
     ],
-    "status": "public",
     "sameAs": [
       "yc-doordash",
       "khosla-doordash"
@@ -34839,7 +34815,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-faire",
     "source": "svangel",
     "name": "Faire",
     "description": "The global online platform empowering independent retail.",
@@ -34892,6 +34867,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-faire",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -34905,7 +34881,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-goat",
     "source": "svangel",
     "name": "GOAT",
     "description": "Marketplace for sneakers and clothes, checked for fakes.",
@@ -34938,6 +34913,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-goat",
     "country": "United States",
     "alsoIn": [
       "indexventures"
@@ -34950,7 +34926,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-instacart",
     "source": "svangel",
     "name": "Instacart",
     "description": "Marketplace for grocery delivery and pickup",
@@ -35009,13 +34984,14 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-instacart",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "a16z",
       "khosla",
       "yc"
     ],
-    "status": "public",
     "sameAs": [
       "yc-instacart",
       "a16z-instacart",
@@ -35029,7 +35005,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-opensea",
     "source": "svangel",
     "name": "OpenSea",
     "description": "OpenSea is your home for trading everything onchain.",
@@ -35075,6 +35050,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-opensea",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -35090,7 +35066,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-stockx",
     "source": "svangel",
     "name": "StockX",
     "description": "Marketplace for sneakers and collectibles, checked for fakes.",
@@ -35134,6 +35109,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-stockx",
     "country": "United States",
     "alsoIn": [],
     "wikidata": "Q55775893",
@@ -35143,7 +35119,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "svangel-vetcove",
     "source": "svangel",
     "name": "Vetcove",
     "description": "Powering the animal health supply chain.",
@@ -35191,6 +35166,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-vetcove",
     "country": "United States",
     "alsoIn": [
       "yc"

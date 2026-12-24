@@ -1,6 +1,5 @@
 [
   {
-    "id": "indexventures-adzuna",
     "source": "indexventures",
     "name": "Adzuna",
     "description": "We search thousands of job sites so that you don't have to. Discover job vacancies in your local area and across the US now!",
@@ -39,13 +38,13 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "indexventures-adzuna",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-beamery",
     "source": "indexventures",
     "name": "Beamery",
     "description": "Software for finding, hiring and keeping talent.",
@@ -98,6 +97,8 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "founded": 2012,
+    "id": "indexventures-beamery",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -168,13 +169,9 @@
         "url": "https://funding.tech.eu/deals/014F232C-089C-4125-D040-08D91092C887"
       }
     ],
-    "wikidata": "Q116675044",
-    "founded": 2012,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q116675044"
   },
   {
-    "id": "indexventures-cargo-one",
     "source": "indexventures",
     "name": "cargo.one",
     "description": "cargo.one is a digital marketplace for booking and marketing air cargo capacity. Founded in 2017, it lets freight forwarders search, compare, and instantly book real-time rates across 60+ airlines, and is trusted by 20,000+ forwarders in 134 countries.",
@@ -209,6 +206,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "indexventures-cargo-one",
     "country": "Germany",
     "alsoIn": [
       "pointnine"
@@ -250,12 +248,11 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "later"
     }
   },
   {
-    "id": "indexventures-culture-amp",
     "source": "indexventures",
     "name": "Culture Amp",
     "description": "Empower your teams and fuel positive change with performance, development, and employee engagement tools – all-in-one intuitive employee experience platform.",
@@ -292,6 +289,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-culture-amp",
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -299,7 +297,6 @@
     "countryVia": "known"
   },
   {
-    "id": "indexventures-factual",
     "source": "indexventures",
     "name": "Factual",
     "description": "Location data for marketing and apps.",
@@ -344,24 +341,22 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2007,
+    "status": "acquired",
+    "id": "indexventures-factual",
     "country": "United States",
     "alsoIn": [
       "a16z"
     ],
-    "status": "acquired",
     "sameAs": [
       "a16z-factual"
     ],
-    "foundersFrom": "a16z-factual",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "foursquare.com",
-    "wikidata": "Q5428815",
-    "founded": 2007,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q5428815"
   },
   {
-    "id": "indexventures-fonoa",
     "source": "indexventures",
     "name": "Fonoa",
     "description": "Centralize indirect tax on one intelligent platform where AI executes, data stays consistent, and your experts steer every decision.",
@@ -397,6 +392,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-fonoa",
     "country": "Ireland",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -446,16 +442,9 @@
         ],
         "url": "https://funding.tech.eu/deals/8DC3DF7D-A2FA-4797-AB42-E38D50BEB853"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    ]
   },
   {
-    "id": "indexventures-humu",
     "source": "indexventures",
     "name": "Humu",
     "description": "Small nudges that help managers and teams work better.",
@@ -491,18 +480,18 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "id": "indexventures-humu",
+    "country": "United States",
     "acquirer": "Perceptyx",
     "acquiredYear": 2023,
     "acquiredSource": "https://en.wikipedia.org/wiki/Humu_(software)",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "mediaoptions.com"
   },
   {
-    "id": "indexventures-justworks",
     "source": "indexventures",
     "name": "Justworks",
     "description": "Justworks combines easy-to-use HR software with real human support to handle your company's payroll, benefits, and compliance, giving you everything you need to manage your team in one platform.",
@@ -539,13 +528,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-justworks",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-lever",
     "source": "indexventures",
     "name": "Lever",
     "description": "Talent Acquisition Suite that combines ATS + Talent CRM",
@@ -607,26 +596,24 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [
-      "yc"
-    ],
+    "founded": 2012,
     "status": "acquired",
+    "id": "indexventures-lever",
+    "country": "United States",
     "acquirer": "Employ",
     "acquiredYear": 2022,
     "acquiredSource": "https://en.wikipedia.org/wiki/Lever_(company)",
+    "alsoIn": [
+      "yc"
+    ],
     "sameAs": [
       "yc-lever"
     ],
-    "foundersFrom": "yc-lever",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q22077774",
-    "founded": 2012,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q22077774"
   },
   {
-    "id": "indexventures-matera",
     "source": "indexventures",
     "name": "Matera",
     "description": "Matera is a co-ownership manager that lets owners run their building efficiently, with offices across France.",
@@ -662,14 +649,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "indexventures-matera",
     "country": "France",
     "alsoIn": [],
-    "descriptionOriginal": "Matera est un syndic de copropriété permettant aux propriétaires de gérer efficacement leur immeuble. Nous avons des bureaux dans toute la France.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-moo",
     "source": "indexventures",
     "name": "MOO",
     "description": "Online printing services to create high-quality business cards, stickers, postcards, and more. Professional custom printing by MOO, the best online print shop.",
@@ -707,13 +693,13 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "indexventures-moo",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-motive",
     "source": "indexventures",
     "name": "Motive",
     "description": "Dashcams, GPS and software for truck fleets (was KeepTruckin).",
@@ -747,11 +733,11 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-motive",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "indexventures-nexthink",
     "source": "indexventures",
     "name": "Nexthink",
     "description": "Discover what your employees need, see what they experience, know how they feel. Deliver IT that delights.",
@@ -785,6 +771,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-nexthink",
     "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -792,7 +779,6 @@
     "countryVia": "website"
   },
   {
-    "id": "indexventures-persona",
     "source": "indexventures",
     "name": "Persona",
     "description": "Identity checks for online businesses.",
@@ -825,11 +811,11 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-persona",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "indexventures-pilot",
     "source": "indexventures",
     "name": "Pilot",
     "description": "Get expert bookkeeping, CFO, and tax services tailored for startups and small businesses. Let Pilot handle your accounting so you can focus on growing your business.",
@@ -864,6 +850,7 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-pilot",
     "country": "United States",
     "alsoIn": [
       "svangel"
@@ -876,7 +863,6 @@
     "contactEmail": "info@pilot.com"
   },
   {
-    "id": "indexventures-pitch",
     "source": "indexventures",
     "name": "Pitch",
     "description": "Pitch is the agentic presentation platform where teams create and deliver winning slide decks — all while staying on brand.",
@@ -911,13 +897,13 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "indexventures-pitch",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-qapa",
     "source": "indexventures",
     "name": "Qapa",
     "description": "Qapa, with Adecco, helps people find a job.",
@@ -950,14 +936,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "indexventures-qapa",
     "country": "France",
     "alsoIn": [],
-    "descriptionOriginal": "Avec QAPA et Adecco à vos côtés, doublez vos chances de trouver un job !",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-second-home",
     "source": "indexventures",
     "name": "Second Home",
     "description": "Second Home creates extraordinary workspaces and cultural venues, designed to support creativity and entrepreneurship.",
@@ -991,6 +976,7 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "indexventures-second-home",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -998,7 +984,6 @@
     "wikidata": "Q111387268"
   },
   {
-    "id": "indexventures-seedcamp",
     "source": "indexventures",
     "name": "Seedcamp",
     "description": "By Your Side from Day One",
@@ -1032,16 +1017,15 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "founded": 2007,
+    "id": "indexventures-seedcamp",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q7445656",
-    "founded": 2007,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q7445656"
   },
   {
-    "id": "indexventures-seedlegals",
     "source": "indexventures",
     "name": "SeedLegals",
     "description": "Raise. Invest. Legals. Sorted.",
@@ -1075,6 +1059,7 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "indexventures-seedlegals",
     "country": "United Kingdom",
     "alsoIn": [
       "seedcamp"
@@ -1087,7 +1072,6 @@
     "contactEmail": "hello@seedlegals.com"
   },
   {
-    "id": "indexventures-servicetitan",
     "source": "indexventures",
     "name": "ServiceTitan",
     "description": "Our all-in-one software is built for home and commercial contractors to keep all their service visits and construction projects running smoothly.",
@@ -1121,16 +1105,16 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-servicetitan",
+    "status": "public",
     "country": "United States",
     "alsoIn": [],
-    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q102229056",
     "countryVia": "Wikidata"
   },
   {
-    "id": "indexventures-silverfin",
     "source": "indexventures",
     "name": "Silverfin",
     "description": "Silverfin is the most comprehensive cloud post-accounting and compliance platform for accounting offices and networks across the world.",
@@ -1164,6 +1148,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-silverfin",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1171,7 +1156,6 @@
     "countryVia": "website"
   },
   {
-    "id": "indexventures-spendesk",
     "source": "indexventures",
     "name": "Spendesk",
     "description": "With Spendesk, COOs, CFOs and accountants easily generate and manage credit cards for employees to use in their day-to-day activity.(websummit 2016)",
@@ -1206,6 +1190,7 @@
     "extra": {
       "country": "France"
     },
+    "id": "indexventures-spendesk",
     "country": "France",
     "alsoIn": [
       "kima"
@@ -1217,7 +1202,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-squarespace",
     "source": "indexventures",
     "name": "Squarespace",
     "description": "Create a website and grow your business with a free Squarespace trial. Start with customizable website templates, AI website builder tools, or a domain name.",
@@ -1254,18 +1238,18 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "id": "indexventures-squarespace",
+    "country": "United States",
     "acquirer": "Permira",
     "acquiredYear": 2024,
     "acquiredSource": "https://www.permira.com/news-and-insights/announcements/permira-completes-acquisition-of-squarespace",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q7582097"
   },
   {
-    "id": "indexventures-stack-overflow",
     "source": "indexventures",
     "name": "Stack Overflow",
     "description": "Questions and answers for programmers.",
@@ -1313,24 +1297,22 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [
-      "a16z"
-    ],
+    "founded": 2008,
     "status": "acquired",
+    "id": "indexventures-stack-overflow",
+    "country": "United States",
     "acquirer": "Prosus",
     "acquiredYear": 2021,
     "acquiredSource": "https://www.prosus.com/news-insights/group-updates/2021/prosus-to-acquire-stack-overflow",
+    "alsoIn": [
+      "a16z"
+    ],
     "sameAs": [
       "a16z-stack-overflow"
     ],
-    "foundersFrom": "a16z-stack-overflow",
-    "wikidata": "Q549037",
-    "founded": 2008,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q549037"
   },
   {
-    "id": "indexventures-trustpilot",
     "source": "indexventures",
     "name": "Trustpilot",
     "description": "Reviews of companies by their customers.",
@@ -1365,20 +1347,19 @@
     "extra": {
       "country": "Denmark"
     },
+    "founded": 2007,
+    "status": "public",
+    "id": "indexventures-trustpilot",
     "country": "Denmark",
     "alsoIn": [
       "northzone"
     ],
-    "status": "public",
     "sameAs": [
       "northzone-trustpilot"
     ],
-    "wikidata": "Q7848226",
-    "founded": 2007,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q7848226"
   },
   {
-    "id": "imec-cortexio",
     "source": "imec",
     "name": "Cortexio",
     "description": "Solve problems. Improve processes. Keep work moving.",
@@ -1413,13 +1394,13 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "imec-cortexio",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-humans-in-the-loop",
     "source": "imec",
     "name": "Humans In The Loop",
     "description": "Virtual employees for SMEs.",
@@ -1454,13 +1435,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-humans-in-the-loop",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-stuntpony",
     "source": "imec",
     "name": "Stuntpony",
     "description": "Stuntpony is your navigator during the call, not after.",
@@ -1495,13 +1476,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-stuntpony",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-archer-summit",
     "source": "imec",
     "name": "Archer & Summit",
     "description": "AI the way you'd expect it, with the right context.",
@@ -1535,11 +1516,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-archer-summit",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-alia",
     "source": "imec",
     "name": "Alia",
     "description": "Emails get lost. WhatsApp gets replies.",
@@ -1573,11 +1554,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-alia",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-taxeo",
     "source": "imec",
     "name": "Taxeo",
     "description": "Tax research with the depth you need, at the speed your clients expect.",
@@ -1610,13 +1591,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-taxeo",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-cloudknife",
     "source": "imec",
     "name": "Cloudknife",
     "description": "Smarter cloud efficiency. Without losing control",
@@ -1650,11 +1631,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-cloudknife",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-caven",
     "source": "imec",
     "name": "Caven",
     "description": "Conversational intelligence for regulated professional service firms",
@@ -1688,13 +1669,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-caven",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-nova-reply",
     "source": "imec",
     "name": "Nova Reply",
     "description": "Manage all your reviews Automatically with AI.",
@@ -1727,13 +1708,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-nova-reply",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-nextsds",
     "source": "imec",
     "name": "NextSDS",
     "description": "Uncomplicate Chemical Compliance",
@@ -1767,13 +1748,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-nextsds",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-metagem",
     "source": "imec",
     "name": "Metagem",
     "description": "Build a treasure map for your data assets",
@@ -1807,13 +1788,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-metagem",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-contracto",
     "source": "imec",
     "name": "Contracto",
     "description": "Contract analysis for Construction",
@@ -1848,6 +1829,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-contracto",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1855,7 +1837,6 @@
     "contactEmail": "hello@contracto-software.com"
   },
   {
-    "id": "imec-wenet",
     "source": "imec",
     "name": "Wenet",
     "description": "AI-Enabled Adaptive Wireless Solutions",
@@ -1890,13 +1871,13 @@
     "extra": {
       "country": "Netherlands"
     },
+    "id": "imec-wenet",
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-trickle",
     "source": "imec",
     "name": "Trickle",
     "description": "Empower your team with the smartest assistant and turn scheduling chaos into effortless collaboration.",
@@ -1930,11 +1911,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-trickle",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-rebin",
     "source": "imec",
     "name": "Rebin",
     "description": "The nr.1 platform for efficient asset management",
@@ -1968,13 +1949,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-rebin",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-prismos",
     "source": "imec",
     "name": "Prismos",
     "description": "Personalised political insights in real-time",
@@ -2007,6 +1988,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-prismos",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2014,7 +1996,6 @@
     "websiteMovedTo": "prismos.ai"
   },
   {
-    "id": "imec-karomia",
     "source": "imec",
     "name": "Karomia",
     "description": "Double Materiality Assessments made Simple",
@@ -2048,6 +2029,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-karomia",
     "country": "Belgium",
     "alsoIn": [],
     "rounds": [
@@ -2065,7 +2047,6 @@
     ]
   },
   {
-    "id": "imec-finvictum",
     "source": "imec",
     "name": "Finvictum",
     "description": "A dedicated investor relations social media platform for listed companies to inform, communicate and engage with investors and intermediaries.",
@@ -2100,6 +2081,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-finvictum",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2107,7 +2089,6 @@
     "contactEmail": "info@finvictum.com"
   },
   {
-    "id": "imec-extra-horizon",
     "source": "imec",
     "name": "Extra Horizon",
     "description": "Regulated digital health technology, made easy",
@@ -2141,13 +2122,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-extra-horizon",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-optisuite",
     "source": "imec",
     "name": "Optisuite",
     "description": "Engaging eyewear shopping experiences through augmented reality technologies.",
@@ -2181,13 +2162,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-optisuite",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-disso",
     "source": "imec",
     "name": "Disso",
     "description": "Gen AI communication security",
@@ -2222,11 +2203,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-disso",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-datachaperone",
     "source": "imec",
     "name": "Datachaperone",
     "description": "Accelerate life science innovation",
@@ -2260,11 +2241,11 @@
     "extra": {
       "country": "Netherlands"
     },
+    "id": "imec-datachaperone",
     "country": "Netherlands",
     "alsoIn": []
   },
   {
-    "id": "imec-codeglass",
     "source": "imec",
     "name": "CodeGlass",
     "description": "CodeGlass makes maintaining, diagnosing, optimizing and extending software for developers easy.",
@@ -2296,13 +2277,13 @@
     "extra": {
       "country": "Netherlands"
     },
+    "id": "imec-codeglass",
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-clonable",
     "source": "imec",
     "name": "Clonable",
     "description": "Clonable - online internationalisation without the hassle. Clone, translate and sell anywhere.",
@@ -2336,6 +2317,7 @@
     "extra": {
       "country": "Netherlands"
     },
+    "id": "imec-clonable",
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2344,7 +2326,6 @@
     "contactEmail": "info@clonable.net"
   },
   {
-    "id": "imec-borro",
     "source": "imec",
     "name": "Borro",
     "description": "A cashless deposit system",
@@ -2378,6 +2359,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-borro",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2412,7 +2394,6 @@
     ]
   },
   {
-    "id": "imec-wobby",
     "source": "imec",
     "name": "Wobby",
     "description": "Proactively turning statistics into powerful stories.",
@@ -2448,6 +2429,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-wobby",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -2468,7 +2450,6 @@
     ]
   },
   {
-    "id": "imec-toolmaster",
     "source": "imec",
     "name": "Toolmaster",
     "description": "The #1 software tool for architects, EPB reporters, safety coordinators, engineering firms and inspection companies.",
@@ -2501,6 +2482,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-toolmaster",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2508,7 +2490,6 @@
     "websiteMovedTo": "toolmaster.be"
   },
   {
-    "id": "imec-savr",
     "source": "imec",
     "name": "SAVR",
     "description": "To better train workers against workplace accidents to reduce accidents worldwide.",
@@ -2542,11 +2523,11 @@
     "extra": {
       "country": "Netherlands"
     },
+    "id": "imec-savr",
     "country": "Netherlands",
     "alsoIn": []
   },
   {
-    "id": "imec-calqi",
     "source": "imec",
     "name": "Calqi",
     "description": "Calqi brings collaboration and transparency to construction teams.",
@@ -2580,13 +2561,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-calqi",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-volcaino",
     "source": "imec",
     "name": "Volcaino",
     "description": "Erupting the full AI potential of your company's B2B DNA",
@@ -2620,11 +2601,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-volcaino",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-tekst",
     "source": "imec",
     "name": "Tekst",
     "description": "Boost your business support with AI",
@@ -2658,13 +2639,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-tekst",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-semactic",
     "source": "imec",
     "name": "Semactic",
     "description": "The only software that makes you want to do SEO",
@@ -2698,6 +2679,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-semactic",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2734,7 +2716,6 @@
     ]
   },
   {
-    "id": "imec-qviro",
     "source": "imec",
     "name": "Qviro",
     "description": "All industrial brands made comparable in a fair way",
@@ -2770,13 +2751,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-qviro",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-novable",
     "source": "imec",
     "name": "Novable",
     "description": "Connect with your next innovation partner – now",
@@ -2810,6 +2791,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-novable",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2817,7 +2799,6 @@
     "contactEmail": "info@novable.com"
   },
   {
-    "id": "imec-kwarts",
     "source": "imec",
     "name": "Kwarts",
     "description": "Better customer journeys",
@@ -2851,11 +2832,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-kwarts",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-dscribe",
     "source": "imec",
     "name": "dScribe",
     "description": "Enabling all users to generate value through data",
@@ -2889,13 +2870,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-dscribe",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-risolto",
     "source": "imec",
     "name": "Risolto",
     "description": "Risolto provides a digital, datadriven and truly personalized (e-)invoicing, (e-)payment, dunning and collection, as a service.",
@@ -2928,6 +2909,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-risolto",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2935,7 +2917,6 @@
     "contactEmail": "info@risolto.be"
   },
   {
-    "id": "imec-raymon",
     "source": "imec",
     "name": "Raymon",
     "description": "A simpler way to maintain Machine Learning systems",
@@ -2970,13 +2951,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-raymon",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-prixo",
     "source": "imec",
     "name": "Prixo",
     "description": "Plan - Manage - Save time",
@@ -3014,13 +2995,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-prixo",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-mobito",
     "source": "imec",
     "name": "Mobito",
     "description": "Mobility Data Exchange Platform",
@@ -3054,13 +3035,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-mobito",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-datavillage",
     "source": "imec",
     "name": "Datavillage",
     "description": "Digital Twins for people and companies",
@@ -3095,6 +3076,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-datavillage",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3102,7 +3084,6 @@
     "websiteMovedTo": "datavillage.ai"
   },
   {
-    "id": "imec-planopsim",
     "source": "imec",
     "name": "PlanOpSim",
     "description": "Planar Optics made simple!",
@@ -3136,13 +3117,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-planopsim",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-ip-metro",
     "source": "imec",
     "name": "IP Metro",
     "description": "Smart domain name",
@@ -3176,13 +3157,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-ip-metro",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-implicitmeasures",
     "source": "imec",
     "name": "ImplicitMeasures",
     "description": "",
@@ -3217,11 +3198,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-implicitmeasures",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-eisphoria",
     "source": "imec",
     "name": "EisphorIA",
     "description": "Spend less time and get more efficiency in your legal searches",
@@ -3256,13 +3237,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-eisphoria",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-wegroup",
     "source": "imec",
     "name": "WeGroup",
     "description": "WeGroup brings insurance the way it was supposed to be.",
@@ -3296,6 +3277,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-wegroup",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3304,7 +3286,6 @@
     "contactEmail": "hello@wegroup.ai"
   },
   {
-    "id": "imec-uman-ai",
     "source": "imec",
     "name": "Uman.ai",
     "description": "Uman.ai, the future of talent profiling",
@@ -3337,6 +3318,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-uman-ai",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3363,7 +3345,6 @@
     ]
   },
   {
-    "id": "imec-digiconsul",
     "source": "imec",
     "name": "DiGiConsul",
     "description": "The innovative eGovernment technology platform",
@@ -3398,11 +3379,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-digiconsul",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-deliverect",
     "source": "imec",
     "name": "Deliverect",
     "description": "Online / delivery ordering aggregator for restaurants",
@@ -3436,6 +3417,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-deliverect",
     "country": "Belgium",
     "alsoIn": [
       "antler"
@@ -3490,7 +3472,6 @@
     ]
   },
   {
-    "id": "imec-alexandria-works",
     "source": "imec",
     "name": "Alexandria.Works",
     "description": "Your digital assistant in information discovery and content creation",
@@ -3524,11 +3505,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-alexandria-works",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-yields",
     "source": "imec",
     "name": "Yields",
     "description": "A platform for model risk management",
@@ -3561,6 +3542,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-yields",
     "country": "Belgium",
     "alsoIn": [
       "cdl"
@@ -3572,7 +3554,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-onlinewerkrooster",
     "source": "imec",
     "name": "Onlinewerkrooster",
     "description": "Bringing employees and employers closer together by creating more flexibility and simplifying the employee administration.",
@@ -3606,6 +3587,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-onlinewerkrooster",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3613,7 +3595,6 @@
     "contactEmail": "hello@strobbo.com"
   },
   {
-    "id": "imec-farmdesk",
     "source": "imec",
     "name": "FarmDesk",
     "description": "Informed farming",
@@ -3647,6 +3628,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-farmdesk",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3654,7 +3636,6 @@
     "contactEmail": "info@farmdesk.eu"
   },
   {
-    "id": "imec-airshaper",
     "source": "imec",
     "name": "AirShaper",
     "description": "Online aerodynamics optimization.",
@@ -3690,6 +3671,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-airshaper",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3697,7 +3679,6 @@
     "contactEmail": "info@airshaper.com"
   },
   {
-    "id": "imec-tengu",
     "source": "imec",
     "name": "Tengu",
     "description": "The Big Data framework tailored to your needs.",
@@ -3730,11 +3711,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-tengu",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-sparker",
     "source": "imec",
     "name": "Sparker",
     "description": "Sparker facilitates face to face communication in your organisation and conferences around topics that matter.",
@@ -3767,11 +3748,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-sparker",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-sitemanager",
     "source": "imec",
     "name": "SiteManager",
     "description": "Webdesign in the cloud.",
@@ -3803,13 +3784,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-sitemanager",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-plann3r",
     "source": "imec",
     "name": "Plann3r",
     "description": "Find the perfect moment to meet with customers, colleagues, business partners and friends.",
@@ -3843,11 +3824,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-plann3r",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-idronect",
     "source": "imec",
     "name": "idronect",
     "description": "IDRONECT is the connecting platform that makes drone flight management easy, fast and safe for everybody involved.",
@@ -3880,11 +3861,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-idronect",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-go-vocal",
     "source": "imec",
     "name": "Go Vocal",
     "description": "The only tool you need to engage your community and make better decisions.",
@@ -3917,16 +3898,15 @@
     "extra": {
       "country": "Belgium"
     },
+    "founded": 2015,
+    "id": "imec-go-vocal",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q86751296",
-    "founded": 2015,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q86751296"
   },
   {
-    "id": "imec-equicty",
     "source": "imec",
     "name": "Equicty",
     "description": "Online software solution that delivers comprehensive, accurate and actionable equine intelligence to horse riders, owners and stable managers.",
@@ -3959,6 +3939,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-equicty",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3966,7 +3947,6 @@
     "contactEmail": "hello@equicty.com"
   },
   {
-    "id": "imec-snaptonic",
     "source": "imec",
     "name": "snapTonic",
     "description": "The best wireless communication solution is the one that fits your use case. We make IoT happen.",
@@ -3998,11 +3978,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-snaptonic",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-smartspoken",
     "source": "imec",
     "name": "SmartSpoken",
     "description": "Ask your data what you want to see or know.",
@@ -4035,11 +4015,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-smartspoken",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-salesflare",
     "source": "imec",
     "name": "Salesflare",
     "description": "Simplifying B2B sales communication.",
@@ -4071,13 +4051,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-salesflare",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-quamotion",
     "source": "imec",
     "name": "Quamotion",
     "description": "A cross-platform solution for mobile app testing.",
@@ -4110,11 +4090,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-quamotion",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-q-1-6",
     "source": "imec",
     "name": "Q 1.6",
     "description": "A mobile messaging platform that allows users to answer questions in 1.6 seconds.",
@@ -4148,11 +4128,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-q-1-6",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-noisychannels",
     "source": "imec",
     "name": "NoisyChannels",
     "description": "From data insight to customer delight.",
@@ -4187,11 +4167,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-noisychannels",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-luzmo",
     "source": "imec",
     "name": "Luzmo",
     "description": "A cloud analytics platform for business people.",
@@ -4223,13 +4203,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-luzmo",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-conversation-starter",
     "source": "imec",
     "name": "Conversation Starter",
     "description": "The end-to-end networking solution for events.",
@@ -4263,6 +4243,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-conversation-starter",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -4270,7 +4251,6 @@
     "contactEmail": "info@conversationstarter.net"
   },
   {
-    "id": "imec-chestnote",
     "source": "imec",
     "name": "Chestnote",
     "description": "Making messages matter by empowering users to shape the context in which their messages are unlocked.",
@@ -4305,11 +4285,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-chestnote",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-airobot",
     "source": "imec",
     "name": "AiRobot",
     "description": "Airobot develops intelligent safety components, specifically designed for drones.",
@@ -4344,6 +4324,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-airobot",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -4351,7 +4332,6 @@
     "websiteMovedTo": "airocollect.com"
   },
   {
-    "id": "imec-solvice",
     "source": "imec",
     "name": "Solvice",
     "description": "Simplifying complex planning solutions towards Planning-as-a-Service.",
@@ -4385,13 +4365,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-solvice",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-endare",
     "source": "imec",
     "name": "Endare",
     "description": "Helping you build great digital experiences.",
@@ -4424,6 +4404,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-endare",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -4431,7 +4412,6 @@
     "contactEmail": "contact@endare.com"
   },
   {
-    "id": "imec-uxprobe",
     "source": "imec",
     "name": "UXprobe",
     "description": "Tracking the real user experiences of app users to help app developers improve their products.",
@@ -4464,13 +4444,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-uxprobe",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-redbeaver-media",
     "source": "imec",
     "name": "RedBeaver Media",
     "description": "Developing custom web solutions from scratch.",
@@ -4504,11 +4484,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-redbeaver-media",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-piesync",
     "source": "imec",
     "name": "PieSync",
     "description": "The all-in-one platform for professional cloud services synchronization.",
@@ -4541,13 +4521,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-piesync",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-octopin",
     "source": "imec",
     "name": "Octopin",
     "description": "Octopin offers a content marketing platform for entreprises to manage their brand activities on the web.",
@@ -4582,11 +4562,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-octopin",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-libaro",
     "source": "imec",
     "name": "Libaro",
     "description": "Libaro is all about passionate forward-thinking web development.",
@@ -4619,13 +4599,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-libaro",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-the-rights",
     "source": "imec",
     "name": "The Rights",
     "description": "Increasing the transparency of property rights in the music and entertainment business.",
@@ -4660,11 +4640,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-the-rights",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-posios",
     "source": "imec",
     "name": "POSIOS",
     "description": "POSIOS developed the ultimate hospitality cash register for the iPad and iPhone.",
@@ -4697,11 +4677,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-posios",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-favsync",
     "source": "imec",
     "name": "Favsync",
     "description": "A simple collaboration platform for your organisation that provides easy access to your applications and organizing your bookmarks.",
@@ -4735,13 +4715,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-favsync",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24"
   },
   {
-    "id": "imec-axsmate",
     "source": "imec",
     "name": "Axsmate",
     "description": "Helping you give and get temporary access to any premises with a mobile phone.",
@@ -4775,11 +4755,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-axsmate",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-atsharp",
     "source": "imec",
     "name": "AtSharp",
     "description": "AtSharp's ORCA technology provides location services that leverage context data: collecting data on the environment to use it, interpret and store it.",
@@ -4813,13 +4793,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-atsharp",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24"
   },
   {
-    "id": "imec-ambassify",
     "source": "imec",
     "name": "Ambassify",
     "description": "Employee Engagement. Reinvented.",
@@ -4851,13 +4831,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-ambassify",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24"
   },
   {
-    "id": "imec-viloc",
     "source": "imec",
     "name": "Viloc",
     "description": "Automated tool management for the construction industry.",
@@ -4893,11 +4873,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-viloc",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-g-flux",
     "source": "imec",
     "name": "G-Flux",
     "description": "G-Flux specializes in creating smartphone applications for outdoor sports.",
@@ -4930,11 +4910,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-g-flux",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-d-nk",
     "source": "imec",
     "name": "d!NK",
     "description": "d!NK empowers your sales to outperform.",
@@ -4966,6 +4946,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-d-nk",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -4973,7 +4954,6 @@
     "contactEmail": "contact@dink.eu"
   },
   {
-    "id": "imec-bubobox",
     "source": "imec",
     "name": "Bubobox",
     "description": "Helping you generate social buzz through user-generated media content.",
@@ -5005,11 +4985,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-bubobox",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-geosparc",
     "source": "imec",
     "name": "Geosparc",
     "description": "Geosparc couples the innovation of open source with the reliability of a true enterprise-class platform.",
@@ -5042,6 +5022,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-geosparc",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5049,7 +5030,6 @@
     "contactEmail": "info@geosparc.com"
   },
   {
-    "id": "imec-drobots",
     "source": "imec",
     "name": "Drobots",
     "description": "Empowering end customers and expert partners with a next-generation data analysis and reporting platform.",
@@ -5082,6 +5062,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-drobots",
     "country": "Belgium",
     "alsoIn": []
   }

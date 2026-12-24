@@ -592,43 +592,6 @@
   },
   {
     "source": "techstars",
-    "name": "AmpIdea",
-    "description": "Web-enabled baby monitors",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/5361/3edb/b776/10db/7000/0012/original/ampidea.jpg",
-    "website": "",
-    "location": "Boston, Massachusetts, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Healthtech"
-    ],
-    "year": 2009,
-    "program": "Techstars Boston Accelerator",
-    "programSlugs": [
-      "boston"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "https://twitter.com/ampidea",
-      "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/ampidea"
-    },
-    "extra": {
-      "city": "Boston",
-      "state_province": "Massachusetts",
-      "country": "United States"
-    },
-    "id": "techstars-ampidea",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
     "name": "TempMine",
     "description": "Software for temporary staffing",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5361/3fc1/a6e7/4b70/e600/000d/original/Tempmine.jpg",
@@ -810,6 +773,43 @@
       "country": "United States"
     },
     "id": "techstars-havemyshift",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "AmpIdea",
+    "description": "Web-enabled baby monitors",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/5361/3edb/b776/10db/7000/0012/original/ampidea.jpg",
+    "website": "",
+    "location": "Boston, Massachusetts, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2009,
+    "program": "Techstars Boston Accelerator",
+    "programSlugs": [
+      "boston"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://twitter.com/ampidea",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/ampidea"
+    },
+    "extra": {
+      "city": "Boston",
+      "state_province": "Massachusetts",
+      "country": "United States"
+    },
+    "id": "techstars-ampidea",
     "country": "United States",
     "alsoIn": []
   },
@@ -3820,7 +3820,6 @@
     "countryVia": "website"
   },
   {
-    "id": "pointnine-clio",
     "source": "pointnine",
     "name": "Clio",
     "description": "Founded in 2008 as a Web-based practice management software for small law firms, Clio is the global leader in legal software, offering an intelligent, AI‑enabled platform for practice management, client intake, billing, and trusted legal research.",
@@ -3852,6 +3851,7 @@
     "extra": {
       "country": "Canada"
     },
+    "id": "pointnine-clio",
     "country": "Canada",
     "alsoIn": [],
     "wikidata": "Q66623296",
@@ -3859,7 +3859,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "pointnine-freeagent",
     "source": "pointnine",
     "name": "FreeAgent",
     "description": "Founded in 2007 in Edinburgh, FreeAgent provides cloud accounting software that helps UK freelancers and small businesses manage invoicing, expenses, payroll, and taxes. FreeAgent was one of Christoph’s first angel investments. The company went public in 2016 and was later acquired by the Royal Bank of Scotland Group.",
@@ -3892,11 +3891,12 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "pointnine-freeagent",
     "country": "United Kingdom",
-    "alsoIn": [],
     "acquirer": "NatWest Group",
     "acquiredYear": 2018,
     "acquiredSource": "https://en.wikipedia.org/wiki/FreeAgent",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q16992487",
@@ -3904,7 +3904,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "pointnine-misterspex",
     "source": "pointnine",
     "name": "MisterSpex",
     "description": "Mister Spex combines a powerful digital platform with a growing network of brick-and-mortar stores to simplify buying eyewear across Europe. Founded in 2007 and listed in Frankfurt since 2021, the Berlin-based company offers eye exams, fittings, and a wide selection of frames, lenses, and contacts.",
@@ -3943,6 +3942,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "pointnine-misterspex",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3953,7 +3953,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "pointnine-momox",
     "source": "pointnine",
     "name": "Momox",
     "description": "Momox (one of Christoph's angel investments before starting P9) is Europe’s leading re-commerce platform for used books, media, and fashion. Founded in 2004 in Berlin, it buys items online at fixed prices and resells them via storefronts like medimops, extending product lifecycles and promoting circular consumption.",
@@ -3985,11 +3984,11 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "pointnine-momox",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "imec-geosparc",
     "source": "imec",
     "name": "Geosparc",
     "description": "Geosparc couples the innovation of open source with the reliability of a true enterprise-class platform.",
@@ -4022,6 +4021,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-geosparc",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",

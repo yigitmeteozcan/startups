@@ -241,6 +241,81 @@
   },
   {
     "source": "techstars",
+    "name": "The Highway Girl",
+    "description": "A traveling music show, website and tour",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/5359/5e99/a9f4/89a6/2900/0006/original/THG.jpg",
+    "website": "",
+    "location": "Atlanta, Georgia, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "E-commerce",
+      "Lifestyles of Health and Sustainability and wellness"
+    ],
+    "year": 2008,
+    "program": "Techstars Boulder Accelerator",
+    "programSlugs": [
+      "boulder"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/the-highway-girl",
+      "twitter": "https://twitter.com/thehighwaygirl",
+      "facebook": "https://facebook.com/TheHighwayGirl",
+      "crunchbase": "https://crunchbase.com/organization/the-highway-girl"
+    },
+    "extra": {
+      "city": "Atlanta",
+      "state_province": "Georgia",
+      "country": "United States"
+    },
+    "id": "techstars-the-highway-girl",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "People's Software",
+    "description": "Scheduling on the go",
+    "logo": "https://s3.amazonaws.com/companies-techstars-images/001E000000SskPtIAJ.jpg",
+    "website": "",
+    "location": "New York City, New York, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2008,
+    "program": "Techstars Boulder Accelerator",
+    "programSlugs": [
+      "boulder"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/peoples-software-company"
+    },
+    "extra": {
+      "city": "New York City",
+      "state_province": "New York",
+      "country": "United States"
+    },
+    "id": "techstars-people-s-software",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
     "name": "Devver",
     "description": "Ruby testing tools",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5359/5e2a/a9f4/89dc/2400/0007/original/devver.jpg",
@@ -312,81 +387,6 @@
       "country": "United States"
     },
     "id": "techstars-buy-play-win",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "The Highway Girl",
-    "description": "A traveling music show, website and tour",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/5359/5e99/a9f4/89a6/2900/0006/original/THG.jpg",
-    "website": "",
-    "location": "Atlanta, Georgia, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "E-commerce",
-      "Lifestyles of Health and Sustainability and wellness"
-    ],
-    "year": 2008,
-    "program": "Techstars Boulder Accelerator",
-    "programSlugs": [
-      "boulder"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/the-highway-girl",
-      "twitter": "https://twitter.com/thehighwaygirl",
-      "facebook": "https://facebook.com/TheHighwayGirl",
-      "crunchbase": "https://crunchbase.com/organization/the-highway-girl"
-    },
-    "extra": {
-      "city": "Atlanta",
-      "state_province": "Georgia",
-      "country": "United States"
-    },
-    "id": "techstars-the-highway-girl",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "source": "techstars",
-    "name": "People's Software",
-    "description": "Scheduling on the go",
-    "logo": "https://s3.amazonaws.com/companies-techstars-images/001E000000SskPtIAJ.jpg",
-    "website": "",
-    "location": "New York City, New York, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2008,
-    "program": "Techstars Boulder Accelerator",
-    "programSlugs": [
-      "boulder"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/peoples-software-company"
-    },
-    "extra": {
-      "city": "New York City",
-      "state_province": "New York",
-      "country": "United States"
-    },
-    "id": "techstars-people-s-software",
     "country": "United States",
     "alsoIn": []
   },
@@ -3006,7 +3006,6 @@
     "countryVia": "known"
   },
   {
-    "id": "pointnine-zendesk",
     "source": "pointnine",
     "name": "Zendesk",
     "description": "Zendesk builds customer service and experience software used by businesses to support, engage, and retain customers across email, chat, messaging, voice, and AI. Founded in Copenhagen in 2007 and now headquartered in San Francisco, Zendesk went public in 2014 and was taken private in 2022.",
@@ -3039,11 +3038,12 @@
     "extra": {
       "country": "Denmark"
     },
+    "id": "pointnine-zendesk",
     "country": "Denmark",
-    "alsoIn": [],
     "acquirer": "Hellman & Friedman, Permira",
     "acquiredYear": 2022,
     "acquiredSource": "https://www.zendesk.com/newsroom/press-releases/consortium-led-by-hellman-friedman-and-permira-completes-acquisition-of-zendesk",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q15401349",
@@ -3051,7 +3051,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "imec-drobots",
     "source": "imec",
     "name": "Drobots",
     "description": "Empowering end customers and expert partners with a next-generation data analysis and reporting platform.",
@@ -3084,11 +3083,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-drobots",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-8seconds",
     "source": "imec",
     "name": "8Seconds",
     "description": "Increasing the conversion of your email campaigns and web pages with real-time content optimization.",
@@ -3120,6 +3119,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-8seconds",
     "country": "Belgium",
     "alsoIn": []
   }

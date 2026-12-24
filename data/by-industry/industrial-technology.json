@@ -1,6 +1,5 @@
 [
   {
-    "id": "northzone-airforestry",
     "source": "northzone",
     "name": "AirForestry",
     "description": "AirForestry is the world’s first company to harvest trees from above with drones. The beachhead market is tree thinning – precisely removing small and sick trees to allow the remaining trees to grow larger, healthier and more valuable, increasing growth by 16%. AirForestry offers an automated, non-invasive, and sustainable alternative to harmful state-of-the-art forestry methods, reducing reliance on diesel-powered land-based machinery which requires clear-cutting 20% of forests for access roads.",
@@ -32,6 +31,7 @@
     "extra": {
       "country": "Sweden"
     },
+    "id": "northzone-airforestry",
     "country": "Sweden",
     "alsoIn": [
       "cdl",
@@ -76,7 +76,6 @@
     ]
   },
   {
-    "id": "northzone-asetek",
     "source": "northzone",
     "name": "Asetek",
     "description": "Asetek’s Direct-To-Chip liquid cooling solutions are based on the fact that water absorbs and conducts heat much more efficiently than air.",
@@ -109,6 +108,8 @@
     "extra": {
       "country": "Denmark"
     },
+    "founded": 1997,
+    "id": "northzone-asetek",
     "country": "Denmark",
     "alsoIn": [
       "eic"
@@ -116,12 +117,9 @@
     "sameAs": [
       "eic-asetek"
     ],
-    "wikidata": "Q10419619",
-    "founded": 1997,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q10419619"
   },
   {
-    "id": "northzone-bedrock",
     "source": "northzone",
     "name": "Bedrock",
     "description": "Redefining Seabed Intelligence. Advanced autonomous vehicles and data platform transforming how the world maps, monitors, and understands the seafloor.",
@@ -153,13 +151,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "northzone-bedrock",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "northzone-einride",
     "source": "northzone",
     "name": "Einride",
     "description": "Einride provides autonomous and all-electric freight transportation.",
@@ -192,6 +190,8 @@
     "extra": {
       "country": "Sweden"
     },
+    "founded": 2016,
+    "id": "northzone-einride",
     "country": "Sweden",
     "alsoIn": [
       "plugandplay"
@@ -301,8 +301,6 @@
       }
     ],
     "wikidata": "Q48779445",
-    "founded": 2016,
-    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -315,7 +313,6 @@
     ]
   },
   {
-    "id": "northzone-energy-micro",
     "source": "northzone",
     "name": "Energy Micro",
     "description": "Microcontrollers that use very little power.",
@@ -348,20 +345,19 @@
     "extra": {
       "country": "Norway"
     },
+    "founded": 2007,
+    "id": "northzone-energy-micro",
     "country": "Norway",
-    "alsoIn": [],
     "acquirer": "Silicon Labs",
     "acquiredYear": 2013,
     "acquiredSource": "https://en.wikipedia.org/wiki/Energy_Micro",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "silabs.com",
-    "wikidata": "Q5376951",
-    "founded": 2007,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q5376951"
   },
   {
-    "id": "northzone-flower",
     "source": "northzone",
     "name": "Flower",
     "description": "We enable the energy system of tomorrow by combining pioneering technology with flexible assets, allowing clean energy to power society",
@@ -393,13 +389,13 @@
     "extra": {
       "country": "Sweden"
     },
+    "id": "northzone-flower",
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "northzone-forto",
     "source": "northzone",
     "name": "Forto",
     "description": "Digital freight forwarder (was FreightHub).",
@@ -431,6 +427,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "northzone-forto",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -438,7 +435,6 @@
     "websiteMovedTo": "forto.com"
   },
   {
-    "id": "northzone-monumental",
     "source": "northzone",
     "name": "Monumental",
     "description": "Making construction autonomous",
@@ -470,6 +466,7 @@
     "extra": {
       "country": "Netherlands"
     },
+    "id": "northzone-monumental",
     "country": "Netherlands",
     "alsoIn": [
       "khosla"
@@ -507,7 +504,6 @@
     ]
   },
   {
-    "id": "northzone-napatech",
     "source": "northzone",
     "name": "Napatech",
     "description": "Discover the innovative world of programmable SmartNICs and DPUs used in cloud, enterprise and telecom datacenter networks.",
@@ -540,16 +536,15 @@
     "extra": {
       "country": "Denmark"
     },
+    "founded": 2003,
+    "id": "northzone-napatech",
     "country": "Denmark",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q6964839",
-    "founded": 2003,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q6964839"
   },
   {
-    "id": "northzone-tier",
     "source": "northzone",
     "name": "Tier",
     "description": "We believe in a future where cities are pollution-free and designed for people, not cars.",
@@ -582,6 +577,7 @@
     "extra": {
       "country": "Germany"
     },
+    "id": "northzone-tier",
     "country": "Germany",
     "alsoIn": [
       "pointnine"
@@ -593,7 +589,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "northzone-tobii",
     "source": "northzone",
     "name": "Tobii",
     "description": "Tobii is on a mission to improve the world with our eye tracking and attention computing technology that understands human attention and intent.",
@@ -626,6 +621,7 @@
     "extra": {
       "country": "Sweden"
     },
+    "id": "northzone-tobii",
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",

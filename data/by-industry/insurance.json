@@ -8189,7 +8189,6 @@
     "alsoIn": []
   },
   {
-    "id": "indexventures-alan",
     "source": "indexventures",
     "name": "Alan",
     "description": "First digital health insurance company in France",
@@ -8225,6 +8224,8 @@
     "extra": {
       "country": "France"
     },
+    "founded": 2016,
+    "id": "indexventures-alan",
     "country": "France",
     "alsoIn": [
       "kima"
@@ -8235,12 +8236,9 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "alan.com",
-    "wikidata": "Q54880786",
-    "founded": 2016,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q54880786"
   },
   {
-    "id": "indexventures-ascend",
     "source": "indexventures",
     "name": "Ascend",
     "description": "The only complete financial operations platform built for agencies, MGAs, wholesalers, and carriers.",
@@ -8273,13 +8271,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-ascend",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-metromile",
     "source": "indexventures",
     "name": "Metromile",
     "description": "Car insurance priced by the mile.",
@@ -8318,12 +8316,13 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "id": "indexventures-metromile",
+    "country": "United States",
     "acquirer": "Lemonade",
     "acquiredYear": 2022,
     "acquiredSource": "https://www.sec.gov/Archives/edgar/data/1691421/000169142123000032/lmnd-20221231.htm",
+    "alsoIn": [],
     "wikidata": "Q20714597"
   },
   {

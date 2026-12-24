@@ -4373,9 +4373,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "ispace, inc.",
-    "wikidata": "Q24862548",
-    "foundersVia": "Wikidata",
-    "statusVia": "Wikidata"
+    "wikidata": "Q24862548"
   },
   {
     "source": "jstartup",
@@ -4780,7 +4778,6 @@
     "sameAs": [
       "500-gitai"
     ],
-    "foundersFrom": "500-gitai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "GITAI Japan, Inc."
@@ -4865,15 +4862,14 @@
     "extra": {
       "country": "Japan"
     },
+    "founded": 2018,
     "id": "jstartup-space-one-co-ltd",
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "SPACE ONE CO., LTD.",
-    "wikidata": "Q119658212",
-    "founded": 2018,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q119658212"
   },
   {
     "source": "jstartup",
@@ -5069,14 +5065,13 @@
     "extra": {
       "country": "Japan"
     },
+    "founded": 2007,
     "id": "jstartup-pd-aerospace-ltd",
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q24862495",
-    "founded": 2007,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q24862495"
   },
   {
     "source": "jstartup",
@@ -5556,7 +5551,6 @@
     "countryVia": "known"
   },
   {
-    "id": "imec-orbion-technologies",
     "source": "imec",
     "name": "Orbion Technologies",
     "description": "Radar Made Affordable",
@@ -5588,13 +5582,13 @@
     "extra": {
       "country": "Netherlands"
     },
+    "id": "imec-orbion-technologies",
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-deontic",
     "source": "imec",
     "name": "Deontic",
     "description": "AI-driven engineering tools for the next generation of self-driving technology.",
@@ -5629,13 +5623,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-deontic",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-nxgsat",
     "source": "imec",
     "name": "NXGSAT",
     "description": "Connecting you to the future through satellite communication solutions based on 5G",
@@ -5668,6 +5662,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-nxgsat",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5686,7 +5681,6 @@
     ]
   },
   {
-    "id": "imec-foamprint3d",
     "source": "imec",
     "name": "FoamPrint3D",
     "description": "Step into the future with 3D printed foam",
@@ -5721,11 +5715,11 @@
     "extra": {
       "country": "Netherlands"
     },
+    "id": "imec-foamprint3d",
     "country": "Netherlands",
     "alsoIn": []
   },
   {
-    "id": "imec-edgx",
     "source": "imec",
     "name": "EDGX",
     "description": "Pioneering the next generation of onboard AI technology for space",
@@ -5758,6 +5752,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-edgx",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5776,7 +5771,6 @@
     ]
   },
   {
-    "id": "imec-o-boy",
     "source": "imec",
     "name": "O-BOY",
     "description": "Build the smallest wearable containing a satellite emitter (hence working outside of cellular coverage)",
@@ -5812,13 +5806,13 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-o-boy",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "imec-senhive",
     "source": "imec",
     "name": "Senhive",
     "description": "Sensing the world to improve your safety",
@@ -5851,6 +5845,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-senhive",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5858,7 +5853,6 @@
     "contactEmail": "info@senhive.com"
   },
   {
-    "id": "imec-veoware",
     "source": "imec",
     "name": "Veoware",
     "description": "Veoware designs, develops and commercializes a satellite attitude control equipment that will allow Earth Observation to increase their efficiency",
@@ -5891,6 +5885,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-veoware",
     "country": "Belgium",
     "alsoIn": [
       "eic"
@@ -5921,7 +5916,6 @@
     ]
   },
   {
-    "id": "imec-airshaper",
     "source": "imec",
     "name": "AirShaper",
     "description": "Online aerodynamics optimization.",
@@ -5957,6 +5951,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-airshaper",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5964,7 +5959,6 @@
     "contactEmail": "info@airshaper.com"
   },
   {
-    "id": "imec-idronect",
     "source": "imec",
     "name": "idronect",
     "description": "IDRONECT is the connecting platform that makes drone flight management easy, fast and safe for everybody involved.",
@@ -5997,11 +5991,11 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-idronect",
     "country": "Belgium",
     "alsoIn": []
   },
   {
-    "id": "imec-airobot",
     "source": "imec",
     "name": "AiRobot",
     "description": "Airobot develops intelligent safety components, specifically designed for drones.",
@@ -6036,6 +6030,7 @@
     "extra": {
       "country": "Belgium"
     },
+    "id": "imec-airobot",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "moved",

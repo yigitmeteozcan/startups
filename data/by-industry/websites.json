@@ -1,6 +1,5 @@
 [
   {
-    "id": "indexventures-linktree",
     "source": "indexventures",
     "name": "Linktree",
     "description": "One link that holds all your links.",
@@ -38,12 +37,12 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-linktree",
     "country": "Australia",
     "alsoIn": [],
     "countryVia": "known"
   },
   {
-    "id": "indexventures-squarespace",
     "source": "indexventures",
     "name": "Squarespace",
     "description": "Create a website and grow your business with a free Squarespace trial. Start with customizable website templates, AI website builder tools, or a domain name.",
@@ -80,18 +79,18 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "id": "indexventures-squarespace",
+    "country": "United States",
     "acquirer": "Permira",
     "acquiredYear": 2024,
     "acquiredSource": "https://www.permira.com/news-and-insights/announcements/permira-completes-acquisition-of-squarespace",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q7582097"
   },
   {
-    "id": "indexventures-typeform",
     "source": "indexventures",
     "name": "Typeform",
     "description": "Typeform, founded in Barcelona in 2012, helps businesses collect insights and leads through beautifully designed, conversational forms, surveys, and quizzes. Today, Typeform has evolved into an AI-powered engagement platform, where users can build and edit interactive forms instantly using natural language prompts.",
@@ -130,6 +129,8 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2012,
+    "id": "indexventures-typeform",
     "country": "Spain",
     "alsoIn": [
       "pointnine"
@@ -137,11 +138,8 @@
     "sameAs": [
       "pointnine-typeform"
     ],
-    "websiteFrom": "pointnine-typeform",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q24910393",
-    "founded": 2012,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q24910393"
   }
 ]

@@ -1,6 +1,5 @@
 [
   {
-    "id": "svangel-abridge",
     "source": "svangel",
     "name": "Abridge",
     "description": "AI for Clinical Conversations",
@@ -33,6 +32,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-abridge",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -47,7 +47,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-affirm",
     "source": "svangel",
     "name": "Affirm",
     "description": "Pay over time without hidden fees",
@@ -101,12 +100,13 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-affirm",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "a16z",
       "khosla"
     ],
-    "status": "public",
     "sameAs": [
       "a16z-affirm",
       "khosla-affirm"
@@ -120,7 +120,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-airbnb",
     "source": "svangel",
     "name": "Airbnb",
     "description": "Book accommodations around the world.",
@@ -178,12 +177,13 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-airbnb",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "a16z",
       "yc"
     ],
-    "status": "public",
     "sameAs": [
       "yc-airbnb",
       "a16z-airbnb"
@@ -196,7 +196,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-airbyte",
     "source": "svangel",
     "name": "Airbyte",
     "description": "Airbyte is the new open-source data integration platform that syncs data from applications, APIs & databases to data warehouses, lakes and other destinations.",
@@ -246,6 +245,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-airbyte",
     "country": "United States",
     "alsoIn": [
       "kima",
@@ -262,7 +262,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "svangel-amplitude",
     "source": "svangel",
     "name": "Amplitude",
     "description": "Digital Analytics Platform",
@@ -309,11 +308,12 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-amplitude",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "public",
     "sameAs": [
       "yc-amplitude"
     ],
@@ -323,7 +323,6 @@
     "wikidata": "Q81969219"
   },
   {
-    "id": "svangel-anchorage-digital",
     "source": "svangel",
     "name": "Anchorage Digital",
     "description": "Anchorage Digital is a premier institutional digital asset platform and home to the first federally chartered digital asset bank in the United States.",
@@ -366,6 +365,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-anchorage-digital",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -383,7 +383,6 @@
     "countryVia": "news"
   },
   {
-    "id": "svangel-anduril",
     "source": "svangel",
     "name": "Anduril",
     "description": "Anduril Industries builds advanced autonomous systems and defense technology to protect US and allied forces. Creating the future of national security through AI, robotics, and cutting-edge engineering.",
@@ -442,6 +441,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-anduril",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -475,7 +475,6 @@
     "countryVia": "news"
   },
   {
-    "id": "svangel-anthropic",
     "source": "svangel",
     "name": "Anthropic",
     "description": "Anthropic builds Claude, a family of frontier AI models used by consumers, developers, and enterprises, and does the underlying research on making highly capable systems interpretable, reliable, and steerable.",
@@ -549,16 +548,18 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-anthropic",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "indexventures",
       "pointnine"
     ],
-    "status": "public",
     "sameAs": [
       "indexventures-anthropic",
       "pointnine-anthropic"
     ],
+    "foundersFrom": "indexventures-anthropic",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -610,11 +611,9 @@
     ],
     "wikidata": "Q116758847",
     "founded": 2021,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-apollo-io",
     "source": "svangel",
     "name": "Apollo.io",
     "description": "Apollo is a leading data intelligence and sales engagement platform trusted by 40,000 paying customers, from rapidly growing startups to some of the largest global enterprises. Its community-based approach to crowdsourcing data gives users maximum coverage while ensuring data accuracy.",
@@ -660,6 +659,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-apollo-io",
     "country": "United States",
     "alsoIn": [
       "yc",
@@ -677,7 +677,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-applied-compute",
     "source": "svangel",
     "name": "Applied Compute",
     "description": "Applied Compute is the AI cloud for open models. Train, serve and continuously improve models you own on AC2, with frontier researchers alongside your team.",
@@ -725,6 +724,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-applied-compute",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -733,7 +733,6 @@
     "foundersVia": "news"
   },
   {
-    "id": "svangel-applied-intuition",
     "source": "svangel",
     "name": "Applied Intuition",
     "description": "Autonomous vehicle testing software for automakers",
@@ -776,6 +775,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-applied-intuition",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -794,7 +794,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-armada",
     "source": "svangel",
     "name": "Armada",
     "description": "Armada’s platform combines connectivity, compute, and real-world AI to solve your toughest challenges right where your data is generated.",
@@ -826,6 +825,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-armada",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -833,7 +833,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-asana",
     "source": "svangel",
     "name": "Asana",
     "description": "Asana is a work and project management platform where humans + agents work together. Plan projects, complete tasks, automate workflows, and govern AI actions.",
@@ -876,6 +875,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-asana",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -895,7 +895,6 @@
     "statusVia": "Wikidata"
   },
   {
-    "id": "svangel-astranis",
     "source": "svangel",
     "name": "Astranis",
     "description": "Advanced satellites for high orbits.",
@@ -943,6 +942,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-astranis",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -969,7 +969,6 @@
     "wikidata": "Q96372482"
   },
   {
-    "id": "svangel-atoms",
     "source": "svangel",
     "name": "Atoms",
     "description": "Atoms builds physical automation for food, mining, and transport — transforming industry and moving the world.",
@@ -1001,6 +1000,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-atoms",
     "country": "",
     "alsoIn": [
       "a16z"
@@ -1023,7 +1023,6 @@
     ]
   },
   {
-    "id": "svangel-augment-code",
     "source": "svangel",
     "name": "Augment Code",
     "description": "Your engineers have agents. Your organization doesn't. Cosmos is the platform that closes the gap.",
@@ -1055,14 +1054,15 @@
     "extra": {
       "country": ""
     },
-    "country": "United States",
-    "alsoIn": [
-      "indexventures"
-    ],
+    "id": "svangel-augment-code",
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Harness",
     "acquiredYear": 2026,
     "acquiredSource": "https://siliconangle.com/2026/10/08/harness-acquires-augment-code-to-bridge-software-engineering-from-idea-to-deployment/",
+    "alsoIn": [
+      "indexventures"
+    ],
     "sameAs": [
       "indexventures-augment"
     ],
@@ -1072,7 +1072,6 @@
     "countryVia": "Wikidata"
   },
   {
-    "id": "svangel-aztec",
     "source": "svangel",
     "name": "Aztec",
     "description": "Aztec is the platform for unstoppable private apps: a decentralized Ethereum L2 where developers build without gatekeepers and users keep their privacy.",
@@ -1104,6 +1103,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-aztec",
     "country": "United Kingdom",
     "alsoIn": [
       "a16z"
@@ -1116,7 +1116,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-base-power-company",
     "source": "svangel",
     "name": "Base Power Company",
     "description": "Base brings affordable, reliable energy and whole-home backup to homes across Texas. Fixed low rates, and battery backup that kicks in automatically.",
@@ -1148,6 +1147,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-base-power-company",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -1161,7 +1161,6 @@
     "contactEmail": "team@basepowercompany.com"
   },
   {
-    "id": "svangel-benchling",
     "source": "svangel",
     "name": "Benchling",
     "description": "Unlocking the power of biotech with modern software for modern science",
@@ -1201,6 +1200,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-benchling",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -1218,7 +1218,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-betterup",
     "source": "svangel",
     "name": "BetterUp",
     "description": "BetterUp combines human coaching, AI coaching, and behavioral science in one system that develops your leaders, with results in the metrics you already track.",
@@ -1250,6 +1249,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-betterup",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1260,7 +1260,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-black-forest-labs",
     "source": "svangel",
     "name": "Black Forest Labs",
     "description": "One foundation that understands how the world works, applied to creative tools and the robots we deploy in factories. FLUX models for image and video generation and editing, by API, in FLUX Studio or licensed to self-host.",
@@ -1292,6 +1291,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-black-forest-labs",
     "country": "Germany",
     "alsoIn": [
       "a16z",
@@ -1308,7 +1308,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-blue-origin",
     "source": "svangel",
     "name": "Blue Origin",
     "description": "Rockets and space travel, founded by Jeff Bezos.",
@@ -1346,6 +1345,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-blue-origin",
     "country": "United States",
     "alsoIn": [],
     "wikidata": "Q885836",
@@ -1355,7 +1355,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "svangel-boom",
     "source": "svangel",
     "name": "Boom",
     "description": "Supersonic passenger airliners and supersonic power turbines",
@@ -1396,6 +1395,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-boom",
     "country": "United States",
     "alsoIn": [
       "kima",
@@ -1414,7 +1414,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-brex",
     "source": "svangel",
     "name": "Brex",
     "description": "Business accounts, corporate cards, and spend management software.",
@@ -1462,14 +1461,15 @@
     "extra": {
       "country": ""
     },
-    "country": "United States",
-    "alsoIn": [
-      "yc"
-    ],
+    "id": "svangel-brex",
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Capital One",
     "acquiredYear": 2026,
     "acquiredSource": "https://www.capitalone.com/about/newsroom/capital-one-completes-acquisition-of-brex/",
+    "alsoIn": [
+      "yc"
+    ],
     "sameAs": [
       "yc-brex"
     ],
@@ -1481,7 +1481,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-browser-use",
     "source": "svangel",
     "name": "Browser Use",
     "description": "Agents that use the browser.",
@@ -1531,6 +1530,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-browser-use",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -1554,7 +1554,6 @@
     ]
   },
   {
-    "id": "svangel-captions",
     "source": "svangel",
     "name": "Captions",
     "description": "Ask for a video, a design or anything you can describe. Captions makes it in your style while you get on with your day.",
@@ -1588,6 +1587,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-captions",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1596,7 +1596,6 @@
     "contactEmail": "hello@captions.ai"
   },
   {
-    "id": "svangel-carta",
     "source": "svangel",
     "name": "Carta",
     "description": "Application that enables businesses to offer share certificates in electronic format to their shareholders",
@@ -1639,6 +1638,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-carta",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -1651,7 +1651,6 @@
     "foundersFrom": "a16z-carta"
   },
   {
-    "id": "svangel-cedar",
     "source": "svangel",
     "name": "Cedar",
     "description": "Cedar unifies billing, payments, coverage, and support through one intelligent platform driving stronger margins for providers and simpler patient experiences.",
@@ -1694,6 +1693,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-cedar",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -1707,7 +1707,6 @@
     "countryVia": "website"
   },
   {
-    "id": "svangel-cellanome",
     "source": "svangel",
     "name": "Cellanome",
     "description": "Cellanome CellCage technology enables longitudinal live-cell imaging and same-cell transcriptomics to reveal how cells behave, interact, and change over time for breakthrough biological insights.",
@@ -1739,6 +1738,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-cellanome",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1757,7 +1757,6 @@
     "countryVia": "filing"
   },
   {
-    "id": "svangel-cerebras",
     "source": "svangel",
     "name": "Cerebras",
     "description": "Cerebras powers the world's fastest AI inference on the biggest wafer chip. Cerebras CS-4 delivers up to 30x faster inference than GPUs.",
@@ -1790,9 +1789,10 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-cerebras",
+    "status": "public",
     "country": "United States",
     "alsoIn": [],
-    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "cerebras.ai",
@@ -1800,7 +1800,6 @@
     "contactEmail": "info@cerebras.ai"
   },
   {
-    "id": "svangel-chai-discovery",
     "source": "svangel",
     "name": "Chai Discovery",
     "description": "Building frontier artificial intelligence to predict and reprogram the interactions between biochemical molecules.",
@@ -1833,6 +1832,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-chai-discovery",
     "country": "United States",
     "alsoIn": [
       "indexventures"
@@ -1846,7 +1846,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-chainalysis",
     "source": "svangel",
     "name": "Chainalysis",
     "description": "Founded in 2014, Chainalysis maps blockchain activity to real‑world entities so organizations can detect and prevent crypto crime, recover funds, and meet AML requirements. Its investigation, risk, and compliance products are trusted by law enforcement, regulators, and exchanges globally.",
@@ -1878,6 +1877,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-chainalysis",
     "country": "United States",
     "alsoIn": [
       "pointnine",
@@ -1905,7 +1905,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-character-ai",
     "source": "svangel",
     "name": "Character.ai",
     "description": "Chat with AI characters that people create.",
@@ -1949,6 +1948,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-character-ai",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -1963,7 +1963,6 @@
     "countryVia": "news"
   },
   {
-    "id": "svangel-checkr",
     "source": "svangel",
     "name": "Checkr",
     "description": "The data platform to verify identity and credentials",
@@ -2011,6 +2010,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-checkr",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -2023,7 +2023,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "svangel-coactive",
     "source": "svangel",
     "name": "Coactive",
     "description": "Coactive's multimodal AI platform turns video and image into context you define. Talk to your content the way you talk to your data, at petabyte scale.",
@@ -2066,6 +2065,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-coactive",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -2079,7 +2079,6 @@
     "countryVia": "website"
   },
   {
-    "id": "svangel-cockroach-labs",
     "source": "svangel",
     "name": "Cockroach Labs",
     "description": "Cockroach Labs develops CockroachDB and Cockroach Continuum, an agentic database cloud-native, distributed SQL database designed for extreme resilience, seamless horizontal scaling, and global deployment.",
@@ -2117,6 +2116,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-cockroach-labs",
     "country": "United States",
     "alsoIn": [
       "indexventures"
@@ -2124,15 +2124,14 @@
     "sameAs": [
       "indexventures-cockroach-labs"
     ],
+    "foundersFrom": "indexventures-cockroach-labs",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q20857873",
     "founded": 2014,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-coinbase",
     "source": "svangel",
     "name": "Coinbase",
     "description": "Buy, sell, and manage cryptocurrencies.",
@@ -2176,12 +2175,13 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-coinbase",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "a16z",
       "yc"
     ],
-    "status": "public",
     "sameAs": [
       "yc-coinbase",
       "a16z-coinbase"
@@ -2192,7 +2192,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-color",
     "source": "svangel",
     "name": "Color",
     "description": "Color offers integrated virtual cancer care with early detection, personalized guidance, and ongoing support that improves outcomes and reduces costs.",
@@ -2224,6 +2223,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-color",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2232,7 +2232,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-course-hero",
     "source": "svangel",
     "name": "Course Hero",
     "description": "Course Hero is an online learning platform with study resources that help students feel confident and prepared, from day one to graduation.",
@@ -2265,6 +2264,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-course-hero",
     "country": "United States",
     "alsoIn": [
       "plugandplay"
@@ -2277,7 +2277,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-covariant",
     "source": "svangel",
     "name": "Covariant",
     "description": "AI for robots that pick things in warehouses.",
@@ -2326,6 +2325,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-covariant",
     "country": "United States",
     "alsoIn": [
       "indexventures"
@@ -2333,13 +2333,12 @@
     "sameAs": [
       "indexventures-covariant-ai"
     ],
+    "foundersFrom": "indexventures-covariant-ai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "news",
-    "foundersVia": "news"
+    "countryVia": "news"
   },
   {
-    "id": "svangel-credit-karma",
     "source": "svangel",
     "name": "Credit Karma",
     "description": "Developer of an consumer finance education and recommendation platform designed to provide credit score information and recommendations. The company's platform offers saving recommendations based on data comparisons as well as financial education and access to free tools, such as the credit report card and credit card statistics, enabling users to monitor and manage different aspects of their credit financial health.",
@@ -2388,6 +2387,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-credit-karma",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -2403,7 +2403,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-cruise",
     "source": "svangel",
     "name": "Cruise",
     "description": "Self-driving cars will help save lives, reimagine cities, redefine time in transit, and restore freedom of movement for individuals who live in dense urban settings.",
@@ -2450,14 +2449,12 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-cruise",
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
-    "acquirer": "General Motors",
-    "acquiredYear": 2016,
-    "acquiredSource": "https://www.ycombinator.com/companies/cruise",
     "sameAs": [
       "yc-cruise"
     ],
@@ -2467,7 +2464,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-dapper-labs",
     "source": "svangel",
     "name": "Dapper Labs",
     "description": "Dapper Labs is the venture studio behind NBA Top Shot, Disney Pinnacle, NFL ALL DAY, CryptoKitties, and Flow. Discover our work in digital ownership.",
@@ -2506,6 +2502,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-dapper-labs",
     "country": "Canada",
     "alsoIn": [
       "a16z"
@@ -2522,7 +2519,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-databricks",
     "source": "svangel",
     "name": "Databricks",
     "description": "Databricks offers a unified platform for data, analytics and AI. Build better AI with a data-centric approach. Simplify ETL, data warehousing, governance and AI on the Data + AI Platform.",
@@ -2591,6 +2587,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-databricks",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -2607,7 +2604,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-decagon",
     "source": "svangel",
     "name": "Decagon",
     "description": "Decagon provides AI agents that autonomously resolve complex customer support queries, integrating seamlessly with existing systems to enhance operational efficiency.",
@@ -2645,6 +2641,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-decagon",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -2656,12 +2653,11 @@
       "a16z-decagon",
       "indexventures-decagon"
     ],
+    "foundersFrom": "indexventures-decagon",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "foundersVia": "news"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "svangel-deel",
     "source": "svangel",
     "name": "Deel",
     "description": "The all-in-one HR and payroll platform for global teams",
@@ -2710,6 +2706,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-deel",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -2724,7 +2721,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "svangel-doordash",
     "source": "svangel",
     "name": "DoorDash",
     "description": "Transforming the way we eat",
@@ -2776,12 +2772,13 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-doordash",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "khosla",
       "yc"
     ],
-    "status": "public",
     "sameAs": [
       "yc-doordash",
       "khosla-doordash"
@@ -2792,7 +2789,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-drata",
     "source": "svangel",
     "name": "Drata",
     "description": "Automates security compliance such as SOC 2.",
@@ -2824,12 +2820,12 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-drata",
     "country": "United States",
     "alsoIn": [],
     "countryVia": "known"
   },
   {
-    "id": "svangel-dropbox",
     "source": "svangel",
     "name": "Dropbox",
     "description": "Dropbox provides secure file sharing, collaboration, and storage solutions.",
@@ -2878,12 +2874,13 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-dropbox",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "plugandplay",
       "yc"
     ],
-    "status": "public",
     "sameAs": [
       "yc-dropbox",
       "plugandplay-dropbox"
@@ -2893,7 +2890,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "svangel-elastic",
     "source": "svangel",
     "name": "Elastic",
     "description": "Powered by Elasticsearch. Ready to deploy your data? Start free.",
@@ -2925,6 +2921,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-elastic",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2938,7 +2935,6 @@
     "statusVia": "Wikidata"
   },
   {
-    "id": "svangel-elevenlabs",
     "source": "svangel",
     "name": "ElevenLabs",
     "description": "Create lifelike speech with our AI voice generator and voice agents platform. Access 17,500+ voices in 90+ languages with secure APIs and SDKs.",
@@ -2983,6 +2979,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-elevenlabs",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -3111,12 +3108,11 @@
     "raiseSoon": {
       "months": 6,
       "chance": 36,
-      "times": 6.7,
+      "times": 6.6,
       "phase": "later"
     }
   },
   {
-    "id": "svangel-ethos",
     "source": "svangel",
     "name": "Ethos",
     "description": "Life insurance online, mostly without a medical exam.",
@@ -3148,11 +3144,12 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-ethos",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "startx"
     ],
-    "status": "public",
     "sameAs": [
       "startx-ethos"
     ],
@@ -3162,7 +3159,6 @@
     "countryVia": "website"
   },
   {
-    "id": "svangel-eventbrite",
     "source": "svangel",
     "name": "Eventbrite",
     "description": "Eventbrite - Discover the Best Local Events & Things to Do",
@@ -3200,12 +3196,13 @@
     "extra": {
       "country": ""
     },
-    "country": "United States",
-    "alsoIn": [],
+    "id": "svangel-eventbrite",
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Bending Spoons",
     "acquiredYear": 2026,
     "acquiredSource": "https://www.sec.gov/Archives/edgar/data/1475115/000147511526000005/eb-20251231.htm",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q5416738",
@@ -3215,7 +3212,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "svangel-factory",
     "source": "svangel",
     "name": "Factory",
     "description": "Automating software development",
@@ -3247,6 +3243,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-factory",
     "country": "United States",
     "alsoIn": [
       "khosla"
@@ -3271,7 +3268,6 @@
     ]
   },
   {
-    "id": "svangel-faire",
     "source": "svangel",
     "name": "Faire",
     "description": "The global online platform empowering independent retail.",
@@ -3324,6 +3320,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-faire",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -3337,7 +3334,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-figma",
     "source": "svangel",
     "name": "Figma",
     "description": "Figma is the canvas where design, code, and AI come together. From first idea to shipped product — go from concept to production with your whole team, in one place.",
@@ -3381,12 +3377,13 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-figma",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "a16z",
       "indexventures"
     ],
-    "status": "public",
     "sameAs": [
       "a16z-figma",
       "indexventures-figma"
@@ -3397,7 +3394,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "svangel-flatiron-health",
     "source": "svangel",
     "name": "Flatiron Health",
     "description": "Flatiron Health transforms oncology by leveraging real-world data and AI to provide actionable insights, improving patient outcomes and advancing cancer research globally.",
@@ -3429,12 +3425,13 @@
     "extra": {
       "country": ""
     },
-    "country": "United States",
-    "alsoIn": [],
+    "id": "svangel-flatiron-health",
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Roche",
     "acquiredYear": 2018,
     "acquiredSource": "https://resources.flatiron.com/press/press-release/roche",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q77084265",
@@ -3443,7 +3440,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-flexport",
     "source": "svangel",
     "name": "Flexport",
     "description": "Platform for global logistics.",
@@ -3485,6 +3481,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-flexport",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -3513,7 +3510,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-flock-safety",
     "source": "svangel",
     "name": "Flock Safety",
     "description": "The first public safety operating system that eliminates crime.",
@@ -3561,6 +3557,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-flock-safety",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -3587,7 +3584,6 @@
     "wikidata": "Q108485435"
   },
   {
-    "id": "svangel-formation-bio",
     "source": "svangel",
     "name": "Formation Bio",
     "description": "Building the pharma company of the future.",
@@ -3620,6 +3616,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-formation-bio",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -3632,7 +3629,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-fractile",
     "source": "svangel",
     "name": "Fractile",
     "description": "Fractile is a chip-first frontier AI company, building hardware to advance AI’s underlying capabilities and push the frontier forward.",
@@ -3665,6 +3661,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-fractile",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3672,7 +3669,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-function-health",
     "source": "svangel",
     "name": "Function Health",
     "description": "Membership-based health platform for clinical testing, diagnostics and MRI scans",
@@ -3710,6 +3706,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-function-health",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -3726,7 +3723,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-garner-health",
     "source": "svangel",
     "name": "Garner Health",
     "description": "Reduce healthcare costs, improve employee engagement, and bring value based care into your benefits strategy with Garner Health.",
@@ -3758,6 +3754,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-garner-health",
     "country": "United States",
     "alsoIn": [
       "indexventures"
@@ -3770,7 +3767,6 @@
     "countryVia": "website"
   },
   {
-    "id": "svangel-general-matter",
     "source": "svangel",
     "name": "General Matter",
     "description": "We're restoring America's leadership in nuclear power through safe, reliable, affordable domestic enrichment.",
@@ -3808,6 +3804,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-general-matter",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3819,7 +3816,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "svangel-github",
     "source": "svangel",
     "name": "GitHub",
     "description": "Where developers keep, share and work on code together.",
@@ -3873,14 +3869,15 @@
     "extra": {
       "country": ""
     },
-    "country": "United States",
-    "alsoIn": [
-      "a16z"
-    ],
+    "id": "svangel-github",
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Microsoft",
     "acquiredYear": 2018,
     "acquiredSource": "https://en.wikipedia.org/wiki/GitHub",
+    "alsoIn": [
+      "a16z"
+    ],
     "sameAs": [
       "a16z-github"
     ],
@@ -3888,7 +3885,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-goat",
     "source": "svangel",
     "name": "GOAT",
     "description": "Marketplace for sneakers and clothes, checked for fakes.",
@@ -3921,6 +3917,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-goat",
     "country": "United States",
     "alsoIn": [
       "indexventures"
@@ -3933,7 +3930,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-google",
     "source": "svangel",
     "name": "Google",
     "description": "Search, ads, cloud, Android and AI; its parent company is Alphabet.",
@@ -3965,12 +3961,12 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-google",
     "country": "United States",
     "alsoIn": [],
     "countryVia": "known"
   },
   {
-    "id": "svangel-grail",
     "source": "svangel",
     "name": "Grail",
     "description": "GRAIL is a healthcare company pioneering new technologies to advance early cancer detection. Discover our mission to detect cancer early, when it can be cured.",
@@ -4002,6 +3998,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-grail",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -4009,7 +4006,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-guideline",
     "source": "svangel",
     "name": "Guideline",
     "description": "Developer of an automated investment technology designed to revolutionize online retirement planning. The company's technology incorporates a participant's financial ecosystem, making recommendations and adjustments on an ongoing basis, enabling users to optimize their retirement potential plan and save for the future.",
@@ -4058,6 +4054,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-guideline",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -4070,7 +4067,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "svangel-gusto",
     "source": "svangel",
     "name": "Gusto",
     "description": "Growing the small business economy with technology and heart",
@@ -4128,6 +4124,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-gusto",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -4141,7 +4138,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-harvey",
     "source": "svangel",
     "name": "Harvey",
     "description": "Legal AI tailored for leading law firms and corporate legal teams worldwide. Harvey streamlines contract analysis, due diligence, compliance, and litigation.",
@@ -4180,6 +4176,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-harvey",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -4227,7 +4224,6 @@
     "foundersVia": "news"
   },
   {
-    "id": "svangel-heygen",
     "source": "svangel",
     "name": "HeyGen",
     "description": "HeyGen is a generative artificial intelligence company specializing in AI video generation. It provides a platform that allows users to create professional-quality videos from text, images, or audio, utilizing photo-realistic AI avatars and generative AI technologies. The platform aims to simplify video production for various use cases, including marketing, product explainers, and announcements.",
@@ -4259,6 +4255,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-heygen",
     "country": "United States",
     "alsoIn": [
       "zhenfund"
@@ -4281,7 +4278,6 @@
     ]
   },
   {
-    "id": "svangel-hims",
     "source": "svangel",
     "name": "Hims",
     "description": "Online care for hair, skin, sexual and mental health.",
@@ -4314,6 +4310,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-hims",
     "country": "United States",
     "alsoIn": [],
     "wikidata": "Q64363662",
@@ -4325,7 +4322,6 @@
     "statusVia": "Wikidata"
   },
   {
-    "id": "svangel-hippocratic-ai",
     "source": "svangel",
     "name": "Hippocratic AI",
     "description": "Hippocratic AI builds the safest generative AI healthcare agent for health systems, payors, and pharma. Over 180 million clinical interactions across 1,000+ use cases with 60+ partners worldwide. Increase your organization's reach and patient's accessibility today.",
@@ -4358,6 +4354,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-hippocratic-ai",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -4370,7 +4367,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-hugging-face",
     "source": "svangel",
     "name": "Hugging Face",
     "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
@@ -4413,6 +4409,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-hugging-face",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -4424,7 +4421,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "svangel-human-interest",
     "source": "svangel",
     "name": "Human Interest",
     "description": "The 401(k) for small and medium-sized businesses.",
@@ -4477,6 +4473,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-human-interest",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -4489,7 +4486,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "svangel-humans",
     "source": "svangel",
     "name": "humans&",
     "description": "humans& is a human-centric frontier AI lab building models that understand people and help them work together.",
@@ -4521,13 +4517,13 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-humans",
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "svangel-instacart",
     "source": "svangel",
     "name": "Instacart",
     "description": "Marketplace for grocery delivery and pickup",
@@ -4586,13 +4582,14 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-instacart",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "a16z",
       "khosla",
       "yc"
     ],
-    "status": "public",
     "sameAs": [
       "yc-instacart",
       "a16z-instacart",
@@ -4606,7 +4603,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-io",
     "source": "svangel",
     "name": "IO",
     "description": "",
@@ -4638,12 +4634,12 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-io",
     "country": "United States",
     "alsoIn": [],
     "countryVia": "known"
   },
   {
-    "id": "svangel-ironclad",
     "source": "svangel",
     "name": "Ironclad",
     "description": "Developer of a contracting platform intended to transform contract processes by automating workflows and approvals. The company's platform automatically identifies key terms and entities, turns contracts into code, and allows users to search, tag, and manage their contracts, enabling legal, sales, and operations teams to streamline the way they create, store, and leverage contracts as intelligence assets.",
@@ -4688,6 +4684,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-ironclad",
     "country": "United States",
     "alsoIn": [
       "500",
@@ -4702,7 +4699,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "svangel-iru",
     "source": "svangel",
     "name": "Iru",
     "description": "Iru is the system of record that secures every device, identity, app and AI agent, for IT, security and compliance teams.",
@@ -4734,6 +4730,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-iru",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -4744,7 +4741,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-isomorphic-labs",
     "source": "svangel",
     "name": "Isomorphic Labs",
     "description": "Isomorphic Labs is building a future where frontier AI can help to unlock deeper scientific insights, faster breakthroughs, and life-changing medicines.",
@@ -4776,6 +4772,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-isomorphic-labs",
     "country": "United Kingdom",
     "alsoIn": [
       "a16z"
@@ -4835,7 +4832,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-kalshi",
     "source": "svangel",
     "name": "Kalshi",
     "description": "1st federally regulated exchange where people can trade on events",
@@ -4881,6 +4877,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-kalshi",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -4916,7 +4913,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-kumo",
     "source": "svangel",
     "name": "Kumo",
     "description": "Predictions from a company's own data tables with AI.",
@@ -4949,6 +4945,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-kumo",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -4957,7 +4954,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-lattice",
     "source": "svangel",
     "name": "Lattice",
     "description": "Modern people management platform.",
@@ -5006,6 +5002,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-lattice",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -5019,7 +5016,6 @@
     "wikidata": "Q99939433"
   },
   {
-    "id": "svangel-legora",
     "source": "svangel",
     "name": "Legora",
     "description": "The agentic operating system for legal work",
@@ -5066,6 +5062,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-legora",
     "country": "Sweden",
     "alsoIn": [
       "yc"
@@ -5175,7 +5172,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-lightning-ai",
     "source": "svangel",
     "name": "Lightning AI",
     "description": "Build, train and deploy your own specialized models. On-demand GPUs, clusters, AI coding agents and enterprise-grade infrastructure.",
@@ -5208,6 +5204,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-lightning-ai",
     "country": "United States",
     "alsoIn": [
       "indexventures"
@@ -5220,7 +5217,6 @@
     "contactEmail": "sales@lightning.ai"
   },
   {
-    "id": "svangel-mach-industries",
     "source": "svangel",
     "name": "Mach Industries",
     "description": "Next-generation defense systems",
@@ -5252,6 +5248,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-mach-industries",
     "country": "United States",
     "alsoIn": [
       "khosla"
@@ -5265,7 +5262,6 @@
     "countryVia": "website"
   },
   {
-    "id": "svangel-magical",
     "source": "svangel",
     "name": "Magical",
     "description": "Magical deploys specialized AI agents that execute real operational work across healthcare systems — from patient access to revenue cycle. Automate the workflows your teams manage every day.",
@@ -5298,13 +5294,13 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-magical",
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "svangel-mammoth-biosciences",
     "source": "svangel",
     "name": "Mammoth Biosciences",
     "description": "Reading and writing the code of life.",
@@ -5336,6 +5332,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-mammoth-biosciences",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5346,7 +5343,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-mandolin",
     "source": "svangel",
     "name": "Mandolin",
     "description": "Put referral to authorization on autopilot. Mandolin runs intake, benefits verification, and prior authorization, inside your EHR or pharmacy system.",
@@ -5384,6 +5380,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-mandolin",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5396,7 +5393,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "svangel-matx",
     "source": "svangel",
     "name": "MatX",
     "description": "We make the best chips physically possible for the large model needs of frontier labs.",
@@ -5428,6 +5424,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-matx",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5436,7 +5433,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-mercor",
     "source": "svangel",
     "name": "Mercor",
     "description": "Mercor is organizing human intelligence to power the AI economy. We are powering frontier research, AI benchmarks, and AI agent training at scale for the top AI labs and enterprises.",
@@ -5468,6 +5464,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-mercor",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5475,7 +5472,6 @@
     "countryVia": "website"
   },
   {
-    "id": "svangel-mercury",
     "source": "svangel",
     "name": "Mercury",
     "description": "Operator of a technology-enabled bank intended to offer banking services to small and medium businesses. The company's services offer bank accounts built specifically for startups by combining Federal Deposit Insurance Corp-insured checking and savings accounts with tech tools like cashflow analytics, intuitive dashboards and efficient payments, enabling tech businesses to have a practical financial stack, real-time insight into business finances and tools to maximize operational efficiency.",
@@ -5518,6 +5514,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-mercury",
     "country": "United States",
     "alsoIn": [
       "500",
@@ -5534,7 +5531,6 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "svangel-meta",
     "source": "svangel",
     "name": "Meta",
     "description": "Shop AI glasses, take photos, play music, and talk to AI. Explore Meta wearable tech for everyday life. Ray-Ban Meta, Oakley Meta & Quest 3S starting at $224.",
@@ -5592,6 +5588,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-meta",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5606,7 +5603,6 @@
     "statusVia": "Wikidata"
   },
   {
-    "id": "svangel-method",
     "source": "svangel",
     "name": "Method",
     "description": "Financial connectivity API for consumer liabilities",
@@ -5654,6 +5650,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-method",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -5668,7 +5665,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "svangel-mind-robotics",
     "source": "svangel",
     "name": "Mind Robotics",
     "description": "Mind Robotics builds intelligent, broadly capable robots for industrial deployment in high-impact environments.",
@@ -5700,6 +5696,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-mind-robotics",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -5712,7 +5709,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-mistral-ai",
     "source": "svangel",
     "name": "Mistral AI",
     "description": "Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.",
@@ -5761,6 +5757,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-mistral-ai",
     "country": "France",
     "alsoIn": [
       "a16z",
@@ -5770,6 +5767,7 @@
       "a16z-mistral",
       "indexventures-mistral"
     ],
+    "foundersFrom": "indexventures-mistral",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -5908,11 +5906,9 @@
     ],
     "wikidata": "Q119718658",
     "founded": 2023,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-modular",
     "source": "svangel",
     "name": "Modular",
     "description": "The unified AI inference stack - from custom GPU kernels to production cloud serving on NVIDIA and AMD. 2x performance. Top open models. Open source stack.",
@@ -5956,12 +5952,13 @@
     "extra": {
       "country": ""
     },
-    "country": "United States",
-    "alsoIn": [],
+    "id": "svangel-modular",
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Qualcomm",
     "acquiredYear": 2026,
     "acquiredSource": "https://www.qualcomm.com/news/releases/2026/07/qualcomm-completes-acquisition-of-modular",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -5980,7 +5977,6 @@
     "foundersVia": "news"
   },
   {
-    "id": "svangel-mux",
     "source": "svangel",
     "name": "Mux",
     "description": "Video infrastructure for developers",
@@ -6045,6 +6041,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-mux",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -6060,7 +6057,6 @@
     "wikidata": "Q55624256"
   },
   {
-    "id": "svangel-near-protocol",
     "source": "svangel",
     "name": "NEAR Protocol",
     "description": "NEAR is the open infrastructure powering the agent economy. NEAR unifies liquidity across 35+ chains, keeps execution and inference confidential, and scales to over 1 million TPS.",
@@ -6098,6 +6094,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-near-protocol",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -6114,7 +6111,6 @@
     "countryVia": "news"
   },
   {
-    "id": "svangel-netic",
     "source": "svangel",
     "name": "Netic",
     "description": "Netic’s AI-driven platform helps service companies boost revenue, engage customers, and scale growth with intelligent automation. See how our multi-channel engine empowers your business.",
@@ -6146,6 +6142,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-netic",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -6153,7 +6150,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-newfront-insurance",
     "source": "svangel",
     "name": "Newfront Insurance",
     "description": "Modern insurance brokerage.",
@@ -6201,14 +6197,15 @@
     "extra": {
       "country": ""
     },
-    "country": "United States",
-    "alsoIn": [
-      "yc"
-    ],
+    "id": "svangel-newfront-insurance",
     "status": "acquired",
+    "country": "United States",
     "acquirer": "WTW",
     "acquiredYear": 2026,
     "acquiredSource": "https://www.wtwco.com/en-us/news/2026/01/wtw-completes-acquisition-of-newfront",
+    "alsoIn": [
+      "yc"
+    ],
     "sameAs": [
       "yc-newfront"
     ],
@@ -6218,7 +6215,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-notion",
     "source": "svangel",
     "name": "Notion",
     "description": "Notes, documents and projects in one workspace.",
@@ -6251,6 +6247,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-notion",
     "country": "United States",
     "alsoIn": [
       "indexventures"
@@ -6260,7 +6257,6 @@
     ]
   },
   {
-    "id": "svangel-okta",
     "source": "svangel",
     "name": "Okta",
     "description": "World's identity company",
@@ -6303,12 +6299,13 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-okta",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "a16z",
       "khosla"
     ],
-    "status": "public",
     "sameAs": [
       "a16z-okta",
       "khosla-okta"
@@ -6320,7 +6317,6 @@
     "wikidata": "Q55627388"
   },
   {
-    "id": "svangel-openai",
     "source": "svangel",
     "name": "OpenAI",
     "description": "AI benefiting humanity",
@@ -6410,6 +6406,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-openai",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -6466,7 +6463,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "svangel-opensea",
     "source": "svangel",
     "name": "OpenSea",
     "description": "OpenSea is your home for trading everything onchain.",
@@ -6512,6 +6508,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-opensea",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -6527,7 +6524,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-oscar",
     "source": "svangel",
     "name": "Oscar",
     "description": "Health insurance built on a full-stack tech platform",
@@ -6559,11 +6555,12 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-oscar",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "khosla"
     ],
-    "status": "public",
     "sameAs": [
       "khosla-oscar"
     ],
@@ -6573,7 +6570,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-pagerduty",
     "source": "svangel",
     "name": "PagerDuty",
     "description": "Real-time visibility into critical apps and services all in one place.",
@@ -6621,12 +6617,13 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-pagerduty",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "a16z",
       "yc"
     ],
-    "status": "public",
     "sameAs": [
       "yc-pagerduty",
       "a16z-pagerduty"
@@ -6639,7 +6636,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-parallel",
     "source": "svangel",
     "name": "Parallel",
     "description": "Adapting the web for AIs",
@@ -6671,6 +6667,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-parallel",
     "country": "United States",
     "alsoIn": [
       "indexventures",
@@ -6696,7 +6693,6 @@
     ]
   },
   {
-    "id": "svangel-patreon",
     "source": "svangel",
     "name": "Patreon",
     "description": "Fans pay their favorite creators every month.",
@@ -6739,6 +6735,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-patreon",
     "country": "United States",
     "alsoIn": [
       "indexventures",
@@ -6748,13 +6745,12 @@
       "startx-patreon",
       "indexventures-patreon"
     ],
+    "foundersFrom": "indexventures-patreon",
     "wikidata": "Q15861362",
     "founded": 2013,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-pearl-health",
     "source": "svangel",
     "name": "Pearl Health",
     "description": "Pearl places every practice in the right MSSP or LEAD track, then helps it perform. Trusted by thousands of providers nationwide.",
@@ -6786,6 +6782,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-pearl-health",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -6798,7 +6795,6 @@
     "countryVia": "website"
   },
   {
-    "id": "svangel-periodic-labs",
     "source": "svangel",
     "name": "Periodic Labs",
     "description": "AI scientists with their own automated labs, first for new materials.",
@@ -6836,6 +6832,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-periodic-labs",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -6851,7 +6848,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "svangel-pilot",
     "source": "svangel",
     "name": "Pilot",
     "description": "Get expert bookkeeping, CFO, and tax services tailored for startups and small businesses. Let Pilot handle your accounting so you can focus on growing your business.",
@@ -6883,6 +6879,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-pilot",
     "country": "United States",
     "alsoIn": [
       "indexventures"
@@ -6895,7 +6892,6 @@
     "contactEmail": "info@pilot.com"
   },
   {
-    "id": "svangel-pinterest",
     "source": "svangel",
     "name": "Pinterest",
     "description": "Pictures of ideas to save, plan and shop.",
@@ -6943,11 +6939,12 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-pinterest",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "a16z"
     ],
-    "status": "public",
     "sameAs": [
       "a16z-pinterest"
     ],
@@ -6955,7 +6952,6 @@
     "countryVia": "news"
   },
   {
-    "id": "svangel-polymarket",
     "source": "svangel",
     "name": "Polymarket",
     "description": "Polymarket is the world’s largest prediction market, allowing you to stay informed and profit from your knowledge by trading on future events across various topics.",
@@ -6995,6 +6991,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-polymarket",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7006,7 +7003,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-reddit",
     "source": "svangel",
     "name": "Reddit",
     "description": "Reddit Inc is engaged in providing internet content. The company provides online services that include gaming, sports, business, crypto, television and others.",
@@ -7049,13 +7045,14 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-reddit",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "500",
       "a16z",
       "yc"
     ],
-    "status": "public",
     "sameAs": [
       "yc-reddit",
       "500-reddit",
@@ -7067,7 +7064,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-reflection",
     "source": "svangel",
     "name": "Reflection",
     "description": "",
@@ -7099,12 +7095,12 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-reflection",
     "country": "United States",
     "alsoIn": [],
     "countryVia": "known"
   },
   {
-    "id": "svangel-replit",
     "source": "svangel",
     "name": "Replit",
     "description": "Collaborative in-browser IDE",
@@ -7150,6 +7146,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-replit",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -7185,7 +7182,6 @@
     "wikidata": "Q60768699"
   },
   {
-    "id": "svangel-retool",
     "source": "svangel",
     "name": "Retool",
     "description": "Build internal tools fast.",
@@ -7225,6 +7221,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-retool",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -7237,7 +7234,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "svangel-revolut",
     "source": "svangel",
     "name": "Revolut",
     "description": "Revolut is the leading global neobank. Founded in London in 2015, Revolut has become a global financial super app, unifying everyday money management – spend, send, save, invest, and business finances – in a single platform.",
@@ -7280,6 +7276,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-revolut",
     "country": "United Kingdom",
     "alsoIn": [
       "a16z",
@@ -7293,6 +7290,7 @@
       "indexventures-revolut",
       "pointnine-revolut"
     ],
+    "foundersFrom": "indexventures-revolut",
     "rounds": [
       {
         "date": "2024-09-25",
@@ -7413,11 +7411,9 @@
     ],
     "wikidata": "Q22908307",
     "founded": 2015,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-ribbon-health",
     "source": "svangel",
     "name": "Ribbon Health",
     "description": "Health enterprise API for data on doctors, insurance, costs, & quality",
@@ -7465,12 +7461,13 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-ribbon-health",
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "a16z",
       "yc"
     ],
-    "status": "acquired",
     "sameAs": [
       "yc-ribbon-health",
       "a16z-ribbon-health"
@@ -7480,7 +7477,6 @@
     "websiteCheckedAt": "2026-12-24"
   },
   {
-    "id": "svangel-rippling",
     "source": "svangel",
     "name": "Rippling",
     "description": "One place to run all your HR, IT, and Finance. Globally.",
@@ -7529,6 +7525,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-rippling",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -7552,7 +7549,6 @@
     ]
   },
   {
-    "id": "svangel-roofstock",
     "source": "svangel",
     "name": "Roofstock",
     "description": "From acquisition to exit, Roofstock gives investors one place to run residential portfolios with clarity, control, and confidence.",
@@ -7584,6 +7580,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-roofstock",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7594,7 +7591,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-segment",
     "source": "svangel",
     "name": "Segment",
     "description": "Software and APIs to collect, clean, and control customer data.",
@@ -7633,11 +7629,12 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-segment",
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "sameAs": [
       "yc-segment"
     ],
@@ -7647,7 +7644,6 @@
     "websiteMovedTo": "twilio.com"
   },
   {
-    "id": "svangel-sesame",
     "source": "svangel",
     "name": "Sesame",
     "description": "Intelligence with a point of view. Sesame voice assistants are everyday collaborators who help you do more, talk things through, and follow your curiosity. Available on iOS and Android, coming soon to eyewear.",
@@ -7679,6 +7675,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-sesame",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -7691,7 +7688,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-shipbob",
     "source": "svangel",
     "name": "ShipBob",
     "description": "Providing Amazon level logistics to e-commerce businesses.",
@@ -7737,6 +7733,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-shipbob",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -7752,7 +7749,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-sierra",
     "source": "svangel",
     "name": "Sierra",
     "description": "Sierra helps businesses build better, more human customer experiences with AI.",
@@ -7796,6 +7792,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-sierra",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7824,7 +7821,6 @@
     "foundersVia": "news"
   },
   {
-    "id": "svangel-skild-ai",
     "source": "svangel",
     "name": "Skild AI",
     "description": "Building general purpose robotic intelligence",
@@ -7857,6 +7853,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-skild-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7864,7 +7861,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-slack",
     "source": "svangel",
     "name": "Slack",
     "description": "Boost productivity and save time with Slack‌ — ‌the AI work platform for managing projects, automating workflows, and connecting teams securely. Start working smarter today.",
@@ -7917,14 +7913,15 @@
     "extra": {
       "country": ""
     },
-    "country": "United States",
-    "alsoIn": [
-      "a16z"
-    ],
+    "id": "svangel-slack",
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Salesforce",
     "acquiredYear": 2021,
     "acquiredSource": "https://investor.salesforce.com/news/news-details/2021/Salesforce-Completes-Acquisition-of-Slack/default.aspx",
+    "alsoIn": [
+      "a16z"
+    ],
     "sameAs": [
       "a16z-slack"
     ],
@@ -7934,7 +7931,6 @@
     "countryVia": "news"
   },
   {
-    "id": "svangel-snapchat",
     "source": "svangel",
     "name": "Snapchat",
     "description": "Chat, send Snaps, explore Stories, and try Lenses on desktop, or download the app on mobile! See how to connect & create with friends on Snapchat, wherever you are.",
@@ -7966,15 +7962,15 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-snapchat",
+    "status": "public",
     "country": "United States",
     "alsoIn": [],
-    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "known"
   },
   {
-    "id": "svangel-snapdocs",
     "source": "svangel",
     "name": "Snapdocs",
     "description": "digital mortgage closing. We're building digital infrastructure and workflow tools to connect the many parties involved in real estate transactions.",
@@ -8015,6 +8011,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-snapdocs",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -8027,7 +8024,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "svangel-snorkel",
     "source": "svangel",
     "name": "Snorkel",
     "description": "Snorkel AI builds specialized training data, benchmarks, and evaluation environments that help frontier models and agents perform in high-stakes domains.",
@@ -8059,6 +8055,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-snorkel",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8066,7 +8063,6 @@
     "countryVia": "website"
   },
   {
-    "id": "svangel-square",
     "source": "svangel",
     "name": "Square",
     "description": "Sell anywhere. Diversify revenue streams. Streamline operations. Manage your staff. Get paid faster. Sign up for Square today.",
@@ -8099,15 +8095,15 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-square",
+    "status": "public",
     "country": "United States",
     "alsoIn": [],
-    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "known"
   },
   {
-    "id": "svangel-ssi",
     "source": "svangel",
     "name": "SSI",
     "description": "Safe Superintelligence, the AI lab of Ilya Sutskever.",
@@ -8139,12 +8135,12 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-ssi",
     "country": "United States",
     "alsoIn": [],
     "countryVia": "known"
   },
   {
-    "id": "svangel-standard-ai",
     "source": "svangel",
     "name": "Standard AI",
     "description": "AI-powered checkout for retail.",
@@ -8211,6 +8207,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-standard-ai",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -8244,7 +8241,6 @@
     "wikidata": "Q138009365"
   },
   {
-    "id": "svangel-stockx",
     "source": "svangel",
     "name": "StockX",
     "description": "Marketplace for sneakers and collectibles, checked for fakes.",
@@ -8288,6 +8284,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-stockx",
     "country": "United States",
     "alsoIn": [],
     "wikidata": "Q55775893",
@@ -8297,7 +8294,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "svangel-stripe",
     "source": "svangel",
     "name": "Stripe",
     "description": "Developer of an online financial infrastructure platform intended to accept payments, grow revenue, and accelerate new business opportunities. The company's platform offers a developer-centric, application programming interface-driven payments platform that simplifies payment infrastructure complexity and also provides a suite of ancillary commerce enablements and financial services products, enabling clients to accept payments, send payouts and manage their businesses online.",
@@ -8345,6 +8341,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-stripe",
     "country": "United States",
     "alsoIn": [
       "500",
@@ -8366,7 +8363,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-tabular",
     "source": "svangel",
     "name": "Tabular",
     "description": "Data storage platform by the makers of Apache Iceberg.",
@@ -8415,11 +8411,12 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-tabular",
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "a16z"
     ],
-    "status": "acquired",
     "sameAs": [
       "a16z-tabular"
     ],
@@ -8427,7 +8424,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-tecton",
     "source": "svangel",
     "name": "Tecton",
     "description": "Feeds live data to machine learning models.",
@@ -8475,14 +8471,15 @@
     "extra": {
       "country": ""
     },
-    "country": "United States",
-    "alsoIn": [
-      "a16z"
-    ],
+    "id": "svangel-tecton",
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Databricks",
     "acquiredYear": 2025,
     "acquiredSource": "https://databricks.com/blog/tecton-joining-databricks-power-real-time-data-personalized-ai-agents",
+    "alsoIn": [
+      "a16z"
+    ],
     "sameAs": [
       "a16z-tecton"
     ],
@@ -8493,7 +8490,6 @@
     "countryVia": "news"
   },
   {
-    "id": "svangel-tempo",
     "source": "svangel",
     "name": "Tempo",
     "description": "Tempo is a purpose-built blockchain for stablecoin financial products. Build global payments, stablecoin accounts, and institutional settlement.",
@@ -8525,6 +8521,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-tempo",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8536,7 +8533,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-temporal",
     "source": "svangel",
     "name": "Temporal",
     "description": "Build invincible apps with Temporal's open source durable execution platform. Eliminate complexity and ship features faster. Talk to an expert today!",
@@ -8579,6 +8575,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-temporal",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -8588,6 +8585,7 @@
       "a16z-temporal",
       "indexventures-temporal"
     ],
+    "foundersFrom": "indexventures-temporal",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -8619,11 +8617,9 @@
         "url": "https://temporal.io/blog/temporal-series-c-announcement",
         "by": "temporal.io"
       }
-    ],
-    "foundersVia": "news"
+    ]
   },
   {
-    "id": "svangel-the-bot-company",
     "source": "svangel",
     "name": "The Bot Company",
     "description": "The Robot Relations Department of The Bot Company",
@@ -8655,6 +8651,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-the-bot-company",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8663,7 +8660,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-the-trade-desk",
     "source": "svangel",
     "name": "The Trade Desk",
     "description": "From brand building to performance marketing, our omnichannel platform was built with one goal: helping you reach yours.",
@@ -8695,6 +8691,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-the-trade-desk",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8705,7 +8702,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-together-ai",
     "source": "svangel",
     "name": "Together AI",
     "description": "Build what's next on the AI Native Cloud. Full-stack AI platform for inference, fine-tuning, and GPU clusters — powered by cutting-edge research.",
@@ -8738,6 +8734,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-together-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8746,7 +8743,6 @@
     "countryVia": "Wikidata"
   },
   {
-    "id": "svangel-traversal",
     "source": "svangel",
     "name": "Traversal",
     "description": "Traversal is the AI SRE that triages alerts, finds root cause, and resolves incidents at petabyte scale. Trusted by American Express, PepsiCo, and DigitalOcean.",
@@ -8778,6 +8774,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-traversal",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8785,7 +8782,6 @@
     "countryVia": "website"
   },
   {
-    "id": "svangel-twilio",
     "source": "svangel",
     "name": "Twilio",
     "description": "Provider of an application programming interface designed to offer voice communication services. The company's application programming interface offers globally available cloud API that developers can interact with to build intelligent and complex communications systems, enabling customers to build sales automation systems, order inquiry lines, use CRM applications, call routing applications, phone trees, appointment reminders as well as customize voicemail applications.",
@@ -8828,6 +8824,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-twilio",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -8846,7 +8843,6 @@
     "statusVia": "Wikidata"
   },
   {
-    "id": "svangel-twitch",
     "source": "svangel",
     "name": "Twitch",
     "description": "A global community creating the future of live entertainment.",
@@ -8904,14 +8900,15 @@
     "extra": {
       "country": ""
     },
-    "country": "United States",
-    "alsoIn": [
-      "yc"
-    ],
+    "id": "svangel-twitch",
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Amazon",
     "acquiredYear": 2014,
     "acquiredSource": "https://en.wikipedia.org/wiki/Twitch_(service)",
+    "alsoIn": [
+      "yc"
+    ],
     "sameAs": [
       "yc-twitch"
     ],
@@ -8923,7 +8920,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-twitter",
     "source": "svangel",
     "name": "Twitter",
     "description": "Social network for short posts, now called X.",
@@ -8955,16 +8951,16 @@
     "extra": {
       "country": ""
     },
-    "country": "United States",
-    "alsoIn": [],
+    "id": "svangel-twitter",
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Elon Musk",
     "acquiredYear": 2022,
     "acquiredSource": "https://en.wikipedia.org/wiki/Acquisition_of_Twitter_by_Elon_Musk",
+    "alsoIn": [],
     "countryVia": "known"
   },
   {
-    "id": "svangel-uniswap",
     "source": "svangel",
     "name": "Uniswap",
     "description": "Swap crypto on Ethereum, Base, Arbitrum, Polygon, Unichain and more. The DeFi platform trusted by millions.",
@@ -9002,6 +8998,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-uniswap",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -9018,7 +9015,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "svangel-vercel",
     "source": "svangel",
     "name": "Vercel",
     "description": "Agentic infrastructure",
@@ -9056,6 +9052,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-vercel",
     "country": "United States",
     "alsoIn": [
       "khosla"
@@ -9082,7 +9079,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "svangel-veriff",
     "source": "svangel",
     "name": "Veriff",
     "description": "Veriff is a global AI-native identity platform building trust online",
@@ -9123,6 +9119,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-veriff",
     "country": "Estonia",
     "alsoIn": [
       "yc"
@@ -9177,7 +9174,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-vetcove",
     "source": "svangel",
     "name": "Vetcove",
     "description": "Powering the animal health supply chain.",
@@ -9225,6 +9221,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-vetcove",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -9235,7 +9232,6 @@
     "foundersFrom": "yc-vetcove"
   },
   {
-    "id": "svangel-vinyl-bar-in-shibuya",
     "source": "svangel",
     "name": "Vinyl Bar in Shibuya",
     "description": "a vinyl bar in shibuya | we build products that let humans play with music",
@@ -9268,13 +9264,13 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-vinyl-bar-in-shibuya",
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "svangel-warby-parker",
     "source": "svangel",
     "name": "Warby Parker",
     "description": "Glasses sold online and in its own shops.",
@@ -9306,6 +9302,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-warby-parker",
     "country": "United States",
     "alsoIn": [],
     "wikidata": "Q7968882",
@@ -9317,7 +9314,6 @@
     "statusVia": "Wikidata"
   },
   {
-    "id": "svangel-watershed",
     "source": "svangel",
     "name": "Watershed",
     "description": "Explore Watershed’s enterprise sustainability AI platform to manage ESG data, measure and reduce emissions, and prepare climate disclosures.",
@@ -9365,6 +9361,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-watershed",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9373,7 +9370,6 @@
     "foundersVia": "news"
   },
   {
-    "id": "svangel-waymo",
     "source": "svangel",
     "name": "Waymo",
     "description": "Waymo—formerly the Google self-driving car project—makes it safe and easy for people & things to get around with autonomous vehicles. Take a ride now.",
@@ -9405,6 +9401,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-waymo",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -9417,7 +9414,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-wise",
     "source": "svangel",
     "name": "Wise",
     "description": "Send money abroad easily and quickly with low-cost transfers",
@@ -9460,6 +9456,8 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-wise",
+    "status": "public",
     "country": "United Kingdom",
     "alsoIn": [
       "a16z",
@@ -9467,7 +9465,6 @@
       "kima",
       "seedcamp"
     ],
-    "status": "public",
     "sameAs": [
       "seedcamp-wise",
       "kima-transferwise",
@@ -9482,7 +9479,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-world-labs",
     "source": "svangel",
     "name": "World Labs",
     "description": "World Labs is a spatial intelligence company, building frontier models that can perceive, generate, and interact with the 3D world.",
@@ -9520,14 +9516,15 @@
     "extra": {
       "country": ""
     },
-    "country": "United States",
-    "alsoIn": [
-      "a16z"
-    ],
+    "id": "svangel-world-labs",
     "status": "acquired",
+    "country": "United States",
     "acquirer": "AMD",
     "acquiredYear": 2026,
     "acquiredSource": "https://techcrunch.com/2026/09/28/amd-will-acquire-fei-fei-lis-world-labs-for-8-2-billion/",
+    "alsoIn": [
+      "a16z"
+    ],
     "sameAs": [
       "a16z-world-labs"
     ],
@@ -9538,7 +9535,6 @@
     "foundersVia": "Wikidata"
   },
   {
-    "id": "svangel-yuga-labs",
     "source": "svangel",
     "name": "Yuga Labs",
     "description": "Powered by ApeCoin and shaping web3 through storytelling, experiences, and community. From the creators of Bored Ape Yacht Club.",
@@ -9571,6 +9567,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-yuga-labs",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -9583,7 +9580,6 @@
     "countryVia": "known"
   },
   {
-    "id": "svangel-zapier",
     "source": "svangel",
     "name": "Zapier",
     "description": "The easiest way to automate your work.",
@@ -9626,6 +9622,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-zapier",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -9641,7 +9638,6 @@
     "foundedVia": "Wikidata"
   },
   {
-    "id": "svangel-zip",
     "source": "svangel",
     "name": "Zip",
     "description": "The future of B2B spend",
@@ -9688,6 +9684,7 @@
     "extra": {
       "country": ""
     },
+    "id": "svangel-zip",
     "country": "United States",
     "alsoIn": [
       "yc"

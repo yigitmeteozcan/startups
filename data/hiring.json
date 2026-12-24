@@ -22602,7 +22602,13 @@
         ],
         "url": "https://funding.tech.eu/deals/0AAACE72-2D85-4CEA-B590-95BBEB85A838"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "later"
+    }
   },
   {
     "source": "yc",
@@ -28195,7 +28201,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.6,
+      "times": 1.5,
       "phase": "later"
     }
   },
@@ -50794,13 +50800,7 @@
         ],
         "url": "https://funding.tech.eu/deals/66986CD2-0F39-485C-83B9-0557FC7E34F5"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.6,
-      "phase": "a"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -84317,13 +84317,7 @@
         ],
         "url": "https://funding.tech.eu/deals/C4C902EE-B144-47BB-A7A9-95D749BB74BA"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -84416,7 +84410,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.7,
       "phase": "early"
     }
   },
@@ -101724,7 +101718,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-mayter",
     "source": "yc",
     "name": "Mayter",
     "description": "Robot-powered mechanic shops",
@@ -101775,6 +101768,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-mayter",
     "firstSeen": "2026-12-24",
     "country": "United States",
     "alsoIn": [],

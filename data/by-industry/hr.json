@@ -340,7 +340,6 @@
     "alsoIn": []
   },
   {
-    "id": "indexventures-adzuna",
     "source": "indexventures",
     "name": "Adzuna",
     "description": "We search thousands of job sites so that you don't have to. Discover job vacancies in your local area and across the US now!",
@@ -379,13 +378,13 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "indexventures-adzuna",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-beamery",
     "source": "indexventures",
     "name": "Beamery",
     "description": "Software for finding, hiring and keeping talent.",
@@ -438,6 +437,8 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "founded": 2012,
+    "id": "indexventures-beamery",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -508,13 +509,9 @@
         "url": "https://funding.tech.eu/deals/014F232C-089C-4125-D040-08D91092C887"
       }
     ],
-    "wikidata": "Q116675044",
-    "founded": 2012,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q116675044"
   },
   {
-    "id": "indexventures-behavox",
     "source": "indexventures",
     "name": "Behavox",
     "description": "AI-native compliance and conduct surveillance for financial institutions — Quantum, Polaris, Pathfinder, Trident and Poseidon on one platform.",
@@ -548,6 +545,7 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "id": "indexventures-behavox",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -555,7 +553,6 @@
     "wikidata": "Q97498226"
   },
   {
-    "id": "indexventures-culture-amp",
     "source": "indexventures",
     "name": "Culture Amp",
     "description": "Empower your teams and fuel positive change with performance, development, and employee engagement tools – all-in-one intuitive employee experience platform.",
@@ -592,6 +589,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-culture-amp",
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -599,7 +597,6 @@
     "countryVia": "known"
   },
   {
-    "id": "indexventures-humu",
     "source": "indexventures",
     "name": "Humu",
     "description": "Small nudges that help managers and teams work better.",
@@ -635,18 +632,18 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "id": "indexventures-humu",
+    "country": "United States",
     "acquirer": "Perceptyx",
     "acquiredYear": 2023,
     "acquiredSource": "https://en.wikipedia.org/wiki/Humu_(software)",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "mediaoptions.com"
   },
   {
-    "id": "indexventures-justworks",
     "source": "indexventures",
     "name": "Justworks",
     "description": "Justworks combines easy-to-use HR software with real human support to handle your company's payroll, benefits, and compliance, giving you everything you need to manage your team in one platform.",
@@ -683,13 +680,13 @@
     "extra": {
       "country": "United States"
     },
+    "id": "indexventures-justworks",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-lever",
     "source": "indexventures",
     "name": "Lever",
     "description": "Talent Acquisition Suite that combines ATS + Talent CRM",
@@ -751,26 +748,24 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [
-      "yc"
-    ],
+    "founded": 2012,
     "status": "acquired",
+    "id": "indexventures-lever",
+    "country": "United States",
     "acquirer": "Employ",
     "acquiredYear": 2022,
     "acquiredSource": "https://en.wikipedia.org/wiki/Lever_(company)",
+    "alsoIn": [
+      "yc"
+    ],
     "sameAs": [
       "yc-lever"
     ],
-    "foundersFrom": "yc-lever",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q22077774",
-    "founded": 2012,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q22077774"
   },
   {
-    "id": "indexventures-qapa",
     "source": "indexventures",
     "name": "Qapa",
     "description": "Qapa, with Adecco, helps people find a job.",
@@ -803,14 +798,13 @@
     "extra": {
       "country": "France"
     },
+    "id": "indexventures-qapa",
     "country": "France",
     "alsoIn": [],
-    "descriptionOriginal": "Avec QAPA et Adecco à vos côtés, doublez vos chances de trouver un job !",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
-    "id": "indexventures-safetyculture",
     "source": "indexventures",
     "name": "Mitti",
     "description": "Checklists and inspections for safer workplaces.",
@@ -849,6 +843,7 @@
     "extra": {
       "country": ""
     },
+    "id": "indexventures-safetyculture",
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",

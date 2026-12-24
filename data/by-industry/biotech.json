@@ -13037,6 +13037,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2022,
     "id": "cdl-opo-bio",
     "country": "New Zealand",
     "alsoIn": [],
@@ -13044,10 +13045,7 @@
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
     "contactEmail": "hello@www.opobio.com",
-    "wikidata": "Q140133929",
-    "founded": 2022,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q140133929"
   },
   {
     "source": "cdl",
@@ -13164,7 +13162,6 @@
     "id": "cdl-redesign-science",
     "country": "United States",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -13397,7 +13394,6 @@
     "id": "cdl-ufraction8",
     "country": "United Kingdom",
     "alsoIn": [],
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -18210,15 +18206,14 @@
     "extra": {
       "country": "Japan"
     },
+    "founded": 2012,
     "id": "jstartup-glytech-inc",
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "GlyTech, Inc.",
-    "wikidata": "Q64141670",
-    "founded": 2012,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q64141670"
   },
   {
     "source": "jstartup",
@@ -19080,8 +19075,6 @@
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "PeptiDream Inc.",
     "wikidata": "Q18339236",
-    "foundersVia": "Wikidata",
-    "statusVia": "Wikidata",
     "milestones": [
       {
         "kind": "trial",
@@ -19596,6 +19589,7 @@
     "extra": {
       "country": "Japan"
     },
+    "founded": 2019,
     "id": "jstartup-regional-fish-institute-ltd",
     "country": "Japan",
     "alsoIn": [
@@ -19607,9 +19601,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "Regional Fish Institute, Ltd.",
-    "wikidata": "Q122874868",
-    "founded": 2019,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q122874868"
   },
   {
     "source": "jstartup",
@@ -20260,7 +20252,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2015,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20306,6 +20297,7 @@
     "extra": {
       "country": "Hong Kong"
     },
+    "founded": 2015,
     "id": "aef-immuno-cure",
     "country": "Hong Kong",
     "alsoIn": [],
@@ -28177,7 +28169,13 @@
         "url": "https://funding.tech.eu/deals/EA92C483-8A35-4C9A-F9F3-08D91092C887"
       }
     ],
-    "wikidata": "Q140045522"
+    "wikidata": "Q140045522",
+    "raiseSoon": {
+      "months": 6,
+      "chance": 18,
+      "times": 3.3,
+      "phase": "later"
+    }
   },
   {
     "source": "eic",
