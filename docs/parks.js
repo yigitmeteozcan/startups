@@ -13,6 +13,7 @@
     young: (c) => c.young,
     raised: (c) => Boolean(c.raised),
     eu: (c) => Boolean(c.eu),
+    patents: (c) => Boolean(c.patents),
     known: (c) => Boolean(c.companyId),
     saved: (c) => marks.has("parks", c.id),
   };
@@ -37,12 +38,16 @@
   const az = (a, b) => a.name.localeCompare(b.name, "tr");
   const YEAR_AGO = new Date(Date.now() - 365 * window.UI.DAY).toISOString().slice(0, 10);
   // Young and funded first, if they say what they do; then the ones with something to look at: picked by an accelerator, a team, a website.
-  const worth = (c) => (c.kind ? -60 : 0) + ({ product: 10, services: -30, large: -40, investor: -30 }[c.business] ?? (full(c) ? -12 : 0)) + (c.corporate ? -20 : 0) + (c.young ? 20 : 0) + (c.raised ? (c.raised.date > YEAR_AGO ? 24 : 12) : 0) + (c.companyId ? 6 : 0) + (c.eu ? 4 : 0) + (c.team >= 5 ? 3 : 0) + (c.founded >= 2023 ? 2 : 0) + (c.description ? 13 : 0) + (opens(c) ? 2 : 0) + (c.sector ? 1 : 0);
+  const worth = (c) => (c.kind ? -60 : 0) + ({ product: 10, services: -30, large: -40, investor: -30 }[c.business] ?? (full(c) ? -12 : 0)) + (c.corporate ? -20 : 0) + (c.young ? 20 : 0) + (c.raised ? (c.raised.date > YEAR_AGO ? 24 : 12) : 0) + (c.companyId ? 6 : 0) + (c.eu ? 4 : 0) + (c.patents ? 4 : 0) + (c.team >= 5 ? 3 : 0) + (c.founded >= 2023 ? 2 : 0) + (c.description ? 13 : 0) + (opens(c) ? 2 : 0) + (c.sector ? 1 : 0);
   const SORTS = { "": (a, b) => worth(b) - worth(a) || az(a, b), name: az, founded: (a, b) => (b.founded || 0) - (a.founded || 0) || az(a, b), team: (a, b) => (b.team || 0) - (a.team || 0) || az(a, b), raised: (a, b) => (b.raised ? b.raised.date : "").localeCompare(a.raised ? a.raised.date : "") || az(a, b) };
 
   const month = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en", { month: "short", year: "numeric", timeZone: "UTC" });
   const raisedText = (r) => `${r.amountEur ? `Raised ${euros(r.amountEur)}` : "Raised"}, ${month(r.date)}`;
   const euText = (e) => `${e.projects} EU ${e.projects === 1 ? "project" : "projects"}${e.amountEur ? `, ${euros(e.amountEur)}` : ""}`;
+  const patentText = (p) => `${p.applications.toLocaleString("en")} European ${p.applications === 1 ? "patent application" : "patent applications"}${p.granted ? `, ${p.granted.toLocaleString("en")} granted` : ""}`;
+  // Not in the park's own list: who says that the company is there.
+  const BY = { incubator: "the page of its incubator", register: "the register of legal entities (GLEIF)", eu: "the address in the EU's project database", paper: "the address its people give on a scientific paper", site: "the address on its own website" };
+  const foundText = (c) => c.foundAt && c.foundAt.map((f) => `Not on the list of ${(parks.get(f.park) || {}).name || "the park"}: from ${BY[f.by] || "another open source"}, ${month(f.seen)}`).join(". ");
   const SELLS = { services: "services", large: "part of a large company", investor: "investor" };
   function badge(c) {
     if (c.incubator) return h("span", { class: "badge b-uni", title: "The park lists it in its incubator" }, "in the incubator");
@@ -55,7 +60,7 @@
   function mail(c) {
     return { subject: `Technopark company: ${c.name}`, body: [
       c.description || "", c.description ? "" : null, c.legalName !== c.name ? c.legalName : null, `At ${parkNames(c).join(" and ")}, ${cities(c)}`,
-      c.sector && `Sector: ${c.sector}`, c.founded && `Founded: ${c.founded}`, c.team && `Team: ${c.team} people`, c.raised && raisedText(c.raised), c.eu && euText(c.eu), c.website && `Website: ${c.website}`, "",
+      c.sector && `Sector: ${c.sector}`, c.founded && `Founded: ${c.founded}`, c.team && `Team: ${c.team} people`, c.raised && raisedText(c.raised), c.eu && euText(c.eu), c.patents && patentText(c.patents), c.website && `Website: ${c.website}`, "",
       `Found on ${location.origin}${location.pathname}?${new URLSearchParams({ q: c.name })}`,
     ].filter((l) => l !== null && l !== undefined && l !== false && l !== 0).join("\n") };
   }
@@ -108,6 +113,8 @@
           c.contactEmail && emailButton(`Write to ${c.contactEmail}`, () => hello(c), "chip chip-mail", { title: "The general address on its own website" }),
           c.sector && h("span", { class: "chip chip-src" }, c.sector),
           c.eu && extLink(c.eu.latest.url, euText(c.eu), { class: "chip", title: `EU research money, on CORDIS. The latest: ${c.eu.latest.title}` }),
+          c.patents && extLink(c.patents.latest.url, patentText(c.patents), { class: "chip", title: `At the European Patent Office. The latest${c.patents.latest.title ? `: ${c.patents.latest.title}` : ""}, ${month(c.patents.latest.date)}` }),
+          c.foundAt && extLink(c.foundAt[0].url, "Where from", { class: "chip", title: foundText(c) }),
           c.source && extLink(c.source, "Source", { class: "chip", title: "The page this line is from" }),
           c.companyId && h("a", { class: "chip chip-uni", href: `startup.html?${new URLSearchParams({ id: c.companyId })}` }, `Also in ${other || "a portfolio"} →`),
           h("span", {}, [parkNames(c).join(" and "), !c.incubator && c.young ? "" : c.founded && `since ${c.founded}`, c.team && `${c.team.toLocaleString("en")} ${c.team === 1 ? "person" : "people"}`, c.leftAt && "no longer listed"].filter(Boolean).join(" · ")))),
@@ -144,7 +151,7 @@
     for (const b of $("lands").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.value === land));
     for (const g of $("park").querySelectorAll("optgroup")) g.hidden = g.disabled = Boolean(land && g.dataset.land !== land);
     const n = (f) => all.filter((c) => !c.twin && (!land || landsOf(c).includes(land)) && f(c)).length;
-    $("stats").replaceChildren(...[[n(() => true), "companies"], [[...parks.values()].filter((p) => !land || p.country === land).length, "parks"], [n(TESTS.product), "with a product of their own"], [n(TESTS.young), "young ones"], [n(TESTS.raised), "raised since 2024"]].filter((x) => x[0]).map(([v, label]) => h("div", { class: "stat" }, h("b", {}, v.toLocaleString("en")), h("span", {}, label))));
+    $("stats").replaceChildren(...[[n(() => true), "companies"], [[...parks.values()].filter((p) => !p.partial && (!land || p.country === land)).length, "parks"], [n(TESTS.product), "with a product of their own"], [n(TESTS.young), "young ones"], [n(TESTS.raised), "raised since 2024"]].filter((x) => x[0]).map(([v, label]) => h("div", { class: "stat" }, h("b", {}, v.toLocaleString("en")), h("span", {}, label))));
   }
   const landOf = (v) => { const o = v && [...$("park").options].find((x) => x.value === v); return o ? o.parentNode.dataset.land : ""; };
   function choose(country) {
@@ -186,7 +193,7 @@
       ["Name", (c) => c.name, "Company"], ["Registered name", (c) => c.legalName, "Company"], ["Park", (c) => parkNames(c).join("; "), "Park"], ["City", cities, "Park"], ["Country", country, "Park"],
       ["Sector", (c) => c.sector, "Company"], ["Sells", (c) => ({ product: "own product", ...SELLS }[c.business] || ""), "Company"], ["Website", (c) => c.website, "Links"], ["Founded", (c) => c.founded, "Company"], ["Team", (c) => c.team, "Company"],
       ["In the incubator", (c) => (c.incubator ? "yes" : ""), "Park"], ["Last raised", (c) => c.raised && c.raised.date, "Money"], ["Amount (EUR)", (c) => c.raised && c.raised.amountEur, "Money"],
-      ["Rounds since 2024", (c) => c.raised && c.raised.rounds, "Money"], ["EU projects", (c) => c.eu && c.eu.projects, "Money"], ["EU money (EUR)", (c) => c.eu && c.eu.amountEur, "Money"], ["Latest EU project", (c) => c.eu && c.eu.latest.url, "Money"], ["LinkedIn", (c) => c.linkedin, "Links"], ["X", (c) => c.twitter, "Links"], ["Description", (c) => c.description, "Company"], ["In their words", (c) => c.descriptionOriginal, "Company"], ["Source of the description", (c) => c.source, "Links"], ["Analyst note", (c) => (full(c) ? note(c, { parks: parkNames(c), market: landsOf(c).includes("Turkey") ? market : {}, turkey: landsOf(c).includes("Turkey") }).text : ""), "Company"],
+      ["Rounds since 2024", (c) => c.raised && c.raised.rounds, "Money"], ["EU projects", (c) => c.eu && c.eu.projects, "Money"], ["EU money (EUR)", (c) => c.eu && c.eu.amountEur, "Money"], ["Latest EU project", (c) => c.eu && c.eu.latest.url, "Money"], ["European patent applications", (c) => c.patents && c.patents.applications, "Company"], ["Patents granted", (c) => c.patents && c.patents.granted, "Company"], ["Latest patent", (c) => c.patents && c.patents.latest.title, "Company"], ["LinkedIn", (c) => c.linkedin, "Links"], ["X", (c) => c.twitter, "Links"], ["Description", (c) => c.description, "Company"], ["In their words", (c) => c.descriptionOriginal, "Company"], ["Source of the description", (c) => c.source, "Links"], ["Analyst note", (c) => (full(c) ? note(c, { parks: parkNames(c), market: landsOf(c).includes("Turkey") ? market : {}, turkey: landsOf(c).includes("Turkey") }).text : ""), "Company"],
       ["Accelerator", (c) => c.companyId && (NAMES[c.companyId.split("-")[0]] || ""), "Park"], ["ID", (c) => c.id, "Company"],
     ],
     presets: [["short", "Short list", ["Name", "Description", "Sector", "Website", "City", "Founded", "LinkedIn"]], ["money", "Money", ["Name", "Website", "Sector", "Founded", "Team", "Last raised", "Amount (EUR)", "Rounds since 2024", "EU projects", "EU money (EUR)"]]],
@@ -214,7 +221,7 @@
     const cities = [...new Set(data.parks.map((p) => `${p.country}|${p.city}`))].map((k) => { const [country, city] = k.split("|"), list = data.parks.filter((p) => p.city === city && p.country === country); return { country, city, list, n: n((c) => c.parks.some((p) => list.some((x) => x.id === p))) }; }).sort((a, b) => b.n - a.n);
     $("park").append(...cities.map((x) => h("optgroup", { label: x.city, "data-land": x.country },
       x.list.length > 1 && h("option", { value: `in-${x.city}` }, `All of ${x.city} (${x.n.toLocaleString("en")})`),
-      x.list.map((p) => h("option", { value: p.id }, `${p.name} (${n((c) => c.parks.includes(p.id)).toLocaleString("en")})`)))));
+      x.list.map((p) => h("option", { value: p.id }, `${p.name} (${n((c) => c.parks.includes(p.id)).toLocaleString("en")}${p.partial ? ", a few known" : ""})`)))));
     $("sector").append(...sectors.map(([s, k]) => h("option", { value: s }, `${s} (${k})`)));
     const lands = [...new Set(data.parks.map((p) => p.country))].map((x) => [x, n((c) => landsOf(c).includes(x))]).sort((a, b) => (b[0] === here) - (a[0] === here) || b[1] - a[1]);
     start = lands.some(([x]) => x === here) ? here : "";

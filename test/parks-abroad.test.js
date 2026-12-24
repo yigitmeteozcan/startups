@@ -64,7 +64,7 @@ test('the same name in Turkey and the US stays two companies, with rounds of the
   const bio = data.companies.find((c) => c.legalName === 'INFINITY Bio, Inc.');
   assert.equal(bio.name, 'INFINITY Bio');
   assert.equal(bio.young, true, 'the park calls it a startup');
-  assert.deepEqual(data.parks.map((p) => [p.id, p.country]), [['odtu', 'Turkey'], ['us-illinois', 'United States']]);
+  assert.deepEqual(data.parks.filter((p) => !p.partial).map((p) => [p.id, p.country]), [['odtu', 'Turkey'], ['us-illinois', 'United States']]);
   fs.rmSync(rootDir, { recursive: true });
 });
 

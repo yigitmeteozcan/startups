@@ -9,6 +9,9 @@
 // And it asks the websites of the most active investors whether they are where
 // we think they are (src/investor-homes.js, data/_state/investor-sites.json).
 //
+// Once a month it reads the European patent applications of technopark companies
+// (src/patents.js, data/_state/park-patents.json).
+//
 // Env: SITES_BATCH (default 1700), SITES_CONCURRENCY (40), SITES_BUDGET_MIN (40),
 // PARKS_BATCH (1700, 0: don't look).
 
@@ -16,7 +19,9 @@ const fs = require('fs');
 const path = require('path');
 const { checkWebsites, loadWebsites, saveWebsites } = require('../src/websites');
 const { asSites, withFound } = require('../src/technoparks');
+const { waiting } = require('../src/park-found');
 const { findSites, loadParkSites, saveParkSites } = require('../src/find-sites');
+const { updatePatents } = require('../src/patents');
 const { checkInvestors, loadInvestorSites, saveInvestorSites } = require('../src/investor-homes');
 
 async function main() {
@@ -34,8 +39,9 @@ async function main() {
       console.log(`✅ ${line}`);
       if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n\n`);
     }
-    companies.push(...asSites(withFound(data, found)));
+    companies.push(...asSites(withFound(data, found)), ...waiting());
   }
+  await updatePatents({ rootDir }).catch((err) => console.log(`::warning::European patents were not updated: ${err.message}`));
   const homes = loadInvestorSites(rootDir);
   const asked = await checkInvestors(homes);
   if (asked.checked && (asked.ok || asked.no)) {

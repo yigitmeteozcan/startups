@@ -124,9 +124,10 @@ test('technopark companies: founding year from the about page, contact address a
   fs.mkdirSync(path.join(root, 'data'));
   const line = { id: 'tp-daka', name: 'Daka Mühendislik', legalName: 'Daka Mühendislik Ltd. Şti.', parks: ['mersin'], sector: '', sectorFrom: '', website: 'https://daka.com.tr', founded: null, team: null, incubator: false, young: false, companyId: '', addedAt: '2026-12-20' };
   fs.writeFileSync(path.join(root, 'data', 'technoparks.json'), JSON.stringify({ checkedAt: '2026-12-23', parks: [...PARKS.values()], companies: [line] }));
-  const [c] = completeTechnoparks(root, [], { 'daka.com.tr': { at: '2026-12-23', ...r } }).companies;
+  const daka = (sites) => completeTechnoparks(root, [], sites).companies.find((x) => x.id === 'tp-daka');
+  const c = daka({ 'daka.com.tr': { at: '2026-12-23', ...r } });
   assert.deepEqual([c.founded, c.foundedFrom, c.young, c.contactEmail, c.linkedin], [2021, 'website', true, 'info@daka.com.tr', 'https://www.linkedin.com/company/daka-otomasyon']);
-  const [again] = completeTechnoparks(root, [], { 'daka.com.tr': { at: '2026-12-23', s: 'ok', f: 0 } }).companies;
+  const again = daka({ 'daka.com.tr': { at: '2026-12-23', s: 'ok', f: 0 } });
   assert.deepEqual([again.founded, again.foundedFrom, again.young, again.contactEmail], [null, undefined, false, undefined], 'what the site no longer says is not kept');
 });
 

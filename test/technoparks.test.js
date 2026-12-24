@@ -188,8 +188,8 @@ test('technoparks: the lines written by hand are complete and carry no contact d
     assert.ok(t.was ? t.en || t.drop || t.sector || t.founded === 0 : !t.drop && (t.en || t.sector || t.name || t.founded !== undefined || t.site || t.deal || t.same), id);
     assert.ok(t.founded === undefined || t.founded === 0 || (Number.isInteger(t.founded) && t.founded > 1900 && t.founded <= 2026), id);
     // A website given by hand, and a line about a company whose own site says nothing, need the page that says so.
-    assert.ok(!t.site || t.site === 'other' || (/^https:\/\/[^\s/]+\.[a-z]{2,}(\/\S*)?$/.test(t.site) && t.src), id);
-    assert.ok(!t.src || (/^https:\/\/\S+$/.test(t.src) && t.en && !t.was && !t.drop), id);
+    assert.ok(!t.site || t.site === 'other' || (/^https?:\/\/[^\s/]+\.[a-z]{2,}(\/\S*)?$/.test(t.site) && t.src), id);
+    assert.ok(!t.src || (/^https:\/\/\S+$/.test(t.src) && (t.en || t.site) && !t.was && !t.drop), id);
     assert.ok(!t.deal || /^https:\/\/funding\.tech\.eu\/deals\/[0-9A-F-]{36}$/.test(t.deal), id);
     assert.ok(!t.kind || ['institution', 'service'].includes(t.kind), id);
     if (t.en) assert.match(t.en, /^[^@]{5,170}[.!]$/, id);
@@ -351,7 +351,11 @@ test('technoparks: the parks added in December 2026', () => {
 test('technoparks: a person who trades alone is no line, a brand beside the name stays', () => {
   for (const x of ['CENGİZ ÇELİK', 'Gülseren Küçükkaya', 'Berat ANIK']) assert.equal(T.entry('konya', { legal: x }, 'x'), null, x);
   assert.equal(T.entry('konya', { legal: 'Filiz Altun - Gayettabi' }, 'x').name, 'Gayettabi');
-  assert.equal(T.entry('konya', { legal: 'Rabia Meryem Yılmaz (Ryilmaz)' }, 'x').name, 'Ryilmaz');
+  assert.equal(T.entry('konya', { legal: 'Rabia Meryem Yılmaz (Lumora)' }, 'x').name, 'Lumora');
+  assert.equal(T.entry('konya', { legal: 'Rabia Meryem Yılmaz (Ryilmaz)' }, 'x'), null, 'only the name again');
+  assert.equal(T.entry('sivas', { legal: 'Rabia Yılmaz Serbest Muhasebeci Mali Müşavir' }, 'x'), null);
+  assert.equal(T.entry('bilkent', { legal: 'AYŞE CAN GÜNEŞ MÜHENDİSLİK ELEKTRİK İNŞAAT LTD. ŞTİ.' }, 'x').name, 'Güneş Mühendislik');
+  assert.equal(T.entry('aydin', { legal: 'NOMAD REALMS YAZILIM &amp;amp;amp; OYUN' }, 'x').legalName, 'NOMAD REALMS YAZILIM & OYUN');
   assert.equal(T.entry('konya', { legal: 'Bayram Yazılım Ltd. Şti.' }, 'x').name, 'Bayram Yazılım');
 });
 
@@ -395,4 +399,58 @@ test('technoparks: a second list adds only what the first lacks, and both spelli
   const both = T.together(['DASAL Havacılık Teknolojileri A.Ş.', 'DASAL Aerospace Technologies'].map((legal) => T.entry('istanbul', { legal }, 'x')));
   assert.equal(both.length, 1);
   assert.equal(T.entry('istanbul', { legal: 'Konsorsiyum' }, 'x'), null);
+});
+
+test('technoparks: a company its park does not list is added with the page that places it there', () => {
+  const { foundFirms } = require('../src/park-found');
+  const firms = [
+    { park: 'ari', name: 'Acme Robotik A.Ş.', by: 'paper', seen: '2026-11-01', url: 'https://doi.org/10.1/x' },
+    { park: 'ari', name: 'Orion Yazılım A.Ş.', by: 'eu', seen: '2026-10-01', url: 'https://cordis.europa.eu/' },
+    { park: 'odtu', name: 'Lyra Enerji A.Ş.', by: 'member', site: 'https://lyra.test' },
+    { park: 'odtu', name: 'Vega Medikal A.Ş.', by: 'member', site: 'https://vega.test' },
+    { park: 'trabzon', name: 'Kraken Marine', by: 'paper', seen: '2026-11-01', url: 'https://doi.org/10.1/y' },
+    { park: 'ari', name: 'Eski Yazılım A.Ş.', by: 'paper', seen: '2025-01-01', url: 'https://doi.org/10.1/z' },
+  ];
+  const sites = { 'lyra.test': { s: 'ok', at: '2026-12-20', pk: 'odtu' }, 'vega.test': { s: 'ok', at: '2026-12-20', pk: '' }, 'nova.test': { s: 'ok', at: '2026-12-21', pk: 'ytu' } };
+  const found = foundFirms(sites, [{ name: 'Nova', website: 'https://nova.test', country: 'Turkey' }, { name: 'Else', website: 'https://nova.test', country: 'Germany' }], firms);
+  assert.deepEqual(found.map((f) => [f.legal, f.park, f.proof.by]), [['Acme Robotik A.Ş.', 'ari', 'paper'], ['Orion Yazılım A.Ş.', 'ari', 'eu'], ['Lyra Enerji A.Ş.', 'odtu', 'site'], ['Kraken Marine', 'trabzon', 'paper'], ['Eski Yazılım A.Ş.', 'ari', 'paper'], ['Nova', 'ytu', 'site']], 'one without a date waits for its own website');
+  const data = { checkedAt: '2026-12-24', parks: ['ari', 'odtu', 'ytu'].map((id) => ({ id, name: id, country: 'Turkey', companies: 0 })), companies: [
+    { id: 'tp-orion', name: 'Orion', legalName: 'ORİON YAZILIM ANONİM ŞİRKETİ', parks: ['ari'], website: '' },
+    { id: 'tp-nova', name: 'Nova', legalName: 'NOVA A.Ş.', parks: ['odtu'], website: 'https://nova.test' },
+    { id: 'tp-eski', name: 'Eski Yazılım', legalName: 'Eski Yazılım A.Ş.', parks: ['ari'], website: '', leftAt: '2026-06-01' },
+  ] };
+  const once = JSON.stringify(T.addFound(data, found));
+  assert.equal(JSON.stringify(T.addFound(data, found)), once, 'a second time changes nothing');
+  const by = (id) => data.companies.find((c) => c.id === id);
+  assert.deepEqual(by('tp-acme-robotik').foundAt, [{ park: 'ari', by: 'paper', seen: '2026-11-01', url: 'https://doi.org/10.1/x' }]);
+  assert.equal(by('tp-orion').foundAt, undefined, 'the park lists it');
+  assert.deepEqual([by('tp-nova').parks, by('tp-nova').foundAt.length], [['odtu', 'ytu'], 1], 'a second park');
+  assert.equal(by('tp-eski').leftAt, '2026-06-01', 'an older page does not bring back what the park took off');
+  assert.deepEqual(data.parks.filter((p) => p.partial && p.companies).map((p) => [p.id, p.companies]), [['trabzon', 1]]);
+});
+
+test('technoparks: every company added by hand has its proof, and nobody\'s name or contact is in it', () => {
+  const { firms } = require('../src/data/technopark-found.json');
+  const ids = new Set(T.PARKS.map((p) => p.id));
+  for (const f of firms) {
+    assert.ok(ids.has(f.park), f.name);
+    assert.ok(['register', 'eu', 'paper', 'member', 'incubator'].includes(f.by), f.name);
+    assert.ok(f.seen ? /^20\d\d-\d\d-\d\d$/.test(f.seen) && f.seen <= '2026-12-31' && /^https:/.test(f.url) : /^https?:\/\//.test(f.site), f.name);
+    assert.deepEqual(Object.keys(f).filter((k) => !['park', 'name', 'by', 'seen', 'url', 'site'].includes(k)), [], f.name);
+  }
+  assert.equal(new Set(firms.map((f) => `${f.park}|${f.name}`)).size, firms.length);
+});
+
+test('technoparks: an address is read for its park, a mention of a park is not', () => {
+  const { parksIn } = require('../src/park-address');
+  for (const [text, want] of [
+    ['Yıldız Teknik Üniversitesi Davutpaşa Kampüsü Teknopark B2 Blok No: 103 Esenler İstanbul', ['ytu']],
+    ['Sanayi Mah. Teknopark Bulvarı No:1/4C Kat:2 Teknopark İstanbul Pendik 34906', ['istanbul']],
+    ['İTÜ ARI-3 Teknokent Kat 7 No 703 Maslak Sarıyer', ['ari']],
+    ['Üniversiteler Mah. Beytepe Lodumlu Köy Yolu Cad. Bilkent Cyberpark Tepe Binası Kat:4 No:5', ['bilkent']],
+    ['Mustafa Kemal Mah. Dumlupınar Bulvarı No:280 G Teknokent C Kapısı Kat:4 Çankaya', ['odtu']],
+    ['BÜDOTEK Teknopark, Dudullu OSB DES 2. Cadde No:8 Zemin Kat Ümraniye', ['budotek']],
+    ['We are a member of the ODTÜ Teknokent family and proud of it.', []],
+    ['Büyükdere Cad. No: 12 Kat: 3 Levent İstanbul', []],
+  ]) assert.deepEqual(parksIn(text), want, text);
 });

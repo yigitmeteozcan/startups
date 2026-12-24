@@ -267,7 +267,8 @@ test('the same answer again keeps the published day for four weeks', () => {
   assert.equal(remember(again, { s: 'ok' }, d('2027-01-05')).at, '2027-01-05');
   assert.equal(remember(again, { s: 'ok' }, d('2027-01-05')).n, undefined);
   const list = [company({ id: 'a', website: 'https://acme.io', country: 'Turkey', description: 'Text' })];
-  assert.equal(pickSites(list, { 'acme.io': { ...again, c: 'Turkey' } }, { now: d('2026-12-20'), refreshDays: 14 }).length, 0, 'counted from the last look');
+  assert.equal(pickSites(list, { 'acme.io': { ...again, c: 'Turkey', pk: '' } }, { now: d('2026-12-20'), refreshDays: 14 }).length, 0, 'counted from the last look');
+  assert.equal(pickSites(list, { 'acme.io': { ...again, c: 'Turkey' } }, { now: d('2026-12-20'), refreshDays: 14 }).length, 1, 'its address was not read for a technopark yet');
 });
 
 test('an old http address is asked on https too, when it does not answer', async () => {
@@ -372,4 +373,13 @@ test('a technopark company without a line: its about and product pages are read 
   const at = (more) => ({ 'm.io': { at: '2026-12-20', c: 'Turkey', h: '', f: 0, ...more } });
   const next = (more) => pickSites(list, at(more), { now: Date.parse('2026-12-23') }).length;
   assert.deepEqual([next({ s: 'ok' }), next({ s: 'ok', a: '' }), next({ s: 'unknown', why: 'timeout' }), next({ s: 'unknown', why: 'timeout', tried: 1 })], [1, 0, 1, 0], 'read in depth once');
+});
+
+test('the technopark in the address of a Turkish company is read from its home page or its contact page', async () => {
+  const home = '<title>Acme</title><p>We make robots.</p><a href="/iletisim">İletişim</a>';
+  const contact = '<title>Acme</title><p>Çifte Havuzlar Mah. Yıldız Teknopark B1 Blok No: 12 Kat: 2 Esenler</p>';
+  const r = await look({ 'https://acme.io/': home, 'https://acme.io/iletisim': contact }, 'https://acme.io/', { park: 'new' });
+  assert.equal(r.pk, 'ytu');
+  assert.equal((await look({ 'https://acme.io/': home }, 'https://acme.io/', { park: 'new' })).pk, '', 'looked, and none named');
+  assert.equal((await look({ 'https://acme.io/': home })).pk, undefined, 'nobody asked');
 });

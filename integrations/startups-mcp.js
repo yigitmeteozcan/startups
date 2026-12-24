@@ -1763,18 +1763,18 @@ const TOOLS = [
   {
     name: 'technopark_companies',
     title: 'Companies in technoparks',
-    description: 'The directory of companies with an office in a technopark, a list of its own that the startup search does not cover: more than 4,000 in Turkey (ODTÜ, İTÜ ARI, Yıldız, Bilişim Vadisi, Bilkent CYBERPARK, Hacettepe, Teknopark İstanbul and more), and some research parks in the US. What each one does and sells, website, year, last round and EU research projects. A park rents offices, it does not pick or fund anybody.',
+    description: 'The directory of companies with an office in a technopark, a list of its own that the startup search does not cover: more than 10,000 in Turkey (ODTÜ, İTÜ ARI, Yıldız, Bilişim Vadisi, Bilkent CYBERPARK, Hacettepe, Teknopark İstanbul and more), and some research parks in the US. What each one does and sells, website, year, last round, EU research projects and European patents. A park rents offices, it does not pick or fund anybody.',
     input: {
       query: str('Words in the name or in what the company does: "radar", "hospital software"'), park: str('Name of the park: "ODTÜ", "Bilişim Vadisi", "Entertech"'), city: str('City of the park: "Ankara"'), country: str('"Turkey", "United States" or "Azerbaijan"'),
       sector: str('Sector: "Defence", "Health & Biotech", "Games & Media", "Cyber Security", "Fintech & Insurance", "Aerospace", "Food & Agriculture"'),
-      only: { type: 'array', items: { type: 'string', enum: ['product', 'young', 'raised', 'eu'] }, description: 'product: sells a product of its own; young: in the incubator or founded in the last six years; raised: a known round since 2024; eu: took part in an EU research project' }, limit: LIMIT, offset: OFFSET,
+      only: { type: 'array', items: { type: 'string', enum: ['product', 'young', 'raised', 'eu', 'patents'] }, description: 'product: sells a product of its own; young: in the incubator or founded in the last six years; raised: a known round since 2024; eu: took part in an EU research project; patents: applied for a European patent' }, limit: LIMIT, offset: OFFSET,
     },
     async run(a, load) {
       const d = await load('technoparks.json'), parks = new Map(d.parks.map((p) => [p.id, p]));
       const at = (c) => c.parks.map((p) => parks.get(p)).filter(Boolean);
       const words = M.fold(text(a.query)).split(' ').filter(Boolean), [park, city, sector] = [a.park, a.city, a.sector].map((x) => M.fold(text(x))), places = placesOf(a.country);
       if (park && !d.parks.some((p) => M.fold(p.name).includes(park))) throw new ToolError(`No park "${text(a.park)}". There is: ${d.parks.map((p) => p.name).join(', ')}.`);
-      const tests = { product: (c) => c.business === 'product', young: (c) => c.young, raised: (c) => c.raised, eu: (c) => c.eu }, only = list(a.only).filter((k) => Object.hasOwn(tests, k));
+      const tests = { product: (c) => c.business === 'product', young: (c) => c.young, raised: (c) => c.raised, eu: (c) => c.eu, patents: (c) => c.patents }, only = list(a.only).filter((k) => Object.hasOwn(tests, k));
       const worth = (c) => (c.description ? 4 : 0) + (c.raised ? 3 : 0) + (c.young ? 2 : 0) + (c.eu ? 1 : 0) + ({ product: 2, services: -2, large: -3 }[c.business] || 0);
       const hits = d.companies.filter((c) => !c.mergedInto && !c.kind && !c.leftAt && (!park || at(c).some((p) => M.fold(p.name).includes(park))) && (!city || at(c).some((p) => M.fold(p.city) === city)) && (!places.size || at(c).some((p) => places.has(p.country))) && (!sector || M.fold(c.sector).includes(sector)) && only.every((k) => tests[k](c)) &&
         words.every((w) => M.fold([c.name, c.legalName, c.description, c.descriptionOriginal, c.sector].filter(Boolean).join(' ')).includes(w))).sort((x, y) => worth(y) - worth(x) || x.name.localeCompare(y.name, 'tr'));
@@ -1786,8 +1786,9 @@ const TOOLS = [
         `- **${c.name}** (${[at(c).map((p) => p.name).join(' and '), c.sector, sells[c.business], c.founded && `founded ${c.founded}`].filter(Boolean).join('; ')})${c.description ? `: ${F.cut(c.description, 220)}` : ''}`,
         c.raised && `  Raised ${eur(c.raised.amountEur)}${c.raised.stage ? `, ${c.raised.stage}` : ''}, ${c.raised.date}. ${c.raised.url}`,
         c.eu && `  ${c.eu.projects} EU research ${c.eu.projects === 1 ? 'project' : 'projects'}${c.eu.amountEur ? `, ${eur(c.eu.amountEur)}` : ''}; the latest: ${c.eu.latest.url}`,
+        c.patents && `  ${c.patents.applications} European patent ${c.patents.applications === 1 ? 'application' : 'applications'}${c.patents.granted ? `, ${c.patents.granted} granted` : ''}; the latest: ${c.patents.latest.url}`,
         c.website && `  ${c.website}`,
-      ].filter(Boolean).join('\n')), '', `From the lists the parks publish and the companies’ own websites. Rounds: Tech.eu Funding Explorer (CC BY 4.0). EU projects: CORDIS, © European Union (CC BY 4.0).`, link].join('\n');
+      ].filter(Boolean).join('\n')), '', `From the lists the parks publish and the companies’ own websites. Rounds: Tech.eu Funding Explorer (CC BY 4.0). EU projects: CORDIS, © European Union (CC BY 4.0). Patents: linked open EP data, European Patent Office (CC BY 4.0).`, link].join('\n');
     },
   },
   {

@@ -26,11 +26,14 @@ const { SHARED_HOSTS } = require('./shared-hosts');
 const { applyWebsites } = require('./websites');
 const { PARKS_ABROAD, abroad, shortEnglish } = require('./parks-abroad');
 const { oneRoundEach } = require('./unique');
+const { foundFirms } = require('./park-found');
+const { patentsOf } = require('./patents');
 
 const HEADERS = { 'User-Agent': 'open-dataset-sync/1.0', Accept: 'text/html,application/json;q=0.9,*/*;q=0.5' };
 const DAYS = 6; // the lists change slowly
 const DETAILS = 600; // pages of single companies per run
-const clean = (s) => decodeHtml(String(s ?? '').replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
+// "&amp;amp;amp;": some parks write an ampersand that was encoded again with every save.
+const clean = (s) => decodeHtml(String(s ?? '').replace(/<[^>]*>/g, ' ').replace(/&(?:amp;)+/g, '&amp;')).replace(/\s+/g, ' ').trim();
 const day = (v) => new Date(v).toISOString().slice(0, 10);
 
 // ── Names ─────────────────────────────────────────────────────────────────────
@@ -132,7 +135,7 @@ nihat nilay nur nuri oguz oguzhan okan omer onur orhan osman ozan ozge ozgur ozl
 suleyman sukru sumeyra sumeyye tamer taner tarik tayfun tolga tugay tugba tugce tuncay turgay turgut ubeyd ufuk ugur umit umut utku veysel volkan ozkan soner tulay kenan yakup yasemin yasin yavuz yigit yilmaz yunus yusuf zafer zehra zeki zeynep
 hayri sadi bengisu cahit ensar suheda memis nurullah rabia safa serhatcan bilgehan cenk selahattin tahir talih adnan nagihan aytug rojhat arzuhan abdulkerim abdulkadir cemil eyyup ersen melek sertac havva aslihan hilal mevlut nurettin bahaeddin fethi atilla bunyamin hidayet tuncer fahri kerim aykan bagdagul necip cihangir gulsum hulya nazli nesrin pinar oya sevda neslihan nermin mucahit musab oktay okay ridvan rifat semra serap sevim songul tevfik ulas vedat vahap yahya yaren zuhal
 alaaddin berfin beytullah cansel gulseren isa sadik talha zeynel filiz canan firket hamdi nalan bayram berat ocal serafettin esranur hayrullah maria muzaffer nesimi refik rustem semi sonuc yuce hamit yalcin simge pelin ersoy ekrem berrin ayla burakhan meryem mete`.split(/\s+/));
-const NO_FIRM = /^t\.?c\.? |eczanesi$|^kamu |^(bekir|haci|celal|erzurum|abdi kurt|ela cicak|sefer|logo|mucit|onur|muzaffer|firat uzun|serbest muhasebeci mali musavir|danismanlik sanayi veticaret.*|sonuc erbas .*)$/; // a ministry's office, the campus pharmacy
+const NO_FIRM = /^t\.?c\.? |eczanesi$|^kamu |^(bekir|haci|celal|erzurum|abdi kurt|ela cicak|sefer|logo|mucit|onur|muzaffer|firat uzun|(\p{L}+ ){0,3}serbest muhasebeci mali musavir|danismanlik sanayi veticaret.*|sonuc erbas .*)$/u; // a ministry's office, the campus pharmacy
 const OWNERS = /kolekti?f|kollekti?f|adi ortakli|ve ortag/;
 function withoutPeople(legal) {
   let text = clean(legal).replace(/^[\s/–-]+/, '').replace(/^prof\. ?dr\. ?/i, '');
@@ -146,7 +149,7 @@ function withoutPeople(legal) {
   let words = text.split(' ');
   const owner = isName(words[0]);
   if (words.length <= 4 && isName(words[0]) && !words.some((w, i) => i && (WORKS.has(bare(w)) || isForm(w) || (bare(w) !== 'celik' && /cili|lik/.test(bare(w).slice(-6)))))) return words.length > 1 ? '' : text;
-  while (words.length > 3 && !words.slice(2).every((w) => WORKS.has(bare(w)) || isForm(w)) && isName(words[0]) && !WORKS.has(bare(words[1])) && !isForm(words[1])) words = words.slice(isName(words[1]) && words.length > 4 ? 3 : 2);
+  while (words.length > 3 && !words.slice(2).every((w) => WORKS.has(bare(w)) || isForm(w)) && isName(words[0]) && !WORKS.has(bare(words[1])) && !isForm(words[1])) words = words.slice(isName(words[1]) && words.length > 4 && !WORKS.has(bare(words[3])) ? 3 : 2); // two first names, unless only "Engineering Ltd." would be left
   // "Tora Yazılım", out of all the partners' names around it.
   if (OWNERS.test(plain(text))) {
     const at = words.findIndex((w, i) => i && WORKS.has(bare(w)));
@@ -174,9 +177,9 @@ const sectorOf = (text) => (SECTORS.find(([, word]) => word.test(`${low(text || 
 // Where the park gives none: the first line of business in the registered name.
 // "Training and consulting" at the end of a name is what every firm writes.
 const WORDS = [
-  ['Games & Media', /^games? $|^oyun|prodüksiyon/], ['Machines & Engineering', /^robot|metalürji/], ['Health & Biotech', /^dental|^diş|^medi(c|kal)|^nükleer tıp|^biolab|^nutri/],
-  ['Education', /^akademi|^kolej|^üniversite/], ['Telecom & Hardware', /^mikrodalga|^rf $|^trafo|^lazer/], ['Aerospace', /^aviyonik/], ['Materials & Chemistry', /^kompozit|^kozmetik|^plastik|^çimento|^nano|^holografi/],
-  ['Transport & Logistics', /^raylı|^mobilite|^ulasim/], ['Consulting & Agencies', /^pazarlama|^reklam/], ['Software', /^soft $|^bulut|^programlama|^görüntü|^ağ $/],
+  ['Games & Media', /^games? $|^oyun|prodüksiyon/], ['Machines & Engineering', /^robot|metalürji|^engineering|^mechatronic|^electromechanic/], ['Health & Biotech', /^dental|^diş|^medi(c|kal)|^nükleer tıp|^biolab|^nutri|^biotech/],
+  ['Education', /^akademi|^kolej|^üniversite/], ['Telecom & Hardware', /^mikrodalga|^rf $|^trafo|^lazer/], ['Aerospace', /^aviyonik/], ['Materials & Chemistry', /^kompozit|^kozmetik|^plastik|^çimento|^nano|^holografi|^chemical|^magnetic/],
+  ['Energy & Climate', /^environmental/], ['Transport & Logistics', /^raylı|^mobilite|^ulasim/], ['Consulting & Agencies', /^pazarlama|^reklam/], ['Software', /^soft $|^bulut|^programlama|^görüntü|^ağ $|^informati(cs|on) |^ai $/],
 ];
 function sectorFromName(legal) {
   const words = withoutForm(legal).split(' ').slice(1);
@@ -442,19 +445,6 @@ function withMore(firms, more) {
   };
   return [...firms, ...more.filter(isNew)];
 }
-// Firms a park's own list lacks, with their legal address in a building of the park:
-// the open register of legal entities (GLEIF, CC0), records in force on 24 December 2026.
-const BY_ADDRESS = {
-  istanbul: ['Kivi Bilgi Sistemleri ve Teknolojileri Yazılım Danışmanlık Hizmetleri Ticaret A.Ş.', 'Mitrona Elektronik ve Yazılım Teknolojileri A.Ş.', 'Siyeso Yazılım Teknolojileri Sanayi ve Ticaret Ltd. Şti.'],
-  ytu: ['Akıncı Teknoloji A.Ş.', 'Smartiks Yazılım A.Ş.'],
-  ari: ['Bitexen Kripto Varlık Alım Satım Platformu A.Ş.', 'Plug and Play İstanbul Teknoloji Merkezi A.Ş.'],
-  gazi: ['Daysoft Mühendislik ve Teknoloji A.Ş.'],
-  aso: ['Priente Software Yazılım A.Ş.'],
-  ege: ['Efilli Yazılım Ticaret A.Ş.'],
-  'bilisim-kocaeli': ['Girişim Kitle Fonlama Platformu A.Ş.'],
-  duzce: ['Tein Yazılım Hizmetleri Ticaret A.Ş.'],
-};
-
 // Teknopark İstanbul began to answer programs with a bot check on 24 December 2026. That is
 // left alone: its list is kept as it stood when the page still opened, and nothing asks for it
 // since. To renew it, read the page in a browser and write the file again.
@@ -559,6 +549,12 @@ const PARKS = [
   { id: 'gaosb', name: 'Gaziantep OSB Teknokent', city: 'Gaziantep', url: 'https://osbteknokent.com.tr/firmalar/', read: async () => byHand(BY_HAND.gaosb) },
   { id: 'aksaray', name: 'Aksaray Teknopark', city: 'Aksaray', url: 'https://www.aksarayteknopark.com/firmalarimiz-2/', read: async () => byHand(BY_HAND.aksaray) },
   { id: 'gtu', name: 'GTÜ Teknopark', city: 'Kocaeli', url: 'https://gtuteknopark.com/', read: async () => byHand(BY_HAND.gtu) },
+  // Parks that publish no list: only the companies other open sources place there
+  // (src/park-found.js). `partial`, so that nobody takes them for the whole park.
+  { id: 'trabzon', name: 'Trabzon Teknokent', city: 'Trabzon', url: '', partial: true },
+  { id: 'sakarya', name: 'Sakarya Teknokent', city: 'Sakarya', url: '', partial: true },
+  { id: 'goller', name: 'Göller Bölgesi Teknokenti', city: 'Isparta', url: '', partial: true },
+  { id: 'bogazici', name: 'Boğaziçi Teknopark', city: 'Istanbul', url: '', partial: true },
   ...PARKS_ABROAD,
 ];
 
@@ -601,22 +597,28 @@ const BRAND = {
   'PWR TEK Mehmet Uzun ve Ortakları Kollektif Şirketi': 'PWR TEK', Kolektif360: 'Kolektif360', 'KOLEKTİF HOUSE': 'Kolektif House',
 };
 // A person alone, with a first name that is a word of its own too, and lines a park wrote to try its form.
-const NOT_A_FIRM = new Set(['Erdim Sertoğlu', 'Gökay Gök', 'Arslan Ünal', 'Şakir Çataltepe', 'Metehan Danışman', 'Deneme Test', 'Test için', 'Konsorsiyum'].map(bare));
+const NOT_A_FIRM = new Set(['Erdim Sertoğlu', 'Gökay Gök', 'Arslan Ünal', 'Şakir Çataltepe', 'Metehan Danışman', 'Deneme Test', 'Test için', 'Konsorsiyum', 'İlker Gürbüz Adi Ortaklığı'].map(bare));
 const BRANDS = new Map(Object.entries(BRAND).map(([k, v]) => [bare(k), v]));
+// "ADA KAYA (Lumora)": the brand of somebody listed under their own name, unless it is
+// only that name again ("akaya").
+function ownBrand(legal) {
+  const [, person, brand] = legal.match(/^(.*?)\s*\(([^()]{5,})\)$/) || [];
+  return brand && !bare(brand).includes(bare(person.split(' ').pop())) ? brand : '';
+}
 function entry(parkId, raw, seenAt) {
   const website = siteOf(raw.site);
   if (NOT_A_FIRM.has(bare(clean(raw.legal)))) return null;
   if (/(^|\s)şah[ıi]s (şirketi|firması)/i.test(clean(raw.legal).replace(/İ/g, 'i').replace(/I/g, 'ı').toLocaleLowerCase('tr'))) return null;
   const legal = (BRANDS.get(bare(clean(raw.legal))) || clean(raw.legal)).replace(/(\p{Ll})(Yazılım|Bilişim)/gu, '$1 $2');
-  const legalName = (BRANDS.get(bare(clean(raw.legal))) || withoutPeople(legal) || brandOf(legal, website) || (legal.match(/\(([^()]{5,})\)$/) || [])[1] || '').replace(/^\(([^()]*)\)$/, '$1');
-  if (!legalName || /^ve ortaklar/i.test(legalName)) return null;
+  const legalName = (BRANDS.get(bare(clean(raw.legal))) || withoutPeople(legal) || brandOf(legal, website) || ownBrand(legal) || '').replace(/^\(([^()]*)\)$/, '$1');
+  if (!legalName || NOT_A_FIRM.has(bare(legalName)) || /^ve ortaklar/i.test(legalName)) return null;
   const short = withoutPeople(raw.short || '');
   const name = short ? readable(withoutForm(short)) : shortName(legalName, website);
   const sector = sectorOf(clean(raw.sector));
   return { name, legalName, sector: sector || sectorFromName(legalName), sectorFrom: sector ? 'park' : 'name', website, founded: raw.founded || null, team: raw.team || null, incubator: Boolean(raw.incubator), parks: [parkId], addedAt: seenAt };
 }
 // One firm, written in ways no rule would join.
-const SAME_FIRM = { i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
+const SAME_FIRM = { kftbilisim: 'kftbilisimsistemleri', i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
   // Teknopark İstanbul in Turkish and in English.
   dasalaerospacetechnologies: 'dasalhavacilikteknolojileri', taacaerospacetechnologies: 'taachavacilikteknolojileri', egaelektronikguvenlikaltyapisi: 'ega', asistbilgiteknolojileri: 'asist', obssteknoloji: 'obss', idenfit: 'globmeidenfit',
   seftgemiinsaat: 'seftmuhendislik', turkishjapaneseuniversityofscienceandtechnology: 'turkjaponbilimveteknolojiuniversitesi', fevturkiye: 'fevtrotomotivveenerjiarastirmavemuhendislik', altinay: 'altinaysavunmateknolojileri', anayurttechnology: 'anayurtteknoloji',
@@ -638,7 +640,13 @@ function finder(list) {
   const brandOnly = (c) => longKey(c) === bare(c.name);
   const sameBrand = (e) => (bare(e.name).length > 5 ? byName.get(bare(e.name)) || [] : []).find((c) => brandOnly(c) !== brandOnly(e));
   const find = (e, apart) => byLong.get(longKey(e)) || sameBrand(e) || (byDomain.get(domainOf(e.website)) || []).find((c) => firstWord(c) === firstWord(e) && !(apart && c.parks.some((p) => e.parks.includes(p))));
-  return { add, find };
+  // `e` turned out to be `c`: its spelling and its website lead there too from now on.
+  const alias = (e, c) => {
+    if (!byLong.has(longKey(e))) byLong.set(longKey(e), c);
+    const d = domainOf(e.website);
+    if (d && !(byDomain.get(d) || []).includes(c)) byDomain.set(d, [...(byDomain.get(d) || []), c]);
+  };
+  return { add, find, alias };
 }
 function merge(a, b) {
   if (!a.website && b.website && b.name && bare(a.name).startsWith(bare(b.name))) a.name = b.name; // its website shortened it
@@ -655,7 +663,7 @@ function together(entries) {
   for (const e of entries) {
     if (!e.name || e.name.length < 2) continue;
     const same = seen.find(e, true);
-    if (same) { merge(same, e); continue; }
+    if (same) { merge(same, e); seen.alias(e, same); continue; }
     const c = { ...e };
     out.push(c);
     seen.add(c);
@@ -713,18 +721,26 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
   };
 
   const kept = new Set();
+  const persons = new Map(); // park -> firms listed under nothing but a person's name: counted, never named
   const read = await Promise.all(parks.map(async (park) => {
+    if (park.partial) return []; // no list to read: addFound knows its companies
     const had = before.companies.filter((c) => c.parks.includes(park.id) && !c.mergedInto && !c.leftAt);
     try {
       const list = (await park.read(get)).filter((c) => clean(c.legal));
-      list.push(...(BY_ADDRESS[park.id] || []).map((legal) => ({ legal })));
       if (list.length < Math.max(5, had.length / 2)) throw new Error(`only ${list.length} companies, ${had.length} before`);
       const entries = [];
       let left = DETAILS;
       for (const raw of list) {
         const foreign = abroad({ parks: [park.id] });
         const e = (foreign ? entryAbroad : entry)(park.id, raw, today);
-        if (!e) continue;
+        if (!e && !foreign && !NOT_A_FIRM.has(bare(clean(raw.legal)))) persons.set(park.id, (persons.get(park.id) || 0) + 1);
+        if (!e) {
+          // Still there under the owner's name, while we know what the company is called.
+          const own = (clean(raw.legal).match(/\(([^()]+)\)$/) || [])[1];
+          const known = !foreign && had.find((c) => c.id === `tp-${slugify(clean(raw.legal))}` || (own && c.legalName === own));
+          if (known) entries.push({ ...known, parks: [park.id] });
+          continue;
+        }
         const known = earlier.find(e);
         if (park.detail && known) merge(e, { ...known, parks: [], incubator: false });
         // The website we know from before shortens the name as it did then.
@@ -743,6 +759,7 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
     } catch (err) {
       log(`::warning::${park.name} was not updated: ${err.message}`);
       kept.add(park.id);
+      persons.set(park.id, (before.parks.find((p) => p.id === park.id) || {}).persons);
       return had.map((c) => ({ ...c, parks: [park.id] }));
     }
   }));
@@ -770,11 +787,12 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
     const same = now1.find(c);
     const into = c.mergedInto || (same && c.parks.every((p) => same.parks.includes(p)) && same.id);
     if (into) { const { leftAt, ...rest } = c; return { ...rest, mergedInto: into }; }
+    if (c.foundAt) return c; // not from a park's list, so its absence there says nothing
     return { ...c, leftAt: c.leftAt || today };
   });
   const out = {
     checkedAt: today,
-    parks: parks.map((p) => ({ id: p.id, name: p.name, city: p.city, ...(p.region ? { region: p.region } : {}), country: p.country || 'Turkey', url: p.url, companies: list.filter((c) => c.parks.includes(p.id)).length })),
+    parks: parks.map((p) => ({ id: p.id, name: p.name, city: p.city, ...(p.region ? { region: p.region } : {}), country: p.country || 'Turkey', url: p.url, ...(p.partial ? { partial: true } : {}), companies: list.filter((c) => c.parks.includes(p.id)).length, ...(persons.get(p.id) ? { persons: persons.get(p.id) } : {}) })),
     companies: [...list, ...gone].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0)),
   };
   saveTechnoparks(rootDir, out);
@@ -821,6 +839,41 @@ function joinSame(data) {
       for (const old of data.companies) if (old.mergedInto === c.id) old.mergedInto = main.id;
     }
   }
+  for (const p of data.parks) p.companies = data.companies.filter((c) => !c.mergedInto && !c.leftAt && c.parks.includes(p.id)).length;
+  return data;
+}
+
+// Companies missing from the list of their park (src/park-found.js), with the page that
+// says where they sit in `foundAt`. A park that lists the company itself needs none.
+function addFound(data, firms) {
+  for (const p of PARKS) if (p.partial && !data.parks.some((x) => x.id === p.id)) data.parks.push({ id: p.id, name: p.name, city: p.city, country: 'Turkey', url: p.url, partial: true, companies: 0 });
+  const known = new Set(data.parks.map((p) => p.id));
+  const ids = new Set(data.companies.map((c) => c.id));
+  const home = data.companies.filter((c) => !c.mergedInto && !abroad(c));
+  const active = finder(home.filter((c) => !c.leftAt)), gone = finder(home.filter((c) => c.leftAt));
+  for (const f of firms) {
+    const e = known.has(f.park) && entry(f.park, { legal: f.legal, site: f.site }, f.proof.seen);
+    if (!e || !e.name || e.name.length < 2) continue;
+    let c = active.find(e);
+    if (!c) {
+      const left = gone.find(e);
+      if (left && !(f.proof.seen > left.leftAt)) continue; // its park took it off the list later
+      if (left) { delete left.leftAt; left.parks = []; left.foundAt = []; c = left; } else {
+        let id = `tp-${slugify(e.name) || slugify(domainOf(e.website))}`;
+        for (let n = 2; ids.has(id); n++) id = `${id.replace(/-\d+$/, '')}-${n}`;
+        c = { id, name: e.name, legalName: e.legalName, parks: [], sector: e.sector, sectorFrom: e.sector ? e.sectorFrom : '', website: e.website, founded: null, team: null, incubator: false, young: false, companyId: '', addedAt: data.checkedAt, foundAt: [] };
+        ids.add(id);
+        data.companies.push(c);
+      }
+      active.add(c);
+    }
+    if (!c.website && e.website) c.website = e.website;
+    if (f.proof.by === 'incubator') c.incubator = true;
+    const at = (c.foundAt || []).findIndex((x) => x.park === f.park);
+    if (at >= 0) c.foundAt[at] = f.proof;
+    else if (!c.parks.includes(f.park)) { c.parks.push(f.park); c.foundAt = [...(c.foundAt || []), f.proof]; }
+  }
+  data.companies.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   for (const p of data.parks) p.companies = data.companies.filter((c) => !c.mergedInto && !c.leftAt && c.parks.includes(p.id)).length;
   return data;
 }
@@ -949,6 +1002,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
   const data = readJson(file, null);
   if (!data || !data.companies) return null;
   withFound(joinSame(data), found);
+  addFound(data, foundFirms(websites, companies));
   const byDomain = new Map();
   for (const c of companies) { const d = domainOf(c.website); if (d && !SHARED_HOSTS.has(d) && !byDomain.has(d)) byDomain.set(d, c); }
   const sites = asSites(data);
@@ -963,7 +1017,8 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
   const byId = new Map(companies.map((c) => [c.id, c]));
   data.market = marketOf(rounds, data.checkedAt);
   const projects = euOf(readJson(path.join(rootDir, 'data', '_state', 'park-eu.json'), []));
-  data.companies = data.companies.map(({ description, descriptionOriginal, source, linkedin, twitter, contactEmail, websiteStatus, kind, business, raised: _, eu, ...c }) => {
+  const patents = patentsOf(readJson(path.join(rootDir, 'data', '_state', 'park-patents.json'), {}));
+  data.companies = data.companies.map(({ description, descriptionOriginal, source, linkedin, twitter, contactEmail, websiteStatus, kind, business, raised: _, eu, patents: __, ...c }) => {
     const [last] = raised.get(c.id) || [];
     // The park's link leads to somebody else by now (`site: "other"`): nothing from there.
     const gone = (TEXTS[c.id] || {}).site === 'other';
@@ -993,6 +1048,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
       ...told(c.id, about),
       ...(last ? { raised: { date: last.date, amountEur: last.amountEur || null, stage: last.stage || '', url: last.url, rounds: raised.get(c.id).length } } : {}),
       ...(projects.has(c.id) ? { eu: projects.get(c.id) } : {}),
+      ...(patents.has(c.id) ? { patents: patents.get(c.id) } : {}),
       ...(s.social && s.social.linkedin ? { linkedin: s.social.linkedin } : {}),
       ...(s.social && s.social.twitter ? { twitter: s.social.twitter } : {}),
       ...(s.contactEmail ? { contactEmail: s.contactEmail } : {}),
@@ -1008,4 +1064,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { euOf, marketOf, told, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, withMore, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
+module.exports = { addFound, euOf, marketOf, told, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, withMore, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
