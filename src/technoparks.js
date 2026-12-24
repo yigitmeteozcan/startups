@@ -517,7 +517,7 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
 // check opens these websites too.
 const KIND = /^(yazilim|teknoloji|bilisim|bilgi|muhendislik|arge|danismanlik|sistem|elektronik|bilgisayar|otomasyon|enerji|saglik|savunma|makin|medya|oyun|dijital|digital|biyo)/;
 const coreOf = (c) => { const [a, b] = plain(c.name).split(/[^a-z0-9]+/).filter(Boolean); return a && !KIND.test(a) && (!b || KIND.test(b)) ? a : ''; };
-const asSites = (data) => data.companies.filter((c) => c.website && !c.mergedInto).map((c) => ({ id: c.id, name: c.name, core: coreOf(c), website: c.website, description: '', country: abroad(c) || 'Turkey', atPark: true, social: {} }));
+const asSites = (data) => data.companies.filter((c) => c.website && !c.mergedInto).map((c) => ({ id: c.id, name: c.name, core: coreOf(c), website: c.website, description: '', country: abroad(c) || 'Turkey', atPark: true, noLine: !c.description && !abroad(c), social: {} }));
 
 // Websites the parks don't give, found by the name and proven on the page
 // (src/find-sites.js). A park's own answer always comes first.

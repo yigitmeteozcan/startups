@@ -12,6 +12,8 @@
 //       unknown  blocked us, too slow, ... : says nothing, so nothing is shown
 //
 //   t is the page's title where it names neither the startup nor its domain.
+//   a, pr: technopark companies without a line: what their own pages say they make, and
+//   the products in the menu. Notes for whoever writes the line; not shown anywhere.
 //
 // The same page is read for what the company says about itself: its LinkedIn and
 // X profiles, a general contact address it links to (info@, hello@, never a
@@ -216,6 +218,49 @@ function firstWords(html) {
   return '';
 }
 
+// A technopark company we have no line for: what its own pages say it makes, for a
+// person to read before a line is written (`a`), and the names of its products and
+// services in the menu (`pr`). Never a sentence that names people.
+const DOES = /geliştir|üret|tasar|sunuyor|sunan|sunmak|sağlıyor|sağlayan|hizmet|yazılım|platform|çözüm|sistem|cihaz|uygulama|ürün|robot|sensör|analiz|test|eğitim|danışman|develop|build|design|manufactur|provid|offer|software|solution|product|system|device|service|engineer|research/iu;
+const PEOPLE = /\b(?:prof|dr|doç|öğr\.? ?gör)\b\.?|kurucu|founder|genel müdür|\bceo\b|\bcto\b|yönetim kurulu|sayın|bey |hanım|tarafından kurul|founded by/iu;
+const NO_NEWS = /kişisel veri|gizlilik|privacy|personal data|hosting|\bnginx\b|\bapache\b|theme|tema\b|placeholder|i'm a paragraph|click here|buraya tıkla|teklif al|randevu|abone|kariyer|open position|aydınlatma metni/iu;
+const plainText = (inner) => cleanText(inner.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
+function whatItDoes(html, max = 700) {
+  const body = html.replace(/<(script|style|noscript|nav|header|footer|form|select|svg|template)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ');
+  const said = [metaDescription(html), ...[...html.matchAll(/"description"\s*:\s*"((?:[^"\\]|\\.){30,600})"/g)].slice(0, 2).map((m) => { try { return cleanText(JSON.parse(`"${m[1]}"`)); } catch (_) { return ''; } })];
+  for (const [, , inner] of body.matchAll(/<(h[1-3]|p|li|dd|blockquote)\b[^>]*>([\s\S]*?)<\/\1>/gi)) said.push(plainText(inner));
+  const out = [];
+  let size = 0;
+  for (const text of said) for (const line of text.split(/(?<=[.!?])(?<!(?:^|[\s(])(?:[Dd]r|[Pp]rof|[Dd]oç|[Ss]an|[Tt]ic|[Ll]td|[Şş]ti)\.)\s+(?=[\p{Lu}\d“"])/u)) {
+    const t = line.trim();
+    if (t.length < 18 || t.split(' ').length < 3 || !DOES.test(t) || NOT_ABOUT.test(t) || NO_NEWS.test(t) || PEOPLE.test(t) || /@|\+?\d[\d\s()-]{8,}/.test(t)) continue;
+    const short = t.slice(0, 260);
+    if (out.some((o) => o.includes(short) || short.includes(o))) continue;
+    if (size + short.length > max) return out.join(' / ');
+    out.push(short);
+    size += short.length;
+  }
+  return out.join(' / ');
+}
+const OFFERS = /(?:^|[/_-])(?:urun(?:ler(?:imiz)?)?|products?|cozum(?:ler(?:imiz)?)?|solutions?|hizmet(?:ler(?:imiz)?)?|services?|projects?|projeler(?:imiz)?|oyunlar(?:imiz)?|games?)(?:[/_-]|$)/;
+function menuOf(html, home) {
+  const out = [];
+  let page = '';
+  for (const m of html.matchAll(/<a\b[^>]*?\shref\s*=\s*["']([^"'?]+)[^>]*>([\s\S]{0,400}?)<\/a>/gi)) {
+    let u;
+    try { u = new URL(m[1].replace(/&amp;/g, '&'), home); } catch (_) { continue; }
+    if (!/^https?:$/.test(u.protocol) || baseDomain(u.hostname) !== baseDomain(new URL(home).hostname)) continue;
+    const where = letterPath(u.pathname);
+    if (!OFFERS.test(where)) continue;
+    const text = plainText(m[2]);
+    if (!page && u.pathname !== new URL(home).pathname) page = u.origin + u.pathname;
+    if (text.length < 3 || text.length > 60 || NOT_ABOUT.test(text) || NO_NEWS.test(text) || PEOPLE.test(text) || /^(tüm|all|ürün|urun|product|hizmet|service|çözüm|solution|detay|devam|read|more|incele|learn|view|git|projeler|projects?)/iu.test(text) || out.includes(text)) continue;
+    if (out.length < 14) out.push(text);
+  }
+  return { names: out.join(', ').slice(0, 320), page };
+}
+const letterPath = (path) => decodeURIComponentSafe(path).toLocaleLowerCase('tr').replace(/ı/g, 'i').normalize('NFKD').replace(/\p{M}/gu, '');
+
 // "2014 yılında kurulan ...", "founded in 2014": the year a company gives itself. Not
 // "since 2014" (a product, a certificate), and nothing where a page has several.
 const YEAR = '(19[5-9]\\d|20[0-4]\\d)';
@@ -377,6 +422,20 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
         } catch (_) { /* then nothing is known */ }
       }
     }
+    if (want.deep && out.s === 'ok') {
+      const { names, page: offer } = menuOf(html, url);
+      const parts = [whatItDoes(html, 500)];
+      for (const next of [...new Set([addressPage(html, url, [2]), offer].filter((u) => u && u !== url))]) {
+        if (!robotsAllow(rules, new URL(next).pathname)) continue;
+        try {
+          const page = await visit(next, opts);
+          if (page.res.ok && baseDomain(new URL(page.url).hostname) === baseDomain(host) && /html|^$/i.test(page.res.headers.get('content-type') || '')) parts.push(whatItDoes(await readText(page.res), 500));
+          else if (page.res.body) page.res.body.cancel().catch(() => {});
+        } catch (_) { /* then the home page is all we have */ }
+      }
+      out.a = [...new Set(parts.flatMap((p) => p.split(' / ')).filter(Boolean))].join(' / ').slice(0, 1100);
+      if (names) out.pr = names;
+    }
     // Kept for a site that moved too: it may be the same startup under a new name.
     const li = onlyProfile(html, 'linkedin');
     const x = onlyProfile(html, 'twitter');
@@ -401,11 +460,27 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
 
 // An old "http://" address whose server only answers on https: asked there too.
 const NO_ANSWER = /^(timeout|UND_ERR_CONNECT_TIMEOUT|UND_ERR_HEADERS_TIMEOUT|ECONNRESET|ECONNREFUSED|UND_ERR_SOCKET)$/;
-async function checkEither(url, opts) {
-  const first = await checkSite(url, opts);
-  if (!/^http:/i.test(url) || !['unknown', 'down'].includes(first.s) || !NO_ANSWER.test(first.why)) return first;
-  const second = await checkSite(url.replace(/^http:/i, 'https:'), opts);
-  return ['ok', 'moved', 'parked'].includes(second.s) ? second : first;
+// For a technopark company, the other address of the same site: "www." where only that
+// one is set up or in the certificate, and plain http where the certificate is wrong.
+const NO_NAME = /^(ENOTFOUND|ENODATA|ERR_TLS_CERT_ALTNAME_INVALID|no public address)$/;
+const BAD_PAPERS = /^(CERT_HAS_EXPIRED|ERR_TLS_CERT_ALTNAME_INVALID|DEPTH_ZERO_SELF_SIGNED_CERT|SELF_SIGNED_CERT_IN_CHAIN|UNABLE_TO_VERIFY_LEAF_SIGNATURE)$/;
+function otherWays(url, why) {
+  const u = new URL(url), out = [];
+  if (NO_NAME.test(why)) { const w = new URL(url); w.hostname = /^www\./.test(u.hostname) ? u.hostname.slice(4) : `www.${u.hostname}`; if (publicUrl(w.href)) out.push(w.href); }
+  if (u.protocol === 'https:' && (BAD_PAPERS.test(why) || NO_ANSWER.test(why))) out.push(url.replace(/^https:/i, 'http:'));
+  return out;
+}
+async function checkEither(url, opts = {}) {
+  const deep = opts.want && opts.want.deep;
+  const all = deep ? { timeoutMs: 30000, ...opts } : opts;
+  const first = await checkSite(url, all);
+  if (!['unknown', 'down'].includes(first.s)) return first;
+  const ways = [...(/^http:/i.test(url) && NO_ANSWER.test(first.why) ? [url.replace(/^http:/i, 'https:')] : []), ...(deep ? otherWays(url, first.why) : [])];
+  for (const way of ways) {
+    const second = await checkSite(way, all);
+    if (['ok', 'moved', 'parked'].includes(second.s)) return second;
+  }
+  return first;
 }
 
 // ── Which sites, and when ─────────────────────────────────────────────────────
@@ -438,7 +513,7 @@ function sitesOf(companies) {
     if (new Set(list.map((c) => c.name.toLowerCase())).size > 3) continue;
     const url = list.map((c) => c.website).sort((a, b) => a.length - b.length)[0];
     const names = [...new Set([...list.flatMap((c) => c.name.split(/\s+/).slice(0, 1).concat(c.name).map(letters)), letters(brand(domain))])].filter((n) => n.length > 2);
-    out.push({ domain, url, want: { description: list.some(wantsText), place: list.some((c) => !c.country || c.countryVia), names, ...(list.some((c) => c.atPark) ? { founded: true } : {}), ...(list.some((c) => c.atPark || c.nameOriginal || likeAddress(c, domain)) ? {} : { called: list.map((c) => bare(c.name)) }) }, list });
+    out.push({ domain, url, want: { description: list.some(wantsText), place: list.some((c) => !c.country || c.countryVia), names, ...(list.some((c) => c.atPark) ? { founded: true } : {}), ...(list.some((c) => c.atPark && c.noLine) ? { deep: true } : {}), ...(list.some((c) => c.atPark || c.nameOriginal || likeAddress(c, domain)) ? {} : { called: list.map((c) => bare(c.name)) }) }, list });
   }
   return out;
 }
@@ -454,7 +529,7 @@ function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDa
   const failing = sites.filter((s) => state[s.domain] && state[s.domain].bad && state[s.domain].s !== 'down' && age(s.domain) >= RETRY_DAYS);
   const old = sites.filter((s) => state[s.domain] && !failing.includes(s) && age(s.domain) >= refreshDays).sort((a, b) => age(b.domain) - age(a.domain));
   // Read before we also looked at titles, or before we also tried https.
-  const again = sites.filter((s) => { const r = state[s.domain]; return r && !failing.includes(s) && ((r.s === 'ok' && ((s.want.description && r.d === undefined && r.h === undefined) || (s.want.called && r.nm === undefined))) || (r.s === 'ok' && s.want.founded && (r.f === undefined || (r.f && !r.fs))) || (r.s === 'unknown' && r.why === '23')); })
+  const again = sites.filter((s) => { const r = state[s.domain]; return r && !failing.includes(s) && ((r.s === 'ok' && ((s.want.description && r.d === undefined && r.h === undefined) || (s.want.called && r.nm === undefined))) || (r.s === 'ok' && s.want.founded && (r.f === undefined || (r.f && !r.fs))) || (r.s === 'unknown' && r.why === '23') || (s.want.deep && ((r.s === 'ok' && r.a === undefined) || (r.s !== 'ok' && !r.tried)))); })
     .sort((a, b) => Number(state[a.domain].why === '23') - Number(state[b.domain].why === '23') || Number(/^https/i.test(a.url)) - Number(/^https/i.test(b.url)));
   // Startups of which nobody says the country, and as a test of what we read a
   // number of those whose country is known.
@@ -479,7 +554,7 @@ function remember(prev, result, now = Date.now()) {
   if (result.s === 'unknown' && prev && prev.s !== 'unknown') return { ...prev, at, why: result.why }; // blocked today: keep what we knew
   const next = { at, ...result };
   // Links seen before stay when the page shows none today.
-  if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd', 'h', 'p', 'nm']) if (!next[k] && prev[k]) next[k] = prev[k];
+  if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd', 'h', 'p', 'nm', 'a', 'pr']) if (!next[k] && prev[k]) next[k] = prev[k];
   if (result.s === 'ok' && prev && prev.f && prev.fs && !next.f) Object.assign(next, { f: prev.f, fs: prev.fs });
   if (result.s === 'ok' && prev && prev.c && !next.c) Object.assign(next, { c: prev.c, cf: prev.cf, ...(prev.q ? { q: 1 } : {}) });
   // Seen again with the same answer: noted here (`n`), without a new day in
@@ -498,6 +573,7 @@ async function checkWebsites(companies, state, { batch, concurrency = 40, budget
       const site = todo[next++];
       const result = await check(site.url, { want: site.want });
       state[site.domain] = remember(state[site.domain], result, now);
+      if (site.want.deep) state[site.domain].tried = 1; // read in depth once, also when it did not open
       stats.checked++;
       stats[result.s] = (stats[result.s] || 0) + 1;
       if (stats.checked % 1000 === 0) log(`   ${stats.checked} of ${todo.length} sites checked`);
@@ -595,4 +671,4 @@ function saveWebsites(rootDir, state) {
 
 const isTaken = (text) => PARKED.test(text) || TAKEN_PAGE.test(text) || CLOSED.test(text.slice(0, 400)) || BLANK.test(text);
 
-module.exports = { ownName, visit, readText, isTaken, foundedIn, withoutNames, MAILBOX, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
+module.exports = { whatItDoes, menuOf, otherWays, ownName, visit, readText, isTaken, foundedIn, withoutNames, MAILBOX, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };

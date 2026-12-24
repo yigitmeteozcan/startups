@@ -5,10 +5,13 @@
 const { COUNTRY_CODES } = require('./data/countries');
 
 const NAMED = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', hellip: '…', eacute: 'é', trade: '™', reg: '®', copy: '©', bull: '•', middot: '·', euro: '€', pound: '£', deg: '°', times: '×', plusmn: '±', micro: 'µ', shy: '', zwnj: '' };
+// "&Uuml;niversite", "&ccedil;", "&scaron;": letters with a mark, by their name.
+const MARKS = { uml: '\u0308', acute: '\u0301', grave: '\u0300', circ: '\u0302', tilde: '\u0303', cedil: '\u0327', caron: '\u030c', ring: '\u030a' };
+const letterNamed = (e) => { const m = /^([a-z])(uml|acute|grave|circ|tilde|cedil|caron|ring)$/i.exec(e); const l = m && (m[1] + MARKS[m[2].toLowerCase()]).normalize('NFC'); return l && l.length === 1 ? l : ''; };
 
 function decodeEntities(s) {
   return s.replace(/&(?:#x([0-9a-f]{1,6})|#(\d{1,7})|([a-z]{2,8}));/gi, (all, hex, dec, name) => {
-    if (name) return NAMED[name.toLowerCase()] ?? all;
+    if (name) return NAMED[name.toLowerCase()] ?? (letterNamed(name) || all);
     const code = parseInt(hex || dec, hex ? 16 : 10);
     return code > 31 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff) ? String.fromCodePoint(code) : ' ';
   });

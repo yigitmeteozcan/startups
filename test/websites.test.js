@@ -326,3 +326,25 @@ test('a site taken over by a casino, a poker room or a hacker is no longer the s
   const theirs = 'Comprehensive insurance and health services for everybody in the country';
   assert.equal(run({ d: theirs }, theirs, 'https://resource-fiber.com').description, '');
 });
+
+test('a technopark company without a line: its about and product pages are read too, and no sentence with a person in it', async () => {
+  const { checkEither } = require('../src/websites');
+  const home = `<title>Mikro A.Ş.</title><nav><a href="/urunler/cip-1">MikroÇip 1</a><a href="/urunler">Ürünlerimiz</a><a href="/hakkimizda">Hakkımızda</a></nav>
+    <p>Bu sitede çerez kullanıyoruz ve hizmet sunuyoruz.</p><p>Dr. Ada Kaya tarafından kurulan şirketimiz çip geliştirir.</p>`;
+  const pages = { 'https://mikro.com.tr/': home, 'https://mikro.com.tr/hakkimizda': '<p>&Uuml;niversite hastaneleri i&ccedil;in test cihazları geliştiriyoruz. Bize info@mikro.com.tr adresinden yazın.</p>', 'https://mikro.com.tr/urunler/cip-1': '<h2>Tümör hücresi ayırma cihazı</h2>' };
+  const seen = [];
+  const opts = { lookup: async (host) => { if (host === 'mikro.org') throw Object.assign(new Error('x'), { code: 'ENOTFOUND' }); return ['93.184.216.34']; },
+    fetchFn: async (url) => { seen.push(url); const page = pages[url.replace('www.mikro.org', 'mikro.com.tr')]; return page ? new Response(page, { headers: { 'content-type': 'text/html; charset=utf-8' } }) : new Response('', { status: 404 }); } };
+  const deep = { deep: true, names: ['mikro'] };
+  const r = await checkSite('https://mikro.com.tr/', { ...opts, want: deep });
+  assert.equal(r.a, 'Üniversite hastaneleri için test cihazları geliştiriyoruz. / Tümör hücresi ayırma cihazı');
+  assert.equal(r.pr, 'MikroÇip 1');
+  assert.equal(seen.length, 4, 'robots.txt, the home page and two more');
+  // "www." is tried where only that one is set up; not for a startup we have a line for.
+  assert.equal((await checkEither('https://mikro.org/', { ...opts, want: deep })).s, 'ok');
+  assert.equal((await checkEither('https://mikro.org/', { ...opts, want: {} })).s, 'down');
+  const list = [company({ id: 'm', name: 'm', website: 'https://m.io', description: '', atPark: true, noLine: true, country: 'Turkey' })];
+  const at = (more) => ({ 'm.io': { at: '2026-12-20', c: 'Turkey', h: '', f: 0, ...more } });
+  const next = (more) => pickSites(list, at(more), { now: Date.parse('2026-12-23') }).length;
+  assert.deepEqual([next({ s: 'ok' }), next({ s: 'ok', a: '' }), next({ s: 'unknown', why: 'timeout' }), next({ s: 'unknown', why: 'timeout', tried: 1 })], [1, 0, 1, 0], 'read in depth once');
+});
