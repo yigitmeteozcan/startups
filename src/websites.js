@@ -276,12 +276,13 @@ const FOUNDED = [
   new RegExp(`(?:^|[^\\d])${YEAR}\\s+\\p{L}{4,7} ayında ([^.!?\\d]{0,60}?)kurul(?:an|du|muş|mus)`, 'giu'), // "2020 Haziran ayında kurulan"
 ];
 const SOMEBODY = /derneğ|vakf|üniversite|fakülte|n[ıiuü]n\s|\bholding|\bgrub/iu; // another body was founded
+const TOGETHER = /(?:collaboration|partnership|cooperation|relationship|joint venture|programme?|işbirliği|iş birliği)[\s,]*$/iu; // "a collaboration established in 2024"
 function founding(html, now = Date.now()) {
   const text = cleanText(html.replace(/<(script|style|noscript|svg|template)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ');
   const years = new Map();
   for (const re of FOUNDED) for (const m of text.matchAll(re)) {
     const [year, between] = /^\d{4}$/.test(m[1]) ? [Number(m[1]), m[2]] : [Number(m[2]), ''];
-    if (!SOMEBODY.test(between || '') && year <= new Date(now).getUTCFullYear() && !years.has(year)) years.set(year, text.slice(Math.max(0, m.index - 60), m.index + m[0].length + 30));
+    if (!SOMEBODY.test(between || '') && !TOGETHER.test(text.slice(Math.max(0, m.index - 40), m.index)) && year <= new Date(now).getUTCFullYear() && !years.has(year)) years.set(year, text.slice(Math.max(0, m.index - 60), m.index + m[0].length + 30));
   }
   if (years.size !== 1) return { year: 0, said: '' };
   const [[year, said]] = years;
