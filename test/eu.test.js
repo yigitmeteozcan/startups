@@ -4,7 +4,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const zlib = require('zlib');
-const { updateEuProjects, readProgramme, unzip, table } = require('../src/eu');
+const { updateEuProjects, readProgramme, readParks, unzip, table } = require('../src/eu');
 const { applyMilestones } = require('../src/milestones');
 const N = require('../docs/note.js');
 
@@ -61,6 +61,22 @@ test('an EU project counts by number, or by name, country and field; never for a
   applyMilestones(list, [], [], rows);
   assert.equal(N.stepText(list[0].milestones[0]), '€250K from the EU, Horizon Europe, Nov 2023');
   assert.deepEqual(N.facts(list[0]).find(([k]) => k === 'EU projects'), ['EU projects', '€250K in one project, the last from Nov 2023']);
+});
+
+test('technopark companies: by the whole registered name in Turkey, or by hand, never by half a name', () => {
+  const org = csv(ORG, [
+    ['1', '10', 'TR1', 'DENEME YAZILIM VE BILISIM TEKNOLOJILERI ANONIM SIRKETI', '', 'PRC', 'TR', 'coordinator', '100000'],
+    ['2', '10', 'TR1', 'DENEME YAZILIM VE BILISIM TEKNOLOJILERI ANONIM SIRKETI', '', 'PRC', 'TR', 'participant', '50000'],
+    ['2', '11', 'x', 'DENEME', '', 'PRC', 'TR', 'participant', '7'],
+    ['2', '12', 'x', 'BASKA AD AS', '', 'PRC', 'TR', 'participant', '20'],
+    ['3', '13', 'x', 'ORNEK MAKINA LIMITED SIRKETI', '', 'PRC', 'DE', 'participant', '9']]);
+  const parks = { parks: [{ id: 'p', country: 'Turkey' }, { id: 'q', country: 'United States' }], companies: [
+    { id: 'tp-deneme', legalName: 'DENEME YAZILIM VE BİLİŞİM TEKNOLOJİLERİ A.Ş.', parks: ['p'] },
+    { id: 'tp-hand', legalName: 'ELLE BULUNAN LTD. ŞTİ.', parks: ['p'] },
+    { id: 'tp-ornek', legalName: 'ÖRNEK MAKİNA LTD. ŞTİ.', parks: ['p'] }] };
+  const rows = readParks({ ...files, 'organization.csv': org }, 'Horizon Europe', parks, { 12: 'tp-hand' });
+  assert.deepEqual(rows.map((r) => [r.id, r.project, r.amountEur, Boolean(r.leads)]), [['tp-deneme', 'ACME', 100000, true], ['tp-deneme', 'CERA', 50000, false], ['tp-hand', 'CERA', 20, false]]);
+  assert.ok(!/TR1/.test(JSON.stringify(rows)), 'VAT numbers are not taken');
 });
 
 test('an unchanged file is not loaded again, and a broken one changes nothing', async () => {

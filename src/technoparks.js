@@ -524,8 +524,12 @@ const asSites = (data) => data.companies.filter((c) => c.website && !c.mergedInt
 function withFound(data, found) {
   for (const c of data.companies) {
     const hit = found[c.id];
-    if (c.websiteFrom && !(hit && hit.url)) { c.website = ''; delete c.websiteFrom; } // taken back
-    if (!c.website && hit && hit.url && !c.mergedInto) Object.assign(c, { website: hit.url, websiteFrom: 'search', ...(abroad(c) ? {} : { name: shortName(c.legalName, hit.url) }) });
+    if (c.websiteFrom && !(hit && hit.url)) { c.website = ''; delete c.websiteFrom; } // taken back, or given below
+    // Its own website as somebody else gives it who writes about this company (`site` in
+    // src/data/technopark-texts.json, with that page in `src`).
+    const read = /^https?:/.test((TEXTS[c.id] || {}).site || '') && TEXTS[c.id].site;
+    const url = read || (hit && hit.url);
+    if (!c.website && url && !c.mergedInto) Object.assign(c, { website: url, websiteFrom: 'search', ...(abroad(c) ? {} : { name: shortName(c.legalName, url) }) });
   }
   return data;
 }
@@ -619,7 +623,8 @@ const TEXTS = require('./data/technopark-texts.json');
 function told(id, about, texts = TEXTS) {
   const note = texts[id];
   // A line of ours for a site that says nothing about itself: only while it says nothing.
-  if (note && note.en && !note.was && !about) return { description: note.en };
+  // `src`: who says it instead (a news page, a trade fair, a register); that page is given with it.
+  if (note && note.en && !note.was && (!about || note.src)) return { description: note.en, ...(note.src ? { source: note.src } : {}) };
   if (!note || !about.startsWith(note.was)) return about ? { description: whole(about) } : {};
   if (note.drop) return {};
   if (!note.en) return { description: whole(about) };
@@ -655,6 +660,17 @@ function sectorToday(c, texts = TEXTS) {
   return c.sector === 'Energy' ? { sector: 'Energy & Climate' } : {};
 }
 
+// EU research projects a company takes part in (src/eu.js), newest first: how many,
+// what the company itself gets from the EU, and the last one.
+function euOf(rows) {
+  const by = new Map();
+  for (const r of rows) by.set(r.id, [...(by.get(r.id) || []), r]);
+  return new Map([...by].map(([id, l]) => {
+    const [last] = l, sum = l.reduce((n, r) => n + (r.amountEur || 0), 0), leads = l.filter((r) => r.leads).length;
+    return [id, { projects: l.length, ...(leads ? { leads } : {}), ...(sum ? { amountEur: sum } : {}), latest: { title: last.title, project: last.project, programme: last.programme, date: last.date, ...(last.until ? { until: last.until } : {}), url: last.url } }];
+  }));
+}
+
 // Puts on what is known today: the startup here with the same website, how old the
 // company is by now, and what its own home page says about it.
 function completeTechnoparks(rootDir, companies, websites, rounds = [], found = {}) {
@@ -668,8 +684,15 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
   applyWebsites(sites, websites);
   const said = new Map(sites.map((c) => [c.id, c]));
   const raised = matchRounds(data.companies, rounds);
+  // The same company under another name there, compared by hand: `deal` is the round's page.
+  for (const c of data.companies) {
+    const own = (TEXTS[c.id] || {}).deal, round = own && rounds.find((r) => r.url === own);
+    if (round) raised.set(c.id, rounds.filter((r) => r.country === round.country && r.company === round.company).sort((a, b) => b.date.localeCompare(a.date)));
+  }
+  const byId = new Map(companies.map((c) => [c.id, c]));
   data.market = marketOf(rounds, data.checkedAt);
-  data.companies = data.companies.map(({ description, descriptionOriginal, linkedin, twitter, contactEmail, websiteStatus, kind, business, raised: _, ...c }) => {
+  const projects = euOf(readJson(path.join(rootDir, 'data', '_state', 'park-eu.json'), []));
+  data.companies = data.companies.map(({ description, descriptionOriginal, source, linkedin, twitter, contactEmail, websiteStatus, kind, business, raised: _, eu, ...c }) => {
     const [last] = raised.get(c.id) || [];
     // The park's link leads to somebody else by now (`site: "other"`): nothing from there.
     const gone = (TEXTS[c.id] || {}).site === 'other';
@@ -681,7 +704,9 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
     const read = (TEXTS[c.id] || {}).founded;
     const f = !c.founded && (read || (read !== 0 && !['parked', 'moved'].includes(s.websiteStatus) && (websites[domainOf(c.website)] || {}).f));
     if (f) Object.assign(c, { founded: f, foundedFrom: 'website' });
-    const twin = byDomain.get(domainOf(c.website));
+    // `same`: the startup here it is, where only one of the two gives a website.
+    const twin = byId.get((TEXTS[c.id] || {}).same) || byDomain.get(domainOf(c.website));
+    if (twin && !c.website && twin.website) Object.assign(c, { website: twin.website, websiteFrom: 'search' });
     const about = aboutText((twin && twin.description) || s.description, c.id);
     return {
       ...c,
@@ -696,6 +721,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
       ...sectorOfRound(abroad(c) ? {} : sectorToday({ ...c, described: Boolean(about) }), c, last),
       ...told(c.id, about),
       ...(last ? { raised: { date: last.date, amountEur: last.amountEur || null, stage: last.stage || '', url: last.url, rounds: raised.get(c.id).length } } : {}),
+      ...(projects.has(c.id) ? { eu: projects.get(c.id) } : {}),
       ...(s.social && s.social.linkedin ? { linkedin: s.social.linkedin } : {}),
       ...(s.social && s.social.twitter ? { twitter: s.social.twitter } : {}),
       ...(s.contactEmail ? { contactEmail: s.contactEmail } : {}),
@@ -711,4 +737,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { marketOf, told, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
+module.exports = { euOf, marketOf, told, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };

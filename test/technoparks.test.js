@@ -185,13 +185,30 @@ test('technoparks: the lines written by hand are complete and carry no contact d
   assert.ok(sectors.size < 20, [...sectors].join(', '));
   for (const [id, t] of Object.entries(texts)) {
     // Without `was` a line stands while the site says nothing; hiding a text always needs the text.
-    assert.ok(t.was ? t.en || t.drop || t.sector || t.founded === 0 : !t.drop && (t.en || t.sector || t.name || t.founded === 0 || t.site), id);
+    assert.ok(t.was ? t.en || t.drop || t.sector || t.founded === 0 : !t.drop && (t.en || t.sector || t.name || t.founded === 0 || t.site || t.deal || t.same), id);
     assert.ok(t.founded === undefined || t.founded === 0 || (Number.isInteger(t.founded) && t.founded > 1950 && t.founded <= 2026), id);
-    assert.ok(!t.site || t.site === 'other', id);
+    // A website given by hand, and a line about a company whose own site says nothing, need the page that says so.
+    assert.ok(!t.site || t.site === 'other' || (/^https:\/\/[^\s/]+\.[a-z]{2,}(\/\S*)?$/.test(t.site) && t.src), id);
+    assert.ok(!t.src || (/^https:\/\/\S+$/.test(t.src) && t.en && !t.was && !t.drop), id);
+    assert.ok(!t.deal || /^https:\/\/funding\.tech\.eu\/deals\/[0-9A-F-]{36}$/.test(t.deal), id);
     assert.ok(!t.kind || ['institution', 'service'].includes(t.kind), id);
     if (t.en) assert.match(t.en, /^[^@]{5,170}[.!]$/, id);
     assert.doesNotMatch(t.en || '', /\+90|\b0\d{3} \d{3}/, id);
   }
+});
+
+test('technoparks: a line read elsewhere names the page it is from', () => {
+  const texts = { 'tp-a': { en: 'Makes tea.', src: 'https://news.test/a' }, 'tp-b': { en: 'Makes tea.' } };
+  assert.deepEqual(T.told('tp-a', 'Welcome to our home page', texts), { description: 'Makes tea.', source: 'https://news.test/a' });
+  assert.deepEqual(T.told('tp-b', '', texts), { description: 'Makes tea.' });
+  assert.deepEqual(T.told('tp-b', 'We make tea.', texts), { description: 'We make tea.' }, 'its own words come first');
+});
+
+test('technoparks: EU projects of a company, counted and added up', () => {
+  const row = (id, date, o) => ({ id, date, title: `T ${date}`, project: 'P', programme: 'Horizon Europe', url: 'https://cordis.europa.eu/project/id/1', ...o });
+  const by = T.euOf([row('tp-a', '2025-01-01', { amountEur: 100, leads: true }), row('tp-b', '2024-05-05', {}), row('tp-a', '2020-01-01', { amountEur: 50 })]);
+  assert.deepEqual([by.get('tp-a').projects, by.get('tp-a').leads, by.get('tp-a').amountEur, by.get('tp-a').latest.date], [2, 1, 150, '2025-01-01']);
+  assert.ok(!('amountEur' in by.get('tp-b')) && !('leads' in by.get('tp-b')));
 });
 
 test('technoparks: the five parks with a page for each company', () => {

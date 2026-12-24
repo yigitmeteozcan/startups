@@ -1041,16 +1041,16 @@
         if (data.length <= SHEETS_PASTE_MAX) {
           try {
             await navigator.clipboard.writeText(StartupPipeline.toTsv(data, sourceLabel));
-            return { copied: true };
+            return { copied: true, opened: window.Export.newSheet() };
           } catch (_) { /* clipboard blocked: fall through to the file */ }
         }
         downloadPipelineCsv(data);
         return { copied: false };
       },
-      steps: ({ copied, made }) => made
+      steps: ({ copied, made, opened }) => made
         ? [["Look at the new tab: Google asks you once, then the sheet opens from your own Drive."]]
         : copied
-        ? [["Open a ", ext("https://sheets.new", "new Google Sheet"), " or your own."], ["Click an empty cell and paste (Ctrl+V, or ⌘V on a Mac)."]]
+        ? [opened ? ["A new sheet opened in your own Google account (or open your own sheet)."] : ["Open a ", ext("https://sheets.new", "new Google Sheet"), " or your own."], ["Click an empty cell and paste (Ctrl+V, or ⌘V on a Mac)."]]
         : [["Open a ", ext("https://sheets.new", "new Google Sheet"), "."], ["Choose File → Import → Upload and pick the file you just downloaded."]],
     },
     airtable: {

@@ -129,20 +129,30 @@
   // `also`: [[label, run]], other lists to go to. `parts`: [[label, items]], instead of "All in this list". `note`: a line under them.
   // ── Google Sheets ───────────────────────────────────────────────────────────
   // The site's name at Google, a public label and not a password: it only works
-  // from this address. Empty: the list is copied, ready to paste (up to COPY_MAX rows).
+  // from this address. Empty (and nothing else is needed): the list is copied and a new,
+  // empty sheet opens in the visitor's own Google account, to paste into (up to COPY_MAX rows).
   const GOOGLE_ID = "";
   const GOOGLE_BOX = "google-sheets"; // the list waits here, in the browser, for google.html
+
+  const PASTE = /Mac|iPhone|iPad/.test((root.navigator && root.navigator.platform) || "") ? "⌘V" : "Ctrl+V";
+  // A new sheet in a new tab, right after the list was copied. False: the browser did not
+  // open it (it took too long after the click), and the page shows a button for it.
+  function newSheet() {
+    const tab = root.open("https://sheets.new", "_blank");
+    if (tab) { try { tab.opener = null; } catch (_) { /* already on its way */ } }
+    return Boolean(tab);
+  }
 
   // Must be called in the click itself, or the browser keeps the new tab from opening.
   // make(): { head, rows }. Resolves to what to say on the page.
   async function toGoogle(name, make) {
     const { h } = root.UI;
-    const mac = /Mac|iPhone|iPad/.test(navigator.platform || "");
     if (!api.GOOGLE_ID || !root.caches) {
       const t = await make(), cut = t.rows.length > COPY_MAX;
       await navigator.clipboard.writeText(tsv({ head: t.head, rows: t.rows.slice(0, COPY_MAX) }));
-      return [`${cut ? `The first ${nf(COPY_MAX)} rows are` : `${nf(t.rows.length)} ${t.rows.length === 1 ? "row is" : "rows are"}`} copied. `,
-        h("a", { href: "https://sheets.new", target: "_blank", rel: "noopener", class: "btn btn-sm btn-ink" }, "Open a new Google Sheet"), ` and press ${mac ? "⌘V" : "Ctrl+V"}.${cut ? " For all of them take Excel and open it in Google Sheets." : ""}`];
+      const said = `${cut ? `The first ${nf(COPY_MAX)} rows are` : `${nf(t.rows.length)} ${t.rows.length === 1 ? "row is" : "rows are"}`} copied`, more = cut ? " For all of them take Excel and open it in Google Sheets." : "";
+      const link = (label) => h("a", { href: "https://sheets.new", target: "_blank", rel: "noopener", class: "btn btn-sm btn-ink" }, label);
+      return newSheet() ? [`${said} and a new sheet opened in your own Google account. Press ${PASTE} there.${more} `, link("Open it again")] : [`${said}. `, link("Open a new Google Sheet"), ` and press ${PASTE}.${more}`];
     }
     const tab = root.open("google.html", "_blank");
     if (!tab) throw new Error("your browser did not open the new tab. Allow pop-ups for this page");
@@ -251,7 +261,7 @@
     const sub = h("p", { class: "pipe-sub" });
 
     const make = [
-      ["xlsx", "↓ Excel", "All rows, one file"], ["google", "Google Sheets", api.GOOGLE_ID ? "In your own Drive" : "Copy, then paste"], ["csv", "↓ CSV", "For any tool"], ["copy", "Copy", "Paste it anywhere"], ["link", "Online sheet", "A link to share"], ["json", "↓ JSON", "For code"],
+      ["xlsx", "↓ Excel", "All rows, one file"], ["google", "Google Sheets", api.GOOGLE_ID ? "In your own Drive" : `Opens a new sheet, press ${PASTE}`], ["csv", "↓ CSV", "For any tool"], ["copy", "Copy", "Paste it anywhere"], ["link", "Online sheet", "A link to share"], ["json", "↓ JSON", "For code"],
     ].map(([id, label, note]) => {
       const b = h("button", { type: "button", class: `pipe-tool${id === "xlsx" ? " is-main" : ""}`, dataset: { as: id } }, h("b", {}, label), h("span", {}, note));
       b.addEventListener("click", () => (id === "copy" ? copyMenu(b) : run(b, () => (id === "link" ? online(b) : id === "google" ? toGoogle(title(), full) : file(id)))));
@@ -332,7 +342,7 @@
 
     const dialog = h("dialog", { class: "pipe exp", "aria-labelledby": "exp-title" },
       button("✕", "pipe-x", () => dialog.close(), { "aria-label": "Close" }),
-      h("h2", { id: "exp-title" }, o.now ? "Your Excel" : "Export"), o.now && said, sub,
+      h("h2", { id: "exp-title" }, o.now ? "Your list" : "Export"), o.now && said, sub,
       step(1, `Which ${many}?`),
       h("div", { class: "exp-row" },
         h("div", { class: "view-switch", role: "group", "aria-label": `Which ${many}` },
@@ -358,7 +368,7 @@
     draw();
     dialog.showModal();
     // One click is one file: Excel with the columns chosen last time. The window is for other wishes.
-    if (o.now) { said.textContent = `Making your file: ${count(items().length)}…`; run(make[0], () => file("xlsx")); }
+    if (o.now) { said.textContent = `Making your file: ${count(items().length)}…`; run(make[0], async () => [`${await file("xlsx")} `, button("Open in Google Sheets", "btn btn-sm btn-ink", () => make[1].click())]); }
     return dialog;
   }
 
@@ -524,6 +534,6 @@
     return { ...pick, sync() { behind(); for (const id of ["btn-export", "btn-select"]) if ($(id)) $(id).disabled = !o.list().length && !pick.set.size; name(); sync(); } };
   }
 
-  const api = { table, csv, tsv, json, markdown, xlsx, pack, unpack, LINK_MAX, ROWS_MAX, everyone, open, picker, list, since, remember, compare, toGoogle, GOOGLE_ID, GOOGLE_BOX };
+  const api = { table, csv, tsv, json, markdown, xlsx, pack, unpack, LINK_MAX, ROWS_MAX, everyone, open, picker, list, since, remember, compare, toGoogle, newSheet, PASTE, GOOGLE_ID, GOOGLE_BOX };
   return api;
 });

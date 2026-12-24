@@ -163,6 +163,39 @@ function readProgramme(files, programme, companies) {
   return [...new Map(out.map((x) => [x.id, x])).values()];
 }
 
+// ── Turkey's technoparks ─────────────────────────────────────────────────────
+// The registered name in the file and in the park's own list, without the legal
+// form, must be the same; those the file writes another way were compared by hand
+// (src/data/park-eu.json: number of the organisation -> company, 0 for not the same).
+const { withoutForm } = require('./technoparks');
+const PARK_EU = require('./data/park-eu.json');
+const letterKey = (s) => withoutForm(String(s || '')).toLocaleLowerCase('tr').replace(/ı/g, 'i').normalize('NFKD').replace(/\p{M}/gu, '').replace(/[^a-z0-9]/g, '');
+function readParks(files, programme, parks, byHand = PARK_EU) {
+  const turkish = new Set(parks.parks.filter((p) => p.country === 'Turkey').map((p) => p.id));
+  const list = parks.companies.filter((c) => !c.mergedInto && c.parks.some((p) => turkish.has(p)));
+  const byId = new Map(list.map((c) => [c.id, c])), byName = new Map();
+  for (const c of list) { const k = letterKey(c.legalName); if (k.length >= 4) byName.set(k, byName.has(k) ? null : c); }
+  const hits = [];
+  for (const r of table(files['organization.csv'], ['projectID', 'organisationID', 'name', 'activityType', 'country', 'role', 'ecContribution'])) {
+    if (r.country !== 'TR' || r.activityType !== 'PRC') continue;
+    const c = r.organisationID in byHand ? byId.get(byHand[r.organisationID]) : byName.get(letterKey(r.name));
+    if (c) hits.push([c, r]);
+  }
+  const wanted = new Set(hits.map(([, r]) => r.projectID)), projects = new Map();
+  for (const p of table(files['project.csv'], ['id', 'acronym', 'title', 'startDate', 'endDate', 'ecSignatureDate', 'fundingScheme'])) if (wanted.has(p.id)) projects.set(p.id, p);
+  const out = new Map();
+  for (const [c, r] of hits) {
+    const p = projects.get(r.projectID);
+    const date = p && [p.ecSignatureDate, p.startDate].find((d) => /^\d{4}-\d\d-\d\d$/.test(d));
+    if (!date) continue;
+    const amount = Math.round(Number(String(r.ecContribution).replace(',', '.')) || 0);
+    out.set(`${c.id}|${r.projectID}`, { id: c.id, date, title: calm(collapseSpaces(p.title)), project: p.acronym, programme: (NAMED.find(([re]) => re.test(p.fundingScheme)) || [])[1] || programme,
+      ...(r.role === 'coordinator' ? { leads: true } : {}), ...(amount > 0 ? { amountEur: amount } : {}), ...(/^\d{4}-\d\d-\d\d$/.test(p.endDate) ? { until: p.endDate } : {}), url: `https://cordis.europa.eu/project/id/${r.projectID}` });
+  }
+  return [...out.values()];
+}
+const newestFirst = (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.id < b.id ? 1 : a.id > b.id ? -1 : a.url < b.url ? 1 : -1);
+
 // ── All of it ────────────────────────────────────────────────────────────────
 
 async function updateEuProjects({ rootDir, companies, now = Date.now(), fetchFn = fetchWithTimeout, log = console.log } = {}) {
@@ -170,33 +203,41 @@ async function updateEuProjects({ rootDir, companies, now = Date.now(), fetchFn 
   const stateFile = path.join(rootDir, 'data', '_state', 'eu-projects.json');
   const before = readJson(file, []);
   const state = readJson(stateFile, {});
+  const parkFile = path.join(rootDir, 'data', '_state', 'park-eu.json');
+  const parks = readJson(path.join(rootDir, 'data', 'technoparks.json'), null);
+  const parksBefore = readJson(parkFile, []), atParks = [];
   const parts = [];
   for (const { key, programme, url } of FILES) { // one after the other: they are large
     const was = state[key] || {};
     const old = before.filter((x) => x.framework === key);
+    const oldParks = parksBefore.filter((x) => x.framework === key);
     try {
       const head = await fetchFn(url, { method: 'HEAD', headers: UA });
       if (!head.ok) throw new Error(`HTTP ${head.status}`);
       const version = head.headers.get('last-modified') || '';
-      if (old.length && was.version === version && now - Date.parse(was.readAt) < STALE) { parts.push(old); continue; }
+      if (old.length && was.version === version && now - Date.parse(was.readAt) < STALE) { parts.push(old); atParks.push(...oldParks); continue; }
       const res = await fetchFn(url, { headers: UA }, 240000);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const files = unzip(Buffer.from(await res.arrayBuffer()), ['organization.csv', 'project.csv']);
       const rows = readProgramme(files, programme, companies).map((x) => ({ ...x, framework: key }));
       if (rows.length < old.length * 0.8) throw new Error(`only ${rows.length} projects, ${old.length} before`);
+      const there = parks ? readParks(files, programme, parks).map((x) => ({ ...x, framework: key })) : [];
+      atParks.push(...(there.length < oldParks.length * 0.8 ? oldParks : there));
       state[key] = { version, readAt: new Date(now).toISOString() };
       parts.push(rows);
     } catch (err) {
       log(`::warning::${programme} projects were not updated: ${err.message}`);
       parts.push(old);
+      if (!atParks.some((x) => x.framework === key)) atParks.push(...oldParks);
     }
   }
   const all = parts.flat().sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.id < b.id ? 1 : -1));
   fs.writeFileSync(file, toLines(all));
   fs.mkdirSync(path.dirname(stateFile), { recursive: true });
   fs.writeFileSync(stateFile, `${JSON.stringify(state, null, 1)}\n`);
+  if (parks) fs.writeFileSync(parkFile, toLines(atParks.sort(newestFirst)));
   log(`   EU projects: ${all.length}, of ${new Set(all.map((x) => x.startup)).size} startups.`);
   return all;
 }
 
-module.exports = { updateEuProjects, readProgramme, unzip, table };
+module.exports = { updateEuProjects, readProgramme, readParks, newestFirst, unzip, table };
