@@ -558,6 +558,16 @@ const PARKS = [
   { id: 'sakarya', name: 'Sakarya Teknokent', city: 'Sakarya', url: '', partial: true },
   { id: 'goller', name: 'Göller Bölgesi Teknokenti', city: 'Isparta', url: '', partial: true },
   { id: 'bogazici', name: 'Boğaziçi Teknopark', city: 'Istanbul', url: '', partial: true },
+  { id: 'trakya', name: 'Trakya Teknopark', city: 'Edirne', url: '', partial: true },
+  { id: 'dicle', name: 'Dicle Teknokent', city: 'Diyarbakır', url: '', partial: true },
+  { id: 'sanliurfa', name: 'Şanlıurfa Teknokent', city: 'Şanlıurfa', url: '', partial: true },
+  { id: 'corum', name: 'Çorum Teknokent', city: 'Çorum', url: '', partial: true },
+  { id: 'zonguldak', name: 'Zonguldak Teknopark', city: 'Zonguldak', url: '', partial: true },
+  { id: 'yozgat', name: 'Bozok Teknopark', city: 'Yozgat', url: '', partial: true },
+  { id: 'kirklareli', name: 'Kırklareli Teknopark', city: 'Kırklareli', url: '', partial: true },
+  { id: 'batman', name: 'Batman Teknokent', city: 'Batman', url: '', partial: true },
+  { id: 'hatay', name: 'Hatay Teknokent', city: 'Antakya', url: '', partial: true },
+  { id: 'igdir', name: 'Iğdır Teknopark', city: 'Iğdır', url: '', partial: true },
   ...PARKS_ABROAD,
 ];
 
@@ -903,6 +913,7 @@ function addFound(data, firms) {
   }
   data.companies.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   for (const p of data.parks) p.companies = data.companies.filter((c) => !c.mergedInto && !c.leftAt && c.parks.includes(p.id)).length;
+  data.parks = data.parks.filter((p) => !p.partial || p.companies); // none of its companies known yet: not shown
   return data;
 }
 

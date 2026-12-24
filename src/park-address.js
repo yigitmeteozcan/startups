@@ -97,6 +97,15 @@ const PARKS = [
   ['goller', /goller bolgesi|isparta|suleyman demirel univ/],
   ['bogazici', /bogazici/],
   ['trakya', /trakya|edirne/],
+  ['dicle', /dicle (?:univ|tekno)|diyarbakir/],
+  ['sanliurfa', /sanliurfa|harran (?:univ|tekno)/],
+  ['corum', /hitit (?:univ|tekno)|corum (?:tekno|merkez)/],
+  ['zonguldak', /zonguldak|bulent ecevit univ/],
+  ['yozgat', /yozgat|bozok (?:univ|tekno)/],
+  ['kirklareli', /kirklareli/],
+  ['batman', /batman (?:univ|tekno)|tekno.{0,60}\bbatman\b/],
+  ['hatay', /hatay (?:tekno|mustafa)|mustafa kemal univ|antakya/],
+  ['igdir', /igdir/],
 ];
 
 // A list of parks (partners, references) is no address: more than two say nothing.
