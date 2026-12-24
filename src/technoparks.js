@@ -250,6 +250,7 @@ const parse = {
   odtu: (json) => JSON.parse(json).map((c) => ({ legal: c.name, site: c.url })),
   ytu: (html) => all(/<a href="([^"]*)"[^>]*>\s*<div class="service-block_six-inner">[\s\S]*?service-block_six-text">([\s\S]*?)<\/div>/g, html).map((m) => ({ legal: m[2], site: m[1] })),
   bilisim: (html) => all(/<div class="ndr-grid-item"[^>]*>\s*(?:<a class="firma_link" href="([^"]*)"[^>]*>)?[\s\S]*?<h3>([\s\S]*?)<\/h3>/g, html).map((m) => ({ legal: m[2], site: m[1] })),
+  startupHouse: (html) => all(/<h4>([^<]+)<\/h4>[\s\S]*?Girişimin Kategorisi\s*<\/p>\s*<p>([^<]*)<\/p>/g, html).map((m) => ({ legal: clean(m[1]).replace(/(?<!\p{L})Aı(?!\p{L})/gu, 'AI').replace(/\sıt$/, ' IT'), sector: m[2], incubator: true })),
   istanbul: (html) => all(/<div class="item hideme( kulucka)? [^"]*">[\s\S]*?<span>([\s\S]*?)<\/span>\s*<i>([\s\S]*?)<\/i>/g, html).map((m) => ({ legal: m[2], sector: m[3], incubator: Boolean(m[1]) })),
   izmir: (html) => all(/<div class="tp-company-card"([^>]*)>/g, html).map((m) => {
     const at = (k) => (m[1].match(new RegExp(`data-company-${k}="([^"]*)"`)) || [])[1];
@@ -430,16 +431,48 @@ async function lists(urls, get, read) {
   return [...byPage.values()];
 }
 
+// A second list of the same park, the one of its incubator, writes short names: "Add4 Med"
+// for "ADD4MED SAĞLIK TEKNOLOJİLERİ". Only firms the first list doesn't have are added.
+function withMore(firms, more) {
+  const known = firms.map((c) => bare(withoutForm(clean(c.legal))));
+  const isNew = (c) => {
+    const name = bare(withoutForm(clean(c.legal)));
+    const core = name.replace(/(teknoloji|teknolojileri|yazilim|tech)$/, '');
+    return !known.some((k) => k === name || k === core || (core.length > 4 && k.startsWith(core)));
+  };
+  return [...firms, ...more.filter(isNew)];
+}
+// Firms a park's own list lacks, with their legal address in a building of the park:
+// the open register of legal entities (GLEIF, CC0), records in force on 24 December 2026.
+const BY_ADDRESS = {
+  istanbul: ['Kivi Bilgi Sistemleri ve Teknolojileri Yazılım Danışmanlık Hizmetleri Ticaret A.Ş.', 'Mitrona Elektronik ve Yazılım Teknolojileri A.Ş.', 'Siyeso Yazılım Teknolojileri Sanayi ve Ticaret Ltd. Şti.'],
+  ytu: ['Akıncı Teknoloji A.Ş.', 'Smartiks Yazılım A.Ş.'],
+  ari: ['Bitexen Kripto Varlık Alım Satım Platformu A.Ş.', 'Plug and Play İstanbul Teknoloji Merkezi A.Ş.'],
+  gazi: ['Daysoft Mühendislik ve Teknoloji A.Ş.'],
+  aso: ['Priente Software Yazılım A.Ş.'],
+  ege: ['Efilli Yazılım Ticaret A.Ş.'],
+  'bilisim-kocaeli': ['Girişim Kitle Fonlama Platformu A.Ş.'],
+  duzce: ['Tein Yazılım Hizmetleri Ticaret A.Ş.'],
+};
+
+// Teknopark İstanbul began to answer programs with a bot check on 24 December 2026. That is
+// left alone: its list is kept as it stood when the page still opened, and nothing asks for it
+// since. To renew it, read the page in a browser and write the file again.
+const ISTANBUL = require('./data/teknopark-istanbul.json').firms.map(([legal, sector, incubator]) => ({ legal, sector, incubator: Boolean(incubator) }));
+
 const PARKS = [
   { id: 'odtu', name: 'ODTÜ Teknokent', city: 'Ankara', url: 'https://odtuteknokent.com.tr/tr/firmalar/tum-firmalar.php', read: async (get) => parse.odtu(await get('https://odtuteknokent.com.tr/assets/data/companies.json')) },
   { id: 'bilkent', name: 'Bilkent CYBERPARK', city: 'Ankara', url: 'https://www.cyberpark.com.tr/firma-arsiv', read: (get) => pages(get, (n) => `https://www.cyberpark.com.tr/firma-arsiv${n ? `/${n + 1}` : ''}`, parse.bilkent) },
-  { id: 'ytu', name: 'Yıldız Teknopark', city: 'Istanbul', url: 'https://www.yildizteknopark.com.tr/firmalarimiz', read: (get) => pages(get, (n) => `https://www.yildizteknopark.com.tr/firmalarimiz${n ? `?per_page=${n * 36}` : ''}`, parse.ytu) },
+  { id: 'ytu', name: 'Yıldız Teknopark', city: 'Istanbul', url: 'https://www.yildizteknopark.com.tr/firmalarimiz', read: async (get) => {
+    const firms = await pages(get, (n) => `https://www.yildizteknopark.com.tr/firmalarimiz${n ? `?per_page=${n * 36}` : ''}`, parse.ytu);
+    return withMore(firms, parse.startupHouse(await get('https://ytustartuphouse.com.tr/girisimler')));
+  } },
   { id: 'bilisim-kocaeli', name: 'Bilişim Vadisi Kocaeli', city: 'Kocaeli', url: 'https://bilisimvadisi.com.tr/hakkimizda/firmalar/kocaeli/', read: async (get) => parse.bilisim(await get('https://bilisimvadisi.com.tr/hakkimizda/firmalar/kocaeli/')) },
   { id: 'bilisim-istanbul', name: 'Bilişim Vadisi İstanbul', city: 'Istanbul', url: 'https://bilisimvadisi.com.tr/hakkimizda/firmalar/istanbul/', read: async (get) => parse.bilisim(await get('https://bilisimvadisi.com.tr/hakkimizda/firmalar/istanbul/')) },
   { id: 'bilisim-izmir', name: 'Bilişim Vadisi İzmir', city: 'Izmir', url: 'https://bilisimvadisi.com.tr/hakkimizda/firmalar/izmir/', read: async (get) => parse.bilisim(await get('https://bilisimvadisi.com.tr/hakkimizda/firmalar/izmir/')) },
   { id: 'bilisim-baku', name: 'Bilişim Vadisi Bakü', city: 'Baku', country: 'Azerbaijan', url: 'https://bilisimvadisi.com.tr/hakkimizda/firmalar/baku/', read: async (get) => parse.bilisim(await get('https://bilisimvadisi.com.tr/hakkimizda/firmalar/baku/')) },
   // Its bot check turns our reader away: the list is from one visit on 23 Dec 2026 and stays as it was.
-  { id: 'istanbul', name: 'Teknopark İstanbul', city: 'Istanbul', url: 'https://www.teknoparkistanbul.com.tr/en/r&d-companies', read: async (get) => parse.istanbul(await get('https://www.teknoparkistanbul.com.tr/en/r&d-companies')) },
+  { id: 'istanbul', name: 'Teknopark İstanbul', city: 'Istanbul', url: 'https://www.teknoparkistanbul.com.tr/firmalar', read: async () => ISTANBUL },
   { id: 'erciyes', name: 'Erciyes Teknopark', city: 'Kayseri', url: 'https://erciyesteknopark.com/firmalarimiz/', read: async (get) => parse.erciyes(await get('https://erciyesteknopark.com/firmalarimiz/')) },
   { id: 'izmir', name: 'Teknopark İzmir', city: 'Izmir', url: 'https://www.teknoparkizmir.com.tr/en/companies', read: async (get) => parse.izmir(await get('https://www.teknoparkizmir.com.tr/en/companies')) },
   { id: 'ari', name: 'İTÜ ARI Teknokent', city: 'Istanbul', url: 'https://firmalar.ariteknokent.com.tr/', read: async (get) => [...await pages(get, (n) => `https://firmalar.ariteknokent.com.tr/${n ? `?page=${n + 1}` : ''}`, parse.ari), ...await pages(get, (n) => `https://www.ariteknokent.com.tr/tr/teknoloji-firmalari/teknokentli-firmalar${n ? `?page=${n + 1}` : ''}`, parse.ariAll)], page: (c) => c.page, detail: parse.ariPage },
@@ -568,7 +601,7 @@ const BRAND = {
   'PWR TEK Mehmet Uzun ve Ortakları Kollektif Şirketi': 'PWR TEK', Kolektif360: 'Kolektif360', 'KOLEKTİF HOUSE': 'Kolektif House',
 };
 // A person alone, with a first name that is a word of its own too, and lines a park wrote to try its form.
-const NOT_A_FIRM = new Set(['Erdim Sertoğlu', 'Gökay Gök', 'Arslan Ünal', 'Şakir Çataltepe', 'Metehan Danışman', 'Deneme Test', 'Test için'].map(bare));
+const NOT_A_FIRM = new Set(['Erdim Sertoğlu', 'Gökay Gök', 'Arslan Ünal', 'Şakir Çataltepe', 'Metehan Danışman', 'Deneme Test', 'Test için', 'Konsorsiyum'].map(bare));
 const BRANDS = new Map(Object.entries(BRAND).map(([k, v]) => [bare(k), v]));
 function entry(parkId, raw, seenAt) {
   const website = siteOf(raw.site);
@@ -583,7 +616,11 @@ function entry(parkId, raw, seenAt) {
   return { name, legalName, sector: sector || sectorFromName(legalName), sectorFrom: sector ? 'park' : 'name', website, founded: raw.founded || null, team: raw.team || null, incubator: Boolean(raw.incubator), parks: [parkId], addedAt: seenAt };
 }
 // One firm, written in ways no rule would join.
-const SAME_FIRM = { i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim' };
+const SAME_FIRM = { i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
+  // Teknopark İstanbul in Turkish and in English.
+  dasalaerospacetechnologies: 'dasalhavacilikteknolojileri', taacaerospacetechnologies: 'taachavacilikteknolojileri', egaelektronikguvenlikaltyapisi: 'ega', asistbilgiteknolojileri: 'asist', obssteknoloji: 'obss', idenfit: 'globmeidenfit',
+  seftgemiinsaat: 'seftmuhendislik', turkishjapaneseuniversityofscienceandtechnology: 'turkjaponbilimveteknolojiuniversitesi', fevturkiye: 'fevtrotomotivveenerjiarastirmavemuhendislik', altinay: 'altinaysavunmateknolojileri', anayurttechnology: 'anayurtteknoloji',
+  avitekavionictechnologyindtrade: 'avitekaviyonikteknoloji', legnamedicaltechnologies: 'legnamedikalteknolojileri', pavelsisavionictechnologyproductiontrade: 'pavelsisaviyonikteknolojiuretim', sahaistanbulsavunmahavacilikveuzaykumelenmesi: 'sahaistanbul', gelecekmuhendislik: 'gelecekyazilimmuhendislikmedvearasge' };
 const longKey = (c) => { const k = bare(withoutForm(c.legalName)); return SAME_FIRM[k] || (/^softtechyazilimteknolojileri/.test(k) ? 'softtechyazilimteknolojileri' : k); };
 const firstWord = (c) => bare(c.name.split(' ')[0]);
 function finder(list) {
@@ -680,6 +717,7 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
     const had = before.companies.filter((c) => c.parks.includes(park.id) && !c.mergedInto && !c.leftAt);
     try {
       const list = (await park.read(get)).filter((c) => clean(c.legal));
+      list.push(...(BY_ADDRESS[park.id] || []).map((legal) => ({ legal })));
       if (list.length < Math.max(5, had.length / 2)) throw new Error(`only ${list.length} companies, ${had.length} before`);
       const entries = [];
       let left = DETAILS;
@@ -970,4 +1008,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { euOf, marketOf, told, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
+module.exports = { euOf, marketOf, told, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, withMore, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };

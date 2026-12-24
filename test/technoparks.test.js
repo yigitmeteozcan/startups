@@ -383,3 +383,16 @@ test('technoparks: Teknopark Ankara and ATAP, companies only', () => {
   assert.equal(T.entry('atap', { legal: 'Deneme Test' }, 'x'), null);
   assert.equal(T.entry('atap', { legal: 'Seyid Fehmi DİLTEMİZ / SFD Mühendislik' }, 'x').name, 'SFD Mühendislik');
 });
+
+test('technoparks: a second list adds only what the first lacks, and both spellings of a firm are one', async () => {
+  const card = (name) => `<h4>${name}</h4><p> Girişimin Kategorisi </p> <p>Yazılım</p>`;
+  const more = T.parse.startupHouse(card('Add4 Med') + card('Acme Yazılım') + card('Port Aı'));
+  assert.deepEqual(more.map((c) => c.legal), ['Add4 Med', 'Acme Yazılım', 'Port AI']);
+  assert.deepEqual(T.withMore([{ legal: 'ADD4MED SAĞLIK TEKNOLOJİLERİ A.Ş.' }, { legal: 'ACME A.Ş.' }], more).map((c) => c.legal), ['ADD4MED SAĞLIK TEKNOLOJİLERİ A.Ş.', 'ACME A.Ş.', 'Port AI']);
+  // Teknopark İstanbul: from the file, without asking the site; Turkish and English names are one firm.
+  const list = await T.PARKS.find((p) => p.id === 'istanbul').read(() => { throw new Error('asked the site'); });
+  assert.ok(list.length > 340);
+  const both = T.together(['DASAL Havacılık Teknolojileri A.Ş.', 'DASAL Aerospace Technologies'].map((legal) => T.entry('istanbul', { legal }, 'x')));
+  assert.equal(both.length, 1);
+  assert.equal(T.entry('istanbul', { legal: 'Konsorsiyum' }, 'x'), null);
+});
