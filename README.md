@@ -25,11 +25,9 @@
   <a href="https://yigitmeteozcan.github.io/startups/funding.html"><b>💶 Funding rounds</b></a><br>
   <a href="https://yigitmeteozcan.github.io/startups/projects.html"><b>🌱 Early projects</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/scout.html"><b>🧭 Scouting Engine</b></a> ·
-  <a href="https://yigitmeteozcan.github.io/startups/events.html"><b>🏁 Demo days &amp; calls</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/trends.html"><b>📈 Trends</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/movers.html"><b>🚀 Movers</b></a> ·
-  <a href="https://yigitmeteozcan.github.io/startups/alumni.html"><b>🕴️ Founder mafias</b></a> ·
-  <a href="https://yigitmeteozcan.github.io/startups/raise.html"><b>📡 Raise radar</b></a><br>
+  <a href="https://yigitmeteozcan.github.io/startups/alumni.html"><b>🕴️ Founder mafias</b></a><br>
   <a href="#-quick-start">Quick start</a> ·
   <a href="#-apis">All endpoints</a> ·
   <a href="#-schema">Schema</a> ·

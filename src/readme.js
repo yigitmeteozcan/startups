@@ -118,11 +118,9 @@ function renderReadme(meta, stats) {
   <a href="${SITE}funding.html"><b>💶 Funding rounds</b></a><br>
   ${nProjects ? `<a href="${SITE}projects.html"><b>🌱 Early projects</b></a> ·
   ` : ''}<a href="${SITE}scout.html"><b>🧭 Scouting Engine</b></a> ·
-  <a href="${SITE}events.html"><b>🏁 Demo days &amp; calls</b></a> ·
   <a href="${SITE}trends.html"><b>📈 Trends</b></a> ·
   ${nMovers ? `<a href="${SITE}movers.html"><b>🚀 Movers</b></a> ·
-  ` : ''}<a href="${SITE}alumni.html"><b>🕴️ Founder mafias</b></a> ·
-  <a href="${SITE}raise.html"><b>📡 Raise radar</b></a><br>
+  ` : ''}<a href="${SITE}alumni.html"><b>🕴️ Founder mafias</b></a><br>
   <a href="#-quick-start">Quick start</a> ·
   <a href="#-apis">All endpoints</a> ·
   <a href="#-schema">Schema</a> ·

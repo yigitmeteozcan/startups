@@ -52,20 +52,21 @@
   if (parks > 2 && window.UI.clock === "Turkey") links.splice(2, 0, ...links.splice(parks, 1));
   // Fifteen icons at once say nothing to somebody new. The bar starts with these four,
   // the rest is behind "More"; a section somebody has opened stays, as on a Mac.
-  const CORE = ["./", "raise.html", "funding.html", "parks.html"];
+  const CORE = ["./", "parks.html", "funding.html", "alumni.html"];
+  // Pages that are in no menu any more; they open from a link, a startup or a search.
+  const OFF = ["investors.html", "raise.html", "events.html"];
   const KEY = "dock";
   const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (_) { return {}; } };
   const write = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (_) { /* then only for this page */ } };
   const kept = read(), current = links.find((a) => a.hasAttribute("aria-current"));
   const opened = Array.isArray(kept.opened) ? kept.opened : [];
   const now = current && current.getAttribute("href");
-  if (now && now !== "investors.html" && !CORE.includes(now) && APPS[now] && !opened.includes(now)) { opened.push(now); write({ ...kept, opened }); }
+  if (now && !OFF.includes(now) && !CORE.includes(now) && APPS[now] && !opened.includes(now)) { opened.push(now); write({ ...kept, opened }); }
   const inDock = (href) => kept.all === true || CORE.includes(href) || opened.includes(href) || !APPS[href];
   const dock = h("nav", { class: "dock", "aria-label": "Sections, as icons" }, links.map((a) => {
     const [label, cls, pic, what] = APPS[a.getAttribute("href")] || [a.textContent, "week", icon(), ""];
     return h("a", { href: a.getAttribute("href"), class: "app", hidden: inDock(a.getAttribute("href")) ? null : true, "aria-current": a.getAttribute("aria-current"), title: what ? `${a.textContent}: ${what}` : a.textContent }, h("span", { class: `tile tile-${cls}` }, pic), h("span", { class: "app-name" }, label));
   }));
-  // The investors page is in no menu any more: it opens from a startup, a thesis or a search.
   // Next to the sections, as on a real dock: who makes this.
   dock.append(h("span", { class: "dock-line", "aria-hidden": "true" }), h("a", { class: "app app-pf", "data-full": "", href: "https://cal.com/paperfinch/demo?utm_source=startup-portfolios&utm_medium=dock", target: "_blank", rel: "noopener", "aria-haspopup": "dialog", title: "This is Lite. See what the full Paperfinch does" },
     h("span", { class: "tile tile-pf" }, h("span", { class: "pf-mark", "aria-hidden": "true" })), h("span", { class: "app-name" }, "Full one")));
@@ -74,8 +75,8 @@
   // Fifteen sections are a lot for somebody new: one window says what each is for.
   const GROUPS = [
     ["Find startups", ["./", "projects.html", "alumni.html", "parks.html", "thesis.html"]],
-    ["See what moves", ["today.html", "raise.html", "funding.html", "movers.html", "trends.html"]],
-    ["Save time", ["check.html", "scout.html", "events.html"]],
+    ["See what moves", ["today.html", "funding.html", "movers.html", "trends.html"]],
+    ["Save time", ["check.html", "scout.html"]],
   ];
   let inside = null;
   function showInside() {
@@ -165,7 +166,6 @@
     ["Online sheet: a list as a link, or in Google Sheets", "sheet.html", "online sheet google sheets excel table link share export spreadsheet live formula importdata"],
     ["Check a list: who raised, who closed", "check.html", "check paste list pipeline portfolio csv sheet excel upload import bulk names websites enrich compare moved raised closed acquired demo day"],
     ["Raise radar: who raises next", "raise.html", "raise radar next round soon fundraising predict likely"],
-    ["Just out of an accelerator, no round yet", "raise.html?tab=new", "demo day batch graduates new cohort yc raising now"],
     ["Startups that are hiring", "./?isHiring=1", "hiring jobs roles work careers"],
     ["Startups that raised in the last year", "./?isFunded=1", "raised funded money rounds"],
     ["Unicorns", "./?isUnicorn=1", "unicorns billion valuation"],
