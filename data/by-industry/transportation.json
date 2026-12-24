@@ -1426,7 +1426,8 @@
     "openRoles": 10,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@blissway.com"
+    "contactEmail": "hello@blissway.com",
+    "wikidata": "Q142840508"
   },
   {
     "source": "yc",
@@ -3820,7 +3821,13 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Markus Villig",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/bolt-eu",
       "twitter": "https://x.com/Boltapp",
@@ -3951,7 +3958,8 @@
     ],
     "wikidata": "Q20529164",
     "founded": 2013,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "aef",
@@ -4110,12 +4118,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Ferguson",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jiajun Zhu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/nuro-inc.",
       "twitter": "https://x.com/nuro",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/nuro-2"
     },
     "extra": {
       "country": "United States"
@@ -4124,7 +4143,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q55627135",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "zhenfund",
@@ -4246,7 +4269,7 @@
       "linkedin": "https://www.linkedin.com/company/ehang-inc-",
       "twitter": "https://x.com/ehang",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ehang"
     },
     "extra": {
       "country": "China"
@@ -4255,7 +4278,10 @@
     "country": "China",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q18124524",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "zhenfund",

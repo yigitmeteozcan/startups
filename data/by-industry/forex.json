@@ -23,7 +23,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vlad Yatsenko",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nikolay Storonsky",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/revolut/",
       "twitter": "",
@@ -163,7 +174,11 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/3EE5747C-3996-4596-ECF1-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q22908307",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-wise",
@@ -187,7 +202,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -219,6 +234,7 @@
       "seedcamp",
       "svangel"
     ],
+    "status": "public",
     "sameAs": [
       "seedcamp-wise",
       "kima-transferwise",

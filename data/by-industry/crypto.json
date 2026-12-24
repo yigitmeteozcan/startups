@@ -1014,7 +1014,7 @@
       "linkedin": "https://linkedin.com/company/takenos",
       "twitter": "https://x.com/TakenosApp",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/takenos"
     },
     "extra": {
       "country": "Argentina"
@@ -1023,7 +1023,10 @@
     "country": "Argentina",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142907986",
+    "founded": 2022,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -1438,7 +1441,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q137779197"
   },
   {
     "source": "seedcamp",
@@ -1607,8 +1611,7 @@
         ],
         "url": "https://funding.tech.eu/deals/C687B1C0-8A05-454E-FC46-08D91092C887"
       }
-    ],
-    "wikidata": "Q112112644"
+    ]
   },
   {
     "source": "seedcamp",
@@ -1644,10 +1647,12 @@
       "country": ""
     },
     "id": "seedcamp-ramp",
-    "country": "",
+    "country": "Ireland",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q137779167",
+    "countryVia": "Wikidata"
   },
   {
     "source": "seedcamp",
@@ -1808,7 +1813,10 @@
         ],
         "url": "https://funding.tech.eu/deals/39F7A4ED-DBB9-4D29-E5B5-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q65043718",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-anchorage-digital",
@@ -1849,12 +1857,12 @@
       "linkedin": "https://www.linkedin.com/company/anchorage",
       "twitter": "https://twitter.com/Anchorage",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/anchorage"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
@@ -1864,7 +1872,11 @@
     "foundersFrom": "a16z-anchorage",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "contact@anchorage.com"
+    "contactEmail": "contact@anchorage.com",
+    "wikidata": "Q110660778",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "countryVia": "news"
   },
   {
     "id": "svangel-aztec",
@@ -1963,7 +1975,10 @@
         ],
         "url": "https://funding.tech.eu/deals/9754AF15-AF9D-4ECF-D807-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q111939618",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-coinbase",
@@ -2060,7 +2075,7 @@
       "linkedin": "https://www.linkedin.com/company/dapper-labs",
       "twitter": "https://twitter.com/dapperlabs",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/dapper-labs"
     },
     "extra": {
       "country": ""
@@ -2074,7 +2089,10 @@
     ],
     "foundersFrom": "a16z-dapper-labs",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q67451786",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-near-protocol",
@@ -2099,7 +2117,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Illia Polosukhin",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/near-protocol/",
       "twitter": "https://twitter.com/NEARProtocol",
@@ -2109,7 +2133,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
@@ -2117,7 +2141,12 @@
       "a16z-near"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q124436383",
+    "founded": 2020,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "countryVia": "news"
   },
   {
     "id": "svangel-opensea",
@@ -2205,7 +2234,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shayne Coplan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -2218,7 +2253,11 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q123502863",
+    "founded": 2020,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-square",
@@ -2240,7 +2279,7 @@
     "programSlugs": [
       "svangel"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -2256,6 +2295,7 @@
     },
     "country": "",
     "alsoIn": [],
+    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -2282,7 +2322,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hayden Adams",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/uniswaporg/",
       "twitter": "https://twitter.com/Uniswap",
@@ -2292,7 +2338,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
@@ -2300,7 +2346,12 @@
       "a16z-uniswap"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q104438477",
+    "countryVia": "Wikidata",
+    "founded": 2018,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-yuga-labs",

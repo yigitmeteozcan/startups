@@ -693,11 +693,13 @@
       "country": ""
     },
     "id": "startmate-mass-dynamics",
-    "country": "",
+    "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@massdynamics.com"
+    "contactEmail": "hello@massdynamics.com",
+    "wikidata": "Q142250719",
+    "countryVia": "Wikidata"
   },
   {
     "source": "startmate",
@@ -1647,16 +1649,22 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chris Urmson",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/auroradriver",
       "twitter": "https://x.com/aurora_inno",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/aurora-6292"
     },
     "extra": {
       "country": "United States"
@@ -1664,7 +1672,14 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q101606525",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "status": "public",
+    "stock": "Nasdaq: AUR",
+    "statusVia": "Wikidata"
   },
   {
     "id": "indexventures-built",
@@ -1691,20 +1706,31 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chase Gilbert",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/built-technologies-inc-",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/built-technologies-inc"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141893764",
+    "countryVia": "Wikidata",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-figma",
@@ -1758,11 +1784,13 @@
     },
     "country": "United States",
     "alsoIn": [
-      "a16z"
+      "a16z",
+      "svangel"
     ],
     "status": "public",
     "sameAs": [
-      "a16z-figma"
+      "a16z-figma",
+      "svangel-figma"
     ],
     "foundersFrom": "a16z-figma",
     "websiteStatus": "ok",
@@ -1865,7 +1893,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141539205"
   },
   {
     "id": "indexventures-lookout",
@@ -1918,7 +1947,7 @@
       "linkedin": "https://www.linkedin.com/company/lookout/",
       "twitter": "https://twitter.com/lookout",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lookout"
     },
     "extra": {
       "country": "United States"
@@ -1930,7 +1959,8 @@
     "sameAs": [
       "a16z-lookout"
     ],
-    "foundersFrom": "a16z-lookout"
+    "foundersFrom": "a16z-lookout",
+    "wikidata": "Q1869704"
   },
   {
     "id": "indexventures-matera",
@@ -2183,7 +2213,10 @@
         "url": "https://techcrunch.com/2024/05/21/data-labeling-startup-scale-ai-raises-1b-as-valuation-doubles-to-13-8b/",
         "by": "techcrunch.com"
       }
-    ]
+    ],
+    "wikidata": "Q112629176",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-seso",
@@ -2229,9 +2262,9 @@
     "id": "indexventures-typeform",
     "source": "indexventures",
     "name": "Typeform",
-    "description": "",
+    "description": "Typeform, founded in Barcelona in 2012, helps businesses collect insights and leads through beautifully designed, conversational forms, surveys, and quizzes. Today, Typeform has evolved into an AI-powered engagement platform, where users can build and edit interactive forms instantly using natural language prompts.",
     "logo": "",
-    "website": "",
+    "website": "http://www.typeform.com/",
     "sourceUrl": "https://www.indexventures.com/companies/typeform/",
     "location": "Barcelona, Spain",
     "region": "",
@@ -2257,16 +2290,27 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/typeform-com",
+      "twitter": "https://x.com/typeform",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/typeform"
     },
     "extra": {
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-typeform"
+    ],
+    "websiteFrom": "pointnine-typeform",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q24910393",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-behaviosec",
@@ -2648,12 +2692,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Heikki Väänänen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ville Levaniemi",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/happyornot-ltd-",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/happyornot"
     },
     "extra": {
       "country": "Finland"
@@ -2666,7 +2721,11 @@
       "eic-happyornot"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q48972993",
+    "founded": 2009,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "northzone-holidu",
@@ -2821,9 +2880,9 @@
     "id": "northzone-hopin",
     "source": "northzone",
     "name": "Hopin",
-    "description": "",
+    "description": "First all-in-one live online events platform",
     "logo": "",
-    "website": "",
+    "website": "http://hopin.com",
     "sourceUrl": "https://northzone.com/portfolio/hopin",
     "location": "",
     "region": "",
@@ -2841,18 +2900,38 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Johnny Boufarhat",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hopinofficial/",
+      "twitter": "https://x.com/hopin",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hopin-8ff6"
     },
     "extra": {
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z",
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-hopin",
+      "a16z-hopin"
+    ],
+    "websiteFrom": "seedcamp-hopin",
+    "foundersFrom": "a16z-hopin",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q100977865",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-katana",
@@ -3030,7 +3109,7 @@
       "linkedin": "https://www.linkedin.com/company/labster/",
       "twitter": "https://twitter.com/labster",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/labster"
     },
     "extra": {
       "country": "Denmark"
@@ -3044,7 +3123,10 @@
     ],
     "foundersFrom": "a16z-labster",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q30272539",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-latentworlds",
@@ -3136,13 +3218,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mamut-asa"
     },
     "extra": {
       "country": "Norway"
     },
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q1888452",
+    "founded": 1994,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-nivoda",
@@ -3304,16 +3389,24 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/personio",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/personio"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-personio"
+    ],
+    "wikidata": "Q110814813",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-ravio",
@@ -3400,10 +3493,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/redpoints",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/red-points"
     },
     "extra": {
       "country": "Spain"
@@ -3411,7 +3504,8 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142212723"
   },
   {
     "id": "northzone-sourcepoint",
@@ -3520,13 +3614,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/stepstone"
     },
     "extra": {
       "country": "Norway"
     },
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q498120",
+    "founded": 1996,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-sticky",
@@ -3629,10 +3726,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/trustpilot",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/trustpilot"
     },
     "extra": {
       "country": "Denmark"
@@ -3643,6 +3740,9 @@
     ],
     "sameAs": [
       "indexventures-trustpilot"
-    ]
+    ],
+    "wikidata": "Q7848226",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   }
 ]

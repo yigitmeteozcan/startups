@@ -180,7 +180,8 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q124412226"
   },
   {
     "id": "catalonia-aeronautic",
@@ -1418,7 +1419,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Aleksandr Prokofyev",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/dondego/",
       "twitter": "https://x.com/HoyBcn",
@@ -1432,7 +1439,9 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q138666893",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "catalonia-doubleme",
@@ -4164,7 +4173,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/melbot",
       "twitter": "https://twitter.com/WeAreMelbot",
       "facebook": "",
       "crunchbase": ""
@@ -4174,7 +4183,8 @@
     },
     "teamSize": 15,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q112943608"
   },
   {
     "id": "catalonia-membersfy",
@@ -5280,14 +5290,15 @@
       "linkedin": "https://linkedin.com/company/petoons",
       "twitter": "https://twitter.com/petoons",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/petoons-studio"
     },
     "extra": {
       "country": "Spain"
     },
     "teamSize": 20,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q109061875"
   },
   {
     "id": "catalonia-placenet",

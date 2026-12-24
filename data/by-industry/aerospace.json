@@ -231,6 +231,7 @@
         "url": "https://funding.tech.eu/deals/80E9658A-D00E-4768-DBF2-08D91092C887"
       }
     ],
+    "wikidata": "Q107525997",
     "milestones": [
       {
         "kind": "eu",
@@ -4340,11 +4341,17 @@
     "programSlugs": [
       "jstartup"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Takeshi Hakamada",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ispace-inc",
       "twitter": "https://x.com/ispace_inc",
@@ -4366,7 +4373,9 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "ispace, inc.",
-    "wikidata": "Q24862548"
+    "wikidata": "Q24862548",
+    "foundersVia": "Wikidata",
+    "statusVia": "Wikidata"
   },
   {
     "source": "jstartup",
@@ -4861,7 +4870,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "SPACE ONE CO., LTD."
+    "nameOriginal": "SPACE ONE CO., LTD.",
+    "wikidata": "Q119658212",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "jstartup",
@@ -5061,7 +5073,10 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q24862495",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "jstartup",
@@ -5473,7 +5488,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John Conafay",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/integrate-co",
       "twitter": "",
@@ -5491,7 +5512,8 @@
     "countryVia": "website",
     "wikidata": "Q141105307",
     "founded": 2022,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "villageglobal",

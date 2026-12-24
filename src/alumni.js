@@ -31,6 +31,7 @@ const PLACES = [
   ['spacex', 'SpaceX', 'SpaceX|Starlink'],
   ['airbnb', 'Airbnb', 'Airbnb|AirBnB'],
   ['openai', 'OpenAI', 'OpenAI'],
+  ['skype', 'Skype', 'Skype', 'Estonia'],
   ['deepmind', 'DeepMind', '(?:Google )?DeepMind'],
   ['anthropic', 'Anthropic', 'Anthropic'],
   ['nvidia', 'NVIDIA', 'NVIDIA|Nvidia|NVidia'],
@@ -425,6 +426,20 @@ function fromNews(companies, funding, press) {
   return out;
 }
 
+// The same articles name founders and countries of startups whose portfolio doesn't.
+function applyNews(companies, press = PRESS) {
+  const byId = new Map(companies.map((c) => [c.id, c]));
+  for (const s of press.startups) {
+    const first = s.id && byId.get(s.id);
+    if (!first) continue;
+    for (const c of [first, ...(first.sameAs || []).map((id) => byId.get(id)).filter(Boolean)]) {
+      if (!c.country && s.country) { c.country = s.country; c.countryVia = 'news'; }
+      if (!(c.founders || []).length && c.source !== 'yc' && (s.people || []).length) { c.founders = s.people.map((p) => ({ name: p.name, role: 'Founder', linkedin: '' })); c.foundersVia = 'news'; }
+    }
+  }
+  return companies;
+}
+
 // Enough to act on: what the startup does, since when, where, and a page about the
 // founder. The page shows only these; the others stay in the file, marked `thin`.
 const isFull = (p) => Boolean(p.at.length && p.what && p.year && p.country && (p.linkedin || p.by));
@@ -472,4 +487,4 @@ function writeAlumni(dir, companies, funding = []) {
   return data;
 }
 
-module.exports = { workedAt, alumni, writeAlumni, PLACES };
+module.exports = { workedAt, alumni, applyNews, writeAlumni, PLACES };

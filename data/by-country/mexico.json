@@ -2756,7 +2756,8 @@
       "date": "2022-03-02"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q48781965"
   },
   {
     "source": "yc",
@@ -6268,7 +6269,10 @@
       "yc-99minutos"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q48781965",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -7200,7 +7204,10 @@
     "country": "Mexico",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q111670025",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -10207,7 +10214,7 @@
     "country": "Mexico",
     "alsoIn": [],
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-24"
   },
   {
     "source": "500",
@@ -14414,5 +14421,52 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
+  },
+  {
+    "id": "a16z-kavak",
+    "source": "a16z",
+    "name": "Kavak",
+    "description": "KAVAK is an innovative company in the automotive industry that helps people acquire their own car, offering a wide range of guaranteed and certified cars.",
+    "logo": "",
+    "website": "https://kavak.com",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Carlos García Ottati",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/kavakcom/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/kavak"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Mexico",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q110938496",
+    "countryVia": "Wikidata",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   }
 ]

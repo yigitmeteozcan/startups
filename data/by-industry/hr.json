@@ -412,12 +412,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Abakar Saidov",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sultan Saidov",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Paterson",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beamery",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/beamery"
     },
     "extra": {
       "country": "United Kingdom"
@@ -491,7 +507,11 @@
         ],
         "url": "https://funding.tech.eu/deals/014F232C-089C-4125-D040-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q116675044",
+    "founded": 2012,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-behavox",
@@ -523,7 +543,7 @@
       "linkedin": "https://www.linkedin.com/company/behavox",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/behavox"
     },
     "extra": {
       "country": "United Kingdom"
@@ -531,7 +551,8 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q97498226"
   },
   {
     "id": "indexventures-culture-amp",

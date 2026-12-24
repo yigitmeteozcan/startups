@@ -359,7 +359,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kyle Wandishin",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Wade Turner",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/arterialai",
       "twitter": "",
@@ -379,6 +390,7 @@
     "contactEmail": "team@arterial.us",
     "wikidata": "Q139676065",
     "founded": 2024,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   }
 ]

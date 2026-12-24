@@ -375,7 +375,8 @@
       "date": "2024-05-20"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q141272521"
   },
   {
     "source": "yc",
@@ -1904,7 +1905,8 @@
     "country": "India",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q141000167"
   },
   {
     "source": "antler",
@@ -3423,7 +3425,10 @@
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q20873932",
     "founded": 2012,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "Nasdaq: GRAB",
+    "statusVia": "Wikidata"
   },
   {
     "source": "500",
@@ -4402,7 +4407,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q124801401",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -6930,7 +6938,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ivan Tsybaev",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Viktor Radchenko",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -6949,7 +6968,8 @@
     "countryVia": "website",
     "wikidata": "Q22078075",
     "founded": 2013,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "jstartup",
@@ -7185,7 +7205,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "skydrive.co.jp",
-    "nameOriginal": "SkyDrive Inc."
+    "nameOriginal": "SkyDrive Inc.",
+    "wikidata": "Q111913978"
   },
   {
     "source": "jstartup",
@@ -7992,16 +8013,22 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chris Urmson",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/auroradriver",
       "twitter": "https://x.com/aurora_inno",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/aurora-6292"
     },
     "extra": {
       "country": "United States"
@@ -8009,7 +8036,14 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q101606525",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "status": "public",
+    "stock": "Nasdaq: AUR",
+    "statusVia": "Wikidata"
   },
   {
     "id": "indexventures-bird",
@@ -8031,25 +8065,40 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Travis VanderZanden",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/birdapp",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/bird"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Third Lane Mobility",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://www.businesswire.com/news/home/20240404133792/en/Bird-Successfully-Emerges-from-Bankruptcy-as-a-Stronger-Company-and-Will-Operate-as-the-Global-Anchor-Brand-of-Newly-Established-Third-Lane-Mobility-Inc",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@bird.co"
+    "contactEmail": "hello@bird.co",
+    "wikidata": "Q55639320",
+    "countryVia": "Wikidata",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-blablacar",
@@ -8076,12 +8125,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Frédéric Mazzella",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nicolas Brusson",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Francis Nappez",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/blablacar"
     },
     "extra": {
       "country": "France"
@@ -8159,7 +8224,11 @@
         ],
         "url": "https://funding.tech.eu/deals/1C00B86F-0368-4448-F6B2-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q2905238",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-citymapper",
@@ -8188,12 +8257,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Azmat Yusuf",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/citymapper-limited"
     },
     "extra": {
       "country": "United Kingdom"
@@ -8201,7 +8276,11 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q23818238",
+    "founded": 2011,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-cowboy",
@@ -8345,7 +8424,10 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/93FF1332-B1A6-4342-EC82-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q142877813",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-duffel",
@@ -8465,7 +8547,7 @@
       "linkedin": "https://www.linkedin.com/company/justpark",
       "twitter": "https://x.com/JustPark",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/justpark"
     },
     "extra": {
       "country": "United Kingdom"
@@ -8473,7 +8555,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q17143517",
+    "founded": 2006,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-metromile",
@@ -8501,7 +8586,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -8510,13 +8595,18 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/metromile"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Lemonade",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://www.sec.gov/Archives/edgar/data/1691421/000169142123000032/lmnd-20221231.htm",
+    "wikidata": "Q20714597"
   },
   {
     "id": "indexventures-motive",
@@ -8586,7 +8676,7 @@
       "linkedin": "https://www.linkedin.com/company/motorway-online-ltd.",
       "twitter": "https://x.com/motorway",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/motorway"
     },
     "extra": {
       "country": "United Kingdom"
@@ -8594,7 +8684,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q85786471",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "imec-detecte",
@@ -8851,7 +8944,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q130556807",
+    "founded": 2009,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "imec-swugo",
@@ -11477,7 +11573,10 @@
         ],
         "url": "https://funding.tech.eu/deals/83B1CF89-EEEB-4976-83F4-A7B398674703"
       }
-    ]
+    ],
+    "wikidata": "Q133730800",
+    "founded": 2021,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "eic",
@@ -15159,7 +15258,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ivo Boscarol",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -15184,6 +15289,10 @@
     "alsoIn": [],
     "id": "eic-pipistrel",
     "tagsVia": "description",
+    "wikidata": "Q1547378",
+    "founded": 1987,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -19011,6 +19120,7 @@
     "alsoIn": [],
     "id": "eic-airtren",
     "tagsVia": "description",
+    "wikidata": "Q30255565",
     "milestones": [
       {
         "kind": "eu",
@@ -19986,6 +20096,7 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-avanzare-innovacion-tecnologica",
+    "wikidata": "Q30284549",
     "milestones": [
       {
         "kind": "eu",
@@ -21390,6 +21501,9 @@
         "url": "https://funding.tech.eu/deals/9D4D8080-6D98-4786-CCDF-08D91092C887"
       }
     ],
+    "wikidata": "Q136595195",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -22151,7 +22265,10 @@
         ],
         "url": "https://funding.tech.eu/deals/729AC2AD-5F70-41F3-B563-74B90A6092AB"
       }
-    ]
+    ],
+    "wikidata": "Q109023355",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "eic",
@@ -24746,6 +24863,9 @@
         "url": "https://funding.tech.eu/deals/80E9658A-D00E-4768-DBF2-08D91092C887"
       }
     ],
+    "wikidata": "Q107525997",
+    "founded": 2018,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",

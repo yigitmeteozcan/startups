@@ -3003,7 +3003,8 @@
       "date": "2021-10-19"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q105605301"
   },
   {
     "source": "yc",
@@ -3872,7 +3873,8 @@
       "title": "Wholesale marketplace Faire survived the ‘fog of crazy valuations.’ Now, it’s eyeing an IPO",
       "url": "https://fortune.com/2026/11/02/wholesale-marketplace-faire-survived-fog-of-crazy-valuations-now-eyeing-ipo/",
       "date": "2026-11-02"
-    }
+    },
+    "wikidata": "Q139785345"
   },
   {
     "source": "yc",
@@ -4025,7 +4027,8 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1755359/000175535926000004/xslFormDX01/primary_doc.xml",
         "by": "SEC Form D"
       }
-    ]
+    ],
+    "wikidata": "Q138009365"
   },
   {
     "source": "yc",
@@ -11827,10 +11830,7 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q142406268",
-    "founded": 2016,
-    "foundedVia": "Wikidata"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -13347,7 +13347,13 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Markus Villig",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/bolt-eu",
       "twitter": "https://x.com/Boltapp",
@@ -13478,7 +13484,8 @@
     ],
     "wikidata": "Q20529164",
     "founded": 2013,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "startupwiseguys",
@@ -14740,7 +14747,12 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-jow"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -14953,7 +14965,7 @@
       "linkedin": "https://www.linkedin.com/company/lafourche",
       "twitter": "https://x.com/lafourchebio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/la-fourche"
     },
     "extra": {
       "country": "France"
@@ -14987,7 +14999,10 @@
         ],
         "url": "https://funding.tech.eu/deals/0B484E93-5D73-407D-B558-1A7E0EB5D906"
       }
-    ]
+    ],
+    "wikidata": "Q141361838",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-la-ruche-qui-dit-oui",
@@ -15012,18 +15027,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mounir Mahjoubi",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Guilhem Cheron",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/la-ruche-qui-dit-oui",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/la-ruche-qui-dit-oui"
     },
     "extra": {
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q3212514",
+    "founded": 2010,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-luckycart",
@@ -15494,7 +15524,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/save-my-smartphone"
     },
     "extra": {
       "country": "France"
@@ -15502,7 +15532,8 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q121289450"
   },
   {
     "id": "kima-shipup",
@@ -16284,12 +16315,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Michael Bruno",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/1stdibs"
     },
     "extra": {
       "country": "United States"
@@ -16297,7 +16334,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q85727745",
+    "founded": 2001,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-ankorstore",
@@ -16361,12 +16402,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Marcia Kilgore",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beauty-pie-ltd",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/beauty-pie"
     },
     "extra": {
       "country": "United Kingdom"
@@ -16374,7 +16421,11 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140129210",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-bloom-wild",
@@ -16401,10 +16452,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bloom-&-wild",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/bloom-wild"
     },
     "extra": {
       "country": "United Kingdom"
@@ -16412,7 +16463,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q106944869",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-curtsy",
@@ -16496,24 +16550,38 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Will Shu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/deliveroo",
       "twitter": "https://x.com/Deliveroo",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/deliveroo"
     },
     "extra": {
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "DoorDash",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://secure.businesswire.com/news/home/20251002060133/en/DoorDash-Completes-Acquisition-of-Deliveroo",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q22000919",
+    "founded": 2013,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-getharley",
@@ -16577,12 +16645,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Emily Weiss",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/glossier"
     },
     "extra": {
       "country": "United States"
@@ -16590,7 +16664,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q85865456",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-goat",
@@ -16634,7 +16712,10 @@
     ],
     "sameAs": [
       "svangel-goat"
-    ]
+    ],
+    "wikidata": "Q109544635",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-good-eggs",
@@ -16793,7 +16874,7 @@
       "linkedin": "https://www.linkedin.com/company/motorway-online-ltd.",
       "twitter": "https://x.com/motorway",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/motorway"
     },
     "extra": {
       "country": "United Kingdom"
@@ -16801,7 +16882,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q85786471",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-navabi",
@@ -16960,13 +17044,17 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ozon-ru"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Russia",
+    "alsoIn": [],
+    "wikidata": "Q2365235",
+    "countryVia": "Wikidata",
+    "founded": 1998,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-printify",
@@ -17100,7 +17188,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rohlik-cz",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17173,7 +17261,10 @@
         "url": "https://funding.tech.eu/deals/7ED28575-138A-4518-8947-3FECCE547C74"
       }
     ],
-    "countryVia": "round"
+    "countryVia": "round",
+    "wikidata": "Q28734634",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-roli",
@@ -17260,7 +17351,7 @@
       "linkedin": "https://www.linkedin.com/company/214648",
       "twitter": "https://twitter.com/shapeways/",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/shapeways"
     },
     "extra": {
       "country": "United States"
@@ -17275,7 +17366,10 @@
     ],
     "foundersFrom": "a16z-shapeways",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q2748407",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-trustpilot",
@@ -17305,10 +17399,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/trustpilot",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/trustpilot"
     },
     "extra": {
       "country": "Denmark"
@@ -17320,7 +17414,10 @@
     "status": "public",
     "sameAs": [
       "northzone-trustpilot"
-    ]
+    ],
+    "wikidata": "Q7848226",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-vetted",

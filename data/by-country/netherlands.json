@@ -8178,16 +8178,27 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Arnout Schuijff",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Pieter van der Does",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/adyen",
       "twitter": "https://x.com/Adyen",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/adyen"
     },
     "extra": {
       "country": "Netherlands"
@@ -8195,7 +8206,14 @@
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q4686934",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "status": "public",
+    "stock": "Amsterdam Stock Exchange: ADYEN",
+    "statusVia": "Wikidata"
   },
   {
     "id": "indexventures-datasnipper",
@@ -8612,7 +8630,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/catawiki"
     },
     "extra": {
       "country": "Netherlands"
@@ -8620,7 +8638,8 @@
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q2805487"
   },
   {
     "id": "northzone-fiberplane",
@@ -8757,6 +8776,9 @@
         "url": "https://funding.tech.eu/deals/4EF2FFD9-03E3-44D2-EEFC-08D91092C887"
       }
     ],
+    "wikidata": "Q101552584",
+    "founded": 2019,
+    "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 15,
@@ -13149,7 +13171,10 @@
         ],
         "url": "https://funding.tech.eu/deals/83B1CF89-EEEB-4976-83F4-A7B398674703"
       }
-    ]
+    ],
+    "wikidata": "Q133730800",
+    "founded": 2021,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "eic",
@@ -16448,7 +16473,8 @@
         ],
         "url": "https://funding.tech.eu/deals/EA92C483-8A35-4C9A-F9F3-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q140045522"
   },
   {
     "source": "eic",
@@ -17793,9 +17819,6 @@
     "id": "eic-agendia",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q30284525",
-    "founded": 2003,
-    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -20916,6 +20939,9 @@
         "url": "https://funding.tech.eu/deals/9D4D8080-6D98-4786-CCDF-08D91092C887"
       }
     ],
+    "wikidata": "Q136595195",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",

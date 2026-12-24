@@ -321,7 +321,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rebecca Rosenberg",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/rebokeh",
       "twitter": "",
@@ -340,7 +346,8 @@
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q140903322",
     "founded": 2019,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",

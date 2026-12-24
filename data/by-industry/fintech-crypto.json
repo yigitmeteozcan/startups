@@ -131,7 +131,10 @@
         ],
         "url": "https://funding.tech.eu/deals/9754AF15-AF9D-4ECF-D807-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q111939618",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-claimsforce",
@@ -439,7 +442,10 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/60FE22AB-0694-46BA-E26E-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q135992441",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-kreditech",
@@ -507,7 +513,7 @@
       "linkedin": "https://www.linkedin.com/company/mambu",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mambu"
     },
     "extra": {
       "country": "Germany"
@@ -515,7 +521,10 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q104774212",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-moai-cash",
@@ -591,7 +600,12 @@
       "country": "Denmark"
     },
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-pento"
+    ]
   },
   {
     "id": "pointnine-qlub",
@@ -710,7 +724,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vlad Yatsenko",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nikolay Storonsky",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/revolut/",
       "twitter": "",
@@ -850,7 +875,11 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/3EE5747C-3996-4596-ECF1-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q22908307",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "pointnine-savedo",
@@ -918,15 +947,18 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tenderlydev",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tenderly"
     },
     "extra": {
       "country": "Serbia"
     },
     "country": "Serbia",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q140448286",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   }
 ]

@@ -455,15 +455,20 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/socialcam-inc.",
-      "twitter": "",
+      "twitter": "http://twitter.com/socialcamapp",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/socialcam"
     },
     "extra": {},
     "id": "yc-socialcam",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "a16z-socialcam"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -3048,7 +3053,10 @@
       "title": "Reddit’s I.P.O. Is a Content Moderation Success Story - The New York Times",
       "url": "https://www.nytimes.com/2024/03/21/technology/reddit-ipo-public-content-moderation.html",
       "date": "2024-03-21"
-    }
+    },
+    "wikidata": "Q1136",
+    "founded": 2005,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "yc",
@@ -4683,7 +4691,10 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/1045C73C-BCE9-43BF-947F-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q16465948",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "yc",
@@ -6404,7 +6415,7 @@
     "name": "Cocoon",
     "description": "Bring your most important groups closer together",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5b57554bc3a4ef0255e5f3e73fb9819a5158c908.png",
-    "website": "",
+    "website": "https://www.meetcocoon.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/cocoon",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -6454,7 +6465,16 @@
     "extra": {},
     "id": "yc-cocoon",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-cocoon"
+    ],
+    "websiteFrom": "indexventures-cocoon",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cocoon.com"
   },
   {
     "source": "yc",
@@ -6597,7 +6617,8 @@
     "partner": "Gustaf Alstromer",
     "sameAs": [
       "a16z-beacons"
-    ]
+    ],
+    "wikidata": "Q117798095"
   },
   {
     "source": "yc",
@@ -10532,7 +10553,7 @@
       "linkedin": "https://www.linkedin.com/company/lafourche",
       "twitter": "https://x.com/lafourchebio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/la-fourche"
     },
     "extra": {
       "country": "France"
@@ -10566,7 +10587,10 @@
         ],
         "url": "https://funding.tech.eu/deals/0B484E93-5D73-407D-B558-1A7E0EB5D906"
       }
-    ]
+    ],
+    "wikidata": "Q141361838",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-loomly",
@@ -11148,7 +11172,7 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -11164,6 +11188,10 @@
     },
     "country": "France",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Snap",
+    "acquiredYear": 2017,
+    "acquiredSource": "https://techcrunch.com/2022/12/05/zenly-was-the-best-social-app-and-it-will-sadly-shut-down-on-february-3rd/",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -11232,23 +11260,37 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gilad Japhet",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/MyHeritage",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/myheritage"
     },
     "extra": {
       "country": "Israel"
     },
     "country": "Israel",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Francisco Partners",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://blog.myheritage.com/2021/04/myheritage-acquired-by-leading-private-equity-firm-francisco-partners/",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q589757",
+    "founded": 2003,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   }
 ]

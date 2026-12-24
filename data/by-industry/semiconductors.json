@@ -668,7 +668,8 @@
     "partner": "Aaron Epstein",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "founders@inversionsemi.com"
+    "contactEmail": "founders@inversionsemi.com",
+    "wikidata": "Q142255343"
   },
   {
     "source": "yc",
@@ -1941,7 +1942,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -1964,7 +1965,8 @@
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q17218846",
     "founded": 2001,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "statusVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -2671,10 +2673,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/efinix-inc-",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/efinix"
     },
     "extra": {
       "country": "United States"
@@ -2684,7 +2686,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q123406090"
   },
   {
     "source": "zhenfund",
@@ -2804,7 +2807,8 @@
     "country": "China",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q117288973"
   },
   {
     "source": "zhenfund",
@@ -3409,12 +3413,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bodil Holst",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lace-lithography/",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lace-lithography"
     },
     "extra": {
       "country": "Spain",
@@ -3468,6 +3478,8 @@
         "by": "Barcelona & Catalonia Startup Hub"
       }
     ],
+    "wikidata": "Q138786947",
+    "foundersVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 9,
@@ -3686,7 +3698,7 @@
       "linkedin": "https://www.linkedin.com/company/qilimanjaro/",
       "twitter": "https://twitter.com/qilimanjaro",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/qilimanjaro-quantum-tech"
     },
     "extra": {
       "country": "Spain",
@@ -3743,7 +3755,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/qilimanjaro/4952",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q106474441"
   },
   {
     "id": "catalonia-qurv",
@@ -3828,7 +3841,7 @@
       "linkedin": "https://linkedin.com/company/quside",
       "twitter": "https://twitter.com/quside",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/quside"
     },
     "extra": {
       "country": "Spain",
@@ -3868,7 +3881,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/quside/4689",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q82733026"
   },
   {
     "id": "catalonia-semidynamics",
@@ -5138,6 +5152,9 @@
         "url": "https://funding.tech.eu/deals/D5DB5C2A-BCC2-4138-D54C-08D91092C887"
       }
     ],
+    "wikidata": "Q112136073",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -9687,6 +9704,9 @@
         "url": "https://funding.tech.eu/deals/9D4D8080-6D98-4786-CCDF-08D91092C887"
       }
     ],
+    "wikidata": "Q136595195",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",

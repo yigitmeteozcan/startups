@@ -28,12 +28,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Michael Bruno",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/1stdibs"
     },
     "extra": {
       "country": "United States"
@@ -41,7 +47,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q85727745",
+    "founded": 2001,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-7ai",
@@ -254,16 +264,27 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Arnout Schuijff",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Pieter van der Does",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/adyen",
       "twitter": "https://x.com/Adyen",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/adyen"
     },
     "extra": {
       "country": "Netherlands"
@@ -271,7 +292,14 @@
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q4686934",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "status": "public",
+    "stock": "Amsterdam Stock Exchange: ADYEN",
+    "statusVia": "Wikidata"
   },
   {
     "id": "indexventures-adzuna",
@@ -347,10 +375,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/avec-alan",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/alan-3"
     },
     "extra": {
       "country": "France"
@@ -364,7 +392,10 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "alan.com"
+    "websiteMovedTo": "alan.com",
+    "wikidata": "Q54880786",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-albert",
@@ -539,12 +570,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anine Bing",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/anine-bing"
     },
     "extra": {
       "country": ""
@@ -552,7 +589,9 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q111283880",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-ankar-ai",
@@ -719,12 +758,53 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chris Olah",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jack Clark",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam McCandlish",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom B. Brown",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Benjamin Mann",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniela Amodei",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jared Kaplan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Dario Amodei",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/anthropicresearch",
       "twitter": "https://x.com/AnthropicAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/anthropic"
     },
     "extra": {
       "country": ""
@@ -787,7 +867,11 @@
         "url": "https://techcrunch.com/2024/11/22/anthropic-raises-an-additional-4b-from-amazon-makes-aws-is-primary-cloud-partner/",
         "by": "techcrunch.com"
       }
-    ]
+    ],
+    "wikidata": "Q116758847",
+    "founded": 2021,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-apex",
@@ -1350,7 +1434,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -1364,15 +1448,21 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "svangel"
     ],
+    "status": "acquired",
+    "acquirer": "Harness",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://siliconangle.com/2026/10/08/harness-acquires-augment-code-to-bridge-software-engineering-from-idea-to-deployment/",
     "sameAs": [
       "svangel-augment-code"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141659074",
+    "countryVia": "Wikidata"
   },
   {
     "id": "indexventures-aurora",
@@ -1396,16 +1486,22 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chris Urmson",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/auroradriver",
       "twitter": "https://x.com/aurora_inno",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/aurora-6292"
     },
     "extra": {
       "country": "United States"
@@ -1413,7 +1509,14 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q101606525",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "status": "public",
+    "stock": "Nasdaq: AUR",
+    "statusVia": "Wikidata"
   },
   {
     "id": "indexventures-auxmoney",
@@ -1450,11 +1553,15 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "Germany",
     "alsoIn": [],
     "descriptionOriginal": "Kredit. Einfach. Online. Das ist auxmoney. Schnell & einfach Geld leihen ✓ Auch für Selbständige ✓ Jetzt kostenlos Kredit anfragen",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q130711540",
+    "countryVia": "Wikidata",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-backbone",
@@ -1489,8 +1596,10 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q111949871",
+    "countryVia": "Wikidata"
   },
   {
     "id": "indexventures-ballertv",
@@ -1593,12 +1702,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Abakar Saidov",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sultan Saidov",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Paterson",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beamery",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/beamery"
     },
     "extra": {
       "country": "United Kingdom"
@@ -1672,7 +1797,11 @@
         ],
         "url": "https://funding.tech.eu/deals/014F232C-089C-4125-D040-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q116675044",
+    "founded": 2012,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-beauty-pie",
@@ -1698,12 +1827,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Marcia Kilgore",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beauty-pie-ltd",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/beauty-pie"
     },
     "extra": {
       "country": "United Kingdom"
@@ -1711,7 +1846,11 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140129210",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-because",
@@ -1779,7 +1918,7 @@
       "linkedin": "https://www.linkedin.com/company/behavox",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/behavox"
     },
     "extra": {
       "country": "United Kingdom"
@@ -1787,7 +1926,8 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q97498226"
   },
   {
     "id": "indexventures-beside",
@@ -1904,7 +2044,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Peter Hames",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Colin Espie",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/big-health",
       "twitter": "https://x.com/wearebighealth",
@@ -1917,7 +2068,11 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140046015",
+    "founded": 2008,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-bird",
@@ -1939,25 +2094,40 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Travis VanderZanden",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/birdapp",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/bird"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Third Lane Mobility",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://www.businesswire.com/news/home/20240404133792/en/Bird-Successfully-Emerges-from-Bankruptcy-as-a-Stronger-Company-and-Will-Operate-as-the-Global-Anchor-Brand-of-Newly-Established-Third-Lane-Mobility-Inc",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@bird.co"
+    "contactEmail": "hello@bird.co",
+    "wikidata": "Q55639320",
+    "countryVia": "Wikidata",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-birdie",
@@ -2129,12 +2299,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Frédéric Mazzella",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nicolas Brusson",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Francis Nappez",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/blablacar"
     },
     "extra": {
       "country": "France"
@@ -2212,7 +2398,11 @@
         ],
         "url": "https://funding.tech.eu/deals/1C00B86F-0368-4448-F6B2-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q2905238",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-bloom-wild",
@@ -2239,10 +2429,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bloom-&-wild",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/bloom-wild"
     },
     "extra": {
       "country": "United Kingdom"
@@ -2250,7 +2440,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q106944869",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-boulevard",
@@ -2383,20 +2576,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Blake Resnick",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/brincdrones",
       "twitter": "https://x.com/BrincDrones",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/brinc-drones"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q111024332",
+    "countryVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-build",
@@ -2461,20 +2663,31 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chase Gilbert",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/built-technologies-inc-",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/built-technologies-inc"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141893764",
+    "countryVia": "Wikidata",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-capitolis",
@@ -2534,7 +2747,10 @@
     ],
     "foundersFrom": "a16z-capitolis",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q111341877",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-cargo-one",
@@ -2926,22 +3142,39 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pravin Kothari",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "http://www.linkedin.com/company/ciphercloud",
+      "twitter": "https://twitter.com/ciphercloud",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ciphercloud"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "a16z-ciphercloud"
+    ],
+    "foundersFrom": "a16z-ciphercloud",
+    "wikidata": "Q5121261",
+    "countryVia": "Wikidata",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-citymapper",
@@ -2970,12 +3203,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Azmat Yusuf",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/citymapper-limited"
     },
     "extra": {
       "country": "United Kingdom"
@@ -2983,7 +3222,11 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q23818238",
+    "founded": 2011,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-class-companion",
@@ -3180,12 +3423,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Spencer Kimball",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cockroach-labs",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cockroach-labs"
     },
     "extra": {
       "country": "United States"
@@ -3198,13 +3447,17 @@
       "svangel-cockroach-labs"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q20857873",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-cocoon",
     "source": "indexventures",
     "name": "Cocoon",
-    "description": "",
+    "description": "Bring your most important groups closer together",
     "logo": "",
     "website": "https://www.meetcocoon.com/",
     "sourceUrl": "https://www.indexventures.com/companies/cocoon/",
@@ -3217,11 +3470,24 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alex Cornell",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alex-cornell-5449a99/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/07c01a00f4c0aee84124d778712264bcaa29f1a0.jpg"
+      },
+      {
+        "name": "Sachin Monga",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sachinmonga/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7fe4a887fbf1faa01ca40059552f53b25e6799f5.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/meetcocoon",
       "twitter": "https://x.com/meet_cocoon",
@@ -3232,7 +3498,14 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "yc-cocoon"
+    ],
+    "foundersFrom": "yc-cocoon",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "cocoon.com"
@@ -3373,7 +3646,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "CodeSignal, Inc."
+    "nameOriginal": "CodeSignal, Inc.",
+    "wikidata": "Q39055150",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-cohere",
@@ -3398,12 +3674,28 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Aidan N. Gomez",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nick Frosst",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ivan Zhang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cohere-ai",
       "twitter": "https://x.com/cohere",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cohere-82b8"
     },
     "extra": {
       "country": "Canada"
@@ -3411,7 +3703,11 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q110363143",
+    "founded": 2019,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-collibra",
@@ -3456,7 +3752,10 @@
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q108073344",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-common-room",
@@ -3527,7 +3826,7 @@
       "linkedin": "https://www.linkedin.com/company/complyadvantage",
       "twitter": "https://x.com/complyadvantage",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/comply-advantage"
     },
     "extra": {
       "country": "United Kingdom"
@@ -3535,7 +3834,8 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q105102789"
   },
   {
     "id": "indexventures-conduct",
@@ -3638,24 +3938,36 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Neha Narkhede",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/confluent",
       "twitter": "https://x.com/ConfluentInc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/confluent"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "IBM",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q94758727",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-cord",
@@ -3722,7 +4034,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pieter Abbeel",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Peter Chen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Rocky Duan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -3732,7 +4060,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "svangel"
     ],
@@ -3740,7 +4068,9 @@
       "svangel-covariant"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "news",
+    "foundersVia": "news"
   },
   {
     "id": "indexventures-cowboy",
@@ -3884,7 +4214,10 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/93FF1332-B1A6-4342-EC82-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q142877813",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-cowboy-space",
@@ -3907,12 +4240,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Baiju Bhatt",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cowboyspace/",
       "twitter": "https://x.com/CowboySpaceCorp",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/aetherflux"
     },
     "extra": {
       "country": ""
@@ -3937,7 +4276,11 @@
         "by": "SEC Form D"
       }
     ],
-    "countryVia": "filing"
+    "countryVia": "filing",
+    "wikidata": "Q131514971",
+    "founded": 2023,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-cradle",
@@ -4038,7 +4381,7 @@
       "linkedin": "https://www.linkedin.com/company/credit-benchmark",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/credit-benchmark"
     },
     "extra": {
       "country": "United Kingdom"
@@ -4046,7 +4389,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q22101890",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-crosby",
@@ -4323,7 +4669,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -4332,7 +4678,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/datadog"
     },
     "extra": {
       "country": "United States"
@@ -4340,7 +4686,13 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q16248637",
+    "founded": 2010,
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "Nasdaq: DDOG",
+    "statusVia": "Wikidata"
   },
   {
     "id": "indexventures-datasnipper",
@@ -4507,7 +4859,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jarosław Kutyłowski",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/deepl",
       "twitter": "https://x.com/DeepLcom",
@@ -4552,6 +4910,10 @@
       }
     ],
     "countryVia": "round",
+    "wikidata": "Q43968444",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 12,
@@ -4678,24 +5040,38 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Will Shu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/deliveroo",
       "twitter": "https://x.com/Deliveroo",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/deliveroo"
     },
     "extra": {
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "DoorDash",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://secure.businesswire.com/news/home/20251002060133/en/DoorDash-Completes-Acquisition-of-Deliveroo",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q22000919",
+    "founded": 2013,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-dev-agents",
@@ -4973,7 +5349,7 @@
       "linkedin": "https://www.linkedin.com/company/dreamgames",
       "twitter": "https://x.com/dreamgames",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/dream-games"
     },
     "extra": {
       "country": ""
@@ -5026,7 +5402,10 @@
         "url": "https://funding.tech.eu/deals/21B520A8-A8CF-4991-F7ED-08D91092C887"
       }
     ],
-    "countryVia": "round"
+    "countryVia": "round",
+    "wikidata": "Q112131968",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-duffel",
@@ -5211,7 +5590,7 @@
       "linkedin": "https://www.linkedin.com/company/duvo-ai",
       "twitter": "https://x.com/duvoai",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/duvo"
     },
     "extra": {
       "country": ""
@@ -5256,7 +5635,10 @@
         ],
         "url": "https://funding.tech.eu/deals/DA0CD3EC-DBF4-4944-9916-FC4B8D2BAF13"
       }
-    ]
+    ],
+    "wikidata": "Q137258443",
+    "founded": 2025,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-eisen",
@@ -5367,7 +5749,7 @@
       "linkedin": "https://www.linkedin.com/company/empathy-com",
       "twitter": "https://x.com/empathy",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/empathy-5cb4"
     },
     "extra": {
       "country": ""
@@ -5376,7 +5758,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q142876542",
+    "founded": 2020,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-enigma",
@@ -5633,7 +6018,7 @@
       "linkedin": "https://www.linkedin.com/company/factual-inc/",
       "twitter": "https://twitter.com/Factual",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/factual"
     },
     "extra": {
       "country": "United States"
@@ -5649,7 +6034,10 @@
     "foundersFrom": "a16z-factual",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "foursquare.com"
+    "websiteMovedTo": "foursquare.com",
+    "wikidata": "Q5428815",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-feathery",
@@ -5789,11 +6177,13 @@
     },
     "country": "United States",
     "alsoIn": [
-      "a16z"
+      "a16z",
+      "svangel"
     ],
     "status": "public",
     "sameAs": [
-      "a16z-figma"
+      "a16z-figma",
+      "svangel-figma"
     ],
     "foundersFrom": "a16z-figma",
     "websiteStatus": "ok",
@@ -5899,7 +6289,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Lin Qiao",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/fireworks-ai",
       "twitter": "https://x.com/FireworksAI_HQ",
@@ -5909,10 +6305,12 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "news",
+    "foundersVia": "news"
   },
   {
     "id": "indexventures-flagship",
@@ -6063,9 +6461,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mike McCue",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/flipboard-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -6076,7 +6480,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q1168317",
+    "founded": 2010,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-fomo",
@@ -6109,10 +6517,12 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141161305",
+    "countryVia": "Wikidata"
   },
   {
     "id": "indexventures-fonoa",
@@ -6306,7 +6716,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -6315,15 +6725,19 @@
       "linkedin": "https://www.linkedin.com/company/funding-circle",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/funding-circle"
     },
     "extra": {
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
     "alsoIn": [],
+    "status": "public",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q5509024",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-garner-health",
@@ -6528,12 +6942,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Emily Weiss",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/glossier"
     },
     "extra": {
       "country": "United States"
@@ -6541,7 +6961,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q85865456",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-glow",
@@ -6571,7 +6995,7 @@
       "linkedin": "https://www.linkedin.com/company/glowsecurity",
       "twitter": "https://x.com/glowio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/glowsecurity"
     },
     "extra": {
       "country": ""
@@ -6580,7 +7004,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q140735612",
+    "founded": 2025,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-goat",
@@ -6624,7 +7051,10 @@
     ],
     "sameAs": [
       "svangel-goat"
-    ]
+    ],
+    "wikidata": "Q109544635",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-gong",
@@ -6655,7 +7085,7 @@
       "linkedin": "https://www.linkedin.com/company/gong-io",
       "twitter": "https://x.com/gong_io",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/gong-io"
     },
     "extra": {
       "country": "United States"
@@ -6663,7 +7093,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q109592043",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-good-eggs",
@@ -6990,10 +7423,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q137408940",
+    "countryVia": "Wikidata",
+    "founded": 2023,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-hebbia",
@@ -7421,9 +7858,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Will Dean",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/immersivegamebox",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -7462,7 +7905,9 @@
         "url": "https://funding.tech.eu/deals/EA22005A-0287-4E41-8FD7-604F54189AF8"
       }
     ],
-    "countryVia": "round"
+    "countryVia": "round",
+    "wikidata": "Q130313961",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-incident-io",
@@ -7615,7 +8060,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Edward Hughes",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Tantum Collins",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Louis Kirsch",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -7629,7 +8090,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "inherentlabs.ai"
+    "websiteMovedTo": "inherentlabs.ai",
+    "foundersVia": "news"
   },
   {
     "id": "indexventures-instabase",
@@ -7652,20 +8114,31 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anant Bhardwaj",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/instabase",
       "twitter": "https://x.com/instabaseinc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/instabase"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q21189383",
+    "countryVia": "Wikidata",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-instinct",
@@ -8092,7 +8565,7 @@
       "linkedin": "https://www.linkedin.com/company/justpark",
       "twitter": "https://x.com/JustPark",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/justpark"
     },
     "extra": {
       "country": "United Kingdom"
@@ -8100,7 +8573,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q17143517",
+    "founded": 2006,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-justworks",
@@ -8172,7 +8648,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Antoine Rostand",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kayrros",
       "twitter": "https://x.com/Kayrros",
@@ -8191,6 +8673,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q109404586",
+    "foundersVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -8517,7 +9001,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141539205"
   },
   {
     "id": "indexventures-linktree",
@@ -8772,7 +9257,7 @@
       "linkedin": "https://www.linkedin.com/company/lookout/",
       "twitter": "https://twitter.com/lookout",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lookout"
     },
     "extra": {
       "country": "United States"
@@ -8784,7 +9269,8 @@
     "sameAs": [
       "a16z-lookout"
     ],
-    "foundersFrom": "a16z-lookout"
+    "foundersFrom": "a16z-lookout",
+    "wikidata": "Q1869704"
   },
   {
     "id": "indexventures-loop",
@@ -8966,7 +9452,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -8975,13 +9461,18 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/metromile"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Lemonade",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://www.sec.gov/Archives/edgar/data/1691421/000169142123000032/lmnd-20221231.htm",
+    "wikidata": "Q20714597"
   },
   {
     "id": "indexventures-mirage",
@@ -9125,12 +9616,28 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Arthur Mensch",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Timothée Lacroix",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Guillaume Lample",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/mistralai/",
       "twitter": "https://twitter.com/MistralAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mistral-ai"
     },
     "extra": {
       "country": "France"
@@ -9279,7 +9786,11 @@
         ],
         "url": "https://funding.tech.eu/deals/D92F2EB1-EAB0-40D7-9F3F-6E3C9F355B8C"
       }
-    ]
+    ],
+    "wikidata": "Q119718658",
+    "founded": 2023,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-moment",
@@ -9568,7 +10079,7 @@
       "linkedin": "https://www.linkedin.com/company/motorway-online-ltd.",
       "twitter": "https://x.com/motorway",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/motorway"
     },
     "extra": {
       "country": "United Kingdom"
@@ -9576,7 +10087,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q85786471",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-multiverse",
@@ -9715,24 +10229,38 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gilad Japhet",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/MyHeritage",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/myheritage"
     },
     "extra": {
       "country": "Israel"
     },
     "country": "Israel",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Francisco Partners",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://blog.myheritage.com/2021/04/myheritage-acquired-by-leading-private-equity-firm-francisco-partners/",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q589757",
+    "founded": 2003,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-nacelle",
@@ -10482,7 +11010,7 @@
       "linkedin": "https://www.linkedin.com/company/openx",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/openx"
     },
     "extra": {
       "country": ""
@@ -10491,7 +11019,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q7095918",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-ora",
@@ -10556,12 +11087,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/oratomic"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "khosla"
     ],
@@ -10570,7 +11101,9 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@oratomic.com"
+    "contactEmail": "info@oratomic.com",
+    "wikidata": "Q141239437",
+    "countryVia": "Wikidata"
   },
   {
     "id": "indexventures-otrium",
@@ -10674,7 +11207,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -10683,15 +11216,19 @@
       "linkedin": "https://www.linkedin.com/showcase/outbrain-direct-response",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/outbrain"
     },
     "extra": {
       "country": "Israel"
     },
     "country": "Israel",
     "alsoIn": [],
+    "status": "public",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q17051632",
+    "founded": 2006,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-ozon-ru",
@@ -10723,13 +11260,17 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ozon-ru"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Russia",
+    "alsoIn": [],
+    "wikidata": "Q2365235",
+    "countryVia": "Wikidata",
+    "founded": 1998,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-parallel",
@@ -10907,7 +11448,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jack Conte",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam Yam",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -10925,7 +11477,11 @@
     "sameAs": [
       "startx-patreon",
       "svangel-patreon"
-    ]
+    ],
+    "wikidata": "Q15861362",
+    "founded": 2013,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-pave",
@@ -11012,7 +11568,7 @@
       "linkedin": "https://www.linkedin.com/company/peanut-app",
       "twitter": "https://x.com/peanut",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/peanut-2"
     },
     "extra": {
       "country": "United Kingdom"
@@ -11020,7 +11576,8 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q110918434"
   },
   {
     "id": "indexventures-pepper",
@@ -11159,16 +11716,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/personio",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/personio"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-personio"
+    ]
   },
   {
     "id": "indexventures-phaidra",
@@ -11210,7 +11772,7 @@
     "id": "indexventures-physical-intelligence",
     "source": "indexventures",
     "name": "Physical Intelligence",
-    "description": "",
+    "description": "Bringing general-purpose AI into the physical world",
     "logo": "",
     "website": "https://www.pi.website/",
     "sourceUrl": "https://www.indexventures.com/companies/physical-intelligence/",
@@ -11237,8 +11799,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-physical-intelligence"
+    ],
+    "wikidata": "Q138658641",
+    "countryVia": "Wikidata",
+    "founded": 2024,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-pilot",
@@ -11419,7 +11990,10 @@
     ],
     "foundersFrom": "a16z-plaid",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q30610132",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-plain",
@@ -11913,7 +12487,10 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140839433",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-readyset",
@@ -12058,10 +12635,14 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q133821302",
+    "countryVia": "Wikidata",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-resistant-ai",
@@ -12322,7 +12903,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vlad Yatsenko",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nikolay Storonsky",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/revolut/",
       "twitter": "",
@@ -12462,7 +13054,11 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/3EE5747C-3996-4596-ECF1-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q22908307",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-robinhood",
@@ -12523,7 +13119,10 @@
     ],
     "foundersFrom": "a16z-robinhood",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q18155123",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-roblox",
@@ -12545,14 +13144,25 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Baszucki",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Erik Cassel",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/roblox/",
+      "twitter": "https://twitter.com/Roblox",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12560,7 +13170,14 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "public",
+    "sameAs": [
+      "a16z-roblox"
+    ],
+    "foundersFrom": "a16z-roblox",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -12591,7 +13208,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rohlik-cz",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12664,7 +13281,10 @@
         "url": "https://funding.tech.eu/deals/7ED28575-138A-4518-8947-3FECCE547C74"
       }
     ],
-    "countryVia": "round"
+    "countryVia": "round",
+    "wikidata": "Q28734634",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-roli",
@@ -12938,7 +13558,10 @@
         "url": "https://techcrunch.com/2024/05/21/data-labeling-startup-scale-ai-raises-1b-as-valuation-doubles-to-13-8b/",
         "by": "techcrunch.com"
       }
-    ]
+    ],
+    "wikidata": "Q112629176",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-science-exchange",
@@ -13150,7 +13773,8 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q111387268"
   },
   {
     "id": "indexventures-secret-escapes",
@@ -13182,7 +13806,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/secret-escapes"
     },
     "extra": {
       "country": "United Kingdom"
@@ -13190,7 +13814,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q20113463",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-seedcamp",
@@ -13219,10 +13846,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/seedcamp_2",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/seedcamp"
     },
     "extra": {
       "country": "United Kingdom"
@@ -13230,7 +13857,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q7445656",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-seedlegals",
@@ -13299,7 +13929,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -13308,15 +13938,18 @@
       "linkedin": "https://www.linkedin.com/company/servicetitan",
       "twitter": "https://x.com/ServiceTitan",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/servicetitan"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
+    "status": "public",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q102229056",
+    "countryVia": "Wikidata"
   },
   {
     "id": "indexventures-seso",
@@ -13403,7 +14036,7 @@
       "linkedin": "https://www.linkedin.com/company/214648",
       "twitter": "https://twitter.com/shapeways/",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/shapeways"
     },
     "extra": {
       "country": "United States"
@@ -13418,7 +14051,10 @@
     ],
     "foundersFrom": "a16z-shapeways",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q2748407",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-shopmonkey",
@@ -13804,7 +14440,7 @@
       "linkedin": "https://www.linkedin.com/company/spiko-tech",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/spiko"
     },
     "extra": {
       "country": "France"
@@ -13849,7 +14485,10 @@
         ],
         "url": "https://funding.tech.eu/deals/5ECFF6C3-A701-4783-B0D3-8B10EFFEE4B8"
       }
-    ]
+    ],
+    "wikidata": "Q135974724",
+    "founded": 2023,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-squarespace",
@@ -13875,7 +14514,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -13884,15 +14523,20 @@
       "linkedin": "https://www.linkedin.com/company/squarespace",
       "twitter": "https://x.com/squarespace",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/squarespace"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Permira",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://www.permira.com/news-and-insights/announcements/permira-completes-acquisition-of-squarespace",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q7582097"
   },
   {
     "id": "indexventures-stack-overflow",
@@ -13918,22 +14562,46 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Joel Spolsky",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jeff Atwood",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/stack-overflow/",
+      "twitter": "https://twitter.com/stackoverflow",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/stack-overflow"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "acquirer": "Prosus",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.prosus.com/news-insights/group-updates/2021/prosus-to-acquire-stack-overflow",
+    "sameAs": [
+      "a16z-stack-overflow"
+    ],
+    "foundersFrom": "a16z-stack-overflow",
+    "wikidata": "Q549037",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-starburst",
@@ -14261,12 +14929,12 @@
       "linkedin": "https://www.linkedin.com/company/super-evil-megacorp/",
       "twitter": "https://twitter.com/superevilmegaco",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/super-evil-mega-corp"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
@@ -14274,7 +14942,11 @@
       "a16z-super-evil-megacorp"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q54308709",
+    "countryVia": "Wikidata",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-superlinked",
@@ -14354,7 +15026,7 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-24"
   },
   {
     "id": "indexventures-swile",
@@ -14384,7 +15056,7 @@
       "linkedin": "https://www.linkedin.com/company/swile",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lunchr"
     },
     "extra": {
       "country": "France"
@@ -14397,7 +15069,10 @@
       "kima-swile"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q97368566",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-sylvera",
@@ -14556,16 +15231,20 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tactile-entertainment",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tactile-games"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Denmark",
+    "alsoIn": [],
+    "wikidata": "Q107357116",
+    "countryVia": "Wikidata",
+    "founded": 2009,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-tacto",
@@ -14743,15 +15422,21 @@
       "linkedin": "https://www.linkedin.com/company/taxfix",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/taxfix"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-taxfix"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q139893039"
   },
   {
     "id": "indexventures-tebi",
@@ -14855,7 +15540,10 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "contactEmail": "sales@tekion.com"
+    "contactEmail": "sales@tekion.com",
+    "wikidata": "Q124392562",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-tema",
@@ -14919,7 +15607,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maxim Fateev",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Samar Abbas",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/temporal-technologies",
       "twitter": "https://twitter.com/temporalio",
@@ -14969,7 +15668,8 @@
         "url": "https://temporal.io/blog/temporal-series-c-announcement",
         "by": "temporal.io"
       }
-    ]
+    ],
+    "foundersVia": "news"
   },
   {
     "id": "indexventures-tessl-io",
@@ -15099,9 +15799,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Imran Amed",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/the-business-of-fashion",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -15110,7 +15816,9 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q28949030",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-thread-ai",
@@ -15319,10 +16027,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/trustpilot",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/trustpilot"
     },
     "extra": {
       "country": "Denmark"
@@ -15334,7 +16042,10 @@
     "status": "public",
     "sameAs": [
       "northzone-trustpilot"
-    ]
+    ],
+    "wikidata": "Q7848226",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-twelve-labs",
@@ -15381,9 +16092,9 @@
     "id": "indexventures-typeform",
     "source": "indexventures",
     "name": "Typeform",
-    "description": "",
+    "description": "Typeform, founded in Barcelona in 2012, helps businesses collect insights and leads through beautifully designed, conversational forms, surveys, and quizzes. Today, Typeform has evolved into an AI-powered engagement platform, where users can build and edit interactive forms instantly using natural language prompts.",
     "logo": "",
-    "website": "",
+    "website": "http://www.typeform.com/",
     "sourceUrl": "https://www.indexventures.com/companies/typeform/",
     "location": "Barcelona, Spain",
     "region": "",
@@ -15409,16 +16120,27 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/typeform-com",
+      "twitter": "https://x.com/typeform",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/typeform"
     },
     "extra": {
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-typeform"
+    ],
+    "websiteFrom": "pointnine-typeform",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q24910393",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-ubiquity6",
@@ -15939,7 +16661,10 @@
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q18394708",
     "founded": 2008,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "Nasdaq: WLTH",
+    "statusVia": "Wikidata"
   },
   {
     "id": "indexventures-weaviate",
@@ -16070,7 +16795,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -16102,6 +16827,7 @@
       "seedcamp",
       "svangel"
     ],
+    "status": "public",
     "sameAs": [
       "seedcamp-wise",
       "kima-transferwise",
@@ -16138,12 +16864,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Asaf Rappaport",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/wizsecurity",
       "twitter": "https://twitter.com/wiz_io",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/wiz-inc"
     },
     "extra": {
       "country": "Israel"
@@ -16157,7 +16889,11 @@
       "a16z-wiz"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q108871753",
+    "founded": 2020,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-wonderful",
@@ -16184,7 +16920,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wonderfulcx",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -16225,7 +16961,10 @@
         ],
         "url": "https://funding.tech.eu/deals/4318838C-1949-4C2F-9DC2-A94653D999B9"
       }
-    ]
+    ],
+    "wikidata": "Q139892015",
+    "founded": 2025,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-wordsmith-ai",

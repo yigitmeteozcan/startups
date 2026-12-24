@@ -371,7 +371,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Taavi Madiberk",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Oliver Ahlberg",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/skeleton-technologies-ltd-",
       "twitter": "",
@@ -541,6 +552,7 @@
     "wikidata": "Q30267311",
     "founded": 2009,
     "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",

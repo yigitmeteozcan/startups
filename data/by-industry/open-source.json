@@ -1479,7 +1479,7 @@
     "name": "Data Mechanics",
     "description": "Spark-on-Kubernetes Data Engineering Platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/041cd41aaf413fd601a958566433246e70084357.png",
-    "website": "",
+    "website": "http://datamechanics.co",
     "sourceUrl": "https://www.ycombinator.com/companies/data-mechanics",
     "location": "Paris, Île-de-France, France",
     "region": "France",
@@ -1531,9 +1531,17 @@
     "acquirer": "NetApp",
     "acquiredYear": 2021,
     "acquiredSource": "https://www.ycombinator.com/companies/data-mechanics",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2019,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-datamechanics"
+    ],
+    "websiteFrom": "kima-datamechanics",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -13151,12 +13159,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Spencer Kimball",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cockroach-labs",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cockroach-labs"
     },
     "extra": {
       "country": "United States"
@@ -13169,7 +13183,11 @@
       "svangel-cockroach-labs"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q20857873",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-codat",
@@ -13234,24 +13252,36 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Neha Narkhede",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/confluent",
       "twitter": "https://x.com/ConfluentInc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/confluent"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "IBM",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q94758727",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-kong",

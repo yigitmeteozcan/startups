@@ -575,7 +575,8 @@
         "url": "https://www.cnbc.com/2025/06/12/gecko-robotics-raises-125-million-surpassing-billion-dollar-valuation.html",
         "by": "cnbc.com"
       }
-    ]
+    ],
+    "wikidata": "Q137570136"
   },
   {
     "source": "yc",
@@ -1106,7 +1107,7 @@
     "name": "Data Mechanics",
     "description": "Spark-on-Kubernetes Data Engineering Platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/041cd41aaf413fd601a958566433246e70084357.png",
-    "website": "",
+    "website": "http://datamechanics.co",
     "sourceUrl": "https://www.ycombinator.com/companies/data-mechanics",
     "location": "Paris, Île-de-France, France",
     "region": "France",
@@ -1158,9 +1159,17 @@
     "acquirer": "NetApp",
     "acquiredYear": 2021,
     "acquiredSource": "https://www.ycombinator.com/companies/data-mechanics",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2019,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-datamechanics"
+    ],
+    "websiteFrom": "kima-datamechanics",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",

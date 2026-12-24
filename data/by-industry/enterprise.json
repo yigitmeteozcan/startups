@@ -924,7 +924,8 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/B1214828-1D58-4F8D-905D-871EDD1E6748"
       }
-    ]
+    ],
+    "wikidata": "Q136719995"
   },
   {
     "source": "yc",
@@ -1786,7 +1787,8 @@
       "date": "2026-06-23"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q138748373"
   },
   {
     "source": "yc",
@@ -8941,7 +8943,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "nameOriginal": "NexMind"
+    "nameOriginal": "NexMind",
+    "wikidata": "Q142565416",
+    "founded": 2024,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -18380,10 +18385,14 @@
       "country": ""
     },
     "id": "era-olimp",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q137351755",
+    "countryVia": "Wikidata",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "era",
@@ -23336,10 +23345,12 @@
       "country": ""
     },
     "id": "era-zendata",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140832134",
+    "countryVia": "Wikidata"
   },
   {
     "source": "era",
@@ -26301,7 +26312,7 @@
     "programSlugs": [
       "seedcamp"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -26324,16 +26335,18 @@
     "id": "seedcamp-hopin",
     "country": "United Kingdom",
     "alsoIn": [
-      "a16z"
+      "a16z",
+      "northzone"
     ],
+    "status": "acquired",
     "sameAs": [
-      "a16z-hopin"
+      "a16z-hopin",
+      "northzone-hopin"
     ],
     "foundersFrom": "a16z-hopin",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q100977865",
-    "countryVia": "Wikidata",
     "founded": 2019,
     "foundedVia": "Wikidata"
   },
@@ -26740,6 +26753,9 @@
         "url": "https://funding.tech.eu/deals/66F0E3A9-0751-46E6-FCB0-08D91092C887"
       }
     ],
+    "wikidata": "Q117322900",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 18,
@@ -27445,11 +27461,17 @@
     "programSlugs": [
       "seedcamp"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daniel Dines",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/uipath",
       "twitter": "https://x.com/uipath",
@@ -27467,7 +27489,11 @@
     "countryVia": "website",
     "wikidata": "Q55080120",
     "founded": 2005,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "status": "public",
+    "stock": "New York Stock Exchange: PATH",
+    "statusVia": "Wikidata"
   },
   {
     "source": "seedcamp",
@@ -27654,10 +27680,12 @@
       "country": ""
     },
     "id": "seedcamp-tanaza",
-    "country": "",
+    "country": "Italy",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q90172475",
+    "countryVia": "Wikidata"
   },
   {
     "source": "seedcamp",
@@ -27902,6 +27930,10 @@
     "alsoIn": [
       "techstars"
     ],
+    "status": "acquired",
+    "acquirer": "Stratasys",
+    "acquiredYear": 2014,
+    "acquiredSource": "https://investors.stratasys.com/news-events/press-releases/detail/234/stratasys-completes-acquisition-of-grabcad",
     "sameAs": [
       "techstars-grabcad"
     ],
@@ -28871,7 +28903,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John Conafay",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/integrate-co",
       "twitter": "",
@@ -28889,7 +28927,8 @@
     "countryVia": "website",
     "wikidata": "Q141105307",
     "founded": 2022,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "villageglobal",
@@ -29648,22 +29687,39 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pravin Kothari",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "http://www.linkedin.com/company/ciphercloud",
+      "twitter": "https://twitter.com/ciphercloud",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ciphercloud"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "a16z-ciphercloud"
+    ],
+    "foundersFrom": "a16z-ciphercloud",
+    "wikidata": "Q5121261",
+    "countryVia": "Wikidata",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-cockroach-labs",
@@ -29693,12 +29749,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Spencer Kimball",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cockroach-labs",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cockroach-labs"
     },
     "extra": {
       "country": "United States"
@@ -29711,7 +29773,11 @@
       "svangel-cockroach-labs"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q20857873",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-collibra",
@@ -29756,7 +29822,10 @@
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q108073344",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-lookout",
@@ -29809,7 +29878,7 @@
       "linkedin": "https://www.linkedin.com/company/lookout/",
       "twitter": "https://twitter.com/lookout",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lookout"
     },
     "extra": {
       "country": "United States"
@@ -29821,7 +29890,8 @@
     "sameAs": [
       "a16z-lookout"
     ],
-    "foundersFrom": "a16z-lookout"
+    "foundersFrom": "a16z-lookout",
+    "wikidata": "Q1869704"
   },
   {
     "id": "indexventures-nexos-ai",
@@ -30033,7 +30103,8 @@
     ],
     "foundersFrom": "yc-amplitude",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q81969219"
   },
   {
     "id": "svangel-anduril",
@@ -30095,7 +30166,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
@@ -30124,7 +30195,8 @@
         "url": "https://www.wired.com/story/anduril-palmer-luckey-funding-ai-drones-arsenal-factory/",
         "by": "wired.com"
       }
-    ]
+    ],
+    "countryVia": "news"
   },
   {
     "id": "svangel-anthropic",
@@ -30150,12 +30222,53 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chris Olah",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jack Clark",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam McCandlish",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom B. Brown",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Benjamin Mann",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniela Amodei",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jared Kaplan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Dario Amodei",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/anthropicresearch",
       "twitter": "https://x.com/AnthropicAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/anthropic"
     },
     "extra": {
       "country": ""
@@ -30218,7 +30331,11 @@
         "url": "https://techcrunch.com/2024/11/22/anthropic-raises-an-additional-4b-from-amazon-makes-aws-is-primary-cloud-partner/",
         "by": "techcrunch.com"
       }
-    ]
+    ],
+    "wikidata": "Q116758847",
+    "founded": 2021,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-apollo-io",
@@ -30302,7 +30419,7 @@
     "programSlugs": [
       "svangel"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -30322,12 +30439,12 @@
       "linkedin": "https://www.linkedin.com/company/807257",
       "twitter": "https://twitter.com/asana",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/asana"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
@@ -30336,7 +30453,14 @@
     ],
     "foundersFrom": "a16z-asana",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q111411592",
+    "countryVia": "Wikidata",
+    "founded": 2008,
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "New York Stock Exchange: ASAN",
+    "statusVia": "Wikidata"
   },
   {
     "id": "svangel-astranis",
@@ -30440,15 +30564,19 @@
       "linkedin": "https://www.linkedin.com/company/betterup",
       "twitter": "https://x.com/betterup",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/betterup"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q106143931",
+    "countryVia": "Wikidata",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-boom",
@@ -30571,7 +30699,7 @@
     "programSlugs": [
       "svangel"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -30587,6 +30715,7 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "cerebras.ai",
@@ -30616,12 +30745,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Spencer Kimball",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cockroach-labs",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cockroach-labs"
     },
     "extra": {
       "country": ""
@@ -30634,7 +30769,11 @@
       "indexventures-cockroach-labs"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q20857873",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-covariant",
@@ -30660,7 +30799,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pieter Abbeel",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Peter Chen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Rocky Duan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -30670,7 +30825,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "indexventures"
     ],
@@ -30678,7 +30833,9 @@
       "indexventures-covariant-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "news",
+    "foundersVia": "news"
   },
   {
     "id": "svangel-databricks",
@@ -30745,7 +30902,7 @@
       "linkedin": "https://www.linkedin.com/company/databricks/",
       "twitter": "https://twitter.com/databricks",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/databricks"
     },
     "extra": {
       "country": ""
@@ -30760,7 +30917,10 @@
     "foundersFrom": "a16z-databricks",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "filing"
+    "countryVia": "filing",
+    "wikidata": "Q18350420",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-drata",
@@ -30881,7 +31041,7 @@
     "programSlugs": [
       "svangel"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -30890,7 +31050,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/elasticsearch"
     },
     "extra": {
       "country": ""
@@ -30899,7 +31059,13 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q22074922",
+    "founded": 2012,
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "New York Stock Exchange: ESTC",
+    "statusVia": "Wikidata"
   },
   {
     "id": "svangel-elevenlabs",
@@ -30926,12 +31092,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mati Staniszewski",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Piotr Dąbkowski",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/elevenlabs/",
       "twitter": "https://x.com/ElevenLabs",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/elevenlabs"
     },
     "extra": {
       "country": ""
@@ -31057,6 +31234,10 @@
         "url": "https://funding.tech.eu/deals/7ED19D91-3B10-4371-A7F2-5913D2DFF282"
       }
     ],
+    "wikidata": "Q116798355",
+    "founded": 2022,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 36,
@@ -31125,15 +31306,18 @@
     "sameAs": [
       "yc-faire"
     ],
-    "foundersFrom": "yc-faire"
+    "foundersFrom": "yc-faire",
+    "wikidata": "Q139785345",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-figma",
     "source": "svangel",
     "name": "Figma",
-    "description": "",
+    "description": "Figma is the canvas where design, code, and AI come together. From first idea to shipped product — go from concept to production with your whole team, in one place.",
     "logo": "",
-    "website": "",
+    "website": "https://figma.com",
     "sourceUrl": "https://svangel.com/portfolio",
     "location": "",
     "region": "",
@@ -31147,22 +31331,45 @@
     "programSlugs": [
       "svangel"
     ],
-    "isExit": false,
-    "isUnicorn": false,
+    "isExit": true,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dylan Field",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Evan Wallace",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/figma/",
+      "twitter": "https://twitter.com/figma",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "a16z",
+      "indexventures"
+    ],
+    "status": "public",
+    "sameAs": [
+      "a16z-figma",
+      "indexventures-figma"
+    ],
+    "websiteFrom": "a16z-figma",
+    "foundersFrom": "a16z-figma",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-flexport",
@@ -31229,7 +31436,10 @@
         "url": "https://www.freightwaves.com/news/flexport-raises-260m-from-shopify",
         "by": "freightwaves.com"
       }
-    ]
+    ],
+    "wikidata": "Q23016856",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-flock-safety",
@@ -31531,7 +31741,7 @@
       "linkedin": "https://www.linkedin.com/company/harvey-ai/",
       "twitter": "https://x.com/harvey",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/harvey-128b"
     },
     "extra": {
       "country": ""
@@ -31578,7 +31788,8 @@
         "url": "https://www.harvey.ai/blog/harvey-raises-series-c",
         "by": "harvey.ai"
       }
-    ]
+    ],
+    "wikidata": "Q132249659"
   },
   {
     "id": "svangel-human-interest",
@@ -31914,12 +32125,28 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Arthur Mensch",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Timothée Lacroix",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Guillaume Lample",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/mistralai/",
       "twitter": "https://twitter.com/MistralAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mistral-ai"
     },
     "extra": {
       "country": ""
@@ -32068,7 +32295,11 @@
         ],
         "url": "https://funding.tech.eu/deals/D92F2EB1-EAB0-40D7-9F3F-6E3C9F355B8C"
       }
-    ]
+    ],
+    "wikidata": "Q119718658",
+    "founded": 2023,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-modular",
@@ -32090,7 +32321,7 @@
     "programSlugs": [
       "svangel"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -32106,6 +32337,10 @@
     },
     "country": "",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Qualcomm",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://www.qualcomm.com/news/releases/2026/07/qualcomm-completes-acquisition-of-modular",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -32118,7 +32353,8 @@
         "url": "https://www.modular.com/blog/modular-raises-250m-to-scale-ais-unified-compute-layer",
         "by": "modular.com"
       }
-    ]
+    ],
+    "wikidata": "Q118289818"
   },
   {
     "id": "svangel-mux",
@@ -32281,7 +32517,7 @@
       "linkedin": "https://www.linkedin.com/company/okta-inc-/",
       "twitter": "https://twitter.com/okta",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/okta"
     },
     "extra": {
       "country": ""
@@ -32299,7 +32535,8 @@
     "foundersFrom": "a16z-okta",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q55627388"
   },
   {
     "id": "svangel-openai",
@@ -32326,7 +32563,63 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Elon Musk",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Vicki Cheung",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Pamela Vagata",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Greg Brockman",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ilya Sutskever",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "John Schulman",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Trevor Blackwell",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Wojciech Zaremba",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Diederik P. Kingma",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Andrej Karpathy",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam Altman",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/openai",
       "twitter": "https://www.twitter.com/OpenAI",
@@ -32336,7 +32629,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z",
       "khosla"
@@ -32384,7 +32677,12 @@
         "url": "https://www.bloomberg.com/news/articles/2024-10-02/openai-has-closed-new-funding-round-raising-over-6-5-billion",
         "by": "bloomberg.com"
       }
-    ]
+    ],
+    "wikidata": "Q21708200",
+    "countryVia": "Wikidata",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-pagerduty",
@@ -32714,7 +33012,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Clay Bavor",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Bret Taylor",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sierra",
       "twitter": "https://x.com/sierraplatform",
@@ -32748,7 +33057,8 @@
         "url": "https://techcrunch.com/2025/09/04/bret-taylors-sierra-raises-350m-at-a-10b-valuation/",
         "by": "techcrunch.com"
       }
-    ]
+    ],
+    "foundersVia": "news"
   },
   {
     "id": "svangel-skild-ai",
@@ -32943,7 +33253,8 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1755359/000175535926000004/xslFormDX01/primary_doc.xml",
         "by": "SEC Form D"
       }
-    ]
+    ],
+    "wikidata": "Q138009365"
   },
   {
     "id": "svangel-tabular",
@@ -33033,15 +33344,19 @@
       "linkedin": "https://www.linkedin.com/company/the-trade-desk",
       "twitter": "https://x.com/TheTradeDesk",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/the-trade-desk"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q60744565",
+    "countryVia": "Wikidata",
+    "founded": 2009,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-together-ai",
@@ -33069,18 +33384,20 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/togethercomputer",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/together-1a7e"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q124071418",
+    "countryVia": "Wikidata"
   },
   {
     "id": "svangel-twilio",
@@ -33138,7 +33455,10 @@
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q7858039",
     "founded": 2008,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "New York Stock Exchange: TWLO",
+    "statusVia": "Wikidata"
   },
   {
     "id": "svangel-vercel",
@@ -33163,12 +33483,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Guillermo Rauch",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/vercel",
       "twitter": "https://x.com/vercel",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/vercel"
     },
     "extra": {
       "country": ""
@@ -33192,7 +33518,11 @@
         "url": "https://vercel.com/blog/series-f",
         "by": "vercel.com"
       }
-    ]
+    ],
+    "wikidata": "Q56069184",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-veriff",
@@ -33312,7 +33642,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Christian Anderson",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Taylor Francis",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Avi Itskovich",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/watershedclimate",
       "twitter": "",
@@ -33322,10 +33668,12 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "news",
+    "foundersVia": "news"
   },
   {
     "id": "svangel-zapier",

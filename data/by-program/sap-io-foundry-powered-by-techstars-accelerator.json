@@ -94,7 +94,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Arun Srinivasan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ashu Pachauri",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/clarisights",
       "twitter": "https://twitter.com/clarisights",
@@ -127,7 +138,8 @@
     ],
     "wikidata": "Q141142283",
     "founded": 2018,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",

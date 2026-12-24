@@ -33,7 +33,7 @@ const { loadParkSites } = require('./find-sites');
 const { writeLean, writeRounds, writeForms } = require('./lean');
 const { writeRaise } = require('./raise');
 const { risesOf } = require('./rising');
-const { writeAlumni } = require('./alumni');
+const { applyNews, writeAlumni } = require('./alumni');
 const { writeCalendars } = require('./calendar');
 const { updateBriefs } = require('./brief');
 const { xmlEscape } = require('./xml');
@@ -442,6 +442,7 @@ function complete(companies, rootDir = '.') {
   for (const m of file('milestones.json')) if (m.kind === 'fda' && m.country && (!cleared.has(m.startup) || cleared.get(m.startup) === 'United States')) cleared.set(m.startup, m.country);
   for (const c of out) if (!c.country && cleared.has(c.id)) { c.country = cleared.get(c.id); c.countryVia = 'fda'; }
   applyWikidata(out, loadWikidata(rootDir));
+  applyNews(out);
   applyMilestones(out, file('milestones.json'), file('grants.json'), file('eu-projects.json'));
   return markNew(out);
 }

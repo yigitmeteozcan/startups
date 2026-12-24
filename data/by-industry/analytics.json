@@ -236,15 +236,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "http://www.linkedin.com/company/amiato",
+      "twitter": "https://twitter.com/amiato_data",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "id": "yc-amiato",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-amiato"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -381,7 +386,8 @@
       "date": "2022-12-13"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q81969219"
   },
   {
     "source": "yc",
@@ -947,7 +953,8 @@
       "500-indinero"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q65065039"
   },
   {
     "source": "yc",
@@ -15267,7 +15274,8 @@
     "founded": 2025,
     "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142285401"
   },
   {
     "source": "yc",
@@ -20135,7 +20143,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mike Tung",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/diffbot",
       "twitter": "https://x.com/diffbot",
@@ -20155,7 +20169,8 @@
     "contactEmail": "sales@diffbot.com",
     "wikidata": "Q17052069",
     "founded": 2011,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "startx",
@@ -21080,12 +21095,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Spencer Kimball",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cockroach-labs",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cockroach-labs"
     },
     "extra": {
       "country": "United States"
@@ -21098,7 +21119,11 @@
       "svangel-cockroach-labs"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q20857873",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-collibra",
@@ -21143,7 +21168,10 @@
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q108073344",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-datadog",
@@ -21168,7 +21196,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -21177,7 +21205,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/datadog"
     },
     "extra": {
       "country": "United States"
@@ -21185,7 +21213,13 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q16248637",
+    "founded": 2010,
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "Nasdaq: DDOG",
+    "statusVia": "Wikidata"
   },
   {
     "id": "indexventures-elementl",
@@ -21268,7 +21302,7 @@
       "linkedin": "https://www.linkedin.com/company/factual-inc/",
       "twitter": "https://twitter.com/Factual",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/factual"
     },
     "extra": {
       "country": "United States"
@@ -21284,7 +21318,10 @@
     "foundersFrom": "a16z-factual",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "foursquare.com"
+    "websiteMovedTo": "foursquare.com",
+    "wikidata": "Q5428815",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-intercom",
@@ -21471,7 +21508,10 @@
     ],
     "foundersFrom": "a16z-robinhood",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q18155123",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-safetyculture",
@@ -21712,6 +21752,9 @@
     "alsoIn": [],
     "id": "eic-cybernetica",
     "tagsVia": "description",
+    "wikidata": "Q46370048",
+    "founded": 1997,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",

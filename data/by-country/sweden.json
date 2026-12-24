@@ -76,7 +76,8 @@
         ],
         "url": "https://funding.tech.eu/deals/B036D140-8CF9-433D-E40C-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q137969392"
   },
   {
     "source": "techstars",
@@ -162,7 +163,8 @@
         ],
         "url": "https://funding.tech.eu/deals/D92F59D7-0882-430D-F4A2-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q137779209"
   },
   {
     "source": "techstars",
@@ -1448,7 +1450,8 @@
         ],
         "url": "https://funding.tech.eu/deals/F2F5DA22-E697-4919-8825-7409513ED7D3"
       }
-    ]
+    ],
+    "wikidata": "Q138654085"
   },
   {
     "source": "yc",
@@ -3494,7 +3497,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anton Osika",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Fabian Hedin",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -3587,7 +3601,11 @@
         ],
         "url": "https://funding.tech.eu/deals/FD1CFEF1-4363-4A9B-BB8E-C5DE36A25592"
       }
-    ]
+    ],
+    "wikidata": "Q135998012",
+    "founded": 2023,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "antler",
@@ -4131,7 +4149,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Juan Manuel Serruya",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jonathan Andersson",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/tonadaai",
       "twitter": "",
@@ -4168,7 +4197,8 @@
         "url": "https://funding.tech.eu/deals/F180E2BA-4C7B-4F96-B24D-F5FD367550F8"
       }
     ],
-    "countryVia": "round"
+    "countryVia": "round",
+    "foundersVia": "news"
   },
   {
     "source": "antler",
@@ -4940,7 +4970,10 @@
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q30295762",
+    "founded": 1999,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -5486,7 +5519,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Valtteri Korkiakoski",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Josef Karakoca",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/solacecare",
       "twitter": "",
@@ -5502,7 +5546,11 @@
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q138905115",
+    "founded": 2025,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -6058,7 +6106,10 @@
       "khosla-flow-neuroscience"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q61932148",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "sosv",
@@ -7154,7 +7205,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Henrik Landgren",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/gilionofficial",
       "twitter": "",
@@ -7236,7 +7293,8 @@
         ],
         "url": "https://funding.tech.eu/deals/30995EE6-43EE-4D91-8698-80DFE88807B1"
       }
-    ]
+    ],
+    "foundersVia": "news"
   },
   {
     "id": "kima-starstable",
@@ -7391,6 +7449,46 @@
       "times": 3.3,
       "phase": "later"
     }
+  },
+  {
+    "id": "a16z-yubico",
+    "source": "a16z",
+    "name": "Yubico",
+    "description": "Get the YubiKey, the #1 security key, offering strong two factor authentication from industry leader Yubico.",
+    "logo": "",
+    "website": "https://www.yubico.com/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/yubico/",
+      "twitter": "https://twitter.com/Yubico",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/yubico"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Sweden",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q61453272",
+    "countryVia": "Wikidata",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-atlar",
@@ -7656,13 +7754,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/avito-ru"
     },
     "extra": {
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q4034642",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-behaviosec",
@@ -8259,12 +8360,23 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Niklas Adalberth",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sebastian Siemiatkowski",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/klarna",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/klarna"
     },
     "extra": {
       "country": "Sweden"
@@ -8272,7 +8384,11 @@
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q1165072",
+    "founded": 2007,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "northzone-matsmart",
@@ -8397,7 +8513,8 @@
         ],
         "url": "https://funding.tech.eu/deals/6FC16118-0E6F-41AE-B9B8-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q55759020"
   },
   {
     "id": "northzone-pricerunner",
@@ -8425,10 +8542,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pricerunner",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pricerunner"
     },
     "extra": {
       "country": "Sweden"
@@ -8436,7 +8553,10 @@
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q7242562",
+    "founded": 1999,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-safello",
@@ -8524,7 +8644,8 @@
         ],
         "url": "https://funding.tech.eu/deals/D92F59D7-0882-430D-F4A2-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q137779209"
   },
   {
     "id": "northzone-soundtrack-your-brand",
@@ -8785,13 +8906,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/izettle"
     },
     "extra": {
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q16325128",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-legora",
@@ -8944,7 +9068,10 @@
         ],
         "url": "https://funding.tech.eu/deals/F2F5DA22-E697-4919-8825-7409513ED7D3"
       }
-    ]
+    ],
+    "wikidata": "Q138654085",
+    "founded": 2023,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-automile",
@@ -9052,7 +9179,7 @@
       "linkedin": "https://www.linkedin.com/company/mavenoid",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mavenoid"
     },
     "extra": {
       "country": "Sweden"
@@ -9060,7 +9187,10 @@
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q61932280",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-rerun",
@@ -9166,7 +9296,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anton Osika",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Fabian Hedin",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -9258,7 +9399,11 @@
         ],
         "url": "https://funding.tech.eu/deals/FD1CFEF1-4363-4A9B-BB8E-C5DE36A25592"
       }
-    ]
+    ],
+    "wikidata": "Q135998012",
+    "founded": 2023,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "khosla-flow-neuroscience",
@@ -9320,7 +9465,10 @@
     ],
     "foundersFrom": "sosv-flow-neuroscience",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q61932148",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "eic",
@@ -13093,7 +13241,10 @@
     "alsoIn": [],
     "id": "eic-arcam",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q4785209",
+    "founded": 1997,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "eic",
@@ -13911,6 +14062,9 @@
     "country": "Sweden",
     "alsoIn": [],
     "id": "eic-echandia-marine",
+    "wikidata": "Q61932437",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -14078,7 +14232,10 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "corline.se",
-    "contactEmail": "info@corline.se"
+    "contactEmail": "info@corline.se",
+    "wikidata": "Q30295587",
+    "founded": 1991,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "eic",
@@ -17198,6 +17355,9 @@
         "url": "https://funding.tech.eu/deals/80E9658A-D00E-4768-DBF2-08D91092C887"
       }
     ],
+    "wikidata": "Q107525997",
+    "founded": 2018,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",

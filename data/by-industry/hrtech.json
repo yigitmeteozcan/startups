@@ -16343,7 +16343,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tatsuya Uehara",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -16360,7 +16366,11 @@
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140453750",
+    "founded": 2019,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -16563,7 +16573,10 @@
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q11319206",
+    "founded": 2006,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -20839,12 +20852,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Heikki Väänänen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ville Levaniemi",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/happyornot-ltd-",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/happyornot"
     },
     "extra": {
       "city": "Tampere",
@@ -20870,6 +20894,10 @@
       "northzone-happyornot"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q48972993",
+    "founded": 2009,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   }
 ]

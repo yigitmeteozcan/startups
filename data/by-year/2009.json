@@ -3359,7 +3359,10 @@
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q7858039",
     "founded": 2008,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "New York Stock Exchange: TWLO",
+    "statusVia": "Wikidata"
   },
   {
     "source": "500",
@@ -3844,13 +3847,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/clio"
     },
     "extra": {
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q66623296",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-freeagent",
@@ -3881,7 +3887,7 @@
       "linkedin": "https://www.linkedin.com/company/freeagent",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/freeagent-central"
     },
     "extra": {
       "country": "United Kingdom"
@@ -3889,7 +3895,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q16992487",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-misterspex",
@@ -3915,12 +3924,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dirk Graber",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mister-spex"
     },
     "extra": {
       "country": "Germany"
@@ -3928,7 +3943,11 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q27313697",
+    "founded": 2007,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "pointnine-momox",

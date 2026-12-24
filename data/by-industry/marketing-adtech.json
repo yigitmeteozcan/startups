@@ -1014,7 +1014,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Michael Amar",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ifeelgoods",
       "twitter": "https://x.com/ifeelgoods",
@@ -1027,7 +1033,9 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q28941968",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-invibes",
@@ -1499,7 +1507,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/openreviewsio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1510,7 +1518,10 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141890855",
+    "founded": 2026,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-pixalate",
@@ -1709,7 +1720,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/powtoon"
     },
     "extra": {
       "country": "United Kingdom"
@@ -1717,7 +1728,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q7235924",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-pubstack",

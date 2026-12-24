@@ -2024,7 +2024,7 @@
       "linkedin": "https://linkedin.com/company/genius-hr-solutions",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mainder"
     },
     "extra": {
       "country": "Spain",
@@ -2052,7 +2052,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/mainder/6221",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q141800850"
   },
   {
     "id": "catalonia-mentor-vr",
@@ -2562,7 +2563,7 @@
       "linkedin": "https://www.linkedin.com/company/payfit",
       "twitter": "https://x.com/payfituk",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/payfit"
     },
     "extra": {
       "country": "Spain",
@@ -2662,7 +2663,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/payfit/5048",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q55835167"
   },
   {
     "id": "catalonia-pharmapolis",
@@ -3512,12 +3514,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Abakar Saidov",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sultan Saidov",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Paterson",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beamery",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/beamery"
     },
     "extra": {
       "country": "United Kingdom"
@@ -3591,7 +3609,11 @@
         ],
         "url": "https://funding.tech.eu/deals/014F232C-089C-4125-D040-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q116675044",
+    "founded": 2012,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-culture-amp",
@@ -3819,15 +3841,20 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/personio",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/personio"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-personio"
+    ]
   }
 ]

@@ -55,7 +55,8 @@
         ],
         "url": "https://funding.tech.eu/deals/3CEBEA25-F0F6-4288-A979-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q24884021"
   },
   {
     "source": "techstars",
@@ -222,7 +223,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gideon Mendels",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nimrod Lahav",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/comet-ml",
       "twitter": "https://twitter.com/Cometml",
@@ -238,7 +250,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q138499182",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -356,7 +372,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alan Nichol",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Alex Weidauer",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/rasa.",
       "twitter": "https://twitter.com/Rasa_HQ",
@@ -423,6 +450,7 @@
     "wikidata": "Q140283058",
     "founded": 2016,
     "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 10,
@@ -1890,7 +1918,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Arun Srinivasan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ashu Pachauri",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/clarisights",
       "twitter": "https://twitter.com/clarisights",
@@ -1923,7 +1962,8 @@
     ],
     "wikidata": "Q141142283",
     "founded": 2018,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -6128,7 +6168,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kyle Wandishin",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Wade Turner",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/arterialai",
       "twitter": "",
@@ -6148,7 +6199,8 @@
     "contactEmail": "team@arterial.us",
     "wikidata": "Q139676065",
     "founded": 2024,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -6229,6 +6281,9 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q28130464",
+    "founded": 2011,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "trial",
@@ -10988,7 +11043,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daniel Barenboym",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/beakid",
       "twitter": "",
@@ -11005,7 +11066,8 @@
     "alsoIn": [],
     "wikidata": "Q141974386",
     "founded": 2017,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -11505,7 +11567,8 @@
     },
     "id": "techstars-periculum",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q83403849"
   },
   {
     "source": "techstars",
@@ -14022,15 +14085,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "http://www.linkedin.com/company/amiato",
+      "twitter": "https://twitter.com/amiato_data",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "id": "yc-amiato",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-amiato"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -14300,7 +14368,8 @@
         "url": "https://www.cnbc.com/2025/06/12/gecko-robotics-raises-125-million-surpassing-billion-dollar-valuation.html",
         "by": "cnbc.com"
       }
-    ]
+    ],
+    "wikidata": "Q137570136"
   },
   {
     "source": "yc",
@@ -17165,14 +17234,29 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jean Yves Stephan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jystephan/",
+        "twitter": "https://twitter.com/JyStephan",
+        "bio": "2019-2021: Co-Founder & CEO at Data Mechanics (YC S19 Batch, B2B Data Engineering Platform). Acquired by Spot in 2021, worked as a PM there until September 2022. Now working on something new, with a special interest in climate tech, sustainability, environmental and social impact. Also getting involved as a BA or startup advisor, whenever I can add value. Reach out to me :)!",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3090ba8d739e09068880d967f57dc389ffcbc310.jpg"
+      },
+      {
+        "name": "Julien Dumazert",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/julien-dumazert-5b46a485/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bb6eb8fb7834859ba34dd487ef9e199a378ff16a.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/datamechanics",
+      "twitter": "https://x.com/DataMechanics_",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17180,7 +17264,17 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "status": "acquired",
+    "acquirer": "NetApp",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.ycombinator.com/companies/data-mechanics",
+    "sameAs": [
+      "yc-data-mechanics"
+    ],
+    "foundersFrom": "yc-data-mechanics",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -17995,7 +18089,10 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/60FE22AB-0694-46BA-E26E-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q135992441",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-kairos",
@@ -19511,12 +19608,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Spencer Kimball",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cockroach-labs",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cockroach-labs"
     },
     "extra": {
       "country": "United States"
@@ -19529,7 +19632,11 @@
       "svangel-cockroach-labs"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q20857873",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-collibra",
@@ -19574,7 +19681,10 @@
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q108073344",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-confluent",
@@ -19598,24 +19708,36 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Neha Narkhede",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/confluent",
       "twitter": "https://x.com/ConfluentInc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/confluent"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "IBM",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q94758727",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-factual",
@@ -19658,7 +19780,7 @@
       "linkedin": "https://www.linkedin.com/company/factual-inc/",
       "twitter": "https://twitter.com/Factual",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/factual"
     },
     "extra": {
       "country": "United States"
@@ -19674,7 +19796,10 @@
     "foundersFrom": "a16z-factual",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "foursquare.com"
+    "websiteMovedTo": "foursquare.com",
+    "wikidata": "Q5428815",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-kayrros",
@@ -19703,7 +19828,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Antoine Rostand",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kayrros",
       "twitter": "https://x.com/Kayrros",
@@ -19722,6 +19853,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q109404586",
+    "foundersVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -19759,7 +19892,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -19768,12 +19901,17 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/metromile"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Lemonade",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://www.sec.gov/Archives/edgar/data/1691421/000169142123000032/lmnd-20221231.htm",
+    "wikidata": "Q20714597"
   }
 ]

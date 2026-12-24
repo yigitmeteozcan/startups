@@ -99,13 +99,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/brainly-com"
     },
     "extra": {
       "country": "Poland"
     },
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q16971795",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-cargo-one",
@@ -353,12 +356,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Casey Fenton",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/couchsurfing",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/couchsurfing-international"
     },
     "extra": {
       "country": "United States"
@@ -366,7 +375,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q4585",
+    "founded": 2003,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "pointnine-dawanda",
@@ -374,7 +387,7 @@
     "name": "DaWanda",
     "description": "Founded in Berlin in 2006, DaWanda built a popular marketplace for handmade and vintage items, connecting creators and shoppers across Europe. An early Point Nine portfolio company, DaWanda shut down in 2018 and arranged a migration of sellers and buyers to Etsy.",
     "logo": "",
-    "website": "",
+    "website": "http://dawanda.com",
     "sourceUrl": "https://www.pointnine.com/all-companies",
     "location": "Berlin, Germany",
     "region": "",
@@ -402,7 +415,13 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-dawanda"
+    ],
+    "websiteFrom": "kima-dawanda"
   },
   {
     "id": "pointnine-delivery-hero",
@@ -430,16 +449,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/delivery-hero-se",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/delivery-hero"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q23384493",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-detail",
@@ -1077,16 +1099,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/marley-spoon",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/marley-spoon"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q101568596",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-merxu",
@@ -1187,12 +1212,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dirk Graber",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mister-spex"
     },
     "extra": {
       "country": "Germany"
@@ -1200,7 +1231,11 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q27313697",
+    "founded": 2007,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "pointnine-momox",
@@ -1374,7 +1409,23 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kirill Bigai",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Dmytro Voloshyn",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Serge Lukyanov",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2762432",
       "twitter": "https://twitter.com/preplycom",
@@ -1455,7 +1506,8 @@
     ],
     "wikidata": "Q33120312",
     "founded": 2012,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "pointnine-purmeo",
@@ -1910,7 +1962,8 @@
     ],
     "foundersFrom": "500-styleseat",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q126086886"
   },
   {
     "id": "pointnine-superpopcorn",
@@ -2008,25 +2061,37 @@
     "programSlugs": [
       "pointnine"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ridedott",
+      "twitter": "https://x.com/Dott",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tier-mobility"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "acquirer": "Dott",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://techcrunch.com/2024/09/30/tier-becomes-dott-following-the-merger-of-the-two-micromobility-companies",
+    "sameAs": [
+      "northzone-tier"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "ridedott.com"
+    "websiteMovedTo": "ridedott.com",
+    "wikidata": "Q63386916",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-tripaneer",

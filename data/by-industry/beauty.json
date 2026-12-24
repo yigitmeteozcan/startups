@@ -2888,7 +2888,8 @@
       "pointnine-styleseat"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q126086886"
   },
   {
     "source": "500",
@@ -4488,7 +4489,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/bloome/5994",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q141483082"
   },
   {
     "id": "catalonia-brownfoods-biotech",
@@ -4703,7 +4705,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ceroresiduo",
       "twitter": "https://twitter.com/cero_residuo",
       "facebook": "",
       "crunchbase": "",
@@ -4716,7 +4718,8 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141435265"
   },
   {
     "id": "catalonia-chromessence",
@@ -5351,7 +5354,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@dribia.com"
+    "contactEmail": "info@dribia.com",
+    "wikidata": "Q115776462"
   },
   {
     "id": "catalonia-dryox-health",
@@ -9928,12 +9932,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Marcia Kilgore",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beauty-pie-ltd",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/beauty-pie"
     },
     "extra": {
       "country": "United Kingdom"
@@ -9941,7 +9951,11 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140129210",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-josh-wood-colour",

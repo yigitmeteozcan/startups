@@ -20,7 +20,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gideon Mendels",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nimrod Lahav",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/comet-ml",
       "twitter": "https://twitter.com/Cometml",
@@ -36,7 +47,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q138499182",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",

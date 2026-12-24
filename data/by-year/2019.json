@@ -881,7 +881,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q118904652"
   },
   {
     "source": "techstars",
@@ -6841,7 +6842,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "sales@homebinder.com"
+    "contactEmail": "sales@homebinder.com",
+    "wikidata": "Q63226199"
   },
   {
     "source": "techstars",
@@ -20223,7 +20225,8 @@
     "alsoIn": [],
     "founded": 2017,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q128462589"
   },
   {
     "source": "yc",
@@ -23584,7 +23587,7 @@
     "name": "Cocoon",
     "description": "Bring your most important groups closer together",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5b57554bc3a4ef0255e5f3e73fb9819a5158c908.png",
-    "website": "",
+    "website": "https://www.meetcocoon.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/cocoon",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -23634,7 +23637,16 @@
     "extra": {},
     "id": "yc-cocoon",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-cocoon"
+    ],
+    "websiteFrom": "indexventures-cocoon",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cocoon.com"
   },
   {
     "source": "yc",
@@ -24195,6 +24207,7 @@
         "url": "https://funding.tech.eu/deals/80E9658A-D00E-4768-DBF2-08D91092C887"
       }
     ],
+    "wikidata": "Q107525997",
     "milestones": [
       {
         "kind": "eu",
@@ -24912,7 +24925,8 @@
     "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@ampup.io"
+    "contactEmail": "info@ampup.io",
+    "wikidata": "Q127271250"
   },
   {
     "source": "yc",
@@ -25745,7 +25759,8 @@
     "partner": "Gustaf Alstromer",
     "sameAs": [
       "a16z-beacons"
-    ]
+    ],
+    "wikidata": "Q117798095"
   },
   {
     "source": "yc",
@@ -26388,7 +26403,8 @@
     "alsoIn": [],
     "founded": 2018,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q106238923"
   },
   {
     "source": "yc",
@@ -27351,7 +27367,8 @@
       "date": "2023-11-15"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q140045511"
   },
   {
     "source": "yc",
@@ -31494,7 +31511,8 @@
       "date": "2023-04-18"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142860698"
   },
   {
     "source": "yc",
@@ -35767,7 +35785,7 @@
     "name": "Data Mechanics",
     "description": "Spark-on-Kubernetes Data Engineering Platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/041cd41aaf413fd601a958566433246e70084357.png",
-    "website": "",
+    "website": "http://datamechanics.co",
     "sourceUrl": "https://www.ycombinator.com/companies/data-mechanics",
     "location": "Paris, Île-de-France, France",
     "region": "France",
@@ -35819,9 +35837,17 @@
     "acquirer": "NetApp",
     "acquiredYear": 2021,
     "acquiredSource": "https://www.ycombinator.com/companies/data-mechanics",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2019,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-datamechanics"
+    ],
+    "websiteFrom": "kima-datamechanics",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -38861,7 +38887,8 @@
     "alsoIn": [],
     "founded": 2019,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q141879562"
   },
   {
     "source": "yc",
@@ -39176,7 +39203,8 @@
       "date": "2026-02-04"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142419909"
   },
   {
     "source": "yc",
@@ -40138,7 +40166,10 @@
       "plugandplay-airalo",
       "surge-airalo"
     ],
-    "foundersFrom": "surge-airalo"
+    "foundersFrom": "surge-airalo",
+    "wikidata": "Q125470407",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "antler",
@@ -45923,7 +45954,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "nameOriginal": "Blend Financial"
+    "nameOriginal": "Blend Financial",
+    "wikidata": "Q141989611"
   },
   {
     "source": "500",
@@ -48338,7 +48370,10 @@
     },
     "id": "500-jobedu",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q27893838",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -51170,7 +51205,10 @@
         ],
         "url": "https://funding.tech.eu/deals/3B7328C3-C603-4A22-9B26-0875716057B1"
       }
-    ]
+    ],
+    "wikidata": "Q135975417",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "ef",
@@ -61040,6 +61078,9 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
+    "wikidata": "Q141670213",
+    "founded": 2018,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "grant",
@@ -62007,7 +62048,10 @@
     ],
     "foundersFrom": "sosv-fluidai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141670293",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -63345,10 +63389,14 @@
       "country": ""
     },
     "id": "cdl-managinglife",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142250151",
+    "countryVia": "Wikidata",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -64228,7 +64276,8 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1831650/000183165026000003/xslFormDX01/primary_doc.xml",
         "by": "SEC Form D"
       }
-    ]
+    ],
+    "wikidata": "Q142171253"
   },
   {
     "source": "cdl",
@@ -64377,11 +64426,13 @@
       "country": ""
     },
     "id": "cdl-odaia-intelligence",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@odaia.ai"
+    "contactEmail": "info@odaia.ai",
+    "wikidata": "Q142535278",
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -64569,10 +64620,14 @@
       "country": ""
     },
     "id": "cdl-open-ocean-robotics",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142263675",
+    "countryVia": "Wikidata",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -66511,11 +66566,13 @@
       "country": ""
     },
     "id": "cdl-synex-medical",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@synexmedical.com"
+    "contactEmail": "info@synexmedical.com",
+    "wikidata": "Q142275599",
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -68250,8 +68307,12 @@
       "country": ""
     },
     "id": "era-pawlicy-advisor",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q142142620",
+    "countryVia": "Wikidata",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "era",
@@ -69361,7 +69422,7 @@
     "programSlugs": [
       "seedcamp"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -69384,16 +69445,18 @@
     "id": "seedcamp-hopin",
     "country": "United Kingdom",
     "alsoIn": [
-      "a16z"
+      "a16z",
+      "northzone"
     ],
+    "status": "acquired",
     "sameAs": [
-      "a16z-hopin"
+      "a16z-hopin",
+      "northzone-hopin"
     ],
     "foundersFrom": "a16z-hopin",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q100977865",
-    "countryVia": "Wikidata",
     "founded": 2019,
     "foundedVia": "Wikidata"
   },
@@ -69415,7 +69478,7 @@
     "programSlugs": [
       "seedcamp"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -69430,8 +69493,14 @@
       "country": ""
     },
     "id": "seedcamp-pento",
-    "country": "",
-    "alsoIn": [],
+    "country": "Denmark",
+    "alsoIn": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "pointnine-pento"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -70108,8 +70177,7 @@
         ],
         "url": "https://funding.tech.eu/deals/C687B1C0-8A05-454E-FC46-08D91092C887"
       }
-    ],
-    "wikidata": "Q112112644"
+    ]
   },
   {
     "source": "seedcamp",
@@ -70262,6 +70330,9 @@
         "url": "https://funding.tech.eu/deals/66F0E3A9-0751-46E6-FCB0-08D91092C887"
       }
     ],
+    "wikidata": "Q117322900",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 18,
@@ -73425,7 +73496,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q104902127"
   },
   {
     "id": "sbir-botfactory",
@@ -74125,7 +74197,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140046116"
   },
   {
     "id": "sbir-easy-aerial",
@@ -75233,7 +75306,7 @@
     "programSlugs": [
       "sbir"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -75258,9 +75331,16 @@
     "teamSize": 50,
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Vast",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://www.cnbc.com/2023/02/21/jed-mccalebs-vast-acquires-launcher.html",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hi@launcherspace.com"
+    "contactEmail": "hi@launcherspace.com",
+    "wikidata": "Q110811269",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "sbir-medcognition",
@@ -75431,7 +75511,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mobius-logic",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -75451,7 +75531,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142342993",
+    "founded": 2004,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "sbir-momentum-optics",
@@ -75982,7 +76065,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/orbital-micro-systems"
     },
     "extra": {
       "country": "United States",
@@ -76000,7 +76083,8 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "weatherstream.com"
+    "websiteMovedTo": "weatherstream.com",
+    "wikidata": "Q65552617"
   },
   {
     "id": "sbir-oxford-defense-north-carolina",
@@ -77106,6 +77190,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140045284",
     "milestones": [
       {
         "kind": "grant",
@@ -77304,7 +77389,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "contact@susteon.com"
+    "contactEmail": "contact@susteon.com",
+    "wikidata": "Q135738877",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "sbir-synmatter",
@@ -77557,7 +77645,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Louis B. Rosenberg",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/unanimous-ai",
       "twitter": "https://x.com/UnanimousAI",
@@ -77579,7 +77673,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q24908355",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "sbir-unlabel-innovation",
@@ -78900,7 +78998,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "Everalbum"
+    "nameOriginal": "Everalbum",
+    "wikidata": "Q137972676"
   },
   {
     "id": "sbir-haas",
@@ -79089,7 +79188,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@imageinsightinc.com"
+    "contactEmail": "info@imageinsightinc.com",
+    "wikidata": "Q132803537",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "sbir-immersive-wisdom",
@@ -79948,7 +80050,8 @@
     },
     "teamSize": 5,
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q130364184"
   },
   {
     "id": "sbir-red-six-aerospace",
@@ -80060,7 +80163,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Garry Cooper Jr.",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/rheaply-inc.",
       "twitter": "https://twitter.com/rheaplyinc",
@@ -80088,7 +80197,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q96401690"
+    "wikidata": "Q96401690",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "sbir-resolution-imagery",
@@ -82073,7 +82183,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/elphel"
     },
     "extra": {
       "country": "United States",
@@ -82090,7 +82200,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q1333294"
   },
   {
     "id": "sbir-enview",
@@ -82796,7 +82907,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142252358",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "sbir-mechanismic",
@@ -84039,7 +84153,7 @@
       "linkedin": "https://www.linkedin.com/company/swift-solar",
       "twitter": "https://x.com/SwiftSolarPV",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/swift-solar"
     },
     "extra": {
       "country": "United States",
@@ -84056,7 +84170,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q82517720"
   },
   {
     "id": "sbir-synopic",
@@ -84668,7 +84783,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/vennli"
     },
     "extra": {
       "country": "United States",
@@ -84683,7 +84798,10 @@
     },
     "teamSize": 10,
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q18395298",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "sbir-vianair",
@@ -85070,7 +85188,7 @@
       "linkedin": "https://www.linkedin.com/company/atom-computing",
       "twitter": "https://x.com/atom_computing",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/atom-computing"
     },
     "extra": {
       "country": "United States",
@@ -85087,7 +85205,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q82798095"
   },
   {
     "id": "sbir-axellio",
@@ -85937,7 +86056,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140158620"
   },
   {
     "id": "sbir-drone-amplified",
@@ -86295,7 +86415,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q124845778",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "sbir-forcast-orthopedics",
@@ -86766,7 +86889,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lynk-global-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -86783,7 +86906,8 @@
     },
     "teamSize": 19,
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q107675681"
   },
   {
     "id": "sbir-libama",
@@ -87196,7 +87320,8 @@
     },
     "teamSize": 23,
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q122522501"
   },
   {
     "id": "sbir-onboard-data",
@@ -87528,7 +87653,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/quantum-benchmark"
     },
     "extra": {
       "country": "United States",
@@ -87543,7 +87668,8 @@
     },
     "teamSize": 14,
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q59684851"
   },
   {
     "id": "sbir-refirm-labs",
@@ -88416,10 +88542,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/voi-technology",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/voi-technology"
     },
     "extra": {
       "country": "United States",
@@ -88434,7 +88560,10 @@
     },
     "teamSize": 5,
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q61650427",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "sbir-volans-i",
@@ -89936,7 +90065,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/avalanche-technology"
     },
     "extra": {
       "country": "United States",
@@ -89954,7 +90083,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@avalanche-technology.com"
+    "contactEmail": "info@avalanche-technology.com",
+    "wikidata": "Q56649033",
+    "founded": 2006,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "sbir-beacon-street-innovations",
@@ -91239,7 +91371,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q90905411",
+    "founded": 2009,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "sbir-dash-systems",
@@ -93885,12 +94020,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Joshua Montgomery",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mycroft-a.i.",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mycroft-ai-inc"
     },
     "extra": {
       "country": "United States",
@@ -93905,7 +94046,11 @@
     },
     "teamSize": 17,
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q98442898",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "sbir-maikai",
@@ -95923,7 +96068,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/sanguine-biosciences"
     },
     "extra": {
       "country": "United States",
@@ -95938,7 +96083,10 @@
     },
     "teamSize": 12,
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q50039772",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "sbir-sayari-analytics",
@@ -95966,7 +96114,7 @@
       "linkedin": "https://www.linkedin.com/company/sayarilabs",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/sayari-labs"
     },
     "extra": {
       "country": "United States",
@@ -95983,7 +96131,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q65922175",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "sbir-second-front-systems",
@@ -96011,7 +96162,7 @@
       "linkedin": "https://www.linkedin.com/company/secondfront",
       "twitter": "https://x.com/secondfront",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/second-front-systems"
     },
     "extra": {
       "country": "United States",
@@ -96028,7 +96179,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q134983302",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "sbir-sentinel-healthcare",
@@ -97688,7 +97842,10 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/60FE22AB-0694-46BA-E26E-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q135992441",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-keynua",
@@ -97837,7 +97994,12 @@
       "country": "Denmark"
     },
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-pento"
+    ]
   },
   {
     "id": "pointnine-shapr3d",
@@ -98250,7 +98412,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Stefanie Broes",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/moonbird",
       "twitter": "",
@@ -98264,7 +98432,11 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@moonbird.life"
+    "contactEmail": "hello@moonbird.life",
+    "wikidata": "Q142213197",
+    "founded": 2019,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "imec-linguineo",
@@ -98996,6 +99168,9 @@
         "url": "https://funding.tech.eu/deals/D5DB5C2A-BCC2-4138-D54C-08D91092C887"
       }
     ],
+    "wikidata": "Q112136073",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -106564,6 +106739,9 @@
         "url": "https://funding.tech.eu/deals/9D4D8080-6D98-4786-CCDF-08D91092C887"
       }
     ],
+    "wikidata": "Q136595195",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -108561,7 +108739,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andrea Barber",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/11060588",
       "twitter": "https://twitter.com/rated_power",
@@ -108611,6 +108795,7 @@
       }
     ],
     "wikidata": "Q113268662",
+    "foundersVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -113702,7 +113887,10 @@
         ],
         "url": "https://funding.tech.eu/deals/729AC2AD-5F70-41F3-B563-74B90A6092AB"
       }
-    ]
+    ],
+    "wikidata": "Q109023355",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "eic",
@@ -115629,6 +115817,9 @@
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q30285329",
+    "founded": 1991,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -116308,7 +116499,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Antoine Rostand",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kayrros",
       "twitter": "https://x.com/Kayrros",
@@ -116339,6 +116536,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q109404586",
+    "foundersVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",

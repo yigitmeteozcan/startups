@@ -104,7 +104,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/asetek"
     },
     "extra": {
       "country": "Denmark"
@@ -115,7 +115,10 @@
     ],
     "sameAs": [
       "eic-asetek"
-    ]
+    ],
+    "wikidata": "Q10419619",
+    "founded": 1997,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-bedrock",
@@ -340,7 +343,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/energy-micro"
     },
     "extra": {
       "country": "Norway"
@@ -349,7 +352,10 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "silabs.com"
+    "websiteMovedTo": "silabs.com",
+    "wikidata": "Q5376951",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-flower",
@@ -526,7 +532,7 @@
       "linkedin": "https://www.linkedin.com/company/napatech",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/napatech"
     },
     "extra": {
       "country": "Denmark"
@@ -534,7 +540,10 @@
     "country": "Denmark",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q6964839",
+    "founded": 2003,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-tier",
@@ -565,13 +574,18 @@
       "linkedin": "https://www.linkedin.com/company/ridedott",
       "twitter": "https://x.com/Dott",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tier-mobility"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-tier"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },

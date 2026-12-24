@@ -662,7 +662,8 @@
       "plugandplay-aifi-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q117213364"
   },
   {
     "source": "startx",
@@ -2872,11 +2873,13 @@
       "country": ""
     },
     "id": "startx-babyquip",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q127044161",
+    "countryVia": "Wikidata"
   },
   {
     "source": "startx",
@@ -4398,8 +4401,12 @@
       "country": ""
     },
     "id": "startx-breakthrough",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q30288017",
+    "countryVia": "Wikidata",
+    "founded": 2001,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "startx",
@@ -5020,9 +5027,9 @@
   {
     "source": "startx",
     "name": "Carry1st",
-    "description": "",
+    "description": "Carry1st is Africa's #1 mobile game and digital content publisher in Nigeria, South Africa, Kenya, Ghana, Egypt, Morocco and throughout the continent.",
     "logo": "https://startx.com/system/companies/logos/000/001/018/medium/Carry1st_Updated_Full_Logo.png?1670258344",
-    "website": "",
+    "website": "https://carry1st.com",
     "sourceUrl": "https://startx.com/companies",
     "location": "",
     "region": "",
@@ -5039,8 +5046,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/carry1st",
+      "twitter": "https://twitter.com/carry1st",
       "facebook": "",
       "crunchbase": ""
     },
@@ -5049,7 +5056,15 @@
     },
     "id": "startx-carry1st",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-carry1st"
+    ],
+    "websiteFrom": "a16z-carry1st",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startx",
@@ -6469,7 +6484,8 @@
     },
     "id": "startx-contractsafe",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q138447925"
   },
   {
     "source": "startx",
@@ -7890,7 +7906,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mike Tung",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/diffbot",
       "twitter": "https://x.com/diffbot",
@@ -7910,7 +7932,8 @@
     "contactEmail": "sales@diffbot.com",
     "wikidata": "Q17052069",
     "founded": 2011,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "startx",
@@ -8599,11 +8622,27 @@
     "programSlugs": [
       "startx"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amos Schallich",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nate Hardison",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nick Weaver",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/eero",
       "twitter": "https://x.com/geteero",
@@ -8616,12 +8655,17 @@
     "id": "startx-eero",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Amazon",
+    "acquiredYear": 2019,
+    "acquiredSource": "https://www.engadget.com/2019/03/12/amazon-owns-mesh-wifi-startup-eero/",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q100711695",
     "countryVia": "Wikidata",
     "founded": 2015,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "startx",
@@ -9418,7 +9462,7 @@
     "programSlugs": [
       "startx"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -9437,6 +9481,7 @@
     "alsoIn": [
       "svangel"
     ],
+    "status": "public",
     "sameAs": [
       "svangel-ethos"
     ],
@@ -10471,7 +10516,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Leo Trottier",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -10482,8 +10533,13 @@
       "country": ""
     },
     "id": "startx-fluentpet",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q138775600",
+    "countryVia": "Wikidata",
+    "founded": 2020,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "startx",
@@ -11865,7 +11921,7 @@
     "programSlugs": [
       "startx"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -11882,6 +11938,10 @@
     "id": "startx-gfycat",
     "country": "",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Snap",
+    "acquiredYear": 2020,
+    "acquiredSource": "https://techcrunch.com/2023/07/05/gfycat-shuts-down-on-september-1",
     "wikidata": "Q28134994",
     "founded": 2013,
     "foundedVia": "Wikidata"
@@ -14847,7 +14907,7 @@
     "programSlugs": [
       "startx"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -14864,6 +14924,10 @@
     "id": "startx-instart-logic",
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Akamai",
+    "acquiredYear": 2020,
+    "acquiredSource": "https://www.akamai.com/uk/en/about/news/press/2020-press/akamai-technologies-acquires-customers-and-select-intellectual-property-from-instart.jsp",
     "wikidata": "Q19880602",
     "countryVia": "Wikidata",
     "founded": 2010,
@@ -15373,6 +15437,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
+    "wikidata": "Q140045328",
     "milestones": [
       {
         "kind": "trial",
@@ -16026,8 +16091,10 @@
       "country": ""
     },
     "id": "startx-kodiak-sciences",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q106301447",
+    "countryVia": "Wikidata"
   },
   {
     "source": "startx",
@@ -16288,7 +16355,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q104855911"
   },
   {
     "source": "startx",
@@ -20691,6 +20759,7 @@
         "url": "https://funding.tech.eu/deals/C3ED5A6C-8DED-493A-EC88-08D91092C887"
       }
     ],
+    "wikidata": "Q140046007",
     "milestones": [
       {
         "kind": "fda",
@@ -22207,15 +22276,11 @@
       "country": ""
     },
     "id": "startx-onfleet",
-    "country": "United States",
+    "country": "",
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q25022093",
-    "countryVia": "Wikidata",
-    "founded": 2014,
-    "foundedVia": "Wikidata"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startx",
@@ -22357,7 +22422,10 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "twelve.co"
+    "websiteMovedTo": "twelve.co",
+    "wikidata": "Q64142229",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "startx",
@@ -23054,7 +23122,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jack Conte",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam Yam",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -23073,7 +23152,11 @@
     "sameAs": [
       "indexventures-patreon",
       "svangel-patreon"
-    ]
+    ],
+    "wikidata": "Q15861362",
+    "founded": 2013,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "startx",
@@ -23313,11 +23396,17 @@
     "programSlugs": [
       "startx"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kayvon Beykpour",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -23330,9 +23419,17 @@
     "id": "startx-periscope",
     "country": "",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Twitter",
+    "acquiredYear": 2015,
+    "acquiredSource": "https://en.wikipedia.org/wiki/Periscope_(service)",
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q19687076",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "startx",
@@ -25806,7 +25903,7 @@
     "programSlugs": [
       "startx"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -25821,8 +25918,16 @@
       "country": ""
     },
     "id": "startx-ravel-law",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "LexisNexis",
+    "acquiredYear": 2017,
+    "acquiredSource": "https://law.stanford.edu/2017/06/08/lexisnexis-acquires-ravel-law/",
+    "wikidata": "Q22908146",
+    "countryVia": "Wikidata",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "startx",
@@ -26353,6 +26458,9 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q140870067",
+    "founded": 2009,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "trial",
@@ -27065,8 +27173,12 @@
       "country": ""
     },
     "id": "startx-roominate",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q18211335",
+    "countryVia": "Wikidata",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "startx",
@@ -31174,7 +31286,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "E. Jean Carroll",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/tawkify",
       "twitter": "https://x.com/tawkify",
@@ -31193,7 +31311,8 @@
     "wikidata": "Q7689296",
     "countryVia": "Wikidata",
     "founded": 2012,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "startx",
@@ -32482,7 +32601,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ivan Tsybaev",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Viktor Radchenko",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -32501,7 +32631,8 @@
     "countryVia": "website",
     "wikidata": "Q22078075",
     "founded": 2013,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "startx",
@@ -34647,8 +34778,10 @@
       "country": ""
     },
     "id": "startx-zendyhealth",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q28228200",
+    "countryVia": "Wikidata"
   },
   {
     "source": "startx",

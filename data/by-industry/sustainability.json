@@ -146,7 +146,10 @@
       "date": "2023-02-21"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q13384640",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "yc",
@@ -2491,7 +2494,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jeff Kirschner",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -2510,7 +2519,8 @@
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q47499160",
     "founded": 2012,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -7516,7 +7526,10 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q11287743",
+    "founded": 1983,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -8026,7 +8039,8 @@
     },
     "id": "plugandplay-mec-company",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q141965131"
   },
   {
     "source": "plugandplay",
@@ -8144,7 +8158,10 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q17218764",
+    "founded": 2006,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -8167,7 +8184,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hideto Fujino",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -8186,7 +8209,8 @@
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q11349447",
     "founded": 2003,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -8214,7 +8238,7 @@
       "linkedin": "",
       "twitter": "https://x.com/leverages_pr",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/leverages"
     },
     "extra": {
       "city": "Tokyo",
@@ -8226,7 +8250,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "レバレジーズ"
+    "nameOriginal": "レバレジーズ",
+    "wikidata": "Q11349857",
+    "founded": 2005,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -8245,7 +8272,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -8265,7 +8292,11 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q30933794",
+    "founded": 1994,
+    "foundedVia": "Wikidata",
+    "statusVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -8420,8 +8451,15 @@
     "id": "plugandplay-carta-holdings",
     "country": "Japan",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "NTT Docomo",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.docomo.ne.jp/info/news_release/2025/08/15_00.html",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q11252820",
+    "founded": 1999,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -8791,11 +8829,17 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Takeshi Hakamada",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ispace-inc",
       "twitter": "https://x.com/ispace_inc",
@@ -8819,7 +8863,9 @@
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q24862548",
     "founded": 2010,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "statusVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -8975,7 +9021,10 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q27016956",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -9306,7 +9355,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Makoto Hirai",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Yūsuke Hattori",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -9323,7 +9383,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q96743036"
+    "wikidata": "Q96743036",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -9924,7 +9985,8 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141814629"
   },
   {
     "source": "plugandplay",
@@ -11005,7 +11067,10 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q11344203",
+    "founded": 1995,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -13041,7 +13106,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mahir Okay Çelik",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ertuğ Sargut",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/waste-log",
       "twitter": "https://x.com/wastelogco",
@@ -13067,7 +13143,8 @@
         ],
         "url": "https://funding.tech.eu/deals/896164F9-4AC2-4012-B7D2-D6CB616D996C"
       }
-    ]
+    ],
+    "foundersVia": "news"
   },
   {
     "source": "sparklabs",
@@ -13781,7 +13858,8 @@
         ],
         "url": "https://funding.tech.eu/deals/345CD7D0-9F43-4531-B826-FC1A326B9F67"
       }
-    ]
+    ],
+    "wikidata": "Q123472023"
   },
   {
     "source": "startupwiseguys",
@@ -15123,7 +15201,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Taavi Madiberk",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Oliver Ahlberg",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/skeleton-technologies-ltd-",
       "twitter": "",
@@ -15293,6 +15382,7 @@
     "wikidata": "Q30267311",
     "founded": 2009,
     "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",

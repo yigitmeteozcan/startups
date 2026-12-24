@@ -1590,7 +1590,7 @@
       "linkedin": "https://www.linkedin.com/company/rotion-technology",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/rotion"
     },
     "extra": {
       "country": "Belgium"
@@ -1599,7 +1599,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@rotion.eu"
+    "contactEmail": "hello@rotion.eu",
+    "wikidata": "Q142180886",
+    "founded": 2021,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "imec-puform",
@@ -4050,7 +4053,10 @@
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142351639",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "imec-optisuite",
@@ -6110,7 +6116,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q130556807",
+    "founded": 2009,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "imec-tekst",
@@ -6434,7 +6443,8 @@
         ],
         "url": "https://funding.tech.eu/deals/DBC7D89E-9219-40D6-BB5B-72760AFD24D8"
       }
-    ]
+    ],
+    "wikidata": "Q140031075"
   },
   {
     "id": "imec-nuclivision",
@@ -9626,7 +9636,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Stefanie Broes",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/moonbird",
       "twitter": "",
@@ -9640,7 +9656,11 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@moonbird.life"
+    "contactEmail": "hello@moonbird.life",
+    "wikidata": "Q142213197",
+    "founded": 2019,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "imec-linguineo",
@@ -12339,7 +12359,10 @@
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q86751296",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "imec-fan-arena",
@@ -14493,7 +14516,7 @@
       "linkedin": "https://www.linkedin.com/company/seaters-ai",
       "twitter": "https://x.com/seaters",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/seaters"
     },
     "extra": {
       "country": "Belgium"
@@ -14502,7 +14525,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@seaters.com"
+    "contactEmail": "hello@seaters.com",
+    "wikidata": "Q29097707",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "imec-redbeaver-media",

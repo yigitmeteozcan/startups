@@ -72,12 +72,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Abakar Saidov",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sultan Saidov",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Paterson",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beamery",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/beamery"
     },
     "extra": {
       "country": "United Kingdom"
@@ -151,7 +167,11 @@
         ],
         "url": "https://funding.tech.eu/deals/014F232C-089C-4125-D040-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q116675044",
+    "founded": 2012,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-built",
@@ -178,20 +198,31 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chase Gilbert",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/built-technologies-inc-",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/built-technologies-inc"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141893764",
+    "countryVia": "Wikidata",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-cargo-one",
@@ -312,7 +343,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "CodeSignal, Inc."
+    "nameOriginal": "CodeSignal, Inc.",
+    "wikidata": "Q39055150",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-complyadvantage",
@@ -345,7 +379,7 @@
       "linkedin": "https://www.linkedin.com/company/complyadvantage",
       "twitter": "https://x.com/complyadvantage",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/comply-advantage"
     },
     "extra": {
       "country": "United Kingdom"
@@ -353,7 +387,8 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q105102789"
   },
   {
     "id": "indexventures-cord",
@@ -596,7 +631,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jarosław Kutyłowski",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/deepl",
       "twitter": "https://x.com/DeepLcom",
@@ -641,6 +682,10 @@
       }
     ],
     "countryVia": "round",
+    "wikidata": "Q43968444",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 12,
@@ -700,11 +745,13 @@
     },
     "country": "United States",
     "alsoIn": [
-      "a16z"
+      "a16z",
+      "svangel"
     ],
     "status": "public",
     "sameAs": [
-      "a16z-figma"
+      "a16z-figma",
+      "svangel-figma"
     ],
     "foundersFrom": "a16z-figma",
     "websiteStatus": "ok",
@@ -778,7 +825,7 @@
       "linkedin": "https://www.linkedin.com/company/gong-io",
       "twitter": "https://x.com/gong_io",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/gong-io"
     },
     "extra": {
       "country": "United States"
@@ -786,7 +833,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q109592043",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-humu",
@@ -1152,7 +1202,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Antoine Rostand",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kayrros",
       "twitter": "https://x.com/Kayrros",
@@ -1171,6 +1227,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q109404586",
+    "foundersVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -1524,16 +1582,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/personio",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/personio"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-personio"
+    ]
   },
   {
     "id": "indexventures-pilot",
@@ -2000,7 +2063,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -2009,15 +2072,20 @@
       "linkedin": "https://www.linkedin.com/company/squarespace",
       "twitter": "https://x.com/squarespace",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/squarespace"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Permira",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://www.permira.com/news-and-insights/announcements/permira-completes-acquisition-of-squarespace",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q7582097"
   },
   {
     "id": "indexventures-stack-overflow",
@@ -2043,22 +2111,46 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Joel Spolsky",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jeff Atwood",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/stack-overflow/",
+      "twitter": "https://twitter.com/stackoverflow",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/stack-overflow"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "acquirer": "Prosus",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.prosus.com/news-insights/group-updates/2021/prosus-to-acquire-stack-overflow",
+    "sameAs": [
+      "a16z-stack-overflow"
+    ],
+    "foundersFrom": "a16z-stack-overflow",
+    "wikidata": "Q549037",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-tacto",
@@ -2127,10 +2219,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/trustpilot",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/trustpilot"
     },
     "extra": {
       "country": "Denmark"
@@ -2142,15 +2234,18 @@
     "status": "public",
     "sameAs": [
       "northzone-trustpilot"
-    ]
+    ],
+    "wikidata": "Q7848226",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-typeform",
     "source": "indexventures",
     "name": "Typeform",
-    "description": "",
+    "description": "Typeform, founded in Barcelona in 2012, helps businesses collect insights and leads through beautifully designed, conversational forms, surveys, and quizzes. Today, Typeform has evolved into an AI-powered engagement platform, where users can build and edit interactive forms instantly using natural language prompts.",
     "logo": "",
-    "website": "",
+    "website": "http://www.typeform.com/",
     "sourceUrl": "https://www.indexventures.com/companies/typeform/",
     "location": "Barcelona, Spain",
     "region": "",
@@ -2176,16 +2271,27 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/typeform-com",
+      "twitter": "https://x.com/typeform",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/typeform"
     },
     "extra": {
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-typeform"
+    ],
+    "websiteFrom": "pointnine-typeform",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q24910393",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-ubiquity6",

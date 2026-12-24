@@ -714,7 +714,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Massimiliano Versace",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/neurala",
       "twitter": "https://twitter.com/neurala",
@@ -731,7 +737,11 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@neurala.com"
+    "contactEmail": "info@neurala.com",
+    "wikidata": "Q142449438",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -1302,7 +1312,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Haitham Eletrabi",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Lincoln Wang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/tennibot",
       "twitter": "https://twitter.com/tennibot",
@@ -1319,7 +1340,11 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@tennibot.com"
+    "contactEmail": "info@tennibot.com",
+    "wikidata": "Q140286035",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -2659,7 +2684,8 @@
     },
     "id": "techstars-toolsvilla",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q138835542"
   },
   {
     "source": "techstars",

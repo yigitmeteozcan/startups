@@ -479,8 +479,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/standard-treasury",
+      "twitter": "http://twitter.com/standardapi",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/standard-treasury"
     },
@@ -490,8 +490,13 @@
     "acquirer": "Silicon Valley Bank",
     "acquiredYear": 2015,
     "acquiredSource": "https://www.ycombinator.com/companies/standard-treasury",
-    "alsoIn": [],
-    "founded": 2013
+    "alsoIn": [
+      "a16z"
+    ],
+    "founded": 2013,
+    "sameAs": [
+      "a16z-standard-treasury"
+    ]
   },
   {
     "source": "yc",
@@ -11326,9 +11331,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Emmanuel Straschnov",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bubble-hq",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -11339,7 +11350,9 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q28930667",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-bump",
@@ -11440,7 +11453,10 @@
         ],
         "url": "https://funding.tech.eu/deals/A532B3B1-60CB-4DB8-B6AD-7E4BF4E15F10"
       }
-    ]
+    ],
+    "wikidata": "Q138466568",
+    "founded": 2024,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-clipdrop",
@@ -12024,12 +12040,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pierre-Antoine Dusoulier",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ibanfirst",
       "twitter": "https://x.com/iBanFirst",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/fx4biz"
     },
     "extra": {
       "country": "France"
@@ -12037,7 +12059,11 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q46931324",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-jubiwee",
@@ -12181,7 +12207,10 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/60FE22AB-0694-46BA-E26E-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q135992441",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-koyeb",
@@ -12476,7 +12505,8 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142437151"
   },
   {
     "id": "kima-nango",
@@ -14313,7 +14343,7 @@
       "linkedin": "https://www.linkedin.com/company/wellappai",
       "twitter": "https://x.com/getwellapp",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/well-99fd"
     },
     "extra": {
       "country": "United States"
@@ -14338,7 +14368,10 @@
         ],
         "url": "https://funding.tech.eu/deals/C2C5724A-EDFA-4616-8F3D-BA462B1E2730"
       }
-    ]
+    ],
+    "wikidata": "Q140413353",
+    "founded": 2025,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-zealy",
@@ -14595,7 +14628,7 @@
       "linkedin": "https://www.linkedin.com/company/factual-inc/",
       "twitter": "https://twitter.com/Factual",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/factual"
     },
     "extra": {
       "country": "United States"
@@ -14611,7 +14644,10 @@
     "foundersFrom": "a16z-factual",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "foursquare.com"
+    "websiteMovedTo": "foursquare.com",
+    "wikidata": "Q5428815",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-kong",
@@ -14736,6 +14772,9 @@
         "url": "https://techcrunch.com/2024/05/21/data-labeling-startup-scale-ai-raises-1b-as-valuation-doubles-to-13-8b/",
         "by": "techcrunch.com"
       }
-    ]
+    ],
+    "wikidata": "Q112629176",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   }
 ]

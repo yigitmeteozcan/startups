@@ -2363,7 +2363,7 @@
       "linkedin": "https://www.linkedin.com/company/onepage-crm",
       "twitter": "https://x.com/OnePageCRM",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/onepagecrm"
     },
     "extra": {
       "country": "Ireland"
@@ -2373,7 +2373,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "nameOriginal": "Novus Via"
+    "nameOriginal": "Novus Via",
+    "wikidata": "Q138807790",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -3594,7 +3597,10 @@
     },
     "id": "sosv-impedans",
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q55453952",
+    "founded": 2004,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "sosv",
@@ -4755,6 +4761,47 @@
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
     "contactEmail": "info@boundlesshq.com"
+  },
+  {
+    "source": "seedcamp",
+    "name": "Ramp",
+    "description": "The decentralised protocol powering fiat to crypto exchanges",
+    "logo": "",
+    "website": "http://rampnetwork.com",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Crypto"
+    ],
+    "year": 2018,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rampnetwork",
+      "twitter": "https://x.com/RampNetwork",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "seedcamp-ramp",
+    "country": "Ireland",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q137779167",
+    "countryVia": "Wikidata"
   },
   {
     "source": "seedcamp",
@@ -9596,6 +9643,9 @@
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q30285329",
+    "founded": 1991,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",

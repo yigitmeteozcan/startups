@@ -2023,8 +2023,15 @@
     "extra": {},
     "id": "yc-sqreen",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2015
+    "alsoIn": [
+      "kima",
+      "pointnine"
+    ],
+    "founded": 2015,
+    "sameAs": [
+      "kima-sqreen",
+      "pointnine-sqreen"
+    ]
   },
   {
     "source": "yc",
@@ -3215,7 +3222,8 @@
       "date": "2026-06-23"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q138748373"
   },
   {
     "source": "yc",
@@ -5439,7 +5447,8 @@
       "date": "2023-11-21"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q138969912"
   },
   {
     "source": "yc",
@@ -10614,7 +10623,8 @@
     "founded": 2025,
     "partner": "Max Kolysh",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q140351839"
   },
   {
     "source": "yc",
@@ -12228,7 +12238,10 @@
         ],
         "url": "https://funding.tech.eu/deals/39F7A4ED-DBB9-4D29-E5B5-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q65043718",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "astanahub",
@@ -18220,7 +18233,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/qalea-cybersecurity/6212",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q141790735"
   },
   {
     "id": "catalonia-qida",
@@ -18249,7 +18263,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Oriol Fuertes Cabassa",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/qida-atencion-domiciliaria-home-care/",
       "twitter": "https://x.com/qidacare",
@@ -18405,7 +18425,9 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/qida/5117",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q141644870",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "catalonia-qilimanjaro",
@@ -18443,7 +18465,7 @@
       "linkedin": "https://www.linkedin.com/company/qilimanjaro/",
       "twitter": "https://twitter.com/qilimanjaro",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/qilimanjaro-quantum-tech"
     },
     "extra": {
       "country": "Spain",
@@ -18500,7 +18522,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/qilimanjaro/4952",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q106474441"
   },
   {
     "id": "catalonia-qualud",
@@ -18591,7 +18614,7 @@
       "linkedin": "https://linkedin.com/company/quside",
       "twitter": "https://twitter.com/quside",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/quside"
     },
     "extra": {
       "country": "Spain",
@@ -18631,7 +18654,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/quside/4689",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q82733026"
   },
   {
     "id": "catalonia-replexica",
@@ -18952,6 +18976,7 @@
         "url": "https://funding.tech.eu/deals/432F85E5-CD29-4BB5-E9A5-08D91092C887"
       }
     ],
+    "wikidata": "Q124363765",
     "raiseSoon": {
       "months": 6,
       "chance": 15,
@@ -21147,24 +21172,36 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pierre Betouin",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/pbetouin/",
+        "twitter": "https://twitter.com/pbetouin",
+        "bio": "Pierre was leading security products at Datadog following the acquisition of Sqreen (W18) - a cybersecurity company providing a comprehensive security monitoring for cloud and web apps protecting over 800 customers in production. Pierre previously spent 9 years at Apple, where he led the team in charge of security assessments for the Internet Services department, hacking products and designing protection.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d773913accb3577e364f48d8247e9689aceedade.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/sqreen",
+      "twitter": "https://x.com/SqreenIO",
+      "facebook": "https://www.facebook.com/SqreenIO",
+      "crunchbase": "https://www.crunchbase.com/organization/sqreen"
     },
     "extra": {
       "country": "France"
     },
     "country": "France",
     "alsoIn": [
-      "pointnine"
+      "pointnine",
+      "yc"
     ],
     "status": "acquired",
     "sameAs": [
+      "yc-sqreen",
       "pointnine-sqreen"
-    ]
+    ],
+    "foundersFrom": "yc-sqreen"
   },
   {
     "id": "kima-stoik",
@@ -21683,22 +21720,39 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pravin Kothari",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "http://www.linkedin.com/company/ciphercloud",
+      "twitter": "https://twitter.com/ciphercloud",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ciphercloud"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "a16z-ciphercloud"
+    ],
+    "foundersFrom": "a16z-ciphercloud",
+    "wikidata": "Q5121261",
+    "countryVia": "Wikidata",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-coalition",
@@ -21951,7 +22005,7 @@
       "linkedin": "https://www.linkedin.com/company/lookout/",
       "twitter": "https://twitter.com/lookout",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lookout"
     },
     "extra": {
       "country": "United States"
@@ -21963,7 +22017,8 @@
     "sameAs": [
       "a16z-lookout"
     ],
-    "foundersFrom": "a16z-lookout"
+    "foundersFrom": "a16z-lookout",
+    "wikidata": "Q1869704"
   },
   {
     "id": "indexventures-persona",
@@ -22221,12 +22276,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Asaf Rappaport",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/wizsecurity",
       "twitter": "https://twitter.com/wiz_io",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/wiz-inc"
     },
     "extra": {
       "country": "Israel"
@@ -22240,7 +22301,11 @@
       "a16z-wiz"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q108871753",
+    "founded": 2020,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "imec-pronect",

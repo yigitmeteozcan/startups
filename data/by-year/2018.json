@@ -1494,7 +1494,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Garry Cooper Jr.",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/rheaply-inc.",
       "twitter": "https://twitter.com/rheaplyinc",
@@ -1516,7 +1522,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q96401690"
+    "wikidata": "Q96401690",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -1998,7 +2005,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Arun Srinivasan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ashu Pachauri",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/clarisights",
       "twitter": "https://twitter.com/clarisights",
@@ -2031,7 +2049,8 @@
     ],
     "wikidata": "Q141142283",
     "founded": 2018,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -3052,7 +3071,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andrea Barber",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/11060588",
       "twitter": "https://twitter.com/rated_power",
@@ -3092,6 +3117,7 @@
       }
     ],
     "wikidata": "Q113268662",
+    "foundersVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -6295,7 +6321,8 @@
         ],
         "url": "https://funding.tech.eu/deals/08DEFFCD-AE7C-4530-87B9-C41CBD1BDB07"
       }
-    ]
+    ],
+    "wikidata": "Q135738572"
   },
   {
     "source": "techstars",
@@ -6371,7 +6398,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q54958388",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -16421,7 +16451,8 @@
       "date": "2023-10-18"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141717472"
   },
   {
     "source": "yc",
@@ -19703,8 +19734,15 @@
     "extra": {},
     "id": "yc-sqreen",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2015
+    "alsoIn": [
+      "kima",
+      "pointnine"
+    ],
+    "founded": 2015,
+    "sameAs": [
+      "kima-sqreen",
+      "pointnine-sqreen"
+    ]
   },
   {
     "source": "yc",
@@ -24554,7 +24592,8 @@
       "date": "2024-02-08"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q141311986"
   },
   {
     "source": "yc",
@@ -26433,7 +26472,8 @@
     ],
     "openRoles": 3,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q141717474"
   },
   {
     "source": "yc",
@@ -27678,7 +27718,8 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/BB58F3B6-91F6-401D-D0A3-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q140045971"
   },
   {
     "source": "yc",
@@ -36289,6 +36330,9 @@
         "url": "https://funding.tech.eu/deals/F823E3D0-BD66-4A0B-E766-08D91092C887"
       }
     ],
+    "wikidata": "Q125913054",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 15,
@@ -38010,7 +38054,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@shohoz.com"
+    "contactEmail": "info@shohoz.com",
+    "wikidata": "Q111356804"
   },
   {
     "source": "500",
@@ -38213,7 +38258,8 @@
     ],
     "sameAs": [
       "a16z-solana"
-    ]
+    ],
+    "wikidata": "Q108695872"
   },
   {
     "source": "500",
@@ -46378,7 +46424,8 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q138640470"
   },
   {
     "source": "sosv",
@@ -47439,7 +47486,10 @@
       "cdl-fluidai-formerly-nerv-technology"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141670293",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "sosv",
@@ -50365,10 +50415,12 @@
       "country": ""
     },
     "id": "cdl-beit",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140356839",
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -50888,9 +50940,13 @@
       "country": ""
     },
     "id": "cdl-coastal-genomics-inc",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
-    "nameOriginal": "Coastal Genomics Inc."
+    "nameOriginal": "Coastal Genomics Inc.",
+    "wikidata": "Q142275925",
+    "countryVia": "Wikidata",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -52390,7 +52446,10 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142254940",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -53389,7 +53448,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q69912660"
   },
   {
     "source": "cdl",
@@ -53639,10 +53699,12 @@
       "country": ""
     },
     "id": "cdl-nimble-science",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140045979",
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -54468,7 +54530,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q119684612",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -55097,7 +55162,10 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142262139",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -57659,17 +57727,22 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/taxfix",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/taxfix"
     },
     "extra": {
       "country": ""
     },
     "id": "seedcamp-taxfix",
-    "country": "",
-    "alsoIn": [],
+    "country": "Germany",
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-taxfix"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -58187,10 +58260,12 @@
       "country": ""
     },
     "id": "seedcamp-ramp",
-    "country": "",
+    "country": "Ireland",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q137779167",
+    "countryVia": "Wikidata"
   },
   {
     "source": "seedcamp",
@@ -59862,10 +59937,7 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q142406268",
-    "founded": 2016,
-    "foundedVia": "Wikidata"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -60343,10 +60415,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/efinix-inc-",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/efinix"
     },
     "extra": {
       "country": "United States"
@@ -60356,7 +60428,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q123406090"
   },
   {
     "source": "aef",
@@ -61360,7 +61433,7 @@
       "linkedin": "https://www.linkedin.com/company/mavenoid",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mavenoid"
     },
     "extra": {
       "country": "Sweden"
@@ -61368,7 +61441,10 @@
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q61932280",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-metalshub",
@@ -61557,25 +61633,37 @@
     "programSlugs": [
       "pointnine"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ridedott",
+      "twitter": "https://x.com/Dott",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tier-mobility"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "acquirer": "Dott",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://techcrunch.com/2024/09/30/tier-becomes-dott-following-the-merger-of-the-two-micromobility-companies",
+    "sameAs": [
+      "northzone-tier"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "ridedott.com"
+    "websiteMovedTo": "ridedott.com",
+    "wikidata": "Q63386916",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-upcodes",
@@ -62844,7 +62932,7 @@
       "linkedin": "https://www.linkedin.com/company/thrustme.fr",
       "twitter": "https://x.com/ThrustMe_space",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/thrustme"
     },
     "extra": {
       "city": "Verrieres Le Buisson",
@@ -62877,7 +62965,10 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "contact@thrustme.fr"
+    "contactEmail": "contact@thrustme.fr",
+    "wikidata": "Q97190486",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "eic",
@@ -70187,6 +70278,7 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-avanzare-innovacion-tecnologica",
+    "wikidata": "Q30284549",
     "milestones": [
       {
         "kind": "eu",
@@ -73553,7 +73645,10 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-otr3",
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "wikidata": "Q30262397",
+    "founded": 2000,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "eic",
@@ -75619,6 +75714,7 @@
         "url": "https://funding.tech.eu/deals/F1920589-ACD5-4697-A867-08D91092C887"
       }
     ],
+    "wikidata": "Q140045872",
     "milestones": [
       {
         "kind": "eu",
@@ -75687,6 +75783,7 @@
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q125824887",
     "milestones": [
       {
         "kind": "eu",

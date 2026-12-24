@@ -970,11 +970,22 @@
     "programSlugs": [
       "cdl"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ralph J. Roberts",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Julian A. Brodsky",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -992,7 +1003,11 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q1113804",
-    "countryVia": "Wikidata"
+    "countryVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "status": "public",
+    "stock": "Nasdaq: CMCSA",
+    "statusVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -1175,10 +1190,14 @@
       "country": ""
     },
     "id": "cdl-ecosmic",
-    "country": "",
+    "country": "Italy",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q133812081",
+    "countryVia": "Wikidata",
+    "founded": 2023,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -3684,7 +3703,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "JF Bouchard",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sid-lee",
       "twitter": "https://x.com/sidlee",
@@ -3702,7 +3727,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q7507830",
-    "countryVia": "Wikidata"
+    "countryVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "cdl",

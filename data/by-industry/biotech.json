@@ -3882,7 +3882,8 @@
     "founded": 2019,
     "partner": "Nicolas Dessaigne",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q126839539"
   },
   {
     "source": "yc",
@@ -11778,6 +11779,7 @@
     "sameAs": [
       "khosla-guardant-health"
     ],
+    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q53308751",
@@ -12902,10 +12904,12 @@
       "country": ""
     },
     "id": "cdl-nimble-science",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140045979",
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -13009,7 +13013,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Olivia Ogilvie",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Laura Domigan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/opo-bio",
       "twitter": "https://x.com/opobionz",
@@ -13025,7 +13040,11 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "contactEmail": "hello@www.opobio.com"
+    "contactEmail": "hello@www.opobio.com",
+    "wikidata": "Q140133929",
+    "founded": 2022,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -14109,6 +14128,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
+    "wikidata": "Q140045328",
     "milestones": [
       {
         "kind": "trial",
@@ -18197,7 +18217,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "GlyTech, Inc."
+    "nameOriginal": "GlyTech, Inc.",
+    "wikidata": "Q64141670",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "jstartup",
@@ -19026,11 +19049,22 @@
     "programSlugs": [
       "jstartup"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hiroaki Suga",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Kiichi Kubota",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/peptidream",
       "twitter": "https://x.com/peptidream_Inc",
@@ -19048,6 +19082,8 @@
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "PeptiDream Inc.",
     "wikidata": "Q18339236",
+    "foundersVia": "Wikidata",
+    "statusVia": "Wikidata",
     "milestones": [
       {
         "kind": "trial",
@@ -19572,7 +19608,10 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "Regional Fish Institute, Ltd."
+    "nameOriginal": "Regional Fish Institute, Ltd.",
+    "wikidata": "Q122874868",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "jstartup",
@@ -19659,7 +19698,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "ReproCELL Incorporated",
-    "wikidata": "Q38279383"
+    "wikidata": "Q59536001"
   },
   {
     "source": "jstartup",
@@ -28139,7 +28178,8 @@
         ],
         "url": "https://funding.tech.eu/deals/EA92C483-8A35-4C9A-F9F3-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q140045522"
   },
   {
     "source": "eic",
@@ -29484,9 +29524,6 @@
     "id": "eic-agendia",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q30284525",
-    "founded": 2003,
-    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -31521,7 +31558,10 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "corline.se",
-    "contactEmail": "info@corline.se"
+    "contactEmail": "info@corline.se",
+    "wikidata": "Q30295587",
+    "founded": 1991,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "eic",

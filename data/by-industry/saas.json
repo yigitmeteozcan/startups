@@ -1207,7 +1207,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matthew Barba",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/placester-inc",
       "twitter": "https://twitter.com/placester",
@@ -1224,7 +1230,8 @@
     "alsoIn": [],
     "wikidata": "Q140651026",
     "founded": 2011,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -2471,6 +2478,10 @@
     "alsoIn": [
       "seedcamp"
     ],
+    "status": "acquired",
+    "acquirer": "Stratasys",
+    "acquiredYear": 2014,
+    "acquiredSource": "https://investors.stratasys.com/news-events/press-releases/detail/234/stratasys-completes-acquisition-of-grabcad",
     "sameAs": [
       "seedcamp-grabcad"
     ],
@@ -3688,7 +3699,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Garry Cooper Jr.",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/rheaply-inc.",
       "twitter": "https://twitter.com/rheaplyinc",
@@ -3710,7 +3727,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q96401690"
+    "wikidata": "Q96401690",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -4367,7 +4385,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Arun Srinivasan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ashu Pachauri",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/clarisights",
       "twitter": "https://twitter.com/clarisights",
@@ -4400,7 +4429,8 @@
     ],
     "wikidata": "Q141142283",
     "founded": 2018,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -25989,7 +26019,8 @@
         "url": "https://www.freightwaves.com/news/flexport-raises-260m-from-shopify",
         "by": "freightwaves.com"
       }
-    ]
+    ],
+    "wikidata": "Q23016856"
   },
   {
     "source": "yc",
@@ -31033,7 +31064,8 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/B1214828-1D58-4F8D-905D-871EDD1E6748"
       }
-    ]
+    ],
+    "wikidata": "Q136719995"
   },
   {
     "source": "yc",
@@ -34287,7 +34319,8 @@
     ],
     "openRoles": 3,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q141717474"
   },
   {
     "source": "yc",
@@ -37261,7 +37294,8 @@
     "partner": "Gustaf Alstromer",
     "sameAs": [
       "a16z-beacons"
-    ]
+    ],
+    "wikidata": "Q117798095"
   },
   {
     "source": "yc",
@@ -39064,7 +39098,7 @@
     "name": "Data Mechanics",
     "description": "Spark-on-Kubernetes Data Engineering Platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/041cd41aaf413fd601a958566433246e70084357.png",
-    "website": "",
+    "website": "http://datamechanics.co",
     "sourceUrl": "https://www.ycombinator.com/companies/data-mechanics",
     "location": "Paris, Île-de-France, France",
     "region": "France",
@@ -39116,9 +39150,17 @@
     "acquirer": "NetApp",
     "acquiredYear": 2021,
     "acquiredSource": "https://www.ycombinator.com/companies/data-mechanics",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2019,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-datamechanics"
+    ],
+    "websiteFrom": "kima-datamechanics",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -39800,7 +39842,8 @@
       "date": "2026-02-04"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142419909"
   },
   {
     "source": "yc",
@@ -45347,7 +45390,8 @@
       "date": "2026-06-23"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q138748373"
   },
   {
     "source": "yc",
@@ -45642,7 +45686,8 @@
     "openRoles": 10,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@blissway.com"
+    "contactEmail": "hello@blissway.com",
+    "wikidata": "Q142840508"
   },
   {
     "source": "yc",
@@ -49246,7 +49291,8 @@
     "founded": 2019,
     "partner": "Nicolas Dessaigne",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q126839539"
   },
   {
     "source": "yc",
@@ -59536,7 +59582,8 @@
         ],
         "url": "https://funding.tech.eu/deals/F20A8E64-ADFE-4B7B-9981-AF8AC94753EB"
       }
-    ]
+    ],
+    "wikidata": "Q139595083"
   },
   {
     "source": "yc",
@@ -69402,7 +69449,8 @@
       "date": "2023-11-21"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q138969912"
   },
   {
     "source": "yc",
@@ -73295,7 +73343,8 @@
       "date": "2022-12-05"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q141973842"
   },
   {
     "source": "yc",
@@ -79186,7 +79235,8 @@
     "partner": "Nicolas Dessaigne",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@skyhook.io"
+    "contactEmail": "contact@skyhook.io",
+    "wikidata": "Q140676935"
   },
   {
     "source": "yc",
@@ -82492,7 +82542,8 @@
       "date": "2023-11-28"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q137176743"
   },
   {
     "source": "yc",
@@ -92680,7 +92731,8 @@
     "founded": 2025,
     "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142285401"
   },
   {
     "source": "yc",
@@ -104441,11 +104493,17 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Toru Takasuka",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -104462,7 +104520,12 @@
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q5197904",
+    "founded": 1997,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "statusVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -104948,7 +105011,10 @@
     "id": "plugandplay-terrasky",
     "country": "Japan",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "wikidata": "Q107921413",
+    "founded": 2006,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -104994,7 +105060,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "ビザスク"
+    "nameOriginal": "ビザスク",
+    "wikidata": "Q96603039"
   },
   {
     "source": "plugandplay",
@@ -105074,7 +105141,10 @@
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q11351652",
+    "founded": 1996,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -105114,7 +105184,10 @@
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q11292328",
+    "founded": 2000,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -113348,7 +113421,8 @@
         ],
         "url": "https://funding.tech.eu/deals/D3A0780B-2537-4579-C360-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q123471867"
   },
   {
     "source": "startupwiseguys",
@@ -114194,10 +114268,7 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q142406268",
-    "founded": 2016,
-    "foundedVia": "Wikidata"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupwiseguys",
@@ -117603,7 +117674,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Stéphane Gombauld",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/HeavnnTax",
@@ -117620,7 +117697,8 @@
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q141623448",
     "founded": 2020,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "startupwiseguys",
@@ -119948,7 +120026,13 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Markus Villig",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/bolt-eu",
       "twitter": "https://x.com/Boltapp",
@@ -120079,7 +120163,8 @@
     ],
     "wikidata": "Q20529164",
     "founded": 2013,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "startupwiseguys",
@@ -122348,13 +122433,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ab-tasty"
     },
     "extra": {
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q56317102",
+    "founded": 2009,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-abyssale",
@@ -122836,7 +122924,10 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q21125386",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-alan",
@@ -122864,10 +122955,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/avec-alan",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/alan-3"
     },
     "extra": {
       "country": "France"
@@ -122881,7 +122972,10 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "alan.com"
+    "websiteMovedTo": "alan.com",
+    "wikidata": "Q54880786",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-allomedia",
@@ -124073,9 +124167,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Emmanuel Straschnov",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bubble-hq",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -124086,7 +124186,9 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q28930667",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-bulldozair",
@@ -125360,14 +125462,29 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jean Yves Stephan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jystephan/",
+        "twitter": "https://twitter.com/JyStephan",
+        "bio": "2019-2021: Co-Founder & CEO at Data Mechanics (YC S19 Batch, B2B Data Engineering Platform). Acquired by Spot in 2021, worked as a PM there until September 2022. Now working on something new, with a special interest in climate tech, sustainability, environmental and social impact. Also getting involved as a BA or startup advisor, whenever I can add value. Reach out to me :)!",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3090ba8d739e09068880d967f57dc389ffcbc310.jpg"
+      },
+      {
+        "name": "Julien Dumazert",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/julien-dumazert-5b46a485/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bb6eb8fb7834859ba34dd487ef9e199a378ff16a.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/datamechanics",
+      "twitter": "https://x.com/DataMechanics_",
       "facebook": "",
       "crunchbase": ""
     },
@@ -125375,7 +125492,17 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "yc"
+    ],
+    "status": "acquired",
+    "acquirer": "NetApp",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.ycombinator.com/companies/data-mechanics",
+    "sameAs": [
+      "yc-data-mechanics"
+    ],
+    "foundersFrom": "yc-data-mechanics",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -125538,24 +125665,48 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "River Champeimont",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Antoine Dusséaux",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nicolas Bustamante",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/doctrine",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/doctrine"
     },
     "extra": {
       "country": "France"
     },
     "country": "France",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "RELX",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://www.lexisnexis.com/community/pressroom/b/news/posts/relx-completes-acquisition-of-doctrine-and-sets-ambition-to-serve-one-million-legal-professionals-across-europe",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q55596665",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-domos",
@@ -126430,7 +126581,10 @@
         ],
         "url": "https://funding.tech.eu/deals/67B641F2-31DD-4914-9F33-B0B795CB156D"
       }
-    ]
+    ],
+    "wikidata": "Q135426567",
+    "founded": 2020,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-flat-io",
@@ -126618,9 +126772,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Axel Corjon",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fonts-ninja",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -126631,7 +126791,11 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q130269893",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-forest",
@@ -127095,7 +127259,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/gitbook"
     },
     "extra": {
       "country": "United States"
@@ -127109,7 +127273,10 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "gitbook.com"
+    "websiteMovedTo": "gitbook.com",
+    "wikidata": "Q114839057",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-gojiberry",
@@ -127801,12 +127968,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pierre-Antoine Dusoulier",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ibanfirst",
       "twitter": "https://x.com/iBanFirst",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/fx4biz"
     },
     "extra": {
       "country": "France"
@@ -127814,7 +127987,11 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q46931324",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-ida",
@@ -128254,7 +128431,10 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/60FE22AB-0694-46BA-E26E-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q135992441",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-kalent",
@@ -130166,7 +130346,8 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142437151"
   },
   {
     "id": "kima-modria",
@@ -131110,12 +131291,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mikita Mikado",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sergey Barysiuk",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/pandadoc",
       "twitter": "https://x.com/pandadoc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pandadoc"
     },
     "extra": {
       "country": "United States"
@@ -131148,7 +131340,11 @@
         ],
         "url": "https://funding.tech.eu/deals/A7744EA5-D9B3-4196-B75E-590A07AB7139"
       }
-    ]
+    ],
+    "wikidata": "Q25324145",
+    "founded": 2013,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-papernest",
@@ -131216,7 +131412,7 @@
       "linkedin": "https://www.linkedin.com/company/payfit",
       "twitter": "https://x.com/payfituk",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/payfit"
     },
     "extra": {
       "country": "France"
@@ -131278,7 +131474,10 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/payfit/5048",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q55835167",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-pennylane",
@@ -132019,7 +132218,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/powtoon"
     },
     "extra": {
       "country": "United Kingdom"
@@ -132027,7 +132226,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q7235924",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-predictionio",
@@ -134256,24 +134458,36 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pierre Betouin",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/pbetouin/",
+        "twitter": "https://twitter.com/pbetouin",
+        "bio": "Pierre was leading security products at Datadog following the acquisition of Sqreen (W18) - a cybersecurity company providing a comprehensive security monitoring for cloud and web apps protecting over 800 customers in production. Pierre previously spent 9 years at Apple, where he led the team in charge of security assessments for the Internet Services department, hacking products and designing protection.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d773913accb3577e364f48d8247e9689aceedade.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/sqreen",
+      "twitter": "https://x.com/SqreenIO",
+      "facebook": "https://www.facebook.com/SqreenIO",
+      "crunchbase": "https://www.crunchbase.com/organization/sqreen"
     },
     "extra": {
       "country": "France"
     },
     "country": "France",
     "alsoIn": [
-      "pointnine"
+      "pointnine",
+      "yc"
     ],
     "status": "acquired",
     "sameAs": [
+      "yc-sqreen",
       "pointnine-sqreen"
-    ]
+    ],
+    "foundersFrom": "yc-sqreen"
   },
   {
     "id": "kima-stacksync",
@@ -134871,7 +135085,7 @@
       "linkedin": "https://www.linkedin.com/company/swile",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lunchr"
     },
     "extra": {
       "country": "France"
@@ -134884,7 +135098,10 @@
       "indexventures-swile"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q97368566",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-switstack",
@@ -135485,13 +135702,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/trackduck"
     },
     "extra": {
       "country": "Lithuania"
     },
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q25112268",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-tracktor",
@@ -136499,7 +136719,7 @@
       "linkedin": "https://www.linkedin.com/company/wellappai",
       "twitter": "https://x.com/getwellapp",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/well-99fd"
     },
     "extra": {
       "country": "United States"
@@ -136524,7 +136744,10 @@
         ],
         "url": "https://funding.tech.eu/deals/C2C5724A-EDFA-4616-8F3D-BA462B1E2730"
       }
-    ]
+    ],
+    "wikidata": "Q140413353",
+    "founded": 2025,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-wenabi",

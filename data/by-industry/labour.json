@@ -23,21 +23,45 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Joel Spolsky",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jeff Atwood",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/stack-overflow/",
+      "twitter": "https://twitter.com/stackoverflow",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/stack-overflow"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "acquirer": "Prosus",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.prosus.com/news-insights/group-updates/2021/prosus-to-acquire-stack-overflow",
+    "sameAs": [
+      "a16z-stack-overflow"
+    ],
+    "foundersFrom": "a16z-stack-overflow",
+    "wikidata": "Q549037",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   }
 ]

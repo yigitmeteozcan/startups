@@ -402,7 +402,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Stéphane Gombauld",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/HeavnnTax",
@@ -419,7 +425,8 @@
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q141623448",
     "founded": 2020,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "startupwiseguys",

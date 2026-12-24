@@ -4572,7 +4572,8 @@
     "openRoles": 10,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@blissway.com"
+    "contactEmail": "hello@blissway.com",
+    "wikidata": "Q142840508"
   },
   {
     "source": "yc",
@@ -7776,7 +7777,8 @@
     "partner": "Aaron Epstein",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "founders@inversionsemi.com"
+    "contactEmail": "founders@inversionsemi.com",
+    "wikidata": "Q142255343"
   },
   {
     "source": "yc",
@@ -16795,10 +16797,14 @@
       "country": ""
     },
     "id": "cdl-palette",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q30267269",
+    "countryVia": "Wikidata",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -17084,7 +17090,10 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142262139",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -18052,10 +18061,14 @@
       "country": ""
     },
     "id": "startmate-morse-micro",
-    "country": "",
+    "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142255232",
+    "countryVia": "Wikidata",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "startmate",
@@ -18130,7 +18143,10 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q30643981",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "startupwiseguys",
@@ -18488,7 +18504,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Taavi Madiberk",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Oliver Ahlberg",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/skeleton-technologies-ltd-",
       "twitter": "",
@@ -18658,6 +18685,7 @@
     "wikidata": "Q30267311",
     "founded": 2009,
     "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -18974,7 +19002,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/able-human-motion/4591",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q140045531"
   },
   {
     "id": "catalonia-aeronautic",
@@ -23458,14 +23487,15 @@
       "linkedin": "https://www.linkedin.com/company/indresmat",
       "twitter": "https://twitter.com/indresmat",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/indresmat"
     },
     "extra": {
       "country": "Spain"
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q108294478"
   },
   {
     "id": "catalonia-inmersia",
@@ -26072,7 +26102,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/openchip/7197",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q138827892"
   },
   {
     "id": "catalonia-outrigo",
@@ -27028,7 +27059,7 @@
       "linkedin": "https://www.linkedin.com/company/qilimanjaro/",
       "twitter": "https://twitter.com/qilimanjaro",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/qilimanjaro-quantum-tech"
     },
     "extra": {
       "country": "Spain",
@@ -27085,7 +27116,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/qilimanjaro/4952",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q106474441"
   },
   {
     "id": "catalonia-qoob",
@@ -27263,7 +27295,7 @@
       "linkedin": "https://linkedin.com/company/quside",
       "twitter": "https://twitter.com/quside",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/quside"
     },
     "extra": {
       "country": "Spain",
@@ -27303,7 +27335,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/quside/4689",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q82733026"
   },
   {
     "id": "catalonia-recubik-carteleria-digital",
@@ -30071,16 +30104,22 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chris Urmson",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/auroradriver",
       "twitter": "https://x.com/aurora_inno",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/aurora-6292"
     },
     "extra": {
       "country": "United States"
@@ -30088,7 +30127,14 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q101606525",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "status": "public",
+    "stock": "Nasdaq: AUR",
+    "statusVia": "Wikidata"
   },
   {
     "id": "indexventures-cowboy",
@@ -30232,7 +30278,10 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/93FF1332-B1A6-4342-EC82-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q142877813",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-roli",
@@ -30297,18 +30346,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jeff Bezos",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/blue-origin",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/blue-origin"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q885836",
+    "countryVia": "Wikidata",
+    "founded": 2000,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-fractile",
@@ -30750,6 +30810,7 @@
     "alsoIn": [],
     "id": "eic-gasera",
     "tagsVia": "description",
+    "wikidata": "Q24662748",
     "milestones": [
       {
         "kind": "eu",

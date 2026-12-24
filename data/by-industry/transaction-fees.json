@@ -21,16 +21,27 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Arnout Schuijff",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Pieter van der Does",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/adyen",
       "twitter": "https://x.com/Adyen",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/adyen"
     },
     "extra": {
       "country": "Netherlands"
@@ -38,7 +49,14 @@
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q4686934",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "status": "public",
+    "stock": "Amsterdam Stock Exchange: ADYEN",
+    "statusVia": "Wikidata"
   },
   {
     "id": "indexventures-adzuna",
@@ -207,7 +225,7 @@
       "linkedin": "https://www.linkedin.com/company/openx",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/openx"
     },
     "extra": {
       "country": ""
@@ -216,7 +234,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q7095918",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-outbrain",
@@ -241,7 +262,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -250,15 +271,19 @@
       "linkedin": "https://www.linkedin.com/showcase/outbrain-direct-response",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/outbrain"
     },
     "extra": {
       "country": "Israel"
     },
     "country": "Israel",
     "alsoIn": [],
+    "status": "public",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q17051632",
+    "founded": 2006,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-robinhood",
@@ -319,7 +344,10 @@
     ],
     "foundersFrom": "a16z-robinhood",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q18155123",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-solvo",
@@ -388,15 +416,21 @@
       "linkedin": "https://www.linkedin.com/company/taxfix",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/taxfix"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-taxfix"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q139893039"
   },
   {
     "id": "indexventures-wealthfront",
@@ -444,6 +478,9 @@
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q18394708",
     "founded": 2008,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "Nasdaq: WLTH",
+    "statusVia": "Wikidata"
   }
 ]

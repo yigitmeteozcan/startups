@@ -1402,7 +1402,8 @@
     "country": "Singapore",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q85764259"
   },
   {
     "source": "500",
@@ -6385,7 +6386,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@dribia.com"
+    "contactEmail": "info@dribia.com",
+    "wikidata": "Q115776462"
   },
   {
     "id": "catalonia-dupla-lab",
@@ -14778,24 +14780,38 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Will Shu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/deliveroo",
       "twitter": "https://x.com/Deliveroo",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/deliveroo"
     },
     "extra": {
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "DoorDash",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://secure.businesswire.com/news/home/20251002060133/en/DoorDash-Completes-Acquisition-of-Deliveroo",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q22000919",
+    "founded": 2013,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-good-eggs",
@@ -14866,7 +14882,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rohlik-cz",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -14939,6 +14955,9 @@
         "url": "https://funding.tech.eu/deals/7ED28575-138A-4518-8947-3FECCE547C74"
       }
     ],
-    "countryVia": "round"
+    "countryVia": "round",
+    "wikidata": "Q28734634",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   }
 ]

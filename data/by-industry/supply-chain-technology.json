@@ -414,7 +414,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Josh Hix",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/plated",
       "twitter": "https://twitter.com/plated",
@@ -436,7 +442,8 @@
     "websiteMovedTo": "safeway.com",
     "wikidata": "Q39073838",
     "founded": 2012,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -846,7 +853,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Garry Cooper Jr.",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/rheaply-inc.",
       "twitter": "https://twitter.com/rheaplyinc",
@@ -868,7 +881,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q96401690"
+    "wikidata": "Q96401690",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -2671,7 +2685,8 @@
     },
     "id": "techstars-toolsvilla",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q138835542"
   },
   {
     "source": "techstars",

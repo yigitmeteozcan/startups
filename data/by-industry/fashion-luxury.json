@@ -23,12 +23,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anine Bing",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/anine-bing"
     },
     "extra": {
       "country": ""
@@ -36,7 +42,9 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q111283880",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-goat",
@@ -80,7 +88,10 @@
     ],
     "sameAs": [
       "svangel-goat"
-    ]
+    ],
+    "wikidata": "Q109544635",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-grailed",

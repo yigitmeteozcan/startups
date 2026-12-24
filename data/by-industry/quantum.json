@@ -963,10 +963,12 @@
       "country": ""
     },
     "id": "cdl-beit",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140356839",
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -1220,6 +1222,9 @@
         "url": "https://funding.tech.eu/deals/8EFF2D55-8B66-47CA-BE86-D157713C6AD9"
       }
     ],
+    "wikidata": "Q116971305",
+    "founded": 2020,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -2040,7 +2045,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q142611572",
+    "founded": 2021,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -4763,7 +4771,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Théau Peronnin",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Raphaël Lescanne",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/alice-bob",
       "twitter": "https://x.com/Alice__Bob",
@@ -4853,6 +4872,7 @@
     "wikidata": "Q111452775",
     "founded": 2020,
     "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",

@@ -21,16 +21,27 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Arnout Schuijff",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Pieter van der Does",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/adyen",
       "twitter": "https://x.com/Adyen",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/adyen"
     },
     "extra": {
       "country": "Netherlands"
@@ -38,7 +49,14 @@
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q4686934",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "status": "public",
+    "stock": "Amsterdam Stock Exchange: ADYEN",
+    "statusVia": "Wikidata"
   },
   {
     "id": "indexventures-bitpay",

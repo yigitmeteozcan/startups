@@ -574,12 +574,53 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chris Olah",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jack Clark",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam McCandlish",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom B. Brown",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Benjamin Mann",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniela Amodei",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jared Kaplan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Dario Amodei",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/anthropicresearch",
       "twitter": "https://x.com/AnthropicAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/anthropic"
     },
     "extra": {
       "country": "United States"
@@ -641,7 +682,11 @@
         "url": "https://techcrunch.com/2024/11/22/anthropic-raises-an-additional-4b-from-amazon-makes-aws-is-primary-cloud-partner/",
         "by": "techcrunch.com"
       }
-    ]
+    ],
+    "wikidata": "Q116758847",
+    "founded": 2021,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "pointnine-asgoodasnew",
@@ -1089,13 +1134,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/brainly-com"
     },
     "extra": {
       "country": "Poland"
     },
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q16971795",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-brightback",
@@ -1414,7 +1462,10 @@
         ],
         "url": "https://funding.tech.eu/deals/9754AF15-AF9D-4ECF-D807-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q111939618",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-chartmogul",
@@ -1629,13 +1680,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/clio"
     },
     "extra": {
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q66623296",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-cloudtalk",
@@ -1865,13 +1919,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/contentful"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q18348837",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-couchsurfing",
@@ -1896,12 +1953,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Casey Fenton",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/couchsurfing",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/couchsurfing-international"
     },
     "extra": {
       "country": "United States"
@@ -1909,7 +1972,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q4585",
+    "founded": 2003,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "pointnine-cryptio",
@@ -1991,7 +2058,7 @@
     "name": "DaWanda",
     "description": "Founded in Berlin in 2006, DaWanda built a popular marketplace for handmade and vintage items, connecting creators and shoppers across Europe. An early Point Nine portfolio company, DaWanda shut down in 2018 and arranged a migration of sellers and buyers to Etsy.",
     "logo": "",
-    "website": "",
+    "website": "http://dawanda.com",
     "sourceUrl": "https://www.pointnine.com/all-companies",
     "location": "Berlin, Germany",
     "region": "",
@@ -2019,7 +2086,13 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-dawanda"
+    ],
+    "websiteFrom": "kima-dawanda"
   },
   {
     "id": "pointnine-delivery-hero",
@@ -2047,16 +2120,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/delivery-hero-se",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/delivery-hero"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q23384493",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-detail",
@@ -2905,7 +2981,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@float.build"
+    "contactEmail": "hello@float.build",
+    "wikidata": "Q141543745",
+    "founded": 2024,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-forithmus",
@@ -2991,7 +3070,7 @@
       "linkedin": "https://www.linkedin.com/company/freeagent",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/freeagent-central"
     },
     "extra": {
       "country": "United Kingdom"
@@ -2999,7 +3078,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q16992487",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-front",
@@ -3301,7 +3383,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/gitbook"
     },
     "extra": {
       "country": "France"
@@ -3314,7 +3396,10 @@
       "kima-gitbook"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q114839057",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-gladly",
@@ -4504,7 +4589,10 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q142304803",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-junction",
@@ -4778,7 +4866,10 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/60FE22AB-0694-46BA-E26E-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q135992441",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-keynua",
@@ -5309,7 +5400,7 @@
       "linkedin": "https://www.linkedin.com/company/mambu",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mambu"
     },
     "extra": {
       "country": "Germany"
@@ -5317,7 +5408,10 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q104774212",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-marley-spoon",
@@ -5345,16 +5439,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/marley-spoon",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/marley-spoon"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q101568596",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-mason",
@@ -5422,7 +5519,7 @@
       "linkedin": "https://www.linkedin.com/company/mavenoid",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mavenoid"
     },
     "extra": {
       "country": "Sweden"
@@ -5430,7 +5527,10 @@
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q61932280",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-mention",
@@ -5461,7 +5561,7 @@
       "linkedin": "https://www.linkedin.com/company/mention",
       "twitter": "https://x.com/mention",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mention"
     },
     "extra": {
       "country": "France"
@@ -5470,7 +5570,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@mention.com"
+    "contactEmail": "info@mention.com",
+    "wikidata": "Q22906863",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-merxu",
@@ -5610,12 +5713,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dirk Graber",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mister-spex"
     },
     "extra": {
       "country": "Germany"
@@ -5623,7 +5732,11 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q27313697",
+    "founded": 2007,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "pointnine-moai-cash",
@@ -6077,7 +6190,12 @@
       "country": "Denmark"
     },
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-pento"
+    ]
   },
   {
     "id": "pointnine-persistiq",
@@ -6391,7 +6509,23 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kirill Bigai",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Dmytro Voloshyn",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Serge Lukyanov",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2762432",
       "twitter": "https://twitter.com/preplycom",
@@ -6472,7 +6606,8 @@
     ],
     "wikidata": "Q33120312",
     "founded": 2012,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "pointnine-procurify",
@@ -6510,7 +6645,10 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q139589919",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-procuros",
@@ -6783,7 +6921,7 @@
       "linkedin": "https://www.linkedin.com/company/qwilr",
       "twitter": "https://x.com/qwilr",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/qwilr"
     },
     "extra": {
       "country": "Australia"
@@ -6791,7 +6929,10 @@
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q93324097",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-recast-systems",
@@ -6952,10 +7093,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/remerge",
       "twitter": "https://x.com/remergeio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/remerge"
     },
     "extra": {
       "country": "Germany"
@@ -6963,7 +7104,10 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141265920",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-reonic",
@@ -7139,7 +7283,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vlad Yatsenko",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nikolay Storonsky",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/revolut/",
       "twitter": "",
@@ -7279,7 +7434,11 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/3EE5747C-3996-4596-ECF1-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q22908307",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "pointnine-riskmethods",
@@ -8236,23 +8395,35 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pierre Betouin",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/pbetouin/",
+        "twitter": "https://twitter.com/pbetouin",
+        "bio": "Pierre was leading security products at Datadog following the acquisition of Sqreen (W18) - a cybersecurity company providing a comprehensive security monitoring for cloud and web apps protecting over 800 customers in production. Pierre previously spent 9 years at Apple, where he led the team in charge of security assessments for the Internet Services department, hacking products and designing protection.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d773913accb3577e364f48d8247e9689aceedade.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/sqreen",
+      "twitter": "https://x.com/SqreenIO",
+      "facebook": "https://www.facebook.com/SqreenIO",
+      "crunchbase": "https://www.crunchbase.com/organization/sqreen"
     },
     "extra": {
       "country": "France"
     },
     "country": "France",
     "alsoIn": [
-      "kima"
+      "kima",
+      "yc"
     ],
     "sameAs": [
+      "yc-sqreen",
       "kima-sqreen"
-    ]
+    ],
+    "foundersFrom": "yc-sqreen"
   },
   {
     "id": "pointnine-starofservice",
@@ -8482,7 +8653,8 @@
     ],
     "foundersFrom": "500-styleseat",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q126086886"
   },
   {
     "id": "pointnine-superannotate",
@@ -8589,16 +8761,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tenderlydev",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tenderly"
     },
     "extra": {
       "country": "Serbia"
     },
     "country": "Serbia",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q140448286",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-tengo",
@@ -8748,25 +8923,37 @@
     "programSlugs": [
       "pointnine"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ridedott",
+      "twitter": "https://x.com/Dott",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tier-mobility"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "acquirer": "Dott",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://techcrunch.com/2024/09/30/tier-becomes-dott-following-the-merger-of-the-two-micromobility-companies",
+    "sameAs": [
+      "northzone-tier"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "ridedott.com"
+    "websiteMovedTo": "ridedott.com",
+    "wikidata": "Q63386916",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-tradelink",
@@ -8870,15 +9057,23 @@
       "linkedin": "https://www.linkedin.com/company/typeform-com",
       "twitter": "https://x.com/typeform",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/typeform"
     },
     "extra": {
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-typeform"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q24910393",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-unamo",
@@ -9196,7 +9391,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/vendhq"
     },
     "extra": {
       "country": "New Zealand"
@@ -9205,7 +9400,10 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "lightspeedhq.com"
+    "websiteMovedTo": "lightspeedhq.com",
+    "wikidata": "Q7919575",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-vercept",
@@ -9721,7 +9919,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/zendesk"
     },
     "extra": {
       "country": "Denmark"
@@ -9729,7 +9927,10 @@
     "country": "Denmark",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q15401349",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-zenml",

@@ -150,11 +150,13 @@
     },
     "country": "United States",
     "alsoIn": [
-      "a16z"
+      "a16z",
+      "svangel"
     ],
     "status": "public",
     "sameAs": [
-      "a16z-figma"
+      "a16z-figma",
+      "svangel-figma"
     ],
     "foundersFrom": "a16z-figma",
     "websiteStatus": "ok",
@@ -374,7 +376,7 @@
       "linkedin": "https://www.linkedin.com/company/lookout/",
       "twitter": "https://twitter.com/lookout",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lookout"
     },
     "extra": {
       "country": "United States"
@@ -386,7 +388,8 @@
     "sameAs": [
       "a16z-lookout"
     ],
-    "foundersFrom": "a16z-lookout"
+    "foundersFrom": "a16z-lookout",
+    "wikidata": "Q1869704"
   },
   {
     "id": "indexventures-myheritage",
@@ -411,24 +414,38 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gilad Japhet",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/MyHeritage",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/myheritage"
     },
     "extra": {
       "country": "Israel"
     },
     "country": "Israel",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Francisco Partners",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://blog.myheritage.com/2021/04/myheritage-acquired-by-leading-private-equity-firm-francisco-partners/",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q589757",
+    "founded": 2003,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-openx",
@@ -465,7 +482,7 @@
       "linkedin": "https://www.linkedin.com/company/openx",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/openx"
     },
     "extra": {
       "country": ""
@@ -474,7 +491,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q7095918",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-rebtel",
@@ -619,15 +639,15 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-24"
   },
   {
     "id": "indexventures-typeform",
     "source": "indexventures",
     "name": "Typeform",
-    "description": "",
+    "description": "Typeform, founded in Barcelona in 2012, helps businesses collect insights and leads through beautifully designed, conversational forms, surveys, and quizzes. Today, Typeform has evolved into an AI-powered engagement platform, where users can build and edit interactive forms instantly using natural language prompts.",
     "logo": "",
-    "website": "",
+    "website": "http://www.typeform.com/",
     "sourceUrl": "https://www.indexventures.com/companies/typeform/",
     "location": "Barcelona, Spain",
     "region": "",
@@ -653,16 +673,27 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/typeform-com",
+      "twitter": "https://x.com/typeform",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/typeform"
     },
     "extra": {
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-typeform"
+    ],
+    "websiteFrom": "pointnine-typeform",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q24910393",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-workbounce",

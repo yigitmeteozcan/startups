@@ -19,25 +19,40 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Travis VanderZanden",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/birdapp",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/bird"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Third Lane Mobility",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://www.businesswire.com/news/home/20240404133792/en/Bird-Successfully-Emerges-from-Bankruptcy-as-a-Stronger-Company-and-Will-Operate-as-the-Global-Anchor-Brand-of-Newly-Established-Third-Lane-Mobility-Inc",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@bird.co"
+    "contactEmail": "hello@bird.co",
+    "wikidata": "Q55639320",
+    "countryVia": "Wikidata",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-blablacar",
@@ -64,12 +79,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Frédéric Mazzella",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nicolas Brusson",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Francis Nappez",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/blablacar"
     },
     "extra": {
       "country": "France"
@@ -147,7 +178,11 @@
         ],
         "url": "https://funding.tech.eu/deals/1C00B86F-0368-4448-F6B2-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q2905238",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-citymapper",
@@ -176,12 +211,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Azmat Yusuf",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/citymapper-limited"
     },
     "extra": {
       "country": "United Kingdom"
@@ -189,7 +230,11 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q23818238",
+    "founded": 2011,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-duffel",
@@ -309,7 +354,7 @@
       "linkedin": "https://www.linkedin.com/company/justpark",
       "twitter": "https://x.com/JustPark",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/justpark"
     },
     "extra": {
       "country": "United Kingdom"
@@ -317,7 +362,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q17143517",
+    "founded": 2006,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-ozon-ru",
@@ -349,13 +397,17 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ozon-ru"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Russia",
+    "alsoIn": [],
+    "wikidata": "Q2365235",
+    "countryVia": "Wikidata",
+    "founded": 1998,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-secret-escapes",
@@ -387,7 +439,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/secret-escapes"
     },
     "extra": {
       "country": "United Kingdom"
@@ -395,6 +447,9 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q20113463",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   }
 ]

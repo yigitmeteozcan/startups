@@ -111,12 +111,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Abakar Saidov",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sultan Saidov",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Paterson",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beamery",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/beamery"
     },
     "extra": {
       "country": "United Kingdom"
@@ -190,7 +206,11 @@
         ],
         "url": "https://funding.tech.eu/deals/014F232C-089C-4125-D040-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q116675044",
+    "founded": 2012,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-lever",
@@ -294,21 +314,45 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Joel Spolsky",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jeff Atwood",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/stack-overflow/",
+      "twitter": "https://twitter.com/stackoverflow",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/stack-overflow"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "acquirer": "Prosus",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.prosus.com/news-insights/group-updates/2021/prosus-to-acquire-stack-overflow",
+    "sameAs": [
+      "a16z-stack-overflow"
+    ],
+    "foundersFrom": "a16z-stack-overflow",
+    "wikidata": "Q549037",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   }
 ]

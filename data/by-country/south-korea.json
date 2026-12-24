@@ -3830,7 +3830,10 @@
     "country": "South Korea",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q119625213",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -4701,7 +4704,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@op.gg"
+    "contactEmail": "contact@op.gg",
+    "wikidata": "Q140033430",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -7191,7 +7197,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sung Kim",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/upstageai",
       "twitter": "https://x.com/upstageai",
@@ -7211,7 +7223,8 @@
     "contactEmail": "contact@upstage.ai",
     "wikidata": "Q127983087",
     "founded": 2020,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -9367,6 +9380,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q135381472",
     "milestones": [
       {
         "kind": "trial",

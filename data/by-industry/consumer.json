@@ -1180,15 +1180,20 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/socialcam-inc.",
-      "twitter": "",
+      "twitter": "http://twitter.com/socialcamapp",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/socialcam"
     },
     "extra": {},
     "id": "yc-socialcam",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "a16z-socialcam"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -1366,8 +1371,7 @@
     "founded": 2009,
     "sameAs": [
       "a16z-genius"
-    ],
-    "wikidata": "Q1009217"
+    ]
   },
   {
     "source": "yc",
@@ -2248,7 +2252,7 @@
     "name": "Automatic",
     "description": "Automatic connects your car to the rest of your digital life.",
     "logo": "",
-    "website": "",
+    "website": "https://automatic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/automatic",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -2281,15 +2285,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "http://www.linkedin.com/company/automatic-labs",
+      "twitter": "https://twitter.com/automatic",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/automatic-com"
     },
     "extra": {},
     "id": "yc-automatic",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-automatic-labs-inc"
+    ],
+    "websiteFrom": "a16z-automatic-labs-inc"
   },
   {
     "source": "yc",
@@ -4310,7 +4320,8 @@
     "extra": {},
     "id": "yc-cue",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q5192553"
   },
   {
     "source": "yc",
@@ -8910,7 +8921,10 @@
       "title": "Reddit’s I.P.O. Is a Content Moderation Success Story - The New York Times",
       "url": "https://www.nytimes.com/2024/03/21/technology/reddit-ipo-public-content-moderation.html",
       "date": "2024-03-21"
-    }
+    },
+    "wikidata": "Q1136",
+    "founded": 2005,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "yc",
@@ -9564,7 +9578,10 @@
       "date": "2023-02-21"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q13384640",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "yc",
@@ -12029,7 +12046,8 @@
     ],
     "sameAs": [
       "500-le-tote"
-    ]
+    ],
+    "wikidata": "Q104843284"
   },
   {
     "source": "yc",
@@ -14469,7 +14487,8 @@
       "kima-spotangels"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q128209406"
   },
   {
     "source": "yc",
@@ -17991,7 +18010,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "vinebox.com"
+    "websiteMovedTo": "vinebox.com",
+    "wikidata": "Q56276874",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "yc",
@@ -18049,7 +18071,8 @@
       "date": "2023-02-16"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q125243531"
   },
   {
     "source": "yc",
@@ -20129,7 +20152,10 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/1045C73C-BCE9-43BF-947F-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q16465948",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "yc",
@@ -20944,7 +20970,8 @@
       "date": "2024-05-20"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q141272521"
   },
   {
     "source": "yc",
@@ -21603,6 +21630,7 @@
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@mdalgorithms.com",
     "nameOriginal": "MDalgorithms Inc.",
+    "wikidata": "Q136774114",
     "milestones": [
       {
         "kind": "trial",
@@ -29572,7 +29600,7 @@
     "name": "Cocoon",
     "description": "Bring your most important groups closer together",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5b57554bc3a4ef0255e5f3e73fb9819a5158c908.png",
-    "website": "",
+    "website": "https://www.meetcocoon.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/cocoon",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -29622,7 +29650,16 @@
     "extra": {},
     "id": "yc-cocoon",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-cocoon"
+    ],
+    "websiteFrom": "indexventures-cocoon",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cocoon.com"
   },
   {
     "source": "yc",
@@ -29811,7 +29848,8 @@
     "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@ampup.io"
+    "contactEmail": "info@ampup.io",
+    "wikidata": "Q127271250"
   },
   {
     "source": "yc",
@@ -29885,7 +29923,8 @@
     "partner": "Gustaf Alstromer",
     "sameAs": [
       "a16z-beacons"
-    ]
+    ],
+    "wikidata": "Q117798095"
   },
   {
     "source": "yc",
@@ -30094,7 +30133,8 @@
     "alsoIn": [],
     "founded": 2018,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q106238923"
   },
   {
     "source": "yc",
@@ -48117,7 +48157,8 @@
         "url": "https://techcrunch.com/2025/08/11/nigeria-profitable-food-delivery-chowdeck-lands-9m-from-novastar-y-combinator/",
         "by": "techcrunch.com"
       }
-    ]
+    ],
+    "wikidata": "Q140638534"
   },
   {
     "source": "yc",
@@ -57792,7 +57833,8 @@
         "url": "https://www.businessinsider.com/nozomio-high-school-dropout-y-combinator-6-million-seed-2025-9",
         "by": "businessinsider.com"
       }
-    ]
+    ],
+    "wikidata": "Q140528449"
   },
   {
     "source": "yc",
@@ -59686,7 +59728,8 @@
       "date": "2026-03-18"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142023717"
   },
   {
     "source": "yc",
@@ -63560,7 +63603,10 @@
       "yc-saffron-saffron-sh"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q139561183",
+    "founded": 2025,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "yc-gloglo",
@@ -64467,7 +64513,10 @@
     "alsoIn": [],
     "wikidata": "Q17320327",
     "founded": 2010,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "Indonesia Stock Exchange: BUKA",
+    "statusVia": "Wikidata"
   },
   {
     "source": "500",
@@ -66631,7 +66680,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@op.gg"
+    "contactEmail": "contact@op.gg",
+    "wikidata": "Q140033430",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -71699,7 +71751,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "E. Jean Carroll",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/tawkify",
       "twitter": "https://x.com/tawkify",
@@ -71718,7 +71776,8 @@
     "wikidata": "Q7689296",
     "countryVia": "Wikidata",
     "founded": 2012,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "parallel18",
@@ -76251,8 +76310,12 @@
       "country": ""
     },
     "id": "era-pawlicy-advisor",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q142142620",
+    "countryVia": "Wikidata",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "era",
@@ -80467,13 +80530,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/avito-ru"
     },
     "extra": {
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q4034642",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-bunch",
@@ -80558,7 +80624,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/catawiki"
     },
     "extra": {
       "country": "Netherlands"
@@ -80566,7 +80632,8 @@
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q2805487"
   },
   {
     "id": "northzone-fishbrain",
@@ -80636,10 +80703,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/goflink",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/flink-food-gmbh"
     },
     "extra": {
       "country": "Germany"
@@ -80745,6 +80812,7 @@
         "url": "https://funding.tech.eu/deals/933F0573-A740-48D9-F879-08D91092C887"
       }
     ],
+    "wikidata": "Q111915311",
     "raiseSoon": {
       "months": 6,
       "chance": 17,
@@ -80862,9 +80930,59 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-jow"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-02-08",
+        "stage": "Series A",
+        "amountEur": 12084030,
+        "investors": [
+          "Eurazeo",
+          "Northzone"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
+        ],
+        "url": "https://funding.tech.eu/deals/48DA27BB-87F0-4CA7-8EB4-D29EAA72E483"
+      },
+      {
+        "date": "2021-10-13",
+        "stage": "",
+        "amountEur": 17298045,
+        "investors": [
+          "DST Global",
+          "Eurazeo",
+          "Headline",
+          "Stride.VC"
+        ],
+        "url": "https://funding.tech.eu/deals/CB11D0ED-FCFD-482B-9DAE-B25EB5743FEF"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Seed",
+        "amountEur": 6428506,
+        "investors": [
+          "Stride.VC"
+        ],
+        "url": "https://funding.tech.eu/deals/B88905E8-CE5D-47BA-E0F2-08D91092C887"
+      },
+      {
+        "date": "2018-12-27",
+        "stage": "Seed",
+        "amountEur": 1500000,
+        "investors": [
+          "e.ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/289EB7CE-6EBD-4C48-E0F1-08D91092C887"
+      }
+    ]
   },
   {
     "id": "northzone-lastminute-com",
@@ -80890,18 +81008,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Brent Hoberman",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Martha Lane Fox",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lastminute-com-32db"
     },
     "extra": {
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q3218426",
+    "founded": 1998,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "northzone-masmovil",
@@ -80927,18 +81060,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Meinrad Spenger",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/masmovil"
     },
     "extra": {
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q924945",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "northzone-matsmart",
@@ -81142,7 +81285,8 @@
         ],
         "url": "https://funding.tech.eu/deals/6FC16118-0E6F-41AE-B9B8-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q55759020"
   },
   {
     "id": "northzone-nested",
@@ -81211,7 +81355,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/nextgentel"
     },
     "extra": {
       "country": "Norway"
@@ -81219,7 +81363,10 @@
     "country": "Norway",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q11991280",
+    "founded": 2000,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-outfittery",
@@ -81285,10 +81432,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pricerunner",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pricerunner"
     },
     "extra": {
       "country": "Sweden"
@@ -81296,7 +81443,10 @@
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q7242562",
+    "founded": 1999,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-spotify",
@@ -81400,10 +81550,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/20481542",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/unobravo"
     },
     "extra": {
       "country": "Italy"
@@ -81411,7 +81561,10 @@
     "country": "Italy",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141916480",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-wallapop",
@@ -81441,7 +81594,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/wallapop"
     },
     "extra": {
       "country": "Spain"
@@ -81449,7 +81602,10 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q24129272",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "northzone-yope",
@@ -81539,12 +81695,12 @@
       "linkedin": "https://www.linkedin.com/company/affirm/",
       "twitter": "https://twitter.com/affirm",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/affirm"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z",
       "khosla"
@@ -81556,7 +81712,11 @@
     ],
     "foundersFrom": "a16z-affirm",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q65085822",
+    "countryVia": "Wikidata",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-airbnb",
@@ -81721,14 +81881,18 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
     "sameAs": [
       "a16z-character-ai"
     ],
-    "foundersFrom": "a16z-character-ai"
+    "foundersFrom": "a16z-character-ai",
+    "wikidata": "Q115517493",
+    "founded": 2022,
+    "foundedVia": "Wikidata",
+    "countryVia": "news"
   },
   {
     "id": "svangel-coinbase",
@@ -81934,7 +82098,7 @@
       "linkedin": "https://www.linkedin.com/company/dapper-labs",
       "twitter": "https://twitter.com/dapperlabs",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/dapper-labs"
     },
     "extra": {
       "country": ""
@@ -81948,7 +82112,10 @@
     ],
     "foundersFrom": "a16z-dapper-labs",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q67451786",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-doordash",
@@ -82043,12 +82210,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mati Staniszewski",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Piotr Dąbkowski",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/elevenlabs/",
       "twitter": "https://x.com/ElevenLabs",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/elevenlabs"
     },
     "extra": {
       "country": ""
@@ -82174,6 +82352,10 @@
         "url": "https://funding.tech.eu/deals/7ED19D91-3B10-4371-A7F2-5913D2DFF282"
       }
     ],
+    "wikidata": "Q116798355",
+    "founded": 2022,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 36,
@@ -82200,24 +82382,39 @@
     "programSlugs": [
       "svangel"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Julia Hartz",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/eventbrite",
       "twitter": "https://x.com/eventbritehelp",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/eventbrite"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Bending Spoons",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://www.sec.gov/Archives/edgar/data/1475115/000147511526000005/eb-20251231.htm",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q5416738",
+    "countryVia": "Wikidata",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-goat",
@@ -82259,7 +82456,10 @@
     ],
     "sameAs": [
       "indexventures-goat"
-    ]
+    ],
+    "wikidata": "Q109544635",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-google",
@@ -82317,22 +82517,29 @@
     "programSlugs": [
       "svangel"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hims-&-hers",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hims"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q64363662",
+    "countryVia": "Wikidata",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "New York Stock Exchange: HIMS",
+    "statusVia": "Wikidata"
   },
   {
     "id": "svangel-instacart",
@@ -82513,24 +82720,58 @@
     "programSlugs": [
       "svangel"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mark Zuckerberg",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Eduardo Saverin",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Chris Hughes",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Dustin Moskovitz",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Andrew McCollum",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/meta",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/facebook"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q380",
+    "countryVia": "Wikidata",
+    "founded": 2004,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "status": "public",
+    "stock": "Nasdaq: META",
+    "statusVia": "Wikidata"
   },
   {
     "id": "svangel-openai",
@@ -82557,7 +82798,63 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Elon Musk",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Vicki Cheung",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Pamela Vagata",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Greg Brockman",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ilya Sutskever",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "John Schulman",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Trevor Blackwell",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Wojciech Zaremba",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Diederik P. Kingma",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Andrej Karpathy",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam Altman",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/openai",
       "twitter": "https://www.twitter.com/OpenAI",
@@ -82567,7 +82864,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z",
       "khosla"
@@ -82615,7 +82912,12 @@
         "url": "https://www.bloomberg.com/news/articles/2024-10-02/openai-has-closed-new-funding-round-raising-over-6-5-billion",
         "by": "bloomberg.com"
       }
-    ]
+    ],
+    "wikidata": "Q21708200",
+    "countryVia": "Wikidata",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-opensea",
@@ -82701,7 +83003,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jack Conte",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam Yam",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -82719,7 +83032,11 @@
     "sameAs": [
       "startx-patreon",
       "indexventures-patreon"
-    ]
+    ],
+    "wikidata": "Q15861362",
+    "founded": 2013,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-pinterest",
@@ -82805,7 +83122,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shayne Coplan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -82818,7 +83141,11 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q123502863",
+    "founded": 2020,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-reddit",
@@ -82876,7 +83203,10 @@
       "500-reddit",
       "a16z-reddit"
     ],
-    "foundersFrom": "500-reddit"
+    "foundersFrom": "500-reddit",
+    "wikidata": "Q1136",
+    "founded": 2005,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-snapchat",
@@ -82897,7 +83227,7 @@
     "programSlugs": [
       "svangel"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -82913,6 +83243,7 @@
     },
     "country": "",
     "alsoIn": [],
+    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -82940,18 +83271,34 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dan Gilbert",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Josh Luber",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/stockx"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q55775893",
+    "countryVia": "Wikidata",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-twitch",
@@ -83022,7 +83369,10 @@
     ],
     "foundersFrom": "yc-twitch",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q98081129",
+    "founded": 2006,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-twitter",
@@ -83043,7 +83393,7 @@
     "programSlugs": [
       "svangel"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -83058,7 +83408,11 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Elon Musk",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://en.wikipedia.org/wiki/Acquisition_of_Twitter_by_Elon_Musk"
   },
   {
     "id": "svangel-vinyl-bar-in-shibuya",
@@ -83118,7 +83472,7 @@
     "programSlugs": [
       "svangel"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -83127,13 +83481,20 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/warby-parker"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q7968882",
+    "countryVia": "Wikidata",
+    "founded": 2010,
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "New York Stock Exchange: WRBY",
+    "statusVia": "Wikidata"
   },
   {
     "id": "svangel-yuga-labs",
@@ -84030,7 +84391,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Stefanie Broes",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/moonbird",
       "twitter": "",
@@ -84044,7 +84411,11 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@moonbird.life"
+    "contactEmail": "hello@moonbird.life",
+    "wikidata": "Q142213197",
+    "founded": 2019,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "imec-ngrave",

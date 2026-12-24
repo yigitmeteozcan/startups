@@ -8217,10 +8217,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/avec-alan",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/alan-3"
     },
     "extra": {
       "country": "France"
@@ -8234,7 +8234,10 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "alan.com"
+    "websiteMovedTo": "alan.com",
+    "wikidata": "Q54880786",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-ascend",
@@ -8301,7 +8304,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -8310,13 +8313,18 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/metromile"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Lemonade",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://www.sec.gov/Archives/edgar/data/1691421/000169142123000032/lmnd-20221231.htm",
+    "wikidata": "Q20714597"
   },
   {
     "source": "eic",

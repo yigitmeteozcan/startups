@@ -55,7 +55,8 @@
         ],
         "url": "https://funding.tech.eu/deals/3CEBEA25-F0F6-4288-A979-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q24884021"
   },
   {
     "source": "techstars",
@@ -337,7 +338,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Josh Hix",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/plated",
       "twitter": "https://twitter.com/plated",
@@ -359,7 +366,8 @@
     "websiteMovedTo": "safeway.com",
     "wikidata": "Q39073838",
     "founded": 2012,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -913,7 +921,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Massimiliano Versace",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/neurala",
       "twitter": "https://twitter.com/neurala",
@@ -930,7 +944,11 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@neurala.com"
+    "contactEmail": "info@neurala.com",
+    "wikidata": "Q142449438",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -1128,7 +1146,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q60741008",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -8455,8 +8476,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/standard-treasury",
+      "twitter": "http://twitter.com/standardapi",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/standard-treasury"
     },
@@ -8466,8 +8487,13 @@
     "acquirer": "Silicon Valley Bank",
     "acquiredYear": 2015,
     "acquiredSource": "https://www.ycombinator.com/companies/standard-treasury",
-    "alsoIn": [],
-    "founded": 2013
+    "alsoIn": [
+      "a16z"
+    ],
+    "founded": 2013,
+    "sameAs": [
+      "a16z-standard-treasury"
+    ]
   },
   {
     "source": "yc",
@@ -9634,7 +9660,8 @@
     ],
     "sameAs": [
       "500-le-tote"
-    ]
+    ],
+    "wikidata": "Q104843284"
   },
   {
     "source": "yc",
@@ -11455,7 +11482,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q114750269"
   },
   {
     "source": "500",
@@ -11818,7 +11846,10 @@
     "country": "Mexico",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q111670025",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -12260,7 +12291,10 @@
     "country": "India",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q24007029",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -12608,7 +12642,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/merchbar"
     },
     "extra": {
       "country": "United States"
@@ -12618,7 +12652,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "nameOriginal": "CopThis"
+    "nameOriginal": "CopThis",
+    "wikidata": "Q113237874"
   },
   {
     "source": "500",
@@ -12761,7 +12796,7 @@
       "linkedin": "https://www.linkedin.com/company/onepage-crm",
       "twitter": "https://x.com/OnePageCRM",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/onepagecrm"
     },
     "extra": {
       "country": "Ireland"
@@ -12771,7 +12806,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "nameOriginal": "Novus Via"
+    "nameOriginal": "Novus Via",
+    "wikidata": "Q138807790",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -12928,6 +12966,7 @@
       "a16z-reddit",
       "svangel-reddit"
     ],
+    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q111759432",
@@ -13096,7 +13135,7 @@
       "linkedin": "https://www.linkedin.com/company/silverpush",
       "twitter": "https://x.com/silverpush",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/silverpush"
     },
     "extra": {
       "country": "India"
@@ -13106,7 +13145,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "nameOriginal": "Silveredge"
+    "nameOriginal": "Silveredge",
+    "wikidata": "Q25339857",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -13898,7 +13940,8 @@
     ],
     "sameAs": [
       "yc-le-tote"
-    ]
+    ],
+    "wikidata": "Q104843284"
   },
   {
     "source": "500",
@@ -15126,7 +15169,12 @@
     },
     "id": "500-greply",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-greply"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "frontdoorhome.com"
@@ -15555,7 +15603,10 @@
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q55611365",
     "founded": 2013,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "New York Stock Exchange: FIGS",
+    "statusVia": "Wikidata"
   },
   {
     "source": "500",
@@ -21291,7 +21342,7 @@
       "linkedin": "https://www.linkedin.com/company/mention",
       "twitter": "https://x.com/mention",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mention"
     },
     "extra": {
       "country": "France"
@@ -21300,7 +21351,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@mention.com"
+    "contactEmail": "info@mention.com",
+    "wikidata": "Q22906863",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-riskmethods",
@@ -21447,15 +21501,23 @@
       "linkedin": "https://www.linkedin.com/company/typeform-com",
       "twitter": "https://x.com/typeform",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/typeform"
     },
     "extra": {
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-typeform"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q24910393",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "imec-uxprobe",
@@ -21643,7 +21705,7 @@
       "linkedin": "https://www.linkedin.com/company/seaters-ai",
       "twitter": "https://x.com/seaters",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/seaters"
     },
     "extra": {
       "country": "Belgium"
@@ -21652,7 +21714,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@seaters.com"
+    "contactEmail": "hello@seaters.com",
+    "wikidata": "Q29097707",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "imec-redbeaver-media",

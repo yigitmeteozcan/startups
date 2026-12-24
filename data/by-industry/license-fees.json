@@ -21,16 +21,27 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Arnout Schuijff",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Pieter van der Does",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/adyen",
       "twitter": "https://x.com/Adyen",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/adyen"
     },
     "extra": {
       "country": "Netherlands"
@@ -38,7 +49,14 @@
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q4686934",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "status": "public",
+    "stock": "Amsterdam Stock Exchange: ADYEN",
+    "statusVia": "Wikidata"
   },
   {
     "id": "indexventures-credit-benchmark",
@@ -69,7 +87,7 @@
       "linkedin": "https://www.linkedin.com/company/credit-benchmark",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/credit-benchmark"
     },
     "extra": {
       "country": "United Kingdom"
@@ -77,7 +95,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q22101890",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-factual",
@@ -120,7 +141,7 @@
       "linkedin": "https://www.linkedin.com/company/factual-inc/",
       "twitter": "https://twitter.com/Factual",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/factual"
     },
     "extra": {
       "country": "United States"
@@ -136,7 +157,10 @@
     "foundersFrom": "a16z-factual",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "foursquare.com"
+    "websiteMovedTo": "foursquare.com",
+    "wikidata": "Q5428815",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-flatfair",

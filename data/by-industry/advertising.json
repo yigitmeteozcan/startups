@@ -1598,7 +1598,8 @@
       "date": "2021-08-27"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q141292823"
   },
   {
     "source": "yc",
@@ -4070,7 +4071,8 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q124412226"
   },
   {
     "id": "catalonia-aflorithmic",
@@ -5575,7 +5577,7 @@
       "linkedin": "https://linkedin.com/company/buscoresi",
       "twitter": "https://twitter.com/buscoresi",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/buscoresi"
     },
     "extra": {
       "country": "Spain",
@@ -5620,7 +5622,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/buscoresi/5128",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q116443744"
   },
   {
     "id": "catalonia-camaleonic-analytics-sponsorship",
@@ -5666,7 +5669,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "team@camaleonicanalytics.com",
-    "nameOriginal": "Camaleonic Analytics (Sponsorship)"
+    "nameOriginal": "Camaleonic Analytics (Sponsorship)",
+    "wikidata": "Q141037176"
   },
   {
     "id": "catalonia-cardeseo",
@@ -6442,7 +6446,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Aleksandr Prokofyev",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/dondego/",
       "twitter": "https://x.com/HoyBcn",
@@ -6456,7 +6466,9 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q138666893",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "catalonia-dragoncorp",
@@ -6570,7 +6582,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@dribia.com"
+    "contactEmail": "info@dribia.com",
+    "wikidata": "Q115776462"
   },
   {
     "id": "catalonia-dust-games",
@@ -8474,7 +8487,8 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q136708648"
   },
   {
     "id": "catalonia-hod",
@@ -8733,7 +8747,8 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q130772808"
   },
   {
     "id": "catalonia-iamonchain",
@@ -9926,7 +9941,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@lobelia.earth"
+    "contactEmail": "info@lobelia.earth",
+    "wikidata": "Q141802481"
   },
   {
     "id": "catalonia-localiza-me",
@@ -11151,7 +11167,7 @@
       "linkedin": "https://linkedin.com/company/nexus-clips/",
       "twitter": "https://twitter.com/nexusclips",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/nexus-clips"
     },
     "extra": {
       "country": "Spain"
@@ -11160,7 +11176,8 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142066504"
   },
   {
     "id": "catalonia-nicetrails",
@@ -16134,12 +16151,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Michael Bruno",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/1stdibs"
     },
     "extra": {
       "country": "United States"
@@ -16147,7 +16170,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q85727745",
+    "founded": 2001,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-adzuna",
@@ -16220,9 +16247,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mike McCue",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/flipboard-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -16233,7 +16266,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q1168317",
+    "founded": 2010,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-stack-overflow",
@@ -16259,22 +16296,46 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Joel Spolsky",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jeff Atwood",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/stack-overflow/",
+      "twitter": "https://twitter.com/stackoverflow",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/stack-overflow"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "acquirer": "Prosus",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.prosus.com/news-insights/group-updates/2021/prosus-to-acquire-stack-overflow",
+    "sameAs": [
+      "a16z-stack-overflow"
+    ],
+    "foundersFrom": "a16z-stack-overflow",
+    "wikidata": "Q549037",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-the-business-of-fashion",
@@ -16302,9 +16363,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Imran Amed",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/the-business-of-fashion",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -16313,6 +16380,8 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q28949030",
+    "foundersVia": "Wikidata"
   }
 ]

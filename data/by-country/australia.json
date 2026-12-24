@@ -600,7 +600,10 @@
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142274414",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -4893,7 +4896,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Enrico Tam",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -4907,7 +4916,11 @@
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142354127",
+    "founded": 2020,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "antler",
@@ -5894,7 +5907,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "sales@liive.ly"
+    "contactEmail": "sales@liive.ly",
+    "wikidata": "Q141852901",
+    "founded": 2022,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "antler",
@@ -8248,7 +8264,10 @@
     },
     "id": "500-canva",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q23498528",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -9070,7 +9089,8 @@
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q108330215"
   },
   {
     "source": "plugandplay",
@@ -9627,7 +9647,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@neurodelabs.com"
+    "contactEmail": "hello@neurodelabs.com",
+    "wikidata": "Q140045730"
   },
   {
     "source": "sosv",
@@ -9690,7 +9711,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "nurasound.com"
+    "websiteMovedTo": "nurasound.com",
+    "wikidata": "Q60740737",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "speedrun",
@@ -10273,6 +10297,50 @@
   },
   {
     "source": "cdl",
+    "name": "Forge Photonics",
+    "description": "Forge Photonics is developing gyroscopy solutions for inertial navigation that meet performance, price and safety requirements for autonomous vehicles. Their systems will target the price per performance gap which restricts safe autonomous vehicles from being built at consumer prices.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/Forge-Photonics-CDL.jpg",
+    "website": "http://www.forgephotonics.com",
+    "sourceUrl": "https://creativedestructionlab.com/companies/forge-photonics/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Deeptech",
+      "Defense"
+    ],
+    "year": 2024,
+    "program": "Creative Destruction Lab Melbourne",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/forge-photonics",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-forge-photonics",
+    "country": "Australia",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@forgephotonics.com",
+    "wikidata": "Q142257163",
+    "countryVia": "Wikidata",
+    "founded": 2023,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "source": "cdl",
     "name": "Jupiter Ionics",
     "description": "Jupiter Ionics has developed an ammonia-producing electrochemical cell that, when powered by renewable energy, is carbon-free. Decarbonising ammonia is imperative in addressing climate change, considering that 80% of global ammonia production is dedicated to fertiliser production. Currently, conventional ammonia production emits two tonnes of carbon dioxide for each tonne of ammonia.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/05/jupiter-ionics-2.jpg",
@@ -10308,7 +10376,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q142275168",
+    "founded": 2021,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -10351,6 +10422,49 @@
     "countryVia": "website",
     "contactEmail": "info@kasprdata.com",
     "wikidata": "Q142089083"
+  },
+  {
+    "source": "cdl",
+    "name": "Kite Magnetics",
+    "description": "Kite Magnetics is an advanced materials company developing Aeroperm, a nanocrystalline magnetic material for electric motors. Its key innovation lies in reducing energy losses by up to 55%, enabling motors and cooling systems to be half the size and weight without requiring redesigns or new manufacturing equipment. This breakthrough simplifies adoption, offering significant efficiency gains with minimal disruption to existing processes.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/Kite-Magnetics-CDL.jpg",
+    "website": "https://www.kitemagnetics.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/kite-magnetics/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Deeptech"
+    ],
+    "year": 2024,
+    "program": "Creative Destruction Lab Melbourne",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-kite-magnetics",
+    "country": "Australia",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@kitemagnetics.com",
+    "wikidata": "Q142274999",
+    "countryVia": "Wikidata",
+    "founded": 2021,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -12500,6 +12614,55 @@
   },
   {
     "source": "startmate",
+    "name": "Resonait Medical Technologies",
+    "description": "Resonait is developing a new, wearable medical device for treating depression",
+    "logo": "",
+    "website": "https://resonait.com/",
+    "sourceUrl": "https://www.startmate.com/portfolio-companies/resonait-medical-technologies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Medtech"
+    ],
+    "year": 2023,
+    "program": "Startmate Summer 2023",
+    "programSlugs": [
+      "startmate"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Cameron Higgins",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/cameron-higgins-9690801b/"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/resonait/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "startmate-resonait-medical-technologies",
+    "country": "Australia",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@resonait.com",
+    "wikidata": "Q142245694",
+    "countryVia": "Wikidata",
+    "founded": 2022,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "source": "startmate",
     "name": "Butter Insurance",
     "description": "Commitment-free cover for the stuff you care about.",
     "logo": "",
@@ -13367,6 +13530,47 @@
   },
   {
     "source": "startmate",
+    "name": "Mass Dynamics",
+    "description": "Accelerating the movement of raw scientific data to improved patient outcomes by unlocking the power of Mass Spectrometry",
+    "logo": "",
+    "website": "https://www.massdynamics.com/",
+    "sourceUrl": "https://www.startmate.com/portfolio-companies/mass-dynamics",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2020,
+    "program": "Startmate Melbourne 2020",
+    "programSlugs": [
+      "startmate"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/massdynamics",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "startmate-mass-dynamics",
+    "country": "Australia",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@massdynamics.com",
+    "wikidata": "Q142250719",
+    "countryVia": "Wikidata"
+  },
+  {
+    "source": "startmate",
     "name": "BioScout",
     "description": "Automated airborne disease tracking",
     "logo": "",
@@ -14039,6 +14243,56 @@
     "id": "startmate-honee",
     "country": "Australia",
     "alsoIn": []
+  },
+  {
+    "source": "startmate",
+    "name": "Morse Micro",
+    "description": "Ultra low power wireless chips for IoT",
+    "logo": "",
+    "website": "https://www.morsemicro.com/",
+    "sourceUrl": "https://www.startmate.com/portfolio-companies/morse-micro",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "IoT",
+      "Hardware",
+      "Deeptech"
+    ],
+    "year": 2017,
+    "program": "Startmate Sydney 2017",
+    "programSlugs": [
+      "startmate"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Michael De Nil",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/michael-de-nil/"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/morse-micro",
+      "twitter": "https://x.com/MorseMicro",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "startmate-morse-micro",
+    "country": "Australia",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142255232",
+    "countryVia": "Wikidata",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "startmate",
@@ -14865,7 +15119,7 @@
       "linkedin": "https://www.linkedin.com/company/qwilr",
       "twitter": "https://x.com/qwilr",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/qwilr"
     },
     "extra": {
       "country": "Australia"
@@ -14873,6 +15127,9 @@
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q93324097",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   }
 ]

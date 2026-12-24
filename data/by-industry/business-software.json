@@ -976,13 +976,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/clio"
     },
     "extra": {
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q66623296",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-cloudtalk",
@@ -1652,7 +1655,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@float.build"
+    "contactEmail": "hello@float.build",
+    "wikidata": "Q141543745",
+    "founded": 2024,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-freeagent",
@@ -1683,7 +1689,7 @@
       "linkedin": "https://www.linkedin.com/company/freeagent",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/freeagent-central"
     },
     "extra": {
       "country": "United Kingdom"
@@ -1691,7 +1697,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q16992487",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-front",
@@ -2464,7 +2473,10 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q142304803",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-june",
@@ -2829,7 +2841,7 @@
       "linkedin": "https://www.linkedin.com/company/mavenoid",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mavenoid"
     },
     "extra": {
       "country": "Sweden"
@@ -2837,7 +2849,10 @@
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q61932280",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-mention",
@@ -2868,7 +2883,7 @@
       "linkedin": "https://www.linkedin.com/company/mention",
       "twitter": "https://x.com/mention",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mention"
     },
     "extra": {
       "country": "France"
@@ -2877,7 +2892,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@mention.com"
+    "contactEmail": "info@mention.com",
+    "wikidata": "Q22906863",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-mokker-ai",
@@ -3082,7 +3100,12 @@
       "country": "Denmark"
     },
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-pento"
+    ]
   },
   {
     "id": "pointnine-persistiq",
@@ -3301,7 +3324,10 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q139589919",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-procuros",
@@ -3500,7 +3526,7 @@
       "linkedin": "https://www.linkedin.com/company/qwilr",
       "twitter": "https://x.com/qwilr",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/qwilr"
     },
     "extra": {
       "country": "Australia"
@@ -3508,7 +3534,10 @@
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q93324097",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-remerge",
@@ -3535,10 +3564,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/remerge",
       "twitter": "https://x.com/remergeio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/remerge"
     },
     "extra": {
       "country": "Germany"
@@ -3546,7 +3575,10 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141265920",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-reonic",
@@ -4159,15 +4191,23 @@
       "linkedin": "https://www.linkedin.com/company/typeform-com",
       "twitter": "https://x.com/typeform",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/typeform"
     },
     "extra": {
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-typeform"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q24910393",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-unamo",
@@ -4434,7 +4474,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/vendhq"
     },
     "extra": {
       "country": "New Zealand"
@@ -4443,7 +4483,10 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "lightspeedhq.com"
+    "websiteMovedTo": "lightspeedhq.com",
+    "wikidata": "Q7919575",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-vev",
@@ -4679,7 +4722,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/zendesk"
     },
     "extra": {
       "country": "Denmark"
@@ -4687,7 +4730,10 @@
     "country": "Denmark",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q15401349",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-zentist",

@@ -403,7 +403,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q118904652"
   },
   {
     "source": "techstars",
@@ -1017,7 +1018,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q60741008",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -3166,7 +3170,8 @@
     },
     "id": "techstars-toolsvilla",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q138835542"
   },
   {
     "source": "techstars",
@@ -10112,7 +10117,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ifeoluwa Dare-Johnson",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/healthtracka",
       "twitter": "https://twitter.com/healthtracka",
@@ -10127,7 +10138,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q125623809",
+    "founded": 2021,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -10425,7 +10440,8 @@
     },
     "id": "techstars-periculum",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q83403849"
   },
   {
     "source": "techstars",
@@ -10534,7 +10550,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Axel Villamil",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/stagekeep",
       "twitter": "https://twitter.com/stagekeep",
@@ -10550,7 +10572,9 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q133873020",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -12042,10 +12066,7 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/DA73C5E7-0BE2-413A-F20B-08D91092C887"
       }
-    ],
-    "wikidata": "Q105545377",
-    "founded": 2014,
-    "foundedVia": "Wikidata"
+    ]
   },
   {
     "source": "techstars",
@@ -13227,15 +13248,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "http://www.linkedin.com/company/amiato",
+      "twitter": "https://twitter.com/amiato_data",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "id": "yc-amiato",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-amiato"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -14031,8 +14057,7 @@
       "date": "2023-01-12"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q15275385"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
@@ -17986,7 +18011,7 @@
     "name": "Data Mechanics",
     "description": "Spark-on-Kubernetes Data Engineering Platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/041cd41aaf413fd601a958566433246e70084357.png",
-    "website": "",
+    "website": "http://datamechanics.co",
     "sourceUrl": "https://www.ycombinator.com/companies/data-mechanics",
     "location": "Paris, Île-de-France, France",
     "region": "France",
@@ -18038,9 +18063,17 @@
     "acquirer": "NetApp",
     "acquiredYear": 2021,
     "acquiredSource": "https://www.ycombinator.com/companies/data-mechanics",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2019,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-datamechanics"
+    ],
+    "websiteFrom": "kima-datamechanics",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -18695,7 +18728,10 @@
       "date": "2022-07-28"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q133943318",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "yc",
@@ -38554,7 +38590,8 @@
       "date": "2026-11-27"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142330801"
   },
   {
     "source": "yc",
@@ -45161,22 +45198,39 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pravin Kothari",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "http://www.linkedin.com/company/ciphercloud",
+      "twitter": "https://twitter.com/ciphercloud",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ciphercloud"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "a16z-ciphercloud"
+    ],
+    "foundersFrom": "a16z-ciphercloud",
+    "wikidata": "Q5121261",
+    "countryVia": "Wikidata",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-cockroach-labs",
@@ -45206,12 +45260,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Spencer Kimball",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cockroach-labs",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cockroach-labs"
     },
     "extra": {
       "country": "United States"
@@ -45224,7 +45284,11 @@
       "svangel-cockroach-labs"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q20857873",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-collibra",
@@ -45269,7 +45333,10 @@
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q108073344",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-confluent",
@@ -45293,24 +45360,36 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Neha Narkhede",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/confluent",
       "twitter": "https://x.com/ConfluentInc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/confluent"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "IBM",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q94758727",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-datadog",
@@ -45335,7 +45414,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -45344,7 +45423,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/datadog"
     },
     "extra": {
       "country": "United States"
@@ -45352,7 +45431,13 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q16248637",
+    "founded": 2010,
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "Nasdaq: DDOG",
+    "statusVia": "Wikidata"
   },
   {
     "id": "indexventures-gremlin",
@@ -45575,7 +45660,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maxim Fateev",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Samar Abbas",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/temporal-technologies",
       "twitter": "https://twitter.com/temporalio",
@@ -45625,6 +45721,7 @@
         "url": "https://temporal.io/blog/temporal-series-c-announcement",
         "by": "temporal.io"
       }
-    ]
+    ],
+    "foundersVia": "news"
   }
 ]

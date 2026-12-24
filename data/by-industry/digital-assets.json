@@ -4416,7 +4416,7 @@
       "linkedin": "https://linkedin.com/company/hotdeskinc/",
       "twitter": "https://x.com/hotdeskwrld",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hotdesk-b492"
     },
     "extra": {
       "country": "Spain"
@@ -4425,7 +4425,8 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142472692"
   },
   {
     "id": "catalonia-hulahoop",
@@ -4813,7 +4814,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/innovamat/5164",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q43128103"
   },
   {
     "id": "catalonia-innovaslab",
@@ -5112,6 +5114,7 @@
         "url": "https://funding.tech.eu/deals/44706CAE-0E03-4F3C-83E0-2AC315E6A2BC"
       }
     ],
+    "wikidata": "Q142437133",
     "raiseSoon": {
       "months": 6,
       "chance": 10,
@@ -5610,7 +5613,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gerard Piqué",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ibai Llanos",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://es.linkedin.com/company/kings-league-kosmos",
       "twitter": "",
@@ -5669,7 +5683,9 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/kingsleague/7121",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q115921506",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "catalonia-kloov",

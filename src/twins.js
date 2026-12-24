@@ -156,11 +156,12 @@ function renames(companies) {
 // What another record of the same startup lent to this one, taken off again:
 // before the records are read, so that a loan never turns into a fact.
 function withoutLoans(c) {
-  if (!c.foundersFrom && !c.websiteFrom && !c.websiteVia && !c.countryVia && !c.foundedVia && !c.tagsVia) return c;
-  const { foundersFrom, websiteFrom, websiteVia, countryVia, foundedVia, tagsVia, ...own } = c;
+  if (!c.foundersFrom && !c.foundersVia && !c.statusVia && !c.websiteFrom && !c.websiteVia && !c.countryVia && !c.foundedVia && !c.tagsVia) return c;
+  const { foundersFrom, foundersVia, statusVia, websiteFrom, websiteVia, countryVia, foundedVia, tagsVia, ...own } = c;
   if (tagsVia) own.tags = [];
   if (foundedVia) delete own.founded;
-  if (foundersFrom) own.founders = [];
+  if (foundersFrom || foundersVia) own.founders = [];
+  if (statusVia) { delete own.status; delete own.stock; own.isExit = false; }
   if (websiteFrom || websiteVia) own.website = '';
   if (countryVia) { own.country = ''; if (own.extra && own.extra.country) own.extra = { ...own.extra, country: '' }; }
   return own;

@@ -59,22 +59,39 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pravin Kothari",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "http://www.linkedin.com/company/ciphercloud",
+      "twitter": "https://twitter.com/ciphercloud",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ciphercloud"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "a16z-ciphercloud"
+    ],
+    "foundersFrom": "a16z-ciphercloud",
+    "wikidata": "Q5121261",
+    "countryVia": "Wikidata",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-safetyculture",

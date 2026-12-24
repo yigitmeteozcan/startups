@@ -938,7 +938,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dima Shvets",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/refaceapp/",
       "twitter": "https://twitter.com/reface_app",
@@ -972,7 +978,9 @@
         "url": "https://funding.tech.eu/deals/BE230244-48E5-47C1-F347-08D91092C887"
       }
     ],
-    "countryVia": "round"
+    "countryVia": "round",
+    "wikidata": "Q142239535",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "pointnine-preply",
@@ -997,7 +1005,23 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kirill Bigai",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Dmytro Voloshyn",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Serge Lukyanov",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2762432",
       "twitter": "https://twitter.com/preplycom",
@@ -1078,7 +1102,8 @@
     ],
     "wikidata": "Q33120312",
     "founded": 2012,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "eic",

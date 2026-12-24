@@ -7601,7 +7601,8 @@
     },
     "id": "techstars-periculum",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q83403849"
   },
   {
     "source": "techstars",
@@ -8352,7 +8353,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Axel Villamil",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/stagekeep",
       "twitter": "https://twitter.com/stagekeep",
@@ -8368,7 +8375,9 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q133873020",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -16433,7 +16442,8 @@
     "founded": 2019,
     "partner": "Nicolas Dessaigne",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q126839539"
   },
   {
     "source": "yc",
@@ -19037,7 +19047,8 @@
       "date": "2022-12-05"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q141973842"
   },
   {
     "source": "yc",
@@ -23068,7 +23079,8 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "servicenow.com"
+    "websiteMovedTo": "servicenow.com",
+    "wikidata": "Q65117775"
   },
   {
     "source": "500",
@@ -31436,7 +31448,8 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142253083"
   },
   {
     "source": "plugandplay",
@@ -38680,7 +38693,10 @@
       "cdl-fluidai-formerly-nerv-technology"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141670293",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "sosv",
@@ -41118,6 +41134,46 @@
   },
   {
     "source": "cdl",
+    "name": "Beit",
+    "description": "Beit provides optimization solutions for complex industrial and commercial processes. Its initial focus will be on travelling salesman and bin packing–type problems as applied to robotized warehouses and the ecommerce industry.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2019/06/Beittech.png",
+    "website": "https://beit.tech/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/beit/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2018,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/beit.tech",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-beit",
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140356839",
+    "countryVia": "Wikidata"
+  },
+  {
+    "source": "cdl",
     "name": "Bidali",
     "description": "Bidali is a crypto-commerce platform that enables businesses to easily accept cryptocurrency and consumers to spend cryptocurrency.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2020/06/Bidali_Alumni.png",
@@ -41568,7 +41624,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q142257432"
   },
   {
     "source": "cdl",
@@ -41957,6 +42014,48 @@
   },
   {
     "source": "cdl",
+    "name": "ChrysaLabs",
+    "description": "ChrysaLabs has developed a portable, real-time soil fertility assessment solution for precision agriculture that enables producers and agronomists to better manage their fertilizers and increase their yields.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2021/05/chrysalabs-CDL-company.jpeg",
+    "website": "https://www.chrysalabs.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/chrysalabs/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain"
+    ],
+    "year": 2020,
+    "program": "Creative Destruction Lab Montreal",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/chrysalabs",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-chrysalabs",
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140667951",
+    "countryVia": "Wikidata",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "source": "cdl",
     "name": "CleanO2",
     "description": "CleanO2 is a micro-scale carbon capture and heat recovery system design for the commercial heating industry.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2019/06/CleanO2-logo.png",
@@ -42075,6 +42174,47 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "cdl",
+    "name": "Coastal Genomics",
+    "description": "Coastal Genomics Inc (CGI) has automated the benchmark life science technique of DNA size selection by gel electrophoresis with its Ranger Technology. CGI’s platform enables an increased throughput of up to 384x over the manual DNA sequencing process, while ensuring industry-leading consistency and repeatability of results.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2019/06/Coastal-Genomics-Inc.png",
+    "website": "https://www.coastalgenomics.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/coastal-genomics-inc/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Health"
+    ],
+    "year": 2018,
+    "program": "Creative Destruction Lab Vancouver",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-coastal-genomics-inc",
+    "country": "Canada",
+    "alsoIn": [],
+    "nameOriginal": "Coastal Genomics Inc.",
+    "wikidata": "Q142275925",
+    "countryVia": "Wikidata",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -42994,7 +43134,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nabil Tayeb",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Vincent Terrasi",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/draft-goal",
       "twitter": "https://x.com/draftngoal",
@@ -43011,7 +43162,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "wikidata": "Q140673260"
+    "wikidata": "Q140673260",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -43423,7 +43575,8 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142268376"
   },
   {
     "source": "cdl",
@@ -44480,7 +44633,10 @@
     ],
     "foundersFrom": "sosv-fluidai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141670293",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -45142,6 +45298,47 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "cdl",
+    "name": "GoodCap Pharmaceuticals",
+    "description": "Goodcap is developing psychedelic therapeutics for mood disorders, starting with post-traumatic stress disorder (PTSD). Their lead drug candidate combines psilocybin, a 5HT2a receptor agonist, and eugenol, a transient receptor potential (TRP) agonist, to mediate both chronic inflammation and oxidative stress, the root causes of the symptomatology of PTSD. It provides PTSD patients with immediate relief with little risk of side effects.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/goodcap.jpg",
+    "website": "https://goodcap.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/goodcap-pharmaceuticals-inc/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Neuro"
+    ],
+    "year": 2023,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-goodcap-pharmaceuticals-inc",
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "GoodCap Pharmaceuticals Inc.",
+    "wikidata": "Q142254697",
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -45950,7 +46147,8 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142274779"
   },
   {
     "source": "cdl",
@@ -45988,7 +46186,10 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142254940",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -46697,7 +46898,8 @@
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
     "contactEmail": "info@irreversible.tech",
-    "nameOriginal": "Irreversible Inc."
+    "nameOriginal": "Irreversible Inc.",
+    "wikidata": "Q141670123"
   },
   {
     "source": "cdl",
@@ -46736,7 +46938,49 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q142249462"
+  },
+  {
+    "source": "cdl",
+    "name": "KA Imaging",
+    "description": "KA Imaging’s Reveal R 35C is an X‑ray detector that captures everything in one exposure, enabling real‑time material identification.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/08/KA-imaging-cdl.jpg",
+    "website": "https://www.kaimaging.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/ka-imaging/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Defense"
+    ],
+    "year": 2025,
+    "program": "Creative Destruction Lab Global",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ka-imaging-inc-",
+      "twitter": "https://x.com/kaimaging",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-ka-imaging",
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@kaimaging.com",
+    "wikidata": "Q142242070",
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -47769,6 +48013,48 @@
   },
   {
     "source": "cdl",
+    "name": "ManagingLife",
+    "description": "ManagingLife is a digital health company that has created a virtual pain clinic for people suffering from pain to track their pain levels and for treatment to be viewed by various stakeholders.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2020/06/ManagingLife_Almuni.png",
+    "website": "https://managinglife.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/managinglife/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Health"
+    ],
+    "year": 2019,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/managinglife",
+      "twitter": "https://x.com/managinglife",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-managinglife",
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142250151",
+    "countryVia": "Wikidata",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "source": "cdl",
     "name": "Maneva",
     "description": "Maneva is an AI SaaS company creating a solution for autonomous factory operation and optimization in manufacturing. Their solution uses off-the-shelf hardware or existing vision systems to monitor production, identify improvements, and implement optimizations to bring manufacturers real-time alerts and actions that improves operational efficiency.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/Maneva-CDL.jpg",
@@ -48039,7 +48325,10 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142249456",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -48734,6 +49023,47 @@
   },
   {
     "source": "cdl",
+    "name": "Nectar",
+    "description": "Nectar is developing a monitoring platform that allows beekeepers to tackle hive-related issues and optimize labor/inputs. Nectar platform uses sensors located inside the hives. Data from sensors is sent to a cloud and analyzed from AI modules. The modules create a diagnosis of the hives and results are transmitted to beekeepers via a web app.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2021/06/nectar-CDL-alumni.jpg",
+    "website": "https://www.nectar.buzz",
+    "sourceUrl": "https://creativedestructionlab.com/companies/nectar/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture",
+      "Foodtech"
+    ],
+    "year": 2020,
+    "program": "Creative Destruction Lab Rockies",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-nectar",
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142245709",
+    "countryVia": "Wikidata"
+  },
+  {
+    "source": "cdl",
     "name": "Netramark",
     "description": "Netramark helps pharma companies identify and predict the population of candidates that would be most responsive to a drug treatment in a clinical trial. Using Netramark, pharmaceutical companies can complete the clinical drug trial process with a higher probability of success by receving insights on placebo responses and patient sub-populations.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2018/07/netramark.png",
@@ -48853,6 +49183,46 @@
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "nfinitepaper.com",
     "countryVia": "website"
+  },
+  {
+    "source": "cdl",
+    "name": "Nimble Science",
+    "description": "NIMBLE Science is developing a non-invasive microbiology extraction capsule called SIMBA, a device for Small Intestine MicroBiome Aspiration that aims to autonomously collect a microbiome sample at a targeted site in the small intestine.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2019/06/Nimble-Science-Logo.png",
+    "website": "https://www.nimblesci.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/nimble-science/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech"
+    ],
+    "year": 2018,
+    "program": "Creative Destruction Lab Rockies",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-nimble-science",
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140045979",
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -48978,7 +49348,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rahul Goel",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/nordspace-ca",
       "twitter": "https://x.com/Nord_Space",
@@ -48997,7 +49373,8 @@
     "countryVia": "website",
     "contactEmail": "contact@nordspace.com",
     "nameOriginal": "NordSpace Corp.",
-    "wikidata": "Q136039192"
+    "wikidata": "Q136039192",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -49258,6 +49635,47 @@
   },
   {
     "source": "cdl",
+    "name": "ODAIA Intelligence",
+    "description": "ODAIA Intelligence is an enterprise SaaS company that has developed a platform that implements AI and techniques from the field of process mining to provide insights and predictions around a customer’s journey to sales, marketing, and customer-experience professionals.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2020/06/Odaia_Alumni.png",
+    "website": "https://odaia.ai/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/odaia-intelligence/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2019,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/odaiaintelligence",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-odaia-intelligence",
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@odaia.ai",
+    "wikidata": "Q142535278",
+    "countryVia": "Wikidata"
+  },
+  {
+    "source": "cdl",
     "name": "Oltre Financial",
     "description": "Oltre Financial (Oltre) has developed a financial planning platform, Optiml™, that helps its users minimize tax burdens otherwise overlooked by one-size-fits-all financial strategies, enhancing estate values by up to 10%. Through proprietary algorithms and machine learning techniques, Optiml precisely navigates the complexities of tax optimization and creates personalized estate plans tailored to each Canadian’s unique goals.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/Oltre-Financial-Inc.-CDL.jpg",
@@ -49472,6 +49890,48 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "cdl",
+    "name": "Open Ocean Robotics",
+    "description": "Open Ocean Robotics is a marine robotics and data company collecting real-time ocean data using proprietary solar-powered autonomous boats, equipped with lightweight, portable battery storage systems that allow up to six months of continuous operation with reduced greenhouse gases.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2020/06/Openocean_Robotics_Alumni.png",
+    "website": "https://openoceanrobotics.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/open-ocean-robotics/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Oceans"
+    ],
+    "year": 2019,
+    "program": "Creative Destruction Lab Atlantic",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-open-ocean-robotics",
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142263675",
+    "countryVia": "Wikidata",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -49791,6 +50251,48 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "cdl",
+    "name": "Palette",
+    "description": "Palette’s magnetically connected sliders, dials, and buttons offer photographers and other creative people a faster, more intuitive, and precise editing experience. Palette offers creative professionals a game-changing experience. Unlike generic one-size-fits-all keyboard and mouse interfaces, users can fully customize the layout, function, and even colour of each control module to fit their own workflow and favourite software.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2016/10/palette.jpg",
+    "website": "http://palettegear.com",
+    "sourceUrl": "https://creativedestructionlab.com/companies/palette/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware"
+    ],
+    "year": 2014,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/palettegear",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-palette",
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q30267269",
+    "countryVia": "Wikidata",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -51204,7 +51706,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q119684612",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -52126,7 +52631,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "JF Bouchard",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sid-lee",
       "twitter": "https://x.com/sidlee",
@@ -52144,7 +52655,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q7507830",
-    "countryVia": "Wikidata"
+    "countryVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -52749,7 +53261,10 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142262139",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -53249,6 +53764,47 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "cdl",
+    "name": "Synex Medical",
+    "description": "Synex Medical is a wearable ring that uses nuclear magnetic resonance to non-invasively quantify biomarkers such as glucose and ketones.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2020/06/Synex_Medical_Alumni.png",
+    "website": "https://synexmedical.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/synex-medical/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Health"
+    ],
+    "year": 2019,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/synexmedical",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-synex-medical",
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@synexmedical.com",
+    "wikidata": "Q142275599",
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -55887,6 +56443,44 @@
     "websiteMovedTo": "descript.com"
   },
   {
+    "id": "a16z-odyssey-interactive",
+    "source": "a16z",
+    "name": "Odyssey Interactive",
+    "description": "Odyssey Interactive is a game studio focused on building free-to-play, cross platform, competitive titles set in bright and hopeful anime inspired IP.",
+    "logo": "",
+    "website": "http://OdysseyInteractive.gg",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/odysseyinteractive/",
+      "twitter": "https://twitter.com/PlayOmega",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q123312606",
+    "countryVia": "Wikidata"
+  },
+  {
     "id": "indexventures-applyboard-inc",
     "source": "indexventures",
     "name": "ApplyBoard",
@@ -55963,12 +56557,28 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Aidan N. Gomez",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nick Frosst",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ivan Zhang",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cohere-ai",
       "twitter": "https://x.com/cohere",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cohere-82b8"
     },
     "extra": {
       "country": "Canada"
@@ -55976,7 +56586,11 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q110363143",
+    "founded": 2019,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-ideogram-ai",
@@ -56090,13 +56704,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/clio"
     },
     "extra": {
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q66623296",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-jobber",
@@ -56132,7 +56749,10 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q142304803",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-moai-cash",
@@ -56208,7 +56828,10 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q139589919",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-showbie",
@@ -56324,5 +56947,50 @@
     "wikidata": "Q48790540",
     "founded": 2009,
     "foundedVia": "Wikidata"
+  },
+  {
+    "id": "khosla-waabi",
+    "source": "khosla",
+    "name": "Waabi",
+    "description": "Self-driving trucks",
+    "logo": "",
+    "website": "https://waabi.ai/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Raquel Urtasun",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/waabi",
+      "twitter": "https://x.com/waabi_ai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Canada",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@waabi.ai",
+    "countryVia": "news",
+    "foundersVia": "news"
   }
 ]

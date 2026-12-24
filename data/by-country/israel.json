@@ -1165,7 +1165,8 @@
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142031892"
   },
   {
     "source": "techstars",
@@ -4122,7 +4123,10 @@
     "websiteFrom": "a16z-robinhood",
     "foundersFrom": "a16z-robinhood",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q18155123",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -5084,6 +5088,7 @@
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@mdalgorithms.com",
     "nameOriginal": "MDalgorithms Inc.",
+    "wikidata": "Q136774114",
     "milestones": [
       {
         "kind": "trial",
@@ -10053,7 +10058,10 @@
     ],
     "wikidata": "Q111804995",
     "founded": 2016,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "Nasdaq: INVZ",
+    "statusVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -10640,7 +10648,10 @@
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q130314519",
+    "founded": 2021,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -12431,7 +12442,7 @@
       "linkedin": "https://www.linkedin.com/company/sensibo",
       "twitter": "https://x.com/sensibo",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/sensibo-2"
     },
     "extra": {
       "country": "Israel"
@@ -12439,7 +12450,10 @@
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q22080039",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-smore",
@@ -12751,7 +12765,8 @@
       "indexventures-robinhood"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q18155123"
   },
   {
     "id": "a16z-wiz",
@@ -12775,12 +12790,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Asaf Rappaport",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/wizsecurity",
       "twitter": "https://twitter.com/wiz_io",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/wiz-inc"
     },
     "extra": {
       "country": ""
@@ -12793,7 +12814,11 @@
       "indexventures-wiz"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q108871753",
+    "founded": 2020,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-myheritage",
@@ -12818,24 +12843,38 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gilad Japhet",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/MyHeritage",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/myheritage"
     },
     "extra": {
       "country": "Israel"
     },
     "country": "Israel",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Francisco Partners",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://blog.myheritage.com/2021/04/myheritage-acquired-by-leading-private-equity-firm-francisco-partners/",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q589757",
+    "founded": 2003,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-outbrain",
@@ -12860,7 +12899,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -12869,15 +12908,19 @@
       "linkedin": "https://www.linkedin.com/showcase/outbrain-direct-response",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/outbrain"
     },
     "extra": {
       "country": "Israel"
     },
     "country": "Israel",
     "alsoIn": [],
+    "status": "public",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q17051632",
+    "founded": 2006,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-robinhood",
@@ -12938,7 +12981,10 @@
     ],
     "foundersFrom": "a16z-robinhood",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q18155123",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-wiz",
@@ -12963,12 +13009,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Asaf Rappaport",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/wizsecurity",
       "twitter": "https://twitter.com/wiz_io",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/wiz-inc"
     },
     "extra": {
       "country": "Israel"
@@ -12982,7 +13034,11 @@
       "a16z-wiz"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q108871753",
+    "founded": 2020,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-wonderful",
@@ -13009,7 +13065,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wonderfulcx",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -13050,7 +13106,10 @@
         ],
         "url": "https://funding.tech.eu/deals/4318838C-1949-4C2F-9DC2-A94653D999B9"
       }
-    ]
+    ],
+    "wikidata": "Q139892015",
+    "founded": 2025,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "khosla-enzymit",

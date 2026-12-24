@@ -452,7 +452,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Massimiliano Versace",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/neurala",
       "twitter": "https://twitter.com/neurala",
@@ -469,7 +475,11 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@neurala.com"
+    "contactEmail": "info@neurala.com",
+    "wikidata": "Q142449438",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -1789,7 +1799,8 @@
     },
     "id": "techstars-toolsvilla",
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q138835542"
   },
   {
     "source": "techstars",
@@ -6994,6 +7005,9 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q119857239",
+    "founded": 2018,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "grant",
@@ -13156,7 +13170,8 @@
     "partner": "Aaron Epstein",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "founders@inversionsemi.com"
+    "contactEmail": "founders@inversionsemi.com",
+    "wikidata": "Q142255343"
   },
   {
     "source": "yc",
@@ -14225,7 +14240,8 @@
     "founded": 2025,
     "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142285401"
   },
   {
     "source": "yc",
@@ -20780,7 +20796,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "Photo electron Soul Inc."
+    "nameOriginal": "Photo electron Soul Inc.",
+    "wikidata": "Q140192907"
   },
   {
     "source": "jstartup",
@@ -20823,7 +20840,8 @@
     "sameAs": [
       "plugandplay-flosfia"
     ],
-    "nameOriginal": "FLOSFIA Inc."
+    "nameOriginal": "FLOSFIA Inc.",
+    "wikidata": "Q139848051"
   },
   {
     "source": "jstartup",
@@ -21206,7 +21224,7 @@
       "linkedin": "https://www.linkedin.com/company/214648",
       "twitter": "https://twitter.com/shapeways/",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/shapeways"
     },
     "extra": {
       "country": "United States"
@@ -21221,7 +21239,10 @@
     ],
     "foundersFrom": "a16z-shapeways",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q2748407",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "imec-nanoar",
@@ -32286,7 +32307,10 @@
     "alsoIn": [],
     "id": "eic-arcam",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q4785209",
+    "founded": 1997,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "eic",
@@ -38197,6 +38221,9 @@
     "country": "Italy",
     "alsoIn": [],
     "id": "eic-mbn-nanomaterialia",
+    "wikidata": "Q30279526",
+    "founded": 1994,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -39196,6 +39223,7 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-avanzare-innovacion-tecnologica",
+    "wikidata": "Q30284549",
     "milestones": [
       {
         "kind": "eu",

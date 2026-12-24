@@ -399,7 +399,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q142203076",
+    "founded": 2026,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "seedcamp",
@@ -1734,7 +1737,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mike Nemke",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1753,7 +1762,11 @@
     "sameAs": [
       "a16z-function-health",
       "svangel-function-health"
-    ]
+    ],
+    "wikidata": "Q135245990",
+    "founded": 2021,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "seedcamp",
@@ -6222,7 +6235,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q137779197"
   },
   {
     "source": "seedcamp",
@@ -9096,7 +9110,7 @@
     "programSlugs": [
       "seedcamp"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -9119,16 +9133,18 @@
     "id": "seedcamp-hopin",
     "country": "United Kingdom",
     "alsoIn": [
-      "a16z"
+      "a16z",
+      "northzone"
     ],
+    "status": "acquired",
     "sameAs": [
-      "a16z-hopin"
+      "a16z-hopin",
+      "northzone-hopin"
     ],
     "foundersFrom": "a16z-hopin",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q100977865",
-    "countryVia": "Wikidata",
     "founded": 2019,
     "foundedVia": "Wikidata"
   },
@@ -9150,7 +9166,7 @@
     "programSlugs": [
       "seedcamp"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -9165,8 +9181,14 @@
       "country": ""
     },
     "id": "seedcamp-pento",
-    "country": "",
-    "alsoIn": [],
+    "country": "Denmark",
+    "alsoIn": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "pointnine-pento"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -9843,8 +9865,7 @@
         ],
         "url": "https://funding.tech.eu/deals/C687B1C0-8A05-454E-FC46-08D91092C887"
       }
-    ],
-    "wikidata": "Q112112644"
+    ]
   },
   {
     "source": "seedcamp",
@@ -9997,6 +10018,9 @@
         "url": "https://funding.tech.eu/deals/66F0E3A9-0751-46E6-FCB0-08D91092C887"
       }
     ],
+    "wikidata": "Q117322900",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 18,
@@ -10345,17 +10369,22 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/taxfix",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/taxfix"
     },
     "extra": {
       "country": ""
     },
     "id": "seedcamp-taxfix",
-    "country": "",
-    "alsoIn": [],
+    "country": "Germany",
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-taxfix"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -10873,10 +10902,12 @@
       "country": ""
     },
     "id": "seedcamp-ramp",
-    "country": "",
+    "country": "Ireland",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q137779167",
+    "countryVia": "Wikidata"
   },
   {
     "source": "seedcamp",
@@ -12204,7 +12235,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chris Mansi",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "David Golan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/viz.ai",
       "twitter": "https://x.com/viz_ai",
@@ -12222,7 +12264,8 @@
     "wikidata": "Q139819329",
     "countryVia": "Wikidata",
     "founded": 2016,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "seedcamp",
@@ -13075,6 +13118,9 @@
       }
     ],
     "countryVia": "round",
+    "wikidata": "Q112301379",
+    "founded": 2014,
+    "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 16,
@@ -13825,11 +13871,17 @@
     "programSlugs": [
       "seedcamp"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daniel Dines",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/uipath",
       "twitter": "https://x.com/uipath",
@@ -13847,7 +13899,11 @@
     "countryVia": "website",
     "wikidata": "Q55080120",
     "founded": 2005,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
+    "status": "public",
+    "stock": "New York Stock Exchange: PATH",
+    "statusVia": "Wikidata"
   },
   {
     "source": "seedcamp",
@@ -14368,7 +14424,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vlad Yatsenko",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nikolay Storonsky",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/revolut/",
       "twitter": "",
@@ -14509,7 +14576,11 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/3EE5747C-3996-4596-ECF1-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q22908307",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "seedcamp",
@@ -14729,7 +14800,8 @@
       "eic-reedsy"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q65053507"
   },
   {
     "source": "seedcamp",
@@ -14966,7 +15038,10 @@
         ],
         "url": "https://funding.tech.eu/deals/39F7A4ED-DBB9-4D29-E5B5-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q65043718",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "seedcamp",
@@ -15001,10 +15076,12 @@
       "country": ""
     },
     "id": "seedcamp-tanaza",
-    "country": "",
+    "country": "Italy",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q90172475",
+    "countryVia": "Wikidata"
   },
   {
     "source": "seedcamp",
@@ -15511,7 +15588,7 @@
     "programSlugs": [
       "seedcamp"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -15544,6 +15621,7 @@
       "kima",
       "svangel"
     ],
+    "status": "public",
     "sameAs": [
       "kima-transferwise",
       "a16z-wise",
@@ -15636,6 +15714,10 @@
     "alsoIn": [
       "techstars"
     ],
+    "status": "acquired",
+    "acquirer": "Stratasys",
+    "acquiredYear": 2014,
+    "acquiredSource": "https://investors.stratasys.com/news-events/press-releases/detail/234/stratasys-completes-acquisition-of-grabcad",
     "sameAs": [
       "techstars-grabcad"
     ],

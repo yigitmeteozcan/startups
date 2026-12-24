@@ -232,6 +232,31 @@ http://www.wikidata.org/entity/Q3,Beta,https://beta.io,GB,2021-05-01T00:00:00Z,,
   assert.equal(withoutLoans(list[0]).country, '');
 });
 
+test('Wikidata: founders and the stock exchange, only for the company itself', () => {
+  const { matchItems, applyWikidata } = require('../src/wikidata');
+  const { withoutLoans } = require('../src/twins');
+  const row = (q, name, web) => ({ i: `http://www.wikidata.org/entity/${q}`, name, web, cc: '', born: '', li: '', cb: '' });
+  const at = (q, more) => ({ i: `http://www.wikidata.org/entity/${q}`, ...more });
+  const list = [
+    company({ id: 'a', name: 'Aurora', website: 'https://aurora.tech' }), company({ id: 'b', name: 'Lawson Entertainment', website: 'https://lawson.co.jp' }),
+    company({ id: 'c', name: 'Fanu', website: 'https://fanu.co.jp' }), company({ id: 'd', name: 'Birdy', website: 'https://birdy.co', founders: [{ name: 'Ada Own' }] }),
+  ];
+  const sites = matchItems([row('Q1', 'Aurora Innovation', 'https://aurora.tech'), row('Q2', 'Lawson', 'https://lawson.co.jp'), row('Q3', 'Fanu', 'https://fanu.co.jp'), row('Q4', 'Birdy', 'https://birdy.co'), row('Q5', 'Birdy Canada', 'https://birdy.co')], list, {
+    founders: [at('Q1', { founder: 'Chris Urmson' }), at('Q1', { founder: 'Sterling Anderson (engineer)' }), at('Q4', { founder: 'Someone Else' }), at('Q2', { founder: 'J. J. Lawson' })],
+    exchanges: [at('Q1', { exchange: 'Nasdaq', ticker: 'AUR' }), at('Q2', { exchange: 'Tokyo Stock Exchange', ticker: '2651' }), at('Q3', { exchange: 'Tokyo Stock Exchange', ticker: '6954' }), at('Q4', { exchange: 'OTC Markets Group', ticker: 'BRDSQ' })],
+  });
+  assert.equal(sites['birdy.co'].q, 'Q4', 'two with this website: the one with the very name');
+  assert.equal(sites['birdy.co'].x, undefined, 'over the counter is no listing');
+  applyWikidata(list, sites);
+  assert.deepEqual([list[0].status, list[0].stock, list[0].isExit, list[0].statusVia], ['public', 'Nasdaq: AUR', true, 'Wikidata']);
+  assert.deepEqual(list[0].founders.map((f) => f.name), ['Chris Urmson', 'Sterling Anderson']);
+  assert.deepEqual([list[1].status, list[1].isExit, (list[1].founders || []).length], [undefined, undefined, 0], 'a part of Lawson is not Lawson');
+  assert.deepEqual([list[2].status, list[2].isExit], [undefined, true], 'Tokyo: an exit, it may have left the exchange since');
+  assert.deepEqual(list[3].founders, [{ name: 'Ada Own' }], 'the portfolio counts');
+  const back = withoutLoans(list[0]);
+  assert.deepEqual([back.status, back.stock, back.isExit, back.founders], [undefined, undefined, false, []], 'read again every time');
+});
+
 test('the same answer again keeps the published day for four weeks', () => {
   const { remember, pickSites } = require('../src/websites');
   const d = (s) => Date.parse(`${s}T00:00:00Z`);

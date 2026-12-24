@@ -242,7 +242,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matthew Barba",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/placester-inc",
       "twitter": "https://twitter.com/placester",
@@ -259,7 +265,8 @@
     "alsoIn": [],
     "wikidata": "Q140651026",
     "founded": 2011,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -2443,7 +2450,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "sales@homebinder.com"
+    "contactEmail": "sales@homebinder.com",
+    "wikidata": "Q63226199"
   },
   {
     "source": "techstars",

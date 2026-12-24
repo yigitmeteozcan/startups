@@ -861,6 +861,7 @@
     "alsoIn": [],
     "id": "eic-polycom",
     "tagsVia": "description",
+    "wikidata": "Q30291646",
     "milestones": [
       {
         "kind": "eu",
@@ -894,7 +895,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ivo Boscarol",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -919,6 +926,10 @@
     "alsoIn": [],
     "id": "eic-pipistrel",
     "tagsVia": "description",
+    "wikidata": "Q1547378",
+    "founded": 1987,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -1530,7 +1541,7 @@
     "programSlugs": [
       "eic"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -1558,6 +1569,10 @@
     "country": "Slovenia",
     "alsoIn": [],
     "id": "eic-sinergise-laboratorij-za-geografskeinformacijske-sisteme",
+    "status": "acquired",
+    "acquirer": "Planet Labs",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://investors.planet.com/news/news-details/2023/Planet-Completes-Acquisition-of-Sinergise-Set-to-Expand-Planets-Earth-Data-Platform/default.aspx",
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",

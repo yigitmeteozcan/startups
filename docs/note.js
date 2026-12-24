@@ -78,7 +78,7 @@
     if (c.isUnicorn) out.push({ kind: "unicorn", text: "Unicorn" });
     if ((c.alsoIn || []).length) out.push({ kind: "also", text: `Backed by ${c.alsoIn.length + 1} accelerators` });
     if (c.status === "acquired") out.push({ kind: "gone", text: c.acquirer ? `Acquired by ${c.acquirer}${c.acquiredYear ? ` (${c.acquiredYear})` : ""}` : "Acquired", url: http(c.acquiredSource) });
-    else if (c.status === "public") out.push({ kind: "gone", text: "Listed on a stock exchange" });
+    else if (c.status === "public") out.push({ kind: "gone", text: c.stock ? `Listed on a stock exchange (${c.stock})` : "Listed on a stock exchange" });
     else if (c.status === "inactive") out.push({ kind: "gone", text: "No longer active" });
     else if (c.isExit) out.push({ kind: "gone", text: "Exited" });
     if (c.listed === false) out.push({ kind: "gone", text: `No longer on the ${accelerator(c.source)} portfolio page` });

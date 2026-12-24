@@ -236,7 +236,10 @@
         ],
         "url": "https://funding.tech.eu/deals/9754AF15-AF9D-4ECF-D807-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q111939618",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-contentful",
@@ -267,13 +270,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/contentful"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q18348837",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-e2e",
@@ -374,7 +380,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/gitbook"
     },
     "extra": {
       "country": "France"
@@ -387,7 +393,10 @@
       "kima-gitbook"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q114839057",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-hull",
@@ -691,7 +700,10 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/60FE22AB-0694-46BA-E26E-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q135992441",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-mambu",
@@ -722,7 +734,7 @@
       "linkedin": "https://www.linkedin.com/company/mambu",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mambu"
     },
     "extra": {
       "country": "Germany"
@@ -730,7 +742,10 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q104774212",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-mason",
@@ -1037,23 +1052,35 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pierre Betouin",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/pbetouin/",
+        "twitter": "https://twitter.com/pbetouin",
+        "bio": "Pierre was leading security products at Datadog following the acquisition of Sqreen (W18) - a cybersecurity company providing a comprehensive security monitoring for cloud and web apps protecting over 800 customers in production. Pierre previously spent 9 years at Apple, where he led the team in charge of security assessments for the Internet Services department, hacking products and designing protection.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d773913accb3577e364f48d8247e9689aceedade.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/sqreen",
+      "twitter": "https://x.com/SqreenIO",
+      "facebook": "https://www.facebook.com/SqreenIO",
+      "crunchbase": "https://www.crunchbase.com/organization/sqreen"
     },
     "extra": {
       "country": "France"
     },
     "country": "France",
     "alsoIn": [
-      "kima"
+      "kima",
+      "yc"
     ],
     "sameAs": [
+      "yc-sqreen",
       "kima-sqreen"
-    ]
+    ],
+    "foundersFrom": "yc-sqreen"
   },
   {
     "id": "pointnine-superannotate",
@@ -1124,16 +1151,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tenderlydev",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tenderly"
     },
     "extra": {
       "country": "Serbia"
     },
     "country": "Serbia",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q140448286",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-zenaton",

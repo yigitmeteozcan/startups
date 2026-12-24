@@ -5717,7 +5717,8 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q138313401"
   },
   {
     "id": "kima-everyday",
@@ -5865,25 +5866,32 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/freshplanet",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/freshplanet"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Gameloft",
+    "acquiredYear": 2018,
+    "acquiredSource": "https://gameloft.com/newsroom/gameloft-acquires-songpop-publisher-freshplanet-4314",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@freshplanet.com"
+    "contactEmail": "info@freshplanet.com",
+    "wikidata": "Q107358425",
+    "founded": 2009,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-greenmangaming",
@@ -5910,10 +5918,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/green-man-gaming",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/green-man-gaming"
     },
     "extra": {
       "country": "United Kingdom"
@@ -5921,7 +5929,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q5602848",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-groover",
@@ -6721,8 +6732,7 @@
         ],
         "url": "https://funding.tech.eu/deals/C687B1C0-8A05-454E-FC46-08D91092C887"
       }
-    ],
-    "wikidata": "Q112112644"
+    ]
   },
   {
     "id": "kima-soundcharts",
@@ -6970,7 +6980,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/evolve-global-inc.",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -6979,7 +6989,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q131740065",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-timeleft",
@@ -7377,7 +7390,7 @@
       "linkedin": "https://www.linkedin.com/company/dreamgames",
       "twitter": "https://x.com/dreamgames",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/dream-games"
     },
     "extra": {
       "country": ""
@@ -7430,7 +7443,10 @@
         "url": "https://funding.tech.eu/deals/21B520A8-A8CF-4991-F7ED-08D91092C887"
       }
     ],
-    "countryVia": "round"
+    "countryVia": "round",
+    "wikidata": "Q112131968",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-greg",
@@ -7533,24 +7549,38 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gilad Japhet",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/MyHeritage",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/myheritage"
     },
     "extra": {
       "country": "Israel"
     },
     "country": "Israel",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Francisco Partners",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://blog.myheritage.com/2021/04/myheritage-acquired-by-leading-private-equity-firm-francisco-partners/",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q589757",
+    "founded": 2003,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-patreon",
@@ -7580,7 +7610,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jack Conte",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam Yam",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -7598,7 +7639,11 @@
     "sameAs": [
       "startx-patreon",
       "svangel-patreon"
-    ]
+    ],
+    "wikidata": "Q15861362",
+    "founded": 2013,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-pinata-farms",
@@ -7658,14 +7703,25 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Baszucki",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Erik Cassel",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/roblox/",
+      "twitter": "https://twitter.com/Roblox",
       "facebook": "",
       "crunchbase": ""
     },
@@ -7673,7 +7729,14 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "public",
+    "sameAs": [
+      "a16z-roblox"
+    ],
+    "foundersFrom": "a16z-roblox",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -7786,12 +7849,12 @@
       "linkedin": "https://www.linkedin.com/company/super-evil-megacorp/",
       "twitter": "https://twitter.com/superevilmegaco",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/super-evil-mega-corp"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
@@ -7799,7 +7862,11 @@
       "a16z-super-evil-megacorp"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q54308709",
+    "countryVia": "Wikidata",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-supersolid",
@@ -7842,7 +7909,7 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-24"
   },
   {
     "id": "indexventures-ubiquity6",
@@ -8195,7 +8262,7 @@
       "linkedin": "https://www.linkedin.com/company/seaters-ai",
       "twitter": "https://x.com/seaters",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/seaters"
     },
     "extra": {
       "country": "Belgium"
@@ -8204,7 +8271,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@seaters.com"
+    "contactEmail": "hello@seaters.com",
+    "wikidata": "Q29097707",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "imec-neoscores",

@@ -144,7 +144,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Josh Hix",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/plated",
       "twitter": "https://twitter.com/plated",
@@ -166,7 +172,8 @@
     "websiteMovedTo": "safeway.com",
     "wikidata": "Q39073838",
     "founded": 2012,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -6550,7 +6557,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Khalil Halilu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -6563,7 +6576,11 @@
     "id": "founderinstitute-shapshap",
     "country": "Nigeria",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "wikidata": "Q113546482",
+    "founded": 2019,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "founderinstitute",
@@ -7877,10 +7894,12 @@
       "country": ""
     },
     "id": "cdl-nectar",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142245709",
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -13012,7 +13031,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@dribia.com"
+    "contactEmail": "info@dribia.com",
+    "wikidata": "Q115776462"
   },
   {
     "id": "catalonia-enkitek",
@@ -22094,6 +22114,7 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-lenz-instruments",
+    "wikidata": "Q30290174",
     "milestones": [
       {
         "kind": "eu",

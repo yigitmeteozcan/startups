@@ -56,6 +56,7 @@
     "sameAs": [
       "a16z-digitalocean"
     ],
+    "status": "public",
     "foundersFrom": "a16z-digitalocean",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -85,7 +86,13 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Payal Kadakia",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/classpass",
       "twitter": "https://twitter.com/classpass",
@@ -102,7 +109,8 @@
     "alsoIn": [],
     "wikidata": "Q19864979",
     "founded": 2013,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -4374,15 +4382,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "http://www.linkedin.com/company/amiato",
+      "twitter": "https://twitter.com/amiato_data",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "id": "yc-amiato",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-amiato"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -5975,7 +5988,8 @@
       "date": "2022-12-13"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q81969219"
   },
   {
     "source": "yc",
@@ -6086,7 +6100,7 @@
       "linkedin": "https://www.linkedin.com/company/2194230",
       "twitter": "https://twitter.com/crowdtilt",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/empower-2"
     },
     "extra": {},
     "id": "yc-tilt",
@@ -6099,7 +6113,8 @@
     ],
     "websiteFrom": "a16z-tilt",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q141249081"
   },
   {
     "source": "yc",
@@ -7388,15 +7403,20 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/socialcam-inc.",
-      "twitter": "",
+      "twitter": "http://twitter.com/socialcamapp",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/socialcam"
     },
     "extra": {},
     "id": "yc-socialcam",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "a16z-socialcam"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -8996,7 +9016,10 @@
       "date": "2023-02-21"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q13384640",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "yc",
@@ -13120,7 +13143,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142563820",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -13359,7 +13385,10 @@
     },
     "id": "500-canva",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q23498528",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -13525,10 +13554,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/contaazul",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/contaazul"
     },
     "extra": {
       "country": "Brazil"
@@ -13538,7 +13567,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "nameOriginal": "DVPJ"
+    "nameOriginal": "DVPJ",
+    "wikidata": "Q56346607",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -14317,7 +14349,12 @@
     },
     "id": "500-instaread",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-instaread"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -14382,7 +14419,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q30593181",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -17339,7 +17379,10 @@
     },
     "id": "500-hall",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q5642551",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -17689,7 +17732,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q125940145",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -18532,7 +18578,10 @@
         ],
         "url": "https://funding.tech.eu/deals/1B944524-D15C-49B6-90F3-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q56641311",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "500",
@@ -22191,13 +22240,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/contentful"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q18348837",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-docplanner",
@@ -22427,7 +22479,10 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q142304803",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-kreditech",
@@ -22495,7 +22550,7 @@
       "linkedin": "https://www.linkedin.com/company/mambu",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mambu"
     },
     "extra": {
       "country": "Germany"
@@ -22503,7 +22558,10 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q104774212",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-purmeo",

@@ -7612,7 +7612,7 @@
       "linkedin": "https://linkedin.com/company/buscoresi",
       "twitter": "https://twitter.com/buscoresi",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/buscoresi"
     },
     "extra": {
       "country": "Spain",
@@ -7657,7 +7657,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/buscoresi/5128",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q116443744"
   },
   {
     "id": "catalonia-bybusiness-ai",
@@ -8530,7 +8531,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@cityflow.app"
+    "contactEmail": "info@cityflow.app",
+    "wikidata": "Q141899825"
   },
   {
     "id": "catalonia-ciudadela",
@@ -11681,7 +11683,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Aleksandr Prokofyev",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/dondego/",
       "twitter": "https://x.com/HoyBcn",
@@ -11695,7 +11703,9 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q138666893",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "catalonia-dost",
@@ -12024,7 +12034,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@dribia.com"
+    "contactEmail": "info@dribia.com",
+    "wikidata": "Q115776462"
   },
   {
     "id": "catalonia-drukatt",
@@ -19055,7 +19066,7 @@
       "linkedin": "https://linkedin.com/company/hotdeskinc/",
       "twitter": "https://x.com/hotdeskwrld",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hotdesk-b492"
     },
     "extra": {
       "country": "Spain"
@@ -19064,7 +19075,8 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142472692"
   },
   {
     "id": "catalonia-hotdog",
@@ -21963,7 +21975,8 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140479087"
   },
   {
     "id": "catalonia-kemchain",
@@ -24291,7 +24304,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@lobelia.earth"
+    "contactEmail": "info@lobelia.earth",
+    "wikidata": "Q141802481"
   },
   {
     "id": "catalonia-localboss",
@@ -28645,7 +28659,7 @@
       "linkedin": "https://linkedin.com/company/nexus-clips/",
       "twitter": "https://twitter.com/nexusclips",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/nexus-clips"
     },
     "extra": {
       "country": "Spain"
@@ -28654,7 +28668,8 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142066504"
   },
   {
     "id": "catalonia-nicetrails",
@@ -30318,7 +30333,8 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q141777094"
   },
   {
     "id": "catalonia-orquesta-labs",
@@ -30937,7 +30953,7 @@
       "linkedin": "https://linkedin.com/company/payhawk-com/",
       "twitter": "https://twitter.com/PayhawkCom",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/payhawk"
     },
     "extra": {
       "country": "Spain",
@@ -31073,7 +31089,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/payhawk/5544",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q133271159"
   },
   {
     "id": "catalonia-payli",
@@ -31293,7 +31310,7 @@
       "linkedin": "https://www.linkedin.com/company/pekata",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pekata"
     },
     "extra": {
       "country": "Spain",
@@ -31334,7 +31351,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/pekata/7463",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q142297505"
   },
   {
     "id": "catalonia-pentabilities",
@@ -42735,7 +42753,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Laura Viloria",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Laura Jiménez",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/virtualmike/",
       "twitter": "https://twitter.com/virtualmike_ai",
@@ -42750,7 +42779,9 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@virtualmike.ai"
+    "contactEmail": "hello@virtualmike.ai",
+    "wikidata": "Q141182417",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "catalonia-visionario",
@@ -42986,7 +43017,8 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/vixiees/6208",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "wikidata": "Q141598534"
   },
   {
     "id": "catalonia-vobicar",

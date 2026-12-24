@@ -697,7 +697,8 @@
     "alsoIn": [],
     "founded": 2017,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q128462589"
   },
   {
     "source": "yc",
@@ -7931,7 +7932,8 @@
         ],
         "url": "https://funding.tech.eu/deals/07CDB0C2-01F1-46B4-8D93-EE6F262F2F6B"
       }
-    ]
+    ],
+    "wikidata": "Q137779154"
   },
   {
     "id": "kima-bluevine",
@@ -7961,7 +7963,7 @@
       "linkedin": "https://www.linkedin.com/company/bluevine",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/bluevine"
     },
     "extra": {
       "country": "United States"
@@ -7969,7 +7971,10 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q103951085",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-capi-money",
@@ -9195,12 +9200,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pierre-Antoine Dusoulier",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ibanfirst",
       "twitter": "https://x.com/iBanFirst",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/fx4biz"
     },
     "extra": {
       "country": "France"
@@ -9208,7 +9219,11 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q46931324",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-initiativ",
@@ -9454,7 +9469,10 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/60FE22AB-0694-46BA-E26E-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q135992441",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-kairos",
@@ -9691,22 +9709,36 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Céline Lazorthes",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/leetchi"
     },
     "extra": {
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Crédit Mutuel Arkéa",
+    "acquiredYear": 2015,
+    "acquiredSource": "https://techcrunch.com/2015/09/22/credit-mutuel-arkea-acquires-money-pot-and-payment-service-leetchi",
+    "wikidata": "Q17265920",
+    "founded": 2009,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-leshabitues",
@@ -9927,7 +9959,7 @@
       "linkedin": "https://www.linkedin.com/company/memobank",
       "twitter": "https://x.com/memobank",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/memobank"
     },
     "extra": {
       "country": "France"
@@ -9935,7 +9967,10 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q97119297",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-meria",
@@ -9977,7 +10012,8 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142437151"
   },
   {
     "id": "kima-mes-allocs",
@@ -10340,7 +10376,8 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142437149"
   },
   {
     "id": "kima-pelican",
@@ -11250,12 +11287,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Bouba",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/swaap-labs",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/swaap"
     },
     "extra": {
       "country": "France"
@@ -11264,7 +11307,11 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "swaap.xyz"
+    "websiteMovedTo": "swaap.xyz",
+    "wikidata": "Q130774792",
+    "founded": 2021,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-swan",
@@ -11388,7 +11435,7 @@
       "linkedin": "https://www.linkedin.com/company/swile",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lunchr"
     },
     "extra": {
       "country": "France"
@@ -11401,7 +11448,10 @@
       "indexventures-swile"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q97368566",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-switstack",
@@ -11502,7 +11552,7 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -11534,6 +11584,7 @@
       "seedcamp",
       "svangel"
     ],
+    "status": "public",
     "sameAs": [
       "seedcamp-wise",
       "a16z-wise",
@@ -12077,7 +12128,7 @@
       "linkedin": "https://www.linkedin.com/company/wellappai",
       "twitter": "https://x.com/getwellapp",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/well-99fd"
     },
     "extra": {
       "country": "United States"
@@ -12102,7 +12153,10 @@
         ],
         "url": "https://funding.tech.eu/deals/C2C5724A-EDFA-4616-8F3D-BA462B1E2730"
       }
-    ]
+    ],
+    "wikidata": "Q140413353",
+    "founded": 2025,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-yavin",

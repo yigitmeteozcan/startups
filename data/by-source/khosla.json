@@ -355,18 +355,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick O. Brown",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/impossible-foods-inc.",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/impossible-foods"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q21515382",
+    "countryVia": "Wikidata",
+    "founded": 2011,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "khosla-inkitt",
@@ -476,7 +487,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anton Osika",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Fabian Hedin",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -568,7 +590,11 @@
         ],
         "url": "https://funding.tech.eu/deals/FD1CFEF1-4363-4A9B-BB8E-C5DE36A25592"
       }
-    ]
+    ],
+    "wikidata": "Q135998012",
+    "founded": 2023,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "khosla-outsmart-college",
@@ -770,7 +796,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Scott Wu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cognition-ai-labs/",
       "twitter": "https://x.com/cognition",
@@ -780,7 +812,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
@@ -800,7 +832,10 @@
         "url": "https://cognition.com/blog/cognition-at-78b",
         "by": "cognition.com"
       }
-    ]
+    ],
+    "wikidata": "Q126095776",
+    "countryVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "khosla-sakana",
@@ -886,7 +921,63 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Elon Musk",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Vicki Cheung",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Pamela Vagata",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Greg Brockman",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ilya Sutskever",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "John Schulman",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Trevor Blackwell",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Wojciech Zaremba",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Diederik P. Kingma",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Andrej Karpathy",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam Altman",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/openai",
       "twitter": "https://www.twitter.com/OpenAI",
@@ -896,7 +987,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z",
       "svangel"
@@ -944,7 +1035,12 @@
         "url": "https://www.bloomberg.com/news/articles/2024-10-02/openai-has-closed-new-funding-round-raising-over-6-5-billion",
         "by": "bloomberg.com"
       }
-    ]
+    ],
+    "wikidata": "Q21708200",
+    "countryVia": "Wikidata",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "khosla-gitlab",
@@ -1001,7 +1097,10 @@
     ],
     "foundersFrom": "yc-gitlab",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q55589254",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "khosla-neon",
@@ -1065,7 +1164,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Arjun Prakash",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Derek Ho",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/distylai",
       "twitter": "",
@@ -1075,10 +1185,12 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "news",
+    "foundersVia": "news"
   },
   {
     "id": "khosla-basis",
@@ -1383,12 +1495,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohit Aron",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Dheeraj Pandey",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/nutanix",
       "twitter": "https://x.com/nutanix",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/nutanix"
     },
     "extra": {
       "country": ""
@@ -1397,7 +1520,11 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q16959629",
+    "founded": 2009,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "khosla-okta",
@@ -1437,7 +1564,7 @@
       "linkedin": "https://www.linkedin.com/company/okta-inc-/",
       "twitter": "https://twitter.com/okta",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/okta"
     },
     "extra": {
       "country": ""
@@ -1454,7 +1581,8 @@
     "foundersFrom": "a16z-okta",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q55627388"
   },
   {
     "id": "khosla-oratomic",
@@ -1482,12 +1610,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/oratomic"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "indexventures"
     ],
@@ -1496,7 +1624,9 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@oratomic.com"
+    "contactEmail": "info@oratomic.com",
+    "wikidata": "Q141239437",
+    "countryVia": "Wikidata"
   },
   {
     "id": "khosla-parallel-web-systems",
@@ -1711,15 +1841,19 @@
       "linkedin": "https://www.linkedin.com/company/rubrik-inc",
       "twitter": "https://x.com/rubrikInc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/rubrik"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q55632076",
+    "countryVia": "Wikidata",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "khosla-sarvam-ai",
@@ -1755,7 +1889,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q134437782"
   },
   {
     "id": "khosla-spellbook",
@@ -1852,12 +1987,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Guillermo Rauch",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/vercel",
       "twitter": "https://x.com/vercel",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/vercel"
     },
     "extra": {
       "country": ""
@@ -1881,7 +2022,11 @@
         "url": "https://vercel.com/blog/series-f",
         "by": "vercel.com"
       }
-    ]
+    ],
+    "wikidata": "Q56069184",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "khosla-block",
@@ -1905,20 +2050,36 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jim McKelvey",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jack Dorsey",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/square"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q110778747",
+    "countryVia": "Wikidata",
+    "founded": 2009,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "khosla-stripe",
@@ -2097,12 +2258,12 @@
       "linkedin": "https://www.linkedin.com/company/affirm/",
       "twitter": "https://twitter.com/affirm",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/affirm"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z",
       "svangel"
@@ -2113,7 +2274,11 @@
     ],
     "foundersFrom": "a16z-affirm",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q65085822",
+    "countryVia": "Wikidata",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "khosla-credit-genie",
@@ -2251,15 +2416,19 @@
       "linkedin": "https://www.linkedin.com/company/ramp",
       "twitter": "https://x.com/tryramp",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ramp-financial"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q123190361",
+    "countryVia": "Wikidata",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "khosla-slash",
@@ -2394,7 +2563,7 @@
       "linkedin": "https://www.linkedin.com/company/upstart-network",
       "twitter": "https://x.com/Upstart",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/upstart"
     },
     "extra": {
       "country": ""
@@ -2403,7 +2572,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q7899307",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "khosla-rocket-lab",
@@ -2497,7 +2669,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Raquel Urtasun",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/waabi",
       "twitter": "https://x.com/waabi_ai",
@@ -2507,11 +2685,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@waabi.ai"
+    "contactEmail": "info@waabi.ai",
+    "countryVia": "news",
+    "foundersVia": "news"
   },
   {
     "id": "khosla-hermeus",
@@ -2846,7 +3026,12 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-physical-intelligence"
+    ]
   },
   {
     "id": "khosla-prismml",
@@ -3014,12 +3199,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Will Bruey",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/varda-space-industries",
       "twitter": "https://x.com/vardaspace",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/varda-ba64"
     },
     "extra": {
       "country": ""
@@ -3029,7 +3220,11 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "contactEmail": "info@varda.com"
+    "contactEmail": "info@varda.com",
+    "wikidata": "Q108352354",
+    "founded": 2020,
+    "foundedVia": "Wikidata",
+    "foundersVia": "news"
   },
   {
     "id": "khosla-vayu-robotics",
@@ -3180,7 +3375,7 @@
       "linkedin": "",
       "twitter": "https://x.com/cfs_energy",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/commonwealth-fusion-systems"
     },
     "extra": {
       "country": ""
@@ -3191,7 +3386,10 @@
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
     "contactEmail": "info@cfs.energy",
-    "nameOriginal": "Commonwealth Fusion Systems (CFS)"
+    "nameOriginal": "Commonwealth Fusion Systems (CFS)",
+    "wikidata": "Q55316454",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "khosla-fortera",
@@ -3224,8 +3422,12 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q30299273",
+    "countryVia": "Wikidata",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "khosla-glydways",
@@ -3448,15 +3650,19 @@
       "linkedin": "https://www.linkedin.com/company/lanzatech",
       "twitter": "https://x.com/lanzatech",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lanzatech-new-zealand"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q56585187",
+    "countryVia": "Wikidata",
+    "founded": 2005,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "khosla-mainspring-energy",
@@ -3601,7 +3807,7 @@
       "linkedin": "https://www.linkedin.com/company/quantumscape",
       "twitter": "https://x.com/QuantumScapeCo",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/quantumscape"
     },
     "extra": {
       "country": ""
@@ -3611,7 +3817,10 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "contactEmail": "info@quantumscape.com"
+    "contactEmail": "info@quantumscape.com",
+    "wikidata": "Q99036143",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "khosla-realta-fusion",
@@ -3649,7 +3858,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "contactEmail": "info@realtafusion.com"
+    "contactEmail": "info@realtafusion.com",
+    "wikidata": "Q130286917"
   },
   {
     "id": "khosla-redoxblox",
@@ -3930,15 +4140,19 @@
       "linkedin": "https://www.linkedin.com/company/alivecor",
       "twitter": "https://x.com/alivecor",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/alivecor"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q54829299",
+    "countryVia": "Wikidata",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "khosla-bold",
@@ -4252,7 +4466,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/oscar"
     },
     "extra": {
       "country": ""
@@ -4263,7 +4477,10 @@
     ],
     "sameAs": [
       "svangel-oscar"
-    ]
+    ],
+    "wikidata": "Q24204297",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "khosla-rad-ai",
@@ -4406,18 +4623,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Cyrus Massoumi",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/zocdoc"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q8073202",
+    "countryVia": "Wikidata",
+    "founded": 2007,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "khosla-vivodyne",
@@ -4502,7 +4730,8 @@
     ],
     "foundersFrom": "a16z-ultima-genomics",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q136457032"
   },
   {
     "id": "khosla-opentrons",
@@ -4767,7 +4996,10 @@
     ],
     "foundersFrom": "sosv-flow-neuroscience",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q61932148",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "khosla-karius",
@@ -4810,6 +5042,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
+    "wikidata": "Q140045328",
     "milestones": [
       {
         "kind": "trial",

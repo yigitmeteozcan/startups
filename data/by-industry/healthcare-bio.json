@@ -281,7 +281,7 @@
       "linkedin": "https://www.linkedin.com/company/color",
       "twitter": "https://x.com/color",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/color-labs"
     },
     "extra": {
       "country": ""
@@ -289,7 +289,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q5148613"
   },
   {
     "id": "svangel-flatiron-health",
@@ -310,7 +311,7 @@
     "programSlugs": [
       "svangel"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -319,15 +320,23 @@
       "linkedin": "https://www.linkedin.com/company/flatiron-health",
       "twitter": "https://x.com/flatironhealth",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/flatiron-health"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Roche",
+    "acquiredYear": 2018,
+    "acquiredSource": "https://resources.flatiron.com/press/press-release/roche",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q77084265",
+    "countryVia": "Wikidata",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-formation-bio",
@@ -396,7 +405,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mike Nemke",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -414,7 +429,11 @@
     "sameAs": [
       "seedcamp-function-health",
       "a16z-function-health"
-    ]
+    ],
+    "wikidata": "Q135245990",
+    "founded": 2021,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-garner-health",
@@ -518,22 +537,29 @@
     "programSlugs": [
       "svangel"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hims-&-hers",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hims"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q64363662",
+    "countryVia": "Wikidata",
+    "founded": 2017,
+    "foundedVia": "Wikidata",
+    "status": "public",
+    "stock": "New York Stock Exchange: HIMS",
+    "statusVia": "Wikidata"
   },
   {
     "id": "svangel-hippocratic-ai",
@@ -607,7 +633,7 @@
       "linkedin": "https://www.linkedin.com/company/isomorphic-labs",
       "twitter": "https://x.com/IsomorphicLabs",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/isomorphic-laboratories"
     },
     "extra": {
       "country": ""
@@ -665,7 +691,10 @@
         "url": "https://funding.tech.eu/deals/3874779A-CC16-4422-A06E-857A483E267B"
       }
     ],
-    "countryVia": "round"
+    "countryVia": "round",
+    "wikidata": "Q109536010",
+    "founded": 2021,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-mammoth-biosciences",
@@ -695,7 +724,7 @@
       "linkedin": "https://www.linkedin.com/company/mammothbio",
       "twitter": "https://x.com/mammothbiosci",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mammoth-biosciences"
     },
     "extra": {
       "country": ""
@@ -704,7 +733,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q97041185",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-oscar",
@@ -734,7 +766,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/oscar"
     },
     "extra": {
       "country": ""
@@ -746,7 +778,10 @@
     "status": "public",
     "sameAs": [
       "khosla-oscar"
-    ]
+    ],
+    "wikidata": "Q24204297",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-pearl-health",

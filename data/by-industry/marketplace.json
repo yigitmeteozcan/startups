@@ -3710,7 +3710,8 @@
     "acquiredYear": 2018,
     "acquiredSource": "https://www.ycombinator.com/companies/open-listings",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "wikidata": "Q20714611"
   },
   {
     "source": "yc",
@@ -4622,7 +4623,8 @@
     "extra": {},
     "id": "yc-yardbook",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "wikidata": "Q128303888"
   },
   {
     "source": "yc",
@@ -4676,7 +4678,8 @@
       "date": "2022-09-23"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q107292206"
   },
   {
     "source": "yc",
@@ -6450,7 +6453,8 @@
       "title": "Wholesale marketplace Faire survived the ‘fog of crazy valuations.’ Now, it’s eyeing an IPO",
       "url": "https://fortune.com/2026/11/02/wholesale-marketplace-faire-survived-fog-of-crazy-valuations-now-eyeing-ipo/",
       "date": "2026-11-02"
-    }
+    },
+    "wikidata": "Q139785345"
   },
   {
     "source": "yc",
@@ -8659,7 +8663,8 @@
     "alsoIn": [],
     "founded": 2018,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q106238923"
   },
   {
     "source": "yc",
@@ -12457,7 +12462,8 @@
       "title": "Chilean proptech startup Houm raises $35M Series A to expand across LatAm – TechCrunch",
       "url": "https://techcrunch.com/2021/11/11/chilean-proptech-startup-houm-raises-35m-series-a-to-expand-across-latam/",
       "date": "2021-11-11"
-    }
+    },
+    "wikidata": "Q141699950"
   },
   {
     "source": "yc",
@@ -23066,7 +23072,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -23075,7 +23081,7 @@
       "linkedin": "",
       "twitter": "https://x.com/coconala",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/coconala"
     },
     "extra": {
       "city": "Tokyo",
@@ -23088,7 +23094,11 @@
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "ココナラ"
+    "nameOriginal": "ココナラ",
+    "wikidata": "Q17991276",
+    "founded": 2012,
+    "foundedVia": "Wikidata",
+    "statusVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -23158,7 +23168,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Khalil Halilu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -23171,7 +23187,11 @@
     "id": "founderinstitute-shapshap",
     "country": "Nigeria",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "wikidata": "Q113546482",
+    "founded": 2019,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "source": "founderinstitute",
@@ -23216,7 +23236,8 @@
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q127787746"
   },
   {
     "source": "founderinstitute",
@@ -26938,7 +26959,8 @@
       "eic-reedsy"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q65053507"
   },
   {
     "source": "seedcamp",
@@ -29033,7 +29055,7 @@
       "linkedin": "https://www.linkedin.com/company/beycome",
       "twitter": "https://x.com/beycome",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/beycome-com"
     },
     "extra": {
       "country": "United States"
@@ -29042,7 +29064,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "contact@beycome.com"
+    "contactEmail": "contact@beycome.com",
+    "wikidata": "Q142821423",
+    "founded": 2020,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-billdr",
@@ -29276,9 +29301,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Emmanuel Straschnov",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bubble-hq",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -29289,7 +29320,9 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q28930667",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-cardnexus",
@@ -29595,7 +29628,10 @@
     ],
     "foundersFrom": "500-cobalt",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q105666618",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-codersclan",
@@ -29812,13 +29848,18 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/dawanda"
     },
     "extra": {
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-dawanda"
+    ]
   },
   {
     "id": "kima-educato",
@@ -30098,9 +30139,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Axel Corjon",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fonts-ninja",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -30111,7 +30158,11 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q130269893",
+    "founded": 2015,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-frontier-car-group",
@@ -30440,7 +30491,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/heetch"
     },
     "extra": {
       "country": "France"
@@ -30448,7 +30499,10 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q22248546",
+    "founded": 2013,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-hitch",
@@ -30734,7 +30788,10 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@jinka.fr",
-    "nameOriginal": "Jinka (ex Louer Agile)"
+    "nameOriginal": "Jinka (ex Louer Agile)",
+    "wikidata": "Q142319914",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "kima-kactus",
@@ -30802,7 +30859,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Clément Hugon",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Matthieu Marquenet",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -30815,7 +30883,11 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q54912937",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "kima-landis",
@@ -31590,7 +31662,8 @@
       "eic-reedsy"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q65053507"
   },
   {
     "id": "kima-reezocar",
@@ -33319,12 +33392,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Timothée Émery",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Paul de Préville",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/youshould"
     },
     "extra": {
       "country": "France"
@@ -33333,7 +33417,11 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "privateaser.com"
+    "websiteMovedTo": "privateaser.com",
+    "wikidata": "Q28494094",
+    "founded": 2013,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-1stdibs",
@@ -33364,12 +33452,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Michael Bruno",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/1stdibs"
     },
     "extra": {
       "country": "United States"
@@ -33377,7 +33471,11 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q85727745",
+    "founded": 2001,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-ankorstore",
@@ -33452,11 +33550,15 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "Germany",
     "alsoIn": [],
     "descriptionOriginal": "Kredit. Einfach. Online. Das ist auxmoney. Schnell & einfach Geld leihen ✓ Auch für Selbständige ✓ Jetzt kostenlos Kredit anfragen",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q130711540",
+    "countryVia": "Wikidata",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-blablacar",
@@ -33483,12 +33585,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Frédéric Mazzella",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nicolas Brusson",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Francis Nappez",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/blablacar"
     },
     "extra": {
       "country": "France"
@@ -33566,7 +33684,11 @@
         ],
         "url": "https://funding.tech.eu/deals/1C00B86F-0368-4448-F6B2-08D91092C887"
       }
-    ]
+    ],
+    "wikidata": "Q2905238",
+    "founded": 2006,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-cargo-one",
@@ -33673,24 +33795,38 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Will Shu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/deliveroo",
       "twitter": "https://x.com/Deliveroo",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/deliveroo"
     },
     "extra": {
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "DoorDash",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://secure.businesswire.com/news/home/20251002060133/en/DoorDash-Completes-Acquisition-of-Deliveroo",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q22000919",
+    "founded": 2013,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-funding-circle",
@@ -33714,7 +33850,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -33723,15 +33859,19 @@
       "linkedin": "https://www.linkedin.com/company/funding-circle",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/funding-circle"
     },
     "extra": {
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
     "alsoIn": [],
+    "status": "public",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q5509024",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-goat",
@@ -33775,7 +33915,10 @@
     ],
     "sameAs": [
       "svangel-goat"
-    ]
+    ],
+    "wikidata": "Q109544635",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-good-eggs",
@@ -33849,7 +33992,7 @@
       "linkedin": "https://www.linkedin.com/company/justpark",
       "twitter": "https://x.com/JustPark",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/justpark"
     },
     "extra": {
       "country": "United Kingdom"
@@ -33857,7 +34000,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q17143517",
+    "founded": 2006,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-kry-livi",
@@ -33930,7 +34076,7 @@
       "linkedin": "https://www.linkedin.com/company/motorway-online-ltd.",
       "twitter": "https://x.com/motorway",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/motorway"
     },
     "extra": {
       "country": "United Kingdom"
@@ -33938,7 +34084,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q85786471",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-noths",
@@ -34020,7 +34169,7 @@
       "linkedin": "https://www.linkedin.com/company/openx",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/openx"
     },
     "extra": {
       "country": ""
@@ -34029,7 +34178,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "wikidata": "Q7095918",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-patreon",
@@ -34059,7 +34211,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jack Conte",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam Yam",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -34077,7 +34240,11 @@
     "sameAs": [
       "startx-patreon",
       "svangel-patreon"
-    ]
+    ],
+    "wikidata": "Q15861362",
+    "founded": 2013,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "indexventures-prodigy-finance",
@@ -34159,7 +34326,10 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140839433",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-science-exchange",
@@ -34312,7 +34482,7 @@
       "linkedin": "https://www.linkedin.com/company/214648",
       "twitter": "https://twitter.com/shapeways/",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/shapeways"
     },
     "extra": {
       "country": "United States"
@@ -34327,7 +34497,10 @@
     ],
     "foundersFrom": "a16z-shapeways",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q2748407",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "indexventures-tiney",
@@ -34415,7 +34588,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -34447,6 +34620,7 @@
       "seedcamp",
       "svangel"
     ],
+    "status": "public",
     "sameAs": [
       "seedcamp-wise",
       "kima-transferwise",
@@ -34710,7 +34884,10 @@
     "sameAs": [
       "yc-faire"
     ],
-    "foundersFrom": "yc-faire"
+    "foundersFrom": "yc-faire",
+    "wikidata": "Q139785345",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-goat",
@@ -34752,7 +34929,10 @@
     ],
     "sameAs": [
       "indexventures-goat"
-    ]
+    ],
+    "wikidata": "Q109544635",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "id": "svangel-instacart",
@@ -34918,18 +35098,34 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dan Gilbert",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Josh Luber",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/stockx"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "wikidata": "Q55775893",
+    "countryVia": "Wikidata",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
   },
   {
     "id": "svangel-vetcove",
@@ -35045,6 +35241,7 @@
       "kima-reedsy"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q65053507"
   }
 ]

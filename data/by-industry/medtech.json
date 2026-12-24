@@ -1887,7 +1887,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yoshiyuki Sankai",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cyberdyne",
       "twitter": "https://x.com/CYBERDYNE_PR",
@@ -1912,6 +1918,7 @@
     "wikidata": "Q5197777",
     "founded": 2004,
     "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata",
     "milestones": [
       {
         "kind": "fda",
@@ -2354,7 +2361,10 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q135983380",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -2394,6 +2404,9 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q140868387",
+    "founded": 2022,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "trial",
@@ -2422,7 +2435,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -2445,7 +2458,8 @@
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q11302161",
     "founded": 1983,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "statusVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -2529,7 +2543,10 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q50039521",
+    "founded": 1985,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -2804,7 +2821,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "マイキャン・テクノロジーズ"
+    "nameOriginal": "マイキャン・テクノロジーズ",
+    "wikidata": "Q131876686",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -3783,7 +3803,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -3806,7 +3826,8 @@
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q11291617",
     "founded": 1977,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "statusVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -4434,7 +4455,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "メディネット"
+    "nameOriginal": "メディネット",
+    "wikidata": "Q96313465",
+    "founded": 1995,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -4534,7 +4558,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "ReproCELL Incorporated",
-    "wikidata": "Q38279383",
+    "wikidata": "Q59536001",
     "founded": 2003,
     "foundedVia": "Wikidata"
   },
@@ -7588,11 +7612,15 @@
       "country": ""
     },
     "id": "startmate-resonait-medical-technologies",
-    "country": "",
+    "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@resonait.com"
+    "contactEmail": "info@resonait.com",
+    "wikidata": "Q142245694",
+    "countryVia": "Wikidata",
+    "founded": 2022,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "startmate",
@@ -9364,7 +9392,10 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "GlyTech, Inc."
+    "nameOriginal": "GlyTech, Inc.",
+    "wikidata": "Q64141670",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "jstartup",
@@ -10193,11 +10224,22 @@
     "programSlugs": [
       "jstartup"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hiroaki Suga",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Kiichi Kubota",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/peptidream",
       "twitter": "https://x.com/peptidream_Inc",
@@ -10215,6 +10257,8 @@
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "PeptiDream Inc.",
     "wikidata": "Q18339236",
+    "foundersVia": "Wikidata",
+    "statusVia": "Wikidata",
     "milestones": [
       {
         "kind": "trial",
@@ -10739,7 +10783,10 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "Regional Fish Institute, Ltd."
+    "nameOriginal": "Regional Fish Institute, Ltd.",
+    "wikidata": "Q122874868",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "jstartup",
@@ -10826,7 +10873,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "ReproCELL Incorporated",
-    "wikidata": "Q38279383"
+    "wikidata": "Q59536001"
   },
   {
     "source": "jstartup",
