@@ -19,7 +19,7 @@
   const on = Object.fromEntries(Object.keys(TESTS).map((k) => [k, false]));
   const opens = (c) => Boolean(c.website) && !["parked", "down"].includes(c.websiteStatus);
   let market = {};
-  let gaps = false; // also those with facts missing
+  let complete = false; // only those with a line on what they do
   const KEYS = ["park", "sector", "sort"];
   let parks = new Map();
   let land = ""; // the country chosen, "" for all
@@ -116,19 +116,16 @@
 
   function apply(keep) {
     const terms = fold($("q").value).split(/\s+/).filter(Boolean);
-    // Half-known companies only when they are looked for: by name, saved, or asked for below.
-    const some = gaps || terms.length > 0 || on.saved;
     const near = $("park").value;
-    filtered = all.filter((c) => (some || full(c)) && !c.twin && (!land || landsOf(c).includes(land)) && inPark(c, near) && (!$("sector").value || c.sector === $("sector").value) &&
+    filtered = all.filter((c) => (!complete || full(c)) && !c.twin && (!land || landsOf(c).includes(land)) && inPark(c, near) && (!$("sector").value || c.sector === $("sector").value) &&
       Object.keys(TESTS).every((k) => !on[k] || TESTS[k](c)) && terms.every((t) => c.hay.includes(t))).sort(SORTS[$("sort").value] || SORTS[""]);
     const pages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
     page = keep ? Math.min(page, pages - 1) : 0;
     $("count").textContent = `${filtered.length.toLocaleString("en")} ${filtered.length === 1 ? "company" : "companies"}`;
     for (const k of Object.keys(on)) $(k).setAttribute("aria-pressed", String(on[k]));
     title();
-    const rest = some ? 0 : all.filter((c) => !full(c) && (!land || landsOf(c).includes(land)) && inPark(c, near)).length;
-    $("gaps").hidden = !(gaps || rest);
-    $("gaps").textContent = gaps ? "Show only the complete ones" : `Show ${rest.toLocaleString("en")} more, with facts missing`;
+    $("gaps").hidden = !complete && filtered.every((c) => !full(c));
+    $("gaps").textContent = complete ? "Show every company again" : "Show only those with a description";
     const slice = filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     const none = on.saved && !marks.count("parks");
     $("results").replaceChildren(...(slice.length ? window.Tips.between(["screen"], slice.map(card)) : [h("div", { class: "loading" }, none ? "Nothing saved yet." : "No company matches.", h("small", {}, none ? "Press Save on a company to keep it here, on this device." : "Try fewer words or another park."))]));
@@ -146,7 +143,7 @@
     $("noun").textContent = land && SHORT[land] ? "research parks." : "technoparks.";
     for (const b of $("lands").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.value === land));
     for (const g of $("park").querySelectorAll("optgroup")) g.hidden = g.disabled = Boolean(land && g.dataset.land !== land);
-    const n = (f) => all.filter((c) => full(c) && !c.twin && (!land || landsOf(c).includes(land)) && f(c)).length;
+    const n = (f) => all.filter((c) => !c.twin && (!land || landsOf(c).includes(land)) && f(c)).length;
     $("stats").replaceChildren(...[[n(() => true), "companies"], [[...parks.values()].filter((p) => !land || p.country === land).length, "parks"], [n(TESTS.product), "with a product of their own"], [n(TESTS.young), "young ones"], [n(TESTS.raised), "raised since 2024"]].filter((x) => x[0]).map(([v, label]) => h("div", { class: "stat" }, h("b", {}, v.toLocaleString("en")), h("span", {}, label))));
   }
   const landOf = (v) => { const o = v && [...$("park").options].find((x) => x.value === v); return o ? o.parentNode.dataset.land : ""; };
@@ -163,7 +160,7 @@
     // A link to a park, a search or a filter means that one, wherever the visitor is.
     const own = !p.size ? start : "";
     choose(asked === "all" ? "" : lands.includes(asked) ? asked : landOf($("park").value) || own);
-    gaps = p.get("all") === "1";
+    complete = p.get("complete") === "1";
     for (const k of Object.keys(on)) on[k] = p.get(k) === "1";
     page = Math.max(0, (parseInt(p.get("page"), 10) || 1) - 1);
   }
@@ -173,7 +170,7 @@
     if (land !== start) p.set("country", land || "all");
     for (const k of KEYS) if ($(k).value) p.set(k, $(k).value);
     for (const k of Object.keys(on)) if (on[k]) p.set(k, "1");
-    if (gaps) p.set("all", "1");
+    if (complete) p.set("complete", "1");
     if (page) p.set("page", String(page + 1));
     const url = `${location.pathname}${p.size ? `?${p}` : ""}`;
     if (url !== `${location.pathname}${location.search}`) history.replaceState(null, "", url);
@@ -201,7 +198,7 @@
   for (const id of KEYS) $(id).addEventListener("change", () => apply());
   for (const k of Object.keys(on)) $(k).addEventListener("click", () => { on[k] = !on[k]; apply(); });
 
-  $("gaps").addEventListener("click", () => { gaps = !gaps; apply(); });
+  $("gaps").addEventListener("click", () => { complete = !complete; apply(); });
   $("lands").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { choose(b.value); apply(); } });
 
   load("technoparks.json").then((data) => {
@@ -211,7 +208,7 @@
     // One business registered as two firms (same site, same words) stands here once.
     const once = new Map();
     for (const c of all) { const k = c.description && c.website && `${host(c.website)}|${c.description}`; if (k && once.has(k)) c.twin = once.get(k); else if (k) once.set(k, c.id); }
-    const n = (f) => all.filter((c) => full(c) && !c.twin && f(c)).length;
+    const n = (f) => all.filter((c) => !c.twin && f(c)).length;
     const sectors = [...new Set(all.map((c) => c.sector).filter(Boolean))].map((s) => [s, n((c) => c.sector === s)]).sort((a, b) => b[1] - a[1]);
     // By city, the biggest first; a city with more parks can be picked as a whole.
     const cities = [...new Set(data.parks.map((p) => `${p.country}|${p.city}`))].map((k) => { const [country, city] = k.split("|"), list = data.parks.filter((p) => p.city === city && p.country === country); return { country, city, list, n: n((c) => c.parks.some((p) => list.some((x) => x.id === p))) }; }).sort((a, b) => b.n - a.n);
@@ -222,6 +219,7 @@
     const lands = [...new Set(data.parks.map((p) => p.country))].map((x) => [x, n((c) => landsOf(c).includes(x))]).sort((a, b) => (b[0] === here) - (a[0] === here) || b[1] - a[1]);
     start = lands.some(([x]) => x === here) ? here : "";
     $("lands").replaceChildren(...[...lands, ["", n(() => true)]].map(([x, k]) => h("button", { type: "button", class: "toggle", value: x, "aria-pressed": "false" }, `${x || "All"} `, h("small", {}, k.toLocaleString("en")))));
+    $("park-links").replaceChildren(...data.parks.flatMap((p, i) => [i ? ", " : "", extLink(p.url, p.name) || p.name]));
     readUrl();
     apply(true);
   }).catch((err) => { $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the technoparks.", h("small", {}, `${err.message}. Check your connection and refresh the page.`))); });

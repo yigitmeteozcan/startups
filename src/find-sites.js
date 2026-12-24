@@ -82,6 +82,7 @@ function registered(all, page) {
 const PARK_WORDS = {
   odtu: /odtu|metutech/, bilkent: /cyberpark|bilkent/, ari: /ari teknokent|itu ari|itu teknokent/, ytu: /yildiz tekno|ytu tekno|yildiz teknik/, istanbul: /teknopark istanbul|kurtkoy|pendik/, izmir: /teknopark izmir|iztek|urla/, gosb: /gosb/, erciyes: /erciyes/, ankara: /teknopark ankara|ivedik/,
   entertech: /entertech|avcilar/, hacettepe: /hacettepe|beytepe/, antalya: /antalya teknokent|akdeniz universitesi|antalya/, ulutek: /ulutek|uludag/, mersin: /mersin|technoscope/, 'bilisim-kocaeli': /bilisim vadisi|muallimkoy|gebze/, 'bilisim-izmir': /bilisim vadisi/, 'bilisim-istanbul': /bilisim vadisi/,
+  biruni: /biruni/, medeniyet: /medeniyet/, dijital: /dijitalpark/, budotek: /budotek|dudullu/, zaim: /zaim/, 'marmara-uni': /marmara universitesi/, teknopol: /teknopol/, 'itu-1773': /1773/, gazi: /gazi teknopark|gazi universitesi/, gtu: /gtu|gebze teknik/, ege: /ege teknopark|ege universitesi/, bilimpark: /bilimpark/, 'konya-innopark': /innopark/, gaosb: /gaosb|gaziantep osb/,
 };
 const ANY_PARK = /teknopark|teknokent|technopark|teknoloji gelistirme bolgesi|\btgb\b|bilisim vadisi|cyberpark/;
 const HERE = /\bturkiye\b|\bturkey\b|\bistanbul\b|\bankara\b|\bizmir\b/;

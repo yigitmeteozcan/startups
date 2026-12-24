@@ -334,3 +334,23 @@ test('what a park company sells was read by hand: each one once, and all of them
   const have = new Set(require('../data/technoparks.json').companies.map((c) => c.id));
   assert.deepEqual(all.filter((id) => !have.has(id)), []);
 });
+
+test('technoparks: the parks added in December 2026', () => {
+  const P = T.parse;
+  assert.deepEqual(P.marmaraUni('<h3>Acme Yazılım</h3> <p>ACME YAZILIM A.Ş.</p>'), [{ short: 'Acme Yazılım', legal: 'ACME YAZILIM A.Ş.' }]);
+  assert.deepEqual(P.teknopol('<h2 class="g5shop__loop-product-title"><a href="/f">Acme A.Ş.</a></h2><li><strong>Firma Türü:</strong> Kuluçka Firması</li><li><strong>Kategori:</strong> Sağlık</li><li><strong>Telefon:</strong> +90 555 000 00 00</li><li><strong>Web Sitesi:</strong> <a href="https://acme.com">x</a></li>'), [{ legal: 'Acme A.Ş.', sector: ' Sağlık', site: 'https://acme.com', incubator: true }]);
+  assert.deepEqual(P.asbu('<a   href="/acme-firmasi-12"> <img src="/a.png" alt="ACME A.Ş.">'), [{ legal: 'ACME A.Ş.' }]);
+  assert.deepEqual(P.cankiri('{"data":[{"name":"Acme","sector":"Yazılım","category":"kulucka"}]}'), [{ legal: 'Acme', sector: 'Yazılım', incubator: true }]);
+  assert.deepEqual(P.agropark('<tr><td><b>LOGO</b></td><td><b>FİRMALAR</b></td></tr><tr><td><img></td><td><a href="https://acme.com">Zamir T<span>eknoloji</span></a></td></tr>'), [{ legal: 'Zamir Teknoloji', site: 'https://acme.com' }]);
+  assert.deepEqual(P.osmaniye('<h5 class="card-title">Acme</h5><a href="https://acme.com">Web</a>'), [{ legal: 'Acme', site: 'https://acme.com' }]);
+  assert.deepEqual(P.itu1773('<h3 class="firma-title">Acme A.Ş. (Ali Veli)</h3>'), [{ legal: 'Acme A.Ş.' }]);
+  const hand = require('../src/data/parks-by-hand.json');
+  for (const id of ['aksaray', 'gtu', 'gaosb']) assert.ok(hand[id].split(';').every((x) => /^[^|]{2,}(\|[a-z0-9.-]+\.[a-z]{2,})?$/.test(x)), id);
+});
+
+test('technoparks: a person who trades alone is no line, a brand beside the name stays', () => {
+  for (const x of ['CENGİZ ÇELİK', 'Gülseren Küçükkaya', 'Berat ANIK']) assert.equal(T.entry('konya', { legal: x }, 'x'), null, x);
+  assert.equal(T.entry('konya', { legal: 'Filiz Altun - Gayettabi' }, 'x').name, 'Gayettabi');
+  assert.equal(T.entry('konya', { legal: 'Rabia Meryem Yılmaz (Ryilmaz)' }, 'x').name, 'Ryilmaz');
+  assert.equal(T.entry('konya', { legal: 'Bayram Yazılım Ltd. Şti.' }, 'x').name, 'Bayram Yazılım');
+});
