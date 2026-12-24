@@ -131,7 +131,7 @@ kamil kazim kemal kerem koray kubra kursat levent lutfiye mahmut mehmet melih me
 nihat nilay nur nuri oguz oguzhan okan omer onur orhan osman ozan ozge ozgur ozlem ramazan recep saffet salih samet sedat seda selcuk selediye selim selin sema semih sena serdar serhat serkan sevgi sevil sibel sinan suat
 suleyman sukru sumeyra sumeyye tamer taner tarik tayfun tolga tugay tugba tugce tuncay turgay turgut ubeyd ufuk ugur umit umut utku veysel volkan ozkan soner tulay kenan yakup yasemin yasin yavuz yigit yilmaz yunus yusuf zafer zehra zeki zeynep
 hayri sadi bengisu cahit ensar suheda memis nurullah rabia safa serhatcan bilgehan cenk selahattin tahir talih adnan nagihan aytug rojhat arzuhan abdulkerim abdulkadir cemil eyyup ersen melek sertac havva aslihan hilal mevlut nurettin bahaeddin fethi atilla bunyamin hidayet tuncer fahri kerim aykan bagdagul necip cihangir gulsum hulya nazli nesrin pinar oya sevda neslihan nermin mucahit musab oktay okay ridvan rifat semra serap sevim songul tevfik ulas vedat vahap yahya yaren zuhal
-alaaddin berfin beytullah cansel gulseren isa sadik talha zeynel filiz canan firket hamdi nalan bayram berat ocal serafettin esranur hayrullah maria muzaffer nesimi refik rustem semi sonuc yuce hamit yalcin simge pelin ersoy ekrem berrin ayla burakhan`.split(/\s+/));
+alaaddin berfin beytullah cansel gulseren isa sadik talha zeynel filiz canan firket hamdi nalan bayram berat ocal serafettin esranur hayrullah maria muzaffer nesimi refik rustem semi sonuc yuce hamit yalcin simge pelin ersoy ekrem berrin ayla burakhan meryem`.split(/\s+/));
 const NO_FIRM = /^t\.?c\.? |eczanesi$|^kamu |^(bekir|haci|celal|erzurum|abdi kurt|ela cicak|sefer|logo|mucit|onur|muzaffer|serbest muhasebeci mali musavir|danismanlik sanayi veticaret.*|sonuc erbas .*)$/; // a ministry's office, the campus pharmacy
 const OWNERS = /kolekti?f|kollekti?f|adi ortakli|ve ortag/;
 function withoutPeople(legal) {
@@ -233,6 +233,8 @@ const parse = {
   asbu: (html) => all(/<a\s+href="\/[^"]*-firmasi-\d+">\s*<img[^>]*?alt="([^"]*)"/g, html).map((m) => ({ legal: clean(m[1]) })).filter((c) => !/^(Cafe|Destek|Ayla )/i.test(c.legal)),
   cankiri: (json) => JSON.parse(json).data.map((c) => ({ legal: c.name, sector: c.sector, incubator: c.category === 'kulucka' || undefined })),
   agropark: (html) => all(/<tr>\s*<td[^>]*>(?:(?!<\/td>)[\s\S])*<\/td>\s*<td[^>]*>((?:(?!<\/td>)[\s\S])*)<\/td>\s*<\/tr>/g, html).map((m) => ({ legal: clean(m[1].replace(/<[^>]*>/g, '')), site: (m[1].match(/href="([^"]+)"/) || [])[1] })).filter((c) => c.legal && c.legal !== 'FİRMALAR'),
+  // One heading a company, its text, then a button to its own page.
+  silivri: (html) => String(html).split(/<h6 class="elementor-heading-title[^"]*">/).slice(1).filter((card) => /Detaylı Bilgi/.test(card)).map((card) => ({ legal: clean(card.split('</h6>')[0]).split(' /')[0] })),
   osmaniye: (html) => String(html).split(/<h5 class="card-title">/).slice(1).map((card) => ({ legal: clean(card.split('</h5>')[0]), site: (card.match(/<a href="(https?:[^"]+)"/) || [])[1] })),
   itu1773: (html) => all(/<h3 class="firma-title">([^<]*)<\/h3>/g, html).map((m) => ({ legal: clean(m[1]).replace(/\s*\(.*\)$/, '') })),
   // "Bilkent Üniversitesi (NANOTAM)": the university itself. Its firm stands there too.
@@ -486,6 +488,7 @@ const PARKS = [
   { id: 'asbu', name: 'ASBÜ Sosyokent', city: 'Ankara', url: 'https://www.asbusosyokent.com/firma-arsiv', read: async (get) => parse.asbu(await get('https://www.asbusosyokent.com/firma-arsiv')) },
   { id: 'cankiri', name: 'ÇAKÜ Teknokent', city: 'Çankırı', url: 'https://cakuteknokent.com.tr/', read: async (get) => parse.cankiri(await get('https://api.cakuteknokent.com.tr/api/companies')) },
   { id: 'agropark', name: 'Mersin Agropark', city: 'Mersin', url: 'https://www.mersinagropark.com/firmalar/firmalarimiz/', read: async (get) => parse.agropark(await get('https://www.mersinagropark.com/firmalar/firmalarimiz/')) },
+  { id: 'silivri', name: 'Kadir Has Teknopark', city: 'Istanbul', url: 'https://khasteknopark.com.tr/firmalar/', read: async (get) => parse.silivri(await get('https://khasteknopark.com.tr/firmalar/')) },
   { id: 'osmaniye', name: 'Osmaniye Teknopark', city: 'Osmaniye', url: 'https://osmaniyeteknopark.com.tr/firmalar.php', read: async (get) => parse.osmaniye(await get('https://osmaniyeteknopark.com.tr/firmalar.php')) },
   { id: 'gaosb', name: 'Gaziantep OSB Teknokent', city: 'Gaziantep', url: 'https://osbteknokent.com.tr/firmalar/', read: async () => byHand(BY_HAND.gaosb) },
   { id: 'aksaray', name: 'Aksaray Teknopark', city: 'Aksaray', url: 'https://www.aksarayteknopark.com/firmalarimiz-2/', read: async () => byHand(BY_HAND.aksaray) },

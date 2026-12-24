@@ -354,3 +354,9 @@ test('technoparks: a person who trades alone is no line, a brand beside the name
   assert.equal(T.entry('konya', { legal: 'Rabia Meryem Yılmaz (Ryilmaz)' }, 'x').name, 'Ryilmaz');
   assert.equal(T.entry('konya', { legal: 'Bayram Yazılım Ltd. Şti.' }, 'x').name, 'Bayram Yazılım');
 });
+
+test('technoparks: Kadir Has, one heading a company, other headings are none', () => {
+  const h = (n, more) => `<h6 class="elementor-heading-title elementor-size-default">${n} </h6>${more}`;
+  assert.deepEqual(T.parse.silivri(h('Acme Games', '<p>x</p><span>Detaylı Bilgi</span>') + h('İletişim', '<p>y</p>')), [{ legal: 'Acme Games' }]);
+  assert.equal(T.entry('silivri', { legal: 'Meryem Bilginer-Brainy Tech' }, 'x').name, 'Brainy Tech');
+});
