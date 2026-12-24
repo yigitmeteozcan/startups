@@ -22,6 +22,7 @@ const { asSites, withFound } = require('../src/technoparks');
 const { waiting, candidates } = require('../src/park-found');
 const { findSites, loadParkSites, saveParkSites } = require('../src/find-sites');
 const { updatePatents } = require('../src/patents');
+const { domainOf } = require('../src/data/unicorns');
 const { checkInvestors, loadInvestorSites, saveInvestorSites } = require('../src/investor-homes');
 
 async function main() {
@@ -31,8 +32,10 @@ async function main() {
   if (fs.existsSync(parks)) {
     const data = JSON.parse(fs.readFileSync(parks, 'utf8'));
     const found = loadParkSites(rootDir);
+    const sites = loadWebsites(rootDir), NOBODY = /^(ENOTFOUND|EAI_AGAIN|ENODATA|no public address|404|410|blank|closed)$/;
+    const gone = (c) => { const s = sites[domainOf(c.website)]; return Boolean(s && (s.s === 'parked' || (s.s !== 'ok' && s.s !== 'moved' && NOBODY.test(s.why || '')))); };
     const batch = Number(process.env.PARKS_BATCH ?? 1700);
-    const looked = batch ? await findSites(data, found, { batch }) : { looked: 0, found: 0 };
+    const looked = batch ? await findSites(data, found, { batch, gone }) : { looked: 0, found: 0 };
     if (looked.looked) {
       saveParkSites(rootDir, found);
       const line = `Technopark companies without a website: ${looked.looked.toLocaleString()} looked up, ${looked.found.toLocaleString()} found, ${looked.left.toLocaleString()} left for next time.`;

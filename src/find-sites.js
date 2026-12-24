@@ -6,9 +6,13 @@
 //          Teknolojileri San. ve Tic. Ltd. Şti."). A short name also needs the
 //          park, or the city, on the page.
 //   park   the brand in the page's title, and the company's own park on the page.
+//   town   its whole name, word for word, on an address made of that name, in the
+//          city of its park, and not one of those pages that name every city.
 //
 // Answers are kept in data/_state/park-sites.json, one line a company, also when
-// nothing was found, with the words that were the proof (`said`):
+// nothing was found, with the words that were the proof (`said`). `v` is the way it was
+// looked for (LOOK): a "no" from an earlier way is asked once more. `was`: the park's
+// link is dead, and this is where the company is now.
 //
 //   "tp-aytech-inovasyon": { "at": "2026-12-23", "url": "https://...", "by": "name", "said": "..." }
 //
@@ -18,11 +22,13 @@
 const fs = require('fs');
 const path = require('path');
 const dns = require('dns');
-const { visit, readText, robotsAllow, addressPage, baseDomain, isTaken } = require('./websites');
+const { visit, readText, robotsAllow, seatPages, baseDomain, isTaken } = require('./websites');
+const { domainOf } = require('./data/unicorns');
 const { withoutForm } = require('./technoparks');
 
 const FILE = path.join('data', '_state', 'park-sites.json');
 const AGAIN_DAYS = 90;
+const LOOK = 2; // 2: also the about and KVKK pages, pages drawn by a script, and `town`
 const day = (d) => new Date(d).toISOString().slice(0, 10);
 
 const fold = (s) => String(s || '').toLocaleLowerCase('tr').replace(/ı/g, 'i').normalize('NFKD').replace(/\p{M}/gu, '');
@@ -86,7 +92,10 @@ const PARK_WORDS = {
 };
 const ANY_PARK = /teknopark|teknokent|technopark|teknoloji gelistirme bolgesi|\btgb\b|bilisim vadisi|cyberpark/;
 const HERE = /\bturkiye\b|\bturkey\b|\bistanbul\b|\bankara\b|\bizmir\b/;
-function whose(c, parks, html, title) {
+const PROVINCES = new Set('adana adiyaman afyonkarahisar agri aksaray amasya ankara antalya ardahan artvin aydin balikesir bartin batman bayburt bilecik bingol bitlis bolu burdur bursa canakkale cankiri corum denizli diyarbakir duzce edirne elazig erzincan erzurum eskisehir gaziantep giresun gumushane hakkari hatay igdir isparta istanbul izmir kahramanmaras karabuk karaman kars kastamonu kayseri kilis kirikkale kirklareli kirsehir kocaeli konya kutahya malatya manisa mardin mersin mugla mus nevsehir nigde ordu osmaniye rize sakarya samsun sanliurfa siirt sinop sirnak sivas tekirdag tokat trabzon tunceli usak van yalova yozgat zonguldak'.split(' '));
+// The whole name as it stands in the park's list, one word after the other.
+const inFull = (all, page) => page.some((w, i) => w === all[0] && all.every((x, k) => page[i + k] === x));
+function whose(c, parks, html, title, host = '') {
   const { all, own } = namesOf(c);
   if (!own.length) return null;
   const text = pageText(html), page = words(text), flat = page.join(' ');
@@ -103,6 +112,10 @@ function whose(c, parks, html, title) {
   }
   const brand = own.join('');
   if (brand.length >= 5 && ANY_PARK.test(flat) && inPark && words(title).join('').includes(brand)) return { by: 'park', said: words(title).join(' ').slice(0, 120) };
+  // Half the country is in the three big cities: there the name has to say more.
+  const big = c.parks.map((p) => fold((parks.get(p) || {}).city)).some((x) => PLACES.test(x) && page.includes(x));
+  const site = words(host.replace(/^www\./, '').split('.')[0]).join('');
+  if (site.startsWith(own[0]) && brand.length >= 5 && (town ? all.length >= 2 : big && all.length >= 3) && inFull(all, page) && new Set(page.filter((w) => PROVINCES.has(w))).size <= 5) return { by: 'town', said: all.join(' ').slice(0, 120) };
   return null;
 }
 
@@ -127,7 +140,9 @@ async function open(url, opts) {
 const titleOf = (html) => pageText((/<title[^>]*>([\s\S]{0,300}?)<\/title>/i.exec(html) || [])[1] || '').trim();
 async function findSite(c, parks, { exists = defaultExists, opened = open, tries = 7, ...opts } = {}) {
   let left = tries;
+  const dead = c.website ? baseDomain(domainOf(c.website)) : '';
   for (const host of addresses(c)) {
+    if (host === dead) continue;
     const there = await exists(host);
     if (!there) continue;
     if (left-- <= 0) break;
@@ -136,24 +151,30 @@ async function findSite(c, parks, { exists = defaultExists, opened = open, tries
     const title = titleOf(home.html);
     if (isTaken(`${title} ${home.html.slice(0, 40000)}`)) continue;
     const site = `${new URL(home.url).origin}/`;
-    const seen = whose(c, parks, home.html, title);
+    const at = new URL(home.url).hostname;
+    if (dead && baseDomain(at) === dead) continue;
+    const seen = whose(c, parks, home.html, title, at);
     if (seen) return { url: site, ...seen };
-    // Its name is there, but not whose it is: the contact page says it.
-    const { own } = namesOf(c);
-    if (!words(pageText(home.html)).join('').includes(own.join(''))) continue;
-    const next = addressPage(home.html, home.url);
-    if (!next || !robotsAllow(home.rules || '', new URL(next).pathname)) continue;
-    const page = await opened(next, opts);
-    const said = page && baseDomain(new URL(page.url).hostname) === baseDomain(new URL(home.url).hostname) && whose(c, parks, page.html, title);
-    if (said) return { url: site, ...said };
+    // Its name is there, but not whose it is: the contact, about or KVKK page says it.
+    // A page drawn by a script says nothing at all, so there the usual addresses are asked.
+    const { own } = namesOf(c), text = words(pageText(home.html)).join('');
+    if (text.length > 200 && !text.includes(own.join(''))) continue;
+    for (const next of seatPages(home.html, home.url).slice(0, 3)) {
+      if (!robotsAllow(home.rules || '', new URL(next).pathname)) continue;
+      const page = await opened(next, opts);
+      const said = page && baseDomain(new URL(page.url).hostname) === baseDomain(at) && whose(c, parks, page.html, title, at);
+      if (said) return { url: site, ...said };
+    }
   }
   return null;
 }
 
-async function findSites(data, state, { batch = 1700, concurrency = 30, budgetMs = 25 * 60 * 1000, now = Date.now(), find = findSite, log = console.log } = {}) {
+// `gone`: is the website the park gives dead? Then it is looked for like a missing one.
+async function findSites(data, state, { batch = 1700, concurrency = 50, budgetMs = 30 * 60 * 1000, now = Date.now(), find = findSite, gone = () => false, log = console.log } = {}) {
   const parks = new Map(data.parks.map((p) => [p.id, p]));
   const age = (c) => (now - Date.parse(state[c.id].at)) / 86400000;
-  const todo = data.companies.filter((c) => !c.website && !c.mergedInto && !c.leftAt && (!state[c.id] || (!state[c.id].url && age(c) >= AGAIN_DAYS))).slice(0, batch);
+  const todo = data.companies.filter((c) => (!c.website || (!c.websiteFrom && gone(c))) && !c.mergedInto && !c.leftAt && (!state[c.id] || (!state[c.id].url && ((state[c.id].v || 1) < LOOK || age(c) >= AGAIN_DAYS))))
+    .sort((a, b) => Number(Boolean(state[a.id])) - Number(Boolean(state[b.id]))).slice(0, batch); // never asked first
   const until = Date.now() + budgetMs;
   const stats = { looked: 0, found: 0 };
   let next = 0;
@@ -161,7 +182,7 @@ async function findSites(data, state, { batch = 1700, concurrency = 30, budgetMs
     while (next < todo.length && Date.now() < until) {
       const c = todo[next++];
       const hit = await find(c, parks).catch(() => null);
-      state[c.id] = { at: day(now), ...(hit || {}) };
+      state[c.id] = { at: day(now), v: LOOK, ...(hit || {}), ...(hit && c.website ? { was: domainOf(c.website) } : {}) };
       stats.looked++;
       if (hit) stats.found++;
       if (stats.looked % 250 === 0) log(`   ${stats.looked} of ${todo.length} park companies looked up, ${stats.found} websites found`);

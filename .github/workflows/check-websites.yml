@@ -12,6 +12,10 @@ on:
         description: How many websites to check
         default: '1700'
         type: string
+      parks:
+        description: How many technopark companies without a website to look up
+        default: '1700'
+        type: string
 
 permissions:
   contents: write
@@ -24,7 +28,7 @@ concurrency:
 jobs:
   websites:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 150
     steps:
       # This job opens thousands of strangers' websites: it installs nothing and
       # only the commit step gets the token.
@@ -42,6 +46,7 @@ jobs:
         env:
           SITES_BATCH: ${{ inputs.batch || '1700' }}
           SITES_BUDGET_MIN: '60'
+          PARKS_BATCH: ${{ inputs.parks || '1700' }}
         run: node scripts/check-websites.js
 
       - name: Commit

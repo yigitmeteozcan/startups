@@ -850,6 +850,7 @@ function withFound(data, found) {
     // src/data/technopark-texts.json, with that page in `src`).
     const read = /^https?:/.test((TEXTS[c.id] || {}).site || '') && TEXTS[c.id].site;
     const url = read || (hit && hit.url);
+    if (hit && hit.was && c.website && domainOf(c.website) === hit.was && !c.mergedInto) c.website = ''; // the park's link is dead: below, where it is now
     if (read && c.website && !c.mergedInto) Object.assign(c, { website: read, websiteFrom: 'search' });
     else if (!c.website && url && !c.mergedInto) {
       const short = shortName(c.legalName, url);

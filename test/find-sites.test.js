@@ -81,12 +81,35 @@ test('find sites: opens the contact page when only the name is on the first, ski
   assert.equal(await findSite(c, PARKS, { exists, opened: async (u) => (/iletisim/.test(u) ? null : opened(u)) }), null, 'no proof, no website');
 });
 
+test('find sites: the whole name in the city of its park, on its own address', () => {
+  const is = (c, body, host) => (whose(c, PARKS, page('Home', body), 'Home', host) || {}).by;
+  const c = firm('MOBİSEM TEKNOLOJİ', 'Mobisem Teknoloji');
+  assert.equal(is(c, 'Mobisem Teknoloji, Yenişehir / Mersin', 'www.mobisem.com.tr'), 'town');
+  assert.equal(is(c, 'Mobisem Teknoloji, Yenişehir / Mersin', 'firmarehberi.com'), undefined, 'a directory');
+  assert.equal(is(c, 'Mobisem Teknoloji, Bursa', 'mobisem.com.tr'), undefined, 'another city');
+  assert.equal(is(c, 'Mobisem Teknoloji: Adana, Mersin, Konya, Bursa, Van, Hatay, Muğla', 'mobisem.com.tr'), undefined, 'every city at once');
+  const two = firm('MOBİSEM TEKNOLOJİ', 'Mobisem Teknoloji', ['ankara']), three = firm('MOBİSEM GÖRÜNTÜ TEKNOLOJİLERİ', 'Mobisem Görüntü', ['ankara']);
+  assert.equal(is(two, 'Mobisem Teknoloji, Ankara', 'mobisem.com.tr'), undefined, 'half the country is in Ankara');
+  assert.equal(is(three, 'Mobisem Görüntü Teknolojileri, Çankaya / Ankara', 'mobisem.com.tr'), 'town');
+});
+
+test('find sites: a "no" from the earlier way is asked again, and so is a firm whose link is dead', async () => {
+  const data = { parks: [...PARKS.values()], companies: [{ ...firm('A B', 'A'), id: '1' }, { ...firm('C D', 'C'), id: '2', website: 'https://dead.com' }, { ...firm('E F', 'E'), id: '3', website: 'https://alive.com' }] };
+  const state = { 1: { at: '2026-12-23' } }, now = Date.parse('2026-12-24'), hit = { url: 'https://now.com/', by: 'name', said: 'c d ltd' };
+  const gone = (c) => c.website === 'https://dead.com';
+  assert.equal((await findSites(data, state, { now, gone, find: async (c) => (c.id === '2' ? hit : null) })).looked, 2);
+  assert.equal(state[2].was, 'dead.com');
+  assert.equal((await findSites(data, state, { now, gone, find: async () => null })).looked, 0);
+  withFound(data, state);
+  assert.deepEqual(data.companies.map((c) => c.website || ''), ['', 'https://now.com/', 'https://alive.com']);
+});
+
 test('find sites: asks once, remembers a no, and asks again after three months', async () => {
   const data = { parks: [...PARKS.values()], companies: [{ ...firm('A B', 'A'), id: '1' }, { ...firm('C D', 'C'), id: '2', website: 'https://c.com' }, { ...firm('E F', 'E'), id: '3', mergedInto: '1' }] };
   const state = {};
   const now = Date.parse('2026-12-23');
   assert.deepEqual(await findSites(data, state, { now, find: async () => null }), { looked: 1, found: 0, left: 0 });
-  assert.deepEqual(state, { 1: { at: '2026-12-23' } });
+  assert.deepEqual(state, { 1: { at: '2026-12-23', v: 2 } });
   assert.equal((await findSites(data, state, { now: now + 30 * 86400000, find: async () => ({ url: 'x' }) })).looked, 0);
   assert.equal((await findSites(data, state, { now: now + 91 * 86400000, find: async () => ({ url: 'https://a.com/', by: 'name', said: 'a b ltd' }) })).found, 1);
   assert.equal(state[1].url, 'https://a.com/');
