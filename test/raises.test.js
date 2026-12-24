@@ -133,3 +133,18 @@ test('rounds and facts that were looked up: each with a page to check, never twi
   assert.equal(buildRaises({ checked, before: [row], funding: [rate, { ...rate, company: 'Acme', date: '2026-03-10' }] }).length, 0);
   assert.equal(buildRaises({ before: [row] }).length, 0);
 });
+
+test('where a company sits: from its website or its own SEC filing, never from the name alone', () => {
+  const { located } = require('../src/raises');
+  const row = (company, more = {}) => ({ company, date: '2026-05-20', amountUsd: 60e6, ...more });
+  const filing = { company: 'Socket', date: '2026-05-29', firstSale: '', amountUsd: 59.4e6, city: 'Dover', country: '' };
+  const at = (r, companies = []) => { const [x] = located([r], companies, [filing]); return [x.country, x.city]; };
+  assert.deepEqual(at(row('Socket')), ['United States', 'Dover']);
+  assert.deepEqual(at(row('Socket', { amountUsd: 5e6 })), [undefined, undefined], 'another sum');
+  assert.deepEqual(at(row('Socket', { date: '2025-05-20' })), [undefined, undefined], 'another year');
+  assert.deepEqual(at(row('Socket', { country: 'Germany' })), ['Germany', undefined], 'what is known stays');
+  const render = [{ name: 'Render', website: 'https://render.com', country: 'United States' }];
+  assert.equal(at(row('Render', { site: 'https://www.render.com/' }), render)[0], 'United States');
+  assert.equal(at(row('Render'), render)[0], undefined, 'only the name');
+  assert.equal(at(row('Render', { site: 'https://render.com' }), [...render, { ...render[0], country: 'Spain' }])[0], undefined, 'two countries');
+});

@@ -391,6 +391,30 @@ function buildRaises({ news = [], stories = [], companies = [], funding = [], pa
   return all.sort((a, b) => (a.date > b.date ? -1 : a.date < b.date ? 1 : a.company < b.company ? -1 : 1)).filter((r) => !used.has(r.id) && used.add(r.id));
 }
 
+// Where the company sits, when the headline does not say it. Two proofs count: a startup
+// here with the same website, or its own filing with the SEC in the same months for
+// about the same sum. The same name alone is not enough.
+const FILED_DAYS = 150;
+function located(rows, companies, filings) {
+  const at = new Map(), filed = new Map();
+  for (const c of companies) {
+    const d = c.country && hostOf(c.website);
+    if (d) at.set(d, !at.has(d) || at.get(d) === c.country ? c.country : '');
+  }
+  for (const f of filings) { const k = nameKey(f.company); if (!filed.has(k)) filed.set(k, []); filed.get(k).push(f); }
+  return rows.map((r) => {
+    if (r.country) return r;
+    const f = (filed.get(nameKey(r.company)) || []).find((x) => r.amountUsd > 0 && Math.abs(x.amountUsd / r.amountUsd - 1) < 0.25 && (near(x.date, r.date, FILED_DAYS) || (x.firstSale && near(x.firstSale, r.date, FILED_DAYS))));
+    if (f) return { ...r, country: f.country || 'United States', ...(r.city || !f.city ? {} : { city: f.city }) };
+    const d = r.site && at.get(hostOf(r.site));
+    return d ? { ...r, country: d } : r;
+  });
+}
+const filingsOf = (rootDir) => {
+  const { fields = [], rows = [] } = readJson(path.join(rootDir, 'data', 'us-rounds.json'), {});
+  return rows.map((r) => Object.fromEntries(fields.map((k, i) => [k, r[i] || ''])));
+};
+
 // Put them on the startups, next to the rounds from Tech.eu, newest first; from the
 // directory also the ones before 2024.
 const newest = (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0);
@@ -432,10 +456,10 @@ async function syncRaises(rootDir, companies, { log = console.log } = {}) {
   // The first time everything; after that the last weeks are enough.
   try { stories = await fromHackerNews({ since: before.length ? day(Date.now() - 45 * DAY) : START, log }); } catch (e) { log(`   Hacker News left out this time: ${e.message}`); }
   stories.push(...await fromPapers({ log }));
-  const rows = buildRaises({ news: read('news.json'), stories, companies, funding: read('funding.json'), past: readPast(rootDir), before, checked: require('./data/checked-rounds.json').rounds });
+  const rows = located(buildRaises({ news: read('news.json'), stories, companies, funding: read('funding.json'), past: readPast(rootDir), before, checked: require('./data/checked-rounds.json').rounds }), companies, filingsOf(rootDir));
   if (rows.length) fs.writeFileSync(file, toLines(rows));
   log(`   ${rows.length} rounds outside Tech.eu (${rows.length - before.length} new)`);
   return rows;
 }
 
-module.exports = { HUB, CHECKED, listedRounds, readRaise, buildRaises, applyRaises, forRadar, ratesOf, syncRaises, fromHackerNews, ownSite, inPaper };
+module.exports = { HUB, CHECKED, listedRounds, readRaise, buildRaises, located, filingsOf, applyRaises, forRadar, ratesOf, syncRaises, fromHackerNews, ownSite, inPaper };
