@@ -169,7 +169,8 @@
     ["Startups that are hiring", "./?isHiring=1", "hiring jobs roles work careers"],
     ["Startups that raised in the last year", "./?isFunded=1", "raised funded money rounds"],
     ["Unicorns", "./?isUnicorn=1", "unicorns billion valuation"],
-    ["Startups on a globe", "./?view=globe", "globe map world places cities"],
+    ["Startups on a map", "./?view=map", "map globe world places cities"],
+    ["Technoparks on a map", "parks.html?view=map", "map technopark teknopark harita cities"],
     ["Scouting Engine: find startups and founders with your own AI", "scout.html", "scouting engine scout find founders startups early hidden ai chatgpt claude prompt md file"],
     ["Hacker News launches", "projects.html?list=launches", "hacker news hn show launches launch products new"],
     ["Early projects: hackathon winners and finalists", "projects.html", "early projects hackathon winners finalists underrated hidden leads github builders side projects"],
@@ -198,7 +199,7 @@
   ].filter(([, url]) => url.includes("?") || /^(http|connect)/.test(url) || APPS[url] && links.some((a) => a.getAttribute("href") === url));
   const TRY = [
     ["Seed fintech in Turkey", "thesis"], ["Who backs climate startups in Germany?", "investors"],
-    ["Your saved startups", "saved"], ["New startups this month", "new"], ["Startups on a globe", "globe"],
+    ["Your saved startups", "saved"], ["New startups this month", "new"], ["Startups on a map", "map"],
   ];
 
   let box, input, list, options = [], active = -1, turn = 0;
@@ -282,7 +283,7 @@
     if (!q) {
       const items = TRY.map(([text, what]) => {
         if (what === "thesis" || what === "investors") { const t = M.parseThesis(text).thesis; return item(text, "", thesisUrl(`${what}.html`, t)); }
-        const url = { saved: "./?list=saved", new: "./?isNew=1", globe: "./?view=globe" }[what];
+        const url = { saved: "./?list=saved", new: "./?isNew=1", map: "./?view=map" }[what];
         return (what !== "saved" || marks.count("saved")) && item(text, "", url);
       }).filter(Boolean);
       show(items);

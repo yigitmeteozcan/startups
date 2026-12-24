@@ -1,4 +1,4 @@
-// Geocoding for the globe view (data/geo.json).
+// Geocoding for the map (data/geo.json).
 //
 // Each company is placed at its city when the source gives one (Techstars,
 // Y Combinator, Alchemist), otherwise at the population-weighted centre of its

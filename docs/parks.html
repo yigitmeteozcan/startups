@@ -39,6 +39,7 @@
 <script src="live.js" defer></script>
 <script src="note.js" defer></script>
 <script src="parknote.js" defer></script>
+<script src="map.js" defer></script>
 <script src="parks.js" defer></script>
 </head>
 <body>
@@ -73,7 +74,13 @@
 <header class="wrap hero hero-sm">
   <h1>Inside <span id="where">the</span> <span class="u" id="noun">technoparks.</span></h1>
   <p class="lede">Every company we could find with an office in a technopark, from the lists the parks publish. <span class="lede-more">Young and funded ones with their own product first.</span></p>
-  <div class="picks" id="lands" role="group" aria-label="Country of the park"></div>
+  <div class="lands-row">
+    <div class="picks" id="lands" role="group" aria-label="Country of the park"></div>
+    <div class="view-switch" id="views" role="group" aria-label="View">
+      <button type="button" class="seg" id="view-list" aria-pressed="true">List</button>
+      <button type="button" class="seg" id="view-map" aria-pressed="false">Map</button>
+    </div>
+  </div>
   <div class="stats" id="stats" aria-label="Technoparks"></div>
   <div class="search-row">
     <label class="sr-only" for="q">Search companies</label>
@@ -90,16 +97,17 @@
 <main class="wrap">
   <div class="view-row parks-row">
     <button type="button" class="toggle" id="product" aria-pressed="false" title="Sells a product of its own, not only services">Own product</button>
-    <button type="button" class="toggle" id="young" aria-pressed="false" title="In a park’s incubator, or founded in the last six years">Young companies</button>
+    <button type="button" class="toggle" id="young" aria-pressed="false" title="In a park’s incubator, or founded in the last six years">Young</button>
     <button type="button" class="toggle" id="raised" aria-pressed="false" title="A funding round since 2024 under the same name">Raised money</button>
     <button type="button" class="toggle" id="eu" aria-pressed="false" title="Took part in a research project paid by the EU since 2014">EU projects</button>
     <button type="button" class="toggle" id="patents" aria-pressed="false" title="Applied for a European patent">Patents</button>
-    <button type="button" class="toggle" id="known" aria-pressed="false" title="Also in the portfolio of an accelerator on this site">Also in an accelerator</button>
+    <button type="button" class="toggle" id="known" aria-pressed="false" title="Also in the portfolio of an accelerator on this site">In an accelerator</button>
     <button type="button" class="toggle" id="saved" aria-pressed="false">Saved</button>
     <span class="count row-end" id="count" role="status" aria-live="polite"></span>
     <button type="button" class="btn-more" id="btn-select" aria-haspopup="menu" aria-expanded="false" disabled>Select</button>
     <button type="button" class="btn btn-csv" id="btn-export" disabled aria-haspopup="dialog" title="Excel, CSV, JSON or copy, with the columns you want">Export</button>
   </div>
+  <section class="map-view" id="map-view" hidden aria-label="Map of the technoparks"></section>
   <div class="list" id="results" tabindex="-1"><div class="loading">Loading companies…</div></div>
   <nav class="pager" id="pager" aria-label="Pagination" hidden></nav>
   <button type="button" class="btn-more gaps" id="gaps" hidden></button>

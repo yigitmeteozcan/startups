@@ -14,6 +14,9 @@
 // (Trabzon Teknokent, Sakarya, Trakya), or that forbid copying in their
 // footer (Çorum, Zonguldak), are left out.
 
+const { places: PLACES } = require('./data/park-places.json');
+const { loadIndex, resolveCity } = require('./geo');
+const { COUNTRY_CODES } = require('./data/countries');
 const fs = require('fs');
 const path = require('path');
 const tls = require('tls');
@@ -1022,6 +1025,18 @@ function euOf(rows) {
   }));
 }
 
+// Where each park stands: from src/data/park-places.json, else the centre of its city.
+function placeParks(parks, places = PLACES) {
+  const index = loadIndex();
+  for (const p of parks) {
+    const cc = COUNTRY_CODES[p.country || 'Turkey'];
+    const city = !places[p.id] && index && resolveCity(index, cc, { city: p.city, admin: p.region || '' });
+    const at = places[p.id] || (city && { lat: Math.round(city.lat * 1e4) / 1e4, lng: Math.round(city.lng * 1e4) / 1e4, at: 'city' });
+    if (at) Object.assign(p, { lat: at.lat, lng: at.lng, at: at.at });
+  }
+  return parks;
+}
+
 // Puts on what is known today: the startup here with the same website, how old the
 // company is by now, and what its own home page says about it.
 function completeTechnoparks(rootDir, companies, websites, rounds = [], found = {}) {
@@ -1030,6 +1045,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
   if (!data || !data.companies) return null;
   withFound(joinSame(data), found);
   addFound(data, foundFirms(websites, companies, undefined, found));
+  placeParks(data.parks);
   const byDomain = new Map();
   for (const c of companies) { const d = domainOf(c.website); if (d && !SHARED_HOSTS.has(d) && !byDomain.has(d)) byDomain.set(d, c); }
   const sites = asSites(data);
@@ -1092,4 +1108,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { addFound, euOf, marketOf, told, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, withMore, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
+module.exports = { addFound, placeParks, euOf, marketOf, told, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, withMore, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };

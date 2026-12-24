@@ -7,10 +7,9 @@
   Strict CSP: only our own script/styles run; data is fetched from GitHub /
   jsDelivr; nothing else is loaded, Excel files are made in export.js. Scraped
   data can never inject script.
-  The four style hashes are the exact <style> blocks the self-hosted globe.gl
-  injects (tooltip / container CSS); nothing else inline is allowed.
+  The map's pictures of the streets come from OpenStreetMap, once somebody opens it.
 -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-GRFgt45UbKYCV14/Fqy6H9EB3zlAwSnH4xbsYt03Q6M=' 'sha256-9xjtvxMT1ApHlgn9ohbh2FNfvK5Tqtzy94BjfXBeMSY=' 'sha256-yfc2FhpkFR0EAy3T+zDsaAFGXSP9B3ELNvaJKDzNhkk='; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://cdn.jsdelivr.net; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://cdn.jsdelivr.net; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <meta name="author" content="Paperfinch" />
 <meta name="color-scheme" content="light" />
@@ -53,6 +52,7 @@
 <script src="note.js" defer></script>
 <script src="profile.js" defer></script>
 <script src="inbox.js" defer></script>
+<script src="map.js" defer></script>
 <script src="app.js" defer></script>
 </head>
 <body>
@@ -95,6 +95,10 @@
     <button type="button" class="btn tune-btn" id="filters-btn" aria-expanded="false" aria-controls="filters" title="More filters, views and your pipeline">
       <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg>
       <span class="sr-only">More filters and views</span> <span class="pill" id="filters-count" hidden></span>
+    </button>
+    <button type="button" class="btn tune-btn map-btn" id="btn-map" aria-pressed="false" title="See them on a map">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c4.2-4.6 6.5-8 6.5-11.2a6.5 6.5 0 0 0-13 0C5.5 13 7.8 16.4 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg>
+      <span>Map</span>
     </button>
     <button type="button" class="btn btn-go" id="btn-export" disabled aria-haspopup="dialog" title="Excel, CSV, JSON or copy, with the columns you want">Export</button>
   </div>
@@ -146,7 +150,7 @@
       <div class="view-switch" id="views" role="group" aria-label="View">
         <button type="button" class="seg" id="view-inbox" aria-pressed="false">Inbox</button>
         <button type="button" class="seg" id="view-list" aria-pressed="true">List</button>
-        <button type="button" class="seg" id="view-globe" aria-pressed="false">Globe</button>
+        <button type="button" class="seg" id="view-map" aria-pressed="false">Map</button>
       </div>
       <button type="button" class="btn" id="btn-pipe" disabled aria-haspopup="dialog">Add to pipeline</button>
     </div>
@@ -187,30 +191,7 @@
 
   <div class="also-row" id="also" role="status" hidden></div>
 
-  <section class="globe-view" id="globe-view" hidden aria-label="Globe of startup locations">
-    <div class="globe-wrap" id="globe-wrap">
-      <div id="globe"></div>
-      <div class="globe-status" id="globe-status">Loading globe…</div>
-      <div class="globe-tools" role="group" aria-label="Globe controls">
-        <button type="button" class="gt" id="gt-in" aria-label="Zoom in" title="Zoom in">+</button>
-        <button type="button" class="gt" id="gt-out" aria-label="Zoom out" title="Zoom out">−</button>
-        <button type="button" class="gt" id="gt-reset" aria-label="Reset view" title="Reset view">⟲</button>
-        <button type="button" class="gt" id="gt-spin" aria-pressed="true" aria-label="Auto-rotate" title="Auto-rotate">⟳</button>
-        <button type="button" class="gt" id="gt-full" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.7 2.5h3.8v3.8M13.5 2.5 9 7M6.3 13.5H2.5V9.7M2.5 13.5 7 9"/></svg></button>
-      </div>
-      <div class="globe-legend" aria-hidden="true">
-        <span><i class="lg lg-city"></i>City</span><span><i class="lg lg-country"></i>Country (city unknown)</span><span><i class="lg lg-sel"></i>Selected</span>
-      </div>
-      <div class="globe-hint">Drag to spin · scroll to zoom · click a country or a bar</div>
-    </div>
-    <aside class="globe-panel" aria-live="polite">
-      <h2 id="gp-title">Startups around the world</h2>
-      <p class="gp-sub" id="gp-sub"></p>
-      <div id="gp-places" class="gp-places"></div>
-      <div id="gp-list" class="gp-list"></div>
-      <button type="button" class="btn btn-ink" id="gp-show" hidden>Show all in the list →</button>
-    </aside>
-  </section>
+  <section class="map-view" id="map-view" hidden aria-label="Map of the startups"></section>
 
   <section class="window" id="inbox" hidden aria-label="Startup inbox"></section>
 

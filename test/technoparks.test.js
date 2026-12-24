@@ -490,3 +490,26 @@ test('technoparks: a company from an open register counts only once its own webs
   const real = require('../src/data/park-candidates.json').firms;
   assert.ok(real.every(([name, site, ...rest]) => name.length > 1 && !rest.length && (site === undefined || /^https?:\/\//.test(site))));
 });
+
+test('technoparks: every park stands somewhere on the map, in its own country', () => {
+  const { places } = require('../src/data/park-places.json');
+  const ids = new Set(T.PARKS.map((p) => p.id));
+  for (const [id, p] of Object.entries(places)) assert.ok(ids.has(id) && /^Q\d+$/.test(p.wikidata) && ['park', 'campus', 'district'].includes(p.at), id);
+  const parks = T.placeParks(T.PARKS.map((p) => ({ id: p.id, city: p.city, region: p.region, country: p.country || 'Turkey' })));
+  for (const p of parks) {
+    assert.ok(Number.isFinite(p.lat) && Number.isFinite(p.lng) && p.at, `${p.id} has a place`);
+    if (p.country === 'Turkey') assert.ok(p.lat > 35.8 && p.lat < 42.2 && p.lng > 25.6 && p.lng < 44.9, p.id);
+    if (p.country === 'United States') assert.ok(p.lng < -66, p.id);
+  }
+});
+
+test('map: places closer than the gap become one bubble, and nothing is lost', () => {
+  const vm = require('vm'), fs = require('fs'), path = require('path');
+  const window = { UI: {} };
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'docs', 'map.js'), 'utf8'), { window });
+  const points = Array.from({ length: 200 }, (_, i) => ({ key: i, x: (i * 37) % 500, y: (i * 91) % 400, items: Array(1 + (i % 5)) }));
+  const groups = window.StartupMap.group(points, (p) => p, 50);
+  assert.equal(groups.reduce((n, g) => n + g.points.length, 0), 200);
+  assert.equal(groups.reduce((n, g) => n + g.count, 0), points.reduce((n, p) => n + p.items.length, 0));
+  assert.ok(groups.length < 100 && groups.every((a, i) => groups.every((b, j) => i === j || Math.hypot(a.x - b.x, a.y - b.y) >= 50)));
+});

@@ -557,7 +557,7 @@ function writeDataset(
   const stats = { ...computeStats(companies), growth };
   const lastly = lately(growth, stats.startups);
 
-  // Places for the globe view (skipped if the geocoding data isn't installed).
+  // Places for the map (skipped if the geocoding data isn't installed).
   const geo = buildGeo(companies, { generatedAt: stats.generatedAt });
   if (geo) writeJson(path.join(base, 'geo.json'), geo, { compact: true });
   writeJson(path.join(base, 'stats.json'), stats);

@@ -136,9 +136,44 @@
     const slice = filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     const none = on.saved && !marks.count("parks");
     $("results").replaceChildren(...(slice.length ? window.Tips.between(["screen"], slice.map(card)) : [h("div", { class: "loading" }, none ? "Nothing saved yet." : "No company matches.", h("small", {}, none ? "Press Save on a company to keep it here, on this device." : "Try fewer words or another park."))]));
-    pager($("pager"), page, pages, (p) => { page = p; apply(true); $("results").scrollIntoView({ block: "start" }); });
+    pager($("pager"), page, view === "map" ? 1 : pages, (p) => { page = p; apply(true); $("results").scrollIntoView({ block: "start" }); });
     pick.sync();
     writeUrl();
+    if (view === "map") updateMap();
+  }
+
+  // ── Map: the same companies, park by park ──
+  let view = "list", map = null, mapAt = "Turkey|";
+  const AT = { campus: "Shown at its university", district: "Shown in the middle of its district", city: "Shown in the middle of its city" };
+  function show(v) {
+    view = v === "map" ? "map" : "list";
+    for (const x of ["list", "map"]) $(`view-${x}`).setAttribute("aria-pressed", String(view === x));
+    $("map-view").hidden = view !== "map";
+    $("results").hidden = view === "map";
+    if (view !== "map") return;
+    map = map || window.StartupMap.mount($("map-view"), {
+      noun: ["company", "companies"], places: ["park", "parks"], shapes: "vendor/turkey-region.json", top: 100, bounds: [[36, 26.2], [42, 44.6]],
+      title: () => { const v = $("park").value; return v.startsWith("in-") ? `Technoparks in ${v.slice(3)}` : "Technoparks on the map"; },
+      hint: "Open one to see who is there.",
+      names: (l) => (l.length > 1 ? [`${l[0].city}${l.some((p) => p.city !== l[0].city) ? " and around" : ""}, ${l.length} parks`, l[0].city] : [l[0].place, l[0].city]),
+      count: (l) => { const n = new Set(l.flatMap((p) => p.items)).size, k = l.filter((p) => !p.partial).length || l.length; return `${n.toLocaleString("en")} ${n === 1 ? "company" : "companies"} in ${k} ${k === 1 ? "park" : "parks"}`; },
+      note: (p) => [p.partial && "Only a few of its companies are known", AT[p.at]].filter(Boolean).join(". "),
+      row: (c) => ({ name: c.name, sub: [c.sector, c.description].filter(Boolean).join(" · "), href: opens(c) ? c.website : "" }),
+      show: (p) => { $("park").value = p.key; show("list"); apply(); $("results").scrollIntoView({ block: "start" }); },
+    });
+    map.start().catch(() => {});
+    updateMap();
+  }
+  function updateMap() {
+    const v = $("park").value, points = new Map();
+    for (const c of filtered) for (const id of c.parks) {
+      const p = parks.get(id);
+      if (!p || !Number.isFinite(p.lat) || (land && p.country !== land) || (v && (v.startsWith("in-") ? p.city !== v.slice(3) : id !== v))) continue;
+      if (!points.has(id)) points.set(id, { key: id, place: p.name, short: p.name, city: p.city, lat: p.lat, lng: p.lng, at: p.at, partial: p.partial, zoom: p.at === "city" ? 11 : 13, items: [] });
+      points.get(id).items.push(c);
+    }
+    map.update([...points.values()]);
+    if (points.size && `${land}|${v}` !== mapAt) { mapAt = `${land}|${v}`; map.go(mapAt !== "Turkey|" && [...points.values()]); }
   }
 
   // A park, or "in-istanbul": every park of the city.
@@ -170,6 +205,7 @@
     complete = p.get("complete") === "1";
     for (const k of Object.keys(on)) on[k] = p.get(k) === "1";
     page = Math.max(0, (parseInt(p.get("page"), 10) || 1) - 1);
+    show(p.get("view"));
   }
   function writeUrl() {
     const p = new URLSearchParams();
@@ -178,6 +214,7 @@
     for (const k of KEYS) if ($(k).value) p.set(k, $(k).value);
     for (const k of Object.keys(on)) if (on[k]) p.set(k, "1");
     if (complete) p.set("complete", "1");
+    if (view === "map") p.set("view", "map");
     if (page) p.set("page", String(page + 1));
     const url = `${location.pathname}${p.size ? `?${p}` : ""}`;
     if (url !== `${location.pathname}${location.search}`) history.replaceState(null, "", url);
@@ -205,6 +242,7 @@
   for (const id of KEYS) $(id).addEventListener("change", () => apply());
   for (const k of Object.keys(on)) $(k).addEventListener("click", () => { on[k] = !on[k]; apply(); });
 
+  for (const x of ["list", "map"]) $(`view-${x}`).addEventListener("click", () => { show(x); apply(true); });
   $("gaps").addEventListener("click", () => { complete = !complete; apply(); });
   $("lands").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { choose(b.value); apply(); } });
 

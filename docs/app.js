@@ -48,7 +48,7 @@
   let companies = [];
   let partial = null;     // first.json, until the full list is here
   let ready = false; // the filters in the address have been read
-  let view = "list";      // "inbox" | "list" | "globe"
+  let view = "list";      // "inbox" | "list" | "map"
   let thesis = "";        // fund thesis in its link form, see match.js
   let fits = null;        // company -> { fit, reasons } while a thesis is on
   let showFit = false;
@@ -188,7 +188,7 @@
   const ASKS = ["q", ...SELECTS, ...FLAGS, "place", "thesis", "list", "ids", "open", "page", "pipe"];
   function plainAddress() {
     const p = new URLSearchParams(location.search);
-    return !ASKS.some((k) => p.has(k)) && p.get("view") !== "globe";
+    return !ASKS.some((k) => p.has(k)) && !["map", "globe"].includes(p.get("view"));
   }
   function openFirst(first) {
     partial = first;
@@ -238,9 +238,9 @@
       if (!early) readUrl(); // or what somebody chose in the meantime would be lost
       ready = true;
       arrived();
-      if (place || view === "globe") await ensureGeo().catch(() => {});
+      if (place || view === "map") await ensureGeo().catch(() => {});
       apply({ keepPage: true, same: Boolean(early) });
-      if (!early || view === "globe") showView(view);
+      if (!early || view === "map") showView(view);
       if (thesis && !early) $("bar").scrollIntoView({ block: "start" });
       // "Add to pipeline" on the thesis page lands here with ?pipe=1.
       if (new URLSearchParams(location.search).get("pipe") === "1") {
@@ -406,7 +406,7 @@
     render(same);
     typed = false;
     alsoRaised(s.q);
-    if (view === "globe") updateGlobe();
+    if (view === "map") updateMap();
   }
   let lastQ = "", typed = false;
 
@@ -464,7 +464,7 @@
   }
 
   // Someone who prefers the list gets the list next time; phones start with it.
-  const VIEWS = ["inbox", "list", "globe"];
+  const VIEWS = ["inbox", "list", "map"];
   function homeView() {
     let kept = "";
     try { kept = localStorage.getItem("startups:view"); } catch (_) { /* private window */ }
@@ -500,6 +500,7 @@
     }
     for (const f of FLAGS) setFlag(f, p.get(f) === "1");
     page = Math.max(0, (parseInt(p.get("page"), 10) || 1) - 1);
+    if (p.get("view") === "globe") p.set("view", "map"); // the address it had before
     view = VIEWS.includes(p.get("view")) ? p.get("view") : page > 0 ? "list" : homeView();
     mine = ["saved", "passed"].includes(p.get("list")) ? p.get("list") : "";
     openId = (p.get("open") || "").slice(0, 160);
@@ -531,7 +532,7 @@
 
   window.addEventListener("popstate", async () => {
     readUrl();
-    if (place || view === "globe") await ensureGeo().catch(() => {});
+    if (place || view === "map") await ensureGeo().catch(() => {});
     apply({ keepPage: true });
     showView(view);
   });
@@ -1006,7 +1007,7 @@
   }
 
   // The push.js options for what is on screen, or null when they can't say it
-  // (a place picked on the globe, or a very long hand-made selection).
+  // (a place picked on the map, or a very long hand-made selection).
   function pushOptions(data) {
     const quote = (v) => `'${String(v).replace(/'/g, "'\\''")}'`;
     if (these || onlyTicked || selected.size || mine || ids) return data.length <= 60 && data.every((c) => c.id) ? [`--ids=${quote(data.map((c) => c.id).join(","))}`] : null;
@@ -1185,344 +1186,68 @@
   $("last").addEventListener("click", () => goTo(Infinity));
   $("page-input").addEventListener("change", (e) => goTo((parseInt(e.target.value, 10) || 1) - 1));
 
-  // ── Globe ───────────────────────────────────────────────────────────────────
-  // data/geo.json groups company ids by place (city, or country centre when the
-  // city is unknown). globe.gl is self-hosted and loaded only on first use.
+  // ── Map ───────────────────────────────────────────────────────────────────────
+  // data/geo.json groups company ids by place (city, or the centre of the country when
+  // the city is unknown). The map itself is map.js, loaded and drawn on first use.
   let geoPromise = null;
-  let globe = null;
-  let globePromise = null;
-  let selectedKey = "";
-  let globePoints = [];
+  let map = null, mapAt = "";
+  let countries = {};     // "tr" -> "Turkey"
 
   function ensureGeo() {
     if (!geoPromise) {
       geoPromise = getJson("geo.json").then((g) => {
         geo = g;
         idToPoint = new Map();
-        for (const pt of g.points) for (const id of pt.ids) idToPoint.set(id, pt);
+        for (const pt of g.points) { countries[isoOf(pt.key)] = pt.country; for (const id of pt.ids) idToPoint.set(id, pt); }
         return g;
       });
       geoPromise.catch(() => { geoPromise = null; });
     }
     return geoPromise;
   }
-
-  function loadScript(src) {
-    return new Promise((resolve, reject) => {
-      const s = document.createElement("script");
-      s.src = src;
-      s.onload = resolve;
-      s.onerror = () => reject(new Error(`Could not load ${src}`));
-      document.head.append(s);
-    });
-  }
-
-  function webglAvailable() {
-    try {
-      const c = document.createElement("canvas");
-      return !!(window.WebGLRenderingContext && (c.getContext("webgl") || c.getContext("experimental-webgl")));
-    } catch (_) {
-      return false;
-    }
-  }
-
-  // Tooltip text is rendered as HTML by globe.gl, so escape everything.
-  const escHtml = (v) => String(v).replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
-
-  // Paperfinch palette: paper countries on a blue desk, ink bars for cities,
-  // accent bars for country centres, amber for the selected place.
-  const POV_HOME = { lat: 28, lng: -40, altitude: 2.3 };
-  const INK = "#111318";
-  const ACCENT = "#4f5dff";
-  const SELECTED = "#fab219";
   const isoOf = (key) => String(key || "").split("/")[0];
-  const shortPlace = (p) => (p.precision === "city" ? p.place.split(", ")[0] : p.place);
-  let countryShapes = null;            // GeoJSON features (Natural Earth 110m)
-  let isoCounts = new Map();           // "jp" -> startups in the current filter
-  let hoverIso = "";
 
-  // Same-origin fetch; on failure the globe falls back to the satellite texture.
-  function loadCountryShapes() {
-    return fetch("vendor/countries-110m.json")
-      .then((r) => (r.ok ? r.json() : null))
-      .then((g) => (g && Array.isArray(g.features) ? g.features : null))
-      .catch(() => null);
+  function setCountry(name) {
+    if (name && ![...$("country").options].some((o) => o.value === name)) return;
+    $("country").value = name;
+    place = "";
+    apply();
+    writeUrl(true);
   }
 
-  const shapeIso = (f) => String((f && f.properties && f.properties.iso2) || "").toLowerCase();
-
-  // Mix paper -> periwinkle by how many startups a country has.
-  function capColor(f) {
-    const iso = shapeIso(f);
-    if (iso && iso === hoverIso) return "#ffffff";
-    const n = isoCounts.get(iso) || 0;
-    if (!n) return "#e6e5de";
-    const max = Math.max(1, ...isoCounts.values());
-    const t = Math.min(1, Math.log10(n + 1) / Math.log10(max + 1));
-    const mix = (a, b) => Math.round(a + (b - a) * t * 0.85);
-    return `rgb(${mix(247, 165)}, ${mix(246, 173)}, ${mix(242, 255)})`;
-  }
-
-  function polygonTip(f) {
-    const iso = shapeIso(f);
-    const n = isoCounts.get(iso) || 0;
-    const name = (f.properties && f.properties.name) || "";
-    return `<b>${escHtml(name)}</b><br>` +
-      (n ? `${n.toLocaleString("en")} startup${n === 1 ? "" : "s"}<br><small>Click to filter by this country</small>` : "<small>No startups in the current filter</small>");
-  }
-
-  const pointAlt = (d) => 0.014 + Math.min(0.22, Math.log10(d.count + 1) * 0.055);
-
-  // Paper name tags for the biggest places, pinned to the top of their bar.
-  // Phones get a wider view of the globe and fewer tags.
-  const narrow = () => $("globe").clientWidth < 560;
-  const homePov = () => ({ ...POV_HOME, altitude: narrow() ? 3.3 : POV_HOME.altitude });
-
-  // Only tag places well on the visible side, not ones peeking over the rim.
-  function facing(elm) {
-    if (!globe) return true;
-    const pov = globe.pointOfView();
-    const r = Math.PI / 180;
-    const a = Number(elm.dataset.lat) * r;
-    const b = pov.lat * r;
-    const dl = (Number(elm.dataset.lng) - pov.lng) * r;
-    return Math.sin(a) * Math.sin(b) + Math.cos(a) * Math.cos(b) * Math.cos(dl) > (narrow() ? 0.62 : 0.4);
-  }
-
-  function placeTag(d) {
-    const wrap = h("div", { class: "gl-tag" });
-    wrap.dataset.lat = String(d.lat);
-    wrap.dataset.lng = String(d.lng);
-    const tag = h("button", { type: "button", class: "gl-chip", title: d.place },
-      h("span", {}, shortPlace(d)), h("b", {}, d.count.toLocaleString("en")));
-    tag.addEventListener("click", (e) => { e.stopPropagation(); selectPlace(d.key, { fly: true }); });
-    wrap.append(tag);
-    return wrap;
-  }
-
-  // A few readable labels: the biggest places, skipping ones too close to an
-  // already-labelled place so they don't overlap.
-  function pickLabels(points) {
-    const out = [];
-    for (const p of points) {
-      if (out.length >= (narrow() ? 5 : 10)) break;
-      if (out.some((q) => Math.abs(q.lat - p.lat) < 9 && Math.abs(q.lng - p.lng) < 24)) continue;
-      out.push(p);
+  function openMap() {
+    if (!map) {
+      map = StartupMap.mount($("map-view"), {
+        noun: ["startup", "startups"], places: ["place", "places"], shapes: "vendor/countries-110m.json", bounds: [[-46, -124], [66, 150]],
+        names: (l) => (l.length > 1 ? [`${l[0].short} +${(l.length - 1).toLocaleString("en")}`, l[0].short] : [l[0].short]),
+        title: () => ($("country").value ? `Startups in ${$("country").value}` : "Startups around the world"),
+        hint: "Open a place to see who is there.",
+        note: (p) => (p.whole ? "City unknown, shown in the middle of the country" : ""),
+        row: (c) => ({ name: c.name, sub: [SOURCE_SHORT[c.source] || c.source, c.year, c.description].filter(Boolean).join(" · "), href: StartupNote.site(c).url }),
+        back: () => $("country").value && { text: "All countries", go: () => setCountry("") },
+        country: (iso) => setCountry(countries[iso]),
+        show: (p) => { place = p.key; showView("list"); apply(); writeUrl(true); $("results").scrollIntoView({ block: "start" }); },
+      });
     }
-    return out;
+    return map.start().catch(() => {});
   }
 
-  function resizeGlobe() {
-    if (!globe) return;
-    const el = $("globe");
-    if (el.clientWidth && el.clientHeight) globe.width(el.clientWidth).height(el.clientHeight);
-  }
-
-  function setSpin(on) {
-    if (globe) globe.controls().autoRotate = on;
-    $("gt-spin").setAttribute("aria-pressed", on ? "true" : "false");
-  }
-
-  function ensureGlobe() {
-    if (globePromise) return globePromise;
-    const status = $("globe-status");
-    status.hidden = false;
-    status.textContent = "Loading globe…";
-    globePromise = (async () => {
-      const [, shapes] = await Promise.all([ensureGeo(), loadCountryShapes()]);
-      if (!webglAvailable()) throw new Error("Your browser can't show the 3D globe (WebGL is off). The list of places on the right still works.");
-      if (!window.Globe) await loadScript("vendor/globe.gl.min.js");
-      const el = $("globe");
-      globe = window.Globe({ animateIn: true })(el)
-        .backgroundColor("rgba(0,0,0,0)")
-        .showAtmosphere(true)
-        .atmosphereColor("#9aa3ff")
-        .atmosphereAltitude(0.16)
-        .pointLat("lat")
-        .pointLng("lng")
-        .pointAltitude(pointAlt)
-        .pointRadius((d) => Math.min(0.75, 0.18 + Math.sqrt(d.count) * 0.012))
-        .pointColor((d) => (d.key === selectedKey ? SELECTED : d.precision === "city" ? INK : ACCENT))
-        .pointLabel((d) =>
-          `<b>${escHtml(d.place)}</b><br>${d.count.toLocaleString("en")} startup${d.count === 1 ? "" : "s"}` +
-          (d.precision === "country" ? "<br><small>City unknown — shown at the country centre</small>" : ""))
-        .onPointClick((d) => selectPlace(d.key, { fly: true }))
-        .onPointHover((d) => { el.style.cursor = d ? "pointer" : ""; })
-        .htmlLat("lat")
-        .htmlLng("lng")
-        .htmlAltitude(pointAlt)
-        .htmlElement(placeTag)
-        .htmlTransitionDuration(0)
-        .htmlElementVisibilityModifier((elm, visible) => elm.classList.toggle("off", !visible || !facing(elm)))
-        .width(el.clientWidth)
-        .height(el.clientHeight);
-      if (shapes) {
-        countryShapes = shapes;
-        const mat = globe.globeMaterial();
-        mat.color.set("#2536c8");
-        if (mat.emissive) mat.emissive.set("#0d1670");
-        if ("shininess" in mat) mat.shininess = 6;
-        globe
-          .polygonsData(shapes)
-          .polygonAltitude(0.008)
-          .polygonCapColor(capColor)
-          .polygonSideColor(() => "rgba(17,28,134,.85)")
-          .polygonStrokeColor(() => "rgba(17,19,24,.22)")
-          .polygonLabel(polygonTip)
-          .polygonsTransitionDuration(200)
-          .onPolygonHover((f) => {
-            hoverIso = f ? shapeIso(f) : "";
-            el.style.cursor = f && isoCounts.get(hoverIso) ? "pointer" : "";
-            globe.polygonCapColor(capColor).polygonAltitude((g) => (hoverIso && shapeIso(g) === hoverIso ? 0.016 : 0.008));
-          })
-          .onPolygonClick((f) => selectCountry(shapeIso(f)));
-      } else {
-        globe.globeImageUrl("vendor/earth-dark.jpg");
-      }
-      globe.pointOfView(homePov(), 0);
-      const controls = globe.controls();
-      controls.autoRotateSpeed = 0.35;
-      setSpin(true);
-      controls.addEventListener("start", () => setSpin(false));
-      if (window.ResizeObserver) new ResizeObserver(resizeGlobe).observe(el);
-      else window.addEventListener("resize", resizeGlobe);
-      status.hidden = true;
-      return globe;
-    })();
-    globePromise.catch((err) => {
-      status.hidden = false;
-      status.textContent = err.message;
-      globePromise = null;
-    });
-    return globePromise;
-  }
-
-  // Aggregate the currently filtered companies per place.
-  function placeCounts() {
-    const byKey = new Map();
+  // The startups of the list as it is filtered now, by place.
+  function points() {
+    const by = new Map(), per = new Map();
     let unplaced = 0;
     for (const c of filtered) {
       const pt = idToPoint && idToPoint.get(c.id);
       if (!pt) { unplaced++; continue; }
-      const e = byKey.get(pt.key) || { key: pt.key, place: pt.place, country: pt.country, lat: pt.lat, lng: pt.lng, precision: pt.precision, count: 0 };
-      e.count++;
-      byKey.set(pt.key, e);
+      if (!by.has(pt.key)) by.set(pt.key, { key: pt.key, place: pt.place, short: pt.place.split(", ")[0], lat: pt.lat, lng: pt.lng, whole: pt.precision === "country", items: [] });
+      by.get(pt.key).items.push(c);
+      per.set(isoOf(pt.key), (per.get(isoOf(pt.key)) || 0) + 1);
     }
-    return { points: [...byKey.values()].sort((a, b) => b.count - a.count), unplaced };
+    return { list: [...by.values()], unplaced, per };
   }
 
-  function updateGlobe() {
-    if (!geo) {
-      ensureGeo().then(updateGlobe, () => {
-        $("globe-status").hidden = false;
-        $("globe-status").textContent = "Couldn't load the map data.";
-      });
-      return;
-    }
-    const { points, unplaced } = placeCounts();
-    globePoints = points;
-    isoCounts = new Map();
-    for (const p of points) isoCounts.set(isoOf(p.key), (isoCounts.get(isoOf(p.key)) || 0) + p.count);
-    if (globe) {
-      globe.pointsData(points).htmlElementsData(pickLabels(points));
-      if (countryShapes) globe.polygonCapColor(capColor);
-    }
-    if (selectedKey && points.some((p) => p.key === selectedKey)) selectPlace(selectedKey);
-    else renderOverview(points, unplaced);
-  }
-
-  // Click a country: filter everything (list, stats, globe) to it.
-  function selectCountry(iso) {
-    if (!iso || !isoCounts.get(iso) || !geo) return;
-    const pt = geo.points.find((p) => isoOf(p.key) === iso && p.country);
-    const name = pt && pt.country;
-    const sel = $("country");
-    if (!name || ![...sel.options].some((o) => o.value === name)) return;
-    sel.value = name;
-    place = "";
-    selectedKey = "";
-    apply();
-    writeUrl(true);
-    flyToCountry(iso);
-  }
-
-  function flyToCountry(iso) {
-    const pts = globePoints.filter((p) => isoOf(p.key) === iso);
-    if (!globe || !pts.length) return;
-    const n = pts.reduce((s, p) => s + p.count, 0);
-    const lat = pts.reduce((s, p) => s + p.lat * p.count, 0) / n;
-    const lng = pts.reduce((s, p) => s + p.lng * p.count, 0) / n;
-    setSpin(false);
-    globe.pointOfView({ lat, lng, altitude: 1.4 }, 900);
-  }
-
-  function renderOverview(points, unplaced) {
-    selectedKey = "";
-    const total = points.reduce((n, p) => n + p.count, 0);
-    const cf = $("country").value;
-    $("gp-title").textContent = cf ? `Startups in ${cf}` : "Startups around the world";
-    $("gp-sub").textContent =
-      `${total.toLocaleString("en")} startup${total === 1 ? "" : "s"} in ${points.length.toLocaleString("en")} place${points.length === 1 ? "" : "s"}` +
-      (unplaced ? ` · ${unplaced.toLocaleString("en")} without a known location` : "") +
-      (cf ? "." : ". Click a country to filter, or a bar to see who is there.");
-    const rows = [];
-    if (cf) {
-      const all = h("button", { type: "button", class: "gp-place gp-back" }, h("span", {}, "← All countries"), h("span", {}, ""));
-      all.addEventListener("click", () => {
-        $("country").value = "";
-        place = "";
-        apply();
-        writeUrl(true);
-        if (globe) globe.pointOfView(homePov(), 900);
-      });
-      rows.push(all);
-    }
-    const top = points.slice(0, 15);
-    const max = top.length ? top[0].count : 1;
-    for (const p of top) {
-      const bar = h("i", { class: "gp-bar" });
-      bar.style.width = `${Math.max(2, Math.round((p.count / max) * 100))}%`;
-      const b = h("button", { type: "button", class: "gp-place" }, h("span", {}, p.place), h("span", {}, p.count.toLocaleString("en")), bar);
-      b.addEventListener("click", () => selectPlace(p.key, { fly: true }));
-      rows.push(b);
-    }
-    $("gp-places").replaceChildren(...rows);
-    $("gp-list").replaceChildren();
-    $("gp-show").hidden = true;
-    if (globe) globe.pointsData(globePoints);
-  }
-
-  function selectPlace(key, { fly = false } = {}) {
-    const pt = globePoints.find((p) => p.key === key);
-    if (!pt) return;
-    selectedKey = key;
-    const here = filtered.filter((c) => { const g = idToPoint.get(c.id); return g && g.key === key; });
-    $("gp-title").textContent = pt.place;
-    $("gp-sub").textContent =
-      `${here.length.toLocaleString("en")} startup${here.length === 1 ? "" : "s"}` +
-      (pt.precision === "country" ? " · city unknown, shown at the country centre" : "");
-    const back = h("button", { type: "button", class: "gp-place gp-back" }, h("span", {}, "← All places"), h("span", {}, ""));
-    back.addEventListener("click", () => { renderOverview(globePoints, placeCounts().unplaced); });
-    $("gp-places").replaceChildren(back);
-    $("gp-list").replaceChildren(
-      ...here.slice(0, 40).map((c) => {
-        const href = safeUrl(StartupNote.site(c).url);
-        const body = [c.name, h("small", {}, [SOURCE_SHORT[c.source] || c.source, c.year, c.description].filter(Boolean).join(" · "))];
-        return href
-          ? h("a", { class: "gp-co", href, target: "_blank", rel: "noopener noreferrer" }, ...body)
-          : h("div", { class: "gp-co" }, ...body);
-      })
-    );
-    const show = $("gp-show");
-    show.hidden = false;
-    show.textContent = here.length > 40 ? `Show all ${here.length.toLocaleString("en")} in the list →` : "Show in the list →";
-    if (globe) {
-      globe.pointsData(globePoints);
-      if (fly) {
-        setSpin(false);
-        globe.pointOfView({ lat: pt.lat, lng: pt.lng, altitude: 1.2 }, 900);
-      }
-    }
+  function updateMap() {
+    ensureGeo().then(() => { if (view !== "map" || !map) return; const { list, unplaced, per } = points(), at = $("country").value; map.update(list, unplaced, per); if (list.length && at !== mapAt) { mapAt = at; map.go(at && list); } }, () => UI.toast && UI.toast("Couldn't load the places. Check your connection and try again."));
   }
 
   function showView(v) {
@@ -1530,20 +1255,16 @@
     view = VIEWS.includes(v) ? v : "list";
     document.documentElement.classList.remove("is-early");
     for (const x of VIEWS) $(`view-${x}`).setAttribute("aria-pressed", String(view === x));
-    $("globe-view").hidden = view !== "globe";
+    $("map-view").hidden = view !== "map";
+    $("btn-map").setAttribute("aria-pressed", String(view === "map"));
     $("results").hidden = view !== "list";
     $("inbox").hidden = view !== "inbox";
-    $("list-tools").hidden = view === "globe";
+    $("list-tools").hidden = view === "map";
     // The way back is in sight only for somebody who left the usual view.
     $(view === (matchMedia("(max-width: 900px)").matches ? "list" : "inbox") ? "more-row" : "view-row").prepend($("views"));
     if (view !== "inbox" && inbox) { inbox.leave(); $("tools").prepend($("list-tools")); }
     if (view !== was) render(); else renderPager();
-    if (view === "globe") {
-      ensureGlobe().then(() => {
-        resizeGlobe();
-        updateGlobe();
-      }, () => updateGlobe());
-    }
+    if (view === "map") { openMap(); updateMap(); }
   }
 
   for (const x of ["inbox", "list"]) $(`view-${x}`).addEventListener("click", () => {
@@ -1551,55 +1272,12 @@
     showView(x);
     writeUrl(true);
   });
-  $("view-globe").addEventListener("click", () => {
-    showView("globe");
-    writeUrl(true);
-    $("globe-view").scrollIntoView({ behavior: "smooth", block: "start" });
-  });
-  $("gp-show").addEventListener("click", () => {
-    place = selectedKey;
-    showView("list");
-    apply();
-    writeUrl(true);
-    $("results").scrollIntoView({ block: "start" });
-  });
+  $("view-map").addEventListener("click", () => { showView("map"); writeUrl(true); });
+  $("btn-map").addEventListener("click", () => { showView(view === "map" ? homeView() : "map"); writeUrl(true); });
   $("place-pill").addEventListener("click", () => {
     place = "";
     apply();
     writeUrl(true);
-  });
-
-  // Globe toolbar: zoom, reset, auto-rotate, full screen.
-  function zoomBy(f) {
-    if (!globe) return;
-    const p = globe.pointOfView();
-    setSpin(false);
-    globe.pointOfView({ lat: p.lat, lng: p.lng, altitude: Math.min(4.5, Math.max(0.3, p.altitude * f)) }, 450);
-  }
-  $("gt-in").addEventListener("click", () => zoomBy(0.65));
-  $("gt-out").addEventListener("click", () => zoomBy(1.5));
-  $("gt-reset").addEventListener("click", () => { if (globe) globe.pointOfView(homePov(), 900); });
-  $("gt-spin").addEventListener("click", () => setSpin($("gt-spin").getAttribute("aria-pressed") !== "true"));
-  // Real full screen where the browser allows it; otherwise (iPhone Safari) a
-  // fixed overlay that Escape or the same button closes.
-  function setOverlay(on) {
-    $("globe-wrap").classList.toggle("is-full", on);
-    document.documentElement.classList.toggle("no-scroll", on);
-    $("gt-full").setAttribute("aria-pressed", on ? "true" : "false");
-  }
-  $("gt-full").addEventListener("click", () => {
-    const wrap = $("globe-wrap");
-    if (document.fullscreenElement) document.exitFullscreen();
-    else if (wrap.classList.contains("is-full")) setOverlay(false);
-    else if (wrap.requestFullscreen) wrap.requestFullscreen().catch(() => setOverlay(true));
-    else setOverlay(true);
-  });
-  document.addEventListener("fullscreenchange", () => {
-    $("gt-full").setAttribute("aria-pressed", document.fullscreenElement ? "true" : "false");
-    resizeGlobe();
-  });
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && $("globe-wrap").classList.contains("is-full")) setOverlay(false);
   });
 
   // ── Event wiring ──────────────────────────────────────────────────────────────
