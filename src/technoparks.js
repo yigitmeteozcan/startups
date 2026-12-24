@@ -621,7 +621,7 @@ function entry(parkId, raw, seenAt) {
   return { name, legalName, sector: sector || sectorFromName(legalName), sectorFrom: sector ? 'park' : 'name', website, founded: raw.founded || null, team: raw.team || null, incubator: Boolean(raw.incubator), parks: [parkId], addedAt: seenAt };
 }
 // One firm, written in ways no rule would join.
-const SAME_FIRM = { kftbilisim: 'kftbilisimsistemleri', i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
+const SAME_FIRM = { archtechnology: 'archteknoloji', prientesoftwareyazilim: 'priente', kftbilisim: 'kftbilisimsistemleri', i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
   // Found by eye on 24 December 2026: the same rare name, or the same website, in two parks.
   mitronaelektronikveyazilimteknolojileri: 'mitrona', siyesoyazilimteknolojileri: 'siyeso', efilliyazilim: 'efilli', daysoftbilisimmuhendislikelektronik: 'daysoft', daysoftmuhendislikveteknoloji: 'daysoft',
   apolloiotyazilim: 'apolloiot', apolloiotyazilimveenerjiteknolojileri: 'apolloiot', bistratejikyazilim: 'bistratejik', bilsatekyazilimveteknoloji: 'bilsatek', ctechbilisimteknolojileri: 'ctech',
@@ -865,6 +865,10 @@ function joinSame(data) {
 
 // Companies missing from the list of their park (src/park-found.js), with the page that
 // says where they sit in `foundAt`. A park that lists the company itself needs none.
+// "Uyumsoft" and "Uyumsoft Bilgi Sistemleri" in one park are one company: the name without its trade words.
+const TRADE = /\b(yazilim\w*|teknoloji\w*|bilisim|bilgi|sistem\w*|kurumsal|muhendislik|elektronik|otomasyon|danismanlik|cozum\w*|hizmet\w*|technolog\w*|software|engineering|systems?)\b/g;
+const tradeless = (name) => bare(plain(name).replace(/[^a-z0-9]+/g, ' ').replace(TRADE, ' '));
+
 function addFound(data, firms) {
   for (const p of PARKS) if (p.partial && !data.parks.some((x) => x.id === p.id)) data.parks.push({ id: p.id, name: p.name, city: p.city, country: 'Turkey', url: p.url, partial: true, companies: 0 });
   const known = new Set(data.parks.map((p) => p.id));
@@ -876,7 +880,9 @@ function addFound(data, firms) {
     if (!e || !e.name || e.name.length < 2) continue;
     // "Mitrona Elektronik ve Yazılım", where the park itself lists "Mitrona".
     const brand = bare(e.name.split(' ')[0]);
-    let c = active.find(e) || (brand.length > 4 && home.find((x) => !x.leftAt && x.parks.includes(f.park) && bare(x.name) === brand));
+    const core = tradeless(e.name);
+    const here = (test) => home.find((x) => !x.leftAt && x.parks.includes(f.park) && test(x.name));
+    let c = active.find(e) || (brand.length > 4 && here((n) => bare(n) === brand)) || (core.length > 2 && here((n) => tradeless(n) === core));
     if (!c) {
       const left = gone.find(e);
       if (left && !(f.proof.seen > left.leftAt)) continue; // its park took it off the list later

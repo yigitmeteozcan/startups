@@ -410,12 +410,14 @@ test('technoparks: a company its park does not list is added with the page that 
     { park: 'odtu', name: 'Vega Medikal A.Ş.', by: 'member', site: 'https://vega.test' },
     { park: 'trabzon', name: 'Kraken Marine', by: 'paper', seen: '2026-11-01', url: 'https://doi.org/10.1/y' },
     { park: 'ari', name: 'Eski Yazılım A.Ş.', by: 'paper', seen: '2025-01-01', url: 'https://doi.org/10.1/z' },
+    { park: 'ari', name: 'SSC Yazılım', by: 'paper', seen: '2026-11-01', url: 'https://doi.org/10.1/s' },
   ];
   const sites = { 'lyra.test': { s: 'ok', at: '2026-12-20', pk: 'odtu' }, 'vega.test': { s: 'ok', at: '2026-12-20', pk: '' }, 'nova.test': { s: 'ok', at: '2026-12-21', pk: 'ytu' } };
   const found = foundFirms(sites, [{ name: 'Nova', website: 'https://nova.test', country: 'Turkey' }, { name: 'Else', website: 'https://nova.test', country: 'Germany' }], firms);
-  assert.deepEqual(found.map((f) => [f.legal, f.park, f.proof.by]), [['Acme Robotik A.Ş.', 'ari', 'paper'], ['Orion Yazılım A.Ş.', 'ari', 'eu'], ['Lyra Enerji A.Ş.', 'odtu', 'site'], ['Kraken Marine', 'trabzon', 'paper'], ['Eski Yazılım A.Ş.', 'ari', 'paper'], ['Nova', 'ytu', 'site']], 'one without a date waits for its own website');
+  assert.deepEqual(found.map((f) => [f.legal, f.park, f.proof.by]), [['Acme Robotik A.Ş.', 'ari', 'paper'], ['Orion Yazılım A.Ş.', 'ari', 'eu'], ['Lyra Enerji A.Ş.', 'odtu', 'site'], ['Kraken Marine', 'trabzon', 'paper'], ['Eski Yazılım A.Ş.', 'ari', 'paper'], ['SSC Yazılım', 'ari', 'paper'], ['Nova', 'ytu', 'site']], 'one without a date waits for its own website');
   const data = { checkedAt: '2026-12-24', parks: ['ari', 'odtu', 'ytu'].map((id) => ({ id, name: id, country: 'Turkey', companies: 0 })), companies: [
     { id: 'tp-orion', name: 'Orion', legalName: 'ORİON YAZILIM ANONİM ŞİRKETİ', parks: ['ari'], website: '' },
+    { id: 'tp-ssc', name: 'SSC Sistem Teknolojileri', legalName: 'SSC SİSTEM TEKNOLOJİLERİ', parks: ['ari'], website: '' },
     { id: 'tp-nova', name: 'Nova', legalName: 'NOVA A.Ş.', parks: ['odtu'], website: 'https://nova.test' },
     { id: 'tp-eski', name: 'Eski Yazılım', legalName: 'Eski Yazılım A.Ş.', parks: ['ari'], website: '', leftAt: '2026-06-01' },
   ] };
@@ -424,6 +426,7 @@ test('technoparks: a company its park does not list is added with the page that 
   const by = (id) => data.companies.find((c) => c.id === id);
   assert.deepEqual(by('tp-acme-robotik').foundAt, [{ park: 'ari', by: 'paper', seen: '2026-11-01', url: 'https://doi.org/10.1/x' }]);
   assert.equal(by('tp-orion').foundAt, undefined, 'the park lists it');
+  assert.equal(data.companies.filter((x) => /ssc/.test(x.id)).length, 1, 'the same brand in the same park is one company');
   assert.deepEqual([by('tp-nova').parks, by('tp-nova').foundAt.length], [['odtu', 'ytu'], 1], 'a second park');
   assert.equal(by('tp-eski').leftAt, '2026-06-01', 'an older page does not bring back what the park took off');
   assert.deepEqual(data.parks.filter((p) => p.partial && p.companies).map((p) => [p.id, p.companies]), [['trabzon', 1]]);
