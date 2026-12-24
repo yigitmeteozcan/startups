@@ -156,6 +156,18 @@ test('funding: a company sits where it says, and what the feed said stays', () =
   for (const s of require('../src/data/round-seats.json')) assert.ok(s.reason.length > 30, s.company);
 });
 
+test('funding: a fact read elsewhere counts only while the feed says what it said', () => {
+  const { loadFunding } = require('../src/funding');
+  const rootDir = fs.mkdtempSync(path.join(os.tmpdir(), 'facts-'));
+  fs.mkdirSync(path.join(rootDir, 'data'));
+  const f = require('../src/data/checked-rounds.json').facts.find((x) => x.company === 'HubX');
+  const row = (amount) => ({ id: f.id, company: 'HubX', country: 'Turkey', city: 'Izmir', amount, currency: 'USD', amountEur: 1 });
+  fs.writeFileSync(path.join(rootDir, 'data', 'funding.json'), JSON.stringify([row(75e6), row(60e6)]));
+  const [a, b] = loadFunding(rootDir).rounds;
+  assert.deepEqual([a.amount, a.listed.amount, a.checkedAt], [50e6, 75e6, f.url]);
+  assert.deepEqual([b.amount, b.listed], [60e6, undefined]);
+});
+
 test('technoparks: a line in English for a Turkish page, nothing for an empty one, only while the page says the same', () => {
   const texts = { a: { was: 'Yapay zekâ ile', en: 'AI for farms.', sector: 'Food & Agriculture' }, b: { was: 'Welcome', drop: true } };
   assert.deepEqual(T.told('a', 'Yapay zekâ ile tarım', texts), { description: 'AI for farms.', descriptionOriginal: 'Yapay zekâ ile tarım' });

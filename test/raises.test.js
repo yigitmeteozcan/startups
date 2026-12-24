@@ -120,3 +120,16 @@ test('the rounds of the directory are still there after a rebuild', () => {
   const rows = require('../data/raises.json').filter((r) => r.source === require('../src/raises').HUB);
   assert.ok(all.length > 400 && rows.length > 100, `${all.length} startups, ${rows.length} rounds`);
 });
+
+test('rounds and facts that were looked up: each with a page to check, never twice', () => {
+  const { rounds, facts } = require('../src/data/checked-rounds.json');
+  for (const r of rounds) assert.ok(r.company && /^20\d\d-\d\d-\d\d$/.test(r.date) && (!r.month || r.date.endsWith('-01')) && /^https:/.test(r.url) && r.title.length <= 160 && r.investors.length && (r.amount > 0) === !!r.currency, r.company);
+  for (const f of facts) assert.ok(f.id && f.why.length > 30 && /^https:/.test(f.url) && Object.keys(f.was).every((k) => k in f.set), f.company);
+  const checked = [{ company: 'Acme', date: '2026-03-02', country: 'Turkey', sectors: ['AI'], stage: 'Seed', amount: 2e6, currency: 'USD', investors: ['One'], title: 'Acme raises $2M', url: 'https://paper.com/acme' }];
+  const rate = { company: 'Other', date: '2026-02-01', amount: 1e6, amountEur: 8.7e5, currency: 'USD' };
+  const [row] = buildRaises({ checked, funding: [rate, rate, rate] });
+  assert.deepEqual([row.id, row.reportedBy, row.source], ['seen-acme-2026-03', 'paper.com', 'Checked by hand']);
+  // Once Tech.eu has it, or once it is taken out of the file, it is gone.
+  assert.equal(buildRaises({ checked, before: [row], funding: [rate, { ...rate, company: 'Acme', date: '2026-03-10' }] }).length, 0);
+  assert.equal(buildRaises({ before: [row] }).length, 0);
+});

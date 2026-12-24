@@ -13,6 +13,7 @@
 // plans, talks, offers, exits, new funds and lifetime totals are left out. A story
 // from Hacker News must be on the startup's own website or in a paper with editors,
 // or be told by two sites; everybody can post a link there.
+// A few rounds none of them has were looked up one by one (src/data/checked-rounds.json).
 //
 // European rounds stay in data/funding.json, with investors and cities; a round
 // that is there already is left out here.
@@ -27,6 +28,7 @@ const { readPast } = require('./past-rounds');
 const { fromPapers } = require('./feeds');
 
 const API = 'https://hn.algolia.com/api/v1/search_by_date';
+const CHECKED = 'Checked by hand';
 const START = '2024-01-01';
 const DAY = 86400000;
 const day = (v) => new Date(v).toISOString().slice(0, 10);
@@ -275,7 +277,7 @@ function ratesOf(funding) {
 }
 const round3 = (n) => (n > 0 ? Number(n.toPrecision(3)) : null);
 
-function buildRaises({ news = [], stories = [], companies = [], funding = [], past = [], before = [], since = START, trace = null }) {
+function buildRaises({ news = [], stories = [], companies = [], funding = [], past = [], before = [], checked = [], since = START, trace = null }) {
   const byId = new Map(companies.map((c) => [c.id, c]));
   const first = (id) => { const c = byId.get(id); const twin = c && (c.sameAs || []).map((x) => byId.get(x)).find((x) => x && x.source === 'yc'); return twin || c; };
   const byHost = new Map();
@@ -370,9 +372,21 @@ function buildRaises({ news = [], stories = [], companies = [], funding = [], pa
       investors: r.investors, ...(c.website ? { site: c.website } : {}), title: '', url: c.sourceUrl, reportedBy: HUB, portfolio: ids, accelerators: [...new Set([c.source, ...(c.alsoIn || [])])], source: HUB,
     });
   }
+  // The ones that were looked up.
+  for (const r of checked) {
+    const c = byId.get(r.startup), ids = c ? [c.id, ...(c.sameAs || [])] : [];
+    if (r.date < since || known(r.company, ids, r.date, r.amount, r.currency) || out.some((x) => sameRound(x, r))) continue;
+    const eur = r.amount && rates[r.currency] ? r.amount * rates[r.currency] : null;
+    out.push({
+      id: `seen-${nameKey(r.company).slice(0, 24)}-${r.date.slice(0, 7)}`, date: r.date, ...(r.month ? { month: true } : {}), company: r.company, country: r.country, ...(r.city ? { city: r.city } : {}),
+      sectors: r.sectors, stage: r.stage, amount: r.amount, currency: r.currency, amountUsd: r.currency === 'USD' ? r.amount : rates.USD ? round3(eur / rates.USD) : null, amountEur: round3(eur),
+      investors: r.investors, ...(c ? { site: c.website } : r.site ? { site: r.site } : {}), title: r.title, url: r.url, reportedBy: hostOf(r.url),
+      ...(c ? { portfolio: ids, accelerators: [...new Set([c.source, ...(c.alsoIn || [])])] } : {}), source: CHECKED,
+    });
+  }
   // What was found once stays, also when its story is no longer listed.
   const all = [...out];
-  for (const b of before) if (b.source !== HUB && !all.some((x) => x.id === b.id || sameRound(x, b)) && !known(b.company, b.portfolio || [], b.date, b.amount, b.currency)) all.push(b);
+  for (const b of before) if (b.source !== HUB && b.source !== CHECKED && !all.some((x) => x.id === b.id || sameRound(x, b)) && !known(b.company, b.portfolio || [], b.date, b.amount, b.currency)) all.push(b);
   const used = new Set();
   return all.sort((a, b) => (a.date > b.date ? -1 : a.date < b.date ? 1 : a.company < b.company ? -1 : 1)).filter((r) => !used.has(r.id) && used.add(r.id));
 }
@@ -418,10 +432,10 @@ async function syncRaises(rootDir, companies, { log = console.log } = {}) {
   // The first time everything; after that the last weeks are enough.
   try { stories = await fromHackerNews({ since: before.length ? day(Date.now() - 45 * DAY) : START, log }); } catch (e) { log(`   Hacker News left out this time: ${e.message}`); }
   stories.push(...await fromPapers({ log }));
-  const rows = buildRaises({ news: read('news.json'), stories, companies, funding: read('funding.json'), past: readPast(rootDir), before });
+  const rows = buildRaises({ news: read('news.json'), stories, companies, funding: read('funding.json'), past: readPast(rootDir), before, checked: require('./data/checked-rounds.json').rounds });
   if (rows.length) fs.writeFileSync(file, toLines(rows));
   log(`   ${rows.length} rounds outside Tech.eu (${rows.length - before.length} new)`);
   return rows;
 }
 
-module.exports = { HUB, listedRounds, readRaise, buildRaises, applyRaises, forRadar, ratesOf, syncRaises, fromHackerNews, ownSite, inPaper };
+module.exports = { HUB, CHECKED, listedRounds, readRaise, buildRaises, applyRaises, forRadar, ratesOf, syncRaises, fromHackerNews, ownSite, inPaper };

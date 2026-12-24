@@ -186,7 +186,7 @@ async function syncFunding(companies, { rounds = [], state = emptyState(), clien
   let limited = '';
 
   const add = (raw) => {
-    const r = seated(toRound(raw));
+    const r = filled(seated(toRound(raw)));
     if (!r.id || !r.company || !r.url || !(r.date >= START) || r.date > today) return;
     if (!known.has(r.id)) stats.added++;
     known.set(r.id, r);
@@ -326,6 +326,14 @@ function seated(raw) {
   return s && r.country === s.listed && (!r.city || r.city === s.city) ? { ...r, country: s.country, city: r.city || s.city, listedCountry: s.listed } : r;
 }
 
+// A fact the feed has wrong or not at all, read elsewhere (src/data/checked-rounds.json).
+// Only while the feed says what it said that day; what it said stays as `listed`.
+const FACTS = new Map(require('./data/checked-rounds.json').facts.map((f) => [f.id, f]));
+function filled(r) {
+  const f = FACTS.get(r.id);
+  return f && Object.entries(f.was).every(([k, v]) => (r[k] ?? null) === v) ? { ...r, ...f.set, listed: f.was, checkedAt: f.url } : r;
+}
+
 // A round put on the wrong startup before it was looked up.
 function owned(r) {
   const ids = (r.portfolio || []).filter((id) => theirs(r.companyId, id));
@@ -339,7 +347,7 @@ function tidyLinked(state) {
   for (const l of Object.values(state.linked || {})) l.rounds = (l.rounds || []).map(named);
   return state;
 }
-const loadFunding = (rootDir) => ({ rounds: readJson(FILES(rootDir).rounds, []).map((r) => owned(seated({ ...r, country: country(r.country) }))), state: tidyLinked(readJson(FILES(rootDir).state, emptyState())) });
+const loadFunding = (rootDir) => ({ rounds: readJson(FILES(rootDir).rounds, []).map((r) => owned(filled(seated({ ...r, country: country(r.country) })))), state: tidyLinked(readJson(FILES(rootDir).state, emptyState())) });
 
 const CSV_COLUMNS = [
   ['Date', (r) => r.date],
