@@ -1029,7 +1029,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
   const data = readJson(file, null);
   if (!data || !data.companies) return null;
   withFound(joinSame(data), found);
-  addFound(data, foundFirms(websites, companies));
+  addFound(data, foundFirms(websites, companies, undefined, found));
   const byDomain = new Map();
   for (const c of companies) { const d = domainOf(c.website); if (d && !SHARED_HOSTS.has(d) && !byDomain.has(d)) byDomain.set(d, c); }
   const sites = asSites(data);

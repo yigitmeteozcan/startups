@@ -478,3 +478,15 @@ test('no phone number, e-mail or street address in the text of a park company in
   const contact = /[\w.+-]+@[\w-]+\.\w|(?:^|\D)0 ?\(?[2-58]\d\d\)?[ -]?\d{3}[ -]?\d|\b(?:Mah|Cad|Sok)\..{0,40}No ?[:.] ?\d/;
   for (const c of companies) if (!c.parks.some((p) => p.startsWith('us-'))) assert.ok(!contact.test(`${c.description || ''} ## ${c.descriptionOriginal || ''}`), c.id);
 });
+
+test('technoparks: a company from an open register counts only once its own website gives an address in a park', () => {
+  const { foundFirms, waiting, candidates } = require('../src/park-found');
+  const ask = [['Pusula Yazılım A.Ş.'], ['Deniz Robotik A.Ş.', 'https://deniz.test'], ['Ova Kimya A.Ş.', 'https://ova.test']];
+  assert.deepEqual(waiting({}, [], ask).map((f) => f.website), ['https://deniz.test', 'https://ova.test'], 'no website, nothing to ask');
+  const sites = { [candidates({}, ask)[0].id]: { at: '2026-12-24', url: 'https://pusula.test/', by: 'name' } };
+  assert.equal(waiting(sites, [], ask).length, 3);
+  const said = { 'pusula.test': { s: 'ok', at: '2026-12-24', pk: 'ytu' }, 'deniz.test': { s: 'ok', at: '2026-12-24' }, 'ova.test': { s: 'down', at: '2026-12-24', pk: 'ari' } };
+  assert.deepEqual(foundFirms(said, [], [], sites, ask), [{ park: 'ytu', legal: 'Pusula Yazılım A.Ş.', site: 'https://pusula.test/', proof: { park: 'ytu', by: 'site', seen: '2026-12-24', url: 'https://pusula.test/' } }]);
+  const real = require('../src/data/park-candidates.json').firms;
+  assert.ok(real.every(([name, site, ...rest]) => name.length > 1 && !rest.length && (site === undefined || /^https?:\/\//.test(site))));
+});

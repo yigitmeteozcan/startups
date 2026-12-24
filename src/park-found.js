@@ -1,14 +1,22 @@
 // Companies that sit in a technopark but are missing from its list, each with the page
 // that says so: src/data/technopark-found.json, and Turkish startups of this dataset
-// whose own website gives an address in a park (src/park-address.js).
+// whose own website gives an address in a park (src/park-address.js). The same question goes
+// to Turkish companies named in open registers (src/data/park-candidates.json).
 
 const { firms: FOUND } = require('./data/technopark-found.json');
+const { firms: ASK } = require('./data/park-candidates.json');
 const { domainOf } = require('./data/unicorns');
+const { slugify } = require('./finalize');
 
 const siteState = (websites, url) => { const s = websites[domainOf(url)]; return s && s.s === 'ok' && s.pk ? s : null; };
 
+// A register gives the name, seldom the website: src/find-sites.js looks for that, and
+// keeps the answer under this id in data/_state/park-sites.json.
+const askId = (name) => `ask-${slugify(name)}`;
+const candidates = (sites = {}, ask = ASK) => ask.map(([name, site]) => ({ id: askId(name), name, legalName: name, parks: [], website: site || (sites[askId(name)] || {}).url || '' }));
+
 // One line per company and park: { park, legal, site, proof: { park, by, seen, url } }.
-function foundFirms(websites = {}, startups = [], firms = FOUND) {
+function foundFirms(websites = {}, startups = [], firms = FOUND, sites = {}, ask = ASK) {
   const out = [];
   for (const f of firms) {
     if (f.seen) { out.push({ park: f.park, legal: f.name, site: f.site || '', proof: { park: f.park, by: f.by, seen: f.seen, url: f.url || '' } }); continue; }
@@ -21,10 +29,14 @@ function foundFirms(websites = {}, startups = [], firms = FOUND) {
     const s = siteState(websites, c.website);
     if (s) for (const park of s.pk.split(' ')) out.push({ park, legal: c.name, site: c.website, proof: { park, by: 'site', seen: s.n || s.at, url: c.website } });
   }
+  for (const c of candidates(sites, ask)) {
+    const s = c.website && siteState(websites, c.website);
+    if (s) for (const park of s.pk.split(' ')) out.push({ park, legal: c.legalName, site: c.website, proof: { park, by: 'site', seen: s.n || s.at, url: c.website } });
+  }
   return out;
 }
 
 // For the website check: the ones that wait for a word from their own website.
-const waiting = (firms = FOUND) => firms.filter((f) => !f.seen && f.site).map((f, i) => ({ id: `found-${i}`, name: f.name.split(' ').slice(0, 2).join(' '), website: f.site, description: '', country: 'Turkey', atPark: true, newToParks: true, social: {} }));
+const waiting = (sites = {}, firms = FOUND, ask = ASK) => [...firms.filter((f) => !f.seen && f.site), ...candidates(sites, ask).filter((c) => c.website).map((c) => ({ name: c.name, site: c.website }))].map((f, i) => ({ id: `found-${i}`, name: f.name.split(' ').slice(0, 2).join(' '), website: f.site, description: '', country: 'Turkey', atPark: true, newToParks: true, social: {} }));
 
-module.exports = { foundFirms, waiting };
+module.exports = { foundFirms, waiting, candidates };

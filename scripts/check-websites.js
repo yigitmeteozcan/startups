@@ -19,7 +19,7 @@ const fs = require('fs');
 const path = require('path');
 const { checkWebsites, loadWebsites, saveWebsites } = require('../src/websites');
 const { asSites, withFound } = require('../src/technoparks');
-const { waiting } = require('../src/park-found');
+const { waiting, candidates } = require('../src/park-found');
 const { findSites, loadParkSites, saveParkSites } = require('../src/find-sites');
 const { updatePatents } = require('../src/patents');
 const { checkInvestors, loadInvestorSites, saveInvestorSites } = require('../src/investor-homes');
@@ -39,7 +39,13 @@ async function main() {
       console.log(`✅ ${line}`);
       if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n\n`);
     }
-    companies.push(...asSites(withFound(data, found)), ...waiting());
+    // The same for Turkish companies in open registers that may sit in a park nobody listed them for.
+    const ask = batch ? await findSites({ parks: data.parks, companies: candidates(found) }, found, { batch, budgetMs: 15 * 60 * 1000 }) : { looked: 0 };
+    if (ask.looked) {
+      saveParkSites(rootDir, found);
+      console.log(`✅ Companies in open registers: ${ask.looked.toLocaleString()} looked up, ${ask.found.toLocaleString()} websites found.`);
+    }
+    companies.push(...asSites(withFound(data, found)), ...waiting(found));
   }
   await updatePatents({ rootDir }).catch((err) => console.log(`::warning::European patents were not updated: ${err.message}`));
   const homes = loadInvestorSites(rootDir);
