@@ -175,6 +175,7 @@
     ["Early projects: hackathon winners and finalists", "projects.html", "early projects hackathon winners finalists underrated hidden leads github builders side projects"],
     ["Match a fund thesis", "thesis.html", "thesis match fit fund"],
     ["Founder mafias: ex-Palantir, ex-Stripe, ex-SpaceX, ex-Peak", "alumni.html", "founder mafias mafia alumni ex former worked at left palantir stripe spacex google meta facebook amazon apple uber tesla openai deepmind anthropic mckinsey goldman nvidia airbnb coinbase founders background"],
+    ["Turkey’s startup family tree: who came out of Peak, Getir, Akbank…", "alumni.html?tree=Turkey", "family tree map turkey turkish türkiye mafia mafya alumni soy ağacı peak getir akbank opsgenie yemeksepeti"],
     ["Founders who worked at Peak", "alumni.html?from=peak", "ex peak games mafia founders alumni turkey turkish istanbul gaming oyun"],
     ["Founders who worked at Dream Games", "alumni.html?from=dream-games", "ex dream games royal match mafia founders alumni turkey turkish istanbul"],
     ["Founders who worked at Palantir", "alumni.html?from=palantir", "ex palantir mafia founders alumni"],

@@ -77,6 +77,7 @@ test('the list from the news: every place is known, every startup has its articl
     for (const p of s.people || [{}]) {
       assert.ok((p.at || s.at).length && (p.at || s.at).every((x) => slugs.has(x)), `${s.startup}: ${p.name}`);
       assert.ok(p.said || s.said, `${s.startup}: ${p.name}`);
+      if (p.url) assert.ok(p.source && /^https:\/\/[^/]+\/.{5}/.test(p.url), `${s.startup}: ${p.name}, an article of their own`);
     }
   }
 });

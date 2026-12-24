@@ -88,12 +88,14 @@
     <div class="view-switch" role="group" aria-label="Which startups">
       <button type="button" class="seg" data-when="" aria-pressed="true">All years</button>
       <button type="button" class="seg" data-when="new" aria-pressed="false" id="when-new">New ones</button>
+      <button type="button" class="seg" id="btn-tree" aria-pressed="false" hidden>Family tree</button>
     </div>
     <span class="count row-end" id="count" role="status" aria-live="polite"></span>
     <button type="button" class="btn-more" id="btn-select" aria-haspopup="menu" aria-expanded="false" disabled>Select</button>
     <div class="toolbar-actions"><button type="button" class="btn btn-ink" id="btn-share" aria-haspopup="menu" disabled>Share</button><button type="button" class="btn" id="btn-export" disabled aria-haspopup="dialog" title="Excel, CSV, JSON or copy, with the columns you want">Export</button></div>
   </div>
   <div class="al-place-card" id="place" hidden></div>
+  <div class="ft" id="tree" hidden></div>
   <div class="list" id="results" tabindex="-1"><div class="loading">Loading the founders…</div></div>
   <nav class="pager" id="pager" aria-label="Pagination" hidden></nav>
 
@@ -108,7 +110,7 @@
       <p id="read"></p>
       <p>Only a sentence that says they worked there counts. “Sold to Apple”, “turned down Google” or “backed by the founders of Stripe” do not, and interns are marked. The line under each name is the proof.</p>
       <p>Hardly anybody writes “ex-Peak” or “ex-Klarna” on an American accelerator’s page. Founders from the best known companies of Turkey, Europe and the Middle East come from startup news as well: each one is linked to the article that says so. “Team” means the article says it of the founders together, not of one person.</p>
-      <p>Only founders with the startup’s work, year, country and a page about them are listed, and only companies that at least three of them left. Many founders never write where they worked, so the real numbers are higher. Some joined the company after their startup, not before.</p>
+      <p>Only founders with the startup’s work, year, country and a page about them are listed, and the menu has only companies that at least three of them left. Many founders never write where they worked, so the real numbers are higher. Some joined the company after their startup, not before.</p>
     </div>
   </section>
 </main>

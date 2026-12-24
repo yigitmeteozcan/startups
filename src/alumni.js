@@ -135,6 +135,24 @@ const PLACES = [
   ['insider', 'Insider', '', 'Turkey'],
   ['iyzico', 'iyzico', '[iI]yzico', 'Turkey'],
   ['bitaksi', 'BiTaksi', 'BiTaksi', 'Turkey'],
+  ['opsgenie', 'Opsgenie', 'Ops[Gg]enie', 'Turkey'],
+  ['hazelcast', 'Hazelcast', 'Hazelcast', 'Turkey'],
+  ['akbank', 'Akbank', 'Akbank', 'Turkey'],
+  ['kuveyt-turk', 'Kuveyt Türk', 'Kuveyt ?T[uü]rk', 'Turkey'],
+  ['gittigidiyor', 'GittiGidiyor', 'Gitti[Gg]idiyor', 'Turkey'],
+  ['markafoni', 'Markafoni', 'Markafoni', 'Turkey'],
+  ['pozitron', 'Pozitron', 'Pozitron', 'Turkey'],
+  ['foriba', 'Foriba', 'Foriba', 'Turkey'],
+  ['ininal', 'ininal', '[iI]ninal', 'Turkey'],
+  ['airties', 'AirTies', 'Air[Tt]ies', 'Turkey'],
+  ['blutv', 'BluTV', 'BluTV', 'Turkey'],
+  ['aselsan', 'ASELSAN', 'ASELSAN|Aselsan', 'Turkey'],
+  ['tusas', 'TUSAŞ (Turkish Aerospace)', 'TUSA[SŞ]|Turkish Aerospace(?: Industries)?', 'Turkey'],
+  ['fomo-games', 'Fomo Games', 'Fomo Games', 'Turkey'],
+  ['zerosum-games', 'Zerosum Games', 'Zerosum Games', 'Turkey'],
+  ['crytek', 'Crytek', 'Crytek', 'Germany'],
+  ['gorillas', 'Gorillas', '', 'Germany'],
+  ['pepsico', 'PepsiCo', 'Pepsi[Cc]o'],
   ['udemy', 'Udemy', 'Udemy'],
   ['klarna', 'Klarna', 'Klarna', 'Sweden'],
   ['wise', 'Wise', 'Transfer[Ww]ise|Wise', 'United Kingdom'],
@@ -374,7 +392,7 @@ function fromNews(companies, funding, press) {
     const team = (Array.isArray(s.team) ? s.team : s.team ? known.map((f) => f.name) : []).map((name) => ({ name, team: true }));
     for (const p of [...(s.people || []), ...team]) {
       const f = known.find((x) => fold(x.name) === fold(p.name));
-      out.push({ name: p.name, ...(f && f.linkedin ? { linkedin: f.linkedin } : {}), ...row, at: (p.at || s.at).map((slug) => ({ slug, said: p.said || s.said, ...(p.team ? { team: true } : {}) })), ...more });
+      out.push({ name: p.name, ...(f && f.linkedin ? { linkedin: f.linkedin } : {}), ...row, at: (p.at || s.at).map((slug) => ({ slug, said: p.said || s.said, ...(p.team ? { team: true } : {}) })), ...more, ...(p.url ? { by: { name: p.source, url: p.url } } : {}) });
     }
   }
   return out;

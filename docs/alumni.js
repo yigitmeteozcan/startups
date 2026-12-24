@@ -8,7 +8,7 @@
   // The names VCs ask for first; all others are in the list next to the search.
   const PICKS = ["palantir", "stripe", "spacex", "openai", "google", "tesla", "airbnb", "uber", "nvidia", "mckinsey"];
   const LATELY = new Date().getFullYear() - 1;
-  let data = null, list = [], page = 0, from = "", when = "";
+  let data = null, list = [], page = 0, from = "", when = "", tree = "", land = "";
   const placeOf = new Map();
   const nameOf = (slug) => (placeOf.get(slug) || {}).name || slug;
   const brief = (slug) => nameOf(slug).replace(/ \(.*/, ""); // "Meta (Facebook)"
@@ -23,6 +23,7 @@
     const land = $("country").value;
     list = data.people.filter((x) => (!land || x.country === land) && (!from || x.at.some((a) => a.slug === from)) && (!when || x.year >= LATELY) &&
       (!terms.length || ((hay) => terms.every((t) => hay.includes(t)))(fold([x.name, x.startup, ...(x.also || []).map((y) => y.startup), x.what, x.country, ...x.at.flatMap((a) => [a.said, nameOf(a.slug)])].join("\n")))));
+    if (tree) list = data.people.filter((x) => x.at.some((a) => !a.intern && placeOf.get(a.slug).country === tree));
     if (from) list = [...list.filter((x) => !internAt(x)), ...list.filter(internAt)];
     const pages = Math.max(1, Math.ceil(list.length / PER_PAGE));
     page = keep ? Math.min(page, pages - 1) : 0;
@@ -51,11 +52,13 @@
   function render(pages) {
     $("who").textContent = from ? brief(from) : "a big name";
     for (const b of document.querySelectorAll(".picks [data-from]")) b.setAttribute("aria-pressed", String(b.dataset.from === from));
-    for (const b of document.querySelectorAll("[data-when]")) b.setAttribute("aria-pressed", String(b.dataset.when === when));
+    for (const b of document.querySelectorAll("[data-when]")) b.setAttribute("aria-pressed", String(!tree && b.dataset.when === when));
     if (from && ![...$("from").options].some((o) => o.value === from)) $("from").append(h("option", { value: from }, `${nameOf(from)} (${placeOf.get(from).founders})`));
     $("from").value = from;
     const interns = from ? list.filter(internAt).length : 0, all = list.length - interns;
     about();
+    family();
+    if (tree) return pick.sync();
     $("count").textContent = `${n(all)} ${all === 1 ? "founder" : "founders"}${interns ? ` + ${interns} ${interns === 1 ? "intern" : "interns"}` : ""}`;
     $("btn-share").disabled = !list.length;
     const slice = list.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
@@ -80,6 +83,33 @@
     ].filter(Boolean));
   }
 
+  // One country's own companies, and the startups of the people who left each of them.
+  // A startup that others have left in turn leads on to its own line.
+  const local = (c) => [...placeOf.values()].filter((p) => p.country === c);
+  function family() {
+    for (const id of ["results", "btn-select", "picks", "count"]) $(id).hidden = Boolean(tree);
+    $("local").hidden = Boolean(tree) || !land;
+    $("tree").hidden = !tree;
+    $("btn-tree").setAttribute("aria-pressed", String(Boolean(tree)));
+    if (!tree) return;
+    $("pager").hidden = $("place").hidden = true;
+    const all = new Set(), slugOf = new Map(local(tree).map((p) => [fold(p.name), p.slug]));
+    const rows = local(tree).map((p) => {
+      const them = data.people.filter((x) => x.at.some((a) => a.slug === p.slug && !a.intern)), startups = [...new Map(them.map((x) => [x.startup, x])).values()];
+      for (const x of startups) all.add(x.startup);
+      return { p, them, startups };
+    }).filter((r) => r.startups.length).sort((a, b) => b.startups.length - a.startups.length || b.them.length - a.them.length || (a.p.name < b.p.name ? -1 : 1));
+    $("btn-share").disabled = !rows.length;
+    const next = (x) => { const s = slugOf.get(fold(x.startup)); return s && rows.some((r) => r.p.slug === s) ? s : ""; };
+    $("tree").replaceChildren(
+      h("p", { class: "ft-lede" }, h("b", {}, `${rows.length} companies from ${tree}, ${all.size} startups`), " by the people who left them. Click a name for its founders and the article that says so."),
+      ...rows.map(({ p, them, startups }) => h("div", { class: "ft-row", id: `ft-${p.slug}` },
+        h("div", { class: "ft-from" }, h("button", { type: "button", class: "al-place", "data-from": p.slug }, brief(p.slug)), h("small", {}, `${startups.length} ${startups.length === 1 ? "startup" : "startups"} · ${them.length} ${them.length === 1 ? "founder" : "founders"}`)),
+        h("div", { class: "ft-to" }, startups.map((x) => (next(x)
+          ? h("a", { class: "ft-chip ft-on", href: `#ft-${next(x)}`, title: `See who left ${x.startup}` }, x.startup, h("small", {}, x.year ? `${x.year} ↓` : "↓"))
+          : h("button", { type: "button", class: "ft-chip", "data-startup": x.startup, title: x.what || "" }, x.startup, x.year && h("small", {}, String(x.year)))))))));
+  }
+
   function ranking() {
     const NS = "http://www.w3.org/2000/svg", top = data.places.slice(0, 15), max = top[0].founders;
     $("ranking").replaceChildren(...top.map((p) => {
@@ -98,12 +128,14 @@
     $("q").value = p.get("q") || "";
     from = placeOf.has(p.get("from")) ? p.get("from") : "";
     when = p.get("when") === "new" ? "new" : "";
+    tree = !from && local(p.get("tree")).length ? p.get("tree") : "";
     const c = p.get("country") || "";
     $("country").value = [...$("country").options].some((o) => o.value === c) ? c : "";
     page = Math.max(0, (parseInt(p.get("page"), 10) || 1) - 1);
   }
   function params() {
     const p = new URLSearchParams();
+    if (tree) return new URLSearchParams({ tree });
     if (from) p.set("from", from);
     if (when) p.set("when", when);
     if ($("country").value) p.set("country", $("country").value);
@@ -118,6 +150,10 @@
   }
 
   $("btn-share").addEventListener("click", () => {
+    if (tree) {
+      const top = local(tree).sort((a, b) => b.startups - a.startups).slice(0, 5).map((p) => `• ${brief(p.slug)}: ${p.startups} ${p.startups === 1 ? "startup" : "startups"}`).join("\n");
+      return void shareMenu($("btn-share"), { url: `${SITE}alumni.html?${params()}`, text: `The startup family tree of ${tree}: who came out of which company, each with its proof.\n\n${top}` });
+    }
     const lines = list.slice(0, 5).map((x) => `• ${x.name}: ${x.startup}${x.year ? ` (${x.year})` : ""}`).join("\n");
     shareMenu($("btn-share"), {
       url: `${SITE}alumni.html${params().size ? `?${params()}` : ""}`,
@@ -136,13 +172,17 @@
     line: (x) => `${x.name}, ${x.startup}${x.year ? ` (${x.year})` : ""}: ex-${x.at.map((a) => brief(a.slug)).join(", ex-")}`,
   });
   let t;
-  $("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(apply, 150); });
-  $("from").addEventListener("change", () => { from = $("from").value; apply(); });
-  $("country").addEventListener("change", () => apply());
+  $("q").addEventListener("input", () => { tree = ""; clearTimeout(t); t = setTimeout(apply, 150); });
+  $("from").addEventListener("change", () => { tree = ""; from = $("from").value; apply(); });
+  $("country").addEventListener("change", () => { tree = ""; apply(); });
   document.addEventListener("click", (e) => {
-    const b = e.target instanceof Element && e.target.closest("[data-from], [data-when]");
+    const b = e.target instanceof Element && e.target.closest("[data-from], [data-when], [data-startup], #btn-tree");
     if (!b || !data) return;
-    if ("when" in b.dataset) when = b.dataset.when;
+    if (b.id === "btn-tree") [tree, from, $("q").value] = [tree ? "" : land, "", ""];
+    else tree = "";
+    if (b.id === "btn-tree") { apply(); return; }
+    if ("startup" in b.dataset) { [from, when, $("q").value] = ["", "", b.dataset.startup]; scrollTo({ top: 0 }); }
+    else if ("when" in b.dataset) when = b.dataset.when;
     else {
       from = b.closest(".picks") && from === b.dataset.from ? "" : b.dataset.from;
       if (!b.closest(".picks")) scrollTo({ top: 0 });
@@ -161,10 +201,13 @@
     const button = (s) => h("button", { type: "button", class: "toggle", "data-from": s, "aria-pressed": "false" }, `${brief(s)} `, h("small", {}, n(placeOf.get(s).founders)));
     $("picks").replaceChildren(h("b", {}, "Ex-"), ...PICKS.filter((s) => placeOf.has(s)).map(button));
     // Local names: first for a visitor from there, second for everybody else.
-    const lands = [...new Set(d.places.map((p) => p.country).filter(Boolean))], most = (c) => d.places.filter((p) => p.country === c).length, land = most(here) >= 2 ? here : lands.sort((a, b) => most(b) - most(a))[0];
+    const lands = [...new Set(d.places.map((p) => p.country).filter(Boolean))], most = (c) => d.places.filter((p) => p.country === c).length;
+    land = most(here) >= 2 ? here : lands.sort((a, b) => most(b) - most(a))[0];
     if (land) {
       $("local").replaceChildren(h("b", {}, land), ...d.places.filter((p) => p.country === land).slice(0, 8).map((p) => button(p.slug)));
       if (land === here) $("picks").before($("local"));
+      $("btn-tree").textContent = `${land}: family tree`;
+      $("btn-tree").hidden = false;
     }
     const per = new Map();
     for (const x of d.people) if (x.country) per.set(x.country, (per.get(x.country) || 0) + 1);
