@@ -945,9 +945,11 @@ function whole(text) {
   if (at >= 40) return t.slice(0, at);
   return t.length >= 350 || /[,;]$/.test(t) ? `${t.slice(0, t.length >= 350 ? t.lastIndexOf(' ') : undefined).replace(/[\s,;:–-]+$/, '')}…` : t;
 }
+const STREET = /(?:\p{L}+\s+){0,4}(?:Mah(?:allesi|\.)|Cad(?:desi|\.)|Sokak|Sok\.|Bulvarı)(?=\s|,).{0,40}?No\s?[:.]\s?\d.*$/u;
 function aboutText(text, id) {
   if (EMPTY_PAGE.test(text || '') && !(TEXTS[id] || {}).was) return '';
-  return String(text || '').replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '').replace(/(\+90|\b0)[\s(]*[2-58]\d\d[\s)]*\d{3}[\s-]*\d{2}[\s-]*\d{2}\b/g, '').replace(/\s+/g, ' ').trim().replace(CALL, '$1').trim();
+  // A street address and a phone number are not what a company does: that sentence goes.
+  return String(text || '').replace(STREET, '').replace(/\b0[2-58]\d\d[\s-]*\d{3}[\s-]*(?:\d{2}[\s-]*\d{2}|0[\s-]\d{3})\b/g, '').replace(/\b0 ?[2-58]\d\d \d{3} \d \d{3}\b/g, '').replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '').replace(/(\+90|\b0)[\s(]*[2-58]\d\d[\s)]*\d{3}[\s-]*\d{2}[\s-]*\d{2}\b/g, '').replace(/\s+/g, ' ').trim().replace(CALL, '$1').trim();
 }
 
 // How the company writes its own name: "CORMIND" in the register, "Cormind" on its

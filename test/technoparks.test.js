@@ -472,3 +472,9 @@ test('no advert for betting or drugs in the text of a park company', () => {
   const advert = /bukmach|\bbahis|\bcasino|superbet|güncel giriş|\bcialis\b|viagra|казин|ставк|купить/i;
   for (const c of companies) assert.ok(!advert.test(`${c.description || ''} ${c.descriptionOriginal || ''}`), c.id);
 });
+
+test('no phone number, e-mail or street address in the text of a park company in Turkey', () => {
+  const { companies } = require('../data/technoparks.json');
+  const contact = /[\w.+-]+@[\w-]+\.\w|(?:^|\D)0 ?\(?[2-58]\d\d\)?[ -]?\d{3}[ -]?\d|\b(?:Mah|Cad|Sok)\..{0,40}No ?[:.] ?\d/;
+  for (const c of companies) if (!c.parks.some((p) => p.startsWith('us-'))) assert.ok(!contact.test(`${c.description || ''} ## ${c.descriptionOriginal || ''}`), c.id);
+});
