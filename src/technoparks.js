@@ -631,7 +631,7 @@ function entry(parkId, raw, seenAt) {
   return { name, legalName, sector: sector || sectorFromName(legalName), sectorFrom: sector ? 'park' : 'name', website, founded: raw.founded || null, team: raw.team || null, incubator: Boolean(raw.incubator), parks: [parkId], addedAt: seenAt };
 }
 // One firm, written in ways no rule would join.
-const SAME_FIRM = { archtechnology: 'archteknoloji', prientesoftwareyazilim: 'priente', kftbilisim: 'kftbilisimsistemleri', i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
+const SAME_FIRM = { snibilisimteknolojileri: 'snibilisimteknoloji', archtechnology: 'archteknoloji', prientesoftwareyazilim: 'priente', kftbilisim: 'kftbilisimsistemleri', i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
   // Found by eye on 24 December 2026: the same rare name, or the same website, in two parks.
   mitronaelektronikveyazilimteknolojileri: 'mitrona', siyesoyazilimteknolojileri: 'siyeso', efilliyazilim: 'efilli', daysoftbilisimmuhendislikelektronik: 'daysoft', daysoftmuhendislikveteknoloji: 'daysoft',
   apolloiotyazilim: 'apolloiot', apolloiotyazilimveenerjiteknolojileri: 'apolloiot', bistratejikyazilim: 'bistratejik', bilsatekyazilimveteknoloji: 'bilsatek', ctechbilisimteknolojileri: 'ctech',
@@ -646,9 +646,15 @@ const SAME_FIRM = { archtechnology: 'archteknoloji', prientesoftwareyazilim: 'pr
   nutracorescienceargedanismanlik: 'nutracorescience', ponsteknoloji: 'pons', ozneyazilimteknolojilerisaglikveegitimhizmetleri: 'ozneyazilim',
   // Teknopark İstanbul in Turkish and in English.
   dasalaerospacetechnologies: 'dasalhavacilikteknolojileri', taacaerospacetechnologies: 'taachavacilikteknolojileri', egaelektronikguvenlikaltyapisi: 'ega', asistbilgiteknolojileri: 'asist', obssteknoloji: 'obss', idenfit: 'globmeidenfit',
-  seftgemiinsaat: 'seftmuhendislik', turkishjapaneseuniversityofscienceandtechnology: 'turkjaponbilimveteknolojiuniversitesi', fevturkiye: 'fevtrotomotivveenerjiarastirmavemuhendislik', altinay: 'altinaysavunmateknolojileri', anayurttechnology: 'anayurtteknoloji',
+  seftgemiinsaat: 'seftmuhendislik', turkishjapaneseuniversityofscienceandtechnology: 'turkjaponbilimveteknolojiuniversitesi', fevturkiye: 'fevtrotomotivveenerjiarastirmavemuhendislik', altinay: 'altinaysavunmateknolojileri', anayurttechnology: 'anayurtsavunmaveteknoloji', anayurtteknoloji: 'anayurtsavunmaveteknoloji',
   avitekavionictechnologyindtrade: 'avitekaviyonikteknoloji', legnamedicaltechnologies: 'legnamedikalteknolojileri', pavelsisavionictechnologyproductiontrade: 'pavelsisaviyonikteknolojiuretim', sahaistanbulsavunmahavacilikveuzaykumelenmesi: 'sahaistanbul', gelecekmuhendislik: 'gelecekyazilimmuhendislikmedvearasge',
-  mesebilisimyazilimmekatronikegitim: 'mesebilisimyazilim', waytogoyazilimvedanismanlikhizmetleri: 'waytogo' };
+  mesebilisimyazilimmekatronikegitim: 'mesebilisimyazilim', waytogoyazilimvedanismanlikhizmetleri: 'waytogo',
+  // The website of one is the name of the other (a second look the same day).
+  ankageo: 'ankacografibilgiteknolojileri', argeonteknolojidanismanlikmakina: 'argeonteknolojimuhendislikhizm', ortanaelektronik: 'ortana', hesapkurduteknoloji: 'bhlturkeyteknoloji',
+  indisolbilisimveteknolojihizmetleri: 'oyakdijitalbilisimveteknoloji', d1tech: 'd1bilgisayaryazilimyonetimdanismanlikhizmetleri', d1bilgisayaryazilimyonvedanshizm: 'd1bilgisayaryazilimyonetimdanismanlikhizmetleri', efsoralabs: 'efsorateknoloji',
+  viseurai: 'viseuraisaglikveyapayzekateknolojileri', kuika: 'kuikayazilim', itserv: 'itservisteknolojihizmetleriveyazilim', fintiyateknoloji: 'fintiyatechnology',
+  ithinkayazilim: 'ithinkabilisimyazilimdanismanlikhizmetleri', sesasisbilgiteknolojileriyazilimegitimdanismanlikenerjiinsaattaahhutithalatihrac: 'sesasisbilgiteknolojileriyazilimegitimdanismanlikenerjiinsaattaahhut', atabioteknolojileriilac: 'atabioteknolojigidailackozmetik', intechnerobotikteknolojileri: 'intechne',
+  tanbilgiteknolojileriyaz: 'tanbilgiteknolojileriyazilim' };
 const longKey = (c) => { const k = bare(withoutForm(c.legalName)); return SAME_FIRM[k] || (/^softtechyazilimteknolojileri/.test(k) ? 'softtechyazilimteknolojileri' : k); };
 const firstWord = (c) => bare(c.name.split(' ')[0]);
 function finder(list) {
