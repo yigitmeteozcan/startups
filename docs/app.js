@@ -1034,23 +1034,15 @@
     sheets: {
       name: "Google Sheets",
       async run(data) {
-        if (window.Export.GOOGLE_ID) {
-          await window.Export.toGoogle("Startup pipeline", async () => ({ head: StartupPipeline.HEADERS, rows: data.map((c) => StartupPipeline.toCells(c, sourceLabel)) }));
-          return { made: true };
-        }
         if (data.length <= SHEETS_PASTE_MAX) {
-          try {
-            await navigator.clipboard.writeText(StartupPipeline.toTsv(data, sourceLabel));
-            return { copied: true, opened: window.Export.newSheet() };
-          } catch (_) { /* clipboard blocked: fall through to the file */ }
+          await window.Export.toSheets(async () => ({ head: StartupPipeline.HEADERS, rows: data.map((c) => StartupPipeline.toCells(c, sourceLabel)) }));
+          return { copied: true };
         }
         downloadPipelineCsv(data);
         return { copied: false };
       },
-      steps: ({ copied, made, opened }) => made
-        ? [["Look at the new tab: Google asks you first, then the filled sheet opens from your own Drive."]]
-        : copied
-        ? [opened ? ["A new sheet opened in your own Google account (or open your own sheet)."] : ["Open a ", ext("https://sheets.new", "new Google Sheet"), " or your own."], ["Click an empty cell and paste (Ctrl+V, or ⌘V on a Mac)."]]
+      steps: ({ copied }) => copied
+        ? [["Open a ", ext("https://sheets.new", "new Google Sheet"), " or your own."], ["Click an empty cell and paste (Ctrl+V, or ⌘V on a Mac)."]]
         : [["Open a ", ext("https://sheets.new", "new Google Sheet"), "."], ["Choose File → Import → Upload and pick the file you just downloaded."]],
     },
     airtable: {
@@ -1154,7 +1146,7 @@
       const result = (await tool.run(data)) || {};
       const warning = tool.warn && tool.warn(data.length);
       $("pipe-steps").replaceChildren(
-        h("p", { class: "pipe-done" }, result.made ? `${plural(data.length, "startup", "startups")} on the way to your Google Drive:` : `${plural(data.length, "startup", "startups")} ${result.copied ? "copied" : "downloaded"}. Now, in ${tool.name}:`),
+        h("p", { class: "pipe-done" }, `${plural(data.length, "startup", "startups")} ${result.copied ? "copied" : "downloaded"}. Now, in ${tool.name}:`),
         h("ol", {}, tool.steps(result).map((parts) => h("li", {}, parts))),
         ...(warning ? [h("p", { class: "pipe-warn" }, warning)] : []),
         commandBlock(tool, data));

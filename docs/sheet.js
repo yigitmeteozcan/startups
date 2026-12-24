@@ -5,7 +5,7 @@
 
 (() => {
   const { $, h, extLink, copy, download, toast } = window.UI;
-  const { pack, unpack, xlsx, toGoogle, PASTE, GOOGLE_ID, LINK_MAX } = window.Export;
+  const { pack, unpack, xlsx, toSheets, LINK_MAX } = window.Export;
   const NOTES = "My notes";
   const LIVE = [
     ["New startups, every day", "new.csv"], ["Startups that are hiring", "hiring.csv"], ["Demo days, events and deadlines", "events.csv"],
@@ -68,10 +68,9 @@
     document.title = title.value;
     $("os-said").textContent = `${nf(data.r.length)} ${data.r.length === 1 ? "row" : "rows"}${data.d ? `, made on ${data.d}` : ""}`;
     $("os-link").addEventListener("click", async () => copy($("os-link"), await keep(), "Copied, notes too"));
-    $("os-google").addEventListener("click", () => toGoogle(data.t || "Startups", async () => filled())
-      .then((said) => { if (!GOOGLE_ID) $("os-said").replaceChildren(...[].concat(said)); }, () => toast("Could not do that", "Your browser did not allow it. Download the Excel file: Google Sheets opens it.")));
+    $("os-google").addEventListener("click", () => toSheets(async () => filled())
+      .then((said) => $("os-said").replaceChildren(...said), () => toast("Could not do that", "Your browser did not allow it. Download the Excel file: Google Sheets opens it.")));
     $("os-xlsx").addEventListener("click", async () => download(fileName(), "", await xlsx(filled(), "Startups")));
-    $("os-paste").textContent = GOOGLE_ID ? "in your own Drive" : `then press ${PASTE}`;
     draw();
     keep();
   }
