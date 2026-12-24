@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:54:57.977Z",
+  "generatedAt": "2026-12-24T21:02:12.256Z",
   "sources": [
     {
       "name": "500",
@@ -497,6 +497,10 @@
     "technoparks": {
       "count": 11087,
       "parks": 82,
+      "turkey": {
+        "count": 10758,
+        "parks": 78
+      },
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/technoparks.json",
       "note": "Companies with an office in technoparks in Turkey and the US, from the parks’ own lists (`parks[].country`); one its park’s list lacks has `foundAt`, with the open source that gives it an address there, and a park with `partial` publishes no list. Not startups of an accelerator, and not counted among them. `raised` is the newest funding round under the same name in the same country (Tech.eu Funding Explorer, CC BY 4.0). `patents`: linked open EP data, European Patent Office (CC BY 4.0)"
     },
@@ -539,6 +543,10 @@
     "alumni": {
       "count": 2787,
       "places": 224,
+      "turkey": {
+        "count": 119,
+        "places": 31
+      },
       "read": 9728,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json",
       "note": "Founders who worked at companies like Palantir, Stripe or Google, read from what they write about themselves on their accelerator’s page, with the words it was read from; for companies outside the US, like Peak, Careem or Klarna, also from startup news, with the article (`by`); `thin` marks founders of whom the startup’s text, year, country or profile is not known, they are not counted"

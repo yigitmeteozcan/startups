@@ -1,10 +1,10 @@
 "use strict";
-// Companies in technoparks, by country (data/technoparks.json), as the parks list
+// Companies in Turkey’s technoparks (data/technoparks.json), as the parks list
 // them. A list of its own: a park rents offices, it does not pick startups, so
 // nothing here is counted or shown among the startups.
 
 (() => {
-  const { $, h, extLink, load, fold, pager, marks, emailButton, euros, here, copy } = window.UI;
+  const { $, h, extLink, load, fold, pager, marks, emailButton, euros, copy } = window.UI;
   const { note, full } = window.ParkNote;
   const PER_PAGE = 30;
   const NAMES = window.ThesisMatch.ACCELERATOR_NAMES;
@@ -23,9 +23,7 @@
   let complete = false; // only those with a line on what they do
   const KEYS = ["park", "sector", "sort"];
   let parks = new Map();
-  let land = ""; // the country chosen, "" for all
-  let start = ""; // the visitor's own, if it has parks here
-  const SHORT = { "United States": "the US" };
+  const LAND = "Turkey"; // the file has a few parks elsewhere too, this page is about these
   let all = [];
   let filtered = [];
   let page = 0;
@@ -124,7 +122,7 @@
   function apply(keep) {
     const terms = fold($("q").value).split(/\s+/).filter(Boolean);
     const near = $("park").value;
-    filtered = all.filter((c) => (!complete || full(c)) && !c.twin && (!land || landsOf(c).includes(land)) && inPark(c, near) && (!$("sector").value || c.sector === $("sector").value) &&
+    filtered = all.filter((c) => (!complete || full(c)) && !c.twin && inPark(c, near) && (!$("sector").value || c.sector === $("sector").value) &&
       Object.keys(TESTS).every((k) => !on[k] || TESTS[k](c)) && terms.every((t) => c.hay.includes(t))).sort(SORTS[$("sort").value] || SORTS[""]);
     const pages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
     page = keep ? Math.min(page, pages - 1) : 0;
@@ -168,40 +166,26 @@
     const v = $("park").value, points = new Map();
     for (const c of filtered) for (const id of c.parks) {
       const p = parks.get(id);
-      if (!p || !Number.isFinite(p.lat) || (land && p.country !== land) || (v && (v.startsWith("in-") ? p.city !== v.slice(3) : id !== v))) continue;
+      if (!p || !Number.isFinite(p.lat) || (v && (v.startsWith("in-") ? p.city !== v.slice(3) : id !== v))) continue;
       if (!points.has(id)) points.set(id, { key: id, place: p.name, short: p.name, city: p.city, lat: p.lat, lng: p.lng, at: p.at, partial: p.partial, zoom: p.at === "city" ? 11 : 13, items: [] });
       points.get(id).items.push(c);
     }
     map.update([...points.values()]);
-    if (points.size && `${land}|${v}` !== mapAt) { mapAt = `${land}|${v}`; map.go(mapAt !== "Turkey|" && [...points.values()]); }
+    if (points.size && v !== mapAt) { mapAt = v; map.go(v !== "" && [...points.values()]); }
   }
 
   // A park, or "in-istanbul": every park of the city.
   const inPark = (c, v) => !v || (v.startsWith("in-") ? c.parks.some((p) => (parks.get(p) || {}).city === v.slice(3)) : c.parks.includes(v));
 
-  // What the page is about, and which parks can be picked: those of the country.
   function title() {
-    $("where").textContent = land ? `${SHORT[land] ? "US" : `${land}’s`}` : "the";
-    $("noun").textContent = land && SHORT[land] ? "research parks." : "technoparks.";
-    for (const b of $("lands").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.value === land));
-    for (const g of $("park").querySelectorAll("optgroup")) g.hidden = g.disabled = Boolean(land && g.dataset.land !== land);
-    const n = (f) => all.filter((c) => !c.twin && (!land || landsOf(c).includes(land)) && f(c)).length;
-    $("stats").replaceChildren(...[[n(() => true), "companies"], [[...parks.values()].filter((p) => !p.partial && (!land || p.country === land)).length, "parks"], [n(TESTS.product), "with a product of their own"], [n(TESTS.young), "young ones"], [n(TESTS.raised), "raised since 2024"]].filter((x) => x[0]).map(([v, label]) => h("div", { class: "stat" }, h("b", {}, v.toLocaleString("en")), h("span", {}, label))));
-  }
-  const landOf = (v) => { const o = v && [...$("park").options].find((x) => x.value === v); return o ? o.parentNode.dataset.land : ""; };
-  function choose(country) {
-    land = country;
-    if (land && landOf($("park").value) && landOf($("park").value) !== land) $("park").value = "";
+    const n = (f) => all.filter((c) => !c.twin && f(c)).length;
+    $("stats").replaceChildren(...[[n(() => true), "companies"], [[...parks.values()].filter((p) => !p.partial).length, "parks"], [n(TESTS.product), "with a product of their own"], [n(TESTS.young), "young ones"], [n(TESTS.raised), "raised since 2024"]].filter((x) => x[0]).map(([v, label]) => h("div", { class: "stat" }, h("b", {}, v.toLocaleString("en")), h("span", {}, label))));
   }
 
   function readUrl() {
     const p = new URLSearchParams(location.search);
-    const asked = p.get("country"), lands = [...$("lands").querySelectorAll("button")].map((b) => b.value);
     $("q").value = p.get("q") || "";
     for (const k of KEYS) $(k).value = ([...$(k).options].find((o) => p.get(k) && (o.value === p.get(k) || o.value.startsWith(`${p.get(k)} & `))) || { value: "" }).value;
-    // A link to a park, a search or a filter means that one, wherever the visitor is.
-    const own = !p.size ? start : "";
-    choose(asked === "all" ? "" : lands.includes(asked) ? asked : landOf($("park").value) || own);
     complete = p.get("complete") === "1";
     for (const k of Object.keys(on)) on[k] = p.get(k) === "1";
     page = Math.max(0, (parseInt(p.get("page"), 10) || 1) - 1);
@@ -210,7 +194,6 @@
   function writeUrl() {
     const p = new URLSearchParams();
     if ($("q").value.trim()) p.set("q", $("q").value.trim());
-    if (land !== start) p.set("country", land || "all");
     for (const k of KEYS) if ($(k).value) p.set(k, $(k).value);
     for (const k of Object.keys(on)) if (on[k]) p.set(k, "1");
     if (complete) p.set("complete", "1");
@@ -244,10 +227,10 @@
 
   for (const x of ["list", "map"]) $(`view-${x}`).addEventListener("click", () => { show(x); apply(true); });
   $("gaps").addEventListener("click", () => { complete = !complete; apply(); });
-  $("lands").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { choose(b.value); apply(); } });
 
-  load("technoparks.json").then((data) => {
-    parks = new Map(data.parks.map((p) => [p.id, p]));
+  load("technoparks.json").then((file) => {
+    parks = new Map(file.parks.filter((p) => p.country === LAND).map((p) => [p.id, p]));
+    const data = { market: file.market, parks: [...parks.values()], companies: file.companies.map((c) => ({ ...c, parks: c.parks.filter((p) => parks.has(p)) })).filter((c) => c.parks.length) };
     market = data.market || {};
     all = data.companies.filter((c) => !c.mergedInto).map((c) => ({ ...c, hay: fold([c.name, c.legalName, c.sector, c.description, c.descriptionOriginal, host(c.website), ...c.parks.flatMap((p) => { const x = parks.get(p); return x ? [x.name, x.city, x.region, x.country] : []; })].join("\n")) }));
     // One business registered as two firms (same site, same words) stands here once.
@@ -257,13 +240,10 @@
     const sectors = [...new Set(all.map((c) => c.sector).filter(Boolean))].map((s) => [s, n((c) => c.sector === s)]).sort((a, b) => b[1] - a[1]);
     // By city, the biggest first; a city with more parks can be picked as a whole.
     const cities = [...new Set(data.parks.map((p) => `${p.country}|${p.city}`))].map((k) => { const [country, city] = k.split("|"), list = data.parks.filter((p) => p.city === city && p.country === country); return { country, city, list, n: n((c) => c.parks.some((p) => list.some((x) => x.id === p))) }; }).sort((a, b) => b.n - a.n);
-    $("park").append(...cities.map((x) => h("optgroup", { label: x.city, "data-land": x.country },
+    $("park").append(...cities.map((x) => h("optgroup", { label: x.city },
       x.list.length > 1 && h("option", { value: `in-${x.city}` }, `All of ${x.city} (${x.n.toLocaleString("en")})`),
       x.list.map((p) => h("option", { value: p.id }, `${p.name} (${n((c) => c.parks.includes(p.id)).toLocaleString("en")}${p.partial ? ", a few known" : ""})`)))));
     $("sector").append(...sectors.map(([s, k]) => h("option", { value: s }, `${s} (${k})`)));
-    const lands = [...new Set(data.parks.map((p) => p.country))].map((x) => [x, n((c) => landsOf(c).includes(x))]).sort((a, b) => (b[0] === here) - (a[0] === here) || b[1] - a[1]);
-    start = lands.some(([x]) => x === here) ? here : "";
-    $("lands").replaceChildren(...[...lands, ["", n(() => true)]].map(([x, k]) => h("button", { type: "button", class: "toggle", value: x, "aria-pressed": "false" }, `${x || "All"} `, h("small", {}, k.toLocaleString("en")))));
     $("park-links").replaceChildren(...data.parks.flatMap((p, i) => [i ? ", " : "", extLink(p.url, p.name) || p.name]));
     readUrl();
     apply(true);

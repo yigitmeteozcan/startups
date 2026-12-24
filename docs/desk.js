@@ -36,11 +36,11 @@
     "projects.html": ["Early", "early", icon("M12 20.5v-9", "M12 13.5c0-3.6-2.4-5.8-7-6 .1 4.2 2.7 6.2 7 6z", "M12 11c0-4 2.5-6.6 7.2-7 .1 4.8-2.6 7.2-7.2 7z"), "Hackathon winners and new launches, before anybody funds them"],
     "scout.html": ["Scout", "scout", icon("M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "m15.8 8.2-2.3 5.3-5.3 2.3 2.3-5.3z"), "Turn your own ChatGPT or Claude into a scout"],
     "thesis.html": ["Thesis", "thesis", icon("M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z", "M12 12h.01"), "Describe your fund, see the startups that fit"],
-    "alumni.html": ["Mafias", "alumni", icon("M9 11.5a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4z", "M3 19.5c.4-3.4 2.6-5.2 6-5.2s5.6 1.8 6 5.2", "M15.5 5.4a3 3 0 0 1 0 5.8", "M17.6 14.6c2 .7 3.2 2.3 3.4 4.9"), "Founders who worked at Palantir, Stripe, Peak and others"],
+    "alumni.html": ["Mafias", "alumni", icon("M9 11.5a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4z", "M3 19.5c.4-3.4 2.6-5.2 6-5.2s5.6 1.8 6 5.2", "M15.5 5.4a3 3 0 0 1 0 5.8", "M17.6 14.6c2 .7 3.2 2.3 3.4 4.9"), "Founders who left Peak, Getir, Akbank and other Turkish companies"],
     "investors.html": ["Investors", "investors", icon("M3.5 9.5 12 4l8.5 5.5z", "M6 10v7M10 10v7M14 10v7M18 10v7", "M3.5 20h17"), "What each investor backs, how often and at what size"],
     "funding.html": ["Rounds", "funding", icon("M17 6.8a7 7 0 1 0 0 10.4", "M4 10.5h9.5M4 13.5h8.5"), "Who just raised, how much and from whom"],
     "events.html": ["Events", "events", icon("M6 21V4", "M6 5h11.5l-2.6 4 2.6 4H6"), "Dates and deadlines, one click to your calendar"],
-    "parks.html": ["Parks", "parks", icon("M5 20.5V7l7-3.5V20.5", "M12 9h7v11.5", "M3 20.5h18", "M8 10.5h1M8 14h1M15 12.5h1M15 16h1"), "Companies inside technoparks in Turkey and the US"],
+    "parks.html": ["Parks", "parks", icon("M5 20.5V7l7-3.5V20.5", "M12 9h7v11.5", "M3 20.5h18", "M8 10.5h1M8 14h1M15 12.5h1M15 16h1"), "Companies inside Turkey’s technoparks"],
     "play.html": ["Play", "play", icon("M5 5h14v14H5z", "m9 12.2 2.2 2.2L15.2 9.8"), "Five startups a day: would you have backed them?"],
     "trends.html": ["Trends", "trends", icon("M4 4v16h16", "m7.5 15 3.8-4.8 3 2.8L20 6.5"), "Is this round normal? Sizes, next rounds, sectors"],
   };
@@ -59,12 +59,13 @@
   const kept = read(), current = links.find((a) => a.hasAttribute("aria-current"));
   const opened = Array.isArray(kept.opened) ? kept.opened : [];
   const now = current && current.getAttribute("href");
-  if (now && !CORE.includes(now) && APPS[now] && !opened.includes(now)) { opened.push(now); write({ ...kept, opened }); }
+  if (now && now !== "investors.html" && !CORE.includes(now) && APPS[now] && !opened.includes(now)) { opened.push(now); write({ ...kept, opened }); }
   const inDock = (href) => kept.all === true || CORE.includes(href) || opened.includes(href) || !APPS[href];
   const dock = h("nav", { class: "dock", "aria-label": "Sections, as icons" }, links.map((a) => {
     const [label, cls, pic, what] = APPS[a.getAttribute("href")] || [a.textContent, "week", icon(), ""];
     return h("a", { href: a.getAttribute("href"), class: "app", hidden: inDock(a.getAttribute("href")) ? null : true, "aria-current": a.getAttribute("aria-current"), title: what ? `${a.textContent}: ${what}` : a.textContent }, h("span", { class: `tile tile-${cls}` }, pic), h("span", { class: "app-name" }, label));
   }));
+  // The investors page is in no menu any more: it opens from a startup, a thesis or a search.
   // Next to the sections, as on a real dock: who makes this.
   dock.append(h("span", { class: "dock-line", "aria-hidden": "true" }), h("a", { class: "app app-pf", "data-full": "", href: "https://cal.com/paperfinch/demo?utm_source=startup-portfolios&utm_medium=dock", target: "_blank", rel: "noopener", "aria-haspopup": "dialog", title: "This is Lite. See what the full Paperfinch does" },
     h("span", { class: "tile tile-pf" }, h("span", { class: "pf-mark", "aria-hidden": "true" })), h("span", { class: "app-name" }, "Full one")));
@@ -73,7 +74,7 @@
   // Fifteen sections are a lot for somebody new: one window says what each is for.
   const GROUPS = [
     ["Find startups", ["./", "projects.html", "alumni.html", "parks.html", "thesis.html"]],
-    ["See what moves", ["today.html", "raise.html", "funding.html", "movers.html", "investors.html", "trends.html"]],
+    ["See what moves", ["today.html", "raise.html", "funding.html", "movers.html", "trends.html"]],
     ["Save time", ["check.html", "scout.html", "events.html"]],
   ];
   let inside = null;
@@ -157,7 +158,6 @@
     ["Today: what is new for you", "today.html", "today new feed following follow news unread inbox alerts"],
     ["Independent AI startups", "projects.html?list=indie", "indie independent ai startups bootstrapped pre-seed list new products solo founder"],
     ["Make a post about your market: picture and text", "funding.html?recap=year", "post linkedin twitter x share picture recap year review market report country newsletter"],
-    ["Fund card: what kind of fund are you?", "investors.html?card=", "fund card share picture my fund rank wrapped type"],
     ["Every morning: your ChatGPT or Claude reads you the news", "today.html?morning=all", "every morning daily automation automate schedule task agent chatgpt gpt claude ai brief news digest email"],
     ["Your saved startups", "./?list=saved", "saved shortlist list starred favourites mine"],
     ["New startups this month", "./?isNew=1", "new latest recent added month"],
@@ -175,21 +175,16 @@
     ["Hacker News launches", "projects.html?list=launches", "hacker news hn show launches launch products new"],
     ["Early projects: hackathon winners and finalists", "projects.html", "early projects hackathon winners finalists underrated hidden leads github builders side projects"],
     ["Match a fund thesis", "thesis.html", "thesis match fit fund"],
-    ["Founder mafias: ex-Palantir, ex-Stripe, ex-SpaceX, ex-Peak", "alumni.html", "founder mafias mafia alumni ex former worked at left palantir stripe spacex google meta facebook amazon apple uber tesla openai deepmind anthropic mckinsey goldman nvidia airbnb coinbase founders background"],
+    ["Turkish founder mafias: ex-Peak, ex-Getir, ex-Akbank", "alumni.html", "founder mafias mafia mafya alumni ex former worked at left turkey turkish türkiye peak dream games getir trendyol akbank iyzico rollic good job games codeway gittigidiyor yemeksepeti opsgenie"],
     ["Turkey’s startup family tree: who came out of Peak, Getir, Akbank…", "alumni.html?tree=Turkey", "family tree map turkey turkish türkiye mafia mafya alumni soy ağacı peak getir akbank opsgenie yemeksepeti"],
     ["Founders who worked at Peak", "alumni.html?from=peak", "ex peak games mafia founders alumni turkey turkish istanbul gaming oyun"],
     ["Founders who worked at Dream Games", "alumni.html?from=dream-games", "ex dream games royal match mafia founders alumni turkey turkish istanbul"],
-    ["Founders who worked at Palantir", "alumni.html?from=palantir", "ex palantir mafia founders alumni"],
-    ["Founders who worked at Stripe", "alumni.html?from=stripe", "ex stripe mafia founders alumni"],
-    ["Founders who worked at SpaceX", "alumni.html?from=spacex", "ex spacex mafia founders alumni"],
-    ["Founders who worked at Google", "alumni.html?from=google", "ex google xoogler founders alumni"],
     ["Investors and what they back", "investors.html", "investors funds vc backers"],
     ["Funding rounds in Europe", "funding.html", "funding rounds deals raised europe"],
     ["US startups with a new grant", "funding.html?in=us", "us usa america grants sbir sttr nsf seed fund deep tech raised"],
     ["Demo days, startup events and deadlines", "events.html", "demo day days yc techstars speedrun summit web summit slush vivatech take off webrazzi hackathons events competitions grants calls deadlines apply"],
     ["Companies in technoparks", "parks.html", "technoparks teknopark teknokent technopark turkey turkish companies odtü itü arı yıldız bilişim vadisi gosb erciyes izmir r&d"],
-    ["Research parks in the US", "parks.html?country=United+States", "technoparks usa america illinois cummings huntsville florida research park incubator companies"],
-    ["Young companies in Turkey’s technoparks", "parks.html?country=Turkey&young=1", "teknopark teknokent incubator kuluçka young startups turkey"],
+    ["Young companies in Turkey’s technoparks", "parks.html?young=1", "teknopark teknokent incubator kuluçka young startups turkey"],
     ["Trends", "trends.html", "trends benchmark benchmarks median round size normal valuation compare deal charts statistics numbers insights share"],
     ["This week, ready to post", "today.html?post=1", "week digest newsletter linkedin post"],
     ["The free API and downloads", `${GITHUB}#-apis`, "api json csv excel download data developers"],
@@ -198,7 +193,7 @@
     ["Star it on GitHub", GITHUB, "star github source code repository"],
   ].filter(([, url]) => url.includes("?") || /^(http|connect)/.test(url) || APPS[url] && links.some((a) => a.getAttribute("href") === url));
   const TRY = [
-    ["Seed fintech in Turkey", "thesis"], ["Who backs climate startups in Germany?", "investors"],
+    ["Seed fintech in Turkey", "thesis"],
     ["Your saved startups", "saved"], ["New startups this month", "new"], ["Startups on a map", "map"],
   ];
 
@@ -315,7 +310,7 @@
     const names = (f) => [f.name, ...(f.alsoWritten || [])].map(M.fold);
     const funders = key.length < 2 ? [] : funds.filter((f) => names(f).some((n) => n.startsWith(key) || n.includes(` ${key}`))).slice(0, 3)
       .map((f) => item(f.name, `${f.rounds} rounds in Europe since 2024`, `investors.html?${new URLSearchParams({ q: f.name })}`, "Investor"));
-    const mafia = F.leftAs(left, q).map((p) => item(`Founders who left ${p.name}`, `${p.founders.toLocaleString("en")} with ${p.founders === 1 ? "a startup of their own" : "startups of their own"}, each with the proof`, `alumni.html?${new URLSearchParams({ from: p.slug })}`, "Mafia"));
+    const mafia = F.leftAs(left.filter((p) => p[3] === "Turkey"), q).map((p) => item(`Founders who left ${p.name}`, `${p.founders.toLocaleString("en")} with ${p.founders === 1 ? "a startup of their own" : "startups of their own"}, each with the proof`, `alumni.html?${new URLSearchParams({ from: p.slug })}`, "Mafia"));
     show(named ? [...rows.slice(0, 1), ...mafia, ...rows.slice(1), ...funders, ...theses, ...places, all] : [...theses, ...mafia, ...funders, ...places, ...rows, all]);
     ready();
   }

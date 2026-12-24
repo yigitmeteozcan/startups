@@ -1,14 +1,14 @@
 "use strict";
 // Founder mafias: data/alumni.json, made by src/alumni.js. Founders by where they
-// worked before, with the words or the article it was read from.
+// worked before, with the words or the article it was read from. The page is about
+// companies from Turkey; a link to another one (?from=stripe) still opens its list.
 
 (() => {
-  const { $, h, extLink, getJson, iso, today, fmt, euros, fold, pager, shareMenu, marks, here, SITE } = window.UI;
+  const { $, h, extLink, getJson, iso, today, fmt, euros, fold, pager, shareMenu, marks, SITE } = window.UI;
   const PER_PAGE = 25;
-  // The names VCs ask for first; all others are in the list next to the search.
-  const PICKS = ["palantir", "stripe", "spacex", "openai", "paypal", "google", "tesla", "airbnb", "uber", "nvidia", "mckinsey"];
+  const LAND = "Turkey", NOBODY = "a Turkish company";
   const LATELY = new Date().getFullYear() - 1;
-  let data = null, list = [], page = 0, from = "", when = "", tree = "", land = "";
+  let data = null, everybody = [], list = [], page = 0, from = "", when = "", tree = "";
   const placeOf = new Map();
   const nameOf = (slug) => (placeOf.get(slug) || {}).name || slug;
   const brief = (slug) => nameOf(slug).replace(/ \(.*/, ""); // "Meta (Facebook)"
@@ -17,11 +17,14 @@
   const profile = (x) => (x.id ? `startup.html?${new URLSearchParams({ id: x.id })}` : "");
   const link = (x) => (x.id ? `${SITE}${profile(x)}` : x.website || (x.by && x.by.url) || "");
 
+  const isLocal = (slug) => (placeOf.get(slug) || {}).country === LAND;
+  const people = () => (from && !isLocal(from) ? everybody : data.people);
+
   function apply(keep) {
     const terms = fold($("q").value).split(/\s+/).filter(Boolean);
     // The number on a button is who had a job there; interns come behind them.
     const land = $("country").value;
-    list = data.people.filter((x) => (!land || x.country === land) && (!from || x.at.some((a) => a.slug === from)) && (!when || x.year >= LATELY) &&
+    list = people().filter((x) => (!land || x.country === land) && (!from || x.at.some((a) => a.slug === from)) && (!when || x.year >= LATELY) &&
       (!terms.length || ((hay) => terms.every((t) => hay.includes(t)))(fold([x.name, x.startup, ...(x.also || []).map((y) => y.startup), x.what, x.country, ...x.at.flatMap((a) => [a.said, nameOf(a.slug)])].join("\n")))));
     if (tree) list = data.people.filter((x) => x.at.some((a) => !a.intern && placeOf.get(a.slug).country === tree));
     if (from) list = [...list.filter((x) => !internAt(x)), ...list.filter(internAt)];
@@ -50,7 +53,7 @@
   }
 
   function render(pages) {
-    $("who").textContent = from ? brief(from) : "a big name";
+    $("who").textContent = from ? brief(from) : NOBODY;
     for (const b of document.querySelectorAll(".picks [data-from]")) b.setAttribute("aria-pressed", String(b.dataset.from === from));
     for (const b of document.querySelectorAll("[data-when]")) b.setAttribute("aria-pressed", String(!tree && b.dataset.when === when));
     if (from && ![...$("from").options].some((o) => o.value === from)) $("from").append(h("option", { value: from }, `${nameOf(from)} (${placeOf.get(from).founders})`));
@@ -74,7 +77,7 @@
     const p = placeOf.get(from), el = $("place");
     el.hidden = !p;
     if (!p) return;
-    const known = [...new Map(data.people.filter((x) => x.round && x.round.eur && x.at.some((a) => a.slug === from && !a.intern)).map((x) => [x.startup, x])).values()].sort((a, b) => b.round.eur - a.round.eur);
+    const known = [...new Map(people().filter((x) => x.round && x.round.eur && x.at.some((a) => a.slug === from && !a.intern)).map((x) => [x.startup, x])).values()].sort((a, b) => b.round.eur - a.round.eur);
     const figure = (v, what) => h("span", {}, h("b", {}, n(v)), ` ${what}`);
     el.replaceChildren(...[
       h("div", { class: "al-top" }, h("p", { class: "al-nums" }, figure(p.founders, p.founders === 1 ? "founder" : "founders"), figure(p.startups, p.startups === 1 ? "startup" : "startups"), p.hiring > 0 && figure(p.hiring, "hiring now"), p.over > 0 && figure(p.over, "sold, public or closed")), window.Follow.button("place", () => `${p.slug}:${brief(p.slug)}`, brief(p.slug))),
@@ -87,13 +90,11 @@
   // One country's own companies, and the startups of the people who left each of them.
   // A startup that others have left in turn leads on to its own line.
   const local = (c) => [...placeOf.values()].filter((p) => p.country === c);
-  const lands = () => [...new Set([...placeOf.values()].map((p) => p.country).filter(Boolean))].sort((a, b) => local(b).length - local(a).length || (a < b ? -1 : 1));
   function family() {
     for (const id of ["results", "btn-select", "picks", "count"]) $(id).hidden = Boolean(tree);
-    $("local").hidden = Boolean(tree) || !land;
     $("tree").hidden = !tree;
     $("btn-tree").setAttribute("aria-pressed", String(Boolean(tree)));
-    $("btn-tree").textContent = `${tree || land || "Turkey"}: family tree`;
+    $("btn-tree").textContent = "Family tree";
     if (!tree) return;
     $("pager").hidden = $("place").hidden = true;
     const all = new Set(), slugOf = new Map(local(tree).map((p) => [fold(p.name), p.slug]));
@@ -104,10 +105,7 @@
     }).filter((r) => r.startups.length).sort((a, b) => b.startups.length - a.startups.length || b.them.length - a.them.length || (a.p.name < b.p.name ? -1 : 1));
     $("btn-share").disabled = !rows.length;
     const next = (x) => { const s = slugOf.get(fold(x.startup)); return s && rows.some((r) => r.p.slug === s) ? s : ""; };
-    // Any country with at least two companies that people left has a tree of its own.
-    const others = lands().filter((c) => c === tree || local(c).length > 1);
     $("tree").replaceChildren(
-      others.length > 1 && h("div", { class: "picks", role: "group", "aria-label": "Country of the tree" }, others.map((c) => h("button", { type: "button", class: "toggle", "data-tree": c, "aria-pressed": String(c === tree) }, `${c} `, h("small", {}, String(local(c).length))))),
       h("p", { class: "ft-lede" }, h("b", {}, `${rows.length} companies from ${tree}, ${all.size} startups`), " by the people who left them. Click a name for its founders and the article that says so."),
       ...rows.map(({ p, them, startups }) => h("div", { class: "ft-row", id: `ft-${p.slug}` },
         h("div", { class: "ft-from" }, h("button", { type: "button", class: "al-place", "data-from": p.slug }, brief(p.slug)), h("small", {}, `${startups.length} ${startups.length === 1 ? "startup" : "startups"} · ${them.length} ${them.length === 1 ? "founder" : "founders"}`)),
@@ -125,7 +123,7 @@
       svg.append(rect);
       return h("div", { class: "rr-bar" }, h("button", { type: "button", class: "al-place", "data-from": p.slug }, brief(p.slug)), svg, h("b", {}, n(p.founders)));
     }));
-    $("read").textContent = `${n(data.read)} founders wrote a line about themselves on their accelerator’s page, almost all of them at Y Combinator. ${n(data.people.filter((x) => !x.by).length)} name one of these ${data.places.length} companies as a place they worked. ${n(data.people.filter((x) => x.by).length)} more come from startup news.`;
+    $("read").textContent = `${n(data.people.filter((x) => x.by).length)} of these founders come from startup news, each linked to the article that says where they worked. ${n(data.people.filter((x) => !x.by).length)} say it themselves on their accelerator’s page.`;
   }
 
   // ── Address, buttons ────────────────────────────────────────────────────────
@@ -134,7 +132,7 @@
     $("q").value = p.get("q") || "";
     from = placeOf.has(p.get("from")) ? p.get("from") : "";
     when = p.get("when") === "new" ? "new" : "";
-    tree = !from && local(p.get("tree")).length ? p.get("tree") : "";
+    tree = !from && p.get("tree") ? LAND : "";
     const c = p.get("country") || "";
     $("country").value = [...$("country").options].some((o) => o.value === c) ? c : "";
     page = Math.max(0, (parseInt(p.get("page"), 10) || 1) - 1);
@@ -165,11 +163,11 @@
     const lines = [...best.map((x) => ({ ...x, name: x.who[0] })), ...list.filter((x) => !best.some((y) => y.startup === x.startup))].slice(0, 5).map((x) => `• ${x.name}: ${x.startup}${x.year ? ` (${x.year})` : ""}`).join("\n");
     shareMenu($("btn-share"), {
       url: `${SITE}alumni.html${params().size ? `?${params()}` : ""}`,
-      text: `${from ? `The ${brief(from)} mafia` : "Founder mafias"}: ${n(list.length)} founders who worked ${from ? "there" : "at companies like Palantir, Stripe or Google"}${when ? ", with a startup from the last two years" : ""}.\n\n${lines}`,
+      text: `${from ? `The ${brief(from)} mafia` : "Founder mafias"}: ${n(list.length)} founders who worked ${from ? "there" : "at Turkish companies like Peak, Getir or Akbank"}${when ? ", with a startup from the last two years" : ""}.\n\n${lines}`,
     });
   });
   const pick = window.Export.list({
-    page: "alumni", noun: ["founder", "founders"], file: () => `founders-${from || "by-company"}-${iso(today())}`, key: (x) => `${x.id || x.startup}|${x.name}`, all: () => (data ? data.people : []),
+    page: "alumni", noun: ["founder", "founders"], file: () => `founders-${from || "by-company"}-${iso(today())}`, key: (x) => `${x.id || x.startup}|${x.name}`, all: () => (data ? people() : []),
     card: (x) => ({ name: x.name, about: `${x.startup}: ${x.what || ""}`.replace(/: $/, ""), country: x.country, since: x.year, people: x.name, linkedin: x.linkedin, from: `ex-${x.at.map((a) => brief(a.slug)).join(", ex-")}`, link: link(x), website: x.website, id: x.id }),
     list: () => list, shown: () => list.slice(page * PER_PAGE, (page + 1) * PER_PAGE),
     columns: () => [
@@ -184,9 +182,9 @@
   $("from").addEventListener("change", () => { tree = ""; from = $("from").value; apply(); });
   $("country").addEventListener("change", () => { tree = ""; apply(); });
   document.addEventListener("click", (e) => {
-    const b = e.target instanceof Element && e.target.closest("[data-from], [data-when], [data-startup], [data-tree], #btn-tree");
+    const b = e.target instanceof Element && e.target.closest("[data-from], [data-when], [data-startup], #btn-tree");
     if (!b || !data) return;
-    if (b.id === "btn-tree" || b.dataset.tree) { [tree, from, $("q").value] = [b.dataset.tree || (tree ? "" : land), "", ""]; apply(); return; }
+    if (b.id === "btn-tree") { [tree, from, $("q").value] = [tree ? "" : LAND, "", ""]; apply(); return; }
     tree = "";
     if ("startup" in b.dataset) { [from, when, $("q").value] = ["", "", b.dataset.startup]; scrollTo({ top: 0 }); }
     else if ("when" in b.dataset) when = b.dataset.when;
@@ -202,19 +200,13 @@
     // Only founders of whom the whole line is known, and companies that at least three left.
     // The others have a name on the cards and a link of their own, not a line in the menu.
     for (const p of d.places) placeOf.set(p.slug, p);
-    data = { ...d, people: d.people.filter((x) => !x.thin), places: d.places.filter((p) => p.founders >= 3) };
+    everybody = d.people.filter((x) => !x.thin);
+    data = { ...d, people: everybody.map((x) => ({ ...x, at: x.at.filter((a) => isLocal(a.slug)) })).filter((x) => x.at.length), places: d.places.filter((p) => p.country === LAND && p.founders >= 3) };
     d = data;
-    $("lede").replaceChildren(h("span", {}, h("b", {}, n(d.people.length)), ` founders by where they worked before, each with the proof. `, h("a", { href: "#how" }, "How it is read")));
+    $("lede").replaceChildren(h("span", {}, h("b", {}, n(d.people.length)), ` founders who worked at a company from Turkey before, each with the proof. `, h("a", { href: "#how" }, "How it is read")));
     const button = (s) => h("button", { type: "button", class: "toggle", "data-from": s, "aria-pressed": "false" }, `${brief(s)} `, h("small", {}, n(placeOf.get(s).founders)));
-    $("picks").replaceChildren(h("b", {}, "Ex-"), ...PICKS.filter((s) => placeOf.has(s)).map(button));
-    // Local names: first for a visitor from there, second for everybody else.
-    const most = (c) => d.places.filter((p) => p.country === c).length;
-    land = most(here) >= 2 ? here : lands().sort((a, b) => most(b) - most(a))[0];
-    if (land) {
-      $("local").replaceChildren(h("b", {}, land), ...d.places.filter((p) => p.country === land).slice(0, 8).map((p) => button(p.slug)));
-      if (land === here) $("picks").before($("local"));
-      $("btn-tree").hidden = false;
-    }
+    $("picks").replaceChildren(h("b", {}, "Ex-"), ...d.places.slice(0, 10).map((p) => button(p.slug)));
+    $("btn-tree").hidden = false;
     const per = new Map();
     for (const x of d.people) if (x.country) per.set(x.country, (per.get(x.country) || 0) + 1);
     $("country").append(...[...per].sort((a, b) => (a[0] < b[0] ? -1 : 1)).map(([c, k]) => h("option", { value: c }, `${c} (${n(k)})`)));
