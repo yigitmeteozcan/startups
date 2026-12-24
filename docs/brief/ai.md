@@ -1,7 +1,7 @@
 # Startup brief: AI
 
-Updated 2026-12-24 03:32 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-24 07:12 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked, and Form D filings with the SEC. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -15,12 +15,17 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 ## New rounds in the US and the world, from headlines (last 14 days)
 
 - 2026-12-22: **Apkudo** raised $105M. [source](https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech)
+- 2026-12-16: **Codebase Technologies** (United Arab Emirates) raised $5M. [source](https://www.wamda.com/2026/12/codebase-technologies-secures-5-million-accelerate-ai-adoption-banking)
 - 2026-12-15: **Freebuff** (San Francisco, United States) raised $15M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freebuff) · [source](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
 - 2026-12-15: **Goodfire** raised $200M. [source](https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai)
 - 2026-12-15: **Grip** (Zürich, Switzerland) raised $3M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-grip) · [source](https://techfundingnews.com/grip-3m-pre-seed-food-waste-robots/)
 - 2026-12-14: **Harbor** (San Francisco, United States) raised $3.4M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-harbor) · [source](https://www.fiercebiotech.com/cro/harbor-reels-34m-automate-clinical-trial-operations)
 - 2026-12-14: **Kara** (San Francisco, United States) raised $8.2M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-kara) · [source](https://finance.yahoo.com/technology/ai/articles/kara-raises-8-2m-cool-170000892.html)
 - 2026-12-14: **Superbar** (Toronto, Canada) raised $4.6M, Seed. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-superbar) · [source](https://dealroom.co/news/181701-lumier-launches-with-4-6m-seed-for-layered-ai-video-editing/)
+
+## US startups that reported a round to the SEC and are in no headline we know (last 10 days)
+
+Nothing new.
 
 ## US startups that won a government grant (last 30 days)
 

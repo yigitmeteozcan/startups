@@ -1,7 +1,7 @@
 # Startup brief: Everything
 
-Updated 2026-12-24 03:32 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-24 07:12 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked, and Form D filings with the SEC. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -30,16 +30,20 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 ## New rounds in the US and the world, from headlines (last 14 days)
 
 - 2026-12-22: **Apkudo** raised $105M. [source](https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech)
+- 2026-12-22: **Byzanlink** (United Arab Emirates) raised $4.7M, Seed. [source](https://www.wamda.com/2026/12/byzanlink-secures-4-7-million-automate-digital-asset-management)
+- 2026-12-22: **Kapital** (Mexico) raised $80M, Debt. [source](https://latamlist.com/kapital-secures-80m-in-debt-financing-from-fasanara-capital/)
 - 2026-12-22: **Lore Space** raised $10M, Pre-Seed. [source](https://payloadspace.com/lore-space-raises-10m-pre-seed-for-2028-mars-mission/)
+- 2026-12-22: **SPICE** (Saudi Arabia) raised $10M, Pre-Seed. [source](https://www.wamda.com/2026/12/saudi-foodtech-spice-raises-10-million-jordan-expansion-sight)
+- 2026-12-21: **Avla** (Chile) raised $47M. [source](https://latamlist.com/avla-raises-47m-to-expand-across-the-us-and-latin-america/)
+- 2026-12-21: **Cyan Analytics** (Brazil) raised $355K. [source](https://latamlist.com/cyan-analytics-raises-355k-from-br-angels/)
+- 2026-12-21: **Galaxies** (Brazil) raised $4M, Seed. [source](https://latamlist.com/galaxies-raises-4m-in-a-seed-round/)
 - 2026-12-21: **QuamCore** raised $34M. [source](https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph)
-- 2026-12-15: **Aktoria Robotics** (San Francisco, United States) raised $6M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-aktoria-robotics) · [source](https://www.business-standard.com/companies/start-ups/aktoria-raises-6-million-to-scale-real-world-data-collection-for-robots-126121501330_1.html)
-- 2026-12-15: **Freebuff** (San Francisco, United States) raised $15M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freebuff) · [source](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
-- 2026-12-15: **Goodfire** raised $200M. [source](https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai)
-- 2026-12-15: **Grip** (Zürich, Switzerland) raised $3M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-grip) · [source](https://techfundingnews.com/grip-3m-pre-seed-food-waste-robots/)
-- 2026-12-15: **Irregular** raised $200M. [source](https://www.irregular.com/research/frontier-ai-security-cannot-trail-capability)
-- 2026-12-14: **Clickhouse** raised $500M, Series D+. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=khosla-clickhouse) · [source](https://clickhouse.com/blog/clickhouse-raises-500-million-series-e)
-- 2026-12-14: **Harbor** (San Francisco, United States) raised $3.4M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-harbor) · [source](https://www.fiercebiotech.com/cro/harbor-reels-34m-automate-clinical-trial-operations)
-- And 2 more: https://yigitmeteozcan.github.io/startups/funding.html?in=world
+- 2026-12-19: **Moneymoon** (Saudi Arabia) raised $6M, Series A. [source](https://www.wamda.com/2026/12/saudi-arabia-moneymoon-raises-6-million-scale-p2p-lending)
+- And 16 more: https://yigitmeteozcan.github.io/startups/funding.html?in=world
+
+## US startups that reported a round to the SEC and are in no headline we know (last 10 days)
+
+Nothing new.
 
 ## US startups that won a government grant (last 30 days)
 

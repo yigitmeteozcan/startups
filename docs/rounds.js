@@ -52,5 +52,26 @@
       return r;
     });
   }
-  return { FIELDS, pack, open };
+
+  // data/us-rounds.json: private rounds in the US as companies report them to the SEC
+  // (data/filings.json). The address is the company's number and the filing's.
+  const FORM = ["date", "company", "city", "state", "country", "sectors", "stage", "amountUsd", "offered", "firstSale", "investorCount", "security", "founded", "at", "site", "portfolio", "accelerators", "told"];
+  const AT = /^https:\/\/www\.sec\.gov\/Archives\/edgar\/data\/(\d+)\/(\d+)\/xslFormDX01\/primary_doc\.xml$/;
+  const packForms = (list) => ({
+    fields: FORM,
+    rows: list.map((r) => {
+      const x = { ...r, country: r.country === "United States" ? 0 : r.country, at: (AT.exec(r.url) || []).slice(1).join("/"), told: r.told ? 1 : 0 };
+      const row = FORM.map((k) => (empty(x[k]) ? 0 : x[k]));
+      while (row[row.length - 1] === 0) row.pop();
+      return row;
+    }),
+  });
+  const openForms = ({ fields, rows }) => rows.map((row) => {
+    const r = { sectors: [], investors: [], stage: "", city: "", state: "", currency: "USD", reportedBy: "SEC filing", source: "SEC Form D", filing: true };
+    row.forEach((v, i) => { if (v !== 0) r[fields[i]] = v; });
+    r.country = r.country || "United States";
+    r.url = `https://www.sec.gov/Archives/edgar/data/${r.at}/xslFormDX01/primary_doc.xml`;
+    return r;
+  });
+  return { FIELDS, pack, open, packForms, openForms };
 });

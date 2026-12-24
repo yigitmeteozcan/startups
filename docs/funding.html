@@ -10,12 +10,12 @@
 <meta name="color-scheme" content="light" />
 <meta name="theme-color" content="#1827aa" />
 <title>Startup funding rounds, updated daily</title>
-<meta name="description" content="Who raised, how much, from whom: startup funding rounds in Europe since 2024 and US startups with a new grant, searchable by investor, place, sector and stage. Free CSV and JSON." />
+<meta name="description" content="Who raised, how much, from whom: startup funding rounds from the whole world, newest first, searchable by investor, country, sector and stage. Free CSV and JSON." />
 <link rel="canonical" href="https://yigitmeteozcan.github.io/startups/funding.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Paperfinch Lite" />
 <meta property="og:title" content="Startup funding rounds, updated daily" />
-<meta property="og:description" content="Who raised, how much, from whom: startup funding rounds in Europe since 2024 and US startups with a new grant, searchable by investor, place, sector and stage. Free CSV and JSON." />
+<meta property="og:description" content="Who raised, how much, from whom: startup funding rounds from the whole world, newest first, searchable by investor, country, sector and stage. Free CSV and JSON." />
 <meta property="og:url" content="https://yigitmeteozcan.github.io/startups/funding.html" />
 <meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-funding.png" />
 <meta property="og:image:width" content="1280" />
@@ -74,8 +74,9 @@
 <header class="wrap hero hero-sm">
   <h1>Who just <span class="u">raised.</span></h1>
   <p class="lede">
-    <span data-in="eu">European startup funding rounds since 2024 from several sources in one list, updated through the day.</span>
-    <span data-in="world" hidden>Rounds in the US and the rest of the world since 2024, each with the story that reported it. Not every round makes the news, so this list is not complete.</span>
+    <span data-in="live">Funding rounds from the whole world, newest first, in one list. New ones appear by themselves.</span>
+    <span data-in="eu" hidden>European startup funding rounds since 2024 from several sources in one list, updated through the day.</span>
+    <span data-in="world" hidden>Rounds in the US and the rest of the world: from headlines since 2024, and from what US companies report to the SEC since October 2025. Many of those are never announced.</span>
     <span data-in="us" hidden>US startups that won a government grant since 2024, from the NSF or the NIH, and what they build with it.</span>
     <span class="quiet lede-more">Accelerator-backed companies link to their founders.</span>
   </p>
@@ -111,6 +112,7 @@
       <select id="sort"><option value="">Newest first</option><option value="amount">Largest first</option></select></div>
     <div class="toggles" role="group" aria-label="Only show">
       <button type="button" class="toggle" id="backed" aria-pressed="false">Accelerator-backed only</button>
+      <button type="button" class="toggle" id="filed" data-in="world" aria-pressed="false" hidden>Only SEC filings</button>
       <button type="button" class="btn btn-link" id="reset">Reset filters</button>
     </div>
   </div>
@@ -120,7 +122,7 @@
   <div class="investors" id="investors" hidden></div>
   <div class="toolbar slim">
     <div class="toolbar-left"><span class="count" id="count" role="status" aria-live="polite"></span><button type="button" class="btn-more" id="btn-select" aria-haspopup="menu" aria-expanded="false" disabled>Select</button></div>
-    <div class="toolbar-actions"><button type="button" class="btn btn-ink" data-morning="all" aria-haspopup="dialog" title="Your own ChatGPT or Claude reads the news to you">Get this every morning</button><button type="button" class="btn" id="btn-recap" data-in="eu" aria-haspopup="dialog" title="Your country or sector as a picture and a text for LinkedIn or X">Make a post</button><button type="button" class="btn" id="btn-export" disabled aria-haspopup="dialog" title="Excel, CSV, JSON or copy, with the columns you want">Export</button></div>
+    <div class="toolbar-actions"><button type="button" class="btn btn-ink" data-morning="all" aria-haspopup="dialog" title="Your own ChatGPT or Claude reads the news to you">Get this every morning</button><button type="button" class="btn" id="btn-recap" data-in="eu" hidden aria-haspopup="dialog" title="Your country or sector as a picture and a text for LinkedIn or X">Make a post</button><button type="button" class="btn" id="btn-export" disabled aria-haspopup="dialog" title="Excel, CSV, JSON or copy, with the columns you want">Export</button></div>
   </div>
   <div class="list" id="results" tabindex="-1"><div class="loading">Loading rounds…</div></div>
   <nav class="pager" id="pager" aria-label="Pagination" hidden></nav>
@@ -137,7 +139,8 @@
     Amounts in euros at the ECB rate of the day; we added the accelerator links. Equity, debt and grants are counted together, and undisclosed amounts are left out of totals.
     Something wrong or missing? Tech.eu takes corrections of its rounds at the address on its site. ·
     <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/funding.json">JSON</a> · <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.csv">CSV</a> · <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml" title="Subscribe in Slack or any feed reader">RSS feed</a><br />
-    US and world: news that startups list on their pages at Y Combinator, their own announcements and stories shared on Hacker News; we keep the headline and the facts in it, and link to the story. Other currencies are turned into dollars at last year's middle rate. <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raises.json">JSON</a> ·
+    US and world: news that startups list on their pages at Y Combinator, their own announcements and stories shared on Hacker News, and the papers TechNode (China), LatamList (Latin America) and Wamda (Middle East); we keep the headline and the facts in it, and link to the story. Other currencies are turned into dollars at last year's middle rate. <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raises.json">JSON</a> ·
+    SEC filings: <a href="https://www.sec.gov/data-research/sec-markets-data/form-d-data-sets">Form D notices</a>, public records of the U.S. Securities and Exchange Commission. A company that sells shares privately files one within 15 days. We keep operating companies in startup fields and leave out funds, listed companies and amendments. The form names no lead investor and no Series. <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/filings.json">JSON</a> ·
     Grants in the US: <a href="https://www.nsf.gov/awardsearch/">NSF Award Search</a> and <a href="https://reporter.nih.gov/">NIH RePORTER</a>, public data of the US government (SBIR and STTR, called America's Seed Fund). The NIH pays year by year, its sums are the first year's. What a startup builds is the title of its project; we added sectors and accelerator links. ·
     <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/grants.json">JSON</a>
   </p>

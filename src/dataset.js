@@ -7,6 +7,7 @@ const { correct } = require('./corrections');
 const { buildGeo } = require('./geo');
 const { toCsv: toPipelineCsv } = require('../docs/pipeline');
 const { applyRaises, forRadar } = require('./raises');
+const { applyFilings } = require('./sec');
 const { applyFunding, loadFunding, loadSites, readJson } = require('./funding');
 const { applyMilestones } = require('./milestones');
 const { writeLive } = require('./live');
@@ -29,7 +30,7 @@ const { writeFirstScreen } = require('./first-screen');
 const { writeNear } = require('./near');
 const { completeTechnoparks } = require('./technoparks');
 const { loadParkSites } = require('./find-sites');
-const { writeLean, writeRounds } = require('./lean');
+const { writeLean, writeRounds, writeForms } = require('./lean');
 const { writeRaise } = require('./raise');
 const { risesOf } = require('./rising');
 const { writeAlumni } = require('./alumni');
@@ -427,6 +428,11 @@ function complete(companies, rootDir = '.') {
   }
   const file = (name) => readJson(path.join(rootDir, 'data', name), []);
   applyRaises(out, file('raises.json'));
+  const filings = file('filings.json');
+  applyFilings(out, filings);
+  // Or the address on what it filed with the SEC.
+  const office = new Map(filings.flatMap((r) => (r.portfolio || []).map((id) => [id, r.country])));
+  for (const c of out) if (!c.country && office.get(c.id) === 'United States') { c.country = office.get(c.id); c.countryVia = 'filing'; }
   // Or its grant: America's Seed Fund only pays companies in the US.
   const won = new Map(file('grants.json').flatMap((g) => (g.portfolio || []).map((id) => [id, g.state === 'Puerto Rico' ? 'Puerto Rico' : 'United States'])));
   for (const c of out) if (!c.country && won.has(c.id)) { c.country = won.get(c.id); c.countryVia = 'grant'; }
@@ -558,6 +564,7 @@ function writeDataset(
   // The live bar's lines, from today's companies, rounds and events.
   const funding = readJson(path.join(base, 'funding.json'), []);
   if (funding.length) writeRounds(base, funding);
+  writeForms(base, readJson(path.join(base, 'filings.json'), []));
   const events = readJson(path.join(base, 'events.json'), []);
   writeLive(base, { companies, rounds: funding, events, labels: SOURCE_LABELS, growth: lastly });
   // What each investor has backed, counted from those rounds.
@@ -603,6 +610,7 @@ function writeDataset(
     technoparks: (({ companies: list = [], parks = [] }) => ({ count: list.filter((c) => !c.mergedInto).length, parks: parks.length }))(readJson(path.join(base, 'technoparks.json'), {})),
     grants: readJson(path.join(base, 'grants.json'), []).length,
     raises: told.length,
+    filings: readJson(path.join(base, 'filings.json'), []).length,
     movers: Object.values(readJson(path.join(base, 'movers.json'), {})).filter(Array.isArray).reduce((n, l) => n + l.length, 0),
     milestones: readJson(path.join(base, 'milestones.json'), []).length,
     euProjects: ((l) => ({ count: l.length, startups: new Set(l.map((x) => x.startup)).size }))(readJson(path.join(base, 'eu-projects.json'), [])),
@@ -788,7 +796,8 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.jobs ? { jobs: { count: counts.jobs, api: url('jobs.json') } } : {}),
       ...(counts.news ? { news: { count: counts.news, api: url('news.json') } } : {}),
       ...(counts.funding ? { funding: { count: counts.funding, api: url('funding.json'), csv: url('funding.csv'), atom: url('funding.xml'), credit: 'Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu' } } : {}),
-      ...(counts.raises ? { raises: { count: counts.raises, api: url('raises.json'), credit: 'Headlines startups list on their pages at Y Combinator, Hacker News, and the Barcelona & Catalonia Startup Hub (Government of Catalonia)', note: 'Rounds outside Tech.eu, most of them in the United States: who, how much, which round and the address of the story. With month: true only the month is known' } } : {}),
+      ...(counts.raises ? { raises: { count: counts.raises, api: url('raises.json'), credit: 'Headlines startups list on their pages at Y Combinator, Hacker News, TechNode, LatamList, Wamda, and the Barcelona & Catalonia Startup Hub (Government of Catalonia)', note: 'Rounds outside Tech.eu, most of them in the United States: who, how much, which round and the address of the story. With month: true only the month is known' } } : {}),
+      ...(counts.filings ? { filings: { count: counts.filings, api: url('filings.json'), credit: 'Form D filings, U.S. Securities and Exchange Commission (public records)', note: 'Private rounds in the United States since October 2025 as the companies reported them: how much is sold, of how much offered, since when and to how many investors. Chosen by us from all filings: operating companies in startup fields, no funds, listed companies or amendments. The form names no lead investor and no Series; told has the story when a headline is known' } } : {}),
       ...(counts.events ? { events: { count: counts.events, api: url('events.json'), csv: url('events.csv') } } : {}),
       ...(counts.projects ? { projects: { count: counts.projects, api: url('projects.json'), note: 'Hackathon results as the teams state them on GitHub' } } : {}),
       ...(counts.grants ? { grants: { count: counts.grants, api: url('grants.json'), credit: 'NSF Award Search and NIH RePORTER, public data of the US government', note: 'US startups that won an SBIR or STTR grant of the National Science Foundation or the National Institutes of Health since 2024, newest first.' } } : {}),

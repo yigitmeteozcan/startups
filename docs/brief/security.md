@@ -1,13 +1,17 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-24 03:32 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-24 07:11 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked, and Form D filings with the SEC. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
 - 2026-12-18: **Sablefell** (London, United Kingdom, Cybersecurity and Defence) raised €6.5M, Pre-Seed, from Seedcamp, Revent, Entrepreneurs First, Balderton Capital. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=seedcamp-sablefell) · [source](https://funding.tech.eu/deals/96D1E1D1-363A-495C-B484-796F2AD5CB20)
 
 ## New rounds in the US and the world, from headlines (last 14 days)
+
+Nothing new.
+
+## US startups that reported a round to the SEC and are in no headline we know (last 10 days)
 
 Nothing new.
 

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:54:49.044Z",
+  "generatedAt": "2026-12-24T07:19:56.638Z",
   "sources": [
     {
       "name": "500",
@@ -439,10 +439,16 @@
       "credit": "Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu"
     },
     "raises": {
-      "count": 827,
+      "count": 893,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raises.json",
-      "credit": "Headlines startups list on their pages at Y Combinator, Hacker News, and the Barcelona & Catalonia Startup Hub (Government of Catalonia)",
+      "credit": "Headlines startups list on their pages at Y Combinator, Hacker News, TechNode, LatamList, Wamda, and the Barcelona & Catalonia Startup Hub (Government of Catalonia)",
       "note": "Rounds outside Tech.eu, most of them in the United States: who, how much, which round and the address of the story. With month: true only the month is known"
+    },
+    "filings": {
+      "count": 3599,
+      "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/filings.json",
+      "credit": "Form D filings, U.S. Securities and Exchange Commission (public records)",
+      "note": "Private rounds in the United States since October 2025 as the companies reported them: how much is sold, of how much offered, since when and to how many investors. Chosen by us from all filings: operating companies in startup fields, no funds, listed companies or amendments. The form names no lead investor and no Series; told has the story when a headline is known"
     },
     "events": {
       "count": 147,
@@ -5849,7 +5855,7 @@
       {
         "name": "United States",
         "slug": "united-states",
-        "count": 15999,
+        "count": 16027,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json"
       },
       {

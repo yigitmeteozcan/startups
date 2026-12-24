@@ -2784,6 +2784,15 @@
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
       {
+        "date": "2026-06-05",
+        "stage": "",
+        "amountEur": 381000000,
+        "amountUsd": 439999433,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1829334/000182933426000002/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      },
+      {
         "date": "2025-10-03",
         "stage": "",
         "amountEur": 86500000,
@@ -3599,7 +3608,7 @@
     },
     "extra": {},
     "id": "yc-infracost",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
@@ -3620,7 +3629,8 @@
         "url": "https://www.infracost.io/blog/infracost-has-raised-a-15-million-series-a/",
         "by": "infracost.io"
       }
-    ]
+    ],
+    "countryVia": "filing"
   },
   {
     "source": "yc",

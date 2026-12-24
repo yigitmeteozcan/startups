@@ -1,11 +1,12 @@
-// Rounds outside Tech.eu -> data/raises.json. Three places name them freely:
+// Rounds outside Tech.eu -> data/raises.json. Four places name them freely:
 //
 //   - the news a startup lists on its own page at Y Combinator (data/news.json)
 //   - stories posted on Hacker News, through its public search (hn.algolia.com)
+//   - the feeds of papers in China, Latin America and the Middle East (src/feeds.js)
 //   - the Barcelona & Catalonia Startup Hub, the directory of the Government of
 //     Catalonia: sum, month and investors on the startup's page (extra.raised)
 //
-// The first two are headlines, most of them about startups in the US.
+// The first three are headlines; Hacker News mostly has startups in the US.
 //
 // Kept are the facts (who, how much, which round, when, led by whom) and the headline
 // as the words of the link to the story, nothing of the story itself. A headline counts when it says plainly that the money is in:
@@ -23,6 +24,7 @@ const { toLines, readJson, nameKey } = require('./funding');
 const { domainOf } = require('./data/unicorns');
 const { SHARED_HOSTS } = require('./shared-hosts');
 const { readPast } = require('./past-rounds');
+const { fromPapers } = require('./feeds');
 
 const API = 'https://hn.algolia.com/api/v1/search_by_date';
 const START = '2024-01-01';
@@ -32,13 +34,13 @@ const clean = (s) => String(s ?? '').replace(/[\u2018\u2019]/g, "'").replace(/[\
 
 // ── A headline ───────────────────────────────────────────────────────
 
-const VERB = /\b(raises|raised|has raised|secures|secured|closes|closed|lands|landed|bags|nabs|nets|snags|scores|picks up|pulls in|reels in|grabs|gets|announces|launches with|emerges? (?:from|out of) stealth with|comes out of stealth with|exits stealth with)\b/i;
+const VERB = /\b(raises|raised|has raised|secures|secured|closes|closed|completes|completed|lands|landed|bags|nabs|nets|snags|scores|picks up|pulls in|reels in|grabs|gets|announces|launches with|emerges? (?:from|out of) stealth with|comes out of stealth with|exits stealth with)\b/i;
 // Not money that came in: wishes, talks, offers, sales, new funds, totals, other people's money.
 const NOT_IN = /\b(to raise|seeks?|seeking|looks? to|looking to|aims?|plans?|planning|could|may|might|wants?|eyes|in talks|talks|considers?|considering|reportedly|rumou?r(?:ed|s)?|report(?:s|ed)?:|nears?|close to|set to|poised|about to|expected|turns? down|rejects?|declin(?:es|ed)|IPO|goes public|SPAC|acquir\w*|acquisition|buys?|bought|sells?|sold|merg\w*|tender|secondary|buyback|lawsuit|sued?|fined?|fraud|settle\w*|charged|shuts?|closing down|layoffs?|lays off|after raising|had raised|once raised|previously raised|only raised|less than|target|goal|how (?:we|i|to)|why|what|who|ask hn|tell hn|lessons|in sales|bookings|donat\w*|charity|campaign|tax(?:es)?|bill|budget|bounty|prize|contract|orders?)\b|\?/i;
 const INVESTOR = /\b(?:VC|venture(?: capital)?|hedge fund|private equity|PE|buyout|crypto|investment|asset) (?:firm|fund|manager|investor|giant)\b|\bventure deals\b/i;
 const FUND = /\b(?:(?:first|second|third|fourth|fifth|new|debut|inaugural|venture|growth|early[- ]stage|seed|opportunity|climate|VC|\w+ ?II+|\w+ ?IV|[IVX]+) )?funds?(?: [IVX]+)?\b(?! manage| admin| account)|\bfunds? (?:I|II|III|IV|V)\b|\bventure (?:capital )?(?:firm|fund)\b/i;
-const MONEY = /(US\$|C\$|CA\$|A\$|S\$|NZ\$|R\$|\$|€|£|₹|¥|USD ?|EUR ?|GBP ?|INR ?)(\d[\d.,]*)\s?(k|thousand|mm|mn|mio|million|m|bn|billion|b|cr|crore)?\b(\s?\+)?/gi;
-const CURRENCY = { 'us$': 'USD', $: 'USD', usd: 'USD', '€': 'EUR', eur: 'EUR', '£': 'GBP', gbp: 'GBP', 'c$': 'CAD', 'ca$': 'CAD', 'a$': 'AUD', 's$': 'SGD', 'nz$': 'NZD', 'r$': 'BRL', '₹': 'INR', inr: 'INR', '¥': '' };
+const MONEY = /(US\$|HK\$|C\$|CA\$|A\$|S\$|NZ\$|R\$|\$|€|£|₹|¥|USD ?|EUR ?|GBP ?|INR ?|RMB ?|CNY ?|HKD ?|SAR ?|AED ?|EGP ?)(\d[\d.,]*)\s?(k|thousand|mm|mn|mio|million|m|bn|billion|b|cr|crore)?\b(\s?\+)?/gi;
+const CURRENCY = { 'us$': 'USD', $: 'USD', usd: 'USD', '€': 'EUR', eur: 'EUR', '£': 'GBP', gbp: 'GBP', 'c$': 'CAD', 'ca$': 'CAD', 'a$': 'AUD', 's$': 'SGD', 'nz$': 'NZD', 'r$': 'BRL', '₹': 'INR', inr: 'INR', '¥': '', 'hk$': 'HKD', hkd: 'HKD', rmb: 'CNY', cny: 'CNY', sar: 'SAR', aed: 'AED', egp: 'EGP' };
 const UNIT = { k: 1e3, thousand: 1e3, m: 1e6, mm: 1e6, mn: 1e6, mio: 1e6, million: 1e6, b: 1e9, bn: 1e9, billion: 1e9, cr: 1e7, crore: 1e7 };
 
 function moneyIn(text) {
@@ -61,6 +63,8 @@ function stageIn(text) {
   const t = text.replace(/ (?:after|months after|following|and (?:secures|launches|adds)|plus) .*$/i, '');
   if (/\bequity\b/i.test(t) && /\bdebt\b/i.test(t)) return '';
   if (/\bpre[- ]?seed\b/i.test(t)) return 'Pre-Seed';
+  // In China the first round is the "angel" round, and "Pre-A" the one before Series A.
+  if (/\b(?:angel(?:[- ]plus|\+)? (?:funding|round|financing|investment)|pre[- ]?(?:series )?A\d?\b)/i.test(t)) return 'Seed';
   const s = /\bseries[- ]?([a-k])\d?\b/i.exec(t);
   if (s) return s[1].toUpperCase() <= 'C' ? `Series ${s[1].toUpperCase()}` : 'Series D+';
   if (/\bseed\b/i.test(t)) return 'Seed';
@@ -77,17 +81,17 @@ function leadIn(t) {
 }
 
 // "Exclusive: YC-backed AI startup Acme raises" -> "Acme"
-const KIND = /^.*\b(?:startup|start-up|company|firm|platform|maker|provider|unicorn|engine|app|developer|crm|swarm|assistant|bank|broker|exchange|carrier|lab|spinout|spin-off|insurer|lender|neobank|marketplace|fintech|biotech|medtech|healthtech|edtech|insurtech|proptech|agritech|legaltech|chipmaker|carmaker|automaker|alum(?:nus)?|graduate|builder|manufacturer|network|service|operator)s? (?=[\p{Lu}\d])/iu;
+const KIND = /^.*\b(?:startup|start-up|company|firm|platform|maker|provider|unicorn|engine|app|developer|crm|swarm|assistant|bank|broker|exchange|carrier|lab|spinout|spin-off|insurer|lender|neobank|marketplace|fintech|biotech|medtech|healthtech|edtech|insurtech|proptech|foodtech|cleantech|climatetech|deeptech|HRtech|SaaS|agritech|legaltech|chipmaker|carmaker|automaker|alum(?:nus)?|graduate|builder|manufacturer|network|service|operator)s? (?=[\p{Lu}\d])/iu;
 function nameIn(before) {
   let s = clean(before).replace(/^((?:[\p{Lu}\d][\p{L}\d.&'+-]*)(?: [\p{Lu}\d][\p{L}\d.&'+-]*){0,2}),? (?:(?:a|an|the|used|which|whose|backed|founded|formerly|maker|creator)\b.*,|(?:crosses|hits|tops|passes|reaches|launches|exits|emerges|comes|rebrands|is now)\b.* and)$/u, '$1').replace(/^(?:[\w' ]{2,24}|Show HN|Exclusive|Breaking|Scoop|News): /i, '').replace(/^(?:(?:YC|Y Combinator)[- ]backed|[\p{L}\d.& -]+?-(?:backed|based|founded|led|powered|focused)) /iu, '');
   if (/^the [\p{Lu}\w]+ (?:for|of) /iu.test(s)) return ''; // "The AWS for Fintech Infrastructure"
   if (/, \p{Lu}/u.test(s)) return ''; // "Nvidia, Google and Bill Gates help …"
-  s = s.replace(/^\w+-strapped /i, '').replace(KIND, '').replace(/^(?:maker )?of /i, '').replace(/^\p{Lu}\p{L}+'s (?=[\p{Lu}\d])/u, '').replace(/^.*?\b\p{Lu}[\p{L}.]+ \p{Lu}[\p{L}.]+'s (?=\p{Lu})/u, '');
+  s = s.replace(/^\w+-strapped /i, '').replace(KIND, '').replace(/^(?:maker )?of /i, '').replace(/^\p{Lu}[\p{L}-]+(?: \p{Lu}\p{L}+)?'s (?=[\p{Lu}\d])/u, '').replace(/^.*?\b\p{Lu}[\p{L}.]+ \p{Lu}[\p{L}.]+'s (?=\p{Lu})/u, '');
   s = s.replace(/\s*(?:,.*|\(.*?\)|- .*|– .*|— .*)$/, '').replace(/\b(?:has|just|also|today|officially|quietly)$/i, '').trim();
   const words = s.split(' ');
   if (!s || words.length > 4 || s.length > 40) return '';
   if (!/^[\p{L}\d]/u.test(s) || /^(?:the|a|an|this|these|we|our|i|my|he|she|they|how|former|ex|another|two|three|startups?|founders?|company|companies|team|and|but|it)\b/i.test(s) && words.length !== 1) return '';
-  if (/\b(?:startup|start-up|company|firm|platform|maker|provider|unicorn|spinout|marketplace|CEO|founders?|alum|duo|team|group of \w+)s?$/i.test(s) && words.length > 1) return '';
+  if (/\b(?:startup|start-up|company|firm|platform|maker|provider|unicorn|spinout|marketplace|CEO|founders?|alum|duo|team|unit|subsidiary|group of \w+)s?$/i.test(s) && words.length > 1) return '';
   if (/\b(?:ventures?|partners|capital|equity|VC)$/i.test(s) || /^(?:andreessen horowitz|iconiq|musk|elon musk|sequoia|biggest data center)$/i.test(s)) return ''; // a new fund, or a person
   if (/ of /.test(s) || /^(?:at|in|on|for|with|after|from|engineer|founder|developer|student|teen|couple|singapore|india|china|us|uk|canada|france|germany|japan|israel|eu)\b/i.test(s) && (words.length === 1 || /^(?:at|in|on|for|with|after|from)$/i.test(words[0]))) return ''; // "AI Massage Startup": no name
   if (/^(?:the|this|we|i|he|she|they|it|startups?|company|round|someone)$/i.test(s)) return '';
@@ -96,9 +100,12 @@ function nameIn(before) {
   return s;
 }
 
+// Companies on a stock exchange that these papers write about every day.
+const LISTED = /^(?:Alibaba|Tencent|Baidu|JD\.com|Xiaomi|Huawei|BYD|Meituan|Nio|Xpeng|Li Auto|DJI|Zeekr|Geely|SMIC|Kuaishou|Trip\.com|PDD|Bilibili|NetEase|Lenovo|TikTok|ByteDance|SenseTime|Transsion|UBTech|Mercado Libre|Nubank|Aramco|Noon)$/i;
+
 // What a headline says, or null. `known`: the startup it is about, when that is sure.
-function readRaise(title, known, year) {
-  const t = clean(title).replace(/\s*[|–—-] ?(?:TechCrunch|Fortune|Forbes|Bloomberg|Reuters|CNBC|Axios|WSJ|VentureBeat|Business Insider|Disrupt Africa|The Information)\b.*$/i, '').replace(/\s*\[(?:video|pdf|audio|\d{4})\]\s*$/i, '');
+function readRaise(title, known, year, { paper = false } = {}) {
+  const t = clean(title).replace(/(\d[\d.,]*)\s?(million|billion) (?:yuan|RMB|CNY)\b/gi, 'RMB $1 $2').replace(/\s*[|–—-] ?(?:TechCrunch|Fortune|Forbes|Bloomberg|Reuters|CNBC|Axios|WSJ|VentureBeat|Business Insider|Disrupt Africa|The Information)\b.*$/i, '').replace(/\s*\[(?:video|pdf|audio|\d{4})\]\s*$/i, '');
   const verb = VERB.exec(t);
   if (!verb) return null;
   const told = /\((20\d\d)\)\s*$/.exec(clean(title)); // "(2023)": an old story, posted again
@@ -110,7 +117,7 @@ function readRaise(title, known, year) {
   const said = `${before}${rest.slice(0, end)}`;
   // "raises its sales outlook to", "raises pay by", "raises $1.3B in a listing"
   if (cash && /\b(?:outlook|prices?|pay|forecasts?|guidance|sales|rates?|wages?|salar\w+|valuation|stakes?|fees?|dividend|minimum|threshold|cap|awareness|debt ceiling)\b/i.test(rest.slice(verb[0].length, cash.at))) return null;
-  if (/\b(?:IPO|listing|market debut|stock (?:sale|offering)|share sale|token sale|public offering|CHIPS Act|to invest|to back)\b/i.test(t) || NOT_IN.test(said) || INVESTOR.test(said) || (FUND.test(rest.slice(0, end)) && !/\bfunding\b/i.test(rest.match(FUND)[0]))) return null;
+  if (/\b(?:IPO|listing|market debut|stock (?:sale|offering)|share sale|share placement|token sale|public offering|CHIPS Act|to invest|to back)\b/i.test(t) || NOT_IN.test(said) || INVESTOR.test(said) || (FUND.test(rest.slice(0, end)) && !/\bfunding\b/i.test(rest.match(FUND)[0]))) return null;
   // "nabs $5B valuation, four months after hitting $2B": what came before is not this round.
   const past = rest.search(/\b(?:(?:days?|weeks?|months?|years?) after|after (?:hitting|raising|reaching|closing)|up from|since)\b/i);
   const money = moneyIn(rest).filter((m) => !m.value && (past < 0 || m.at < past));
@@ -119,7 +126,11 @@ function readRaise(title, known, year) {
   const plain = /raise|secure|close|stealth|launches with|land|bag|nab|net|snag|reel|pull|grab|pick/i.test(verb[0]);
   if (!plain && !/\b(?:series [a-k]|seed|funding|financing|round|investment)\b/i.test(rest)) return null;
   if (/close/i.test(verb[0]) && !/\b(?:series [a-k]|seed|funding|financing|round|investment|capital)\b/i.test(rest)) return null;
-  if (!money.length && !(stage && all.length)) return null; // no sum: too little to go on
+  // No sum is too little to go on, unless a paper about startups names the round:
+  // "raises hundreds of millions of yuan", "raises Series C funding".
+  const vague = paper && !all.length && /raise|secure|complete|close/i.test(verb[0]) && /\b(?:tens|hundreds) of millions of|\bseries [a-k]|\bpre-?a\b|\bangel|\bseed\b/i.test(rest);
+  if (!money.length && !(stage && all.length) && !vague) return null;
+  if (LISTED.test(before.trim())) return null;
   const amount = money[0] || null;
   if (amount && (amount.amount < 50000 || amount.amount > 5e11)) return null;
   let company = '';
@@ -133,7 +144,9 @@ function readRaise(title, known, year) {
     company = known;
   } else company = nameIn(before);
   if (!company) return null;
-  return { company, amount: amount ? amount.amount : null, currency: amount ? amount.currency : '', stage, investors: leadIn(t) };
+  // "hundreds of millions of yuan": a size, if not a sum.
+  const size = amount ? null : /\b(tens|hundreds) of millions of (yuan|RMB|dollars)\b/i.exec(rest);
+  return { company, amount: amount ? amount.amount : null, currency: amount ? amount.currency : '', stage, investors: leadIn(t), ...(size ? { roughly: size[0].toLowerCase().replace('rmb', 'yuan') } : {}) };
 }
 
 // The headline without the name of the paper at its end: "… | TechCrunch".
@@ -149,7 +162,7 @@ const titleOf = (s, host = '') => {
 const PAPERS = new Set(`techcrunch.com bloomberg.com reuters.com wsj.com ft.com nytimes.com fortune.com forbes.com cnbc.com axios.com
 theinformation.com venturebeat.com thenextweb.com siliconangle.com businessinsider.com geekwire.com theverge.com wired.com arstechnica.com
 economist.com theregister.com zdnet.com spacenews.com payloadspace.com statnews.com fiercebiotech.com endpts.com fiercehealthcare.com
-businesswire.com prnewswire.com globenewswire.com crunchbase.com news.crunchbase.com sifted.eu tech.eu eu-startups.com betakit.com
+technode.com businesswire.com prnewswire.com globenewswire.com crunchbase.com news.crunchbase.com sifted.eu tech.eu eu-startups.com betakit.com
 techcabal.com disrupt-africa.com wamda.com inc42.com entrackr.com yourstory.com e27.co techinasia.com latamlist.com contxto.com
 canarymedia.com heatmap.news electrek.co therobotreport.com finextra.com techfundingnews.com alleywatch.com theblock.co coindesk.com
 defensenews.com breakingdefense.com semafor.com washingtonpost.com latimes.com sfchronicle.com seattletimes.com bostonglobe.com
@@ -235,13 +248,28 @@ function strip(url) {
   } catch (_) { return url; }
 }
 
+// What the first sentence of the story adds: the round, and the sum in dollars when the
+// headline has it in yuan ("RMB 2 billion ($285 million)").
+function fromLead(r, lead) {
+  const first = clean(lead).slice(0, 420);
+  if (!r.stage) { const m = /\b(?:in|its|an?|of) (?:[\w-]+ ){0,3}?((?:pre[- ]?seed|seed|pre-?A\d?|angel|series [a-k]\d?\+?)) (?:\w+ )?(?:round|funding|financing|investment)/i.exec(first); if (m) r.stage = stageIn(`${m[1]} round`); }
+  if (r.amount && r.currency === 'CNY') {
+    const m = /RMB\s?[\d.,]+ (?:million|billion)[^()$]{0,20}\((?:about |around |approximately |roughly |over )?(?:US)?\$([\d.,]+) (million|billion)/i.exec(first);
+    const usd = m && Number(m[1].replace(/,/g, '')) * (m[2].toLowerCase() === 'billion' ? 1e9 : 1e6);
+    if (usd && Math.abs(r.amount / usd / PER_DOLLAR.CNY - 1) < 0.12) { r.amount = usd; r.currency = 'USD'; }
+  }
+}
+
 // What a currency is worth in euros, as in the rounds of the last year that Tech.eu
 // gives in both. Good enough to sort and add up; the headline's own sum is kept.
+// Currencies European rounds are never in. Three of them are tied to the dollar.
+const PER_DOLLAR = { CNY: 7.05, HKD: 7.8, SAR: 3.75, AED: 3.6725 };
 function ratesOf(funding) {
   const by = new Map([['EUR', [1]]]);
   const since = day(Date.now() - 365 * DAY);
   for (const r of funding) if (r.amount > 0 && r.amountEur > 0 && r.currency && r.date >= since) { if (!by.has(r.currency)) by.set(r.currency, []); by.get(r.currency).push(r.amountEur / r.amount); }
-  const out = {};
+  const out = {}, median = (l) => [...l].sort((a, b) => a - b)[l.length >> 1];
+  for (const [k, n] of Object.entries(PER_DOLLAR)) if (by.has('USD')) out[k] = median(by.get('USD')) / n;
   for (const [k, l] of by) if (l.length >= 3 || k === 'EUR') out[k] = l.sort((a, b) => a - b)[l.length >> 1];
   return out;
 }
@@ -268,12 +296,13 @@ function buildRaises({ news = [], stories = [], companies = [], funding = [], pa
   }
   for (const s of stories) {
     if (s.date < since) continue;
-    const r = readRaise(s.title, '', s.date.slice(0, 4));
+    const r = readRaise(s.title, '', s.date.slice(0, 4), { paper: !!s.paper });
     if (!r) continue;
+    if (s.paper) fromLead(r, s.lead);
     const host = hostOf(s.url), own = ownSite(host, r.company);
-    if (!own && person(r.company)) continue;
+    if (!own && !s.paper && person(r.company)) continue;
     const c = own ? byHost.get(baseOf(host)) || byHost.get(host) : null;
-    read.push({ ...r, title: s.title, date: s.date, url: strip(s.url), host, ...(c ? { startup: c.id } : own ? { site: `https://${baseOf(host)}` } : {}), own, sure: own || inPaper(host) });
+    read.push({ ...r, title: s.title, date: s.date, url: strip(s.url), host, ...(c ? { startup: c.id } : own ? { site: `https://${baseOf(host)}` } : {}), own, ...(s.country ? { country: s.country } : {}), sure: own || !!s.paper || inPaper(host) });
   }
   read.sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
   // A name that one story ties to a website or a startup is the same in the others.
@@ -318,9 +347,10 @@ function buildRaises({ news = [], stories = [], companies = [], funding = [], pa
     const eur = amount && rates[currency] ? amount * rates[currency] : null;
     out.push({
       id: `news-${nameKey(best.company).slice(0, 24)}-${date.slice(0, 7)}`, date, company: (c ? c.name : best.company).replace(/[,;]+$/, ''),
-      ...(c && c.country ? { country: c.country } : {}), ...(c && c.location ? { city: String(c.location).split(',')[0].trim() } : {}),
+      ...(c && c.country ? { country: c.country } : pick('country') ? { country: pick('country') } : {}), ...(c && c.location ? { city: String(c.location).split(',')[0].trim() } : {}),
       sectors: c ? (c.tags || []).slice(0, 3) : [], stage: pick('stage') || '', amount, currency,
       amountUsd: currency === 'USD' ? amount : rates.USD ? round3(eur / rates.USD) : null, amountEur: currency === 'EUR' ? amount : round3(eur),
+      ...(amount == null && pick('roughly') ? { roughly: pick('roughly') } : {}),
       investors: pick('investors') || [], ...(site ? { site } : {}), title: titleOf(best.title, best.host), url: best.url, reportedBy: best.host,
       ...(hosts.size > 1 ? { alsoIn: [...hosts].filter((h) => h !== baseOf(best.host)).slice(0, 4) } : {}),
       ...(c ? { portfolio: [c.id, ...(c.sameAs || [])], accelerators: [...new Set([c.source, ...(c.alsoIn || [])])] } : {}),
@@ -387,6 +417,7 @@ async function syncRaises(rootDir, companies, { log = console.log } = {}) {
   let stories = [];
   // The first time everything; after that the last weeks are enough.
   try { stories = await fromHackerNews({ since: before.length ? day(Date.now() - 45 * DAY) : START, log }); } catch (e) { log(`   Hacker News left out this time: ${e.message}`); }
+  stories.push(...await fromPapers({ log }));
   const rows = buildRaises({ news: read('news.json'), stories, companies, funding: read('funding.json'), past: readPast(rootDir), before });
   if (rows.length) fs.writeFileSync(file, toLines(rows));
   log(`   ${rows.length} rounds outside Tech.eu (${rows.length - before.length} new)`);

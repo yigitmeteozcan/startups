@@ -1,7 +1,7 @@
 # Startup brief: Deep tech
 
-Updated 2026-12-24 03:32 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-24 07:11 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked, and Form D filings with the SEC. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -15,6 +15,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-15: **Aktoria Robotics** (San Francisco, United States) raised $6M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-aktoria-robotics) · [source](https://www.business-standard.com/companies/start-ups/aktoria-raises-6-million-to-scale-real-world-data-collection-for-robots-126121501330_1.html)
 - 2026-12-15: **Grip** (Zürich, Switzerland) raised $3M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-grip) · [source](https://techfundingnews.com/grip-3m-pre-seed-food-waste-robots/)
 - 2026-12-14: **Kara** (San Francisco, United States) raised $8.2M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-kara) · [source](https://finance.yahoo.com/technology/ai/articles/kara-raises-8-2m-cool-170000892.html)
+
+## US startups that reported a round to the SEC and are in no headline we know (last 10 days)
+
+Nothing new.
 
 ## US startups that won a government grant (last 30 days)
 

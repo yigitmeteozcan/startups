@@ -984,6 +984,12 @@ a.gp-co:hover { border-color: var(--ink); }
 .live-where::after { content: "▾"; margin-left: 5px; font-size: 10px; }
 .live-tag:hover { background: var(--accent-ink); }
 .live-tag i { width: 8px; height: 8px; border-radius: 50%; background: #fff; animation: live-pulse 1.8s ease-in-out infinite; }
+.seg .on-air { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 7px; vertical-align: 1px; background: #1a8f3c; animation: live-pulse 1.8s ease-in-out infinite; }
+.seg[aria-pressed="true"] .on-air { background: #7be08f; }
+@media (prefers-reduced-motion: reduce) { .seg .on-air { animation: none; } }
+.round time .just { display: block; width: max-content; margin-bottom: 4px; padding: 2px 7px; font: 500 11px/1.4 var(--mono); color: #0c7a0c; background: #e4f5e6; }
+.inv[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.inv[aria-pressed="true"] b { color: inherit; }
 @keyframes live-pulse { 50% { opacity: .3; transform: scale(.7); } }
 .live-view { flex: 1; min-width: 0; overflow: hidden; }
 .live-track { display: flex; width: max-content; }
@@ -1974,7 +1980,7 @@ table.ck { width: 100%; border-collapse: collapse; background: var(--card); bord
   .lede-more, .hero-sm > .stats, .rr-proof { display: none; }
   .slim { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-right: -14px; padding-right: 14px; gap: 8px; }
   .slim::-webkit-scrollbar { display: none; }
-  .slim > *, .slim .toolbar-actions > * { flex: none; }
+  .slim > *, .slim .toolbar-actions > *, .slim .toolbar-left > * { flex: none; white-space: nowrap; }
   .slim .toolbar-actions, .slim .toolbar-left { display: contents; }
   /* Export stays in sight at the end of the line, the other buttons slide under it. */
   .slim #btn-export, .parks-row #btn-export { position: sticky; right: 14px; z-index: 1; padding: 8px 12px; font-size: 13px; white-space: nowrap; box-shadow: 0 0 0 6px var(--paper), 24px 0 0 6px var(--paper); }

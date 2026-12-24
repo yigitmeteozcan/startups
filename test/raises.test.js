@@ -106,7 +106,7 @@ test('committed rounds from headlines: every line can be checked', () => {
   assert.equal(new Set(rows.map((r) => r.id)).size, rows.length);
   for (const r of rows) {
     assert.ok(r.company && /^20\d\d-\d\d-\d\d$/.test(r.date) && /^https?:\/\//.test(r.url) && r.reportedBy && (r.month ? r.date.endsWith('-01') : r.title) && r.title.length <= 160, r.id);
-    assert.ok(r.amount || r.stage || r.investors.length, `${r.id}: nothing about the round`);
+    assert.ok(r.amount || r.stage || r.roughly || r.investors.length, `${r.id}: nothing about the round`);
     assert.ok(!/\b(startup|firm|CEO)$/i.test(r.company) && r.company.length < 60, r.company);
   }
 });

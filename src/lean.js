@@ -9,7 +9,7 @@
 const fs = require('fs');
 const path = require('path');
 const { shardOf, SHARDS, FIELDS } = require('../docs/whole');
-const { pack } = require('../docs/rounds');
+const { pack, packForms } = require('../docs/rounds');
 const { REGIONS } = require('../docs/match');
 const { oneSpelling } = require('./funds');
 
@@ -58,4 +58,11 @@ const writeRounds = (base, rounds) => {
   save(path.join(base, 'rounds.json'), `{"fields":${JSON.stringify(fields)},"rows":[\n${rows.map((r) => JSON.stringify(r)).join(',\n')}\n]}\n`);
 };
 
-module.exports = { leanList, shardsOf, writeLean, writeRounds };
+// The rounds reported to the SEC, a quarter of the size of data/filings.json.
+const writeForms = (base, filings) => {
+  if (!filings.length) return;
+  const { fields, rows } = packForms(filings);
+  save(path.join(base, 'us-rounds.json'), `{"fields":${JSON.stringify(fields)},"rows":[\n${rows.map((r) => JSON.stringify(r)).join(',\n')}\n]}\n`);
+};
+
+module.exports = { writeForms, leanList, shardsOf, writeLean, writeRounds };

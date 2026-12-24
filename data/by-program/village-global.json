@@ -267,7 +267,18 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "rounds": [
+      {
+        "date": "2025-12-31",
+        "stage": "",
+        "amountEur": 114000000,
+        "amountUsd": 131307594,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1863211/000186321125000003/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      }
+    ]
   },
   {
     "source": "villageglobal",
@@ -325,6 +336,26 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-07-22",
+        "stage": "",
+        "amountEur": 136000000,
+        "amountUsd": 156849785,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1952065/000121390026080476/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      },
+      {
+        "date": "2025-10-03",
+        "stage": "",
+        "amountEur": 131000000,
+        "amountUsd": 151900000,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1952065/000121390025095601/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      }
+    ],
     "wikidata": "Q142125152",
     "founded": 2022,
     "foundedVia": "Wikidata"
@@ -2292,10 +2323,22 @@
       "country": ""
     },
     "id": "villageglobal-simplywise",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-10-23",
+        "stage": "",
+        "amountEur": 10400000,
+        "amountUsd": 12000000,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1793204/000179320425000002/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      }
+    ],
+    "countryVia": "filing"
   },
   {
     "source": "villageglobal",

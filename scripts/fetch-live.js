@@ -2,6 +2,7 @@
 // `npm run fetch:live` — the quick update that runs several times a day between
 // the daily full builds: new funding rounds, US grants, hackathons and funding calls,
 // hackathon winners on GitHub, launches on Hacker News, who is on the move, and the lines in the live bar. The company files are only read.
+// `npm run fetch:live -- --rounds` looks for new rounds only and takes a minute.
 
 const path = require('path');
 const { updateFunding, readJson } = require('../src/funding');
@@ -12,6 +13,7 @@ const { writeNear } = require('../src/near');
 const { updateIndie } = require('../src/indie');
 const { updateGrants } = require('../src/grants');
 const { syncRaises } = require('../src/raises');
+const { syncFilings } = require('../src/sec');
 const { updateMilestones } = require('../src/milestones');
 const { updateEuProjects } = require('../src/eu');
 const { updateWikidata } = require('../src/wikidata');
@@ -30,11 +32,16 @@ async function main() {
   const companies = readJson(path.join(rootDir, 'data', 'all.json'), []);
   if (!companies.length) throw new Error('data/all.json is empty or missing.');
   const { rounds } = await updateFunding(companies, { rootDir });
-  const [events] = await Promise.all([
+  const quiet = (what) => (err) => console.log(`::warning::${what} were not updated: ${err.message}`);
+  // One after the other: a filing is compared with the headlines.
+  const more = () => syncRaises(rootDir, companies).catch(quiet('Rounds from headlines')).then(() => syncFilings(rootDir, companies)).catch(quiet('Rounds from SEC filings'));
+  const onlyRounds = process.argv.includes('--rounds');
+  if (onlyRounds) await more();
+  const [events] = onlyRounds ? [readJson(path.join(rootDir, 'data', 'events.json'), [])] : await Promise.all([
     updateEvents({ rootDir }),
     updateProjects({ rootDir }).catch((err) => console.log(`::warning::Early projects were not updated: ${err.message}`)),
     updateLaunches({ rootDir, companies }).catch((err) => console.log(`::warning::Hacker News launches were not updated: ${err.message}`)),
-    syncRaises(rootDir, companies).catch((err) => console.log(`::warning::Rounds from headlines were not updated: ${err.message}`)),
+    more(),
     updateGrants({ rootDir, companies }).catch((err) => console.log(`::warning::US grants were not updated: ${err.message}`)),
     updateMilestones({ rootDir, companies }).catch((err) => console.log(`::warning::FDA clearances and trials were not updated: ${err.message}`)),
     updateEuProjects({ rootDir, companies }).catch((err) => console.log(`::warning::EU projects were not updated: ${err.message}`)),
@@ -42,7 +49,7 @@ async function main() {
     updateIndie({ rootDir, companies }).catch((err) => console.log(`::warning::Independent AI startups were not updated: ${err.message}`)),
   ]);
   // After the projects: both use GitHub's search, which counts its questions.
-  await updateMovers({ rootDir, companies }).catch((err) => console.log(`::warning::Movers were not updated: ${err.message}`));
+  if (!onlyRounds) await updateMovers({ rootDir, companies }).catch((err) => console.log(`::warning::Movers were not updated: ${err.message}`));
   const live = writeLive(path.join(rootDir, 'data'), { companies, rounds, events, labels: SOURCE_LABELS });
   writeDigest(path.join(rootDir, 'data'), { companies, rounds, events });
   writeFeed(path.join(rootDir, 'data'), { companies, rounds, events, news: readJson(path.join(rootDir, 'data', 'news.json'), []) });

@@ -18441,7 +18441,18 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "rounds": [
+      {
+        "date": "2026-03-16",
+        "stage": "",
+        "amountEur": 6110000,
+        "amountUsd": 7069529,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1738044/000173804426000002/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      }
+    ]
   },
   {
     "source": "era",
@@ -30739,7 +30750,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
@@ -30748,7 +30759,8 @@
     ],
     "foundersFrom": "a16z-databricks",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "filing"
   },
   {
     "id": "svangel-drata",
@@ -32920,7 +32932,18 @@
     ],
     "foundersFrom": "yc-standard-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-08-20",
+        "stage": "",
+        "amountEur": 865000,
+        "amountUsd": 1000000,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1755359/000175535926000004/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      }
+    ]
   },
   {
     "id": "svangel-tabular",

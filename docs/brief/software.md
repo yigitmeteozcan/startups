@@ -1,7 +1,7 @@
 # Startup brief: Software
 
-Updated 2026-12-24 03:32 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-24 07:12 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked, and Form D filings with the SEC. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -9,10 +9,15 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## New rounds in the US and the world, from headlines (last 14 days)
 
+- 2026-12-21: **Cyan Analytics** (Brazil) raised $355K. [source](https://latamlist.com/cyan-analytics-raises-355k-from-br-angels/)
 - 2026-12-15: **Aktoria Robotics** (San Francisco, United States) raised $6M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-aktoria-robotics) · [source](https://www.business-standard.com/companies/start-ups/aktoria-raises-6-million-to-scale-real-world-data-collection-for-robots-126121501330_1.html)
 - 2026-12-15: **Freebuff** (San Francisco, United States) raised $15M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freebuff) · [source](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
 - 2026-12-14: **Clickhouse** raised $500M, Series D+. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=khosla-clickhouse) · [source](https://clickhouse.com/blog/clickhouse-raises-500-million-series-e)
 - 2026-12-14: **Superbar** (Toronto, Canada) raised $4.6M, Seed. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-superbar) · [source](https://dealroom.co/news/181701-lumier-launches-with-4-6m-seed-for-layered-ai-video-editing/)
+
+## US startups that reported a round to the SEC and are in no headline we know (last 10 days)
+
+Nothing new.
 
 ## US startups that won a government grant (last 30 days)
 

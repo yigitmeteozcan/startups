@@ -1,7 +1,7 @@
 # Startup brief: Fintech
 
-Updated 2026-12-24 03:32 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-24 07:12 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked, and Form D filings with the SEC. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -12,6 +12,13 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-18: **Selma Finance** (Helsinki, Switzerland, Fintech) raised €1.3M, from Republic Europe. [source](https://funding.tech.eu/deals/A109FBC4-AE2E-48FC-92E8-03C68FEFD692)
 
 ## New rounds in the US and the world, from headlines (last 14 days)
+
+- 2026-12-19: **Moneymoon** (Saudi Arabia) raised $6M, Series A. [source](https://www.wamda.com/2026/12/saudi-arabia-moneymoon-raises-6-million-scale-p2p-lending)
+- 2026-12-16: **Axis** (Egypt) raised $35M, Series A. [source](https://www.wamda.com/2026/12/axis-raises-34-5-million-series-a-scale-digital-financial-services)
+- 2026-12-16: **Codebase Technologies** (United Arab Emirates) raised $5M. [source](https://www.wamda.com/2026/12/codebase-technologies-secures-5-million-accelerate-ai-adoption-banking)
+- 2026-12-14: **Bokra** (Egypt) raised $7.4M, led by Sawari Ventures. [source](https://www.wamda.com/2026/12/egyptian-fintech-bokra-secures-7-4-million-led-sawari-ventures)
+
+## US startups that reported a round to the SEC and are in no headline we know (last 10 days)
 
 Nothing new.
 

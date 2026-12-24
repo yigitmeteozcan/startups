@@ -13,7 +13,7 @@
   const STARTERS = [...(here ? [`Startups in ${here}`, `Seed in ${here}`] : []), "AI in the United States", "Seed fintech in Europe", "Climate in Germany", "Health in the United Kingdom"];
   const STEP = 60;
   const FEW = 4;     // of each kind a day, in the list of everything
-  const NOUN = { startup: "new startups", round: "rounds", news: "stories", call: "open calls" };
+  const NOUN = { startup: "new startups", round: "rounds", news: "stories", call: "open calls", filing: "rounds reported to the SEC" };
   const opened = new Set(); // "2026-12-23 round": days shown whole
 
   let feed = null;
@@ -37,6 +37,7 @@
 
   // ── One line ────────────────────────────────────────────────────────────────
   function headline(i) {
+    if (i.filing) return `Raised ${paid(i)}, reported to the SEC`;
     if (i.kind === "round") return [paid(i) ? `Raised ${paid(i)}` : "Raised a round", i.stage].filter(Boolean).join(", ");
     if (i.kind === "startup") return `Joined ${accel(i.source)}`;
     if (i.kind === "news") return "In the news";
@@ -63,7 +64,7 @@
         people.length > 0 && h("p", { class: "td-who" }, "From ", people, i.investors.length > 5 && ` and ${i.investors.length - 5} more`),
         h("div", { class: "td-meta" },
           i.kind === "round" && Math.abs(daysFromToday(i.date) - daysFromToday(i.added.slice(0, 10))) > 1 && h("span", {}, `Announced ${fmt(i.date, { year: undefined })}`),
-          i.country && h("span", {}, i.country), (i.tags || []).slice(0, 2).map((t) => h("span", {}, t)),
+          i.country && h("span", {}, [i.place, i.country].filter(Boolean).join(", ")), (i.tags || []).slice(0, 2).map((t) => h("span", {}, t)),
           (i.sources || []).length > 0 && h("span", {}, `${i.sources.map(accel).join(", ")} startup`),
           why.filter((w) => box === "you" || box === "all" || why.length > 1).slice(0, 2).map((w) => h("span", { class: "td-why" }, w)))),
       h("div", { class: "td-acts" },
@@ -96,13 +97,13 @@
   function short(items) {
     const days = new Map();
     for (const i of items) {
-      const key = `${i.added.slice(0, 10)} ${i.kind}`;
+      const key = `${i.added.slice(0, 10)} ${i.filing ? "filing" : i.kind}`;
       if (!days.has(key)) days.set(key, []);
       days.get(key).push(i);
     }
     return [...days].flatMap(([key, l]) => {
       const near = [...l.filter((i) => here && i.country === here), ...l.filter((i) => !here || i.country !== here)];
-      return opened.has(key) || l.length <= FEW + 1 ? near : [...near.slice(0, FEW), { rest: l.length - FEW, key, kind: l[0].kind, added: l[0].added, next: near[FEW].id }];
+      return opened.has(key) || l.length <= FEW + 1 ? near : [...near.slice(0, FEW), { rest: l.length - FEW, key, kind: l[0].filing ? "filing" : l[0].kind, added: l[0].added, next: near[FEW].id }];
     });
   }
   function restButton({ rest, key, kind: k, next }) {

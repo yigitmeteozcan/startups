@@ -84,6 +84,7 @@ function renderReadme(meta, stats) {
   const nLaunches = (E.launches && E.launches.count) || 0;
   const nGrants = (E.grants && E.grants.count) || 0;
   const nRaises = (E.raises && E.raises.count) || 0;
+  const nFilings = (E.filings && E.filings.count) || 0;
   const nIndie = (E.indie && E.indie.count) || 0;
   const parks = E.technoparks || {};
   const nMovers = (E.movers && E.movers.count) || 0;
@@ -296,8 +297,10 @@ ${nFunding ? `## 💶 Funding rounds
 - **Only what concerns you:** follow a thesis, investors or saved startups on [What’s new](${SITE}today.html) and see what came in since your last visit. No account; the list stays in your browser.
 - **As a weekly summary:** [What’s new](${SITE}today.html?post=1) has this week as a text ready to post: the biggest rounds, new startups and deadlines.
 - **Per company:** \`rounds\` in the JSON lists every known round, newest first.
-- **Coverage:** Europe, including Türkiye and the UK. Companies elsewhere have no \`rounds\`, which does not mean they never raised.
-${nRaises ? `- **More sources in one list:** [${n(nRaises)} rounds](${SITE}funding.html?in=world) outside Tech.eu since 2024 ([\`raises.json\`](${E.raises.api})). Most are in the US and the rest of the world, read from the news startups list on their pages at Y Combinator, their own announcements and Hacker News: only what a headline says plainly, with a link to the story. Small European rounds come from the [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/), which gives the month (\`month: true\`).
+- **Coverage:** Europe, including Türkiye and the UK. Elsewhere \`rounds\` has what headlines and SEC filings tell; an empty list does not mean a company never raised.
+${nRaises ? `- **More sources in one list:** [${n(nRaises)} rounds](${SITE}funding.html?in=world) outside Tech.eu since 2024 ([\`raises.json\`](${E.raises.api})). Most are in the US and the rest of the world, read from the news startups list on their pages at Y Combinator, their own announcements, Hacker News, TechNode (China), LatamList (Latin America) and Wamda (Middle East): only what a headline says plainly, with a link to the story. Small European rounds come from the [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/), which gives the month (\`month: true\`).
+` : ''}${nFilings ? `- **US rounds from the SEC:** [${n(nFilings)} rounds](${SITE}funding.html?in=world&only=sec) US companies reported to the SEC on a Form D since October 2025 ([\`filings.json\`](${E.filings.api})): how much was sold, of how much, since when and to how many investors. Funds, listed companies and amendments are left out. Many of these rounds are never announced.
+- **Live:** [every new round in the world](${SITE}funding.html), newest first; the page looks for new ones by itself.
 ` : ''}${nGrants ? `- **In the US:** [${n(nGrants)} grants to startups](${SITE}funding.html?in=us) from the National Science Foundation and the National Institutes of Health since 2024 ([\`grants.json\`](${E.grants.api})): who won, for building what, where and how much. The grant takes no shares.
 ` : ''}
 \`\`\`python

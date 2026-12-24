@@ -1613,7 +1613,7 @@ const TOOLS = [
   {
     name: 'funding_rounds',
     title: 'Search funding rounds',
-    description: 'Startup funding rounds since 2024, newest first, with amount, stage and investors: Europe in full, the US and the rest of the world as far as headlines tell.',
+    description: 'Startup funding rounds since 2024, newest first, with amount, stage and investors: Europe in full, the US from what companies report to the SEC (since October 2025) and headlines, the rest of the world as far as headlines tell.',
     input: {
       company: str('Company name'), investor: str('Investor name'), country: str('Country or region'), sector: str('Sector as Tech.eu names it: "Fintech", "Healthtech", "AI", "Cleantech"'),
       stage: { type: 'string', enum: ['Pre-Seed', 'Seed', 'Series A', 'Series B', 'Series C', 'Series D+', 'Growth/Late', 'Grant', 'Debt'], description: 'Round stage' },
@@ -1622,8 +1622,8 @@ const TOOLS = [
       sort: { type: 'string', enum: ['newest', 'largest'], description: 'Default: newest' }, limit: LIMIT, offset: OFFSET,
     },
     async run(a, load) {
-      const [europe, told] = await Promise.all([load('funding.json'), load('raises.json').catch(() => [])]);
-      const rounds = [...europe, ...told];
+      const [europe, told, filings] = await Promise.all([load('funding.json'), load('raises.json').catch(() => []), load('filings.json').catch(() => [])]);
+      const rounds = [...europe, ...told, ...filings.filter((r) => !r.told)];
       const places = placesOf(a.country);
       const since = date(a.since, 'since');
       const [company, investor, sector] = [a.company, a.investor, a.sector].map((x) => M.fold(text(x)));
@@ -1636,7 +1636,7 @@ const TOOLS = [
       const part = hits.slice(skip, skip + n);
       const total = hits.reduce((s, r) => s + (r.amountEur || 0), 0);
       const others = part.some((r) => r.reportedBy && !/^Tech\.eu/.test(r.source));
-      return [`${shown(skip, part.length, hits.length)} ${eur(total)} disclosed in all.`, '', ...part.map(roundLine), '', TECH_EU, ...(others ? ['Rounds with another source named come from headlines or a public directory; not every round makes the news.'] : [])].join('\n');
+      return [`${shown(skip, part.length, hits.length)} ${eur(total)} disclosed in all.`, '', ...part.map(roundLine), '', TECH_EU, ...(others ? ['Rounds with another source named come from headlines, a public directory or a Form D filing with the SEC, which tells what is sold and names no investor; not every round is known.'] : [])].join('\n');
     },
   },
   {

@@ -19,7 +19,7 @@ const slim = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !==
 // The address of a story without what is added to follow its readers.
 const story = (url) => String(url || '').split(/[?#]/)[0];
 
-function buildFeed({ companies = [], rounds = [], events = [], news = [], raises = [], previous = null, now = new Date() }) {
+function buildFeed({ companies = [], rounds = [], events = [], news = [], raises = [], filings = [], previous = null, now = new Date() }) {
   const today = day(now);
   const since = day(now.getTime() - (DAYS - 1) * 86400000);
   const recent = (d) => d >= since && d <= today;
@@ -41,7 +41,12 @@ function buildFeed({ companies = [], rounds = [], events = [], news = [], raises
     // Rounds from headlines, in dollars. The press line about the same story is left out.
     ...raises.filter((r) => !r.month && recent(r.date)).map((r) => slim({
       id: `r-${r.id}`, kind: 'round', date: r.date, title: r.company, startup: (r.portfolio || [])[0], sources: r.accelerators, country: r.country,
-      tags: (r.sectors || []).slice(0, 6), stage: r.stage, amountEur: r.amountEur, amountUsd: r.amountUsd, text: r.title, investors: r.investors, url: r.url,
+      tags: (r.sectors || []).slice(0, 6), stage: r.stage, amountEur: r.amountEur, amountUsd: r.amountUsd, roughly: r.roughly, text: r.title, investors: r.investors, url: r.url,
+    })),
+    // Rounds a company reported to the SEC and no headline tells.
+    ...filings.filter((r) => recent(r.date) && !r.told).map((r) => slim({
+      id: `r-${r.id}`, kind: 'round', filing: 1, date: r.date, title: r.company, startup: (r.portfolio || [])[0], sources: r.accelerators, country: r.country,
+      place: [r.city, r.state].filter(Boolean).join(', '), tags: (r.sectors || []).slice(0, 6), stage: r.stage, amountEur: r.amountEur, amountUsd: r.amountUsd, url: r.url,
     })),
     ...news.filter((n) => recent(n.date) && !told.has(`${n.startup}|${story(n.url)}`)).map((n) => {
       const c = byId.get(n.startup) || {};
@@ -75,7 +80,7 @@ const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(f
 // One line per item, so the daily change in git is only what is new.
 function writeFeed(dataDir, input) {
   const file = path.join(dataDir, 'feed.json');
-  const feed = buildFeed({ previous: readJson(file, null), raises: readJson(path.join(dataDir, 'raises.json'), []), ...input });
+  const feed = buildFeed({ previous: readJson(file, null), raises: readJson(path.join(dataDir, 'raises.json'), []), filings: readJson(path.join(dataDir, 'filings.json'), []), ...input });
   fs.writeFileSync(file, `{"days":${feed.days},"items":[\n${feed.items.map((i) => JSON.stringify(i)).join(',\n')}\n]}\n`);
   return feed;
 }

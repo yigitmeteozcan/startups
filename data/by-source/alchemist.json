@@ -1102,8 +1102,20 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-03-19",
+        "stage": "Debt",
+        "amountEur": 5190000,
+        "amountUsd": 6000000,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1681608/000123191926000264/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      }
+    ],
+    "countryVia": "filing"
   },
   {
     "id": "alchemist-switch-automation",
@@ -10037,7 +10049,27 @@
     },
     "country": "United States",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "rounds": [
+      {
+        "date": "2026-01-20",
+        "stage": "",
+        "amountEur": 476000,
+        "amountUsd": 550000,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2090873/000209087326000001/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      },
+      {
+        "date": "2025-10-17",
+        "stage": "",
+        "amountEur": 497000,
+        "amountUsd": 575000,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2090873/000209087325000001/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      }
+    ]
   },
   {
     "id": "alchemist-datagusto",
