@@ -1,5 +1,5 @@
 {
-"note": "Companies in a technopark whose list lacks them, each with the page that says so. by: register (GLEIF, CC0), eu (CORDIS, CC BY 4.0), paper (the address its own people give on a scientific paper, found with OpenAlex, CC0), incubator (the page of the park's own incubator), member (an industry body), news (the park's own news page names the firm as one of its own). A line without `seen` has no date: it counts only once the company's own website gives the same address (data/_state/websites.json, pk).",
+"note": "Companies in a technopark whose list lacks them, each with the page that says so. by: register (GLEIF, CC0), eu (CORDIS, CC BY 4.0), paper (the address its own people give on a scientific paper, found with OpenAlex, CC0), incubator (the page of the park's own incubator), member (an industry body), news (the park's own news page names the firm as one of its own), fair (the address the firm gives on its exhibitor page at a trade fair). A line without `seen` has no date: it counts only once the company's own website gives the same address (data/_state/websites.json, pk).",
 "firms": [
 {"park":"burdur","name":"Algbe Arge Biyoteknoloji Danışmanlık Sanayi ve Ticaret A.Ş.","by":"register","seen":"2026-03-02","url":"https://search.gleif.org/"},
 {"park":"cukurova","name":"Esok Enerji ve Teknoloji A.Ş.","by":"register","seen":"2025-11-10","url":"https://search.gleif.org/"},
@@ -241,6 +241,20 @@
 {"park":"duzce","name":"Winter Wolves Studios","by":"news","seen":"2026-09-20","url":"https://www.duzceteknopark.com/blog/"},
 {"park":"gosb","name":"Exar","by":"news","seen":"2024-12-01","url":"https://gosbteknopark.com/firmalardan-haberler/gosb-teknopark-firmasi-exar-big-bang-2024te-75-bin-dolar-yatirim-ve-300-bin-tl"},
 {"park":"gaziantep","name":"SAHA GEÇİŞ KONTROL VE BİLİŞİM TEKNOLOJİLERİ A.Ş.","by":"news","seen":"2026-11-09","url":"https://www.gaziantepteknopark.com.tr/haber/gaun-teknopark-firmasi-okulyodan-13-milyon-dolarlik-yatirim-basarisi-8006"},
-{"park":"trakya","name":"Megacode","by":"site","seen":"2026-12-24","url":"https://www.megacode.com.tr/en/contact"}
+{"park":"trakya","name":"Megacode","by":"site","seen":"2026-12-24","url":"https://www.megacode.com.tr/en/contact"},
+{"park":"istanbul","name":"Lorentis Teknoloji A.Ş.","by":"site","seen":"2026-12-24","url":"https://lorentiselectronics.com/contact/","site":"https://lorentiselectronics.com"},
+{"park":"istanbul","name":"Skymol","by":"site","seen":"2026-12-24","url":"https://www.skymol.com.tr/ileti%C5%9Fim","site":"https://www.skymol.com.tr"},
+{"park":"istanbul","name":"Pratik Beton","by":"site","seen":"2026-12-24","url":"https://pratikbeton.com.tr/tr/iletisim/","site":"https://pratikbeton.com.tr"},
+{"park":"istanbul","name":"Han Sistem Teknoloji Mühendislik Sanayi ve Ticaret A.Ş.","by":"site","seen":"2026-12-24","url":"https://han-stm.com/","site":"https://han-stm.com"},
+{"park":"istanbul","name":"Atapars Defence","by":"fair","seen":"2026-05-09","url":"https://www.sahaexpo.com/en/exhibitor/atapars","site":"https://ataparsdefence.com"},
+{"park":"istanbul","name":"Taloshub","by":"fair","seen":"2026-05-09","url":"https://www.sahaexpo.com/en/exhibitor/taloshub","site":"https://taloshub.com"},
+{"park":"istanbul","name":"Uzinova Space","by":"fair","seen":"2026-05-09","url":"https://www.sahaexpo.com/en/exhibitor/uzinova-space","site":"https://uzinova.com"},
+{"park":"istanbul","name":"Solar8 Enerji ve İleri Teknoloji A.Ş.","by":"fair","seen":"2026-05-09","url":"https://www.sahaexpo.com/en/exhibitor/solar8","site":"https://solar8.app"},
+{"park":"istanbul","name":"Hyper Item","by":"fair","seen":"2026-05-09","url":"https://www.sahaexpo.com/en/exhibitor/hyper-item"},
+{"park":"istanbul","name":"SuTech Otonom Teknoloji A.Ş.","by":"fair","seen":"2026-05-09","url":"https://www.sahaexpo.com/en/exhibitor/sutech","site":"https://www.sutech.com.tr"},
+{"park":"istanbul","name":"BTK Savunma","by":"fair","seen":"2026-05-09","url":"https://www.sahaexpo.com/en/exhibitor/btk-savunma"},
+{"park":"ulutek","name":"TDK Teknoloji","by":"fair","seen":"2026-05-09","url":"https://www.sahaexpo.com/en/exhibitor/tdk-teknoloji","site":"https://www.tdkteknoloji.com.tr"},
+{"park":"bilisim-kocaeli","name":"Ottomotive Mühendislik ve Tasarım A.Ş.","by":"fair","seen":"2026-05-09","url":"https://sahaexpo.com/en/katilimci/ottomotive-muhendislik","site":"https://ottomotive.tech"},
+{"park":"odtu","name":"Kale Andar","by":"fair","seen":"2026-05-09","url":"https://www.sahaexpo.com/en/exhibitor/kale-andar"}
 ]
 }

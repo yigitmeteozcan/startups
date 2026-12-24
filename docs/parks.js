@@ -44,7 +44,7 @@
   const euText = (e) => `${e.projects} EU ${e.projects === 1 ? "project" : "projects"}${e.amountEur ? `, ${euros(e.amountEur)}` : ""}`;
   const patentText = (p) => `${p.applications.toLocaleString("en")} European ${p.applications === 1 ? "patent application" : "patent applications"}${p.granted ? `, ${p.granted.toLocaleString("en")} granted` : ""}`;
   // Not in the park's own list: who says that the company is there.
-  const BY = { incubator: "the page of its incubator", register: "the register of legal entities (GLEIF)", eu: "the address in the EU's project database", paper: "the address its people give on a scientific paper", news: "the park's own news", site: "the address on its own website" };
+  const BY = { incubator: "the page of its incubator", register: "the register of legal entities (GLEIF)", eu: "the address in the EU's project database", paper: "the address its people give on a scientific paper", news: "the park's own news", fair: "the address on its page at a trade fair", site: "the address on its own website" };
   const foundText = (c) => c.foundAt && c.foundAt.map((f) => `Not on the list of ${(parks.get(f.park) || {}).name || "the park"}: from ${BY[f.by] || "another open source"}, ${month(f.seen)}`).join(". ");
   const SELLS = { services: "services", large: "part of a large company", investor: "investor" };
   function badge(c) {
