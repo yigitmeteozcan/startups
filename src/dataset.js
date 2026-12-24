@@ -6,7 +6,7 @@ const { finalizeCompanies, shareFacts, slugify } = require('./finalize');
 const { correct } = require('./corrections');
 const { buildGeo } = require('./geo');
 const { toCsv: toPipelineCsv } = require('../docs/pipeline');
-const { applyRaises, forRadar } = require('./raises');
+const { applyRaises, forRadar, CHECKED } = require('./raises');
 const { applyFilings } = require('./sec');
 const { applyFunding, loadFunding, loadSites, readJson } = require('./funding');
 const { applyMilestones } = require('./milestones');
@@ -587,7 +587,7 @@ function writeDataset(
   if (base === path.resolve(rootDir, 'data')) {
     writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt, raise, lastly, rises);
     writeNear(path.resolve(rootDir), companies, funding);
-    completeTechnoparks(path.resolve(rootDir), companies, loadWebsites(rootDir), funding, loadParkSites(rootDir));
+    completeTechnoparks(path.resolve(rootDir), companies, loadWebsites(rootDir), [...funding, ...readJson(path.join(base, 'raises.json'), []).filter((r) => r.source === CHECKED)], loadParkSites(rootDir));
     writeCalendars(path.resolve(rootDir), events, stats.generatedAt);
     updateBriefs(path.resolve(rootDir), { companies, labels: SOURCE_LABELS });
   }
