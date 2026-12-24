@@ -732,13 +732,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F2F5DA22-E697-4919-8825-7409513ED7D3"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 25,
-      "times": 4.8,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -1104,7 +1098,13 @@
         ],
         "url": "https://funding.tech.eu/deals/C4C902EE-B144-47BB-A7A9-95D749BB74BA"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "yc",
@@ -1331,8 +1331,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.5,
+      "chance": 12,
+      "times": 2.3,
       "phase": "early"
     }
   },

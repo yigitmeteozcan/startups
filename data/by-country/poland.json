@@ -905,8 +905,13 @@
     "extra": {},
     "id": "yc-enso",
     "country": "Poland",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "kima-luna"
+    ],
     "latestNews": {
       "title": "Read Enso's Pitch Deck to Raise $16.5M From SignalFire, Y Combinator",
       "url": "https://www.businessinsider.com/enso-series-a-pitch-deck-signalfire-khosla-and-y-combinator-2022-4",
@@ -1368,6 +1373,7 @@
         "url": "https://funding.tech.eu/deals/555946F2-543A-4DFD-BDC4-E008FA18D23B"
       }
     ],
+    "countryVia": "round",
     "milestones": [
       {
         "kind": "eu",
@@ -1910,12 +1916,13 @@
         ],
         "url": "https://funding.tech.eu/deals/F7E918D2-E971-405F-9985-EB3CE8FCE595"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "id": "kima-luna",
     "source": "kima",
-    "name": "Luna",
+    "name": "Enso",
     "description": "Next generation Open Source Self Serving BI",
     "logo": "",
     "website": "http://enso.org",
@@ -1938,18 +1945,38 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sylwia Brodacka",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sylwia-brodacka/",
+        "twitter": "https://twitter.com/sylwiab",
+        "bio": "Leader, software developer, physicist. Used to design materials to build 🚀 Now creates tools to open up new possibilities for people. Addicted to sports, 🐕 lover.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/54b7d7777c6d4e9dcf5da8a780e49bd2acbb587e.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/enso-analytics",
+      "twitter": "https://x.com/enso_org",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/enso-org"
     },
     "extra": {
       "country": "Poland"
     },
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-enso"
+    ],
+    "foundersFrom": "yc-enso",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ensoanalytics.com",
+    "nameOriginal": "Luna"
   },
   {
     "id": "pointnine-brainly",
@@ -2022,7 +2049,9 @@
       "country": "Poland"
     },
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-e2e",
@@ -2191,7 +2220,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/oferteo",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2200,7 +2229,9 @@
       "country": "Poland"
     },
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-pomocni",

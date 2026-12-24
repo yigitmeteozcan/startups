@@ -96,7 +96,12 @@
     },
     "id": "techstars-gorgias",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-gorgias"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -420,8 +425,8 @@
     "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -562,8 +567,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 9,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -4546,8 +4551,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.8,
+      "chance": 9,
+      "times": 1.7,
       "phase": "early"
     }
   },
@@ -9061,8 +9066,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 9,
+      "times": 1.7,
       "phase": "early"
     }
   },
@@ -16553,7 +16558,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/10pourcent",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -16562,7 +16567,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-ageospatial",
@@ -16647,8 +16654,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/altertable",
+      "twitter": "https://x.com/AltertableAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -16657,6 +16664,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-06-25",
@@ -16702,7 +16711,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ambar-cloud",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -16711,12 +16720,14 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-asayer",
     "source": "kima",
-    "name": "Asayer",
+    "name": "OpenReplay",
     "description": "DevOps panel for web apps",
     "logo": "",
     "website": "http://asayer.io",
@@ -16737,18 +16748,54 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mehdi Osman",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/mehdi-osman-5456174",
+        "twitter": "https://twitter.com/MehdiOsman",
+        "bio": "CEO of OpenReplay",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f6d39012683860f6e5e0a2b9c62761b80d001d64.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/18257552",
+      "twitter": "https://x.com/openreplayhq",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/asayer",
+      "github": "https://github.com/openreplay"
     },
     "extra": {
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-openreplay"
+    ],
+    "foundersFrom": "yc-openreplay",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "openreplay.com",
+    "contactEmail": "sales@openreplay.com",
+    "nameOriginal": "Asayer",
+    "rounds": [
+      {
+        "date": "2022-06-29",
+        "stage": "Seed",
+        "amountEur": 4468955,
+        "investors": [
+          "468 Capital",
+          "Expa",
+          "Rheinghau Founders",
+          "Runa Capital",
+          "Tekion"
+        ],
+        "url": "https://funding.tech.eu/deals/C0261CC7-AA5D-4429-82F2-42E83FF61008"
+      }
+    ]
   },
   {
     "id": "kima-barkibu",
@@ -16786,7 +16833,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-blueboard",
@@ -16929,7 +16978,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-codspeed",
@@ -17004,8 +17055,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/conduktor",
+      "twitter": "https://x.com/getconduktor",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17013,7 +17064,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-datamechanics",
@@ -17050,12 +17103,14 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-deepsight",
     "source": "kima",
-    "name": "Deepsight",
+    "name": "Inpulse",
     "description": "Deepsight is a SaaS predictive planning solution for retail stores",
     "logo": "",
     "website": "http://deepsight.io",
@@ -17081,7 +17136,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/showcase/inpulse-uk",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17090,12 +17145,16 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "inpulse.ai",
+    "nameOriginal": "Deepsight"
   },
   {
     "id": "kima-dotomics",
     "source": "kima",
-    "name": "dotomics",
+    "name": "Living Models",
     "description": ".omics is an AI-driven biotech developing foundation models for plant biology. We train large-scale machine learning models on diverse multi-omics datasets to reveal complex trait architectures and accelerate breeding cycles. Our platform helps seed companies transform their data into actionable insights—driving more resilient crops, higher yields, and lower chemical use to shape the future of sustainable agriculture.",
     "logo": "",
     "website": "http://dotomics.bio",
@@ -17129,7 +17188,12 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "livingmodels.ai",
+    "contactEmail": "hello@livingmodels.ai",
+    "nameOriginal": "dotomics"
   },
   {
     "id": "kima-follow",
@@ -17198,7 +17262,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ginjer-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17207,7 +17271,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-gleamer",
@@ -17245,7 +17311,60 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-12-05",
+        "stage": "",
+        "amountEur": 4500000,
+        "investors": [
+          "French Government"
+        ],
+        "url": "https://funding.tech.eu/deals/C6EA6683-93C6-462E-BCAE-F886EE5E74A3"
+      },
+      {
+        "date": "2023-06-28",
+        "stage": "Series B",
+        "amountEur": 27000000,
+        "investors": [
+          "Bpifrance",
+          "Crista Galli Ventures",
+          "Elaia",
+          "Heal Capital",
+          "MACSF",
+          "Supernova Invest",
+          "UI Investissement",
+          "XAnge"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/6593320E-BC86-4B2B-BE87-874A6C393494"
+      },
+      {
+        "date": "2020-09-24",
+        "stage": "Series A",
+        "amountEur": 7500000,
+        "investors": [
+          "XAnge"
+        ],
+        "url": "https://funding.tech.eu/deals/60408586-4F73-4215-EF18-08D91092C887"
+      },
+      {
+        "date": "2018-10-01",
+        "stage": "",
+        "amountEur": 1200000,
+        "investors": [
+          "Bpifrance",
+          "Elaia Partners",
+          "Kima Ventures",
+          "Xange"
+        ],
+        "url": "https://funding.tech.eu/deals/B177281E-0A30-4DC2-EF17-08D91092C887"
+      }
+    ]
   },
   {
     "id": "kima-happydemics",
@@ -17276,7 +17395,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/happydemics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17285,7 +17404,47 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@happydemics.com",
+    "rounds": [
+      {
+        "date": "2024-12-03",
+        "stage": "Series B",
+        "amountEur": 13000000,
+        "investors": [
+          "Adelie Capital",
+          "Wille Finance"
+        ],
+        "url": "https://funding.tech.eu/deals/F46DFC8E-D95D-4FBE-AC21-92DD1FB266C5"
+      },
+      {
+        "date": "2020-12-03",
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/95A0B0E1-CCE4-4E9C-F32B-08D91092C887"
+      },
+      {
+        "date": "2018-10-03",
+        "stage": "",
+        "amountEur": 1200000,
+        "investors": [
+          "Kima Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/E248B79E-4C06-4942-F32A-08D91092C887"
+      },
+      {
+        "date": "2017-06-13",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Frédéric Mazzella"
+        ],
+        "url": "https://funding.tech.eu/deals/08D85F9C-9C1C-4350-F329-08D91092C887"
+      }
+    ]
   },
   {
     "id": "kima-hiresweet",
@@ -17496,7 +17655,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-james",
@@ -17686,6 +17847,8 @@
     "sameAs": [
       "pointnine-kaiko"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-09-14",
@@ -17773,7 +17936,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kairos-sports-research",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17782,7 +17945,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-kalent",
@@ -17819,7 +17984,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-karos",
@@ -17849,8 +18016,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/karos",
+      "twitter": "https://x.com/Karos_fr",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17864,6 +18031,8 @@
     "sameAs": [
       "eic-karos"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -17948,8 +18117,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/kili-technology",
+      "twitter": "https://x.com/Kili_Technology",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17957,7 +18126,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-kiro",
@@ -17987,7 +18158,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kiro-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17996,7 +18167,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-koyeb",
@@ -18059,7 +18232,7 @@
   {
     "id": "kima-kushim",
     "source": "kima",
-    "name": "Kushim",
+    "name": "Edda",
     "description": "It is difficult to stay up-to-date on every detail that matters when it comes to the performance of your investments. What’s been missing is a tool to facilitate communication between you and your portfolio companies. Kushim was built to do just that. By bringing companies and their investors closer, it improves visibility on both ends to strengthen collaboration and improve the performance of your portfolio.",
     "logo": "",
     "website": "http://kushim.vc",
@@ -18083,7 +18256,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eddacreates",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18092,12 +18265,36 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-edda"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "edda.co",
+    "nameOriginal": "Kushim",
+    "rounds": [
+      {
+        "date": "2022-09-08",
+        "stage": "",
+        "amountEur": 5794785,
+        "investors": [
+          "Arnaud Bonzom",
+          "FJ Labs",
+          "Mucker Capital",
+          "Plug&Play",
+          "Tony Fadell’s Future Shape"
+        ],
+        "url": "https://funding.tech.eu/deals/0D864CC8-EF48-4406-993C-31F7DD353D7C"
+      }
+    ]
   },
   {
     "id": "kima-liegey-muller-pons",
     "source": "kima",
-    "name": "Liegey Muller Pons",
+    "name": "Explain",
     "description": "Campaign technology to influence public opinion in politics and business",
     "logo": "",
     "website": "http://liegeymullerpons.fr",
@@ -18120,7 +18317,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/explainlmp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18129,7 +18326,12 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "explain.fr",
+    "contactEmail": "contact@explain.fr",
+    "nameOriginal": "Liegey Muller Pons"
   },
   {
     "id": "kima-luckycart",
@@ -18160,7 +18362,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lucky-cart",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18169,12 +18371,14 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-luna",
     "source": "kima",
-    "name": "Luna",
+    "name": "Enso",
     "description": "Next generation Open Source Self Serving BI",
     "logo": "",
     "website": "http://enso.org",
@@ -18197,18 +18401,38 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sylwia Brodacka",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sylwia-brodacka/",
+        "twitter": "https://twitter.com/sylwiab",
+        "bio": "Leader, software developer, physicist. Used to design materials to build 🚀 Now creates tools to open up new possibilities for people. Addicted to sports, 🐕 lover.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/54b7d7777c6d4e9dcf5da8a780e49bd2acbb587e.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/enso-analytics",
+      "twitter": "https://x.com/enso_org",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/enso-org"
     },
     "extra": {
       "country": "Poland"
     },
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-enso"
+    ],
+    "foundersFrom": "yc-enso",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ensoanalytics.com",
+    "nameOriginal": "Luna"
   },
   {
     "id": "kima-nao-labs",
@@ -18313,7 +18537,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-pharaday",
@@ -18352,7 +18578,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "pharaday.ai"
   },
   {
     "id": "kima-phospho",
@@ -18390,7 +18619,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-popsink",
@@ -18474,7 +18705,7 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -18489,7 +18720,14 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Centreon",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.lemondeinformatique.fr/actualites/lireamp-en-rachetant-quantaio-centreon-etoffe-sa-plateforme-de-supervision-97187.html",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "centreon.com"
   },
   {
     "id": "kima-questdb",
@@ -18517,18 +18755,55 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nicolas Hourcard",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/nicolas-hourcard-cfa-b7349b37/",
+        "twitter": "https://twitter.com/nicolas_hrd",
+        "bio": "Co-founder/CEO at QuestDB.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bc590513f179446e8d515ed72c65325fc50acdb4.jpg"
+      },
+      {
+        "name": "Tancrede Collard",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tancrede-collard-35228926/",
+        "twitter": "https://twitter.com/TancThe",
+        "bio": "Co-founder and head of product at QuestDB. Before that, I was running algorithmic trading desks at banks and cryptocurrency firms.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/32e87775d59972e2b1ae146ed36ca880338b2cb6.jpg",
+        "active": false
+      },
+      {
+        "name": "Vlad Ilyushchenko",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ilyushchenko/",
+        "bio": "Founder, CTO, QuestDB 1997 - 2019 Software Engineer, Electronic Trading",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1582960340135f206839659b3f73cc4c6dbfcc58.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/27032022",
+      "twitter": "https://x.com/questdb",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/quest-db",
+      "github": "https://github.com/questdb"
     },
     "extra": {
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "seedcamp",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-questdb",
+      "seedcamp-questdb"
+    ],
+    "foundersFrom": "yc-questdb",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "questdb.com"
   },
   {
     "id": "kima-skypher",
@@ -18809,7 +19084,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sun-zu-lab",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18818,7 +19093,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@sunzulab.com"
   },
   {
     "id": "kima-the-forecasting-company",
@@ -19338,8 +19616,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/kayrros",
+      "twitter": "https://x.com/Kayrros",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19353,6 +19631,8 @@
     "sameAs": [
       "eic-kayrros"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",

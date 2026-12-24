@@ -4110,7 +4110,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/theker/",
-      "twitter": "",
+      "twitter": "https://x.com/THEKER_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4151,6 +4151,8 @@
     "teamSize": 28,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-06-11",
@@ -4205,8 +4207,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 20,
-      "times": 3.8,
+      "chance": 18,
+      "times": 3.4,
       "phase": "later"
     }
   },
@@ -4254,7 +4256,9 @@
     },
     "teamSize": 12,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -4780,7 +4784,13 @@
         "amountEur": 506048,
         "url": "https://cordis.europa.eu/project/id/101139972"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "later"
+    }
   },
   {
     "source": "eic",
@@ -6359,7 +6369,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.6,
       "phase": "early"
     }
   },
@@ -7808,13 +7818,7 @@
         "amountEur": 2440870,
         "url": "https://cordis.europa.eu/project/id/101136414"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "eic",
@@ -8522,7 +8526,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "a"
     }
   },

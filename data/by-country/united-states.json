@@ -942,13 +942,7 @@
     ],
     "wikidata": "Q33120312",
     "founded": 2012,
-    "foundedVia": "Wikidata",
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    "foundedVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -1395,7 +1389,12 @@
     },
     "id": "techstars-gorgias",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-gorgias"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3243,8 +3242,8 @@
     "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -176227,8 +176226,15 @@
     "extra": {},
     "id": "yc-front",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima",
+      "pointnine"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "kima-frontapp",
+      "pointnine-front"
+    ],
     "latestNews": {
       "title": "Salesforce-Backed Front Valued at $1.7 Billion in Funding Round",
       "url": "https://www.bloomberg.com/news/articles/2022-06-28/salesforce-backed-front-valued-at-1-7-billion-in-funding-round",
@@ -177313,8 +177319,13 @@
     "extra": {},
     "id": "yc-mezmo",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "kima-logdna"
+    ],
     "latestNews": {
       "title": "LogDNA raises $50M to bring 'full power' of observability data to security | VentureBeat",
       "url": "https://venturebeat.com/2021/12/06/logdna-raises-50m-to-bring-full-power-of-observability-data-to-security/",
@@ -180472,8 +180483,13 @@
     "extra": {},
     "id": "yc-gitlab",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "khosla-gitlab"
+    ],
     "latestNews": {
       "title": "GitLab shares climb on higher 3Q revenue, outlook boost",
       "url": "https://www.marketwatch.com/story/gitlab-shares-climb-on-higher-3q-revenue-outlook-boost-0cc2cc51",
@@ -185164,12 +185180,16 @@
     "extra": {},
     "id": "yc-circle-medical",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "kima-circle-medical"
+    ],
     "openRoles": 3,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -185227,9 +185247,8 @@
       "url": "https://www.globenewswire.com/news-release/2021/12/01/2344122/37244/en/Predictive-Oncology-Acquires-zPREDICTA-Inc.html",
       "date": "2021-12-01"
     },
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "7sisters.ru"
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -193129,11 +193148,13 @@
     "id": "yc-boom",
     "country": "United States",
     "alsoIn": [
+      "kima",
       "svangel"
     ],
     "founded": 2014,
     "partner": "Jared Friedman",
     "sameAs": [
+      "kima-boom",
       "svangel-boom"
     ],
     "latestNews": {
@@ -235767,8 +235788,13 @@
     "extra": {},
     "id": "yc-openreplay",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "kima-asayer"
+    ],
     "latestNews": {
       "title": "OpenReplay raises $4.7M for its open source tool to find the bugs in sites – TechCrunch",
       "url": "https://techcrunch.com/2022/06/28/openreplay-raises-4-7m-for-its-open-source-tool-to-find-the-bugs-in-sites/",
@@ -269016,7 +269042,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.5,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -323766,8 +323792,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 9,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -330111,13 +330137,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F256FC9E-03EC-4DB9-8CEA-1290A8E88810"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 20,
-      "times": 3.9,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -336661,7 +336681,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -348791,9 +348811,14 @@
     "extra": {},
     "id": "yc-educato",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "kima-educato"
+    ],
     "openRoles": 6,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -349156,7 +349181,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "early"
     }
   },
@@ -355404,9 +355429,14 @@
     "extra": {},
     "id": "yc-emergent",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "khosla-emergent"
+    ],
     "openRoles": 22,
     "latestNews": {
       "title": "Indian AI coding startup Emergent becomes a unicorn with $130M Series C | TechCrunch",
@@ -371871,8 +371901,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 9,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -379258,8 +379288,13 @@
     "extra": {},
     "id": "yc-nomi",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2025,
+    "sameAs": [
+      "kima-nomi"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@nomi.so"
@@ -380134,8 +380169,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.5,
+      "chance": 14,
+      "times": 2.7,
       "phase": "early"
     }
   },
@@ -439862,8 +439897,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.8,
+      "chance": 12,
+      "times": 2.1,
       "phase": "early"
     }
   },
@@ -455020,7 +455055,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 12,
-      "times": 2.4,
+      "times": 2.3,
       "phase": "later"
     }
   },
@@ -468403,7 +468438,12 @@
     },
     "id": "500-ethic",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-ethic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -492219,9 +492259,8 @@
     "id": "500-navut",
     "country": "United States",
     "alsoIn": [],
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "m.betlesene467.com"
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -546223,7 +546262,12 @@
     },
     "id": "plugandplay-naadam",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-naadam-cashmere"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -561240,9 +561284,8 @@
     "id": "plugandplay-clearaccessip",
     "country": "United States",
     "alsoIn": [],
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "socolive99.video"
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -583452,13 +583495,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F256FC9E-03EC-4DB9-8CEA-1290A8E88810"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 20,
-      "times": 3.9,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "plugandplay",
@@ -633498,8 +633535,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 12,
+      "times": 2.1,
       "phase": "early"
     }
   },
@@ -661653,6 +661690,54 @@
   },
   {
     "source": "startx",
+    "name": "MetaMap",
+    "description": "MetaMap has joined Incode. Incode's AI-first identity verification platform and MetaMap's midmarket expertise now work together for stronger protection against AI-fueled fraud and deepfakes.",
+    "logo": "https://startx.com/system/companies/logos/000/001/056/medium/Screenshot_2022-12-03_at_7.04.41_PM.png?1678904724",
+    "website": "https://www.metamap.com/",
+    "sourceUrl": "https://startx.com/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": "",
+    "program": "StartX",
+    "programSlugs": [
+      "startx"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/meta-map",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "startx-metamap",
+    "country": "United States",
+    "alsoIn": [
+      "kima"
+    ],
+    "status": "acquired",
+    "acquirer": "Incode",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://prnewswire.com/news-releases/incode-acquires-metamap-to-lead-the-future-of-identity-verification-302168820.html",
+    "tagsVia": "description",
+    "sameAs": [
+      "kima-mati"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "startx",
     "name": "Military Mobile",
     "description": "",
     "logo": "https://startx.com/system/companies/logos/000/000/406/medium/Military_Mobile.PNG?1548978089",
@@ -671666,6 +671751,76 @@
   },
   {
     "source": "seedcamp",
+    "name": ".txt",
+    "description": "Brings reliability to open source LLM output with Guided Generation",
+    "logo": "",
+    "website": "http://dottxt.ai",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/dottxt",
+      "twitter": "https://x.com/dottxtai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "seedcamp-txt",
+    "country": "United States",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-dottxt"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@dottxt.ai",
+    "rounds": [
+      {
+        "date": "2024-10-18",
+        "stage": "",
+        "amountEur": 10970775,
+        "investors": [
+          "Bob van Luijt",
+          "Common Magic",
+          "Erik Bernhardsson",
+          "Jean-Louis Quéguiner",
+          "Julien Chaumond",
+          "Kima Ventures",
+          "Pierre Valade",
+          "Rick Lamers",
+          "Roxanne Varza",
+          "Script Capital",
+          "Seedcamp",
+          "STATION F"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/BFFD477F-4AAA-4AA0-B864-0F2C7561BCBB"
+      }
+    ]
+  },
+  {
+    "source": "seedcamp",
     "name": "Arcjet",
     "description": "Arcjet helps developers protect their apps",
     "logo": "",
@@ -672176,45 +672331,6 @@
       "country": ""
     },
     "id": "seedcamp-peony",
-    "country": "United States",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
-  },
-  {
-    "source": "seedcamp",
-    "name": "Maze",
-    "description": "Maze empowers product and marketing teams to test, learn, and act rapidly",
-    "logo": "",
-    "website": "http://maze.co",
-    "sourceUrl": "https://seedcamp.com/our-companies/",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Enterprise"
-    ],
-    "year": 2018,
-    "program": "Seedcamp",
-    "programSlugs": [
-      "seedcamp"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/mazedesign",
-      "twitter": "https://x.com/mazedesignhq",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "id": "seedcamp-maze",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -715475,17 +715591,7 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "milestones": [
-      {
-        "kind": "grant",
-        "date": "2024-06-11",
-        "title": "Short Chain PFAS Adsorption via AimmSorb",
-        "step": "SBIR Phase I, NIH",
-        "amountUsd": 170816,
-        "url": "https://reporter.nih.gov/project-details/10921660"
-      }
-    ]
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "sbir-advanced-strategic-insight",
@@ -766402,8 +766508,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/windborne",
+      "twitter": "https://x.com/WindBorneWx",
       "facebook": "",
       "crunchbase": ""
     },
@@ -766424,7 +766530,10 @@
     ],
     "sameAs": [
       "khosla-windborne"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@windbornesystems.com"
   },
   {
     "id": "sbir-walaris",
@@ -775766,7 +775875,7 @@
   {
     "id": "kima-agentdesks",
     "source": "kima",
-    "name": "Agentdesks",
+    "name": "Radius",
     "description": "A network of real estate agents powered by a mobile CRM. (AngelPad #8)",
     "logo": "",
     "website": "http://agentdesks.com",
@@ -775788,7 +775897,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/radiusagent",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -775797,7 +775906,11 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "radiusagent.com",
+    "nameOriginal": "Agentdesks"
   },
   {
     "id": "kima-ageospatial",
@@ -776021,7 +776134,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/allturtlesco",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -776030,7 +776143,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@all-turtles.com"
   },
   {
     "id": "kima-allude",
@@ -776060,7 +776176,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/alludeinc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -776069,7 +776185,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-angellist",
@@ -776162,8 +776280,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/anyshift-io",
+      "twitter": "https://x.com/anyshift",
       "facebook": "",
       "crunchbase": ""
     },
@@ -776171,7 +776289,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-apollo-atomics",
@@ -776269,7 +776389,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "appypie.com"
   },
   {
     "id": "kima-apptopia",
@@ -776398,6 +776521,8 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-19",
@@ -776623,7 +776748,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/autoplay-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -776632,7 +776757,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-avocode",
@@ -776785,7 +776912,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-bemo",
@@ -776814,7 +776943,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bemopro",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -776823,7 +776952,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-betterdoctor",
@@ -776906,8 +777037,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/beycome",
+      "twitter": "https://x.com/beycome",
       "facebook": "",
       "crunchbase": ""
     },
@@ -776915,7 +777046,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@beycome.com"
   },
   {
     "id": "kima-bit",
@@ -777070,7 +777204,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bluevine",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -777079,7 +777213,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-boat",
@@ -777172,7 +777308,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-boom",
@@ -777194,21 +777332,42 @@
       "kima"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Blake Scholl",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/blakescholl/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f35956a9d68593a6bf0cf68a5ba3d5bc03eff25.jpg",
+        "twitter": "https://x.com/bscholl",
+        "bio": "I was a product manager at Groupon before founding a supersonic jet company."
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/boom-technology-inc.",
+      "twitter": "https://x.com/boomsupersonic",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/boom-technology"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "svangel",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-boom",
+      "svangel-boom"
+    ],
+    "foundersFrom": "yc-boom",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "boomsupersonic.com",
+    "contactEmail": "sales@boomsupersonic.com"
   },
   {
     "id": "kima-boxc",
@@ -777429,7 +777588,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-bubblehouse",
@@ -777463,7 +777624,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-bujeti",
@@ -777633,7 +777796,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/cappuccino_fm",
       "facebook": "",
       "crunchbase": ""
     },
@@ -777641,7 +777804,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "capp.fm"
   },
   {
     "id": "kima-caredox",
@@ -777677,7 +777843,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "schoolcare.com"
   },
   {
     "id": "kima-cargo",
@@ -777818,7 +777987,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/startcatalog",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -777827,7 +777996,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@startcatalog.com"
   },
   {
     "id": "kima-chartio",
@@ -777905,18 +778077,44 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "JS Boulanger",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/jsboulanger",
+        "twitter": "https://twitter.com/jsboulanger",
+        "bio": "Cofounder and CTO at Circle Medical.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6e579fe0f60ff9399daf9b037a576aa1e4eb04ba.jpg"
+      },
+      {
+        "name": "Brent LaRue",
+        "role": "Co-founder, VP Product & Design",
+        "linkedin": "https://www.linkedin.com/in/laruebrent",
+        "twitter": "https://twitter.com/brentlarue",
+        "bio": "Product Designer, YC Founder, Olympian.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0ada653c0e6d26d1d052da9e63b8711ea055fe3a.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/circle-medical",
+      "twitter": "https://x.com/circlemd",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/circle-medical-2"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-circle-medical"
+    ],
+    "foundersFrom": "yc-circle-medical",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "circlemedical.com"
   },
   {
     "id": "kima-circuitleap",
@@ -777950,7 +778148,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-club",
@@ -777989,7 +778189,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "luvi.fans"
   },
   {
     "id": "kima-coach",
@@ -778290,8 +778493,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/conduktor",
+      "twitter": "https://x.com/getconduktor",
       "facebook": "",
       "crunchbase": ""
     },
@@ -778299,7 +778502,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-congruent",
@@ -778387,7 +778592,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-contraline",
@@ -778414,7 +778621,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/contraline",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -778424,6 +778631,8 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "grant",
@@ -778461,7 +778670,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/our_cora",
       "facebook": "",
       "crunchbase": ""
     },
@@ -778469,7 +778678,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cora.com"
   },
   {
     "id": "kima-covera",
@@ -778658,8 +778870,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cryptio",
+      "twitter": "https://x.com/cryptio_co",
       "facebook": "",
       "crunchbase": ""
     },
@@ -778673,6 +778885,8 @@
     "sameAs": [
       "pointnine-cryptio"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-03-12",
@@ -778730,8 +778944,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/customer-io",
+      "twitter": "https://x.com/customerio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -778739,7 +778953,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-cyberlights-ai",
@@ -778847,7 +779063,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-depot",
@@ -778968,7 +779186,10 @@
     ],
     "sameAs": [
       "techstars-designlab"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "designlab.com"
   },
   {
     "id": "kima-dialog",
@@ -778997,7 +779218,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/askdialog",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -779006,7 +779227,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-directo",
@@ -779047,7 +779270,24 @@
       "plugandplay-directo-tech-inc-travel-browser-extension"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-06-27",
+        "stage": "",
+        "amountEur": 934929,
+        "investors": [
+          "Calafia",
+          "Derive Ventures",
+          "Global Female Tech Leaders",
+          "Kima Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/49FAAE31-D4C2-42A2-973E-BCE257C39898"
+      }
+    ]
   },
   {
     "id": "kima-dispatch",
@@ -779183,7 +779423,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-doobop",
@@ -779246,8 +779488,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/dottxt",
+      "twitter": "https://x.com/dottxtai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -779255,7 +779497,41 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-txt"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "dottxt.ai",
+    "contactEmail": "contact@dottxt.ai",
+    "rounds": [
+      {
+        "date": "2024-10-18",
+        "stage": "",
+        "amountEur": 10970775,
+        "investors": [
+          "Bob van Luijt",
+          "Common Magic",
+          "Erik Bernhardsson",
+          "Jean-Louis Quéguiner",
+          "Julien Chaumond",
+          "Kima Ventures",
+          "Pierre Valade",
+          "Rick Lamers",
+          "Roxanne Varza",
+          "Script Capital",
+          "Seedcamp",
+          "STATION F"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/BFFD477F-4AAA-4AA0-B864-0F2C7561BCBB"
+      }
+    ]
   },
   {
     "id": "kima-double",
@@ -779479,7 +779755,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-educato",
@@ -779507,18 +779785,44 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Codrut Lemeni",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/codrut-l-328331134",
+        "bio": "Known for a very difficult name to pronounce - (\"Code\" + \"Roots).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dce7301f93f9aea32788fd4c712d58cabdfeef38.jpg"
+      },
+      {
+        "name": "Felix Gabler",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/felix-gabler",
+        "twitter": "https://x.com/FelixGabler",
+        "bio": "Felix is the co-founder and CTO of Educato AI, building AI-powered tools to transform exam prep. Previously, he was CTO at Sagacity, creating generative AI simulations, and founded OurFlat, a cross-platform app with 100,000+ downloads. Felix holds an M.Sc. in Machine Learning from Tübingen and UC San Diego.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7995a9bbd29c2ebdc42ee71c950044a6929f588f.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/educato-ai",
+      "twitter": "https://x.com/EducatoAI",
+      "facebook": "https://www.facebook.com/profile.php",
+      "crunchbase": "",
+      "github": "https://github.com/EducatoAI"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-educato"
+    ],
+    "foundersFrom": "yc-educato",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "educato.com"
   },
   {
     "id": "kima-endeem",
@@ -779552,7 +779856,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-ephemeral",
@@ -779685,9 +779991,25 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Doug Scott",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Johny Mair",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jay Lipman",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ethic",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -779696,7 +780018,16 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-ethic"
+    ],
+    "foundersFrom": "500-ethic",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ethic.com"
   },
   {
     "id": "kima-evenmouth",
@@ -779730,7 +780061,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@evenmouth.com"
   },
   {
     "id": "kima-evoly",
@@ -780115,7 +780449,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-focus-trainr",
@@ -780176,8 +780512,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/folkhq",
+      "twitter": "https://x.com/folkhq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -780185,7 +780521,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-fraiche",
@@ -780213,8 +780551,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/fraichenyc",
+      "twitter": "https://x.com/fraichekiosk",
       "facebook": "",
       "crunchbase": ""
     },
@@ -780222,7 +780560,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-freshplanet",
@@ -780258,7 +780598,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@freshplanet.com"
   },
   {
     "id": "kima-frontier-car-group",
@@ -780332,6 +780675,8 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-02-18",
@@ -780419,7 +780764,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-gitbook",
@@ -780455,7 +780802,15 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-gitbook"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "gitbook.com"
   },
   {
     "id": "kima-givesurance",
@@ -780492,7 +780847,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "givesurance.com"
   },
   {
     "id": "kima-gojiberry",
@@ -780600,16 +780958,24 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/gorgias",
+      "twitter": "https://twitter.com/gorgiasio",
+      "facebook": "https://facebook.com/gorgiasio",
+      "crunchbase": "https://crunchbase.com/organization/gorgias"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-gorgias"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "gorgias.com"
   },
   {
     "id": "kima-gradible",
@@ -780692,7 +781058,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/withgradient",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -780701,7 +781067,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-harmattan-ai",
@@ -780729,7 +781097,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/harmattan-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -780739,6 +781107,8 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-01-12",
@@ -780776,8 +781146,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/headnote",
+      "twitter": "https://x.com/headnotelaw",
       "facebook": "",
       "crunchbase": ""
     },
@@ -780785,7 +781155,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@headnote.com"
   },
   {
     "id": "kima-hinlab",
@@ -780922,7 +781295,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-houston",
@@ -781085,8 +781460,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ifeelgoods",
+      "twitter": "https://x.com/ifeelgoods",
       "facebook": "",
       "crunchbase": ""
     },
@@ -781094,7 +781469,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-in-memori",
@@ -781260,7 +781637,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ongolamp.com"
   },
   {
     "id": "kima-invino",
@@ -781395,7 +781775,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-jour",
@@ -781468,7 +781850,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-jumbo",
@@ -781774,7 +782158,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-labdoor",
@@ -781870,8 +782256,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/landishq",
+      "twitter": "https://x.com/LandisTeam",
       "facebook": "",
       "crunchbase": ""
     },
@@ -781879,7 +782265,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "landis.com"
   },
   {
     "id": "kima-launchkey",
@@ -781940,7 +782329,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lazy-app",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -781949,7 +782338,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-leanplum",
@@ -782238,7 +782629,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-localize",
@@ -782326,7 +782719,7 @@
   {
     "id": "kima-logdna",
     "source": "kima",
-    "name": "LogDNA",
+    "name": "Mezmo",
     "description": "Easy beautiful logging in the cloud",
     "logo": "",
     "website": "http://logdna.com",
@@ -782346,18 +782739,44 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Lee Liu",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/leeliu",
+        "bio": "Co-founder at Minicart",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b67b6b2dc43e9082bea3220a4154ced25456abdb.jpg",
+        "active": false
+      },
+      {
+        "name": "Chris Nguyen",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/christophernguyen",
+        "bio": "Co-founder at Minicart",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/16eaca1cd282dee20753e6adebb5fe133973f7e8.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mezmo",
+      "twitter": "https://x.com/mezmo",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/logdna"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-mezmo"
+    ],
+    "foundersFrom": "yc-mezmo",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "mezmo.com",
+    "nameOriginal": "LogDNA"
   },
   {
     "id": "kima-loomly",
@@ -782386,8 +782805,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/loomly",
+      "twitter": "https://x.com/LoomlySocial",
       "facebook": "",
       "crunchbase": ""
     },
@@ -782395,7 +782814,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-lore-space",
@@ -782525,7 +782946,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
+      "chance": 9,
       "times": 1.6,
       "phase": "a"
     }
@@ -782553,8 +782974,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/macrodata-labs",
+      "twitter": "https://x.com/macrodata_labs",
       "facebook": "",
       "crunchbase": ""
     },
@@ -782562,7 +782983,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-marble",
@@ -782655,7 +783078,7 @@
   {
     "id": "kima-mati",
     "source": "kima",
-    "name": "Mati",
+    "name": "MetaMap",
     "description": "Identity Verification & Fraud Prevention | Instant, automated and on-demand",
     "logo": "",
     "website": "http://getmati.com",
@@ -782676,13 +783099,13 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/meta-map",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -782691,7 +783114,20 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "startx"
+    ],
+    "status": "acquired",
+    "acquirer": "Incode",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://prnewswire.com/news-releases/incode-acquires-metamap-to-lead-the-future-of-identity-verification-302168820.html",
+    "sameAs": [
+      "startx-metamap"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "metamap.com",
+    "nameOriginal": "Mati"
   },
   {
     "id": "kima-maytana",
@@ -782725,7 +783161,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-mecagent",
@@ -782750,8 +783188,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mecagentinc",
+      "twitter": "https://x.com/MecAgent",
       "facebook": "",
       "crunchbase": ""
     },
@@ -782759,7 +783197,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-mini-studio",
@@ -782893,7 +783333,7 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -782908,7 +783348,14 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Tyler Technologies",
+    "acquiredYear": 2017,
+    "acquiredSource": "https://businesswire.com/news/home/20170530005673/en/Tyler-Technologies-Acquires-Modria",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "tylertech.com"
   },
   {
     "id": "kima-momen-team",
@@ -783027,7 +783474,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/movable-ink",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -783037,6 +783484,8 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "Moveable Ink"
   },
   {
@@ -783073,7 +783522,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-muse",
@@ -783146,7 +783597,15 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-naadam"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "naadam.co"
   },
   {
     "id": "kima-nango",
@@ -783307,7 +783766,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "new.quest"
   },
   {
     "id": "kima-newscatcher",
@@ -783476,7 +783938,7 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -783491,7 +783953,14 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Janus International",
+    "acquiredYear": 2018,
+    "acquiredSource": "https://janusintl.com/news-media/blog/janus-acquisitions-noke-asd",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "janusintl.com"
   },
   {
     "id": "kima-nomi",
@@ -783514,18 +783983,38 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Swan Beaujard",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/nullswan/",
+        "twitter": "https://x.com/nullswan",
+        "bio": "Founder @ Nomi, +🦢",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f5deb370c349375e967d08244ce6793b10f13ffe.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nomihq",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/nomi-ece5",
+      "github": "https://github.com/nomihq"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-nomi"
+    ],
+    "foundersFrom": "yc-nomi",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "nomi.so",
+    "contactEmail": "contact@nomi.so"
   },
   {
     "id": "kima-nom-nom-now",
@@ -783553,7 +784042,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/nom_nom_now",
       "facebook": "",
       "crunchbase": ""
     },
@@ -783561,7 +784050,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-norbert-health",
@@ -783586,7 +784077,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/norbert-health",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -783595,7 +784086,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@norberthealth.com"
   },
   {
     "id": "kima-nothing-added-labs-nal",
@@ -783630,12 +784124,14 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "Nothing Added Labs (NAL)"
   },
   {
     "id": "kima-numary",
     "source": "kima",
-    "name": "Numary",
+    "name": "Formance",
     "description": "Open Source Financial Ledger for Platforms & Fintechs",
     "logo": "",
     "website": "http://numary.com",
@@ -783659,18 +784155,66 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Clément Salaün",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/clementsalaun",
+        "twitter": "https://www.twitter.com/superzamp",
+        "bio": "Founder of Formance, making complex payments workflows work. Previously @Selency.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a9edd44c138e38c03fe18aae327a4f161b5ad5d0.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/formancehq",
+      "twitter": "https://x.com/formancehq",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/formancehq"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-formance"
+    ],
+    "foundersFrom": "yc-formance",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "formance.com",
+    "nameOriginal": "Numary",
+    "rounds": [
+      {
+        "date": "2025-01-30",
+        "stage": "Series A",
+        "amountEur": 20186485,
+        "investors": [
+          "Axeleo",
+          "Hoxton Ventures",
+          "PayPal Ventures",
+          "Portage Ventures",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/43DE7FF6-4283-4C06-AA96-C614DCC59C6B"
+      },
+      {
+        "date": "2022-06-20",
+        "stage": "",
+        "amountEur": 2947609,
+        "investors": [
+          "Don Hoang",
+          "Frst",
+          "Hoxton Ventures",
+          "Pierre Youenou",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/18934EA4-0708-4F28-8139-0EA90B56A091"
+      }
+    ]
   },
   {
     "id": "kima-nurra-health",
@@ -783706,7 +784250,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hi@nurra.me"
   },
   {
     "id": "kima-octapus",
@@ -783731,7 +784278,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/octapus-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -783740,7 +784287,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-oddup",
@@ -783940,7 +784489,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@opalin.ai"
   },
   {
     "id": "kima-open-garden",
@@ -784070,8 +784622,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/oysterhr",
+      "twitter": "https://x.com/HeyOyster",
       "facebook": "",
       "crunchbase": ""
     },
@@ -784079,7 +784631,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@oysterhr.com"
   },
   {
     "id": "kima-p00ls",
@@ -784121,7 +784676,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-palette",
@@ -784211,7 +784768,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-pandadoc",
@@ -784238,8 +784797,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pandadoc",
+      "twitter": "https://x.com/pandadoc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -784248,6 +784807,8 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-16",
@@ -784309,7 +784870,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-patch-homes",
@@ -784379,12 +784942,14 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-pebble",
     "source": "kima",
-    "name": "Pebble",
+    "name": "Marble",
     "description": "The first generative learning world for children.",
     "logo": "",
     "website": "http://withpebble.com",
@@ -784404,8 +784969,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/withmarbleapp",
+      "twitter": "https://x.com/withmarbleapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -784413,7 +784978,11 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "withmarble.com",
+    "nameOriginal": "Pebble"
   },
   {
     "id": "kima-phospho",
@@ -784451,7 +785020,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-pilot-fiber",
@@ -784521,8 +785092,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pixalate",
+      "twitter": "https://x.com/pixalateinc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -784530,7 +785101,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@pixalate.com"
   },
   {
     "id": "kima-pixowl",
@@ -784736,7 +785310,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pogoseat",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -784745,7 +785319,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-pool",
@@ -784782,7 +785358,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-predictionio",
@@ -784945,7 +785523,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@pulsemindfulness.com"
   },
   {
     "id": "kima-pulse-protocol",
@@ -784983,7 +785564,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-quivr",
@@ -785201,7 +785784,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "rebag.com"
   },
   {
     "id": "kima-rechain",
@@ -785376,7 +785962,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/RewardsPay",
       "facebook": "",
       "crunchbase": ""
     },
@@ -785384,7 +785970,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-riot",
@@ -785640,6 +786228,9 @@
       "yc-rollstack"
     ],
     "foundersFrom": "yc-rollstack",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "rollstack.com",
     "rounds": [
       {
         "date": "2024-10-17",
@@ -785688,7 +786279,11 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "therooster.co",
+    "contactEmail": "hello@rooster.co"
   },
   {
     "id": "kima-sandra-ai",
@@ -786000,7 +786595,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/optixapp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -786009,7 +786604,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-shelf-com",
@@ -786045,7 +786642,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-shiplog",
@@ -786083,6 +786682,8 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-08-04",
@@ -786133,6 +786734,8 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-04-24",
@@ -786515,7 +787118,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/snack_this",
       "facebook": "",
       "crunchbase": ""
     },
@@ -786523,7 +787126,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-sociaaal",
@@ -786548,7 +787153,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sociaaal",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -786557,7 +787162,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@sociaaal.com"
   },
   {
     "id": "kima-spate",
@@ -787004,7 +787612,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@successions.ai"
   },
   {
     "id": "kima-suiteness",
@@ -787101,7 +787712,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-superlog",
@@ -787175,7 +787788,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@surprisal.io"
   },
   {
     "id": "kima-sush",
@@ -787209,7 +787825,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-switstack",
@@ -787240,7 +787858,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/switstack",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -787249,7 +787867,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-swivl",
@@ -787276,8 +787896,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/swivl",
+      "twitter": "https://x.com/swivl",
       "facebook": "",
       "crunchbase": ""
     },
@@ -787285,7 +787905,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-take-make",
@@ -787321,7 +787943,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-tapfwd",
@@ -787357,7 +787981,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "wove.com"
   },
   {
     "id": "kima-the-browser-company",
@@ -787383,7 +788010,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/browsercompany",
       "facebook": "",
       "crunchbase": ""
     },
@@ -787391,7 +788018,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-the-guarantors",
@@ -787418,8 +788047,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/the-guarantors",
+      "twitter": "https://x.com/The_Guarantors",
       "facebook": "",
       "crunchbase": ""
     },
@@ -787427,7 +788056,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-the-podcast-app",
@@ -787498,7 +788129,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-tolmo",
@@ -787882,7 +788515,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/trendiolive",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -787891,7 +788524,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-triplemint",
@@ -788273,7 +788908,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unvelar",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -788282,7 +788917,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@unvelar.com"
   },
   {
     "id": "kima-upcall",
@@ -788369,7 +789007,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-vera-health",
@@ -788513,7 +789153,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/visible-vc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -788522,7 +789162,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-vybe",
@@ -788653,7 +789295,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-waniwani",
@@ -788722,7 +789366,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/washosapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -788730,7 +789374,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-well",
@@ -788759,8 +789405,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wellappai",
+      "twitter": "https://x.com/getwellapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -788769,6 +789415,8 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-11-12",
@@ -788986,7 +789634,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/xybrid_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -788994,7 +789642,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-zentist",
@@ -789147,7 +789797,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-adaptive-security",
@@ -792671,8 +793323,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 40,
-      "times": 7.7,
+      "chance": 36,
+      "times": 6.7,
       "phase": "later"
     }
   },
@@ -794562,13 +795214,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F256FC9E-03EC-4DB9-8CEA-1290A8E88810"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 20,
-      "times": 3.9,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "a16z-harvey",
@@ -796117,7 +796763,9 @@
     ],
     "sameAs": [
       "pointnine-loom"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-lootrush",
@@ -797051,7 +797699,9 @@
     ],
     "sameAs": [
       "yc-nash-usenash-com"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-nautilus-biotechnology",
@@ -797238,6 +797888,62 @@
       "500-canopy-oasislabs-com"
     ],
     "foundersFrom": "500-canopy-oasislabs-com"
+  },
+  {
+    "id": "a16z-okta",
+    "source": "a16z",
+    "name": "Okta",
+    "description": "World's identity company",
+    "logo": "",
+    "website": "https://www.okta.com/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Todd McKinnon",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Frederic Kerrest",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/okta-inc-/",
+      "twitter": "https://twitter.com/okta",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "khosla",
+      "svangel"
+    ],
+    "sameAs": [
+      "svangel-okta",
+      "khosla-okta"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "a16z-omada-health",
@@ -798426,8 +799132,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 9,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -798851,8 +799557,8 @@
     "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -799600,13 +800306,7 @@
         ],
         "url": "https://funding.tech.eu/deals/1A51EE79-E1F1-4F0F-B95F-287786B82638"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "a16z-rune-technologies",
@@ -800330,6 +801030,8 @@
       "yc-sola"
     ],
     "foundersFrom": "yc-sola",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-08-14",
@@ -802993,7 +803695,9 @@
     ],
     "sameAs": [
       "techstars-zipline"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-zulily",
@@ -803318,8 +804022,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/anthropicresearch",
+      "twitter": "https://x.com/AnthropicAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -803336,6 +804040,8 @@
       "svangel-anthropic",
       "pointnine-anthropic"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-28",
@@ -806655,7 +807361,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/parallel-web",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -806672,6 +807378,9 @@
       "svangel-parallel",
       "khosla-parallel-web-systems"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@parallel.ai",
     "rounds": [
       {
         "date": "2025-11-12",
@@ -809010,8 +809719,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 11,
+      "times": 2.1,
       "phase": "a"
     }
   },
@@ -810261,8 +810970,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/anthropicresearch",
+      "twitter": "https://x.com/AnthropicAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -810279,6 +810988,8 @@
       "indexventures-anthropic",
       "pointnine-anthropic"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-28",
@@ -810671,10 +811382,12 @@
     },
     "country": "United States",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-boom"
+      "yc-boom",
+      "kima-boom"
     ],
     "foundersFrom": "yc-boom",
     "websiteStatus": "ok",
@@ -811902,8 +812615,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 40,
-      "times": 7.7,
+      "chance": 36,
+      "times": 6.7,
       "phase": "later"
     }
   },
@@ -811951,6 +812664,62 @@
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "ethos.com",
     "countryVia": "website"
+  },
+  {
+    "id": "svangel-factory",
+    "source": "svangel",
+    "name": "Factory",
+    "description": "Automating software development",
+    "logo": "",
+    "website": "https://factory.ai/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Infrastructure"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/factory-hq",
+      "twitter": "https://x.com/factory",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-factory"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "factory.com",
+    "countryVia": "website",
+    "rounds": [
+      {
+        "date": "2025-09-25",
+        "stage": "Series B",
+        "amountEur": 43200000,
+        "amountUsd": 50000000,
+        "investors": [],
+        "url": "https://factory.ai/news/series-b",
+        "by": "factory.ai"
+      }
+    ]
   },
   {
     "id": "svangel-faire",
@@ -813367,6 +814136,65 @@
     ]
   },
   {
+    "id": "svangel-okta",
+    "source": "svangel",
+    "name": "Okta",
+    "description": "World's identity company",
+    "logo": "",
+    "website": "https://www.okta.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Enterprise"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Todd McKinnon",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Frederic Kerrest",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/okta-inc-/",
+      "twitter": "https://twitter.com/okta",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z",
+      "khosla"
+    ],
+    "status": "public",
+    "sameAs": [
+      "a16z-okta",
+      "khosla-okta"
+    ],
+    "foundersFrom": "a16z-okta",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
     "id": "svangel-opensea",
     "source": "svangel",
     "name": "OpenSea",
@@ -813518,7 +814346,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/parallel-web",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -813535,6 +814363,9 @@
       "indexventures-parallel-web-systems",
       "khosla-parallel-web-systems"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@parallel.ai",
     "rounds": [
       {
         "date": "2025-11-12",
@@ -814723,7 +815554,63 @@
     "sameAs": [
       "yc-twitch"
     ],
-    "foundersFrom": "yc-twitch"
+    "foundersFrom": "yc-twitch",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "svangel-vercel",
+    "source": "svangel",
+    "name": "Vercel",
+    "description": "Agentic infrastructure",
+    "logo": "",
+    "website": "https://vercel.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Enterprise"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/vercel",
+      "twitter": "https://x.com/vercel",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-vercel"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "rounds": [
+      {
+        "date": "2025-09-30",
+        "stage": "Series D+",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://vercel.com/blog/series-f",
+        "by": "vercel.com"
+      }
+    ]
   },
   {
     "id": "svangel-vetcove",
@@ -814985,8 +815872,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/anthropicresearch",
+      "twitter": "https://x.com/AnthropicAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -815002,6 +815889,8 @@
       "indexventures-anthropic",
       "svangel-anthropic"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-28",
@@ -815266,7 +816155,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/couchsurfing",
       "facebook": "",
       "crunchbase": ""
     },
@@ -815274,7 +816163,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-eradrive",
@@ -815302,7 +816193,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eradrive",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -815311,7 +816202,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@eradrive.space"
   },
   {
     "id": "pointnine-front",
@@ -815333,25 +816227,79 @@
       "pointnine"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mathilde Collin",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/mathilde-collin-bb59492a/en/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9ec4fde508b1c11bfefd5c366d7314b920ab55a8.jpg"
+      },
+      {
+        "name": "Laurent Perrin",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/laurent-perrin-9199505/",
+        "twitter": "https://twitter.com/l_perrin",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9751f79fed7705af73222ffe64717504b08e4045.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/fronthq",
+      "twitter": "https://x.com/FrontHQ",
+      "facebook": "https://www.facebook.com/FrontHQ",
+      "crunchbase": "https://www.crunchbase.com/organization/front-app",
+      "github": "https://github.com/frontapp"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
     "alsoIn": [
-      "kima"
+      "kima",
+      "yc"
     ],
     "sameAs": [
+      "yc-front",
       "kima-frontapp"
+    ],
+    "foundersFrom": "yc-front",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "front.com",
+    "rounds": [
+      {
+        "date": "2022-06-29",
+        "stage": "",
+        "amountEur": 61804697,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B8F5EB7A-D816-4C3B-94A7-D01AD35FC112"
+      },
+      {
+        "date": "2020-01-22",
+        "stage": "Series C",
+        "amountEur": 53081422,
+        "investors": [
+          "Eric Yuan",
+          "Frederic Kerrest",
+          "Jared Smith",
+          "Jay Simons",
+          "Mike Cannon-Brookes",
+          "Ryan Smith"
+        ],
+        "url": "https://funding.tech.eu/deals/C19B54FD-B865-4648-E63F-08D91092C887"
+      },
+      {
+        "date": "2018-01-01",
+        "stage": "Series B",
+        "amountEur": 55032102,
+        "investors": [
+          "DFJ",
+          "Sequoia Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A341954B-B1B3-487C-E63E-08D91092C887"
+      }
     ]
   },
   {
@@ -815379,8 +816327,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/gladly-inc",
+      "twitter": "https://x.com/gladly",
       "facebook": "",
       "crunchbase": ""
     },
@@ -815388,7 +816336,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "gladly.ai"
   },
   {
     "id": "pointnine-gospotcheck",
@@ -815529,7 +816480,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "shopify.com"
   },
   {
     "id": "pointnine-happyco",
@@ -815676,7 +816630,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "tcpsoftware.com"
   },
   {
     "id": "pointnine-junction",
@@ -815841,7 +816798,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kisi",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -815850,7 +816807,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@getkisi.com"
   },
   {
     "id": "pointnine-lift",
@@ -815952,7 +816912,9 @@
     "sameAs": [
       "a16z-loom"
     ],
-    "foundersFrom": "a16z-loom"
+    "foundersFrom": "a16z-loom",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-mason",
@@ -815988,7 +816950,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-mission-barns",
@@ -816015,8 +816979,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/missionbarns",
+      "twitter": "https://x.com/MissionBarns",
       "facebook": "",
       "crunchbase": ""
     },
@@ -816024,7 +816988,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@missionbarns.com"
   },
   {
     "id": "pointnine-modern-relay",
@@ -816051,8 +817018,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/modern-relay",
+      "twitter": "https://x.com/modernrelay",
       "facebook": "",
       "crunchbase": ""
     },
@@ -816061,6 +817028,9 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@modernrelay.com",
     "rounds": [
       {
         "date": "2026-04-14",
@@ -816108,7 +817078,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nexhealth-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -816117,7 +817087,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-odyssey",
@@ -816154,7 +817126,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "odyssey.systems"
   },
   {
     "id": "pointnine-persistiq",
@@ -816253,7 +817228,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-roomorama",
@@ -816490,8 +817467,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/vercept",
+      "twitter": "https://x.com/Vercept_AI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -816499,7 +817476,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@vercept.com"
   },
   {
     "id": "pointnine-zentist",
@@ -816585,8 +817565,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/zype-inc",
+      "twitter": "https://x.com/zype",
       "facebook": "",
       "crunchbase": ""
     },
@@ -816594,7 +817574,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-doordash",
@@ -816825,6 +817807,65 @@
     "foundedVia": "Wikidata"
   },
   {
+    "id": "khosla-emergent",
+    "source": "khosla",
+    "name": "Emergent",
+    "description": "Build websites & apps with AI",
+    "logo": "",
+    "website": "https://app.emergent.sh/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mukund Jha",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/mukund-jha-a1596413/",
+        "twitter": "https://twitter.com/mukundjha",
+        "bio": "Emergent (Autonomous Coding Agents) , Ex-Google, Ex-Dunzo, Bangalore/SF",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a9c1ab1643ef82c1ca891801a23e6504fcc695c.jpg"
+      },
+      {
+        "name": "Madhav Jha",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/madhavjha",
+        "twitter": "https://twitter.com/madhavjha",
+        "bio": "CTO & Co-Founder. Madhav got his PhD in Theoretical Computer Science from Penn State University and was a von Neumann postdoctoral fellow at Sandia National Labs. He was the founding member of the research team that built and shipped Amazon Sagemaker.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8223aa7f0c82fe4053c2478ed4ef1a36fd3f9ae.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/emergentlabs",
+      "twitter": "https://x.com/emergentlabs",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-emergent"
+    ],
+    "foundersFrom": "yc-emergent",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
     "id": "khosla-speak",
     "source": "khosla",
     "name": "Speak",
@@ -816895,6 +817936,212 @@
     ]
   },
   {
+    "id": "khosla-gitlab",
+    "source": "khosla",
+    "name": "GitLab",
+    "description": "DevSecOps",
+    "logo": "",
+    "website": "https://about.gitlab.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Sid Sijbrandij",
+        "role": "Founder/CEO",
+        "linkedin": "https://nl.linkedin.com/in/sijbrandij",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8c20310cddada8df8d941d23e622e8924e8f1658.jpg"
+      },
+      {
+        "name": "Dmytro Zaporozhets",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/dzaporozhets",
+        "twitter": "https://twitter.com/dzaporozhets",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/38d01aa63e1f80d279ecbf749ab64c6c5501e9ef.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/gitlab-com",
+      "twitter": "https://x.com/gitlab",
+      "facebook": "https://www.facebook.com/gitlab",
+      "crunchbase": "https://www.crunchbase.com/organization/gitlab-com"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-gitlab"
+    ],
+    "foundersFrom": "yc-gitlab",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "khosla-factory",
+    "source": "khosla",
+    "name": "Factory",
+    "description": "Automating software development",
+    "logo": "",
+    "website": "https://factory.ai/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/factory-hq",
+      "twitter": "https://x.com/factory",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "svangel"
+    ],
+    "sameAs": [
+      "svangel-factory"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "factory.com",
+    "countryVia": "website",
+    "rounds": [
+      {
+        "date": "2025-09-25",
+        "stage": "Series B",
+        "amountEur": 43200000,
+        "amountUsd": 50000000,
+        "investors": [],
+        "url": "https://factory.ai/news/series-b",
+        "by": "factory.ai"
+      }
+    ]
+  },
+  {
+    "id": "khosla-nutanix",
+    "source": "khosla",
+    "name": "Nutanix",
+    "description": "One platform to run all your apps and data anywhere",
+    "logo": "",
+    "website": "http://www.nutanix.com",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/nutanix",
+      "twitter": "https://x.com/nutanix",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
+    "id": "khosla-okta",
+    "source": "khosla",
+    "name": "Okta",
+    "description": "World's identity company",
+    "logo": "",
+    "website": "https://www.okta.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Todd McKinnon",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Frederic Kerrest",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/okta-inc-/",
+      "twitter": "https://twitter.com/okta",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
+    "sameAs": [
+      "a16z-okta",
+      "svangel-okta"
+    ],
+    "foundersFrom": "a16z-okta",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
     "id": "khosla-parallel-web-systems",
     "source": "khosla",
     "name": "Parallel Web Systems",
@@ -816917,7 +818164,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/parallel-web",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -816934,6 +818181,9 @@
       "indexventures-parallel-web-systems",
       "svangel-parallel"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@parallel.ai",
     "rounds": [
       {
         "date": "2025-11-12",
@@ -816943,6 +818193,95 @@
         "investors": [],
         "url": "https://parallel.ai/blog/series-a",
         "by": "parallel.ai"
+      }
+    ]
+  },
+  {
+    "id": "khosla-twenty",
+    "source": "khosla",
+    "name": "Twenty",
+    "description": "Industrializing cyber warfare",
+    "logo": "",
+    "website": "https://twenty.io/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/twentytechnologies",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
+    "id": "khosla-vercel",
+    "source": "khosla",
+    "name": "Vercel",
+    "description": "Agentic infrastructure",
+    "logo": "",
+    "website": "https://vercel.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/vercel",
+      "twitter": "https://x.com/vercel",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "svangel"
+    ],
+    "sameAs": [
+      "svangel-vercel"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "rounds": [
+      {
+        "date": "2025-09-30",
+        "stage": "Series D+",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://vercel.com/blog/series-f",
+        "by": "vercel.com"
       }
     ]
   },
@@ -817040,6 +818379,80 @@
     "foundedVia": "Wikidata"
   },
   {
+    "id": "khosla-credit-genie",
+    "source": "khosla",
+    "name": "Credit Genie",
+    "description": "Financial wellness platform",
+    "logo": "",
+    "website": "https://creditgenie.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/creditly-corp",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
+    "id": "khosla-lead-bank",
+    "source": "khosla",
+    "name": "Lead Bank",
+    "description": "Unbundled programmable banking",
+    "logo": "",
+    "website": "https://www.lead.bank/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/lead-bank",
+      "twitter": "https://x.com/Lead_Bank",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
     "id": "khosla-slash",
     "source": "khosla",
     "name": "Slash",
@@ -817108,6 +818521,81 @@
         "by": "techcrunch.com"
       }
     ]
+  },
+  {
+    "id": "khosla-upstart",
+    "source": "khosla",
+    "name": "Upstart",
+    "description": "Improving access to affordable credit with AI",
+    "logo": "",
+    "website": "https://www.upstart.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/upstart-network",
+      "twitter": "https://x.com/Upstart",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
+    "id": "khosla-hermeus",
+    "source": "khosla",
+    "name": "Hermeus",
+    "description": "Building the world's fastest aircraft",
+    "logo": "",
+    "website": "https://www.hermeus.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hermeus",
+      "twitter": "https://x.com/hermeuscorp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-fieldai",
@@ -817188,6 +818676,9 @@
     "sameAs": [
       "northzone-genesis-ai"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@genesis.ai",
     "rounds": [
       {
         "date": "2026-11-18",
@@ -817263,7 +818754,84 @@
     "sameAs": [
       "svangel-mach-industries"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
+  },
+  {
+    "id": "khosla-sagence-ai",
+    "source": "khosla",
+    "name": "Sagence AI",
+    "description": "Revolutionizing analog computing for AI",
+    "logo": "",
+    "website": "https://www.sagence-ai.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/sagence-ai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
+    "id": "khosla-varda",
+    "source": "khosla",
+    "name": "Varda",
+    "description": "Manufacturing in space",
+    "logo": "",
+    "website": "https://varda.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/varda-space-industries",
+      "twitter": "https://x.com/vardaspace",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@varda.com"
   },
   {
     "id": "khosla-windborne",
@@ -817288,8 +818856,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/windborne",
+      "twitter": "https://x.com/WindBorneWx",
       "facebook": "",
       "crunchbase": ""
     },
@@ -817302,7 +818870,86 @@
     ],
     "sameAs": [
       "sbir-windborne-systems"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@windbornesystems.com"
+  },
+  {
+    "id": "khosla-commonwealth-fusion-systems-cfs",
+    "source": "khosla",
+    "name": "Commonwealth Fusion Systems",
+    "description": "Limitless clean fusion energy",
+    "logo": "",
+    "website": "https://cfs.energy/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/cfs_energy",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@cfs.energy",
+    "nameOriginal": "Commonwealth Fusion Systems (CFS)"
+  },
+  {
+    "id": "khosla-hertha-metals",
+    "source": "khosla",
+    "name": "Hertha Metals",
+    "description": "Low-emission steel cheaper than coal-based steel",
+    "logo": "",
+    "website": "https://herthametals.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hertha-metals-inc",
+      "twitter": "https://x.com/HerthaMetals",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-terra-ai",
@@ -817311,6 +818958,127 @@
     "description": "Improving critical resource development with advanced intelligent systems",
     "logo": "",
     "website": "https://terraai.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/terra-ai-sys",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-08-22",
+        "title": "AI Systems and Methods for Critical Natural Resource Development",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274361,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2415734"
+      }
+    ]
+  },
+  {
+    "id": "khosla-blue-river-technology",
+    "source": "khosla",
+    "name": "Blue River Technology",
+    "description": "Changing agriculture with intelligent machinery",
+    "logo": "",
+    "website": "https://bluerivertechnology.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bluerivertech",
+      "twitter": "https://x.com/BlueRiverTech",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
+    "id": "khosla-mainspring-energy",
+    "source": "khosla",
+    "name": "Mainspring Energy",
+    "description": "Local power generation for a zero-carbon future",
+    "logo": "",
+    "website": "https://www.mainspringenergy.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mainspringenergy",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
+    "id": "khosla-mazama",
+    "source": "khosla",
+    "name": "Mazama",
+    "description": "Extracting heat from superhot rocks",
+    "logo": "",
+    "website": "https://mazamaenergy.com/",
     "sourceUrl": "https://www.khoslaventures.com/portfolio",
     "location": "",
     "region": "",
@@ -817337,17 +819105,87 @@
     },
     "country": "United States",
     "alsoIn": [],
-    "countryVia": "grant",
-    "milestones": [
-      {
-        "kind": "grant",
-        "date": "2024-08-22",
-        "title": "AI Systems and Methods for Critical Natural Resource Development",
-        "step": "SBIR Phase I, NSF",
-        "amountUsd": 274361,
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2415734"
-      }
-    ]
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@mazamaenergy.com"
+  },
+  {
+    "id": "khosla-quantumscape",
+    "source": "khosla",
+    "name": "QuantumScape",
+    "description": "Solid state lithium batteries",
+    "logo": "",
+    "website": "https://www.quantumscape.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/quantumscape",
+      "twitter": "https://x.com/QuantumScapeCo",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@quantumscape.com"
+  },
+  {
+    "id": "khosla-realta-fusion",
+    "source": "khosla",
+    "name": "Realta Fusion",
+    "description": "Compact, scalable, modular fusion",
+    "logo": "",
+    "website": "https://realtafusion.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/realta-fusion",
+      "twitter": "https://x.com/RealtaFusion",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@realtafusion.com"
   },
   {
     "id": "khosla-bunkerhill-health",
@@ -817482,6 +819320,80 @@
         "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240369"
       }
     ]
+  },
+  {
+    "id": "khosla-rightway-healthcare",
+    "source": "khosla",
+    "name": "Rightway Healthcare",
+    "description": "Simplifying the healthcare experience for clients and members",
+    "logo": "",
+    "website": "http://rightwayhealthcare.com",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rightway-healthcare",
+      "twitter": "https://x.com/rightwayhc",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
+    "id": "khosla-vivodyne",
+    "source": "khosla",
+    "name": "Vivodyne",
+    "description": "Lab-grown human organs for drug discovery",
+    "logo": "",
+    "website": "https://www.vivodyne.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/vivodyne",
+      "twitter": "https://x.com/vivodyne",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-opentrons",
@@ -817747,6 +819659,44 @@
     ]
   },
   {
+    "id": "khosla-stylus-medicine",
+    "source": "khosla",
+    "name": "Stylus Medicine",
+    "description": "Developing in vivo CAR-T therapeutics",
+    "logo": "",
+    "website": "https://www.stylusmedicine.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@stylusmedicine.com"
+  },
+  {
     "id": "khosla-loyal",
     "source": "khosla",
     "name": "Loyal",
@@ -817793,6 +819743,43 @@
     "foundedVia": "Wikidata"
   },
   {
+    "id": "khosla-moonwalk-biosciences",
+    "source": "khosla",
+    "name": "Moonwalk Biosciences",
+    "description": "Pioneering precision epigenetic medicines",
+    "logo": "",
+    "website": "https://moonwalk.bio/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/moonwalk-biosciences",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
     "id": "khosla-pearl-bio",
     "source": "khosla",
     "name": "Pearl Bio",
@@ -817815,8 +819802,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pearl-bio",
+      "twitter": "https://x.com/PearlBio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -817825,7 +819812,9 @@
     },
     "country": "United States",
     "alsoIn": [],
-    "countryVia": "grant",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "milestones": [
       {
         "kind": "grant",
@@ -817868,7 +819857,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ukkoinc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -817877,6 +819866,9 @@
       "country": ""
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@ukko.us"
   }
 ]

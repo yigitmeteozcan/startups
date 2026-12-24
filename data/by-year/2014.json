@@ -14992,8 +14992,15 @@
     "extra": {},
     "id": "yc-front",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima",
+      "pointnine"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "kima-frontapp",
+      "pointnine-front"
+    ],
     "latestNews": {
       "title": "Salesforce-Backed Front Valued at $1.7 Billion in Funding Round",
       "url": "https://www.bloomberg.com/news/articles/2022-06-28/salesforce-backed-front-valued-at-1-7-billion-in-funding-round",
@@ -28554,7 +28561,8 @@
         ],
         "url": "https://funding.tech.eu/deals/07B9B574-9267-4C17-B014-08D91092C887"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -29009,7 +29017,8 @@
         ],
         "url": "https://funding.tech.eu/deals/39F7A4ED-DBB9-4D29-E5B5-08D91092C887"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -29312,7 +29321,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-front",
@@ -29334,25 +29345,79 @@
       "pointnine"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mathilde Collin",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/mathilde-collin-bb59492a/en/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9ec4fde508b1c11bfefd5c366d7314b920ab55a8.jpg"
+      },
+      {
+        "name": "Laurent Perrin",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/laurent-perrin-9199505/",
+        "twitter": "https://twitter.com/l_perrin",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9751f79fed7705af73222ffe64717504b08e4045.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/fronthq",
+      "twitter": "https://x.com/FrontHQ",
+      "facebook": "https://www.facebook.com/FrontHQ",
+      "crunchbase": "https://www.crunchbase.com/organization/front-app",
+      "github": "https://github.com/frontapp"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
     "alsoIn": [
-      "kima"
+      "kima",
+      "yc"
     ],
     "sameAs": [
+      "yc-front",
       "kima-frontapp"
+    ],
+    "foundersFrom": "yc-front",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "front.com",
+    "rounds": [
+      {
+        "date": "2022-06-29",
+        "stage": "",
+        "amountEur": 61804697,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B8F5EB7A-D816-4C3B-94A7-D01AD35FC112"
+      },
+      {
+        "date": "2020-01-22",
+        "stage": "Series C",
+        "amountEur": 53081422,
+        "investors": [
+          "Eric Yuan",
+          "Frederic Kerrest",
+          "Jared Smith",
+          "Jay Simons",
+          "Mike Cannon-Brookes",
+          "Ryan Smith"
+        ],
+        "url": "https://funding.tech.eu/deals/C19B54FD-B865-4648-E63F-08D91092C887"
+      },
+      {
+        "date": "2018-01-01",
+        "stage": "Series B",
+        "amountEur": 55032102,
+        "investors": [
+          "DFJ",
+          "Sequoia Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A341954B-B1B3-487C-E63E-08D91092C887"
+      }
     ]
   },
   {
@@ -29462,7 +29527,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-kisi",
@@ -29489,7 +29556,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kisi",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -29498,7 +29565,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@getkisi.com"
   },
   {
     "id": "pointnine-kitchen-stories",
@@ -29662,7 +29732,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/remergeio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -29670,7 +29740,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-savedo",
@@ -29707,7 +29779,10 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "raisin.com"
   },
   {
     "id": "pointnine-superpopcorn",
@@ -29770,7 +29845,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/xeneta-as",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -29779,7 +29854,10 @@
       "country": "Norway"
     },
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@xeneta.com"
   },
   {
     "id": "imec-wirelens",
@@ -29855,7 +29933,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vertiv.com"
   },
   {
     "id": "imec-ugentec",
@@ -29892,7 +29973,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@ugentec.com"
   },
   {
     "id": "imec-tripfair",
@@ -29959,7 +30043,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/solvice",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -29968,7 +30052,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-predicube",
@@ -30073,7 +30159,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pathomation",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -30082,7 +30168,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@pathomation.com"
   },
   {
     "id": "imec-kadonation",
@@ -30157,7 +30246,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-graphine",
@@ -30231,7 +30322,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-endare",
@@ -30259,8 +30352,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/endare",
+      "twitter": "https://x.com/endare_",
       "facebook": "",
       "crunchbase": ""
     },
@@ -30268,7 +30361,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@endare.com"
   },
   {
     "id": "imec-dimension4",
@@ -30342,7 +30438,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-cloud-ninjas",
@@ -30379,7 +30477,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-bookwidgets",
@@ -30416,6 +30516,8 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

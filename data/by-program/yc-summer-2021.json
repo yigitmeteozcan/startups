@@ -11122,8 +11122,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 11,
+      "times": 2,
       "phase": "later"
     }
   },
@@ -11454,8 +11454,13 @@
     "extra": {},
     "id": "yc-enso",
     "country": "Poland",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "kima-luna"
+    ],
     "latestNews": {
       "title": "Read Enso's Pitch Deck to Raise $16.5M From SignalFire, Y Combinator",
       "url": "https://www.businessinsider.com/enso-series-a-pitch-deck-signalfire-khosla-and-y-combinator-2022-4",
@@ -13653,9 +13658,14 @@
     "extra": {},
     "id": "yc-formance",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "kima-numary"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Formance raises $21M to build the AWS for fintech infrastructure | TechCrunch",

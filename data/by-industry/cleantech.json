@@ -489,8 +489,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 9,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -2024,8 +2024,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -3759,8 +3759,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.8,
+      "chance": 9,
+      "times": 1.7,
       "phase": "early"
     }
   },
@@ -17688,7 +17688,7 @@
   {
     "id": "kima-bacta",
     "source": "kima",
-    "name": "Bacta",
+    "name": "Volca",
     "description": "Carbon-negative rubber from engineered micro-organisms",
     "logo": "",
     "website": "http://bacta.life",
@@ -17723,6 +17723,10 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "volca.industries",
+    "nameOriginal": "Bacta",
     "rounds": [
       {
         "date": "2026-03-03",
@@ -17767,7 +17771,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beemenergy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17776,12 +17780,14 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-dotomics",
     "source": "kima",
-    "name": "dotomics",
+    "name": "Living Models",
     "description": ".omics is an AI-driven biotech developing foundation models for plant biology. We train large-scale machine learning models on diverse multi-omics datasets to reveal complex trait architectures and accelerate breeding cycles. Our platform helps seed companies transform their data into actionable insights—driving more resilient crops, higher yields, and lower chemical use to shape the future of sustainable agriculture.",
     "logo": "",
     "website": "http://dotomics.bio",
@@ -17815,7 +17821,12 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "livingmodels.ai",
+    "contactEmail": "hello@livingmodels.ai",
+    "nameOriginal": "dotomics"
   },
   {
     "id": "kima-echion-technologies",
@@ -17844,7 +17855,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/echion-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -17853,7 +17864,10 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@echiontech.com"
   },
   {
     "id": "kima-electra",
@@ -17882,8 +17896,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/electra-charge",
+      "twitter": "https://x.com/go_Electra",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17892,6 +17906,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-07-24",
@@ -17947,7 +17963,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.6,
+      "times": 1.5,
       "phase": "later"
     }
   },
@@ -17985,7 +18001,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@elum-energy.com"
   },
   {
     "id": "kima-evoly",
@@ -18121,7 +18140,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fenix-energy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18130,7 +18149,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-fuzed",
@@ -18166,7 +18187,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-hylight",
@@ -18295,7 +18318,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ai-ida",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18304,7 +18327,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ida.eu"
   },
   {
     "id": "kima-ilek",
@@ -18331,7 +18357,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ilek",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18340,7 +18366,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-ionworks",
@@ -18432,8 +18460,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/karos",
+      "twitter": "https://x.com/Karos_fr",
       "facebook": "",
       "crunchbase": ""
     },
@@ -18447,6 +18475,8 @@
     "sameAs": [
       "eic-karos"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -18607,7 +18637,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-korix",
@@ -18645,7 +18677,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-marble-studio",
@@ -18672,8 +18706,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/marble-climate",
+      "twitter": "https://x.com/marbleclimate",
       "facebook": "",
       "crunchbase": ""
     },
@@ -18681,7 +18715,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-moon",
@@ -18708,7 +18744,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/moonpowertoact",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18717,7 +18753,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@moon.community"
   },
   {
     "id": "kima-motto",
@@ -18744,7 +18783,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/motto-ride",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18753,7 +18792,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-neoplants",
@@ -18841,7 +18882,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pronoe-earth",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18850,7 +18891,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@pronoe.earth"
   },
   {
     "id": "kima-revalue",
@@ -18879,7 +18923,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/revalue-eco",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18889,7 +18933,10 @@
     },
     "country": "France",
     "alsoIn": [],
-    "descriptionOriginal": "Revalue accompagne les industriels dans la digitalisation de leurs activités de maintenance, de réparation, de réemploi de pièces et de seconde vie pour faire de la circularité un nouveau levier de croissance. Grâce à une expertise terrain et une technologie créée sur mesure pour les besoins et secteurs du client, Revalue permet aux entreprises d’identifier le potentiel d’un équipement et de ses composants pour prendre la décision de revalorisation vers la meilleure filière de réemploi. Plus de 100 000 produits sont revalorisés par an chez les clients de Revalue."
+    "descriptionOriginal": "Revalue accompagne les industriels dans la digitalisation de leurs activités de maintenance, de réparation, de réemploi de pièces et de seconde vie pour faire de la circularité un nouveau levier de croissance. Grâce à une expertise terrain et une technologie créée sur mesure pour les besoins et secteurs du client, Revalue permet aux entreprises d’identifier le potentiel d’un équipement et de ses composants pour prendre la décision de revalorisation vers la meilleure filière de réemploi. Plus de 100 000 produits sont revalorisés par an chez les clients de Revalue.",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@revalue.eco"
   },
   {
     "id": "kima-solarock",
@@ -18926,6 +18973,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-07-04",

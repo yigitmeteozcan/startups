@@ -554,6 +554,16 @@
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
+        "date": "2024-10-23",
+        "stage": "",
+        "amountEur": 2170000,
+        "investors": [
+          "European Commission",
+          "Ministry of Science, Innovation and Universities"
+        ],
+        "url": "https://funding.tech.eu/deals/664134FE-BDF4-402A-B9E4-94D72086E9D0"
+      },
+      {
         "date": "2024-05-01",
         "month": true,
         "stage": "",
@@ -566,15 +576,17 @@
         "by": "Barcelona & Catalonia Startup Hub"
       },
       {
-        "date": "2021-11-01",
-        "month": true,
+        "date": "2021-11-03",
         "stage": "",
-        "amountEur": 1000000,
+        "amountEur": 880000,
         "investors": [
+          "Antonio Parente",
           "Capital Cell"
         ],
-        "url": "https://startupshub.catalonia.com/startup/barcelona/biointaxis/5105",
-        "by": "Barcelona & Catalonia Startup Hub"
+        "unnamedInvestors": [
+          "Private Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/FCA10B5A-1276-4C70-AA9E-C8BF6AF9CC29"
       }
     ]
   },
@@ -1522,7 +1534,20 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-10-09",
+        "stage": "",
+        "amountEur": 2400000,
+        "investors": [
+          "DuneGlass Capital",
+          "GRIDX",
+          "Zentynel Frontier Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/5F26B85C-8962-4F70-A503-2D7EFF8C00DA"
+      }
+    ]
   },
   {
     "id": "catalonia-flomics",
@@ -2051,7 +2076,33 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-09-17",
+        "stage": "",
+        "amountEur": 1500000,
+        "investors": [
+          "Bacoy Management",
+          "Demium Capital",
+          "Faraday Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/4435980B-5161-4645-94D1-DADA2B8C14AE"
+      },
+      {
+        "date": "2024-04-02",
+        "stage": "",
+        "amountEur": 1200000,
+        "investors": [
+          "Demium Capital",
+          "Guillem Serra",
+          "Inés Urés",
+          "Joaquín Durán",
+          "José Vicente Garrido"
+        ],
+        "url": "https://funding.tech.eu/deals/013E9F13-2B23-4A2E-91B1-DF8D27BE9257"
+      }
+    ]
   },
   {
     "id": "catalonia-idp-pharma-idp-pharma-com-2",
@@ -4294,7 +4345,9 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-techwich",
@@ -4352,7 +4405,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-telarapharma",
@@ -4403,6 +4458,9 @@
     "teamSize": 2,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "telarapharmahealth.com",
     "rounds": [
       {
         "date": "2021-05-01",
@@ -4469,6 +4527,9 @@
     "teamSize": 9,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@tensormedical.ai",
     "rounds": [
       {
         "date": "2023-02-01",
@@ -4595,7 +4656,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tirecat-health",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4616,6 +4677,8 @@
     "teamSize": 3,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-01-01",
@@ -4680,6 +4743,9 @@
     "teamSize": 7,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@virtest.eu",
     "rounds": [
       {
         "date": "2025-10-01",
@@ -4734,7 +4800,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-vitalera",
@@ -4781,7 +4849,9 @@
     },
     "teamSize": 16,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-vrain",
@@ -4827,7 +4897,9 @@
     },
     "teamSize": 10,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-vrpharma",
@@ -4871,7 +4943,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-yasyt",
@@ -4919,7 +4993,9 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-3dthinks",
@@ -4969,6 +5045,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@3dthinks.com"
   }
 ]

@@ -2260,7 +2260,13 @@
         ],
         "url": "https://funding.tech.eu/deals/19879487-78F9-4007-B35A-25D04DEDA70C"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "techstars",
@@ -7119,8 +7125,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -22109,8 +22115,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 9,
+      "times": 1.7,
       "phase": "early"
     }
   },
@@ -48024,7 +48030,7 @@
   {
     "id": "kima-agentdesks",
     "source": "kima",
-    "name": "Agentdesks",
+    "name": "Radius",
     "description": "A network of real estate agents powered by a mobile CRM. (AngelPad #8)",
     "logo": "",
     "website": "http://agentdesks.com",
@@ -48046,7 +48052,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/radiusagent",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -48055,7 +48061,11 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "radiusagent.com",
+    "nameOriginal": "Agentdesks"
   },
   {
     "id": "kima-apptopia",
@@ -48150,6 +48160,8 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-19",
@@ -48203,7 +48215,7 @@
   {
     "id": "kima-artizans",
     "source": "kima",
-    "name": "Artizans",
+    "name": "Photoroom",
     "description": "PhotoShop for non designer on iOS",
     "logo": "",
     "website": "http://photoroom.app",
@@ -48223,18 +48235,71 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matt Rouif",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/matthieurouif/",
+        "twitter": "https://twitter.com/matthieurouif",
+        "bio": "Co-founder and CEO of PhotoRoom, which enables anyone to create studio-quality photos on his smartphone. Polytechnique & Stanford graduate. I created the first mobile apps for ski resorts, used by 50+ ski resorts globally. Then co-founded HeyCrowd app to make surveys more social. Later, I led product for the Replay video editor, awarded « best app » of the year by Apple. GoPro acquired Replay, where he led all image editing products. I left GoPro to start PhotoRoom",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7fbe4cf332c187d8b866c1dcf6f5c2c2aa51fab4.jpg"
+      },
+      {
+        "name": "Eliot Andres",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/eliotandres/",
+        "twitter": "https://twitter.com/EliotAndres",
+        "bio": "3 years of experience in computer vision and deep learning, before that I worked on 5 different mobile apps.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b6975da6a8fac19fe5e5aea5b437d4abc014158b.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/photoroom",
+      "twitter": "https://x.com/photoroom_app",
+      "facebook": "https://www.facebook.com/PhotoRoom-105863290980747",
+      "crunchbase": "",
+      "github": "https://github.com/PhotoRoom"
     },
     "extra": {
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-photoroom"
+    ],
+    "foundersFrom": "yc-photoroom",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "photoroom.com",
+    "nameOriginal": "Artizans",
+    "rounds": [
+      {
+        "date": "2024-02-27",
+        "stage": "Series B",
+        "amountEur": 43000000,
+        "investors": [
+          "Aglaé Ventures",
+          "Balderton Capital",
+          "YCombinator"
+        ],
+        "url": "https://funding.tech.eu/deals/8C86D621-5604-4C4E-8E44-1CA12E35C095"
+      },
+      {
+        "date": "2022-11-07",
+        "stage": "Series A",
+        "amountEur": 19013309,
+        "investors": [
+          "Balderton Capital"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/70D1F832-82B9-4A63-92D8-B1DD8325464D"
+      }
+    ]
   },
   {
     "id": "kima-beeldi",
@@ -48263,7 +48328,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beeldi",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -48272,7 +48337,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-bereal",
@@ -48293,14 +48360,20 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alexis Barreyat",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bereal-app",
+      "twitter": "https://twitter.com/BeReal_App",
       "facebook": "",
       "crunchbase": ""
     },
@@ -48308,7 +48381,17 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "a16z-bereal"
+    ],
+    "foundersFrom": "a16z-bereal",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "bereal.com"
   },
   {
     "id": "kima-bourse-aux-livres",
@@ -48349,7 +48432,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-brassmonkey",
@@ -48485,7 +48570,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/appchoose",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -48494,7 +48579,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@appchoose.io"
   },
   {
     "id": "kima-clipdrop",
@@ -48629,7 +48717,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "luvi.fans"
   },
   {
     "id": "kima-congruent",
@@ -48763,7 +48854,9 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-double",
@@ -48832,18 +48925,44 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Codrut Lemeni",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/codrut-l-328331134",
+        "bio": "Known for a very difficult name to pronounce - (\"Code\" + \"Roots).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dce7301f93f9aea32788fd4c712d58cabdfeef38.jpg"
+      },
+      {
+        "name": "Felix Gabler",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/felix-gabler",
+        "twitter": "https://x.com/FelixGabler",
+        "bio": "Felix is the co-founder and CTO of Educato AI, building AI-powered tools to transform exam prep. Previously, he was CTO at Sagacity, creating generative AI simulations, and founded OurFlat, a cross-platform app with 100,000+ downloads. Felix holds an M.Sc. in Machine Learning from Tübingen and UC San Diego.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7995a9bbd29c2ebdc42ee71c950044a6929f588f.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/educato-ai",
+      "twitter": "https://x.com/EducatoAI",
+      "facebook": "https://www.facebook.com/profile.php",
+      "crunchbase": "",
+      "github": "https://github.com/EducatoAI"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-educato"
+    ],
+    "foundersFrom": "yc-educato",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "educato.com"
   },
   {
     "id": "kima-elia-games",
@@ -48872,7 +48991,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/elia-games",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -48881,7 +49000,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-everyday",
@@ -48910,8 +49031,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/joineveryday",
+      "twitter": "https://x.com/join_everyday",
       "facebook": "",
       "crunchbase": ""
     },
@@ -48919,7 +49040,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@joineveryday.com"
   },
   {
     "id": "kima-feels",
@@ -48956,7 +49080,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-firecell",
@@ -49140,7 +49266,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/happydemics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -49149,7 +49275,47 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@happydemics.com",
+    "rounds": [
+      {
+        "date": "2024-12-03",
+        "stage": "Series B",
+        "amountEur": 13000000,
+        "investors": [
+          "Adelie Capital",
+          "Wille Finance"
+        ],
+        "url": "https://funding.tech.eu/deals/F46DFC8E-D95D-4FBE-AC21-92DD1FB266C5"
+      },
+      {
+        "date": "2020-12-03",
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/95A0B0E1-CCE4-4E9C-F32B-08D91092C887"
+      },
+      {
+        "date": "2018-10-03",
+        "stage": "",
+        "amountEur": 1200000,
+        "investors": [
+          "Kima Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/E248B79E-4C06-4942-F32A-08D91092C887"
+      },
+      {
+        "date": "2017-06-13",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Frédéric Mazzella"
+        ],
+        "url": "https://funding.tech.eu/deals/08D85F9C-9C1C-4350-F329-08D91092C887"
+      }
+    ]
   },
   {
     "id": "kima-helios",
@@ -49247,6 +49413,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-11-07",
@@ -49301,7 +49469,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/iadvize",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -49310,7 +49478,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-intello",
@@ -49348,7 +49518,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-interactio",
@@ -49377,7 +49549,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/interactioapp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -49386,7 +49558,11 @@
       "country": "Lithuania"
     },
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "interactio.com",
+    "contactEmail": "sales@interactio.io"
   },
   {
     "id": "kima-invibes",
@@ -49425,7 +49601,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-jodel",
@@ -49462,7 +49640,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-karos",
@@ -49492,8 +49672,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/karos",
+      "twitter": "https://x.com/Karos_fr",
       "facebook": "",
       "crunchbase": ""
     },
@@ -49507,6 +49687,8 @@
     "sameAs": [
       "eic-karos"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -49581,7 +49763,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/KlassroomFR",
       "facebook": "",
       "crunchbase": ""
     },
@@ -49589,7 +49771,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-knows",
@@ -49667,7 +49851,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-launchkey",
@@ -49824,7 +50010,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-mobile-club",
@@ -49852,8 +50040,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/next-mobiles",
+      "twitter": "https://x.com/nextmobilesfr",
       "facebook": "",
       "crunchbase": ""
     },
@@ -49862,6 +50050,9 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "nextmobiles.com",
     "rounds": [
       {
         "date": "2026-02-13",
@@ -49920,7 +50111,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "new.quest"
   },
   {
     "id": "kima-octoplus-resto-flash",
@@ -49948,7 +50142,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/restoflash",
       "facebook": "",
       "crunchbase": ""
     },
@@ -49956,7 +50150,11 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "restoflash.fr",
+    "contactEmail": "info@restoflash.fr"
   },
   {
     "id": "kima-oneflash",
@@ -49986,7 +50184,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/oneflash",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -49995,7 +50193,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-opal",
@@ -50107,7 +50307,9 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-pixowl",
@@ -50204,7 +50406,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/getapony",
       "facebook": "",
       "crunchbase": ""
     },
@@ -50212,7 +50414,45 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-09-18",
+        "stage": "Series B",
+        "amountEur": 23000000,
+        "investors": [
+          "ADEME Investissement",
+          "Blast.club",
+          "Colam Impact",
+          "Demeter",
+          "La Poste Ventures",
+          "NACO",
+          "Smart Lenders Asset Management (SLAM)",
+          "Xplore"
+        ],
+        "url": "https://funding.tech.eu/deals/FF329C6C-356D-4130-B171-363309E65336"
+      },
+      {
+        "date": "2023-04-27",
+        "stage": "",
+        "amountEur": 6000000,
+        "investors": [
+          "Aquiti Gestion",
+          "Demeter Investment Managers",
+          "Épopée Gestion"
+        ],
+        "url": "https://funding.tech.eu/deals/BE61F7EA-7E3B-4D54-BA10-7F23AB132037"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Seed",
+        "amountEur": 2200000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/92A9DEBE-7FA0-423A-DB11-08D91092C887"
+      }
+    ]
   },
   {
     "id": "kima-pool",
@@ -50249,7 +50489,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-purchasely",
@@ -50314,7 +50556,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/restoflash",
       "facebook": "",
       "crunchbase": ""
     },
@@ -50322,7 +50564,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@restoflash.fr"
   },
   {
     "id": "kima-revyze",
@@ -50360,7 +50605,27 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-10-08",
+        "stage": "Seed",
+        "amountEur": 5463486,
+        "investors": [
+          "Illka Paananen",
+          "Moonfire Ventures",
+          "Motier Ventures",
+          "Nickey Skarstad",
+          "Riccardo Zacconni",
+          "Sebastian Knusson",
+          "SpeedInvest",
+          "STATION F"
+        ],
+        "url": "https://funding.tech.eu/deals/E72446CB-FB52-4F09-B5EF-BEB0732440DA"
+      }
+    ]
   },
   {
     "id": "kima-seene",
@@ -50381,7 +50646,7 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -50396,7 +50661,14 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Snap",
+    "acquiredYear": 2016,
+    "acquiredSource": "https://3dprintingindustry.com/news/snapchat-buys-seene-81618/",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "snap.com"
   },
   {
     "id": "kima-sharedesk",
@@ -50424,7 +50696,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/optixapp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -50433,7 +50705,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-shine",
@@ -50462,7 +50736,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/shine-tools",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -50471,12 +50745,14 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-smash",
     "source": "kima",
-    "name": "Smash",
+    "name": "Noa",
     "description": "Smash is building the world’s leading health and wellness app publisher by empowering influencers and creators to launch AI-powered, high-retention fitness and wellness experiences. Harnessing the creator economy, Smash transforms social influence into engaging, branded wellness apps on a global scale.",
     "logo": "",
     "website": "http://smash.fit",
@@ -50509,7 +50785,12 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "noa.fit",
+    "contactEmail": "hello@noa.fit",
+    "nameOriginal": "Smash"
   },
   {
     "id": "kima-sneakmart",
@@ -50707,7 +50988,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/swile",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -50721,7 +51002,9 @@
     ],
     "sameAs": [
       "indexventures-swile"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-tamatem",
@@ -50874,6 +51157,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-10-31",
@@ -50974,7 +51259,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-tvshowtime",
@@ -51154,7 +51441,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-wemoms",
@@ -51190,7 +51479,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-weward",
@@ -51224,8 +51515,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wewardapp",
+      "twitter": "https://x.com/wewardapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -51233,7 +51524,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "wewardapp.com"
   },
   {
     "id": "kima-xybrid",
@@ -51263,7 +51557,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/xybrid_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -51271,7 +51565,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-yellow",
@@ -51346,7 +51642,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-citymapper",

@@ -3400,13 +3400,7 @@
     ],
     "wikidata": "Q142193928",
     "founded": 2018,
-    "foundedVia": "Wikidata",
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.8,
-      "phase": "later"
-    }
+    "foundedVia": "Wikidata"
   },
   {
     "source": "plugandplay",
@@ -7362,7 +7356,13 @@
         ],
         "url": "https://funding.tech.eu/deals/D93A9D9C-3A4F-4A15-BF92-368BE003E15F"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "plugandplay",
@@ -7628,7 +7628,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 20,
+      "chance": 21,
       "times": 3.9,
       "phase": "later"
     }
@@ -18960,7 +18960,12 @@
     },
     "id": "plugandplay-naadam",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-naadam-cashmere"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -35083,13 +35088,7 @@
         ],
         "url": "https://funding.tech.eu/deals/E48A71C2-179E-408F-96A9-952088ABB659"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.8,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "plugandplay",
@@ -45910,9 +45909,8 @@
     "id": "plugandplay-clearaccessip",
     "country": "United States",
     "alsoIn": [],
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "socolive99.video"
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -62375,8 +62373,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.8,
       "phase": "a"
     }
   },
@@ -64577,7 +64575,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -64866,8 +64864,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -66135,7 +66133,12 @@
     },
     "id": "plugandplay-edda",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-kushim"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -67074,13 +67077,7 @@
         ],
         "url": "https://funding.tech.eu/deals/CAD9C49F-2614-4807-E627-08D91092C887"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.8,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "plugandplay",
@@ -68365,8 +68362,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2.1,
+      "chance": 13,
+      "times": 2.4,
       "phase": "a"
     }
   },
@@ -68878,13 +68875,7 @@
         ],
         "url": "https://funding.tech.eu/deals/EA44D25F-EFBF-4CD6-B788-8CFD9CD90DDB"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "plugandplay",
@@ -69681,7 +69672,13 @@
         ],
         "url": "https://funding.tech.eu/deals/258D0370-DF45-4147-955B-B2A6775D81D7"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "plugandplay",
@@ -70376,7 +70373,13 @@
         ],
         "url": "https://funding.tech.eu/deals/F20D6877-97A3-4A25-B118-555B271735B9"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8,
+      "phase": "early"
+    }
   },
   {
     "source": "plugandplay",
@@ -75912,7 +75915,24 @@
       "kima-directo"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-06-27",
+        "stage": "",
+        "amountEur": 934929,
+        "investors": [
+          "Calafia",
+          "Derive Ventures",
+          "Global Female Tech Leaders",
+          "Kima Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/49FAAE31-D4C2-42A2-973E-BCE257C39898"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -78993,13 +79013,7 @@
         ],
         "url": "https://funding.tech.eu/deals/ED891EA6-45E8-430F-98CC-D5818313873D"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 11,
-      "times": 2.1,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "plugandplay",
@@ -80435,8 +80449,8 @@
     "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
-      "chance": 20,
-      "times": 3.9,
+      "chance": 19,
+      "times": 3.5,
       "phase": "later"
     }
   },
@@ -82208,8 +82222,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 17,
-      "times": 3.2,
+      "chance": 15,
+      "times": 2.9,
       "phase": "later"
     }
   },
@@ -82430,8 +82444,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2.2,
+      "chance": 13,
+      "times": 2.3,
       "phase": "a"
     }
   },
@@ -94322,13 +94336,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F256FC9E-03EC-4DB9-8CEA-1290A8E88810"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 20,
-      "times": 3.9,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "plugandplay",
@@ -96053,7 +96061,13 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/E5CEA696-D667-477F-8429-CC30C1217D9D"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "a"
+    }
   },
   {
     "source": "plugandplay",
@@ -96420,8 +96434,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 16,
-      "times": 3.1,
+      "chance": 12,
+      "times": 2.3,
       "phase": "later"
     }
   },
@@ -98675,7 +98689,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -98880,7 +98894,13 @@
         ],
         "url": "https://funding.tech.eu/deals/83F39FE7-2F30-493C-A1A3-FD1439FC0C5B"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "plugandplay",
@@ -99064,8 +99084,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 11,
+      "times": 2.1,
       "phase": "a"
     }
   },
@@ -99386,7 +99406,13 @@
         ],
         "url": "https://funding.tech.eu/deals/676A39CA-1531-459F-B37A-6BAD01F22F1F"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "plugandplay",
@@ -99447,8 +99473,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.8,
+      "chance": 11,
+      "times": 2.1,
       "phase": "early"
     }
   },
@@ -101419,8 +101445,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 11,
+      "times": 2.1,
       "phase": "early"
     }
   },
@@ -103132,8 +103158,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 14,
+      "times": 2.6,
       "phase": "a"
     }
   },
@@ -103236,13 +103262,7 @@
         ],
         "url": "https://funding.tech.eu/deals/02B2427C-D582-4ECF-ACFA-3FB8B3C8D92D"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.6,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "plugandplay",
@@ -105054,13 +105074,7 @@
         "amountEur": 210625,
         "url": "https://cordis.europa.eu/project/id/101069515"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 17,
-      "times": 3.2,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "plugandplay",
@@ -105990,8 +106004,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2.1,
+      "chance": 12,
+      "times": 2.2,
       "phase": "early"
     }
   },
@@ -106326,7 +106340,13 @@
         ],
         "url": "https://funding.tech.eu/deals/05547ABC-1CD7-4D9B-912B-0BF5663227BE"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "plugandplay",
@@ -226768,8 +226788,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.4,
+      "chance": 14,
+      "times": 2.6,
       "phase": "a"
     }
   },
@@ -232438,8 +232458,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.4,
+      "chance": 11,
+      "times": 2.1,
       "phase": "a"
     }
   },
@@ -233155,8 +233175,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.4,
+      "chance": 11,
+      "times": 2.1,
       "phase": "a"
     }
   },
@@ -240342,7 +240362,13 @@
         ],
         "url": "https://funding.tech.eu/deals/807B219E-A386-4871-A38C-3638875E16E5"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "a"
+    }
   },
   {
     "source": "plugandplay",
@@ -240636,8 +240662,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 8,
+      "times": 1.6,
       "phase": "early"
     }
   },
@@ -240710,8 +240736,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 8,
+      "times": 1.6,
       "phase": "early"
     }
   },

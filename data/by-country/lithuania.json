@@ -2494,7 +2494,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/interactioapp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2503,7 +2503,11 @@
       "country": "Lithuania"
     },
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "interactio.com",
+    "contactEmail": "sales@interactio.io"
   },
   {
     "id": "kima-trackduck",
@@ -2606,12 +2610,24 @@
           "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/783356BA-78F3-41F5-A7CD-BE709A879EEC"
+      },
+      {
+        "date": "2025-01-17",
+        "stage": "",
+        "amountEur": 7768499,
+        "investors": [
+          "Creandum",
+          "Dig Ventures",
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5C2017F1-9C04-4F6C-A090-4C3BF3EFD0E2"
       }
     ],
+    "countryVia": "round",
     "raiseSoon": {
       "months": 6,
       "chance": 15,
-      "times": 2.9,
+      "times": 2.8,
       "phase": "a"
     }
   },

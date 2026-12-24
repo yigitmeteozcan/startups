@@ -93,7 +93,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/abridgehq/",
-      "twitter": "",
+      "twitter": "https://x.com/AbridgeHQ",
       "facebook": "",
       "crunchbase": ""
     },
@@ -108,7 +108,9 @@
     "sameAs": [
       "svangel-abridge",
       "khosla-abridge"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-accolade",
@@ -482,7 +484,9 @@
     "sameAs": [
       "svangel-affirm",
       "khosla-affirm"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-airbase",
@@ -3992,8 +3996,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": [],
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-bereal"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -4455,7 +4464,9 @@
     ],
     "sameAs": [
       "khosla-bold"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-boltz",
@@ -4512,12 +4523,7 @@
         "url": "https://funding.tech.eu/deals/8B0F309B-77BF-496B-A809-F0BD56434137"
       }
     ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 17,
-      "times": 3.3,
-      "phase": "later"
-    }
+    "countryVia": "round"
   },
   {
     "id": "a16z-bonfire-studios",
@@ -6591,9 +6597,8 @@
     },
     "country": "",
     "alsoIn": [],
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "genvapedubai.com"
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-clerk",
@@ -7068,7 +7073,12 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-cognition"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -10614,8 +10624,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 40,
-      "times": 7.7,
+      "chance": 36,
+      "times": 6.7,
       "phase": "later"
     }
   },
@@ -10815,7 +10825,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 18,
-      "times": 3.5,
+      "times": 3.3,
       "phase": "later"
     }
   },
@@ -15283,13 +15293,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F256FC9E-03EC-4DB9-8CEA-1290A8E88810"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 20,
-      "times": 3.9,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "a16z-harbor",
@@ -16040,10 +16044,33 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-01-11",
+        "stage": "Series B",
+        "amountEur": 66442159,
+        "investors": [
+          "Andreessen Horowitz (a16z)",
+          "Battery Ventures",
+          "Highland Europe"
+        ],
+        "url": "https://funding.tech.eu/deals/0948420E-A7EC-46E0-8677-7A6F7FD152E8"
+      },
+      {
+        "date": "2021-06-30",
+        "stage": "",
+        "amountEur": 15146415,
+        "investors": [
+          "Highland Europe"
+        ],
+        "url": "https://funding.tech.eu/deals/92DDC546-37AC-4733-B692-7D43C285B6F6"
+      }
+    ],
+    "countryVia": "round"
   },
   {
     "id": "a16z-icracked",
@@ -17281,12 +17308,7 @@
         "url": "https://funding.tech.eu/deals/3874779A-CC16-4422-A06E-857A483E267B"
       }
     ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 18,
-      "times": 3.4,
-      "phase": "later"
-    }
+    "countryVia": "round"
   },
   {
     "id": "a16z-isovalent",
@@ -17891,7 +17913,9 @@
     ],
     "sameAs": [
       "cdl-kaedim"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-kairos",
@@ -19935,7 +19959,9 @@
     ],
     "sameAs": [
       "pointnine-loom"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-loop",
@@ -20705,7 +20731,9 @@
     ],
     "sameAs": [
       "khosla-mariana-minerals"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-marker-learning",
@@ -22109,13 +22137,7 @@
         ],
         "url": "https://funding.tech.eu/deals/557208E0-8DBF-4C40-831A-8CC4434F4116"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.8,
-      "phase": "a"
-    }
+    ]
   },
   {
     "id": "a16z-mirendil",
@@ -22342,13 +22364,7 @@
         ],
         "url": "https://funding.tech.eu/deals/D92F2EB1-EAB0-40D7-9F3F-6E3C9F355B8C"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 24,
-      "times": 4.6,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "a16z-mixpanel",
@@ -23125,7 +23141,9 @@
     ],
     "sameAs": [
       "yc-nash-usenash-com"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-nationbuilder",
@@ -24327,7 +24345,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "khosla",
       "svangel"
@@ -24335,7 +24353,10 @@
     "sameAs": [
       "svangel-okta",
       "khosla-okta"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "a16z-ollin-bio",
@@ -26094,8 +26115,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 11,
+      "times": 2,
       "phase": "a"
     }
   },
@@ -27810,8 +27831,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 9,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -28682,8 +28703,8 @@
     "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -29004,7 +29025,8 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/BE230244-48E5-47C1-F347-08D91092C887"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "id": "a16z-reflektive",
@@ -30006,13 +30028,7 @@
         ],
         "url": "https://funding.tech.eu/deals/1A51EE79-E1F1-4F0F-B95F-287786B82638"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "a16z-rival",
@@ -31599,7 +31615,8 @@
         ],
         "url": "https://funding.tech.eu/deals/2A10D2AB-3AF2-402A-8D56-20D146DAB99B"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "id": "a16z-series-entertainment",
@@ -33084,6 +33101,8 @@
       "yc-sola"
     ],
     "foundersFrom": "yc-sola",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-08-14",
@@ -33818,7 +33837,9 @@
     "sameAs": [
       "yc-stacker"
     ],
-    "foundersFrom": "yc-stacker"
+    "foundersFrom": "yc-stacker",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-stainless",
@@ -34171,11 +34192,82 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": [],
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
     "descriptionOriginal": "Assurance cyber, prévention et réponse à incident en interne pour les PME et ETI européennes. Anticipez les cyberattaques et reprenez vite votre activité.",
+    "sameAs": [
+      "kima-stoik"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-01-20",
+        "stage": "Series C",
+        "amountEur": 20000000,
+        "investors": [
+          "Alven",
+          "Andreessen Horowitz",
+          "Impala",
+          "Opera Tech Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/00FFDC85-09AB-4E34-A828-2388C6230AA5"
+      },
+      {
+        "date": "2024-10-15",
+        "stage": "Series B",
+        "amountEur": 25000000,
+        "investors": [
+          "Alven",
+          "Andreessen Horowitz",
+          "Anthemis",
+          "Munich Re Ventures",
+          "Opera Tech Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/0EECD297-AFF2-4290-96C5-E1DFE29FBBB1"
+      },
+      {
+        "date": "2023-09-19",
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [
+          "Alven",
+          "Andreessen Horowitz",
+          "Munich Re Ventures",
+          "Opera Tech Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B14187D0-EBBF-4B65-99A7-030D7CC99DFB"
+      },
+      {
+        "date": "2022-06-28",
+        "stage": "Series A",
+        "amountEur": 11000000,
+        "investors": [
+          "Alven",
+          "Andreessen Horowitz (a16z)",
+          "Anthemis",
+          "Henri De Castries",
+          "Julian Teicke"
+        ],
+        "url": "https://funding.tech.eu/deals/F19FC909-A4A1-40B6-AE67-D6BF9976D221"
+      },
+      {
+        "date": "2022-01-12",
+        "stage": "",
+        "amountEur": 3800000,
+        "investors": [
+          "Alven",
+          "Anthemis Group",
+          "Emmanuel Schalit",
+          "Henry Kravis",
+          "Kima Ventures",
+          "Raphaël Vullierme"
+        ],
+        "url": "https://funding.tech.eu/deals/C3D7FFF3-3FF9-4DD4-AF72-C57BF42090B5"
+      }
+    ]
   },
   {
     "id": "a16z-story-protocol",
@@ -34618,7 +34710,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
+      "chance": 12,
       "times": 2.2,
       "phase": "early"
     }
@@ -37650,7 +37742,9 @@
     ],
     "sameAs": [
       "khosla-ultima-genomics"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-ulysses",
@@ -39448,11 +39542,13 @@
     "country": "United Kingdom",
     "alsoIn": [
       "indexventures",
+      "kima",
       "seedcamp",
       "svangel"
     ],
     "sameAs": [
       "seedcamp-wise",
+      "kima-transferwise",
       "indexventures-wise",
       "svangel-wise"
     ],
@@ -40448,7 +40544,9 @@
     ],
     "sameAs": [
       "techstars-zipline"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-zulily",

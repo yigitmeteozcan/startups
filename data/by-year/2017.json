@@ -1134,7 +1134,13 @@
         ],
         "url": "https://funding.tech.eu/deals/19879487-78F9-4007-B35A-25D04DEDA70C"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "techstars",
@@ -26917,7 +26923,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 13,
-      "times": 2.6,
+      "times": 2.5,
       "phase": "later"
     }
   },
@@ -35487,9 +35493,8 @@
     "id": "500-navut",
     "country": "United States",
     "alsoIn": [],
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "m.betlesene467.com"
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -38322,8 +38327,13 @@
     },
     "id": "ef-polyai",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "khosla-poly-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "poly.ai",
@@ -52301,7 +52311,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 13,
-      "times": 2.6,
+      "times": 2.5,
       "phase": "later"
     }
   },
@@ -54081,7 +54091,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-loom",
@@ -54140,7 +54152,9 @@
     "sameAs": [
       "a16z-loom"
     ],
-    "foundersFrom": "a16z-loom"
+    "foundersFrom": "a16z-loom",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-mason",
@@ -54176,7 +54190,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-preply",
@@ -54282,13 +54298,7 @@
     ],
     "wikidata": "Q33120312",
     "founded": 2012,
-    "foundedVia": "Wikidata",
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-rollbox",
@@ -54353,7 +54363,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/workerbase",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -54362,7 +54372,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-xchange",
@@ -54389,7 +54401,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/container-xchange",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -54398,7 +54410,10 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@container-xchange.com"
   },
   {
     "id": "pointnine-zentist",
@@ -54536,7 +54551,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-t-mining",
@@ -54565,7 +54582,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/t-mining",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -54574,7 +54591,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@t-mining.be"
   },
   {
     "id": "imec-rada-hr",
@@ -54685,7 +54705,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@strobbo.com"
   },
   {
     "id": "imec-mealhero",
@@ -54798,7 +54821,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-fluves",
@@ -54827,7 +54852,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fluves",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -54836,7 +54861,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-farow",
@@ -54874,7 +54901,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@farow.health"
   },
   {
     "id": "imec-farmdesk",
@@ -54903,7 +54933,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/farmdesk",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -54912,7 +54942,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@farmdesk.eu"
   },
   {
     "id": "imec-cybernetic-walrus",
@@ -54942,7 +54975,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/antigravgame",
       "facebook": "",
       "crunchbase": ""
     },
@@ -54950,7 +54983,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-busonline",
@@ -55016,7 +55051,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/aloxy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -55026,6 +55061,8 @@
     },
     "country": "Belgium",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-03-11",
@@ -55081,8 +55118,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/airshaper",
+      "twitter": "https://x.com/Air_Shaper",
       "facebook": "",
       "crunchbase": ""
     },
@@ -55090,7 +55127,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@airshaper.com"
   },
   {
     "source": "eic",
@@ -55820,8 +55860,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 11,
+      "times": 2,
       "phase": "later"
     }
   },
@@ -57405,7 +57445,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/happyornot-ltd-",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -57432,7 +57472,9 @@
     "tagsVia": "description",
     "sameAs": [
       "northzone-happyornot"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -58367,8 +58409,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.8,
+      "chance": 10,
+      "times": 1.9,
       "phase": "a"
     }
   },
@@ -60894,13 +60936,7 @@
         "amountEur": 61250,
         "url": "https://cordis.europa.eu/project/id/776405"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 25,
-      "times": 4.8,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "eic",

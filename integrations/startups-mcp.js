@@ -1640,7 +1640,8 @@ const TOOLS = [
       if (!hits.length) return `Nobody on the radar matches. ${TECH_EU}`;
       const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
       const part = hits.slice(skip, skip + n);
-      return [shown(skip, part.length, hits.length), `How good it is: of the 100 best placed at ${d.test.days.length} dates in the past, ${d.test.rate}% did raise within six months; usually it is ${d.test.usual}%. Within a year: ${d.test.long.rate}%, usually ${d.test.long.usual}%. The odds come from a machine learning model that learned from ${num(d.learned.rounds)} European rounds since the 1990s.`, '',
+      const t = d.test.byPhase[{ early: 'early', 'series-a': 'a', later: 'later' }[a.stage]] || d.test;
+      return [shown(skip, part.length, hits.length), `How good it is: of the 100 best placed${a.stage ? ' at this stage' : ''} at ${t.days.length} dates in the past, ${t.rate}% did raise within six months; usually it is ${t.usual}%. Within a year: ${t.long.rate}%, usually ${t.long.usual}%. Who raised in the last six months is left out. The odds come from a machine learning model that learned from ${num(d.learned.rounds)} European rounds since the 1990s.`, '',
         ...part.map((x) => `- **${x.company}** (${[x.city, x.country].filter(Boolean).join(', ')}; ${x.sectors.join('/')}): ${x.chance}% within six months, ${x.chance12}% within a year. ${x.why.join('; ')}.${x.id ? ` id: ${x.id}` : ''}`),
         '', TECH_EU, `See them: ${siteLink('raise.html', { country: places.size === 1 ? [...places][0] : '' })}`].join('\n');
     },
@@ -1748,7 +1749,7 @@ const TOOLS = [
   {
     name: 'trends',
     title: 'Trends',
-    description: 'Numbers on what is changing: the share of each sector in accelerator cohorts now and five years ago, where startups come from, and European funding by stage in the last 12 months against the 12 before.',
+    description: 'Numbers on what is changing: the share of each sector in accelerator cohorts now and five years ago, where the startups of one accelerator come from, and European funding by stage in the last 12 months against the 12 before.',
     input: { accelerator: str('One accelerator; leave out for all'), country: str('One European country for the funding part; leave out for all of Europe') },
     async run(a, load) {
       const t = await load('trends.json');
@@ -1760,11 +1761,18 @@ const TOOLS = [
       const back = Math.max(c.tagged.findIndex((x) => x >= t.cohorts.minCohort), last - 5);
       const pct = (x, of) => (of ? `${Math.round((x / of) * 1000) / 10}%` : '–');
       const { years } = t.cohorts;
-      const out = [
-        `## ${id === 'all' ? 'All accelerators' : N.accelerator(id)}: share of startups per sector, ${years[last]} (and ${years[back]})`,
-        ...Object.entries(c.themes).sort((x, y) => y[1][last] - x[1][last]).slice(0, 15).map(([k, v]) => `- ${M.THEMES.find((x) => x.id === k).label}: ${pct(v[last], c.tagged[last])} (${pct(v[back], c.tagged[back])})`),
+      const same = t.cohorts.steady, k = same && same.stands;
+      const label = (x) => M.THEMES.find((y) => y.id === x).label;
+      const out = id === 'all' && k ? [
+        `## What the startups of the same ${same.accelerators.length} accelerators work on, ${same.years[0]} (and ${same.years[1]})`,
+        ...k.sectors.map((x) => `- ${label(x.id)}: ${x.now}% (${x.before}%); the change is ${x.low} to ${x.high} points, whichever accelerator is left out`),
+        `From ${num(k.startups[0])} startups now and ${num(k.startups[1])} then. The other ${k.tested - k.sectors.length} sectors moved too little, or only because of one accelerator.`,
+      ] : [
+        `## ${N.accelerator(id)}: share of startups per sector, ${years[last]} (and ${years[back]})`,
+        ...Object.entries(c.themes).sort((x, y) => y[1][last] - x[1][last]).slice(0, 15).map(([id2, v]) => `- ${label(id2)}: ${pct(v[last], c.tagged[last])} (${pct(v[back], c.tagged[back])})`),
+        `From ${num(c.tagged[last])} startups now and ${num(c.tagged[back])} then${Math.min(c.tagged[last], c.tagged[back]) < 50 ? ': few, so take the shares as a hint' : ''}.`,
         '', `## Countries, ${t.cohorts.now.join('–')} (and ${t.cohorts.before.join('–')})`,
-        ...c.countries.list.slice(0, 10).map(([k, x, y]) => `- ${k}: ${pct(x, c.countries.now)} (${pct(y, c.countries.before)})`),
+        ...c.countries.list.slice(0, 10).map(([p, x, y]) => `- ${p}: ${pct(x, c.countries.now)} (${pct(y, c.countries.before)})`),
       ];
       if (t.europe) {
         const want = [...placesOf(a.country)];
@@ -1774,7 +1782,7 @@ const TOOLS = [
         const end = t.europe.months.length - 1;
         const total = (v, x, y) => v.slice(Math.max(0, x), y).reduce((p, q) => p + q, 0);
         out.push('', `## Funding in ${key === 'all' ? 'Europe' : key}, last 12 full months (and the 12 before)`,
-          `- Rounds: ${num(total(e.rounds, end - 12, end))} (${num(total(e.rounds, end - 24, end - 12))})`, `- Disclosed: ${eur(total(e.eur, end - 12, end))} (${eur(total(e.eur, end - 24, end - 12))})`,
+          `- Rounds: ${num(total(e.rounds, end - 12, end))} (${num(total(e.rounds, end - 24, end - 12))})${turn(e.change && e.change.rounds)}`, `- Disclosed: ${eur(total(e.eur, end - 12, end))} (${eur(total(e.eur, end - 24, end - 12))})${turn(e.change && e.change.eur)}`,
           ...e.stages.filter((s) => s[2]).map(([s, k, now, was]) => `- Median ${s} round: ${eur(now)} from ${k} rounds${was ? ` (${eur(was)})` : ''}`), '', TECH_EU);
       }
       out.push(`Charts: ${siteLink('trends.html', { source: id === 'all' ? '' : id })}`);
@@ -1782,6 +1790,13 @@ const TOOLS = [
     },
   },
 ];
+
+// A change is only worth repeating when it holds whichever news site is left out.
+function turn(c) {
+  if (!c) return '';
+  const p = (v) => `${v > 0 ? '+' : ''}${Math.round(v)}%`;
+  return c[1] * c[2] > 0 ? `, ${p(c[0])}; ${p(c[1])} to ${p(c[2])} whichever news site is left out` : `. No clear direction: ${p(c[0])} in all, but ${p(c[0] < 0 ? c[2] : c[1])} without ${c[3] === 'big' ? 'the ten biggest rounds' : `the rounds reported by ${c[3]}`}`;
+}
 
 function date(v, name) {
   const d = text(v);

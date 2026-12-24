@@ -9,7 +9,8 @@
 //     description says so, for everybody the same way.
 //   - The accelerators in the list are not the same ones every year. `steady`
 //     compares two periods within the accelerators that have both, each with
-//     the same weight in both.
+//     the same weight in both. `stands` are the sectors whose direction holds
+//     whichever accelerator is left out: only those are on the page.
 //   outcomes  what became of each Y Combinator cohort (the only accelerator
 //             that says for each startup whether it closed)
 //   europe    European funding rounds per month and stage, by country
@@ -23,6 +24,7 @@ const FIRST_YEAR = 2012;
 const MIN_COHORT = 20; // smaller cohorts say little about a trend
 const STAGES = ['Pre-Seed', 'Seed', 'Series A', 'Series B', 'Series C', 'Series D+'];
 const MIN_ROUNDS = 5; // a median of fewer rounds is an anecdote
+const MIN_MOVE = 2;   // points: a smaller move is noise
 
 const range = (a, b) => Array.from({ length: Math.max(0, b - a + 1) }, (_, i) => a + i);
 const top = (counts, n) => Object.entries(counts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, n);
@@ -58,6 +60,24 @@ function steady(list, test, now, before) {
   if (!total) return null;
   const share = (i) => Math.round((1000 * both.reduce((n, [, s]) => n + (s[0][1] * s[i][0]) / s[i][1], 0)) / total) / 10;
   return { now: share(0), before: share(1), sources: both.map(([k]) => k).sort() };
+}
+
+// Which moves do not hang on one accelerator: the change is measured again without
+// each of them, and has to keep its direction and at least MIN_MOVE points.
+function stands(list, ids, now, before) {
+  const all = steady(list, () => false, now, before);
+  if (!all || all.sources.length < 5) return null;
+  const count = ([from, to]) => list.filter((c) => all.sources.includes(c.source) && Number(c.year) >= from && Number(c.year) <= to);
+  const recent = count(now);
+  const parts = all.sources.map((k) => list.filter((c) => c.source !== k && all.sources.includes(c.source)));
+  const sectors = ids.map((id) => {
+    const has = (c) => c.ids.has(id), s = steady(list, has, now, before);
+    const moves = parts.map((p) => steady(p, has, now, before)).filter(Boolean).map((x) => Math.round((x.now - x.before) * 10) / 10);
+    return { id, now: s.now, before: s.before, low: Math.min(...moves), high: Math.max(...moves) };
+  }).filter((x) => Math.min(Math.abs(x.low), Math.abs(x.high)) >= MIN_MOVE && x.low * x.high > 0)
+    .sort((a, b) => (b.now - b.before) - (a.now - a.before) || a.id.localeCompare(b.id));
+  const [source, n] = top(recent.reduce((o, c) => ({ ...o, [c.source]: (o[c.source] || 0) + 1 }), {}), 1)[0];
+  return { startups: [recent.length, count(before).length], tested: ids.length, biggest: { source, share: Math.round((100 * n) / recent.length) }, sectors };
 }
 
 function cohorts(companies, thisYear) {
@@ -98,13 +118,15 @@ function cohorts(companies, thisYear) {
   const located = once.filter((c) => c.country);
   const place = steady(located, (c) => c.country !== 'United States', now, before);
   if (place) sources.all.countries = count(located.filter((c) => place.sources.includes(c.source))).countries;
-  const last = sources.all.tagged.reduce((at, n, i) => (n >= MIN_COHORT ? i : at), 0);
+  // The newest year that is there for the most part: half of the year before or more.
+  const last = sources.all.tagged.reduce((at, n, i, all) => (n >= MIN_COHORT && n >= (all[i - 1] || 0) / 2 ? i : at), 0);
   const [y1, y0] = [years[last], years[last - 5]];
   const said = once.filter((c) => c.said);
   const like = {
     years: [y1, y0],
     themes: Object.fromEntries(THEMES.map((t) => [t.id, steady(said, (c) => c.ids.has(t.id), [y1, y1], [y0, y0])]).filter(([, s]) => s && (s.now || s.before)).map(([k, s]) => [k, [s.now, s.before]])),
     accelerators: (steady(said, () => false, [y1, y1], [y0, y0]) || { sources: [] }).sources,
+    stands: stands(said, THEMES.map((t) => t.id), [y1, y1], [y0, y0]),
     outsideUs: place && { now: place.now, before: place.before, accelerators: place.sources },
   };
   for (const [source, list] of Object.entries(bySource).sort((a, b) => b[1].length - a[1].length)) {
@@ -120,6 +142,32 @@ function outcomes(companies, thisYear) {
   const per = (test) => years.map((y) => list.filter((c) => Number(c.year) === y && test(c)).length);
   const gone = (c) => c.status === 'acquired' || c.status === 'public' || c.isExit === true;
   return { source: 'yc', years, exited: per(gone), closed: per((c) => !gone(c) && c.status === 'inactive'), active: per((c) => !gone(c) && c.status !== 'inactive') };
+}
+
+// Did it go up or down? Tech.eu reads news sites, and a site that drops out of
+// its list looks like a fall: Silicon Canals did in December 2025, and took a
+// tenth of Europe's rounds with it. So the change is counted again without each
+// site, and for money also without the ten biggest rounds of each year.
+// Returns [all, lowest, highest, the site it leans on most], in per cent.
+function holds(last, prev, value, big) {
+  const change = (a, b) => (b > 0 ? (a / b - 1) * 100 : null);
+  const total = (rows, not) => rows.reduce((n, r) => n + (not && r.reportedBy === not ? 0 : value(r)), 0);
+  const all = change(total(last), total(prev));
+  if (all == null) return null;
+  const seen = [[all, '']];
+  const sites = new Set([...last, ...prev].map((r) => r.reportedBy).filter(Boolean));
+  for (const site of sites) {
+    const c = change(total(last, site), total(prev, site));
+    if (c != null) seen.push([c, site]);
+  }
+  if (big) {
+    const rest = (rows) => rows.map(value).sort((a, b) => b - a).slice(10).reduce((a, b) => a + b, 0);
+    const c = change(rest(last), rest(prev));
+    if (c != null) seen.push([c, 'big']);
+  }
+  seen.sort((a, b) => a[0] - b[0]);
+  const low = seen[0], high = seen[seen.length - 1], one = (v) => Math.round(v * 10) / 10;
+  return [one(all), one(low[0]), one(high[0]), (all < 0 ? high : low)[1]];
 }
 
 function europe(rounds, now) {
@@ -152,10 +200,16 @@ function europe(rounds, now) {
       amounts[when].push(r.amountEur);
       if (stages[r.stage]) stages[r.stage][when].push(r.amountEur);
     }
+    const during = (set) => rows.filter((r) => set.has(r.date.slice(0, 7)));
+    const year = during(last), before = during(prev);
     const mid = (l) => (l.length >= MIN_ROUNDS ? median(l) : null);
+    // One huge round can make a year: the money again without the ten biggest.
+    const rest = (l) => Math.round([...l].sort((a, b) => b - a).slice(10).reduce((a, b) => a + b, 0));
     return {
       rounds: n,
       eur: eur.map(Math.round),
+      withoutTop10: [rest(amounts.last), rest(amounts.prev)],
+      change: { rounds: holds(year, before, () => 1), eur: holds(year, before, (r) => r.amountEur || 0, true) },
       median: [mid(amounts.last), mid(amounts.prev)],
       stages: STAGES.map((s) => [s, stages[s].last.length, mid(stages[s].last), mid(stages[s].prev)]),
     };

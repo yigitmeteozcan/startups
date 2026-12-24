@@ -24279,7 +24279,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 11,
-      "times": 2.1,
+      "times": 2,
       "phase": "later"
     }
   },
@@ -36218,8 +36218,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 17,
-      "times": 3.3,
+      "chance": 15,
+      "times": 2.9,
       "phase": "later"
     }
   },
@@ -39888,8 +39888,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 17,
-      "times": 3.3,
+      "chance": 15,
+      "times": 2.8,
       "phase": "later"
     }
   },
@@ -55768,6 +55768,7 @@
         "url": "https://funding.tech.eu/deals/F62757BC-DB23-4A32-ADAC-55281E1F5036"
       }
     ],
+    "countryVia": "round",
     "milestones": [
       {
         "kind": "eu",
@@ -55996,6 +55997,7 @@
         "url": "https://funding.tech.eu/deals/8CDEE1D9-BE95-4AC3-E020-08D91092C887"
       }
     ],
+    "countryVia": "round",
     "milestones": [
       {
         "kind": "eu",
@@ -57511,12 +57513,7 @@
         "url": "https://funding.tech.eu/deals/9251110D-F599-4753-BA96-CDDC3F4FD984"
       }
     ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 10,
-      "times": 1.9,
-      "phase": "later"
-    }
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -57915,7 +57912,8 @@
         ],
         "url": "https://funding.tech.eu/deals/D52E4A8C-5CEC-47B6-8B15-413C2BD7D22D"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -58227,7 +58225,8 @@
         ],
         "url": "https://funding.tech.eu/deals/89503EC0-231F-4BD4-EA9D-08D91092C887"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -58339,11 +58338,15 @@
       "country": ""
     },
     "id": "seedcamp-maze",
-    "country": "United States",
-    "alsoIn": [],
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-maze"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -58418,7 +58421,8 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/BADD2F97-333E-4141-ED6C-08D91092C887"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -60844,7 +60848,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cargoone",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -60859,6 +60863,8 @@
     "sameAs": [
       "indexventures-cargo-one"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-03-02",
@@ -60890,8 +60896,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 9,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -60920,7 +60926,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/claimsforces",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -60929,7 +60935,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-confrere",
@@ -60958,8 +60966,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/confrere",
+      "twitter": "https://x.com/confrere_video",
       "facebook": "",
       "crunchbase": ""
     },
@@ -60967,7 +60975,9 @@
       "country": "Norway"
     },
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-factorial",
@@ -61009,6 +61019,9 @@
     "sameAs": [
       "catalonia-factorial"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "factorial.com",
     "rounds": [
       {
         "date": "2026-06-03",
@@ -61111,7 +61124,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 11,
-      "times": 2.2,
+      "times": 2,
       "phase": "later"
     }
   },
@@ -61141,7 +61154,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/laserhub-gmbh",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -61150,7 +61163,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-lift",
@@ -61220,7 +61235,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mavenoid",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -61229,7 +61244,9 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-metalshub",
@@ -61257,8 +61274,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/metalshub",
+      "twitter": "https://x.com/metals_hub",
       "facebook": "",
       "crunchbase": ""
     },
@@ -61266,7 +61283,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-mission-barns",
@@ -61293,8 +61312,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/missionbarns",
+      "twitter": "https://x.com/MissionBarns",
       "facebook": "",
       "crunchbase": ""
     },
@@ -61302,7 +61321,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@missionbarns.com"
   },
   {
     "id": "pointnine-playplay",
@@ -61329,7 +61351,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/playplay",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -61338,7 +61360,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-screencloud",
@@ -61387,7 +61411,10 @@
     "sameAs": [
       "500-screencloud"
     ],
-    "foundersFrom": "500-screencloud"
+    "foundersFrom": "500-screencloud",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "screencloud.com"
   },
   {
     "id": "pointnine-tier",
@@ -61423,7 +61450,10 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ridedott.com"
   },
   {
     "id": "pointnine-upcodes",
@@ -61519,7 +61549,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "gillesbarbier.dev"
   },
   {
     "id": "imec-willow",
@@ -61556,7 +61589,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-wegroup",
@@ -61585,7 +61620,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wegroup-nederland",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -61594,7 +61629,11 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "wegroup.ai",
+    "contactEmail": "hello@wegroup.ai"
   },
   {
     "id": "imec-veoware",
@@ -61622,8 +61661,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/veoware-space",
+      "twitter": "https://x.com/veoware_space",
       "facebook": "",
       "crunchbase": ""
     },
@@ -61637,6 +61676,9 @@
     "sameAs": [
       "eic-veoware"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "veowarespace.com",
     "milestones": [
       {
         "kind": "eu",
@@ -61682,7 +61724,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/umanai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -61691,7 +61733,29 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-08-19",
+        "stage": "",
+        "amountEur": 1900000,
+        "investors": [
+          "Holland Capital",
+          "imec",
+          "Seeder Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/8FACBD2C-381B-436D-9F73-B7E152534BA6"
+      },
+      {
+        "date": "2020-02-14",
+        "stage": "Seed",
+        "amountEur": 500000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/9E2F6C28-4DC7-4ECE-EB27-08D91092C887"
+      }
+    ]
   },
   {
     "id": "imec-sneezz",
@@ -61758,8 +61822,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/shayp",
+      "twitter": "https://x.com/shaypwater",
       "facebook": "",
       "crunchbase": ""
     },
@@ -61767,7 +61831,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@shayp.com"
   },
   {
     "id": "imec-sewermapper",
@@ -61805,7 +61872,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-on-hertz",
@@ -61841,7 +61910,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-nowmax",
@@ -61907,8 +61978,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ngrave",
+      "twitter": "https://x.com/ngrave_official",
       "facebook": "",
       "crunchbase": ""
     },
@@ -61916,7 +61987,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-nextbook",
@@ -61992,7 +62065,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cascador-moveup.com"
   },
   {
     "id": "imec-nebula4",
@@ -62067,7 +62143,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-epcon",
@@ -62105,7 +62183,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-digiconsul",
@@ -62181,7 +62261,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-deliverect",
@@ -62305,7 +62387,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "klstr.tech"
   },
   {
     "id": "imec-buffl",
@@ -62333,7 +62418,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/buffl",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -62342,7 +62427,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@buffl.be"
   },
   {
     "id": "imec-alexandria-works",
@@ -62409,7 +62497,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/adshot.io",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -62418,7 +62506,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-3state",
@@ -62629,8 +62719,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/thrustme.fr",
+      "twitter": "https://x.com/ThrustMe_space",
       "facebook": "",
       "crunchbase": ""
     },
@@ -62662,7 +62752,10 @@
     "id": "eic-thrustme",
     "sameAs": [
       "kima-thrustme"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@thrustme.fr"
   },
   {
     "source": "eic",

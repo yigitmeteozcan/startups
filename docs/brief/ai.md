@@ -1,6 +1,6 @@
 # Startup brief: AI
 
-Updated 2026-12-23 23:45 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 01:23 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -21,8 +21,6 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-14: **Harbor** (San Francisco, United States) raised $3.4M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-harbor) · [source](https://www.fiercebiotech.com/cro/harbor-reels-34m-automate-clinical-trial-operations)
 - 2026-12-14: **Kara** (San Francisco, United States) raised $8.2M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-kara) · [source](https://finance.yahoo.com/technology/ai/articles/kara-raises-8-2m-cool-170000892.html)
 - 2026-12-14: **Superbar** (Toronto, Canada) raised $4.6M, Seed. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-superbar) · [source](https://dealroom.co/news/181701-lumier-launches-with-4-6m-seed-for-layered-ai-video-editing/)
-- 2026-12-10: **Absurd** (Los Angeles, United States) raised $5.3M, Seed. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-absurd) · [source](https://dealroom.co/news/180711-absurd-lands-5-3m-seed-to-build-a-creative-ai-agent-for-film-teams/)
-- 2026-12-10: **Exa** raised $500M. [source](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -45,12 +43,12 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## May raise next (our estimate, not news)
 
-- **ElevenLabs** (London, United Kingdom): 40% chance of a new round within 6 months, 7.7 times the usual. Last: Series D+, €471M, 2026-05-05. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-elevenlabs) · [source](https://funding.tech.eu/deals/EDD053E8-EC11-4F8F-BD00-AEA83D79D98F)
-- **PhysicsX** (London, United Kingdom): 37% chance of a new round within 6 months, 7.1 times the usual. Last: a round, €260M, 2026-06-08. [source](https://funding.tech.eu/deals/F0A2BBE3-F199-4B03-A07D-D1FFB8800BF5)
-- **Parloa** (Berlin, Germany): 34% chance of a new round within 6 months, 6.5 times the usual. Last: a round, an undisclosed amount, 2026-05-12. [source](https://funding.tech.eu/deals/A7D0BD57-0B8D-4F37-892F-48E687663173)
-- **N8N** (Berlin, Germany): 34% chance of a new round within 6 months, 6.4 times the usual. Last: a round, an undisclosed amount, 2026-05-12. [source](https://funding.tech.eu/deals/33D1BAA3-7FC8-4732-A222-BB8E040B85D8)
-- **Fractile** (London, United Kingdom): 30% chance of a new round within 6 months, 5.8 times the usual. Last: Series C, €692M, 2026-10-30. [source](https://funding.tech.eu/deals/CAE2CE46-CF28-4252-B07C-212C3F29FB2F)
-- And 103 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **ElevenLabs** (London, United Kingdom): 36% chance of a new round within 6 months, 6.7 times the usual. Last: Series D+, €471M, 2026-05-05. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-elevenlabs) · [source](https://funding.tech.eu/deals/EDD053E8-EC11-4F8F-BD00-AEA83D79D98F)
+- **Parloa** (Berlin, Germany): 31% chance of a new round within 6 months, 5.8 times the usual. Last: a round, an undisclosed amount, 2026-05-12. [source](https://funding.tech.eu/deals/A7D0BD57-0B8D-4F37-892F-48E687663173)
+- **PhysicsX** (London, United Kingdom): 31% chance of a new round within 6 months, 5.7 times the usual. Last: a round, €260M, 2026-06-08. [source](https://funding.tech.eu/deals/F0A2BBE3-F199-4B03-A07D-D1FFB8800BF5)
+- **N8N** (Berlin, Germany): 29% chance of a new round within 6 months, 5.3 times the usual. Last: a round, an undisclosed amount, 2026-05-12. [source](https://funding.tech.eu/deals/33D1BAA3-7FC8-4732-A222-BB8E040B85D8)
+- **Xoople** (Madrid, Spain): 28% chance of a new round within 6 months, 5.1 times the usual. Last: Series B, €112M, 2026-04-07. [source](https://funding.tech.eu/deals/E195488D-231D-45EC-BC19-AC954C7CA59D)
+- And 99 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 
@@ -71,12 +69,11 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 ## Launched on Hacker News
 
 - 2026-12-17: **Whiteboard**: Code review for the 10k-line PR [website](https://whiteboard.build/) · [discussion](https://news.ycombinator.com/item?id=50941287)
-- 2026-12-10: **Merrai**: A General Interface for AI with Interoperable Context [website](https://merrai.co/) · [discussion](https://news.ycombinator.com/item?id=50842487)
 - 2026-12-17: **Dockazor**: A Mac app to run coding agents in parallel [website](https://www.dockazor.com/) · [discussion](https://news.ycombinator.com/item?id=50936654)
 - 2026-12-20: **lilt.work**: Self-hosted alternative to Muse and Claude Cowork [website](https://lilt.work/) · [discussion](https://news.ycombinator.com/item?id=50977707)
 - 2026-12-13: **NousViz**: An open-source BI tool you can self-host [website](https://nousviz.com/) · [discussion](https://news.ycombinator.com/item?id=50876522)
 - 2026-12-15: **Terno**: A local email client for Mac, Windows and Linux [website](https://terno.app/) · [discussion](https://news.ycombinator.com/item?id=50910180)
-- And 1 more: https://yigitmeteozcan.github.io/startups/projects.html
+- 2026-12-16: **Relay**: Open-source Postman/Bruno alternative for Mac written in Swift [website](https://relayhttp.com/) · [discussion](https://news.ycombinator.com/item?id=50921514)
 
 ## Hackathon projects still being built
 
@@ -85,8 +82,8 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **CapacityBench**: CapacityBench evaluates whether agents can understand engineering tradeoffs, which matters for finding optimal config to cut idle GPU time and compute cost. Winner of Systems Track at 2026 Frontier AI Evals Hackathon [website](https://capacitybench.vercel.app/) · [project](https://github.com/leojqian/CapacityBench)
 - **Maverick**: Hands-free, camera-checked step guidance on smart glasses. 1st place, Worn hackathon. [project](https://github.com/jordanmahmood/Maverick)
 - **Scenar**: Winner — Best Use of AI at AppFusion. Android incident-reporting prototype with human-verified AI extraction and an offline-safe fallback. [website](https://ibrahimsalman.me/Projects/projects.html#scenar) · [project](https://github.com/Ibrahim2709-raaz/scenar)
-- **Lunar landing site nav**: NASA Space Apps 2026 Local Winner (Best Use of Data) — Interactive 3D lunar landing site evaluator with LRO LOLA DEM analysis, JPL Horizons ephemeris, rover route optimization, and Gemini AI. [website](https://theo7c.github.io/Lunar-landing-site-nav/) · [project](https://github.com/Theo7c/Lunar-landing-site-nav)
-- And 71 more: https://yigitmeteozcan.github.io/startups/projects.html
+- **Pursestrings**: 🏆 3rd place, AI Agents track, NEAR HACKATHON. AI agents that run a shop and a DAO bounty board on NEAR, where money only moves by rules a contract enforces. Chain Signatures, NEAR Intents, Sputnik DAO. Live on testnet. [website](https://www.pursestrings.site/) · [project](https://github.com/Abdul-Jimoh/pursestrings)
+- And 69 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 

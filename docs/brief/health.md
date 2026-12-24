@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-23 23:45 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 01:23 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -8,10 +8,6 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-22: **Bionit Labs** (Lecce, Italy, Healthtech) raised €6.7M, Debt, from RIF-T, Fondo per la Ricerca e l’Innovazione and Fondazione Tech and Biomedical, Sefea Impact SGR, SIMEST. [source](https://funding.tech.eu/deals/ECBEA2AB-4F49-453E-89F8-18131CFE5FFC)
 - 2026-12-22: **CytaCoat** (Stockholm, Sweden, Healthtech) raised €6.2M, from Segulah Medical. [source](https://funding.tech.eu/deals/42D62783-D621-4477-B859-B8CB245321A8)
 - 2026-12-18: **One100** (Vienna, Austria, Healthtech) raised €2M, Pre-Seed, from Ibrahim Imam, Hansmann Family Office, Sander van de Rijdt, Peter Windischhofer. [source](https://funding.tech.eu/deals/0BDC0F7E-CB67-454A-9392-5A659985DAE5)
-- 2026-12-17: **Sencure** (Enschede, Netherlands, Healthtech) raised €8.5M, Series B, from Cottonwood Technology Fund, Waves Capital Partners. [source](https://funding.tech.eu/deals/B4566439-62E3-4345-B13F-F8B658B0EA63)
-- 2026-12-17: **Case45** (London, United Kingdom, Healthtech) raised €7.5M, from MBX Capital, Verve Ventures, Modi Ventures. [source](https://funding.tech.eu/deals/846ED24F-BA35-4975-87F3-91DCBE5C9886)
-- 2026-12-17: **Kylys Aesthetics** (Geneva, Switzerland, Healthtech) raised €430K, from FIF Growth. [source](https://funding.tech.eu/deals/7D3404F6-8DA8-4292-94C9-C687C5223617)
-- 2026-12-17: **Anorit Medical** (Espergærde, Denmark, Healthtech) raised €161K, from Gitte Stausholm, Gudrid Mohr Bisgaard, Dorte Iben Toftegaard, Marie-Louise Bjerg. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-anorit-medical) · [source](https://funding.tech.eu/deals/FD9C16FB-F300-4FFC-8E4B-725EBD885985)
 
 ## New rounds in the US and the world, from headlines (last 14 days)
 
@@ -39,16 +35,16 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## New startups in accelerators
 
-- 2026-12-17: **calmea** (Switzerland, Y Combinator): Making every bed on earth monitor your health. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-calmea) · [website](https://www.calmea.com)
+Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **Leyden Labs** (Amsterdam, Netherlands): 21% chance of a new round within 6 months, 4 times the usual. Last: a round, €40M, 2026-06-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-leyden-labs) · [source](https://funding.tech.eu/deals/CC72927E-DAAF-4B58-B4B4-C9CBBF776FE1)
-- **Isomorphic Labs** (London, United Kingdom): 18% chance of a new round within 6 months, 3.4 times the usual. Last: Series C, €4.6B, 2026-11-17. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-isomorphic-labs) · [source](https://funding.tech.eu/deals/3937DF6E-16CF-402E-A4C6-BF2B3B35A60E)
-- **Biorce** (Barcelona, Spain): 17% chance of a new round within 6 months, 3.2 times the usual. Last: Series A, €44M, 2026-02-02. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-biorce) · [source](https://funding.tech.eu/deals/72625961-31CD-4C3C-BE64-485EF971374B)
-- **Aerska** (Dublin, Ireland): 17% chance of a new round within 6 months, 3.2 times the usual. Last: Series A, €33M, 2026-02-09. [source](https://funding.tech.eu/deals/DAEC5C0B-68C7-447E-A8A5-E6C16DE4E60C)
-- **DistalMotion** (Lausanne, Switzerland): 16% chance of a new round within 6 months, 3.1 times the usual. Last: Growth/Late, an undisclosed amount, 2026-01-14. [source](https://funding.tech.eu/deals/F111E70E-1314-4E7A-B93E-EEAB224813A4)
-- And 12 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **Biorce** (Barcelona, Spain): 15% chance of a new round within 6 months, 2.9 times the usual. Last: Series A, €44M, 2026-02-02. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-biorce) · [source](https://funding.tech.eu/deals/72625961-31CD-4C3C-BE64-485EF971374B)
+- **DistalMotion** (Lausanne, Switzerland): 15% chance of a new round within 6 months, 2.8 times the usual. Last: Growth/Late, an undisclosed amount, 2026-01-14. [source](https://funding.tech.eu/deals/F111E70E-1314-4E7A-B93E-EEAB224813A4)
+- **Aerska** (Dublin, Ireland): 14% chance of a new round within 6 months, 2.7 times the usual. Last: Series A, €33M, 2026-02-09. [source](https://funding.tech.eu/deals/DAEC5C0B-68C7-447E-A8A5-E6C16DE4E60C)
+- **Nuclera** (Cambridge, United Kingdom): 14% chance of a new round within 6 months, 2.6 times the usual. Last: Series C, €10M, 2026-01-13. [source](https://funding.tech.eu/deals/3FD417AF-6560-4AFD-8B90-CC053A094DAC)
+- **Deciphex** (Dublin, Ireland): 14% chance of a new round within 6 months, 2.5 times the usual. Last: a round, €15M, 2025-10-03. [source](https://funding.tech.eu/deals/84FED3B8-1B91-4307-B484-5DAC6BF38908)
+- And 5 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 
@@ -76,9 +72,9 @@ Nothing new.
 - **Coverage Keeper**: Photograph a Medicaid letter and see what it asks for, when it is due, and who to call. Winner, AI in Healthcare track, Solix AI Hackathon 2026. [website](https://coverage-keeper.vercel.app/) · [project](https://github.com/AdityaJadhav17/coverage-keeper)
 - **ACL Co-pilot**: ACL Co-pilot: AI rehab co-pilot for ACL knee surgery recovery. 1st prize, Speedrun buildathon at Product (Un)Conference '26 (Bengaluru). Claude vision + rule-based safety. [website](https://unconference-ruby.vercel.app/?demo=1) · [project](https://github.com/visvir/unconference)
 - **Anima**: 1st place, OpenAI × Anima hackathon. An AI agent that ranks NHS patients by clinical need, gets a clinician's sign-off, then phones them to book overdue care. [website](https://mustafa-os.github.io/anima/) · [project](https://github.com/Mustafa-OS/anima)
-- **Sherpas Pulse**: Hackathon project that got us 3rd place. An interactive, mobile-first financial diagnostic and joint decision platform for wealth advisors and modern households. [project](https://github.com/abdelachbani/Sherpas-Pulse)
 - **MVA Hackathon 2026**: 3rd place, MVA Hackathon 2026 (Track 2): gene-agnostic drug repurposing engine + variant prioritization for BUB1B mosaic variegated aneuploidy. [website](https://nikhilpravinpise.github.io/MVA-Hackathon-2026/) · [project](https://github.com/nikhilpravinpise/MVA-Hackathon-2026)
-- And 4 more: https://yigitmeteozcan.github.io/startups/projects.html
+- **ClauseWise**: AI decoder for Indian health insurance: risk-scores policy PDFs, recommends plans and drafts Ombudsman petitions for rejected claims, with PII redaction before every LLM call. Runner-up, MVPM Hackathon 2026. [project](https://github.com/r-utuja/ClauseWise)
+- And 2 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 

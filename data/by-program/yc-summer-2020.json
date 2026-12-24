@@ -644,9 +644,14 @@
     "extra": {},
     "id": "yc-photoroom",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-artizans"
+    ],
     "latestNews": {
       "title": "Photoroom, Worth $500 Million, Can Generate AI Images In 1 Second",
       "url": "https://www.forbes.com/sites/rashishrivastava/2024/02/27/photoroom-an-app-that-generates-ai-images-in-one-second-is-now-worth-500-million",
@@ -681,8 +686,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 2,
+      "chance": 9,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -3004,12 +3009,14 @@
     "id": "yc-questdb",
     "country": "United Kingdom",
     "alsoIn": [
+      "kima",
       "seedcamp"
     ],
     "founded": 2019,
     "partner": "Nicolas Dessaigne",
     "sameAs": [
-      "seedcamp-questdb"
+      "seedcamp-questdb",
+      "kima-questdb"
     ],
     "openRoles": 2,
     "latestNews": {

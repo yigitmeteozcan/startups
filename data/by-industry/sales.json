@@ -7756,7 +7756,8 @@
         ],
         "url": "https://funding.tech.eu/deals/2CC276D9-83CB-4335-8DD3-986B54DEB802"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "yc",
@@ -8540,7 +8541,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -8670,9 +8671,14 @@
     "extra": {},
     "id": "yc-topo",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-capsule"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -11064,8 +11070,13 @@
     "extra": {},
     "id": "yc-nomi",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2025,
+    "sameAs": [
+      "kima-nomi"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@nomi.so"

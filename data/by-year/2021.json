@@ -23792,8 +23792,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 9,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -36948,7 +36948,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.5,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -52352,8 +52352,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 11,
+      "times": 2,
       "phase": "later"
     }
   },
@@ -52684,8 +52684,13 @@
     "extra": {},
     "id": "yc-enso",
     "country": "Poland",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "kima-luna"
+    ],
     "latestNews": {
       "title": "Read Enso's Pitch Deck to Raise $16.5M From SignalFire, Y Combinator",
       "url": "https://www.businessinsider.com/enso-series-a-pitch-deck-signalfire-khosla-and-y-combinator-2022-4",
@@ -54883,9 +54888,14 @@
     "extra": {},
     "id": "yc-formance",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "kima-numary"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Formance raises $21M to build the AWS for fintech infrastructure | TechCrunch",
@@ -83280,8 +83290,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 9,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -86228,7 +86238,8 @@
         ],
         "url": "https://funding.tech.eu/deals/B52B766A-CD47-461C-9B55-F10BE655CF07"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -86734,7 +86745,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.8,
       "phase": "a"
     }
   },
@@ -86814,7 +86825,8 @@
         ],
         "url": "https://funding.tech.eu/deals/EE08E400-4730-4A70-84C5-4ACFC4D78E32"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -87657,6 +87669,7 @@
         "url": "https://funding.tech.eu/deals/F92E1E1B-F3DC-47C4-A9CB-D9FA80C05764"
       }
     ],
+    "countryVia": "round",
     "wikidata": "Q137803358"
   },
   {
@@ -88970,6 +88983,7 @@
         "url": "https://funding.tech.eu/deals/F5261206-DBF7-4B7B-977C-1FC6BC1D3759"
       }
     ],
+    "countryVia": "round",
     "milestones": [
       {
         "kind": "fda",
@@ -89341,7 +89355,8 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/F92500B5-9189-48B0-8BE8-9689C04F3870"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -90165,7 +90180,8 @@
         ],
         "url": "https://funding.tech.eu/deals/08F7CE3C-A559-441D-994F-A9679521002A"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -91167,7 +91183,8 @@
         ],
         "url": "https://funding.tech.eu/deals/B62BB191-379C-463A-8126-7409EC488B9B"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -91965,7 +91982,8 @@
         ],
         "url": "https://funding.tech.eu/deals/1023B9CF-378E-4BF8-9E14-2C21F4A864EF"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -95056,6 +95074,7 @@
         "url": "https://funding.tech.eu/deals/C2DE7B14-5DAF-4D70-FD96-08D91092C887"
       }
     ],
+    "countryVia": "round",
     "milestones": [
       {
         "kind": "eu",
@@ -97601,8 +97620,13 @@
       "country": ""
     },
     "id": "seedcamp-gdevelop",
-    "country": "",
-    "alsoIn": [],
+    "country": "United Kingdom",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-gdevelop"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -108814,17 +108838,7 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "milestones": [
-      {
-        "kind": "grant",
-        "date": "2024-06-11",
-        "title": "Short Chain PFAS Adsorption via AimmSorb",
-        "step": "SBIR Phase I, NIH",
-        "amountUsd": 170816,
-        "url": "https://reporter.nih.gov/project-details/10921660"
-      }
-    ]
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "sbir-advanced-strategic-insight",
@@ -126589,7 +126603,9 @@
       "country": "Armenia"
     },
     "country": "Armenia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-attio",
@@ -126626,6 +126642,8 @@
     },
     "country": "United Kingdom",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-08-26",
@@ -126682,8 +126700,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 14,
-      "times": 2.8,
+      "chance": 13,
+      "times": 2.4,
       "phase": "later"
     }
   },
@@ -126721,7 +126739,34 @@
       "country": "Slovakia"
     },
     "country": "Slovakia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-01-17",
+        "stage": "Series B",
+        "amountEur": 25742392,
+        "investors": [
+          "henQ",
+          "KPN Ventures",
+          "Lead Ventures",
+          "Orbit Capital",
+          "Point Nine Capital",
+          "Presto Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/6ED084BF-6D1A-4CEB-9C5B-665AD9808436"
+      },
+      {
+        "date": "2021-02-17",
+        "stage": "",
+        "amountEur": 6000000,
+        "investors": [
+          "henQ"
+        ],
+        "url": "https://funding.tech.eu/deals/3FCB110D-D73A-408D-F75E-08D91092C887"
+      }
+    ]
   },
   {
     "id": "pointnine-detail",
@@ -126748,7 +126793,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/detailapp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -126762,7 +126807,9 @@
     ],
     "sameAs": [
       "kima-detail"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-graneet",
@@ -126789,7 +126836,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/graneetapp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -126799,6 +126846,9 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "graneet.com",
     "rounds": [
       {
         "date": "2026-09-29",
@@ -126902,8 +126952,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/incident-io",
+      "twitter": "https://x.com/incident_io",
       "facebook": "",
       "crunchbase": ""
     },
@@ -126917,6 +126967,8 @@
     "sameAs": [
       "indexventures-incident-io"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-04-10",
@@ -126961,7 +127013,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 2,
+      "times": 1.9,
       "phase": "later"
     }
   },
@@ -127194,7 +127246,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/vevcompany",
       "facebook": "",
       "crunchbase": ""
     },
@@ -127202,7 +127254,10 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hi@vev.co"
   },
   {
     "id": "imec-unblnd",
@@ -127239,7 +127294,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-tiro-health",
@@ -127268,8 +127325,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/tiro-health",
+      "twitter": "https://x.com/tirohealth",
       "facebook": "",
       "crunchbase": ""
     },
@@ -127277,7 +127334,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-telephon-digital",
@@ -127469,7 +127528,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-rentaga",
@@ -127507,7 +127568,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-preacc",
@@ -127616,7 +127679,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/octave-energy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -127631,6 +127694,8 @@
     "sameAs": [
       "eic-octave"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -127715,8 +127780,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mygameplanai",
+      "twitter": "https://x.com/mygameplanai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -127724,7 +127789,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@mygameplan.ai"
   },
   {
     "id": "imec-mosatherm",
@@ -127762,7 +127830,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@mosatherm.com"
   },
   {
     "id": "imec-kwarts",
@@ -127828,7 +127899,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/intelliprove",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -127838,6 +127909,9 @@
     },
     "country": "Belgium",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@intelliprove.com",
     "rounds": [
       {
         "date": "2026-11-19",
@@ -127926,7 +128000,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-fullup",
@@ -127964,7 +128040,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-fixform",
@@ -127994,7 +128072,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fixform",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -128003,7 +128081,27 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-09-18",
+        "stage": "",
+        "amountEur": 1500000,
+        "investors": [
+          "Delaware Ventures",
+          "imec.istart",
+          "Koen Christiaens",
+          "Lorenz and Boris Bogaert",
+          "Pitchdrive",
+          "StarApps",
+          "Stefan and Dieter Willems",
+          "Wim Derkinderen"
+        ],
+        "url": "https://funding.tech.eu/deals/48DFC7CF-AB0B-42B7-8E1F-328BADA82C69"
+      }
+    ]
   },
   {
     "id": "imec-expect-me",
@@ -128032,7 +128130,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/expect-me",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -128041,7 +128139,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-dscribe",
@@ -128079,7 +128179,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-cosh",
@@ -128108,7 +128210,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/COSH_eco",
       "facebook": "",
       "crunchbase": ""
     },
@@ -128116,7 +128218,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-clickcare",
@@ -128145,7 +128249,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/clickcare",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -128154,7 +128258,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@clickcare.be"
   },
   {
     "source": "eic",
@@ -130047,8 +130154,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 9,
+      "times": 1.7,
       "phase": "later"
     }
   },

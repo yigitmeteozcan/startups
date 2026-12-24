@@ -1,6 +1,6 @@
 # Startup brief: Software
 
-Updated 2026-12-23 23:45 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 01:23 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -13,7 +13,6 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-15: **Freebuff** (San Francisco, United States) raised $15M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freebuff) · [source](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
 - 2026-12-14: **Clickhouse** raised $500M, Series D+. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=khosla-clickhouse) · [source](https://clickhouse.com/blog/clickhouse-raises-500-million-series-e)
 - 2026-12-14: **Superbar** (Toronto, Canada) raised $4.6M, Seed. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-superbar) · [source](https://dealroom.co/news/181701-lumier-launches-with-4-6m-seed-for-layered-ai-video-editing/)
-- 2026-12-10: **Absurd** (Los Angeles, United States) raised $5.3M, Seed. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-absurd) · [source](https://dealroom.co/news/180711-absurd-lands-5-3m-seed-to-build-a-creative-ai-agent-for-film-teams/)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -32,12 +31,12 @@ Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **Legora** (Stockholm, Sweden): 25% chance of a new round within 6 months, 4.8 times the usual. Last: Series D+, €490M, 2026-10-21. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-legora) · [source](https://funding.tech.eu/deals/2DD2FAFF-29DB-474B-A673-291EB43E7700)
-- **Lawhive** (London, United Kingdom): 20% chance of a new round within 6 months, 3.8 times the usual. Last: Series B, €51M, 2026-02-05. [source](https://funding.tech.eu/deals/09E634C3-0B90-496D-ACAD-10AF25C3EB9D)
-- **Lexroom.ai** (Milan, Italy): 18% chance of a new round within 6 months, 3.5 times the usual. Last: Series B, €43M, 2026-05-19. [source](https://funding.tech.eu/deals/7EC621C4-0226-4E98-B158-EBC766CC72E8)
-- **Definely** (London, United Kingdom): 17% chance of a new round within 6 months, 3.2 times the usual. Last: Series B, €26M, 2025-06-09. [source](https://funding.tech.eu/deals/7EE5CDBD-AF86-4968-82D7-F6BF2C1AE193)
-- **Robin AI** (London, United Kingdom): 15% chance of a new round within 6 months, 2.8 times the usual. Last: a round, €24M, 2024-11-13. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=cdl-robin-ai) · [source](https://funding.tech.eu/deals/36E557A8-0C43-432C-9BFB-CD3CB398D502)
-- And 9 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **Lawhive** (London, United Kingdom): 18% chance of a new round within 6 months, 3.3 times the usual. Last: Series B, €51M, 2026-02-05. [source](https://funding.tech.eu/deals/09E634C3-0B90-496D-ACAD-10AF25C3EB9D)
+- **Lexroom.ai** (Milan, Italy): 17% chance of a new round within 6 months, 3.2 times the usual. Last: Series B, €43M, 2026-05-19. [source](https://funding.tech.eu/deals/7EC621C4-0226-4E98-B158-EBC766CC72E8)
+- **Robin AI** (London, United Kingdom): 15% chance of a new round within 6 months, 2.7 times the usual. Last: a round, €24M, 2024-11-13. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=cdl-robin-ai) · [source](https://funding.tech.eu/deals/36E557A8-0C43-432C-9BFB-CD3CB398D502)
+- **Definely** (London, United Kingdom): 15% chance of a new round within 6 months, 2.7 times the usual. Last: Series B, €26M, 2025-06-09. [source](https://funding.tech.eu/deals/7EE5CDBD-AF86-4968-82D7-F6BF2C1AE193)
+- **Jobandtalent** (Madrid, Spain): 13% chance of a new round within 6 months, 2.5 times the usual. Last: Series D+, €92M, 2025-04-10. [source](https://funding.tech.eu/deals/8B37F07B-30C5-45B3-BC67-A41CA6813D98)
+- And 4 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 
@@ -58,12 +57,12 @@ Nothing new.
 ## Launched on Hacker News
 
 - 2026-12-17: **Whiteboard**: Code review for the 10k-line PR [website](https://whiteboard.build/) · [discussion](https://news.ycombinator.com/item?id=50941287)
-- 2026-12-10: **Merrai**: A General Interface for AI with Interoperable Context [website](https://merrai.co/) · [discussion](https://news.ycombinator.com/item?id=50842487)
 - 2026-12-17: **Dockazor**: A Mac app to run coding agents in parallel [website](https://www.dockazor.com/) · [discussion](https://news.ycombinator.com/item?id=50936654)
 - 2026-12-13: **NousViz**: An open-source BI tool you can self-host [website](https://nousviz.com/) · [discussion](https://news.ycombinator.com/item?id=50876522)
 - 2026-12-19: **Agentsplit.net**: Open-source agent-native Splitwise alternative [website](https://agentsplit.net/) · [discussion](https://news.ycombinator.com/item?id=50959944)
 - 2026-12-14: **Chonk**: Work through GitHub PRs faster in a locally synced app [website](https://chonk.gg/) · [discussion](https://news.ycombinator.com/item?id=50890457)
-- And 2 more: https://yigitmeteozcan.github.io/startups/projects.html
+- 2026-12-15: **Terno**: A local email client for Mac, Windows and Linux [website](https://terno.app/) · [discussion](https://news.ycombinator.com/item?id=50910180)
+- And 1 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Hackathon projects still being built
 

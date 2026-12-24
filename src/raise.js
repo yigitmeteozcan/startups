@@ -6,7 +6,10 @@
 // own pace, its size, who paid and how often their other startups raised again,
 // how busy the sector and the country are.
 //
-// The model is tested the way it would have been used: on seven days in the past
+// Who raised in the last six months is left out: true or not, nobody needs to hear that
+// a startup which just closed a round may raise again.
+//
+// The model is tested the way it would have been used: on thirteen days in the past
 // it may only know what was known that day, and what happened next is counted.
 // The model and its test are in data/raise-model.json: learned again once a week,
 // tested again once a month. The first list of every month is also kept in
@@ -27,7 +30,7 @@ const SAME_ROUND = 45 * DAY; // reports this close together are one round
 const ACTIVE = 25; // rounds that make an investor an active one
 const TOP = 100;
 const PER_PHASE = 400; // startups listed for each phase
-const TEST_DAYS_BACK = [18, 16, 14, 12, 10, 8, 6]; // months before the newest round
+const TEST_DAYS_BACK = [18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6]; // months before the newest round
 const LEARN_AGAIN = 7, TEST_AGAIN = 30; // days
 const TREES = { trees: 140, rate: 0.045, rows: 0.5, facts: 0.5 };
 const NOT_EQUITY = new Set(['Grant', 'Debt', 'Crowdfunding']);
@@ -134,12 +137,15 @@ function fair(chance, scale) {
   return { chance: now, year: usualYear + (now - usual) * year };
 }
 
+// Nobody who raised in the last months.
+const listed = (list) => list.filter((s) => s.age >= F.REST);
+
 // The lists as they would have been on the days of the test, against what came
 // next. Each day is brought down (`scaleOf`) by the other days only.
 function backtest(tl, companies, newest, { how = TREES, shots, top = TOP } = {}) {
   const days = TEST_DAYS_BACK.map((back) => {
     const day = at(iso(newest - back * MONTH)), model = F.learn(tl, day, { months: MONTHS, shots, ...how });
-    return model && { day, back, list: F.rank(tl, model, day).map((s) => ({ key: s.key, chance: s.chance, step: phaseOf(s), hit: raisedAfter(companies, s.key, day) ? 1 : 0, long: raisedAfter(companies, s.key, day, LONG) ? 1 : 0 })) };
+    return model && { day, back, list: listed(F.rank(tl, model, day)).map((s) => ({ key: s.key, chance: s.chance, step: phaseOf(s), hit: raisedAfter(companies, s.key, day) ? 1 : 0, long: raisedAfter(companies, s.key, day, LONG) ? 1 : 0 })) };
   }).filter(Boolean);
   if (!days.length) return null;
   const said = days.map((d) => {
@@ -158,13 +164,17 @@ function backtest(tl, companies, newest, { how = TREES, shots, top = TOP } = {})
     const sum = (k) => rows.reduce((n, r) => n + (r[k] || 0), 0);
     return { rows, months: MONTHS, top, rate: pct(sum('hits'), sum('top')), said: pct(sum('said'), sum('top')), usual: pct(sum('allHits'), sum('all')), pairs: pct(sum('pairs'), rows.length), long: { months: LONG, rate: pct(sum('longHits'), sum('longTop')), said: pct(sum('longSaid'), sum('longTop')), usual: pct(sum('longAllHits'), sum('longAll')) } };
   };
-  const { rows, ...whole } = measure('');
-  if (!rows.length) return null;
+  const told = (only) => {
+    const { rows, months, top: _, ...rest } = measure(only);
+    // pairs: a coin would get 50
+    return { ...rest, calls: rows.length ? calls(rows.map((r) => r.draw)) : null, days: rows.map((r) => ({ date: r.date, hits: r.hits, of: r.top, usual: pct(r.allHits, r.all) })) };
+  };
+  const whole = told('');
+  if (!whole.days.length) return null;
   return {
-    ...whole, // pairs: a coin would get 50
-    calls: calls(rows.map((r) => r.draw)),
-    days: rows.map((r) => ({ date: r.date, hits: r.hits, of: r.top, usual: pct(r.allHits, r.all) })),
-    byPhase: Object.fromEntries(STEPS.map((x) => [x, (({ rate, said, usual, long }) => ({ rate, said, usual, long }))(measure(x))])),
+    months: MONTHS, top, rest: F.REST,
+    ...whole,
+    byPhase: Object.fromEntries(STEPS.map((x) => [x, told(x)])),
     scale: scaleOf(days, top),
   };
 }
@@ -172,13 +182,13 @@ function backtest(tl, companies, newest, { how = TREES, shots, top = TOP } = {})
 // The stored model while it is fresh, else a new one from everything known by `day`.
 function modelFor(tl, companies, day, stored, { how = TREES, top = TOP } = {}) {
   const age = (k) => (stored && stored[k] ? (day - at(stored[k])) / DAY : Infinity);
-  const same = stored && JSON.stringify(stored.facts) === JSON.stringify(F.FACTS);
+  const same = stored && stored.model && stored.model.all && JSON.stringify(stored.facts) === JSON.stringify(F.FACTS);
   if (same && age('learned') <= LEARN_AGAIN && age('tested') <= TEST_AGAIN) return stored;
   const shots = new Map();
   const next = same && age('learned') <= LEARN_AGAIN ? stored : { model: F.learn(tl, day, { months: MONTHS, shots, ...how }), learned: iso(day) };
   if (!next.model) return null;
   const keep = same && age('tested') <= TEST_AGAIN;
-  return { note: 'Boosted trees, made by src/raise.js and src/forecast.js: each node is [fact, limit, unknown goes left, left, right, value].', facts: F.FACTS, learned: next.learned, tested: keep ? stored.tested : iso(day), test: keep ? stored.test : backtest(tl, companies, day, { how, shots, top }), model: next.model };
+  return { note: 'Boosted trees, made by src/raise.js and src/forecast.js, one model for all and one for startups before a Series A: each node is [fact, limit, unknown goes left, left, right, value].', facts: F.FACTS, learned: next.learned, tested: keep ? stored.tested : iso(day), test: keep ? stored.test : backtest(tl, companies, day, { how, shots, top }), model: next.model };
 }
 
 // Share of rounds followed by another one within 18 months, by sector, over the
@@ -278,7 +288,7 @@ function buildRaise({ funding, past = [], exits = [], companies = [], log = [], 
   const ours = new Map(companies.map((c) => [c.id, c]));
 
   const whole = F.rank(tl, model.model, day, { why: true }), snap = whole.snap;
-  const list = whole.filter((s) => !(s.round.portfolio || []).some((id) => ours.has(id) && over(ours.get(id))));
+  const list = listed(whole).filter((s) => !(s.round.portfolio || []).some((id) => ours.has(id) && over(ours.get(id))));
   const usual = test.usual / 100;
   for (const s of list) Object.assign(s, fair(s.chance, test.scale[phaseOf(s)]));
   list.sort((a, b) => b.chance - a.chance || (a.key < b.key ? -1 : 1));

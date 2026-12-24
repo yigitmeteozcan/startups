@@ -423,7 +423,75 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-10-29",
+        "stage": "Debt",
+        "amountEur": null,
+        "investors": [
+          "CIBC Innovation Banking"
+        ],
+        "url": "https://funding.tech.eu/deals/71D71E04-6244-41C8-97B2-8C8CDE420A09"
+      },
+      {
+        "date": "2022-12-13",
+        "stage": "Series D+",
+        "amountEur": 47415837,
+        "investors": [
+          "Teachers’ Ventures Growth"
+        ],
+        "url": "https://funding.tech.eu/deals/10DBE383-E2E2-4398-BCAE-97109F23C867"
+      },
+      {
+        "date": "2021-06-17",
+        "stage": "Series C",
+        "amountEur": 115606936,
+        "investors": [
+          "Accenture Ventures",
+          "EQT Ventures",
+          "Index Ventures",
+          "M12",
+          "Ontario Teachers' Pension Plan",
+          "Workday Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/A6A86D5C-875C-4257-BFAB-1DA73A06B44E"
+      },
+      {
+        "date": "2018-02-01",
+        "stage": "Series B",
+        "amountEur": 22477322,
+        "investors": [
+          "Angelpad Fund",
+          "Edenred Capital Partners",
+          "EQT Ventures",
+          "Index Ventures",
+          "M12"
+        ],
+        "url": "https://funding.tech.eu/deals/1635B98E-6EC2-49B7-D042-08D91092C887"
+      },
+      {
+        "date": "2017-04-11",
+        "stage": "",
+        "amountEur": 4726791,
+        "investors": [
+          "Edenred Capital Partners",
+          "GP Ventures",
+          "Index Ventures",
+          "LocalGlobe."
+        ],
+        "url": "https://funding.tech.eu/deals/D75680A3-2EFB-48A5-D041-08D91092C887"
+      },
+      {
+        "date": "2016-06-01",
+        "stage": "Seed",
+        "amountEur": 1818182,
+        "investors": [
+          "Edenred Capital Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/014F232C-089C-4125-D040-08D91092C887"
+      }
+    ]
   },
   {
     "id": "indexventures-behavox",
@@ -715,7 +783,7 @@
   {
     "id": "indexventures-safetyculture",
     "source": "indexventures",
-    "name": "SafetyCulture",
+    "name": "Mitti",
     "description": "",
     "logo": "",
     "website": "http://safetyculture.com",
@@ -744,18 +812,32 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mittihq",
+      "twitter": "https://x.com/MittiHQ",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "Australia",
     "alsoIn": [],
-    "websiteStatus": "moved",
+    "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "mitti.com"
+    "websiteMovedTo": "mitti.com",
+    "nameOriginal": "SafetyCulture",
+    "rounds": [
+      {
+        "date": "2024-09-09",
+        "stage": "",
+        "amountEur": 100752682,
+        "investors": [
+          "AirTree Ventures",
+          "Blackbird Ventures",
+          "Morpheus Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/D8D32C64-E44F-4A86-85D1-9118E00F4545"
+      }
+    ]
   }
 ]

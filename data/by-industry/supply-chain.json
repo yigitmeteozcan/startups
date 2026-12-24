@@ -10652,7 +10652,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 20,
+      "chance": 21,
       "times": 3.9,
       "phase": "later"
     }
@@ -15748,7 +15748,13 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/E5CEA696-D667-477F-8429-CC30C1217D9D"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "a"
+    }
   },
   {
     "source": "plugandplay",
@@ -21251,7 +21257,8 @@
         ],
         "url": "https://funding.tech.eu/deals/1023B9CF-378E-4BF8-9E14-2C21F4A864EF"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -22921,7 +22928,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/valento-margin",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -22930,7 +22937,10 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@valento.io"
   },
   {
     "id": "imec-tivtav",
@@ -22960,7 +22970,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tivtav",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -22969,7 +22979,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-summo",
@@ -23008,7 +23020,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-flockscore",
@@ -23047,7 +23061,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-rotion",
@@ -23077,7 +23093,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rotion-technology",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23086,7 +23102,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@rotion.eu"
   },
   {
     "id": "imec-nextsds",
@@ -23124,7 +23143,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-e-torch",
@@ -23152,7 +23173,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/e-torch",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23161,7 +23182,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-dockflow",
@@ -23190,8 +23213,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/dockflow",
+      "twitter": "https://x.com/dockflow",
       "facebook": "",
       "crunchbase": ""
     },
@@ -23199,7 +23222,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-zeal-robotics",
@@ -23229,7 +23254,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/zealrobotics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23238,7 +23263,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@zealrobotics.com"
   },
   {
     "id": "imec-optioryx",
@@ -23246,7 +23274,7 @@
     "name": "Optioryx",
     "description": "Pack, stack and transport less air",
     "logo": "",
-    "website": "",
+    "website": "https://www.optioryx.com/",
     "sourceUrl": "https://www.imecistart.com/portfolio/optioryx",
     "location": "",
     "region": "",
@@ -23276,7 +23304,19 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-08-28",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Network Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/DBC7D89E-9219-40D6-BB5B-72760AFD24D8"
+      }
+    ]
   },
   {
     "id": "imec-rentaga",
@@ -23314,7 +23354,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-inlable",
@@ -23352,7 +23394,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-fullup",
@@ -23390,7 +23434,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-westray",
@@ -23471,7 +23517,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "nxtbot.ai"
   },
   {
     "id": "imec-foresightee",
@@ -23539,7 +23588,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/t-mining",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23548,7 +23597,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@t-mining.be"
   },
   {
     "id": "imec-fermet",
@@ -23624,6 +23676,8 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

@@ -241,13 +241,7 @@
     ],
     "wikidata": "Q33120312",
     "founded": 2012,
-    "foundedVia": "Wikidata",
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    "foundedVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -331,7 +325,12 @@
     },
     "id": "techstars-gorgias",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-gorgias"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -574,8 +573,8 @@
     "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -8625,8 +8624,13 @@
     "extra": {},
     "id": "yc-mezmo",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "kima-logdna"
+    ],
     "latestNews": {
       "title": "LogDNA raises $50M to bring 'full power' of observability data to security | VentureBeat",
       "url": "https://venturebeat.com/2021/12/06/logdna-raises-50m-to-bring-full-power-of-observability-data-to-security/",
@@ -12144,8 +12148,13 @@
     "extra": {},
     "id": "yc-gitlab",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "khosla-gitlab"
+    ],
     "latestNews": {
       "title": "GitLab shares climb on higher 3Q revenue, outlook boost",
       "url": "https://www.marketwatch.com/story/gitlab-shares-climb-on-higher-3q-revenue-outlook-boost-0cc2cc51",
@@ -17954,12 +17963,16 @@
     "extra": {},
     "id": "yc-circle-medical",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "kima-circle-medical"
+    ],
     "openRoles": 3,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -18017,9 +18030,8 @@
       "url": "https://www.globenewswire.com/news-release/2021/12/01/2344122/37244/en/Predictive-Oncology-Acquires-zPREDICTA-Inc.html",
       "date": "2021-12-01"
     },
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "7sisters.ru"
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -34563,13 +34575,7 @@
     ],
     "wikidata": "Q125456828",
     "founded": 2015,
-    "foundedVia": "Wikidata",
-    "raiseSoon": {
-      "months": 6,
-      "chance": 11,
-      "times": 2,
-      "phase": "later"
-    }
+    "foundedVia": "Wikidata"
   },
   {
     "source": "ef",
@@ -42536,10 +42542,11 @@
         "url": "https://funding.tech.eu/deals/2FC98C53-95F4-44DE-F49D-08D91092C887"
       }
     ],
+    "countryVia": "round",
     "raiseSoon": {
       "months": 6,
       "chance": 16,
-      "times": 3.1,
+      "times": 2.9,
       "phase": "later"
     }
   },
@@ -42606,7 +42613,8 @@
         ],
         "url": "https://funding.tech.eu/deals/733F1524-E1A9-4225-DCE8-08D91092C887"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -42833,7 +42841,8 @@
         ],
         "url": "https://funding.tech.eu/deals/70548AA0-0D3F-416B-FB6A-08D91092C887"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -43433,6 +43442,7 @@
         "url": "https://funding.tech.eu/deals/EF212A55-5D6E-4A33-F7A4-08D91092C887"
       }
     ],
+    "countryVia": "round",
     "wikidata": "Q113819289",
     "founded": 2015,
     "foundedVia": "Wikidata"
@@ -44151,8 +44161,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/automile",
+      "twitter": "https://x.com/automile",
       "facebook": "",
       "crunchbase": ""
     },
@@ -44160,7 +44170,10 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "automile.com"
   },
   {
     "id": "pointnine-candis",
@@ -44188,7 +44201,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/candis-gmbh",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -44197,7 +44210,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-chainalysis",
@@ -44318,8 +44333,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/gladly-inc",
+      "twitter": "https://x.com/gladly",
       "facebook": "",
       "crunchbase": ""
     },
@@ -44327,7 +44342,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "gladly.ai"
   },
   {
     "id": "pointnine-goodays",
@@ -44354,8 +44372,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/goodays",
+      "twitter": "https://x.com/Goodays_UK",
       "facebook": "",
       "crunchbase": ""
     },
@@ -44363,7 +44381,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-goopti",
@@ -44400,7 +44420,9 @@
       "country": "Slovenia"
     },
     "country": "Slovenia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-gospotcheck",
@@ -44568,7 +44590,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/procurify",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -44577,7 +44599,9 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-revolut",
@@ -44770,8 +44794,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/spacebase",
+      "twitter": "https://x.com/meetspacebase",
       "facebook": "",
       "crunchbase": ""
     },
@@ -44779,7 +44803,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-starofservice",
@@ -44889,7 +44915,10 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "medizinio.de"
   },
   {
     "id": "pointnine-yogaia",
@@ -44925,7 +44954,9 @@
       "country": "Finland"
     },
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-ava-trix",
@@ -44998,7 +45029,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-vyuu",
@@ -45176,7 +45209,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-cuez",
@@ -45203,7 +45238,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cuez-app",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -45212,7 +45247,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-taglayer",
@@ -45252,6 +45289,8 @@
     },
     "country": "Belgium",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-04-21",
@@ -45401,8 +45440,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/salesflare",
+      "twitter": "https://x.com/salesflare",
       "facebook": "",
       "crunchbase": ""
     },
@@ -45410,7 +45449,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-racealerts",
@@ -45513,8 +45554,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/qompium",
+      "twitter": "https://x.com/fibricheck",
       "facebook": "",
       "crunchbase": ""
     },
@@ -45522,7 +45563,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-q-1-6",
@@ -45627,8 +45670,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/minze-health",
+      "twitter": "https://x.com/minzehealth",
       "facebook": "",
       "crunchbase": ""
     },
@@ -45636,7 +45679,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@minzehealth.com"
   },
   {
     "id": "imec-lynxcare",
@@ -45702,8 +45748,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/luzmo",
+      "twitter": "https://x.com/luzmo_official",
       "facebook": "",
       "crunchbase": ""
     },
@@ -45711,7 +45757,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-fermet",
@@ -45788,7 +45836,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-djubble",
@@ -45863,7 +45913,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-conversation-starter",
@@ -45892,7 +45944,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/conversationstarter-net",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -45901,7 +45953,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@conversationstarter.net"
   },
   {
     "id": "imec-chestnote",
@@ -45979,7 +46034,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "airocollect.com"
   },
   {
     "source": "eic",
@@ -55416,8 +55474,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 29,
-      "times": 5.6,
+      "chance": 25,
+      "times": 4.7,
       "phase": "later"
     }
   },

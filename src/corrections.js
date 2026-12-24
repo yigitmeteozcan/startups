@@ -101,6 +101,7 @@ function correct(companies) {
       const at = k ? (c[social] = { ...c[social] }) : c, field = k || x.field;
       if (!(x.was ? flat(at[field]).startsWith(x.was) : !at[field])) continue;
       at[field] = x.now;
+      if (field === 'country') delete c.countryVia;
       // Some portfolios have only the country as the place: the same mistake twice.
       if (field === 'country' && x.was && flat(c.location).toLowerCase() === x.was.toLowerCase()) c.location = x.now;
     }

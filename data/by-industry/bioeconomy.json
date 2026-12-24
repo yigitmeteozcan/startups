@@ -287,7 +287,19 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-11-21",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Faber",
+          "ICIG Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/79895DE4-B289-4231-94C9-6783D43E97CE"
+      }
+    ]
   },
   {
     "id": "catalonia-biohome",
@@ -1406,7 +1418,13 @@
         ],
         "url": "https://funding.tech.eu/deals/8337914B-BE06-4CC5-BF0D-A1DAC2B75107"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "id": "catalonia-oxyco",
@@ -1513,7 +1531,18 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-01-07",
+        "stage": "",
+        "amountEur": 347000,
+        "investors": [
+          "EconomistsBAN"
+        ],
+        "url": "https://funding.tech.eu/deals/54C575A4-5188-4A92-96DA-006A9876E056"
+      }
+    ]
   },
   {
     "id": "catalonia-poseidona",
@@ -1935,7 +1964,10 @@
     },
     "teamSize": 11,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@synkotechbio.com"
   },
   {
     "id": "catalonia-tolemy-bio",
@@ -2093,6 +2125,9 @@
     "alsoIn": [],
     "sameAs": [
       "catalonia-4mediks"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@4mediks.com"
   }
 ]

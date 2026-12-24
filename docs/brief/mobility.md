@@ -1,6 +1,6 @@
 # Startup brief: Mobility
 
-Updated 2026-12-23 23:45 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 01:23 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -27,12 +27,12 @@ Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **Vay** (Berlin, Germany): 21% chance of a new round within 6 months, 4 times the usual. Last: a round, €52M, 2025-11-11. [source](https://funding.tech.eu/deals/672F9FFC-4EB8-4949-9283-6AED4DEACC90)
-- **Dexory** (London, United Kingdom): 20% chance of a new round within 6 months, 3.9 times the usual. Last: Series C, €9.8M, 2026-03-26. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-dexory) · [source](https://funding.tech.eu/deals/9C2FB325-530C-41F7-8191-A6AE6D6DFDF6)
-- **Wayve** (Cambridge, United Kingdom): 19% chance of a new round within 6 months, 3.7 times the usual. Last: Series D+, €51M, 2026-04-16. [source](https://funding.tech.eu/deals/FEDF19D5-C0A6-4DC4-9F9B-75C61B94724C)
-- **finn** (Munich, Germany): 16% chance of a new round within 6 months, 3.1 times the usual. Last: Series D+, €140M, 2026-06-24. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-finn) · [source](https://funding.tech.eu/deals/EBD7C85E-26D2-49BE-AA05-A8BB80CF005D)
-- **1Komma5°** (Hamburg, Germany): 15% chance of a new round within 6 months, 2.9 times the usual. Last: a round, an undisclosed amount, 2026-10-12. [source](https://funding.tech.eu/deals/BD6E004D-5E9F-4CE9-A0E9-363C027A7BE7)
-- And 8 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **Dexory** (London, United Kingdom): 21% chance of a new round within 6 months, 3.9 times the usual. Last: Series C, €9.8M, 2026-03-26. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-dexory) · [source](https://funding.tech.eu/deals/9C2FB325-530C-41F7-8191-A6AE6D6DFDF6)
+- **Vay** (Berlin, Germany): 18% chance of a new round within 6 months, 3.3 times the usual. Last: a round, €52M, 2025-11-11. [source](https://funding.tech.eu/deals/672F9FFC-4EB8-4949-9283-6AED4DEACC90)
+- **Wayve** (Cambridge, United Kingdom): 17% chance of a new round within 6 months, 3.1 times the usual. Last: Series D+, €51M, 2026-04-16. [source](https://funding.tech.eu/deals/FEDF19D5-C0A6-4DC4-9F9B-75C61B94724C)
+- **Packwise** (Dresden, Germany): 13% chance of a new round within 6 months, 2.3 times the usual. Last: Growth/Late, an undisclosed amount, 2025-07-30. [source](https://funding.tech.eu/deals/EAD91D54-9D81-43DB-BFB5-5B8F0D90C1F0)
+- **Cafler** (Barcelona, Spain): 13% chance of a new round within 6 months, 2.3 times the usual. Last: a round, €10M, 2025-02-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-cafler) · [source](https://funding.tech.eu/deals/7F020FD3-FF81-43AB-89FE-CBC73649A143)
+- And 12 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

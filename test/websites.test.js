@@ -51,7 +51,7 @@ test('moved, renamed, parked, closed, blocked and missing websites', async () =>
   assert.deepEqual(await look({ 'https://acme.io/': { status: 302, to: '/en' }, 'https://acme.io/en': html('hi') }), { s: 'ok' });
   assert.equal((await look({ 'https://acme.io/': html('This domain is for sale!') })).s, 'parked');
   assert.equal((await look({ 'https://acme.io/': html('', '<meta name="description" content="Situs slot gacor hari ini">') })).s, 'parked');
-  for (const taken of ['Eurogrand Casino – Das beste Online-Casino in Österreich', 'Real Money Pokies Online Australia 2026', 'Domain Intercepted by 301Domains', 'NameBright - Coming Soon', 'Top 8 Spy Apps']) assert.equal((await look({ 'https://acme.io/': titled(taken) })).s, 'parked', taken);
+  for (const taken of ['Eurogrand Casino – Das beste Online-Casino in Österreich', 'Real Money Pokies Online Australia 2026', 'Domain Intercepted by 301Domains', 'NameBright - Coming Soon', 'Top 8 Spy Apps', 'BOM88 - Link đăng nhập', 'Socolive - Trực tiếp bóng đá', 'Situs Game Online Terpercaya']) assert.equal((await look({ 'https://acme.io/': titled(taken) })).s, 'parked', taken);
   for (const blank of ['Hello World', 'My Blog – My WordPress Blog']) assert.equal((await look({ 'https://acme.io/': titled(blank) })).s, 'down', blank);
   for (const fine of ['Acme: fraud checks for casinos and banks', 'Hello World Coffee, a roaster', 'Acme Casino Nights: games for your event']) assert.equal((await look({ 'https://acme.io/': titled(fine) })).s, 'ok', fine);
   assert.equal((await look({ 'https://acme.io/': { status: 302, to: 'https://www.hugedomains.com/x' }, 'https://www.hugedomains.com/x': html('x') })).s, 'parked');
@@ -129,7 +129,7 @@ test('on the companies: blanks are filled, nothing is replaced', () => {
   applyWebsites([c], {});
   assert.equal('websiteStatus' in c || 'contactEmail' in c, false);
   // Betting sites and domain sellers are not a new address; a page on a shared service says nothing.
-  for (const [to, want] of [['nhacaiuytin2027.com', 'parked'], ['m.ngsbahis562.com', 'parked'], ['dropcatch.com', 'parked'], ['github.com', undefined], ['accounts.google.com', undefined], ['microsoft.com', 'moved'], ['stillfront.com', 'moved']]) {
+  for (const [to, want] of [['nhacaiuytin2027.com', 'parked'], ['m.ngsbahis562.com', 'parked'], ['dropcatch.com', 'parked'], ['cakhiatv.living', 'parked'], ['getcorral.com', 'parked'], ['github.com', undefined], ['accounts.google.com', undefined], ['microsoft.com', 'moved'], ['stillfront.com', 'moved']]) {
     const c = company({});
     applyWebsites([c], { 'acme.io': { at: '2026-12-22', s: 'moved', to } });
     assert.deepEqual([c.websiteStatus, c.websiteMovedTo], [want, want === 'moved' ? to : undefined], to);

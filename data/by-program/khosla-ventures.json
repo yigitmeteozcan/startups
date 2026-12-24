@@ -245,21 +245,46 @@
       "khosla"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mukund Jha",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/mukund-jha-a1596413/",
+        "twitter": "https://twitter.com/mukundjha",
+        "bio": "Emergent (Autonomous Coding Agents) , Ex-Google, Ex-Dunzo, Bangalore/SF",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a9c1ab1643ef82c1ca891801a23e6504fcc695c.jpg"
+      },
+      {
+        "name": "Madhav Jha",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/madhavjha",
+        "twitter": "https://twitter.com/madhavjha",
+        "bio": "CTO & Co-Founder. Madhav got his PhD in Theoretical Computer Science from Penn State University and was a von Neumann postdoctoral fellow at Sandia National Labs. He was the founding member of the research team that built and shipped Amazon Sagemaker.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8223aa7f0c82fe4053c2478ed4ef1a36fd3f9ae.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/emergentlabs",
+      "twitter": "https://x.com/emergentlabs",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-emergent"
+    ],
+    "foundersFrom": "yc-emergent",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-honey-homes",
@@ -284,7 +309,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/honey-homes-hq",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -293,7 +318,10 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@honeyhomes.com"
   },
   {
     "id": "khosla-impossible-foods",
@@ -360,8 +388,61 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Germany",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-02-27",
+        "stage": "Series C",
+        "amountEur": 34082535,
+        "investors": [
+          "Khosla Ventures",
+          "Kleiner Perkins",
+          "NEA"
+        ],
+        "unnamedInvestors": [
+          "undisclosed investors"
+        ],
+        "url": "https://funding.tech.eu/deals/DAD2353F-D4F1-4054-A8E3-EF79D0A6FF78"
+      },
+      {
+        "date": "2021-10-05",
+        "stage": "Series B",
+        "amountEur": 50853301,
+        "investors": [
+          "Holtzbrinck Digital",
+          "HV Capital",
+          "Kleiner Perkins",
+          "Mathias Döpfner",
+          "Redalpine",
+          "Scott Sandell",
+          "Speedinvest",
+          "Stefan von Holtzbrinck"
+        ],
+        "url": "https://funding.tech.eu/deals/D073125C-4F1B-43F9-A95D-565A069A931F"
+      },
+      {
+        "date": "2019-07-01",
+        "stage": "Series A",
+        "amountEur": 14059754,
+        "investors": [
+          "Kleiner Perkins"
+        ],
+        "url": "https://funding.tech.eu/deals/45B4598B-8762-46D0-DD86-08D91092C887"
+      },
+      {
+        "date": "2017-07-10",
+        "stage": "Seed",
+        "amountEur": 3417455,
+        "investors": [
+          "Frontline Ventures",
+          "Redalpine Venture Partners",
+          "Speedinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/2AE15470-26FA-44AD-DD85-08D91092C887"
+      }
+    ],
+    "countryVia": "round"
   },
   {
     "id": "khosla-lovable",
@@ -476,13 +557,7 @@
         ],
         "url": "https://funding.tech.eu/deals/FD1CFEF1-4363-4A9B-BB8E-C5DE36A25592"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 22,
-      "times": 4.3,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "khosla-outsmart-college",
@@ -516,7 +591,10 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "joinoutsmart.com"
   },
   {
     "id": "khosla-sabi",
@@ -542,7 +620,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/sabi",
       "facebook": "",
       "crunchbase": ""
     },
@@ -550,7 +628,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-speak",
@@ -654,7 +734,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-cognition",
@@ -679,8 +761,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cognition-ai-labs/",
+      "twitter": "https://x.com/cognition",
       "facebook": "",
       "crunchbase": ""
     },
@@ -688,7 +770,15 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-cognition"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cognition.com"
   },
   {
     "id": "khosla-sakana",
@@ -853,21 +943,43 @@
     ],
     "status": "public",
     "isExit": true,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sid Sijbrandij",
+        "role": "Founder/CEO",
+        "linkedin": "https://nl.linkedin.com/in/sijbrandij",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8c20310cddada8df8d941d23e622e8924e8f1658.jpg"
+      },
+      {
+        "name": "Dmytro Zaporozhets",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/dzaporozhets",
+        "twitter": "https://twitter.com/dzaporozhets",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/38d01aa63e1f80d279ecbf749ab64c6c5501e9ef.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/gitlab-com",
+      "twitter": "https://x.com/gitlab",
+      "facebook": "https://www.facebook.com/gitlab",
+      "crunchbase": "https://www.crunchbase.com/organization/gitlab-com"
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-gitlab"
+    ],
+    "foundersFrom": "yc-gitlab",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-neon",
@@ -886,14 +998,14 @@
     "programSlugs": [
       "khosla"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/neondatabase",
+      "twitter": "https://x.com/neondatabase",
       "facebook": "",
       "crunchbase": ""
     },
@@ -901,7 +1013,14 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Databricks",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-neon-help-developers-deliver-ai-systems",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "neon.com"
   },
   {
     "id": "khosla-distyl",
@@ -926,7 +1045,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/distylai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -935,7 +1054,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-basis",
@@ -970,6 +1091,8 @@
     },
     "country": "",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-02-24",
@@ -1022,6 +1145,8 @@
     "sameAs": [
       "indexventures-clickhouse"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-12-14",
@@ -1075,7 +1200,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/blackberry",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1084,7 +1209,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-factory",
@@ -1109,21 +1236,25 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/factory-hq",
+      "twitter": "https://x.com/factory",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "svangel"
     ],
     "sameAs": [
       "svangel-factory"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "factory.com",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2025-09-25",
@@ -1159,8 +1290,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/kiddom",
+      "twitter": "https://x.com/kiddomapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1168,7 +1299,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-norm-ai",
@@ -1202,7 +1335,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-nutanix",
@@ -1228,16 +1363,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nutanix",
+      "twitter": "https://x.com/nutanix",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-okta",
@@ -1282,7 +1420,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z",
       "svangel"
@@ -1291,7 +1429,10 @@
       "a16z-okta",
       "svangel-okta"
     ],
-    "foundersFrom": "a16z-okta"
+    "foundersFrom": "a16z-okta",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-oratomic",
@@ -1330,7 +1471,10 @@
     ],
     "sameAs": [
       "indexventures-oratomic"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@oratomic.com"
   },
   {
     "id": "khosla-parallel-web-systems",
@@ -1355,7 +1499,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/parallel-web",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1372,6 +1516,9 @@
       "indexventures-parallel-web-systems",
       "svangel-parallel"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@parallel.ai",
     "rounds": [
       {
         "date": "2025-11-12",
@@ -1405,18 +1552,109 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nikola Mrkšić",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/nikola-mrk%C5%A1i%C4%87-80b64528/"
+      },
+      {
+        "name": "Tsung-Hsien Wen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/shawn-wen-51b7b958/"
+      },
+      {
+        "name": "Pei-Hao Su",
+        "role": "Cofounder",
+        "linkedin": "https://www.linkedin.com/in/phs26/"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/polyai",
+      "twitter": "https://x.com/polyaivoice",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-polyai"
+    ],
+    "foundersFrom": "ef-polyai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-12-15",
+        "stage": "Series D+",
+        "amountEur": 73172807,
+        "investors": [
+          "British Business Bank",
+          "Citi Ventures",
+          "Georgian",
+          "Hedosophia",
+          "Khosla Ventures",
+          "NVentures",
+          "Point72 Ventures",
+          "Sands Capital Ventures",
+          "Squarepoint Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/2D68ADC0-9978-4548-B07E-FCAE62F8F33C"
+      },
+      {
+        "date": "2024-05-16",
+        "stage": "Series C",
+        "amountEur": 46015093,
+        "investors": [
+          "Hedosophia",
+          "Khosla Ventures",
+          "NVentures",
+          "Point72 Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/0FC528AC-A304-4CD3-8A44-4E8AAFF7E61C"
+      },
+      {
+        "date": "2022-09-08",
+        "stage": "Series B",
+        "amountEur": 39964032,
+        "investors": [
+          "Amadeus Capital Partners",
+          "Georgian",
+          "Khosla Ventures",
+          "Point72 Ventures",
+          "Twilio Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/4FE955DB-14AF-49EB-AA3C-BA07454CEDA6"
+      },
+      {
+        "date": "2021-09-09",
+        "stage": "",
+        "amountEur": 11826322,
+        "investors": [
+          "Amadeus Capital",
+          "Entrepreneur First",
+          "Khosla Ventures",
+          "Passion Capital",
+          "Point72 Ventures",
+          "Sands Capital Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B0A98985-C793-46DA-8B90-70F3DBBD5E2E"
+      },
+      {
+        "date": "2019-01-01",
+        "stage": "Series A",
+        "amountEur": 10480349,
+        "investors": [
+          "Point72 Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/1C2D6F86-19C2-45F8-D89E-08D91092C887"
+      }
+    ]
   },
   {
     "id": "khosla-rubrik",
@@ -1442,8 +1680,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rubrik-inc",
+      "twitter": "https://x.com/rubrikInc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1451,7 +1689,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-sarvam-ai",
@@ -1476,8 +1716,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sarvam-ai",
+      "twitter": "https://x.com/SarvamAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1485,7 +1725,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-spellbook",
@@ -1510,8 +1752,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/spellbookai",
+      "twitter": "https://x.com/spellbooklegal",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1519,7 +1761,10 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "spellbook.com"
   },
   {
     "id": "khosla-twenty",
@@ -1544,7 +1789,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/twentytechnologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1552,8 +1797,11 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-vercel",
@@ -1578,21 +1826,24 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/vercel",
+      "twitter": "https://x.com/vercel",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "svangel"
     ],
     "sameAs": [
       "svangel-vercel"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2025-09-30",
@@ -1637,7 +1888,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-stripe",
@@ -1764,7 +2017,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-affirm",
@@ -1828,7 +2083,9 @@
       "a16z-affirm",
       "svangel-affirm"
     ],
-    "foundersFrom": "a16z-affirm"
+    "foundersFrom": "a16z-affirm",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-credit-genie",
@@ -1853,7 +2110,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/creditly-corp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1861,8 +2118,11 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-imprint",
@@ -1887,7 +2147,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/imprint-payments",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1896,7 +2156,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-lead-bank",
@@ -1921,16 +2183,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lead-bank",
+      "twitter": "https://x.com/Lead_Bank",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-ramp",
@@ -1955,8 +2220,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ramp",
+      "twitter": "https://x.com/tryramp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1964,7 +2229,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-slash",
@@ -2059,7 +2326,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/splitpayapp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2068,7 +2335,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-upstart",
@@ -2094,16 +2363,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/upstart-network",
+      "twitter": "https://x.com/Upstart",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-rocket-lab",
@@ -2163,7 +2435,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/generalintuition",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2172,7 +2444,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-waabi",
@@ -2197,8 +2471,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/waabi",
+      "twitter": "https://x.com/waabi_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2206,7 +2480,10 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@waabi.ai"
   },
   {
     "id": "khosla-hermeus",
@@ -2231,16 +2508,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hermeus",
+      "twitter": "https://x.com/hermeuscorp",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-fieldai",
@@ -2306,7 +2586,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/aim-intelligent-machines",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2315,7 +2595,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-genesis",
@@ -2355,6 +2637,9 @@
     "sameAs": [
       "northzone-genesis-ai"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@genesis.ai",
     "rounds": [
       {
         "date": "2026-11-18",
@@ -2430,6 +2715,8 @@
     "sameAs": [
       "svangel-mach-industries"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
   },
   {
@@ -2470,6 +2757,8 @@
     "sameAs": [
       "northzone-monumental"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-07-15",
@@ -2554,8 +2843,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/prismml",
+      "twitter": "https://x.com/PrismML",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2563,7 +2852,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-reflex-robotics",
@@ -2588,8 +2879,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/reflexrobotics",
+      "twitter": "https://x.com/reflexrobot",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2597,7 +2888,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-rhoda",
@@ -2631,7 +2924,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-sagence-ai",
@@ -2656,7 +2951,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sagence-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2664,8 +2959,11 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-varda",
@@ -2690,16 +2988,20 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/varda-space-industries",
+      "twitter": "https://x.com/vardaspace",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@varda.com"
   },
   {
     "id": "khosla-vayu-robotics",
@@ -2758,7 +3060,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/vinci4d-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2767,7 +3069,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-windborne",
@@ -2792,8 +3096,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/windborne",
+      "twitter": "https://x.com/WindBorneWx",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2806,7 +3110,10 @@
     ],
     "sameAs": [
       "sbir-windborne-systems"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@windbornesystems.com"
   },
   {
     "id": "khosla-commonwealth-fusion-systems-cfs",
@@ -2832,15 +3139,19 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/cfs_energy",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@cfs.energy",
     "nameOriginal": "Commonwealth Fusion Systems (CFS)"
   },
   {
@@ -2900,8 +3211,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/glydways",
+      "twitter": "https://x.com/glydways",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2909,7 +3220,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-hertha-metals",
@@ -2934,16 +3247,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hertha-metals-inc",
+      "twitter": "https://x.com/HerthaMetals",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-terra-ai",
@@ -2968,7 +3284,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/terra-ai-sys",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2978,7 +3294,9 @@
     },
     "country": "United States",
     "alsoIn": [],
-    "countryVia": "grant",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "milestones": [
       {
         "kind": "grant",
@@ -3013,16 +3331,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bluerivertech",
+      "twitter": "https://x.com/BlueRiverTech",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-enzymit",
@@ -3055,8 +3376,11 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Israel",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-lanzatech",
@@ -3081,8 +3405,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lanzatech",
+      "twitter": "https://x.com/lanzatech",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3090,7 +3414,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-mainspring-energy",
@@ -3115,7 +3441,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mainspringenergy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3123,8 +3449,11 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-mariana-minerals",
@@ -3163,7 +3492,9 @@
     ],
     "sameAs": [
       "a16z-mariana-minerals"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-mazama",
@@ -3196,8 +3527,12 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@mazamaenergy.com"
   },
   {
     "id": "khosla-quantumscape",
@@ -3223,16 +3558,20 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/quantumscape",
+      "twitter": "https://x.com/QuantumScapeCo",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@quantumscape.com"
   },
   {
     "id": "khosla-realta-fusion",
@@ -3257,21 +3596,25 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/realta-fusion",
+      "twitter": "https://x.com/RealtaFusion",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@realtafusion.com"
   },
   {
     "id": "khosla-redoxblox",
     "source": "khosla",
-    "name": "Redoxblox",
+    "name": "Tempo",
     "description": "Energy storage solution",
     "logo": "",
     "website": "https://redoxblox.com/",
@@ -3291,8 +3634,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/tempoinnovations",
+      "twitter": "https://x.com/TempoInnovation",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3300,7 +3643,11 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "tempoenergy.com",
+    "nameOriginal": "Redoxblox"
   },
   {
     "id": "khosla-sword-health",
@@ -3469,8 +3816,10 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-abridge",
@@ -3496,7 +3845,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/abridgehq/",
-      "twitter": "",
+      "twitter": "https://x.com/AbridgeHQ",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3511,7 +3860,9 @@
     "sameAs": [
       "a16z-abridge",
       "svangel-abridge"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-alivecor",
@@ -3536,8 +3887,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/alivecor",
+      "twitter": "https://x.com/alivecor",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3545,7 +3896,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-bold",
@@ -3584,7 +3937,9 @@
     ],
     "sameAs": [
       "a16z-bold"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-bunkerhill-health",
@@ -3752,7 +4107,10 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "curaihealth.com"
   },
   {
     "id": "khosla-ellipsis",
@@ -3777,8 +4135,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ellipsis-health",
+      "twitter": "https://x.com/EllipsisHealth",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3786,7 +4144,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-headspace-health",
@@ -3811,8 +4171,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/headspace-meditation-limited",
+      "twitter": "https://x.com/Headspace",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3820,7 +4180,10 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "organizations.headspace.com"
   },
   {
     "id": "khosla-oscar",
@@ -3894,7 +4257,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-radical-health",
@@ -3919,7 +4284,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/radical-health-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3928,7 +4293,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-rightway-healthcare",
@@ -3953,16 +4320,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rightway-healthcare",
+      "twitter": "https://x.com/rightwayhc",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-zocdoc",
@@ -4021,16 +4391,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/vivodyne",
+      "twitter": "https://x.com/vivodyne",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-ultima-genomics",
@@ -4076,7 +4449,9 @@
     "sameAs": [
       "a16z-ultima-genomics"
     ],
-    "foundersFrom": "a16z-ultima-genomics"
+    "foundersFrom": "a16z-ultima-genomics",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-opentrons",
@@ -4436,6 +4811,8 @@
     },
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-11-05",
@@ -4459,7 +4836,8 @@
         ],
         "url": "https://funding.tech.eu/deals/ED3F8F23-A941-4581-8274-225454B66FE4"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "id": "khosla-science",
@@ -4493,7 +4871,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-synchron",
@@ -4518,8 +4898,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/synchron-inc-",
+      "twitter": "https://x.com/synchroninc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4527,7 +4907,10 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@synchron.com"
   },
   {
     "id": "khosla-vitara-biomedical",
@@ -4561,7 +4944,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-kamau-therapeutics",
@@ -4586,8 +4971,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/kamau-therapeutics",
+      "twitter": "https://x.com/kamautx",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4595,7 +4980,10 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@kamautx.com"
   },
   {
     "id": "khosla-stylus-medicine",
@@ -4628,8 +5016,12 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@stylusmedicine.com"
   },
   {
     "id": "khosla-loyal",
@@ -4709,7 +5101,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-cellular-intelligence",
@@ -4734,8 +5128,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cellular-intelligence",
+      "twitter": "https://x.com/CellularIntelHQ",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4743,7 +5137,10 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cellularintelligence.com"
   },
   {
     "id": "khosla-egenesis",
@@ -4768,7 +5165,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/egenesisbio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4777,7 +5174,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-everyone-medicines",
@@ -4836,7 +5235,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/excelsior-sciences",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4845,7 +5244,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-liberate-bio",
@@ -4870,7 +5271,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/liberate-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4879,7 +5280,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-moonwalk-biosciences",
@@ -4904,7 +5307,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/moonwalk-biosciences",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4912,8 +5315,11 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "khosla-pearl-bio",
@@ -4938,8 +5344,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pearl-bio",
+      "twitter": "https://x.com/PearlBio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4948,7 +5354,9 @@
     },
     "country": "United States",
     "alsoIn": [],
-    "countryVia": "grant",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "milestones": [
       {
         "kind": "grant",
@@ -4991,7 +5399,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rubedo-life-sciences",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -5000,7 +5408,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-ukko",
@@ -5025,7 +5435,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ukkoinc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -5034,6 +5444,9 @@
       "country": ""
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@ukko.us"
   }
 ]

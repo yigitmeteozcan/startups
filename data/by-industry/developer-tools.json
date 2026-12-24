@@ -1731,8 +1731,13 @@
     "extra": {},
     "id": "yc-mezmo",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "kima-logdna"
+    ],
     "latestNews": {
       "title": "LogDNA raises $50M to bring 'full power' of observability data to security | VentureBeat",
       "url": "https://venturebeat.com/2021/12/06/logdna-raises-50m-to-bring-full-power-of-observability-data-to-security/",
@@ -1968,8 +1973,13 @@
     "extra": {},
     "id": "yc-gitlab",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "khosla-gitlab"
+    ],
     "latestNews": {
       "title": "GitLab shares climb on higher 3Q revenue, outlook boost",
       "url": "https://www.marketwatch.com/story/gitlab-shares-climb-on-higher-3q-revenue-outlook-boost-0cc2cc51",
@@ -5778,8 +5788,13 @@
     "extra": {},
     "id": "yc-openreplay",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "kima-asayer"
+    ],
     "latestNews": {
       "title": "OpenReplay raises $4.7M for its open source tool to find the bugs in sites – TechCrunch",
       "url": "https://techcrunch.com/2022/06/28/openreplay-raises-4-7m-for-its-open-source-tool-to-find-the-bugs-in-sites/",
@@ -8871,12 +8886,14 @@
     "id": "yc-questdb",
     "country": "United Kingdom",
     "alsoIn": [
+      "kima",
       "seedcamp"
     ],
     "founded": 2019,
     "partner": "Nicolas Dessaigne",
     "sameAs": [
-      "seedcamp-questdb"
+      "seedcamp-questdb",
+      "kima-questdb"
     ],
     "openRoles": 2,
     "latestNews": {
@@ -13578,9 +13595,14 @@
     "extra": {},
     "id": "yc-formance",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "kima-numary"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Formance raises $21M to build the AWS for fintech infrastructure | TechCrunch",
@@ -54266,7 +54288,8 @@
         ],
         "url": "https://funding.tech.eu/deals/82458884-859E-42C3-9AC0-CF6593B51FA9"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -54420,11 +54443,41 @@
       "country": ""
     },
     "id": "seedcamp-txt",
-    "country": "",
-    "alsoIn": [],
+    "country": "United States",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-dottxt"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "contact@dottxt.ai"
+    "contactEmail": "contact@dottxt.ai",
+    "rounds": [
+      {
+        "date": "2024-10-18",
+        "stage": "",
+        "amountEur": 10970775,
+        "investors": [
+          "Bob van Luijt",
+          "Common Magic",
+          "Erik Bernhardsson",
+          "Jean-Louis Quéguiner",
+          "Julien Chaumond",
+          "Kima Ventures",
+          "Pierre Valade",
+          "Rick Lamers",
+          "Roxanne Varza",
+          "Script Capital",
+          "Seedcamp",
+          "STATION F"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/BFFD477F-4AAA-4AA0-B864-0F2C7561BCBB"
+      }
+    ]
   },
   {
     "source": "seedcamp",
@@ -54567,7 +54620,8 @@
         ],
         "url": "https://funding.tech.eu/deals/18D0A8DC-9D46-4B93-86FB-BD2104916C2F"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -54789,7 +54843,8 @@
         ],
         "url": "https://funding.tech.eu/deals/E03FD2B6-35DE-4E57-BFE1-7D120BD5533D"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -54943,8 +54998,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2.1,
+      "chance": 12,
+      "times": 2.3,
       "phase": "a"
     }
   },
@@ -55397,10 +55452,12 @@
     "id": "seedcamp-questdb",
     "country": "United Kingdom",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-questdb"
+      "yc-questdb",
+      "kima-questdb"
     ],
     "foundersFrom": "yc-questdb",
     "websiteStatus": "ok",

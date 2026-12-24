@@ -1,13 +1,13 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-23._
+_Auto-generated from the dataset on 2026-12-24._
 
 | Metric | Count |
 |---|---|
-| Startups | **36,353** |
+| Startups | **36,316** |
 | Portfolio entries (a startup in two accelerators has two) | **39,254** |
-| 🦄 Unicorns ($1B+) | **408** |
-| 💰 Exits | **3709** |
+| 🦄 Unicorns ($1B+) | **414** |
+| 💰 Exits | **3728** |
 | 🌱 B Corps | **29** |
 | 👤 Founder profiles | **24,780** |
 | Current session | **0** |
@@ -96,20 +96,20 @@ _Auto-generated from the dataset on 2026-12-23._
 ```
 
 ## Top countries
-1. **United States** — 15970
+1. **United States** — 15999
 2. **Japan** — 3135
 3. **Spain** — 2939
-4. **United Kingdom** — 1755
-5. **France** — 1330
+4. **United Kingdom** — 1760
+5. **France** — 1338
 6. **Canada** — 1221
-7. **Germany** — 811
+7. **Germany** — 813
 8. **India** — 574
 9. **Singapore** — 524
 10. **Belgium** — 442
-11. **Israel** — 400
+11. **Israel** — 401
 12. **Netherlands** — 377
 13. **South Korea** — 371
-14. **Australia** — 343
+14. **Australia** — 344
 15. **Italy** — 317
 
 ## Top cities

@@ -38,7 +38,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-colonies",
@@ -66,7 +68,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/colonies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -75,7 +77,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-comet",
@@ -188,7 +192,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-hostnfly",
@@ -215,7 +221,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hostnfly",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -224,7 +230,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-karos",
@@ -254,8 +262,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/karos",
+      "twitter": "https://x.com/Karos_fr",
       "facebook": "",
       "crunchbase": ""
     },
@@ -269,6 +277,8 @@
     "sameAs": [
       "eic-karos"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -283,7 +293,7 @@
   {
     "id": "kima-mati",
     "source": "kima",
-    "name": "Mati",
+    "name": "MetaMap",
     "description": "Identity Verification & Fraud Prevention | Instant, automated and on-demand",
     "logo": "",
     "website": "http://getmati.com",
@@ -304,13 +314,13 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/meta-map",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -319,7 +329,20 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "startx"
+    ],
+    "status": "acquired",
+    "acquirer": "Incode",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://prnewswire.com/news-releases/incode-acquires-metamap-to-lead-the-future-of-identity-verification-302168820.html",
+    "sameAs": [
+      "startx-metamap"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "metamap.com",
+    "nameOriginal": "Mati"
   },
   {
     "id": "kima-my-job-glasses",
@@ -388,7 +411,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/oneflash",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -397,7 +420,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-p00ls",
@@ -439,7 +464,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-pony",
@@ -472,7 +499,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/getapony",
       "facebook": "",
       "crunchbase": ""
     },
@@ -480,7 +507,45 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-09-18",
+        "stage": "Series B",
+        "amountEur": 23000000,
+        "investors": [
+          "ADEME Investissement",
+          "Blast.club",
+          "Colam Impact",
+          "Demeter",
+          "La Poste Ventures",
+          "NACO",
+          "Smart Lenders Asset Management (SLAM)",
+          "Xplore"
+        ],
+        "url": "https://funding.tech.eu/deals/FF329C6C-356D-4130-B171-363309E65336"
+      },
+      {
+        "date": "2023-04-27",
+        "stage": "",
+        "amountEur": 6000000,
+        "investors": [
+          "Aquiti Gestion",
+          "Demeter Investment Managers",
+          "Épopée Gestion"
+        ],
+        "url": "https://funding.tech.eu/deals/BE61F7EA-7E3B-4D54-BA10-7F23AB132037"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Seed",
+        "amountEur": 2200000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/92A9DEBE-7FA0-423A-DB11-08D91092C887"
+      }
+    ]
   },
   {
     "id": "kima-rebagg",
@@ -519,7 +584,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "rebag.com"
   },
   {
     "id": "kima-rooster",
@@ -557,7 +625,11 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "therooster.co",
+    "contactEmail": "hello@rooster.co"
   },
   {
     "id": "kima-stairling",
@@ -585,7 +657,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/stairlingtechnologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -594,7 +666,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-storefront",
@@ -697,7 +771,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wavo-app",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -707,6 +781,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-10-13",
@@ -767,7 +843,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/zealy_io",
       "facebook": "",
       "crunchbase": ""
     },
@@ -775,7 +851,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-science-exchange",
@@ -894,11 +972,13 @@
     "country": "United Kingdom",
     "alsoIn": [
       "a16z",
+      "kima",
       "seedcamp",
       "svangel"
     ],
     "sameAs": [
       "seedcamp-wise",
+      "kima-transferwise",
       "a16z-wise",
       "svangel-wise"
     ],

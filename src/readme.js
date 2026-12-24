@@ -192,7 +192,7 @@ ${E.alumni ? `### 🕴️ Find founders by where they worked before
 
 ` : ''}${raise.api ? `### 📡 See who may raise next
 
-[Raise radar](${SITE}raise.html) ranks ${n(raise.tested.ranked)} European startups by the odds of a new round in the next ${raise.tested.months} months. A machine learning model (boosted trees) learned them from ${n(raise.tested.learnedFrom)} European rounds since the 1990s: the startup's own pace, the size and stage of the last round, how often other startups of its investors raised again, and how busy its sector and country are. We tested it on ${raise.tested.days} days in the past, using only what was known that day: **${Math.round(raise.tested.rate)}% of the top ${raise.tested.top} raised within ${raise.tested.months} months, against ${Math.round(raise.tested.usual)}% of all; within a year ${Math.round(raise.tested.rateYear)}%, against ${Math.round(raise.tested.usualYear)}%**. The first list of every month is [kept unchanged](${raise.log}), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [\`raise.json\`](${raise.api}).
+[Raise radar](${SITE}raise.html) ranks ${n(raise.tested.ranked)} European startups by the odds of a new round in the next ${raise.tested.months} months. A machine learning model (boosted trees) learned them from ${n(raise.tested.learnedFrom)} European rounds since the 1990s: the startup's own pace, the size and stage of the last round, how often other startups of its investors raised again, and how busy its sector and country are. Whoever raised in the last six months is left out, and startups before a Series A have a model of their own. We tested it on ${raise.tested.days} days in the past, using only what was known that day: **${Math.round(raise.tested.rate)}% of the top ${raise.tested.top} raised within ${raise.tested.months} months, against ${Math.round(raise.tested.usual)}% of all; within a year ${Math.round(raise.tested.rateYear)}%, against ${Math.round(raise.tested.usualYear)}%**; of the startups before a Series A, ${Math.round(raise.tested.rateEarly)}% against ${Math.round(raise.tested.usualEarly)}%. The first list of every month is [kept unchanged](${raise.log}), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [\`raise.json\`](${raise.api}).
 
 ` : ''}### 📈 Is this round normal?
 
@@ -212,7 +212,7 @@ Switch the [explorer](${SITE}?view=globe) to **Globe** and spin the planet: ever
 
 ${board ? `## 🏆 Accelerator scoreboard
 
-How the portfolios compare, recomputed every day from the data (also as [\`leaderboard.json\`](${(E.leaderboard && E.leaderboard.api) || `${B}/leaderboard.json`})).
+How the portfolios compare, recomputed every day from the data (also as [\`leaderboard.json\`](${(E.leaderboard && E.leaderboard.api) || `${B}/leaderboard.json`})). Exits are what each accelerator or its directory says. Some list every one, many list none, so compare exit rates with care.
 
 ${board}
 
@@ -536,7 +536,7 @@ Each company is an object with the following fields:
 | \`websiteFrom\` | string | Id of the startup’s other record that lists its website; it is repeated here |
 | \`websiteVia\` | string | Who told us the website, where no portfolio names one: \`Tech.eu\`, from the funding round of the company with the same name, country and work |
 | \`tagsVia\` | string | \`description\`: the portfolio names no industry; ours was read from what the startup says about itself ([\`industries.json\`](src/data/industries.json)) |
-| \`countryVia\` | string | \`website\`: no portfolio says the country, the startup's own website does (its postal address, registration or phone number); \`grant\`: it won a US government grant that only goes to companies there; \`fda\`: its address on a device cleared by the FDA; \`Wikidata\` |
+| \`countryVia\` | string | \`website\`: no portfolio says the country, the startup's own website does (its postal address, registration or phone number); \`round\`: the report of its funding round does; \`grant\`: it won a US government grant that only goes to companies there; \`fda\`: its address on a device cleared by the FDA; \`Wikidata\` |
 | \`oneLiner\` | string | What the company wrote in YC's one-line field, where that is cut off or only a few words and \`description\` comes from its longer text |
 | \`notStartup\` | string | \`partner\`: a bank, law firm or investor that supports the accelerator and stands in the same list. \`fund\`: a venture fund among the investments. \`services\`: an agency, a consultancy or an accelerator that a directory lists with the startups, without a product of its own. None of them is counted as a startup |
 | \`teamNotes\` | string[] | Lines a source listed as founders that aren’t people |

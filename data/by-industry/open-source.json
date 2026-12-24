@@ -673,8 +673,13 @@
     "extra": {},
     "id": "yc-gitlab",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "khosla-gitlab"
+    ],
     "latestNews": {
       "title": "GitLab shares climb on higher 3Q revenue, outlook boost",
       "url": "https://www.marketwatch.com/story/gitlab-shares-climb-on-higher-3q-revenue-outlook-boost-0cc2cc51",
@@ -1436,8 +1441,13 @@
     "extra": {},
     "id": "yc-openreplay",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "kima-asayer"
+    ],
     "latestNews": {
       "title": "OpenReplay raises $4.7M for its open source tool to find the bugs in sites – TechCrunch",
       "url": "https://techcrunch.com/2022/06/28/openreplay-raises-4-7m-for-its-open-source-tool-to-find-the-bugs-in-sites/",
@@ -2554,12 +2564,14 @@
     "id": "yc-questdb",
     "country": "United Kingdom",
     "alsoIn": [
+      "kima",
       "seedcamp"
     ],
     "founded": 2019,
     "partner": "Nicolas Dessaigne",
     "sameAs": [
-      "seedcamp-questdb"
+      "seedcamp-questdb",
+      "kima-questdb"
     ],
     "openRoles": 2,
     "latestNews": {
@@ -4117,8 +4129,13 @@
     "extra": {},
     "id": "yc-enso",
     "country": "Poland",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "kima-luna"
+    ],
     "latestNews": {
       "title": "Read Enso's Pitch Deck to Raise $16.5M From SignalFire, Y Combinator",
       "url": "https://www.businessinsider.com/enso-series-a-pitch-deck-signalfire-khosla-and-y-combinator-2022-4",
@@ -4182,9 +4199,14 @@
     "extra": {},
     "id": "yc-formance",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "kima-numary"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Formance raises $21M to build the AWS for fintech infrastructure | TechCrunch",
@@ -13489,8 +13511,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/strapi",
+      "twitter": "https://x.com/strapijs",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13503,6 +13525,8 @@
     ],
     "sameAs": [
       "kima-strapi"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

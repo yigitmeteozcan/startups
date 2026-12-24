@@ -1448,14 +1448,7 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 }
 
 /* ── Trends ── */
-.t-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin-top: 4px; min-height: 148px; }
-.t-tile { position: relative; display: flex; flex-direction: column; padding: 16px 18px 14px; background: var(--card); border: 1px solid var(--line2); text-decoration: none; clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%); }
-.t-tile::after, .t-card::after { content: ""; position: absolute; top: -1px; right: -1px; width: 19px; height: 19px; background: linear-gradient(45deg, var(--accent) 50%, transparent 50.5%); }
-.t-tile b { font-size: 34px; font-weight: 500; line-height: 1.1; letter-spacing: -0.04em; }
-.t-tile span { margin: 3px 0 10px; font-size: 14px; line-height: 1.35; }
-.t-tile small { margin-top: auto; font-size: 12.5px; line-height: 1.4; color: var(--label); }
-.t-tile:hover { background: #fff; }
-.t-tile:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.t-card::after { content: ""; position: absolute; top: -1px; right: -1px; width: 19px; height: 19px; background: linear-gradient(45deg, var(--accent) 50%, transparent 50.5%); }
 .t-page { padding-top: 40px; }
 .t-page > section { margin-bottom: 44px; }
 .t-fluid { min-height: 250px; }
@@ -1479,12 +1472,6 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 .t-table th, .t-table td { padding: 7px 14px 7px 0; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; font-weight: 400; }
 .t-table th:first-child { text-align: left; }
 .t-table thead th { color: var(--label); position: sticky; top: 0; background: var(--card); }
-.t-board { font-size: 14px; }
-.t-board thead th { background: var(--paper); font-size: 13px; }
-.t-board th, .t-board td { padding: 10px 18px 10px 0; }
-.t-board tbody th { font-weight: 500; }
-.t-board a { text-decoration: none; }
-.t-board a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .t-legend { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-bottom: 12px; font-size: 13px; color: var(--text2); }
 .t-legend span { display: inline-flex; align-items: center; gap: 7px; }
 .key { display: inline-block; width: 14px; height: 2px; background: var(--k, var(--accent)); }
@@ -1519,8 +1506,14 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 .m-col.is-on .m-hit { fill: rgba(17, 19, 24, .07); }
 /* countries, then against now */
 .t-dumb, .t-bars { list-style: none; }
-.t-dumb li { display: grid; grid-template-columns: minmax(96px, 150px) minmax(0, 1fr) 42px; align-items: center; gap: 12px; padding: 5px 0; font-size: 14px; }
+.t-dumb li { display: grid; grid-template-columns: minmax(96px, 220px) minmax(0, 1fr) 42px; align-items: center; gap: 12px; padding: 5px 0; font-size: 14px; }
 .t-dumb li:hover { background: var(--side); }
+@media (max-width: 640px) {
+  .t-dumb li { grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 7px 0; }
+  .t-dumb li > :nth-child(2) { grid-area: 2 / 1 / auto / span 2; margin: 0 6px; }
+  .t-reports.t-reports th, .t-reports.t-reports td { padding-right: 8px; white-space: normal; }
+  .t-reports.t-reports th:last-child, .t-reports.t-reports td:last-child { padding-right: 0; }
+}
 .t-dumb a { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-decoration: none; }
 .t-dumb a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .t-dumb b { font-weight: 500; text-align: right; font-variant-numeric: tabular-nums; }
@@ -1609,13 +1602,8 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 .deal-go { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 6px; }
 .t-reports th:first-child { white-space: normal; min-width: 210px; }
 .t-reports td b { font-weight: 600; }
-.t-tiles + .t-grid { margin-top: 12px; }
 @media (max-width: 900px) { .t-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) {
-  .t-tiles { grid-template-columns: 1fr 1fr; }
-  .t-tile { padding: 13px 14px; }
-  .t-tile:first-child { grid-column: 1 / -1; }
-  .t-tile b { font-size: 27px; }
   .t-card { padding: 16px 15px 12px; }
   .t-small { grid-template-columns: 1fr 1fr; gap: 16px 14px; }
   .t-value small { font-size: 11.5px; white-space: normal; line-height: 1.25; }

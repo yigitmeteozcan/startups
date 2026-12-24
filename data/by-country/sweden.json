@@ -1448,13 +1448,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F2F5DA22-E697-4919-8825-7409513ED7D3"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 25,
-      "times": 4.8,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -1820,7 +1814,13 @@
         ],
         "url": "https://funding.tech.eu/deals/C4C902EE-B144-47BB-A7A9-95D749BB74BA"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "yc",
@@ -2047,8 +2047,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.5,
+      "chance": 12,
+      "times": 2.3,
       "phase": "early"
     }
   },
@@ -2925,7 +2925,8 @@
         ],
         "url": "https://funding.tech.eu/deals/34FF16FE-17EE-407A-A4A3-1A30F9CB2D7C"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "antler",
@@ -3148,7 +3149,14 @@
         ],
         "url": "https://funding.tech.eu/deals/D892E1B1-5E13-43A0-921A-6E77F518F93B"
       }
-    ]
+    ],
+    "countryVia": "round",
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "antler",
@@ -3573,13 +3581,7 @@
         ],
         "url": "https://funding.tech.eu/deals/FD1CFEF1-4363-4A9B-BB8E-C5DE36A25592"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 22,
-      "times": 4.3,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "antler",
@@ -3757,7 +3759,13 @@
         ],
         "url": "https://funding.tech.eu/deals/14CCEA4C-876D-4D13-8261-5BECF14844AD"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "antler",
@@ -3881,7 +3889,14 @@
         ],
         "url": "https://funding.tech.eu/deals/1328781F-B856-46F1-98F8-16CF70AD8FB8"
       }
-    ]
+    ],
+    "countryVia": "round",
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "antler",
@@ -4146,7 +4161,8 @@
         ],
         "url": "https://funding.tech.eu/deals/F180E2BA-4C7B-4F96-B24D-F5FD367550F8"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "antler",
@@ -4242,7 +4258,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -4311,8 +4327,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -6713,7 +6729,8 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/F92500B5-9189-48B0-8BE8-9689C04F3870"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -6764,7 +6781,8 @@
         ],
         "url": "https://funding.tech.eu/deals/451AECB4-FE6C-48ED-9E0E-6483D9B74332"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -6872,6 +6890,7 @@
         "url": "https://funding.tech.eu/deals/5E2A9412-A232-4773-807C-37D22A4EB7D2"
       }
     ],
+    "countryVia": "round",
     "milestones": [
       {
         "kind": "eu",
@@ -6977,7 +6996,8 @@
         ],
         "url": "https://funding.tech.eu/deals/ADB068D8-48DC-4CFD-8D87-46ED6C89FEA4"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -7057,8 +7077,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2.1,
+      "chance": 12,
+      "times": 2.3,
       "phase": "a"
     }
   },
@@ -7108,7 +7128,7 @@
   {
     "id": "kima-ark-kapital",
     "source": "kima",
-    "name": "Ark Kapital",
+    "name": "Gilion",
     "description": "Gilion offers non-dilutive funding solutions and growth analytics for startups, empowering entrepreneurs with AI-driven insights and financing options.",
     "logo": "",
     "website": "http://arkkapital.com",
@@ -7128,7 +7148,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/gilionofficial",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -7137,7 +7157,11 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "gilion.com",
+    "nameOriginal": "Ark Kapital"
   },
   {
     "id": "kima-starstable",
@@ -7173,7 +7197,9 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-vint",
@@ -7287,7 +7313,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 18,
-      "times": 3.5,
+      "times": 3.3,
       "phase": "later"
     }
   },
@@ -7733,7 +7759,13 @@
         ],
         "url": "https://funding.tech.eu/deals/C4C902EE-B144-47BB-A7A9-95D749BB74BA"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "id": "northzone-einride",
@@ -8241,7 +8273,56 @@
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-01-09",
+        "stage": "",
+        "amountEur": 15163002,
+        "investors": [
+          "Quadrille Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/0AD0E5B9-AC1A-4550-815B-B9C9A1557B22"
+      },
+      {
+        "date": "2022-07-01",
+        "stage": "",
+        "amountEur": 69584257,
+        "investors": [
+          "TriplePoint Capital"
+        ],
+        "unnamedInvestors": [
+          "Existing owners"
+        ],
+        "url": "https://funding.tech.eu/deals/83FA1860-29A2-4FC4-9270-24DAE3C3FCD8"
+      },
+      {
+        "date": "2019-07-01",
+        "stage": "Series B",
+        "amountEur": 19880151,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/00F7BA6B-EED4-4941-DCFE-08D91092C887"
+      },
+      {
+        "date": "2018-01-01",
+        "stage": "Series B",
+        "amountEur": 37521888,
+        "investors": [
+          "Partech Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/EF6B7A9E-137B-428B-CAB0-08D91092C887"
+      },
+      {
+        "date": "2017-01-01",
+        "stage": "Growth/Late",
+        "amountEur": 14000000,
+        "investors": [
+          "Eequity",
+          "Northzone"
+        ],
+        "url": "https://funding.tech.eu/deals/6FC16118-0E6F-41AE-B9B8-08D91092C887"
+      }
+    ]
   },
   {
     "id": "northzone-pricerunner",
@@ -8559,13 +8640,7 @@
         ],
         "url": "https://funding.tech.eu/deals/67FFC319-1347-4B3F-9072-64F17713D660"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 10,
-      "times": 1.8,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "northzone-tobii",
@@ -8794,13 +8869,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F2F5DA22-E697-4919-8825-7409513ED7D3"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 25,
-      "times": 4.8,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "pointnine-automile",
@@ -8828,8 +8897,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/automile",
+      "twitter": "https://x.com/automile",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8837,7 +8906,10 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "automile.com"
   },
   {
     "id": "pointnine-donna",
@@ -8873,7 +8945,9 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-mavenoid",
@@ -8900,7 +8974,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mavenoid",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8909,7 +8983,9 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-rerun",
@@ -8989,8 +9065,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2.1,
+      "chance": 12,
+      "times": 2.3,
       "phase": "a"
     }
   },
@@ -9107,13 +9183,7 @@
         ],
         "url": "https://funding.tech.eu/deals/FD1CFEF1-4363-4A9B-BB8E-C5DE36A25592"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 22,
-      "times": 4.3,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "khosla-flow-neuroscience",
@@ -11630,8 +11700,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 23,
-      "times": 4.4,
+      "chance": 21,
+      "times": 4,
       "phase": "later"
     }
   },
@@ -12408,7 +12478,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "a"
     }
   },

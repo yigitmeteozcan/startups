@@ -25682,9 +25682,14 @@
     "extra": {},
     "id": "yc-photoroom",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-artizans"
+    ],
     "latestNews": {
       "title": "Photoroom, Worth $500 Million, Can Generate AI Images In 1 Second",
       "url": "https://www.forbes.com/sites/rashishrivastava/2024/02/27/photoroom-an-app-that-generates-ai-images-in-one-second-is-now-worth-500-million",
@@ -25719,8 +25724,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 2,
+      "chance": 9,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -34775,12 +34780,14 @@
     "id": "yc-questdb",
     "country": "United Kingdom",
     "alsoIn": [
+      "kima",
       "seedcamp"
     ],
     "founded": 2019,
     "partner": "Nicolas Dessaigne",
     "sameAs": [
-      "seedcamp-questdb"
+      "seedcamp-questdb",
+      "kima-questdb"
     ],
     "openRoles": 2,
     "latestNews": {
@@ -47795,7 +47802,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -54185,13 +54192,7 @@
         "amountEur": 747325,
         "url": "https://cordis.europa.eu/project/id/101223360"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "ef",
@@ -54485,8 +54486,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.8,
+      "chance": 10,
+      "times": 1.9,
       "phase": "a"
     }
   },
@@ -65685,11 +65686,12 @@
         "url": "https://funding.tech.eu/deals/B5821A20-81AA-4960-A598-7E6BBB0FEF4E"
       }
     ],
+    "countryVia": "round",
     "wikidata": "Q140984612",
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.8,
+      "chance": 12,
+      "times": 2.2,
       "phase": "early"
     }
   },
@@ -66401,6 +66403,7 @@
         "url": "https://funding.tech.eu/deals/1C13A0DB-44B0-4231-805F-6C77ABE323D7"
       }
     ],
+    "countryVia": "round",
     "milestones": [
       {
         "kind": "eu",
@@ -67199,7 +67202,8 @@
         ],
         "url": "https://funding.tech.eu/deals/0AED1A0F-4700-48B4-9F91-0D54C3F4F4D1"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -71491,6 +71495,7 @@
         "url": "https://funding.tech.eu/deals/9A724F81-5CF2-4BD7-ACBE-863B27DD8021"
       }
     ],
+    "countryVia": "round",
     "wikidata": "Q131431963"
   },
   {
@@ -71746,7 +71751,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 15,
-      "times": 2.8,
+      "times": 2.7,
       "phase": "later"
     }
   },
@@ -75925,10 +75930,12 @@
     "id": "seedcamp-questdb",
     "country": "United Kingdom",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-questdb"
+      "yc-questdb",
+      "kima-questdb"
     ],
     "foundersFrom": "yc-questdb",
     "websiteStatus": "ok",
@@ -102498,8 +102505,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/windborne",
+      "twitter": "https://x.com/WindBorneWx",
       "facebook": "",
       "crunchbase": ""
     },
@@ -102520,7 +102527,10 @@
     ],
     "sameAs": [
       "khosla-windborne"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@windbornesystems.com"
   },
   {
     "id": "sbir-walaris",
@@ -102996,7 +103006,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ammptechnologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -103005,7 +103015,9 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-gourmey",
@@ -103032,8 +103044,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/gourmey",
+      "twitter": "https://x.com/eatgourmey",
       "facebook": "",
       "crunchbase": ""
     },
@@ -103041,7 +103053,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-gravity-sketch",
@@ -103069,7 +103083,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/gravitysketch",
       "facebook": "",
       "crunchbase": ""
     },
@@ -103083,6 +103097,8 @@
     "sameAs": [
       "eic-gravity-sketch"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -103218,7 +103234,9 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-merxu",
@@ -103291,7 +103309,9 @@
       "country": "Austria"
     },
     "country": "Austria",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-petsapp",
@@ -103327,7 +103347,9 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-rooser",
@@ -103399,7 +103421,33 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-07-11",
+        "stage": "",
+        "amountEur": 12897282,
+        "investors": [
+          "Point Nine",
+          "Singular"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
+        ],
+        "url": "https://funding.tech.eu/deals/D5ABE7C0-A61B-42B8-94F6-FD814D6EA876"
+      },
+      {
+        "date": "2021-02-02",
+        "stage": "Series A",
+        "amountEur": 11500000,
+        "investors": [
+          "Singular"
+        ],
+        "url": "https://funding.tech.eu/deals/34152908-5E56-4B3C-FC40-08D91092C887"
+      }
+    ]
   },
   {
     "id": "pointnine-superannotate",
@@ -103440,7 +103488,9 @@
     ],
     "sameAs": [
       "plugandplay-superannotate-ai"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-tradelink",
@@ -103476,7 +103526,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-whereby",
@@ -103503,7 +103555,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/whereby",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -103512,7 +103564,9 @@
       "country": "Norway"
     },
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-westray",
@@ -103691,7 +103745,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "nxtbot.ai"
   },
   {
     "id": "imec-toqua",
@@ -103720,7 +103777,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/toquaa",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -103729,7 +103786,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-telemedi",
@@ -103868,7 +103927,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/smooved",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -103877,7 +103936,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@smooved.be"
   },
   {
     "id": "imec-smart-symbols",
@@ -104017,7 +104079,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/risolto-be",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -104026,7 +104088,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@risolto.be"
   },
   {
     "id": "imec-raymon",
@@ -104065,7 +104130,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-prixo",
@@ -104098,7 +104165,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/prixo",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -104107,7 +104174,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-payflip",
@@ -104134,7 +104203,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/payflipbe",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -104143,7 +104212,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-o-boy",
@@ -104183,7 +104254,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-nutrinomics",
@@ -104221,7 +104294,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-noteble",
@@ -104287,7 +104362,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mobito-io",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -104296,7 +104371,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-marple",
@@ -104326,7 +104403,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/marpledata",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -104335,7 +104412,36 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "marpledata.com",
+    "rounds": [
+      {
+        "date": "2024-09-26",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Birdhouse Ventures",
+          "imec.istart",
+          "Network Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/22100F90-5E20-4DD8-A8DE-AC916CC22B11"
+      },
+      {
+        "date": "2021-12-01",
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "imec",
+          "VLAIO"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/4A78D546-9C1E-4644-8322-7F26C853F0C3"
+      }
+    ]
   },
   {
     "id": "imec-lopos",
@@ -104566,7 +104672,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-datavillage",
@@ -104605,7 +104713,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "datavillage.ai"
   },
   {
     "id": "imec-crowdscan",
@@ -104709,7 +104820,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/citylegends",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -104718,7 +104829,11 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "citylegends.io",
+    "contactEmail": "info@citylegends.nl"
   },
   {
     "id": "imec-bloomup",
@@ -104745,7 +104860,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bloomup-org",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -104754,7 +104869,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@bloomup.org"
   },
   {
     "id": "imec-addrelevance",
@@ -104830,7 +104948,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -110866,8 +110986,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/karos",
+      "twitter": "https://x.com/Karos_fr",
       "facebook": "",
       "crunchbase": ""
     },
@@ -110893,6 +111013,8 @@
     "sameAs": [
       "kima-karos"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -113401,13 +113523,7 @@
         "amountEur": 344850,
         "url": "https://cordis.europa.eu/project/id/101007322"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 18,
-      "times": 3.5,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "eic",
@@ -114129,7 +114245,10 @@
     "status": "acquired",
     "sameAs": [
       "northzone-aidence"
-    ]
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "deephealth.com"
   },
   {
     "source": "eic",
@@ -114280,7 +114399,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/gravitysketch",
       "facebook": "",
       "crunchbase": ""
     },
@@ -114306,6 +114425,8 @@
     "sameAs": [
       "pointnine-gravity-sketch"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -119261,7 +119382,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unblur",
       "twitter": "https://twitter.com/unblurco",
       "facebook": "",
       "crunchbase": ""
@@ -119288,6 +119409,8 @@
     "sameAs": [
       "catalonia-unblur"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2022-03-01",

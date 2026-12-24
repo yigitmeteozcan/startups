@@ -28,6 +28,7 @@
 
   let data = null;
   let source = "all";
+  let offered = ["all"];  // accelerators with enough startups in enough years
   let country = "all";
   let measure = "rounds"; // "rounds" | "eur"
   let year = null;        // the cohort year under the pointer, in every small chart
@@ -84,47 +85,58 @@
     });
   }
 
-  // ── Headline numbers ────────────────────────────────────────────────────────
-  function headline() {
-    const { cohorts } = data;
-    const all = cohorts.sources.all;
-    const last = lastYear(all);
-    const share = (id, i) => (all.tagged[i] ? (all.themes[id][i] / all.tagged[i]) * 100 : null);
-    const same = cohorts.steady || { themes: {}, years: [] };
-    const ai = same.themes.ai || [share("ai", last), share("ai", last - 5)];
-    const abroad = same.outsideUs;
-    const tile = (value, label, foot, href) => h("a", { class: "t-tile", href }, h("b", {}, value), h("span", {}, label), h("small", {}, foot));
-    $("stats").replaceChildren(...[
-      tile(pct(ai[0]), `of the ${cohorts.years[last]} startups say they work on AI`, `${pct(ai[1])} in ${cohorts.years[last - 5]}, same accelerators`, "thesis.html?thesis=sector.ai"),
-      abroad && tile(pct(abroad.now), "of new startups here are outside the US", `${pct(abroad.before)} five years earlier, same accelerators`, "./?view=globe"),
-    ].filter(Boolean));
-  }
+  // ── Counts ──────────────────────────────────────────────────────────────────
+  // How many it takes before a number is shown here. The files keep everything.
+  const ENOUGH = { cohort: 50, year: 40, trend: 100 };
   // The last full 12 months against the 12 before; the running month is left out.
   function window12(c) {
     const full = data.europe.months.length - 1;
     const w = (list) => [sum(list.slice(full - 12, full)), sum(list.slice(full - 24, full - 12))];
     return { rounds: w(c.rounds), eur: w(c.eur) };
   }
-  function lastYear(c) {
-    for (let i = c.tagged.length - 1; i >= 0; i--) if (c.tagged[i] >= data.cohorts.minCohort) return i;
-    return 0;
-  }
-
   // ── Sectors: one small chart per sector, all on the same scale ──────────────
   let panels = [];
-  const shares = (c, id) => c.tagged.map((t, i) => (t >= data.cohorts.minCohort && c.themes[id] ? (c.themes[id][i] / t) * 100 : null));
+  const shares = (c, id) => c.tagged.map((t, i) => (t >= ENOUGH.cohort && c.themes[id] ? (c.themes[id][i] / t) * 100 : null));
+
+  // All accelerators: the same ones in both years, and only the sectors whose
+  // direction holds whichever of them is left out.
+  function stands() {
+    const same = data.cohorts.steady, k = same && same.stands;
+    if (!k || !k.sectors.length) return null;
+    const [y1, y0] = same.years, max = Math.ceil(Math.max(...k.sectors.flatMap((r) => [r.now, r.before])) / 10) * 10;
+    const [top] = k.sectors;
+    const list = h("ul", { class: "t-dumb" }, k.sectors.map((r) => {
+      const [old, cur, bar] = ["d-old", "d-now", "d-bar"].map((c) => h("i", { class: c })), at = (v) => `${(v / max) * 100}%`;
+      old.style.left = at(r.before);
+      cur.style.left = at(r.now);
+      bar.style.left = at(Math.min(r.now, r.before));
+      bar.style.width = at(Math.abs(r.now - r.before));
+      const li = h("li", {}, h("a", { href: `thesis.html?${new URLSearchParams({ thesis: M.toParam({ themes: [r.id] }) })}` }, LABEL.get(r.id)), h("span", { class: "d-track" }, h("span", {}, bar, old, cur)), h("b", {}, pct(r.now)));
+      li.addEventListener("pointermove", (e) => showTip([[pct(r.now), String(y1), "k-accent"], [pct(r.before), String(y0), "k-quiet"], [`${signed(Math.round(r.low), "")} to ${signed(Math.round(r.high), "")}`, "points, whoever is left out"]], LABEL.get(r.id), e.clientX, e.clientY));
+      li.addEventListener("pointerleave", hideTip);
+      return li;
+    }));
+    return card("t-wide", "What the startups work on", `${LABEL.get(top.id)}: ${pct(top.now)} of the ${y1} startups, ${pct(top.before)} of those of ${y0}, in the same ${same.accelerators.length} accelerators.`,
+      [legend([["k-accent k-dot", String(y1)], ["k-quiet k-dot", String(y0)]]), list],
+      () => table(["Sector", String(y1), String(y0), "Change in points", "Whoever is left out"], k.sectors.map((r) => [LABEL.get(r.id), pct(r.now), pct(r.before), signed(Math.round(r.now - r.before), ""), `${signed(Math.round(r.low), "")} to ${signed(Math.round(r.high), "")}`])),
+      `Counted from what ${n(k.startups[0])} startups of ${y1} and ${n(k.startups[1])} of ${y0} say they do, on the accelerators’ own pages. ${accel(k.biggest.source)} is ${k.biggest.share}% of them, so we measured each change again without it, and without each of the others. Shown are the ${k.sectors.length} of ${k.tested} sectors that moved the same way every time. A startup can be in several.`);
+  }
 
   function sectors() {
+    if (source === "all") return stands();
     const { years, sources } = data.cohorts;
-    const c = sources[source];
-    const last = lastYear(c);
-    const first = c.tagged.findIndex((t) => t >= data.cohorts.minCohort);
-    const back = Math.max(first, last - 5);
-    const rows = Object.keys(c.themes).map((id) => ({ id, label: LABEL.get(id), mine: shares(c, id), all: shares(sources.all, id) }))
+    const c = sources[source], t = c.tagged;
+    const last = t.reduce((at, x, i) => (x >= ENOUGH.cohort ? i : at), 0);
+    const first = t.findIndex((x) => x >= ENOUGH.cohort);
+    let back = Math.max(first, last - 5);
+    while (t[back] < ENOUGH.cohort) back++;
+    const rows = Object.keys(c.themes).map((id) => ({ id, label: LABEL.get(id), mine: shares(c, id) }))
       .map((r) => ({ ...r, now: r.mine[last] ?? 0, then: r.mine[back] ?? 0 }));
     const shown = [...rows].sort((a, b) => b.now - a.now).slice(0, 12);
-    const max = Math.ceil(Math.max(...shown.flatMap((r) => [...r.mine, ...(source === "all" ? [] : r.all)]).filter((x) => x != null)) / 10) * 10;
-    const moved = [...rows].map((r) => ({ ...r, d: Math.round(r.now) - Math.round(r.then) })).sort((a, b) => b.d - a.d);
+    const max = Math.ceil(Math.max(...shown.flatMap((r) => r.mine).filter((x) => x != null)) / 10) * 10;
+    // A move is named when chance alone would hardly make it: twice its standard error.
+    const sure = (r) => { const p = r.now / 100, q = r.then / 100; return Math.abs(p - q) > 2 * Math.sqrt((p * (1 - p)) / t[last] + (q * (1 - q)) / t[back]); };
+    const moved = back < last ? rows.filter(sure).map((r) => ({ ...r, d: Math.round(r.now) - Math.round(r.then) })).sort((a, b) => b.d - a.d) : [];
     const say = (list) => list.map((r) => `${r.label} (${signed(r.d, " points")})`).join(", ");
     const up = moved.filter((r) => r.d > 0).slice(0, 3);
     const down = moved.filter((r) => r.d < 0).reverse().slice(0, 3);
@@ -135,10 +147,9 @@
     return card("t-wide", "What the startups work on", [
       up.length > 0 && `Up most since ${years[back]}: ${say(up)}. `,
       down.length > 0 && `Down most: ${say(down)}.`,
-    ].filter(Boolean).join(""), [
-      source !== "all" && legend([["k-accent", accel(source)], ["k-quiet", "All accelerators"]]), grid,
-    ], () => table(["Sector", ...years.slice(first, last + 1)], rows.sort((a, b) => b.now - a.now).map((r) => [r.label, ...r.mine.slice(first, last + 1).map(pct)])),
-    `Share of the startups that ${YEAR[M.yearLabel(source)]} each year. A sector counts when ${source === "all" ? "the accelerator" : accel(source)} lists it or the startup’s own description says so, and a startup can be in several. Every chart runs from 0 to ${max}%.${source === "all" && data.cohorts.steady && data.cohorts.steady.themes.ai ? ` The list of accelerators isn’t the same every year: within the ${data.cohorts.steady.accelerators.length} that have both years, AI went from ${pct(data.cohorts.steady.themes.ai[1])} to ${pct(data.cohorts.steady.themes.ai[0])}.` : ""} Startups rewrite their descriptions, so older ones may sound more like AI than they were.`);
+      !up.length && !down.length && `No sector moved more than chance would since ${years[back]}.`,
+    ].filter(Boolean).join(""), grid, () => table(["Sector", ...years.slice(first, last + 1)], rows.sort((a, b) => b.now - a.now).map((r) => [r.label, ...r.mine.slice(first, last + 1).map(pct)])),
+    `Share of the startups that ${YEAR[M.yearLabel(source)]} each year, from ${accel(source)}’s own list: ${n(t[last])} in ${years[last]}, ${n(t[back])} in ${years[back]}. Years with fewer than ${ENOUGH.cohort} startups are left out. A sector counts when the list or the startup’s own description says so, and a startup can be in several.`);
   }
 
   function panel(r, { years, first, last, back, max }) {
@@ -155,13 +166,12 @@
     const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, "aria-hidden": "true" },
       s("line", { x1: L, x2: W - R, y1: y(0), y2: y(0), class: "m-axis" }),
       s("line", { x1: L, x2: W - R, y1: y(max / 2), y2: y(max / 2), class: "m-grid" }),
-      source !== "all" && s("path", { d: line(r.all), class: "m-line m-quiet" }),
       rule, s("path", { d: line(r.mine), class: "m-line" }), dot,
       s("text", { x: L, y: H - 4, class: "m-text" }, String(years[first])), s("text", { x: W - R, y: H - 4, class: "m-text", "text-anchor": "end" }, String(years[last])));
     const value = h("b");
     const when = h("small");
     const d = Math.round(r.now) - Math.round(r.then);
-    const params = new URLSearchParams({ thesis: M.toParam({ themes: [r.id], ...(source === "all" ? {} : { accelerators: [source] }) }) });
+    const params = new URLSearchParams({ thesis: M.toParam({ themes: [r.id], accelerators: [source] }) });
     const el = h("a", { class: "t-panel", href: `thesis.html?${params}`, "aria-label": `${r.label}: ${pct(r.now)} in ${years[last]}, ${pct(r.then)} in ${years[back]}. See the startups.` },
       h("span", { class: "t-name" }, r.label), h("span", { class: "t-value" }, value, when), svg);
     const at = (i) => {
@@ -171,7 +181,7 @@
       rule.setAttribute("x1", x(k)); rule.setAttribute("x2", x(k));
       rule.setAttribute("visibility", i == null ? "hidden" : "visible");
       value.textContent = pct(v);
-      when.textContent = i == null ? `${signed(d, "")} since ${years[back]}` : `${years[k]}${source !== "all" && r.all[k] != null ? `, all ${pct(r.all[k])}` : ""}`;
+      when.textContent = i == null ? `${signed(d, "")} since ${years[back]}` : String(years[k]);
     };
     at(null);
     svg.addEventListener("pointermove", (e) => {
@@ -187,41 +197,10 @@
     for (const p of panels) p.at(i);
   }
 
-  // ── Countries: share now against five years earlier ─────────────────────────
-  function countries() {
-    const { now, before, sources } = data.cohorts;
-    const c = sources[source].countries;
-    const rows = c.list.map(([k, a, b]) => ({ k, a, b, now: c.now ? (a / c.now) * 100 : 0, before: c.before ? (b / c.before) * 100 : 0 }));
-    const span = ([a, b]) => `${a}–${String(b).slice(2)}`;
-    // One country can hold most of an accelerator: name it, and chart the rest.
-    const big = rows[0] && rows[0].now > 40 ? rows.shift() : null;
-    const shown = rows.slice(0, 10);
-    const max = Math.max(5, Math.ceil(Math.max(...shown.flatMap((r) => [r.now, r.before]), 0)));
-    const list = h("ul", { class: "t-dumb" }, shown.map((r) => {
-      const at = (v) => `${(v / max) * 100}%`;
-      const old = h("i", { class: "d-old" });
-      const cur = h("i", { class: "d-now" });
-      const bar = h("i", { class: "d-bar" });
-      old.style.left = at(r.before);
-      cur.style.left = at(r.now);
-      bar.style.left = at(Math.min(r.now, r.before));
-      bar.style.width = at(Math.abs(r.now - r.before));
-      const params = new URLSearchParams({ country: r.k, yearFrom: now[0], ...(source === "all" ? {} : { source }) });
-      const li = h("li", {}, h("a", { href: `./?${params}` }, r.k), h("span", { class: "d-track" }, h("span", {}, bar, c.before > 0 && old, cur)), h("b", {}, one(r.now)));
-      li.addEventListener("pointermove", (e) => showTip([[one(r.now), `${span(now)}, ${n(r.a)} startups`, "k-accent"], ...(c.before > 0 ? [[one(r.before), `${span(before)}, ${n(r.b)} startups`, "k-quiet"]] : [])], r.k, e.clientX, e.clientY));
-      li.addEventListener("pointerleave", hideTip);
-      return li;
-    }));
-    return card("", "Where they come from", big ? `${big.k}: ${pct(big.now)} of startups that ${YEAR[M.yearLabel(source)]} in ${span(now)}, ${c.before > 0 ? `${pct(big.before)} in ${span(before)}` : "no earlier cohorts"}. The next ten:` : `Share of startups that ${YEAR[M.yearLabel(source)]} in ${span(now)}, by country.`,
-      [legend([["k-accent k-dot", span(now)], ...(c.before > 0 ? [["k-quiet k-dot", span(before)]] : [])]), list],
-      () => table(["Country", span(now), "Share", span(before), "Share"], c.list.map(([k, a, b]) => [k, n(a), one(c.now ? (a / c.now) * 100 : 0), n(b), c.before ? one((b / c.before) * 100) : "–"])),
-      source === "all" && data.cohorts.steady && data.cohorts.steady.outsideUs && `Only the ${data.cohorts.steady.outsideUs.accelerators.length} accelerators with cohorts in both periods: a new one on the list would move a country without anything having changed.`);
-  }
-  const one = (x) => `${x >= 10 ? Math.round(x) : Math.round(x * 10) / 10}%`;
-
   // ── Outcomes: what became of each Y Combinator cohort ───────────────────────
   function outcomes() {
-    const o = data.outcomes;
+    const all = data.outcomes, big = all.years.map((_, i) => all.exited[i] + all.active[i] + all.closed[i] >= data.cohorts.minCohort);
+    const o = Object.fromEntries(["years", "exited", "active", "closed"].map((k) => [k, all[k].filter((_, i) => big[i])]));
     const total = o.years.map((_, i) => o.exited[i] + o.active[i] + o.closed[i]);
     const chart = fluid((W) => {
     const H = 250, L = 36, R = 2, T = 10, B = 24;
@@ -250,10 +229,10 @@
     });
     const old = o.years.map((yr, i) => i).filter((i) => o.years[i] <= o.years[o.years.length - 1] - 10 && o.years[i] > o.years[o.years.length - 1] - 15);
     const share = (k) => (sum(old.map((i) => o[k][i])) / Math.max(1, sum(old.map((i) => total[i])))) * 100;
-    return card("", "What became of Y Combinator’s startups", old.length ? `Of those that joined in ${o.years[old[0]]}–${String(o.years[old[old.length - 1]]).slice(2)}, ${pct(share("exited"))} were sold or listed and ${pct(share("closed"))} closed.` : "",
+    return card("t-wide", "What became of Y Combinator’s startups", old.length ? `Of those that joined in ${o.years[old[0]]}–${String(o.years[old[old.length - 1]]).slice(2)}, ${pct(share("exited"))} were sold or listed and ${pct(share("closed"))} closed.` : "",
       [legend([["k-accent k-box", "Sold or listed"], ["k-rest k-box", "Still going"], ["k-closed k-box", "Closed"]]), chart],
       () => table(["Year", "Startups", "Sold or listed", "Still going", "Closed"], o.years.map((yr, i) => [yr, n(total[i]), n(o.exited[i]), n(o.active[i]), n(o.closed[i])]).filter((r) => r[1] !== "0")),
-      "Status as published by Y Combinator, the only accelerator here that says for each startup whether it closed.");
+      `Source: the status Y Combinator itself gives each of its ${n(sum(total))} startups. It is the only accelerator here that says so for all of them.`);
   }
 
   // The column under the pointer, from anywhere in the chart.
@@ -272,6 +251,17 @@
   function nice(v) {
     const p = 10 ** Math.floor(Math.log10(v));
     return [1, 1.5, 2, 3, 4, 5, 6, 8, 10].map((k) => k * p).find((x) => x >= v);
+  }
+  // Up or down, only when it stays so whichever news site is left out (and, for
+  // money, without the ten biggest rounds). Two small numbers say little.
+  function turn(c, w) {
+    const [all, low, high, site] = (c.change && c.change[measure]) || [];
+    if (all == null) return ".";
+    if (Math.min(...w.rounds) < ENOUGH.trend) return `. Too few rounds (${n(w.rounds[0])} and ${n(w.rounds[1])} the year before) to call a trend.`;
+    const p = (v) => signed(Math.round(v), "%"), money = measure === "eur";
+    if (low * high > 0 && Math.min(Math.abs(low), Math.abs(high)) >= 2) return `, ${p(all)} on the 12 before. ${all > 0 ? "Up" : "Down"} whichever news site${money ? ", or the ten biggest rounds," : ""} we leave out (${p(low)} to ${p(high)}).`;
+    const other = all < 0 ? high : low;
+    return `. Up or down is not clear: ${p(all)} on the 12 before, but ${p(other)} without ${site === "big" ? "the ten biggest rounds of each year" : `the rounds reported by ${site}`}.`;
   }
   function months() {
     const e = data.europe;
@@ -304,15 +294,13 @@
     });
     return svg;
     });
-    const w = window12(c)[measure];
-    const d = change(...w);
-    return card("t-wide", measure === "eur" ? `Money raised in ${place()}` : `Funding rounds in ${place()}`,
-      `${show1(w[0])} in the last 12 full months${d == null ? "" : `, ${signed(d, "%")} on the 12 before`}.`, chart,
+    const w = window12(c), eur = measure === "eur";
+    return card("t-wide", eur ? `Money raised in ${place()}` : `Funding rounds in ${place()}`, `${show1(w[measure][0])} in the last 12 full months${turn(c, w)}`, chart,
       () => table(["Month", "Rounds", "Disclosed"], e.months.map((m, i) => [monthName(m) + (m === e.partial ? ", so far" : ""), n(c.rounds[i]), euros(c.eur[i]) || "–"]).reverse()),
-      ["The light column is this month so far. ", measure === "eur" ? "Only rounds with a public amount count; one very large round can lift a month." : "Recent months still grow a little as rounds are reported late."]);
+      ["Source: ", extLink("https://funding.tech.eu/rounds", "Tech.eu Funding Explorer"), `, rounds that made the news. The light column is this month so far. `, eur ? "About one round in eight has no public amount and is not in the sum." : "Rounds are often reported late, so the last months still grow a little. Silicon Canals, one round in eight until then, left Tech.eu’s list in December 2025, which hides rounds in the Netherlands most."]);
   }
 
-  // ── The deal: where an amount stands among the rounds like it ───────────────
+  // ── The deal, against the rounds of the last 12 months ──────────────────────
   let bench = null;
   const deal = { stage: "Seed", sector: "", country: "", eur: 4e6 };
   const SHORT = { "Pre-Seed": "pre-seed", Seed: "seed" };
@@ -374,8 +362,9 @@
 
   // The middle round of the stage, year by year, with the half in between as a band.
   function history() {
-    const stage = deal.stage || "Seed", rows = bench.years[stage] || [];
+    const stage = deal.stage || "Seed", rows = (bench.years[stage] || []).filter((r) => r[1] >= ENOUGH.year);
     const [first, last] = [rows[0], rows[rows.length - 1]];
+    if (rows.length < 4 || last[0] < Number(bench.asOf.slice(0, 4)) - 1) return null; // too few rounds a year
     const chart = fluid((W) => {
       const H = 230, L = 46, R = 14, T = 12, Bt = 24, max = nice(Math.max(...rows.map((r) => r[4])));
       const x = (i) => L + (i / Math.max(1, rows.length - 1)) * (W - L - R), y = (v) => T + (1 - v / max) * (H - T - Bt);
@@ -396,14 +385,15 @@
       return svg;
     });
     const name = SHORT[stage] || stage;
-    return card("", `Is a ${name} round getting bigger?`, first && last ? `The middle one was ${money(first[3])} in ${first[0]} and is ${money(last[3])} in ${last[0]}.` : "", chart,
-      () => table(["Year", "Rounds", "A quarter below", "Middle", "A quarter above"], rows.map((r) => [r[0], n(r[1]), money(r[2]), money(r[3]), money(r[4])]).reverse()), "All of Europe. The band holds the half of the rounds in the middle.");
+    return card("", `Is a ${name} round getting bigger?`, `The middle one was ${money(first[3])} in ${first[0]} and is ${money(last[3])} in ${last[0]}.`, chart,
+      () => table(["Year", "Rounds", "A quarter below", "Middle", "A quarter above"], rows.map((r) => [r[0], n(r[1]), money(r[2]), money(r[3]), money(r[4])]).reverse()), `All of Europe, ${n(sum(rows.map((r) => r[1])))} rounds with a public amount, from Tech.eu. The band holds the half of them in the middle.${bench.years[stage].length > rows.length ? ` Years with fewer than ${ENOUGH.year} are left out.` : ""}`);
   }
 
   // How many come back: a VC's question about its own portfolio.
   function again() {
-    const stage = bench.next.some((x) => x.stage === deal.stage) ? deal.stage : "Seed", rows = bench.next.filter((x) => x.stage === stage);
+    const stage = bench.next.some((x) => x.stage === deal.stage) ? deal.stage : "Seed", rows = bench.next.filter((x) => x.stage === stage && x.startups >= ENOUGH.year);
     const up = bench.stages[bench.stages.indexOf(stage) + 1], gap = bench.gaps[up], last = rows[rows.length - 1], name = SHORT[stage] || stage;
+    if (rows.length < 2) return null;
     const max = Math.max(...rows.map((r) => r.again24), 1);
     const list = h("ul", { class: "t-bars" }, rows.map((r) => {
       const bar = h("i", {});
@@ -415,7 +405,7 @@
     }));
     return card("", `How many raise again after ${name === "seed" || name === "pre-seed" ? name : `a ${name}`}?`, `${last.again24}% of the class of ${last.year} within two years.${gap ? ` Startups that raised a ${up} lately had waited ${gap.months} months since their ${name} round, in the middle.` : ""}`,
       list, () => table(["Year", "Startups", "Raised again in 24 months", `${up} in 24 months`, `${up} in 36 months`], rows.map((r) => [r.year, n(r.startups), `${r.again24}%`, `${r.next24}%`, r.next36 == null ? "–" : `${r.next36}%`]).reverse()),
-      `Counted from rounds that were announced. Many of them have no stage name, so “${up}” is the lowest it can be.`);
+      `Counted from the announced rounds of ${n(sum(rows.map((r) => r.startups)))} startups, from Tech.eu. Many rounds have no stage name, so “${up}” is the lowest it can be.`);
   }
 
   function reports() {
@@ -433,22 +423,13 @@
     $("bench").replaceChildren(...[answer(), history(), again(), window.Tips.inline(["hours", "scout"]), reports()].filter(Boolean));
   }
 
-  // ── Accelerators side by side ───────────────────────────────────────────────
-  function board(list) {
-    const link = (a, params, text) => h("a", { href: `./?${new URLSearchParams({ source: a.source, ...params })}` }, text);
-    return h("div", { class: "t-scroll", tabindex: "0" }, h("table", { class: "t-table t-board" },
-      h("thead", {}, h("tr", {}, ["Accelerator", "Startups", "Unicorns", "Exits", "Exit rate", "Countries"].map((x) => h("th", { scope: "col" }, x)))),
-      h("tbody", {}, list.map((a) => h("tr", {}, h("th", { scope: "row" }, link(a, {}, a.label)), h("td", {}, n(a.companies)), h("td", {}, a.unicorns ? link(a, { isUnicorn: 1 }, n(a.unicorns)) : "–"), h("td", {}, a.exits ? link(a, { isExit: 1 }, n(a.exits)) : "–"), h("td", {}, a.exits ? `${a.exitRate}%` : "–"), h("td", {}, n(a.countries)))))));
-  }
-
-  // ── Page ────────────────────────────────────────────────────────────────────
-  function drawCohorts() { year = null; hideTip(); $("cohorts").replaceChildren(...[sectors(), countries(), outcomes()].filter(Boolean)); }
+  function drawCohorts() { year = null; hideTip(); $("cohorts").replaceChildren(...[sectors(), outcomes()].filter(Boolean)); }
   function drawEurope() { hideTip(); $("europe").replaceChildren(months()); }
   function readUrl() {
     const p = new URLSearchParams(location.search);
-    source = data.cohorts.sources[p.get("source")] ? p.get("source") : "all";
+    source = offered.includes(p.get("source")) ? p.get("source") : "all";
     country = data.europe && data.europe.countries[p.get("country")] ? p.get("country") : "all";
-    measure = p.get("show") === "money" ? "eur" : "rounds";
+    measure = p.get("show") === "rounds" ? "rounds" : "eur";
     $("source").value = source;
     $("country").value = country;
     readDeal(p);
@@ -462,7 +443,7 @@
     if (Number($("amount").value) * 1e6 !== deal.eur) $("amount").value = String(deal.eur / 1e6);
   }
   function writeUrl() {
-    const p = new URLSearchParams({ ...(deal.stage === "Seed" ? {} : { stage: deal.stage || "any" }), ...(deal.sector ? { sector: deal.sector } : {}), ...(deal.country ? { land: deal.country } : {}), ...(deal.eur === 4e6 ? {} : { eur: String(deal.eur / 1e6) }), ...(source === "all" ? {} : { source }), ...(country === "all" ? {} : { country }), ...(measure === "eur" ? { show: "money" } : {}) });
+    const p = new URLSearchParams({ ...(deal.stage === "Seed" ? {} : { stage: deal.stage || "any" }), ...(deal.sector ? { sector: deal.sector } : {}), ...(deal.country ? { land: deal.country } : {}), ...(deal.eur === 4e6 ? {} : { eur: String(deal.eur / 1e6) }), ...(source === "all" ? {} : { source }), ...(country === "all" ? {} : { country }), ...(measure === "eur" ? {} : { show: "rounds" }) });
     window.history.replaceState(null, "", `${location.pathname}${String(p) ? `?${p}` : ""}`);
   }
   const option = (v, text) => h("option", { value: v }, text);
@@ -495,12 +476,11 @@
   }).catch((err) => { $("bench").replaceChildren(h("div", { class: "loading" }, "Couldn’t load the rounds", h("small", {}, `${err.message}. Check your connection and refresh the page.`))); });
   load("trends.json").then((d) => {
     data = d;
-    $("source").replaceChildren(...Object.keys(d.cohorts.sources).map((k) => option(k, accel(k))));
+    offered = Object.keys(d.cohorts.sources).filter((k) => k === "all" || d.cohorts.sources[k].tagged.filter((x) => x >= ENOUGH.cohort).length >= 4);
+    $("source").replaceChildren(...offered.map((k) => option(k, accel(k))));
     if (d.europe) $("country").replaceChildren(...Object.keys(d.europe.countries).map((k) => option(k, k === "all" ? "All of Europe" : k)));
     readUrl();
-    headline();
     drawCohorts();
     if (d.europe) drawEurope(); else $("eu").hidden = true;
-  }).catch((err) => { $("cohorts").replaceChildren(h("div", { class: "loading" }, "Couldn’t load the trends", h("small", {}, `${err.message}. Check your connection and refresh the page.`))); $("eu").hidden = true; $("stats").hidden = true; });
-  load("leaderboard.json").then((d) => $("board").replaceChildren(board(d.accelerators))).catch(() => { $("side").hidden = true; });
+  }).catch((err) => { $("cohorts").replaceChildren(h("div", { class: "loading" }, "Couldn’t load the trends", h("small", {}, `${err.message}. Check your connection and refresh the page.`))); $("eu").hidden = true; });
 })();

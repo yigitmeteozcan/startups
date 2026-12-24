@@ -3024,7 +3024,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/citizenplane",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3033,7 +3033,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-cozycozy",
@@ -3069,7 +3071,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-duffel",
@@ -3192,7 +3196,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-hotelspeaker",
@@ -3222,7 +3228,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hotelspeaker",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3231,7 +3237,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-interactio",
@@ -3260,7 +3268,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/interactioapp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3269,7 +3277,11 @@
       "country": "Lithuania"
     },
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "interactio.com",
+    "contactEmail": "sales@interactio.io"
   },
   {
     "id": "kima-kombo",
@@ -3309,7 +3321,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-memento",
@@ -3339,7 +3353,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/memento-photo",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3348,7 +3362,11 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "event.memento.photo",
+    "contactEmail": "contact@memento-solution.com"
   },
   {
     "id": "kima-okarito",
@@ -3369,7 +3387,7 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -3384,7 +3402,14 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Swile",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://www.cfnews.net/Les-alertes-de-CFNEWS/Okarito-en-deplacement-chez-une-licorne-de-Montpellier-403684",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "swile.co"
   },
   {
     "id": "kima-pony",
@@ -3417,7 +3442,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/getapony",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3425,7 +3450,45 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-09-18",
+        "stage": "Series B",
+        "amountEur": 23000000,
+        "investors": [
+          "ADEME Investissement",
+          "Blast.club",
+          "Colam Impact",
+          "Demeter",
+          "La Poste Ventures",
+          "NACO",
+          "Smart Lenders Asset Management (SLAM)",
+          "Xplore"
+        ],
+        "url": "https://funding.tech.eu/deals/FF329C6C-356D-4130-B171-363309E65336"
+      },
+      {
+        "date": "2023-04-27",
+        "stage": "",
+        "amountEur": 6000000,
+        "investors": [
+          "Aquiti Gestion",
+          "Demeter Investment Managers",
+          "Épopée Gestion"
+        ],
+        "url": "https://funding.tech.eu/deals/BE61F7EA-7E3B-4D54-BA10-7F23AB132037"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Seed",
+        "amountEur": 2200000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/92A9DEBE-7FA0-423A-DB11-08D91092C887"
+      }
+    ]
   },
   {
     "id": "kima-revolugo",
@@ -3454,7 +3517,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/revolugo",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3463,7 +3526,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-staycation",
@@ -3500,7 +3565,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-thynk",
@@ -3528,7 +3595,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/thynkcloud",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3537,7 +3604,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-transparent",
@@ -3614,8 +3683,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ulysse-travel",
+      "twitter": "https://x.com/ulyssetravel",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3623,7 +3692,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ulysse.com"
   },
   {
     "id": "kima-wingz",

@@ -5578,12 +5578,14 @@
     "id": "yc-questdb",
     "country": "United Kingdom",
     "alsoIn": [
+      "kima",
       "seedcamp"
     ],
     "founded": 2019,
     "partner": "Nicolas Dessaigne",
     "sameAs": [
-      "seedcamp-questdb"
+      "seedcamp-questdb",
+      "kima-questdb"
     ],
     "openRoles": 2,
     "latestNews": {
@@ -7050,8 +7052,13 @@
     "extra": {},
     "id": "yc-enso",
     "country": "Poland",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "kima-luna"
+    ],
     "latestNews": {
       "title": "Read Enso's Pitch Deck to Raise $16.5M From SignalFire, Y Combinator",
       "url": "https://www.businessinsider.com/enso-series-a-pitch-deck-signalfire-khosla-and-y-combinator-2022-4",
@@ -10251,7 +10258,8 @@
         ],
         "url": "https://funding.tech.eu/deals/02603E37-E08A-4256-AEB0-FF437F573BDF"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "yc",
@@ -20888,7 +20896,8 @@
         ],
         "url": "https://funding.tech.eu/deals/AD779A22-44CE-4B4F-FB97-08D91092C887"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "platanus",
@@ -21432,7 +21441,7 @@
   {
     "id": "indexventures-safetyculture",
     "source": "indexventures",
-    "name": "SafetyCulture",
+    "name": "Mitti",
     "description": "",
     "logo": "",
     "website": "http://safetyculture.com",
@@ -21461,19 +21470,33 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mittihq",
+      "twitter": "https://x.com/MittiHQ",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "Australia",
     "alsoIn": [],
-    "websiteStatus": "moved",
+    "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "mitti.com"
+    "websiteMovedTo": "mitti.com",
+    "nameOriginal": "SafetyCulture",
+    "rounds": [
+      {
+        "date": "2024-09-09",
+        "stage": "",
+        "amountEur": 100752682,
+        "investors": [
+          "AirTree Ventures",
+          "Blackbird Ventures",
+          "Morpheus Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/D8D32C64-E44F-4A86-85D1-9118E00F4545"
+      }
+    ]
   },
   {
     "source": "eic",

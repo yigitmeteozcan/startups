@@ -7,6 +7,7 @@
   const { $, h, extLink, getJson, euros, iso, fmt, today, fold, pager, shareMenu, marks, SITE } = window.UI;
   const PER_PAGE = 25;
   const PHASES = { "": "All", early: "Pre-seed & seed", a: "Series A", later: "Series B and later" };
+  const STAGE = { early: "pre-seed and seed", a: "Series A", later: "Series B and later" };
   const PICKS = ["AI", "Fintech", "Healthtech", "Energy", "Cybersecurity", "Robotics", "Space", "Software", "Cleantech"];
   let data = null;
   let list = [];
@@ -15,11 +16,8 @@
   let phase = "";
   let tab = "next";
 
-  const oneIn = (pct) => Math.max(1, Math.round(100 / pct));
-  const words = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
-  const number = (n) => words[n] || String(n);
-
   let near = null;
+  let told = null; // the test the section below is about
   function apply(keep) {
     if (near) near.sync();
     if (tab === "new") {
@@ -67,11 +65,13 @@
     for (const b of document.querySelectorAll("[data-sector]")) b.setAttribute("aria-pressed", String(b.dataset.sector === sector));
     for (const b of document.querySelectorAll("[data-phase]")) b.setAttribute("aria-pressed", String(b.dataset.phase === phase));
     $("picks").hidden = $("phases").hidden = !isNext;
-    const t = data.test.byPhase[phase];
-    $("proof").hidden = isNext && !t; // the headline says it for the whole list
-    $("proof").replaceChildren(...(isNext
-      ? [t && h("b", {}, `Tested on the past: ${Math.round(t.rate)}%`), t && ` of the top ${data.test.top} here raised within six months, ${Math.round(t.long.rate)}% within a year. Usual: ${Math.round(t.usual)}% and ${Math.round(t.long.usual)}%.`].filter(Boolean)
-      : [h("b", {}, "No guess here, only a fact: "), "their programme just ended and no round is known yet. This is when most of them raise."]));
+    const t = data.test.byPhase[phase] || data.test;
+    $("proof").hidden = isNext; // the lines under the headline say it
+    $("proof").replaceChildren(h("b", {}, "No guess here, only a fact: "), "their programme just ended and no round is known yet.");
+    // What it rests on, and how often the very list on the screen was right.
+    $("lede").replaceChildren(h("span", {}, "European startups by their odds of a new round", h("span", { class: "lede-more" }, " in six months"), ", learned from ", h("b", {}, `${Math.round(data.learned.rounds / 1000)},000 rounds`), ". "),
+      h("span", {}, `Tested on the past: of the first ${data.test.top}${phase ? ` at ${STAGE[phase]}` : ""}, ${Math.round(t.rate)} raised in time. Of any ${data.test.top}, ${Math.round(t.usual)}. `, h("a", { href: "#how" }, "How we tested it")));
+    if (told !== t) how(told = t);
     $("count").textContent = `${list.length.toLocaleString("en")} ${list.length === 1 ? "startup" : "startups"}`;
     $("btn-share").disabled = !list.length;
     const slice = list.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
@@ -96,12 +96,12 @@
       return h("div", { class: `rr-bar${soft ? " is-soft" : ""}` }, h("span", {}, label), svg, h("b", {}, text));
     }));
   }
-  function how() {
-    const t = data.test;
-    bars($("test"), [...t.days.map((d) => [fmt(d.date, { day: undefined }), d.hits, `${d.hits} of ${d.of}`]), ["All startups", t.usual, `${t.usual} of 100`, true]], Math.max(...t.days.map((d) => d.hits)));
-    $("pairs").textContent = t.pairs ? `Take one startup that raised and one that did not: the list has the right one higher up ${Math.round(t.pairs)} times out of 100. A coin gets 50. Four of five on the list don’t raise in time, so it is a hint where to look first, not a promise.` : "";
+  function how(t) {
+    const who = phase ? `${STAGE[phase]} startups` : "startups";
+    bars($("test"), [...t.days.map((d) => [fmt(d.date, { day: undefined }), d.hits, `${d.hits} of ${d.of}`]), ["Any startup", t.usual, `${t.usual} of 100`, true]], Math.max(...t.days.map((d) => d.hits)));
+    $("pairs").textContent = t.pairs ? `Take one startup that raised and one that did not: the list has the right one higher up ${Math.round(t.pairs)} times out of 100. A coin gets 50. Within a year ${Math.round(t.long.rate)} of the first ${data.test.top} raised (usual: ${Math.round(t.long.usual)}). So most on the list don’t raise in time: it is a hint where to look first, not a promise.` : "";
     const C = t.calls;
-    $("calls").textContent = `Say you call ten startups on such a day. We tried it 2,000 times: from the list, at least one of the ten raised within six months in ${Math.round(C.list.some)}% of the tries (${C.list.each} of ten on average). Any ten startups: ${Math.round(C.any.some)}% (${C.any.each} of ten).`;
+    $("calls").textContent = `We went back to ${t.days.length} days in the past, made the list with only what was known that day, and counted which of the first ${data.test.top} ${who} raised within six months.${C ? ` Call ten of them, and in ${Math.round(C.list.some)} of 100 tries at least one raised; any ten: ${Math.round(C.any.some)} of 100.` : ""}`;
     bars($("sectors"), data.sectors.slice(0, 12).map((s) => [s.sector, s.within18Months, `${Math.round(s.within18Months)}%`]), data.sectors[0].within18Months);
     const rec = data.record.at(-1);
     const hits = data.record.flatMap((x) => x.hits);
@@ -179,10 +179,6 @@
 
   getJson("raise.json").then((d) => {
     data = d;
-    const T = d.test;
-const C = T.calls;
-    $("lede").replaceChildren(h("span", {}, "European startups by their odds of a new round", h("span", { class: "lede-more" }, " in six months"), ", from a model that learned from ", h("b", {}, `${Math.round(d.learned.rounds / 1000)},000 rounds`), ". "),
-      h("span", {}, `Call ten from the list, and in ${Math.round(C.list.some)} of 100 tries at least one raises. Any ten: ${Math.round(C.any.some)} of 100. `, h("a", { href: "#how" }, "How we tested it")));
     $("picks").replaceChildren(h("b", {}, "What do you back?"), ...PICKS.map((s) => h("button", { type: "button", class: "toggle", "data-sector": s, "aria-pressed": "false" }, s)));
     $("phases").replaceChildren(...Object.entries(PHASES).map(([k, v]) => h("button", { type: "button", class: "seg", "data-phase": k, "aria-pressed": "false" }, v)));
     const n = new Map();
@@ -192,6 +188,5 @@ const C = T.calls;
     $("picks").querySelector("b").after(near);
     readUrl();
     apply(true);
-    how();
   }).catch((err) => $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the radar.", h("small", {}, `${err.message}. Check your connection and refresh the page.`))));
 })();

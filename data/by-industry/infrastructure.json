@@ -15776,8 +15776,13 @@
     "extra": {},
     "id": "yc-mezmo",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "kima-logdna"
+    ],
     "latestNews": {
       "title": "LogDNA raises $50M to bring 'full power' of observability data to security | VentureBeat",
       "url": "https://venturebeat.com/2021/12/06/logdna-raises-50m-to-bring-full-power-of-observability-data-to-security/",
@@ -17858,8 +17863,13 @@
     "extra": {},
     "id": "yc-openreplay",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "kima-asayer"
+    ],
     "latestNews": {
       "title": "OpenReplay raises $4.7M for its open source tool to find the bugs in sites – TechCrunch",
       "url": "https://techcrunch.com/2022/06/28/openreplay-raises-4-7m-for-its-open-source-tool-to-find-the-bugs-in-sites/",
@@ -19247,12 +19257,14 @@
     "id": "yc-questdb",
     "country": "United Kingdom",
     "alsoIn": [
+      "kima",
       "seedcamp"
     ],
     "founded": 2019,
     "partner": "Nicolas Dessaigne",
     "sameAs": [
-      "seedcamp-questdb"
+      "seedcamp-questdb",
+      "kima-questdb"
     ],
     "openRoles": 2,
     "latestNews": {
@@ -20302,8 +20314,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 9,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -33980,7 +33992,13 @@
         ],
         "url": "https://funding.tech.eu/deals/C4C902EE-B144-47BB-A7A9-95D749BB74BA"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "yc",
@@ -41446,8 +41464,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.8,
+      "chance": 12,
+      "times": 2.1,
       "phase": "early"
     }
   },
@@ -45336,21 +45354,25 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/factory-hq",
+      "twitter": "https://x.com/factory",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "khosla"
     ],
     "sameAs": [
       "khosla-factory"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "factory.com",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2025-09-25",

@@ -1175,7 +1175,13 @@
         ],
         "url": "https://funding.tech.eu/deals/951AB12F-3C3E-40D8-BAFE-365C7AAF9522"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "early"
+    }
   },
   {
     "source": "antler",
@@ -2248,7 +2254,8 @@
         ],
         "url": "https://funding.tech.eu/deals/32DF9195-EC34-4C1A-8A5F-67C7B18225A1"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -2633,7 +2640,32 @@
     "alsoIn": [],
     "descriptionOriginal": "Hand-crafted games from Helsinki, Finland. Jeux faits à la main, fabriqué à Helsinki, Finlande. ヘルシンキ、フィンランドの厳選された職人達によって生み出されたゲーム",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-11-14",
+        "stage": "Seed",
+        "amountEur": 17000000,
+        "investors": [
+          "Griffin Gaming Partners",
+          "Index Ventures",
+          "Makers Fund"
+        ],
+        "unnamedInvestors": [
+          "Other investors"
+        ],
+        "url": "https://funding.tech.eu/deals/BBBB500B-7668-4226-928B-9BFCB52C97F1"
+      },
+      {
+        "date": "2022-06-28",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3213BF38-5B03-49BA-922B-9C9F72B8BA3C"
+      }
+    ]
   },
   {
     "id": "northzone-happyornot",
@@ -2660,7 +2692,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/happyornot-ltd-",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2674,7 +2706,9 @@
     ],
     "sameAs": [
       "eic-happyornot"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "northzone-seriously",
@@ -2826,7 +2860,9 @@
       "country": "Finland"
     },
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -4445,7 +4481,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.6,
       "phase": "early"
     }
   },
@@ -4735,7 +4771,13 @@
         ],
         "url": "https://funding.tech.eu/deals/23B1BBA8-FF81-4203-AE3A-F532BCE3C22A"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "later"
+    }
   },
   {
     "source": "eic",
@@ -6107,8 +6149,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 29,
-      "times": 5.6,
+      "chance": 25,
+      "times": 4.7,
       "phase": "later"
     }
   },
@@ -7156,7 +7198,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/happyornot-ltd-",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -7183,7 +7225,9 @@
     "tagsVia": "description",
     "sameAs": [
       "northzone-happyornot"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -9922,13 +9966,7 @@
         "amountEur": 344850,
         "url": "https://cordis.europa.eu/project/id/101007322"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 18,
-      "times": 3.5,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "eic",

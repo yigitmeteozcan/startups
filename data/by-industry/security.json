@@ -10883,7 +10883,8 @@
         ],
         "url": "https://funding.tech.eu/deals/96D1E1D1-363A-495C-B484-796F2AD5CB20"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -10919,8 +10920,13 @@
       "country": ""
     },
     "id": "seedcamp-depi",
-    "country": "",
-    "alsoIn": [],
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-depi"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@depi.security"
@@ -11417,8 +11423,13 @@
       "country": ""
     },
     "id": "seedcamp-prelude",
-    "country": "",
-    "alsoIn": [],
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-ding"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -11733,8 +11744,8 @@
     "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
-      "chance": 20,
-      "times": 3.9,
+      "chance": 19,
+      "times": 3.5,
       "phase": "later"
     }
   },
@@ -11949,7 +11960,8 @@
         ],
         "url": "https://funding.tech.eu/deals/D52E4A8C-5CEC-47B6-8B15-413C2BD7D22D"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -12185,7 +12197,8 @@
         ],
         "url": "https://funding.tech.eu/deals/39F7A4ED-DBB9-4D29-E5B5-08D91092C887"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "astanahub",
@@ -18362,13 +18375,7 @@
         "url": "https://startupshub.catalonia.com/startup/barcelona/qida/5117",
         "by": "Barcelona & Catalonia Startup Hub"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.8,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "catalonia-qilimanjaro",
@@ -18917,8 +18924,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 16,
-      "times": 3.1,
+      "chance": 15,
+      "times": 2.8,
       "phase": "later"
     }
   },
@@ -19073,7 +19080,21 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-01-29",
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [
+          "Bcombinator VC II"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/1E9A9D60-62E5-401B-8F85-4774F141F673"
+      }
+    ]
   },
   {
     "id": "catalonia-sectotal",
@@ -19621,7 +19642,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-talia-events",
@@ -19670,7 +19693,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@talia.events"
   },
   {
     "id": "catalonia-tecous",
@@ -19716,7 +19742,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "tecous.es"
   },
   {
     "id": "catalonia-tellfy",
@@ -19758,7 +19787,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-the-laif-technology",
@@ -19801,7 +19832,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-thegameforger",
@@ -19889,7 +19922,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-tramit",
@@ -19926,7 +19961,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/apptramit/",
-      "twitter": "",
+      "twitter": "https://x.com/AppTramit",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19935,7 +19970,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@apptramit.com"
   },
   {
     "id": "catalonia-true-data-labs",
@@ -19982,7 +20020,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-unifit",
@@ -20024,7 +20064,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "unifit.com"
   },
   {
     "id": "catalonia-urd-awc",
@@ -20108,7 +20151,10 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vdmhealth.com"
   },
   {
     "id": "catalonia-vocdoni",
@@ -20152,7 +20198,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-zynap",
@@ -20204,6 +20252,8 @@
     "teamSize": 38,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-10",
@@ -20228,8 +20278,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 9,
+      "times": 1.6,
       "phase": "early"
     }
   },
@@ -20326,6 +20376,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-09-04",
@@ -20380,6 +20432,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-10-07",
@@ -20431,8 +20485,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 11,
+      "times": 2.1,
       "phase": "later"
     }
   },
@@ -20501,7 +20555,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/harmattan-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -20511,6 +20565,8 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-01-12",
@@ -20559,7 +20615,9 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-kerys-software",
@@ -20661,7 +20719,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-lifeaz",
@@ -20700,6 +20760,9 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "lifeaz.com",
     "rounds": [
       {
         "date": "2026-02-12",
@@ -20722,7 +20785,7 @@
   {
     "id": "kima-mati",
     "source": "kima",
-    "name": "Mati",
+    "name": "MetaMap",
     "description": "Identity Verification & Fraud Prevention | Instant, automated and on-demand",
     "logo": "",
     "website": "http://getmati.com",
@@ -20743,13 +20806,13 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/meta-map",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -20758,7 +20821,20 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "startx"
+    ],
+    "status": "acquired",
+    "acquirer": "Incode",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://prnewswire.com/news-releases/incode-acquires-metamap-to-lead-the-future-of-identity-verification-302168820.html",
+    "sameAs": [
+      "startx-metamap"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "metamap.com",
+    "nameOriginal": "Mati"
   },
   {
     "id": "kima-plakar",
@@ -21086,8 +21162,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/stoikio",
+      "twitter": "https://mobile.twitter.com/stoik_app",
       "facebook": "",
       "crunchbase": ""
     },
@@ -21095,7 +21171,15 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-stoik"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "stoik.com",
     "rounds": [
       {
         "date": "2026-01-20",
@@ -21164,8 +21248,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 14,
-      "times": 2.6,
+      "chance": 13,
+      "times": 2.3,
       "phase": "later"
     }
   },
@@ -21205,7 +21289,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@surprisal.io"
   },
   {
     "id": "kima-switstack",
@@ -21236,7 +21323,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/switstack",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -21245,7 +21332,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-tanker",
@@ -21284,7 +21373,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-trustpair",
@@ -21397,7 +21488,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-attackiq",
@@ -21991,8 +22084,8 @@
     "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
-      "chance": 20,
-      "times": 3.9,
+      "chance": 19,
+      "times": 3.5,
       "phase": "later"
     }
   },
@@ -22145,7 +22238,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pronect-it",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -22154,7 +22247,11 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "pronect.ai",
+    "contactEmail": "info@pronect-it.com"
   },
   {
     "id": "imec-disso",
@@ -22231,7 +22328,9 @@
       "country": "Italy"
     },
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-maiky",
@@ -22261,7 +22360,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/maiky-ssl",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -22270,7 +22369,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-tekst",
@@ -22299,8 +22400,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/tekst-ai",
+      "twitter": "https://x.com/tekst_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22308,7 +22409,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-tactsim",
@@ -22376,8 +22479,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/showcase/de-tijd",
+      "twitter": "https://x.com/tijd",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22386,6 +22489,8 @@
     },
     "country": "Belgium",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-09-15",
@@ -22434,7 +22539,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-crowdscan",
@@ -22500,7 +22607,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/senhive",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -22509,7 +22616,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@senhive.com"
   },
   {
     "id": "imec-calltic",
@@ -22547,7 +22657,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@calltic.com"
   },
   {
     "id": "imec-ngrave",
@@ -22577,8 +22690,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ngrave",
+      "twitter": "https://x.com/ngrave_official",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22586,7 +22699,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-epic-blue",
@@ -22624,7 +22739,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-sign2pay",

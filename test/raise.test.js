@@ -34,6 +34,13 @@ test('a list made for a day in the past does not know what came later', () => {
   assert.deepEqual(all, list(market(800)));
 });
 
+test('who raised in the last six months is not on the list', () => {
+  const { data } = R.buildRaise({ funding: market(), now: new Date(`${day(1080)}T06:00:00Z`), ...small });
+  const last = data.startups.map((x) => x.last.date).sort().at(-1);
+  assert.ok(last <= day(1080 - 182), last);
+  assert.ok(market().some((r) => r.date > day(1080 - 182)), 'some did raise');
+});
+
 test('who was bought is no longer on the list, from that day on', () => {
   const all = market(), now = Date.parse(`${day(1000)}T00:00:00Z`);
   const keys = (exits) => F.snapshot(F.timeline({ companies: R.group(all), all, exits, investorKey, named: R.named }), now).who.map((w) => w.c.key);
@@ -51,10 +58,15 @@ test('the order of the file changes nothing', () => {
 });
 
 test('it finds the sector that comes back, and the test counts it', () => {
-  const { data } = R.buildRaise({ funding: market(), now: new Date(`${day(1080)}T06:00:00Z`), ...small });
+  // The same market 900 days earlier: without a past, no test day could know which sector comes back.
+  const before = market(1e6).map((r) => ({ ...r, company: `Old ${r.company}`, companyId: `old-${r.companyId}`, date: new Date(Date.parse(`${r.date}T00:00:00Z`) - 900 * DAY).toISOString().slice(0, 10) }));
+  const { data } = R.buildRaise({ funding: [...before, ...market()], now: new Date(`${day(1080)}T06:00:00Z`), ...small });
   assert.ok(data.startups.slice(0, 20).every((x) => x.sectors[0] === 'Space'));
   assert.ok(data.test.rate > 1.5 * data.test.usual, `${data.test.rate} vs ${data.test.usual}`);
   assert.ok(data.test.calls.list.some > data.test.calls.any.some);
+  assert.ok(data.test.days.every((d) => d.hits > 20), JSON.stringify(data.test.days));
+  assert.equal(data.test.days.length, 13);
+  assert.ok(data.test.byPhase.early.calls.list.some > data.test.byPhase.early.calls.any.some, 'each phase has its own test');
   assert.ok(data.startups.every((x) => x.chance12 >= x.chance), 'a year is longer than half a year');
 });
 

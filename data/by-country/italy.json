@@ -222,8 +222,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.9,
       "phase": "a"
     }
   },
@@ -2379,7 +2379,8 @@
         ],
         "url": "https://funding.tech.eu/deals/C8C45468-B532-4D4A-AAE4-ED751818507B"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "plugandplay",
@@ -4345,8 +4346,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.8,
       "phase": "a"
     }
   },
@@ -4657,8 +4658,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2.1,
+      "chance": 13,
+      "times": 2.4,
       "phase": "a"
     }
   },
@@ -4718,7 +4719,13 @@
         ],
         "url": "https://funding.tech.eu/deals/258D0370-DF45-4147-955B-B2A6775D81D7"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "plugandplay",
@@ -6889,7 +6896,8 @@
         ],
         "url": "https://funding.tech.eu/deals/C6336A03-C004-4748-8B7C-79639B7DE9EA"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -7051,7 +7059,8 @@
         ],
         "url": "https://funding.tech.eu/deals/547106BE-4919-4168-9545-D16CB60BA178"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -7101,7 +7110,8 @@
         ],
         "url": "https://funding.tech.eu/deals/4E7B4F15-F1DF-4F6E-923C-4F6ACAD3C8E3"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "startupwiseguys",
@@ -8430,7 +8440,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/robosan-it",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8439,7 +8449,9 @@
       "country": "Italy"
     },
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-exsensia",
@@ -8467,7 +8479,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/exsensia",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8476,7 +8488,11 @@
       "country": "Italy"
     },
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "exsensiarobotics.com",
+    "contactEmail": "info@exsensia.ai"
   },
   {
     "id": "imec-aurasensae",
@@ -8514,7 +8530,9 @@
       "country": "Italy"
     },
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-soundsafe-care",
@@ -8542,7 +8560,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/soundsafe-care",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8551,7 +8569,10 @@
       "country": "Italy"
     },
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contactus@soundsafecare.com"
   },
   {
     "id": "imec-rewing",
@@ -8580,7 +8601,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rewingtech",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8589,7 +8610,9 @@
       "country": "Italy"
     },
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -9750,8 +9773,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },

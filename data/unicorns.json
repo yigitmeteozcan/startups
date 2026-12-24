@@ -903,13 +903,7 @@
     ],
     "wikidata": "Q33120312",
     "founded": 2012,
-    "foundedVia": "Wikidata",
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    "foundedVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -3708,8 +3702,15 @@
     "extra": {},
     "id": "yc-front",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima",
+      "pointnine"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "kima-frontapp",
+      "pointnine-front"
+    ],
     "latestNews": {
       "title": "Salesforce-Backed Front Valued at $1.7 Billion in Funding Round",
       "url": "https://www.bloomberg.com/news/articles/2022-06-28/salesforce-backed-front-valued-at-1-7-billion-in-funding-round",
@@ -4206,8 +4207,13 @@
     "extra": {},
     "id": "yc-gitlab",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "khosla-gitlab"
+    ],
     "latestNews": {
       "title": "GitLab shares climb on higher 3Q revenue, outlook boost",
       "url": "https://www.marketwatch.com/story/gitlab-shares-climb-on-higher-3q-revenue-outlook-boost-0cc2cc51",
@@ -5609,11 +5615,13 @@
     "id": "yc-boom",
     "country": "United States",
     "alsoIn": [
+      "kima",
       "svangel"
     ],
     "founded": 2014,
     "partner": "Jared Friedman",
     "sameAs": [
+      "kima-boom",
       "svangel-boom"
     ],
     "latestNews": {
@@ -9782,13 +9790,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F256FC9E-03EC-4DB9-8CEA-1290A8E88810"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 20,
-      "times": 3.9,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -9957,13 +9959,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F2F5DA22-E697-4919-8825-7409513ED7D3"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 25,
-      "times": 4.8,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -10093,13 +10089,7 @@
         ],
         "url": "https://funding.tech.eu/deals/D7DF8B6A-7ED6-4CED-9745-4887EEE6A7FF"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 18,
-      "times": 3.4,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -10310,9 +10300,14 @@
     "extra": {},
     "id": "yc-emergent",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "khosla-emergent"
+    ],
     "openRoles": 22,
     "latestNews": {
       "title": "Indian AI coding startup Emergent becomes a unicorn with $130M Series C | TechCrunch",
@@ -10678,13 +10673,7 @@
         ],
         "url": "https://funding.tech.eu/deals/FD1CFEF1-4363-4A9B-BB8E-C5DE36A25592"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 22,
-      "times": 4.3,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "500",
@@ -15017,13 +15006,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F256FC9E-03EC-4DB9-8CEA-1290A8E88810"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 20,
-      "times": 3.9,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "plugandplay",
@@ -15188,8 +15171,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 16,
-      "times": 3.1,
+      "chance": 12,
+      "times": 2.3,
       "phase": "later"
     }
   },
@@ -16565,9 +16548,11 @@
     "alsoIn": [
       "a16z",
       "indexventures",
+      "kima",
       "svangel"
     ],
     "sameAs": [
+      "kima-transferwise",
       "a16z-wise",
       "indexventures-wise",
       "svangel-wise"
@@ -17320,13 +17305,7 @@
         "url": "https://funding.tech.eu/deals/EB1E9D68-3E99-4F4F-FB82-08D91092C887"
       }
     ],
-    "wikidata": "Q33120312",
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    "wikidata": "Q33120312"
   },
   {
     "id": "sbir-onebrief",
@@ -17460,6 +17439,63 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "airbyte.com"
+  },
+  {
+    "id": "kima-boom",
+    "source": "kima",
+    "name": "Boom",
+    "description": "Supersonic passenger jet",
+    "logo": "",
+    "website": "http://boom.aero",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware / Robotic"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Blake Scholl",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/blakescholl/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f35956a9d68593a6bf0cf68a5ba3d5bc03eff25.jpg",
+        "twitter": "https://x.com/bscholl",
+        "bio": "I was a product manager at Groupon before founding a supersonic jet company."
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/boom-technology-inc.",
+      "twitter": "https://x.com/boomsupersonic",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/boom-technology"
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "svangel",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-boom",
+      "svangel-boom"
+    ],
+    "foundersFrom": "yc-boom",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "boomsupersonic.com",
+    "contactEmail": "sales@boomsupersonic.com"
   },
   {
     "id": "kima-chainlit",
@@ -17620,6 +17656,165 @@
     "foundedVia": "Wikidata"
   },
   {
+    "id": "kima-frontapp",
+    "source": "kima",
+    "name": "Front",
+    "description": "Collaborative inbox for businesses",
+    "logo": "",
+    "website": "http://frontapp.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mathilde Collin",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/mathilde-collin-bb59492a/en/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9ec4fde508b1c11bfefd5c366d7314b920ab55a8.jpg"
+      },
+      {
+        "name": "Laurent Perrin",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/laurent-perrin-9199505/",
+        "twitter": "https://twitter.com/l_perrin",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9751f79fed7705af73222ffe64717504b08e4045.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fronthq",
+      "twitter": "https://x.com/FrontHQ",
+      "facebook": "https://www.facebook.com/FrontHQ",
+      "crunchbase": "https://www.crunchbase.com/organization/front-app",
+      "github": "https://github.com/frontapp"
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "pointnine",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-front",
+      "pointnine-front"
+    ],
+    "foundersFrom": "yc-front",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "front.com",
+    "nameOriginal": "Frontapp",
+    "rounds": [
+      {
+        "date": "2022-06-29",
+        "stage": "",
+        "amountEur": 61804697,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B8F5EB7A-D816-4C3B-94A7-D01AD35FC112"
+      },
+      {
+        "date": "2020-01-22",
+        "stage": "Series C",
+        "amountEur": 53081422,
+        "investors": [
+          "Eric Yuan",
+          "Frederic Kerrest",
+          "Jared Smith",
+          "Jay Simons",
+          "Mike Cannon-Brookes",
+          "Ryan Smith"
+        ],
+        "url": "https://funding.tech.eu/deals/C19B54FD-B865-4648-E63F-08D91092C887"
+      },
+      {
+        "date": "2018-01-01",
+        "stage": "Series B",
+        "amountEur": 55032102,
+        "investors": [
+          "DFJ",
+          "Sequoia Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A341954B-B1B3-487C-E63E-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "kima-transferwise",
+    "source": "kima",
+    "name": "Wise",
+    "description": "Online P2P Money transfer platform",
+    "logo": "",
+    "website": "http://transferwise.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Finance"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kristo Käärmann",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Taavet Hinrikus",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wiseaccount",
+      "twitter": "https://x.com/wise",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/transferwise"
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "a16z",
+      "indexventures",
+      "seedcamp",
+      "svangel"
+    ],
+    "sameAs": [
+      "seedcamp-wise",
+      "a16z-wise",
+      "indexventures-wise",
+      "svangel-wise"
+    ],
+    "foundersFrom": "a16z-wise",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "wise.com",
+    "nameOriginal": "TransferWise"
+  },
+  {
     "id": "a16z-affirm",
     "source": "a16z",
     "name": "Affirm",
@@ -17680,7 +17875,9 @@
     "sameAs": [
       "svangel-affirm",
       "khosla-affirm"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-airbnb",
@@ -18942,13 +19139,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F256FC9E-03EC-4DB9-8CEA-1290A8E88810"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 20,
-      "times": 3.9,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "a16z-instacart",
@@ -19245,7 +19436,9 @@
     ],
     "sameAs": [
       "pointnine-loom"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-material-security",
@@ -19532,13 +19725,7 @@
         ],
         "url": "https://funding.tech.eu/deals/D92F2EB1-EAB0-40D7-9F3F-6E3C9F355B8C"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 24,
-      "times": 4.6,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "a16z-mixpanel",
@@ -20780,11 +20967,13 @@
     "country": "United Kingdom",
     "alsoIn": [
       "indexventures",
+      "kima",
       "seedcamp",
       "svangel"
     ],
     "sameAs": [
       "seedcamp-wise",
+      "kima-transferwise",
       "indexventures-wise",
       "svangel-wise"
     ],
@@ -20928,7 +21117,9 @@
     ],
     "sameAs": [
       "techstars-zipline"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-anthropic",
@@ -20953,8 +21144,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/anthropicresearch",
+      "twitter": "https://x.com/AnthropicAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -20971,6 +21162,8 @@
       "svangel-anthropic",
       "pointnine-anthropic"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-28",
@@ -21645,13 +21838,7 @@
         ],
         "url": "https://funding.tech.eu/deals/D92F2EB1-EAB0-40D7-9F3F-6E3C9F355B8C"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 24,
-      "times": 4.6,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "indexventures-notion",
@@ -22162,11 +22349,13 @@
     "country": "United Kingdom",
     "alsoIn": [
       "a16z",
+      "kima",
       "seedcamp",
       "svangel"
     ],
     "sameAs": [
       "seedcamp-wise",
+      "kima-transferwise",
       "a16z-wise",
       "svangel-wise"
     ],
@@ -22481,7 +22670,9 @@
       "a16z-affirm",
       "khosla-affirm"
     ],
-    "foundersFrom": "a16z-affirm"
+    "foundersFrom": "a16z-affirm",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-airbnb",
@@ -22711,8 +22902,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/anthropicresearch",
+      "twitter": "https://x.com/AnthropicAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22729,6 +22920,8 @@
       "indexventures-anthropic",
       "pointnine-anthropic"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-28",
@@ -23070,10 +23263,12 @@
     },
     "country": "United States",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-boom"
+      "yc-boom",
+      "kima-boom"
     ],
     "foundersFrom": "yc-boom",
     "websiteStatus": "ok",
@@ -24965,13 +25160,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F2F5DA22-E697-4919-8825-7409513ED7D3"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 25,
-      "times": 4.8,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "svangel-mercury",
@@ -25210,13 +25399,7 @@
         ],
         "url": "https://funding.tech.eu/deals/D92F2EB1-EAB0-40D7-9F3F-6E3C9F355B8C"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 24,
-      "times": 4.6,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "svangel-mux",
@@ -26583,21 +26766,24 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/vercel",
+      "twitter": "https://x.com/vercel",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "khosla"
     ],
     "sameAs": [
       "khosla-vercel"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2025-09-30",
@@ -26752,10 +26938,12 @@
     "alsoIn": [
       "a16z",
       "indexventures",
+      "kima",
       "seedcamp"
     ],
     "sameAs": [
       "seedcamp-wise",
+      "kima-transferwise",
       "a16z-wise",
       "indexventures-wise"
     ],
@@ -27016,8 +27204,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/anthropicresearch",
+      "twitter": "https://x.com/AnthropicAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -27033,6 +27221,8 @@
       "indexventures-anthropic",
       "svangel-anthropic"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-28",
@@ -27139,6 +27329,101 @@
     ]
   },
   {
+    "id": "pointnine-front",
+    "source": "pointnine",
+    "name": "Front",
+    "description": "Front is a modern customer service platform that unifies email, SMS, chat, and more in a collaborative inbox, enriched with CRM data, automation, and AI to deliver fast, personal support at scale. Founded in 2013, it now powers customer operations for thousands of teams worldwide.",
+    "logo": "",
+    "website": "http://frontapp.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mathilde Collin",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/mathilde-collin-bb59492a/en/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9ec4fde508b1c11bfefd5c366d7314b920ab55a8.jpg"
+      },
+      {
+        "name": "Laurent Perrin",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/laurent-perrin-9199505/",
+        "twitter": "https://twitter.com/l_perrin",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9751f79fed7705af73222ffe64717504b08e4045.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fronthq",
+      "twitter": "https://x.com/FrontHQ",
+      "facebook": "https://www.facebook.com/FrontHQ",
+      "crunchbase": "https://www.crunchbase.com/organization/front-app",
+      "github": "https://github.com/frontapp"
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "kima",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-front",
+      "kima-frontapp"
+    ],
+    "foundersFrom": "yc-front",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "front.com",
+    "rounds": [
+      {
+        "date": "2022-06-29",
+        "stage": "",
+        "amountEur": 61804697,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B8F5EB7A-D816-4C3B-94A7-D01AD35FC112"
+      },
+      {
+        "date": "2020-01-22",
+        "stage": "Series C",
+        "amountEur": 53081422,
+        "investors": [
+          "Eric Yuan",
+          "Frederic Kerrest",
+          "Jared Smith",
+          "Jay Simons",
+          "Mike Cannon-Brookes",
+          "Ryan Smith"
+        ],
+        "url": "https://funding.tech.eu/deals/C19B54FD-B865-4648-E63F-08D91092C887"
+      },
+      {
+        "date": "2018-01-01",
+        "stage": "Series B",
+        "amountEur": 55032102,
+        "investors": [
+          "DFJ",
+          "Sequoia Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A341954B-B1B3-487C-E63E-08D91092C887"
+      }
+    ]
+  },
+  {
     "id": "pointnine-loom",
     "source": "pointnine",
     "name": "Loom",
@@ -27195,7 +27480,9 @@
     "sameAs": [
       "a16z-loom"
     ],
-    "foundersFrom": "a16z-loom"
+    "foundersFrom": "a16z-loom",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-preply",
@@ -27301,13 +27588,7 @@
     ],
     "wikidata": "Q33120312",
     "founded": 2012,
-    "foundedVia": "Wikidata",
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    "foundedVia": "Wikidata"
   },
   {
     "id": "pointnine-revolut",
@@ -27703,6 +27984,65 @@
     "foundedVia": "Wikidata"
   },
   {
+    "id": "khosla-emergent",
+    "source": "khosla",
+    "name": "Emergent",
+    "description": "Build websites & apps with AI",
+    "logo": "",
+    "website": "https://app.emergent.sh/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mukund Jha",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/mukund-jha-a1596413/",
+        "twitter": "https://twitter.com/mukundjha",
+        "bio": "Emergent (Autonomous Coding Agents) , Ex-Google, Ex-Dunzo, Bangalore/SF",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a9c1ab1643ef82c1ca891801a23e6504fcc695c.jpg"
+      },
+      {
+        "name": "Madhav Jha",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/madhavjha",
+        "twitter": "https://twitter.com/madhavjha",
+        "bio": "CTO & Co-Founder. Madhav got his PhD in Theoretical Computer Science from Penn State University and was a von Neumann postdoctoral fellow at Sandia National Labs. He was the founding member of the research team that built and shipped Amazon Sagemaker.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8223aa7f0c82fe4053c2478ed4ef1a36fd3f9ae.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/emergentlabs",
+      "twitter": "https://x.com/emergentlabs",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-emergent"
+    ],
+    "foundersFrom": "yc-emergent",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
     "id": "khosla-lovable",
     "source": "khosla",
     "name": "Lovable",
@@ -27815,13 +28155,7 @@
         ],
         "url": "https://funding.tech.eu/deals/FD1CFEF1-4363-4A9B-BB8E-C5DE36A25592"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 22,
-      "times": 4.3,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "khosla-speak",
@@ -27975,6 +28309,63 @@
     ]
   },
   {
+    "id": "khosla-gitlab",
+    "source": "khosla",
+    "name": "GitLab",
+    "description": "DevSecOps",
+    "logo": "",
+    "website": "https://about.gitlab.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Sid Sijbrandij",
+        "role": "Founder/CEO",
+        "linkedin": "https://nl.linkedin.com/in/sijbrandij",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8c20310cddada8df8d941d23e622e8924e8f1658.jpg"
+      },
+      {
+        "name": "Dmytro Zaporozhets",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/dzaporozhets",
+        "twitter": "https://twitter.com/dzaporozhets",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/38d01aa63e1f80d279ecbf749ab64c6c5501e9ef.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/gitlab-com",
+      "twitter": "https://x.com/gitlab",
+      "facebook": "https://www.facebook.com/gitlab",
+      "crunchbase": "https://www.crunchbase.com/organization/gitlab-com"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-gitlab"
+    ],
+    "foundersFrom": "yc-gitlab",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
     "id": "khosla-vercel",
     "source": "khosla",
     "name": "Vercel",
@@ -27997,21 +28388,24 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/vercel",
+      "twitter": "https://x.com/vercel",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "svangel"
     ],
     "sameAs": [
       "svangel-vercel"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2025-09-30",
@@ -28178,7 +28572,9 @@
       "a16z-affirm",
       "svangel-affirm"
     ],
-    "foundersFrom": "a16z-affirm"
+    "foundersFrom": "a16z-affirm",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-ramp",
@@ -28203,8 +28599,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ramp",
+      "twitter": "https://x.com/tryramp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -28212,7 +28608,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "khosla-slash",

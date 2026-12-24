@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
-const { writeDataset, toCsv, csvThatFits, csvSafe } = require('../src/dataset');
+const { writeDataset, toCsv, csvThatFits, csvSafe, landOf } = require('../src/dataset');
 
 const company = (o) => ({
   source: 'yc', name: 'Acme', description: 'Makes things', logo: '', website: 'https://acme.com', location: '',
@@ -222,4 +222,10 @@ test('API links: JSON from GitHub itself, feeds and CSV where they keep their ty
   const links = JSON.stringify(meta).match(/https:\/\/[^"]+\/data\/[^"]+/g);
   assert.ok(links.length > 100);
   for (const l of links) assert.match(l, /\.(xml|csv)$/.test(l) ? /\/data\// : /^https:\/\/raw\.githubusercontent\.com\//, l);
+});
+
+test('a country taken from funding rounds is the one most of them say, or the newest', () => {
+  const at = (date, country, ...portfolio) => ({ date, country, portfolio });
+  const land = landOf([at('2025-01-10', 'Lithuania', 'a'), at('2025-09-04', 'Lithuania', 'a'), at('2026-02-01', 'Netherlands', 'a', 'b'), at('2024-02-01', 'Spain', 'b'), at('2026-03-01', '', 'b'), at('2026-03-01', 'France')]);
+  assert.deepEqual([...land], [['a', 'Lithuania'], ['b', 'Netherlands']]);
 });

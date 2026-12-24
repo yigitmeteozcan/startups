@@ -401,6 +401,14 @@ function buildSourceStatus(bySource, sourceStatus, prevMeta, generatedAt) {
   return out;
 }
 
+// A country only its funding rounds know: what most of them say, or else the newest.
+function landOf(rounds) {
+  const said = new Map();
+  for (const r of rounds) if (r.country) for (const id of r.portfolio || []) (said.get(id) || said.set(id, []).get(id)).push(r);
+  const times = (list, k) => list.filter((r) => r.country === k).length;
+  return new Map([...said].map(([id, list]) => [id, [...list].sort((a, b) => times(list, b.country) - times(list, a.country) || (a.date < b.date ? 1 : -1))[0].country]));
+}
+
 // Repair and enrich every record; never drops one. What we learned from company
 // pages, websites and the funding feed is kept in data/_state and put on here.
 function complete(companies, rootDir = '.') {
@@ -414,9 +422,8 @@ function complete(companies, rootDir = '.') {
   if (fs.existsSync(path.join(rootDir, 'data', '_state', 'funding.json'))) {
     const { rounds, state } = loadFunding(rootDir);
     applyFunding(out, state);
-    // A country only its funding round knows.
-    const land = new Map(rounds.flatMap((r) => (r.country ? (r.portfolio || []).map((id) => [id, r.country]) : [])));
-    for (const c of out) if (!c.country && land.has(c.id)) c.country = land.get(c.id);
+    const land = landOf(rounds);
+    for (const c of out) if (!c.country && land.has(c.id)) { c.country = land.get(c.id); c.countryVia = 'round'; }
   }
   const file = (name) => readJson(path.join(rootDir, 'data', name), []);
   applyRaises(out, file('raises.json'));
@@ -587,7 +594,7 @@ function writeDataset(
     funding: funding.length,
     funds: funds.length,
     investors: funds.filter((f) => f.full).length,
-    raise: raise ? { count: raise.startups.length, ranked: raise.companies, months: raise.months, days: raise.test.days.length, top: raise.test.top, rate: raise.test.rate, usual: raise.test.usual, rateYear: raise.test.long.rate, usualYear: raise.test.long.usual, learnedFrom: raise.learned.rounds } : null,
+    raise: raise ? { count: raise.startups.length, ranked: raise.companies, months: raise.months, days: raise.test.days.length, top: raise.test.top, rate: raise.test.rate, usual: raise.test.usual, rateYear: raise.test.long.rate, usualYear: raise.test.long.usual, rateEarly: raise.test.byPhase.early.rate, usualEarly: raise.test.byPhase.early.usual, learnedFrom: raise.learned.rounds } : null,
     alumni: { count: alumni.people.filter((p) => !p.thin).length, places: alumni.places.filter((p) => p.founders >= 3).length, read: alumni.read },
     events: events.length,
     projects: readJson(path.join(base, 'projects.json'), []).length,
@@ -826,6 +833,7 @@ async function writeXlsx(companies, file) {
 }
 
 module.exports = {
+  landOf,
   buildLeaderboard,
   buildFounders,
   toAtomFeed,

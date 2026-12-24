@@ -26,7 +26,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/abridgehq/",
-      "twitter": "",
+      "twitter": "https://x.com/AbridgeHQ",
       "facebook": "",
       "crunchbase": ""
     },
@@ -41,7 +41,9 @@
     "sameAs": [
       "a16z-abridge",
       "khosla-abridge"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-affirm",
@@ -108,7 +110,9 @@
       "a16z-affirm",
       "khosla-affirm"
     ],
-    "foundersFrom": "a16z-affirm"
+    "foundersFrom": "a16z-affirm",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-airbnb",
@@ -485,8 +489,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/anthropicresearch",
+      "twitter": "https://x.com/AnthropicAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -503,6 +507,8 @@
       "indexventures-anthropic",
       "pointnine-anthropic"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-28",
@@ -1285,10 +1291,12 @@
     },
     "country": "United States",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-boom"
+      "yc-boom",
+      "kima-boom"
     ],
     "foundersFrom": "yc-boom",
     "websiteStatus": "ok",
@@ -2903,8 +2911,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 40,
-      "times": 7.7,
+      "chance": 36,
+      "times": 6.7,
       "phase": "later"
     }
   },
@@ -3016,21 +3024,25 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/factory-hq",
+      "twitter": "https://x.com/factory",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "khosla"
     ],
     "sameAs": [
       "khosla-factory"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "factory.com",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2025-09-25",
@@ -4500,12 +4512,7 @@
         "url": "https://funding.tech.eu/deals/3874779A-CC16-4422-A06E-857A483E267B"
       }
     ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 18,
-      "times": 3.4,
-      "phase": "later"
-    }
+    "countryVia": "round"
   },
   {
     "id": "svangel-kalshi",
@@ -4841,13 +4848,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F2F5DA22-E697-4919-8825-7409513ED7D3"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 25,
-      "times": 4.8,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "svangel-lightning-ai",
@@ -5516,13 +5517,7 @@
         ],
         "url": "https://funding.tech.eu/deals/D92F2EB1-EAB0-40D7-9F3F-6E3C9F355B8C"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 24,
-      "times": 4.6,
-      "phase": "later"
-    }
+    ]
   },
   {
     "id": "svangel-modular",
@@ -5883,7 +5878,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z",
       "khosla"
@@ -5893,7 +5888,10 @@
       "a16z-okta",
       "khosla-okta"
     ],
-    "foundersFrom": "a16z-okta"
+    "foundersFrom": "a16z-okta",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "svangel-openai",
@@ -6174,7 +6172,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/parallel-web",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -6191,6 +6189,9 @@
       "indexventures-parallel-web-systems",
       "khosla-parallel-web-systems"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@parallel.ai",
     "rounds": [
       {
         "date": "2025-11-12",
@@ -8298,7 +8299,9 @@
     "sameAs": [
       "yc-twitch"
     ],
-    "foundersFrom": "yc-twitch"
+    "foundersFrom": "yc-twitch",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-twitter",
@@ -8404,21 +8407,24 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/vercel",
+      "twitter": "https://x.com/vercel",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "khosla"
     ],
     "sameAs": [
       "khosla-vercel"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2025-09-30",
@@ -8787,10 +8793,12 @@
     "alsoIn": [
       "a16z",
       "indexventures",
+      "kima",
       "seedcamp"
     ],
     "sameAs": [
       "seedcamp-wise",
+      "kima-transferwise",
       "a16z-wise",
       "indexventures-wise"
     ],

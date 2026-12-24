@@ -18758,7 +18758,7 @@
     "programSlugs": [
       "startx"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -18773,9 +18773,18 @@
       "country": ""
     },
     "id": "startx-metamap",
-    "country": "",
-    "alsoIn": [],
+    "country": "United States",
+    "alsoIn": [
+      "kima"
+    ],
+    "status": "acquired",
+    "acquirer": "Incode",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://prnewswire.com/news-releases/incode-acquires-metamap-to-lead-the-future-of-identity-verification-302168820.html",
     "tagsVia": "description",
+    "sameAs": [
+      "kima-mati"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -29752,7 +29761,8 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/F8932B73-6FF2-4660-EA76-08D91092C887"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "startx",

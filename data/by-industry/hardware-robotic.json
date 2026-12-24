@@ -33,7 +33,9 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-apollo-atomics",
@@ -124,7 +126,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ascendance-ft",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -133,7 +135,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@ascendance-ft.com"
   },
   {
     "id": "kima-beem-energy",
@@ -162,7 +167,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beemenergy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -171,7 +176,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-beyond-aero",
@@ -271,21 +278,42 @@
       "kima"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Blake Scholl",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/blakescholl/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f35956a9d68593a6bf0cf68a5ba3d5bc03eff25.jpg",
+        "twitter": "https://x.com/bscholl",
+        "bio": "I was a product manager at Groupon before founding a supersonic jet company."
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/boom-technology-inc.",
+      "twitter": "https://x.com/boomsupersonic",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/boom-technology"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "svangel",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-boom",
+      "svangel-boom"
+    ],
+    "foundersFrom": "yc-boom",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "boomsupersonic.com",
+    "contactEmail": "sales@boomsupersonic.com"
   },
   {
     "id": "kima-cailabs",
@@ -547,7 +575,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/contraline",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -557,6 +585,8 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "grant",
@@ -610,6 +640,9 @@
     "sameAs": [
       "indexventures-cowboy"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cowboy.com",
     "rounds": [
       {
         "date": "2025-08-15",
@@ -737,7 +770,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/dermascan-screening",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -746,7 +779,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-edisun",
@@ -782,7 +817,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-electra",
@@ -811,8 +848,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/electra-charge",
+      "twitter": "https://x.com/go_Electra",
       "facebook": "",
       "crunchbase": ""
     },
@@ -821,6 +858,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-07-24",
@@ -876,7 +915,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.6,
+      "times": 1.5,
       "phase": "later"
     }
   },
@@ -976,7 +1015,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/expressive_e",
       "facebook": "",
       "crunchbase": ""
     },
@@ -984,7 +1023,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-fenix-energy",
@@ -1014,7 +1055,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fenix-energy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1023,7 +1064,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-focus-trainr",
@@ -1320,7 +1363,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@grive.ai"
   },
   {
     "id": "kima-harmattan-ai",
@@ -1348,7 +1394,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/harmattan-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1358,6 +1404,8 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-01-12",
@@ -1406,7 +1454,9 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-hylight",
@@ -1544,7 +1594,10 @@
       "country": "Switzerland"
     },
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@inteeth.com"
   },
   {
     "id": "kima-interactionlabs",
@@ -1580,7 +1633,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ongolamp.com"
   },
   {
     "id": "kima-isentroniq",
@@ -1644,7 +1700,13 @@
         ],
         "url": "https://funding.tech.eu/deals/A703DD81-5DEE-437E-BE1C-3B235A53AABE"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "id": "kima-iskn",
@@ -1709,7 +1771,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kandocare",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1718,7 +1780,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-kiwi-box",
@@ -1796,7 +1860,9 @@
     },
     "country": "France",
     "alsoIn": [],
-    "descriptionOriginal": "Koalya est une plateforme de coordination qui réunit familles, professionnels (écoles, périscolaires et libéraux)et structures médico-sociales autour des enfants et adultes porteurs d'un handicap, pour simplifier leur parcours et fluidifier les échanges entre tous les acteurs."
+    "descriptionOriginal": "Koalya est une plateforme de coordination qui réunit familles, professionnels (écoles, périscolaires et libéraux)et structures médico-sociales autour des enfants et adultes porteurs d'un handicap, pour simplifier leur parcours et fluidifier les échanges entre tous les acteurs.",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-ledger",
@@ -1823,8 +1889,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ledgerhq",
+      "twitter": "https://x.com/Ledger",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1832,7 +1898,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "ledger.com"
   },
   {
     "id": "kima-meria",
@@ -1863,8 +1932,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/meria-finance",
+      "twitter": "https://x.com/Meria_Finance",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1872,7 +1941,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-noke",
@@ -1893,7 +1964,7 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -1908,7 +1979,14 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Janus International",
+    "acquiredYear": 2018,
+    "acquiredSource": "https://janusintl.com/news-media/blog/janus-acquisitions-noke-asd",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "janusintl.com"
   },
   {
     "id": "kima-numworks",
@@ -1974,7 +2052,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/oneflash",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1983,7 +2061,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-pony",
@@ -2016,7 +2096,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/getapony",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2024,7 +2104,45 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-09-18",
+        "stage": "Series B",
+        "amountEur": 23000000,
+        "investors": [
+          "ADEME Investissement",
+          "Blast.club",
+          "Colam Impact",
+          "Demeter",
+          "La Poste Ventures",
+          "NACO",
+          "Smart Lenders Asset Management (SLAM)",
+          "Xplore"
+        ],
+        "url": "https://funding.tech.eu/deals/FF329C6C-356D-4130-B171-363309E65336"
+      },
+      {
+        "date": "2023-04-27",
+        "stage": "",
+        "amountEur": 6000000,
+        "investors": [
+          "Aquiti Gestion",
+          "Demeter Investment Managers",
+          "Épopée Gestion"
+        ],
+        "url": "https://funding.tech.eu/deals/BE61F7EA-7E3B-4D54-BA10-7F23AB132037"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Seed",
+        "amountEur": 2200000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/92A9DEBE-7FA0-423A-DB11-08D91092C887"
+      }
+    ]
   },
   {
     "id": "kima-resolve-stroke",
@@ -2052,7 +2170,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/resolvestroke",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2061,7 +2179,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-rogue-cortex",
@@ -2090,7 +2210,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/roguecortex",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2099,7 +2219,9 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-sensibo",
@@ -2126,8 +2248,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sensibo",
+      "twitter": "https://x.com/sensibo",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2135,7 +2257,9 @@
       "country": "Israel"
     },
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-sevenhugs",
@@ -2289,8 +2413,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/swivl",
+      "twitter": "https://x.com/swivl",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2298,12 +2422,14 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-the-engineering-company",
     "source": "kima",
-    "name": "The Engineering Company",
+    "name": "Flow",
     "description": "Creating the universal platform for hardware engineering development.",
     "logo": "",
     "website": "http://theengineering.company",
@@ -2325,8 +2451,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/flowengineer",
+      "twitter": "https://x.com/flowenghq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2334,7 +2460,17 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-flow"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "flowengineering.com",
+    "contactEmail": "contact@flowengineering.com",
+    "nameOriginal": "The Engineering Company"
   },
   {
     "id": "kima-thirdface",
@@ -2371,7 +2507,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-thrustme",
@@ -2398,8 +2536,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/thrustme.fr",
+      "twitter": "https://x.com/ThrustMe_space",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2412,7 +2550,10 @@
     ],
     "sameAs": [
       "eic-thrustme"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@thrustme.fr"
   },
   {
     "id": "kima-tokidos",
@@ -2453,7 +2594,10 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@tokidos.com"
   },
   {
     "id": "kima-unveil",
@@ -2482,7 +2626,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unveil-instruments",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2491,7 +2635,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-wisear",
@@ -2582,7 +2728,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/xybrid_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2590,6 +2736,8 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

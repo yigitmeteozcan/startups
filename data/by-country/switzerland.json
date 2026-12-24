@@ -1317,8 +1317,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.5,
+      "chance": 15,
+      "times": 2.7,
       "phase": "a"
     }
   },
@@ -3171,7 +3171,13 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/E5CEA696-D667-477F-8429-CC30C1217D9D"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "a"
+    }
   },
   {
     "source": "plugandplay",
@@ -3304,7 +3310,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -4281,7 +4287,8 @@
         ],
         "url": "https://funding.tech.eu/deals/A806D6E3-0B12-4894-8F47-867FF0E20E95"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -4344,7 +4351,8 @@
         ],
         "url": "https://funding.tech.eu/deals/7A61133B-F848-47B6-9F29-16F5ABE178E2"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -4670,7 +4678,8 @@
         ],
         "url": "https://funding.tech.eu/deals/66F752D7-2BA9-4301-B3B5-ACAECEFB9CD6"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -4738,7 +4747,8 @@
         ],
         "url": "https://funding.tech.eu/deals/02B40EBC-40D1-402B-9F40-A2789093E15D"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "startx",
@@ -4848,7 +4858,8 @@
         ],
         "url": "https://funding.tech.eu/deals/9778FCE0-4BEB-4CE3-AEA0-AFAF9094C0E0"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -4913,7 +4924,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 10,
       "times": 1.8,
       "phase": "early"
     }
@@ -5055,7 +5066,10 @@
       "country": "Switzerland"
     },
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@inteeth.com"
   },
   {
     "id": "kima-motley",
@@ -5119,7 +5133,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 10,
       "times": 1.8,
       "phase": "early"
     }
@@ -5158,7 +5172,9 @@
       "country": "Switzerland"
     },
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-nym",
@@ -5232,7 +5248,41 @@
       "country": "Switzerland"
     },
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-05-30",
+        "stage": "Series A",
+        "amountEur": 15300000,
+        "investors": [
+          "Earlybird",
+          "Founderful",
+          "General Catalyst",
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/125BE61A-B7B6-43FD-AE5C-07325E9C9D2F"
+      },
+      {
+        "date": "2023-02-14",
+        "stage": "Seed",
+        "amountEur": 6320290,
+        "investors": [
+          "Earlybird Venture Capital",
+          "La Famiglia"
+        ],
+        "url": "https://funding.tech.eu/deals/99FA4954-E082-4F71-BA98-40B4D0E22B5F"
+      },
+      {
+        "date": "2022-02-07",
+        "stage": "Pre-Seed",
+        "amountEur": 1135181,
+        "investors": [
+          "Acequia Capital",
+          "Wingman Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/14D5D61F-E9F9-4834-B25D-C2D639AE9F55"
+      }
+    ]
   },
   {
     "id": "indexventures-nexthink",
@@ -5334,13 +5384,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F1102EC0-DF0E-48B2-871E-7FAC1A362952"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.7,
-      "phase": "a"
-    }
+    ]
   },
   {
     "id": "northzone-logicstar",
@@ -5432,6 +5476,8 @@
     },
     "country": "Switzerland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-03-17",
@@ -5954,13 +6000,7 @@
         ],
         "url": "https://funding.tech.eu/deals/0459504B-3445-4829-8516-A855059226B9"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.7,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "eic",

@@ -2716,8 +2716,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 11,
+      "times": 2.1,
       "phase": "a"
     }
   },
@@ -4702,6 +4702,7 @@
         "url": "https://funding.tech.eu/deals/8CDEE1D9-BE95-4AC3-E020-08D91092C887"
       }
     ],
+    "countryVia": "round",
     "milestones": [
       {
         "kind": "eu",
@@ -4825,7 +4826,9 @@
       "country": "Ireland"
     },
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-evervault",
@@ -4982,7 +4985,13 @@
         ],
         "url": "https://funding.tech.eu/deals/8DC3DF7D-A2FA-4797-AB42-E38D50BEB853"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "later"
+    }
   },
   {
     "id": "indexventures-intercom",
@@ -5157,8 +5166,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 11,
+      "times": 2.1,
       "phase": "a"
     }
   },
@@ -5187,7 +5196,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rekordsoftware",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -5197,6 +5206,9 @@
     },
     "country": "Ireland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@rekordsoftware.com",
     "rounds": [
       {
         "date": "2025-09-22",

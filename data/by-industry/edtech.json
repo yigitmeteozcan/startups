@@ -146,13 +146,7 @@
     ],
     "wikidata": "Q33120312",
     "founded": 2012,
-    "foundedVia": "Wikidata",
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    "foundedVia": "Wikidata"
   },
   {
     "source": "techstars",
@@ -1022,8 +1016,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.9,
       "phase": "a"
     }
   },
@@ -11692,9 +11686,14 @@
     "extra": {},
     "id": "yc-educato",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "kima-educato"
+    ],
     "openRoles": 6,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -18172,7 +18171,18 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "apolokids.com"
+    "websiteMovedTo": "apolokids.com",
+    "rounds": [
+      {
+        "date": "2024-04-08",
+        "stage": "",
+        "amountEur": 2250000,
+        "investors": [
+          "The LEGO Foundation"
+        ],
+        "url": "https://funding.tech.eu/deals/C2B326E6-99C0-4FCF-8C15-A470922367BC"
+      }
+    ]
   },
   {
     "id": "catalonia-kuki-music",
@@ -18750,7 +18760,18 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-08-01",
+        "stage": "Seed",
+        "amountEur": 1853740,
+        "investors": [
+          "Ilya Rouss"
+        ],
+        "url": "https://funding.tech.eu/deals/35736702-77F2-4C37-8E80-CDBB01A9AB9D"
+      }
+    ]
   },
   {
     "id": "catalonia-mathew",
@@ -20513,8 +20534,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.9,
       "phase": "a"
     }
   },
@@ -21050,13 +21071,7 @@
         "url": "https://funding.tech.eu/deals/EB1E9D68-3E99-4F4F-FB82-08D91092C887"
       }
     ],
-    "wikidata": "Q33120312",
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    "wikidata": "Q33120312"
   },
   {
     "id": "catalonia-proecoway",
@@ -22458,7 +22473,9 @@
     },
     "teamSize": 10,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-tasker-army",
@@ -22518,7 +22535,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-tauniqo",
@@ -22582,6 +22601,9 @@
     "teamSize": 18,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@tauniqo.ai",
     "rounds": [
       {
         "date": "2024-10-01",
@@ -22705,7 +22727,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-the-superpowers-of-art",
@@ -22745,7 +22769,9 @@
     },
     "teamSize": 17,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-topworksheets",
@@ -22791,7 +22817,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-troglobytes-games",
@@ -22834,7 +22862,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-true-data-labs",
@@ -22881,7 +22911,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-twodotzero",
@@ -22942,7 +22974,9 @@
     "teamSize": 2,
     "country": "Spain",
     "alsoIn": [],
-    "notStartup": "services"
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-ubiqum",
@@ -22984,7 +23018,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-united-gamers",
@@ -23051,6 +23087,9 @@
     "teamSize": 4,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "skillgap.pro",
     "rounds": [
       {
         "date": "2023-07-01",
@@ -23129,7 +23168,19 @@
       ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-03-15",
+        "stage": "",
+        "amountEur": 1500000,
+        "investors": [],
+        "unnamedInvestors": [
+          "Private Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/EB1DCBF7-28D4-4883-9A24-BB664B2730D9"
+      }
+    ]
   },
   {
     "id": "catalonia-v-tools",
@@ -23173,7 +23224,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-venditec",
@@ -23216,7 +23269,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "taabolo.com"
   },
   {
     "id": "catalonia-vibliotec",
@@ -23257,7 +23313,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-virmedex",
@@ -23324,6 +23382,8 @@
     "teamSize": 8,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-01-01",
@@ -23337,6 +23397,15 @@
         ],
         "url": "https://startupshub.catalonia.com/startup/barcelona/virmedex/5943",
         "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2024-02-22",
+        "stage": "",
+        "amountEur": 150000,
+        "investors": [
+          "Grow Ventures Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/B8F1712C-4177-4ECB-8827-24E7B97FB5A5"
       }
     ]
   },
@@ -23385,7 +23454,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-vita-longevity",
@@ -23427,7 +23498,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-vitaverse",
@@ -23553,6 +23626,8 @@
     "teamSize": 4,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2023-05-01",
@@ -23638,7 +23713,9 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-workkola",
@@ -23687,6 +23764,8 @@
     "teamSize": 1,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2017-11-01",
@@ -23737,7 +23816,9 @@
     },
     "teamSize": 22,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-yo-tambien-leo",
@@ -23778,7 +23859,10 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@yotambienleo.com"
   },
   {
     "id": "catalonia-zertifier",
@@ -23832,7 +23916,10 @@
     },
     "teamSize": 18,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@zertifier.com"
   },
   {
     "id": "imec-livinglines",
@@ -23871,7 +23958,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-stuntpony",
@@ -23901,8 +23990,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/stuntpony",
+      "twitter": "https://x.com/stuntponyapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -23910,7 +23999,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-maeve",
@@ -23939,7 +24030,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ask-maeve",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23948,7 +24039,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-wuk",
@@ -23976,7 +24069,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wuk-app",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23985,7 +24078,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-eduface",
@@ -24013,7 +24108,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eduface",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -24022,7 +24117,10 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "eduface.me"
   },
   {
     "id": "imec-dexr",
@@ -24059,7 +24157,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "dexr.app"
   },
   {
     "id": "imec-teachbuddy",
@@ -24096,7 +24197,9 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-solutio",
@@ -24132,7 +24235,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "eduvik.com"
   },
   {
     "id": "imec-savr",
@@ -24312,8 +24418,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/linguineo",
+      "twitter": "https://x.com/Linguineo_",
       "facebook": "",
       "crunchbase": ""
     },
@@ -24321,7 +24427,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@linguineo.com"
   },
   {
     "id": "imec-levelup-sports",
@@ -24359,7 +24468,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-comproved",
@@ -24388,7 +24499,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/comproved",
       "facebook": "",
       "crunchbase": ""
     },
@@ -24396,7 +24507,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@comproved.com"
   },
   {
     "id": "imec-nextbook",
@@ -24510,7 +24624,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-intuo",
@@ -24584,7 +24700,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-bookwidgets",
@@ -24621,7 +24739,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-instadeal",

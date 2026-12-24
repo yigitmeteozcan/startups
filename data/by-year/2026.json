@@ -14285,8 +14285,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.5,
+      "chance": 12,
+      "times": 2.3,
       "phase": "early"
     }
   },
@@ -27892,13 +27892,7 @@
         ],
         "url": "https://funding.tech.eu/deals/02B2427C-D582-4ECF-ACFA-3FB8B3C8D92D"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.6,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -51471,8 +51465,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.8,
+      "chance": 12,
+      "times": 2.1,
       "phase": "early"
     }
   },
@@ -62507,13 +62501,7 @@
         ],
         "url": "https://funding.tech.eu/deals/BE2A5982-7977-4B52-B150-E5A22B963BA3"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 10,
-      "times": 2,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "antler",
@@ -63106,7 +63094,13 @@
         ],
         "url": "https://funding.tech.eu/deals/14CCEA4C-876D-4D13-8261-5BECF14844AD"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "antler",
@@ -75015,7 +75009,8 @@
         ],
         "url": "https://funding.tech.eu/deals/96D1E1D1-363A-495C-B484-796F2AD5CB20"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -75159,7 +75154,8 @@
         ],
         "url": "https://funding.tech.eu/deals/E411BFCD-3D40-4B17-9E29-0E57C7EFFABF"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -75260,7 +75256,8 @@
         ],
         "url": "https://funding.tech.eu/deals/B5877860-A1A1-4D25-8170-C5D36A153258"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -75317,7 +75314,8 @@
         ],
         "url": "https://funding.tech.eu/deals/ADB068D8-48DC-4CFD-8D87-46ED6C89FEA4"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -75631,7 +75629,8 @@
         ],
         "url": "https://funding.tech.eu/deals/82458884-859E-42C3-9AC0-CF6593B51FA9"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -75825,10 +75824,12 @@
     "id": "seedcamp-opereit",
     "country": "Spain",
     "alsoIn": [
-      "catalonia"
+      "catalonia",
+      "kima"
     ],
     "sameAs": [
-      "catalonia-opereit"
+      "catalonia-opereit",
+      "kima-opereit"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -75851,7 +75852,13 @@
         ],
         "url": "https://funding.tech.eu/deals/C3F552F2-AAF5-414A-9793-9C80F195D3E6"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "seedcamp",
@@ -75887,8 +75894,13 @@
       "country": ""
     },
     "id": "seedcamp-depi",
-    "country": "",
-    "alsoIn": [],
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-depi"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@depi.security"
@@ -79305,6 +79317,9 @@
     },
     "country": "Netherlands",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@aardaia.com",
     "rounds": [
       {
         "date": "2026-07-08",
@@ -79349,8 +79364,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/anthropicresearch",
+      "twitter": "https://x.com/AnthropicAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -79366,6 +79381,8 @@
       "indexventures-anthropic",
       "svangel-anthropic"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-28",
@@ -79510,8 +79527,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/f13-com",
+      "twitter": "https://x.com/F13hq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -79520,6 +79537,8 @@
     },
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-09-23",
@@ -79536,13 +79555,7 @@
         ],
         "url": "https://funding.tech.eu/deals/5EDD44D5-2831-42F2-B573-28872DAE083A"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.7,
-      "phase": "early"
-    }
+    ]
   },
   {
     "id": "pointnine-forithmus",
@@ -79580,6 +79593,8 @@
     },
     "country": "Switzerland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-03-17",
@@ -79622,8 +79637,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/grubel",
+      "twitter": "https://x.com/grubelai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -79632,6 +79647,9 @@
     },
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@grubel.ai",
     "rounds": [
       {
         "date": "2026-09-10",
@@ -79687,7 +79705,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "odyssey.systems"
   },
   {
     "id": "pointnine-recast-systems",
@@ -79724,7 +79745,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-stealth",
@@ -79789,7 +79812,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/abnoba-systems",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -79798,7 +79821,10 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@abnoba-systems.com"
   },
   {
     "id": "imec-nanoar",
@@ -79837,7 +79863,10 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@nanoar-tech.com"
   },
   {
     "id": "imec-ioncentric",
@@ -79875,7 +79904,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-livinglines",
@@ -79914,7 +79945,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-iubar-systems",
@@ -79952,7 +79985,10 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@iubarsystems.com"
   },
   {
     "id": "imec-hefex-labs",
@@ -79981,7 +80017,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hefex-labs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -79990,7 +80026,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-valento",
@@ -80020,7 +80058,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/valento-margin",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -80029,7 +80067,10 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@valento.io"
   },
   {
     "id": "imec-tivtav",
@@ -80059,7 +80100,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tivtav",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -80068,7 +80109,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-cortexio",
@@ -80107,7 +80150,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-humans-in-the-loop",
@@ -80137,7 +80182,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/humans-intheloop",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -80146,7 +80191,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-goodshift",
@@ -80185,7 +80232,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-permipro",
@@ -80215,7 +80264,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/permitprofessionals",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -80224,7 +80273,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@permipro.be"
   },
   {
     "id": "imec-stuntpony",
@@ -80254,8 +80306,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/stuntpony",
+      "twitter": "https://x.com/stuntponyapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -80263,7 +80315,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-punchlister",
@@ -80301,7 +80355,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@punchlister.ai"
   },
   {
     "id": "imec-homy",
@@ -80330,7 +80387,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tellhomy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -80339,7 +80396,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@tellhomy.be"
   },
   {
     "id": "imec-restoboost",
@@ -80378,7 +80438,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@restoboost.com"
   },
   {
     "id": "imec-gaffer",
@@ -80406,7 +80469,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/gaffer-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -80415,7 +80478,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@gaffer.team"
   },
   {
     "id": "imec-archer-summit",
@@ -80705,7 +80771,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/taxeo-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -80714,7 +80780,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-summo",
@@ -80753,7 +80821,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-smashvision",
@@ -80790,7 +80860,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-pronect",
@@ -80818,7 +80890,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pronect-it",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -80827,7 +80899,11 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "pronect.ai",
+    "contactEmail": "info@pronect-it.com"
   },
   {
     "id": "imec-hoobler",
@@ -80855,7 +80931,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hoobler-be",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -80864,7 +80940,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hey@hoobler.be"
   },
   {
     "id": "imec-hellotriangle",
@@ -80903,7 +80982,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-flockscore",
@@ -80942,7 +81023,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-constellate-proteomics",
@@ -80971,7 +81054,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/constellate-proteomics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -80980,7 +81063,10 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@constellate.pro"
   },
   {
     "id": "imec-cloudknife",
@@ -81047,7 +81133,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/caven-io",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -81056,7 +81142,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-aortex",
@@ -81085,7 +81173,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/aortex",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -81094,7 +81182,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -83414,7 +83504,13 @@
         ],
         "url": "https://funding.tech.eu/deals/3191DC80-2921-493B-BDEC-5EBAD2C39298"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "eic",
@@ -83782,7 +83878,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -84637,7 +84733,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -84981,7 +85077,7 @@
   },
   {
     "source": "eic",
-    "name": "Mumilk",
+    "name": "Nūmi",
     "description": "NūmiMilk: Transforming infant nutrition through mammalian cell bioproduction.",
     "logo": "",
     "website": "http://mumilk.eu",
@@ -85003,7 +85099,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mumilk-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -85029,7 +85125,11 @@
     "id": "eic-mumilk",
     "sameAs": [
       "kima-mumilk"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "numi.life",
+    "nameOriginal": "Mumilk"
   },
   {
     "source": "eic",
@@ -85195,8 +85295,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.8,
+      "chance": 11,
+      "times": 2,
       "phase": "a"
     }
   },
@@ -86793,13 +86893,7 @@
         ],
         "url": "https://funding.tech.eu/deals/0459504B-3445-4829-8516-A855059226B9"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.7,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "eic",

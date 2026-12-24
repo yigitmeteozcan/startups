@@ -551,6 +551,7 @@
         "url": "https://funding.tech.eu/deals/555946F2-543A-4DFD-BDC4-E008FA18D23B"
       }
     ],
+    "countryVia": "round",
     "milestones": [
       {
         "kind": "eu",
@@ -2082,7 +2083,8 @@
         ],
         "url": "https://funding.tech.eu/deals/54B4079C-19CE-4FAB-A0E5-4FE9E2305C47"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -2474,7 +2476,8 @@
         ],
         "url": "https://funding.tech.eu/deals/B62BB191-379C-463A-8126-7409EC488B9B"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -2807,7 +2810,8 @@
         ],
         "url": "https://funding.tech.eu/deals/B6A7D2CA-EF87-4484-8FCD-1A149815C480"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -2862,7 +2866,8 @@
         ],
         "url": "https://funding.tech.eu/deals/547106BE-4919-4168-9545-D16CB60BA178"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -3851,7 +3856,13 @@
         ],
         "url": "https://funding.tech.eu/deals/05547ABC-1CD7-4D9B-912B-0BF5663227BE"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "cdl",
@@ -4834,8 +4845,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/veoware-space",
+      "twitter": "https://x.com/veoware_space",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4861,6 +4872,9 @@
     "sameAs": [
       "imec-veoware"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "veowarespace.com",
     "milestones": [
       {
         "kind": "eu",
@@ -4959,8 +4973,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/thrustme.fr",
+      "twitter": "https://x.com/ThrustMe_space",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4992,7 +5006,10 @@
     "id": "eic-thrustme",
     "sameAs": [
       "kima-thrustme"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@thrustme.fr"
   },
   {
     "source": "eic",
@@ -5160,8 +5177,8 @@
     "wikidata": "Q123111227",
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.5,
+      "chance": 12,
+      "times": 2.2,
       "phase": "later"
     }
   },
@@ -6020,8 +6037,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -7733,8 +7750,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 29,
-      "times": 5.6,
+      "chance": 25,
+      "times": 4.7,
       "phase": "later"
     }
   },
@@ -8427,13 +8444,7 @@
         "amountEur": 61250,
         "url": "https://cordis.europa.eu/project/id/776405"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 25,
-      "times": 4.8,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "eic",
@@ -9368,8 +9379,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 14,
-      "times": 2.7,
+      "chance": 10,
+      "times": 1.9,
       "phase": "later"
     }
   },

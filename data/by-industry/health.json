@@ -9172,8 +9172,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 17,
-      "times": 3.2,
+      "chance": 15,
+      "times": 2.9,
       "phase": "later"
     }
   },
@@ -24028,7 +24028,8 @@
         ],
         "url": "https://funding.tech.eu/deals/63FDDBF5-B07F-4B09-AA55-FC81B32006A0"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -26842,6 +26843,7 @@
         "url": "https://funding.tech.eu/deals/F5261206-DBF7-4B7B-977C-1FC6BC1D3759"
       }
     ],
+    "countryVia": "round",
     "milestones": [
       {
         "kind": "fda",
@@ -29416,7 +29418,8 @@
         ],
         "url": "https://funding.tech.eu/deals/9091245D-4D44-4F8E-BDFC-1A8AD53915C2"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -31159,7 +31162,8 @@
         ],
         "url": "https://funding.tech.eu/deals/12B23606-3340-4517-8CA1-7EAD94A5AB6A"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -31707,7 +31711,13 @@
         "status": "recruiting",
         "url": "https://clinicaltrials.gov/study/NCT07792317"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "cdl",
@@ -37141,7 +37151,8 @@
         ],
         "url": "https://funding.tech.eu/deals/99BDF49D-16F4-4312-9518-8CDEA5C24C99"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -37284,7 +37295,8 @@
         ],
         "url": "https://funding.tech.eu/deals/D6BFC212-78F0-4E56-AC34-1B92DF62F04B"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "seedcamp",
@@ -37348,7 +37360,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -40392,7 +40404,8 @@
         ],
         "url": "https://funding.tech.eu/deals/F365E18F-CEB4-44EB-A7A4-713B433229E3"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "foundersfactory",
@@ -40506,7 +40519,10 @@
     ],
     "sameAs": [
       "indexventures-alan"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "alan.com"
   },
   {
     "id": "kima-ambler",
@@ -40534,7 +40550,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/amblea",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40543,7 +40559,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "amblea.fr"
   },
   {
     "id": "kima-asterism-kirha",
@@ -40574,8 +40593,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/kirha",
+      "twitter": "https://x.com/kirha_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -40584,6 +40603,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "Asterism (Kirha)"
   },
   {
@@ -40612,7 +40633,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/brinktx",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40621,7 +40642,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@brinktx.com"
   },
   {
     "id": "kima-cera",
@@ -40657,7 +40681,56 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "homehealthcareconnected.co.uk",
+    "rounds": [
+      {
+        "date": "2025-01-13",
+        "stage": "",
+        "amountEur": 150000000,
+        "investors": [
+          "BDT & MSD Partners",
+          "Schroders Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/CA09A4FD-C4C2-4F20-8C07-3469F30DF8A5"
+      },
+      {
+        "date": "2022-08-04",
+        "stage": "Debt",
+        "amountEur": 157155486,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/07250F50-8C2D-4CB4-8603-123EA96C3DCA"
+      },
+      {
+        "date": "2022-08-04",
+        "stage": "",
+        "amountEur": 157155486,
+        "investors": [
+          "8090 Partners",
+          "Guinness Asset Management",
+          "Jane Street Capital",
+          "Kairos HQ",
+          "Oltre Impact",
+          "Robin Klein",
+          "Schroders Capital",
+          "Squarepoint Capital",
+          "Vanderbilt University Endowment",
+          "Yabeo Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/D23ECBAA-E180-4675-A362-3046BB44E7C2"
+      },
+      {
+        "date": "2020-02-26",
+        "stage": "",
+        "amountEur": 64575646,
+        "investors": [
+          "K50 Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/278575FE-0463-4F18-E46F-08D91092C887"
+      }
+    ]
   },
   {
     "id": "kima-cible",
@@ -40723,7 +40796,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cuure",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40732,7 +40805,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cuure.com"
   },
   {
     "id": "kima-dermascan",
@@ -40760,7 +40836,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/dermascan-screening",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40769,7 +40845,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-faks",
@@ -40851,7 +40929,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-follow",
@@ -40918,8 +40998,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/fraichenyc",
+      "twitter": "https://x.com/fraichekiosk",
       "facebook": "",
       "crunchbase": ""
     },
@@ -40927,7 +41007,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-givesurance",
@@ -40964,7 +41046,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "givesurance.com"
   },
   {
     "id": "kima-gleamer",
@@ -41002,7 +41087,60 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-12-05",
+        "stage": "",
+        "amountEur": 4500000,
+        "investors": [
+          "French Government"
+        ],
+        "url": "https://funding.tech.eu/deals/C6EA6683-93C6-462E-BCAE-F886EE5E74A3"
+      },
+      {
+        "date": "2023-06-28",
+        "stage": "Series B",
+        "amountEur": 27000000,
+        "investors": [
+          "Bpifrance",
+          "Crista Galli Ventures",
+          "Elaia",
+          "Heal Capital",
+          "MACSF",
+          "Supernova Invest",
+          "UI Investissement",
+          "XAnge"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/6593320E-BC86-4B2B-BE87-874A6C393494"
+      },
+      {
+        "date": "2020-09-24",
+        "stage": "Series A",
+        "amountEur": 7500000,
+        "investors": [
+          "XAnge"
+        ],
+        "url": "https://funding.tech.eu/deals/60408586-4F73-4215-EF18-08D91092C887"
+      },
+      {
+        "date": "2018-10-01",
+        "stage": "",
+        "amountEur": 1200000,
+        "investors": [
+          "Bpifrance",
+          "Elaia Partners",
+          "Kima Ventures",
+          "Xange"
+        ],
+        "url": "https://funding.tech.eu/deals/B177281E-0A30-4DC2-EF17-08D91092C887"
+      }
+    ]
   },
   {
     "id": "kima-gymlib",
@@ -41024,7 +41162,7 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -41039,7 +41177,14 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "EGYM",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://egym.com/us/blog/gymlib",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "fr.egym-wellpass.com"
   },
   {
     "id": "kima-hastko",
@@ -41078,12 +41223,14 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-honestica",
     "source": "kima",
-    "name": "Honestica",
+    "name": "Lifen",
     "description": "The first centralized digital platform for healthcare in France",
     "logo": "",
     "website": "http://honestica.com",
@@ -41106,7 +41253,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lifenhealth",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -41115,7 +41262,11 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "lifen.fr",
+    "nameOriginal": "Honestica"
   },
   {
     "id": "kima-implicity",
@@ -41236,7 +41387,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/inato",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -41245,7 +41396,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-inteeth",
@@ -41283,7 +41436,10 @@
       "country": "Switzerland"
     },
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@inteeth.com"
   },
   {
     "id": "kima-kaelio",
@@ -41372,7 +41528,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kandocare",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -41381,7 +41537,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-kesako",
@@ -41409,7 +41567,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kesako-groupe",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -41418,7 +41576,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-kiro",
@@ -41448,7 +41608,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kiro-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -41457,7 +41617,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-koalya",
@@ -41499,7 +41661,9 @@
     },
     "country": "France",
     "alsoIn": [],
-    "descriptionOriginal": "Koalya est une plateforme de coordination qui réunit familles, professionnels (écoles, périscolaires et libéraux)et structures médico-sociales autour des enfants et adultes porteurs d'un handicap, pour simplifier leur parcours et fluidifier les échanges entre tous les acteurs."
+    "descriptionOriginal": "Koalya est une plateforme de coordination qui réunit familles, professionnels (écoles, périscolaires et libéraux)et structures médico-sociales autour des enfants et adultes porteurs d'un handicap, pour simplifier leur parcours et fluidifier les échanges entre tous les acteurs.",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-labdoor",
@@ -41650,6 +41814,9 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "lifeaz.com",
     "rounds": [
       {
         "date": "2026-02-12",
@@ -41704,7 +41871,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-madeformed",
@@ -41732,8 +41901,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/madeformed",
+      "twitter": "https://x.com/madeformed",
       "facebook": "",
       "crunchbase": ""
     },
@@ -41741,12 +41910,14 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-medgo",
     "source": "kima",
-    "name": "medGo",
+    "name": "Hublo",
     "description": "Staff management SaaS for healthcare facilities",
     "logo": "",
     "website": "http://medgo.fr",
@@ -41769,7 +41940,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hublo-fr",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -41778,12 +41949,17 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "hublo.com",
+    "contactEmail": "contact@hublo.com",
+    "nameOriginal": "medGo"
   },
   {
     "id": "kima-medici",
     "source": "kima",
-    "name": "Medici",
+    "name": "Livewell",
     "description": "DTC online pharmacy for Canada.",
     "logo": "",
     "website": "http://joinlivewell.ca",
@@ -41800,7 +41976,7 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -41815,7 +41991,15 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Hims & Hers",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.fasken.com/en/experience/2025/12/himshers-completed-the-acquisition-of-livewell",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "forhers.ca",
+    "nameOriginal": "Medici"
   },
   {
     "id": "kima-moona-health",
@@ -41909,7 +42093,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hi@nurra.me"
   },
   {
     "id": "kima-omnidoc",
@@ -41936,8 +42123,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/omnidocapp",
+      "twitter": "https://x.com/omnidoc_app",
       "facebook": "",
       "crunchbase": ""
     },
@@ -41945,7 +42132,23 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@omnidoc.fr",
+    "rounds": [
+      {
+        "date": "2024-12-03",
+        "stage": "",
+        "amountEur": 6000000,
+        "investors": [
+          "Alven",
+          "Kurma Partners",
+          "Newfund"
+        ],
+        "url": "https://funding.tech.eu/deals/F77B802D-DA4D-43FA-8277-A8297F9369BA"
+      }
+    ]
   },
   {
     "id": "kima-opal",
@@ -42019,7 +42222,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-papills",
@@ -42057,7 +42262,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-parsley-health",
@@ -42084,7 +42291,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/parsley-health",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -42093,7 +42300,9 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-pulse-protocol",
@@ -42131,7 +42340,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-qunomedical",
@@ -42224,7 +42435,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-ray-studios",
@@ -42262,6 +42475,9 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@ray-studios.com",
     "rounds": [
       {
         "date": "2025-12-04",
@@ -42324,7 +42540,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/resolvestroke",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -42333,7 +42549,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-serom-labs",
@@ -42370,12 +42588,14 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-smash",
     "source": "kima",
-    "name": "Smash",
+    "name": "Noa",
     "description": "Smash is building the world’s leading health and wellness app publisher by empowering influencers and creators to launch AI-powered, high-retention fitness and wellness experiences. Harnessing the creator economy, Smash transforms social influence into engaging, branded wellness apps on a global scale.",
     "logo": "",
     "website": "http://smash.fit",
@@ -42408,7 +42628,12 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "noa.fit",
+    "contactEmail": "hello@noa.fit",
+    "nameOriginal": "Smash"
   },
   {
     "id": "kima-synapse",
@@ -42436,7 +42661,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/synapse-medicine",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -42445,7 +42670,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-twentyeight",
@@ -42555,7 +42782,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unveil-instruments",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -42564,7 +42791,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-urgence-docteurs",
@@ -42592,7 +42821,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/urgencedocteurs",
       "facebook": "",
       "crunchbase": ""
     },
@@ -42600,7 +42829,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-vera-health",
@@ -42707,8 +42938,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wewardapp",
+      "twitter": "https://x.com/wewardapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -42716,7 +42947,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "wewardapp.com"
   },
   {
     "id": "kima-zentist",

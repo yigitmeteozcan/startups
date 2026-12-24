@@ -8767,7 +8767,13 @@
         ],
         "url": "https://funding.tech.eu/deals/E1B18B97-A58B-40D1-8A92-FAAAA4EF26CE"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "yc",
@@ -15414,7 +15420,7 @@
     "programSlugs": [
       "startx"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -15429,9 +15435,18 @@
       "country": ""
     },
     "id": "startx-metamap",
-    "country": "",
-    "alsoIn": [],
+    "country": "United States",
+    "alsoIn": [
+      "kima"
+    ],
+    "status": "acquired",
+    "acquirer": "Incode",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://prnewswire.com/news-releases/incode-acquires-metamap-to-lead-the-future-of-identity-verification-302168820.html",
     "tagsVia": "description",
+    "sameAs": [
+      "kima-mati"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -17849,7 +17864,8 @@
         ],
         "url": "https://funding.tech.eu/deals/39E95D1A-F8C4-432B-8221-70A6C6987958"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "startupwiseguys",
@@ -21311,7 +21327,23 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-07-18",
+        "stage": "",
+        "amountEur": 360000,
+        "investors": [
+          "EconomistesBAN",
+          "Fides Capital partners",
+          "WA4STEAM"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/6F588261-D234-4174-A22A-87F97079215B"
+      }
+    ]
   },
   {
     "id": "catalonia-level4",
@@ -22959,7 +22991,21 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-01-29",
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [
+          "Bcombinator VC II"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/1E9A9D60-62E5-401B-8F85-4774F141F673"
+      }
+    ]
   },
   {
     "id": "catalonia-sectotal",
@@ -23469,7 +23515,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-true-data-labs",
@@ -23516,7 +23564,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-uan-technologies",
@@ -23565,7 +23615,9 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-unblur",
@@ -23598,7 +23650,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unblur",
       "twitter": "https://twitter.com/unblurco",
       "facebook": "",
       "crunchbase": ""
@@ -23632,6 +23684,8 @@
     "sameAs": [
       "eic-unblur"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2022-03-01",
@@ -23686,7 +23740,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/violetsolutions",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23696,7 +23750,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-vocdoni",
@@ -23740,7 +23796,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-wildebit",
@@ -23783,7 +23841,9 @@
     "teamSize": 4,
     "country": "Spain",
     "alsoIn": [],
-    "notStartup": "services"
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-zerod",
@@ -23833,6 +23893,8 @@
     "teamSize": 3,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-07-01",
@@ -23897,7 +23959,10 @@
     },
     "teamSize": 18,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@zertifier.com"
   },
   {
     "id": "catalonia-zynap",
@@ -23949,6 +24014,8 @@
     "teamSize": 38,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-10",
@@ -23973,8 +24040,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 9,
+      "times": 1.6,
       "phase": "early"
     }
   },
@@ -24085,7 +24152,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/maiky-ssl",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -24094,7 +24161,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-ip-metro",
@@ -24132,7 +24201,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-ngrave",
@@ -24162,8 +24233,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ngrave",
+      "twitter": "https://x.com/ngrave_official",
       "facebook": "",
       "crunchbase": ""
     },
@@ -24171,7 +24242,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-digiconsul",

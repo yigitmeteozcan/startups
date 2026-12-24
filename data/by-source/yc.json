@@ -41537,8 +41537,15 @@
     "extra": {},
     "id": "yc-front",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima",
+      "pointnine"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "kima-frontapp",
+      "pointnine-front"
+    ],
     "latestNews": {
       "title": "Salesforce-Backed Front Valued at $1.7 Billion in Funding Round",
       "url": "https://www.bloomberg.com/news/articles/2022-06-28/salesforce-backed-front-valued-at-1-7-billion-in-funding-round",
@@ -42792,8 +42799,13 @@
     "extra": {},
     "id": "yc-mezmo",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "kima-logdna"
+    ],
     "latestNews": {
       "title": "LogDNA raises $50M to bring 'full power' of observability data to security | VentureBeat",
       "url": "https://venturebeat.com/2021/12/06/logdna-raises-50m-to-bring-full-power-of-observability-data-to-security/",
@@ -46311,8 +46323,13 @@
     "extra": {},
     "id": "yc-gitlab",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "khosla-gitlab"
+    ],
     "latestNews": {
       "title": "GitLab shares climb on higher 3Q revenue, outlook boost",
       "url": "https://www.marketwatch.com/story/gitlab-shares-climb-on-higher-3q-revenue-outlook-boost-0cc2cc51",
@@ -52173,12 +52190,16 @@
     "extra": {},
     "id": "yc-circle-medical",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "kima-circle-medical"
+    ],
     "openRoles": 3,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -52236,9 +52257,8 @@
       "url": "https://www.globenewswire.com/news-release/2021/12/01/2344122/37244/en/Predictive-Oncology-Acquires-zPREDICTA-Inc.html",
       "date": "2021-12-01"
     },
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "7sisters.ru"
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -61761,11 +61781,13 @@
     "id": "yc-boom",
     "country": "United States",
     "alsoIn": [
+      "kima",
       "svangel"
     ],
     "founded": 2014,
     "partner": "Jared Friedman",
     "sameAs": [
+      "kima-boom",
       "svangel-boom"
     ],
     "latestNews": {
@@ -93252,7 +93274,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 11,
-      "times": 2.1,
+      "times": 2,
       "phase": "later"
     }
   },
@@ -119803,8 +119825,13 @@
     "extra": {},
     "id": "yc-openreplay",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "kima-asayer"
+    ],
     "latestNews": {
       "title": "OpenReplay raises $4.7M for its open source tool to find the bugs in sites – TechCrunch",
       "url": "https://techcrunch.com/2022/06/28/openreplay-raises-4-7m-for-its-open-source-tool-to-find-the-bugs-in-sites/",
@@ -134399,9 +134426,14 @@
     "extra": {},
     "id": "yc-photoroom",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-artizans"
+    ],
     "latestNews": {
       "title": "Photoroom, Worth $500 Million, Can Generate AI Images In 1 Second",
       "url": "https://www.forbes.com/sites/rashishrivastava/2024/02/27/photoroom-an-app-that-generates-ai-images-in-one-second-is-now-worth-500-million",
@@ -134436,8 +134468,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 2,
+      "chance": 9,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -143492,12 +143524,14 @@
     "id": "yc-questdb",
     "country": "United Kingdom",
     "alsoIn": [
+      "kima",
       "seedcamp"
     ],
     "founded": 2019,
     "partner": "Nicolas Dessaigne",
     "sameAs": [
-      "seedcamp-questdb"
+      "seedcamp-questdb",
+      "kima-questdb"
     ],
     "openRoles": 2,
     "latestNews": {
@@ -159656,8 +159690,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 9,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -172812,7 +172846,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.5,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -188341,8 +188375,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 11,
+      "times": 2,
       "phase": "later"
     }
   },
@@ -188673,8 +188707,13 @@
     "extra": {},
     "id": "yc-enso",
     "country": "Poland",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "kima-luna"
+    ],
     "latestNews": {
       "title": "Read Enso's Pitch Deck to Raise $16.5M From SignalFire, Y Combinator",
       "url": "https://www.businessinsider.com/enso-series-a-pitch-deck-signalfire-khosla-and-y-combinator-2022-4",
@@ -190946,9 +190985,14 @@
     "extra": {},
     "id": "yc-formance",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "kima-numary"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Formance raises $21M to build the AWS for fintech infrastructure | TechCrunch",
@@ -209939,7 +209983,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 10,
       "times": 1.8,
       "phase": "a"
     }
@@ -218116,8 +218160,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 15,
-      "times": 2.9,
+      "chance": 14,
+      "times": 2.7,
       "phase": "later"
     }
   },
@@ -233339,8 +233383,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.5,
+      "chance": 15,
+      "times": 2.7,
       "phase": "a"
     }
   },
@@ -241677,7 +241721,13 @@
         ],
         "url": "https://funding.tech.eu/deals/6EEC1C95-DB4A-4A7B-A465-26DE38299D39"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "a"
+    }
   },
   {
     "source": "yc",
@@ -252363,7 +252413,8 @@
         ],
         "url": "https://funding.tech.eu/deals/02603E37-E08A-4256-AEB0-FF437F573BDF"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "yc",
@@ -266213,7 +266264,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -267298,7 +267349,13 @@
         ],
         "url": "https://funding.tech.eu/deals/EF7EFF19-17F4-4CE6-B14E-1548E92B8593"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "early"
+    }
   },
   {
     "source": "yc",
@@ -268239,8 +268296,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 9,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -268602,8 +268659,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 22,
-      "times": 4.3,
+      "chance": 17,
+      "times": 3.2,
       "phase": "later"
     }
   },
@@ -269700,7 +269757,8 @@
         ],
         "url": "https://funding.tech.eu/deals/2CC276D9-83CB-4335-8DD3-986B54DEB802"
       }
-    ]
+    ],
+    "countryVia": "round"
   },
   {
     "source": "yc",
@@ -272251,8 +272309,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 9,
+      "times": 1.7,
       "phase": "early"
     }
   },
@@ -276545,13 +276603,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F256FC9E-03EC-4DB9-8CEA-1290A8E88810"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 20,
-      "times": 3.9,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -281483,13 +281535,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F2F5DA22-E697-4919-8825-7409513ED7D3"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 25,
-      "times": 4.8,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -284971,7 +285017,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -285366,9 +285412,14 @@
     "extra": {},
     "id": "yc-topo",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-capsule"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -288127,8 +288178,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2.1,
+      "chance": 12,
+      "times": 2.2,
       "phase": "a"
     }
   },
@@ -292027,13 +292078,7 @@
         ],
         "url": "https://funding.tech.eu/deals/D7DF8B6A-7ED6-4CED-9745-4887EEE6A7FF"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 18,
-      "times": 3.4,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -299506,9 +299551,14 @@
     "extra": {},
     "id": "yc-educato",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "kima-educato"
+    ],
     "openRoles": 6,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -299871,7 +299921,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "early"
     }
   },
@@ -305508,13 +305558,7 @@
         ],
         "url": "https://funding.tech.eu/deals/7078377A-AC54-4CA1-8E19-C44BE406B6EC"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.7,
-      "phase": "a"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -307482,9 +307526,14 @@
     "extra": {},
     "id": "yc-emergent",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "khosla-emergent"
+    ],
     "openRoles": 22,
     "latestNews": {
       "title": "Indian AI coding startup Emergent becomes a unicorn with $130M Series C | TechCrunch",
@@ -327129,8 +327178,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 9,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -336346,8 +336395,13 @@
     "extra": {},
     "id": "yc-nomi",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2025,
+    "sameAs": [
+      "kima-nomi"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@nomi.so"
@@ -336663,7 +336717,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
+      "chance": 9,
       "times": 1.6,
       "phase": "a"
     }
@@ -337612,8 +337666,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.5,
+      "chance": 14,
+      "times": 2.7,
       "phase": "early"
     }
   },
@@ -353111,7 +353165,13 @@
         ],
         "url": "https://funding.tech.eu/deals/C4C902EE-B144-47BB-A7A9-95D749BB74BA"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "yc",
@@ -353821,13 +353881,7 @@
         ],
         "url": "https://funding.tech.eu/deals/186FDCB8-49B8-41F9-B7A7-FA5BBAD694CE"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -357401,7 +357455,13 @@
         ],
         "url": "https://funding.tech.eu/deals/E1B18B97-A58B-40D1-8A92-FAAAA4EF26CE"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "yc",
@@ -368793,8 +368853,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.5,
+      "chance": 12,
+      "times": 2.3,
       "phase": "early"
     }
   },
@@ -382469,13 +382529,7 @@
         ],
         "url": "https://funding.tech.eu/deals/02B2427C-D582-4ECF-ACFA-3FB8B3C8D92D"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.6,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -406404,8 +406458,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.8,
+      "chance": 12,
+      "times": 2.1,
       "phase": "early"
     }
   },

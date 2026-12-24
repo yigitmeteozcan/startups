@@ -12324,7 +12324,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mapme",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12333,7 +12333,9 @@
       "country": "Israel"
     },
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-self-point",
@@ -12396,8 +12398,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sensibo",
+      "twitter": "https://x.com/sensibo",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12405,7 +12407,9 @@
       "country": "Israel"
     },
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-smore",
@@ -12527,7 +12531,7 @@
     "programSlugs": [
       "kima"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -12542,7 +12546,14 @@
       "country": "Israel"
     },
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Vimeo",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.nasdaq.com/press-release/vimeo-to-acquire-wirewax-and-wibbitz-further-expanding-its-video-software-solution",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vimeo.com"
   },
   {
     "id": "kima-zooz",
@@ -13009,13 +13020,44 @@
         ],
         "url": "https://funding.tech.eu/deals/4318838C-1949-4C2F-9DC2-A94653D999B9"
       }
+    ]
+  },
+  {
+    "id": "khosla-enzymit",
+    "source": "khosla",
+    "name": "Enzymit",
+    "description": "Cell-free biomanufacturing platform",
+    "logo": "",
+    "website": "https://www.enzymit.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
     ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 30,
-      "times": 5.8,
-      "phase": "later"
-    }
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Israel",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "eic",

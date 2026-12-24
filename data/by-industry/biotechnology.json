@@ -2224,13 +2224,7 @@
         ],
         "url": "https://funding.tech.eu/deals/7595F036-A883-43A6-A12E-4D9C0179CF06"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.6,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "ef",
@@ -2362,8 +2356,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.8,
+      "chance": 10,
+      "times": 1.9,
       "phase": "a"
     }
   },
@@ -6803,7 +6797,19 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-11-21",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Faber",
+          "ICIG Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/79895DE4-B289-4231-94C9-6783D43E97CE"
+      }
+    ]
   },
   {
     "id": "catalonia-bavel",
@@ -7178,6 +7184,16 @@
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
+        "date": "2024-10-23",
+        "stage": "",
+        "amountEur": 2170000,
+        "investors": [
+          "European Commission",
+          "Ministry of Science, Innovation and Universities"
+        ],
+        "url": "https://funding.tech.eu/deals/664134FE-BDF4-402A-B9E4-94D72086E9D0"
+      },
+      {
         "date": "2024-05-01",
         "month": true,
         "stage": "",
@@ -7190,15 +7206,17 @@
         "by": "Barcelona & Catalonia Startup Hub"
       },
       {
-        "date": "2021-11-01",
-        "month": true,
+        "date": "2021-11-03",
         "stage": "",
-        "amountEur": 1000000,
+        "amountEur": 880000,
         "investors": [
+          "Antonio Parente",
           "Capital Cell"
         ],
-        "url": "https://startupshub.catalonia.com/startup/barcelona/biointaxis/5105",
-        "by": "Barcelona & Catalonia Startup Hub"
+        "unnamedInvestors": [
+          "Private Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/FCA10B5A-1276-4C70-AA9E-C8BF6AF9CC29"
       }
     ]
   },
@@ -9041,7 +9059,20 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-10-09",
+        "stage": "",
+        "amountEur": 2400000,
+        "investors": [
+          "DuneGlass Capital",
+          "GRIDX",
+          "Zentynel Frontier Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/5F26B85C-8962-4F70-A503-2D7EFF8C00DA"
+      }
+    ]
   },
   {
     "id": "catalonia-fertile-chip",
@@ -12231,7 +12262,13 @@
         ],
         "url": "https://funding.tech.eu/deals/8337914B-BE06-4CC5-BF0D-A1DAC2B75107"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "id": "catalonia-olobion",
@@ -13048,7 +13085,18 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-01-07",
+        "stage": "",
+        "amountEur": 347000,
+        "investors": [
+          "EconomistsBAN"
+        ],
+        "url": "https://funding.tech.eu/deals/54C575A4-5188-4A92-96DA-006A9876E056"
+      }
+    ]
   },
   {
     "id": "catalonia-planet-biotech",
@@ -14776,6 +14824,9 @@
     "teamSize": 2,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "telarapharmahealth.com",
     "rounds": [
       {
         "date": "2021-05-01",
@@ -14830,7 +14881,10 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@fetalifetech.com"
   },
   {
     "id": "catalonia-the-sampling-solutions",
@@ -14901,7 +14955,18 @@
     "teamSize": 26,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
+      {
+        "date": "2024-09-04",
+        "stage": "",
+        "amountEur": 530000,
+        "investors": [
+          "SEGO Venture"
+        ],
+        "url": "https://funding.tech.eu/deals/647065B2-DA23-48DE-9519-4D7769CFEAB5"
+      },
       {
         "date": "2022-04-01",
         "month": true,
@@ -15041,7 +15106,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tirecat-health",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -15062,6 +15127,8 @@
     "teamSize": 3,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-01-01",
@@ -15185,7 +15252,9 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-tritordeum-ddrr",
@@ -15216,7 +15285,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/vivagran",
       "twitter": "",
       "facebook": "",
       "crunchbase": "",
@@ -15236,6 +15305,8 @@
     "teamSize": 2,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "Tritordeum, Ddrr",
     "rounds": [
       {
@@ -15349,6 +15420,8 @@
     "teamSize": 2,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-11-01",
@@ -15401,7 +15474,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-zecardio-therapeutics",
@@ -15440,7 +15515,9 @@
     },
     "teamSize": 10,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-zooxyeld-by-4mediks",
@@ -15485,7 +15562,10 @@
     "alsoIn": [],
     "sameAs": [
       "catalonia-4mediks"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@4mediks.com"
   },
   {
     "id": "catalonia-zymvol-biomodeling-sl",
@@ -15556,6 +15636,9 @@
     "sameAs": [
       "eic-zymvol-biomodeling"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@zymvol.com",
     "nameOriginal": "Zymvol Biomodeling SL",
     "rounds": [
       {
@@ -15775,7 +15858,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@3dthinks.com"
   },
   {
     "id": "catalonia-4-clinical-trials-sl",
@@ -15815,7 +15901,10 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@4clinicaltrials.es"
   },
   {
     "id": "catalonia-4bluetech",
@@ -15862,7 +15951,9 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-5c-logistics",
@@ -15907,6 +15998,8 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

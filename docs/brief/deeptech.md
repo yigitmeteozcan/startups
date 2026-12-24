@@ -1,6 +1,6 @@
 # Startup brief: Deep tech
 
-Updated 2026-12-23 23:45 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-24 01:23 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -8,10 +8,6 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-23: **Enact Intelligence** (Zurich, Switzerland, Robotics) raised an undisclosed amount, Growth/Late, from DIC D2S Ventures AG. [source](https://funding.tech.eu/deals/40DD2409-5FE4-4403-8B64-09EDB4553599)
 - 2026-12-22: **Quantum Systems** (Germany, Robotics) raised an undisclosed amount, Series D+. [source](https://funding.tech.eu/deals/21DFB3E2-8F5A-435D-B922-BE84796AEB20)
 - 2026-12-21: **TekSiC** (Linköping, Sweden, Semiconductors) raised €978K, from Industrifonden, PSV Hafnium. [source](https://funding.tech.eu/deals/3486B2B2-BB5D-41E9-BBD5-764DD9D3C304)
-- 2026-12-17: **ORCA Computing** (London, United Kingdom, Deeptech) raised €38M, Series B, from TISI, Verve Ventures, National Security Strategic Investment Fund (NSSIF), Moulton Goodies Limited. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=cdl-orca-computing) · [source](https://funding.tech.eu/deals/94204BF6-B20C-40CF-9355-23DAAB952551)
-- 2026-12-17: **Vertical** (London, United Kingdom, Deeptech) raised €14M, Seed, from Liquid 2 Ventures, Creandum, House Capital, Seven Stars. [source](https://funding.tech.eu/deals/B2655A94-2289-4F51-8BEB-87EDC39DB03A)
-- 2026-12-17: **iSEE** (Munich, Germany, Space) raised €11M, Seed, from Findus Venture, TTTech, Spacetec Capital, Florian Seibel. [source](https://funding.tech.eu/deals/4838B047-3EE0-44A1-8487-AD9F9558E18E)
-- 2026-12-17: **Quantum Logic** (Delft, Netherlands, Deeptech) raised €1.1M, Pre-Seed, from BCGrowth Equity, QAI Ventures, Choi family office, Graduate Ventures. [source](https://funding.tech.eu/deals/1469F121-7D5C-4C07-A556-882877DF315A)
 
 ## New rounds in the US and the world, from headlines (last 14 days)
 
@@ -32,16 +28,15 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 ## New startups in accelerators
 
 - 2026-12-18: **Phase Robotics** (United States, Y Combinator): Small precision actuators for robot hands [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-phase-robotics) · [website](https://phaserobotics.cc)
-- 2026-12-17: **calmea** (Switzerland, Y Combinator): Making every bed on earth monitor your health. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-calmea) · [website](https://www.calmea.com)
 
 ## May raise next (our estimate, not news)
 
-- **Iceye** (Espoo, Finland): 29% chance of a new round within 6 months, 5.6 times the usual. Last: Series D+, €450M, 2026-06-09. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-iceye) · [source](https://funding.tech.eu/deals/2602D1CD-61FA-4B72-B7B1-82EC292BC19F)
-- **Axelera AI** (Eindhoven, Netherlands): 25% chance of a new round within 6 months, 4.8 times the usual. Last: a round, €212M, 2026-02-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-axelera-ai) · [source](https://funding.tech.eu/deals/82527A87-A11C-4E10-8280-75A102A745DD)
-- **EnduroSat** (Sofia, Bulgaria): 25% chance of a new round within 6 months, 4.8 times the usual. Last: a round, €178M, 2026-09-16. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-endurosat) · [source](https://funding.tech.eu/deals/BBF5C484-DFCD-4A25-989D-69B9503C9752)
-- **Olix** (London, United Kingdom): 24% chance of a new round within 6 months, 4.7 times the usual. Last: Series B, €270M, 2026-08-03. [source](https://funding.tech.eu/deals/A40004B8-64E0-4CCC-953C-E335926B02F0)
-- **Openchip** (Barcelona, Spain): 24% chance of a new round within 6 months, 4.6 times the usual. Last: a round, €115M, 2026-06-29. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=catalonia-openchip) · [source](https://funding.tech.eu/deals/1E5FCD06-DBC4-40ED-B78E-673C2FA310B5)
-- And 59 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **Iceye** (Espoo, Finland): 25% chance of a new round within 6 months, 4.7 times the usual. Last: Series D+, €450M, 2026-06-09. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-iceye) · [source](https://funding.tech.eu/deals/2602D1CD-61FA-4B72-B7B1-82EC292BC19F)
+- **Axelera AI** (Eindhoven, Netherlands): 19% chance of a new round within 6 months, 3.5 times the usual. Last: a round, €212M, 2026-02-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-axelera-ai) · [source](https://funding.tech.eu/deals/82527A87-A11C-4E10-8280-75A102A745DD)
+- **AlixLabs** (Lund, Sweden): 18% chance of a new round within 6 months, 3.4 times the usual. Last: Series A, €15M, 2026-04-17. [source](https://funding.tech.eu/deals/ED593C7A-8718-46EB-B0C7-E6B4E0941A40)
+- **THEKER** (Barcelona, Spain): 18% chance of a new round within 6 months, 3.4 times the usual. Last: Series A, €74M, 2026-06-11. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=catalonia-theker) · [source](https://funding.tech.eu/deals/11CF0383-EF52-4743-B583-5CEF8A50EE4C)
+- **Hades Mining** (Munich, Germany): 18% chance of a new round within 6 months, 3.3 times the usual. Last: Seed, €15M, 2026-02-13. [source](https://funding.tech.eu/deals/78933796-60AA-4E77-B89D-1AB16B94ED5E)
+- And 49 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 
@@ -61,7 +56,6 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## Launched on Hacker News
 
-- 2026-12-10: **Merrai**: A General Interface for AI with Interoperable Context [website](https://merrai.co/) · [discussion](https://news.ycombinator.com/item?id=50842487)
 - 2026-12-17: **Dockazor**: A Mac app to run coding agents in parallel [website](https://www.dockazor.com/) · [discussion](https://news.ycombinator.com/item?id=50936654)
 
 ## Hackathon projects still being built
@@ -72,7 +66,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Sightline**: Finds missing people in search-and-rescue drone photos, ranks the photos for human review, and keeps a Bayesian map of where to search next. Won Best Use of Technology for Social Good at BCS Hackathon 2026. [website](https://sightline-iota-sandy.vercel.app/) · [project](https://github.com/Drivera0/sightline)
 - **Qscope**: Qiskit simulator that locates drift in a four-qubit chain using Bayesian experiment selection. Georgia Tech Quantum Hackathon winner. [website](https://dobromiriiliev.github.io/#project-qscope) · [project](https://github.com/dobromiriiliev/qscope)
 - **Mframa**: Mframa — Know your air, Accra. Real-time PM2.5 protection for Accra, Ghana: live air quality from 85 OpenAQ sensors, +1h offline-station nowcasting (bake-off winner, ACC 0.705), exposure tracking Android companion,… [project](https://github.com/qsxcv20/mframa)
-- And 16 more: https://yigitmeteozcan.github.io/startups/projects.html
+- And 14 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 

@@ -10453,9 +10453,14 @@
     "extra": {},
     "id": "yc-educato",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "kima-educato"
+    ],
     "openRoles": 6,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -23723,6 +23728,8 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-19",
@@ -23773,6 +23780,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-03-17",
@@ -23816,8 +23825,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cleolabs",
+      "twitter": "https://x.com/cleolabs",
       "facebook": "",
       "crunchbase": ""
     },
@@ -23826,6 +23835,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-04-30",
@@ -23887,7 +23898,10 @@
     ],
     "sameAs": [
       "techstars-designlab"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "designlab.com"
   },
   {
     "id": "kima-ed-ai",
@@ -23915,7 +23929,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ed-ai-assistant",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23925,6 +23939,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-09-10",
@@ -23965,18 +23981,44 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Codrut Lemeni",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/codrut-l-328331134",
+        "bio": "Known for a very difficult name to pronounce - (\"Code\" + \"Roots).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dce7301f93f9aea32788fd4c712d58cabdfeef38.jpg"
+      },
+      {
+        "name": "Felix Gabler",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/felix-gabler",
+        "twitter": "https://x.com/FelixGabler",
+        "bio": "Felix is the co-founder and CTO of Educato AI, building AI-powered tools to transform exam prep. Previously, he was CTO at Sagacity, creating generative AI simulations, and founded OurFlat, a cross-platform app with 100,000+ downloads. Felix holds an M.Sc. in Machine Learning from Tübingen and UC San Diego.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7995a9bbd29c2ebdc42ee71c950044a6929f588f.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/educato-ai",
+      "twitter": "https://x.com/EducatoAI",
+      "facebook": "https://www.facebook.com/profile.php",
+      "crunchbase": "",
+      "github": "https://github.com/EducatoAI"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-educato"
+    ],
+    "foundersFrom": "yc-educato",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "educato.com"
   },
   {
     "id": "kima-fifty",
@@ -24042,7 +24084,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/flat_io",
       "facebook": "",
       "crunchbase": ""
     },
@@ -24050,7 +24092,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-klassroom",
@@ -24079,7 +24123,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/KlassroomFR",
       "facebook": "",
       "crunchbase": ""
     },
@@ -24087,7 +24131,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-klaxoon",
@@ -24123,7 +24169,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-koalya",
@@ -24165,7 +24213,9 @@
     },
     "country": "France",
     "alsoIn": [],
-    "descriptionOriginal": "Koalya est une plateforme de coordination qui réunit familles, professionnels (écoles, périscolaires et libéraux)et structures médico-sociales autour des enfants et adultes porteurs d'un handicap, pour simplifier leur parcours et fluidifier les échanges entre tous les acteurs."
+    "descriptionOriginal": "Koalya est une plateforme de coordination qui réunit familles, professionnels (écoles, périscolaires et libéraux)et structures médico-sociales autour des enfants et adultes porteurs d'un handicap, pour simplifier leur parcours et fluidifier les échanges entre tous les acteurs.",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-lablabee",
@@ -24289,7 +24339,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-l-autre-ecole",
@@ -24364,6 +24416,9 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "lifeaz.com",
     "rounds": [
       {
         "date": "2026-02-12",
@@ -24417,7 +24472,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-meltingspot",
@@ -24456,7 +24513,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-mercateam",
@@ -24485,7 +24544,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mercateam-france",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -24494,7 +24553,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-my-job-glasses",
@@ -24602,7 +24663,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Promethee_io",
       "facebook": "",
       "crunchbase": ""
     },
@@ -24610,7 +24671,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-revyze",
@@ -24648,7 +24711,27 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-10-08",
+        "stage": "Seed",
+        "amountEur": 5463486,
+        "investors": [
+          "Illka Paananen",
+          "Moonfire Ventures",
+          "Motier Ventures",
+          "Nickey Skarstad",
+          "Riccardo Zacconni",
+          "Sebastian Knusson",
+          "SpeedInvest",
+          "STATION F"
+        ],
+        "url": "https://funding.tech.eu/deals/E72446CB-FB52-4F09-B5EF-BEB0732440DA"
+      }
+    ]
   },
   {
     "id": "kima-schoolmouv",
@@ -24676,7 +24759,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/SchoolMouv",
       "facebook": "",
       "crunchbase": ""
     },
@@ -24685,7 +24768,10 @@
     },
     "country": "France",
     "alsoIn": [],
-    "descriptionOriginal": "De la 3e à la terminale accède à des cours vidéo, fiche de cours et quiz"
+    "descriptionOriginal": "De la 3e à la terminale accède à des cours vidéo, fiche de cours et quiz",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@schoolmouv.fr"
   },
   {
     "id": "kima-simundia",
@@ -24723,7 +24809,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@simundia.com"
   },
   {
     "id": "kima-tangent-apps",
@@ -24804,7 +24893,10 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@tokidos.com"
   },
   {
     "id": "indexventures-applyboard-inc",
@@ -25077,7 +25169,30 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "rounds": [
+      {
+        "date": "2024-05-13",
+        "stage": "Series A",
+        "amountEur": 8300000,
+        "investors": [
+          "Mustard Seed Partners",
+          "PortfoLion",
+          "Rubio",
+          "Sparkmind VC"
+        ],
+        "url": "https://funding.tech.eu/deals/6363BA7C-BA44-4E50-A88D-6F1DC53CA169"
+      },
+      {
+        "date": "2020-02-10",
+        "stage": "Seed",
+        "amountEur": 5925791,
+        "investors": [
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/69EE8C96-BA95-45BB-EAEB-08D91092C887"
+      }
+    ]
   },
   {
     "source": "eic",

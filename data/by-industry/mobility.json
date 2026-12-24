@@ -2408,8 +2408,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -8079,7 +8079,77 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-04-03",
+        "stage": "Debt",
+        "amountEur": 100000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/42D58EC5-D5B8-4C1A-BC9B-D8D5C4BCF373"
+      },
+      {
+        "date": "2021-04-20",
+        "stage": "Debt",
+        "amountEur": 95554632,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/982ED44C-C5E2-44D5-F6B7-08D91092C887"
+      },
+      {
+        "date": "2018-11-13",
+        "stage": "",
+        "amountEur": 101000000,
+        "investors": [
+          "SNCF"
+        ],
+        "url": "https://funding.tech.eu/deals/C31C491C-A3E8-405E-F6B6-08D91092C887"
+      },
+      {
+        "date": "2016-09-01",
+        "stage": "Growth/Late",
+        "amountEur": 21300000,
+        "investors": [
+          "Baring Vostok"
+        ],
+        "url": "https://funding.tech.eu/deals/80DB6ADE-AE87-49F0-F6B5-08D91092C887"
+      },
+      {
+        "date": "2015-09-01",
+        "stage": "Series D+",
+        "amountEur": 178332590,
+        "investors": [
+          "Accel Partners",
+          "Grape Arbor VC",
+          "Insight Venture Partners",
+          "Lead Edge Capital",
+          "Vostok New Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/0CB8813C-BFE0-4912-F6B4-08D91092C887"
+      },
+      {
+        "date": "2014-07-01",
+        "stage": "Series C",
+        "amountEur": 73217162,
+        "investors": [
+          "Accel Partners",
+          "Index Ventures",
+          "ISAI",
+          "Lead Edge Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/462B18C3-8D28-4099-F6B3-08D91092C887"
+      },
+      {
+        "date": "2012-01-01",
+        "stage": "Series B",
+        "amountEur": 7728573,
+        "investors": [
+          "Accel Partners",
+          "Cabiedes & Partners",
+          "ISAI"
+        ],
+        "url": "https://funding.tech.eu/deals/1C00B86F-0368-4448-F6B2-08D91092C887"
+      }
+    ]
   },
   {
     "id": "indexventures-citymapper",
@@ -8551,7 +8621,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-deontic",
@@ -8581,7 +8653,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/deontic",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8590,7 +8662,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-chuuchuu",
@@ -8629,7 +8703,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-jump-energy",
@@ -8659,7 +8735,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/jump-energy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8668,7 +8744,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-forcebit",
@@ -8698,7 +8776,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/forcebit",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8707,7 +8785,24 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@forcebit.eu",
+    "rounds": [
+      {
+        "date": "2024-09-09",
+        "stage": "",
+        "amountEur": 275000,
+        "investors": [
+          "BeAngels",
+          "Business angels (BAN Flanders)",
+          "Imec-Istart",
+          "VLAIO O&O"
+        ],
+        "url": "https://funding.tech.eu/deals/B25E7BDE-C435-47D0-96E4-5EACC582D820"
+      }
+    ]
   },
   {
     "id": "imec-uze",
@@ -8988,7 +9083,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mobito-io",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8997,7 +9092,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-marple",
@@ -9027,7 +9124,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/marpledata",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9036,7 +9133,36 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "marpledata.com",
+    "rounds": [
+      {
+        "date": "2024-09-26",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Birdhouse Ventures",
+          "imec.istart",
+          "Network Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/22100F90-5E20-4DD8-A8DE-AC916CC22B11"
+      },
+      {
+        "date": "2021-12-01",
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "imec",
+          "VLAIO"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/4A78D546-9C1E-4644-8322-7F26C853F0C3"
+      }
+    ]
   },
   {
     "id": "imec-crowdscan",
@@ -9103,7 +9229,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/otiv",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9112,7 +9238,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-deltaray",
@@ -9261,7 +9389,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-exia",
@@ -9298,7 +9428,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-carambla",
@@ -9808,8 +9940,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 9,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -9945,8 +10077,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/veoware-space",
+      "twitter": "https://x.com/veoware_space",
       "facebook": "",
       "crunchbase": ""
     },
@@ -9972,6 +10104,9 @@
     "sameAs": [
       "imec-veoware"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "veowarespace.com",
     "milestones": [
       {
         "kind": "eu",
@@ -10736,8 +10871,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2.1,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -12866,7 +13001,13 @@
         "url": "https://funding.tech.eu/deals/353D54B8-AFCD-4A7D-A689-019C321797FD"
       }
     ],
-    "wikidata": "Q140356928"
+    "wikidata": "Q140356928",
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "early"
+    }
   },
   {
     "source": "eic",
@@ -17926,8 +18067,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.8,
+      "chance": 10,
+      "times": 1.9,
       "phase": "a"
     }
   },
@@ -20678,8 +20819,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 14,
-      "times": 2.7,
+      "chance": 10,
+      "times": 1.9,
       "phase": "later"
     }
   },
@@ -23054,8 +23195,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/karos",
+      "twitter": "https://x.com/Karos_fr",
       "facebook": "",
       "crunchbase": ""
     },
@@ -23081,6 +23222,8 @@
     "sameAs": [
       "kima-karos"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",

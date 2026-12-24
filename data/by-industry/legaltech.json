@@ -2420,13 +2420,7 @@
         ],
         "url": "https://funding.tech.eu/deals/F2F5DA22-E697-4919-8825-7409513ED7D3"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 25,
-      "times": 4.8,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -3331,7 +3325,13 @@
         ],
         "url": "https://funding.tech.eu/deals/E1B18B97-A58B-40D1-8A92-FAAAA4EF26CE"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "yc",
@@ -5899,7 +5899,23 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-07-18",
+        "stage": "",
+        "amountEur": 360000,
+        "investors": [
+          "EconomistesBAN",
+          "Fides Capital partners",
+          "WA4STEAM"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/6F588261-D234-4174-A22A-87F97079215B"
+      }
+    ]
   },
   {
     "id": "catalonia-legal-pigeon",
@@ -5993,7 +6009,18 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-05-30",
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "Codols Finances"
+        ],
+        "url": "https://funding.tech.eu/deals/92D383FB-0A8F-4595-81D1-0963D913E6FF"
+      }
+    ]
   },
   {
     "id": "catalonia-lexgo",
@@ -7228,6 +7255,8 @@
     "teamSize": 6,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-12-01",
@@ -7284,7 +7313,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-tactic",
@@ -7331,7 +7362,10 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "anawin.wine"
   },
   {
     "id": "catalonia-tasker-army",
@@ -7391,7 +7425,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-tecous",
@@ -7437,7 +7473,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "tecous.es"
   },
   {
     "id": "catalonia-tetrax-ai",
@@ -7491,6 +7530,8 @@
     "teamSize": 4,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-01-29",
@@ -7554,7 +7595,10 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@tracedat.com"
   },
   {
     "id": "catalonia-tramit",
@@ -7591,7 +7635,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/apptramit/",
-      "twitter": "",
+      "twitter": "https://x.com/AppTramit",
       "facebook": "",
       "crunchbase": ""
     },
@@ -7600,7 +7644,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@apptramit.com"
   },
   {
     "id": "catalonia-true-data-labs",
@@ -7647,7 +7694,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-twodotzero",
@@ -7708,7 +7757,9 @@
     "teamSize": 2,
     "country": "Spain",
     "alsoIn": [],
-    "notStartup": "services"
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-unison",
@@ -7787,7 +7838,10 @@
     },
     "teamSize": 9,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vproof.io"
   },
   {
     "id": "catalonia-violet-security",
@@ -7818,7 +7872,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/violetsolutions",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -7828,7 +7882,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-virtualmike",
@@ -7873,7 +7929,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@virtualmike.ai"
   },
   {
     "id": "catalonia-wingwin",
@@ -7970,7 +8029,10 @@
     },
     "teamSize": 18,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@zertifier.com"
   },
   {
     "id": "kima-cleo-labs",
@@ -8000,8 +8062,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cleolabs",
+      "twitter": "https://x.com/cleolabs",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8010,6 +8072,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-04-30",
@@ -8059,8 +8123,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/crealo-app",
+      "twitter": "https://x.com/crealoapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8068,7 +8132,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-easop",
@@ -8136,7 +8202,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/entropia-dataroom",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8145,7 +8211,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-leto",
@@ -8182,7 +8250,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@leto.legal"
   },
   {
     "id": "kima-tomorro",
@@ -8210,8 +8281,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/gotomorro",
+      "twitter": "https://x.com/gotomorro",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8220,6 +8291,8 @@
     },
     "country": "France",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-03-31",
@@ -8274,7 +8347,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unvelar",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8283,6 +8356,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@unvelar.com"
   }
 ]

@@ -168,8 +168,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bearer",
+      "twitter": "https://x.com/trybearer",
       "facebook": "",
       "crunchbase": ""
     },
@@ -177,7 +177,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-chainalysis",
@@ -378,7 +380,14 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-gitbook"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-hull",
@@ -449,8 +458,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/incident-io",
+      "twitter": "https://x.com/incident_io",
       "facebook": "",
       "crunchbase": ""
     },
@@ -464,6 +473,8 @@
     "sameAs": [
       "indexventures-incident-io"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-04-10",
@@ -508,7 +519,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 2,
+      "times": 1.9,
       "phase": "later"
     }
   },
@@ -619,6 +630,8 @@
     "sameAs": [
       "kima-kaiko"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-09-14",
@@ -704,7 +717,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mambu",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -713,7 +726,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-mason",
@@ -749,7 +764,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-modern-relay",
@@ -776,8 +793,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/modern-relay",
+      "twitter": "https://x.com/modernrelay",
       "facebook": "",
       "crunchbase": ""
     },
@@ -786,6 +803,9 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@modernrelay.com",
     "rounds": [
       {
         "date": "2026-04-14",
@@ -885,8 +905,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2.1,
+      "chance": 12,
+      "times": 2.3,
       "phase": "a"
     }
   },
@@ -925,7 +945,9 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-soda",
@@ -961,7 +983,33 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-07-11",
+        "stage": "",
+        "amountEur": 12897282,
+        "investors": [
+          "Point Nine",
+          "Singular"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
+        ],
+        "url": "https://funding.tech.eu/deals/D5ABE7C0-A61B-42B8-94F6-FD814D6EA876"
+      },
+      {
+        "date": "2021-02-02",
+        "stage": "Series A",
+        "amountEur": 11500000,
+        "investors": [
+          "Singular"
+        ],
+        "url": "https://funding.tech.eu/deals/34152908-5E56-4B3C-FC40-08D91092C887"
+      }
+    ]
   },
   {
     "id": "pointnine-sqreen",
@@ -1044,7 +1092,9 @@
     ],
     "sameAs": [
       "plugandplay-superannotate-ai"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-tenderly",
@@ -1118,7 +1168,10 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "gillesbarbier.dev"
   },
   {
     "id": "pointnine-zenml",
@@ -1154,7 +1207,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-zype",
@@ -1182,8 +1237,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/zype-inc",
+      "twitter": "https://x.com/zype",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1191,6 +1246,8 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]
