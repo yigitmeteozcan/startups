@@ -2629,7 +2629,13 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ashwin Sreenivas",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/decagon-ai",
       "twitter": "https://x.com/DecagonAI",
@@ -2651,7 +2657,8 @@
       "indexventures-decagon"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersVia": "news"
   },
   {
     "id": "svangel-deel",
@@ -4157,7 +4164,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gabriel Pereyra",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/harvey-ai/",
       "twitter": "https://x.com/harvey",
@@ -4210,7 +4223,8 @@
         "by": "harvey.ai"
       }
     ],
-    "wikidata": "Q132249659"
+    "wikidata": "Q132249659",
+    "foundersVia": "news"
   },
   {
     "id": "svangel-heygen",
@@ -5921,7 +5935,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chris Lattner",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Tim Davis",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/modular-ai",
       "twitter": "",
@@ -5951,7 +5976,8 @@
       }
     ],
     "wikidata": "Q118289818",
-    "countryVia": "known"
+    "countryVia": "news",
+    "foundersVia": "news"
   },
   {
     "id": "svangel-mux",
@@ -7905,7 +7931,7 @@
     "foundersFrom": "a16z-slack",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "known"
+    "countryVia": "news"
   },
   {
     "id": "svangel-snapchat",
@@ -8196,6 +8222,15 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
+      {
+        "date": "2026-11-24",
+        "stage": "",
+        "amountEur": 865000,
+        "amountUsd": 1000000,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1755359/000175535926000005/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      },
       {
         "date": "2026-08-20",
         "stage": "",

@@ -1752,8 +1752,8 @@
     },
     "id": "500-elephint",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@elephint.ai"
@@ -21806,10 +21806,10 @@
     },
     "id": "startx-alchemy",
     "country": "Canada",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-alchemy"
     ],
@@ -21853,12 +21853,24 @@
       "country": ""
     },
     "id": "startx-beacon-photonics",
-    "country": "",
-    "tagsVia": "description",
+    "country": "United States",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@beaconphotonics.com"
+    "contactEmail": "info@beaconphotonics.com",
+    "rounds": [
+      {
+        "date": "2026-12-15",
+        "stage": "",
+        "amountEur": 19300000,
+        "amountUsd": 22368565,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      }
+    ],
+    "countryVia": "filing"
   },
   {
     "source": "startx",
@@ -21894,8 +21906,8 @@
     },
     "id": "startx-dynaoptics",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -21934,10 +21946,10 @@
     },
     "id": "startx-gecko-materials",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "sbir"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "sbir-gecko-materials"
     ],
@@ -21979,11 +21991,22 @@
     },
     "id": "startx-skycool-systems",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "rounds": [
+      {
+        "date": "2026-12-08",
+        "stage": "",
+        "amountEur": 6870000,
+        "amountUsd": 7942493,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1985413/000198541326000003/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      }
+    ]
   },
   {
     "source": "startmate",

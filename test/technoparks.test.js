@@ -197,6 +197,16 @@ test('technoparks: the lines written by hand are complete and carry no contact d
   }
 });
 
+test('technoparks: a website read by hand replaces a broken link of the park, and an empty page does not hide our line', () => {
+  const notes = require('../src/data/technopark-texts.json');
+  const [id, note] = Object.entries(notes).find(([, t]) => /^https:/.test(t.site || ''));
+  const data = { companies: [{ id, name: 'Acme', legalName: 'ACME A.Ş.', website: 'http://acme.netacme.net', parks: ['ari'] }] };
+  T.withFound(data, {});
+  assert.equal(data.companies[0].website, note.site);
+  const plain = Object.entries(notes).find(([, t]) => t.en && !t.was && !t.src)[0];
+  assert.equal(T.told(plain, T.aboutText('Web sitemiz yapım aşamasındadır.', plain)).description, notes[plain].en);
+});
+
 test('technoparks: a line read elsewhere names the page it is from', () => {
   const texts = { 'tp-a': { en: 'Makes tea.', src: 'https://news.test/a' }, 'tp-b': { en: 'Makes tea.' } };
   assert.deepEqual(T.told('tp-a', 'Welcome to our home page', texts), { description: 'Makes tea.', source: 'https://news.test/a' });

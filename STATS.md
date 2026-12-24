@@ -9,7 +9,7 @@ _Auto-generated from the dataset on 2026-12-24._
 | 🦄 Unicorns ($1B+) | **415** |
 | 💰 Exits | **3833** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **25,255** |
+| 👤 Founder profiles | **25,283** |
 | Current session | **0** |
 
 ## By source
@@ -96,7 +96,7 @@ _Auto-generated from the dataset on 2026-12-24._
 ```
 
 ## Top countries
-1. **United States** — 16589
+1. **United States** — 16591
 2. **Japan** — 3135
 3. **Spain** — 2941
 4. **United Kingdom** — 1796

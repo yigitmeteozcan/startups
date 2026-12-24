@@ -6441,7 +6441,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Warner",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -6482,6 +6488,7 @@
         "url": "https://funding.tech.eu/deals/080F61E6-EE55-488F-906E-DCADEAA44B51"
       }
     ],
+    "foundersVia": "news",
     "raiseSoon": {
       "months": 6,
       "chance": 13,
@@ -6974,7 +6981,18 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-12-04",
+        "stage": "",
+        "amountEur": 16300000,
+        "amountUsd": 18843383,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2167671/000216767126000001/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      }
+    ]
   },
   {
     "id": "pointnine-rekki",

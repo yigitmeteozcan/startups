@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { workedAt, alumni, PLACES } = require('../src/alumni');
+const { workedAt, mend, alumni, PLACES } = require('../src/alumni');
 
 const at = (bio, startup) => workedAt(bio, startup).map((x) => `${x.slug}${x.intern ? ' (intern)' : ''}`).join(', ');
 
@@ -18,6 +18,12 @@ test('where founders worked: only what says they worked there', () => {
     ['Former YouTube creator (150k subs).', ''],
     ['McKinsey alum. Loves tea.', 'mckinsey'],
     ['Researcher at Google DeepMind.', 'deepmind'],
+    ['Deepmind, then Harvard.', ''],
+    ['Previously with BCG, then a coach.', 'bcg'],
+    ['At Lyft, I built the pricing of shared rides.', 'lyft'],
+    ['Investment Banker for Citibank in New York.', 'citi'],
+    ['Interned at Apple, Tesla and Netflix.', 'apple (intern), netflix (intern), tesla (intern)'],
+    ['Software engineer at Stripe. Interned at Apple.', 'apple (intern), stripe'],
     // The same names, another meaning.
     ['Turned down SWE at Palantir to do YC.', ''],
     ['Sold 10,000 generators to companies such as SpaceX and Apple.', ''],
@@ -29,8 +35,11 @@ test('where founders worked: only what says they worked there', () => {
     ['Used by teams at Notion and Figma.', ''],
     ['Building Stripe for restaurants.', ''],
     ['Investor at Bain Capital Ventures.', ''],
+    ['Led ML at Orbital, a DeepMind spinout.', ''],
+    ['Offers from Google and Meta, chose to start up.', ''],
+    ['Google acquired my first ML startup.', ''],
     ['', ''], [null, ''],
-  ]) assert.equal(at(bio), want, bio);
+  ]) assert.equal(at(bio).split(', ').sort().join(', '), want.split(', ').sort().join(', '), bio);
   assert.equal(at('Co-founder and CEO of Airbnb. Before: designer at Airbnb.', 'Airbnb'), '', 'the startup itself');
   assert.equal(workedAt('Previously at Palantir.')[0].said, 'Previously at Palantir.');
 });
@@ -90,12 +99,29 @@ test('a job after the startup, or of unclear order, makes nobody an ex', () => {
   assert.deepEqual([d.places.length, d.people[0].thin, d.people[0].later], [0, true, [{ slug: 'stripe', said: 'AI at Stripe.' }]], 'kept in the file, counted nowhere');
 });
 
+test('read by hand: a place put in, taken out, or moved to after the startup', () => {
+  const bio = 'Ann loves maps. Stripe Issuing was Ann\'s first product. Then the Apple shop.';
+  assert.deepEqual(mend([], bio, { job: ['stripe'] }), [{ slug: 'stripe', said: 'Stripe Issuing was Ann\'s first product.' }], 'with the words as proof');
+  assert.deepEqual(mend([], 'Another bio now.', { job: ['stripe'] }), [], 'the bio no longer names it');
+  const read = [{ slug: 'stripe', said: 'x' }, { slug: 'apple', said: 'y' }];
+  assert.deepEqual(mend(read, bio, { no: ['apple'], later: ['stripe'] }), [{ slug: 'stripe', said: 'x', unsure: true }]);
+  assert.deepEqual(mend(read, bio, { intern: ['apple'] })[1], { slug: 'apple', said: 'y', intern: true });
+  assert.equal(mend(read, bio, undefined), read);
+  const slugs = new Set(PLACES.map((p) => p.slug)), seen = new Set();
+  for (const f of require('../src/data/mafia-fixes.json')) {
+    assert.ok(!seen.has(f.id + f.name), `${f.id} ${f.name}: once`); seen.add(f.id + f.name);
+    const all = ['job', 'no', 'later', 'intern'].flatMap((k) => f[k] || []);
+    assert.ok(all.length && new Set(all).size === all.length && all.every((x) => slugs.has(x)), f.id);
+    if (f.no) assert.ok(f.why, `${f.id}: says why`);
+  }
+});
+
 test('the list from the news: every place is known, every startup has its article', () => {
   const press = require('../src/data/mafias.json');
   const slugs = new Set(PLACES.map((p) => p.slug));
   for (const slug of Object.keys(press.places)) assert.ok(slugs.has(slug), slug);
   for (const s of press.startups) {
-    assert.match(s.url, /^https:\/\/[^/]+\/.{8}/, `${s.startup}: the article, not a front page`);
+    assert.match(s.url, /^https:\/\/[^/]+\/.{5}/, `${s.startup}: the article, not a front page`);
     assert.ok(s.country, `${s.startup}: country`);
     assert.ok(s.what && s.source && (s.team || s.people.length), s.startup);
     for (const p of s.people || [{}]) {

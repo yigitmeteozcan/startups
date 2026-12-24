@@ -352,7 +352,7 @@ function entry(parkId, raw, seenAt) {
   return { name, legalName, sector: sector || sectorFromName(legalName), sectorFrom: sector ? 'park' : 'name', website, founded: raw.founded || null, team: raw.team || null, incubator: Boolean(raw.incubator), parks: [parkId], addedAt: seenAt };
 }
 // One firm, written in ways no rule would join.
-const SAME_FIRM = { i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon' };
+const SAME_FIRM = { i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim' };
 const longKey = (c) => { const k = bare(withoutForm(c.legalName)); return SAME_FIRM[k] || (/^softtechyazilimteknolojileri/.test(k) ? 'softtechyazilimteknolojileri' : k); };
 const firstWord = (c) => bare(c.name.split(' ')[0]);
 function finder(list) {
@@ -520,7 +520,8 @@ const coreOf = (c) => { const [a, b] = plain(c.name).split(/[^a-z0-9]+/).filter(
 const asSites = (data) => data.companies.filter((c) => c.website && !c.mergedInto).map((c) => ({ id: c.id, name: c.name, core: coreOf(c), website: c.website, description: '', country: abroad(c) || 'Turkey', atPark: true, noLine: !c.description && !abroad(c), social: {} }));
 
 // Websites the parks don't give, found by the name and proven on the page
-// (src/find-sites.js). A park's own answer always comes first.
+// (src/find-sites.js). A park's own answer comes before those, but not before a website
+// read by hand: that one is there because the park's link is broken or old.
 function withFound(data, found) {
   for (const c of data.companies) {
     const hit = found[c.id];
@@ -529,7 +530,8 @@ function withFound(data, found) {
     // src/data/technopark-texts.json, with that page in `src`).
     const read = /^https?:/.test((TEXTS[c.id] || {}).site || '') && TEXTS[c.id].site;
     const url = read || (hit && hit.url);
-    if (!c.website && url && !c.mergedInto) Object.assign(c, { website: url, websiteFrom: 'search', ...(abroad(c) ? {} : { name: shortName(c.legalName, url) }) });
+    if (read && c.website && !c.mergedInto) Object.assign(c, { website: read, websiteFrom: 'search' });
+    else if (!c.website && url && !c.mergedInto) Object.assign(c, { website: url, websiteFrom: 'search', ...(abroad(c) ? {} : { name: shortName(c.legalName, url) }) });
   }
   return data;
 }
@@ -598,7 +600,7 @@ function whole(text) {
   return t.length >= 350 || /[,;]$/.test(t) ? `${t.slice(0, t.length >= 350 ? t.lastIndexOf(' ') : undefined).replace(/[\s,;:–-]+$/, '')}…` : t;
 }
 function aboutText(text, id) {
-  if (EMPTY_PAGE.test(text || '') && !(TEXTS[id] || {}).en) return '';
+  if (EMPTY_PAGE.test(text || '') && !(TEXTS[id] || {}).was) return '';
   return String(text || '').replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '').replace(/(\+90|\b0)[\s(]*[2-58]\d\d[\s)]*\d{3}[\s-]*\d{2}[\s-]*\d{2}\b/g, '').replace(/\s+/g, ' ').trim().replace(CALL, '$1').trim();
 }
 

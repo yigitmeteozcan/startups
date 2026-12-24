@@ -7105,7 +7105,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "known"
+    "countryVia": "news"
   },
   {
     "id": "a16z-cluely",
@@ -9194,7 +9194,13 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ashwin Sreenivas",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/decagon-ai/",
       "twitter": "https://twitter.com/DecagonAI",
@@ -9216,7 +9222,8 @@
       "svangel-decagon"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersVia": "news"
   },
   {
     "id": "a16z-deel",
@@ -16011,7 +16018,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gabriel Pereyra",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/harvey-ai/",
       "twitter": "https://x.com/harvey",
@@ -16064,7 +16077,8 @@
         "by": "harvey.ai"
       }
     ],
-    "wikidata": "Q132249659"
+    "wikidata": "Q132249659",
+    "foundersVia": "news"
   },
   {
     "id": "a16z-hatch-loyalty",
@@ -21031,7 +21045,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amit Jain",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/luma-ai/",
       "twitter": "https://twitter.com/lumalabsai",
@@ -21046,7 +21066,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "wikidata": "Q141817105"
+    "wikidata": "Q141817105",
+    "foundersVia": "news"
   },
   {
     "id": "a16z-lumi-interactive",
@@ -33692,7 +33713,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adam Bry",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Abraham Bachrach",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/skydio/",
       "twitter": "https://twitter.com/SkydioHQ",
@@ -33707,7 +33739,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q97321374",
-    "countryVia": "Wikidata"
+    "countryVia": "Wikidata",
+    "foundersVia": "news"
   },
   {
     "id": "a16z-skylight-health",
@@ -33911,7 +33944,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "known"
+    "countryVia": "news"
   },
   {
     "id": "a16z-sleeper",
@@ -39059,7 +39092,18 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "rounds": [
+      {
+        "date": "2026-12-21",
+        "stage": "",
+        "amountEur": 68300000,
+        "amountUsd": 78999949,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1893758/000189375826000002/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      }
+    ]
   },
   {
     "id": "a16z-txn-solutions",
