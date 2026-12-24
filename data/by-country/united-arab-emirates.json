@@ -5662,9 +5662,9 @@
   {
     "source": "500",
     "name": "RemotePass",
-    "description": "",
+    "description": "Payroll and onboarding for remote teams.",
     "logo": "",
-    "website": "",
+    "website": "http://www.remotepass.com",
     "location": "United Arab Emirates",
     "region": "",
     "subregion": "",
@@ -5687,17 +5687,26 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/remotepass",
+      "twitter": "https://x.com/RemotePassCom",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/remotepass"
     },
     "extra": {
       "country": "UNITED ARAB EMIRATES"
     },
     "id": "500-remotepass",
     "country": "United Arab Emirates",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-remotepass"
+    ],
+    "websiteFrom": "plugandplay-remotepass",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q119138354"
   },
   {
     "source": "500",
@@ -7380,7 +7389,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kamal Reggad",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/remotepass",
       "twitter": "https://x.com/RemotePassCom",
@@ -7394,7 +7409,13 @@
     },
     "id": "plugandplay-remotepass",
     "country": "United Arab Emirates",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-remotepass"
+    ],
+    "foundersFrom": "500-remotepass",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q119138354"
@@ -8263,6 +8284,77 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@wakecap.com"
+  },
+  {
+    "source": "startx",
+    "name": "Pure Harvest Smart Farms",
+    "description": "Greenhouses that grow fresh food in the Gulf.",
+    "logo": "https://startx.com/system/companies/logos/000/001/045/medium/Pure_harvest_smart_farms_logo_%28green_and_grey%29-01.jpg?1670258562",
+    "website": "",
+    "sourceUrl": "https://startx.com/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "StartX",
+    "programSlugs": [
+      "startx"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "startx-pure-harvest-smart-farms",
+    "country": "United Arab Emirates",
+    "alsoIn": [],
+    "countryVia": "known"
+  },
+  {
+    "source": "startx",
+    "name": "Ziina",
+    "description": "Payments app in the United Arab Emirates.",
+    "logo": "https://startx.com/system/companies/logos/000/001/017/medium/Logo.jpg?1670258342",
+    "website": "",
+    "sourceUrl": "https://startx.com/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "StartX",
+    "programSlugs": [
+      "startx"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "startx-ziina-inc",
+    "country": "United Arab Emirates",
+    "alsoIn": [],
+    "nameOriginal": "Ziina Inc.",
+    "countryVia": "known"
   },
   {
     "source": "surge",

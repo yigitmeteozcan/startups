@@ -7781,7 +7781,7 @@
     },
     "extra": {},
     "id": "yc-peerdb",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
@@ -7802,7 +7802,8 @@
         "url": "https://blog.peerdb.io/peerdb-raises-3-6-million-seed-funding-to-revolutionize-data-movement-for-postgresql",
         "by": "blog.peerdb.io"
       }
-    ]
+    ],
+    "countryVia": "known"
   },
   {
     "source": "yc",
@@ -13126,10 +13127,11 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-cockroach-labs",
@@ -13193,7 +13195,7 @@
     "id": "indexventures-codat",
     "source": "indexventures",
     "name": "Codat",
-    "description": "",
+    "description": "Gives banks and lenders the business data of small companies.",
     "logo": "",
     "website": "http://www.codat.io",
     "sourceUrl": "https://www.indexventures.com/companies/codat/",
@@ -13393,7 +13395,7 @@
     "id": "indexventures-otterize",
     "source": "indexventures",
     "name": "Otterize",
-    "description": "",
+    "description": "Sets which services may talk to each other straight from the code.",
     "logo": "",
     "website": "https://otterize.com/",
     "sourceUrl": "https://www.indexventures.com/companies/otterize/",
@@ -13408,7 +13410,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -13422,11 +13424,16 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "Israel",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Cyera",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.cyera.com/press-releases/cyera-acquires-otterize-a-platform-for-securing-cloud-native-non-human-identities-and-data-flows-to-expand-its-data-security-platform",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "cyera.com"
+    "websiteMovedTo": "cyera.com",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-starburst",

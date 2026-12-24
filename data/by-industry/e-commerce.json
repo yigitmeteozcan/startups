@@ -11822,7 +11822,7 @@
     },
     "extra": {},
     "id": "yc-postscript",
-    "country": "France",
+    "country": "United States",
     "alsoIn": [],
     "founded": 2018,
     "openRoles": 6,
@@ -11832,8 +11832,7 @@
       "date": "2022-06-15"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -35881,10 +35880,11 @@
       "country": ""
     },
     "id": "surge-skillmatics",
-    "country": "",
+    "country": "India",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "surge",
@@ -55923,12 +55923,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q111283880",
-    "foundersVia": "Wikidata"
+    "foundersVia": "Wikidata",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-curtsy",
@@ -56049,7 +56050,7 @@
     "id": "indexventures-goat",
     "source": "indexventures",
     "name": "GOAT",
-    "description": "",
+    "description": "Marketplace for sneakers and clothes, checked for fakes.",
     "logo": "",
     "website": "http://goat.com",
     "sourceUrl": "https://www.indexventures.com/companies/goat/",
@@ -56138,7 +56139,7 @@
     "id": "indexventures-grailed",
     "source": "indexventures",
     "name": "Grailed",
-    "description": "",
+    "description": "Marketplace for secondhand and designer menswear.",
     "logo": "",
     "website": "http://grailed.com",
     "sourceUrl": "https://www.indexventures.com/companies/grailed/",
@@ -56154,7 +56155,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -56168,8 +56169,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "GOAT Group",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://en.wikipedia.org/wiki/GOAT_Group",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-josh-wood-colour",
@@ -56387,7 +56393,7 @@
     "id": "indexventures-ozon-ru",
     "source": "indexventures",
     "name": "OZON.ru",
-    "description": "",
+    "description": "One of Russia's largest online stores.",
     "logo": "",
     "website": "http://ozon.ru",
     "sourceUrl": "https://www.indexventures.com/companies/ozonru/",
@@ -56534,7 +56540,7 @@
     "id": "indexventures-rohlik",
     "source": "indexventures",
     "name": "Rohlik",
-    "description": "",
+    "description": "Online supermarket in Central Europe.",
     "logo": "",
     "website": "http://rohlik.cz",
     "sourceUrl": "https://www.indexventures.com/companies/rohlikcz/",

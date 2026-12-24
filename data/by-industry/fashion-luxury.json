@@ -39,18 +39,19 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q111283880",
-    "foundersVia": "Wikidata"
+    "foundersVia": "Wikidata",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-goat",
     "source": "indexventures",
     "name": "GOAT",
-    "description": "",
+    "description": "Marketplace for sneakers and clothes, checked for fakes.",
     "logo": "",
     "website": "http://goat.com",
     "sourceUrl": "https://www.indexventures.com/companies/goat/",
@@ -97,7 +98,7 @@
     "id": "indexventures-grailed",
     "source": "indexventures",
     "name": "Grailed",
-    "description": "",
+    "description": "Marketplace for secondhand and designer menswear.",
     "logo": "",
     "website": "http://grailed.com",
     "sourceUrl": "https://www.indexventures.com/companies/grailed/",
@@ -113,7 +114,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -127,8 +128,13 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "GOAT Group",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://en.wikipedia.org/wiki/GOAT_Group",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-josh-wood-colour",

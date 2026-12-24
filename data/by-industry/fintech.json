@@ -48531,7 +48531,7 @@
   {
     "source": "yc",
     "name": "Paribus",
-    "description": "",
+    "description": "Gets money back for shoppers when a price drops.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d5d9ef305fdb2a6449bfa11545604de1f338a4ff.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/paribus",
@@ -130180,7 +130180,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kamal Reggad",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/remotepass",
       "twitter": "https://x.com/RemotePassCom",
@@ -130194,7 +130200,13 @@
     },
     "id": "plugandplay-remotepass",
     "country": "United Arab Emirates",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-remotepass"
+    ],
+    "foundersFrom": "500-remotepass",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q119138354"
@@ -158303,11 +158315,12 @@
       "country": ""
     },
     "id": "seedcamp-fiat-republic",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q137779197"
+    "wikidata": "Q137779197",
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -158672,10 +158685,11 @@
       "country": ""
     },
     "id": "seedcamp-treecard",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -159178,10 +159192,11 @@
       "country": ""
     },
     "id": "seedcamp-salv",
-    "country": "",
+    "country": "Estonia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -159216,8 +159231,9 @@
       "country": ""
     },
     "id": "seedcamp-vyne",
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -159354,14 +159370,15 @@
     },
     "id": "seedcamp-hi-health",
     "status": "acquired",
-    "country": "",
+    "country": "Austria",
     "acquirer": "Pliant",
     "acquiredYear": 2025,
     "acquiredSource": "https://tech.eu/2025/04/17/pliant-acquires-hi-health-expanding-into-digital-insurance-payments/",
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "getpliant.com"
+    "websiteMovedTo": "getpliant.com",
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -159434,8 +159451,9 @@
       "country": ""
     },
     "id": "seedcamp-uncapped",
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -159514,8 +159532,9 @@
       "country": ""
     },
     "id": "seedcamp-nordigen",
-    "country": "",
-    "alsoIn": []
+    "country": "Latvia",
+    "alsoIn": [],
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -159670,10 +159689,11 @@
       "country": ""
     },
     "id": "seedcamp-stepladder",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -159709,14 +159729,15 @@
     },
     "id": "seedcamp-passfort",
     "status": "acquired",
-    "country": "",
+    "country": "United Kingdom",
     "acquirer": "Moody's",
     "acquiredYear": 2021,
     "acquiredSource": "https://ir.moodys.com/press-releases/news-details/2021/Moodys-Acquires-PassFort-and-Agrees-to-Acquire-kompany-Expanding-KYC-and-Compliance-Capabilities/default.aspx",
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "moodys.com"
+    "websiteMovedTo": "moodys.com",
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -159876,10 +159897,11 @@
       "country": ""
     },
     "id": "seedcamp-wevat",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -160021,8 +160043,9 @@
       "country": ""
     },
     "id": "seedcamp-fraugster",
-    "country": "",
-    "alsoIn": []
+    "country": "Germany",
+    "alsoIn": [],
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -160629,10 +160652,11 @@
       "country": ""
     },
     "id": "seedcamp-edgefolio",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -160930,14 +160954,15 @@
     },
     "id": "seedcamp-trussle",
     "status": "acquired",
-    "country": "",
+    "country": "United Kingdom",
     "acquirer": "Better",
     "acquiredYear": 2021,
     "acquiredSource": "https://better.co.uk/press/trussle-best-mortgage-broker-acquired-by-better",
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "better.co.uk"
+    "websiteMovedTo": "better.co.uk",
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -161152,11 +161177,12 @@
       "country": ""
     },
     "id": "seedcamp-property-partner",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "londonhouseexchange.com"
+    "websiteMovedTo": "londonhouseexchange.com",
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -161231,10 +161257,11 @@
       "country": ""
     },
     "id": "seedcamp-oradian",
-    "country": "",
+    "country": "Croatia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -166462,10 +166489,11 @@
       "country": ""
     },
     "id": "surge-durianpay",
-    "country": "",
+    "country": "Indonesia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "surge",
@@ -166934,8 +166962,9 @@
       "country": ""
     },
     "id": "surge-tazapay",
-    "country": "",
-    "alsoIn": []
+    "country": "Singapore",
+    "alsoIn": [],
+    "countryVia": "known"
   },
   {
     "source": "surge",
@@ -167031,10 +167060,11 @@
       "country": ""
     },
     "id": "surge-twid",
-    "country": "",
+    "country": "India",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "surge",
@@ -167132,10 +167162,11 @@
       "country": ""
     },
     "id": "surge-zet",
-    "country": "",
+    "country": "India",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "astanahub",
@@ -168699,7 +168730,7 @@
       "country": ""
     },
     "id": "villageglobal-sardine",
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
@@ -168707,7 +168738,8 @@
       "a16z-sardine"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "villageglobal",
@@ -168894,7 +168926,7 @@
       "country": ""
     },
     "id": "villageglobal-addi",
-    "country": "",
+    "country": "Colombia",
     "alsoIn": [
       "a16z"
     ],
@@ -168903,7 +168935,8 @@
     ],
     "foundersFrom": "a16z-addi",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "villageglobal",
@@ -168940,10 +168973,11 @@
       "country": ""
     },
     "id": "villageglobal-airbase",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "villageglobal",
@@ -169236,10 +169270,11 @@
       "country": ""
     },
     "id": "foundersfactory-previse",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "foundersfactory",
@@ -170087,11 +170122,12 @@
     },
     "founded": 2014,
     "id": "aef-hyphen-group",
-    "country": "",
+    "country": "Hong Kong",
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "moneyherogroup.com"
+    "websiteMovedTo": "moneyherogroup.com",
+    "countryVia": "known"
   },
   {
     "source": "aef",
@@ -170578,7 +170614,7 @@
     "id": "indexventures-argent",
     "source": "indexventures",
     "name": "Argent",
-    "description": "",
+    "description": "Crypto wallet for phones (now Ready).",
     "logo": "",
     "website": "https://www.argent.xyz",
     "sourceUrl": "https://www.indexventures.com/companies/argent/",
@@ -170813,10 +170849,11 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-capitolis",
@@ -170885,7 +170922,7 @@
     "id": "indexventures-codat",
     "source": "indexventures",
     "name": "Codat",
-    "description": "",
+    "description": "Gives banks and lenders the business data of small companies.",
     "logo": "",
     "website": "http://www.codat.io",
     "sourceUrl": "https://www.indexventures.com/companies/codat/",
@@ -171466,7 +171503,7 @@
     "id": "indexventures-metromile",
     "source": "indexventures",
     "name": "Metromile",
-    "description": "",
+    "description": "Car insurance priced by the mile.",
     "logo": "",
     "website": "http://metromile.com",
     "sourceUrl": "https://www.indexventures.com/companies/metromile/",
@@ -171601,7 +171638,7 @@
     "id": "indexventures-patreon",
     "source": "indexventures",
     "name": "Patreon",
-    "description": "",
+    "description": "Fans pay their favorite creators every month.",
     "logo": "",
     "website": "http://patreon.com",
     "sourceUrl": "https://www.indexventures.com/companies/patreon/",
@@ -172683,7 +172720,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
@@ -172693,7 +172730,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "thatch.com",
-    "contactEmail": "hello@thatch.com"
+    "contactEmail": "hello@thatch.com",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-vinyl-equity",
@@ -172895,7 +172933,7 @@
     "id": "northzone-crosslend",
     "source": "northzone",
     "name": "CrossLend",
-    "description": "",
+    "description": "Marketplace where banks sell loans to investors.",
     "logo": "",
     "website": "",
     "sourceUrl": "https://northzone.com/portfolio/crosslend",
@@ -173746,7 +173784,7 @@
     "id": "northzone-stream",
     "source": "northzone",
     "name": "Stream",
-    "description": "",
+    "description": "Lets workers take the pay they have already earned (was Wagestream).",
     "logo": "",
     "website": "http://wagestream.co.uk",
     "sourceUrl": "https://northzone.com/portfolio/stream",
@@ -173782,7 +173820,7 @@
     "id": "northzone-troop",
     "source": "northzone",
     "name": "Troop",
-    "description": "",
+    "description": "Plans company meetings and group travel.",
     "logo": "",
     "website": "",
     "sourceUrl": "https://northzone.com/portfolio/troop",
@@ -174171,7 +174209,7 @@
     "id": "northzone-zettle",
     "source": "northzone",
     "name": "Zettle",
-    "description": "",
+    "description": "Card readers and tills for small shops.",
     "logo": "",
     "website": "https://www.zettle.com/",
     "sourceUrl": "https://northzone.com/portfolio/zettle",
@@ -174203,6 +174241,9 @@
     },
     "country": "Sweden",
     "alsoIn": [],
+    "acquirer": "PayPal",
+    "acquiredYear": 2018,
+    "acquiredSource": "https://en.wikipedia.org/wiki/Zettle",
     "wikidata": "Q16325128",
     "founded": 2010,
     "foundedVia": "Wikidata"
@@ -174509,6 +174550,9 @@
       "yc"
     ],
     "status": "acquired",
+    "acquirer": "Capital One",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://www.capitalone.com/about/newsroom/capital-one-completes-acquisition-of-brex/",
     "sameAs": [
       "yc-brex"
     ],
@@ -174765,7 +174809,7 @@
     "id": "svangel-ethos",
     "source": "svangel",
     "name": "Ethos",
-    "description": "",
+    "description": "Life insurance online, mostly without a medical exam.",
     "logo": "",
     "website": "https://www.ethoslife.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -175189,6 +175233,9 @@
       "yc"
     ],
     "status": "acquired",
+    "acquirer": "WTW",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://www.wtwco.com/en-us/news/2026/01/wtw-completes-acquisition-of-newfront",
     "sameAs": [
       "yc-newfront"
     ],
@@ -175282,14 +175329,15 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q123502863",
     "founded": 2020,
     "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "foundersVia": "Wikidata",
+    "countryVia": "known"
   },
   {
     "id": "svangel-revolut",
@@ -175600,11 +175648,12 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "status": "public",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "id": "svangel-stripe",

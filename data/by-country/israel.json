@@ -12712,6 +12712,61 @@
     "contactEmail": "info@mana.bio"
   },
   {
+    "id": "a16z-overwolf",
+    "source": "a16z",
+    "name": "Overwolf",
+    "description": "Overwolf is the all-in-one platform that lets creators build, share and monetize in-game apps and mods. We help developers supercharge games with creator-made content and make a living doing what they love.",
+    "logo": "",
+    "website": "https://www.overwolf.com/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "founded": 2010,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Uri Marchand",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Alon Rabonovitz",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Gil Or",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://il.linkedin.com/company/overwolf.com",
+      "twitter": "https://twitter.com/TheOverwolf",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Israel",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q117085657",
+    "countryVia": "known"
+  },
+  {
     "id": "a16z-robinhood",
     "source": "a16z",
     "name": "Robinhood",
@@ -12769,6 +12824,64 @@
     "wikidata": "Q18155123"
   },
   {
+    "id": "a16z-toka",
+    "source": "a16z",
+    "name": "Toka",
+    "description": "Toka empowers trusted governments with breakthrough intelligence and defense technologies, strengthening national security, resilience and impact.",
+    "logo": "",
+    "website": "https://tokagroup.com",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Yaron Rosen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Alon Kantor",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Kfir Waldma",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ehud Barak",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/tokagroup/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Israel",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
+  },
+  {
     "id": "a16z-wiz",
     "source": "a16z",
     "name": "Wiz",
@@ -12810,6 +12923,9 @@
     "alsoIn": [
       "indexventures"
     ],
+    "acquirer": "Google",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/",
     "sameAs": [
       "indexventures-wiz"
     ],
@@ -12875,6 +12991,50 @@
     "founded": 2003,
     "foundedVia": "Wikidata",
     "foundersVia": "Wikidata"
+  },
+  {
+    "id": "indexventures-otterize",
+    "source": "indexventures",
+    "name": "Otterize",
+    "description": "Sets which services may talk to each other straight from the code.",
+    "logo": "",
+    "website": "https://otterize.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/otterize/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Open Source"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Israel",
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Cyera",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.cyera.com/press-releases/cyera-acquires-otterize-a-platform-for-securing-cloud-native-non-human-identities-and-data-flows-to-expand-its-data-security-platform",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cyera.com",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-outbrain",
@@ -12987,6 +13147,45 @@
     "foundedVia": "Wikidata"
   },
   {
+    "id": "indexventures-ryft",
+    "source": "indexventures",
+    "name": "Ryft",
+    "description": "Keeps companies' Apache Iceberg data lakes fast and in order.",
+    "logo": "",
+    "website": "http://ryft.io",
+    "sourceUrl": "https://www.indexventures.com/companies/ryft/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Israel",
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Cyera",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://www.businesswire.com/news/home/20260423988692/en/Cyera-Acquires-Ryft-to-Extend-its-Agentic-AI-Security-Platform",
+    "countryVia": "known"
+  },
+  {
     "id": "indexventures-wiz",
     "source": "indexventures",
     "name": "Wiz",
@@ -13030,6 +13229,9 @@
       "a16z"
     ],
     "status": "acquired",
+    "acquirer": "Google",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/",
     "sameAs": [
       "a16z-wiz"
     ],

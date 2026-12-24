@@ -3,7 +3,7 @@
     "id": "indexventures-beamery",
     "source": "indexventures",
     "name": "Beamery",
-    "description": "",
+    "description": "Software for finding, hiring and keeping talent.",
     "logo": "",
     "website": "http://www.beamery.com",
     "sourceUrl": "https://www.indexventures.com/companies/beamery/",
@@ -278,7 +278,7 @@
     "id": "indexventures-ciphercloud",
     "source": "indexventures",
     "name": "CipherCloud",
-    "description": "",
+    "description": "Security for company data in cloud apps.",
     "logo": "",
     "website": "http://ciphercloud.com",
     "sourceUrl": "https://www.indexventures.com/companies/ciphercloud/",
@@ -323,6 +323,9 @@
       "a16z"
     ],
     "status": "acquired",
+    "acquirer": "Lookout",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://en.wikipedia.org/wiki/CipherCloud",
     "sameAs": [
       "a16z-ciphercloud"
     ],
@@ -460,10 +463,11 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-datadog",
@@ -517,7 +521,7 @@
     "id": "indexventures-elementl",
     "source": "indexventures",
     "name": "Elementl",
-    "description": "",
+    "description": "Maker of Dagster, which runs companies' data pipelines.",
     "logo": "",
     "website": "http://elementl.com",
     "sourceUrl": "https://www.indexventures.com/companies/elementl/",
@@ -547,11 +551,12 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "dagster.io"
+    "websiteMovedTo": "dagster.io",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-figma",
@@ -621,7 +626,7 @@
     "id": "indexventures-humu",
     "source": "indexventures",
     "name": "Humu",
-    "description": "",
+    "description": "Small nudges that help managers and teams work better.",
     "logo": "",
     "website": "http://humu.com",
     "sourceUrl": "https://www.indexventures.com/companies/humu/",
@@ -640,7 +645,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -656,6 +661,10 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Perceptyx",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://en.wikipedia.org/wiki/Humu_(software)",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "mediaoptions.com"
@@ -855,6 +864,9 @@
       "yc"
     ],
     "status": "acquired",
+    "acquirer": "Employ",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://en.wikipedia.org/wiki/Lever_(company)",
     "sameAs": [
       "yc-lever"
     ],
@@ -869,7 +881,7 @@
     "id": "indexventures-lookout",
     "source": "indexventures",
     "name": "Lookout",
-    "description": "",
+    "description": "Security for phones and tablets.",
     "logo": "",
     "website": "http://lookout.com",
     "sourceUrl": "https://www.indexventures.com/companies/lookout/",
@@ -1125,7 +1137,7 @@
     "id": "indexventures-patreon",
     "source": "indexventures",
     "name": "Patreon",
-    "description": "",
+    "description": "Fans pay their favorite creators every month.",
     "logo": "",
     "website": "http://patreon.com",
     "sourceUrl": "https://www.indexventures.com/companies/patreon/",
@@ -1318,7 +1330,7 @@
     "id": "indexventures-safetyculture",
     "source": "indexventures",
     "name": "Mitti",
-    "description": "",
+    "description": "Checklists and inspections for safer workplaces.",
     "logo": "",
     "website": "http://safetyculture.com",
     "sourceUrl": "https://www.indexventures.com/companies/safetyculture/",
@@ -1462,7 +1474,7 @@
     "id": "indexventures-signal-sciences",
     "source": "indexventures",
     "name": "Signal Sciences",
-    "description": "",
+    "description": "Protects web apps and APIs from attacks.",
     "logo": "",
     "website": "http://signalsciences.com",
     "sourceUrl": "https://www.indexventures.com/companies/signal-sciences/",
@@ -1479,7 +1491,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -1493,11 +1505,16 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Fastly",
+    "acquiredYear": 2020,
+    "acquiredSource": "https://www.sec.gov/Archives/edgar/data/1517413/000151741320000218/projectgriffon-closing1.htm",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "fastly.com"
+    "websiteMovedTo": "fastly.com",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-silverfin",
@@ -1733,7 +1750,7 @@
     "id": "indexventures-trustpilot",
     "source": "indexventures",
     "name": "Trustpilot",
-    "description": "",
+    "description": "Reviews of companies by their customers.",
     "logo": "",
     "website": "http://trustpilot.com",
     "sourceUrl": "https://www.indexventures.com/companies/trustpilot/",

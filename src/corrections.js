@@ -17,6 +17,7 @@
 //                            ("Life360"). Here too the source's name stays beside it.
 //                            The kind of company at the end of a name ("Inc.", "S.L.")
 //                            goes the same way, by a rule.
+//   data/lines.json         what well-known companies do, where nobody says it (see LINES).
 //   data/acquisitions.json   startups whose address now leads to the company that
 //                            bought them, which the portfolio doesn't say. Each
 //                            one was looked up: buyer, year, and where it says so.
@@ -55,6 +56,10 @@ function toEnglish(description) {
   if (!text) return '';
   return TRANSLATIONS.get(text) || (share(text) > 0.1 ? englishHalf(text) : '');
 }
+
+// What a well-known company does, in our own words, where neither its portfolio
+// nor its own site says so (data/lines.json). A text of theirs always comes first.
+const LINES = new Map(require('./data/lines.json').flatMap((x) => x.ids.map((id) => [id, x.text])));
 
 const BOUGHT = require('./data/acquisitions.json');
 const boughtBy = new Map(BOUGHT.flatMap((x) => x.ids.map((id) => [id, x])));
@@ -113,6 +118,7 @@ function correct(companies) {
       if (sale.year) c.acquiredYear = sale.year;
       if (sale.source) c.acquiredSource = sale.source;
     }
+    if (!flat(c.description) && LINES.has(c.id)) c.description = LINES.get(c.id);
     const english = toEnglish(c.description);
     if (english) { c.descriptionOriginal = c.description; c.description = english; }
   }
@@ -121,4 +127,4 @@ function correct(companies) {
 
 const isForeign = (text) => share(flat(text)) > 0.1;
 
-module.exports = { correct, latinName, toEnglish, englishHalf, isForeign, CORRECTIONS, BOUGHT };
+module.exports = { correct, latinName, toEnglish, englishHalf, isForeign, CORRECTIONS, BOUGHT, LINES };

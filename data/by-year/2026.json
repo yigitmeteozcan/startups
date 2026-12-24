@@ -8180,12 +8180,13 @@
     },
     "extra": {},
     "id": "yc-ndea",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "founded": 2024,
     "partner": "Tyler Bosmeny",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "yc",
@@ -61905,10 +61906,12 @@
     "id": "antler-coframe",
     "country": "United States",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "startx"
     ],
     "sameAs": [
-      "plugandplay-coframe"
+      "plugandplay-coframe",
+      "startx-coframe"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -65878,7 +65881,7 @@
   {
     "source": "500",
     "name": "Nawy",
-    "description": "",
+    "description": "Property marketplace in Egypt.",
     "logo": "",
     "website": "",
     "location": "United States",
@@ -66658,9 +66661,9 @@
   {
     "source": "500",
     "name": "RemotePass",
-    "description": "",
+    "description": "Payroll and onboarding for remote teams.",
     "logo": "",
-    "website": "",
+    "website": "http://www.remotepass.com",
     "location": "United Arab Emirates",
     "region": "",
     "subregion": "",
@@ -66683,17 +66686,26 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/remotepass",
+      "twitter": "https://x.com/RemotePassCom",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/remotepass"
     },
     "extra": {
       "country": "UNITED ARAB EMIRATES"
     },
     "id": "500-remotepass",
     "country": "United Arab Emirates",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-remotepass"
+    ],
+    "websiteFrom": "plugandplay-remotepass",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q119138354"
   },
   {
     "source": "500",

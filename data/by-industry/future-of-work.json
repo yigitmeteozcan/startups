@@ -2011,10 +2011,11 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-datasnipper",
@@ -2260,7 +2261,7 @@
     "id": "indexventures-notion",
     "source": "indexventures",
     "name": "Notion",
-    "description": "",
+    "description": "Notes, documents and projects in one workspace.",
     "logo": "",
     "website": "http://notion.so",
     "sourceUrl": "https://www.indexventures.com/companies/notion/",
@@ -2373,16 +2374,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-quill",
     "source": "indexventures",
     "name": "Quill",
-    "description": "",
+    "description": "Messaging for teams with fewer interruptions.",
     "logo": "",
     "website": "http://quill.chat",
     "sourceUrl": "https://www.indexventures.com/companies/quill/",
@@ -2397,7 +2399,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -2411,14 +2413,19 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Twitter",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://techcrunch.com/2021/12/07/twitter-acquires-quill-a-would-be-slack-rival-team-will-work-on-dms-as-quill-shuts-down/",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-scoop",
     "source": "indexventures",
     "name": "Scoop",
-    "description": "",
+    "description": "Once an app for carpooling to work, later planning for hybrid teams.",
     "logo": "",
     "website": "http://scoopforwork.com",
     "sourceUrl": "https://www.indexventures.com/companies/scoop/",

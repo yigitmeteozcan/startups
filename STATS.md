@@ -4,10 +4,10 @@ _Auto-generated from the dataset on 2026-12-24._
 
 | Metric | Count |
 |---|---|
-| Startups | **36,296** |
+| Startups | **36,289** |
 | Portfolio entries (a startup in two accelerators has two) | **39,254** |
 | 🦄 Unicorns ($1B+) | **415** |
-| 💰 Exits | **3821** |
+| 💰 Exits | **3833** |
 | 🌱 B Corps | **29** |
 | 👤 Founder profiles | **25,253** |
 | Current session | **0** |
@@ -96,20 +96,20 @@ _Auto-generated from the dataset on 2026-12-24._
 ```
 
 ## Top countries
-1. **United States** — 16190
+1. **United States** — 16590
 2. **Japan** — 3135
-3. **Spain** — 2939
-4. **United Kingdom** — 1760
-5. **France** — 1339
-6. **Canada** — 1235
-7. **Germany** — 815
-8. **India** — 575
-9. **Singapore** — 524
+3. **Spain** — 2941
+4. **United Kingdom** — 1794
+5. **France** — 1341
+6. **Canada** — 1241
+7. **Germany** — 819
+8. **India** — 593
+9. **Singapore** — 530
 10. **Belgium** — 442
-11. **Israel** — 401
-12. **Netherlands** — 377
-13. **South Korea** — 371
-14. **Australia** — 349
+11. **Israel** — 405
+12. **Netherlands** — 376
+13. **South Korea** — 372
+14. **Australia** — 355
 15. **Italy** — 319
 
 ## Top cities
@@ -150,7 +150,7 @@ _Auto-generated from the dataset on 2026-12-24._
 1. **AI** — 4598
 2. **Fintech** — 3512
 3. **SaaS** — 2451
-4. **Healthcare** — 1898
+4. **Healthcare** — 1899
 5. **Artificial intelligence and machine learning** — 1686
 6. **Consumer** — 1426
 7. **Mobile** — 1249

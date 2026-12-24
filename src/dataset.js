@@ -443,6 +443,11 @@ function complete(companies, rootDir = '.') {
   for (const c of out) if (!c.country && cleared.has(c.id)) { c.country = cleared.get(c.id); c.countryVia = 'fda'; }
   applyWikidata(out, loadWikidata(rootDir));
   applyNews(out);
+  // Last: well-known companies whose country none of these say, added by hand (data/countries.json).
+  for (const [country, ids] of Object.entries(require('./data/countries.json'))) {
+    const known = new Set(ids);
+    for (const c of out) if (!c.country && known.has(c.id)) { c.country = country; c.countryVia = 'known'; }
+  }
   applyMilestones(out, file('milestones.json'), file('grants.json'), file('eu-projects.json'));
   return markNew(out);
 }

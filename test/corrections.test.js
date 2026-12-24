@@ -120,3 +120,23 @@ test('a place in capitals is written like the others, a short name stays', () =>
   assert.equal(at('HIPODROMO-CUAUHTEMOC, Federal District, Mexico'), 'Hipodromo-Cuauhtemoc, Federal District, Mexico');
   for (const as of ['USA', 'NYC, USA', 'San Francisco, CA, USA']) assert.equal(at(as), as);
 });
+
+test('what a well-known company does: only where nobody says it, each startup once', () => {
+  const { LINES, correct } = require('../src/corrections');
+  const rows = require('../src/data/lines.json');
+  assert.equal(LINES.size, rows.flatMap((x) => x.ids).length, 'no startup twice');
+  for (const x of rows) assert.ok(x.text.length > 9 && x.text.length < 110 && /[.]$|\)\.$/.test(x.text) && !/[‘’“”—]/.test(x.text), x.text);
+  const [mine, theirs] = correct([{ id: 'a16z-github', name: 'GitHub', description: '' }, { id: 'svangel-github', name: 'GitHub', description: 'Their own text.' }]);
+  assert.match(mine.description, /developers/);
+  assert.equal(theirs.description, 'Their own text.');
+});
+
+test('the country of well-known companies, added by hand: real names, each startup once', () => {
+  const lands = require('../src/data/countries.json');
+  const all = require('../data/all.json');
+  const by = new Map((all.companies || all).map((c) => [c.id, c]));
+  const names = new Set([...by.values()].filter((c) => c.countryVia !== 'known').map((c) => c.country));
+  const ids = Object.values(lands).flat();
+  assert.equal(new Set(ids).size, ids.length);
+  for (const [land, list] of Object.entries(lands)) { assert.ok(names.has(land), land); for (const id of list) assert.ok(by.get(id) && by.get(id).country, id); }
+});

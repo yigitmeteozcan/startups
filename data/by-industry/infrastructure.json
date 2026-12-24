@@ -28847,13 +28847,14 @@
     },
     "extra": {},
     "id": "yc-glasskube",
-    "country": "",
+    "country": "Austria",
     "alsoIn": [],
     "founded": 2023,
     "partner": "Tyler Bosmeny",
     "openRoles": 2,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "yc",
@@ -45178,7 +45179,7 @@
     "id": "indexventures-ciphercloud",
     "source": "indexventures",
     "name": "CipherCloud",
-    "description": "",
+    "description": "Security for company data in cloud apps.",
     "logo": "",
     "website": "http://ciphercloud.com",
     "sourceUrl": "https://www.indexventures.com/companies/ciphercloud/",
@@ -45223,6 +45224,9 @@
       "a16z"
     ],
     "status": "acquired",
+    "acquirer": "Lookout",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://en.wikipedia.org/wiki/CipherCloud",
     "sameAs": [
       "a16z-ciphercloud"
     ],
@@ -45544,7 +45548,7 @@
     "id": "indexventures-signal-sciences",
     "source": "indexventures",
     "name": "Signal Sciences",
-    "description": "",
+    "description": "Protects web apps and APIs from attacks.",
     "logo": "",
     "website": "http://signalsciences.com",
     "sourceUrl": "https://www.indexventures.com/companies/signal-sciences/",
@@ -45561,7 +45565,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -45575,11 +45579,16 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Fastly",
+    "acquiredYear": 2020,
+    "acquiredSource": "https://www.sec.gov/Archives/edgar/data/1517413/000151741320000218/projectgriffon-closing1.htm",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "fastly.com"
+    "websiteMovedTo": "fastly.com",
+    "countryVia": "known"
   },
   {
     "id": "svangel-factory",

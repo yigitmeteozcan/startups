@@ -3490,7 +3490,7 @@
     "id": "indexventures-beamery",
     "source": "indexventures",
     "name": "Beamery",
-    "description": "",
+    "description": "Software for finding, hiring and keeping talent.",
     "logo": "",
     "website": "http://www.beamery.com",
     "sourceUrl": "https://www.indexventures.com/companies/beamery/",
@@ -3653,16 +3653,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-humu",
     "source": "indexventures",
     "name": "Humu",
-    "description": "",
+    "description": "Small nudges that help managers and teams work better.",
     "logo": "",
     "website": "http://humu.com",
     "sourceUrl": "https://www.indexventures.com/companies/humu/",
@@ -3681,7 +3682,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -3697,6 +3698,10 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Perceptyx",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://en.wikipedia.org/wiki/Humu_(software)",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "mediaoptions.com"
@@ -3819,7 +3824,7 @@
     "id": "indexventures-personio",
     "source": "indexventures",
     "name": "Personio",
-    "description": "",
+    "description": "HR software for small and mid-sized companies.",
     "logo": "",
     "website": "http://personio.com",
     "sourceUrl": "https://www.indexventures.com/companies/personio/",

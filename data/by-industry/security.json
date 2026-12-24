@@ -11666,10 +11666,11 @@
       "country": ""
     },
     "id": "seedcamp-certifaction",
-    "country": "",
+    "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -11823,10 +11824,11 @@
       "country": ""
     },
     "id": "seedcamp-salv",
-    "country": "",
+    "country": "Estonia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -12117,8 +12119,9 @@
       "country": ""
     },
     "id": "seedcamp-fraugster",
-    "country": "",
-    "alsoIn": []
+    "country": "Germany",
+    "alsoIn": [],
+    "countryVia": "known"
   },
   {
     "source": "seedcamp",
@@ -21592,10 +21595,11 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-castle",
@@ -21700,7 +21704,7 @@
     "id": "indexventures-ciphercloud",
     "source": "indexventures",
     "name": "CipherCloud",
-    "description": "",
+    "description": "Security for company data in cloud apps.",
     "logo": "",
     "website": "http://ciphercloud.com",
     "sourceUrl": "https://www.indexventures.com/companies/ciphercloud/",
@@ -21745,6 +21749,9 @@
       "a16z"
     ],
     "status": "acquired",
+    "acquirer": "Lookout",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://en.wikipedia.org/wiki/CipherCloud",
     "sameAs": [
       "a16z-ciphercloud"
     ],
@@ -21796,7 +21803,7 @@
     "id": "indexventures-expel",
     "source": "indexventures",
     "name": "Expel",
-    "description": "",
+    "description": "Watches companies' security around the clock.",
     "logo": "",
     "website": "http://expel.io",
     "sourceUrl": "https://www.indexventures.com/companies/expel/",
@@ -21825,11 +21832,12 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "expel.com"
+    "websiteMovedTo": "expel.com",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-fireblocks",
@@ -21914,7 +21922,7 @@
     "id": "indexventures-jumbo",
     "source": "indexventures",
     "name": "Jumbo",
-    "description": "",
+    "description": "App that sets your privacy settings on big platforms for you.",
     "logo": "",
     "website": "http://www.jumboprivacy.com",
     "sourceUrl": "https://www.indexventures.com/companies/jumbo-privacy/",
@@ -21958,7 +21966,7 @@
     "id": "indexventures-lookout",
     "source": "indexventures",
     "name": "Lookout",
-    "description": "",
+    "description": "Security for phones and tablets.",
     "logo": "",
     "website": "http://lookout.com",
     "sourceUrl": "https://www.indexventures.com/companies/lookout/",
@@ -22024,7 +22032,7 @@
     "id": "indexventures-persona",
     "source": "indexventures",
     "name": "Persona",
-    "description": "",
+    "description": "Identity checks for online businesses.",
     "logo": "",
     "website": "https://withpersona.com/",
     "sourceUrl": "https://www.indexventures.com/companies/persona/",
@@ -22178,7 +22186,7 @@
     "id": "indexventures-signal-sciences",
     "source": "indexventures",
     "name": "Signal Sciences",
-    "description": "",
+    "description": "Protects web apps and APIs from attacks.",
     "logo": "",
     "website": "http://signalsciences.com",
     "sourceUrl": "https://www.indexventures.com/companies/signal-sciences/",
@@ -22195,7 +22203,7 @@
     "programSlugs": [
       "indexventures"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -22209,11 +22217,16 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Fastly",
+    "acquiredYear": 2020,
+    "acquiredSource": "https://www.sec.gov/Archives/edgar/data/1517413/000151741320000218/projectgriffon-closing1.htm",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "fastly.com"
+    "websiteMovedTo": "fastly.com",
+    "countryVia": "known"
   },
   {
     "id": "indexventures-stytch",
@@ -22297,6 +22310,9 @@
       "a16z"
     ],
     "status": "acquired",
+    "acquirer": "Google",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/",
     "sameAs": [
       "a16z-wiz"
     ],
