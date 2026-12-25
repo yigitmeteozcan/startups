@@ -179,10 +179,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2009,
     "sameAs": [
       "a16z-mixpanel"
     ],
-    "founded": 2009,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q25048114"
@@ -1083,7 +1083,18 @@
       "date": "2024-03-05"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-11-09",
+        "stage": "",
+        "amountEur": 42900000,
+        "amountUsd": 49649761,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2161980/000216198026000001/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -1782,11 +1793,11 @@
     "id": "yc-flashdrive",
     "country": "United States",
     "alsoIn": [],
+    "founded": 2026,
+    "partner": "Pete Koomen",
     "sameAs": [
       "yc-wondersearch"
     ],
-    "founded": 2026,
-    "partner": "Pete Koomen",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1851,8 +1862,8 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Raphael Schaad",
+    "newSince": "2026-12-18",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "newSince": "2026-12-18"
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

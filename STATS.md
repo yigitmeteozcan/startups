@@ -96,7 +96,7 @@ _Auto-generated from the dataset on 2026-12-25._
 ```
 
 ## Top countries
-1. **United States** — 16592
+1. **United States** — 16594
 2. **Japan** — 3135
 3. **Spain** — 2941
 4. **United Kingdom** — 1795
