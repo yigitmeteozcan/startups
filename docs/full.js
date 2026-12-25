@@ -11,7 +11,7 @@ window.Full = (() => {
 
   const ROWS = [
     ["Finding startups", "36,000+ on a list", "The same list for every fund", "Founders on no list yet", "Its scout joins the dots: code, launch posts, registers, job changes"],
-    ["How it picks", "Filters", "You choose country, industry and year", "Simulations", "Every signal weighed together, then many runs for each founder"],
+    ["How it picks", "Filters", "You choose country, industry and year", "Finch 1.5, its own model", "Every signal weighed together, then many simulations for each founder"],
     ["The data", "Public pages", "Portfolios, rounds, grants, launches", "Millions of data points", "Academic, financial and company data, weighed together"],
     ["Analyst note", "From public facts", "Good for a first look", "From the pitch in your inbox", "Forward it, and the note comes back by your fund’s own rules"],
     ["Founder check", "Links to click", "LinkedIn, X, GitHub", "One click on a name", "Who it is, then the due diligence checks"],
@@ -32,7 +32,7 @@ window.Full = (() => {
         h("tbody", {}, ROWS.map(([name, a, b, c, d]) => h("tr", {}, h("th", { scope: "row" }, name), cell([a, b]), cell([c, d])))))),
       h("div", { class: "lite-acts" },
         h("a", { class: "btn btn-ink", href: demo() }, "Play the live demo"),
-        h("a", { class: "btn", href: call("full"), target: "_blank", rel: "noopener" }, "Book a call"), stay));
+        h("a", { class: "btn", href: call("full"), target: "_blank", rel: "noopener" }, "Book a call"), h("a", { class: "btn", href: "finch-1.5-benchmark.pdf", target: "_blank", rel: "noopener" }, "Benchmark (PDF)"), stay));
     for (const b of [x, stay]) b.addEventListener("click", () => box.close());
     box.addEventListener("click", (e) => { if (e.target === box) box.close(); }); // beside the box
     document.body.append(box);

@@ -9,6 +9,7 @@
   const T = window.DemoStory;
   const $ = (id) => document.getElementById(id);
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const BENCH = "finch-1.5-benchmark.pdf";
   const CALL = "https://cal.com/paperfinch/demo?utm_source=startup-portfolios&utm_medium=live-demo";
 
   // ── Building elements ───────────────────────────────────────────────────────
@@ -29,7 +30,7 @@
     mail: ["M4 6h16v12H4z", "m4.5 6.5 7.5 6 7.5-6"], chat: ["M4 5h16v11H11l-4 3.5V16H4z"], web: ["M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "M3.5 12h17M12 3.5c5 5 5 12 0 17M12 3.5c-5 5-5 12 0 17"],
     board: ["M4 5h4.5v14H4zM10 5h4.5v9H10zM16 5h4v6h-4z"], wa: ["M3.5 4.5h12v8.5H9l-3 2.6V13H3.5z", "M18 9h2.5v8.5H18V20l-3-2.5H9.5v-2"],
     check: ["m5 12.5 4.5 4.5L19 7.5"], x: ["M6 6l12 12M18 6 6 18"], down: ["M7 13V4h9.5l2.5 6.5V13h-5.5l1 5.5-1.6 1.5L8.6 14H7z", "M4 4v9"], up: ["M7 11v9h9.5l2.5-6.5V11h-5.5l1-5.5L12.9 4 8.6 10H7z", "M4 20v-9"], copy: ["M8 8h12v12H8z", "M16 8V4H4v12h4"],
-    send: ["M12 19V5M6 11l6-6 6 6"], reply: ["M10 7l-6 5 6 5", "M4 12h10a6 6 0 0 1 6 6"], plus: ["M12 5v14M5 12h14"], back: ["M15 6l-6 6 6 6"], play: ["M8 5l11 7-11 7z"], file: ["M6 3h8l4 4v14H6z", "M14 3v4h4"], warn: ["M12 4 3 19.5h18z", "M12 10v4.5M12 17v.2"], link: ["M10 13.5a4 4 0 0 0 6 .4l2.5-2.5a4 4 0 0 0-5.7-5.7L11.5 7", "M14 10.5a4 4 0 0 0-6-.4l-2.5 2.5a4 4 0 0 0 5.7 5.7l1.3-1.3"], net: ["M5 4h9v16H5z", "M14 9h5v11h-5M8 8h3M8 12h3M8 16h3"], rewind: ["M11 6 4 12l7 6zM20 6l-7 6 7 6z"], pause: ["M8 5v14M16 5v14"],
+    send: ["M12 19V5M6 11l6-6 6 6"], reply: ["M10 7l-6 5 6 5", "M4 12h10a6 6 0 0 1 6 6"], plus: ["M12 5v14M5 12h14"], back: ["M15 6l-6 6 6 6"], play: ["M8 5l11 7-11 7z"], file: ["M6 3h8l4 4v14H6z", "M14 3v4h4"], warn: ["M12 4 3 19.5h18z", "M12 10v4.5M12 17v.2"], link: ["M10 13.5a4 4 0 0 0 6 .4l2.5-2.5a4 4 0 0 0-5.7-5.7L11.5 7", "M14 10.5a4 4 0 0 0-6-.4l-2.5 2.5a4 4 0 0 0 5.7 5.7l1.3-1.3"], net: ["M5 4h9v16H5z", "M14 9h5v11h-5M8 8h3M8 12h3M8 16h3"], note: ["M6 4h12v16H6z", "M9 8.5h6M9 12h6M9 15.5h3"], mic: ["M12 3.5a2.8 2.8 0 0 0-2.8 2.8v5a2.8 2.8 0 0 0 5.6 0v-5A2.8 2.8 0 0 0 12 3.5z", "M6 11a6 6 0 0 0 12 0M12 17v3.5"], rewind: ["M11 6 4 12l7 6zM20 6l-7 6 7 6z"], pause: ["M8 5v14M16 5v14"],
   };
   function pic(name) {
     const el = document.createElementNS(NS, "svg");
@@ -50,23 +51,24 @@
   const score = T.CHAPTERS.map(() => ({ hand: null, pf: null })); // what the visitor really did
   const seen = new Set(); // what has already been drawn once does not fly in again
 
-  const FOUND = T.FOUNDERS.map((f) => ({ id: f.id, n: f.n, stage: "New", what: f.what, city: f.city, round: "Not raised", team: f.team, tr: f.tr, src: `Scout, ${f.sig[0][0]}`, note: `${f.sig.length} signals, way in`, by: "pf" }));
+  const FOUND = T.FOUNDERS.map((f) => ({ id: f.id, n: f.n, stage: "New", what: f.what, city: f.city, round: "Not raised", team: f.team, tr: f.tr, src: `Scout, ${f.ev[0].s}`, note: `${f.ev.length} finds, way in`, by: "pf" }));
   const byPf = (x) => ({ ...x, stage: "New", by: "pf" });
-  const after = { pitch: [byPf(T.PORTLANE)], page: [byPf(T.LOOMFIELD)], hunt: FOUND, inbox: [], phone: [] };
+  const after = { pitch: [byPf(T.PORTLANE)], page: [byPf(T.LOOMFIELD)], hunt: FOUND, inbox: [], phone: T.DECK.filter((d) => d.yes && !d.dup).map(byPf), voice: [byPf(T.HALDEN)] };
   const no = (id) => T.CHAPTERS.findIndex((c) => c.id === id);
   const is = (id) => T.CHAPTERS[S.ch].id === id;
-  const SIX = ["maya", "mira", "deniz", "henrik", "kerem", "noor"], REST = ["hunt", "portlane", "meet", "lunch"];
+  const SIX = ["maya", "mira", "deniz", "henrik", "kerem", "noor"], REST = ["hunt", "portlane", "law", "meet", "ravi", "lunch"];
+  const chats = (id) => id === "phone" || id === "voice";
   const listFor = (ch) => (ch < no("hunt") ? REST.slice(1) : ch === no("hunt") ? REST : [...SIX, ...REST]);
 
   function scene(ch, mode) {
     run++;
-    const id = T.CHAPTERS[ch].id, app = id === "phone" ? "wa" : id === "page" ? "net" : "mail";
+    const id = T.CHAPTERS[ch].id, app = chats(id) ? "wa" : id === "page" ? "net" : "mail";
     S = {
-      ch, mode, i: 0, busy: false, app, up: [id === "phone" ? "mail" : "board", app], veil: null,
-      open: null, read: new Set(id === "phone" ? listFor(ch) : REST.filter((x) => x !== { pitch: "portlane", hunt: "hunt" }[id])), told: {}, compose: null, exhibitor: 0, leaf: -1,
-      chat: [], draft: "", thinking: false, hits: null, picked: false,
+      ch, mode, i: 0, busy: false, app, up: [chats(id) ? "mail" : "board", app], veil: null,
+      open: null, read: new Set(chats(id) ? listFor(ch) : REST.filter((x) => x !== { pitch: "portlane", hunt: "hunt" }[id])), told: {}, compose: null, exhibitor: 0, leaf: -1,
+      chat: [], draft: "", thinking: false, hits: null,
       items: [...T.BOARD, ...T.CHAPTERS.slice(0, ch).flatMap((c) => after[c.id])].map((x) => ({ ...x })), cell: null, view: "deals", lps: [...T.LPS], kpis: [...T.KPIS],
-      talk: id === "phone" ? "group" : null, photo: null, wrong: null, heard: 0, group: false,
+      talk: id === "phone" ? "group" : id === "voice" ? "deniz" : null, hear: "", lines: [], vo: null, who: null, home: false, why: null, photo: null, wrong: null, heard: 0, group: false,
       panel: null, note: null, trace: 0, ask: "", asked: false, sim: false, founders: false, added: new Set(), lanes: null, look: null, approved: false, card: 0, yes: [], no: [],
     };
     score[ch][mode] = { clicks: 0, moves: 0, chars: 0, min: 0 };
@@ -77,7 +79,8 @@
   const HELLO = {
     pitch: [["Selin Aksoy", T.MAILS.portlane.subj, "mail"], ["Paperfinch", "I’m on. Send me anything.", "pf"]], page: [["Kerem Uslu", "Have you seen Loomfield? Sent you their page", "wa"], ["Paperfinch", "The Chrome extension is on.", "pf"]],
     hunt: [["Deniz Arman", T.MAILS.hunt.subj, "mail"], ["Paperfinch", "The scout is ready.", "pf"]], inbox: [["Mail", "6 new emails", "mail"], ["Paperfinch", "I can take these six.", "pf"]],
-    phone: [["Deniz Arman", "3 photos and a voice message", "wa"], ["Paperfinch", "I found 6 things in your chats.", "pf"]],
+    phone: [["Deniz Arman", "3 photos", "wa"], ["Paperfinch", "I found 5 things in your chats.", "pf"]],
+    voice: [["Deniz Arman", `Voice message, ${T.VOICE.len}`, "wa"], ["Paperfinch", "Forward it. I’ll listen.", "pf"]],
   };
   const guard = (fn) => { const at = run; return (...a) => (at === run ? fn(...a) : undefined); };
   // A pause that never ends when the scene is gone, so nothing runs on in the next one.
@@ -164,14 +167,28 @@
     S.card++; paint();
   };
 
-  // ── The five chapters ───────────────────────────────────────────────────────
+  // The long voice message: by hand you hear it go by, Paperfinch keeps every word.
+  async function listen() {
+    const v = T.VOICE.seg;
+    for (let i = 0; i < v.length; i++) {
+      S.heard = (i + 1) / v.length; S.hear = v[i].s.replace(/[{}]/g, ""); paint();
+      await wait(auto ? 1150 : 950);
+    }
+    S.hear = ""; 
+  }
+  async function hearOut() {
+    S.vo = { n: 0, done: -1 }; front("pf"); paint();
+    for (const x of T.VOICE.seg) { S.vo.n++; paint(); await wait(calm ? 0 : 420 + x.s.length * 6); }
+  }
+
+  // ── The six chapters ───────────────────────────────────────────────────────
   const PLAY = [
     { hand: [
       { app: "mail", k: "mail:portlane", min: 2, say: "A founder wrote to you. Open the email.", do: openMail("portlane") },
       { app: "mail", k: "deck", min: 6, say: "Read the deck. 14 pages.", do: leaf },
       { app: "chat", k: "ask", min: 3, say: "Give the deck to your AI chatbot and ask for a note.", do: ask("lane1") },
-      { app: "chat", k: "ask", min: 3, say: "A good summary of the deck. But is it true? Ask again.", do: ask("lane2") },
-      { app: "web", k: "next", min: 12, say: "It can’t open those pages. You look them up yourself.", do: look("lane") },
+      { app: "chat", k: "ask", min: 3, say: "A good summary. Now the team, the market and the customers.", do: ask("lane2") },
+      { app: "web", k: "next", min: 8, say: "Good answer. You still check what matters, one tab at a time.", do: look("lane") },
       { app: "board", k: "new", min: 7, say: "Now fill the pipeline, one column at a time.", do: fill(T.HAND.portlane) },
     ], pf: [
       { app: "mail", k: "mail:portlane", min: 1, say: "Same email. Open it.", do: openMail("portlane") },
@@ -182,9 +199,8 @@
     { hand: [
       { app: "net", k: "copylink", min: 1, say: "Kerem sent you a company page. Copy the link.", do: () => { say("Link copied"); } },
       { app: "chat", k: "ask", min: 3, say: "Paste it into your chatbot and ask for your columns.", do: ask("page1") },
-      { app: "net", k: "copyabout", min: 2, say: "It can’t open the page. Go back and copy the text.", do: async () => { S.picked = true; paint(); say("Text copied"); await wait(500); } },
-      { app: "chat", k: "ask", min: 3, say: "Paste the text and ask again.", do: ask("page2") },
-      { app: "board", k: "new", min: 9, say: "Now carry it into the pipeline, column by column.", do: fill(T.HAND.loomfield) },
+      { app: "chat", k: "ask", min: 2, say: "It found the founders too. Ask for a note and a comparison.", do: ask("page2") },
+      { app: "board", k: "new", min: 8, say: "The answer is good. Now carry it into the pipeline, column by column.", do: fill(T.HAND.loomfield) },
     ], pf: [
       { app: "net", k: "pf-add", min: 1, say: "The extension puts a button on the page. Press it.", do: study("loomfield", T.LOOMFIELD) },
       { app: "board", k: "item:loomfield", min: 1, say: "Every column is filled, with a note behind it.", do: show("loomfield") },
@@ -192,8 +208,8 @@
     { hand: [
       { app: "mail", k: "mail:hunt", min: 2, say: "Your partner needs something. Open the email.", do: openMail("hunt") },
       { app: "chat", k: "ask", min: 4, say: "Ask your chatbot for founders nobody knows yet.", do: ask("hunt1") },
-      { app: "chat", k: "ask", min: 3, say: "All of them have raised. Two are in your “Passed” list. Ask again.", do: ask("hunt2") },
-      { app: "web", k: "next", min: 40, say: "Good advice, and all of it is work for you. Start with the profiles.", do: look("s1") },
+      { app: "chat", k: "ask", min: 3, say: "All of them have raised. Three are in your “Passed” list. Ask again.", do: ask("hunt2") },
+      { app: "web", k: "next", min: 40, say: "Three names. Have they raised? Check them, and go on from there.", do: look("s1") },
       { app: "web", k: "next", min: 38, say: "One maybe. Go on.", do: look("s2") },
       { app: "web", k: "next", min: 27, say: "Now Hacker News and GitHub.", do: look("s3") },
       { app: "board", k: "new", min: 6, say: "Write the one maybe into the pipeline.", do: fill(T.HAND.maybe) },
@@ -204,7 +220,9 @@
         await type(T.CHAT.hunt1[0], (s) => { S.ask = s; write("[data-w=scout]")(s); });
         S.sim = true; paint(); await simulate(); S.founders = true;
       } },
-      { app: "pf", k: "addall", min: 5, say: "Four founders, each with the signals behind them. Add them.", also: /^add:/, do: async (k) => {
+      { app: "pf", k: "why:ece", also: /^why:/, min: 2, say: "Four founders. Open Ece and see how it got there.", rest: 4200, do: async (k) => { S.why = k ? k.slice(4) : "ece"; paint(); await wait(900); } },
+      { app: "pf", k: "addall", min: 3, say: "Every step has its source. Add all four.", also: /^add:/, do: async (k) => {
+        S.why = null;
         const one = /^add:(.+)/.exec(k || "");
         for (const f of T.FOUNDERS) { if (S.added.has(f.id) || (one && one[1] !== f.id)) continue; S.added.add(f.id); S.items.push(FOUND.find((x) => x.id === f.id)); paint(); if (!one) await wait(240); }
         return S.added.size === T.FOUNDERS.length;
@@ -227,7 +245,7 @@
       } },
       { app: "mail", k: "mail:deniz", min: 2, out: true, say: "It is past noon, and this one was due at noon.", do: openMail("deniz") },
       { app: "chat", k: "ask", min: 10, say: "Due diligence. Ask the chatbot first.", do: ask("ferro") },
-      { app: "web", k: "next", min: 38, say: "It gave you a checklist. Now work through it.", do: look("ferro") },
+      { app: "web", k: "next", min: 32, say: "Upload the contracts, open the registers, compare.", do: look("ferro") },
       { app: "mail", k: "reply", min: 18, say: "The call is over by now. Send what you have.", do: answer("deniz", T.DENIZ_REPLY) },
       { app: "mail", k: "mail:mira", min: 2, say: "Next. A company of yours sends its numbers.", do: openMail("mira") },
       { app: "board", k: "newkpi", min: 8, say: "Type the numbers into the sheet.", do: async () => {
@@ -254,25 +272,40 @@
     ] },
     { hand: [
       { app: "wa", k: "talk:deniz", min: 2, say: "Your partner wrote to you in the chat. It was due before lunch.", do: () => { S.talk = "deniz"; paint(); } },
-      { app: "wa", k: "photo:napkin", min: 2, say: "Three photos and a voice message. Open the first one.", do: () => { S.photo = "napkin"; paint(); } },
+      { app: "wa", k: "photo:napkin", min: 2, say: "Three photos from a founder dinner. Open the first one.", do: () => { S.photo = "napkin"; paint(); } },
       { app: "wa", k: "name:1", also: /^name:/, min: 5, say: "Which company is it?", do: pick("napkin") },
       { app: "board", k: "new", min: 9, say: "Type it into the pipeline.", do: fill(T.READ.napkin.item) },
-      { app: "wa", k: "photo:slide", min: 2, out: true, say: "One down. Open the next photo.", do: () => { S.talk = "deniz"; S.photo = "slide"; paint(); } },
-      { app: "wa", k: "name:0", also: /^name:/, min: 5, say: "And this one?", do: pick("slide") },
-      { app: "board", k: "new", min: 9, say: "Type it in again.", do: fill(T.READ.slide.item) },
-      { app: "wa", k: "voice", min: 6, say: "Now the voice message. You play it three times.", do: async () => { for (let i = 1; i <= 30; i++) { S.heard = i / 30; const el = find(".voice i"); if (el) el.style.width = `${(i % 10 || 10) * 10}%`; await wait(70); } say("“Halden something”, from Bergen"); } },
+      { app: "wa", k: "photo:slide", min: 19, out: true, say: "One down, two photos to go. The same again.", do: async () => {
+        S.talk = "deniz"; S.photo = "slide"; paint(); await wait(1200); S.photo = null; S.items.push({ ...T.READ.slide.item, by: "hand" }); paint(); say("Karsa typed in. The card was Ferro, which you had"); await wait(900);
+      } },
       { app: "wa", k: "talk:group", min: 26, say: "Then 80 messages in the group.", do: async () => { S.talk = "group"; S.group = true; paint(); await wait(1000); } },
     ], pf: [
       { app: "wa", k: "found", min: 0, say: "Paperfinch has read along. It asks before it adds anything.", do: () => { S.panel = "deck"; S.card = 0; paint(); } },
-      ...T.DECK.map((d, i) => ({ app: "wa", k: d.yes ? "yes" : "no", also: /^(yes|no)$/, min: i % 2 ? 0 : 1, say: ["The napkin, cleaned up. Add it?", "The slide. Add it?", "It noticed you already have this one.", "It listened to the voice message too.", "This one was in the group.", "And this one? You decide."][i], do: (k) => deck(k || (d.yes ? "yes" : "no"))() })),
-      { app: "board", k: "item:voltrace", min: 0, say: "Four new startups, no typing. Have a look.", do: show("voltrace") },
+      ...T.DECK.map((d, i) => ({ app: "wa", k: d.yes ? "yes" : "no", also: /^(yes|no)$/, min: i % 2 ? 0 : 1, say: ["The napkin, cleaned up. Add it?", "The slide. Add it?", "It noticed you already have this one.", "This one was in the group.", "And this one? You decide."][i], do: (k) => deck(k || (d.yes ? "yes" : "no"))() })),
+      { app: "board", k: "item:voltrace", min: 0, say: "Three new startups, no typing. Have a look.", do: show("voltrace") },
+    ] },
+    { hand: [
+      { app: "wa", k: "voice", min: 10, say: "Deniz sent a voice message. Almost ten minutes. Listen.", do: listen },
+      { app: "notes", k: "jot", min: 14, say: "Play it again and write down what Deniz wants.", do: async () => { for (const n of T.VOICE.notes) { S.lines.push([""]); paint(); await type(n, (t) => { S.lines[S.lines.length - 1][0] = t; write("[data-w=jot]")(t); }); await wait(120); } } },
+      { app: "board", k: "new", min: 9, say: "First the startup. You heard the name twice and are still not sure.", do: fill(T.HAND.halden) },
+      { app: "notes", k: "rest", min: 54, out: true, say: "Now the other six: emails, a calendar, a search.", do: async () => { for (let i = 0; i < S.lines.length; i++) { S.lines[i][1] = T.VOICE.did[i]; paint(); await wait(520); } notify("Deniz Arman", "Wednesday? I said Thursday 😅 And did you remind me about Paolo?", "wa"); await wait(1500); } },
+    ], pf: [
+      { app: "wa", k: "pf-voice", min: 1, say: "Same voice message. Send it to Paperfinch.", do: hearOut },
+      { app: "pf", k: "who:0", also: /^who:/, min: 1, say: "It understood nine wishes, one of them taken back. It asks about one thing.", rest: 2600, do: async (k) => { S.who = Number(k.slice(4)); paint(); await wait(300); } },
+      { app: "pf", k: "doall", min: 3, say: "Read what it will do. Then let it.", rest: 2600, do: async () => {
+        const ids = Object.keys(T.VOICE.acts); S.vo.done = 0;
+        for (const id of ids) { S.vo.done++; if (id === "halden") S.items.push(byPf(T.HALDEN)); if (id === "tessel") Object.assign(S.items.find((x) => x.id === "tessel"), { stage: "Passed", note: "Look again in June" }); if (id === "orbit") S.items.find((x) => x.id === "orbit").note = "Cohorts asked for"; paint(); await wait(300); }
+      } },
+      { app: "board", k: "item:halden", min: 0, say: "Halden Grid is in the pipeline, with the right name.", do: show("halden") },
+      { app: "pf", k: "home", min: 0, say: "That was the day. See it in numbers.", do: async () => { S.home = true; paint(); await wait(500); } },
+      { app: "pf", k: "finish", min: 0, say: "Your Monday in numbers. Look around, then finish.", rest: 6000, do: () => {} },
     ] },
   ];
 
   // ── Drawing the apps ────────────────────────────────────────────────────────
-  const APPS = { mail: "Mail", chat: "Chatbot", web: "Search", net: "Company page", board: "Pipeline", wa: "Chats", pf: "Paperfinch" };
+  const APPS = { mail: "Mail", chat: "Chatbot", web: "Search", net: "Company page", board: "Pipeline", wa: "Chats", notes: "Notes", pf: "Paperfinch" };
   const URLS = { chat: "chatbot.example", web: "search.example", net: "people.example/company/loomfield", wa: "chats.example" }; // these three live in the browser
-  const appsFor = () => (S.mode === "pf" ? ["mail", ...(is("page") ? ["net"] : []), "wa", "board", "pf"] : ["mail", "chat", ...(is("page") ? ["net"] : is("phone") ? [] : ["web"]), "wa", "board"]);
+  const appsFor = () => (S.mode === "pf" ? ["mail", ...(is("page") ? ["net"] : []), "wa", "board", "pf"] : ["mail", "chat", ...(is("page") ? ["net"] : is("phone") || is("voice") ? [] : ["web"]), ...(is("voice") ? ["notes"] : []), "wa", "board"]);
   const press = (k, attrs, ...kids) => h("button", { type: "button", "data-k": k, ...attrs }, ...kids);
   const fresh = (key) => { if (seen.has(key)) return ""; seen.add(key); return " fresh"; };
 
@@ -316,7 +349,7 @@
 
   function webApp() {
     const next = step() && step().app === "web" ? step() : null, i = next ? steps().filter((x) => x.app === "web").indexOf(next) : 0;
-    const keys = { pitch: ["lane"], hunt: ["s1", "s2", "s3"], inbox: ["ferro"] }[T.CHAPTERS[S.ch].id] || ["lane"];
+    const keys = { pitch: ["lane"], voice: ["lane"], hunt: ["s1", "s2", "s3"], inbox: ["ferro"] }[T.CHAPTERS[S.ch].id] || ["lane"];
     const l = T.LOOKS[S.hits ? S.hits.key : keys[i]], n = S.hits ? S.hits.n : 0, done = S.hits && n >= l.rows.length;
     const to = next && !S.busy ? T.LOOKS[keys[i]] : null;
     return h("div", { class: "web" }, h("div", { class: "web-q" }, h("b", {}, l.q), h("span", {}, l.head)),
@@ -331,7 +364,7 @@
       h("div", { class: "net-b", "aria-hidden": "true" }), h("div", { class: "net-h" }, h("span", { class: "net-l", "aria-hidden": "true" }, "L"), h("h2", {}, p.n), h("p", {}, p.line), h("p", { class: "dim" }, p.meta.join(" · ")),
         h("div", { class: "net-a" }, h("span", { class: "nb nb-1" }, "+ Follow"), h("span", { class: "nb" }, "Visit website"), pf ? (inside ? h("span", { class: "nb nb-ok" }, pic("check"), "In pipeline") : press("pf-add", { class: "nb nb-pf" }, mark(), S.busy ? "Adding…" : "Add to pipeline")) : press("copylink", { class: "nb" }, pic("link"), "Copy link")),
         h("div", { class: "net-t" }, p.tabs.map((t, i) => h("span", { class: i ? "" : "on" }, t))))),
-      h("div", { class: "net-g" }, h("div", { class: "net-c net-p" }, h("div", { class: "net-s" }, h("h3", {}, "About"), pf ? null : press("copyabout", { class: "nb nb-s" }, pic("copy"), S.picked ? "Copied" : "Copy text")), h("p", { class: S.picked ? "sel" : "" }, p.about), h("dl", { class: "kv" }, p.facts.map(([a, b]) => [h("dt", {}, a), h("dd", {}, b)]))),
+      h("div", { class: "net-g" }, h("div", { class: "net-c net-p" }, h("div", { class: "net-s" }, h("h3", {}, "About")), h("p", {}, p.about), h("dl", { class: "kv" }, p.facts.map(([a, b]) => [h("dt", {}, a), h("dd", {}, b)]))),
         h("div", { class: "net-c net-p" }, h("h3", {}, "People"), p.people.map(([a, b]) => h("div", { class: "net-m" }, h("span", { class: "dotf" }), h("div", {}, h("b", {}, a), h("span", {}, b)))))),
       p.posts.map(([w, t, n]) => h("div", { class: "net-c net-p" }, h("div", { class: "net-m" }, h("span", { class: "net-l s" }, "L"), h("div", {}, h("b", {}, p.n), h("span", {}, w))), h("p", {}, t), h("small", { class: "dim" }, n))));
   }
@@ -362,30 +395,38 @@
   }
   function about(id) {
     const x = S.items.find((i) => i.id === id), f = T.FOUNDERS.find((i) => i.id === id), d = T.DECK.find((i) => i.id === id), n = T.NOTES[id];
-    return h("div", { class: "form about", "data-scroll": "about" }, h("div", { class: "form-h" }, h("b", {}, x.n), h("span", {}, `${x.city} · ${x.round}`)), h("div", { class: "by" }, mark(), "Written by Paperfinch"),
-      n ? [kv(n.rows), n.srcs ? h("p", { class: "srcs" }, n.srcs) : null] : kv(f ? [["What", f.what], ...f.sig, ["Way in", f.way]] : [["What", d.what], ["Team", d.team], ["Traction", d.tr], ["Checked", d.add], ["From", d.from]]));
+    return h("div", { class: "form about", "data-scroll": "about" }, h("div", { class: "form-h" }, h("b", {}, x.n), h("span", {}, `${x.city} · ${x.round}`)), h("div", { class: "by" }, mark(), `Written by ${T.MODEL}`),
+      n ? [kv(n.rows), n.srcs ? h("p", { class: "srcs" }, n.srcs) : null] : kv(f ? [["What", f.what], ["Found", f.sum], ["Sources", f.ev.map((e) => `${e.s}, ${e.t.replace(/^[A-Z](?=[a-z]+$)/, (c) => c.toLowerCase())}`).join(" · ")], ["Round", f.no], ["Way in", f.way]] : [["What", d.what], ["Team", d.team], ["Traction", d.tr], ["Checked", d.add], ["From", d.from]]));
   }
   const kv = (rows) => h("dl", { class: "kv" }, rows.map(([a, b]) => [h("dt", {}, a), h("dd", {}, b)]));
 
   function waApp() {
-    const t = T.WA[S.talk];
+    const long = is("voice") && S.talk === "deniz", t = T.WA[S.talk], msgs = long ? [...t.msgs, ["", T.VOICE.before], ["", { voice: T.VOICE.len }], ["", T.VOICE.after]] : t.msgs;
     const row = (id, last, n) => press(`talk:${id}`, { class: `wl${S.talk === id ? " on" : ""}` }, id === "group" ? h("span", { class: "face g" }, "🔥") : face("deniz"), h("span", {}, h("b", {}, T.WA[id].name), h("i", {}, last)), n ? h("em", {}, n) : null);
     const bubble = ([who, m]) => {
       if (m.photo) return press(`photo:${m.photo}`, { class: "wb wp" }, h("img", { src: `demo-photos/${m.photo}.jpg`, alt: { napkin: "Blurry photo of a napkin with handwriting", slide: "Blurry photo of a slide on a stage", card: "Blurry photo of a business card" }[m.photo], width: 600, height: 450 }));
-      if (m.voice) return press("voice", { class: "wb voice" }, h("span", { class: "vp" }, pic("play")), h("span", { class: "vb" }, h("i", {})), h("small", {}, m.voice));
+      if (m.voice) return [press("voice", { class: "wb voice" }, h("span", { class: "vp" }, pic("play")), h("span", { class: "vb" }, bars(44, S.heard)), h("small", {}, m.voice)), S.mode === "pf" ? press("pf-voice", { class: "pfb" }, mark(), "Send to Paperfinch") : null];
       return h("div", { class: "wb" }, who ? h("b", {}, who) : null, m);
     };
     const r = S.photo && T.READ[S.photo];
     return h("div", { class: `wa${S.panel ? " haspanel" : ""}` },
-      h("div", { class: "wl-l" }, h("div", { class: "wl-h" }, "Chats"), row("deniz", "Can you clean these up…", S.mode === "hand" && S.talk !== "deniz" && !S.heard ? 6 : 0), row("group", "Can: two espressos", S.mode === "hand" && is("phone") && !S.group ? 80 : 0)),
-      h("div", { class: "wc" }, h("div", { class: "wc-h" }, S.talk === "group" ? h("span", { class: "face g" }, "🔥") : face("deniz"), h("div", {}, h("b", {}, t.name), h("span", {}, t.sub))), h("div", { class: "wc-b", "data-scroll": `wc${S.talk}`, "data-end": true }, t.msgs.map(bubble)), h("div", { class: "wc-i" }, "Type a message")),
+      h("div", { class: "wl-l" }, h("div", { class: "wl-h" }, "Chats"), row("deniz", is("voice") ? `Voice message, ${T.VOICE.len}` : "Can you clean these up…", S.mode === "hand" && is("phone") && S.talk !== "deniz" ? 3 : 0), row("group", "Can: two espressos", S.mode === "hand" && is("phone") && !S.group ? 80 : 0)),
+      h("div", { class: "wc" }, h("div", { class: "wc-h" }, S.talk === "group" ? h("span", { class: "face g" }, "🔥") : face("deniz"), h("div", {}, h("b", {}, t.name), h("span", {}, t.sub))), h("div", { class: "wc-b", "data-scroll": `wc${S.talk}`, "data-end": true }, msgs.map(bubble)), S.hear ? h("div", { class: "hear" }, pic("mic"), h("p", {}, S.hear)) : h("div", { class: "wc-i" }, "Type a message")),
       r ? h("div", { class: "light" }, h("img", { src: `demo-photos/${S.photo}.jpg`, alt: "The photo, larger and still blurry", width: 600, height: 450 }), h("p", {}, r.q), h("div", {}, r.names.map((n, i) => press(`name:${i}`, { class: `btn btn-w${S.wrong === i ? " wrong" : ""}` }, n)))) : null);
+  }
+
+  // A voice message as bars. The same message always has the same shape.
+  function bars(n, part) { return h("span", { class: "wave", "aria-hidden": "true" }, Array.from({ length: n }, (_, i) => { const b = h("i", { class: i / n < part ? "on" : "" }); b.style.height = `${22 + 74 * Math.abs(Math.sin(i * 1.7) * Math.cos(i * 0.43))}%`; return b; })); }
+  function notesApp() {
+    return h("div", { class: "nt" }, h("div", { class: "nt-h" }, h("b", {}, "Deniz, voice message"), S.lines.length ? (S.lines.length === T.VOICE.notes.length && !S.busy ? press("rest", { class: "btn btn-s" }, "Do the rest") : null) : press("jot", { class: "btn btn-s" }, "Play and write")),
+      h("ul", { "data-scroll": "nt" }, S.lines.map(([t, d], i) => h("li", { class: d ? "ok" : "" }, h("span", { class: "bx" }, d ? pic("check") : null), h("div", {}, h("span", { "data-w": i === S.lines.length - 1 && !d ? "jot" : null, class: S.busy && i === S.lines.length - 1 && !d ? "caret" : "" }, t), d ? h("small", {}, d) : null)))),
+      S.lines.length ? null : h("p", { class: "nt-0" }, "An empty page. What was that about Quillmark again?"));
   }
 
   // ── Paperfinch ──────────────────────────────────────────────────────────────
   const tick = (done, text) => h("li", { class: done ? "ok" : "" }, done ? pic("check") : h("span", { class: "spin" }), text);
   function panel() {
-    if (S.panel === "found") return h("aside", { class: "pn pn-s" }, h("div", { class: "pn-h" }, mark(), h("b", {}, "Paperfinch")), h("p", { class: "pn-t" }, "I found ", h("b", {}, "6 things"), " in your chats that look like startups. Shall we go through them?"), press("found", { class: "btn btn-pf" }, "Show me"));
+    if (S.panel === "found") return h("aside", { class: "pn pn-s" }, h("div", { class: "pn-h" }, mark(), h("b", {}, "Paperfinch")), h("p", { class: "pn-t" }, "I found ", h("b", {}, "5 things"), " in your chats that look like startups. Shall we go through them?"), press("found", { class: "btn btn-pf" }, "Show me"));
     if (S.panel === "note") {
       const n = T.NOTES[S.note], done = S.trace >= 99;
       return h("aside", { class: "pn", "data-scroll": "pn" }, h("div", { class: "pn-h" }, h("b", {}, done ? n.title : `Reading ${n.title}…`), done ? h("span", { class: "tag" }, "In pipeline") : null),
@@ -402,33 +443,72 @@
 
   function pfApp() {
     if (S.lanes) return runApp();
-    if (!is("hunt")) return h("div", { class: "pf pf-0" }, mark(), h("h2", {}, "Ask Paperfinch anything"), h("p", {}, "Scout, analyst note, due diligence, LP search, inbox."));
+    if (S.vo && !S.home) return voiceApp();
+    if (!is("hunt")) return homeApp();
     const q = press("scout", { class: "pf-q" }, mark(), h("span", { "data-w": "scout", class: S.asked ? (S.sim ? "" : "caret") : "ph" }, S.asked ? S.ask : "Who should it find?"), h("span", { class: "go" }, pic("send")));
     if (S.sim && !S.founders) return lab(q);
-    return h("div", { class: "pf", "data-scroll": "pf" }, h("h2", {}, "Scout"), q, S.founders ? [
-      h("div", { class: "pf-r" }, h("div", {}, h("b", {}, "4 founders. None has raised or announced."), h("p", { class: "dim" }, `From ${T.SCOUT.funnel[0].toLocaleString("en")} people, after 1,000 simulations for each of the last ${T.SCOUT.funnel[3]}`)), S.added.size < 4 ? press("addall", { class: "btn btn-pf" }, "Add all to pipeline") : h("span", { class: "tag" }, "All in pipeline")),
-      h("div", { class: "fs" }, T.FOUNDERS.map((f) => { const m = h("i", {}); m.style.width = `${f.runs / 10}%`; return h("article", { class: `fc${fresh(`f${run}${f.id}`)}` }, h("header", {}, h("span", { class: "face", tone: f.c }, f.n.split(" ").map((x) => x[0]).join("")), h("div", {}, h("b", {}, f.n), h("span", {}, f.city))), h("p", {}, f.what), h("ul", {}, f.sig.map(([a, t]) => h("li", {}, h("i", {}, a), t))),
-        h("div", { class: "runs" }, h("div", {}, m), h("span", {}, `Raises within 9 months in ${f.runs} of 1,000 runs`)), h("p", { class: "way" }, f.way), S.added.has(f.id) ? h("span", { class: "in" }, pic("check"), "In pipeline") : press(`add:${f.id}`, { class: "btn btn-w" }, pic("plus"), "Add to pipeline")); }))]
+    return h("div", { class: `pf${S.why ? " still" : ""}`, "data-scroll": "pf" }, h("h2", {}, "Scout", h("span", { class: "mod" }, T.MODEL)), q, S.founders ? [
+      h("div", { class: "pf-r" }, h("div", {}, h("b", {}, "4 founders. None has raised or announced."), h("p", { class: "dim" }, `From ${T.SCOUT.funnel[0].toLocaleString("en")} people, after 1,000 simulations for each of the last ${T.SCOUT.funnel[3]}`)), S.added.size < 4 ? (S.why ? null : press("addall", { class: "btn btn-pf" }, "Add all to pipeline")) : h("span", { class: "tag" }, "All in pipeline")),
+      h("div", { class: "fs" }, T.FOUNDERS.map((f) => { const m = h("i", {}); m.style.width = `${f.runs / 10}%`; return h("article", { class: `fc${fresh(`f${run}${f.id}`)}` }, h("header", {}, h("span", { class: "face", tone: f.c }, f.n.split(" ").map((x) => x[0]).join("")), h("div", {}, h("b", {}, f.n), h("span", {}, f.city))), h("p", {}, f.what), h("ul", {}, f.ev.slice(0, 2).map((e) => h("li", {}, h("i", {}, `${e.s}, ${e.t}`), e.q))), press(`why:${f.id}`, { class: "whyb" }, `How it got there, ${f.ev.length} finds`),
+        h("div", { class: "runs" }, h("div", {}, m), h("span", {}, `Raises within 9 months in ${f.runs} of 1,000 runs`)), h("p", { class: "way" }, f.way), S.added.has(f.id) ? h("span", { class: "in" }, pic("check"), "In pipeline") : press(`add:${f.id}`, { class: "btn btn-w" }, pic("plus"), "Add to pipeline")); })), S.why ? why(T.FOUNDERS.find((f) => f.id === S.why)) : null]
       : h("div", { class: "sources" }, h("span", {}, "Reads"), ["GitHub", "Hacker News", "Company registers", "Public profiles", "Domains", "Packages", "Forums", "Rounds and filings", "Your fund’s rules"].map((x) => h("b", {}, x))));
+  }
+
+  // One find: where it stood, who wrote it, when, and the words.
+  const find1 = (e) => h("div", { class: "ev" }, h("div", { class: "ev-h" }, h("b", {}, e.s), h("span", {}, e.w), h("i", {}, e.t)), h("p", {}, e.q), e.m ? h("small", {}, e.m) : null);
+  function why(f) {
+    return h("div", { class: "why", "data-scroll": "why" }, h("div", { class: "why-h" }, h("div", {}, h("b", {}, f.n), h("span", {}, `${f.what}, ${f.city}`)), h("button", { type: "button", class: "why-x", "aria-label": "Close", on: () => { if (S.busy) return; S.why = null; paint(); } }, pic("x"))),
+      h("div", { class: "chain" }, f.ev.map(find1)), h("div", { class: "dr" }, h("span", {}, "What it concludes"), h("p", {}, f.sum)), kv([["Round", f.no], ["Way in", f.way]]), S.added.size < 4 ? h("div", { class: "why-f" }, press("addall", { class: "btn btn-pf" }, "Add all four to pipeline")) : null);
+  }
+
+  // The voice message: every word on the left, what it will do on the right.
+  function voiceApp() {
+    const v = T.VOICE, n = S.vo.n, all = n >= v.seg.length && !(S.busy && S.vo.done < 0 && S.who == null), ids = v.seg.slice(0, n).map((x) => x.a).filter(Boolean);
+    const words = (t) => t.split(/(\{[^}]+\})/).map((x) => (x[0] === "{" ? h("mark", {}, x.slice(1, -1)) : x));
+    const act1 = (id, i) => { const [k, t, d, w] = v.acts[id], ok = i < S.vo.done, asks = id === "basel" && S.who == null;
+      return h("li", { class: `${ok ? "ok" : asks ? "ask" : ""}${fresh(`v${run}${id}`)}` }, h("span", { class: "bx" }, ok ? pic("check") : null), h("div", {}, h("small", {}, k), h("b", {}, t, id === "basel" && S.who != null ? `: ${v.who[1][S.who][0]}` : ""), w ? h("em", {}, w) : null, ok ? h("span", {}, d) : null,
+        asks && all ? h("div", { class: "who" }, h("p", {}, v.who[0]), v.who[1].map(([a, b], j) => press(`who:${j}`, { class: "btn btn-w" }, h("span", {}, h("b", {}, a), b)))) : null)); };
+    return h("div", { class: "vo" },
+      h("div", { class: "vo-l" }, h("div", { class: "vo-h" }, h("b", {}, "Deniz, from the taxi"), h("span", {}, n >= v.seg.length ? v.len : `${v.seg[Math.max(0, n - 1)].t} of ${v.len}`)), bars(90, n / v.seg.length), h("div", { class: "vo-t", "data-scroll": "vot", "data-end": n < v.seg.length ? true : null }, v.seg.slice(0, n).map((x) => h("p", { class: x.a ? "" : "idle" }, h("i", {}, x.t), h("span", {}, words(x.s)))))),
+      h("div", { class: "vo-r", "data-scroll": "vor" }, h("div", { class: "vo-h" }, h("b", {}, S.vo.done >= ids.length ? "All eight are done" : all ? "Eight things to do" : "Listening…"), h("span", { class: "mod" }, T.MODEL)),
+        h("ul", {}, ids.map(act1)), n >= v.seg.length ? h("p", { class: "dim left" }, v.left) : null,
+        all && S.who != null ? (S.vo.done < 0 ? press("doall", { class: "btn btn-pf" }, "Do all eight") : S.vo.done >= ids.length ? press("home", { class: "btn btn-pf" }, "See my Monday in numbers") : null) : null));
+  }
+
+  // The panel: what was done today, in numbers. All of it is counted from this demo.
+  function homeApp() {
+    const P = T.PANEL, to = S.ch + (S.mode === "pf" && S.i > 0 ? 1 : 0), past = T.CHAPTERS.slice(0, to), sum = (m) => past.reduce((n, c) => n + m[c.id], 0);
+    const hand = whole("hand", to), pf = whole("pf", to), most = Math.max(...T.CHAPTERS.map((_, i) => total(i, "hand")));
+    const stages = ["New", "Screening", "First call", "Diligence", "IC", "Passed"].map((t) => [t, S.items.filter((x) => x.stage === t).length]), top = Math.max(...stages.map((x) => x[1]));
+    const len = (v, m, cls) => { const i = h("i", { class: cls }); i.style.width = `${Math.max(v ? 1 : 0, (v / m) * 100)}%`; return h("span", { class: "hb" }, i); };
+    const tile = (n, t) => h("div", {}, h("b", { class: "num" }, n), h("span", {}, t));
+    return h("div", { class: "pf home", "data-scroll": "home" }, h("div", { class: "home-h" }, h("div", {}, h("p", { class: "mono" }, T.DAY), h("h2", {}, past.length ? "Your day in numbers" : "Good morning")), h("span", { class: "mod" }, T.MODEL), step() && step().k === "finish" ? press("finish", { class: "btn btn-pf" }, "Finish my Monday") : null),
+      h("div", { class: "tiles" }, tile(span(hand - pf), "back today"), tile(sum(P.seen), "startups and people read closely"), tile(S.items.filter((x) => x.by === "pf").length, "added to the pipeline"), tile(sum(P.sent), "emails sent, after your yes")),
+      h("div", { class: "home-g" },
+        h("section", {}, h("h3", {}, "Minutes by job"), h("p", { class: "key" }, h("i", { class: "k-h" }), "By hand", h("i", { class: "k-p" }), "With Paperfinch"), past.length ? past.map((c, i) => h("div", { class: "hr" }, h("span", {}, c.name), h("div", {}, h("div", {}, len(total(i, "hand"), most, "k-h"), h("b", { class: "num" }, total(i, "hand"))), h("div", {}, len(total(i, "pf"), most, "k-p"), h("b", { class: "num" }, total(i, "pf")))))) : h("p", { class: "dim" }, "Nothing yet.")),
+        h("section", {}, h("h3", {}, "Pipeline by stage"), stages.map(([t, n]) => h("div", { class: "hr one" }, h("span", {}, t), h("div", {}, h("div", {}, len(n, top, "k-p"), h("b", { class: "num" }, n)))))),
+        h("section", {}, h("h3", {}, "Needs you this week"), h("ul", { class: "lst" }, P.next.map(([a, b]) => h("li", {}, h("i", {}, a), b)))),
+        h("section", {}, h("h3", {}, "What it knows about your fund"), kv(P.rules)),
+        h("section", { class: "wide" }, h("h3", {}, "What it costs"), h("p", {}, "In a simulation of 1,000 startups a month, a finished deal record costs $0.78, analyst review included. The prices in it are assumptions."), h("a", { href: BENCH, target: "_blank", rel: "noopener" }, `Read the ${T.MODEL} benchmark, 8 pages`))));
   }
 
   // The laboratory: people as points, the signals that weigh them, and the runs.
   function lab(q) {
     const par = T.SCOUT.params.map(([t]) => h("div", {}, h("span", {}, t), h("b", {}, h("i", { "data-p": "" }))));
     return h("div", { class: "lab" }, q, h("div", { class: "lab-g" },
-      h("div", { class: "lab-p" }, h("h3", {}, "What it weighs"), par),
+      h("div", { class: "lab-p" }, h("h3", {}, "What it weighs", h("span", {}, T.MODEL)), par),
       h("div", { class: "lab-c" }, h("canvas", { "data-c": "", role: "img", "aria-label": "Thousands of people as points. Most fade, four remain." }), h("span", { class: "ax" }, "Fits your fund →"), h("span", { class: "ay" }, "Raises soon →"), h("div", { class: "lab-n" }, h("b", { class: "num", "data-n": "" }, T.SCOUT.funnel[0].toLocaleString("en")), h("span", { "data-s": "" }, T.SCOUT.stages[0])), h("div", { class: "lab-r num", "data-r": "" })),
       h("div", { class: "lab-l", "data-l": "" })));
   }
   async function simulate() {
-    const at = run, box = WIN.pf.body, $$ = (s) => box.querySelector(s), { funnel, stages, params, log } = T.SCOUT;
+    const at = run, box = WIN.pf.body, $$ = (s) => box.querySelector(s), { funnel, stages, params, stream: log } = T.SCOUT;
     const cv = $$("[data-c]"), g = cv.getContext("2d"), W = cv.clientWidth, H = cv.clientHeight, d = Math.min(2, devicePixelRatio || 1);
     cv.width = W * d; cv.height = H * d; g.scale(d, d);
     let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646, bell = () => (rnd() + rnd() + rnd() + rnd() - 2) / 1.1;
     const low = W < 460 ? 0.2 : 0, last = [[0.72, 0.22 + low], [0.6, 0.38 + low * 0.9], [0.76, 0.54 + low * 0.8], [0.64, 0.72 + low * 0.5]];
     const P = Array.from({ length: 1100 }, (_, i) => ({ x: 0.36 + bell() * 0.3, y: 0.62 + bell() * 0.3, end: i < 4 ? 9 : i < 40 ? 0.62 + rnd() * 0.32 : 0.1 + rnd() ** 1.6 * 0.5, to: i < 4 ? last[i] : i < 40 ? [0.5 + rnd() * 0.42, 0.16 + low + rnd() * 0.55] : null, w: rnd() * 6.3 }));
     const fans = last.flatMap(([x, y], f) => Array.from({ length: 34 }, () => { const a = []; let u = x, v = y; for (let k = 0; k < 16; k++) { a.push([u, v]); u += 0.009 + rnd() * 0.012; v += (rnd() - 0.55) * 0.05; } return { a, f }; }));
-    const LONG = calm ? 1 : 8600, bars = box.querySelectorAll("[data-p]"), list = $$("[data-l]"); let shownLines = 0;
+    const LONG = calm ? 1 : 17000, bars = box.querySelectorAll("[data-p]"), list = $$("[data-l]"); let shownLines = 0;
     const frame = (t) => {
       g.clearRect(0, 0, W, H);
       g.strokeStyle = "rgba(255,255,255,.07)"; g.lineWidth = 1; g.beginPath(); for (let k = 1; k < 8; k++) { g.moveTo((W * k) / 8, 0); g.lineTo((W * k) / 8, H); g.moveTo(0, (H * k) / 8); g.lineTo(W, (H * k) / 8); } g.stroke();
@@ -447,9 +527,13 @@
       $$("[data-r]").textContent = t > 0.62 ? `Simulation ${Math.min(1000, Math.round(((t - 0.62) / 0.33) * 1000)).toLocaleString("en")} of 1,000` : "Reading signals";
       bars.forEach((b, j) => { const calmed = Math.min(1, t / 0.7); b.style.width = `${params[j][1] * calmed + (50 + 45 * Math.sin(t * 25 + j * 1.7)) * (1 - calmed)}%`; });
       const want = Math.min(log.length, Math.floor((t / 0.94) * (log.length + 0.5))); 
-      while (shownLines < want) { const [a, b] = log[shownLines++]; list.append(h("p", {}, h("b", {}, a), b)); list.scrollTop = list.scrollHeight; }
+      while (shownLines < want) {
+        const x = log[shownLines++];
+        list.append(Array.isArray(x) ? find1(T.FOUNDERS.find((f) => f.id === x[0]).ev[x[1]]) : typeof x === "string" ? h("p", { class: "th" }, mark(), h("span", {}, x)) : h("p", { class: "th no" }, pic("x"), h("span", {}, h("b", {}, x.out), x.why)));
+        list.scrollTo({ top: list.scrollHeight, behavior: calm ? "auto" : "smooth" });
+      }
     };
-    await new Promise((ok) => { const t0 = performance.now(); const f = (now) => { if (at !== run) return; const t = Math.min(1, Math.max(0, (now - t0) / LONG)); frame(t); if (t < 1) requestAnimationFrame(f); else ok(); }; requestAnimationFrame(f); });
+    await new Promise((ok) => { let t0 = performance.now(); const f = (now) => { if (at !== run) return; t0 -= push * 500; push = 0; const t = Math.min(1, Math.max(0, (now - t0) / LONG)); frame(t); if (t < 1) requestAnimationFrame(f); else ok(); }; requestAnimationFrame(f); });
     await wait(1100);
   }
   function runApp() {
@@ -469,9 +553,9 @@
   }
 
   // ── The frame: chapters, the two clocks, the bar with the next step ──────────
-  const VIEW = { net: netApp, mail: mailApp, chat: chatApp, web: webApp, board: boardApp, wa: waApp, pf: pfApp };
+  const VIEW = { notes: notesApp, net: netApp, mail: mailApp, chat: chatApp, web: webApp, board: boardApp, wa: waApp, pf: pfApp };
   // Where a window opens: left, top, width and height, in parts of the desk.
-  const SPOT = { net: [5, 4, 80, 92], mail: [1.5, 3, 80, 90], chat: [24, 9, 68, 87], web: [22, 10, 68, 82], board: [2.5, 8, 96.5, 88], wa: [8, 4, 82, 90], pf: [8, 4, 90, 92], pn: [62, 8, 37, 86] };
+  const SPOT = { notes: [40, 12, 52, 78], net: [5, 4, 80, 92], mail: [1.5, 3, 80, 90], chat: [24, 9, 68, 87], web: [22, 10, 68, 82], board: [2.5, 8, 96.5, 88], wa: [8, 4, 82, 90], pf: [8, 4, 90, 92], pn: [62, 8, 37, 86] };
   const WIN = {};
   function windowOf(app) {
     if (WIN[app]) return WIN[app];
@@ -508,8 +592,8 @@
   }
   function paint() {
     document.body.dataset.mode = S.mode;
-    const unread = is("phone") ? 0 : listFor(S.ch).filter((id) => !S.read.has(id) && !S.told[id]).length;
-    $("dock").replaceChildren(...appsFor().map((a) => h("button", { type: "button", "data-tab": a, class: `t-${a}${S.up.includes(a) ? " up" : ""}`, "aria-label": `Open ${APPS[a]}` }, a === "pf" ? mark() : pic(a), h("span", {}, APPS[a]), a === "mail" && unread ? h("i", {}, unread) : a === "wa" && is("phone") && S.mode === "hand" && S.i < 1 ? h("i", {}, 6) : null)));
+    const unread = chats(T.CHAPTERS[S.ch].id) ? 0 : listFor(S.ch).filter((id) => !S.read.has(id) && !S.told[id]).length;
+    $("dock").replaceChildren(...appsFor().map((a) => h("button", { type: "button", "data-tab": a, class: `t-${a}${S.up.includes(a) ? " up" : ""}`, "aria-label": `Open ${APPS[a]}` }, a === "pf" ? mark() : pic(a === "notes" ? "note" : a), h("span", {}, APPS[a]), a === "mail" && unread ? h("i", {}, unread) : a === "wa" && is("phone") && S.mode === "hand" && S.i < 1 ? h("i", {}, 3) : null)));
     for (const [a, w] of Object.entries(WIN)) if (a === "pn" ? !panelUp() : !S.up.includes(a)) w.el.hidden = true;
     S.up.forEach((a, i) => draw(a, VIEW[a](), i + 1));
     if (panelUp()) draw("pn", panel(), 20);
@@ -563,7 +647,7 @@
   let sayT;
   function notify(who, text, app) {
     const t = $("toast");
-    t.replaceChildren(h("span", { class: `ni t-${app}` }, app === "pf" ? mark() : pic(app)), h("span", {}, h("b", {}, who), text)); t.classList.add("on");
+    t.replaceChildren(h("span", { class: `ni t-${app}` }, app === "pf" ? mark() : pic(app === "notes" ? "note" : app)), h("span", {}, h("b", {}, who), text)); t.classList.add("on");
     clearTimeout(sayT); sayT = setTimeout(() => t.classList.remove("on"), 2600);
   }
   const say = (text) => notify(APPS[S.app], text, S.app);
@@ -603,7 +687,7 @@
   function go(app) { if (S.app === app) return; front(app); tally().moves++; tally().clicks++; if (S.busy) return; paint(); }
   // Playing by itself: the next step after a moment to read.
   let beatT;
-  function beat() { clearTimeout(beatT); if (!auto) return; const s = step(); beatT = setTimeout(guard(() => auto && !S.busy && !S.veil && act(false)), calm ? 300 : 700 + (s ? s.say.length * 16 : 0)); }
+  function beat() { clearTimeout(beatT); if (!auto) return; const s = step(); beatT = setTimeout(guard(() => auto && !S.busy && !S.veil && act(false)), calm ? 300 : 700 + (s ? s.say.length * 16 + (s.rest || 0) : 0)); }
 
   async function skip() {
     if (S.mode !== "hand" || S.veil) return;
@@ -623,20 +707,24 @@
     const box = $("veil"), c = T.CHAPTERS[S.ch], a = score[S.ch].hand, hand = total(S.ch, "hand"), pf = total(S.ch, "pf");
     const main = (text, fn, cls = "btn btn-big") => { const b = h("button", { type: "button", class: cls, id: "veil-go", on: fn }, text); return b; };
     let kids;
+    const tag = `${String(S.ch + 1).padStart(2, "0")} / ${c.name}`;
     if (kind === "rewind") {
-      const from = whole("hand", S.ch) + hand, digits = h("div", { class: "big" }, clock(from));
+      const from = whole("hand", S.ch) + hand, digits = h("b", { class: "num" }, clock(from));
       const back = async () => {
         clearTimeout(veilT); b.disabled = true; box.classList.add("back");
         const to = whole("pf", S.ch), t0 = performance.now(), ms = calm ? 1 : 900;
-        await new Promise((ok) => { const f = (t) => { const p = Math.min(1, (t - t0) / ms); digits.textContent = clock(from + (to - from) * (1 - (1 - p) ** 3)); if (p < 1) requestAnimationFrame(f); else ok(); }; requestAnimationFrame(f); });
+        await new Promise((ok) => { const f = (t) => { const p = Math.min(1, (t - t0) / ms), q = 1 - (1 - p) ** 3; digits.textContent = clock(from + (to - from) * q); strip.show(1 - q); if (p < 1) requestAnimationFrame(f); else ok(); }; requestAnimationFrame(f); });
         lift(() => scene(S.ch, "pf"));
       };
-      const b = main("Rewind", back);
+      const b = main("Rewind", back), strip = marks([hand], "hand");
       b.prepend(pic("rewind"));
-      kids = [h("p", { class: "eye" }, `${c.name}, by hand`), digits, h("h2", {}, `${span(hand)} gone.`), h("p", { class: "got" }, c.got, "."), a.clicks > 3 ? h("p", { class: "dim" }, `You clicked ${a.clicks} times${a.moves ? `, changed apps ${a.moves} times` : ""} and typed ${a.chars.toLocaleString("en")} characters.`) : null, b, h("p", { class: "dim" }, "Now the same thing with Paperfinch.")];
+      const stat = (n, t) => h("div", {}, h("b", { class: "num" }, n.toLocaleString("en")), h("span", {}, t));
+      kids = [sheet(tag), h("p", { class: "mono blue" }, "By hand"), h("h2", {}, `${span(hand)} gone.`), h("p", { class: "got" }, c.got, "."),
+        h("div", { class: "inst" }, h("div", { class: "inst-h mono" }, h("span", {}, "The clock"), h("span", {}, "One mark per minute")), h("div", { class: "inst-r one" }, digits, strip.el)),
+        a.clicks > 3 ? h("div", { class: "stats" }, stat(a.clicks, "clicks"), stat(a.moves, "changes of app"), stat(a.chars, "characters typed")) : null, h("div", { class: "go-r" }, b, h("span", {}, "The same thing with Paperfinch."))];
     } else if (kind === "next") {
       const b = main(`Next: ${T.CHAPTERS[S.ch + 1].name.toLowerCase()}`, () => { clearTimeout(veilT); lift(() => scene(S.ch + 1, "hand")); });
-      kids = [h("p", { class: "eye" }, `${c.name}, with Paperfinch`), h("div", { class: "vs" }, race("By hand", hand, hand), race("Paperfinch", pf, hand)), h("h2", {}, `${span(hand - pf)} back.`), h("p", { class: "got" }, c.pfgot, "."), c.how ? h("p", { class: "dim" }, c.how) : null, b];
+      kids = [sheet(tag), h("p", { class: "mono blue" }, `With ${T.MODEL}`), h("h2", {}, `${span(hand - pf)} back.`), h("p", { class: "got" }, c.pfgot, "."), versus([hand], [pf], span(hand), span(pf)), c.how ? h("p", { class: "dim" }, c.how) : null, h("div", { class: "go-r" }, b)];
     } else kids = end();
     box.replaceChildren(h("div", { class: `veil-b v-${kind}` }, kids)); box.hidden = false; box.className = `veil ${kind}`;
     const b = $("veil-go"); if (b) b.focus({ preventScroll: true });
@@ -644,23 +732,50 @@
     if (kind === "end") auto = false;
   }
   function lift(fn) { const box = $("veil"); box.classList.add("off"); setTimeout(() => { box.hidden = true; box.className = "veil"; box.replaceChildren(); fn(); beat(); }, calm ? 0 : 260); }
-  function race(label, min, max) { const i = h("i", {}); i.style.width = `${Math.max(1.2, (min / max) * 100)}%`; return h("div", { class: label === "Paperfinch" ? "r-pf" : "r-hand" }, h("span", {}, label), h("div", {}, i), h("b", {}, span(min))); }
+  // The top of every full screen, like the top of a page in the lab book.
+  const sheet = (right) => h("div", { class: "sh" }, mark(), h("b", {}, "Paperfinch"), h("span", { class: "sh-m" }, T.MODEL), h("span", { class: "sp" }), h("span", { class: "mono" }, right));
+  // Time as marks, one for each minute, with a gap between the jobs.
+  function marks(groups, kind, share) {
+    if (kind === "pf") groups = [groups.reduce((a, b) => a + b, 0)]; // so few that they stand together
+    const cv = h("canvas", { class: "marks", role: "img", "aria-label": `${groups.reduce((a, b) => a + b, 0)} minutes` }), small = innerWidth < 820;
+    let gap = 3, w = 6, hh = 9, part = calm ? 1 : 0, rows = 0;
+    const cols = (R) => (share || groups).reduce((n, g) => n + Math.ceil(g / R), 0) * (w + gap) + ((share || groups).length - 1) * 7;
+    const show = (p) => {
+      part = p; const W = cv.clientWidth; if (!W) return;
+      gap = small ? 2 : 3; w = small ? 4 : 6; hh = small ? 6 : 9; for (rows = 4; cols(rows) > W && rows < 40;) rows++;
+      while (w < 9 && cols(rows) + (share || groups).reduce((n, g) => n + Math.ceil(g / rows), 0) <= W && rows > 4) { w++; hh++; } // fill the line
+      if (kind === "pf") rows = Math.min(rows, 6);
+      const d = Math.min(2, devicePixelRatio || 1), H = rows * (hh + gap) - gap; cv.style.height = `${H}px`; cv.width = W * d; cv.height = H * d;
+      const g = cv.getContext("2d"); g.scale(d, d);
+      const all = groups.reduce((a, b) => a + b, 0); let x = 0, k = 0;
+      for (const n of groups) { for (let i = 0; i < n; i++, k++) { g.fillStyle = k < all * part ? (kind === "hand" ? "#ffd27d" : "#ffffff") : "rgba(255,255,255,.13)"; g.fillRect(x + Math.floor(i / rows) * (w + gap), (i % rows) * (hh + gap), w, hh); } x += Math.ceil(n / rows) * (w + gap) + 7; }
+    };
+    const grow = () => { const t0 = performance.now(), ms = calm ? 1 : Math.min(1500, 300 + groups.reduce((a, b) => a + b, 0) * 4), f = (t) => { if (!cv.isConnected) return; const p = Math.min(1, Math.max(0, (t - t0) / ms)); show(p); if (p < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); };
+    new ResizeObserver(() => show(part)).observe(cv);
+    setTimeout(grow, 60);
+    return { el: cv, show };
+  }
+  const versus = (a, b, at, bt) => h("div", { class: "inst" }, h("div", { class: "inst-h mono" }, h("span", {}, "The same work, twice"), h("span", {}, "One mark per minute")),
+    h("div", { class: "inst-r" }, h("span", {}, "By hand"), marks(a, "hand").el, h("b", { class: "num" }, at)), h("div", { class: "inst-r" }, h("span", {}, `With ${T.MODEL}`), marks(b, "pf", a).el, h("b", { class: "num" }, bt)));
+  const days = (mode) => T.CHAPTERS.map((_, i) => total(i, mode));
 
   function end() {
-    const hand = whole("hand"), pf = whole("pf"), saved = hand - pf, most = Math.max(...T.CHAPTERS.map((_, i) => total(i, "hand")));
+    const hand = whole("hand"), pf = whole("pf"), saved = hand - pf;
     const mine = score.reduce((n, s) => ({ hc: n.hc + (s.hand ? s.hand.clicks : 0), pc: n.pc + (s.pf ? s.pf.clicks : 0), mv: n.mv + (s.hand ? s.hand.moves : 0), ch: n.ch + (s.hand ? s.hand.chars : 0) }), { hc: 0, pc: 0, mv: 0, ch: 0 });
-    const team = h("input", { type: "range", min: 1, max: 12, value: 3, id: "team", "aria-label": "People on your team" }), days = h("input", { type: "range", min: 1, max: 5, value: 1, id: "days", "aria-label": "Days like this each week" });
+    const team = h("input", { type: "range", min: 1, max: 12, value: 3, id: "team", "aria-label": "People on your team" }), week = h("input", { type: "range", min: 1, max: 5, value: 1, id: "days", "aria-label": "Days like this each week" });
     const nt = h("b", {}), nd = h("b", {}), out = h("div", { class: "sum" });
-    const sum = () => { const w = (saved / 60) * team.value * days.value; nt.textContent = team.value; nd.textContent = days.value; out.replaceChildren(h("b", {}, `${Math.round(w)} hours`), h("span", {}, w < 38 ? "back every week." : `back every week. Like ${Math.max(1, Math.round(w / 40))} more ${Math.round(w / 40) > 1 ? "people" : "person"} on the team.`)); };
-    team.addEventListener("input", sum); days.addEventListener("input", sum); sum();
+    const sum = () => { const w = (saved / 60) * team.value * week.value; nt.textContent = team.value; nd.textContent = week.value; out.replaceChildren(h("b", {}, `${Math.round(w)} hours`), h("span", {}, w < 38 ? "back every week." : `back every week. Like ${Math.max(1, Math.round(w / 40))} more ${Math.round(w / 40) > 1 ? "people" : "person"} on the team.`)); };
+    team.addEventListener("input", sum); week.addEventListener("input", sum); sum();
+    const calc = h("div", { class: "calc" }, h("label", {}, h("span", {}, "People on your team ", nt), team), h("label", {}, h("span", {}, "Days like this for each, per week ", nd), week), out);
     return [
-      h("p", { class: "eye" }, "The same Monday, twice"),
-      h("h2", { class: "end-h" }, "Done at ", h("span", {}, clock(pf)), ".", h("br"), "By hand, at ", h("s", {}, clock(hand)), ", without lunch."),
-      h("div", { class: "vs" }, T.CHAPTERS.map((c, i) => h("div", { class: "vr" }, h("span", {}, c.name), h("div", {}, race("By hand", total(i, "hand"), most), race("Paperfinch", total(i, "pf"), most))))),
+      sheet("7 December"), h("p", { class: "mono blue" }, "The same Monday, twice"),
+      h("h2", { class: "end-h" }, "Done at ", clock(pf), ". ", h("span", {}, "By hand, at ", clock(hand), ".")),
+      versus(days("hand"), days("pf"), span(hand), span(pf)),
+      h("table", { class: "sheet-t" }, h("thead", {}, h("tr", {}, ["Job", "By hand", `With ${T.MODEL}`, "Back"].map((t) => h("th", {}, t)))), h("tbody", {}, T.CHAPTERS.map((c, i) => h("tr", {}, h("td", {}, c.name), h("td", {}, span(total(i, "hand"))), h("td", {}, span(total(i, "pf"))), h("td", {}, span(total(i, "hand") - total(i, "pf"))))))),
       mine.hc > 12 ? h("p", { class: "dim" }, `By hand you clicked ${mine.hc} times, changed apps ${mine.mv} times and typed ${mine.ch.toLocaleString("en")} characters. With Paperfinch: ${mine.pc} clicks.`) : null,
-      h("div", { class: "calc" }, h("label", {}, h("span", {}, "People on your team ", nt), team), h("label", {}, h("span", {}, "Days like this for each, per week ", nd), days), out),
-      h("div", { class: "end-a" }, h("a", { class: "btn btn-big", href: CALL, target: "_blank", rel: "noopener", id: "veil-go" }, "Get this for your fund"), h("button", { type: "button", class: "btn btn-t", on: () => lift(() => { for (const s of score) s.hand = s.pf = null; scene(0, "hand"); }) }, "Once more"), h("a", { class: "btn btn-t", href: "./" }, "Free startup data")),
-      h("p", { class: "tiny" }, "Every company and person here is made up. The minutes are our estimates of how long each step takes at a fund; the clicks and characters are your own."),
+      calc,
+      h("div", { class: "end-a" }, h("a", { class: "btn btn-big", href: CALL, target: "_blank", rel: "noopener", id: "veil-go" }, "Get this for your fund"), h("a", { class: "btn btn-l", href: BENCH, target: "_blank", rel: "noopener" }, pic("file"), `${T.MODEL} benchmark`), h("button", { type: "button", class: "btn btn-l", on: () => lift(() => { for (const s of score) s.hand = s.pf = null; scene(0, "hand"); }) }, "Once more"), h("a", { class: "btn btn-l", href: "./" }, "Free startup data")),
+      h("p", { class: "tiny" }, "Every company and person here is made up. The minutes are our estimates of how long each step takes at a fund; the clicks and characters are your own. For scale: in a survey of 885 investors, funds looked at about 100 companies for each one they backed (", h("a", { href: "https://www.nber.org/papers/w22587", target: "_blank", rel: "noopener" }, "Gompers, Gornall, Kaplan and Strebulaev"), ")."),
     ];
   }
 
@@ -677,6 +792,7 @@
     // Not the next step: looking around is free, everything else points to the way.
     if (k.startsWith("mail:")) { S.open = k.slice(5); if (T.MAILS[S.open] && !steps().some((x, i) => i >= S.i && x.k === k)) S.read.add(S.open); return paint(); }
     if (k.startsWith("talk:")) { S.talk = k.slice(5); return paint(); }
+    if (k.startsWith("why:")) { S.why = k.slice(4); return paint(); }
     if (k.startsWith("lane:")) { S.look = k.slice(5); return paint(); }
     const h0 = hotEl(); if (h0) { h0.classList.remove("nudge"); void h0.offsetWidth; h0.classList.add("nudge"); }
   });
@@ -693,7 +809,7 @@
   function start(play) { auto = play; $("intro").classList.add("off"); setTimeout(() => { $("intro").hidden = true; }, calm ? 0 : 500); $("stage").hidden = false; scene(0, "hand"); beat(); }
   $("start").addEventListener("click", () => start(false));
   $("watch").addEventListener("click", () => start(true));
-  $("intro-hand").textContent = clock(whole("hand")); $("intro-pf").textContent = clock(whole("pf"));
+  $("intro-v").replaceWith(versus(days("hand"), days("pf"), clock(whole("hand")), clock(whole("pf"))));
   const q = /^#(\d)(pf)?$/.exec(location.hash); // demo.html#3 opens the third chapter
   if (q && T.CHAPTERS[q[1] - 1]) { start(false); scene(q[1] - 1, q[2] || "hand"); }
 })();
