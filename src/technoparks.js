@@ -669,7 +669,9 @@ const SAME_FIRM = { artificaxtechnologies: 'artificaxbilisim', gisoft: 'baldembi
   // The same park has the firm twice, once under a short name (25 December 2026).
   callcenterressourcesdanismanlik: 'callcenterresourcesdan', etenarge: 'etenarastirmagelistirmemuhendislikmimarlikinsaatbilgisayar', sptr: 'sptrverianalizi',
   // Biruni writes the app's name, the others the company's.
-  midasfinansalteknolojiler: 'midas' };
+  midasfinansalteknolojiler: 'midas',
+  // Ledd’s own site is the one Kütahya gives for its company.
+  metanodyazilimbilisim: 'ledd' };
 const longKey = (c) => { const k = bare(withoutForm(c.legalName)); return SAME_FIRM[k] || (/^softtechyazilimteknolojileri/.test(k) ? 'softtechyazilimteknolojileri' : k); };
 const firstWord = (c) => bare(c.name.split(' ')[0]);
 function finder(list) {

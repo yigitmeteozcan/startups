@@ -81,7 +81,7 @@
     return h("article", { class: "event proj park" }, pick.box(c, c.name),
       h("div", { class: "logo ph", "aria-hidden": "true" }, c.name.slice(0, 2).toLocaleUpperCase(/[çğıöşü]/i.test(c.name) ? "tr" : "en")),
       h("div", { class: "body" },
-        h("div", { class: "name" }, (site && extLink(site, c.name)) || c.name, c.raised && extLink(c.raised.url, raisedText(c.raised), { class: "badge b-raised", title: `${c.raised.stage ? `${c.raised.stage}. ` : ""}The round on Tech.eu, under the same name` }), c.exit && extLink(c.exit.url, `Bought by ${c.exit.by}, ${month(c.exit.date)}`, { class: "badge b-exit", title: "On Tech.eu, under the same name" }), badge(c)),
+        h("div", { class: "name" }, (site && extLink(site, c.name)) || c.name, c.raised && extLink(c.raised.url, raisedText(c.raised), { class: "badge b-raised", title: `${c.raised.stage ? `${c.raised.stage}. ` : ""}Where the round is told` }), c.exit && extLink(c.exit.url, `Bought by ${c.exit.by}, ${month(c.exit.date)}`, { class: "badge b-exit", title: "On Tech.eu, under the same name" }), badge(c)),
         c.description ? h("div", { class: "desc", title: c.descriptionOriginal ? `In their words: ${c.descriptionOriginal}` : null }, c.description) : c.legalName !== c.name && h("div", { class: "said" }, c.legalName),
         h("div", { class: "meta" },
           site ? extLink(site, host(site), { class: "chip", title: c.websiteFrom ? "Not from the park: we found it, and the page names this company" : null }) : extLink(`https://www.google.com/search?${new URLSearchParams({ q: `"${c.name}" ${parkNames(c)[0] || ""}` })}`, "Look it up", { class: "chip", title: "The park gives no website. Opens a web search" }),
@@ -158,7 +158,7 @@
 
   function title() {
     const n = (f) => all.filter((c) => !c.twin && f(c)).length;
-    $("stats").replaceChildren(...[[n(() => true), "companies"], [[...parks.values()].filter((p) => !p.partial).length, "parks"], [n(TESTS.product), "with a product of their own"], [n(TESTS.young), "young ones"], [n(TESTS.raised), "raised since 2024"]].filter((x) => x[0]).map(([v, label]) => h("div", { class: "stat" }, h("b", {}, v.toLocaleString("en")), h("span", {}, label))));
+    $("stats").replaceChildren(...[[n(() => true), "companies"], [[...parks.values()].filter((p) => !p.partial).length, "parks"], [n(TESTS.product), "with a product of their own"], [n(TESTS.young), "young ones"], [n(TESTS.raised), "have raised money"]].filter((x) => x[0]).map(([v, label]) => h("div", { class: "stat" }, h("b", {}, v.toLocaleString("en")), h("span", {}, label))));
   }
 
   function readUrl() {
@@ -195,7 +195,7 @@
       ["Bought by", (c) => c.exit && c.exit.by, "Money"], ["Known rounds", (c) => c.raised && c.raised.rounds, "Money"], ["EU projects", (c) => c.eu && c.eu.projects, "Money"], ["EU money (EUR)", (c) => c.eu && c.eu.amountEur, "Money"], ["Latest EU project", (c) => c.eu && c.eu.latest.url, "Money"], ["European patent applications", (c) => c.patents && c.patents.applications, "Company"], ["Patents granted", (c) => c.patents && c.patents.granted, "Company"], ["Latest patent", (c) => c.patents && c.patents.latest.title, "Company"], ["LinkedIn", (c) => c.linkedin, "Links"], ["X", (c) => c.twitter, "Links"], ["Description", (c) => c.description, "Company"], ["In their words", (c) => c.descriptionOriginal, "Company"], ["Source of the description", (c) => c.source, "Links"], ["Analyst note", (c) => (full(c) ? note(c, { parks: parkNames(c), market: landsOf(c).includes("Turkey") ? market : {}, turkey: landsOf(c).includes("Turkey") }).text : ""), "Company"],
       ["Accelerator", (c) => c.companyId && (NAMES[c.companyId.split("-")[0]] || ""), "Park"], ["ID", (c) => c.id, "Company"],
     ],
-    presets: [["short", "Short list", ["Name", "Description", "Sector", "Website", "City", "Founded", "LinkedIn"]], ["money", "Money", ["Name", "Website", "Sector", "Founded", "Team", "Last raised", "Amount (EUR)", "Rounds since 2024", "EU projects", "EU money (EUR)"]]],
+    presets: [["short", "Short list", ["Name", "Description", "Sector", "Website", "City", "Founded", "LinkedIn"]], ["money", "Money", ["Name", "Website", "Sector", "Founded", "Team", "Last raised", "Amount (EUR)", "Known rounds", "EU projects", "EU money (EUR)"]]],
     line: (c) => [c.name, [c.description || c.sector, c.website].filter(Boolean).join(" ")].filter(Boolean).join(": "),
     links: [["Only the websites", (c) => [c.website]], ["Only the LinkedIn pages", (c) => [c.linkedin]]],
   });
