@@ -654,7 +654,7 @@ const SAME_FIRM = { artificaxtechnologies: 'artificaxbilisim', gisoft: 'baldembi
   sfaargeveozelsaglikhizmetleri: 'sfaarge', smartiksyazilim: 'smartiks', tringleteknolojiyazilimvedanismanlik: 'tringle', veribelyaz: 'veribelyazilim', veriusteknoloji: 'verius', vollyazilimdan: 'voll',
   vollyazilimegitimvedanismanlikhizmetleri: 'voll', nuevoyazilimcozumleri: 'nuevo', aceacademyteknoloji: 'aceacademy', turkiyepetrolrafineleri: 'tupras', tekromteknoloji: 'tsoft',
   bosphorusendustriyelyazilimcozumleri: 'bosphorusiss', bosphorusissyazilimcozumleri: 'bosphorusiss', kibdijitalsaglikteknolojileri: 'kendineiyibak', bmtechbilisimteknolojileri: 'bmtech',
-  nutracorescienceargedanismanlik: 'nutracorescience', ponsteknoloji: 'pons', ozneyazilimteknolojilerisaglikveegitimhizmetleri: 'ozneyazilim', pathinternetcozumhizmetleri: 'path',
+  nutracorescienceargedanismanlik: 'nutracorescience', ponsteknoloji: 'pons', ozneyazilimteknolojilerisaglikveegitimhizmetleri: 'ozneyazilim', pathinternetcozumhizmetleri: 'path', techstudioargevetasarim: 'techstudio',
   // Teknopark İstanbul in Turkish and in English.
   dasalaerospacetechnologies: 'dasalhavacilikteknolojileri', taacaerospacetechnologies: 'taachavacilikteknolojileri', egaelektronikguvenlikaltyapisi: 'ega', asistbilgiteknolojileri: 'asist', obssteknoloji: 'obss', idenfit: 'globmeidenfit',
   seftgemiinsaat: 'seftmuhendislik', turkishjapaneseuniversityofscienceandtechnology: 'turkjaponbilimveteknolojiuniversitesi', fevturkiye: 'fevtrotomotivveenerjiarastirmavemuhendislik', altinay: 'altinaysavunmateknolojileri', anayurttechnology: 'anayurtsavunmaveteknoloji', anayurtteknoloji: 'anayurtsavunmaveteknoloji',
