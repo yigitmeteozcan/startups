@@ -35,6 +35,10 @@ test('browser: robots.txt and a refusal keep the browser away', async () => {
   const yes = web('');
   assert.equal((await checkSite('https://acme.io/', { want, lookup, fetchFn: asFetch(yes), visit: open(yes) })).d, 'Software that plans the routes of delivery vans.');
   assert.deepEqual(read, ['https://acme.io/']);
+  // The browser's own warning page is not what the company says.
+  const warned = throughBrowser({ chrome: 'x', visitFn: yes, read: async () => `<html><head><title>Privacy error</title></head><body class="ssl">${'Attackers might be trying to steal your information. '.repeat(8)}</body></html>` });
+  const said = await checkSite('https://acme.io/', { want: { ...want, deep: true }, lookup, fetchFn: asFetch(yes), visit: warned });
+  assert.doesNotMatch(JSON.stringify(said), /Attackers|Privacy error/);
 });
 
 test('browser: without Chrome nothing happens, with it the answers are counted', async () => {

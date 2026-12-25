@@ -47,6 +47,8 @@ function dump(url, { chrome, timeoutMs = 25000, args = [] } = {}) {
   });
 }
 
+// The browser's own page about a certificate or a line that broke says nothing about a company.
+const BROWSERS_OWN = /<title>\s*(?:Privacy error|Security error)\s*<\/title>|id="main-frame-error"|<body[^>]*class="(?:neterror|ssl)\b/i;
 // Like `visit`, but a web page comes back as it looks once its script ran.
 function throughBrowser({ chrome, read = dump, visitFn = visit }) {
   return async (url, opts = {}) => {
@@ -54,7 +56,7 @@ function throughBrowser({ chrome, read = dump, visitFn = visit }) {
     if (!got.res.ok || !/html|^$/i.test(got.res.headers.get('content-type') || '')) return got;
     const plain = await readText(got.res);
     const html = await read(got.url, { chrome });
-    return { url: got.url, res: new Response(html.length > 200 ? html : plain, { status: got.res.status, headers: { 'content-type': 'text/html; charset=utf-8' } }) };
+    return { url: got.url, res: new Response(html.length > 200 && !BROWSERS_OWN.test(html) ? html : plain, { status: got.res.status, headers: { 'content-type': 'text/html; charset=utf-8' } }) };
   };
 }
 
