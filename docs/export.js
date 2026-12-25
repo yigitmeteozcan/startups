@@ -1,7 +1,7 @@
 "use strict";
 // Take a list with you. One window for every list on the site: which rows, which
 // columns, which format. And the bar that stays in view while something is ticked.
-// Everything happens in the browser: nothing is sent anywhere.
+// Everything happens in the browser: the list is not sent anywhere.
 //
 // A column is [name, value(item, person), group]. A list may have a second row per
 // founder: `people(item)` gives them, and `person` is the one the row is about.
@@ -227,7 +227,9 @@
     return h("div", { class: "since" }, h("p", {}, `Since your ${e.at === iso(today()) ? "download today" : `download on ${fmt(e.at)}`}: `, h("b", {}, said.join(", ")), "."), b);
   }
 
-  function open(o) {
+  // The very first time the visitor sees who made the list (gate.js).
+  const open = (o) => (root.Gate ? root.Gate.before(() => show(o)) : show(o));
+  function show(o) {
     const { h, download, menu } = root.UI;
     const [one, many] = o.noun || ["startup", "startups"];
     const count = (n, a = one, b = many) => `${nf(n)} ${n === 1 ? a : b}`;

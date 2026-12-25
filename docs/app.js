@@ -1120,11 +1120,11 @@
       copy);
   }
 
-  $("btn-pipe").addEventListener("click", () => {
+  $("btn-pipe").addEventListener("click", () => window.Gate.before(() => {
     resetPipe();
     $("pipe").showModal();
     Whole.whole(exportData()).catch(() => {}); // ready by the time a tool is picked
-  });
+  }));
   $("pipe-close").addEventListener("click", () => $("pipe").close());
   // A click on the backdrop lands on the dialog element itself.
   $("pipe").addEventListener("click", (e) => { if (e.target === $("pipe")) $("pipe").close(); });
