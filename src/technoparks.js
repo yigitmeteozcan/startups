@@ -211,7 +211,7 @@ function clearField(legal) {
 
 // Only a site of its own says something about the company.
 function siteOf(value) {
-  const text = clean(value).replace(/^https?:\/\/(?=https?:?\/\/)/i, '');
+  const text = clean(value).replace(/^https?:\/\/\/?(?=https?:?\/\/)/i, '');
   if (!text || /\s|@/.test(text)) return '';
   let u;
   try { u = new URL(/^https?:\/\//i.test(text) ? text : `https://${text}`); } catch (_) { return ''; }
@@ -380,7 +380,8 @@ const parse = {
   })),
   samsun: (html) => all(/grid-item ([a-z]+)">\s*<div class="partner-logo">\s*<a title="([^"]*)" href="(https:\/\/www\.samsunteknopark\.com\/firma\/[^"]+)"/g, html).map((m) => ({ page: m[3], legal: m[2], sector: SAMSUN[m[1]] })),
   // A manager, a phone number and an e-mail address stand there too: only the website is read.
-  samsunPage: (html) => ({ site: (html.match(/href="(https?:\/\/[^"]+)">\s*<i class="fa-solid fa-globe/) || [])[1] }),
+  // The address of the site often stands there without "https://".
+  samsunPage: (html) => ({ site: (html.match(/href="((?:https?:\/\/|www\.)[^"]+)">\s*<i class="fa-solid fa-globe/) || [])[1] }),
   firat: (html) => all(/<td width="\d+">([\s\S]*?)<\/td>/g, html).map((m) => ({ legal: m[1] })).filter((c) => /\p{L}{3}/u.test(clean(c.legal))),
   innopark: (html) => all(/<a\s+class="company-card"([^>]*)>[\s\S]*?<strong>([\s\S]*?)<\/strong>/g, html).map((m) => ({ legal: m[2], sector: (m[1].match(/card-sector="([^"]*)"/) || [])[1], site: (m[1].match(/href="([^"]*)"/) || [])[1] })),
   ata: (html) => String(html).split('class="course-list-item"').slice(1).map((card) => {

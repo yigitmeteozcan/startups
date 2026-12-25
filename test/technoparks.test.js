@@ -57,6 +57,8 @@ test('technoparks: the lists as the parks write them', () => {
   assert.deepEqual(T.parse.mersin(row('acme', 'Acme A.Ş.')), [{ page: 'https://www.technoscope.com.tr/acme/', legal: 'Acme A.Ş.' }]);
   const page = (links) => `<title>Acme Siber A.Ş.\n</title><a href="https://facebook.com/x">x</a><!-- /.page-title --><a href="https://www.technoscope.com.tr/b/">b</a>${links}<footer id="footer"><a href="https://agency.example.com">a</a>`;
   assert.equal(T.parse.mersinPage(page('<a href="http://www.acme.com.tr/">site</a>')).site, 'https://acme.com.tr');
+  assert.equal(T.siteOf(T.parse.samsunPage('<a rel="nofollow" title="www.acme.com" target="_blank" href="www.acme.com">\n <i class="fa-solid fa-globe red-icon"></i>').site), 'https://www.acme.com');
+  assert.equal(T.siteOf('http:///https://www.acme.com.tr'), 'https://www.acme.com.tr');
   assert.equal(T.parse.mersinPage(page('<a href="http://www.acme.com.tr/">site</a><a href="http://customer.com/">c</a>')).site, undefined);
   assert.equal(T.parse.mersinPage(page('<a href="http://customer.com/">c</a>')).site, undefined);
   assert.deepEqual(T.parse.bilisim(`<div class="ndr-grid-item" title='Acme'> <a class="firma_link" href="https://acme.com"> <h3>Acme</h3> </a> </div><div class="ndr-grid-item" title='Solo'> <div><h3>Solo</h3></div></div>`), [{ legal: 'Acme', site: 'https://acme.com' }, { legal: 'Solo', site: undefined }]);
