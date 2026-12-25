@@ -22,7 +22,7 @@ const { applyWebsites, loadWebsites, opensAt } = require('./websites');
 const { applyWikidata, loadWikidata } = require('./wikidata');
 const { writeTrends } = require('./trends');
 const { writeBenchmarks } = require('./benchmarks');
-const { writeTurkey, loadRaisers, turkishExits } = require('./turkey');
+const { byHand, turkishPast, writeTurkey, loadRaisers, turkishExits } = require('./turkey');
 const { readPast, readExits } = require('./past-rounds');
 const { countStartups, once } = require('./unique');
 const { writeGame } = require('./game');
@@ -578,7 +578,7 @@ function writeDataset(
   const funds = writeFunds(base, funding);
   writeRaised(base, funding);
   writeDigest(base, { companies, rounds: funding, events });
-  const root = path.resolve(rootDir), turkish = base === path.join(root, 'data') ? { past: readPast(root), raisers: loadRaisers(root), exits: turkishExits({ exits: readExits(root) }) } : {};
+  const root = path.resolve(rootDir), turkish = base === path.join(root, 'data') ? { past: turkishPast(root), raisers: loadRaisers(root), exits: turkishExits({ exits: readExits(root), hand: byHand().exits }) } : {};
   const alumni = writeAlumni(base, companies, funding, turkish); // the feed says who came from where
   writeFeed(base, { companies, rounds: funding, events, news });
   writeSearchIndex(base, companies);

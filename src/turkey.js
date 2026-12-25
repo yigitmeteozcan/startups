@@ -6,7 +6,8 @@
 //   data/_state/turkish-raisers.json     that company line, asked once per company
 //
 // From data/rounds-past.json (before 2024), data/funding.json and the Turkish ones of
-// data/raises.json. Rounds and company lines: Tech.eu Funding Explorer, CC BY 4.0; a round from
+// data/raises.json; what those miss or have wrong is in src/data/turkey-by-hand.json, each line
+// with the page that says so. Rounds and company lines: Tech.eu Funding Explorer, CC BY 4.0; a round from
 // elsewhere names its own page.
 
 const fs = require('fs');
@@ -16,6 +17,8 @@ const { readPast, readExits } = require('./past-rounds');
 const { once } = require('../docs/recap');
 const { domainOf } = require('./data/unicorns');
 const { SHARED_HOSTS } = require('./shared-hosts');
+
+const HAND = require('./data/turkey-by-hand.json');
 
 const COUNTRY = 'Turkey';
 const CREDIT = 'Tech.eu Funding Explorer';
@@ -97,26 +100,44 @@ const PART = new Set(['good job games']);
 const buyers = (by) => BUYERS[by] || repaired(by).split(';').map((x) => x.trim()).filter(Boolean).join(' and ');
 const sameName = (name) => repaired(name).toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 
-function turkishExits({ exits = [], raisers = {} }) {
+// The lines of src/data/turkey-by-hand.json as rounds and exits. Sums in euros at the average rate of that year.
+const hostOf = (url) => new URL(url).hostname.replace(/^www\./, '');
+const euros = ({ amount, currency, date }, rates) => (!amount ? null : currency === 'EUR' ? amount : Math.round(amount * rates[date.slice(0, 4)][currency]));
+function byHand({ rounds, exits, rates } = HAND) {
+  const row = (r) => ({ ...r, date: r.date.length < 10 ? `${r.date}-01` : r.date, ...(r.date.length < 10 ? { month: true } : {}), country: COUNTRY, sectors: r.sectors || [], source: hostOf(r.url) });
+  return {
+    rounds: rounds.map((r) => ({ ...row(r), investors: r.investors || [], amountEur: euros(r, rates) })),
+    exits: exits.map((x) => ({ ...row(x), type: 'acquisition', valueEur: euros(x, rates) })),
+  };
+}
+// Every round before data/funding.json begins, without the ones a line by hand replaces.
+const replaced = new Set(HAND.insteadOf.deals.map((id) => `https://funding.tech.eu/deals/${id}`));
+const turkishPast = (root) => [...readPast(root).filter((r) => r.country !== COUNTRY || !replaced.has(r.url)), ...byHand().rounds];
+
+function turkishExits({ exits: known = [], raisers = {}, hand = [] }) {
+  const ours = new Set(hand.map((x) => sameName(x.company)));
+  const named = new Map(Object.values(raisers).map((r) => [sameName(r.name), r]));
+  const exits = [...known.filter((x) => x.country !== COUNTRY || !ours.has(sameName(x.company))), ...hand];
   return exits.filter((x) => x.country === COUNTRY && x.company && x.date && x.by && !NOT_OURS.has(x.company.toLowerCase()) && !PART.has(x.company.toLowerCase())).map((x) => {
-    const who = raisers[x.companyId] || {};
-    return { date: x.date, company: repaired(x.company), by: buyers(x.by), kind: x.type, valueEur: x.valueEur || null, country: COUNTRY, city: who.city || '', sectors: who.sectors || [], about: who.about || '', website: who.site || '', founded: who.founded || null, url: x.url, source: CREDIT };
+    const who = raisers[x.companyId] || named.get(sameName(x.company)) || {};
+    return { date: x.date, company: repaired(x.company), by: buyers(x.by), kind: x.type, valueEur: x.valueEur || null, country: COUNTRY, city: x.city || who.city || '', sectors: (x.sectors || []).length ? x.sectors : who.sectors || [], about: x.about || who.about || '', website: x.site || who.site || '', founded: who.founded || null, url: x.url, source: x.source || CREDIT };
   }).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.company < b.company ? -1 : 1));
 }
 
 function turkishRounds({ rounds = [], raises = [], past = [], raisers = {}, companies = [], parks = [], exits = [] }) {
-  const sold = new Map(exits.map((x) => [sameName(x.company), x]));
+  const sold = new Map(exits.map((x) => [sameName(x.company), x])), named = new Map(Object.values(raisers).map((r) => [sameName(r.name), r]));
+  const said = new Map([...past].reverse().filter((r) => r.about || r.site).map((r) => [sameName(r.company), r])); // on one of its lines by hand
   // What this dataset itself says about the company: a startup in a portfolio, or a technopark firm with that round.
   const byId = new Map(companies.map((c) => [c.id, c])), byRound = new Map(parks.filter((c) => c.raised && c.raised.url).map((c) => [c.raised.url + c.name.toLowerCase(), c]));
-  const all = [...rounds, ...raises, ...past].filter((r) => r.country === COUNTRY && r.company && r.date && !NOT_OURS.has(r.company.toLowerCase()));
+  const all = [...rounds, ...raises, ...past].filter((r) => !replaced.has(r.url) && r.country === COUNTRY && r.company && r.date && !NOT_OURS.has(r.company.toLowerCase()));
   return once(all.map((r) => ({ ...r, investors: r.investors || [], sectors: r.sectors || [] })))
     .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.company < b.company ? -1 : 1))
     .map((r) => {
-      const who = raisers[r.companyId] || {}, own = byId.get((r.portfolio || [])[0]) || byRound.get(r.url + r.company.toLowerCase()) || {};
+      const who = raisers[r.companyId] || named.get(sameName(r.company)) || {}, line = said.get(sameName(r.company)) || {}, own = byId.get((r.portfolio || [])[0]) || byRound.get(r.url + r.company.toLowerCase()) || {};
       return {
         date: r.month ? r.date.slice(0, 7) : r.date, company: repaired(r.company), country: COUNTRY, city: town(r.city) || who.city || '', sectors: r.sectors, stage: r.stage || '',
         amountEur: r.amountEur || null, investors: r.investors.map((x) => repaired(x).trim()), ...(r.unnamedInvestors ? { unnamedInvestors: r.unnamedInvestors } : {}),
-        about: who.about || lineOf(own.description), website: who.site || siteOf(r.site) || siteOf(own.website), founded: r.founded || who.founded || own.founded || null,
+        about: who.about || line.about || lineOf(own.description), website: who.site || siteOf(r.site || line.site) || siteOf(own.website), founded: r.founded || who.founded || own.founded || null,
         ...(((x) => x && x.date >= r.date.slice(0, 7) ? { exit: { date: x.date, by: x.by } } : {})(sold.get(sameName(r.company)))),
         ...((r.portfolio || []).length ? { portfolio: r.portfolio, accelerators: r.accelerators } : {}),
         url: r.url, source: r.source && r.source !== CREDIT ? r.reportedBy || r.source : CREDIT,
@@ -135,8 +156,8 @@ const toCsv = (rows, columns = COLUMNS) => `${[columns, ...rows.map((r) => colum
 
 function writeTurkey(base, { rounds, raises, companies, parks }) {
   const root = path.dirname(base);
-  const raisers = loadRaisers(root), exits = turkishExits({ exits: readExits(root), raisers });
-  const list = turkishRounds({ rounds, raises, past: readPast(root), raisers, companies, parks, exits });
+  const raisers = loadRaisers(root), exits = turkishExits({ exits: readExits(root), raisers, hand: byHand().exits });
+  const list = turkishRounds({ rounds, raises, past: turkishPast(root), raisers, companies, parks, exits });
   if (!list.length) return { length: 0, exits: 0 };
   const save = (name, rows, columns) => {
     fs.writeFileSync(path.join(base, `${name}.json`), `[\n${rows.map((r) => JSON.stringify(r)).join(',\n')}\n]\n`);
@@ -147,4 +168,4 @@ function writeTurkey(base, { rounds, raises, companies, parks }) {
   return { length: list.length, exits: exits.length };
 }
 
-module.exports = { repaired, siteOf, lineOf, toRaiser, loadRaisers, saveRaisers, syncRaisers, turkishRounds, turkishExits, writeTurkey };
+module.exports = { repaired, siteOf, lineOf, toRaiser, loadRaisers, saveRaisers, syncRaisers, byHand, turkishPast, turkishRounds, turkishExits, writeTurkey };

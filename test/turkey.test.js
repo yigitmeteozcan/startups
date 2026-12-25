@@ -2,7 +2,7 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('fs');
 const path = require('path');
-const { repaired, siteOf, lineOf, toRaiser, turkishRounds, turkishExits } = require('../src/turkey');
+const { byHand, repaired, siteOf, lineOf, toRaiser, turkishRounds, turkishExits } = require('../src/turkey');
 const { askAll } = require('../src/park-found');
 
 test('a website from the funding record: the company’s own, or none', () => {
@@ -66,4 +66,14 @@ test('a technopark firm of the same name as a company that was bought is not tha
   const { companies } = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'technoparks.json'), 'utf8'));
   assert.equal(companies.find((c) => c.name === 'MilSOFT').exit.by, 'Forte');
   assert.ok(!companies.some((c) => c.exit && /^(Patika|Pozitron)/.test(c.name)));
+});
+
+test('rounds and exits by hand: each with its page, in euros, once, and the wrong line gone', () => {
+  const { rounds, exits } = byHand({ rates: { 2020: { USD: 0.5 } }, rounds: [{ company: 'Acme', date: '2020-07', amount: 100, currency: 'USD', url: 'https://www.paper.com/1', about: 'Makes things.' }], exits: [{ company: 'Acme', date: '2020-09-01', by: 'Big', url: 'https://paper.com/2' }] });
+  assert.deepEqual(turkishRounds({ past: rounds, exits }).map((r) => [r.date, r.amountEur, r.source, r.about, r.exit.by]), [['2020-07', 50, 'paper.com', 'Makes things.', 'Big']]);
+  const old = [{ date: '2019-01-01', company: 'ACME', country: 'Turkey', by: 'Big', type: 'acquisition', url: 'x' }];
+  assert.deepEqual(turkishExits({ exits: old, hand: exits }).map((x) => [x.date, x.source]), [['2020-09-01', 'paper.com']]);
+  const all = byHand();
+  for (const r of [...all.rounds, ...all.exits]) assert.ok(/^https:\/\/\S+$/.test(r.url) && /^20\d\d-\d\d-\d\d$/.test(r.date) && !Number.isNaN(r.amountEur ?? r.valueEur), r.company);
+  assert.ok(all.rounds.every((r) => r.date < '2024'));
 });
