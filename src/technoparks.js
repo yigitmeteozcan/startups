@@ -660,6 +660,8 @@ const SAME_FIRM = { timereactoryapayzekasistemleri: 'timereactor', artificaxtech
   seftgemiinsaat: 'seftmuhendislik', turkishjapaneseuniversityofscienceandtechnology: 'turkjaponbilimveteknolojiuniversitesi', fevturkiye: 'fevtrotomotivveenerjiarastirmavemuhendislik', altinay: 'altinaysavunmateknolojileri', anayurttechnology: 'anayurtsavunmaveteknoloji', anayurtteknoloji: 'anayurtsavunmaveteknoloji',
   avitekavionictechnologyindtrade: 'avitekaviyonikteknoloji', legnamedicaltechnologies: 'legnamedikalteknolojileri', pavelsisavionictechnologyproductiontrade: 'pavelsisaviyonikteknolojiuretim', sahaistanbulsavunmahavacilikveuzaykumelenmesi: 'sahaistanbul', gelecekmuhendislik: 'gelecekyazilimmuhendislikmedvearasge',
   mesebilisimyazilimmekatronikegitim: 'mesebilisimyazilim', waytogoyazilimvedanismanlikhizmetleri: 'waytogo',
+  // A startup's product or short name, and the firm on the park's list (25 December 2026).
+  helios: 'heliosbilimveteknoloji', holocrow: 'ayvosbilgiteknolojileriyazilimotomasyonsistemleri', smartmessage: 'odciscozumleri', atiknakit: 'atiknakitgeridonusum',
   // The website of one is the name of the other (a second look the same day).
   ankageo: 'ankacografibilgiteknolojileri', argeonteknolojidanismanlikmakina: 'argeonteknolojimuhendislikhizm', ortanaelektronik: 'ortana', hesapkurduteknoloji: 'bhlturkeyteknoloji',
   indisolbilisimveteknolojihizmetleri: 'oyakdijitalbilisimveteknoloji', d1tech: 'd1bilgisayaryazilimyonetimdanismanlikhizmetleri', d1bilgisayaryazilimyonvedanshizm: 'd1bilgisayaryazilimyonetimdanismanlikhizmetleri', efsoralabs: 'efsorateknoloji',
