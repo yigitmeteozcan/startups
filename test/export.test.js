@@ -99,3 +99,26 @@ test('Google Sheets: copied to paste, with no sign-in and nothing asked from Goo
   const code = fs.readdirSync(path.join(__dirname, '../docs')).filter((f) => /\.(js|html)$/.test(f)).map((f) => fs.readFileSync(path.join(__dirname, '../docs', f), 'utf8')).join('\n');
   assert.doesNotMatch(code, /accounts\.google\.com|googleusercontent|googleapis\.com\/(auth|upload)/);
 });
+
+test('every name the export columns of a page use exists on that page', () => {
+  const docs = path.join(__dirname, '..', 'docs');
+  const known = new Set('true false null undefined new typeof return const let in of if else window location Math Number String Object Array Date URL URLSearchParams Boolean Set Map Intl JSON UI'.split(' '));
+  let pages = 0;
+  for (const file of fs.readdirSync(docs).filter((f) => f.endsWith('.js') && f !== 'export.js')) {
+    const text = fs.readFileSync(path.join(docs, file), 'utf8');
+    const from = text.indexOf('columns: [');
+    if (from < 0) continue;
+    pages++;
+    const rest = text.slice(from + 9).replace(/\$\{([^{}]*)\}/g, '` + $1 + `').replace(/"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|`[^`]*`|\/(?:[^/\\\s]|\\.)+\/[a-z]*(?=[.,)])/g, '""');
+    let depth = 0, end = 0; // up to the bracket that closes the list
+    do { depth += { '[': 1, ']': -1 }[rest[end]] || 0; end++; } while (depth && end < rest.length);
+    const bare = rest.slice(0, end);
+    for (const m of bare.matchAll(/(\.\.\.|[.\w$])?(?<![\w$])([A-Za-z_$][\w$]*)(?![\w$]|\s*:)/g)) {
+      const name = m[2];
+      if ((m[1] && m[1] !== '...') || known.has(name)) continue;
+      const declared = new RegExp(`(?:const|let|var|function)\\s+${name.replace(/\$/g, '\\$')}\\b|(?:const|let)\\s*\\{[^}]*\\b${name.replace(/\$/g, '\\$')}\\b[^}]*\\}\\s*=|\\b${name.replace(/\$/g, '\\$')}\\b[^()=]*\\)?\\s*=>|,\\s*${name.replace(/\$/g, '\\$')}\\s*=`).test(text);
+      assert.ok(declared, `${file}: an export column uses "${name}", which the page does not have`);
+    }
+  }
+  assert.ok(pages >= 3, `only ${pages} pages read`);
+});

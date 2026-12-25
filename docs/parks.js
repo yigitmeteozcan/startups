@@ -5,7 +5,7 @@
 
 (() => {
   const { $, h, extLink, load, fold, pager, marks, emailButton, euros, copy } = window.UI;
-  const { full } = window.ParkNote;
+  const { note, full } = window.ParkNote;
   const PER_PAGE = 30;
   const NAMES = window.ThesisMatch.ACCELERATOR_NAMES;
   const TESTS = {
@@ -22,6 +22,7 @@
   let complete = false; // only those with a line on what they do
   const KEYS = ["park", "sector", "sort"];
   let parks = new Map();
+  let market = {}; // money by sector, for the analyst note in an export
   const LAND = "Turkey"; // the file has a few parks elsewhere too, this page is about these
   let all = [];
   let filtered = [];
@@ -210,6 +211,7 @@
   load("technoparks.json").then((file) => {
     parks = new Map(file.parks.filter((p) => p.country === LAND).map((p) => [p.id, p]));
     const data = { market: file.market, parks: [...parks.values()], companies: file.companies.map((c) => ({ ...c, parks: c.parks.filter((p) => parks.has(p)) })).filter((c) => c.parks.length) };
+    market = data.market || {};
     all = data.companies.filter((c) => !c.mergedInto).map((c) => ({ ...c, hay: fold([c.name, c.legalName, c.sector, c.description, c.descriptionOriginal, host(c.website), ...c.parks.flatMap((p) => { const x = parks.get(p); return x ? [x.name, x.city, x.region, x.country] : []; })].join("\n")) }));
     // One business registered as two firms (same site, same words) stands here once.
     const once = new Map();

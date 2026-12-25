@@ -15,7 +15,7 @@
   if (typeof module === "object" && module.exports) module.exports = api;
   else root.Gate = api;
 })(typeof self !== "undefined" ? self : this, (root) => {
-  const FORM = "", MAIL = "", NEWS = "";
+  const FORM = "1FAIpQLSeiXTC4TO4UKAts8t_ZVyz7HTLYKiZs9XqcFYbJSWM3UkZDjg", MAIL = "entry.1997270331", NEWS = "entry.1344767955";
   const KEY = "startups:gate";
   const HOST = "https://docs.google.com";
 
