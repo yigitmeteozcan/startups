@@ -73,6 +73,7 @@ test('rounds and exits by hand: each with its page, in euros, once, and the wron
   assert.deepEqual(turkishRounds({ past: rounds, exits }).map((r) => [r.date, r.amountEur, r.source, r.about, r.exit.by]), [['2020-07', 50, 'paper.com', 'Makes things.', 'Big']]);
   const old = [{ date: '2019-01-01', company: 'ACME', country: 'Turkey', by: 'Big', type: 'acquisition', url: 'x' }];
   assert.deepEqual(turkishExits({ exits: old, hand: exits }).map((x) => [x.date, x.source]), [['2020-09-01', 'paper.com']]);
+  assert.deepEqual(turkishExits({ exits: old, hand: [{ ...exits[0], company: 'Acme Games', was: 'Acme' }] }).map((x) => x.company), ['Acme Games']);
   const all = byHand();
   for (const r of [...all.rounds, ...all.exits]) assert.ok(/^https:\/\/\S+$/.test(r.url) && /^20\d\d-\d\d-\d\d$/.test(r.date) && !Number.isNaN(r.amountEur ?? r.valueEur), r.company);
   assert.ok(all.rounds.every((r) => r.date < '2024'));

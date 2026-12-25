@@ -115,7 +115,7 @@ const replaced = new Set(HAND.insteadOf.deals.map((id) => `https://funding.tech.
 const turkishPast = (root) => [...readPast(root).filter((r) => r.country !== COUNTRY || !replaced.has(r.url)), ...byHand().rounds];
 
 function turkishExits({ exits: known = [], raisers = {}, hand = [] }) {
-  const ours = new Set(hand.map((x) => sameName(x.company)));
+  const ours = new Set(hand.flatMap((x) => [x.company, x.was || x.company]).map(sameName)); // was: the name the explorer has it under
   const named = new Map(Object.values(raisers).map((r) => [sameName(r.name), r]));
   const exits = [...known.filter((x) => x.country !== COUNTRY || !ours.has(sameName(x.company))), ...hand];
   return exits.filter((x) => x.country === COUNTRY && x.company && x.date && x.by && !NOT_OURS.has(x.company.toLowerCase()) && !PART.has(x.company.toLowerCase())).map((x) => {
