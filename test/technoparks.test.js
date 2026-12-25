@@ -210,7 +210,8 @@ test('technoparks: the lines written by hand are complete and carry no contact d
     assert.ok(t.founded === undefined || t.founded === 0 || (Number.isInteger(t.founded) && t.founded > 1900 && t.founded <= 2026), id);
     // A website given by hand, and a line about a company whose own site says nothing, need the page that says so.
     assert.ok(!t.site || t.site === 'other' || (/^https?:\/\/[^\s/]+\.[a-z]{2,}(\/\S*)?$/.test(t.site) && t.src), id);
-    assert.ok(!t.src || (/^https:\/\/\S+$/.test(t.src) && (t.en || t.site) && (t.site || (!t.was && !t.drop))), id); // with `site`, the page that gives the address
+    // Plain http only for a page of the company's own site, where that is all it has.
+    assert.ok(!t.src || ((/^https:\/\/\S+$/.test(t.src) || (/^http:\/\/\S+$/.test(t.src) && t.site && t.src.startsWith(`${t.site}/`))) && (t.en || t.site) && (t.site || (!t.was && !t.drop))), id); // with `site`, the page that gives the address
     assert.ok(!t.deal || /^https:\/\/funding\.tech\.eu\/deals\/[0-9A-F-]{36}$/.test(t.deal), id);
     assert.ok(!t.foundedSrc || (t.founded && /^https:\/\/\S+$/.test(t.foundedSrc)), id);
     assert.ok(!t.kind || ['institution', 'service'].includes(t.kind), id);
