@@ -2,6 +2,7 @@
 //
 //   data/turkey-rounds.json, .csv        one line each, newest first: who, how much, from whom,
 //                                        and what the company does with its website
+//   data/turkey-exits.json, .csv         who was bought, by whom and when (from data/europe-exits.json)
 //   data/_state/turkish-raisers.json     that company line, asked once per company
 //
 // From data/rounds-past.json (before 2024), data/funding.json and the Turkish ones of
@@ -11,7 +12,7 @@
 const fs = require('fs');
 const path = require('path');
 const { createClient, LimitReached } = require('./sources/techeu');
-const { readPast } = require('./past-rounds');
+const { readPast, readExits } = require('./past-rounds');
 const { once } = require('../docs/recap');
 const { domainOf } = require('./data/unicorns');
 const { SHARED_HOSTS } = require('./shared-hosts');
@@ -66,7 +67,7 @@ const toRaiser = (d) => {
   const name = repaired(d.name).trim(), site = siteOf(d.website), city = town(d.city);
   let about = SAID[name] ?? lineOf(d.description);
   if (about.replace(/[.!]$/, '').toLowerCase() === name.toLowerCase()) about = '';
-  return { name, ...(city ? { city } : {}), ...(site ? { site } : {}), ...(about ? { about } : {}), ...(d.founded > 1900 ? { founded: Number(d.founded) } : {}) };
+  return { name, ...(city ? { city } : {}), ...(site ? { site } : {}), ...(about ? { about } : {}), ...((d.sectors || []).length ? { sectors: d.sectors } : {}), ...(d.founded > 1900 ? { founded: Number(d.founded) } : {}) };
 };
 
 function saveRaisers(root, companies) {
@@ -78,7 +79,7 @@ function saveRaisers(root, companies) {
 async function syncRaisers(root, rounds, { client = createClient({ maxRequests: 40 }) } = {}) {
   const companies = loadRaisers(root);
   let added = 0;
-  for (const id of new Set(rounds.filter((r) => r.country === COUNTRY && r.companyId).map((r) => r.companyId))) {
+  for (const id of new Set([...rounds, ...readExits(root)].filter((r) => r.country === COUNTRY && r.companyId).map((r) => r.companyId))) {
     if (companies[id]) continue;
     try { companies[id] = toRaiser(await client.company(id)); added++; } catch (err) {
       if (err instanceof LimitReached) break;
@@ -89,7 +90,22 @@ async function syncRaisers(root, rounds, { client = createClient({ maxRequests: 
   return { added, total: Object.keys(companies).length };
 }
 
-function turkishRounds({ rounds = [], raises = [], past = [], raisers = {}, companies = [], parks = [] }) {
+// "Zynga", and "Allegro and Naspers" for two buyers.
+const BUYERS = { 'Kaspi.k': 'Kaspi.kz', 'e&enterprise': 'e& enterprise', 'Obilet.com': 'Obilet' };
+// Sold its casual games, not itself, and raised money after that.
+const PART = new Set(['good job games']);
+const buyers = (by) => BUYERS[by] || repaired(by).split(';').map((x) => x.trim()).filter(Boolean).join(' and ');
+const sameName = (name) => repaired(name).toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+
+function turkishExits({ exits = [], raisers = {} }) {
+  return exits.filter((x) => x.country === COUNTRY && x.company && x.date && x.by && !NOT_OURS.has(x.company.toLowerCase()) && !PART.has(x.company.toLowerCase())).map((x) => {
+    const who = raisers[x.companyId] || {};
+    return { date: x.date, company: repaired(x.company), by: buyers(x.by), kind: x.type, valueEur: x.valueEur || null, country: COUNTRY, city: who.city || '', sectors: who.sectors || [], about: who.about || '', website: who.site || '', founded: who.founded || null, url: x.url, source: CREDIT };
+  }).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.company < b.company ? -1 : 1));
+}
+
+function turkishRounds({ rounds = [], raises = [], past = [], raisers = {}, companies = [], parks = [], exits = [] }) {
+  const sold = new Map(exits.map((x) => [sameName(x.company), x]));
   // What this dataset itself says about the company: a startup in a portfolio, or a technopark firm with that round.
   const byId = new Map(companies.map((c) => [c.id, c])), byRound = new Map(parks.filter((c) => c.raised && c.raised.url).map((c) => [c.raised.url + c.name.toLowerCase(), c]));
   const all = [...rounds, ...raises, ...past].filter((r) => r.country === COUNTRY && r.company && r.date && !NOT_OURS.has(r.company.toLowerCase()));
@@ -101,6 +117,7 @@ function turkishRounds({ rounds = [], raises = [], past = [], raisers = {}, comp
         date: r.month ? r.date.slice(0, 7) : r.date, company: repaired(r.company), country: COUNTRY, city: town(r.city) || who.city || '', sectors: r.sectors, stage: r.stage || '',
         amountEur: r.amountEur || null, investors: r.investors.map((x) => repaired(x).trim()), ...(r.unnamedInvestors ? { unnamedInvestors: r.unnamedInvestors } : {}),
         about: who.about || lineOf(own.description), website: who.site || siteOf(r.site) || siteOf(own.website), founded: r.founded || who.founded || own.founded || null,
+        ...(((x) => x && x.date >= r.date.slice(0, 7) ? { exit: { date: x.date, by: x.by } } : {})(sold.get(sameName(r.company)))),
         ...((r.portfolio || []).length ? { portfolio: r.portfolio, accelerators: r.accelerators } : {}),
         url: r.url, source: r.source && r.source !== CREDIT ? r.reportedBy || r.source : CREDIT,
       };
@@ -113,15 +130,21 @@ const csvCell = (v) => {
   return /[",]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 };
 const COLUMNS = ['date', 'company', 'about', 'website', 'city', 'founded', 'sectors', 'stage', 'amountEur', 'investors', 'url', 'source'];
-const toCsv = (rows) => `${[COLUMNS, ...rows.map((r) => COLUMNS.map((k) => (Array.isArray(r[k]) ? r[k].join('; ') : r[k] ?? '')))].map((row) => row.map(csvCell).join(',')).join('\r\n')}\r\n`;
+const EXIT_COLUMNS = ['date', 'company', 'by', 'kind', 'valueEur', 'about', 'website', 'city', 'founded', 'sectors', 'url', 'source'];
+const toCsv = (rows, columns = COLUMNS) => `${[columns, ...rows.map((r) => columns.map((k) => (Array.isArray(r[k]) ? r[k].join('; ') : r[k] ?? '')))].map((row) => row.map(csvCell).join(',')).join('\r\n')}\r\n`;
 
 function writeTurkey(base, { rounds, raises, companies, parks }) {
   const root = path.dirname(base);
-  const list = turkishRounds({ rounds, raises, past: readPast(root), raisers: loadRaisers(root), companies, parks });
-  if (!list.length) return list;
-  fs.writeFileSync(path.join(base, 'turkey-rounds.json'), `[\n${list.map((r) => JSON.stringify(r)).join(',\n')}\n]\n`);
-  fs.writeFileSync(path.join(base, 'turkey-rounds.csv'), toCsv(list));
-  return list;
+  const raisers = loadRaisers(root), exits = turkishExits({ exits: readExits(root), raisers });
+  const list = turkishRounds({ rounds, raises, past: readPast(root), raisers, companies, parks, exits });
+  if (!list.length) return { length: 0, exits: 0 };
+  const save = (name, rows, columns) => {
+    fs.writeFileSync(path.join(base, `${name}.json`), `[\n${rows.map((r) => JSON.stringify(r)).join(',\n')}\n]\n`);
+    fs.writeFileSync(path.join(base, `${name}.csv`), toCsv(rows, columns));
+  };
+  save('turkey-rounds', list, COLUMNS);
+  if (exits.length) save('turkey-exits', exits, EXIT_COLUMNS);
+  return { length: list.length, exits: exits.length };
 }
 
-module.exports = { repaired, siteOf, lineOf, toRaiser, loadRaisers, saveRaisers, syncRaisers, turkishRounds, writeTurkey };
+module.exports = { repaired, siteOf, lineOf, toRaiser, loadRaisers, saveRaisers, syncRaisers, turkishRounds, turkishExits, writeTurkey };

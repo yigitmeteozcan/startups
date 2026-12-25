@@ -140,3 +140,10 @@ test('alumni: a startup in two portfolios keeps its founders, once', () => {
   const both = alumni([{ ...twin, id: 'a', source: 'yc', sameAs: ['b'] }, { ...twin, id: 'b', source: 'kima', sameAs: ['a'] }]);
   assert.equal(both.people.length, 1);
 });
+
+test('a Turkish founder’s startup gets its website and an older round from the funding record', () => {
+  const press = { places: [{ slug: 'peak', name: 'Peak', country: 'Turkey' }], startups: [{ startup: 'Acme Games', what: 'Mobile games', country: 'Turkey', at: ['peak'], said: 'The founder worked at Peak.', people: [{ name: 'A B' }], source: 'Paper', url: 'https://paper.com' }] };
+  const { people } = alumni([], { press, funding: [{ company: 'Acme Games', country: 'Turkey', date: '2022-05-01', amountEur: 1e6, url: 'https://funding.tech.eu/deals/1' }], sites: new Map([['acmegames', 'https://acme.games']]) });
+  assert.equal(people[0].website, 'https://acme.games');
+  assert.equal(people[0].round.eur, 1e6);
+});

@@ -2,7 +2,7 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('fs');
 const path = require('path');
-const { repaired, siteOf, lineOf, toRaiser, turkishRounds } = require('../src/turkey');
+const { repaired, siteOf, lineOf, toRaiser, turkishRounds, turkishExits } = require('../src/turkey');
 const { askAll } = require('../src/park-found');
 
 test('a website from the funding record: the company’s own, or none', () => {
@@ -49,4 +49,21 @@ test('the published list: newest first, no person or address in it', () => {
   assert.ok(list.length > 1000);
   assert.ok(list.every((r, i) => !i || list[i - 1].date.slice(0, 7) >= r.date.slice(0, 7)));
   assert.ok(list.every((r) => r.country === 'Turkey' && r.company && !/@/.test(r.about) && !/[ƒ√≈]/.test(JSON.stringify(r)) && (!r.website || /^https?:\/\/[^/]+$/.test(r.website))));
+});
+
+test('who was bought, by whom; a round before that says so', () => {
+  const exits = turkishExits({
+    exits: [{ date: '2020-06-01', company: 'Peak Games', companyId: 'P', country: 'Turkey', by: 'Allegro;Naspers', type: 'acquisition', valueEur: 1e9, url: 'https://funding.tech.eu/companies/p' }, { date: '2020-01-01', company: 'Verafin', country: 'Turkey', by: 'Nasdaq', type: 'acquisition' }],
+    raisers: { P: { name: 'Peak Games', site: 'https://peak.com', about: 'Mobile games.' } },
+  });
+  assert.deepEqual(exits.map((x) => [x.company, x.by, x.about, x.valueEur]), [['Peak Games', 'Allegro and Naspers', 'Mobile games.', 1e9]]);
+  const T = { country: 'Turkey', company: 'Peak Games' };
+  const list = turkishRounds({ rounds: [{ ...T, date: '2021-01-01', url: 'b' }], past: [{ ...T, date: '2012-01-01', url: 'a' }], exits });
+  assert.deepEqual(list.map((r) => r.exit && r.exit.by), [undefined, 'Allegro and Naspers']);
+});
+
+test('a technopark firm of the same name as a company that was bought is not that company', () => {
+  const { companies } = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'technoparks.json'), 'utf8'));
+  assert.equal(companies.find((c) => c.name === 'MilSOFT').exit.by, 'Forte');
+  assert.ok(!companies.some((c) => c.exit && /^(Patika|Pozitron)/.test(c.name)));
 });

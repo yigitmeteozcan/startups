@@ -446,14 +446,14 @@ const isTop = (c) => Boolean(c && over(c) !== 'Closed' && (c.isUnicorn || over(c
 
 // Founders from the news, one line for each. `team`: the article says it of the
 // founders together, not of this one.
-function fromNews(companies, funding, press) {
+function fromNews(companies, funding, press, sites = new Map()) {
   const byId = new Map(companies.map((c) => [c.id, c]));
   const out = [];
   for (const s of press.startups) {
     const c = s.id && byId.get(s.id);
     const rounds = c && c.rounds && c.rounds.length ? c.rounds : funding.filter((r) => fold(r.company) === fold(s.funding || s.startup) && (!r.country || r.country === s.country));
     const row = { ...(s.top || isTop(c) ? { top: true } : {}), startup: c ? c.name : s.startup, ...(c ? { id: c.id } : {}), what: s.what, year: s.year || null, ...(s.country ? { country: s.country } : {}), ...((c && over(c)) || s.over ? { over: (c && over(c)) || s.over } : {}) };
-    const more = { ...facts({ ...(c || {}), website: s.website || (c && c.website) }, rounds), by: { name: s.source, url: s.url } };
+    const more = { ...facts({ ...(c || {}), website: s.website || (c && c.website) || (s.country === 'Turkey' && sites.get(fold(s.funding || s.startup))) }, rounds), by: { name: s.source, url: s.url } };
     const known = c ? c.founders || [] : [];
     const team = (Array.isArray(s.team) ? s.team : s.team ? known.map((f) => f.name) : []).map((name) => ({ name, team: true }));
     for (const p of [...(s.people || []), ...team]) {
@@ -483,8 +483,8 @@ function applyNews(companies, press = PRESS) {
 const isFull = (p) => Boolean(p.at.length && p.what && p.year && p.country && (p.linkedin || p.by));
 
 // Everybody of whom it is known, newest startups first.
-function alumni(companies, { funding = [], press = { startups: [], places: {} } } = {}) {
-  const found = fromNews(companies, funding, press);
+function alumni(companies, { funding = [], press = { startups: [], places: {} }, sites } = {}) {
+  const found = fromNews(companies, funding, press, sites);
   const seen = new Set();
   let read = 0;
   for (const c of companies) {
@@ -527,8 +527,10 @@ function alumni(companies, { funding = [], press = { startups: [], places: {} } 
   return { read, places, people: everybody };
 }
 
-function writeAlumni(dir, companies, funding = []) {
-  const data = alumni(companies, { funding, press: PRESS });
+// `past`, `raisers`: the older rounds of Turkish startups and their websites, by name (src/turkey.js).
+function writeAlumni(dir, companies, funding = [], { past = [], raisers = {} } = {}) {
+  const sites = new Map(Object.values(raisers).filter((r) => r.site).map((r) => [fold(r.name), r.site]));
+  const data = alumni(companies, { funding: [...funding, ...past.filter((r) => r.country === 'Turkey')], press: PRESS, sites });
   const text = `{"read":${data.read},\n"places":${JSON.stringify(data.places)},\n"people":[\n${data.people.map((p) => JSON.stringify(p)).join(',\n')}\n]}\n`;
   fs.writeFileSync(path.join(dir, 'alumni.json'), text);
   // The search box needs only the names: 6 KB instead of a megabyte.

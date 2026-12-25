@@ -1067,9 +1067,12 @@ function placeParks(parks, places = PLACES) {
   return parks;
 }
 
+// Not the company of that name that was bought: a wellness app, a maker of banking apps.
+const NAMESAKES = ['tp-patika', 'tp-pozitron-yaz-l-m'];
+
 // Puts on what is known today: the startup here with the same website, how old the
 // company is by now, and what its own home page says about it.
-function completeTechnoparks(rootDir, companies, websites, rounds = [], found = {}, { past = [], raisers = {} } = {}) {
+function completeTechnoparks(rootDir, companies, websites, rounds = [], found = {}, { past = [], raisers = {}, exits = [] } = {}) {
   const file = path.join(rootDir, 'data', 'technoparks.json');
   const data = readJson(file, null);
   if (!data || !data.companies) return null;
@@ -1083,6 +1086,9 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
     const own = (TEXTS[c.id] || {}).deal, round = own && all.find((r) => r.url === own);
     if (round) raised.set(c.id, all.filter((r) => r.country === round.country && r.company === round.company).sort((a, b) => b.date.localeCompare(a.date)));
   }
+  // Who was bought (data/europe-exits.json), by name.
+  const sold = matchRounds(data.companies, exits.filter((x) => x.country === 'Turkey' && x.by));
+  for (const id of NAMESAKES) sold.delete(id);
   // The website the funding record gives, where neither the park nor the search has one.
   const backer = (c) => raisers[((raised.get(c.id) || []).find((r) => raisers[r.companyId]) || {}).companyId] || {};
   for (const c of data.companies) if (!c.website && !c.mergedInto && !TEXTS[c.id]?.site && backer(c).site) Object.assign(c, { website: backer(c).site, websiteFrom: 'search' });
@@ -1095,7 +1101,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
   data.market = marketOf(rounds, data.checkedAt);
   const projects = euOf(readJson(path.join(rootDir, 'data', '_state', 'park-eu.json'), []));
   const patents = patentsOf(readJson(path.join(rootDir, 'data', '_state', 'park-patents.json'), {}));
-  data.companies = data.companies.map(({ description, descriptionOriginal, source, linkedin, twitter, contactEmail, websiteStatus, kind, business, raised: _, eu, patents: __, ...c }) => {
+  data.companies = data.companies.map(({ description, descriptionOriginal, source, linkedin, twitter, contactEmail, websiteStatus, kind, business, raised: _, exit: ___, eu, patents: __, ...c }) => {
     const [last] = raised.get(c.id) || [];
     // The park's link leads to somebody else by now (`site: "other"`): nothing from there.
     const gone = (TEXTS[c.id] || {}).site === 'other';
@@ -1125,6 +1131,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
       ...sectorOfRound(abroad(c) ? {} : sectorToday({ ...c, described: Boolean(about) }), c, last),
       ...told(c.id, about),
       ...(last ? { raised: { date: last.date, amountEur: last.amountEur || null, stage: last.stage || '', url: last.url, rounds: raised.get(c.id).length } } : {}),
+      ...((([x]) => (x ? { exit: { date: x.date, by: x.by, ...(x.valueEur ? { valueEur: x.valueEur } : {}), url: x.url } } : {}))(sold.get(c.id) || [])),
       ...(projects.has(c.id) ? { eu: projects.get(c.id) } : {}),
       ...(patents.has(c.id) ? { patents: patents.get(c.id) } : {}),
       ...(s.social && s.social.linkedin ? { linkedin: s.social.linkedin } : {}),

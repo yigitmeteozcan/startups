@@ -52,7 +52,8 @@
       money: (n) => euros(n, "$"), sum: "disclosed", mid: "median round", find: "Search companies, investors, countries…", sourceTitle: (r) => (r.filing ? "What the company reported to the SEC" : "The story"),
     },
     turkey: {
-      get: () => getJson("turkey-rounds.json").then((l) => l.map((r) => ({ ...r, ...(r.date.length === 7 ? { date: `${r.date}-01`, month: true } : {}), site: r.website, summary: r.about }))), tab: "Turkey", noun: ["round", "rounds"], place: (r) => r.city, placeName: ["City", "All cities"], stages: STAGES,
+      get: () => Promise.all([getJson("turkey-rounds.json"), getJson("turkey-exits.json").catch(() => [])]).then(([l, exits]) => [...l, ...exits.map((x) => ({ ...x, stage: x.kind[0].toUpperCase() + x.kind.slice(1), investors: [x.by], amountEur: x.valueEur, bought: true }))]
+        .map((r) => ({ ...r, ...(r.date.length === 7 ? { date: `${r.date}-01`, month: true } : {}), site: r.website, summary: r.about }))), tab: "Turkey", noun: ["round", "rounds"], place: (r) => r.city, placeName: ["City", "All cities"], stages: STAGES,
       money: (n) => euros(n), sum: "disclosed", mid: "median round", find: "Search Turkish startups, investors, cities…", sourceTitle: (r) => r.source,
     },
     eu: {
@@ -79,6 +80,8 @@
   let page = 0;
   let backed = false;
   let filed = false;       // only rounds reported to the SEC
+  let exits = false;       // Turkey: who was bought, instead of who raised
+  const nouns = () => (exits && list === "turkey" ? ["exit", "exits"] : L.noun);
   const fresh = new Set(); // rounds that came in while the page was open
 
   function counts(fn) {
@@ -108,7 +111,8 @@
       (!s.stage || r.stage === s.stage) &&
       (!min || r.amount >= min) &&
       (!backed || (r.portfolio || []).length > 0) &&
-      (!filed || list !== "world" || r.filing));
+      (!filed || list !== "world" || r.filing) &&
+      (list !== "turkey" || Boolean(r.bought) === exits));
     if (s.sort === "amount") filtered.sort((a, b) => b.amount - a.amount);
     const pages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
     page = keep ? Math.min(page, pages - 1) : 0;
@@ -120,24 +124,25 @@
     const sizes = filtered.map((r) => r.amount).filter(Boolean).sort((a, b) => a - b);
     const stat = (v, label) => h("div", { class: "stat" }, h("b", {}, v), h("span", {}, label));
     $("stats").replaceChildren(
-      stat(filtered.length.toLocaleString("en"), L.noun[1]),
+      stat(filtered.length.toLocaleString("en"), nouns()[1]),
       stat(L.money(sizes.reduce((a, b) => a + b, 0)) || "–", L.sum),
-      stat(sizes.length ? L.money(sizes[Math.floor((sizes.length - 1) / 2)]) : "–", L.mid),
+      stat(sizes.length ? L.money(sizes[Math.floor((sizes.length - 1) / 2)]) : "–", exits && list === "turkey" ? "median price" : L.mid),
       list === "live" ? stat(new Set(filtered.map((r) => r.country).filter(Boolean)).size.toLocaleString("en"), "countries")
+        : exits && list === "turkey" ? stat(sizes.length.toLocaleString("en"), "with a known price")
         : stat(filtered.filter((r) => (r.portfolio || []).length).length.toLocaleString("en"), "accelerator-backed"),
     );
-    $("count").textContent = `${filtered.length.toLocaleString("en")} ${L.noun[filtered.length === 1 ? 0 : 1]}`;
+    $("count").textContent = `${filtered.length.toLocaleString("en")} ${nouns()[filtered.length === 1 ? 0 : 1]}`;
 
     // Who invests most in what is on screen: click one to see their rounds.
     const inv = new Map();
     if (list === "eu" || list === "turkey") for (const r of filtered) for (const x of r.investors) inv.set(x, (inv.get(x) || 0) + 1);
     const top = [...inv.entries()].filter(([, n]) => n > 1).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).slice(0, 10);
     $("investors").hidden = !top.length;
-    $("investors").replaceChildren(h("span", { class: "inv-label" }, "Most active investors"), ...top.map(([name, n]) => investorButton(name, n)));
+    $("investors").replaceChildren(h("span", { class: "inv-label" }, exits && list === "turkey" ? "Bought more than one" : "Most active investors"), ...top.map(([name, n]) => investorButton(name, n)));
     if (list === "live") drawPlaces();
 
     const slice = filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
-    $("results").replaceChildren(...(slice.length ? window.Tips.between(["news", "more", "lp", "note"], slice.map(row), 8) : [h("div", { class: "loading" }, `No ${L.noun[1]} match.`, h("small", {}, "Try a longer period or remove a filter."))]));
+    $("results").replaceChildren(...(slice.length ? window.Tips.between(["news", "more", "lp", "note"], slice.map(row), 8) : [h("div", { class: "loading" }, `No ${nouns()[1]} match.`, h("small", {}, "Try a longer period or remove a filter."))]));
     pager($("pager"), page, pages, (p) => { page = p; render(pages); writeUrl(true); $("results").scrollIntoView({ block: "start" }); });
     pick.sync();
   }
@@ -191,12 +196,13 @@
       h("time", { datetime: r.month ? r.date.slice(0, 7) : r.date, title: list === "live" ? `Announced ${fmt(r.date)}` : null }, fresh.has(r.id) && h("b", { class: "just" }, "New"), list === "live" ? foundText(r) : roundDay(r)),
       h("div", { class: "round-main" },
         h("div", { class: "name" }, pick.box(r, r.company), extLink(r.companyUrl || r.site || r.url, r.company),
-          ours && h("a", { class: "badge b-new", href: `startup.html?${new URLSearchParams({ id: r.portfolio[0] })}`, title: "Founders, links and startups like it" }, `${(r.accelerators || []).map((s) => SOURCE_SHORT[s] || s).join(", ")} →`)),
+          ours && h("a", { class: "badge b-new", href: `startup.html?${new URLSearchParams({ id: r.portfolio[0] })}`, title: "Founders, links and startups like it" }, `${(r.accelerators || []).map((s) => SOURCE_SHORT[s] || s).join(", ")} →`),
+          r.exit && h("span", { class: "badge b-exit" }, `Bought by ${r.exit.by}, ${fmt(r.exit.date, { day: undefined })}`)),
         r.summary && h("p", { class: "round-what" }, r.summary),
         list !== "eu" && list !== "us" && r.title && h("p", { class: "round-what" }, extLink(r.url, r.title)),
         list === "world" && r.filing && h("p", { class: "round-what" }, formText(r)),
         h("div", { class: "meta" }, where && h("span", {}, where), r.sectors.map((s) => h("span", { class: "chip" }, s))),
-        people.length > 0 && h("div", { class: "round-inv" }, people)),
+        people.length > 0 && h("div", { class: "round-inv" }, r.bought && "Bought by ", people)),
       h("div", { class: "round-side" },
         h("b", { class: r.amount ? "" : "undisclosed" }, r.amount ? (r.currency === "EUR" ? euros(r.amountEur) : L.money(r.amount)) : r.roughly ? r.roughly.replace(/^\w/, (x) => x.toUpperCase()) : "Undisclosed"),
         h("span", {}, r.stage || "Round"),
@@ -212,6 +218,7 @@
     }
     setBacked(p.get("backed") === "1");
     setFiled(p.get("only") === "sec");
+    setExits(p.get("only") === "exits");
     page = Math.max(0, (parseInt(p.get("page"), 10) || 1) - 1);
   }
   function writeUrl(push) {
@@ -220,6 +227,7 @@
     for (const id of SELECTS) if ($(id).value) p.set(id, $(id).value);
     if (backed) p.set("backed", "1");
     if (filed && list === "world") p.set("only", "sec");
+    if (exits && list === "turkey") p.set("only", "exits");
     if (page) p.set("page", String(page + 1));
     // The live list is what the bare address opens; addresses with a filter and no list
     // are older than it and mean Europe.
@@ -237,12 +245,18 @@
     $("filed").setAttribute("aria-pressed", String(on));
   }
 
+  function setExits(on) {
+    exits = on;
+    $("exits").setAttribute("aria-pressed", String(on));
+  }
+
   let t;
   $("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(apply, 150); });
   for (const id of SELECTS) $(id).addEventListener("change", () => apply());
   $("backed").addEventListener("click", () => { setBacked(!backed); apply(); });
   $("filed").addEventListener("click", () => { setFiled(!filed); apply(); });
-  $("reset").addEventListener("click", () => { $("q").value = ""; for (const id of SELECTS) $(id).value = ""; setBacked(false); setFiled(false); apply(); });
+  $("exits").addEventListener("click", () => { setExits(!exits); apply(); });
+  $("reset").addEventListener("click", () => { $("q").value = ""; for (const id of SELECTS) $(id).value = ""; setBacked(false); setFiled(false); setExits(false); apply(); });
   $("filters-btn").addEventListener("click", () => $("filters-btn").setAttribute("aria-expanded", String($("filters").classList.toggle("open"))));
   addEventListener("popstate", () => show(listOf(), true));
   $("lists").append(...Object.entries(LISTS).map(([k, x]) => h("button", { type: "button", class: "seg", "data-list": k, "aria-pressed": "false" }, k === "live" && h("i", { class: "on-air", "aria-hidden": "true" }), x.tab)));
@@ -260,14 +274,15 @@
     ["Amount (EUR)", (r) => r.amountEur], ["Investors", (r) => r.investors.join(", ")], ["Accelerators", backers], ["Link", (r) => r.url], ["Source", (r) => r.source],
   ];
   const TURKEY = [...ROUNDS.slice(0, 2), ["What it does", (r) => r.about], ["Website", (r) => r.website], ["Founded", (r) => r.founded || ""], ...ROUNDS.slice(3)];
+  const EXITS = [["Date", (r) => r.date], ["Company", (r) => r.company], ["Bought by", (r) => r.by], ["Price (EUR)", (r) => r.valueEur || ""], ["What it does", (r) => r.about], ["Website", (r) => r.website], ["City", (r) => r.city], ["Sectors", (r) => r.sectors.join(", ")], ["Link", (r) => r.url], ["Source", (r) => r.source]];
   const WORLD = [
     ...ROUNDS.slice(0, 6), ["Amount (USD)", (r) => r.amount || ""], ["Led by", (r) => r.investors.join(", ")], ["Website", (r) => r.site], ["Accelerators", backers], ["Headline", (r) => r.title], ["Offered (USD)", (r) => r.offered || ""], ["Number of investors", (r) => r.investorCount || ""], ["Reported by", (r) => r.reportedBy], ["Link", (r) => r.url],
   ];
   const LIVE = [...ROUNDS.slice(0, 6), ["Amount (USD)", (r) => r.amount || ""], ["Investors", (r) => r.investors.join(", ")], ["Accelerators", backers], ["Headline", (r) => r.title], ["Reported by", (r) => r.reportedBy], ["Link", (r) => r.url]];
   const pick = window.Export.list({
-    page: "funding", noun: () => L.noun, file: () => `${{ us: "us-startup-grants", world: "us-and-world-rounds", live: "latest-rounds-worldwide", turkey: "turkish-startup-rounds" }[list] || "funding-rounds"}-${iso(today())}`, key: (r) => `${r.date} ${r.company} ${r.url}`, all: () => rounds,
+    page: "funding", noun: () => nouns(), file: () => `${exits && list === "turkey" ? "turkish-startup-exits" : { us: "us-startup-grants", world: "us-and-world-rounds", live: "latest-rounds-worldwide", turkey: "turkish-startup-rounds" }[list] || "funding-rounds"}-${iso(today())}`, key: (r) => `${r.date} ${r.company} ${r.url}`, all: () => rounds,
     card: (r) => ({ name: r.company, about: r.summary || r.title || [r.stage, (r.investors || []).length ? `from ${r.investors.join(", ")}` : ""].filter(Boolean).join(" "), website: r.companyUrl || r.site, country: r.country || (r.state ? "United States" : ""), city: r.city, sector: r.sectors, raised: r.date, amountEur: r.amountEur, from: r.source, link: r.url, id: (r.portfolio || [])[0] }),
-    list: () => filtered, shown: () => filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE), columns: () => ({ us: GRANTS, world: WORLD, live: LIVE, turkey: TURKEY }[list] || ROUNDS),
+    list: () => filtered, shown: () => filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE), columns: () => ({ us: GRANTS, world: WORLD, live: LIVE, turkey: exits ? EXITS : TURKEY }[list] || ROUNDS),
     line: (r) => `${r.company}: ${[r.amount && L.money(r.amount), r.stage, roundDay(r)].filter(Boolean).join(", ")}${(r.investors || []).length ? `, from ${r.investors.join(", ")}` : ""}`,
     links: [["Only the company names", (r) => [r.company]]],
   });

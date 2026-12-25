@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:18:25.629Z",
+  "generatedAt": "2026-12-25T00:25:30.344Z",
   "sources": [
     {
       "name": "500",
@@ -450,6 +450,13 @@
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/turkey-rounds.csv",
       "credit": "Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
       "note": "Every known round of a Turkish startup since 2008, with what the company does and its website. A round from elsewhere names its page in `source`"
+    },
+    "turkeyExits": {
+      "count": 112,
+      "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-exits.json",
+      "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/turkey-exits.csv",
+      "credit": "Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
+      "note": "Turkish companies that were bought: when, by whom and, where it is known, for how much"
     },
     "filings": {
       "count": 4002,
