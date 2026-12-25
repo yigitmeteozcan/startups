@@ -8877,7 +8877,18 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@xodusfinance.com"
+    "contactEmail": "info@xodusfinance.com",
+    "rounds": [
+      {
+        "date": "2026-10-01",
+        "stage": "",
+        "amountEur": 1300000,
+        "amountUsd": 1500000,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/2052848/000205284826000001/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      }
+    ]
   },
   {
     "source": "techstars",
@@ -12763,8 +12774,8 @@
     },
     "id": "techstars-machinery-partner",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14237,8 +14248,8 @@
     },
     "id": "techstars-autonom",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -26455,8 +26466,8 @@
     },
     "id": "techstars-leagueswype",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -34901,8 +34912,8 @@
     },
     "id": "techstars-stocktouch",
     "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "techstars",
@@ -40520,8 +40531,8 @@
     },
     "id": "techstars-fiat-labs",
     "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "techstars",
@@ -41209,8 +41220,8 @@
     },
     "id": "techstars-distributedid",
     "country": "Canada",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "techstars",
@@ -44790,10 +44801,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2011,
     "sameAs": [
       "plugandplay-sift-sift-com"
     ],
-    "founded": 2011,
     "latestNews": {
       "title": "With prices cratering, many crypto holders stopped looking at their accounts. Scammers did not | Fortune",
       "url": "https://fortune.com/crypto/2022/09/30/crypto-holders-stopped-looking-at-accounts-scammers-did-not/",
@@ -45216,10 +45227,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2011,
     "sameAs": [
       "500-limbo-labs"
     ],
-    "founded": 2011,
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24",
     "wikidata": "Q17086752"
@@ -45285,13 +45296,13 @@
       "khosla",
       "svangel"
     ],
+    "founded": 2009,
     "sameAs": [
       "500-stripe",
       "a16z-stripe",
       "svangel-stripe",
       "khosla-stripe"
     ],
-    "founded": 2009,
     "openRoles": 3,
     "latestNews": {
       "title": "Stripe's Valuation Set to Top $200 Billion in Latest Investor Talks",
@@ -45354,10 +45365,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2008,
     "sameAs": [
       "500-wepay"
     ],
-    "founded": 2008,
     "latestNews": {
       "title": "Chase closes WePay acquisition, a deal valued up to $400M • TechCrunch",
       "url": "https://techcrunch.com/2017/12/04/chase-closes-wepay-acquisition-a-deal-valued-up-to-400m/",
@@ -45649,10 +45660,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2012,
     "sameAs": [
       "plugandplay-fundersclub"
     ],
-    "founded": 2012,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -45707,12 +45718,12 @@
       "a16z",
       "svangel"
     ],
+    "founded": 2012,
+    "partner": "Garry Tan",
     "sameAs": [
       "a16z-coinbase",
       "svangel-coinbase"
     ],
-    "founded": 2012,
-    "partner": "Garry Tan",
     "latestNews": {
       "title": "Marqeta Works With Coinbase on Cards Backed by Stablecoins",
       "url": "https://www.digitaltransactions.net/marqeta-works-with-coinbase-on-cards-backed-by-stablecoins/",
@@ -45825,10 +45836,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2011,
     "sameAs": [
       "plugandplay-wefunder"
     ],
-    "founded": 2011,
     "openRoles": 9,
     "latestNews": {
       "title": "Wefunder’s equity crowdfunding platform has officially expanded to the EU • TechCrunch",
@@ -45965,10 +45976,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2013,
     "sameAs": [
       "a16z-standard-treasury"
-    ],
-    "founded": 2013
+    ]
   },
   {
     "source": "yc",
@@ -46333,10 +46344,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2013,
     "sameAs": [
       "a16z-axoni"
     ],
-    "founded": 2013,
     "latestNews": {
       "title": "Axoni Announces $20 Million Equity Financing Led by EJF Ventures with Participation from Laurion Capital, Communitas Capital, and Existing Investors - A X O N I",
       "url": "https://www.axoni.com/press/axoni-announces-20-million-equity-financing-led-by-ejf-ventures-with-participation-from-laurion-capital-communitas-capital-and-existing-investors/",
@@ -47074,10 +47085,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2014,
     "sameAs": [
       "plugandplay-sfox"
     ],
-    "founded": 2014,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q114587135"
@@ -48276,10 +48287,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2015,
     "sameAs": [
       "a16z-openinvest"
     ],
-    "founded": 2015,
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -48467,11 +48478,11 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2016,
+    "partner": "Garry Tan",
     "sameAs": [
       "startx-drip-capital"
     ],
-    "founded": 2016,
-    "partner": "Garry Tan",
     "latestNews": {
       "title": "Fintech Startup Drip Raises $175 Million for Cross-Border Trade",
       "url": "https://www.bloomberg.com/news/articles/2021-10-28/fintech-startup-drip-raises-175-million-for-cross-border-trade?srnd=markets-vp",
@@ -48655,10 +48666,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2015,
     "sameAs": [
       "500-qubiqle"
     ],
-    "founded": 2015,
     "latestNews": {
       "title": "FTV Capital Invests $160 Million in Plate IQ",
       "url": "https://www.wsj.com/articles/ftv-capital-invests-160-million-in-plate-iq-11636023601",
@@ -48964,11 +48975,11 @@
     "alsoIn": [
       "svangel"
     ],
+    "founded": 2015,
+    "partner": "Tyler Bosmeny",
     "sameAs": [
       "svangel-human-interest"
     ],
-    "founded": 2015,
-    "partner": "Tyler Bosmeny",
     "latestNews": {
       "title": "Retirement Tech Startup Human Interest Notches $1.33 Billion Valuation - Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2024-07-17/retirement-tech-startup-human-interest-notches-1-33-billion-valuation",
@@ -49265,10 +49276,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2015,
     "sameAs": [
       "plugandplay-truebill"
     ],
-    "founded": 2015,
     "latestNews": {
       "title": "You’re tossing hundreds, even thousands of dollars. Truebill can put it back in your wallet. | VentureBeat",
       "url": "https://venturebeat.com/uncategorized/youre-tossing-hundreds-even-thousands-of-dollars-truebill-can-put-it-back-in-your-wallet/",
@@ -49778,11 +49789,11 @@
       "a16z",
       "plugandplay"
     ],
+    "founded": 2015,
     "sameAs": [
       "plugandplay-rappi",
       "a16z-rappi"
     ],
-    "founded": 2015,
     "latestNews": {
       "title": "Colombian on-demand delivery startup Rappi raises ‘over’ $500M at a $5.25B valuation – TechCrunch",
       "url": "https://techcrunch.com/2021/07/19/colombian-on-demand-delivery-startup-rappi-raises-over-500m-at-a-5-25b-valuation/",
@@ -49900,10 +49911,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2016,
     "sameAs": [
       "plugandplay-upgraded-technologies"
     ],
-    "founded": 2016,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -50074,12 +50085,12 @@
       "indexventures",
       "startx"
     ],
+    "founded": 2016,
+    "partner": "Jared Friedman",
     "sameAs": [
       "startx-nova-credit",
       "indexventures-nova-credit"
     ],
-    "founded": 2016,
-    "partner": "Jared Friedman",
     "openRoles": 3,
     "latestNews": {
       "title": "Exclusive: Nova Credit raises $35M to scale cash flow underwriting",
@@ -50388,11 +50399,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2016,
+    "partner": "Jared Friedman",
     "sameAs": [
       "plugandplay-flutterwave"
     ],
-    "founded": 2016,
-    "partner": "Jared Friedman",
     "latestNews": {
       "title": "Flutterwave enables Google Pay for African Businesses",
       "url": "https://techcabal.com/2022/09/22/flutterwave-integrates-google-pay-into-payment-options/",
@@ -51363,8 +51374,7 @@
     "isHiring": false,
     "stage": "Growth",
     "formerNames": [
-      "LIVELY",
-      "Lively"
+      "LIVELY"
     ],
     "founders": [
       {
@@ -51461,10 +51471,10 @@
     "alsoIn": [
       "svangel"
     ],
+    "founded": 2017,
     "sameAs": [
       "svangel-brex"
     ],
-    "founded": 2017,
     "latestNews": {
       "title": "Capital One Strikes $5.15 Billion Deal for Fintech Brex",
       "url": "https://www.wsj.com/finance/banking/capital-one-to-buy-fintech-brex-e2dacc67?gaa_at=eafs&gaa_n=AWEtsqfBvjODZhaowoYTNJzxJ5W90mvusvRHo90ICbpmtKpeOQUFffy7ySzAywz8QBA%3D&gaa_ts=69729ee2&gaa_sig=BsWPmpXOUvmTklD0a13cPc6BwkaFbGDgyOtQlVGVzazBlRs0hGTCpqOm2OtlbtIrI96mOnH0qvGO5M3BnKAgmA%3D%3D",
@@ -51531,10 +51541,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2016,
     "sameAs": [
       "500-humi-ca"
     ],
-    "founded": 2016,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -51605,11 +51615,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2017,
+    "partner": "Garry Tan",
     "sameAs": [
       "plugandplay-jerry"
     ],
-    "founded": 2017,
-    "partner": "Garry Tan",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -51740,11 +51750,11 @@
       "500",
       "a16z"
     ],
+    "founded": 2012,
     "sameAs": [
       "500-long-term-stock-exchange",
       "a16z-ltse-services-inc"
     ],
-    "founded": 2012,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -52226,10 +52236,10 @@
     "alsoIn": [
       "svangel"
     ],
+    "founded": 2017,
     "sameAs": [
       "svangel-newfront-insurance"
     ],
-    "founded": 2017,
     "latestNews": {
       "title": "WTW to buy brokerage firm Newfront in up to $1.3 billion deal | Reuters",
       "url": "https://www.reuters.com/legal/transactional/willis-towers-watson-buy-brokerage-firm-newfront-13-billion-deal-2025-12-10/",
@@ -54119,10 +54129,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2018,
     "sameAs": [
       "a16z-titan"
     ],
-    "founded": 2018,
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -54645,11 +54655,11 @@
     "alsoIn": [
       "surge"
     ],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "surge-khatabook"
     ],
-    "founded": 2019,
-    "partner": "Gustaf Alstromer",
     "latestNews": {
       "title": "India’s Khatabook raises $100 million for its bookkeeping platform for merchants – TechCrunch",
       "url": "https://techcrunch.com/2021/08/23/indias-khatabook-raises-100-million-for-its-bookkeeping-platform-for-merchants/",
@@ -54882,10 +54892,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2018,
     "sameAs": [
       "500-oxygen"
     ],
-    "founded": 2018,
     "openRoles": 2,
     "latestNews": {
       "title": "Oxygen Announces $20 Million Funding and Appointment of New CEO as Platform Doubles Down on Growth",
@@ -55014,10 +55024,10 @@
     "alsoIn": [
       "techstars"
     ],
+    "founded": 2018,
     "sameAs": [
       "techstars-kinside"
     ],
-    "founded": 2018,
     "latestNews": {
       "title": "Mom Founder And VCs Are Disrupting The Childcare Industry",
       "url": "https://www.forbes.com/sites/geristengel/2022/09/21/mom-founders-and-vcs-are-disrupting-the-childcare-industry/",
@@ -55383,11 +55393,11 @@
       "a16z",
       "svangel"
     ],
+    "founded": 2019,
     "sameAs": [
       "a16z-kalshi",
       "svangel-kalshi"
     ],
-    "founded": 2019,
     "openRoles": 13,
     "latestNews": {
       "title": "How Luana Lopes Lara built Kalshi into a $40 billion prediction market giant that overtook Polymarket",
@@ -55786,11 +55796,11 @@
       "a16z",
       "svangel"
     ],
+    "founded": 2019,
     "sameAs": [
       "a16z-deel",
       "svangel-deel"
     ],
-    "founded": 2019,
     "openRoles": 5,
     "latestNews": {
       "title": "Tempo Zones Bring Private Stablecoin Payments to Deel",
@@ -57505,11 +57515,11 @@
       "500",
       "indexventures"
     ],
+    "founded": 2018,
     "sameAs": [
       "500-vouch",
       "indexventures-vouch"
     ],
-    "founded": 2018,
     "openRoles": 2,
     "latestNews": {
       "title": "Business insurance start-up Vouch lands $25m Series C-1 funding",
@@ -57661,11 +57671,11 @@
       "a16z",
       "svangel"
     ],
+    "founded": 2021,
     "sameAs": [
       "a16z-method",
       "svangel-method"
     ],
-    "founded": 2021,
     "openRoles": 9,
     "latestNews": {
       "title": "Method is helping fintech companies like SoFi build repayment functionality into their apps | TechCrunch",
@@ -58439,10 +58449,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2021,
     "sameAs": [
       "a16z-rutter"
     ],
-    "founded": 2021,
     "latestNews": {
       "title": "a16z backs Rutter’s goal of being ‘Plaid for commerce’ – TechCrunch",
       "url": "https://techcrunch.com/2022/03/15/a16z-backs-rutters-goal-of-being-plaid-for-commerce/",
@@ -59298,10 +59308,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2017,
     "sameAs": [
       "500-apurata"
     ],
-    "founded": 2017,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -60359,11 +60369,11 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2018,
+    "partner": "Brad Flora",
     "sameAs": [
       "kima-upflow"
     ],
-    "founded": 2018,
-    "partner": "Brad Flora",
     "latestNews": {
       "title": "Engineering Principles at Upflow",
       "url": "https://upflow.io/blog/inside-upflow/engineering-principles-at-upflow",
@@ -60834,11 +60844,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "plugandplay-angle-health"
     ],
-    "founded": 2019,
-    "partner": "Gustaf Alstromer",
     "latestNews": {
       "title": "AI Startup Angle Health Lands $600 Million for $2.7 Billion Valuation",
       "url": "https://www.wsj.com/pro/private-equity/ai-startup-angle-health-lands-600-million-for-2-7-billion-valuation-df77de76",
@@ -60976,10 +60986,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2019,
     "sameAs": [
       "plugandplay-delt-ai"
     ],
-    "founded": 2019,
     "latestNews": {
       "title": "delt.ai, Mexico’s corporate credit & spend management startup, raises $25M on the TrueFi blockchain platform",
       "url": "https://delt.ai/blog/deltai-raises-25-million-on-blockchain-platform",
@@ -61651,10 +61661,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2017,
     "sameAs": [
       "500-crowdforce"
     ],
-    "founded": 2017,
     "latestNews": {
       "title": "CrowdForce raises $3.6M during Series A - Ventureburn",
       "url": "https://ventureburn.com/2022/03/crowdforce-3-6m-series-a/",
@@ -61732,10 +61742,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2020,
     "sameAs": [
       "500-guruhotel"
     ],
-    "founded": 2020,
     "latestNews": {
       "title": "GuruHotel Wants to Become the Shopify of Hotels, Raises $2.1M",
       "url": "https://www.bloomberglinea.com/2021/12/15/guru-hotels-wants-to-become-the-shopify-of-hotels-raises-21m-to-do-it/",
@@ -61875,10 +61885,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2015,
     "sameAs": [
       "500-gas-pos"
     ],
-    "founded": 2015,
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -61938,11 +61948,11 @@
     "alsoIn": [
       "catalonia"
     ],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "catalonia-belvo"
     ],
-    "founded": 2019,
-    "partner": "Gustaf Alstromer",
     "latestNews": {
       "title": "Belvo secures $15 million in new round of funding to power the next phase of Open Finance growth in Latin America - Belvo",
       "url": "https://belvo.com/blog/belvo-secures-15-million-in-new-round-of-funding-open-finance-latin-america/",
@@ -62260,11 +62270,11 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2019,
+    "partner": "Brad Flora",
     "sameAs": [
       "a16z-jeeves"
     ],
-    "founded": 2019,
-    "partner": "Brad Flora",
     "latestNews": {
       "title": "Jeeves Announces $300M in Financing, Adding Neuberger Berman To Fuel Rapid Global Expansion",
       "url": "https://www.prnewswire.com/news-releases/jeeves-announces-300m-in-financing-adding-neuberger-berman-to-fuel-rapid-global-expansion-302944042.html",
@@ -62708,11 +62718,11 @@
     "alsoIn": [
       "antler"
     ],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "antler-volopay"
     ],
-    "founded": 2019,
-    "partner": "Gustaf Alstromer",
     "latestNews": {
       "title": "Y Combinator-backed Volopay raises $29 mn to kickstart India operations | VCCircle",
       "url": "https://www.vccircle.com/y-combinator-backed-volopay-to-start-india-ops-raises-29-mn",
@@ -62899,13 +62909,13 @@
       "indexventures",
       "villageglobal"
     ],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "villageglobal-pave",
       "a16z-pave",
       "indexventures-pave"
     ],
-    "founded": 2019,
-    "partner": "Gustaf Alstromer",
     "openRoles": 1,
     "latestNews": {
       "title": "Pave: Compensation Startup Raises $100m at $1.6bn Valuation From Index",
@@ -63543,10 +63553,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2019,
     "sameAs": [
       "500-plerk"
     ],
-    "founded": 2019,
     "latestNews": {
       "title": "Startups mexicanas Minu y Plerk se fusionan para reforzar mercado de las prestaciones",
       "url": "https://www.bloomberglinea.com/2023/02/20/startups-mexicanas-minu-y-plerk-se-fusionan-para-reforzar-mercado-de-las-prestaciones/",
@@ -63668,11 +63678,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2020,
+    "partner": "Aaron Epstein",
     "sameAs": [
       "plugandplay-decentro"
     ],
-    "founded": 2020,
-    "partner": "Aaron Epstein",
     "latestNews": {
       "title": "Y Combinator-Backed Decentro Acquires SaaS Fintech Neowise Technologies",
       "url": "https://inc42.com/buzz/y-combinator-backed-decentro-acquires-saas-fintech-neowise-technologies/",
@@ -64207,12 +64217,12 @@
       "indexventures",
       "plugandplay"
     ],
+    "founded": 2020,
+    "partner": "Harj Taggar",
     "sameAs": [
       "plugandplay-taktile",
       "indexventures-taktile"
     ],
-    "founded": 2020,
-    "partner": "Harj Taggar",
     "openRoles": 6,
     "latestNews": {
       "title": "Exclusive: Taktile raises $110 million from Goldman Sachs, Tiger Global to automate high-stakes financial decisions | Fortune",
@@ -64606,11 +64616,11 @@
     "alsoIn": [
       "iterative"
     ],
+    "founded": 2020,
+    "partner": "Harj Taggar",
     "sameAs": [
       "iterative-medpiper"
     ],
-    "founded": 2020,
-    "partner": "Harj Taggar",
     "latestNews": {
       "title": "MConnekt, the Exclusive Platform from MedPiper for the Healthcare Industry",
       "url": "https://www.prnewswire.com/in/news-releases/mconnekt-the-exclusive-platform-from-medpiper-for-the-healthcare-industry-817256672.html",
@@ -64990,11 +65000,11 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "500-flat"
     ],
-    "founded": 2019,
-    "partner": "Gustaf Alstromer",
     "latestNews": {
       "title": "Flat.mx raises $20M from VCs, proptech unicorn founders to fix Mexico’s ‘broken’ real estate market – TechCrunch",
       "url": "https://techcrunch.com/2021/09/01/flat-mx-raises-20m-from-vcs-proptech-unicorn-founders-to-fix-mexicos-broken-real-estate-market/",
@@ -66695,10 +66705,10 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2021,
     "sameAs": [
       "kima-alinea"
     ],
-    "founded": 2021,
     "openRoles": 2,
     "latestNews": {
       "title": "App uses AI to help Gen Z navigate wealth management - CBS New York",
@@ -66780,12 +66790,12 @@
       "platanus",
       "plugandplay"
     ],
+    "founded": 2020,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "plugandplay-fintoc",
       "platanus-fintoc"
     ],
-    "founded": 2020,
-    "partner": "Nicolas Dessaigne",
     "latestNews": {
       "title": "Chilean instant payments API startup Fintoc raises $7 million to turn Mexico into its main market | TechCrunch",
       "url": "https://techcrunch.com/2024/04/25/fintoc-a2a-payments-chile-mexico/",
@@ -66980,10 +66990,10 @@
     "firstSeen": "2026-12-10",
     "country": "Pakistan",
     "alsoIn": [],
+    "founded": 2020,
     "sameAs": [
       "yc-udhaar-app"
     ],
-    "founded": 2020,
     "latestNews": {
       "title": "Udhaar Book Raises Funds to Digitize Pakistan’s Retail Shops",
       "url": "https://www.bloomberg.com/news/articles/2021-11-07/pakistan-s-fintech-looking-to-digitize-small-stores-raises-funds",
@@ -67051,11 +67061,11 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2021,
+    "partner": "Jared Friedman",
     "sameAs": [
       "a16z-topkey"
     ],
-    "founded": 2021,
-    "partner": "Jared Friedman",
     "openRoles": 7,
     "latestNews": {
       "title": "Hospitality expense management startup raises $5.2M",
@@ -67580,11 +67590,11 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2020,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "kima-finary"
     ],
-    "founded": 2020,
-    "partner": "Nicolas Dessaigne",
     "latestNews": {
       "title": "Parisian fintech Finary picks up €2.1 million from its community in 21 minutes - Tech.eu",
       "url": "https://tech.eu/2022/03/30/parisian-fintech-finary-picks-up-eur21-million-from-its-community-in-21-minutes",
@@ -67708,10 +67718,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2021,
     "sameAs": [
       "plugandplay-noble"
     ],
-    "founded": 2021,
     "latestNews": {
       "title": "Noble aims to help companies extend lines of credit to customers",
       "url": "https://techcrunch.com/2022/09/21/noble-emerges-from-stealth-to-help-companies-extend-lines-of-credit-to-their-customers/",
@@ -67977,11 +67987,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2018,
+    "partner": "Harj Taggar",
     "sameAs": [
       "plugandplay-tint"
     ],
-    "founded": 2018,
-    "partner": "Harj Taggar",
     "latestNews": {
       "title": "Reflections from our journey to Series A",
       "url": "https://medium.com/tint-blog/reflections-from-our-journey-to-series-a-8591c54d66",
@@ -68173,11 +68183,11 @@
     "alsoIn": [
       "khosla"
     ],
+    "founded": 2020,
+    "partner": "Brad Flora",
     "sameAs": [
       "khosla-slash"
     ],
-    "founded": 2020,
-    "partner": "Brad Flora",
     "openRoles": 1,
     "latestNews": {
       "title": "Slash, a Ramp competitor founded by teenagers, raises $100M at $1.4B valuation | TechCrunch",
@@ -69014,11 +69024,11 @@
       "500",
       "plugandplay"
     ],
+    "founded": 2019,
     "sameAs": [
       "500-nowpay",
       "plugandplay-nowpay"
     ],
-    "founded": 2019,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -69195,11 +69205,11 @@
     "alsoIn": [
       "catalonia"
     ],
+    "founded": 2020,
     "sameAs": [
       "catalonia-hubuc-hubuc-com",
       "catalonia-hubuc-hubuc-com-2"
     ],
-    "founded": 2020,
     "latestNews": {
       "title": "HUBUC Launches P1, a global card issuing and processing engine, becoming a Mastercard Network Enablement Partner | Morningstar",
       "url": "https://www.morningstar.com/news/business-wire/20230213005654/hubuc-launches-p1-a-global-card-issuing-and-processing-engine-becoming-a-mastercard-network-enablement-partner",
@@ -69316,11 +69326,11 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2020,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "kima-djamo"
     ],
-    "founded": 2020,
-    "partner": "Nicolas Dessaigne",
     "latestNews": {
       "title": "Y Combinator neobank Djamo raises $17M with 1M users across Francophone Africa | TechCrunch",
       "url": "https://techcrunch.com/2025/04/03/djamo-raises-17m-and-has-1m-users-across-francophone-africa/",
@@ -71576,10 +71586,10 @@
     "alsoIn": [
       "antler"
     ],
+    "founded": 2020,
     "sameAs": [
       "antler-credkin"
     ],
-    "founded": 2020,
     "latestNews": {
       "title": "Startup connecting overseas Pakistanis to families at home | Arab News",
       "url": "https://www.arabnews.pk/node/1985111/pakistan",
@@ -71797,11 +71807,11 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2021,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "kima-lago"
     ],
-    "founded": 2021,
-    "partner": "Nicolas Dessaigne",
     "openRoles": 1,
     "latestNews": {
       "title": "The open source billing startup that wants to take on Stripe | Sifted",
@@ -72647,11 +72657,11 @@
       "catalonia",
       "plugandplay"
     ],
+    "founded": 2020,
     "sameAs": [
       "plugandplay-pluggy",
       "catalonia-pluggy"
     ],
-    "founded": 2020,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -73144,10 +73154,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2022,
     "sameAs": [
       "a16z-lootrush"
     ],
-    "founded": 2022,
     "openRoles": 2
   },
   {
@@ -73392,11 +73402,11 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2021,
+    "partner": "Aaron Epstein",
     "sameAs": [
       "kima-numary"
     ],
-    "founded": 2021,
-    "partner": "Aaron Epstein",
     "openRoles": 4,
     "latestNews": {
       "title": "Formance raises $21M to build the AWS for fintech infrastructure | TechCrunch",
@@ -74240,11 +74250,11 @@
     "alsoIn": [
       "surge"
     ],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "surge-infina"
     ],
-    "founded": 2021,
-    "partner": "Gustaf Alstromer",
     "latestNews": {
       "title": "How Infina Plans To Become The Robinhood Of Vietnam",
       "url": "https://www.forbes.com/sites/davidprosser/2022/02/08/how-infina-plans-to-become-the-robinhood-of-vietnam/?sh=6c93698b5a71",
@@ -74898,11 +74908,11 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2018,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "500-baubap"
     ],
-    "founded": 2018,
-    "partner": "Nicolas Dessaigne",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -75026,10 +75036,10 @@
     "alsoIn": [
       "villageglobal"
     ],
+    "founded": 2021,
     "sameAs": [
       "villageglobal-abhi-finance"
     ],
-    "founded": 2021,
     "latestNews": {
       "title": "Fintech with Middle East operations lists Pakistani bank in $7.4 million IPO",
       "url": "https://www.arabnews.pk/pakistan/fintech-with-middle-east-operations-lists-pakistani-bank-in-74-million-ipo-3007918",
@@ -75295,12 +75305,12 @@
       "catalonia",
       "plugandplay"
     ],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "plugandplay-payflow",
       "catalonia-payflow"
     ],
-    "founded": 2020,
-    "partner": "Gustaf Alstromer",
     "openRoles": 1,
     "latestNews": {
       "title": "Barcelona-based Payflow raises €6 million to expand flexible salary in Iberian and Latam markets - EU-Startups",
@@ -75513,11 +75523,11 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2016,
+    "partner": "Aaron Epstein",
     "sameAs": [
       "500-chipax"
     ],
-    "founded": 2016,
-    "partner": "Aaron Epstein",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q141917266"
@@ -75589,11 +75599,11 @@
     "alsoIn": [
       "platanus"
     ],
+    "founded": 2020,
+    "partner": "Harj Taggar",
     "sameAs": [
       "platanus-toku"
     ],
-    "founded": 2020,
-    "partner": "Harj Taggar",
     "latestNews": {
       "title": "Toku secures $9.3M Series A to streamline recurring payment collection in Mexico •",
       "url": "https://contxto.com/en/payments/toku-secures-9-3m-series-a-to-streamline-recurring-payment-collection-in-mexico/",
@@ -76452,11 +76462,11 @@
     "alsoIn": [
       "ef"
     ],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "ef-peakflo"
     ],
-    "founded": 2021,
-    "partner": "Gustaf Alstromer",
     "openRoles": 6,
     "latestNews": {
       "title": "From Tools to Teammates: Peakflo Co-founders on Why AI Agents Must Evolve to Transform Enterprise Operations - Grit Daily News",
@@ -77343,10 +77353,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2021,
     "sameAs": [
       "plugandplay-castia"
     ],
-    "founded": 2021,
     "latestNews": {
       "title": "Colombian Proptech Acasa Raises US$38M To Expand In Mexico | Contxto",
       "url": "https://contxto.com/en/mexico/the-proptech-acasa-raises-us38-million-to-grow-its-expansion-in-mexico/",
@@ -77915,10 +77925,10 @@
     "alsoIn": [
       "catalonia"
     ],
+    "founded": 2021,
     "sameAs": [
       "catalonia-haddock"
     ],
-    "founded": 2021,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -78372,10 +78382,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2020,
     "sameAs": [
       "cdl-armilla-ai"
     ],
-    "founded": 2020,
     "latestNews": {
       "title": "Y Combinator and Yoshua Bengio-backed Armilla AI secures $6 million CAD in new funding | BetaKit",
       "url": "https://betakit.com/y-combinator-and-yoshua-bengio-backed-armilla-ai-secures-6-million-cad-in-new-funding/",
@@ -78510,10 +78520,10 @@
     "alsoIn": [
       "platanus"
     ],
+    "founded": 2020,
     "sameAs": [
       "platanus-cardda"
     ],
-    "founded": 2020,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -78843,11 +78853,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2022,
+    "partner": "Jared Friedman",
     "sameAs": [
       "plugandplay-magna"
     ],
-    "founded": 2022,
-    "partner": "Jared Friedman",
     "latestNews": {
       "title": "Token Management Platform Magna Raises $15M Seed Round at $70M Valuation",
       "url": "https://www.coindesk.com/business/2022/09/15/token-management-platform-magna-raises-15m-seed-round-at-70m-valuation/",
@@ -79448,11 +79458,11 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2021,
+    "partner": "Aaron Epstein",
     "sameAs": [
       "500-finflx"
     ],
-    "founded": 2021,
-    "partner": "Aaron Epstein",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -79516,12 +79526,12 @@
       "cdl",
       "plugandplay"
     ],
+    "founded": 2019,
+    "partner": "Brad Flora",
     "sameAs": [
       "plugandplay-curacel",
       "cdl-curacel"
     ],
-    "founded": 2019,
-    "partner": "Brad Flora",
     "openRoles": 1,
     "latestNews": {
       "title": "Nigeria’s Curacel raises funding to power insurance offerings and expand into North Africa • TechCrunch",
@@ -80669,11 +80679,11 @@
     "alsoIn": [
       "pointnine"
     ],
+    "founded": 2021,
+    "partner": "Brad Flora",
     "sameAs": [
       "pointnine-duplo"
     ],
-    "founded": 2021,
-    "partner": "Brad Flora",
     "latestNews": {
       "title": "How Nigeria’s Duplo makes B2B payments easier in Africa - Disrupt Africa",
       "url": "https://disrupt-africa.com/2022/12/13/how-nigerias-duplo-makes-b2b-payments-easier-in-africa/",
@@ -81477,11 +81487,11 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2021,
+    "partner": "Aaron Epstein",
     "sameAs": [
       "a16z-spade"
     ],
-    "founded": 2021,
-    "partner": "Aaron Epstein",
     "openRoles": 3,
     "latestNews": {
       "title": "Spade raises $40M for transaction data enrichment",
@@ -81923,11 +81933,11 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "500-finku"
     ],
-    "founded": 2021,
-    "partner": "Gustaf Alstromer",
     "openRoles": 3,
     "latestNews": {
       "title": "Finku secures $2.8M Seed funding led by B Capital, Trihill & Global Founders Capital to boost its Indonesian expansion - TechNode Global",
@@ -82483,11 +82493,11 @@
       "500",
       "plugandplay"
     ],
+    "founded": 2021,
     "sameAs": [
       "500-poko",
       "plugandplay-shoppa"
     ],
-    "founded": 2021,
     "latestNews": {
       "title": "Poko raises $4.5m to reduce Web3 payments friction",
       "url": "https://www.techinasia.com/poko-raises-4-5m-to-reduce-web3-payments-friction",
@@ -83591,10 +83601,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2022,
     "sameAs": [
       "500-erad"
     ],
-    "founded": 2022,
     "latestNews": {
       "title": "erad raises $2.4m in Pre-Seed",
       "url": "https://www.erad.co/announcing-our-pre-seed-round",
@@ -83775,10 +83785,10 @@
     "alsoIn": [
       "ef"
     ],
+    "founded": 2022,
     "sameAs": [
       "ef-coupl"
     ],
-    "founded": 2022,
     "latestNews": {
       "title": "Coupl",
       "url": "https://www.forbes.com/profile/coupl/",
@@ -83918,10 +83928,10 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2022,
     "sameAs": [
       "kima-moneco"
     ],
-    "founded": 2022,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -84908,11 +84918,11 @@
     "alsoIn": [
       "antler"
     ],
+    "founded": 2025,
+    "partner": "Diana Hu",
     "sameAs": [
       "antler-flair"
     ],
-    "founded": 2025,
-    "partner": "Diana Hu",
     "openRoles": 4,
     "latestNews": {
       "title": "AI Voice Agents: 2025 Update | Andreessen Horowitz",
@@ -85044,12 +85054,12 @@
       "kima",
       "plugandplay"
     ],
+    "founded": 2021,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "plugandplay-bitstack",
       "kima-bitstack"
     ],
-    "founded": 2021,
-    "partner": "Nicolas Dessaigne",
     "latestNews": {
       "title": "Bitstack, France’s #1 Bitcoin Savings App, raises €5 million to reinvent the bank of tomorrow",
       "url": "https://www.bitstack-app.com/en/actualites/bitstack-raises-5-million-euros-to-reinvent-the-bank-of-tomorrow?c=EUR",
@@ -85569,11 +85579,11 @@
     "alsoIn": [
       "platanus"
     ],
+    "founded": 2022,
+    "partner": "Brad Flora",
     "sameAs": [
       "platanus-plutto"
     ],
-    "founded": 2022,
-    "partner": "Brad Flora",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q142342156"
@@ -86246,10 +86256,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2021,
     "sameAs": [
       "500-drahim-holdings"
     ],
-    "founded": 2021,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -86496,10 +86506,10 @@
     "alsoIn": [
       "catalonia"
     ],
+    "founded": 2022,
     "sameAs": [
       "catalonia-rever"
     ],
-    "founded": 2022,
     "openRoles": 15,
     "latestNews": {
       "title": "Y Combinator-backed Rever aims to modernize refunds and returns | TechCrunch",
@@ -86659,11 +86669,11 @@
     "alsoIn": [
       "catalonia"
     ],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "catalonia-aldara"
     ],
-    "founded": 2022,
-    "partner": "Gustaf Alstromer",
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -87482,11 +87492,11 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2023,
+    "partner": "Tom Blomfield",
     "sameAs": [
       "a16z-concourse"
     ],
-    "founded": 2023,
-    "partner": "Tom Blomfield",
     "openRoles": 3,
     "latestNews": {
       "title": "Concourse is building AI to automate financial tasks | TechCrunch",
@@ -87830,11 +87840,11 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2023,
+    "partner": "Diana Hu",
     "sameAs": [
       "a16z-salient"
     ],
-    "founded": 2023,
-    "partner": "Diana Hu",
     "openRoles": 9,
     "latestNews": {
       "title": "How Salient, an AI loan processing startup valued at $500M, grew ARR to $25M",
@@ -88131,10 +88141,10 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2021,
     "sameAs": [
       "kima-bujeti"
     ],
-    "founded": 2021,
     "latestNews": {
       "title": "Bujeti launches AI agents to automate routine finance work",
       "url": "https://techcabal.com/2026/09/16/bujeti-launches-ai-agents-to-handle-finance-work/",
@@ -89699,11 +89709,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2022,
+    "partner": "Tom Blomfield",
     "sameAs": [
       "plugandplay-waza"
     ],
-    "founded": 2022,
-    "partner": "Tom Blomfield",
     "latestNews": {
       "title": "Waza comes out of stealth with $8M to power global trade for African businesses | TechCrunch",
       "url": "https://techcrunch.com/2024/08/19/waza-comes-out-of-stealth-with-8m-to-power-global-trade-for-african-businesses/",
@@ -89973,11 +89983,11 @@
     "alsoIn": [
       "parallel18"
     ],
+    "founded": 2022,
+    "partner": "Brad Flora",
     "sameAs": [
       "parallel18-wallbit"
     ],
-    "founded": 2022,
-    "partner": "Brad Flora",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -90421,11 +90431,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2023,
+    "partner": "Aaron Epstein",
     "sameAs": [
       "plugandplay-accend"
     ],
-    "founded": 2023,
-    "partner": "Aaron Epstein",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -90644,11 +90654,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2023,
+    "partner": "Jared Friedman",
     "sameAs": [
       "plugandplay-cascading-ai"
     ],
-    "founded": 2023,
-    "partner": "Jared Friedman",
     "openRoles": 5,
     "latestNews": {
       "title": "Series A announcement",
@@ -90724,10 +90734,10 @@
     "extra": {},
     "id": "yc-every",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
     "founded": 2021,
     "partner": "Garry Tan",
+    "tagsVia": "description",
     "latestNews": {
       "title": "Full-stack back-office startup Every.io raises $9.5M",
       "url": "https://www.axios.com/pro/fintech-deals/2023/11/16/back-office-startup-everyio-9-million-seed",
@@ -90793,11 +90803,11 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2023,
+    "partner": "Pete Koomen",
     "sameAs": [
       "kima-capi-money"
     ],
-    "founded": 2023,
-    "partner": "Pete Koomen",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -91742,11 +91752,11 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2023,
+    "partner": "Jared Friedman",
     "sameAs": [
       "kima-sante"
     ],
-    "founded": 2023,
-    "partner": "Jared Friedman",
     "openRoles": 9,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -92500,9 +92510,9 @@
     "extra": {},
     "id": "yc-paradigm",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
     "founded": 2024,
+    "tagsVia": "description",
     "openRoles": 2,
     "latestNews": {
       "title": "Why Paradigm built a spreadsheet with an AI agent in every cell | TechCrunch",
@@ -92566,10 +92576,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2023,
     "sameAs": [
       "plugandplay-roe-ai"
     ],
-    "founded": 2023,
     "openRoles": 3,
     "latestNews": {
       "title": "Announcing $3.5M Seed Round Led By Gradient Ventures",
@@ -93601,12 +93611,12 @@
       "500",
       "baobab"
     ],
+    "founded": 2021,
+    "partner": "Tom Blomfield",
     "sameAs": [
       "500-tripitaca",
       "baobab-triply"
     ],
-    "founded": 2021,
-    "partner": "Tom Blomfield",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -94655,10 +94665,10 @@
     "extra": {},
     "id": "yc-kastle",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
     "founded": 2024,
     "partner": "Diana Hu",
+    "tagsVia": "description",
     "openRoles": 20,
     "latestNews": {
       "title": "AI Agents That Banks Can Trust",
@@ -95716,12 +95726,12 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2024,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "plugandplay-arva-ai-arva-ai",
       "plugandplay-arva-ai-arva-ai-2"
     ],
-    "founded": 2024,
-    "partner": "Gustaf Alstromer",
     "openRoles": 5,
     "latestNews": {
       "title": "Arva AI raises $20M for bank compliance AI",
@@ -96005,12 +96015,12 @@
       "era",
       "plugandplay"
     ],
+    "founded": 2024,
+    "partner": "Garry Tan",
     "sameAs": [
       "plugandplay-keye",
       "era-keye"
     ],
-    "founded": 2024,
-    "partner": "Garry Tan",
     "openRoles": 2,
     "latestNews": {
       "title": "We Built the Diligence Platform We Wish We Had | Jul 29, 2025",
@@ -96140,10 +96150,10 @@
     "extra": {},
     "id": "yc-autumn-useautumn-com",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
     "founded": 2025,
     "partner": "Pete Koomen",
+    "tagsVia": "description",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -96638,10 +96648,10 @@
     "extra": {},
     "id": "yc-operand",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "tagsVia": "description",
     "latestNews": {
       "title": "Exclusive: Private equity due diligence startup raises $31M",
       "url": "https://www.axios.com/pro/all-deals/2026/11/10/private-equity-due-diligence-ai-operand-31m",
@@ -96964,11 +96974,11 @@
     "alsoIn": [
       "antler"
     ],
+    "founded": 2024,
+    "partner": "Tom Blomfield",
     "sameAs": [
       "antler-harper"
     ],
-    "founded": 2024,
-    "partner": "Tom Blomfield",
     "openRoles": 14,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -97819,11 +97829,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2025,
+    "partner": "Tom Blomfield",
     "sameAs": [
       "plugandplay-eloquent-ai"
     ],
-    "founded": 2025,
-    "partner": "Tom Blomfield",
     "openRoles": 9,
     "latestNews": {
       "title": "Eloquent AI raises $7.4m to bring AI operators to financial services",
@@ -99096,10 +99106,10 @@
     "extra": {},
     "id": "yc-oxus",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
     "founded": 2025,
     "partner": "Diana Hu",
+    "tagsVia": "description",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -101461,11 +101471,11 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2026,
+    "partner": "Harj Taggar",
     "sameAs": [
       "kima-rivermarket"
     ],
-    "founded": 2026,
-    "partner": "Harj Taggar",
     "latestNews": {
       "title": "Exclusive: River Markets announces $8.5 million seed round to build prediction market trading tools for institutions | Fortune",
       "url": "https://fortune.com/2026/08/11/exclusive-river-markets-seed-round-prediction-market-trading-tools-institutions/",
@@ -101979,11 +101989,11 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2026,
+    "partner": "Aaron Epstein",
     "sameAs": [
       "kima-klaimee"
     ],
-    "founded": 2026,
-    "partner": "Aaron Epstein",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -103824,11 +103834,11 @@
     "alsoIn": [
       "startmate"
     ],
+    "founded": 2026,
+    "partner": "David Lieb",
     "sameAs": [
       "startmate-forward"
     ],
-    "founded": 2026,
-    "partner": "David Lieb",
     "latestNews": {
       "title": "AFR Young Rich List 2026: Meet the teenage entrepreneurs – Australia’s youngest founders – ditching university to build AI start-ups",
       "url": "https://www.afr.com/young-rich/too-young-to-drink-old-enough-to-raise-millions-vc-backed-teenagers-20261029-p6135n",
@@ -104011,11 +104021,11 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Andrew Miklas",
+    "newSince": "2026-11-19",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@avoutcapital.com",
-    "newSince": "2026-11-19"
+    "contactEmail": "hello@avoutcapital.com"
   },
   {
     "source": "yc",
@@ -104130,11 +104140,11 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2026,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "kima-covera"
     ],
-    "founded": 2026,
-    "partner": "Nicolas Dessaigne",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -104573,10 +104583,10 @@
     "alsoIn": [
       "kima"
     ],
+    "partner": "Andrew Miklas",
     "sameAs": [
       "kima-ageospatial"
     ],
-    "partner": "Andrew Miklas",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -104877,10 +104887,10 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Harshita Arora",
+    "newSince": "2026-12-19",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "inquiries@brookset.com",
-    "newSince": "2026-12-19"
+    "contactEmail": "inquiries@brookset.com"
   },
   {
     "source": "yc",
@@ -104934,9 +104944,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Gustaf Alstromer",
+    "newSince": "2026-12-03",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "newSince": "2026-12-03"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-homebase",
@@ -107236,9 +107246,9 @@
     "firstSeen": "2026-11-30",
     "country": "",
     "alsoIn": [],
+    "newSince": "2026-11-30",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "newSince": "2026-11-30"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "antler",
@@ -112035,8 +112045,8 @@
     },
     "id": "500-balad-corp",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "BALAD CORP"
@@ -112706,8 +112716,8 @@
     },
     "id": "500-cargon-tech-b-v",
     "country": "Netherlands",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "Cargon Tech B.V."
@@ -114201,8 +114211,8 @@
     },
     "id": "500-endl",
     "country": "United Arab Emirates",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -114312,10 +114322,10 @@
     },
     "id": "500-erad",
     "country": "Saudi Arabia",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-erad"
     ],
@@ -114460,8 +114470,8 @@
     },
     "id": "500-feesable",
     "country": "Singapore",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@feesable.ai"
@@ -115350,8 +115360,8 @@
     },
     "id": "500-ibea",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -117413,8 +117423,8 @@
     },
     "id": "500-orbii-tech-ltd",
     "country": "United Arab Emirates",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "Orbii Tech Ltd"
@@ -118455,8 +118465,8 @@
     },
     "id": "500-safqah-holdings-limited",
     "country": "United Arab Emirates",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "Safqah Holdings Limited"
@@ -120181,8 +120191,8 @@
     },
     "id": "500-wisecricket",
     "country": "Mexico",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -120684,12 +120694,12 @@
     },
     "id": "500-mercury",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "a16z",
       "iterative",
       "svangel"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "iterative-mercury",
       "a16z-mercury",
@@ -122417,8 +122427,8 @@
     },
     "id": "ef-seeft",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -122459,8 +122469,8 @@
     },
     "id": "ef-omnibook",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "id": "alchemist-jirav",
@@ -130163,10 +130173,10 @@
     "alsoIn": [
       "indexventures"
     ],
+    "status": "public",
     "sameAs": [
       "indexventures-wealthfront"
     ],
-    "status": "public",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q18394708",
@@ -148978,10 +148988,10 @@
     },
     "id": "sosv-kredibank",
     "country": "Nigeria",
-    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "plugandplay-kredibank"
     ],
@@ -151368,8 +151378,8 @@
     },
     "id": "sosv-demystdata",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -153215,10 +153225,10 @@
     },
     "id": "founderinstitute-esusu",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "plugandplay-esusu-financial"
     ],
@@ -153265,10 +153275,10 @@
     },
     "id": "founderinstitute-upright",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "era"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "era-upright-fka-fund-that-flip"
     ],
@@ -153314,8 +153324,8 @@
     },
     "id": "founderinstitute-ned-helps",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -153364,8 +153374,8 @@
     },
     "id": "founderinstitute-xcapit",
     "country": "Argentina",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -153409,8 +153419,8 @@
     },
     "id": "founderinstitute-slip",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -153475,8 +153485,8 @@
     },
     "id": "founderinstitute-grow-for-me",
     "country": "Ghana",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "sales@growforme.com"
@@ -153520,8 +153530,8 @@
     },
     "id": "founderinstitute-cinetpay",
     "country": "Ivory Coast",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "founderinstitute",
@@ -153563,10 +153573,10 @@
     },
     "id": "founderinstitute-realty-mogul",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "techstars-realty-mogul"
     ],
@@ -153620,8 +153630,8 @@
     "country": "Colombia",
     "acquirer": "ComparaOnline",
     "acquiredYear": 2019,
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -153664,8 +153674,8 @@
     },
     "id": "founderinstitute-expedier",
     "country": "Canada",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -153709,8 +153719,8 @@
     },
     "id": "founderinstitute-finverity",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -153777,10 +153787,10 @@
     },
     "id": "founderinstitute-linxe",
     "country": "Colombia",
-    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "techstars-firmus-linxe"
     ],
@@ -153827,8 +153837,8 @@
     },
     "id": "founderinstitute-onecarnow",
     "country": "Mexico",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -153871,8 +153881,8 @@
     },
     "id": "founderinstitute-paysika",
     "country": "France",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -153933,8 +153943,8 @@
     },
     "id": "founderinstitute-zunify",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -155376,8 +155386,8 @@
     },
     "id": "startx-bitbull",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -155416,8 +155426,8 @@
     },
     "id": "startx-bolt",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "bolt.eu",
@@ -155459,8 +155469,8 @@
     },
     "id": "startx-daric",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -155507,10 +155517,10 @@
     },
     "id": "startx-drip-capital",
     "country": "India",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-drip-capital"
     ],
@@ -155553,10 +155563,10 @@
     },
     "id": "startx-eco",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [
       "a16z"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "a16z-eco"
     ],
@@ -155597,8 +155607,8 @@
     },
     "id": "startx-finverse-technologies-limited",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "Finverse Technologies Limited"
@@ -155638,10 +155648,10 @@
     },
     "id": "startx-flowcast",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "plugandplay-flowcast"
     ],
@@ -155684,8 +155694,8 @@
     },
     "id": "startx-gather",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -155723,8 +155733,8 @@
     },
     "id": "startx-halfmore-inc",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -155767,10 +155777,10 @@
     "status": "acquired",
     "country": "United States",
     "acquirer": "Nubank",
-    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "plugandplay-hyperplane-ai"
     ],
@@ -155813,10 +155823,10 @@
     },
     "id": "startx-kintsugi-ai",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "plugandplay-kintsugi"
     ],
@@ -155865,11 +155875,11 @@
     },
     "id": "startx-nova-credit",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "indexventures",
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-nova-credit",
       "indexventures-nova-credit"
@@ -155924,8 +155934,8 @@
     },
     "id": "startx-payjoy",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -155963,10 +155973,10 @@
     },
     "id": "startx-plentina",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "techstars-plentina"
     ],
@@ -156008,8 +156018,8 @@
     },
     "id": "startx-poynt-co",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -156047,8 +156057,8 @@
     },
     "id": "startx-quantiacs",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -156103,10 +156113,10 @@
     },
     "id": "startx-ramani",
     "country": "Tanzania",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-ramani"
     ],
@@ -156146,8 +156156,8 @@
     },
     "id": "startx-rightfoot",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -156187,8 +156197,8 @@
     },
     "id": "startx-roadflex",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -156238,10 +156248,10 @@
     },
     "id": "startx-sentilink",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "a16z"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "a16z-sentilink"
     ],
@@ -156284,8 +156294,8 @@
     },
     "id": "startx-tikr",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -156323,8 +156333,8 @@
     },
     "id": "startx-venelite",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -156531,10 +156541,10 @@
     },
     "id": "parallel18-backstartup",
     "country": "Colombia",
-    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "500-backstartup"
     ],
@@ -156994,10 +157004,10 @@
     },
     "id": "parallel18-hometuls",
     "country": "Colombia",
-    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "techstars-suplio"
     ]
@@ -157727,8 +157737,8 @@
     },
     "id": "parallel18-zenrise",
     "country": "Argentina",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -167620,8 +167630,8 @@
     "id": "platanus-wasabil",
     "country": "Chile",
     "descriptionOriginal": "Wasabil es un SaaS B2B que automatiza la emisión de facturas y documentos tributarios, ayudando a la optimizacion de impuestos y recursos de la empresa. Se integra fácilmente con tus facturadores electrónicos y servicios digitales, asegurando el cumplimiento normativo y respaldando cada invoice generado.",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q142409740",
@@ -167686,10 +167696,10 @@
     "id": "platanus-boom",
     "country": "Mexico",
     "descriptionOriginal": "Boom (YC F25) habla con tus clientes, entiende lo que de verdad necesitan y actúa. Cobra pagos, recupera a los que se fueron, impulsa ventas y acompaña la gente en el onboarding. En el canal que ya usan. Tienes el trabajo de un equipo completo de atención al cliente sin tener que contratarlo. Fundado por el equipo detrás de Atrato (YC W21).",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-boom-ai"
     ],
@@ -167734,8 +167744,8 @@
     "id": "platanus-gopa",
     "country": "Mexico",
     "descriptionOriginal": "Conectamos financiamiento a vendedores de autos para que sigan comprando más autos",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -167774,8 +167784,8 @@
     "id": "platanus-carttera",
     "country": "Mexico",
     "descriptionOriginal": "Cobranza y conciliación a través de Whatsapp",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -167814,10 +167824,10 @@
     "id": "platanus-crema",
     "country": "Mexico",
     "descriptionOriginal": "Crema es una cuenta bancaria y productos financieros sin fronteras para empleados y freelancers internacionales. Crema permite el talento recibir pagos internacionales y locales sin comisión directo a su cuenta Crema, hacer cashout en crypto, adelantar nómina y cobros de invoices, y acceder una línea de crédito, todo con una tarjeta en USD respaldada por MasterCard.",
-    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "techstars-crema"
     ],
@@ -167859,8 +167869,8 @@
     "id": "platanus-bemmbo",
     "country": "Chile",
     "descriptionOriginal": "Simplificamos los pagos y cobros de medianas y grandes empresas.",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "platanus",
@@ -167913,10 +167923,10 @@
     "id": "platanus-altur",
     "country": "Mexico",
     "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-altur"
     ],
@@ -167958,8 +167968,8 @@
     },
     "id": "platanus-kambia",
     "country": "Peru",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -168022,10 +168032,10 @@
     "id": "platanus-plutto",
     "country": "Chile",
     "descriptionOriginal": "Plutto es una fintech que permite a instituciones realizar proceos de debida diligencia sobre clientes y proveedores, automatizar sus procesos de onboarding y mantenerse en cumplimiento con regulaciones locales",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-plutto"
     ],
@@ -168091,10 +168101,10 @@
     },
     "id": "platanus-toku",
     "country": "Chile",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-toku"
     ],
@@ -168149,8 +168159,8 @@
     "id": "platanus-fiscoclic",
     "country": "Mexico",
     "descriptionOriginal": "FiscoClic gestiona la nómina de sueldos de los pequeños negocios en 40 segundos sin necesidad de un área de Recursos Humanos. Actualmente con operaciones en México.",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -168190,8 +168200,8 @@
     "id": "platanus-fraccional",
     "country": "Chile",
     "descriptionOriginal": "Fraccional permite entrar al mercado inmobiliario por solo US$ 150, al facilitar que cualquier desarrollador inmobiliario venda por centímetros cuadrados. Creamos una solución Plug-and-play que fracciona propiedades con estructuras legales que la gente conoce, de la forma más simple posible.",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -168230,8 +168240,8 @@
     },
     "id": "platanus-tiki",
     "country": "Chile",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "platanus",
@@ -168268,8 +168278,8 @@
     "id": "platanus-con-yappa",
     "country": "Chile",
     "descriptionOriginal": "Cuenta de ahorro con la que puedes ganar premios sorteados al azar. Mientras más ahorras, más probabilidades de ganar.",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -168309,8 +168319,8 @@
     "id": "platanus-divisso",
     "country": "Chile",
     "descriptionOriginal": "Plataforma de inversión que facilita la compra de propiedades conectando personas con inmobiliarias y entidades financieras.",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "platanus",
@@ -168362,10 +168372,10 @@
     },
     "id": "platanus-cardda",
     "country": "Chile",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-cardda"
     ],
@@ -168409,8 +168419,8 @@
     "id": "platanus-kunzapp",
     "country": "Chile",
     "descriptionOriginal": "Hacemos que el trabajo de administrar los softwares en una empresa sea facilísimo, disminuimos decenas de horas a los CFOs y generamos ahorros de hasta el 20%",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "platanus",
@@ -168448,8 +168458,8 @@
     "id": "platanus-identyz",
     "country": "Chile",
     "descriptionOriginal": "Identyz permite conectar verificación de identidad en tu servicio en horas en vez de meses. Con una única integración estándar (vía APIs u OAuth) accedes a múltiples alternativas de validación y puedes crear flujos de autentificación que se adapten a tu negocio. De esta forma, empresas financieras, de servicios online, fintechs, marketplaces y otras que requieren hacer KYC y/o validar la identidad de sus clientes o usuarios, pueden acceder a múltiples opciones de autentificación según sus necesidades en un solo servicio.",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@identyz.com"
@@ -168488,8 +168498,8 @@
     },
     "id": "platanus-meefi",
     "country": "Mexico",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -168527,8 +168537,8 @@
     },
     "id": "platanus-grupalia",
     "country": "Mexico",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "platanus",
@@ -168565,8 +168575,8 @@
     },
     "id": "platanus-taxflow",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -168606,8 +168616,8 @@
     "id": "platanus-brolly",
     "country": "Chile",
     "descriptionOriginal": "Brolly se integra al software de RRHH de las empresas para ofrecer una plataforma de inclusión financiera, en la que sus colaboradores pueden acceder a educación financiera y créditos de bajo costo.",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -168646,8 +168656,8 @@
     "id": "platanus-shinkansen",
     "country": "Chile",
     "descriptionOriginal": "Automatizamos el movimiento de la plata, para empresas.",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "platanus",
@@ -168685,8 +168695,8 @@
     "id": "platanus-crecy",
     "country": "Mexico",
     "descriptionOriginal": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -168724,8 +168734,8 @@
     },
     "id": "platanus-plenti",
     "country": "Colombia",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -168781,11 +168791,11 @@
     "id": "platanus-fintoc",
     "country": "Chile",
     "descriptionOriginal": "Pagos de banco a banco en tiempo real.",
-    "tagsVia": "description",
     "alsoIn": [
       "plugandplay",
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-fintoc",
       "plugandplay-fintoc"

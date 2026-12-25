@@ -471,7 +471,7 @@ test('technoparks: every company added by hand has its proof, and nobody\'s name
   const ids = new Set(T.PARKS.map((p) => p.id));
   for (const f of firms) {
     assert.ok(ids.has(f.park), f.name);
-    assert.ok(['register', 'eu', 'paper', 'member', 'incubator', 'news', 'fair', 'site'].includes(f.by), f.name);
+    assert.ok(['register', 'eu', 'paper', 'member', 'incubator', 'news', 'fair', 'site', 'store'].includes(f.by), f.name);
     assert.ok(f.seen ? /^20\d\d-\d\d-\d\d$/.test(f.seen) && f.seen <= '2026-12-31' && /^https:/.test(f.url) : /^https?:\/\//.test(f.site), f.name);
     assert.deepEqual(Object.keys(f).filter((k) => !['park', 'name', 'by', 'seen', 'url', 'site'].includes(k)), [], f.name);
   }
