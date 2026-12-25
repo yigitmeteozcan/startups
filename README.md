@@ -21,7 +21,6 @@
   <a href="https://yigitmeteozcan.github.io/startups/"><b>🔎 Open the live explorer</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/parks.html"><b>🏢 Technoparks</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/today.html"><b>📬 What’s new for you</b></a> ·
-  <a href="https://yigitmeteozcan.github.io/startups/check.html"><b>📋 Check your list</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/thesis.html"><b>🎯 Match your thesis</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/funding.html"><b>💶 Funding rounds</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/alumni.html"><b>🕴️ Founder mafias</b></a><br>
@@ -59,18 +58,6 @@ Accelerator portfolios are scattered across more than thirty websites, each with
 - **Or as an online sheet.** One button turns up to 1,000 rows into a [table with its own link](https://yigitmeteozcan.github.io/startups/sheet.html): no account, room for your notes, and one more click into Google Sheets. The rows live in the link itself, nothing is stored.
 - **Shortlists.** Saved startups stay on your device. Share them as a link, or [push them into your pipeline](#-push-startups-into-your-pipeline).
 
-### 📋 Check your own list
-
-[Paste your pipeline](https://yigitmeteozcan.github.io/startups/check.html), a demo day list or last year's passes, and see who raised, who was bought, who closed and who is hiring.
-
-- **Names, websites or rows of a sheet.** Up to 2,000 lines, or a CSV file. Your own columns come back first in the download, with ours behind them.
-- **It asks instead of guessing.** A website is a sure match. A name that several startups share is a question, and every match says how it was found.
-- **Your list stays with you.** The [matching](docs/lookup.js) runs in your browser and nothing is sent. Come back later and it shows what changed since.
-
-<p align="center">
-  <a href="https://yigitmeteozcan.github.io/startups/check.html"><img src="docs/screenshot-check.png" alt="Check a list: a box to paste names or websites, and below it each startup with what is known: raised, hiring, bought or closed, and the last round" width="760"></a>
-</p>
-
 ### 🎯 Match a fund thesis
 
 Write what a fund backs in plain words and get [the startups that fit](https://yigitmeteozcan.github.io/startups/thesis.html), best first, with the reasons shown:
@@ -90,7 +77,7 @@ Raising instead? [Investors](https://yigitmeteozcan.github.io/startups/investors
 
 ### 🕴️ Find founders by where they worked before
 
-[Turkey's startup mafias](https://yigitmeteozcan.github.io/startups/alumni.html): 125 founders who left one of 31 Turkish companies, like [Peak](https://yigitmeteozcan.github.io/startups/alumni.html?from=peak), [Dream Games](https://yigitmeteozcan.github.io/startups/alumni.html?from=dream-games), [Akbank](https://yigitmeteozcan.github.io/startups/alumni.html?from=akbank) and [Getir](https://yigitmeteozcan.github.io/startups/alumni.html?from=getir). Each comes with the startup, its last known round and the proof: the news article that says so, or what founders write about themselves. The job has to come before the startup, and only proven ones are counted, so the real numbers are higher. The [family tree](https://yigitmeteozcan.github.io/startups/alumni.html?tree=Turkey) shows who came out of which company. The file holds founders from companies elsewhere too (2,793 in all, for example [Palantir](https://yigitmeteozcan.github.io/startups/alumni.html?from=palantir) and [Stripe](https://yigitmeteozcan.github.io/startups/alumni.html?from=stripe)). Data: [`alumni.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json).
+[Turkey's startup mafias](https://yigitmeteozcan.github.io/startups/alumni.html): 147 founders who left one of 41 Turkish companies, like [Peak](https://yigitmeteozcan.github.io/startups/alumni.html?from=peak), [Dream Games](https://yigitmeteozcan.github.io/startups/alumni.html?from=dream-games), [Akbank](https://yigitmeteozcan.github.io/startups/alumni.html?from=akbank) and [Getir](https://yigitmeteozcan.github.io/startups/alumni.html?from=getir). Each comes with the startup, its last known round and the proof: the news article that says so, or what founders write about themselves. The job has to come before the startup, and only proven ones are counted, so the real numbers are higher. The [family tree](https://yigitmeteozcan.github.io/startups/alumni.html?tree=Turkey) shows who came out of which company. The file holds founders from companies elsewhere too (2,815 in all, for example [Palantir](https://yigitmeteozcan.github.io/startups/alumni.html?from=palantir) and [Stripe](https://yigitmeteozcan.github.io/startups/alumni.html?from=stripe)). Data: [`alumni.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json).
 
 ### 📡 See who may raise next
 

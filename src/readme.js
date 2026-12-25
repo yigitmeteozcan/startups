@@ -115,7 +115,6 @@ function renderReadme(meta, stats) {
   <a href="${SITE}"><b>🔎 Open the live explorer</b></a> ·
   <a href="${SITE}parks.html"><b>🏢 Technoparks</b></a> ·
   <a href="${SITE}today.html"><b>📬 What’s new for you</b></a> ·
-  <a href="${SITE}check.html"><b>📋 Check your list</b></a> ·
   <a href="${SITE}thesis.html"><b>🎯 Match your thesis</b></a> ·
   <a href="${SITE}funding.html"><b>💶 Funding rounds</b></a> ·
   <a href="${SITE}alumni.html"><b>🕴️ Founder mafias</b></a><br>
@@ -152,18 +151,6 @@ Accelerator portfolios are scattered across more than thirty websites, each with
 - **Take a list with you.** Tick the ones you want, or all of them, and pick your columns: one row per startup or per founder, as Excel, CSV or JSON, or copied into Sheets, a mail or a chat. Works on every list of the site.
 - **Or as an online sheet.** One button turns up to 1,000 rows into a [table with its own link](${SITE}sheet.html): no account, room for your notes, and one more click into Google Sheets. The rows live in the link itself, nothing is stored.
 - **Shortlists.** Saved startups stay on your device. Share them as a link, or [push them into your pipeline](#-push-startups-into-your-pipeline).
-
-### 📋 Check your own list
-
-[Paste your pipeline](${SITE}check.html), a demo day list or last year's passes, and see who raised, who was bought, who closed and who is hiring.
-
-- **Names, websites or rows of a sheet.** Up to 2,000 lines, or a CSV file. Your own columns come back first in the download, with ours behind them.
-- **It asks instead of guessing.** A website is a sure match. A name that several startups share is a question, and every match says how it was found.
-- **Your list stays with you.** The [matching](docs/lookup.js) runs in your browser and nothing is sent. Come back later and it shows what changed since.
-
-<p align="center">
-  <a href="${SITE}check.html"><img src="docs/screenshot-check.png" alt="Check a list: a box to paste names or websites, and below it each startup with what is known: raised, hiring, bought or closed, and the last round" width="760"></a>
-</p>
 
 ### 🎯 Match a fund thesis
 

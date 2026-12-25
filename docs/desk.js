@@ -47,10 +47,10 @@
 
   // ── Dock ────────────────────────────────────────────────────────────────────
   const links = [...bar.querySelectorAll(".mb-nav a")];
-  // Five sections, each the best of its kind, all of them in view: no "More" to
+  // Four sections, each the best of its kind, all of them in view: no "More" to
   // look behind. Every other page is in no menu and opens from a link, a startup or
   // a search; its own icon stands here only while somebody is on it.
-  const CORE = ["./", "parks.html", "funding.html", "alumni.html", "check.html"];
+  const CORE = ["./", "parks.html", "funding.html", "alumni.html"];
   const inDock = (a) => CORE.includes(a.getAttribute("href")) || a.hasAttribute("aria-current");
   const dock = h("nav", { class: "dock", "aria-label": "Sections, as icons" }, links.map((a) => {
     const [label, cls, pic, what] = APPS[a.getAttribute("href")] || [a.textContent, "week", icon(), ""];
