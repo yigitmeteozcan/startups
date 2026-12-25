@@ -1,6 +1,6 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-24._
+_Auto-generated from the dataset on 2026-12-25._
 
 | Metric | Count |
 |---|---|

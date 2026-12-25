@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:51:51.543Z",
+  "generatedAt": "2026-12-25T00:00:39.344Z",
   "sources": [
     {
       "name": "500",
@@ -413,7 +413,7 @@
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/hiring.csv"
     },
     "new": {
-      "count": 28,
+      "count": 26,
       "days": 30,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/new.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.csv",
@@ -485,7 +485,7 @@
       "note": "Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, asking for people in \"Who is hiring?\", FDA clearances and new clinical studies; counted several times a day"
     },
     "game": {
-      "count": 30,
+      "count": 31,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/game.json",
       "note": "Would you have backed it? Five old startups a day, with the answers"
     },
@@ -495,10 +495,10 @@
       "note": "Independent AI startups from the open list awesome-ai-startups (CC0), newest first."
     },
     "technoparks": {
-      "count": 11303,
+      "count": 11305,
       "parks": 83,
       "turkey": {
-        "count": 10974,
+        "count": 10976,
         "parks": 79
       },
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/technoparks.json",

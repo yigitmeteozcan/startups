@@ -310,7 +310,12 @@ const parse = {
   sivas: (html) => all(/class="firma-page-card-link">[\s\S]*?<div class="firma-page-title">([\s\S]*?)<\/div>/g, html).map((m) => ({ legal: m[1] })),
   giresun: (html) => all(/data-firma-name="([^"]*)"[^>]*?data-firma-website="([^"]*)"/g, html).map((m) => ({ legal: m[1], site: m[2] })),
   bilimpark: (html) => String(html).split('<div class="firm-card mb-4">').slice(1).map((card) => ({ legal: (card.match(/<h3 class="firm-name">([\s\S]*?)<\/h3>/) || [])[1], sector: (card.match(/Ana Faaliyet Alanı: <\/span>([^<]*)/) || [])[1], site: (card.match(/<a href="(https?:\/\/[^"]+)"[^>]*rel="nofollow"/) || [])[1] })),
-  bursa: (html) => all(/<a href="https:\/\/bursateknopark\.com\/firma\/[^"]+" title="([^"]+)"[\s\S]*?<\/a>[\s\S]*?<a href="([^"]*)"/g, html).map((m) => ({ legal: m[1], site: m[2] })),
+  // A card made from another firm's card can keep that firm's title: when neither the page address nor the website has anything of the title, the page address gives the name.
+  bursa: (html) => all(/<a href="https:\/\/bursateknopark\.com\/firma\/([^"/]+)\/?" title="([^"]+)"[\s\S]*?<\/a>[\s\S]*?<a href="([^"]*)"/g, html).map(([, page, title, site]) => {
+    const plain = (t) => t.toLocaleLowerCase('tr').normalize('NFD').replace(/ı/g, 'i').replace(/[^a-z0-9]/g, '');
+    const own = title.split(/\s+/).some((word) => plain(word).length > 2 && (plain(page) + plain(site)).includes(plain(word)));
+    return { legal: own ? title : page.split('-').slice(0, 2).map((w) => w[0].toUpperCase() + w.slice(1)).join(' ').replace(/ Yazilim$/, ' Yazılım'), site };
+  }),
   burdur: (html) => all(/<h1[^>]*>([^<]*)<\/h1>\s*<p class="text-gray-500 text-sm">([\s\S]*?)<\/p>/g, html).map((m) => ({ legal: m[1], sector: clean(m[2]).split(':')[1] })),
   // One sentence for each: "… firması Boreal Ormancılık'a çalışmalarında başarılar dileriz".
   kastamonu: (html) => all(/elementskit-box-style-content">([\s\S]*?)<\/div>/g, html).map((m) => clean(m[1]).match(/firması (?:yeni |firması )?(.+?)\.?(?:[’'‘´]\p{L}{1,3}| firmasına) çalışma/u)).filter(Boolean).map((m) => ({ legal: m[1] })),

@@ -532,3 +532,9 @@ test('map: places closer than the gap become one bubble, and nothing is lost', (
   assert.equal(groups.reduce((n, g) => n + g.count, 0), points.reduce((n, p) => n + p.items.length, 0));
   assert.ok(groups.length < 100 && groups.every((a, i) => groups.every((b, j) => i === j || Math.hypot(a.x - b.x, a.y - b.y) >= 50)));
 });
+
+test('a card that kept another firm\'s title takes its name from its own page', () => {
+  const card = (page, title, site) => `<a href="https://bursateknopark.com/firma/${page}/" title="${title}" class="b">Firma Bilgileri</a> <a href="${site}" class="b">Firma Websitesi</a>`;
+  const list = T.parse.bursa(card('amaris', 'Yeni Nesil', 'https://amaris.com') + card('seka', 'Sevinç Kardeşler', 'http://www.sevinckardesler.com/') + card('dr-kochers', 'Codemine', 'https://www.veturel.com/') + card('gna-cevre', 'GNA', '#'));
+  assert.deepEqual(list.map((c) => c.legal), ['Amaris', 'Sevinç Kardeşler', 'Dr Kochers', 'GNA']);
+});
