@@ -1,5 +1,5 @@
 {
-"note": "Companies in a technopark whose list lacks them, each with the page that says so. by: register (GLEIF, CC0), eu (CORDIS, CC BY 4.0), paper (the address its own people give on a scientific paper, found with OpenAlex, CC0), incubator (the page of the park's own incubator), member (an industry body), news (the park's own news page, or its own dated post, names the firm as one of its own), fair (the address the firm gives on its exhibitor page at a trade fair). A line without `seen` has no date: it counts only once the company's own website gives the same address (data/_state/websites.json, pk).",
+"note": "Companies in a technopark whose list lacks them, each with the page that says so. by: register (GLEIF, CC0), eu (CORDIS, CC BY 4.0), paper (the address its own people give on a scientific paper, found with OpenAlex, CC0), incubator (the page of the park's own incubator), member (an industry body), news (the park's own news page, its own dated post, or a dated news story names the firm as one of its own), fair (the address the firm gives on its exhibitor page at a trade fair). A line without `seen` has no date: it counts only once the company's own website gives the same address (data/_state/websites.json, pk).",
 "firms": [
 {"park":"burdur","name":"Algbe Arge Biyoteknoloji Danışmanlık Sanayi ve Ticaret A.Ş.","by":"register","seen":"2026-03-02","url":"https://search.gleif.org/"},
 {"park":"cukurova","name":"Esok Enerji ve Teknoloji A.Ş.","by":"register","seen":"2025-11-10","url":"https://search.gleif.org/"},
@@ -307,5 +307,12 @@
 {"park":"trabzon","name":"HC Panel Forest Products Consulting","by":"paper","seen":"2026-02-26","url":"https://doi.org/10.1038/s41598-026-41173-3"},
 {"park":"igdir","name":"Keyvan Havacılık A.Ş.","by":"news","seen":"2026-12-25","url":"https://serhatteknopark.com/tr/duyurular/haberler/keyvan-havac%C4%B1l%C4%B1k-personel-al%C4%B1m%C4%B1/","site":"http://www.keyvan.aero"},
 {"park":"sakarya","name":"Venhancer","by":"news","seen":"2024-01-26","url":"https://tr.linkedin.com/posts/sauteknokent_b%C3%BCnyemizde-faaliyet-g%C3%B6steren-venhancer-firmas%C4%B1n%C4%B1n-activity-7156612457497534464-TmFm"},
-{"park":"atap","name":"SignForDeaf","by":"site","site":"https://signfordeaf.com"}
+{"park":"atap","name":"SignForDeaf","by":"site","site":"https://signfordeaf.com"},
+{"park":"sakarya","name":"Bloocell","by":"news","seen":"2026-05-03","url":"https://www.aa.com.tr/tr/ekonomi/sakarya-teknokent-bunyesindeki-firma-10-ulkeye-yapay-doku-urunleri-ihrac-ediyor-/3925517"},
+{"park":"giresun","name":"Yebidea Reklam Danışmanlık Bilgisayar ve Otomotiv Limited Şirketi","by":"news","seen":"2026-11-30","url":"https://www.giresunileri.com/giresun-teknopark-firmasina-teknogirisim-rozeti/71359"},
+{"park":"aksaray","name":"İyitercih.net","by":"news","seen":"2026-09-02","url":"https://www.aksarayteknopark.com/2026/09/02/teknopark-firmalarimiz-ar-ge-projelerini-basariyla-tamamladi/"},
+{"park":"yozgat","name":"Technous Analytics","by":"news","seen":"2026-09-01","url":"https://www.ilerigazetesi.com.tr/yozgat-bozok-universitesi-bozok-teknopark-bunyesinde-faaliyet-gosteren-iki-firma-rozet-almaya-hak-kazandi","site":"https://www.teknous.com.tr"},
+{"park":"yozgat","name":"Hadid Enerji Sanayi Ticaret Limited Şirketi","by":"news","seen":"2026-09-01","url":"https://www.ilerigazetesi.com.tr/yozgat-bozok-universitesi-bozok-teknopark-bunyesinde-faaliyet-gosteren-iki-firma-rozet-almaya-hak-kazandi"},
+{"park":"goller","name":"Insector ABY Ar-Ge","by":"news","seen":"2026-11-01","url":"https://www.hamlegazetesi.com.tr/mskulu-akademisyenin-girisimine-teknogirisim-rozeti"},
+{"park":"corum","name":"MCS Teknoloji Ltd. Şti.","by":"news","seen":"2026-04-10","url":"https://x.com/CorumTeknokent/status/2042472466094625103"}
 ]}

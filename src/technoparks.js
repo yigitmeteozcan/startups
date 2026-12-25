@@ -113,7 +113,7 @@ const PLAIN = new Set('game kod true feel hesap performans sistematik parola gru
 // "Türkiye Zeka Vakfı İktisadi İşletmesi": a foundation, not a firm called Türkiye Zeka.
 const BODY = /^(vakfi|dernegi|birligi|kooperatifi|sermaye)$/;
 function shortName(legal, website = '') {
-  const full = withoutForm(legal).replace(/\. ?(Net|Com)\b/g, (m, w) => `.${w.toLowerCase()}`); // "Türkticaret. Net"
+  const full = withoutForm(legal).replace(/\. ?(net|com)\b/gi, (m, w) => `.${w.toLowerCase()}`); // "Türkticaret. Net"
   const body = full.split(' ').findIndex((w, i, l) => i > 1 && (BODY.test(bare(w)) || (/^ofisi$/.test(bare(w)) && /^transfer$/.test(bare(l[i - 1])))));
   if (body > 0) return readable(full.split(' ').slice(0, body + 1).join(' '));
   const words = full.split(' ');
