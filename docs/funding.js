@@ -231,7 +231,7 @@
     if (page) p.set("page", String(page + 1));
     // The live list is what the bare address opens; addresses with a filter and no list
     // are older than it and mean Europe.
-    if (list === "live" ? p.size : list !== "eu" || !p.size) { const rest = [...p]; for (const [k] of rest) p.delete(k); p.set("in", list); for (const [k, v] of rest) p.set(k, v); }
+    if (list === "live" ? p.size || FIRST !== "live" : list !== "eu" || !p.size) { const rest = [...p]; for (const [k] of rest) p.delete(k); p.set("in", list); for (const [k, v] of rest) p.set(k, v); }
     const url = `${location.pathname}${p.size ? `?${p}` : ""}`;
     if (url !== `${location.pathname}${location.search}`) history[push ? "pushState" : "replaceState"](null, "", url);
   }
@@ -287,17 +287,14 @@
     links: [["Only the company names", (r) => [r.company]]],
   });
 
-  // The market as a post: starts with what is chosen here, or with the visitor's country.
+  // The market as a post, for the links that ask for it (?recap=year).
   const recap = (start) => window.Recap.open(window.UI, loaded.eu, start);
-  $("btn-recap").addEventListener("click", () => {
-    if (!loaded.eu || list !== "eu") return;
-    const p = $("period").value, chosen = $("country").value || $("sector").value;
-    recap({ ...(chosen ? { country: $("country").value, sector: $("sector").value } : {}), period: { ytd: "year", 7: "7", 30: "30", 90: "90" }[p] });
-  });
   const asked = new URLSearchParams(location.search);
 
+  // Somebody in Turkey starts with the list we know best.
+  const FIRST = window.UI.clock === "Turkey" ? "turkey" : "live";
   const OURS = [...SELECTS, "q", "backed", "page", "recap"];
-  const listOf = () => { const p = new URLSearchParams(location.search), x = p.get("in"); return Object.hasOwn(LISTS, x || "") ? x : OURS.some((k) => p.has(k)) ? "eu" : "live"; };
+  const listOf = () => { const p = new URLSearchParams(location.search), x = p.get("in"); return Object.hasOwn(LISTS, x || "") ? x : OURS.some((k) => p.has(k)) ? "eu" : FIRST; };
 
   // Two papers on one round are one line.
   const tidy = (which, data) => (which === "eu" ? window.Recap.once(data) : data).filter((r) => r && r.company && !Number.isNaN(at(r.date)))
@@ -312,7 +309,8 @@
   async function show(which, fromUrl) {
     list = which;
     L = LISTS[which];
-    document.querySelectorAll("[data-list]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.list === which)));
+    // Grants are no rounds: no tab for them, but a link to them still opens.
+    document.querySelectorAll("[data-list]").forEach((b) => { b.setAttribute("aria-pressed", String(b.dataset.list === which)); if (b.dataset.list === "us") b.hidden = which !== "us"; });
     document.querySelectorAll("[data-in]").forEach((el) => { el.hidden = el.dataset.in !== which; });
     try {
       if (!loaded[which]) {
@@ -334,7 +332,7 @@
       const byStage = new Map(counts((r) => r.stage));
       fill("stage", L.stages.filter((s) => byStage.has(s)).map((s) => [s, byStage.get(s)]));
       if (near) near.remove();
-      near = which !== "eu" ? null : window.UI.nearButton($("country"), (c) => rounds.filter((r) => r.country === c).length);
+      near = which !== "eu" || window.UI.here === "Turkey" ? null : window.UI.nearButton($("country"), (c) => rounds.filter((r) => r.country === c).length); // Turkey has a list of its own
       if (near) $("lists").after(near);
       if (fromUrl) readUrl();
       else { for (const id of SELECTS) if (["country", "sector", "stage"].includes(id)) $(id).value = ""; page = 0; }

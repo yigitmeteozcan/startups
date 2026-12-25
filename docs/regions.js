@@ -14,9 +14,11 @@
   const WORLD = "world";
   const SHORT = { "United States": "US", "United Kingdom": "UK", "United Arab Emirates": "UAE", "South Korea": "Korea", "North America": "N. America", "Latin America": "LatAm" };
   const KINDS = [
-    { id: "money", label: "Funding", types: ["round", "total", "grant"] }, { id: "new", label: "New startups", types: ["added"] }, { id: "next", label: "May raise soon", types: ["raise"] },
-    { id: "events", label: "Events and calls", types: ["event"] }, { id: "moving", label: "On the move", types: ["mover", "health"] }, { id: "launches", label: "Launches", types: ["launch", "project"] },
+    { id: "money", label: "Funding", types: ["round", "total", "grant"] }, { id: "new", label: "New startups", types: ["added"] },
   ];
+  // data/live.json has more kinds (odds, events, launches). They are not told: those
+  // pages are in no menu, and a guess does not belong between facts.
+  const TOLD = new Set(KINDS.flatMap((k) => k.types));
 
   const isRegion = (p) => Object.hasOwn(M.REGIONS, p);
   const isPlace = (p) => p === WORLD || isRegion(p) || M.COUNTRIES.includes(p);
@@ -26,8 +28,7 @@
     if (isRegion(place)) return [new Set(M.REGIONS[place])];
     return [new Set([place]), ...RINGS.filter((r) => M.REGIONS[r].includes(place)).map((r) => new Set(M.REGIONS[r]))];
   }
-  // What happened comes before what may happen, and before what to put in a calendar.
-  const ORDER = ["round", "added", "mover", "total", "health", "grant", "raise", "event"];
+  const ORDER = ["round", "added", "total", "grant"];
   // One of each kind in turn, so five rounds don't stand in a row.
   function mixed(list) {
     const by = new Map(ORDER.map((t) => [t, []]));
@@ -38,10 +39,11 @@
   }
   const ROOM = [12, 6, 4]; // lines from the place itself, from around it, from its continent
   // What only matters to somebody who is near.
-  const LOCAL = new Set(["event", "grant"]);
+  const LOCAL = new Set(["grant"]);
 
   // The lines of the bar, best first. `world` is live.json, `places` live-places.json.
   function lines(world, places, { place = WORLD, off = [] } = {}) {
+    [world, places] = [world, places].map((l) => l.filter((x) => TOLD.has(x.type)));
     const hidden = new Set(KINDS.filter((k) => off.includes(k.id)).flatMap((k) => k.types));
     const all = world.filter((x) => !hidden.has(x.type));
     const around = rings(place);
@@ -64,7 +66,7 @@
   // has no news ("MENA" over Turkish news, not "UAE").
   function told(places, place) {
     if (place === WORLD || isRegion(place)) return place;
-    const has = (list) => places.some((x) => list.includes(x.country) && x.type !== "total");
+    const has = (list) => places.some((x) => list.includes(x.country) && x.type !== "total" && TOLD.has(x.type));
     return has([place]) ? place : RINGS.find((r) => M.REGIONS[r].includes(place) && has(M.REGIONS[r])) || WORLD;
   }
 

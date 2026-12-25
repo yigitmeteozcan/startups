@@ -90,12 +90,11 @@ test('live bar: every kind of news takes its turn, and nothing else fills an emp
   assert.ok(texts.includes('Jobs Co from Chile started hiring: 4 open jobs'));
   assert.ok(!texts.some((t) => /Long ago|Asleep|Quiet Co/.test(t)));
   assert.equal(buildLive({ now, launches: input.launches, raise: input.raise }).items.length, 0);
-  // The bar only opens pages of this site, and knows every kind.
+  // The bar only opens pages of this site. What it does not tell is left out in docs/regions.js.
   const js = fs.readFileSync(path.join(__dirname, '../docs/live.js'), 'utf8');
   const inSite = new RegExp(js.match(/\(\/(\^.+?\$)\/\w*\.test\(/)[1]);
   for (const x of items) {
     assert.match(x.url, inSite, x.url);
-    assert.ok(new RegExp(`\\b${x.type}: "`).test(js), x.type);
   }
   assert.doesNotMatch('https://evil.example/', inSite);
 });

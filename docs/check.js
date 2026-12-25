@@ -94,7 +94,7 @@
   const kinds = (r) => (r.c ? L.signals(r.c).map((s) => s.kind) : r.round && Date.now() - at(r.round.date) <= 365 * DAY ? ["raised"] : []);
   const VIEWS = [["", "All", () => true], ["news", "New since last time", isNews], ...L.SIGNALS.map(([k, label]) => [k, label, (r) => kinds(r).includes(k)]),
     ["ask", "Which one is it?", (r) => r.state === "ask"], ["none", "Not in our data", (r) => r.state === "none" && !r.round && !r.park]];
-  const WEIGHT = { raised: 6, sold: 5, gone: 4, soon: 3, hiring: 2 };
+  const WEIGHT = { raised: 6, sold: 5, gone: 4, hiring: 2 };
   const weight = (r) => (isNews(r) ? 20 : 0) + (r.state === "ask" ? 1.5 : r.state === "none" ? (r.round || r.park ? 1.2 : 0) + Math.max(0, ...kinds(r).map((k) => WEIGHT[k])) : 1 + Math.max(0, ...kinds(r).map((k) => WEIGHT[k])));
 
   function sentence() {

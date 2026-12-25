@@ -20,15 +20,15 @@ test('what just happened comes first, then the newest cohorts, closed ones last'
   assert.deepEqual(F.freshest(list, NOW).map((c) => c.name), ['Raised', 'Joined', 'Cohort', 'Old round', 'Famous', 'Undated', 'Sold']);
 });
 
-test('new, just raised, likely and growing ones take turns', () => {
+test('new, just raised and growing ones take turns', () => {
   const soon = { chance: 13, times: 2.5, phase: 'early' };
   const list = [
     co({ name: 'Raised', year: 2026, rounds: [{ date: '2026-12-20' }] }), co({ name: 'Likely', year: 2025, raiseSoon: soon }), co({ name: 'Grows', year: 2024, rise: { t: 'Team 10 → 25', n: 1 } }),
     co({ name: 'New', year: 2026, newSince: '2026-12-20' }), co({ name: 'New too', year: 2026, newSince: '2026-12-10' }), co({ name: 'Grows less', year: 2024, rise: { t: 'Team 3 → 5', n: 2 } }),
     co({ name: 'Grew, then raised', year: 2026, rise: { t: 'Team 3 → 9', n: 3 }, rounds: [{ date: '2026-12-19' }] }), co({ name: 'Late stage', year: 2015, raiseSoon: { ...soon, phase: 'later' } }), co({ name: 'Sold', year: 2024, isExit: true, rise: { t: 'x', n: 4 } }),
   ];
-  assert.deepEqual(F.freshest(list, NOW).map((c) => c.name), ['Raised', 'New', 'Grew, then raised', 'New too', 'Likely', 'Grows', 'Grows less', 'Late stage', 'Sold']);
-  assert.equal(F.reason(list[1]).text, '3× likelier to raise');
+  assert.deepEqual(F.freshest(list, NOW).map((c) => c.name), ['Raised', 'New', 'Grew, then raised', 'New too', 'Grows', 'Grows less', 'Likely', 'Late stage', 'Sold']);
+  assert.equal(F.reason(list[1]), null, 'our own odds are no fact to show');
   assert.equal(F.reason(list[2]).text, 'Team 10 → 25');
   assert.equal(F.reason(list[7]), null, 'a Series D is no secret');
   assert.equal(F.reason(list[0]), null);

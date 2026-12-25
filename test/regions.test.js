@@ -6,33 +6,33 @@ const R = require('../docs/regions.js');
 const { buildPlaces, buildLive } = require('../src/live');
 
 const line = (type, country, date, text) => ({ type, country, date, text: text || `${type} ${country} ${date}`, url: './' });
-const world = [line('mover', '', '2026-12-23', 'Everybody'), line('round', 'Sweden', '2026-12-22'), line('grant', 'United States', '2026-12-22'), line('event', 'Nepal', '2026-12-26'), line('event', '', '2026-12-27', 'Online call')];
-const places = [line('round', 'Turkey', '2026-12-10'), line('raise', 'Turkey', '2026-12-23'), line('round', 'Turkey', '2026-12-16'), line('round', 'Egypt', '2026-12-20'), line('total', 'Germany', '2026-12-23'), line('round', 'Germany', '2026-12-23'), line('event', 'Turkey', '2027-01-20')];
+const world = [line('total', '', '2026-12-23', 'Everybody'), line('round', 'Sweden', '2026-12-22'), line('grant', 'United States', '2026-12-22'), line('added', 'Nepal', '2026-12-20'), line('added', '', '2026-12-19', 'Somebody'), line('event', '', '2026-12-27', 'A call'), line('raise', '', '2026-12-27', 'Odds')];
+const places = [line('round', 'Turkey', '2026-12-10'), line('added', 'Turkey', '2026-12-12'), line('raise', 'Turkey', '2026-12-23'), line('round', 'Turkey', '2026-12-16'), line('round', 'Egypt', '2026-12-20'), line('total', 'Germany', '2026-12-23'), line('round', 'Germany', '2026-12-23'), line('event', 'Turkey', '2027-01-20')];
 
 test('news bar: the own country first, then around it, then the world', () => {
   const l = R.lines(world, places, { place: 'Turkey' });
-  assert.deepEqual(l.slice(0, 3).map((x) => x.type), ['round', 'raise', 'event'], 'one kind after the other, what happened first');
+  assert.deepEqual(l.slice(0, 3).map((x) => x.type), ['round', 'added', 'round'], 'one kind after the other');
   assert.equal(l[0].date, '2026-12-16', 'the newest round first');
   assert.equal(l[3].text, 'Everybody', 'after three lines of the region one from the world');
   const at = (c) => l.findIndex((x) => x.country === c);
   assert.ok(at('Turkey') < at('Egypt') && at('Egypt') < at('Germany'), 'MENA before the rest of Europe');
   assert.ok(!l.some((x) => x.type === 'total' && x.country === 'Germany'), 'no sums of other countries');
-  assert.ok(!l.some((x) => x.country === 'Nepal' || x.type === 'grant'), 'no event or grant from far away');
-  assert.ok(l.some((x) => x.text === 'Online call'), 'what is online is for everybody');
+  assert.ok(!l.some((x) => x.type === 'grant'), 'no grant from far away');
+  assert.ok(l.every((x) => ['round', 'added', 'total'].includes(x.type)), 'only what happened: no odds, no calendar');
   assert.equal(new Set(l.map((x) => x.text)).size, l.length, 'no line twice');
 });
 
 test('news bar: the whole world as it is, a region, and kinds left out', () => {
-  assert.deepEqual(R.lines(world, places, {}), world);
-  assert.deepEqual(R.lines(world, places, { place: 'Europe' }).filter((x) => places.includes(x)).map((x) => x.country).sort(), ['Germany', 'Germany', 'Turkey', 'Turkey', 'Turkey', 'Turkey']);
-  const quiet = R.lines(world, places, { place: 'Turkey', off: ['money', 'events'] });
-  assert.ok(quiet.length && !quiet.some((x) => ['round', 'total', 'grant', 'event'].includes(x.type)));
+  assert.deepEqual(R.lines(world, places, {}), world.filter((x) => !['event', 'raise'].includes(x.type)));
+  assert.deepEqual(R.lines(world, places, { place: 'Europe' }).filter((x) => places.includes(x)).map((x) => x.country).sort(), ['Germany', 'Germany', 'Turkey', 'Turkey', 'Turkey']);
+  const quiet = R.lines(world, places, { place: 'Turkey', off: ['money'] });
+  assert.ok(quiet.length && quiet.every((x) => x.type === 'added'));
   for (const p of R.PICKS) assert.ok(R.isRegion(p), p);
   assert.ok(R.isPlace('Turkey') && R.isPlace('world') && !R.isPlace('Atlantis') && !R.isPlace(''));
-  // Every kind of news can be left out, or is one of the four that are no news.
+  // Every kind of news that is told can be left out.
   const kinds = new Set(R.KINDS.flatMap((k) => k.types));
   const js = fs.readFileSync(path.join(__dirname, '../docs/live.js'), 'utf8');
-  for (const k of js.match(/const KINDS = \{(.*?)\}/)[1].match(/\w+(?=: ")/g)) assert.ok(kinds.has(k) || ['morning', 'card', 'play'].includes(k), k);
+  for (const k of js.match(/const KINDS = \{(.*?)\}/)[1].match(/\w+(?=: ")/g)) assert.ok(kinds.has(k), k);
 });
 
 test('news of each country: a few of each kind, real countries only, nothing for schools', () => {

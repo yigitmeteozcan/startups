@@ -68,7 +68,6 @@
     if (won) out.push({ kind: "step", text: `Won $${short(won.amountUsd)} from the US government, ${month(won.date)}`, url: http(won.url) });
     const eu = of(c, "eu").find((x) => x.amountEur && x.date >= since(365));
     if (eu) out.push({ kind: "step", text: `Gets €${short(eu.amountEur)} from the EU, ${month(eu.date)}: ${cutTo(eu.title, 60)}`, url: http(eu.url) });
-    if (c.raiseSoon) out.push({ kind: "soon", text: `May raise soon: ${c.raiseSoon.times}× the usual chance`, url: `${SITE}raise.html?${new URLSearchParams({ q: c.name })}` });
     const roles = Number(c.openRoles) || 0;
     if (c.isHiring || roles) out.push({ kind: "hiring", text: roles ? `Hiring for ${roles} ${roles === 1 ? "role" : "roles"}` : "Hiring now", url: roles && c.source === "yc" ? http(`${c.sourceUrl}/jobs`) : "" });
     const press = c.latestNews;

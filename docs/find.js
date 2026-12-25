@@ -245,17 +245,14 @@
   // ── What somebody sees first ────────────────────────────────────────────────
   // Not the famous ones from 2012, and not one accelerator's newest batch: those
   // with a reason to call now, one kind after the other (just joined, just raised,
-  // likely to raise, growing fast), with the newest cohorts of the whole world in
+  // growing fast), with the newest cohorts of the whole world in
   // between. Each time the one whose country and accelerator were seen least in the
   // rows above. Then the other cohorts of the last three years, one accelerator after
   // the other, and the older ones, newest first. Startups we know too little about stand behind the complete ones; closed,
   // sold and delisted ones come last. Nothing is left out.
   const FRESH = 90; // days
-  const LIKELY = 1.8; // times the usual odds
-  const soon = (c) => Boolean(c.raiseSoon && c.raiseSoon.phase === "early" && c.raiseSoon.times >= LIKELY);
   const NAMED = [
     ["rise", (c) => c.rise && { kind: "rise", text: c.rise.t, title: "Unusual for a startup of its size, see Movers" }],
-    ["soon", (c) => soon(c) && { kind: "soon", text: `${Math.round(c.raiseSoon.times)}× likelier to raise`, title: `${c.raiseSoon.chance}% chance of a new round within six months, ${c.raiseSoon.times} times the usual. Our estimate` }],
   ];
   // Why a startup stands where it stands, in a few words; null when there is nothing special.
   const reason = (c) => NAMED.map(([, f]) => f(c)).find(Boolean) || null;
@@ -271,7 +268,7 @@
       const round = (c.rounds || [])[0];
       const since = over || !told ? "" : [c.newSince || "", round && year >= young ? round.date : ""].sort().pop();
       const raised = Boolean(round && round.date >= cut);
-      const why = over || !told || raised ? "" : c.newSince >= cut ? "new" : c.rise ? "rise" : soon(c) ? "soon" : "";
+      const why = over || !told || raised ? "" : c.newSince >= cut ? "new" : c.rise ? "rise" : "";
       return { c, why, since: since >= cut ? since : "", group: since >= cut ? 1e6 : (over ? -1e5 : 0) + (told && c.country ? 1e4 : told ? 5e3 : 0) + year, turn: 0 };
     });
     rows.sort((a, b) => b.group - a.group || (a.since < b.since ? 1 : a.since > b.since ? -1 : 0));
@@ -280,7 +277,6 @@
     const lanes = {
       new: kind("new"),
       raised: rows.filter((r) => r.since && r.why === ""),
-      soon: kind("soon").sort((x, y) => y.c.raiseSoon.times - x.c.raiseSoon.times),
       rise: kind("rise").sort((x, y) => x.c.rise.n - y.c.rise.n),
       // Every country once, and within a country every accelerator once. A list without
       // dates (İTÜ Çekirdek) counts by the year the startup itself was founded.
@@ -303,7 +299,7 @@
     const turn = new Map(rows.map((r) => { const k = of(r), n = seen.get(k) || 0; seen.set(k, n + 1); return [r, n]; }));
     return [...rows].sort((a, b) => turn.get(a) - turn.get(b));
   }
-  const ROUND = ["raised", "world", "new", "raised", "soon", "world", "rise"];
+  const ROUND = ["raised", "world", "new", "raised", "world", "rise"];
   const LOOK = 60;  // how far down a lane it looks for another country or accelerator
   const BACK = 12;  // the rows above that count, about one screen
   const ENOUGH = 4; // the same accelerator twice among them
@@ -311,7 +307,7 @@
     const out = [], ids = new Set(), left = {};
     for (const k of Object.keys(lanes)) left[k] = [...lanes[k]];
     // It ends with the reasons to call; the rest of the world follows by cohort.
-    for (let had = -1, patient = true; ["new", "raised", "soon", "rise"].some((k) => left[k].length); patient = out.length > had) {
+    for (let had = -1, patient = true; ["new", "raised", "rise"].some((k) => left[k].length); patient = out.length > had) {
       had = out.length;
       for (const k of ROUND) {
         const list = left[k], above = out.slice(-BACK);

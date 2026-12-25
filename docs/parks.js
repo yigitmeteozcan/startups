@@ -5,7 +5,7 @@
 
 (() => {
   const { $, h, extLink, load, fold, pager, marks, emailButton, euros, copy } = window.UI;
-  const { note, full } = window.ParkNote;
+  const { full } = window.ParkNote;
   const PER_PAGE = 30;
   const NAMES = window.ThesisMatch.ACCELERATOR_NAMES;
   const TESTS = {
@@ -19,7 +19,6 @@
   };
   const on = Object.fromEntries(Object.keys(TESTS).map((k) => [k, false]));
   const opens = (c) => Boolean(c.website) && !["parked", "down"].includes(c.websiteStatus);
-  let market = {};
   let complete = false; // only those with a line on what they do
   const KEYS = ["park", "sector", "sort"];
   let parks = new Map();
@@ -76,26 +75,6 @@
     draw();
     return b;
   }
-  // The analyst note opens under the company (docs/parknote.js).
-  function noteBtn(c) {
-    const b = h("button", { type: "button", class: "btn btn-sm", "aria-expanded": "false", "aria-label": `Analyst note on ${c.name}` }, "Note");
-    b.addEventListener("click", () => {
-      const row = b.closest("article"), old = row.querySelector(".pn");
-      b.setAttribute("aria-expanded", String(!old));
-      if (old) { old.remove(); return; }
-      const turkey = landsOf(c).includes("Turkey");
-      const n = note(c, { parks: parkNames(c), market: turkey ? market : {}, turkey, accelerator: c.companyId ? NAMES[c.companyId.split("-")[0]] : "" });
-      const take = h("button", { type: "button", class: "btn btn-sm" }, "Copy the note");
-      take.addEventListener("click", () => copy(take, n.text));
-      const line = (label, ...x) => h("div", {}, h("dt", {}, label), h("dd", {}, ...x));
-      row.append(h("div", { class: "pn" }, h("dl", {},
-        n.what && line("Sells", n.what.replace(/^Sells (its own product|services.*)\.$/, (_, x) => `${x[0].toUpperCase()}${x.slice(1)}`)),
-        n.why.length > 0 && line("Known", n.why.join(" · ")),
-        n.field && line("Its field", `${n.field.text} `, ...n.field.latest.flatMap((r, i) => [i ? ", " : "Last: ", extLink(r.url, r.company), r.eur ? ` ${euros(r.eur)}` : ""])),
-        n.ask.length > 0 && line("Ask", h("ul", {}, n.ask.map((q) => h("li", {}, q))))), take));
-    });
-    return b;
-  }
   function card(c) {
     const site = opens(c) && c.website;
     const other = c.companyId && NAMES[c.companyId.split("-")[0]];
@@ -116,7 +95,7 @@
           c.source && extLink(c.source, "Source", { class: "chip", title: "The page this line is from" }),
           c.companyId && h("a", { class: "chip chip-uni", href: `startup.html?${new URLSearchParams({ id: c.companyId })}` }, `Also in ${other || "a portfolio"} →`),
           h("span", {}, [parkNames(c).join(" and "), !c.incubator && c.young ? "" : c.founded && `since ${c.founded}`, c.team && `${c.team.toLocaleString("en")} ${c.team === 1 ? "person" : "people"}`, c.leftAt && "no longer listed"].filter(Boolean).join(" · ")))),
-      h("div", { class: "event-act" }, full(c) && noteBtn(c), saveBtn(c), emailButton("Email it", () => mail(c))));
+      h("div", { class: "event-act" }, saveBtn(c), emailButton("Email it", () => mail(c))));
   }
 
   function apply(keep) {
@@ -231,7 +210,6 @@
   load("technoparks.json").then((file) => {
     parks = new Map(file.parks.filter((p) => p.country === LAND).map((p) => [p.id, p]));
     const data = { market: file.market, parks: [...parks.values()], companies: file.companies.map((c) => ({ ...c, parks: c.parks.filter((p) => parks.has(p)) })).filter((c) => c.parks.length) };
-    market = data.market || {};
     all = data.companies.filter((c) => !c.mergedInto).map((c) => ({ ...c, hay: fold([c.name, c.legalName, c.sector, c.description, c.descriptionOriginal, host(c.website), ...c.parks.flatMap((p) => { const x = parks.get(p); return x ? [x.name, x.city, x.region, x.country] : []; })].join("\n")) }));
     // One business registered as two firms (same site, same words) stands here once.
     const once = new Map();

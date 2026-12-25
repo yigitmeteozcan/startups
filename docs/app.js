@@ -234,7 +234,7 @@
       if (growth) { counter.grow(growth); growth = null; }
       await buildFilters();
       await breathe();
-      boxCounts = Object.fromEntries([["isNew", isNew], ["isFunded", isFunded], ["isRaising", (c) => c.raiseSoon], ["isHiring", (c) => c.isHiring], ["isUnicorn", (c) => c.isUnicorn], ["isExit", (c) => c.isExit], ["", () => true]].map(([k, f]) => [k, StartupFind.once(companies.filter(f)).length]));
+      boxCounts = Object.fromEntries([["isNew", isNew], ["isFunded", isFunded], ["isHiring", (c) => c.isHiring], ["isUnicorn", (c) => c.isUnicorn], ["isExit", (c) => c.isExit], ["", () => true]].map(([k, f]) => [k, StartupFind.once(companies.filter(f)).length]));
       if (!early) readUrl(); // or what somebody chose in the meantime would be lost
       ready = true;
       arrived();
@@ -261,15 +261,7 @@
   function renderStats(s) {
     const startups = s?.startups ?? StartupFind.once(companies).length;
     if (counter) counter.total(startups); else counter = window.StartupCount.make(h, startups);
-    const stat = (val, label) => h("div", { class: "stat" }, h("b", {}, Number(val || 0).toLocaleString("en")), h("span", {}, label));
-    const count = (f) => StartupFind.once(companies.filter(f)).length;
-    $("stats").replaceChildren(
-      counter.box,
-      stat(s?.unique?.unicorns ?? s?.unicorns ?? count((c) => c.isUnicorn), "unicorns"),
-      stat(s?.unique?.exits ?? s?.exits ?? count((c) => c.isExit), "exits"),
-      stat(s?.founders ?? companies.reduce((n, c) => n + (c.foundersFrom ? 0 : (c.founders || []).length), 0), "founder profiles"),
-      stat(s?.accelerators || Object.keys(s?.bySource || {}).length || new Set(companies.map((c) => c.source)).size, "accelerators and funds"),
-    );
+    if (s?.founders) $("what-f").textContent = `${s.founders.toLocaleString("en")} founder profiles`;
     $("how-many").replaceChildren(amount(startups));
     $("what-n").textContent = s?.accelerators || Object.keys(s?.bySource || {}).length || 42;
     if (s?.generatedAt) $("updated").textContent = `Updated ${s.generatedAt.slice(0, 10)} · `;
@@ -307,7 +299,6 @@
     document.querySelector('.toggle[data-flag="isHiring"]').hidden = !companies.some((c) => c.isHiring);
     document.querySelector('.toggle[data-flag="isNew"]').hidden = !companies.some(isNew);
     document.querySelector('.toggle[data-flag="isFunded"]').hidden = !companies.some(isFunded);
-    document.querySelector('.toggle[data-flag="isRaising"]').hidden = !companies.some((c) => c.raiseSoon);
     const years = [...counts((c) => c.year).keys()].filter((y) => /^\d{4}$/.test(String(y))).map(Number).sort((a, b) => a - b);
     fillSelect("yearFrom", years.map((y) => [String(y)]));
     fillSelect("yearTo", years.map((y) => [String(y)]));
@@ -460,7 +451,7 @@
       all > 0 && h("p", {}, btn(`Look in all startups (${all.toLocaleString("en")})`, () => { const q = s.q; $("reset").click(); search(q); }, "btn")),
       meant.length > 0 && h("div", { class: "nothing-row" }, h("span", {}, "Did you mean"), meant.map((c) => btn(c.name, () => search(c.name)))),
       wider.length > 0 && h("div", { class: "nothing-row" }, h("span", {}, "One word less"), wider.map(([q, n]) => btn(`${q} (${n.toLocaleString("en")})`, () => search(q)))),
-      h("small", {}, `Here are the startups of ${new Set(companies.map((c) => c.source)).size} accelerators and funds. `, h("a", { href: missing, target: "_blank", rel: "noopener" }, "One is missing? Tell us on GitHub"), " Or look in ", h("a", { href: "projects.html" }, "early projects"), "."));
+      h("small", {}, `Here are the startups of ${new Set(companies.map((c) => c.source)).size} accelerators and funds. `, h("a", { href: missing, target: "_blank", rel: "noopener" }, "One is missing? Tell us on GitHub")));
   }
 
   // Someone who prefers the list gets the list next time; phones start with it.
@@ -567,7 +558,9 @@
   function setFlag(f, on) {
     flags[f] = on;
     const btn = document.querySelector(`.toggle[data-flag="${f}"]`);
-    if (btn) btn.setAttribute("aria-pressed", on ? "true" : "false");
+    if (!btn) return;
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    if (on) btn.hidden = false; // one that only a link asks for: there to be switched off
   }
 
   // ── Render ───────────────────────────────────────────────────────────────────
@@ -619,7 +612,7 @@
 
   // ── Inbox ───────────────────────────────────────────────────────────────────
   let pushed = false; // on a phone, "Back" closes the open startup
-  const BOXES = [["", "All startups"], ["isNew", "New this month"], ["isRaising", "May raise soon"], ["isFunded", "Raised past year"], ["isHiring", "Hiring now"], ["isUnicorn", "Unicorns"], ["isExit", "Exits"]];
+  const BOXES = [["", "All startups"], ["isNew", "New this month"], ["isFunded", "Raised past year"], ["isHiring", "Hiring now"], ["isUnicorn", "Unicorns"], ["isExit", "Exits"]];
   // The visitor's own country, as a folder of its own.
   let nearCount = 0;
   if (UI.here) UI.near().then((n) => { nearCount = n ? n.startups : 0; if (nearCount && inbox && view === "inbox") inbox.boxes(); });
@@ -865,9 +858,8 @@
     return b;
   }), h("a", { class: "picks-more", href: "thesis.html" }, "Describe your fund →"));
   const follow = window.Follow.button("thesis", () => thesis, "", "btn btn-sm");
-  const scout = h("a", { class: "found-scout", title: "Find startups that are in no accelerator yet, with your own ChatGPT or Claude" }, "Scout for new ones →");
   const found = h("p", { role: "status" });
-  $("found").append(found, follow, scout);
+  $("found").append(found, follow);
   function drawPicks(t) {
     for (const b of $("picks").querySelectorAll("[data-pick]")) b.setAttribute("aria-pressed", String(t.themes.includes(b.dataset.pick)));
     const on = onlyPicks(t);
@@ -880,7 +872,6 @@
     const searched = $("q").value.trim();
     found.replaceChildren(h("b", {}, n === null ? what : `${n.toLocaleString("en")} ${what}`), ` ${n === 1 ? "startup" : "startups"}${searched ? ` for “${searched}”` : ""}, the most active first`);
     follow.draw();
-    scout.href = `scout.html?${new URLSearchParams({ mode: "startups", for: `${what} startups that nobody has funded yet` })}`;
   }
 
   // ── Export ────────────────────────────────────────────────────────────────────

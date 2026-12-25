@@ -8,7 +8,7 @@
   const PER_PAGE = 25;
   const LAND = "Turkey", NOBODY = "a Turkish company";
   const LATELY = new Date().getFullYear() - 1;
-  let data = null, everybody = [], list = [], page = 0, from = "", when = "", tree = "";
+  let data = null, everybody = [], list = [], groups = [], page = 0, from = "", when = "", tree = "";
   const placeOf = new Map();
   const nameOf = (slug) => (placeOf.get(slug) || {}).name || slug;
   const brief = (slug) => nameOf(slug).replace(/ \(.*/, ""); // "Meta (Facebook)"
@@ -28,28 +28,40 @@
       (!terms.length || ((hay) => terms.every((t) => hay.includes(t)))(fold([x.name, x.startup, ...(x.also || []).map((y) => y.startup), x.what, x.country, ...x.at.flatMap((a) => [a.said, nameOf(a.slug)])].join("\n")))));
     if (tree) list = data.people.filter((x) => x.at.some((a) => !a.intern && placeOf.get(a.slug).country === tree));
     if (from) list = [...list.filter((x) => !internAt(x)), ...list.filter(internAt)];
-    const pages = Math.max(1, Math.ceil(list.length / PER_PAGE));
+    groups = cards();
+    list = groups.flat();
+    const pages = Math.max(1, Math.ceil(groups.length / PER_PAGE));
     page = keep ? Math.min(page, pages - 1) : 0;
     render(pages);
     writeUrl();
   }
   const internAt = (x) => x.at.some((a) => a.slug === from && a.intern);
 
-  function row(x) {
-    // One line of proof: about the company that was asked for, else about the first one.
-    const proof = x.at.find((a) => a.slug === from) || x.at[0];
+  // One card for a startup, with everybody who founded it: four founders of one
+  // startup are one story, told once.
+  const cards = () => [...list.reduce((m, x) => { const k = `${x.id || x.startup}|${Boolean(from && internAt(x))}`; return m.set(k, [...(m.get(k) || []), x]); }, new Map()).values()];
+  function row(them) {
+    const x = them[0], r = x.round;
     const own = (y) => (y.id ? h("a", { href: profile(y) }, y.startup) : y.website ? extLink(y.website, y.startup) : h("b", {}, y.startup));
-    const r = x.round;
     const facts = [x.country, x.size && `${n(x.size)} ${x.size === 1 ? "person" : "people"}`, x.hiring && h("span", { class: "al-hire" }, "hiring"),
       r && h("span", {}, r.url ? extLink(r.url, r.eur ? `raised ${euros(r.eur)}` : "new round") : r.eur ? `raised ${euros(r.eur)}` : "new round", `, ${fmt(r.date, { day: undefined })}`)].filter(Boolean);
+    // One line of proof for each: about the company that was asked for, else about the
+    // first one. The same sentence about several of them stands once.
+    const proofs = new Map();
+    for (const y of them) { const p = y.at.find((a) => a.slug === from) || y.at[0], k = p.said; proofs.set(k, [...(proofs.get(k) || []), y]); }
+    const said = [...proofs].map(([text, who]) => {
+      const whose = proofs.size > 1 && h("b", {}, `${who.map((y) => y.name).join(", ")}: `), by = who[0].by;
+      return by && text ? h("p", { class: "al-said" }, whose, text, " ", extLink(by.url, by.name)) : h("blockquote", { class: "al-said" }, whose, text);
+    });
+    const jobs = [...new Map(them.flatMap((y) => y.at).map((a) => [`${a.slug}|${Boolean(a.intern)}`, a])).values()];
     return h("article", { class: "rr rr-new al" },
       h("div", { class: "rr-main" },
-        h("div", { class: "al-who" }, h("div", { class: "name" }, pick.box(x, x.name), h("span", {}, x.name), extLink(x.linkedin, "LinkedIn", { class: "al-in", "aria-label": `${x.name} on LinkedIn` })),
-        h("p", { class: "al-co" }, own(x), x.year && h("span", {}, String(x.year)), x.over && h("span", { class: "badge b-exit" }, x.over), x.what && h("span", { class: "al-what" }, x.what)),
-          x.also && h("p", { class: "al-also" }, "Before: ", x.also.flatMap((y, i) => [i ? ", " : "", own(y), y.year ? ` (${y.year})` : ""])),
-          facts.length > 0 && h("p", { class: "al-facts" }, facts.flatMap((f, i) => (i ? [" · ", f] : [f])))),
-        h("div", {}, x.by && proof.said ? h("p", { class: "al-said" }, proof.said, " ", extLink(x.by.url, x.by.name)) : h("blockquote", { class: "al-said" }, proof.said),
-        h("div", { class: "meta" }, x.at.map((a) => h("button", { type: "button", class: "chip chip-btn", "data-from": a.slug, title: `Everybody who worked at ${brief(a.slug)}` }, `${a.intern ? "Intern at " : a.team ? "Team ex-" : "ex-"}${brief(a.slug)}`))))));
+        h("div", { class: "al-who" }, h("p", { class: "al-co" }, own(x), x.year && h("span", {}, String(x.year)), x.over && h("span", { class: "badge b-exit" }, x.over), x.what && h("span", { class: "al-what" }, x.what)),
+          facts.length > 0 && h("p", { class: "al-facts" }, facts.flatMap((f, i) => (i ? [" · ", f] : [f]))),
+          h("div", { class: "al-names" }, them.map((y) => h("div", {}, h("div", { class: "name" }, pick.box(y, y.name), h("span", {}, y.name), extLink(y.linkedin, "LinkedIn", { class: "al-in", "aria-label": `${y.name} on LinkedIn` })),
+            y.also && h("p", { class: "al-also" }, "Before: ", y.also.flatMap((z, i) => [i ? ", " : "", own(z), z.year ? ` (${z.year})` : ""])))))),
+        h("div", {}, said,
+          h("div", { class: "meta" }, jobs.map((a) => h("button", { type: "button", class: "chip chip-btn", "data-from": a.slug, title: `Everybody who worked at ${brief(a.slug)}` }, `${a.intern ? "Intern at " : "ex-"}${brief(a.slug)}`))))));
   }
 
   function render(pages) {
@@ -62,9 +74,9 @@
     about();
     family();
     if (tree) return pick.sync();
-    $("count").textContent = `${n(all)} ${all === 1 ? "founder" : "founders"}${interns ? ` + ${interns} ${interns === 1 ? "intern" : "interns"}` : ""}`;
+    $("count").textContent = `${n(all)} ${all === 1 ? "founder" : "founders"}${interns ? ` + ${interns} ${interns === 1 ? "intern" : "interns"}` : ""}, ${n(groups.length)} ${groups.length === 1 ? "startup" : "startups"}`;
     $("btn-share").disabled = !list.length;
-    const slice = list.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
+    const slice = groups.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     $("results").replaceChildren(...(slice.length
       ? window.Tips.between(["before", "scout", "founder", "lite"], slice.map(row), 8)
       : [h("div", { class: "loading" }, "Nobody matches.", h("small", {}, "Try another company, or all years."))]));
@@ -114,15 +126,7 @@
           : h("button", { type: "button", class: "ft-chip", "data-startup": x.startup, title: x.what || "" }, x.startup, x.year && h("small", {}, String(x.year)))))))));
   }
 
-  function ranking() {
-    const NS = "http://www.w3.org/2000/svg", top = data.places.slice(0, 15), max = top[0].founders;
-    $("ranking").replaceChildren(...top.map((p) => {
-      const svg = document.createElementNS(NS, "svg"), rect = document.createElementNS(NS, "rect");
-      for (const [k, v] of Object.entries({ viewBox: "0 0 100 10", preserveAspectRatio: "none", "aria-hidden": "true" })) svg.setAttribute(k, v);
-      for (const [k, v] of Object.entries({ x: 0, y: 0, height: 10, width: (100 * p.founders) / max })) rect.setAttribute(k, v);
-      svg.append(rect);
-      return h("div", { class: "rr-bar" }, h("button", { type: "button", class: "al-place", "data-from": p.slug }, brief(p.slug)), svg, h("b", {}, n(p.founders)));
-    }));
+  function sources() {
     $("read").textContent = `${n(data.people.filter((x) => x.by).length)} of these founders come from startup news, each linked to the article that says where they worked. ${n(data.people.filter((x) => !x.by).length)} say it themselves on their accelerator’s page.`;
   }
 
@@ -169,7 +173,7 @@
   const pick = window.Export.list({
     page: "alumni", noun: ["founder", "founders"], file: () => `founders-${from || "by-company"}-${iso(today())}`, key: (x) => `${x.id || x.startup}|${x.name}`, all: () => (data ? people() : []),
     card: (x) => ({ name: x.name, about: `${x.startup}: ${x.what || ""}`.replace(/: $/, ""), country: x.country, since: x.year, people: x.name, linkedin: x.linkedin, from: `ex-${x.at.map((a) => brief(a.slug)).join(", ex-")}`, link: link(x), website: x.website, id: x.id }),
-    list: () => list, shown: () => list.slice(page * PER_PAGE, (page + 1) * PER_PAGE),
+    list: () => list, shown: () => groups.slice(page * PER_PAGE, (page + 1) * PER_PAGE).flat(),
     columns: () => [
       ["Founder", (x) => x.name, "Founder"], ["Worked at", (x) => x.at.map((a) => `${brief(a.slug)}${a.intern ? " (intern)" : ""}`).join(", "), "Founder"], ["Proof", (x) => x.at.map((a) => a.said).filter((s, i, l) => l.indexOf(s) === i).join(" / "), "Founder"], ["Source", (x) => (x.by ? x.by.url : link(x)), "Founder"], ["LinkedIn", (x) => x.linkedin || "", "Founder"],
       ["Startup", (x) => x.startup, "Startup"], ["What it does", (x) => x.what, "Startup"], ["Year", (x) => x.year, "Startup"], ["Country", (x) => x.country || "", "Startup"], ["Website", (x) => x.website || "", "Startup"], ["People", (x) => x.size || "", "Startup"], ["Hiring", (x) => (x.hiring ? "yes" : ""), "Startup"], ["Last round", (x) => (x.round ? x.round.date : ""), "Startup"], ["Last round (EUR)", (x) => (x.round && x.round.eur) || "", "Startup"], ["Today", (x) => x.over || "", "Startup"], ["Earlier startups", (x) => (x.also || []).map((y) => `${y.startup}${y.year ? ` (${y.year})` : ""}`).join(", "), "Startup"], ["Profile", (x) => (x.id ? link(x) : ""), "Startup"],
@@ -214,6 +218,6 @@
     $("when-new").textContent = `Since ${LATELY}`;
     readUrl();
     apply(true);
-    ranking();
+    sources();
   }).catch((err) => $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the founders.", h("small", {}, `${err.message}. Check your connection and refresh the page.`))));
 })();

@@ -196,7 +196,7 @@
   // ── What there is to say about one ──────────────────────────────────────────
   const YEAR = 365;
   const SIGNALS = [
-    ["raised", "Raised in the last year"], ["soon", "May raise soon"], ["hiring", "Hiring"], ["sold", "Bought or listed"], ["gone", "Closed, or site gone"],
+    ["raised", "Raised in the last year"], ["hiring", "Hiring"], ["sold", "Bought or listed"], ["gone", "Closed, or site gone"],
   ];
   function signals(c, now = Date.now()) {
     const out = [];
@@ -207,7 +207,6 @@
     else if (["parked", "down"].includes(c.websiteStatus)) out.push({ kind: "gone", text: "Website is gone" });
     if (round && now - Date.parse(round.date) <= YEAR * DAY) out.push({ kind: "raised", text: "Raised", round });
     const over = out.some((s) => s.kind === "gone" || s.kind === "sold");
-    if (c.raiseSoon && !over) out.push({ kind: "soon", text: "May raise soon" });
     if (c.isHiring && c.status !== "inactive") out.push({ kind: "hiring", text: "Hiring" });
     return out;
   }

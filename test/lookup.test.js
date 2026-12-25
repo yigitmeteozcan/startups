@@ -55,7 +55,7 @@ test('found only when it is sure, asked when it is not', () => {
 test('signals: news first, and nothing that contradicts itself', () => {
   const now = Date.parse('2026-12-23');
   const kinds = (c) => L.signals(c, now).map((s) => s.kind);
-  assert.deepEqual(kinds({ status: 'active', rounds: [{ date: '2026-11-01' }], raiseSoon: { chance: 9 }, isHiring: true }), ['raised', 'soon', 'hiring']);
+  assert.deepEqual(kinds({ status: 'active', rounds: [{ date: '2026-11-01' }], raiseSoon: { chance: 9 }, isHiring: true }), ['raised', 'hiring'], 'facts only, no odds');
   assert.deepEqual(kinds({ status: 'active', rounds: [{ date: '2024-11-01' }] }), []);
   assert.deepEqual(kinds({ status: 'inactive', isHiring: true, raiseSoon: { chance: 9 } }), ['gone'], 'closed: not hiring, not raising');
   assert.deepEqual(kinds({ websiteStatus: 'parked' }), ['gone']);

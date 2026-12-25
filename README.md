@@ -68,7 +68,7 @@ Accelerator portfolios are scattered across more than thirty websites, each with
 - **Your list stays with you.** The [matching](docs/lookup.js) runs in your browser and nothing is sent. Come back later and it shows what changed since.
 
 <p align="center">
-  <a href="https://yigitmeteozcan.github.io/startups/check.html"><img src="docs/screenshot-check.png" alt="Check a list: a box to paste names or websites, and below it each startup with what is known: raised, may raise soon, hiring, bought or closed, and the last round" width="760"></a>
+  <a href="https://yigitmeteozcan.github.io/startups/check.html"><img src="docs/screenshot-check.png" alt="Check a list: a box to paste names or websites, and below it each startup with what is known: raised, hiring, bought or closed, and the last round" width="760"></a>
 </p>
 
 ### 🎯 Match a fund thesis

@@ -12,16 +12,15 @@
 
 (() => {
   const R = window.Regions;
-  const { $, h, getJson, load, ago, fmt, daysFromToday, toast, visit } = window.UI;
+  const { $, h, getJson, load, ago, fmt, toast, visit } = window.UI;
   const bar = $("live"), side = document.querySelector(".mb-side");
   if (!bar || !side) return;
   const SPEED = 46; // pixels a second
   const REFRESH = 10 * 60 * 1000;
   const DAY = 86400000;
   const ON_TAPE = 10; // lines in the page at a time; the rest wait their turn
-  const KINDS = { added: "New", round: "Funding", grant: "US grant", event: "Coming up", raise: "Watch", launch: "Launched", project: "Building", total: "This week", morning: "For you", card: "For you", mover: "Moving", health: "FDA", play: "Today’s five" };
-  const UNDATED = new Set(["raise", "total", "morning", "card", "mover", "play"]);
-  const NOT_NEWS = new Set(["total", "morning", "card", "play"]); // on the tape, not under the bell
+  const KINDS = { added: "New", round: "Funding", grant: "US grant", total: "This week" };
+  const NOT_NEWS = new Set(["total"]); // on the tape, not under the bell
 
   // ── What was seen ───────────────────────────────────────────────────────────
   const KEY = "startups:news";
@@ -51,13 +50,10 @@
   const words = (it) => it.text.replace(/\d{4}-\d{2}-\d{2}/g, (d) => fmt(d, { year: undefined }));
   function when(it) {
     if (it.type === "total") return `checked ${since(checked)}`;
-    if (UNDATED.has(it.type)) return "";
-    const left = daysFromToday(it.date);
-    return it.type === "event" ? (left === 0 ? "today" : left === 1 ? "tomorrow" : `in ${left} days`) : ago(it.date);
+    return ago(it.date);
   }
   function entry(it, cls, just) {
     const a = h("a", { class: cls, href: inSite(it.url) }, h("span", { class: "live-kind", dataset: { kind: it.type } }, just ? "Just in" : it.label || KINDS[it.type] || "New"), h("span", { class: "live-text" }, words(it)), when(it) && h("small", {}, when(it)));
-    a.toggleAttribute("data-morning", it.type === "morning"); // opens its box instead of a page
     return a;
   }
 
@@ -230,7 +226,7 @@
 
   // ── The data ────────────────────────────────────────────────────────────────
   // Deadlines that passed since the file was written are not "coming up".
-  const lines = () => R.lines(world, places, { place: place(), off: state.off }).filter((x) => x && x.text && x.date && (x.type !== "event" || daysFromToday(x.date) >= 0));
+  const lines = () => R.lines(world, places, { place: place(), off: state.off }).filter((x) => x && x.text && x.date);
   // Another region or other kinds: the same news in another order, nothing "just in".
   function again() {
     items = lines();
