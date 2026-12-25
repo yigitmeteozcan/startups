@@ -10,6 +10,12 @@ const { slugify } = require('./finalize');
 
 const siteState = (websites, url) => { const s = websites[domainOf(url)]; return s && s.s === 'ok' && s.pk ? s : null; };
 
+// Turkish companies that raised money (data/_state/turkish-raisers.json) are asked too.
+function askAll(raisers = {}, ask = ASK) {
+  const known = new Set(ask.map((x) => domainOf(x[1])).filter(Boolean));
+  return [...ask, ...Object.values(raisers).filter((r) => r.name && r.site && !known.has(domainOf(r.site))).map((r) => [r.name, r.site])];
+}
+
 // A register gives the name, seldom the website: src/find-sites.js looks for that, and
 // keeps the answer under this id in data/_state/park-sites.json.
 const askId = (name) => `ask-${slugify(name)}`;
@@ -39,4 +45,4 @@ function foundFirms(websites = {}, startups = [], firms = FOUND, sites = {}, ask
 // For the website check: the ones that wait for a word from their own website.
 const waiting = (sites = {}, firms = FOUND, ask = ASK) => [...firms.filter((f) => !f.seen && f.site), ...candidates(sites, ask).filter((c) => c.website).map((c) => ({ name: c.name, site: c.website, at: c.at }))].map((f, i) => ({ id: `found-${i}`, name: f.name.split(' ').slice(0, 2).join(' '), website: f.site, description: '', country: 'Turkey', atPark: true, newToParks: true, ...(f.at ? { addressAt: f.at } : {}), social: {} }));
 
-module.exports = { foundFirms, waiting, candidates };
+module.exports = { foundFirms, waiting, candidates, askAll };

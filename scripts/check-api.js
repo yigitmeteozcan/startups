@@ -50,6 +50,7 @@ async function main() {
     ...(meta.endpoints.projects ? [['projects.json', meta.endpoints.projects.api]] : []),
     ...(meta.endpoints.launches ? [['launches.json', meta.endpoints.launches.api]] : []),
     ...(meta.endpoints.grants ? [['grants.json', meta.endpoints.grants.api]] : []),
+    ...(meta.endpoints.turkeyRounds ? [['turkey-rounds.json', meta.endpoints.turkeyRounds.api]] : []),
     ...(meta.endpoints.raises ? [['raises.json', meta.endpoints.raises.api]] : []),
     ...(meta.endpoints.filings ? [['filings.json', meta.endpoints.filings.api]] : []),
     ...(meta.endpoints.indie ? [['indie.json', meta.endpoints.indie.api]] : []),

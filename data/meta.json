@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:00:39.344Z",
+  "generatedAt": "2026-12-25T00:18:25.629Z",
   "sources": [
     {
       "name": "500",
@@ -444,6 +444,13 @@
       "credit": "Headlines startups list on their pages at Y Combinator, Hacker News, TechNode, LatamList, Wamda, and the Barcelona & Catalonia Startup Hub (Government of Catalonia)",
       "note": "Rounds outside Tech.eu, most of them in the United States: who, how much, which round and the address of the story. With month: true only the month is known"
     },
+    "turkeyRounds": {
+      "count": 1045,
+      "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-rounds.json",
+      "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/turkey-rounds.csv",
+      "credit": "Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
+      "note": "Every known round of a Turkish startup since 2008, with what the company does and its website. A round from elsewhere names its page in `source`"
+    },
     "filings": {
       "count": 4002,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/filings.json",
@@ -495,10 +502,10 @@
       "note": "Independent AI startups from the open list awesome-ai-startups (CC0), newest first."
     },
     "technoparks": {
-      "count": 11305,
+      "count": 11313,
       "parks": 83,
       "turkey": {
-        "count": 10976,
+        "count": 10984,
         "parks": 79
       },
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/technoparks.json",

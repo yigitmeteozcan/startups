@@ -19,7 +19,8 @@ const fs = require('fs');
 const path = require('path');
 const { checkWebsites, loadWebsites, saveWebsites } = require('../src/websites');
 const { asSites, withFound } = require('../src/technoparks');
-const { waiting, candidates } = require('../src/park-found');
+const { waiting, candidates, askAll } = require('../src/park-found');
+const { loadRaisers } = require('../src/turkey');
 const { findSites, loadParkSites, saveParkSites } = require('../src/find-sites');
 const { updatePatents } = require('../src/patents');
 const { domainOf } = require('../src/data/unicorns');
@@ -48,7 +49,7 @@ async function main() {
       saveParkSites(rootDir, found);
       console.log(`✅ Companies in open registers: ${ask.looked.toLocaleString()} looked up, ${ask.found.toLocaleString()} websites found.`);
     }
-    companies.push(...asSites(withFound(data, found)), ...waiting(found));
+    companies.push(...asSites(withFound(data, found)), ...waiting(found, undefined, askAll(loadRaisers(rootDir))));
   }
   await updatePatents({ rootDir }).catch((err) => console.log(`::warning::European patents were not updated: ${err.message}`));
   const homes = loadInvestorSites(rootDir);

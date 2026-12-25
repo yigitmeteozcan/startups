@@ -29,7 +29,7 @@ const { SHARED_HOSTS } = require('./shared-hosts');
 const { applyWebsites } = require('./websites');
 const { PARKS_ABROAD, abroad, shortEnglish } = require('./parks-abroad');
 const { oneRoundEach } = require('./unique');
-const { foundFirms } = require('./park-found');
+const { foundFirms, askAll } = require('./park-found');
 const { patentsOf } = require('./patents');
 
 const HEADERS = { 'User-Agent': 'open-dataset-sync/1.0', Accept: 'text/html,application/json;q=0.9,*/*;q=0.5' };
@@ -1069,24 +1069,28 @@ function placeParks(parks, places = PLACES) {
 
 // Puts on what is known today: the startup here with the same website, how old the
 // company is by now, and what its own home page says about it.
-function completeTechnoparks(rootDir, companies, websites, rounds = [], found = {}) {
+function completeTechnoparks(rootDir, companies, websites, rounds = [], found = {}, { past = [], raisers = {} } = {}) {
   const file = path.join(rootDir, 'data', 'technoparks.json');
   const data = readJson(file, null);
   if (!data || !data.companies) return null;
   withFound(joinSame(data), found);
-  addFound(data, foundFirms(websites, companies, undefined, found));
+  addFound(data, foundFirms(websites, companies, undefined, found, askAll(raisers)));
   placeParks(data.parks);
+  // Also the Turkish rounds before 2024 (data/rounds-past.json).
+  const all = [...rounds, ...past.filter((r) => r.country === 'Turkey')], raised = matchRounds(data.companies, all);
+  // The same company under another name there, compared by hand: `deal` is the round's page.
+  for (const c of data.companies) {
+    const own = (TEXTS[c.id] || {}).deal, round = own && all.find((r) => r.url === own);
+    if (round) raised.set(c.id, all.filter((r) => r.country === round.country && r.company === round.company).sort((a, b) => b.date.localeCompare(a.date)));
+  }
+  // The website the funding record gives, where neither the park nor the search has one.
+  const backer = (c) => raisers[((raised.get(c.id) || []).find((r) => raisers[r.companyId]) || {}).companyId] || {};
+  for (const c of data.companies) if (!c.website && !c.mergedInto && !TEXTS[c.id]?.site && backer(c).site) Object.assign(c, { website: backer(c).site, websiteFrom: 'search' });
   const byDomain = new Map();
   for (const c of companies) { const d = domainOf(c.website); if (d && !SHARED_HOSTS.has(d) && !byDomain.has(d)) byDomain.set(d, c); }
   const sites = asSites(data);
   applyWebsites(sites, websites);
   const said = new Map(sites.map((c) => [c.id, c]));
-  const raised = matchRounds(data.companies, rounds);
-  // The same company under another name there, compared by hand: `deal` is the round's page.
-  for (const c of data.companies) {
-    const own = (TEXTS[c.id] || {}).deal, round = own && rounds.find((r) => r.url === own);
-    if (round) raised.set(c.id, rounds.filter((r) => r.country === round.country && r.company === round.company).sort((a, b) => b.date.localeCompare(a.date)));
-  }
   const byId = new Map(companies.map((c) => [c.id, c]));
   data.market = marketOf(rounds, data.checkedAt);
   const projects = euOf(readJson(path.join(rootDir, 'data', '_state', 'park-eu.json'), []));
@@ -1107,7 +1111,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
     const twin = byId.get((TEXTS[c.id] || {}).same) || byDomain.get(domainOf(c.website));
     if (twin && !c.website && twin.website) Object.assign(c, { website: twin.website, websiteFrom: 'search' });
     const text = aboutText((twin && twin.description) || s.description, c.id);
-    const about = text.length < 90 && !(TEXTS[c.id] || {}).was && saysName(text, c) ? '' : text;
+    const about = (text.length < 90 && !(TEXTS[c.id] || {}).was && saysName(text, c) ? '' : text) || ((TEXTS[c.id] || {}).en || gone ? '' : backer(c).about || '');
     return {
       ...c,
       // Known by another name than the registered one: "Param", not "Turk Elektronik".

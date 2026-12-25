@@ -22,6 +22,7 @@ const { applyWebsites, loadWebsites, opensAt } = require('./websites');
 const { applyWikidata, loadWikidata } = require('./wikidata');
 const { writeTrends } = require('./trends');
 const { writeBenchmarks } = require('./benchmarks');
+const { writeTurkey, loadRaisers } = require('./turkey');
 const { readPast } = require('./past-rounds');
 const { countStartups, once } = require('./unique');
 const { writeGame } = require('./game');
@@ -583,11 +584,13 @@ function writeDataset(
   writeTrends(base, { companies, rounds: funding });
   writeBenchmarks(base, { rounds: funding, past: readPast(path.dirname(base)) });
   writeLeads(base);
+  let turkey = 0;
   // Only for the dataset the site reads, not for one written elsewhere.
   if (base === path.resolve(rootDir, 'data')) {
     writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt, raise, lastly, rises);
     writeNear(path.resolve(rootDir), companies, funding);
-    completeTechnoparks(path.resolve(rootDir), companies, loadWebsites(rootDir), [...funding, ...readJson(path.join(base, 'raises.json'), []).filter((r) => r.source === CHECKED)], loadParkSites(rootDir));
+    completeTechnoparks(path.resolve(rootDir), companies, loadWebsites(rootDir), [...funding, ...readJson(path.join(base, 'raises.json'), []).filter((r) => r.source === CHECKED)], loadParkSites(rootDir), { past: readPast(path.resolve(rootDir)), raisers: loadRaisers(rootDir) });
+    turkey = writeTurkey(base, { rounds: funding, raises: readJson(path.join(base, 'raises.json'), []), companies, parks: readJson(path.join(base, 'technoparks.json'), {}).companies }).length;
     writeCalendars(path.resolve(rootDir), events, stats.generatedAt);
     updateBriefs(path.resolve(rootDir), { companies, labels: SOURCE_LABELS });
   }
@@ -616,6 +619,7 @@ function writeDataset(
     technoparks: (({ companies: list = [], parks = [] }) => ({ count: list.filter((c) => !c.mergedInto).length, parks: parks.filter((p) => !p.partial).length, turkey: ((ids) => ({ count: list.filter((c) => !c.mergedInto && c.parks.some((p) => ids.has(p))).length, parks: parks.filter((p) => ids.has(p.id) && !p.partial).length }))(new Set(parks.filter((p) => p.country === 'Turkey').map((p) => p.id))) }))(readJson(path.join(base, 'technoparks.json'), {})),
     grants: readJson(path.join(base, 'grants.json'), []).length,
     raises: told.length,
+    turkeyRounds: turkey,
     filings: readJson(path.join(base, 'filings.json'), []).length,
     movers: Object.values(readJson(path.join(base, 'movers.json'), {})).filter(Array.isArray).reduce((n, l) => n + l.length, 0),
     milestones: readJson(path.join(base, 'milestones.json'), []).length,
@@ -803,6 +807,7 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.news ? { news: { count: counts.news, api: url('news.json') } } : {}),
       ...(counts.funding ? { funding: { count: counts.funding, api: url('funding.json'), csv: url('funding.csv'), atom: url('funding.xml'), credit: 'Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu' } } : {}),
       ...(counts.raises ? { raises: { count: counts.raises, api: url('raises.json'), credit: 'Headlines startups list on their pages at Y Combinator, Hacker News, TechNode, LatamList, Wamda, and the Barcelona & Catalonia Startup Hub (Government of Catalonia)', note: 'Rounds outside Tech.eu, most of them in the United States: who, how much, which round and the address of the story. With month: true only the month is known' } } : {}),
+      ...(counts.turkeyRounds ? { turkeyRounds: { count: counts.turkeyRounds, api: url('turkey-rounds.json'), csv: url('turkey-rounds.csv'), credit: 'Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu', note: 'Every known round of a Turkish startup since 2008, with what the company does and its website. A round from elsewhere names its page in `source`' } } : {}),
       ...(counts.filings ? { filings: { count: counts.filings, api: url('filings.json'), credit: 'Form D filings, U.S. Securities and Exchange Commission (public records)', note: 'Private rounds in the United States since October 2025 as the companies reported them: how much is sold, of how much offered, since when and to how many investors. Chosen by us from all filings: operating companies in startup fields, no funds, listed companies or amendments. The form names no lead investor and no Series; told has the story when a headline is known' } } : {}),
       ...(counts.events ? { events: { count: counts.events, api: url('events.json'), csv: url('events.csv') } } : {}),
       ...(counts.projects ? { projects: { count: counts.projects, api: url('projects.json'), note: 'Hackathon results as the teams state them on GitHub' } } : {}),

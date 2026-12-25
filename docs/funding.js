@@ -1,7 +1,8 @@
 "use strict";
-// Funding rounds page, four lists: what was just found, from the whole world and
+// Funding rounds page, five lists: what was just found, from the whole world and
 // newest first (data/feed.json, asked again every few minutes), every round in Europe (data/rounds.json: Tech.eu
-// Funding Explorer, CC BY 4.0, a public directory and headlines), rounds in the US
+// Funding Explorer, CC BY 4.0, a public directory and headlines), every known round of a Turkish
+// startup since 2008 (data/turkey-rounds.json), rounds in the US
 // and the rest of the world as headlines tell them (data/raises.json) and as companies
 // report them to the SEC (data/us-rounds.json), and US startups that won a grant of the
 // National Science Foundation or the National Institutes of Health (data/grants.json). Companies in this dataset are
@@ -49,6 +50,10 @@
     live: {
       get: () => getJson("feed.json").then(fromFeed), tab: "Live", noun: ["round", "rounds"], place: (r) => r.country, placeName: ["Country", "All countries"], stages: STAGES,
       money: (n) => euros(n, "$"), sum: "disclosed", mid: "median round", find: "Search companies, investors, countries…", sourceTitle: (r) => (r.filing ? "What the company reported to the SEC" : "The story"),
+    },
+    turkey: {
+      get: () => getJson("turkey-rounds.json").then((l) => l.map((r) => ({ ...r, ...(r.date.length === 7 ? { date: `${r.date}-01`, month: true } : {}), site: r.website, summary: r.about }))), tab: "Turkey", noun: ["round", "rounds"], place: (r) => r.city, placeName: ["City", "All cities"], stages: STAGES,
+      money: (n) => euros(n), sum: "disclosed", mid: "median round", find: "Search Turkish startups, investors, cities…", sourceTitle: (r) => r.source,
     },
     eu: {
       get: () => getJson("rounds.json").then(window.Rounds.open).catch(() => getJson("funding.json")), tab: "Europe", noun: ["round", "rounds"], place: (r) => r.country, placeName: ["Country", "All countries"], stages: STAGES,
@@ -125,7 +130,7 @@
 
     // Who invests most in what is on screen: click one to see their rounds.
     const inv = new Map();
-    if (list === "eu") for (const r of filtered) for (const x of r.investors) inv.set(x, (inv.get(x) || 0) + 1);
+    if (list === "eu" || list === "turkey") for (const r of filtered) for (const x of r.investors) inv.set(x, (inv.get(x) || 0) + 1);
     const top = [...inv.entries()].filter(([, n]) => n > 1).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).slice(0, 10);
     $("investors").hidden = !top.length;
     $("investors").replaceChildren(h("span", { class: "inv-label" }, "Most active investors"), ...top.map(([name, n]) => investorButton(name, n)));
@@ -179,7 +184,7 @@
   }
 
   function row(r) {
-    const where = [r.city, r.filing && r.state, L.place(r)].filter((x, i, all) => x && !(i && x.startsWith(`${all[0]},`))).join(", ");
+    const where = [r.city, r.filing && r.state, L.place(r)].filter((x, i, all) => x && all.indexOf(x) === i && !(i && x.startsWith(`${all[0]},`))).join(", ");
     const people = list === "us" ? [] : [...r.investors.flatMap((x, i) => [i ? ", " : null, investorButton(x)]), (r.unnamedInvestors || []).length > 0 && `${r.investors.length ? " and " : ""}${r.unnamedInvestors.join(", ")}`];
     const ours = (r.portfolio || []).length > 0;
     return h("article", { class: "round" },
@@ -254,14 +259,15 @@
     ["Date", (r) => (r.month ? r.date.slice(0, 7) : r.date)], ["Company", (r) => r.company], ["Country", (r) => r.country], ["City", (r) => r.city], ["Sectors", (r) => r.sectors.join(", ")], ["Stage", (r) => r.stage],
     ["Amount (EUR)", (r) => r.amountEur], ["Investors", (r) => r.investors.join(", ")], ["Accelerators", backers], ["Link", (r) => r.url], ["Source", (r) => r.source],
   ];
+  const TURKEY = [...ROUNDS.slice(0, 2), ["What it does", (r) => r.about], ["Website", (r) => r.website], ["Founded", (r) => r.founded || ""], ...ROUNDS.slice(3)];
   const WORLD = [
     ...ROUNDS.slice(0, 6), ["Amount (USD)", (r) => r.amount || ""], ["Led by", (r) => r.investors.join(", ")], ["Website", (r) => r.site], ["Accelerators", backers], ["Headline", (r) => r.title], ["Offered (USD)", (r) => r.offered || ""], ["Number of investors", (r) => r.investorCount || ""], ["Reported by", (r) => r.reportedBy], ["Link", (r) => r.url],
   ];
   const LIVE = [...ROUNDS.slice(0, 6), ["Amount (USD)", (r) => r.amount || ""], ["Investors", (r) => r.investors.join(", ")], ["Accelerators", backers], ["Headline", (r) => r.title], ["Reported by", (r) => r.reportedBy], ["Link", (r) => r.url]];
   const pick = window.Export.list({
-    page: "funding", noun: () => L.noun, file: () => `${{ us: "us-startup-grants", world: "us-and-world-rounds", live: "latest-rounds-worldwide" }[list] || "funding-rounds"}-${iso(today())}`, key: (r) => `${r.date} ${r.company} ${r.url}`, all: () => rounds,
+    page: "funding", noun: () => L.noun, file: () => `${{ us: "us-startup-grants", world: "us-and-world-rounds", live: "latest-rounds-worldwide", turkey: "turkish-startup-rounds" }[list] || "funding-rounds"}-${iso(today())}`, key: (r) => `${r.date} ${r.company} ${r.url}`, all: () => rounds,
     card: (r) => ({ name: r.company, about: r.summary || r.title || [r.stage, (r.investors || []).length ? `from ${r.investors.join(", ")}` : ""].filter(Boolean).join(" "), website: r.companyUrl || r.site, country: r.country || (r.state ? "United States" : ""), city: r.city, sector: r.sectors, raised: r.date, amountEur: r.amountEur, from: r.source, link: r.url, id: (r.portfolio || [])[0] }),
-    list: () => filtered, shown: () => filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE), columns: () => ({ us: GRANTS, world: WORLD, live: LIVE }[list] || ROUNDS),
+    list: () => filtered, shown: () => filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE), columns: () => ({ us: GRANTS, world: WORLD, live: LIVE, turkey: TURKEY }[list] || ROUNDS),
     line: (r) => `${r.company}: ${[r.amount && L.money(r.amount), r.stage, roundDay(r)].filter(Boolean).join(", ")}${(r.investors || []).length ? `, from ${r.investors.join(", ")}` : ""}`,
     links: [["Only the company names", (r) => [r.company]]],
   });
@@ -301,7 +307,7 @@
       if (list !== which) return; // another tab was clicked meanwhile
       use(which);
       // The live list is a month long.
-      for (const o of $("period").options) { if (!o.value) o.textContent = which === "live" ? "Last 30 days" : "Since 2024"; else o.hidden = which === "live" && o.value !== "7"; }
+      for (const o of $("period").options) { if (!o.value) o.textContent = { live: "Last 30 days", turkey: "Since 2008" }[which] || "Since 2024"; else o.hidden = which === "live" && o.value !== "7"; }
       $("place-label").textContent = L.placeName[0];
       $("country").replaceChildren(h("option", { value: "" }, L.placeName[1]));
       $("sector").replaceChildren(h("option", { value: "" }, "All sectors"));

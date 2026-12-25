@@ -18,6 +18,7 @@
 
 const { named } = require('./funds');
 const { syncExits } = require('./past-rounds');
+const { syncRaisers } = require('./turkey');
 const fs = require('fs');
 const path = require('path');
 const { createClient, toRound, country, LimitReached, CREDIT, LICENSE } = require('./sources/techeu');
@@ -395,6 +396,7 @@ async function updateFunding(companies, { rootDir, ...opts } = {}) {
     const next = await syncFunding(companies, { ...prev, ...opts });
     saveFunding(rootDir, next);
     await syncExits(rootDir).then(({ added, total }) => total && console.log(`   Exits in Europe: ${total} (+${added})`)).catch((err) => console.log(`::warning::Exits were not updated: ${err.message}`));
+    await syncRaisers(rootDir, next.rounds).then(({ added, total }) => added && console.log(`   Turkish companies that raised: ${total} (+${added})`)).catch((err) => console.log(`::warning::Turkish companies were not updated: ${err.message}`));
     return next;
   } catch (err) {
     console.log(`::warning::Funding rounds were not updated: ${err.message}`);
