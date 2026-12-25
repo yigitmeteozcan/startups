@@ -637,7 +637,7 @@ function entry(parkId, raw, seenAt) {
 }
 // One firm, written in ways no rule would join.
 const SAME_FIRM = { artificaxtechnologies: 'artificaxbilisim', gisoft: 'baldembilisim', snibilisimteknolojileri: 'snibilisimteknoloji', archtechnology: 'archteknoloji', prientesoftwareyazilim: 'priente', kftbilisim: 'kftbilisimsistemleri', i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
-  zenithfpv: 'zenithteknikenerji', krontech: 'kron', kronteknoloji: 'kron',
+  zenithfpv: 'zenithteknikenerji', tei: 'tusasmotorsanayiiastubitakmamteknolojiserbestbolgesi', krontech: 'kron', kronteknoloji: 'kron',
   // Found by eye on 24 December 2026: the same rare name, or the same website, in two parks.
   mitronaelektronikveyazilimteknolojileri: 'mitrona', siyesoyazilimteknolojileri: 'siyeso', efilliyazilim: 'efilli', daysoftbilisimmuhendislikelektronik: 'daysoft', daysoftmuhendislikveteknoloji: 'daysoft',
   apolloiotyazilim: 'apolloiot', apolloiotyazilimveenerjiteknolojileri: 'apolloiot', bistratejikyazilim: 'bistratejik', bilsatekyazilimveteknoloji: 'bilsatek', ctechbilisimteknolojileri: 'ctech',
