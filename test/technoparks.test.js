@@ -174,6 +174,9 @@ test('technoparks: a line in English for a Turkish page, nothing for an empty on
   assert.deepEqual(T.told('a', 'Yeni bir sayfa', texts), { description: 'Yeni bir sayfa' });
   assert.deepEqual(T.told('b', 'Welcome to our page', texts), {});
   assert.deepEqual(T.told('c', '', texts), {});
+  assert.deepEqual(T.told('f', 'Home. Welcome', { f: { was: 'Home', drop: true, en: 'Makes pumps.' } }), { description: 'Makes pumps.' }, 'their words say nothing, ours do');
+  assert.deepEqual(T.told('f', '', { f: { was: 'Home', en: 'Makes pumps.' } }), { description: 'Makes pumps.' }, 'the site does not open today');
+  assert.deepEqual(T.told('f', '', { f: { was: 'Home', en: 'Makes pumps.', site: 'other' } }), {}, 'the site was somebody else’s');
   assert.deepEqual(T.told('d', 'Studio led by a person', { d: { was: 'Studio', en: 'Music studio.', alone: true } }), { description: 'Music studio.' });
   assert.deepEqual(T.told('e', '', { e: { en: 'Digital bank.' } }), { description: 'Digital bank.' }, 'a line of ours while the site says nothing');
   assert.deepEqual(T.told('e', 'We are a bank', { e: { en: 'Digital bank.' } }), { description: 'We are a bank' });

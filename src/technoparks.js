@@ -1009,8 +1009,10 @@ function told(id, about, texts = TEXTS) {
   // A line of ours for a site that says nothing about itself: only while it says nothing.
   // `src`: who says it instead (a news page, a trade fair, a register); that page is given with it.
   if (note && note.en && !note.was && (!about || note.src)) return { description: note.en, ...(note.src ? { source: note.src } : {}) };
+  // Its site does not open today, or says nothing any more: what it said when we read it.
+  if (note && note.en && !about && note.site !== 'other') return { description: note.en };
   if (!note || !about.startsWith(note.was)) return about ? { description: whole(about) } : {};
-  if (note.drop) return {};
+  if (note.drop) return note.en ? { description: note.en } : {};
   if (!note.en) return { description: whole(about) };
   // `alone`: the page's own text names a person, so only our line is kept.
   return { description: note.en, ...(note.alone ? {} : { descriptionOriginal: about }) };
