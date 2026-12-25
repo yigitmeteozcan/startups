@@ -57,6 +57,10 @@ test('technoparks: the lists as the parks write them', () => {
   assert.deepEqual(T.parse.mersin(row('acme', 'Acme A.Ş.')), [{ page: 'https://www.technoscope.com.tr/acme/', legal: 'Acme A.Ş.' }]);
   const page = (links) => `<title>Acme Siber A.Ş.\n</title><a href="https://facebook.com/x">x</a><!-- /.page-title --><a href="https://www.technoscope.com.tr/b/">b</a>${links}<footer id="footer"><a href="https://agency.example.com">a</a>`;
   assert.equal(T.parse.mersinPage(page('<a href="http://www.acme.com.tr/">site</a>')).site, 'https://acme.com.tr');
+  const sivas = T.parse.sivas('<a href="acme-yazilim-as" class="firma-page-card-link"> <div class="firma-page-card"> <div class="firma-page-title"> Acme Yazılım A.Ş. </div>');
+  assert.deepEqual(sivas.map((c) => [c.page, c.legal.trim()]), [['https://www.cumhuriyetteknokent.com/acme-yazilim-as', 'Acme Yazılım A.Ş.']]);
+  assert.equal(T.parse.sivasPage('<div class="firma-site-panel"> <div class="firma-section-title"> <h3> <a href="https://acme.com/" target="_blank"> Acme').site, 'https://acme.com/');
+  assert.equal(T.parse.muglaPage('<h5 class="fw-bold">Website</h5> <h6 class="mb-0"><a target="_blank" rel="noopener" href="https://acme.com.tr">https://acme.com.tr</a></h6>').site, 'https://acme.com.tr');
   assert.equal(T.siteOf(T.parse.samsunPage('<a rel="nofollow" title="www.acme.com" target="_blank" href="www.acme.com">\n <i class="fa-solid fa-globe red-icon"></i>').site), 'https://www.acme.com');
   assert.equal(T.siteOf('http:///https://www.acme.com.tr'), 'https://www.acme.com.tr');
   assert.equal(T.parse.mersinPage(page('<a href="http://www.acme.com.tr/">site</a><a href="http://customer.com/">c</a>')).site, undefined);

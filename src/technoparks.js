@@ -282,6 +282,7 @@ const parse = {
     site: (card.match(/href="([^"]+)"\s+aria-label="eael-item-maybe-link"/) || [])[1],
   })),
   mugla: (html) => all(/<a href="(\/firmalar\/\d+)"[^>]*>(?:(?!<\/a>)[\s\S])*?<h5[^>]*>([\s\S]*?)<\/h5>/g, html).map((m) => ({ page: `https://www.muglateknopark.com.tr${m[1]}`, legal: m[2] })),
+  muglaPage: (html) => ({ site: (html.match(/>Website<\/h5>\s*<h6[^>]*><a[^>]*href="([^"]+)"/) || [])[1] }),
   // An e-mail address and a phone number stand in the same card: only an address of a site is read.
   bolu: (html) => String(html).split('firmaCardSektor"').slice(1).map((card) => ({
     sector: (card.match(/>([\s\S]*?)<\/span>/) || [])[1], legal: (card.match(/<h4[^>]*>\s*<a[^>]*>([\s\S]*?)<\/a>/) || [])[1],
@@ -307,7 +308,8 @@ const parse = {
   ege: (html) => all(/<a href="(\/tr\/(?:kulucka-)?firmalar[ıi]?\/[^"]+)">([\s\S]*?)<\/a>/g, html).map((m) => ({ page: `https://egeteknopark.com.tr${m[1]}`, legal: m[2] })),
   karabuk: (html) => all(/<h3 class="company-card__title">\s*<a href="(\/[^"]+)"[^>]*>([\s\S]*?)<\/a>[\s\S]*?<span class="company-card__category">([\s\S]*?)<\/span>/g, html).map((m) => ({ page: `https://karabukteknokent.com.tr${m[1]}`, legal: m[2], sector: m[3] })),
   karabukPage: (html) => ({ site: (String(html).match(/<th>Web Adresi<\/th>\s*<td><a href="([^"]+)"/) || [])[1] }),
-  sivas: (html) => all(/class="firma-page-card-link">[\s\S]*?<div class="firma-page-title">([\s\S]*?)<\/div>/g, html).map((m) => ({ legal: m[1] })),
+  sivas: (html) => all(/<a href="([^"]*)" class="firma-page-card-link">[\s\S]*?<div class="firma-page-title">([\s\S]*?)<\/div>/g, html).map((m) => ({ page: `https://www.cumhuriyetteknokent.com/${m[1].replace(/^\//, '')}`, legal: m[2] })),
+  sivasPage: (html) => ({ site: (html.match(/firma-site-panel[\s\S]{0,200}?<a href="(https?:[^"]+)"/) || [])[1] }),
   giresun: (html) => all(/data-firma-name="([^"]*)"[^>]*?data-firma-website="([^"]*)"/g, html).map((m) => ({ legal: m[1], site: m[2] })),
   bilimpark: (html) => String(html).split('<div class="firm-card mb-4">').slice(1).map((card) => ({ legal: (card.match(/<h3 class="firm-name">([\s\S]*?)<\/h3>/) || [])[1], sector: (card.match(/Ana Faaliyet Alanı: <\/span>([^<]*)/) || [])[1], site: (card.match(/<a href="(https?:\/\/[^"]+)"[^>]*rel="nofollow"/) || [])[1] })),
   // A card made from another firm's card can keep that firm's title: when neither the page address nor the website has anything of the title, the page address gives the name.
@@ -522,13 +524,13 @@ const PARKS = [
   { id: 'bolu', name: 'Bolu Teknokent', city: 'Bolu', url: 'https://boluteknokent.com.tr/firmalar', read: async (get) => parse.bolu(await get('https://boluteknokent.com.tr/firmalar')) },
   { id: 'zafer', name: 'Zafer Teknopark', city: 'Afyonkarahisar', url: 'https://www.zaferteknopark.com.tr/firmalar/', read: async (get) => parse.zafer(await get('https://www.zaferteknopark.com.tr/firmalar/')) },
   { id: 'tekirdag', name: 'NKÜ Teknopark', city: 'Tekirdağ', url: 'https://nkuteknopark.com.tr/firmalar/', read: async (get) => parse.tekirdag(await get('https://nkuteknopark.com.tr/firmalar/')) },
-  { id: 'mugla', name: 'Muğla Teknopark', city: 'Muğla', url: 'https://www.muglateknopark.com.tr/firmalar', read: async (get) => parse.mugla(await get('https://www.muglateknopark.com.tr/firmalar')) },
+  { id: 'mugla', name: 'Muğla Teknopark', city: 'Muğla', url: 'https://www.muglateknopark.com.tr/firmalar', read: async (get) => parse.mugla(await get('https://www.muglateknopark.com.tr/firmalar')), page: (c) => c.page, detail: parse.muglaPage },
   { id: 'van', name: 'Van Teknokent', city: 'Van', url: 'https://www.vanteknokent.com/firmalarimiz', read: async (get) => parse.van(await get('https://www.vanteknokent.com/firmalarimiz')) },
   { id: 'yalova', name: 'Yalova Teknopark', city: 'Yalova', url: 'https://www.yalovateknopark.com.tr/firmalar', read: async (get) => parse.yalova(await get('https://www.yalovateknopark.com.tr/firmalar')), page: (c) => c.page, detail: parse.yalovaPage },
   { id: 'dijital', name: 'Dijitalpark Teknokent', city: 'Istanbul', url: 'https://www.dijitalparkteknokent.com.tr/firmalar', read: async (get) => parse.dijital(await get('https://www.dijitalparkteknokent.com.tr/firmalar')) },
   { id: 'ege', name: 'Ege Teknopark', city: 'Izmir', url: 'https://egeteknopark.com.tr/tr/firmalar', read: (get) => lists([['https://egeteknopark.com.tr/tr/firmalar'], ['https://egeteknopark.com.tr/tr/kulucka-firmalari', { incubator: true }]], get, parse.ege) },
   { id: 'karabuk', name: 'Karabük Teknokent', city: 'Karabük', url: 'https://karabukteknokent.com.tr/firmalarimiz/arge-firmalari', read: (get) => lists([['https://karabukteknokent.com.tr/firmalarimiz/arge-firmalari'], ['https://karabukteknokent.com.tr/firmalarimiz/kulucka-firmalari', { incubator: true }]], get, parse.karabuk), page: (c) => c.page, detail: parse.karabukPage },
-  { id: 'sivas', name: 'Cumhuriyet Teknokent', city: 'Sivas', url: 'https://www.cumhuriyetteknokent.com/firmalar', read: async (get) => parse.sivas(await get('https://www.cumhuriyetteknokent.com/firmalar')) },
+  { id: 'sivas', name: 'Cumhuriyet Teknokent', city: 'Sivas', url: 'https://www.cumhuriyetteknokent.com/firmalar', read: async (get) => parse.sivas(await get('https://www.cumhuriyetteknokent.com/firmalar')), page: (c) => c.page, detail: parse.sivasPage },
   { id: 'giresun', name: 'Giresun Teknopark', city: 'Giresun', url: 'https://giresunteknopark.com/firmalarimiz.php', read: async (get) => parse.giresun(await get('https://giresunteknopark.com/firmalarimiz.php')) },
   { id: 'bilimpark', name: 'İzmir Bilimpark', city: 'Izmir', url: 'https://izmirbilimpark.com.tr/aktif-firmalar/', read: async (get) => parse.bilimpark(await get('https://izmirbilimpark.com.tr/aktif-firmalar/')) },
   { id: 'bursa', name: 'Bursa Teknopark', city: 'Bursa', url: 'https://bursateknopark.com/firmalar/', read: async (get) => parse.bursa(await get('https://bursateknopark.com/firmalar/')) },
