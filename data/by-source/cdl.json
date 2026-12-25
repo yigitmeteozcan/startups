@@ -2284,8 +2284,8 @@
     "extra": {
       "country": ""
     },
-    "id": "cdl-agnostiq",
     "status": "acquired",
+    "id": "cdl-agnostiq",
     "country": "",
     "acquirer": "DataRobot",
     "acquiredYear": 2025,
@@ -5453,7 +5453,6 @@
     "extra": {
       "country": ""
     },
-    "founded": 2021,
     "id": "cdl-aquark-technologies",
     "country": "United Kingdom",
     "alsoIn": [],
@@ -5492,6 +5491,8 @@
     ],
     "countryVia": "round",
     "wikidata": "Q140984612",
+    "founded": 2021,
+    "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 12,
@@ -47231,7 +47232,6 @@
     "extra": {
       "country": ""
     },
-    "founded": 2019,
     "id": "cdl-multiverse-computing",
     "country": "Spain",
     "alsoIn": [
@@ -47336,6 +47336,8 @@
       }
     ],
     "wikidata": "Q77976802",
+    "founded": 2019,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
@@ -54885,14 +54887,15 @@
     "extra": {
       "country": ""
     },
-    "founded": 2011,
     "id": "cdl-oti-lumionics",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "wikidata": "Q103545739"
+    "wikidata": "Q103545739",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -61572,7 +61575,6 @@
     "extra": {
       "country": ""
     },
-    "founded": 2021,
     "id": "cdl-qc-design",
     "country": "Germany",
     "alsoIn": [
@@ -61583,7 +61585,9 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q131432575"
+    "wikidata": "Q131432575",
+    "founded": 2021,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -65423,6 +65427,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2018,
     "id": "cdl-revelio-labs",
     "country": "United States",
     "alsoIn": [
@@ -65434,9 +65439,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@reveliolabs.com",
-    "wikidata": "Q139674748",
-    "founded": 2018,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q139674748"
   },
   {
     "source": "cdl",
@@ -76555,8 +76558,8 @@
     "extra": {
       "country": ""
     },
-    "id": "cdl-tooso",
     "status": "acquired",
+    "id": "cdl-tooso",
     "country": "United States",
     "alsoIn": [
       "alchemist",
@@ -78208,7 +78211,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.8,
+      "times": 1.9,
       "phase": "early"
     }
   },

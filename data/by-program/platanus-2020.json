@@ -1,46 +1,6 @@
 [
   {
     "source": "platanus",
-    "name": "Reversso",
-    "description": "Software for e-commerce exchanges and returns. It connects shop platforms, reverse logistics and payments so that the process is self-service and automatic.",
-    "logo": "",
-    "website": "https://reversso.com",
-    "sourceUrl": "https://platan.us/startups/reversso",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "E-commerce"
-    ],
-    "year": 2020,
-    "program": "Platanus 2020",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/reversso",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-reversso",
-    "country": "Chile",
-    "descriptionOriginal": "Software para cambios y devoluciones de ecommerce. Integramos plataformas de ecommerce, logística inversa y medios de pago para que el proceso sea auto-atendido y automatizado.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Cardda",
     "description": "Building banking infrastructure for global companies starting with corporate cards.",
     "logo": "",
@@ -89,16 +49,56 @@
     },
     "id": "platanus-cardda",
     "country": "Chile",
+    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "yc-cardda"
     ],
     "foundersFrom": "yc-cardda",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "platanus",
+    "name": "Reversso",
+    "description": "Software for e-commerce exchanges and returns. It connects shop platforms, reverse logistics and payments so that the process is self-service and automatic.",
+    "logo": "",
+    "website": "https://reversso.com",
+    "sourceUrl": "https://platan.us/startups/reversso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2020,
+    "program": "Platanus 2020",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/reversso",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-reversso",
+    "country": "Chile",
+    "descriptionOriginal": "Software para cambios y devoluciones de ecommerce. Integramos plataformas de ecommerce, logística inversa y medios de pago para que el proceso sea auto-atendido y automatizado.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -152,11 +152,11 @@
     "id": "platanus-fintoc",
     "country": "Chile",
     "descriptionOriginal": "Pagos de banco a banco en tiempo real.",
+    "tagsVia": "description",
     "alsoIn": [
       "plugandplay",
       "yc"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "yc-fintoc",
       "plugandplay-fintoc"
@@ -211,8 +211,8 @@
     "id": "platanus-milla",
     "country": "Chile",
     "descriptionOriginal": "Gestiona los viajes de tu equipo de forma simple.",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
   }

@@ -792,10 +792,10 @@
     "alsoIn": [
       "kima"
     ],
-    "founded": 2020,
     "sameAs": [
       "kima-palette"
     ],
+    "founded": 2020,
     "latestNews": {
       "title": "Palette sells a sales commission tool for modern sales teams – TechCrunch",
       "url": "https://techcrunch.com/2022/05/18/palette-sells-a-sales-commission-tool-for-modern-sales-teams/",
@@ -1495,10 +1495,10 @@
     "alsoIn": [
       "speedrun"
     ],
-    "founded": 2022,
     "sameAs": [
       "speedrun-nunu-ai"
     ],
+    "founded": 2022,
     "latestNews": {
       "title": "nunu.ai secures $6m to scale AI Agents for game QA",
       "url": "https://www.pocketgamer.biz/nunuai-secures-6m-to-scale-ai-agents-for-game-qa/",
@@ -1667,11 +1667,11 @@
     "alsoIn": [
       "ef"
     ],
-    "founded": 2023,
-    "partner": "Diana Hu",
     "sameAs": [
       "ef-rex-fit"
     ],
+    "founded": 2023,
+    "partner": "Diana Hu",
     "latestNews": {
       "title": "Food tracking just got lazy — in the best way possible — with this wearable | Fox News",
       "url": "https://www.foxnews.com/tech/food-tracking-just-got-lazy-best-way-possible-wearable",
@@ -2037,7 +2037,6 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jon Xu",
-    "newSince": "2026-12-17",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@calmea.com",
@@ -2051,7 +2050,8 @@
         ],
         "url": "https://funding.tech.eu/deals/45B3A365-2613-48BD-A7F2-45E59250CA45"
       }
-    ]
+    ],
+    "newSince": "2026-12-17"
   },
   {
     "id": "alchemist-bigomics-analytics",
@@ -4790,8 +4790,8 @@
     },
     "id": "startx-decentriq",
     "country": "Switzerland",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -6128,7 +6128,13 @@
         ],
         "url": "https://funding.tech.eu/deals/0459504B-3445-4829-8516-A855059226B9"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "eic",
@@ -9692,7 +9698,6 @@
     ]
   },
   {
-    "id": "eic-insolight",
     "source": "eic",
     "name": "Insolight",
     "description": "Crop-specific Microclimate Intelligence for Climate-Resilient Agrivoltaics",
@@ -9739,6 +9744,7 @@
     "firstSeen": "2026-12-25",
     "country": "Switzerland",
     "alsoIn": [],
-    "newSince": "2026-12-25"
+    "newSince": "2026-12-25",
+    "id": "eic-insolight"
   }
 ]

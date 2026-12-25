@@ -623,7 +623,6 @@
     "extra": {
       "country": "Germany"
     },
-    "founded": 2024,
     "id": "northzone-black-forest-labs",
     "country": "Germany",
     "alsoIn": [
@@ -636,7 +635,9 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q128801641"
+    "wikidata": "Q128801641",
+    "founded": 2024,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "northzone",
@@ -748,7 +749,13 @@
         ],
         "url": "https://funding.tech.eu/deals/C4C902EE-B144-47BB-A7A9-95D749BB74BA"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "northzone",
@@ -1846,7 +1853,6 @@
     "extra": {
       "country": "Netherlands"
     },
-    "founded": 2019,
     "id": "northzone-finom",
     "country": "Netherlands",
     "alsoIn": [],
@@ -1912,6 +1918,8 @@
       }
     ],
     "wikidata": "Q101552584",
+    "founded": 2019,
+    "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 15,
@@ -2295,6 +2303,7 @@
     "extra": {
       "country": "Norway"
     },
+    "founded": 1994,
     "id": "northzone-funcom",
     "country": "Norway",
     "acquirer": "Tencent",
@@ -2303,9 +2312,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q918638",
-    "founded": 1994,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q918638"
   },
   {
     "source": "northzone",
@@ -3663,13 +3670,11 @@
     "extra": {
       "country": "United Kingdom"
     },
+    "founded": 1998,
     "id": "northzone-lastminute-com",
     "country": "United Kingdom",
     "alsoIn": [],
-    "wikidata": "Q3218426",
-    "founded": 1998,
-    "foundedVia": "Wikidata",
-    "foundersVia": "Wikidata"
+    "wikidata": "Q3218426"
   },
   {
     "source": "northzone",
@@ -3935,14 +3940,15 @@
     "extra": {
       "country": "Norway"
     },
-    "founded": 1994,
     "id": "northzone-mamut",
     "country": "Norway",
     "acquirer": "Visma",
     "acquiredYear": 2011,
     "acquiredSource": "https://accountancyage.com/2011/06/08/visma-offers-to-buy-mamut/",
     "alsoIn": [],
-    "wikidata": "Q1888452"
+    "wikidata": "Q1888452",
+    "founded": 1994,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "northzone",
@@ -4377,7 +4383,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 11,
-      "times": 1.9,
+      "times": 2,
       "phase": "early"
     }
   },
@@ -4502,13 +4508,14 @@
     "extra": {
       "country": "Denmark"
     },
-    "founded": 2003,
     "id": "northzone-napatech",
     "country": "Denmark",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q6964839"
+    "wikidata": "Q6964839",
+    "founded": 2003,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "northzone",
@@ -4956,7 +4963,6 @@
     "extra": {
       "country": "Germany"
     },
-    "founded": 2015,
     "id": "northzone-personio",
     "country": "Germany",
     "alsoIn": [
@@ -4965,7 +4971,9 @@
     "sameAs": [
       "indexventures-personio"
     ],
-    "wikidata": "Q110814813"
+    "wikidata": "Q110814813",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "northzone",
@@ -5784,7 +5792,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.5,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -6306,13 +6314,14 @@
     "extra": {
       "country": "Norway"
     },
-    "founded": 1996,
     "id": "northzone-stepstone",
     "country": "Norway",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
-    "wikidata": "Q498120"
+    "wikidata": "Q498120",
+    "founded": 1996,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "northzone",
@@ -6865,7 +6874,6 @@
     "sameAs": [
       "yc-topline-pro"
     ],
-    "foundersFrom": "yc-topline-pro",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -7144,7 +7152,6 @@
     "sameAs": [
       "ef-tuza"
     ],
-    "foundersFrom": "ef-tuza",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "tuza.ai",
@@ -7718,7 +7725,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 17,
-      "times": 3.1,
+      "times": 3.2,
       "phase": "later"
     }
   }

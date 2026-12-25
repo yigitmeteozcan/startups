@@ -1785,8 +1785,8 @@
     "extra": {
       "country": "United States"
     },
-    "status": "public",
     "id": "indexventures-figma",
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "a16z",
@@ -2210,7 +2210,6 @@
     "extra": {
       "country": ""
     },
-    "founded": 2016,
     "id": "indexventures-scale",
     "country": "United States",
     "alsoIn": [
@@ -2232,7 +2231,9 @@
         "by": "techcrunch.com"
       }
     ],
-    "wikidata": "Q112629176"
+    "wikidata": "Q112629176",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "indexventures",
@@ -3228,14 +3229,15 @@
     "extra": {
       "country": "Norway"
     },
-    "founded": 1994,
     "id": "northzone-mamut",
     "country": "Norway",
     "acquirer": "Visma",
     "acquiredYear": 2011,
     "acquiredSource": "https://accountancyage.com/2011/06/08/visma-offers-to-buy-mamut/",
     "alsoIn": [],
-    "wikidata": "Q1888452"
+    "wikidata": "Q1888452",
+    "founded": 1994,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "northzone",
@@ -3403,7 +3405,6 @@
     "extra": {
       "country": "Germany"
     },
-    "founded": 2015,
     "id": "northzone-personio",
     "country": "Germany",
     "alsoIn": [
@@ -3412,7 +3413,9 @@
     "sameAs": [
       "indexventures-personio"
     ],
-    "wikidata": "Q110814813"
+    "wikidata": "Q110814813",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "northzone",
@@ -3624,13 +3627,14 @@
     "extra": {
       "country": "Norway"
     },
-    "founded": 1996,
     "id": "northzone-stepstone",
     "country": "Norway",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
-    "wikidata": "Q498120"
+    "wikidata": "Q498120",
+    "founded": 1996,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "northzone",
