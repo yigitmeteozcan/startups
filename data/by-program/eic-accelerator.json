@@ -4063,8 +4063,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -9729,7 +9729,13 @@
         "amountEur": 506048,
         "url": "https://cordis.europa.eu/project/id/101139972"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "later"
+    }
   },
   {
     "source": "eic",
@@ -20211,8 +20217,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 10,
+      "times": 1.9,
       "phase": "early"
     }
   },
@@ -30430,7 +30436,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.8,
+      "times": 1.9,
       "phase": "later"
     }
   },
@@ -31435,8 +31441,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 18,
-      "times": 3.4,
+      "chance": 20,
+      "times": 3.7,
       "phase": "later"
     }
   },
@@ -33056,8 +33062,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 9,
+      "times": 1.7,
       "phase": "early"
     }
   },
@@ -37781,7 +37787,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.6,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -42967,7 +42973,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 21,
-      "times": 3.9,
+      "times": 4,
       "phase": "later"
     }
   },
@@ -51047,7 +51053,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.6,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -54263,7 +54269,13 @@
         ],
         "url": "https://funding.tech.eu/deals/0459504B-3445-4829-8516-A855059226B9"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "eic",
@@ -54415,7 +54427,6 @@
     "id": "eic-eightinks"
   },
   {
-    "id": "eic-insolight",
     "source": "eic",
     "name": "Insolight",
     "description": "Crop-specific Microclimate Intelligence for Climate-Resilient Agrivoltaics",
@@ -54462,7 +54473,8 @@
     "firstSeen": "2026-12-25",
     "country": "Switzerland",
     "alsoIn": [],
-    "newSince": "2026-12-25"
+    "newSince": "2026-12-25",
+    "id": "eic-insolight"
   },
   {
     "source": "eic",
