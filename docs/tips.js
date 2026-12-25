@@ -29,9 +29,39 @@ window.Tips = (() => {
 
   // on: what has to be clicked, wait: how long (ms) after that. stay: or how long
   // a page has to be read. press: a button of the page to press instead of a link.
+  // ask: a question with answers to click. Each answer says what Paperfinch does
+  // about it, and opens the chapter of the live demo that shows it (demo.html#2).
+  // use: the tool somebody named, so that later cards call it by its name.
+  const LANE = "In the demo you copy nine columns over by hand. Then Paperfinch fills the same nine from the company’s own page, and adds a note.";
+  const SOON = "By then every fund has read it. In the demo the scout brings four founders who have not raised or announced anything.";
   const TIPS = {
+    tool: { title: "Which one do you still fill in by hand?", on: "#btn-pipe, [data-tip=pipeline], #btn-csv, #btn-xl, .exp [data-as], #btn-copy", ask: [
+      ["Airtable", "Airtable doesn’t fill itself in", LANE, 2, "Airtable"], ["monday", "monday doesn’t fill itself in", LANE, 2, "monday"],
+      ["Excel", "Excel doesn’t fill itself in", LANE, 2, "Excel"], ["Notion", "Notion doesn’t fill itself in", LANE, 2, "Notion"]] },
+    chats: { title: "How many startups are stuck in your WhatsApp?", on: "#btn-share, .p-links button, .event .name a", ask: [
+      ["A few", "A few is how one gets away", "A napkin, a slide, a business card, 80 group messages. Paperfinch reads them, finds the startups, catches the double, and asks before it adds one.", 5],
+      ["Too many", "Let something else scroll back", "A napkin, a slide, a business card, 80 group messages. Paperfinch reads them, finds the startups, catches the double, and asks before it adds one.", 5],
+      ["No idea", "That is the problem", "A napkin, a slide, a business card, 80 group messages. Paperfinch reads them, finds the startups, catches the double, and asks before it adds one.", 5]] },
+    unread: { title: "How many pitches wait in your inbox right now?", on: ".mail-btn, #btn-mail, .follow-btn", ask: [
+      ["Under 10", "Then today is a good day to try one", "Forward it. In the demo one email comes back checked, noted, answered and in the pipeline.", 1],
+      ["10 to 50", "That is a week of evenings", "Forward them. In the demo one email comes back checked, noted, answered and in the pipeline.", 1],
+      ["Over 50", "Some of them have already raised", "Forward them. In the demo one email comes back checked, noted, answered and in the pipeline.", 1]] },
+    source: { title: "Where do you usually hear of a founder first?", on: "#lists button, .proj .name a, .mv-name a, .round a, .wk-list a", ask: [
+      ["Funding news", "Then the round is already closed", SOON, 3], ["Demo days", "Along with everybody in the room", SOON, 3], ["LinkedIn, X", "Once they post, everybody knows", SOON, 3]] },
+    chatbot: { title: "Do you paste decks into ChatGPT?", on: "[data-tip=note], #open-chatgpt, #open-claude, #copy-all", ask: [
+      ["Every day", "It writes well. It doesn’t know your fund", "Not your rules, not your pipeline, not who you passed on. See the same deck done both ways, side by side.", 1],
+      ["Sometimes", "And then the work is still yours", "Checking the founders, answering, adding it to the pipeline. See the same deck done both ways, side by side.", 1],
+      ["Not allowed to", "Your compliance team has a point", "Paperfinch lives on your own server. See what it does with a deck.", 1]] },
+    ready: { title: "When is your due diligence usually ready?", page: "startup.html investors.html raise.html", stay: 35000, on: ".person-links a, .f-links a", ask: [
+      ["Before the call", "Even with six emails due the same day?", "That is this chapter: six emails, all due today, and a DD pack that is there before the call.", 4],
+      ["During the call", "The founder notices", "In the demo the pack is there before the call: team, ownership, competitors, red flags and what to ask.", 4],
+      ["After it", "Then the good questions come too late", "In the demo the pack is there before the call: team, ownership, competitors, red flags and what to ask.", 4]] },
+    voice: { title: "Does your partner send very long voice messages?", page: "today.html week.html trends.html events.html index.html", stay: 90000, ask: [
+      ["Every week", "Somebody has to type all of that", "Ten minutes from a taxi, eight tasks. Paperfinch listens, does them, and asks one question where it isn’t sure.", 6],
+      ["From taxis, yes", "We made a chapter about exactly that", "Ten minutes from a taxi, eight tasks. Paperfinch listens, does them, and asks one question where it isn’t sure.", 6],
+      ["I am that partner", "Keep talking, then", "Ten minutes from a taxi, eight tasks. Paperfinch listens, does them, and asks one question where it isn’t sure.", 6]] },
     note: { title: (c) => (c.startup ? `Want a better note on ${c.startup}?` : "Want a better note than this one?"), text: (c) => `This one only knows public data. Forward ${c.startup ? "their" : "a founder’s"} pitch to Paperfinch and get a note written to your fund’s own rules.`, on: "[data-tip=note]" },
-    byhand: { title: "Still filling your pipeline by hand?", text: "Adding startups, filling in columns, chasing the blanks: it eats your week. Paperfinch does it in minutes, and it lives on your own server.", on: "#btn-pipe, [data-tip=pipeline], #btn-csv, #btn-xl" },
+    byhand: { title: () => `Still filling ${state.tool || "your pipeline"} by hand?`, text: "Adding startups, filling in columns, chasing the blanks: it eats your week. Paperfinch does it in minutes, and it lives on your own server.", on: "#btn-pipe, [data-tip=pipeline], #btn-csv, #btn-xl" },
     pipeline: { title: "Skip the copy and paste", text: "In Paperfinch you reply “push” to a note and the startup is in your pipeline. Messy sheet? Forward it, and it comes back clean.", on: "[data-tip=pipeline], #btn-pipe" },
     sheet: { title: "Where does this sheet go next?", text: "Forward a messy sheet to Paperfinch and it comes back clean. Reply “push” to a note and the startup is in your pipeline.", on: ".exp [data-as], #btn-copy" },
     follow: { title: "And when one of them writes to you?", text: "Forward the pitch to Paperfinch. The analyst note comes back by email, written to your fund’s own rules.", on: ".follow-btn" },
@@ -68,21 +98,22 @@ window.Tips = (() => {
 
   // For somebody busy on a page: what fits there, whatever they clicked.
   const POOLS = {
-    "index.html": ["screen", "byhand", "before", "bench", "lite", "hours", "more", "note", "call", "filter", "pipeline"],
-    "startup.html": ["note", "byhand", "founder", "before", "lite", "week", "call", "pipeline"],
-    "funding.html": ["news", "before", "byhand", "more", "hours", "lite", "call", "sheet"],
-    "raise.html": ["raise", "before", "watching", "lite", "more", "call", "scout"],
+    "index.html": ["tool", "chats", "unread", "source", "chatbot", "screen", "byhand", "before", "bench", "lite", "hours", "more", "note", "call", "filter", "pipeline"],
+    "startup.html": ["chatbot", "ready", "tool", "unread", "note", "byhand", "founder", "before", "lite", "week", "call", "pipeline"],
+    "funding.html": ["source", "tool", "unread", "news", "before", "byhand", "more", "hours", "lite", "call", "sheet"],
+    "raise.html": ["source", "ready", "raise", "before", "watching", "lite", "more", "call", "scout"],
     "alumni.html": ["before", "founder", "scout", "lite", "call"],
-    "projects.html": ["before", "early", "more", "lite", "hours", "call"],
-    "investors.html": ["lp", "more", "lite", "call", "card"],
-    "events.html": ["event", "hours", "lite", "call"],
-    "thesis.html": ["scout", "bench", "note", "lite", "call"],
-    "scout.html": ["engine", "bench", "before", "early", "call"],
-    "check.html": ["byhand", "sheet", "pipeline", "lite", "call"],
-    "movers.html": ["before", "watching", "early", "lite", "hours", "call"],
+    "projects.html": ["source", "tool", "chats", "before", "early", "more", "lite", "hours", "call"],
+    "investors.html": ["unread", "ready", "lp", "more", "lite", "call", "card"],
+    "events.html": ["chats", "event", "voice", "hours", "lite", "call"],
+    "thesis.html": ["source", "tool", "scout", "bench", "note", "lite", "call"],
+    "scout.html": ["engine", "chatbot", "bench", "before", "early", "call"],
+    "check.html": ["tool", "byhand", "sheet", "pipeline", "lite", "call"],
+    "movers.html": ["source", "chats", "before", "watching", "early", "lite", "hours", "call"],
+    "parks.html": ["tool", "source", "chats", "unread", "before", "byhand", "lite", "call"],
     "play.html": ["note", "founder", "lite", "call"],
   };
-  const POOL = ["hours", "byhand", "before", "lite", "more", "week", "call"];
+  const POOL = ["unread", "tool", "hours", "byhand", "before", "lite", "more", "week", "call"];
 
   // One quiet line at the end of a page, above the footer.
   const ENDS = {
@@ -136,16 +167,36 @@ window.Tips = (() => {
   }
 
   // ── The card ────────────────────────────────────────────────────────────────
+  // One that asks: the answers are buttons, and what follows takes their place.
+  function question(id, cls, from, x, fewer, onClose) {
+    const t = TIPS[id];
+    const pick = ([, title, text, chapter, use]) => {
+      read();
+      if (use) state.tool = use;
+      state.closed[id] = Date.now(); // answered: not asked again soon
+      keep();
+      const go = h("a", { class: "btn btn-sm btn-ink nudge-go", href: `${window.Full.demo()}#${chapter}` }, "See it in the demo");
+      go.addEventListener("click", () => onClose(false));
+      body.replaceChildren(h("b", { class: "nudge-title" }, title), h("p", {}, text),
+        h("div", { class: "nudge-acts" }, go, h("a", { class: "nudge-demo", href: link(id), target: "_blank", rel: "noopener" }, "Book a call"), fewer));
+      go.focus({ preventScroll: true });
+    };
+    const answer = (a) => { const b = h("button", { type: "button", class: "nudge-a" }, a[0]); b.addEventListener("click", () => pick(a)); return b; };
+    const body = h("div", { role: "status" }, h("b", { class: "nudge-title" }, say(t.title)), h("div", { class: "nudge-as" }, t.ask.map(answer)), h("div", { class: "nudge-acts" }, fewer));
+    return h("aside", { class: `nudge nudge-q ${cls}`, "aria-label": "A question from the makers of this site", dataset: { id } }, from, x, body);
+  }
+
   function card(id, cls, onClose) {
     const t = TIPS[id];
     const x = h("button", { type: "button", class: "nudge-x", "aria-label": "Close" }, "×");
     const fewer = h("button", { type: "button", class: "nudge-less" }, "Show less");
-    const el = h("aside", { class: `nudge ${cls}${t.lab ? " nudge-lab" : ""}`, "aria-label": "From the makers of this site", dataset: { id } },
-      h("div", { class: "nudge-from" }, h("span", { class: "pf-mark", "aria-hidden": "true" }), h("b", {}, "Paperfinch"), h("span", {}, "the full one")), x,
+    const from = h("div", { class: "nudge-from" }, h("span", { class: "pf-mark", "aria-hidden": "true" }), h("b", {}, "Paperfinch"), h("span", {}, "the full one"));
+    const el = t.ask ? question(id, cls, from, x, fewer, onClose) : h("aside", { class: `nudge ${cls}${t.lab ? " nudge-lab" : ""}`, "aria-label": "From the makers of this site", dataset: { id } },
+      from, x,
       t.lab && h("span", { class: "lab-tag" }, t.lab), h("b", { class: "nudge-title" }, say(t.title)), h("p", {}, say(t.text)),
       h("div", { class: "nudge-acts" }, t.press ? h("button", { type: "button", class: "btn btn-sm btn-ink nudge-go" }, t.cta) : h("a", { class: "btn btn-sm btn-ink nudge-go", href: link(id), target: "_blank", rel: "noopener" }, t.cta || "See the full one"),
         !t.press && !t.url && h("a", { class: "nudge-demo", href: window.Full.demo() }, "Live demo"), fewer));
-    el.querySelector(".nudge-go").addEventListener("click", () => { onClose(false); if (t.press) document.querySelector(t.press).click(); });
+    if (!t.ask) el.querySelector(".nudge-go").addEventListener("click", () => { onClose(false); if (t.press) document.querySelector(t.press).click(); });
     x.addEventListener("click", () => { read(); state.closed[id] = Date.now(); keep(); onClose(true); });
     fewer.addEventListener("click", () => {
       read();
@@ -238,7 +289,7 @@ window.Tips = (() => {
     const tick = setInterval(() => { if (document.hidden) return; left -= 1000; if (left <= 0 && run()) clearInterval(tick); }, 1000);
   }
   read();
-  if (!got()) after(READ, () => { give(); if (due === Infinity && !Object.keys(state.seen).length) soon(here === "index.html" ? "lite" : (POOLS[here] || POOL)[0], 0); return true; });
+  if (!got()) after(READ, () => { give(); if (due === Infinity && !Object.keys(state.seen).length) soon((POOLS[here] || POOL)[0], 0); return true; });
   setInterval(() => { // time in front of a page counts as well as clicks
     if (document.hidden || !got() || less() || Date.now() - touched < 8000) return; // reading, not busy
     const times = Object.values(state.seen).filter(Number);

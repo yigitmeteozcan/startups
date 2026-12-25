@@ -205,6 +205,9 @@ kbd { font: 500 11px/1.5 var(--mono); color: var(--text2); background: rgba(255,
 .nudge p { max-width: 62ch; color: var(--text2); }
 .nudge-acts { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; margin-top: 11px; }
 .nudge-acts .btn { border-radius: 7px; }
+.nudge-as { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 11px; }
+.nudge-a { min-height: 34px; padding: 6px 13px; border: 1px solid var(--line2); border-radius: 999px; background: var(--card); color: var(--ink); font: inherit; font-size: 13px; font-weight: 500; cursor: pointer; }
+.nudge-a:hover, .nudge-a:focus-visible { border-color: var(--ink); background: var(--ink); color: var(--card); }
 .nudge-demo { color: var(--accent-ink); font-size: 12.5px; }
 .lab-tag { display: block; margin-top: 11px; font: 500 10.5px/1.2 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--accent-ink); }
 .lab-tag + .nudge-title { margin-top: 5px; }
