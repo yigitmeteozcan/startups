@@ -13,9 +13,14 @@ test('the live demo: everything a step names is in the story', () => {
   const js = read('docs', 'demo.js');
   for (const [, id] of js.matchAll(/k: "mail:([\w-]+)"/g)) assert.ok(T.MAILS[id], id);
   for (const [, key] of js.matchAll(/do: ask\("(\w+)"\)/g)) assert.ok(T.CHAT[key], key);
+  for (const [, key] of js.matchAll(/do: look\("(\w+)"\)/g)) assert.ok(T.LOOKS[key], key);
+  for (const [, id] of js.matchAll(/study\("(\w+)"/g)) assert.ok(T.NOTES[id], id);
   for (const [, id] of js.matchAll(/k: "photo:(\w+)"/g)) assert.ok(T.READ[id], id);
   for (const m of Object.values(T.MAILS)) assert.ok(T.PEOPLE[m.from], m.from);
   for (const id of Object.keys(T.RUN)) assert.ok(T.MAILS[id], id);
+  // Every row of the pipeline fills every column.
+  const passed = T.DECK.filter((d) => d.yes && !d.dup);
+  for (const x of [...T.BOARD, ...passed, T.PORTLANE, T.LOOMFIELD, ...Object.values(T.HAND), T.READ.napkin.item, T.READ.slide.item]) for (const [k] of T.COLS) assert.ok(x[k] || (k === 'stage' && passed.includes(x)), `${x.id}: ${k}`);
   for (const d of T.DECK) if (d.photo) assert.ok(fs.existsSync(path.join(ROOT, 'docs', 'demo-photos', `${d.photo}.jpg`)), d.photo);
 });
 

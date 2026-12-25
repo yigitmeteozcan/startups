@@ -57,8 +57,8 @@
     return h("a", { href: a.getAttribute("href"), class: "app", hidden: inDock(a) ? null : true, "aria-current": a.getAttribute("aria-current"), title: what ? `${a.textContent}: ${what}` : a.textContent }, h("span", { class: `tile tile-${cls}` }, pic), h("span", { class: "app-name" }, label));
   }));
   // Next to the sections, as on a real dock: who makes this.
-  dock.append(h("span", { class: "dock-line", "aria-hidden": "true" }), h("a", { class: "app app-pf", "data-full": "", href: "https://cal.com/paperfinch/demo?utm_source=startup-portfolios&utm_medium=dock", target: "_blank", rel: "noopener", "aria-haspopup": "dialog", title: "This is Lite. See what the full Paperfinch does" },
-    h("span", { class: "tile tile-pf" }, h("span", { class: "pf-mark", "aria-hidden": "true" })), h("span", { class: "app-name" }, "Full one")));
+  dock.append(h("span", { class: "dock-line", "aria-hidden": "true" }), h("a", { class: "app app-pf", href: "demo.html", title: "Live demo: one Monday at a fund, first by hand, then with Paperfinch" },
+    h("span", { class: "tile tile-pf" }, h("span", { class: "pf-mark", "aria-hidden": "true" }), h("span", { class: "tile-go", "aria-hidden": "true" })), h("span", { class: "app-name" }, "Live demo")));
   document.body.append(dock);
 
   // How much is new about what somebody follows; nothing is loaded for others.

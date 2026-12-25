@@ -29,7 +29,7 @@
     mail: ["M4 6h16v12H4z", "m4.5 6.5 7.5 6 7.5-6"], chat: ["M4 5h16v11H11l-4 3.5V16H4z"], web: ["M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "M3.5 12h17M12 3.5c5 5 5 12 0 17M12 3.5c-5 5-5 12 0 17"],
     board: ["M4 5h4.5v14H4zM10 5h4.5v9H10zM16 5h4v6h-4z"], wa: ["M3.5 4.5h12v8.5H9l-3 2.6V13H3.5z", "M18 9h2.5v8.5H18V20l-3-2.5H9.5v-2"],
     check: ["m5 12.5 4.5 4.5L19 7.5"], x: ["M6 6l12 12M18 6 6 18"], down: ["M7 13V4h9.5l2.5 6.5V13h-5.5l1 5.5-1.6 1.5L8.6 14H7z", "M4 4v9"], up: ["M7 11v9h9.5l2.5-6.5V11h-5.5l1-5.5L12.9 4 8.6 10H7z", "M4 20v-9"], copy: ["M8 8h12v12H8z", "M16 8V4H4v12h4"],
-    send: ["M12 19V5M6 11l6-6 6 6"], reply: ["M10 7l-6 5 6 5", "M4 12h10a6 6 0 0 1 6 6"], plus: ["M12 5v14M5 12h14"], back: ["M15 6l-6 6 6 6"], play: ["M8 5l11 7-11 7z"], file: ["M6 3h8l4 4v14H6z", "M14 3v4h4"], warn: ["M12 4 3 19.5h18z", "M12 10v4.5M12 17v.2"], rewind: ["M11 6 4 12l7 6zM20 6l-7 6 7 6z"], pause: ["M8 5v14M16 5v14"],
+    send: ["M12 19V5M6 11l6-6 6 6"], reply: ["M10 7l-6 5 6 5", "M4 12h10a6 6 0 0 1 6 6"], plus: ["M12 5v14M5 12h14"], back: ["M15 6l-6 6 6 6"], play: ["M8 5l11 7-11 7z"], file: ["M6 3h8l4 4v14H6z", "M14 3v4h4"], warn: ["M12 4 3 19.5h18z", "M12 10v4.5M12 17v.2"], link: ["M10 13.5a4 4 0 0 0 6 .4l2.5-2.5a4 4 0 0 0-5.7-5.7L11.5 7", "M14 10.5a4 4 0 0 0-6-.4l-2.5 2.5a4 4 0 0 0 5.7 5.7l1.3-1.3"], net: ["M5 4h9v16H5z", "M14 9h5v11h-5M8 8h3M8 12h3M8 16h3"], rewind: ["M11 6 4 12l7 6zM20 6l-7 6 7 6z"], pause: ["M8 5v14M16 5v14"],
   };
   function pic(name) {
     const el = document.createElementNS(NS, "svg");
@@ -50,29 +50,35 @@
   const score = T.CHAPTERS.map(() => ({ hand: null, pf: null })); // what the visitor really did
   const seen = new Set(); // what has already been drawn once does not fly in again
 
-  const FOUND = T.FOUNDERS.map((f) => ({ id: f.id, n: f.n, what: f.what, city: f.city, round: "Not raised yet", col: 0, by: "pf" }));
-  const after = [[{ ...T.PORTLANE, by: "pf" }], FOUND, [], T.DECK.filter((d) => d.yes && !d.dup).map((d) => ({ ...d, col: 0, by: "pf" }))];
-  const listFor = (ch) => (ch === 0 ? ["portlane", "meet", "lunch"] : ch === 1 ? ["hunt", "portlane", "meet", "lunch"] : ch === 2 ? ["maya", "mira", "deniz", "henrik", "kerem", "noor", "hunt", "portlane"] : ["maya", "mira", "deniz", "henrik", "kerem", "noor", "hunt", "portlane"]);
+  const FOUND = T.FOUNDERS.map((f) => ({ id: f.id, n: f.n, stage: "New", what: f.what, city: f.city, round: "Not raised", team: f.team, tr: f.tr, src: `Scout, ${f.sig[0][0]}`, note: `${f.sig.length} signals, way in`, by: "pf" }));
+  const byPf = (x) => ({ ...x, stage: "New", by: "pf" });
+  const after = { pitch: [byPf(T.PORTLANE)], page: [byPf(T.LOOMFIELD)], hunt: FOUND, inbox: [], phone: [] };
+  const no = (id) => T.CHAPTERS.findIndex((c) => c.id === id);
+  const is = (id) => T.CHAPTERS[S.ch].id === id;
+  const SIX = ["maya", "mira", "deniz", "henrik", "kerem", "noor"], REST = ["hunt", "portlane", "meet", "lunch"];
+  const listFor = (ch) => (ch < no("hunt") ? REST.slice(1) : ch === no("hunt") ? REST : [...SIX, ...REST]);
 
   function scene(ch, mode) {
     run++;
+    const id = T.CHAPTERS[ch].id, app = id === "phone" ? "wa" : id === "page" ? "net" : "mail";
     S = {
-      ch, mode, i: 0, busy: false, app: ch === 3 ? "wa" : "mail", up: ch === 3 ? ["mail", "wa"] : ["board", "mail"], veil: null,
-      open: null, read: new Set(ch === 3 ? listFor(3) : ch === 0 ? ["meet", "lunch"] : ["meet", "lunch", "portlane", ...(ch > 1 ? ["hunt"] : [])]), told: {}, compose: null, exhibitor: 0,
-      chat: [], draft: "", thinking: false,
-      items: [...T.BOARD, ...after.slice(0, ch).flat()].map((x) => ({ ...x })), form: null, view: "deals", lps: [...T.LPS], kpis: [...T.KPIS],
-      profile: -1, talk: ch === 3 ? "group" : null, photo: null, wrong: null, heard: 0,
-      panel: null, trace: 0, scan: -1, ask: "", asked: false, founders: false, added: new Set(), lanes: null, look: null, approved: false, card: 0, yes: [], no: [],
+      ch, mode, i: 0, busy: false, app, up: [id === "phone" ? "mail" : "board", app], veil: null,
+      open: null, read: new Set(id === "phone" ? listFor(ch) : REST.filter((x) => x !== { pitch: "portlane", hunt: "hunt" }[id])), told: {}, compose: null, exhibitor: 0, leaf: -1,
+      chat: [], draft: "", thinking: false, hits: null, picked: false,
+      items: [...T.BOARD, ...T.CHAPTERS.slice(0, ch).flatMap((c) => after[c.id])].map((x) => ({ ...x })), cell: null, view: "deals", lps: [...T.LPS], kpis: [...T.KPIS],
+      talk: id === "phone" ? "group" : null, photo: null, wrong: null, heard: 0, group: false,
+      panel: null, note: null, trace: 0, ask: "", asked: false, sim: false, founders: false, added: new Set(), lanes: null, look: null, approved: false, card: 0, yes: [], no: [],
     };
     score[ch][mode] = { clicks: 0, moves: 0, chars: 0, min: 0 };
     tidy(); paint();
-    setTimeout(guard(() => S.veil || S.i || notify(...HELLO[ch][mode === "hand" ? 0 : 1])), calm ? 0 : 650);
-    if (S.mode === "pf" && ch === 3) S.panel = "found", setTimeout(guard(paint), calm ? 0 : 900);
+    setTimeout(guard(() => S.veil || S.i || notify(...HELLO[id][mode === "hand" ? 0 : 1])), calm ? 0 : 650);
+    if (S.mode === "pf" && id === "phone") S.panel = "found", setTimeout(guard(paint), calm ? 0 : 900);
   }
-  const HELLO = [
-    [["Selin Aksoy", T.MAILS.portlane.subj, "mail"], ["Paperfinch", "I’m on. Send me anything.", "pf"]], [["Deniz Arman", T.MAILS.hunt.subj, "mail"], ["Paperfinch", "The scout is ready.", "pf"]],
-    [["Mail", "6 new emails", "mail"], ["Paperfinch", "I can take these six.", "pf"]], [["Deniz Arman", "3 photos and a voice message", "wa"], ["Paperfinch", "I found 6 things in your chats.", "pf"]],
-  ];
+  const HELLO = {
+    pitch: [["Selin Aksoy", T.MAILS.portlane.subj, "mail"], ["Paperfinch", "I’m on. Send me anything.", "pf"]], page: [["Kerem Uslu", "Have you seen Loomfield? Sent you their page", "wa"], ["Paperfinch", "The Chrome extension is on.", "pf"]],
+    hunt: [["Deniz Arman", T.MAILS.hunt.subj, "mail"], ["Paperfinch", "The scout is ready.", "pf"]], inbox: [["Mail", "6 new emails", "mail"], ["Paperfinch", "I can take these six.", "pf"]],
+    phone: [["Deniz Arman", "3 photos and a voice message", "wa"], ["Paperfinch", "I found 6 things in your chats.", "pf"]],
+  };
   const guard = (fn) => { const at = run; return (...a) => (at === run ? fn(...a) : undefined); };
   // A pause that never ends when the scene is gone, so nothing runs on in the next one.
   const wait = (ms) => new Promise((go) => { const at = run; setTimeout(() => at === run && go(), calm ? Math.min(ms, 60) : ms); });
@@ -80,7 +86,7 @@
   const steps = () => PLAY[S.ch][S.mode];
   const step = () => (S && !S.veil ? steps()[S.i] : null);
   const total = (ch, mode) => PLAY[ch][mode].reduce((n, s) => n + s.min, 0);
-  const whole = (mode, to = 4) => T.CHAPTERS.slice(0, to).reduce((n, _, i) => n + total(i, mode), 0);
+  const whole = (mode, to = T.CHAPTERS.length) => T.CHAPTERS.slice(0, to).reduce((n, _, i) => n + total(i, mode), 0);
   const clock = (min) => { const m = T.START + Math.round(min); return `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`; };
   const span = (min) => { const m = Math.round(min); return m < 60 ? `${m} min` : m % 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m / 60} h`; };
 
@@ -103,14 +109,14 @@
   const ask = (key) => async () => {
     const [q, a] = T.CHAT[key];
     const last = S.chat[S.chat.length - 1];
-    if (last) last.down = true, paint();
+    
     await type(q, (s) => { S.draft = s; write("[data-w=draft]")(s); });
     await wait(200);
     S.draft = ""; S.chat.push({ me: q }); S.thinking = true; paint();
     await wait(900);
     S.thinking = false;
     const msg = { bot: "" }; S.chat.push(msg); paint();
-    for (const w of a.split(/(?<=\s)/)) { msg.bot += w; const el = find("[data-w=bot]"); if (el) { el.replaceChildren(...rich(msg.bot)); const box = el.closest("[data-scroll]"); box.scrollTop = box.scrollHeight; } await wait(16); }
+    for (const w of a.split(/(?<=\s)/)) { msg.bot += w; const el = find("[data-w=bot]"); if (el) { el.replaceChildren(...rich(msg.bot)); const box = el.closest("[data-scroll]"); box.scrollTop = box.scrollHeight; } await wait(calm ? 0 : 13); }
     msg.done = true;
   };
   const answer = (id, text) => async () => {
@@ -119,19 +125,31 @@
     await wait(350);
     S.compose = null; S.told[id] = "Answered"; say("Sent");
   };
-  const fill = (item, note) => async () => {
+  const fill = (item) => async () => { // one column after the other, as in any table
     S.view = "deals";
-    const rows = [["Name", item.n], ["What it does", item.what], ["City", item.city], ["Round", item.round], ["Stage", "New"], ["Note", note]];
-    S.form = { rows: rows.map(([k]) => [k, ""]), at: 0, item }; paint();
-    for (let i = 0; i < rows.length; i++) {
-      S.form.at = i; paint();
-      if (rows[i][0] === "Note" && rows[i][1].length > 60) { S.form.rows[i][1] = rows[i][1]; paint(); await wait(350); continue; }
-      await type(rows[i][1], (s) => { S.form.rows[i][1] = s; write(`[data-w=f${i}]`)(s); });
-      await wait(120);
+    const row = { id: item.id, by: "hand" };
+    for (const [k] of T.COLS) row[k] = "";
+    S.items.push(row);
+    for (const [k] of T.COLS) {
+      S.cell = { id: item.id, k }; paint();
+      if (k === "stage") { await wait(260); row[k] = item[k]; } else await type(item[k], (s) => { row[k] = s; write("[data-w=cell]")(s); });
+      await wait(90);
     }
-    S.form.at = -1; S.form.ready = true;
+    S.cell = null; say("Row saved");
   };
-  const save = () => { S.items.push({ ...S.form.item, by: "hand" }); S.form = null; paint(); say("Saved"); };
+  const look = (key) => async () => {
+    S.hits = { key, n: 0 }; paint();
+    for (const _ of T.LOOKS[key].rows) { await wait(330); S.hits.n++; paint(); }
+    await wait(250);
+  };
+  const leaf = async () => { for (let i = 0; i < T.DECKS.portlane.length; i++) { S.leaf = i; paint(); await wait(820); } S.leaf = -1; };
+  // Paperfinch reads something and writes the note next to it.
+  const study = (id, item) => async () => {
+    S.panel = "note"; S.note = id; S.trace = 0; paint();
+    for (const _ of T.NOTES[id].trace) { await wait(480); S.trace++; paint(); }
+    await wait(300); S.items.push(byPf(item)); S.trace = 99;
+  };
+  const show = (id) => async () => { S.card = id; paint(); await wait(1500); };
   const pick = (key) => (k) => {
     const r = T.READ[key], n = Number(k.split(":")[1]);
     if (n !== r.right) { S.wrong = n; tally().min += 2; say("That company does not exist. Look again."); paint(); return false; }
@@ -142,76 +160,84 @@
     find(".deck-card")?.classList.add(yes ? "go-yes" : "go-no");
     await wait(260);
     (yes ? S.yes : S.no).push(d.id);
-    if (yes && !d.dup) S.items.push({ ...d, col: 0, by: "pf" });
+    if (yes && !d.dup) S.items.push(byPf(d));
     S.card++; paint();
   };
 
-  // ── The four chapters ───────────────────────────────────────────────────────
+  // ── The five chapters ───────────────────────────────────────────────────────
   const PLAY = [
     { hand: [
-      { app: "mail", k: "mail:portlane", min: 4, say: "A founder wrote to you. Open the email.", do: openMail("portlane") },
-      { app: "mail", k: "copyname", min: 1, say: "Never heard of Portlane. Copy the name.", do: () => say("Copied: Portlane") },
-      { app: "chat", k: "ask", min: 3, say: "Ask your chatbot what it is.", do: ask("lane1") },
-      { app: "chat", k: "down", min: 6, say: "That is a shipping lane. Thumbs down, ask again.", do: ask("lane2") },
-      { app: "chat", k: "copy", min: 3, say: "Not great, but it has to do. Copy it.", do: () => say("Copied. Half of it is emojis") },
-      { app: "board", k: "new", min: 8, say: "Now type it into your pipeline.", do: fill(T.PORTLANE, "Portlane is an innovative, AI-powered platform poised to revolutionise global trade. 🚀 Huge market, passionate team…") },
-      { app: "board", k: "save", min: 0, say: "Save it.", do: save },
+      { app: "mail", k: "mail:portlane", min: 2, say: "A founder wrote to you. Open the email.", do: openMail("portlane") },
+      { app: "mail", k: "deck", min: 6, say: "Read the deck. 14 pages.", do: leaf },
+      { app: "chat", k: "ask", min: 3, say: "Give the deck to your AI chatbot and ask for a note.", do: ask("lane1") },
+      { app: "chat", k: "ask", min: 3, say: "A good summary of the deck. But is it true? Ask again.", do: ask("lane2") },
+      { app: "web", k: "next", min: 12, say: "It can’t open those pages. You look them up yourself.", do: look("lane") },
+      { app: "board", k: "new", min: 7, say: "Now fill the pipeline, one column at a time.", do: fill(T.HAND.portlane) },
     ], pf: [
       { app: "mail", k: "mail:portlane", min: 1, say: "Same email. Open it.", do: openMail("portlane") },
-      { app: "mail", k: "pf-send", min: 2, say: "One click: send it to Paperfinch.", do: async () => {
-        S.panel = "note"; S.trace = 0; paint();
-        for (const _ of T.NOTE.trace) { await wait(560); S.trace++; paint(); }
-        await wait(300); S.items.push({ ...T.PORTLANE, by: "pf" }); S.told.portlane = "In pipeline"; S.trace = 99;
-      } },
-      { app: "mail", k: "pf-reply", min: 1, say: "It read the deck and checked the founders. Send the reply it wrote.", do: () => { S.told.portlane = "Answered"; S.replied = true; paint(); say("Reply sent"); } },
-      { app: "board", k: "item:portlane", min: 0, say: "And it is already in your pipeline. Have a look.", do: async () => { S.card = "portlane"; paint(); await wait(1300); } },
+      { app: "mail", k: "pf-send", min: 3, say: "One click: send it to Paperfinch.", do: study("portlane", T.PORTLANE) },
+      { app: "mail", k: "pf-reply", min: 1, say: "Deck, founders and customers are checked. Send the reply it wrote.", do: () => { S.told.portlane = "Answered"; S.replied = true; paint(); say("Reply sent"); } },
+      { app: "board", k: "item:portlane", min: 0, say: "And the row in your pipeline is already full.", do: show("portlane") },
+    ] },
+    { hand: [
+      { app: "net", k: "copylink", min: 1, say: "Kerem sent you a company page. Copy the link.", do: () => { say("Link copied"); } },
+      { app: "chat", k: "ask", min: 3, say: "Paste it into your chatbot and ask for your columns.", do: ask("page1") },
+      { app: "net", k: "copyabout", min: 2, say: "It can’t open the page. Go back and copy the text.", do: async () => { S.picked = true; paint(); say("Text copied"); await wait(500); } },
+      { app: "chat", k: "ask", min: 3, say: "Paste the text and ask again.", do: ask("page2") },
+      { app: "board", k: "new", min: 9, say: "Now carry it into the pipeline, column by column.", do: fill(T.HAND.loomfield) },
+    ], pf: [
+      { app: "net", k: "pf-add", min: 1, say: "The extension puts a button on the page. Press it.", do: study("loomfield", T.LOOMFIELD) },
+      { app: "board", k: "item:loomfield", min: 1, say: "Every column is filled, with a note behind it.", do: show("loomfield") },
     ] },
     { hand: [
       { app: "mail", k: "mail:hunt", min: 2, say: "Your partner needs something. Open the email.", do: openMail("hunt") },
-      { app: "chat", k: "ask", min: 3, say: "Ask your chatbot for stealth founders.", do: ask("hunt1") },
-      { app: "chat", k: "down", min: 3, say: "Hidden gems like Stripe. Thumbs down, ask again.", do: ask("hunt2") },
-      ...T.PROFILES.map((p, i) => ({ app: "web", k: "next", min: parseInt(p[2], 10), say: ["Fine. You look through profiles yourself.", "Next one.", "Next one…", "One more. Half the morning is gone."][i], do: async () => { S.profile = i; paint(); await wait(500); } })),
+      { app: "chat", k: "ask", min: 4, say: "Ask your chatbot for founders nobody knows yet.", do: ask("hunt1") },
+      { app: "chat", k: "ask", min: 3, say: "All of them have raised. Two are in your “Passed” list. Ask again.", do: ask("hunt2") },
+      { app: "web", k: "next", min: 40, say: "Good advice, and all of it is work for you. Start with the profiles.", do: look("s1") },
+      { app: "web", k: "next", min: 38, say: "One maybe. Go on.", do: look("s2") },
+      { app: "web", k: "next", min: 27, say: "Now Hacker News and GitHub.", do: look("s3") },
+      { app: "board", k: "new", min: 6, say: "Write the one maybe into the pipeline.", do: fill(T.HAND.maybe) },
     ], pf: [
       { app: "mail", k: "mail:hunt", min: 1, say: "Same email from your partner.", do: openMail("hunt") },
-      { app: "pf", k: "scout", min: 1, say: "Ask the Paperfinch scout the same question.", do: async () => {
-        S.asked = true; S.scan = 0; paint();
+      { app: "pf", k: "scout", min: 2, say: "Ask the Paperfinch scout the same question.", do: async () => {
+        S.asked = true; paint();
         await type(T.CHAT.hunt1[0], (s) => { S.ask = s; write("[data-w=scout]")(s); });
-        for (const _ of T.SCAN) { await wait(420); S.scan++; paint(); }
-        await wait(250); S.founders = true;
+        S.sim = true; paint(); await simulate(); S.founders = true;
       } },
-      { app: "pf", k: "addall", min: 4, say: "Four founders you have never heard of. Add them.", also: /^add:/, do: async (k) => {
+      { app: "pf", k: "addall", min: 5, say: "Four founders, each with the signals behind them. Add them.", also: /^add:/, do: async (k) => {
         const one = /^add:(.+)/.exec(k || "");
         for (const f of T.FOUNDERS) { if (S.added.has(f.id) || (one && one[1] !== f.id)) continue; S.added.add(f.id); S.items.push(FOUND.find((x) => x.id === f.id)); paint(); if (!one) await wait(240); }
         return S.added.size === T.FOUNDERS.length;
       } },
-      { app: "board", k: "item:ece", min: 0, say: "All four are in the pipeline, each with a reason.", do: async () => { S.card = "ece"; paint(); await wait(1300); } },
+      { app: "board", k: "item:ece", min: 1, say: "All four are in the pipeline, with the way in.", do: show("ece") },
     ] },
     { hand: [
-      { app: "mail", k: "mail:noor", min: 3, say: "Six emails wait. Start with the founder who keeps asking.", do: openMail("noor") },
+      { app: "mail", k: "mail:noor", min: 3, say: "Six emails, all due today. Start with the founder who waits.", do: openMail("noor") },
       { app: "mail", k: "reply", min: 6, say: "Write something back.", do: answer("noor", T.NOOR_REPLY) },
       { app: "mail", k: "mail:kerem", min: 2, say: "Next. Your colleague needs research.", do: openMail("kerem") },
-      { app: "chat", k: "ask", min: 14, say: "Ask the chatbot about grid software.", do: ask("grid") },
-      { app: "mail", k: "reply", min: 9, say: "Send Kerem what you have.", do: answer("kerem", T.KEREM_REPLY) },
+      { app: "chat", k: "ask", min: 12, say: "Ask the chatbot for an overview, then read it.", do: ask("grid") },
+      { app: "mail", k: "reply", min: 8, say: "Send it on to Kerem.", do: answer("kerem", T.KEREM_REPLY) },
       { app: "mail", k: "mail:henrik", min: 2, say: "Next. This one is a possible investor in your fund.", do: openMail("henrik") },
       { app: "mail", k: "reply", min: 5, say: "Say yes, quickly.", do: answer("henrik", T.LP_REPLY) },
-      { app: "board", k: "newlp", min: 9, say: "And type the investor into the LP list.", do: async () => {
+      { app: "board", k: "newlp", min: 8, say: "And type the investor into the LP list.", do: async () => {
         S.view = "lps"; const row = ["", "", "", ""]; S.lps.push(row); paint();
         const v = ["Sølvberg Holding", "Oslo", "€2–4M", "Intro"];
         for (let i = 0; i < 4; i++) await type(v[i], (s) => { row[i] = s; write(`[data-w=lp${i}]`)(s); });
         await wait(200);
       } },
       { app: "mail", k: "mail:deniz", min: 2, out: true, say: "It is past noon, and this one was due at noon.", do: openMail("deniz") },
-      { app: "chat", k: "ask", min: 38, say: "Due diligence, by chatbot.", do: ask("ferro") },
-      { app: "mail", k: "reply", min: 21, say: "The call is long over. Send what you have.", do: answer("deniz", T.DENIZ_REPLY) },
+      { app: "chat", k: "ask", min: 10, say: "Due diligence. Ask the chatbot first.", do: ask("ferro") },
+      { app: "web", k: "next", min: 38, say: "It gave you a checklist. Now work through it.", do: look("ferro") },
+      { app: "mail", k: "reply", min: 18, say: "The call is over by now. Send what you have.", do: answer("deniz", T.DENIZ_REPLY) },
       { app: "mail", k: "mail:mira", min: 2, say: "Next. A company of yours sends its numbers.", do: openMail("mira") },
-      { app: "board", k: "newkpi", min: 9, say: "Type the numbers into the sheet.", do: async () => {
+      { app: "board", k: "newkpi", min: 8, say: "Type the numbers into the sheet.", do: async () => {
         S.view = "kpis"; const row = ["", "", "", ""]; S.kpis.unshift(row); paint();
-        const v = ["Stackmoor", "November", "€71k", "19 months"];
+        const v = ["Stackmoor", "November", "€71.4k", "19 months"];
         for (let i = 0; i < 4; i++) await type(v[i], (s) => { row[i] = s; write(`[data-w=kpi${i}]`)(s); });
         await wait(200);
       } },
       { app: "mail", k: "mail:maya", min: 2, say: "Last one. 120 startups, who should you meet?", do: openMail("maya") },
-      { app: "mail", k: "list", min: 55, say: "Open all 120, one by one.", do: async () => { for (let n = 1; n <= 120; n += n < 8 ? 1 : 3) { S.exhibitor = n; const el = find("[data-w=exh]"); if (el) el.textContent = n; else paint(); await wait(45); } S.told.maya = "Tired"; } },
+      { app: "mail", k: "list", min: 50, say: "Go through all 120, one by one.", do: async () => { for (let n = 1; n <= 120; n += n < 8 ? 1 : 3) { S.exhibitor = n; const el = find("[data-w=exh]"); if (el) el.textContent = n; else paint(); await wait(45); } S.told.maya = "Tired"; } },
     ], pf: [
       { app: "mail", k: "pf-run", min: 1, say: "Six emails. One click.", do: async () => {
         S.lanes = {}; front("pf"); for (const id of Object.keys(T.RUN)) S.lanes[id] = 0; paint();
@@ -219,7 +245,7 @@
         for (let t = 1; t <= 8; t++) { await wait(520); ids.forEach((id, i) => { S.lanes[id] = Math.min(1, t / ends[i]); }); paint(); }
         S.look = "deniz";
       } },
-      { app: "pf", k: "lane:deniz", min: 5, say: "All done. This is the due diligence, hours before the call.", also: /^lane:/, do: async (k) => { S.look = k ? k.split(":")[1] : "deniz"; paint(); return S.look === "deniz" || undefined; } },
+      { app: "pf", k: "lane:deniz", min: 5, say: "All six are done. This is the DD pack, hours before the call.", also: /^lane:/, do: async (k) => { S.look = k ? k.split(":")[1] : "deniz"; paint(); return S.look === "deniz" || undefined; } },
       { app: "pf", k: "lane:henrik", min: 2, say: "It answered Henrik, and found three more investors like that one.", also: /^lane:/, do: async (k) => { S.look = k ? k.split(":")[1] : "henrik"; paint(); return true; } },
       { app: "pf", k: "approve", min: 5, say: "Nothing leaves without you. Read, then send all six.", also: /^lane:/, do: async (k) => {
         if (k && k.startsWith("lane:")) { S.look = k.split(":")[1]; paint(); return false; }
@@ -228,27 +254,25 @@
     ] },
     { hand: [
       { app: "wa", k: "talk:deniz", min: 2, say: "Your partner wrote to you in the chat. It was due before lunch.", do: () => { S.talk = "deniz"; paint(); } },
-      { app: "wa", k: "photo:napkin", min: 2, say: "Startups, as photos. Open the first one.", do: () => { S.photo = "napkin"; paint(); } },
+      { app: "wa", k: "photo:napkin", min: 2, say: "Three photos and a voice message. Open the first one.", do: () => { S.photo = "napkin"; paint(); } },
       { app: "wa", k: "name:1", also: /^name:/, min: 5, say: "Which company is it?", do: pick("napkin") },
-      { app: "board", k: "new", min: 9, say: "Type it into the pipeline.", do: fill(T.READ.napkin.item, "Ask Deniz. Who is Paolo?") },
-      { app: "board", k: "save", min: 0, say: "Save it.", do: save },
+      { app: "board", k: "new", min: 9, say: "Type it into the pipeline.", do: fill(T.READ.napkin.item) },
       { app: "wa", k: "photo:slide", min: 2, out: true, say: "One down. Open the next photo.", do: () => { S.talk = "deniz"; S.photo = "slide"; paint(); } },
       { app: "wa", k: "name:0", also: /^name:/, min: 5, say: "And this one?", do: pick("slide") },
-      { app: "board", k: "new", min: 9, say: "Type it in again.", do: fill(T.READ.slide.item, "9 hospitals? Or 4?") },
-      { app: "board", k: "save", min: 0, say: "Save it.", do: save },
-      { app: "wa", k: "voice", min: 6, say: "Now the voice message. You play it three times.", do: async () => { for (let i = 1; i <= 30; i++) { S.heard = i / 30; const el = find(".voice i"); if (el) el.style.width = `${(i % 10 || 10) * 10}%`; await wait(70); } say("“Halden something”. Or Holden?"); } },
-      { app: "wa", k: "talk:group", min: 26, say: "Then 80 messages in the group.", do: async () => { S.talk = "group"; paint(); await wait(1000); } },
+      { app: "board", k: "new", min: 9, say: "Type it in again.", do: fill(T.READ.slide.item) },
+      { app: "wa", k: "voice", min: 6, say: "Now the voice message. You play it three times.", do: async () => { for (let i = 1; i <= 30; i++) { S.heard = i / 30; const el = find(".voice i"); if (el) el.style.width = `${(i % 10 || 10) * 10}%`; await wait(70); } say("“Halden something”, from Bergen"); } },
+      { app: "wa", k: "talk:group", min: 26, say: "Then 80 messages in the group.", do: async () => { S.talk = "group"; S.group = true; paint(); await wait(1000); } },
     ], pf: [
       { app: "wa", k: "found", min: 0, say: "Paperfinch has read along. It asks before it adds anything.", do: () => { S.panel = "deck"; S.card = 0; paint(); } },
-      ...T.DECK.map((d, i) => ({ app: "wa", k: d.yes ? "yes" : "no", also: /^(yes|no)$/, min: i % 2 ? 0 : 1, say: ["The napkin, cleaned up. Add it?", "The slide. Add it?", "It noticed you already have this one.", "It listened to the voice message too.", "This one was in the group.", "And this one?"][i], do: (k) => deck(k || (d.yes ? "yes" : "no"))() })),
-      { app: "board", k: "item:voltrace", min: 0, say: "Four new startups, no typing. Have a look.", do: async () => { S.card = "voltrace"; paint(); await wait(1300); } },
+      ...T.DECK.map((d, i) => ({ app: "wa", k: d.yes ? "yes" : "no", also: /^(yes|no)$/, min: i % 2 ? 0 : 1, say: ["The napkin, cleaned up. Add it?", "The slide. Add it?", "It noticed you already have this one.", "It listened to the voice message too.", "This one was in the group.", "And this one? You decide."][i], do: (k) => deck(k || (d.yes ? "yes" : "no"))() })),
+      { app: "board", k: "item:voltrace", min: 0, say: "Four new startups, no typing. Have a look.", do: show("voltrace") },
     ] },
   ];
 
   // ── Drawing the apps ────────────────────────────────────────────────────────
-  const APPS = { mail: "Mail", chat: "Chatbot", web: "Profiles", board: "Pipeline", wa: "Chats", pf: "Paperfinch" };
-  const URLS = { chat: "chatbot.example", web: "people.example/search", wa: "chats.example" }; // these three live in the browser
-  const appsFor = () => (S.mode === "pf" ? ["mail", "wa", "board", "pf"] : S.ch === 1 ? ["mail", "chat", "web", "wa", "board"] : ["mail", "chat", "wa", "board"]);
+  const APPS = { mail: "Mail", chat: "Chatbot", web: "Search", net: "Company page", board: "Pipeline", wa: "Chats", pf: "Paperfinch" };
+  const URLS = { chat: "chatbot.example", web: "search.example", net: "people.example/company/loomfield", wa: "chats.example" }; // these three live in the browser
+  const appsFor = () => (S.mode === "pf" ? ["mail", ...(is("page") ? ["net"] : []), "wa", "board", "pf"] : ["mail", "chat", ...(is("page") ? ["net"] : is("phone") ? [] : ["web"]), "wa", "board"]);
   const press = (k, attrs, ...kids) => h("button", { type: "button", "data-k": k, ...attrs }, ...kids);
   const fresh = (key) => { if (seen.has(key)) return ""; seen.add(key); return " fresh"; };
 
@@ -257,26 +281,27 @@
     const unread = ids.filter((id) => !S.read.has(id)).length;
     const list = h("div", { class: "ml", "data-scroll": "ml" },
       h("div", { class: "ml-h" }, h("b", {}, "Inbox"), unread ? h("span", {}, `${unread} unread`) : null,
-        S.mode === "pf" && S.ch === 2 && !S.approved ? press("pf-run", { class: "pfb pfb-run" }, mark(), "Handle my inbox") : null),
+        S.mode === "pf" && is("inbox") && !S.approved ? press("pf-run", { class: "pfb pfb-run" }, mark(), "Handle my inbox") : null),
       ids.map((id) => {
         const m = T.MAILS[id];
         return press(`mail:${id}`, { class: `mi${S.open === id ? " on" : ""}${S.read.has(id) ? "" : " un"}${S.approved && T.RUN[id] ? " ok" : ""}` }, face(m.from),
           h("span", { class: "mi-t" }, h("span", { class: "mi-a" }, h("b", {}, name(m.from)), h("i", {}, m.t)), h("span", { class: "mi-s" }, m.subj), h("span", { class: "mi-p" }, S.told[id] ? h("em", {}, pic("check"), S.told[id]) : m.body.slice(m.body[0].length < 14 ? 1 : 0).join(" ").replace(/[{}]/g, ""))));
       }));
     if (!open) return h("div", { class: "mail" }, list, h("div", { class: "mr mr-0" }, pic("mail"), h("p", {}, unread ? `${unread} unread. Good morning.` : "Pick an email.")));
-    const para = (t) => h("p", {}, t.split(/(\{[^}]+\})/).map((x) => (x[0] === "{" ? press("copyname", { class: "word" }, x.slice(1, -1)) : x)));
+    const para = (t) => h("p", {}, t.split(/(\{[^}]+\})/).map((x) => (x)));
     const body = h("div", { class: "mr", "data-scroll": "mr" },
       h("div", { class: "mr-b" },
         h("button", { type: "button", class: "mback", on: () => { if (S.busy) return; S.open = null; paint(); } }, pic("back"), "Inbox"),
         S.mode === "hand" ? press("reply", { class: "tb" }, pic("reply"), "Reply") : null,
-        S.mode === "pf" && S.ch === 0 && !S.panel ? press("pf-send", { class: "pfb" }, mark(), "Send to Paperfinch") : null),
+        S.mode === "pf" && is("pitch") && !S.panel ? press("pf-send", { class: "pfb" }, mark(), "Send to Paperfinch") : null),
       h("h2", {}, open.subj), h("div", { class: "mr-f" }, face(open.from), h("div", {}, h("b", {}, name(open.from)), h("span", {}, "to you")), h("i", {}, open.t)),
       open.body.map(para),
-      open.file ? h("div", { class: "att" }, pic("file"), h("span", {}, h("b", {}, open.file[0]), open.file[1])) : null,
+      open.file ? press("deck", { class: "att att-b att-f" }, pic("file"), h("span", {}, h("b", {}, open.file[0]), open.file[1])) : null,
       open.list ? press("list", { class: "att att-b" }, pic("web"), h("span", {}, h("b", {}, open.list), S.exhibitor ? h("span", {}, "Reading startup ", h("span", { "data-w": "exh" }, S.exhibitor), " of 120…") : "Opens in the browser")) : null,
       S.compose ? h("div", { class: "comp" }, h("span", {}, `To ${name(open.from)}`), h("p", { "data-w": "reply", class: "caret" }, S.compose.text || "")) : null,
       S.told[S.open] === "Answered" && !S.compose ? h("div", { class: "sent" }, pic("check"), "Your answer is sent") : null);
-    return h("div", { class: "mail has" }, list, body);
+    const leafed = S.leaf >= 0 && T.DECKS.portlane[S.leaf];
+    return h("div", { class: "mail has" }, list, body, leafed ? h("div", { class: "light" }, h("div", { class: "slide" }, h("small", {}, leafed[2]), h("b", {}, leafed[0]), h("p", {}, leafed[1]), h("i", {}, `${[1, 3, 9, 11, 14][S.leaf]} of 14`))) : null);
   }
 
   function chatApp() {
@@ -284,43 +309,61 @@
     return h("div", { class: "chat" }, h("div", { class: "chat-s", "data-scroll": "chat", "data-end": true },
       S.chat.length ? null : h("div", { class: "chat-0" }, h("b", {}, "What can I help with?")),
       S.chat.map((m, i) => (m.me ? h("div", { class: "cm" }, m.me) : h("div", { class: `cb${m.down ? " bad" : ""}` }, h("span", { class: "cbot", "aria-hidden": "true" }), h("div", {}, h("div", { class: "cb-t", "data-w": i === S.chat.length - 1 ? "bot" : null }, rich(m.bot)),
-        m.done && i === S.chat.length - 1 && !S.busy ? h("div", { class: "cb-a" }, press("copy", { title: "Copy" }, pic("copy"), "Copy"), h("span", { class: "tup" }, pic("up")), press("down", { title: "Bad answer" }, pic("down"), "Bad answer")) : null)))),
+        m.done && i === S.chat.length - 1 && !S.busy ? h("div", { class: "cb-a" }, h("span", {}, pic("copy")), h("span", {}, pic("up")), h("span", {}, pic("down"))) : null)))),
       S.thinking ? h("div", { class: "cb" }, h("span", { class: "cbot" }), h("div", { class: "dots" }, h("i"), h("i"), h("i"))) : null),
     press("ask", { class: "chat-i" }, h("span", { "data-w": "draft", class: S.draft ? "caret" : "ph" }, S.draft || (cur && cur.k === "ask" ? "Paste and ask…" : "Ask anything")), h("span", { class: "go" }, pic("send"))));
   }
 
   function webApp() {
-    const p = T.PROFILES[S.profile], left = T.PROFILES.length - S.profile - 1;
-    return h("div", { class: "web" }, h("div", { class: "web-q" }, "“stealth” founder Europe OR Turkey", h("span", {}, "4,160 people")),
-      h("div", { class: `prof${p ? fresh(`p${run}${S.profile}`) : ""}` }, h("span", { class: "prof-f", "aria-hidden": "true" }), h("div", { class: "sk" }),
-        h("b", {}, p ? p[0] : "Founder, Stealth Startup"), h("i", { class: "sk2" }), h("i", { class: "sk2 s" }), p ? h("div", { class: "stamp" }, p[1]) : null),
-      h("div", { class: "web-n" }, p ? `${p[2]} later. Founders found: 0` : "Open one, read everything, search the name, close it.", left > 0 || !p ? press("next", { class: "btn" }, p ? "Next profile" : "Open the first profile") : null));
+    const next = step() && step().app === "web" ? step() : null, i = next ? steps().filter((x) => x.app === "web").indexOf(next) : 0;
+    const keys = { pitch: ["lane"], hunt: ["s1", "s2", "s3"], inbox: ["ferro"] }[T.CHAPTERS[S.ch].id] || ["lane"];
+    const l = T.LOOKS[S.hits ? S.hits.key : keys[i]], n = S.hits ? S.hits.n : 0, done = S.hits && n >= l.rows.length;
+    const to = next && !S.busy ? T.LOOKS[keys[i]] : null;
+    return h("div", { class: "web" }, h("div", { class: "web-q" }, h("b", {}, l.q), h("span", {}, l.head)),
+      h("div", { class: "hits", "data-scroll": "hits" }, l.rows.slice(0, n).map(([a, b, c, good], k) => h("div", { class: `hit${fresh(`h${run}${S.hits.key}${k}`)}` }, h("span", { class: "dotf", "aria-hidden": "true" }), h("div", {}, h("b", {}, a), h("span", {}, b)), h("em", { class: good > 0 ? "g" : good < 0 ? "r" : "o" }, c))), n ? null : h("p", { class: "hits-0" }, "Open each one, read it, search the name, close it.")),
+      h("div", { class: "web-n" }, h("span", {}, done ? l.end : S.busy ? "Reading…" : ""), to ? press("next", { class: "btn" }, to.go) : null));
   }
 
+  // A company page, as somebody shares it. With Paperfinch, its extension adds one button.
+  function netApp() {
+    const p = T.PAGE, pf = S.mode === "pf", inside = S.items.some((x) => x.id === "loomfield");
+    return h("div", { class: "net", "data-scroll": "net" }, h("div", { class: "net-c" },
+      h("div", { class: "net-b", "aria-hidden": "true" }), h("div", { class: "net-h" }, h("span", { class: "net-l", "aria-hidden": "true" }, "L"), h("h2", {}, p.n), h("p", {}, p.line), h("p", { class: "dim" }, p.meta.join(" · ")),
+        h("div", { class: "net-a" }, h("span", { class: "nb nb-1" }, "+ Follow"), h("span", { class: "nb" }, "Visit website"), pf ? (inside ? h("span", { class: "nb nb-ok" }, pic("check"), "In pipeline") : press("pf-add", { class: "nb nb-pf" }, mark(), S.busy ? "Adding…" : "Add to pipeline")) : press("copylink", { class: "nb" }, pic("link"), "Copy link")),
+        h("div", { class: "net-t" }, p.tabs.map((t, i) => h("span", { class: i ? "" : "on" }, t))))),
+      h("div", { class: "net-g" }, h("div", { class: "net-c net-p" }, h("div", { class: "net-s" }, h("h3", {}, "About"), pf ? null : press("copyabout", { class: "nb nb-s" }, pic("copy"), S.picked ? "Copied" : "Copy text")), h("p", { class: S.picked ? "sel" : "" }, p.about), h("dl", { class: "kv" }, p.facts.map(([a, b]) => [h("dt", {}, a), h("dd", {}, b)]))),
+        h("div", { class: "net-c net-p" }, h("h3", {}, "People"), p.people.map(([a, b]) => h("div", { class: "net-m" }, h("span", { class: "dotf" }), h("div", {}, h("b", {}, a), h("span", {}, b)))))),
+      p.posts.map(([w, t, n]) => h("div", { class: "net-c net-p" }, h("div", { class: "net-m" }, h("span", { class: "net-l s" }, "L"), h("div", {}, h("b", {}, p.n), h("span", {}, w))), h("p", {}, t), h("small", { class: "dim" }, n))));
+  }
+
+  const TONE = { New: "s-n", Screening: "s-s", "First call": "s-f", Diligence: "s-d", IC: "s-i", Passed: "s-p" };
   function boardApp() {
-    const tabs = [["deals", "Startups"], ["lps", "Fund investors"], ["kpis", "Portfolio"]];
+    const tabs = [["deals", "Startups"], ["lps", "Fund investors"], ["kpis", "Portfolio"]], want = step() && /^new./.test(step().k) ? step().k : S.view === "lps" ? "newlp" : S.view === "kpis" ? "newkpi" : "new";
     const head = h("div", { class: "bd-h" }, tabs.map(([v, t]) => h("button", { type: "button", class: S.view === v ? "on" : "", on: () => { if (S.busy) return; S.view = v; paint(); } }, t)), h("span", { class: "sp" }),
-      S.mode === "hand" ? [(step() && /^new./.test(step().k) ? step().k === "newlp" : S.view === "lps") ? press("newlp", { class: "btn btn-s" }, pic("plus"), "New investor") : S.view === "kpis" || (step() && step().k === "newkpi") ? press("newkpi", { class: "btn btn-s" }, pic("plus"), "New row") : press("new", { class: "btn btn-s" }, pic("plus"), "New startup")] : null);
+      S.mode === "hand" ? press(want, { class: "btn btn-s" }, pic("plus"), { newlp: "New investor", newkpi: "New row", new: "New row" }[want]) : null);
     const table = (cols, rows, w) => h("div", { class: "tbl", "data-scroll": "tbl" }, h("table", {}, h("thead", {}, h("tr", {}, cols.map((c) => h("th", {}, c)))), h("tbody", {}, rows.map((r, n) => h("tr", { class: r.some((x) => x === "") || S.busy && (w === "kpi" ? !n : n === rows.length - 1) ? "new" : "" }, r.map((x, i) => h("td", { "data-w": (w === "kpi" ? n === 0 : n === rows.length - 1) ? `${w}${i}` : null }, x)))))));
-    let main;
-    if (S.view === "lps") main = table(["Investor", "City", "Ticket", "Where we are"], S.lps, "lp");
-    else if (S.view === "kpis") main = table(["Company", "Month", "MRR", "Runway"], S.kpis, "kpi");
-    else main = h("div", { class: "cols", "data-scroll": "cols" }, T.STAGES.map((s, i) => { const xs = S.items.filter((x) => x.col === i).reverse(); return h("div", { class: `col c${i}` }, h("h3", {}, s, h("span", {}, xs.length)), xs.map(tile)); }));
-    return h("div", { class: "bd" }, head, main, S.form ? form() : null, S.mode === "pf" && typeof S.card === "string" ? about(S.card) : null);
+    const main = S.view === "lps" ? table(["Investor", "City", "Ticket", "Where we are"], S.lps, "lp") : S.view === "kpis" ? table(["Company", "Month", "MRR", "Runway"], S.kpis, "kpi") : deals();
+    return h("div", { class: "bd" }, head, main, S.mode === "pf" && typeof S.card === "string" ? about(S.card) : null);
   }
-  function tile(x) {
-    const cls = `it${x.by ? ` by-${x.by}` : ""}${x.by ? fresh(`${run}${x.id}`) : ""}`;
-    return press(`item:${x.id}`, { class: cls }, h("b", {}, x.n), h("span", {}, x.what), h("i", {}, x.city, " · ", x.round), x.by === "pf" ? h("em", {}, mark(), "Note, team and sources") : x.by === "hand" ? h("em", { class: "raw" }, "Typed by hand, not checked") : null);
+  function deals() {
+    return h("div", { class: "grid", "data-scroll": "grid" }, h("table", {}, h("thead", {}, h("tr", {}, T.COLS.map(([, t]) => h("th", {}, t)))),
+      T.GROUPS.map(([g, stages], i) => {
+        const rows = S.items.filter((x) => stages.includes(x.stage) || (!i && x.stage === "")); if (!i) rows.reverse();
+        return h("tbody", { class: `gr g${i}` }, h("tr", { class: "gh" }, h("th", { colspan: T.COLS.length, scope: "rowgroup" }, h("div", {}, g, h("span", {}, rows.length)))), rows.map(line));
+      })));
   }
-  function form() {
-    return h("div", { class: "form" }, h("div", { class: "form-h" }, h("b", {}, "New startup"), h("span", {}, "6 fields")),
-      S.form.rows.map(([k, v], i) => h("label", { class: i === S.form.at ? "at" : "" }, h("span", {}, k), h("span", { class: `fi${i === S.form.at ? " caret" : ""}`, "data-w": `f${i}` }, v))),
-      press("save", { class: "btn", disabled: S.form.ready ? null : true }, "Save"));
+  function line(x) {
+    const cell = ([k]) => {
+      const now = S.cell && S.cell.id === x.id && S.cell.k === k;
+      if (k === "n") return h("th", { scope: "row", class: now ? "at" : "" }, press(`item:${x.id}`, {}, x.by === "pf" ? mark() : null, h("span", { "data-w": now ? "cell" : null, class: now ? "caret" : "" }, x.n)));
+      return h("td", { class: now ? "at" : k === "stage" && x.stage ? `st ${TONE[x.stage]}` : "", title: x[k] || null }, h("span", { "data-w": now ? "cell" : null, class: now ? "caret" : "" }, x[k] || (x.by === "pf" ? "–" : "")));
+    };
+    return h("tr", { class: `ro${x.by ? ` by-${x.by}` : ""}${x.by === "pf" ? fresh(`${run}${x.id}`).replace("fresh", "flow") : ""}` }, T.COLS.map(cell));
   }
   function about(id) {
-    const x = S.items.find((i) => i.id === id), f = T.FOUNDERS.find((i) => i.id === id), d = T.DECK.find((i) => i.id === id);
-    const rows = f ? f.sig.map(([a, b]) => [a, b]).concat([["Way in", f.way]]) : d ? [["What", d.what], ["Checked", d.add], ["From", d.from]] : T.NOTE.rows.slice(0, 5);
-    return h("div", { class: "form about" }, h("div", { class: "form-h" }, h("b", {}, x.n), h("span", {}, `${x.city} · ${x.round}`)), h("div", { class: "by" }, mark(), "Filled in by Paperfinch"), kv(rows));
+    const x = S.items.find((i) => i.id === id), f = T.FOUNDERS.find((i) => i.id === id), d = T.DECK.find((i) => i.id === id), n = T.NOTES[id];
+    return h("div", { class: "form about", "data-scroll": "about" }, h("div", { class: "form-h" }, h("b", {}, x.n), h("span", {}, `${x.city} · ${x.round}`)), h("div", { class: "by" }, mark(), "Written by Paperfinch"),
+      n ? [kv(n.rows), n.srcs ? h("p", { class: "srcs" }, n.srcs) : null] : kv(f ? [["What", f.what], ...f.sig, ["Way in", f.way]] : [["What", d.what], ["Team", d.team], ["Traction", d.tr], ["Checked", d.add], ["From", d.from]]));
   }
   const kv = (rows) => h("dl", { class: "kv" }, rows.map(([a, b]) => [h("dt", {}, a), h("dd", {}, b)]));
 
@@ -334,7 +377,7 @@
     };
     const r = S.photo && T.READ[S.photo];
     return h("div", { class: `wa${S.panel ? " haspanel" : ""}` },
-      h("div", { class: "wl-l" }, h("div", { class: "wl-h" }, "Chats"), row("deniz", "Can you clean these up…", S.mode === "hand" && S.talk !== "deniz" && !S.heard ? 6 : 0), row("group", "Kerem: in", S.mode === "hand" && S.ch === 3 && S.i < 10 ? 80 : 0)),
+      h("div", { class: "wl-l" }, h("div", { class: "wl-h" }, "Chats"), row("deniz", "Can you clean these up…", S.mode === "hand" && S.talk !== "deniz" && !S.heard ? 6 : 0), row("group", "Can: two espressos", S.mode === "hand" && is("phone") && !S.group ? 80 : 0)),
       h("div", { class: "wc" }, h("div", { class: "wc-h" }, S.talk === "group" ? h("span", { class: "face g" }, "🔥") : face("deniz"), h("div", {}, h("b", {}, t.name), h("span", {}, t.sub))), h("div", { class: "wc-b", "data-scroll": `wc${S.talk}`, "data-end": true }, t.msgs.map(bubble)), h("div", { class: "wc-i" }, "Type a message")),
       r ? h("div", { class: "light" }, h("img", { src: `demo-photos/${S.photo}.jpg`, alt: "The photo, larger and still blurry", width: 600, height: 450 }), h("p", {}, r.q), h("div", {}, r.names.map((n, i) => press(`name:${i}`, { class: `btn btn-w${S.wrong === i ? " wrong" : ""}` }, n)))) : null);
   }
@@ -343,9 +386,13 @@
   const tick = (done, text) => h("li", { class: done ? "ok" : "" }, done ? pic("check") : h("span", { class: "spin" }), text);
   function panel() {
     if (S.panel === "found") return h("aside", { class: "pn pn-s" }, h("div", { class: "pn-h" }, mark(), h("b", {}, "Paperfinch")), h("p", { class: "pn-t" }, "I found ", h("b", {}, "6 things"), " in your chats that look like startups. Shall we go through them?"), press("found", { class: "btn btn-pf" }, "Show me"));
-    if (S.panel === "note") return h("aside", { class: "pn", "data-scroll": "pn" }, h("div", { class: "pn-h" }, mark(), h("b", {}, S.trace < 99 ? "Reading Portlane…" : "Portlane"), S.trace >= 99 ? h("span", { class: "tag" }, "In pipeline") : null),
-      S.trace < 99 ? h("ul", { class: "tr" }, T.NOTE.trace.slice(0, S.trace + 1).map((t, i) => tick(i < S.trace, t)))
-        : [kv(T.NOTE.rows), h("div", { class: "dr" }, h("span", {}, "Reply to Selin, ready to send"), h("p", {}, T.NOTE.reply), S.replied ? h("div", { class: "sent" }, pic("check"), "Sent") : press("pf-reply", { class: "btn btn-pf" }, "Send reply"))]);
+    if (S.panel === "note") {
+      const n = T.NOTES[S.note], done = S.trace >= 99;
+      return h("aside", { class: "pn", "data-scroll": "pn" }, h("div", { class: "pn-h" }, h("b", {}, done ? n.title : `Reading ${n.title}…`), done ? h("span", { class: "tag" }, "In pipeline") : null),
+        done ? [kv(n.rows), n.comp ? h("div", { class: "cmp" }, h("b", {}, "Competitors"), n.comp.map((c) => h("div", {}, c.map((t) => h("span", {}, t))))) : null, h("p", { class: "srcs" }, n.srcs),
+          n.reply ? h("div", { class: "dr dr-s" }, h("span", {}, "Reply, ready to send"), h("p", {}, n.reply), S.replied ? h("div", { class: "sent" }, pic("check"), "Sent") : press("pf-reply", { class: "btn btn-pf" }, "Send reply")) : null]
+          : h("ul", { class: "tr" }, n.trace.slice(0, S.trace + 1).map((t, i) => tick(i < S.trace, t))));
+    }
     const d = T.DECK[S.card];
     if (!d) return h("aside", { class: "pn" }, h("div", { class: "pn-h" }, mark(), h("b", {}, "Done")), h("ul", { class: "tr" }, tick(true, `${S.yes.filter((x) => x !== "ferro").length} startups added, with notes`), tick(true, "1 photo added to a startup you had"), S.no.length ? tick(true, `${S.no.length} left out`) : null));
     return h("aside", { class: "pn" }, h("div", { class: "pn-h" }, mark(), h("b", {}, "Add this one?"), h("span", { class: "tag" }, `${S.card + 1} of ${T.DECK.length}`)),
@@ -355,11 +402,55 @@
 
   function pfApp() {
     if (S.lanes) return runApp();
-    if (S.ch !== 1) return h("div", { class: "pf pf-0" }, mark(), h("h2", {}, "Ask Paperfinch anything"), h("p", {}, "Scout, analyst note, due diligence, LP search, inbox."));
-    return h("div", { class: "pf", "data-scroll": "pf" }, h("h2", {}, "Scout"), press("scout", { class: "pf-q" }, mark(), h("span", { "data-w": "scout", class: S.asked ? (S.founders ? "" : "caret") : "ph" }, S.asked ? S.ask : "Who should it find?"), h("span", { class: "go" }, pic("send"))),
-      S.asked && !S.founders ? h("ul", { class: "tr tr-2" }, T.SCAN.map((t, i) => (i <= S.scan ? tick(i < S.scan, t) : h("li", { class: "off" }, t)))) : null,
-      S.founders ? [h("div", { class: "pf-r" }, h("b", {}, "4 founders fit your fund. None has raised or announced."), S.added.size < 4 ? press("addall", { class: "btn btn-pf" }, "Add all to pipeline") : h("span", { class: "tag" }, "All in pipeline")),
-        h("div", { class: "fs" }, T.FOUNDERS.map((f) => h("article", { class: `fc${fresh(`f${run}${f.id}`)}` }, h("header", {}, h("span", { class: "face", tone: f.c }, f.n.split(" ").map((x) => x[0]).join("")), h("div", {}, h("b", {}, f.n), h("span", {}, f.city))), h("p", {}, f.what), h("ul", {}, f.sig.map(([m, t]) => h("li", {}, h("i", {}, m), t))), h("p", { class: "way" }, f.way), S.added.has(f.id) ? h("span", { class: "in" }, pic("check"), "In pipeline") : press(`add:${f.id}`, { class: "btn btn-w" }, pic("plus"), "Add to pipeline"))))] : null);
+    if (!is("hunt")) return h("div", { class: "pf pf-0" }, mark(), h("h2", {}, "Ask Paperfinch anything"), h("p", {}, "Scout, analyst note, due diligence, LP search, inbox."));
+    const q = press("scout", { class: "pf-q" }, mark(), h("span", { "data-w": "scout", class: S.asked ? (S.sim ? "" : "caret") : "ph" }, S.asked ? S.ask : "Who should it find?"), h("span", { class: "go" }, pic("send")));
+    if (S.sim && !S.founders) return lab(q);
+    return h("div", { class: "pf", "data-scroll": "pf" }, h("h2", {}, "Scout"), q, S.founders ? [
+      h("div", { class: "pf-r" }, h("div", {}, h("b", {}, "4 founders. None has raised or announced."), h("p", { class: "dim" }, `From ${T.SCOUT.funnel[0].toLocaleString("en")} people, after 1,000 simulations for each of the last ${T.SCOUT.funnel[3]}`)), S.added.size < 4 ? press("addall", { class: "btn btn-pf" }, "Add all to pipeline") : h("span", { class: "tag" }, "All in pipeline")),
+      h("div", { class: "fs" }, T.FOUNDERS.map((f) => { const m = h("i", {}); m.style.width = `${f.runs / 10}%`; return h("article", { class: `fc${fresh(`f${run}${f.id}`)}` }, h("header", {}, h("span", { class: "face", tone: f.c }, f.n.split(" ").map((x) => x[0]).join("")), h("div", {}, h("b", {}, f.n), h("span", {}, f.city))), h("p", {}, f.what), h("ul", {}, f.sig.map(([a, t]) => h("li", {}, h("i", {}, a), t))),
+        h("div", { class: "runs" }, h("div", {}, m), h("span", {}, `Raises within 9 months in ${f.runs} of 1,000 runs`)), h("p", { class: "way" }, f.way), S.added.has(f.id) ? h("span", { class: "in" }, pic("check"), "In pipeline") : press(`add:${f.id}`, { class: "btn btn-w" }, pic("plus"), "Add to pipeline")); }))]
+      : h("div", { class: "sources" }, h("span", {}, "Reads"), ["GitHub", "Hacker News", "Company registers", "Public profiles", "Domains", "Packages", "Forums", "Rounds and filings", "Your fund’s rules"].map((x) => h("b", {}, x))));
+  }
+
+  // The laboratory: people as points, the signals that weigh them, and the runs.
+  function lab(q) {
+    const par = T.SCOUT.params.map(([t]) => h("div", {}, h("span", {}, t), h("b", {}, h("i", { "data-p": "" }))));
+    return h("div", { class: "lab" }, q, h("div", { class: "lab-g" },
+      h("div", { class: "lab-p" }, h("h3", {}, "What it weighs"), par),
+      h("div", { class: "lab-c" }, h("canvas", { "data-c": "", role: "img", "aria-label": "Thousands of people as points. Most fade, four remain." }), h("span", { class: "ax" }, "Fits your fund →"), h("span", { class: "ay" }, "Raises soon →"), h("div", { class: "lab-n" }, h("b", { class: "num", "data-n": "" }, T.SCOUT.funnel[0].toLocaleString("en")), h("span", { "data-s": "" }, T.SCOUT.stages[0])), h("div", { class: "lab-r num", "data-r": "" })),
+      h("div", { class: "lab-l", "data-l": "" })));
+  }
+  async function simulate() {
+    const at = run, box = WIN.pf.body, $$ = (s) => box.querySelector(s), { funnel, stages, params, log } = T.SCOUT;
+    const cv = $$("[data-c]"), g = cv.getContext("2d"), W = cv.clientWidth, H = cv.clientHeight, d = Math.min(2, devicePixelRatio || 1);
+    cv.width = W * d; cv.height = H * d; g.scale(d, d);
+    let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646, bell = () => (rnd() + rnd() + rnd() + rnd() - 2) / 1.1;
+    const low = W < 460 ? 0.2 : 0, last = [[0.72, 0.22 + low], [0.6, 0.38 + low * 0.9], [0.76, 0.54 + low * 0.8], [0.64, 0.72 + low * 0.5]];
+    const P = Array.from({ length: 1100 }, (_, i) => ({ x: 0.36 + bell() * 0.3, y: 0.62 + bell() * 0.3, end: i < 4 ? 9 : i < 40 ? 0.62 + rnd() * 0.32 : 0.1 + rnd() ** 1.6 * 0.5, to: i < 4 ? last[i] : i < 40 ? [0.5 + rnd() * 0.42, 0.16 + low + rnd() * 0.55] : null, w: rnd() * 6.3 }));
+    const fans = last.flatMap(([x, y], f) => Array.from({ length: 34 }, () => { const a = []; let u = x, v = y; for (let k = 0; k < 16; k++) { a.push([u, v]); u += 0.009 + rnd() * 0.012; v += (rnd() - 0.55) * 0.05; } return { a, f }; }));
+    const LONG = calm ? 1 : 8600, bars = box.querySelectorAll("[data-p]"), list = $$("[data-l]"); let shownLines = 0;
+    const frame = (t) => {
+      g.clearRect(0, 0, W, H);
+      g.strokeStyle = "rgba(255,255,255,.07)"; g.lineWidth = 1; g.beginPath(); for (let k = 1; k < 8; k++) { g.moveTo((W * k) / 8, 0); g.lineTo((W * k) / 8, H); g.moveTo(0, (H * k) / 8); g.lineTo(W, (H * k) / 8); } g.stroke();
+      const fan = Math.max(0, (t - 0.62) / 0.24);
+      if (fan > 0) { g.lineWidth = 0.8; g.strokeStyle = "rgba(170,178,255,.34)"; for (const { a } of fans) { const n = Math.min(a.length, Math.ceil(a.length * fan)); g.beginPath(); a.slice(0, n).forEach(([x, y], k) => (k ? g.lineTo(x * W, y * H) : g.moveTo(x * W, y * H))); g.stroke(); } }
+      P.forEach((p, i) => {
+        const pull = p.to ? Math.min(1, Math.max(0, (t - 0.18) / 0.45)) ** 1.5 : 0, jig = 0.006 * (1 - pull);
+        const x = (p.x + (p.to ? (p.to[0] - p.x) * pull : 0) + Math.sin(t * 40 + p.w) * jig) * W, y = (p.y + (p.to ? (p.to[1] - p.y) * pull : 0) + Math.cos(t * 34 + p.w) * jig) * H;
+        const a = t < p.end ? 1 : Math.max(0, 1 - (t - p.end) / 0.07); if (!a) return;
+        g.fillStyle = i < 4 && t > 0.6 ? `rgba(255,255,255,${a})` : p.to && t > 0.35 ? `rgba(150,160,255,${a})` : `rgba(196,202,255,${a * 0.5})`;
+        g.beginPath(); g.arc(x, y, i < 4 && t > 0.6 ? 4.5 : p.to && t > 0.35 ? 2.4 : 1.5, 0, 7); g.fill();
+        if (i < 4 && t > 0.8) { g.strokeStyle = "rgba(255,255,255,.5)"; g.beginPath(); g.arc(x, y, 9 + Math.sin(t * 60) * 1.5, 0, 7); g.stroke(); g.fillStyle = "#fff"; g.font = "600 13px Geist, sans-serif"; g.textAlign = "right"; g.fillText(T.FOUNDERS[i].n, x - 15, y + 4); }
+      });
+      const s = Math.min(4, t * 4.6), k = Math.min(3, Math.floor(s)), n = Math.round(funnel[k] * (funnel[k + 1] / funnel[k]) ** Math.min(1, s - k));
+      $$("[data-n]").textContent = n.toLocaleString("en"); $$("[data-s]").textContent = stages[Math.min(4, Math.round(s))];
+      $$("[data-r]").textContent = t > 0.62 ? `Simulation ${Math.min(1000, Math.round(((t - 0.62) / 0.33) * 1000)).toLocaleString("en")} of 1,000` : "Reading signals";
+      bars.forEach((b, j) => { const calmed = Math.min(1, t / 0.7); b.style.width = `${params[j][1] * calmed + (50 + 45 * Math.sin(t * 25 + j * 1.7)) * (1 - calmed)}%`; });
+      const want = Math.min(log.length, Math.floor((t / 0.94) * (log.length + 0.5))); 
+      while (shownLines < want) { const [a, b] = log[shownLines++]; list.append(h("p", {}, h("b", {}, a), b)); list.scrollTop = list.scrollHeight; }
+    };
+    await new Promise((ok) => { const t0 = performance.now(); const f = (now) => { if (at !== run) return; const t = Math.min(1, Math.max(0, (now - t0) / LONG)); frame(t); if (t < 1) requestAnimationFrame(f); else ok(); }; requestAnimationFrame(f); });
+    await wait(1100);
   }
   function runApp() {
     const ids = Object.keys(T.RUN), done = ids.every((id) => S.lanes[id] >= 1), r = S.look && T.RUN[S.look];
@@ -370,7 +461,7 @@
   function detail(id, r) {
     const out = [h("h3", {}, r.out), h("p", { class: "dim" }, `For ${name(T.MAILS[id].from)}: “${T.MAILS[id].subj}”`)];
     if (r.checks) out.push(h("ul", { class: "ck" }, r.checks.map(([s, t]) => h("li", { class: s }, pic(s === "ok" ? "check" : "warn"), t))), h("div", { class: "dr" }, h("p", {}, r.ask)));
-    if (r.kind === "rows") out.push(kv(r.rows));
+    if (r.kind === "rows" || r.kind === "reply") out.push(kv(r.rows));
     if (r.kind === "kpi") out.push(h("div", { class: "kp" }, r.rows.map(([a, b, c]) => h("div", {}, h("span", {}, a), h("b", {}, b), h("i", {}, c)))));
     if (r.kind === "lp") out.push(h("div", { class: "tbl" }, h("table", {}, h("tbody", {}, r.rows.map(([a, b, c, d]) => h("tr", {}, h("td", {}, h("b", {}, a), h("small", {}, d)), h("td", {}, b), h("td", {}, c)))))));
     if (r.text) out.push(h("div", { class: "dr" }, h("span", {}, r.kind === "reply" || r.kind === "lp" ? "Reply, ready to send" : "Next"), h("p", {}, r.text)));
@@ -378,9 +469,9 @@
   }
 
   // ── The frame: chapters, the two clocks, the bar with the next step ──────────
-  const VIEW = { mail: mailApp, chat: chatApp, web: webApp, board: boardApp, wa: waApp, pf: pfApp };
+  const VIEW = { net: netApp, mail: mailApp, chat: chatApp, web: webApp, board: boardApp, wa: waApp, pf: pfApp };
   // Where a window opens: left, top, width and height, in parts of the desk.
-  const SPOT = { mail: [1.5, 3, 80, 90], chat: [24, 9, 68, 87], web: [28, 12, 62, 80], board: [6, 8, 93, 88], wa: [8, 4, 82, 90], pf: [8, 4, 90, 92], pn: [62, 8, 37, 86] };
+  const SPOT = { net: [5, 4, 80, 92], mail: [1.5, 3, 80, 90], chat: [24, 9, 68, 87], web: [22, 10, 68, 82], board: [2.5, 8, 96.5, 88], wa: [8, 4, 82, 90], pf: [8, 4, 90, 92], pn: [62, 8, 37, 86] };
   const WIN = {};
   function windowOf(app) {
     if (WIN[app]) return WIN[app];
@@ -410,18 +501,20 @@
   function draw(app, node, z) {
     const w = windowOf(app), keep = {};
     if (w.el.hidden) { if (!w.el.style.left) spot(app, w.el); w.el.hidden = false; w.el.classList.remove("pop"); void w.el.offsetWidth; w.el.classList.add("pop"); }
-    for (const el of w.body.querySelectorAll("[data-scroll]")) keep[el.dataset.scroll] = el.scrollTop;
+    for (const el of w.body.querySelectorAll("[data-scroll]")) keep[el.dataset.scroll] = [el.scrollTop, el.scrollLeft];
     w.body.replaceChildren(node);
     w.el.style.zIndex = z; w.el.classList.toggle("top", app === S.app || app === "pn");
-    for (const el of w.body.querySelectorAll("[data-scroll]")) el.scrollTop = "end" in el.dataset && (app === "chat" || keep[el.dataset.scroll] === undefined) ? el.scrollHeight : keep[el.dataset.scroll] || 0;
+    for (const el of w.body.querySelectorAll("[data-scroll]")) { const k = keep[el.dataset.scroll]; el.scrollTop = "end" in el.dataset && (app === "chat" || !k) ? el.scrollHeight : k ? k[0] : 0; if (k) el.scrollLeft = k[1]; }
   }
   function paint() {
     document.body.dataset.mode = S.mode;
-    const unread = S.ch === 3 ? 0 : listFor(S.ch).filter((id) => !S.read.has(id) && !S.told[id]).length;
-    $("dock").replaceChildren(...appsFor().map((a) => h("button", { type: "button", "data-tab": a, class: `t-${a}${S.up.includes(a) ? " up" : ""}`, "aria-label": `Open ${APPS[a]}` }, a === "pf" ? mark() : pic(a), h("span", {}, APPS[a]), a === "mail" && unread ? h("i", {}, unread) : a === "wa" && S.ch === 3 && S.mode === "hand" && S.i < 1 ? h("i", {}, 6) : null)));
+    const unread = is("phone") ? 0 : listFor(S.ch).filter((id) => !S.read.has(id) && !S.told[id]).length;
+    $("dock").replaceChildren(...appsFor().map((a) => h("button", { type: "button", "data-tab": a, class: `t-${a}${S.up.includes(a) ? " up" : ""}`, "aria-label": `Open ${APPS[a]}` }, a === "pf" ? mark() : pic(a), h("span", {}, APPS[a]), a === "mail" && unread ? h("i", {}, unread) : a === "wa" && is("phone") && S.mode === "hand" && S.i < 1 ? h("i", {}, 6) : null)));
     for (const [a, w] of Object.entries(WIN)) if (a === "pn" ? !panelUp() : !S.up.includes(a)) w.el.hidden = true;
     S.up.forEach((a, i) => draw(a, VIEW[a](), i + 1));
     if (panelUp()) draw("pn", panel(), 20);
+    const at = S.cell && WIN.board && WIN.board.body.querySelector(".at"); // the column being filled stays in view
+    if (at) { const g = at.closest("[data-scroll]"), a = at.getBoundingClientRect(), b = g.getBoundingClientRect(); if (at.tagName === "TH") g.scrollLeft = 0; else if (a.right > b.right) g.scrollLeft += a.right - b.right + 30; }
     $("appname").textContent = APPS[S.app];
     chapters(); clocks(); bar(); hot();
   }
@@ -520,7 +613,7 @@
   function finish() {
     run++; S.busy = false; $("pointer").hidden = true;
     tally().min = total(S.ch, S.mode);
-    veil(S.mode === "hand" ? "rewind" : S.ch === 3 ? "end" : "next");
+    veil(S.mode === "hand" ? "rewind" : S.ch === T.CHAPTERS.length - 1 ? "end" : "next");
   }
 
   // ── Full screens in between ─────────────────────────────────────────────────
@@ -543,7 +636,7 @@
       kids = [h("p", { class: "eye" }, `${c.name}, by hand`), digits, h("h2", {}, `${span(hand)} gone.`), h("p", { class: "got" }, c.got, "."), a.clicks > 3 ? h("p", { class: "dim" }, `You clicked ${a.clicks} times${a.moves ? `, changed apps ${a.moves} times` : ""} and typed ${a.chars.toLocaleString("en")} characters.`) : null, b, h("p", { class: "dim" }, "Now the same thing with Paperfinch.")];
     } else if (kind === "next") {
       const b = main(`Next: ${T.CHAPTERS[S.ch + 1].name.toLowerCase()}`, () => { clearTimeout(veilT); lift(() => scene(S.ch + 1, "hand")); });
-      kids = [h("p", { class: "eye" }, `${c.name}, with Paperfinch`), h("div", { class: "vs" }, race("By hand", hand, hand), race("Paperfinch", pf, hand)), h("h2", {}, `${span(hand - pf)} back.`), h("p", { class: "got" }, c.pfgot, "."), b];
+      kids = [h("p", { class: "eye" }, `${c.name}, with Paperfinch`), h("div", { class: "vs" }, race("By hand", hand, hand), race("Paperfinch", pf, hand)), h("h2", {}, `${span(hand - pf)} back.`), h("p", { class: "got" }, c.pfgot, "."), c.how ? h("p", { class: "dim" }, c.how) : null, b];
     } else kids = end();
     box.replaceChildren(h("div", { class: `veil-b v-${kind}` }, kids)); box.hidden = false; box.className = `veil ${kind}`;
     const b = $("veil-go"); if (b) b.focus({ preventScroll: true });

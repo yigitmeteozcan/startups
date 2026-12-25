@@ -135,6 +135,8 @@ kbd { font: 500 11px/1.5 var(--mono); color: var(--text2); background: rgba(255,
 .has-dock body { padding-bottom: 100px; }
 .dock-line { width: 1px; margin: 3px 2px 20px; background: rgba(255, 255, 255, .3); }
 .tile-pf .pf-mark { width: 20px; height: 23px; margin: 0; }
+.app .tile .tile-go { position: absolute; right: -5px; bottom: -4px; width: 19px; height: 19px; min-width: 0; padding: 0; border: 0; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 2px #fff; }
+.app .tile .tile-go::after { content: ""; position: absolute; left: 7px; top: 5px; border-left: 7px solid #fff; border-top: 4.5px solid transparent; border-bottom: 4.5px solid transparent; }
 .app { display: grid; justify-items: center; gap: 3px; width: 56px; color: #fff; text-decoration: none; }
 .app:focus-visible { outline-color: #fff; }
 .tile { position: relative; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 12px; background: var(--paper); color: var(--ink); box-shadow: 0 4px 12px rgba(8, 12, 70, .35), inset 0 0 0 1px rgba(255, 255, 255, .22); transition: transform .25s var(--ease); }
@@ -1405,7 +1407,7 @@ body:has(.found:not([hidden])) { --strip: 56px; }
   .mb-find { padding: 7px 9px; border-color: transparent; background: none; }
   .mb-find svg { width: 20px; height: 20px; }
   .dock { gap: 1px; padding-inline: 6px; border-radius: 20px; }
-  .dock-line, .app-pf { display: none; }
+  .dock-line { display: none; }
   .app { width: calc((100vw - 34px) / 7.5); max-width: 58px; }
   .tile { width: 38px; height: 38px; border-radius: 10px; }
   .tile svg { width: 23px; height: 23px; }
