@@ -13,11 +13,12 @@
 // (src/patents.js, data/_state/park-patents.json).
 //
 // Env: SITES_BATCH (default 1700), SITES_CONCURRENCY (40), SITES_BUDGET_MIN (40),
-// PARKS_BATCH (1700, 0: don't look).
+// PARKS_BATCH (1700, 0: don't look), BROWSER_BATCH (400, 0: don't).
 
 const fs = require('fs');
 const path = require('path');
-const { checkWebsites, loadWebsites, saveWebsites } = require('../src/websites');
+const { checkWebsites, loadWebsites, saveWebsites, sitesOf } = require('../src/websites');
+const { readSilent } = require('../src/browser-read');
 const { asSites, withFound } = require('../src/technoparks');
 const { waiting, candidates, askAll } = require('../src/park-found');
 const { loadRaisers } = require('../src/turkey');
@@ -69,6 +70,15 @@ async function main() {
   // No network at all looks like "everything is down": then remember nothing.
   if (stats.checked >= 50 && !stats.ok) throw new Error(`none of ${stats.checked} sites opened; nothing saved.`);
   saveWebsites(rootDir, state);
+  // Sites that are empty until their script runs, read as a visitor sees them.
+  const more = Number(process.env.BROWSER_BATCH ?? 400);
+  const read = more ? await readSilent(sitesOf(companies), state, { batch: more }) : { asked: 0 };
+  if (read.asked) {
+    saveWebsites(rootDir, state);
+    const line = `Silent sites read in a browser: ${read.asked.toLocaleString()} asked, ${read.told.toLocaleString()} say what they do, ${read.left.toLocaleString()} left.`;
+    console.log(`✅ ${line}`);
+    if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n\n`);
+  }
   const n = (k) => (stats[k] || 0).toLocaleString();
   const line = `Websites: ${n('checked')} checked, ${n('ok')} open, ${n('moved')} moved, ${n('parked')} for sale or parked, ${n('down')} failing, ${n('unknown')} no answer; ${n('known')} known, ${n('left')} left for next time.`;
   console.log(`✅ ${line}`);

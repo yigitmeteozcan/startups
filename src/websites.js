@@ -400,7 +400,8 @@ function seatOf(html) {
 }
 
 // Looks at one website. `want.description`: also keep the page's description.
-async function checkSite(start, { want = {}, ...opts } = {}) {
+// `visit`: another way to open its pages (src/browser-read.js).
+async function checkSite(start, { want = {}, visit: open = visit, ...opts } = {}) {
   const from = new URL(start).hostname;
   let rules = '';
   try {
@@ -414,7 +415,7 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
     } catch (err) {
       if (err.kind === 'down') throw err;
     }
-    const { res, url } = await visit(start, opts);
+    const { res, url } = await open(start, opts);
     const host = new URL(url).hostname;
     if (PARKING_HOSTS.test(host) && !PARKING_HOSTS.test(from)) { if (res.body) res.body.cancel().catch(() => {}); return { s: 'parked' }; }
     const type = res.headers.get('content-type') || '';
@@ -444,7 +445,7 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
       if (next) read.add(next);
       if (next && robotsAllow(rules, new URL(next).pathname)) {
         try {
-          const page = await visit(next, opts);
+          const page = await open(next, opts);
           const there = new URL(page.url).hostname;
           if (page.res.ok && baseDomain(there) === baseDomain(host) && /html|^$/i.test(page.res.headers.get('content-type') || '')) { const text = await readText(page.res); place = placeOf(text, there); if (want.park && !seat.length) seat = seatOf(text); }
           else if (page.res.body) page.res.body.cancel().catch(() => {});
@@ -461,7 +462,7 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
         if (read.has(one) || !robotsAllow(rules, new URL(one).pathname)) continue;
         read.add(one);
         try {
-          const page = await visit(one, opts);
+          const page = await open(one, opts);
           if (page.res.ok && baseDomain(new URL(page.url).hostname) === baseDomain(host) && /html|^$/i.test(page.res.headers.get('content-type') || '')) seat = seatOf(await readText(page.res));
           else if (page.res.body) page.res.body.cancel().catch(() => {});
         } catch (_) { /* then the other pages are all we have */ }
@@ -475,7 +476,7 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
       const about = !out.f && addressPage(html, url, [2]);
       if (about && robotsAllow(rules, new URL(about).pathname)) {
         try {
-          const page = await visit(about, opts);
+          const page = await open(about, opts);
           if (page.res.ok && baseDomain(new URL(page.url).hostname) === baseDomain(host) && /html|^$/i.test(page.res.headers.get('content-type') || '')) note(founding(await readText(page.res)));
           else if (page.res.body) page.res.body.cancel().catch(() => {});
         } catch (_) { /* then nothing is known */ }
@@ -489,7 +490,7 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
       for (const next of [...new Set([about, offer, ...usual].filter((u) => u && u !== url))]) {
         if (!robotsAllow(rules, new URL(next).pathname)) continue;
         try {
-          const page = await visit(next, opts);
+          const page = await open(next, opts);
           if (page.res.ok && baseDomain(new URL(page.url).hostname) === baseDomain(host) && /html|^$/i.test(page.res.headers.get('content-type') || '')) parts.push(whatItDoes(await readText(page.res), 500));
           else if (page.res.body) page.res.body.cancel().catch(() => {});
         } catch (_) { /* then the home page is all we have */ }
@@ -618,7 +619,7 @@ function remember(prev, result, now = Date.now()) {
   if (result.s === 'unknown' && prev && prev.s !== 'unknown') return { ...prev, at, why: result.why }; // blocked today: keep what we knew
   const next = { at, ...result };
   // Links seen before stay when the page shows none today.
-  if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd', 'h', 'p', 'nm', 'a', 'pr', 'pk']) if (!next[k] && prev[k]) next[k] = prev[k];
+  if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd', 'h', 'p', 'nm', 'a', 'pr', 'pk', 'b']) if (!next[k] && prev[k]) next[k] = prev[k];
   if (result.s === 'ok' && prev && prev.f && prev.fs && !next.f) Object.assign(next, { f: prev.f, fs: prev.fs });
   if (result.s === 'ok' && prev && prev.c && !next.c) Object.assign(next, { c: prev.c, cf: prev.cf, ...(prev.q ? { q: 1 } : {}) });
   // Seen again with the same answer: noted here (`n`), without a new day in
@@ -736,4 +737,4 @@ function saveWebsites(rootDir, state) {
 
 const isTaken = (text) => PARKED.test(text) || TAKEN_PAGE.test(text) || CLOSED.test(text.slice(0, 400)) || BLANK.test(text);
 
-module.exports = { whatItDoes, menuOf, otherWays, ownName, seatPages, seatOf, visit, readText, isTaken, foundedIn, withoutNames, MAILBOX, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
+module.exports = { UA, sitesOf, whatItDoes, menuOf, otherWays, ownName, seatPages, seatOf, visit, readText, isTaken, foundedIn, withoutNames, MAILBOX, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
