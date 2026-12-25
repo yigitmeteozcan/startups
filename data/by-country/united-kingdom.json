@@ -10351,7 +10351,12 @@
     },
     "id": "techstars-videolity",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "qnbeyond"
+    ],
+    "sameAs": [
+      "qnbeyond-videolity"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -33415,7 +33420,12 @@
     },
     "id": "antler-flowla",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "qnbeyond"
+    ],
+    "sameAs": [
+      "qnbeyond-flowla"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -53105,12 +53115,18 @@
     "country": "United Kingdom",
     "alsoIn": [
       "cdl",
-      "itucekirdek"
+      "itucekirdek",
+      "pilot",
+      "turkeyprograms",
+      "vc212"
     ],
     "tagsVia": "description",
     "sameAs": [
       "itucekirdek-syntonym",
-      "cdl-syntonym"
+      "cdl-syntonym",
+      "pilot-syntonym",
+      "turkeyprograms-syntonym",
+      "vc212-syntonym"
     ],
     "websiteFrom": "itucekirdek-syntonym",
     "websiteStatus": "ok",
@@ -65235,7 +65251,12 @@
     },
     "id": "sosv-aksense",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-aksense"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -71404,11 +71425,17 @@
     "country": "United Kingdom",
     "alsoIn": [
       "alchemist",
-      "itucekirdek"
+      "itucekirdek",
+      "pilot",
+      "turkeyprograms",
+      "vc212"
     ],
     "sameAs": [
       "alchemist-syntonym",
-      "itucekirdek-syntonym"
+      "itucekirdek-syntonym",
+      "pilot-syntonym",
+      "turkeyprograms-syntonym",
+      "vc212-syntonym"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -77334,7 +77361,12 @@
     },
     "id": "seedcamp-ai-build",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "vc212"
+    ],
+    "sameAs": [
+      "vc212-aibuild"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -77381,7 +77413,6 @@
         "url": "https://funding.tech.eu/deals/4CFB3960-27F9-4334-F617-08D91092C887"
       }
     ],
-    "countryVia": "round",
     "raiseSoon": {
       "months": 6,
       "chance": 8,
@@ -98479,5 +98510,158 @@
         "url": "https://funding.tech.eu/deals/CF6D712F-F938-4B50-A1B1-28CF97A0F80B"
       }
     ]
+  },
+  {
+    "source": "vc212",
+    "name": "Aibuild",
+    "description": "Software for large 3D printing.",
+    "logo": "",
+    "website": "https://ai-build.com",
+    "sourceUrl": "https://212.vc/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "AI"
+    ],
+    "year": "",
+    "program": "212 NexT",
+    "programSlugs": [
+      "vc212"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ai-build",
+      "twitter": "https://x.com/ai_build",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "id": "vc212-aibuild",
+    "country": "United Kingdom",
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-ai-build"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-12-17",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "212 NexT",
+          "ACT Venture partners",
+          "Atlas Ventures",
+          "Driventure",
+          "Force Over Mass Capital",
+          "IQ Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/F4A1D93A-1A7C-486B-BCAD-85D8897251F1"
+      },
+      {
+        "date": "2023-10-19",
+        "stage": "Series A",
+        "amountEur": 8050767,
+        "investors": [
+          "IQ Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/E152CEDB-A86D-4A7D-9030-C829F36E0192"
+      },
+      {
+        "date": "2022-06-09",
+        "stage": "",
+        "amountEur": 2978684,
+        "investors": [
+          "ACT Venture partners",
+          "SuperSeed Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/39408F70-9EBD-4266-B43C-FAAB381E09F3"
+      },
+      {
+        "date": "2021-02-09",
+        "stage": "Seed",
+        "amountEur": 829000,
+        "investors": [
+          "SuperSeed Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/4CFB3960-27F9-4334-F617-08D91092C887"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "a"
+    }
+  },
+  {
+    "source": "vc212",
+    "name": "Bolt Insight",
+    "description": "Market research with AI interviews.",
+    "logo": "",
+    "website": "https://boltinsight.com",
+    "sourceUrl": "https://212.vc/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Data"
+    ],
+    "year": "",
+    "program": "212 Growth Fund",
+    "programSlugs": [
+      "vc212"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "vc212-bolt-insight",
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-12-10",
+        "stage": "",
+        "amountEur": 8008237,
+        "investors": [
+          "Active Partners",
+          "Pembroke VCT",
+          "TIBAS Ventures",
+          "Velocity Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A07EFB3F-29F1-43BF-B0ED-6F7A63C5F6CC"
+      },
+      {
+        "date": "2022-06-24",
+        "stage": "",
+        "amountEur": 1486482,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/BFECA295-85AF-4443-ADB5-ED8D36E1D940"
+      }
+    ],
+    "countryVia": "round"
   }
 ]

@@ -1959,7 +1959,12 @@
     },
     "id": "techstars-asepha",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "qnbeyond"
+    ],
+    "sameAs": [
+      "qnbeyond-asepha"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@asepha.ai"
@@ -20194,10 +20199,12 @@
     "id": "techstars-cubtale",
     "country": "United States",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "workup"
     ],
     "sameAs": [
-      "cdl-cubtale"
+      "cdl-cubtale",
+      "workup-cubtale"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -30007,7 +30014,12 @@
     },
     "id": "techstars-ekos",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "qnbeyond"
+    ],
+    "sameAs": [
+      "qnbeyond-ekos-ai"
+    ]
   },
   {
     "source": "techstars",
@@ -38826,9 +38838,14 @@
     "extra": {},
     "id": "yc-bluedot",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "pilot"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "pilot-bluedot"
+    ],
     "latestNews": {
       "title": "How credit cards are getting in on the electric vehicle spending trend - MarketWatch",
       "url": "https://www.marketwatch.com/story/how-credit-cards-are-getting-in-on-the-electric-vehicle-spending-trend-11644614659?mod=credit-cards",
@@ -50373,9 +50390,14 @@
     "extra": {},
     "id": "yc-hockeystack",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "qnbeyond"
+    ],
     "founded": 2022,
     "partner": "Diana Hu",
+    "sameAs": [
+      "qnbeyond-hockeystack"
+    ],
     "latestNews": {
       "title": "HockeyStack raises $20 million for marketing analytics and attribution",
       "url": "https://www.axios.com/2025/01/28/hockeystack-revenue-analytics-software",
@@ -84081,12 +84103,18 @@
     "country": "United Kingdom",
     "alsoIn": [
       "cdl",
-      "itucekirdek"
+      "itucekirdek",
+      "pilot",
+      "turkeyprograms",
+      "vc212"
     ],
     "tagsVia": "description",
     "sameAs": [
       "itucekirdek-syntonym",
-      "cdl-syntonym"
+      "cdl-syntonym",
+      "pilot-syntonym",
+      "turkeyprograms-syntonym",
+      "vc212-syntonym"
     ],
     "websiteFrom": "itucekirdek-syntonym",
     "websiteStatus": "ok",
@@ -84288,9 +84316,14 @@
       "country": "Türkiye"
     },
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "vc212"
+    ],
     "tagsVia": "description",
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "vc212-phitech"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -85028,7 +85061,7 @@
     "name": "Bugbounter",
     "description": "Reliable Address to Discover and Fix Critical Cybersecurity Vulnerabilities Before You're Hacked",
     "logo": "",
-    "website": "",
+    "website": "https://bugbounter.com",
     "location": "Istanbul, Turkey",
     "region": "",
     "subregion": "",
@@ -85075,8 +85108,14 @@
       "country": "Turkey"
     },
     "country": "Turkey",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": [
+      "kworks"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "kworks-bugbounter"
+    ],
+    "websiteFrom": "kworks-bugbounter"
   },
   {
     "id": "alchemist-qubik-logtech",
@@ -139741,5 +139780,5902 @@
     "country": "Sweden",
     "alsoIn": [],
     "id": "eic-neogap-therapeutics"
+  },
+  {
+    "source": "workup",
+    "name": "Artcomun",
+    "description": "Marketplace where artists show and sell their work.",
+    "logo": "",
+    "website": "https://artcomun.com",
+    "sourceUrl": "https://egirisim.com/2023/03/17/workup-girisimcilik-programinin-11-donemine-secilen-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Art",
+      "E-commerce"
+    ],
+    "year": 2023,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-artcomun",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Compactive",
+    "description": "Studio for casual games and tools for game developers.",
+    "logo": "",
+    "website": "https://compactive.tech",
+    "sourceUrl": "https://egirisim.com/2023/12/25/workup-gamingin-ilk-doneminden-mezun-olan-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Workup Gaming",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-compactive",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Droneqube",
+    "description": "Station that swaps batteries and refills spray drones by robot.",
+    "logo": "",
+    "website": "https://www.metltd.net",
+    "sourceUrl": "https://egirisim.com/2023/03/17/workup-girisimcilik-programinin-11-donemine-secilen-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture",
+      "Robotics"
+    ],
+    "year": 2023,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-droneqube",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "workup",
+    "name": "Funly",
+    "description": "Games that teach children while they play.",
+    "logo": "",
+    "website": "https://funlygames.com",
+    "sourceUrl": "https://egirisim.com/2023/12/25/workup-gamingin-ilk-doneminden-mezun-olan-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education",
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Workup Gaming",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-funly",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Funrika",
+    "description": "Mobile games.",
+    "logo": "",
+    "website": "https://www.funrika.com",
+    "sourceUrl": "https://egirisim.com/2023/12/25/workup-gamingin-ilk-doneminden-mezun-olan-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Workup Gaming",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-funrika",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Gamester",
+    "description": "More than 1,000 learning games, videos and books for children up to six, without ads.",
+    "logo": "",
+    "website": "https://kids.gamester.com.tr",
+    "sourceUrl": "https://egirisim.com/2023/12/25/workup-gamingin-ilk-doneminden-mezun-olan-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Workup Gaming",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-gamester",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "tinyminies.com"
+  },
+  {
+    "source": "workup",
+    "name": "Getmobil",
+    "description": "Refurbished phones and second-hand electronics with a warranty.",
+    "logo": "",
+    "website": "https://getmobil.com",
+    "sourceUrl": "https://egirisim.com/2023/10/18/workup-girisimcilik-programinin-11-ve-workup-agrinin-2-doneminden-mezun-olan-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/getmobil",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-getmobil",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms",
+      "vc212"
+    ],
+    "sameAs": [
+      "turkeyprograms-getmobil",
+      "vc212-getmobil"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-12-24",
+        "stage": "Series A",
+        "amountEur": 18664631,
+        "investors": [
+          "212 (Fund II)",
+          "2150 VC",
+          "Arya VC",
+          "Dutch Funders Fund",
+          "Endeavor Catalyst",
+          "Logo Ventures (II)",
+          "Lowercarbon Capital",
+          "Maxis Yenilikçi GSYF",
+          "TechOne VC",
+          "International Finance Corporation (IFC)"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
+        ],
+        "url": "https://funding.tech.eu/deals/DA5EC73C-1FB3-44DD-9B70-621A5830B653"
+      },
+      {
+        "date": "2024-02-13",
+        "stage": "Seed",
+        "amountEur": 3706106,
+        "investors": [
+          "Arya",
+          "Dutch Founders Fund (DFF)",
+          "Logo Ventures",
+          "Maxis",
+          "TechOne VC"
+        ],
+        "url": "https://funding.tech.eu/deals/DD578985-775B-43D5-8EC3-B4175E630C14"
+      },
+      {
+        "date": "2022-09-20",
+        "stage": "Seed",
+        "amountEur": 1476757,
+        "investors": [
+          "Galata Business Angels (GBA)"
+        ],
+        "url": "https://funding.tech.eu/deals/C277331F-FB39-4C79-BD00-F99CA95E66C5"
+      }
+    ]
+  },
+  {
+    "source": "workup",
+    "name": "Heybooster",
+    "description": "Turns the marketing data of online shops into a to-do list.",
+    "logo": "",
+    "website": "https://www.heybooster.ai",
+    "sourceUrl": "https://egirisim.com/2023/10/18/workup-girisimcilik-programinin-11-ve-workup-agrinin-2-doneminden-mezun-olan-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "E-commerce"
+    ],
+    "year": 2023,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-heybooster",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Homster",
+    "description": "Shows home buyers their future home in their own style, with a virtual tour.",
+    "logo": "",
+    "website": "https://www.homster.co",
+    "sourceUrl": "https://egirisim.com/2023/10/18/workup-girisimcilik-programinin-11-ve-workup-agrinin-2-doneminden-mezun-olan-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Real Estate",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-homster",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot"
+    ],
+    "sameAs": [
+      "pilot-homster"
+    ]
+  },
+  {
+    "source": "workup",
+    "name": "Hyperactive",
+    "description": "Learning games that get children moving.",
+    "logo": "",
+    "website": "https://hyperactive.games",
+    "sourceUrl": "https://egirisim.com/2023/12/25/workup-gamingin-ilk-doneminden-mezun-olan-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education",
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Workup Gaming",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-hyperactive",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Kidlab",
+    "description": "Brain-building activities for children aged 2 to 8.",
+    "logo": "",
+    "website": "https://www.kidlab.app",
+    "sourceUrl": "https://egirisim.com/2023/12/25/workup-gamingin-ilk-doneminden-mezun-olan-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education",
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Workup Gaming",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-kidlab",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Kozalak",
+    "description": "Finds forest fires early with sensors that talk by satellite.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/10/18/workup-girisimcilik-programinin-11-ve-workup-agrinin-2-doneminden-mezun-olan-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "IoT"
+    ],
+    "year": 2023,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-kozalak",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-kozalak-forest-guard"
+    ]
+  },
+  {
+    "source": "workup",
+    "name": "Mobiqu",
+    "description": "Smart boxes for deliveries, also for goods that must stay cold.",
+    "logo": "",
+    "website": "https://mobiqu.com",
+    "sourceUrl": "https://egirisim.com/2023/03/17/workup-girisimcilik-programinin-11-donemine-secilen-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics",
+      "IoT"
+    ],
+    "year": 2023,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-mobiqu",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-mobiqu"
+    ]
+  },
+  {
+    "source": "workup",
+    "name": "Move On",
+    "description": "Kits that make tractors drive by themselves.",
+    "logo": "",
+    "website": "https://moveon.ai",
+    "sourceUrl": "https://egirisim.com/2023/10/18/workup-girisimcilik-programinin-11-ve-workup-agrinin-2-doneminden-mezun-olan-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture",
+      "Robotics"
+    ],
+    "year": 2023,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-move-on",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-move-on"
+    ]
+  },
+  {
+    "source": "workup",
+    "name": "Nanomik",
+    "description": "Nanomik Bio produces natural biopreservatives to protect fresh fruit and vegatables against microbial pathogens in whole post-harvest stage. Nanomik's product Mikoks is %100 natural and eco-friendly.",
+    "logo": "",
+    "website": "https://www.nanomik-tech.com",
+    "sourceUrl": "https://egirisim.com/2023/10/18/workup-girisimcilik-programinin-11-ve-workup-agrinin-2-doneminden-mezun-olan-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-nanomik",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "plugandplay",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "plugandplay-nanomik-biotechnology-co",
+      "itucekirdek-nanomik",
+      "turkeyprograms-nanomik"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "workup",
+    "name": "OYEDU",
+    "description": "Turns the school curriculum into a mobile game.",
+    "logo": "",
+    "website": "https://www.mindmazegame.com",
+    "sourceUrl": "https://egirisim.com/2023/12/25/workup-gamingin-ilk-doneminden-mezun-olan-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education",
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Workup Gaming",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-oyedu",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-oyedu"
+    ]
+  },
+  {
+    "source": "workup",
+    "name": "Pangea VR",
+    "description": "Learning games for children under 12 on consoles.",
+    "logo": "",
+    "website": "https://pangeavr.com",
+    "sourceUrl": "https://egirisim.com/2023/12/25/workup-gamingin-ilk-doneminden-mezun-olan-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education",
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Workup Gaming",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-pangea-vr",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Pivony",
+    "description": "Pivony is developing a B2B SaaS Platform for Brands and Companies to understand their Customers much better",
+    "logo": "",
+    "website": "https://pivony.com",
+    "sourceUrl": "https://egirisim.com/2023/10/18/workup-girisimcilik-programinin-11-ve-workup-agrinin-2-doneminden-mezun-olan-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/pivonyai",
+      "twitter": "https://x.com/pivonycom",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-pivony",
+    "country": "Turkey",
+    "alsoIn": [
+      "startupwiseguys",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "startupwiseguys-pivony",
+      "turkeyprograms-pivony"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@pivony.com"
+  },
+  {
+    "source": "workup",
+    "name": "Quin AI",
+    "description": "Quin AI is a deep learning-AI system dedicated to behaviour prediction for online growth and profitability. They closed a £1.5M in funding in October 2024.",
+    "logo": "",
+    "website": "https://www.quinengine.com",
+    "sourceUrl": "https://egirisim.com/2023/03/17/workup-girisimcilik-programinin-11-donemine-secilen-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Gonca Gulser",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/quin-audience-engine",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-quin-ai",
+    "country": "Turkey",
+    "alsoIn": [
+      "founderinstitute"
+    ],
+    "sameAs": [
+      "founderinstitute-quin-ai"
+    ],
+    "foundersFrom": "founderinstitute-quin-ai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "workup",
+    "name": "Ratic",
+    "description": "Game items that work in more than one game.",
+    "logo": "",
+    "website": "https://ratic.io",
+    "sourceUrl": "https://egirisim.com/2023/03/17/workup-girisimcilik-programinin-11-donemine-secilen-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming",
+      "Web3"
+    ],
+    "year": 2023,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-ratic",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Tunga Games",
+    "description": "A local game studio that produces educational and social games.",
+    "logo": "",
+    "website": "https://tungasoft.com",
+    "sourceUrl": "https://egirisim.com/2023/12/25/workup-gamingin-ilk-doneminden-mezun-olan-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Workup Gaming",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-tunga-games",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Werover",
+    "description": "Werover provides predictive maintenance solutions for the renewable energy sector using AI and IoT technologies.",
+    "logo": "",
+    "website": "https://www.werover.com",
+    "sourceUrl": "https://egirisim.com/2023/10/18/workup-girisimcilik-programinin-11-ve-workup-agrinin-2-doneminden-mezun-olan-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/werovercom",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-werover",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "pilot",
+      "vc212"
+    ],
+    "sameAs": [
+      "itucekirdek-werover",
+      "pilot-werover",
+      "vc212-werover"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@werover.com",
+    "rounds": [
+      {
+        "date": "2025-05-28",
+        "stage": "",
+        "amountEur": 1502165,
+        "investors": [
+          "Alchemist Doha",
+          "Ata Akça",
+          "Burcu Gezegen",
+          "Cleantech Ventures",
+          "Erdem Holding",
+          "Founder One",
+          "Kerim Kotan",
+          "Yalın Karadoğan"
+        ],
+        "url": "https://funding.tech.eu/deals/627C7E78-E597-4264-91CF-1BAE8072C03E"
+      },
+      {
+        "date": "2023-05-18",
+        "stage": "",
+        "amountEur": 323684,
+        "investors": [
+          "Alchemy VC"
+        ],
+        "url": "https://funding.tech.eu/deals/99B2D151-FF1A-4624-8C85-56BA24199AD1"
+      }
+    ]
+  },
+  {
+    "source": "workup",
+    "name": "Yuyuto",
+    "description": "Studio for online strategy games such as Ticarium.",
+    "logo": "",
+    "website": "https://yuyutogames.com",
+    "sourceUrl": "https://egirisim.com/2023/12/25/workup-gamingin-ilk-doneminden-mezun-olan-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Workup Gaming",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-yuyuto",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Airdub",
+    "description": "AI dubbing and voice cloning for films and ads.",
+    "logo": "",
+    "website": "https://airdub.com.tr",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Media"
+    ],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-airdub",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Apollon Engine",
+    "description": "Makes royalty-free music from pictures and videos.",
+    "logo": "",
+    "website": "https://apollonengine.com",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Media"
+    ],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-apollon-engine",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Boly",
+    "description": "Boly is a mobile application that lets you discover fields, connect with athletes, track your performance, earn rewards as you play, and transform your sports experience.",
+    "logo": "",
+    "website": "https://www.boly.app",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-boly",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-boly"
+    ],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "kworks",
+    "name": "DeepSent",
+    "description": "Reads what people write on social media and measures the feeling in it.",
+    "logo": "",
+    "website": "https://deepsent.ai",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Data",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-deepsent",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "EventDAO",
+    "description": "Event tickets as NFTs, with a say for the community.",
+    "logo": "",
+    "website": "https://eventdao.io",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Web3"
+    ],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-eventdao",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Geeklyzer",
+    "description": "Geeklyzer, which finds creators and tracks rivals’ influencer campaigns for brands.",
+    "logo": "",
+    "website": "https://www.geeklyzer.com",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-geeklyzer",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-01-05",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "ŞirketOrtağım Angel Investor Network"
+        ],
+        "url": "https://funding.tech.eu/deals/3780F15F-A6A1-43A8-8DA1-69EE870E86DC"
+      }
+    ]
+  },
+  {
+    "source": "kworks",
+    "name": "Imperium",
+    "description": "Project management software for construction companies.",
+    "logo": "",
+    "website": "https://imperiumsoft.com",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Real Estate",
+      "SaaS"
+    ],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-imperium",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Materix",
+    "description": "Sustainable nano-materials.",
+    "logo": "",
+    "website": "https://materix.tech",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Materials",
+      "Climate"
+    ],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-materix",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@materix.tech",
+    "rounds": [
+      {
+        "date": "2025-05-14",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Decacorn Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/7A7AC241-68E5-41F7-8A27-58C6A0876D77"
+      }
+    ]
+  },
+  {
+    "source": "kworks",
+    "name": "Meetgate",
+    "description": "Meetgate is an AI-powered candidate assessment platform that objectively identifies candidates' skills and compatibility, enabling companies to find the right candidate in the shortest time.",
+    "logo": "",
+    "website": "https://meetgate.ai",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/meetgateai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-meetgate",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-meetgate"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-01-06",
+        "stage": "",
+        "amountEur": 239785,
+        "investors": [
+          "ŞirketOrtağım Angel Investor Network"
+        ],
+        "url": "https://funding.tech.eu/deals/6C968573-FA82-4B37-8D1A-F20B9E9EDE84"
+      }
+    ]
+  },
+  {
+    "source": "kworks",
+    "name": "Oxodes",
+    "description": "OXODES is a startup that develops personnel-independent quality control and measurement systems based on precise positioning with the help of hybrid technologies.",
+    "logo": "",
+    "website": "https://www.oxodes.com",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/oxodestech",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-oxodes",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-oxodes"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@oxodes.com"
+  },
+  {
+    "source": "kworks",
+    "name": "Patron Olsam",
+    "description": "Matches companies with trained, self-employed workers.",
+    "logo": "",
+    "website": "https://patronolsam.com",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HR Tech"
+    ],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-patron-olsam",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Phoyer",
+    "description": "Platform for making and watching augmented reality performances.",
+    "logo": "",
+    "website": "https://www.phoyer.app",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AR/VR",
+      "Media"
+    ],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-phoyer",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Renium",
+    "description": "Data management tools that need no code.",
+    "logo": "",
+    "website": "https://www.reniumglobal.com",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Data",
+      "SaaS"
+    ],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-renium",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Smartest Company",
+    "description": "Makes cameras smart with computer vision.",
+    "logo": "",
+    "website": "https://www.smartestcompany.co",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-smartest-company",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Ubicro",
+    "description": "Grows fresh produce indoors, in homes, cafes and restaurants.",
+    "logo": "",
+    "website": "https://www.ubicro.com",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture"
+    ],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-ubicro",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Ulawk",
+    "description": "Follows Turkish trade-registry notices daily: management, ownership and capital changes by e-mail, with company profiles and risk scores.",
+    "logo": "",
+    "website": "https://ulawk.com",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ulawk",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-ulawk",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "kworks",
+    "name": "Yuffi",
+    "description": "Finds a trusted hourly babysitter in minutes.",
+    "logo": "",
+    "website": "https://www.yuffi.co",
+    "sourceUrl": "https://egirisim.com/2023/03/14/kworks-2023-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2023,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-yuffi",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Agriverts",
+    "description": "Remote sensing and control for greenhouses and vertical farms.",
+    "logo": "",
+    "website": "https://agriverts.com",
+    "sourceUrl": "https://egirisim.com/2023/01/24/lonca-girisimcilik-merkezinin-sekizinci-donemine-kabul-edilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-agriverts",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "EconTech",
+    "description": "Software for finance, compliance and regulation management.",
+    "logo": "",
+    "website": "https://econtech.com.tr",
+    "sourceUrl": "https://egirisim.com/2023/11/03/lonca-girisimcilik-merkezinin-9-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/econtech-adv",
+      "twitter": "https://x.com/EconTechBilisim",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-econtech",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@econtech.com.tr"
+  },
+  {
+    "source": "lonca",
+    "name": "From Your Eyes",
+    "description": "Describes photos to visually impaired people, with AI and human reviewers.",
+    "logo": "",
+    "website": "https://fromyoureyes.app",
+    "sourceUrl": "https://egirisim.com/2023/11/03/lonca-girisimcilik-merkezinin-9-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-from-your-eyes",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-from-your-eyes",
+      "pilot-from-your-eyes"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "lonca",
+    "name": "GGlease",
+    "description": "GGlease is a marketplace that brings together machinery sellers and leasing companies providing financing, enabling firms seeking to invest in machinery and equipment to quickly and easily receive offers.",
+    "logo": "",
+    "website": "https://www.gglease.com",
+    "sourceUrl": "https://egirisim.com/2023/11/03/lonca-girisimcilik-merkezinin-9-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-gglease",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-gglease"
+    ],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "lonca",
+    "name": "Harcy",
+    "description": "Thermal insulation material is being developed from textile waste for use on building facades.",
+    "logo": "",
+    "website": "https://www.harcy.com.tr",
+    "sourceUrl": "https://egirisim.com/2023/01/24/lonca-girisimcilik-merkezinin-sekizinci-donemine-kabul-edilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-harcy",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "itucekirdek-harcy",
+      "turkeyprograms-harcy"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "lonca",
+    "name": "Jobtogo",
+    "description": "Makes it easy for companies to work with freelancers.",
+    "logo": "",
+    "website": "https://jobtogo.co",
+    "sourceUrl": "https://egirisim.com/2023/11/03/lonca-girisimcilik-merkezinin-9-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HR Tech"
+    ],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-jobtogo",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-jobtogo"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-01-14",
+        "stage": "Seed",
+        "amountEur": 220442,
+        "investors": [
+          "Ahu Serter",
+          "Alim Küçükpehlivan",
+          "APY Ventures Startup Fund",
+          "Lonca GSYF",
+          "Nazım Onur Bayındır",
+          "SGlobe GSYF",
+          "Uğur Mumay"
+        ],
+        "unnamedInvestors": [
+          "Undisclosed Investor"
+        ],
+        "url": "https://funding.tech.eu/deals/7C8BCA16-170C-4D81-B610-70EC2C2665F7"
+      }
+    ]
+  },
+  {
+    "source": "lonca",
+    "name": "LinqiApp",
+    "description": "Learn English by meeting people and playing tasks.",
+    "logo": "",
+    "website": "https://linqiapp.com",
+    "sourceUrl": "https://egirisim.com/2023/11/03/lonca-girisimcilik-merkezinin-9-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education",
+      "Social"
+    ],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-linqiapp",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Microhobist",
+    "description": "Products that bring tired soil back to life.",
+    "logo": "",
+    "website": "https://www.mikrohobist.com",
+    "sourceUrl": "https://egirisim.com/2023/01/24/lonca-girisimcilik-merkezinin-sekizinci-donemine-kabul-edilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture",
+      "Biotech"
+    ],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-microhobist",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "MUUVTO",
+    "description": "Freight marketplace that fills trucks on the way back.",
+    "logo": "",
+    "website": "https://www.muuvto.com",
+    "sourceUrl": "https://egirisim.com/2023/11/03/lonca-girisimcilik-merkezinin-9-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-muuvto",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Pooly",
+    "description": "Carpooling app.",
+    "logo": "",
+    "website": "https://www.poolytech.com",
+    "sourceUrl": "https://egirisim.com/2023/01/24/lonca-girisimcilik-merkezinin-sekizinci-donemine-kabul-edilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-pooly",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Preptest",
+    "description": "Exam preparation with personal plans and tests.",
+    "logo": "",
+    "website": "https://www.prep-test.com",
+    "sourceUrl": "https://egirisim.com/2023/11/03/lonca-girisimcilik-merkezinin-9-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-preptest",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Qpien",
+    "description": "One inbox for WhatsApp, Instagram, live chat, email and calls, with AI replies.",
+    "logo": "",
+    "website": "https://www.qpien.com",
+    "sourceUrl": "https://egirisim.com/2023/01/24/lonca-girisimcilik-merkezinin-sekizinci-donemine-kabul-edilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-qpien",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "source": "lonca",
+    "name": "RateMe",
+    "description": "Improves the online sales of fashion brands with AI.",
+    "logo": "",
+    "website": "https://rateme.softr.app",
+    "sourceUrl": "https://egirisim.com/2023/01/24/lonca-girisimcilik-merkezinin-sekizinci-donemine-kabul-edilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fashion",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-rateme",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Robeff",
+    "description": "Driverless electric robots that carry people and goods in closed areas.",
+    "logo": "",
+    "website": "https://www.robeff.com",
+    "sourceUrl": "https://egirisim.com/2023/01/24/lonca-girisimcilik-merkezinin-sekizinci-donemine-kabul-edilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-robeff",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-robeff",
+      "turkeyprograms-robeff"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "lonca",
+    "name": "Scoutify",
+    "description": "Connects companies with headhunters.",
+    "logo": "",
+    "website": "https://www.scoutify.co",
+    "sourceUrl": "https://egirisim.com/2023/01/24/lonca-girisimcilik-merkezinin-sekizinci-donemine-kabul-edilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HR Tech"
+    ],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-scoutify",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Shipicons",
+    "description": "Helps small companies export with less supply chain cost.",
+    "logo": "",
+    "website": "https://shipicons.com",
+    "sourceUrl": "https://egirisim.com/2023/11/03/lonca-girisimcilik-merkezinin-9-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Logistics"
+    ],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-shipicons",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-shipicons"
+    ]
+  },
+  {
+    "source": "lonca",
+    "name": "Tech2Bio",
+    "description": "Finds bee diseases early.",
+    "logo": "",
+    "website": "https://tech2biology.com.tr",
+    "sourceUrl": "https://egirisim.com/2023/11/03/lonca-girisimcilik-merkezinin-9-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture",
+      "IoT"
+    ],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-tech2bio",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "VISIGHT",
+    "description": "Face and identity recognition, computer vision and electro-optical systems.",
+    "logo": "",
+    "website": "https://www.visight.com.tr",
+    "sourceUrl": "https://egirisim.com/2023/11/03/lonca-girisimcilik-merkezinin-9-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-visight",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Wearintels",
+    "description": "Wearable systems for stock, assembly and delivery work.",
+    "logo": "",
+    "website": "https://wearintels.com",
+    "sourceUrl": "https://egirisim.com/2023/01/24/lonca-girisimcilik-merkezinin-sekizinci-donemine-kabul-edilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "IoT"
+    ],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-wearintels",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Yanhak",
+    "description": "Employee benefits platform: companies offer, track and manage benefits in one place.",
+    "logo": "",
+    "website": "https://www.yanhak.com",
+    "sourceUrl": "https://egirisim.com/2023/11/03/lonca-girisimcilik-merkezinin-9-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/yanhak",
+      "twitter": "https://x.com/yanhakcom",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-yanhak",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-yanhak"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@yanhak.com"
+  },
+  {
+    "source": "pilot",
+    "name": "egaranti",
+    "description": "Keeps the guarantees of all products in one place.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Retail"
+    ],
+    "year": 2023,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-egaranti",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-egaranti"
+    ]
+  },
+  {
+    "source": "pilot",
+    "name": "Finceptor",
+    "description": "Capital and liquidity for crypto projects.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Web3",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-finceptor",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "pilot",
+    "name": "Finso",
+    "description": "App for buying on credit from banks and pay-later lenders.",
+    "logo": "",
+    "website": "https://www.finso.co.uk",
+    "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-finso",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-finso",
+      "turkeyprograms-finso"
+    ]
+  },
+  {
+    "source": "pilot",
+    "name": "JetScoring",
+    "description": "Scores financial risk from audit reports and accounts.",
+    "logo": "",
+    "website": "https://www.jetscoring.com",
+    "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-jetscoring",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-jetscoring",
+      "turkeyprograms-jetscoring"
+    ]
+  },
+  {
+    "source": "pilot",
+    "name": "Link Robotics",
+    "description": "AI-based navigation for robots, vehicles and farm machines.",
+    "logo": "",
+    "website": "https://linkrobotik.com",
+    "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/link-robotic-technologies",
+      "twitter": "https://x.com/linkrobotics",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-link-robotics",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "pilot",
+    "name": "Medialyzer",
+    "description": "Measures advertising on TV and other media with AI.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-medialyzer",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "pilot",
+    "name": "Sensemore",
+    "description": "The world's smallest and most user-friendly vibration sensor.",
+    "logo": "",
+    "website": "https://sensemore.io",
+    "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/sensemore",
+      "twitter": "https://x.com/sensemore_io",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-sensemore",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-sensemore"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Exportal",
+    "description": "Marketplace for Turkish exporters and importers abroad.",
+    "logo": "",
+    "website": "https://exportal.com.tr",
+    "sourceUrl": "https://egirisim.com/2023/04/03/qnbeyond-hizlandirma-programinin-besinci-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Trade"
+    ],
+    "year": 2023,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "qnbeyond-exportal",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Flowla",
+    "description": "Interactive deal rooms that WOW buyers.",
+    "logo": "",
+    "website": "https://www.flowla.com",
+    "sourceUrl": "https://egirisim.com/2023/04/03/qnbeyond-hizlandirma-programinin-besinci-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/flowlacom",
+      "twitter": "https://x.com/Flowlacom",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "qnbeyond-flowla",
+    "country": "Turkey",
+    "alsoIn": [
+      "antler"
+    ],
+    "sameAs": [
+      "antler-flowla"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-01-27",
+        "stage": "Seed",
+        "amountEur": 2095733,
+        "investors": [
+          "AI Startup Factory",
+          "APY Ventures",
+          "Revo Capital",
+          "Salesforce operators",
+          "Sharks & Partners",
+          "Türkiye Development Fund"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/C65D8705-8960-44FC-AEF3-C854E374F448"
+      },
+      {
+        "date": "2025-08-21",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Revo Capital (Fund III)"
+        ],
+        "url": "https://funding.tech.eu/deals/5C8D15F0-0839-4D94-90C9-38DC5BF75E47"
+      },
+      {
+        "date": "2023-03-28",
+        "stage": "Pre-Seed",
+        "amountEur": 1199151,
+        "investors": [
+          "ScaleX Ventures",
+          "Antler",
+          "Fuel Ventures",
+          "Logo Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3806B3C3-D70E-4378-BA2B-58389B307969"
+      }
+    ]
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Novus",
+    "description": "Novus powers AI orchestration with Dot, their all-in-one AI platform that seamlessly integrates multiple AI models and business tools like ERP, CRM, and CMS. Dot simplifies complex AI deployments, ensuring smooth…",
+    "logo": "",
+    "website": "https://novuswriter.com",
+    "sourceUrl": "https://egirisim.com/2023/04/03/qnbeyond-hizlandirma-programinin-besinci-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/novusasi",
+      "twitter": "https://x.com/novusasi",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "qnbeyond-novus",
+    "country": "Turkey",
+    "alsoIn": [
+      "startupwiseguys",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "startupwiseguys-novus",
+      "turkeyprograms-novus"
+    ],
+    "rounds": [
+      {
+        "date": "2024-12-23",
+        "stage": "Grant",
+        "amountEur": 240547,
+        "investors": [
+          "The Take Off Startup Summit"
+        ],
+        "url": "https://funding.tech.eu/deals/2B894FAE-BFDC-4529-AB77-46A6D017C659"
+      },
+      {
+        "date": "2024-10-01",
+        "stage": "Seed",
+        "amountEur": 1353058,
+        "investors": [
+          "DeBa Ventures",
+          "Inveo Ventures",
+          "Sabancı Ventures",
+          "Vestel Future Impact Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/16456664-8295-4D23-BFAB-869551EA9334"
+      },
+      {
+        "date": "2023-10-24",
+        "stage": "",
+        "amountEur": 470278,
+        "investors": [
+          "Aegan Ventures",
+          "Inveo Ventures",
+          "Startup Wise Guys",
+          "Venture Lane"
+        ],
+        "url": "https://funding.tech.eu/deals/6749FE06-080A-4825-88D9-0A6B23C2BD78"
+      }
+    ]
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Searchbase",
+    "description": "AI search engine for the information of a team.",
+    "logo": "",
+    "website": "https://searchbase.app",
+    "sourceUrl": "https://egirisim.com/2023/04/03/qnbeyond-hizlandirma-programinin-besinci-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "SaaS"
+    ],
+    "year": 2023,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "qnbeyond-searchbase",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Udext",
+    "description": "Keeps field workers and their company in touch.",
+    "logo": "",
+    "website": "https://www.udext.com",
+    "sourceUrl": "https://egirisim.com/2023/04/03/qnbeyond-hizlandirma-programinin-besinci-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HR Tech",
+      "SaaS"
+    ],
+    "year": 2023,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "qnbeyond-udext",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Videolity",
+    "description": "Videolity provides real-time AI metadata for video for businesses so that they can better utilise their video content",
+    "logo": "",
+    "website": "https://www.videolity.com",
+    "sourceUrl": "https://egirisim.com/2023/04/03/qnbeyond-hizlandirma-programinin-besinci-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/sepetlive",
+      "twitter": "https://twitter.com/sepetlive",
+      "facebook": "https://facebook.com/pages/Videolity/289550417905407",
+      "crunchbase": "https://crunchbase.com/organization/sepetlive"
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "qnbeyond-videolity",
+    "country": "Turkey",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-videolity"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Wefarm",
+    "description": "WeFarm turns idle fields into productive farms and trains new farmers.",
+    "logo": "",
+    "website": "https://wefarm.com.tr",
+    "sourceUrl": "https://egirisim.com/2023/04/03/qnbeyond-hizlandirma-programinin-besinci-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wefarm-tar%C4%B1m-ve-teknoloji",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "qnbeyond-wefarm",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-wefarm"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Wope",
+    "description": "SEO tool that uses AI.",
+    "logo": "",
+    "website": "https://wope.com",
+    "sourceUrl": "https://egirisim.com/2023/04/03/qnbeyond-hizlandirma-programinin-besinci-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "qnbeyond-wope",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "3 AGE",
+    "description": "Telehealth centre with software and devices.",
+    "logo": "",
+    "website": "https://3age.co",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-3-age",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Abonesepeti",
+    "description": "One place to manage subscriptions, with insurance comparison, car rental, eSIM and magazine deals.",
+    "logo": "",
+    "website": "https://abonesepeti.app",
+    "sourceUrl": "https://egirisim.com/2023/06/20/visa-avrupa-inovasyon-programinin-2023-donemine-secilen-5-yerli-fintech/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Visa Innovation Program",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-abonesepeti",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-abonesepeti"
+    ],
+    "rounds": [
+      {
+        "date": "2025-12-17",
+        "stage": "",
+        "amountEur": 170619,
+        "investors": [
+          "FonOrion"
+        ],
+        "url": "https://funding.tech.eu/deals/A8BB4222-03CB-465A-B878-7618AE1E5E57"
+      },
+      {
+        "date": "2023-10-10",
+        "stage": "",
+        "amountEur": 378000,
+        "investors": [
+          "GoldmanStartups",
+          "Keiretsu Forum Turkey",
+          "ŞirketOrtağım Angel Investment Network"
+        ],
+        "url": "https://funding.tech.eu/deals/E534BDCA-8CA1-4B70-A501-9DE9F545D608"
+      },
+      {
+        "date": "2021-06-04",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/53C50268-3681-4585-999D-81B6552C16D6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Agrio Finans",
+    "description": "Finance for farming that is ready for the Green Deal.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/06/20/visa-avrupa-inovasyon-programinin-2023-donemine-secilen-5-yerli-fintech/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Visa Innovation Program",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-agrio-finans",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Anadolu Robotik",
+    "description": "Makes underwater robots (ROVs) for inspection, search and rescue, fish farms and security.",
+    "logo": "",
+    "website": "https://www.anadolurobotik.com",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/anadolu-robotik",
+      "twitter": "https://x.com/AnadoluRobotik",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-anadolu-robotik",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@anadolurobotik.com"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Apollo IoT",
+    "description": "Controls and predicts the energy bills of factories.",
+    "logo": "",
+    "website": "https://www.iotapollo.com",
+    "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "IoT"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-apollo-iot",
+    "country": "Turkey",
+    "alsoIn": [
+      "qnbeyond"
+    ],
+    "sameAs": [
+      "qnbeyond-apollo-iot"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "apollo.eco"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Artifica.io",
+    "description": "Sorts products and finds content errors for online shops.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-artifica-io",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Ayvos",
+    "description": "Makes existing cameras smart with video analytics.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/10/09/yapi-kredi-frwrd-globale-secilen-10-yerli-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-ayvos",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Bakiyem",
+    "description": "Online payment collection for companies.",
+    "logo": "",
+    "website": "https://bakiyem.com",
+    "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey",
+      "programs": [
+        {
+          "program": "Yapı Kredi FRWRD",
+          "year": 2023
+        },
+        {
+          "program": "Visa Innovation Program",
+          "year": 2024
+        }
+      ]
+    },
+    "id": "turkeyprograms-bakiyem",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-bakiyem"
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "BioCountix",
+    "description": "Counts bacteria in food and water tests in seconds.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-biocountix",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Biriktir",
+    "description": "Biriktir app develops sustainable environmental technologies to combat the climate crisis. Through its gamified system offered to individuals and corporate employees, it fosters sustainable green habits, prevents carbon…",
+    "logo": "",
+    "website": "https://www.biriktir.app",
+    "sourceUrl": "https://webrazzi.com/2023/03/17/turk-hava-yollari-terminal-girisim-hizlandirma-programi-ilk-donem-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Turkish Airlines Terminal",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-biriktir",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "lonca"
+    ],
+    "sameAs": [
+      "itucekirdek-biriktir",
+      "lonca-biriktir"
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Bomensoft",
+    "description": "BomenVision: turns existing cameras into live data for airports, energy, shops and logistics.",
+    "logo": "",
+    "website": "https://www.bomensoft.com",
+    "sourceUrl": "https://webrazzi.com/2023/09/01/sabanci-arf-hizlandirma-programinin-ikinci-donemine-secilen-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Sabancı ARF",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bomensoft",
+      "twitter": "https://x.com/bomensoft",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey",
+      "programs": [
+        {
+          "program": "Sabancı ARF",
+          "year": 2023
+        },
+        {
+          "program": "Turkish Airlines Terminal",
+          "year": 2025
+        }
+      ]
+    },
+    "id": "turkeyprograms-bomensoft",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-bomensoft"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Casper",
+    "description": "Finds faults and losses in solar plants early.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2023/09/01/sabanci-arf-hizlandirma-programinin-ikinci-donemine-secilen-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Data"
+    ],
+    "year": 2023,
+    "program": "Sabancı ARF",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-casper",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "CatchPad",
+    "description": "Lights and app that train body and mind through games.",
+    "logo": "",
+    "website": "https://catchpad.com",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-catchpad",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Craftgate",
+    "description": "Payment orchestration: connects the virtual POS of all banks in one place and lowers payment costs.",
+    "logo": "",
+    "website": "https://craftgate.io",
+    "sourceUrl": "https://egirisim.com/2023/06/20/visa-avrupa-inovasyon-programinin-2023-donemine-secilen-5-yerli-fintech/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Visa Innovation Program",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/craftgate",
+      "twitter": "https://x.com/craftgateio",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-craftgate",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@craftgate.io",
+    "rounds": [
+      {
+        "date": "2026-10-12",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Turkven"
+        ],
+        "url": "https://funding.tech.eu/deals/26243273-7929-4DB1-A713-9805D5D54AEC"
+      },
+      {
+        "date": "2023-08-23",
+        "stage": "",
+        "amountEur": 925497,
+        "investors": [
+          "D4 Ventures",
+          "Hepsiburada"
+        ],
+        "url": "https://funding.tech.eu/deals/988FB99E-3F75-4B42-952A-1F630897D7DF"
+      },
+      {
+        "date": "2022-06-01",
+        "stage": "",
+        "amountEur": 1867065,
+        "investors": [
+          "Ak Portfolio Venture Capital",
+          "APY Ventures",
+          "Boğaziçi Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/011C05E7-AAFC-41B8-AAAE-CA05F20131DD"
+      }
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Datascope AI",
+    "description": "Drag-and-drop tool for building company AI.",
+    "logo": "",
+    "website": "https://datascope.ai",
+    "sourceUrl": "https://webrazzi.com/2023/09/01/sabanci-arf-hizlandirma-programinin-ikinci-donemine-secilen-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Sabancı ARF",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-datascope-ai",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "egaranti",
+    "description": "Keeps the guarantees of all products in one place.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Retail"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-egaranti",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot"
+    ],
+    "sameAs": [
+      "pilot-egaranti"
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Enqura",
+    "description": "Remote customer onboarding, identity and face checks, and strong authentication for banks and payment firms.",
+    "logo": "",
+    "website": "https://www.enqura.com",
+    "sourceUrl": "https://egirisim.com/2023/06/20/visa-avrupa-inovasyon-programinin-2023-donemine-secilen-5-yerli-fintech/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Visa Innovation Program",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/enqura",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey",
+      "programs": [
+        {
+          "program": "Visa Innovation Program",
+          "year": 2023
+        },
+        {
+          "program": "Garanti BBVA Partners",
+          "year": 2025
+        }
+      ]
+    },
+    "id": "turkeyprograms-enqura",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Farm in Globe",
+    "description": "Connects farmers with exporters.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2023/09/01/sabanci-arf-hizlandirma-programinin-ikinci-donemine-secilen-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture"
+    ],
+    "year": 2023,
+    "program": "Sabancı ARF",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-farm-in-globe",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Fladriw",
+    "description": "Device that shows the veins under the skin, for taking blood.",
+    "logo": "",
+    "website": "https://www.fladriw.com",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Hardware"
+    ],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-fladriw",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Helimore Havacılık",
+    "description": "Designs and makes farming drones.",
+    "logo": "",
+    "website": "https://helimore.com.tr",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-helimore-havac-l-k",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "HydroBorPEM (Hebunk)",
+    "description": "Scooter that runs on hydrogen.",
+    "logo": "",
+    "website": "https://hydroborpem.com",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "Energy"
+    ],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-hydroborpem-hebunk",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Invamar",
+    "description": "Clothing with sensors that collect data from the skin.",
+    "logo": "",
+    "website": "https://www.invamar.com",
+    "sourceUrl": "https://webrazzi.com/2023/03/17/turk-hava-yollari-terminal-girisim-hizlandirma-programi-ilk-donem-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Hardware"
+    ],
+    "year": 2023,
+    "program": "Turkish Airlines Terminal",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-invamar",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Jobtogo",
+    "description": "Makes it easy for companies to work with freelancers.",
+    "logo": "",
+    "website": "https://jobtogo.co",
+    "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HR Tech"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-jobtogo",
+    "country": "Turkey",
+    "alsoIn": [
+      "lonca"
+    ],
+    "sameAs": [
+      "lonca-jobtogo"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-01-14",
+        "stage": "Seed",
+        "amountEur": 220442,
+        "investors": [
+          "Ahu Serter",
+          "Alim Küçükpehlivan",
+          "APY Ventures Startup Fund",
+          "Lonca GSYF",
+          "Nazım Onur Bayındır",
+          "SGlobe GSYF",
+          "Uğur Mumay"
+        ],
+        "unnamedInvestors": [
+          "Undisclosed Investor"
+        ],
+        "url": "https://funding.tech.eu/deals/7C8BCA16-170C-4D81-B610-70EC2C2665F7"
+      }
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "KiDoSe",
+    "description": "Learning sets for families and children.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education"
+    ],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-kidose",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Kodgem",
+    "description": "Straight+, a small device that watches posture and vibrates when its wearer slouches.",
+    "logo": "",
+    "website": "https://www.kodgemstraight.com.tr",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/kodgem",
+      "twitter": "https://x.com/KodgemStraight",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-kodgem",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-08-08",
+        "stage": "Growth/Late",
+        "amountEur": null,
+        "investors": [
+          "Infinia"
+        ],
+        "url": "https://funding.tech.eu/deals/B5310D70-B1C2-4E50-B0B8-63C3C5191840"
+      }
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Kuasar Video",
+    "description": "Personalised videos for companies, made with AI.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/10/09/yapi-kredi-frwrd-globale-secilen-10-yerli-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Media"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-kuasar-video",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Longstage",
+    "description": "Longstage helps organizations improve hiring, onboarding, training, and workforce engagement through gamification-powered software.",
+    "logo": "",
+    "website": "https://www.longstage.com",
+    "sourceUrl": "https://egirisim.com/2023/10/09/yapi-kredi-frwrd-globale-secilen-10-yerli-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-longstage",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Markas Makine",
+    "description": "Flight control boards for model rockets and balloons.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Aerospace",
+      "Hardware"
+    ],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-markas-makine",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Medroco",
+    "description": "Remote exercise therapy for the brain and nerves.",
+    "logo": "",
+    "website": "https://medroco.com",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-medroco",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Mirmanage",
+    "description": "Plug-and-play device that collects data from any machine.",
+    "logo": "",
+    "website": "https://mirmanage.com",
+    "sourceUrl": "https://egirisim.com/2023/10/09/yapi-kredi-frwrd-globale-secilen-10-yerli-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "IoT"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey",
+      "programs": [
+        {
+          "program": "Yapı Kredi FRWRD",
+          "year": 2023
+        },
+        {
+          "program": "in4startups",
+          "year": 2024
+        }
+      ]
+    },
+    "id": "turkeyprograms-mirmanage",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "MobileKasa",
+    "description": "App for changing coins and cash between shops and people.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-mobilekasa",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Move On",
+    "description": "Kits that make tractors drive by themselves.",
+    "logo": "",
+    "website": "https://moveon.ai",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture",
+      "Robotics"
+    ],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey",
+      "programs": [
+        {
+          "program": "TEKNOFEST Girişim",
+          "year": 2023
+        },
+        {
+          "program": "Bayer G4A Turkey",
+          "year": 2026
+        }
+      ]
+    },
+    "id": "turkeyprograms-move-on",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-move-on"
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Myconom",
+    "description": "It is the design and production of composite materials using mushroom mycelium to reduce the use of petroleum-based materials that cause environmental pollution and carbon emissions, fully biodegrading in nature within…",
+    "logo": "",
+    "website": "https://iyiekimmyco.com",
+    "sourceUrl": "https://webrazzi.com/2023/09/01/sabanci-arf-hizlandirma-programinin-ikinci-donemine-secilen-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Sabancı ARF",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/myconom",
+      "twitter": "https://x.com/myconom_labs",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-myconom",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-myconom"
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Mycros",
+    "description": "Connects online shops with influencers for a commission.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "E-commerce"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-mycros",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "NANOTerial",
+    "description": "Recovers rare earth elements from waste.",
+    "logo": "",
+    "website": "https://www.nanoterial.com",
+    "sourceUrl": "https://webrazzi.com/2023/09/01/sabanci-arf-hizlandirma-programinin-ikinci-donemine-secilen-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Materials",
+      "Climate"
+    ],
+    "year": 2023,
+    "program": "Sabancı ARF",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-nanoterial",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-05-31",
+        "stage": "",
+        "amountEur": 230372,
+        "investors": [
+          "Sabancı ARF"
+        ],
+        "url": "https://funding.tech.eu/deals/EEBFE0B4-5575-47EF-9A0E-15C2D1F21E5D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Nevasoft",
+    "description": "Helps doctors find leukaemia in blood images.",
+    "logo": "",
+    "website": "https://nevasoftai.com/en",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-nevasoft",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Octopus",
+    "description": "Designs and manages digital screens from one place.",
+    "logo": "",
+    "website": "https://octopussignage.com",
+    "sourceUrl": "https://webrazzi.com/2023/03/17/turk-hava-yollari-terminal-girisim-hizlandirma-programi-ilk-donem-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media",
+      "SaaS"
+    ],
+    "year": 2023,
+    "program": "Turkish Airlines Terminal",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-octopus",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Ono",
+    "description": "Runs the whole hiring process on one platform.",
+    "logo": "",
+    "website": "https://onenewone.com",
+    "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HR Tech",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/onoaihr",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-ono",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot"
+    ],
+    "sameAs": [
+      "pilot-ono"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@onenewone.com",
+    "rounds": [
+      {
+        "date": "2025-11-28",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "İSO GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/1A9DFA5C-B99A-42D1-9604-9268C5EDA0B3"
+      },
+      {
+        "date": "2025-01-09",
+        "stage": "Seed",
+        "amountEur": 264892,
+        "investors": [
+          "Alesta Yatırım",
+          "Boğaziçi Ventures (BV Growth)",
+          "Erkin Fındık"
+        ],
+        "url": "https://funding.tech.eu/deals/0F4EEFC8-6891-431C-97FF-A21BE4021EC6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Orbina",
+    "description": "Turns ideas in words into realistic pictures.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/10/09/yapi-kredi-frwrd-globale-secilen-10-yerli-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-orbina",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "OYEDU",
+    "description": "Turns the school curriculum into a mobile game.",
+    "logo": "",
+    "website": "https://www.mindmazegame.com",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education",
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-oyedu",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-oyedu"
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "PeerBie",
+    "description": "Helps small company teams plan and run their work.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey",
+      "programs": [
+        {
+          "program": "Yapı Kredi FRWRD",
+          "year": 2023
+        },
+        {
+          "program": "Innogate",
+          "year": 2025
+        }
+      ]
+    },
+    "id": "turkeyprograms-peerbie",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Radaar.io",
+    "description": "Social media management and automation.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-radaar-io",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Recepta",
+    "description": "Digital receipts without asking for personal data.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/06/20/visa-avrupa-inovasyon-programinin-2023-donemine-secilen-5-yerli-fintech/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Retail",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Visa Innovation Program",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-recepta",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Rise Teknoloji",
+    "description": "Technology on request for defence, cars, health and industry.",
+    "logo": "",
+    "website": "https://rise-x.com.tr",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-rise-teknoloji",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@rise-x.com.tr"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "RobotQA",
+    "description": "Finds errors in mobile apps with AI.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/10/09/yapi-kredi-frwrd-globale-secilen-10-yerli-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Developer Tools",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-robotqa",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Rototip",
+    "description": "Lists small manufacturing workshops and their prices online.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-rototip",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Rovense",
+    "description": "Solutions that raise quality and output in industry.",
+    "logo": "",
+    "website": "https://www.rovense.com",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rovense",
+      "twitter": "https://x.com/RovenseTech",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-rovense",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@rovense.com"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Rumitech",
+    "description": "It is a startup that produces self-sufficient smart pole solutions, transforming energy harvested from the sun and wind into a sustainable life source.",
+    "logo": "",
+    "website": "https://rumitech.co",
+    "sourceUrl": "https://webrazzi.com/2023/09/01/sabanci-arf-hizlandirma-programinin-ikinci-donemine-secilen-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Sabancı ARF",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rumitech-enerji-ve-teknoloji",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-rumitech",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-rumitech"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@rumitech.co",
+    "rounds": [
+      {
+        "date": "2024-12-20",
+        "stage": "",
+        "amountEur": 399423,
+        "investors": [
+          "Adem Torun",
+          "Ahmet Gönüllü",
+          "ITU ARI Teknokent"
+        ],
+        "unnamedInvestors": [
+          "foreign investor"
+        ],
+        "url": "https://funding.tech.eu/deals/C8AC7733-2382-4F6A-A1B9-5854552B385C"
+      },
+      {
+        "date": "2024-06-07",
+        "stage": "Pre-Seed",
+        "amountEur": 229400,
+        "investors": [
+          "Sabancı ARF"
+        ],
+        "url": "https://funding.tech.eu/deals/E432DEF6-D75A-48EE-B92F-3939CF352535"
+      }
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "SegmentHub",
+    "description": "Groups website and app visitors in real time for Google and Meta ads.",
+    "logo": "",
+    "website": "https://www.segmenthub.com",
+    "sourceUrl": "https://webrazzi.com/2023/03/17/turk-hava-yollari-terminal-girisim-hizlandirma-programi-ilk-donem-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Turkish Airlines Terminal",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/segmenthub",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-segmenthub",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Shipicons",
+    "description": "Helps small companies export with less supply chain cost.",
+    "logo": "",
+    "website": "https://shipicons.com",
+    "sourceUrl": "https://egirisim.com/2023/10/09/yapi-kredi-frwrd-globale-secilen-10-yerli-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Logistics"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-shipicons",
+    "country": "Turkey",
+    "alsoIn": [
+      "lonca"
+    ],
+    "sameAs": [
+      "lonca-shipicons"
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Smellive",
+    "description": "Uses scents to help with stress and mood.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2023/09/01/sabanci-arf-hizlandirma-programinin-ikinci-donemine-secilen-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Hardware"
+    ],
+    "year": 2023,
+    "program": "Sabancı ARF",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-smellive",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Smyrna Sensor",
+    "description": "Four-dimensional coherent sensor for remote sensing.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2023/09/01/sabanci-arf-hizlandirma-programinin-ikinci-donemine-secilen-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware"
+    ],
+    "year": 2023,
+    "program": "Sabancı ARF",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-smyrna-sensor",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "SoilBiom",
+    "description": "Reads the biology of soil and gives farms reports on its health, and restores land.",
+    "logo": "",
+    "website": "https://soilbiom.com",
+    "sourceUrl": "https://webrazzi.com/2023/03/20/teknofest-girisim-programinin-2-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "TEKNOFEST Girişim",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/soilbiom",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-soilbiom",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-soilbiom"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Sweephy",
+    "description": "It is a software that provides generalized autonomous data cleaning and organizing services.",
+    "logo": "",
+    "website": "https://sweephy.com",
+    "sourceUrl": "https://egirisim.com/2023/10/09/yapi-kredi-frwrd-globale-secilen-10-yerli-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-sweephy",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "lonca"
+    ],
+    "sameAs": [
+      "itucekirdek-sweephy",
+      "lonca-sweephy"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Symetricx",
+    "description": "Customer experience and contact centre projects.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/10/09/yapi-kredi-frwrd-globale-secilen-10-yerli-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-symetricx",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Syntonym",
+    "description": "Lossless anonymization technology for camera-powered products. Protecting identities while maximizing data utility for vision and perception.",
+    "logo": "",
+    "website": "https://syntonym.com",
+    "sourceUrl": "https://webrazzi.com/2023/03/17/turk-hava-yollari-terminal-girisim-hizlandirma-programi-ilk-donem-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Turkish Airlines Terminal",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-syntonym",
+    "country": "Turkey",
+    "alsoIn": [
+      "alchemist",
+      "cdl",
+      "itucekirdek",
+      "pilot",
+      "vc212"
+    ],
+    "sameAs": [
+      "alchemist-syntonym",
+      "itucekirdek-syntonym",
+      "cdl-syntonym",
+      "pilot-syntonym",
+      "vc212-syntonym"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-01-16",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Teknoloji ve İnovasyon Fonu"
+        ],
+        "url": "https://funding.tech.eu/deals/4D7B80A4-4F7C-4C57-B43F-D3FFBA71CCA2"
+      },
+      {
+        "date": "2023-08-23",
+        "stage": "Seed",
+        "amountEur": 832948,
+        "investors": [
+          "Alchemy VC",
+          "APY Ventures",
+          "INVEST 101",
+          "Simya VC",
+          "TT Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/BC39449A-E26A-4D51-96EA-3CDBD8BAAAFC"
+      },
+      {
+        "date": "2021-08-16",
+        "stage": "Seed",
+        "amountEur": 331295,
+        "investors": [
+          "Albaraka Portfolio Management",
+          "Bilişim Vadisi Venture Capital Investment Fund",
+          "Duran Cesur",
+          "Lima Ventures",
+          "Onur Yaşamtepe",
+          "TT Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/536CEED2-E873-4651-85EB-871FE2337DAF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Tamamliyo",
+    "description": "It is an insurtech startup that develops solutions for quotation, sales, and authorization processes with a focus on health insurance.",
+    "logo": "",
+    "website": "https://www.tamamliyo.com",
+    "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-tamamliyo",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "qnbeyond"
+    ],
+    "sameAs": [
+      "itucekirdek-tamamliyo-com",
+      "qnbeyond-tamamliyo"
+    ],
+    "rounds": [
+      {
+        "date": "2025-06-26",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Nexrone Global",
+          "Ahmet Taşpınar",
+          "Ali Çebi",
+          "Emre Akman",
+          "Sami Ergüneş",
+          "Şamil Demir",
+          "Selim Gündoğan",
+          "Selman Delir",
+          "Serpil Dedeoğlu",
+          "Taner Selamioğlu",
+          "Yeşim Çevik"
+        ],
+        "unnamedInvestors": [
+          "individual investors"
+        ],
+        "url": "https://funding.tech.eu/deals/8E738CDA-48C2-4623-B27F-3A2D1885734E"
+      }
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "TheClico",
+    "description": "An online reputation management software that analyzes customer feedback about brands from various platforms using Natural Language Processing and Machine Learning models, and gathers them in real time on a dashboard…",
+    "logo": "",
+    "website": "https://www.the-clico.com",
+    "sourceUrl": "https://egirisim.com/2023/10/09/yapi-kredi-frwrd-globale-secilen-10-yerli-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/theclico",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-theclico",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "kworks",
+      "lonca"
+    ],
+    "sameAs": [
+      "itucekirdek-theclico",
+      "kworks-theclico",
+      "lonca-theclico"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@the-clico.com"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "U Look So Good",
+    "description": "Exercise and diet advice that follows the menstrual cycle.",
+    "logo": "",
+    "website": "https://www.ulooksogood.com",
+    "sourceUrl": "https://webrazzi.com/2023/09/01/sabanci-arf-hizlandirma-programinin-ikinci-donemine-secilen-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Sabancı ARF",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-u-look-so-good",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Uptechlabs",
+    "description": "New farming techniques that save water, energy and chemicals.",
+    "logo": "",
+    "website": "https://up-techlabs.com",
+    "sourceUrl": "https://webrazzi.com/2023/09/01/sabanci-arf-hizlandirma-programinin-ikinci-donemine-secilen-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Sabancı ARF",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/uptechlabs",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-uptechlabs",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-uptechlabs"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Utilify",
+    "description": "No-code loyalty software on a blockchain.",
+    "logo": "",
+    "website": "https://utilify.xyz",
+    "sourceUrl": "https://webrazzi.com/2023/03/17/turk-hava-yollari-terminal-girisim-hizlandirma-programi-ilk-donem-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "Web3"
+    ],
+    "year": 2023,
+    "program": "Turkish Airlines Terminal",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-utilify",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Varsapp",
+    "description": "Rent things safely, or rent out your own.",
+    "logo": "",
+    "website": "https://www.varsapp.com",
+    "sourceUrl": "https://webrazzi.com/2023/03/17/turk-hava-yollari-terminal-girisim-hizlandirma-programi-ilk-donem-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2023,
+    "program": "Turkish Airlines Terminal",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/varsapp",
+      "twitter": "https://x.com/varsapp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey",
+      "programs": [
+        {
+          "program": "Turkish Airlines Terminal",
+          "year": 2023
+        },
+        {
+          "program": "GENUp",
+          "year": 2025
+        }
+      ]
+    },
+    "id": "turkeyprograms-varsapp",
+    "country": "Turkey",
+    "alsoIn": [
+      "lonca"
+    ],
+    "sameAs": [
+      "lonca-varsapp"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Walkers",
+    "description": "Rewards people for walking.",
+    "logo": "",
+    "website": "https://walkersapp.com",
+    "sourceUrl": "https://webrazzi.com/2023/03/17/turk-hava-yollari-terminal-girisim-hizlandirma-programi-ilk-donem-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2023,
+    "program": "Turkish Airlines Terminal",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-walkers",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "WearTechClub",
+    "description": "WearTechClub develops smart sportswear with integrated sensors, providing real-time health monitoring and personalized feedback through a mobile application supported by AI and IoT.",
+    "logo": "",
+    "website": "https://www.weartechclub.com",
+    "sourceUrl": "https://webrazzi.com/2023/09/01/sabanci-arf-hizlandirma-programinin-ikinci-donemine-secilen-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Sabancı ARF",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-weartechclub",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-weartechclub"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "WeCare",
+    "description": "AI platform for employees' needs and HR teams.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2023/09/01/sabanci-arf-hizlandirma-programinin-ikinci-donemine-secilen-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HR Tech",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "Sabancı ARF",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-wecare",
+    "country": "Turkey",
+    "alsoIn": []
   }
 ]

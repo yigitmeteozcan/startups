@@ -484,7 +484,7 @@
     "name": "Bugbounter",
     "description": "Reliable Address to Discover and Fix Critical Cybersecurity Vulnerabilities Before You're Hacked",
     "logo": "",
-    "website": "",
+    "website": "https://bugbounter.com",
     "location": "Istanbul, Turkey",
     "region": "",
     "subregion": "",
@@ -531,8 +531,14 @@
       "country": "Turkey"
     },
     "country": "Turkey",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": [
+      "kworks"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "kworks-bugbounter"
+    ],
+    "websiteFrom": "kworks-bugbounter"
   },
   {
     "id": "alchemist-qubik-logtech",

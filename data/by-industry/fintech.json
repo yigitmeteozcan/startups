@@ -88407,9 +88407,14 @@
     "extra": {},
     "id": "yc-bluedot",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "pilot"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "pilot-bluedot"
+    ],
     "latestNews": {
       "title": "How credit cards are getting in on the electric vehicle spending trend - MarketWatch",
       "url": "https://www.marketwatch.com/story/how-credit-cards-are-getting-in-on-the-electric-vehicle-spending-trend-11644614659?mod=credit-cards",
@@ -98793,9 +98798,14 @@
     "extra": {},
     "id": "yc-freya",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyprograms"
+    ],
     "founded": 2025,
     "partner": "Jon Xu",
+    "sameAs": [
+      "turkeyprograms-freya"
+    ],
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -115509,9 +115519,26 @@
     },
     "id": "500-ikas-ikas-teknoloji-as",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "qnbeyond"
+    ],
+    "sameAs": [
+      "qnbeyond-ikas"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-04-04",
+        "stage": "Series A",
+        "amountEur": 18429783,
+        "investors": [
+          "IFC",
+          "Re-Pie Portföy"
+        ],
+        "url": "https://funding.tech.eu/deals/CE1A3C70-E20F-4AA6-9AB8-E89735D6CE5A"
+      }
+    ],
     "wikidata": "Q138081639",
     "founded": 2017,
     "foundedVia": "Wikidata"
@@ -122875,12 +122902,16 @@
     "country": "United States",
     "alsoIn": [
       "500",
-      "startx"
+      "startx",
+      "turkeyprograms",
+      "vc212"
     ],
     "tagsVia": "description",
     "sameAs": [
       "500-mall-iq",
-      "startx-mall-iq-inc"
+      "startx-mall-iq-inc",
+      "turkeyprograms-mall-iq",
+      "vc212-mall-iq"
     ],
     "websiteFrom": "500-mall-iq",
     "websiteStatus": "ok",
@@ -130264,10 +130295,12 @@
     "id": "plugandplay-remotepass",
     "country": "United Arab Emirates",
     "alsoIn": [
-      "500"
+      "500",
+      "vc212"
     ],
     "sameAs": [
-      "500-remotepass"
+      "500-remotepass",
+      "vc212-remotepass"
     ],
     "foundersFrom": "500-remotepass",
     "websiteStatus": "ok",
@@ -177909,5 +177942,3179 @@
     "alsoIn": [],
     "id": "eic-invoier",
     "tagsVia": "description"
+  },
+  {
+    "source": "workup",
+    "name": "Bakiyem",
+    "description": "Online payment collection for companies.",
+    "logo": "",
+    "website": "https://bakiyem.com",
+    "sourceUrl": "https://webrazzi.com/2020/08/05/workup-girisimcilik-programinin-7-donem-girisimleri-belli-oldu/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2020,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-bakiyem",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-bakiyem"
+    ]
+  },
+  {
+    "source": "workup",
+    "name": "Dine&Pay",
+    "description": "Pay and split a restaurant bill from the phone.",
+    "logo": "",
+    "website": "https://dineandpay.com",
+    "sourceUrl": "https://webrazzi.com/2019/07/31/workup-girisimcilik-programi-besinci-donem/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Foodtech"
+    ],
+    "year": 2019,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-dine-pay",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "E-kira",
+    "description": "Pay rent by credit card and manage the tenancy.",
+    "logo": "",
+    "website": "https://e-kira.net",
+    "sourceUrl": "https://webrazzi.com/2017/11/29/workup/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Real Estate",
+      "Fintech"
+    ],
+    "year": 2017,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-e-kira",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Finfree",
+    "description": "Investment app for shares and funds.",
+    "logo": "",
+    "website": "https://www.finfree.co",
+    "sourceUrl": "https://webrazzi.com/2021/03/11/workup-girisimcilik-programi-8-donem/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-finfree",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Finso",
+    "description": "App for buying on credit from banks and pay-later lenders.",
+    "logo": "",
+    "website": "https://www.finso.co.uk",
+    "sourceUrl": "https://egirisim.com/2022/08/23/workup-girisimcilik-programinin-10-donemine-secilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-finso",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "pilot-finso",
+      "turkeyprograms-finso"
+    ]
+  },
+  {
+    "source": "workup",
+    "name": "JetScoring",
+    "description": "Scores financial risk from audit reports and accounts.",
+    "logo": "",
+    "website": "https://www.jetscoring.com",
+    "sourceUrl": "https://egirisim.com/2022/08/23/workup-girisimcilik-programinin-10-donemine-secilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2022,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-jetscoring",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "pilot-jetscoring",
+      "turkeyprograms-jetscoring"
+    ]
+  },
+  {
+    "source": "workup",
+    "name": "Magnus",
+    "description": "Portfolio optimisation and robo-advice with AI.",
+    "logo": "",
+    "website": "https://getmagnus.com",
+    "sourceUrl": "https://egirisim.com/2022/08/23/workup-girisimcilik-programinin-10-donemine-secilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2022,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/magnusai",
+      "twitter": "https://x.com/getmagnusai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-magnus",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@getmagnus.com",
+    "rounds": [
+      {
+        "date": "2025-01-08",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Alima Ventures",
+          "Decacorn Angels",
+          "Lima Ventures",
+          "Mindvest",
+          "Neo Portföy Co-Investment 1 GSYF",
+          "Techventure"
+        ],
+        "unnamedInvestors": [
+          "Undisclosed Investor"
+        ],
+        "url": "https://funding.tech.eu/deals/8E7FD740-C71C-458E-99A7-F2CB5B237BBB"
+      }
+    ]
+  },
+  {
+    "source": "workup",
+    "name": "Mangr",
+    "description": "Fun app for sending money.",
+    "logo": "",
+    "website": "https://mangr.net",
+    "sourceUrl": "https://webrazzi.com/2017/11/29/workup/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2017,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-mangr",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Richify",
+    "description": "Teaches people to follow and plan their money, with AI.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2026/05/25/workup-girisimcilik-programinin-14-donemine-secilen-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Education",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-richify",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Rudiq",
+    "description": "Turns financial assets into digital tokens for banks.",
+    "logo": "",
+    "website": "https://rudiq.com",
+    "sourceUrl": "https://egirisim.com/2025/12/01/workup-girisimcilik-programinin-13-doneminden-mezun-olan-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Web3"
+    ],
+    "year": 2025,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-rudiq",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms",
+      "vc212"
+    ],
+    "sameAs": [
+      "turkeyprograms-rudiq",
+      "vc212-rudiq"
+    ],
+    "websiteFrom": "vc212-rudiq",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "source": "kworks",
+    "name": "NOV/AI",
+    "description": "Robo-adviser that reads social media about crypto.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2021/04/14/kworksun-2021-yili-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2021,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-nov-ai",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Ortak",
+    "description": "Lets people buy a share of a property.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2022/04/21/kworks-2022-hizlandirma-ve-on-hizlandirma-programlarina-secilen-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Real Estate",
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-ortak",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Sanction Trace",
+    "description": "Follows international sanctions lists for companies.",
+    "logo": "",
+    "website": "https://sanctiontrace.com",
+    "sourceUrl": "https://webrazzi.com/2020/05/14/kworks-2020-hizlandirma-on-hizlandirma/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Legal tech"
+    ],
+    "year": 2020,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-sanction-trace",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Akıllıfon",
+    "description": "Robo-adviser for investment portfolios.",
+    "logo": "",
+    "website": "https://www.akillifon.com",
+    "sourceUrl": "https://egirisim.com/2020/06/01/lonca-girisimcilik-merkezinin-besinci-donemine-secilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2020,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-ak-ll-fon",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "AlmanPay",
+    "description": "Manages online payments and subscriptions.",
+    "logo": "",
+    "website": "https://www.almanpay.com",
+    "sourceUrl": "https://egirisim.com/2020/06/01/lonca-girisimcilik-merkezinin-besinci-donemine-secilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2020,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-almanpay",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Crypto Pos",
+    "description": "Lets shops take payments in cryptocurrency.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2017/09/26/kuveyt-turk-lonca-girisim-merkezi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Web3"
+    ],
+    "year": 2017,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-crypto-pos",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Çember",
+    "description": "Group savings app.",
+    "logo": "",
+    "website": "https://www.cemberapp.com",
+    "sourceUrl": "https://egirisim.com/2020/06/01/lonca-girisimcilik-merkezinin-besinci-donemine-secilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Social"
+    ],
+    "year": 2020,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-cember",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Fintela AI",
+    "description": "Financial data that professionals can question in plain language.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2025/07/16/lonca-girisimcilik-merkezinin-11-donemine-secilen-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2025,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-fintela-ai",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Fulle Gitsin",
+    "description": "Pay for fuel without leaving the car.",
+    "logo": "",
+    "website": "https://www.fullegitsin.com",
+    "sourceUrl": "https://webrazzi.com/2017/09/26/kuveyt-turk-lonca-girisim-merkezi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "Fintech"
+    ],
+    "year": 2017,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-fulle-gitsin",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Goldtag",
+    "description": "Digital gold on a blockchain.",
+    "logo": "",
+    "website": "https://goldtagapp.com/en/",
+    "sourceUrl": "https://egirisim.com/2020/06/01/lonca-girisimcilik-merkezinin-besinci-donemine-secilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Web3",
+      "Fintech"
+    ],
+    "year": 2020,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/goldtag",
+      "twitter": "https://x.com/Goldtag_TR",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-goldtag",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "goldtag.com.tr",
+    "rounds": [
+      {
+        "date": "2025-09-09",
+        "stage": "Series A",
+        "amountEur": 8514986,
+        "investors": [
+          "Colendi",
+          "Finberg",
+          "Inveo Portfolio",
+          "RePie Portfolio",
+          "Turkcell Yeni Teknolojiler GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/6791225E-7140-4F4A-B72E-E4B3F71CB49E"
+      }
+    ]
+  },
+  {
+    "source": "lonca",
+    "name": "Kampania",
+    "description": "Compares credit card offers of different banks.",
+    "logo": "",
+    "website": "https://www.getkampania.com",
+    "sourceUrl": "https://webrazzi.com/2024/08/19/lonca-girisimcilik-merkezi-nin-10-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Consumer"
+    ],
+    "year": 2024,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-kampania",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "KobiATM",
+    "description": "Lets people withdraw cash at small shops.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2017/09/26/kuveyt-turk-lonca-girisim-merkezi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2017,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-kobiatm",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "NudgeLab",
+    "description": "Smart reminders for people with loans.",
+    "logo": "",
+    "website": "https://bigdtanalytics.com",
+    "sourceUrl": "https://webrazzi.com/2021/03/12/lonca-girisimcilik-merkezi-nin-6-donemine-secilen-12-girisim-belli-oldu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-nudgelab",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Payeni",
+    "description": "Discount wallet for the employees of companies.",
+    "logo": "",
+    "website": "https://payeni.com",
+    "sourceUrl": "https://webrazzi.com/2021/03/12/lonca-girisimcilik-merkezi-nin-6-donemine-secilen-12-girisim-belli-oldu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HR Tech",
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-payeni",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Preticks",
+    "description": "Reads financial news and alerts on the shares it may move.",
+    "logo": "",
+    "website": "https://preticks.com",
+    "sourceUrl": "https://egirisim.com/2020/06/01/lonca-girisimcilik-merkezinin-besinci-donemine-secilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2020,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-preticks",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "Yancep",
+    "description": "Micro-investment app.",
+    "logo": "",
+    "website": "https://www.yancep.com",
+    "sourceUrl": "https://webrazzi.com/2022/06/10/lonca-girisimcilik-merkezinin-7-doneminden-mezun-olan-13-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-yancep",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-yancep"
+    ]
+  },
+  {
+    "source": "pilot",
+    "name": "Akaunting",
+    "description": "Free, open-source online accounting for small companies.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2018/07/17/turk-telekomun-girisim-hizlandirma-programi-pilota-secilen-11-yeni-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "SaaS"
+    ],
+    "year": 2018,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-akaunting",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "pilot",
+    "name": "Finceptor",
+    "description": "Capital and liquidity for crypto projects.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Web3",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-finceptor",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "pilot",
+    "name": "Finsmart AI",
+    "description": "AI finance manager for small companies.",
+    "logo": "",
+    "website": "https://www.finsmart.ai",
+    "sourceUrl": "https://webrazzi.com/2024/07/05/pilot-girisim-hizlandirma-programinin-12-donemine-secilen-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/finsmartai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-finsmart-ai",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-finsmart-ai"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-02-14",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "ENA Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/9C8AD9DA-5E52-4390-88BE-342C98600448"
+      }
+    ]
+  },
+  {
+    "source": "pilot",
+    "name": "Finso",
+    "description": "App for buying on credit from banks and pay-later lenders.",
+    "logo": "",
+    "website": "https://www.finso.co.uk",
+    "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-finso",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-finso",
+      "turkeyprograms-finso"
+    ]
+  },
+  {
+    "source": "pilot",
+    "name": "JetScoring",
+    "description": "Scores financial risk from audit reports and accounts.",
+    "logo": "",
+    "website": "https://www.jetscoring.com",
+    "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-jetscoring",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-jetscoring",
+      "turkeyprograms-jetscoring"
+    ]
+  },
+  {
+    "source": "pilot",
+    "name": "Resardis",
+    "description": "Decentralised crypto exchange.",
+    "logo": "",
+    "website": "https://www.resardis.com",
+    "sourceUrl": "https://egirisim.com/2020/07/28/turk-telekomun-girisim-hizlandirma-programi-pilotun-8-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Web3",
+      "Fintech"
+    ],
+    "year": 2020,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-resardis",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "pilot",
+    "name": "Sanction Scanner",
+    "description": "Money-laundering and fraud checks for financial companies.",
+    "logo": "",
+    "website": "https://sanctionscanner.com",
+    "sourceUrl": "https://egirisim.com/2020/07/28/turk-telekomun-girisim-hizlandirma-programi-pilotun-8-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Cybersecurity"
+    ],
+    "year": 2020,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-sanction-scanner",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-sanction-scanner"
+    ]
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Akıllı Param",
+    "description": "Robo-adviser for savings.",
+    "logo": "",
+    "website": "https://akilliparam.com",
+    "sourceUrl": "https://egirisim.com/2020/03/04/qnbeyond-hizlandirma-programinin-ikinci-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2020,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "qnbeyond-ak-ll-param",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Boston Quantum",
+    "description": "Treasury and cross-border payments with quantum algorithms.",
+    "logo": "",
+    "website": "https://bostonquantum.io/",
+    "sourceUrl": "https://egirisim.com/2024/03/11/hizlandirma-programi-qnbeyondun-altinci-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bostonquantum",
+      "twitter": "https://x.com/bostonquantum",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "qnbeyond-boston-quantum",
+    "country": "",
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-boston-quantum"
+    ],
+    "websiteFrom": "cdl-boston-quantum",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Clave",
+    "description": "Wallet on a blockchain, opened with a fingerprint or face.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2024/03/11/hizlandirma-programi-qnbeyondun-altinci-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Web3"
+    ],
+    "year": 2024,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "qnbeyond-clave",
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Hedgeblue",
+    "description": "Hedging and hedge-accounting software for treasuries.",
+    "logo": "",
+    "website": "https://hedgeblue.com",
+    "sourceUrl": "https://egirisim.com/2021/02/18/qnbeyond-hizlandirma-programinin-ucuncu-donem-girisimleri-belli-oldu/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "qnbeyond-hedgeblue",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Provenance",
+    "description": "Audit and version history for finance teams.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2026/05/05/qnbeyond-hizlandirma-programinin-8-donemine-kabul-edilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "qnbeyond-provenance",
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Varco",
+    "description": "Mobile wallet for several currencies.",
+    "logo": "",
+    "website": "https://www.myvarco.com",
+    "sourceUrl": "https://egirisim.com/2020/03/04/qnbeyond-hizlandirma-programinin-ikinci-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2020,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "qnbeyond-varco",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Agrio Finans",
+    "description": "Finance for farming that is ready for the Green Deal.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/06/20/visa-avrupa-inovasyon-programinin-2023-donemine-secilen-5-yerli-fintech/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Visa Innovation Program",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-agrio-finans",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Arya",
+    "description": "AI app with forex suggestions.",
+    "logo": "",
+    "website": "https://aryafinance.com",
+    "sourceUrl": "https://egirisim.com/2018/06/11/growth-circuit-tim-teb-hizlandirma-programi-ile-abdye-gidecek-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2018,
+    "program": "Growth Circuit",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-arya",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Bakiyem",
+    "description": "Online payment collection for companies.",
+    "logo": "",
+    "website": "https://bakiyem.com",
+    "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey",
+      "programs": [
+        {
+          "program": "Yapı Kredi FRWRD",
+          "year": 2023
+        },
+        {
+          "program": "Visa Innovation Program",
+          "year": 2024
+        }
+      ]
+    },
+    "id": "turkeyprograms-bakiyem",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-bakiyem"
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "bottomUP",
+    "description": "Social app for investors.",
+    "logo": "",
+    "website": "https://bottomup.app/",
+    "sourceUrl": "https://egirisim.com/2024/12/24/akbank-ve-endeavor-turkiyenin-boost-the-future-hizlandirma-programindan-mezun-olan-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Social"
+    ],
+    "year": 2024,
+    "program": "Boost The Future (Akbank)",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bottomupsocial",
+      "twitter": "https://x.com/bottomupsocial",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-bottomup",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-09-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Galata Business Angels (GBA)"
+        ],
+        "url": "https://funding.tech.eu/deals/BC76A414-F559-457E-8635-F8AE4678BE62"
+      }
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Bounce Watch",
+    "description": "Follows how startups perform, for investors.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2024/12/24/akbank-ve-endeavor-turkiyenin-boost-the-future-hizlandirma-programindan-mezun-olan-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Data"
+    ],
+    "year": 2024,
+    "program": "Boost The Future (Akbank)",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-bounce-watch",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Capstacker",
+    "description": "Startups pay suppliers in cash or shares, with the contracts in one place.",
+    "logo": "",
+    "website": "https://capstacker.io",
+    "sourceUrl": "https://webrazzi.com/2025/11/18/fintek-hizlandirma-programi-fintext-2025e-katilan-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Legal tech"
+    ],
+    "year": 2025,
+    "program": "FİNTEXT",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-capstacker",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Carbon Smart",
+    "description": "Measures the emissions of banks and their customers.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2025/08/12/hubrica-hizlandirma-programinin-ikinci-donemine-secilen-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "HUBrica",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-carbon-smart",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Crowdvestor",
+    "description": "Analyses startups on crowdfunding platforms.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2024/04/26/halkbank-ve-ytu-startup-house-is-birligiyle-hubrica-hizlandirma-programi-11-girisimle-basladi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Data"
+    ],
+    "year": 2024,
+    "program": "HUBrica",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-crowdvestor",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Dostext",
+    "description": "Accessible banking for deaf people.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2024/04/26/halkbank-ve-ytu-startup-house-is-birligiyle-hubrica-hizlandirma-programi-11-girisimle-basladi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Healthcare"
+    ],
+    "year": 2024,
+    "program": "HUBrica",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-dostext",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Eczita",
+    "description": "Digital wallet for pharmacies and brands.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2024/03/11/bayer-g4a-hizlandirma-programinin-2024-yili-surecine-secilen-5-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "Bayer G4A Turkey",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-eczita",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "FinqUP",
+    "description": "Automates customer work at funds and insurers.",
+    "logo": "",
+    "website": "https://www.finqup.com",
+    "sourceUrl": "https://webrazzi.com/2025/11/18/fintek-hizlandirma-programi-fintext-2025e-katilan-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2025,
+    "program": "FİNTEXT",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-finqup",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Finsmart AI",
+    "description": "AI finance manager for small companies.",
+    "logo": "",
+    "website": "https://www.finsmart.ai",
+    "sourceUrl": "https://webrazzi.com/2025/11/18/fintek-hizlandirma-programi-fintext-2025e-katilan-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2025,
+    "program": "FİNTEXT",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/finsmartai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-finsmart-ai",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot"
+    ],
+    "sameAs": [
+      "pilot-finsmart-ai"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-02-14",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "ENA Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/9C8AD9DA-5E52-4390-88BE-342C98600448"
+      }
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Finso",
+    "description": "App for buying on credit from banks and pay-later lenders.",
+    "logo": "",
+    "website": "https://www.finso.co.uk",
+    "sourceUrl": "https://egirisim.com/2024/04/26/halkbank-ve-ytu-startup-house-is-birligiyle-hubrica-hizlandirma-programi-11-girisimle-basladi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "HUBrica",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-finso",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-finso",
+      "pilot-finso"
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Fraud.com",
+    "description": "Identity checks and fraud prevention for banks.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2026/07/10/garanti-bbva-partners-tech-programinin-10-donemine-secilen-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Cybersecurity"
+    ],
+    "year": 2026,
+    "program": "Garanti BBVA Partners",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-fraud-com",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Hesap.co",
+    "description": "Stock, accounts and e-invoices for online sellers.",
+    "logo": "",
+    "website": "https://www.hesap.co/introduction",
+    "sourceUrl": "https://webrazzi.com/2022/02/24/boost-the-futureun-dorduncu-doneminde-mezun-olan-12-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "E-commerce"
+    ],
+    "year": 2022,
+    "program": "Boost The Future (Akbank)",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-hesap-co",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "JetScoring",
+    "description": "Scores financial risk from audit reports and accounts.",
+    "logo": "",
+    "website": "https://www.jetscoring.com",
+    "sourceUrl": "https://webrazzi.com/2022/02/24/boost-the-futureun-dorduncu-doneminde-mezun-olan-12-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2022,
+    "program": "Boost The Future (Akbank)",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey",
+      "programs": [
+        {
+          "program": "Boost The Future (Akbank)",
+          "year": 2022
+        },
+        {
+          "program": "Yapı Kredi FRWRD",
+          "year": 2023
+        },
+        {
+          "program": "HUBrica",
+          "year": 2024
+        }
+      ]
+    },
+    "id": "turkeyprograms-jetscoring",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-jetscoring",
+      "pilot-jetscoring"
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Kamyonda POS",
+    "description": "Card payments for independent truckers.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2024/04/26/halkbank-ve-ytu-startup-house-is-birligiyle-hubrica-hizlandirma-programi-11-girisimle-basladi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Logistics"
+    ],
+    "year": 2024,
+    "program": "HUBrica",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-kamyonda-pos",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Kobi Pratik",
+    "description": "Shortens loan applications for small companies.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2025/08/12/hubrica-hizlandirma-programinin-ikinci-donemine-secilen-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "HUBrica",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-kobi-pratik",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "KYLR’S",
+    "description": "Scores a company's carbon and opens the way to green finance.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2024/04/26/halkbank-ve-ytu-startup-house-is-birligiyle-hubrica-hizlandirma-programi-11-girisimle-basladi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "HUBrica",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-kylr-s",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Lifount",
+    "description": "E-commerce and accounting in one package.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2018/11/21/btm-istanbul-2018-yili-2-hizlandirma-kampi-sahnesine-cikacak-8-girisim-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "E-commerce"
+    ],
+    "year": 2018,
+    "program": "BTM Istanbul",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-lifount",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Minted Connect",
+    "description": "Tokens backed by gold and other real assets.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2024/04/25/visa-avrupa-inovasyon-programinin-2024-donemine-secilen-5-yerli-fintech/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Web3"
+    ],
+    "year": 2024,
+    "program": "Visa Innovation Program",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-minted-connect",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "MobileKasa",
+    "description": "App for changing coins and cash between shops and people.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-mobilekasa",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Mono Payments",
+    "description": "Payment infrastructure for e-money and payment companies.",
+    "logo": "",
+    "website": "https://monopayments.com",
+    "sourceUrl": "https://webrazzi.com/2024/10/31/mastercard-lighthouse-turkiye-hizlandirma-programina-secilen-6-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "Mastercard Lighthouse",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-mono-payments",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Parantez",
+    "description": "Payments and offers for students.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2025/10/23/basaksehir-living-labin-yatirim-odakli-hizlandirma-programindan-mezun-olan-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Education"
+    ],
+    "year": 2025,
+    "program": "Başakşehir Living Lab",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-parantez",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "PayWall",
+    "description": "One connection to many payment companies.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2024/04/25/visa-avrupa-inovasyon-programinin-2024-donemine-secilen-5-yerli-fintech/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "Visa Innovation Program",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-paywall",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Pintra",
+    "description": "Fast, low-cost money transfers abroad.",
+    "logo": "",
+    "website": "https://pintra.co",
+    "sourceUrl": "https://webrazzi.com/2025/11/18/fintek-hizlandirma-programi-fintext-2025e-katilan-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "FİNTEXT",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-pintra",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Recepta",
+    "description": "Digital receipts without asking for personal data.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2023/06/20/visa-avrupa-inovasyon-programinin-2023-donemine-secilen-5-yerli-fintech/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Retail",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Visa Innovation Program",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-recepta",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "RiskOptima",
+    "description": "Options portfolios managed with causal AI.",
+    "logo": "",
+    "website": "https://www.riskoptima.io",
+    "sourceUrl": "https://webrazzi.com/2025/11/18/fintek-hizlandirma-programi-fintext-2025e-katilan-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": 2025,
+    "program": "FİNTEXT",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-riskoptima",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Rudiq",
+    "description": "Turns financial assets into digital tokens for banks.",
+    "logo": "",
+    "website": "https://rudiq.com",
+    "sourceUrl": "https://egirisim.com/2026/07/10/garanti-bbva-partners-tech-programinin-10-donemine-secilen-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Web3"
+    ],
+    "year": 2026,
+    "program": "Garanti BBVA Partners",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-rudiq",
+    "country": "Turkey",
+    "alsoIn": [
+      "vc212",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-rudiq",
+      "vc212-rudiq"
+    ],
+    "websiteFrom": "vc212-rudiq",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Sanction Scanner",
+    "description": "Money-laundering and fraud checks for financial companies.",
+    "logo": "",
+    "website": "https://sanctionscanner.com",
+    "sourceUrl": "https://egirisim.com/2022/12/16/scaleup-girisimci-hizlandirma-programinin-dorduncu-donemine-secilen-12-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Cybersecurity"
+    ],
+    "year": 2022,
+    "program": "Endeavor ScaleUp",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey",
+      "programs": [
+        {
+          "program": "Endeavor ScaleUp",
+          "year": 2022
+        },
+        {
+          "program": "Mastercard Lighthouse",
+          "year": 2024
+        }
+      ]
+    },
+    "id": "turkeyprograms-sanction-scanner",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot"
+    ],
+    "sameAs": [
+      "pilot-sanction-scanner"
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Seedxpert",
+    "description": "Calculates what a startup is worth.",
+    "logo": "",
+    "website": "https://seedxpert.com",
+    "sourceUrl": "https://webrazzi.com/2025/11/18/fintek-hizlandirma-programi-fintext-2025e-katilan-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Data"
+    ],
+    "year": 2025,
+    "program": "FİNTEXT",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-seedxpert",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Shipton",
+    "description": "Makes instant crypto payments safe.",
+    "logo": "",
+    "website": "https://shipton.io",
+    "sourceUrl": "https://egirisim.com/2018/06/11/growth-circuit-tim-teb-hizlandirma-programi-ile-abdye-gidecek-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Web3",
+      "Fintech"
+    ],
+    "year": 2018,
+    "program": "Growth Circuit",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-shipton",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Yancep",
+    "description": "Micro-investment app.",
+    "logo": "",
+    "website": "https://www.yancep.com",
+    "sourceUrl": "https://webrazzi.com/2022/02/24/boost-the-futureun-dorduncu-doneminde-mezun-olan-12-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Boost The Future (Akbank)",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-yancep",
+    "country": "Turkey",
+    "alsoIn": [
+      "lonca"
+    ],
+    "sameAs": [
+      "lonca-yancep"
+    ]
+  },
+  {
+    "source": "vc212",
+    "name": "Flow48",
+    "description": "Finance for small companies, based on their future income.",
+    "logo": "",
+    "website": "https://flow48.com",
+    "sourceUrl": "https://212.vc/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "212 Growth Fund",
+    "programSlugs": [
+      "vc212"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Arab Emirates"
+    },
+    "id": "vc212-flow48",
+    "country": "United Arab Emirates",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-02-24",
+        "stage": "Series A",
+        "amountEur": 65927766,
+        "investors": [
+          "Breega",
+          "Daphni",
+          "Endeavor Catalyst",
+          "Evolution Ventures",
+          "plusVC",
+          "Speedinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/1BED050D-9790-48B5-81AF-620AC3E58677"
+      },
+      {
+        "date": "2023-11-28",
+        "stage": "Seed",
+        "amountEur": 22833135,
+        "investors": [
+          "Blockchain Founders Fund",
+          "Daphni",
+          "Endeavor Catalyst",
+          "Scott Sandell",
+          "SpeedInvest",
+          "TLG",
+          "Unpopular Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/A1579366-7DD2-4396-9C32-BB9183BF39D9"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 13,
+      "times": 2.4,
+      "phase": "later"
+    }
+  },
+  {
+    "source": "vc212",
+    "name": "iyzico",
+    "description": "Online payments for shops, bought by PayU in 2019.",
+    "logo": "",
+    "website": "https://www.iyzico.com",
+    "sourceUrl": "https://212.vc/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "212 Growth Fund",
+    "programSlugs": [
+      "vc212"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/iyzico",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "vc212-iyzico",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-07-01",
+        "stage": "Series C",
+        "amountEur": 2559727,
+        "investors": [
+          "Amadeus Capital Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/FF1788B1-0093-4CF6-A3FF-08D91092C887"
+      },
+      {
+        "date": "2017-01-01",
+        "stage": "Series C",
+        "amountEur": 11384119,
+        "investors": [
+          "212",
+          "International Finance Corporation",
+          "Vostok Emerging Finance (VEF)"
+        ],
+        "url": "https://funding.tech.eu/deals/9A363F85-E512-4FB8-A3FE-08D91092C887"
+      },
+      {
+        "date": "2015-05-01",
+        "stage": "Series C",
+        "amountEur": 5528310,
+        "investors": [
+          "212",
+          "Endeavor",
+          "International Finance Corporation",
+          "Speedinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/F1DDFD3A-7CA7-47F9-A3FD-08D91092C887"
+      },
+      {
+        "date": "2014-08-01",
+        "stage": "Series A",
+        "amountEur": 1046416,
+        "investors": [
+          "212",
+          "Speedinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/117E0B6D-A222-47CD-A3FC-08D91092C887"
+      },
+      {
+        "date": "2013-07-01",
+        "stage": "Seed",
+        "amountEur": 1070336,
+        "investors": [
+          "Netprice.com",
+          "Speedinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/B2F120E1-7322-44E9-A3FB-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "vc212",
+    "name": "Keyrails",
+    "description": "Cross-border payments for companies.",
+    "logo": "",
+    "website": "https://keyrails.com",
+    "sourceUrl": "https://212.vc/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Simya VC",
+    "programSlugs": [
+      "vc212"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "vc212-keyrails",
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "source": "vc212",
+    "name": "RemotePass",
+    "description": "Hires and pays remote teams around the world.",
+    "logo": "",
+    "website": "https://remotepass.com",
+    "sourceUrl": "https://212.vc/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HR Tech",
+      "Fintech"
+    ],
+    "year": "",
+    "program": "212 Growth Fund",
+    "programSlugs": [
+      "vc212"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kamal Reggad",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/remotepass",
+      "twitter": "https://x.com/RemotePassCom",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/remotepass"
+    },
+    "extra": {
+      "country": "United Arab Emirates"
+    },
+    "id": "vc212-remotepass",
+    "country": "United Arab Emirates",
+    "alsoIn": [
+      "500",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "500-remotepass",
+      "plugandplay-remotepass"
+    ],
+    "foundersFrom": "500-remotepass",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q119138354"
+  },
+  {
+    "source": "vc212",
+    "name": "Rudiq",
+    "description": "Turns financial assets into digital tokens for banks.",
+    "logo": "",
+    "website": "https://rudiq.com",
+    "sourceUrl": "https://212.vc/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Web3"
+    ],
+    "year": "",
+    "program": "Simya VC",
+    "programSlugs": [
+      "vc212"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "vc212-rudiq",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-rudiq",
+      "turkeyprograms-rudiq"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
   }
 ]

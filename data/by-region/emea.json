@@ -15031,10 +15031,12 @@
     "id": "plugandplay-remotepass",
     "country": "United Arab Emirates",
     "alsoIn": [
-      "500"
+      "500",
+      "vc212"
     ],
     "sameAs": [
-      "500-remotepass"
+      "500-remotepass",
+      "vc212-remotepass"
     ],
     "foundersFrom": "500-remotepass",
     "websiteStatus": "ok",
@@ -28451,11 +28453,15 @@
     "id": "plugandplay-nanomik-biotechnology-co",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyprograms",
+      "workup"
     ],
     "tagsVia": "description",
     "sameAs": [
-      "itucekirdek-nanomik"
+      "itucekirdek-nanomik",
+      "workup-nanomik",
+      "turkeyprograms-nanomik"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -28507,16 +28513,39 @@
     "id": "plugandplay-fazla-g-da",
     "country": "Turkey",
     "alsoIn": [
-      "500"
+      "500",
+      "turkeyprograms",
+      "vc212"
     ],
     "sameAs": [
-      "500-fazla-gida"
+      "500-fazla-gida",
+      "turkeyprograms-fazla",
+      "vc212-fazla"
     ],
     "foundersFrom": "500-fazla-gida",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "fazla.com",
     "rounds": [
+      {
+        "date": "2025-03-12",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Deniz Portföy",
+          "Oxtech Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/CDA76749-F15E-4265-9210-D33E973123D1"
+      },
+      {
+        "date": "2023-06-07",
+        "stage": "",
+        "amountEur": 5598582,
+        "investors": [
+          "Esor Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/A516FD99-FBF1-44CE-AA77-45B132C48139"
+      },
       {
         "date": "2021-07-14",
         "stage": "",
@@ -28586,8 +28615,15 @@
     },
     "id": "plugandplay-navlungo",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "qnbeyond",
+      "turkeyprograms"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "qnbeyond-navlungo",
+      "turkeyprograms-navlungo"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -28684,8 +28720,13 @@
     },
     "id": "plugandplay-qdelivery",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "pilot"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "pilot-qdelivery"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },

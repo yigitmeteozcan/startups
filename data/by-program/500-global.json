@@ -2891,10 +2891,12 @@
     "id": "500-appsamurai",
     "country": "United States",
     "alsoIn": [
-      "techstars"
+      "techstars",
+      "vc212"
     ],
     "sameAs": [
-      "techstars-app-samurai"
+      "techstars-app-samurai",
+      "vc212-appsamurai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -3999,7 +4001,12 @@
     },
     "id": "500-avatao",
     "country": "Hungary",
-    "alsoIn": [],
+    "alsoIn": [
+      "vc212"
+    ],
+    "sameAs": [
+      "vc212-avatao"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -15324,7 +15331,12 @@
     },
     "id": "500-evreka",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-evreka"
+    ],
     "rounds": [
       {
         "date": "2025-05-29",
@@ -15741,15 +15753,38 @@
     "id": "500-fazla-gida",
     "country": "Turkey",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "turkeyprograms",
+      "vc212"
     ],
     "sameAs": [
-      "plugandplay-fazla-g-da"
+      "plugandplay-fazla-g-da",
+      "turkeyprograms-fazla",
+      "vc212-fazla"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "fazla.com",
     "rounds": [
+      {
+        "date": "2025-03-12",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Deniz Portföy",
+          "Oxtech Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/CDA76749-F15E-4265-9210-D33E973123D1"
+      },
+      {
+        "date": "2023-06-07",
+        "stage": "",
+        "amountEur": 5598582,
+        "investors": [
+          "Esor Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/A516FD99-FBF1-44CE-AA77-45B132C48139"
+      },
       {
         "date": "2021-07-14",
         "stage": "",
@@ -23182,9 +23217,26 @@
     },
     "id": "500-ikas-ikas-teknoloji-as",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "qnbeyond"
+    ],
+    "sameAs": [
+      "qnbeyond-ikas"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-04-04",
+        "stage": "Series A",
+        "amountEur": 18429783,
+        "investors": [
+          "IFC",
+          "Re-Pie Portföy"
+        ],
+        "url": "https://funding.tech.eu/deals/CE1A3C70-E20F-4AA6-9AB8-E89735D6CE5A"
+      }
+    ],
     "wikidata": "Q138081639",
     "founded": 2017,
     "foundedVia": "Wikidata"
@@ -24300,7 +24352,12 @@
     },
     "id": "500-insider",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "vc212"
+    ],
+    "sameAs": [
+      "vc212-insider"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "insiderone.com",
@@ -29659,11 +29716,15 @@
     "country": "United States",
     "alsoIn": [
       "alchemist",
-      "startx"
+      "startx",
+      "turkeyprograms",
+      "vc212"
     ],
     "sameAs": [
       "alchemist-mall-iq",
-      "startx-mall-iq-inc"
+      "startx-mall-iq-inc",
+      "turkeyprograms-mall-iq",
+      "vc212-mall-iq"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -41016,10 +41077,12 @@
     "id": "500-remotepass",
     "country": "United Arab Emirates",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "vc212"
     ],
     "sameAs": [
-      "plugandplay-remotepass"
+      "plugandplay-remotepass",
+      "vc212-remotepass"
     ],
     "websiteFrom": "plugandplay-remotepass",
     "websiteStatus": "ok",

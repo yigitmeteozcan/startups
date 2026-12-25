@@ -4,12 +4,12 @@ _Auto-generated from the dataset on 2026-12-25._
 
 | Metric | Count |
 |---|---|
-| Startups | **36,290** |
-| Portfolio entries (a startup in two accelerators has two) | **39,256** |
+| Startups | **37,087** |
+| Portfolio entries (a startup in two accelerators has two) | **40,282** |
 | 🦄 Unicorns ($1B+) | **415** |
-| 💰 Exits | **3833** |
+| 💰 Exits | **3834** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **25,417** |
+| 👤 Founder profiles | **25,421** |
 | Current session | **0** |
 
 ## By source
@@ -32,6 +32,7 @@ _Auto-generated from the dataset on 2026-12-25._
 | ef | 546 |
 | parallel18 | 527 |
 | alchemist | 515 |
+| turkeyprograms | 431 |
 | imec | 396 |
 | era | 384 |
 | indexventures | 335 |
@@ -44,16 +45,22 @@ _Auto-generated from the dataset on 2026-12-25._
 | iterative | 199 |
 | pointnine | 198 |
 | sparklabs | 187 |
+| workup | 180 |
 | svangel | 162 |
 | surge | 149 |
 | northzone | 143 |
 | astanahub | 122 |
+| kworks | 118 |
 | khosla | 115 |
+| lonca | 110 |
 | founderinstitute | 101 |
 | platanus | 93 |
 | aef | 84 |
+| pilot | 79 |
 | baobab | 62 |
+| qnbeyond | 60 |
 | villageglobal | 54 |
+| vc212 | 48 |
 | zhenfund | 32 |
 | foundersfactory | 29 |
 | startupchile | 20 |
@@ -80,37 +87,37 @@ _Auto-generated from the dataset on 2026-12-25._
 2012  ████░░░░░░░░░░░░░░░░░░░░░░░░ 443
 2013  ████░░░░░░░░░░░░░░░░░░░░░░░░ 442
 2014  ██████░░░░░░░░░░░░░░░░░░░░░░ 589
-2015  ███████████░░░░░░░░░░░░░░░░░ 1085
-2016  ████████████░░░░░░░░░░░░░░░░ 1172
-2017  █████████████░░░░░░░░░░░░░░░ 1327
-2018  ███████████████░░░░░░░░░░░░░ 1502
-2019  ███████████████████████░░░░░ 2301
-2020  ████████████████████████░░░░ 2344
-2021  █████████████████████████░░░ 2487
-2022  ███████████████████████████░ 2710
-2023  ████████████████████████████ 2770
-2024  █████████████████████████░░░ 2452
-2025  ████████████████████░░░░░░░░ 1939
-2026  ███████████████░░░░░░░░░░░░░ 1518
+2015  ██████████░░░░░░░░░░░░░░░░░░ 1085
+2016  ███████████░░░░░░░░░░░░░░░░░ 1172
+2017  █████████████░░░░░░░░░░░░░░░ 1346
+2018  ███████████████░░░░░░░░░░░░░ 1551
+2019  ███████████████████████░░░░░ 2362
+2020  ████████████████████████░░░░ 2459
+2021  █████████████████████████░░░ 2565
+2022  ███████████████████████████░ 2814
+2023  ████████████████████████████ 2910
+2024  █████████████████████████░░░ 2587
+2025  ████████████████████░░░░░░░░ 2103
+2026  ████████████████░░░░░░░░░░░░ 1631
 2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 40
 ```
 
 ## Top countries
-1. **United States** — 16594
+1. **United States** — 16598
 2. **Japan** — 3135
 3. **Spain** — 2941
-4. **United Kingdom** — 1795
-5. **France** — 1341
-6. **Canada** — 1241
-7. **Germany** — 819
-8. **India** — 594
-9. **Singapore** — 531
-10. **Belgium** — 442
-11. **Israel** — 405
-12. **Netherlands** — 376
-13. **South Korea** — 372
-14. **Australia** — 355
-15. **Italy** — 319
+4. **United Kingdom** — 1797
+5. **France** — 1342
+6. **Turkey** — 1265
+7. **Canada** — 1243
+8. **Germany** — 822
+9. **India** — 594
+10. **Singapore** — 531
+11. **Belgium** — 442
+12. **Israel** — 405
+13. **Netherlands** — 376
+14. **South Korea** — 372
+15. **Australia** — 355
 
 ## Top cities
 1. **Tokyo** — 2880
@@ -147,26 +154,26 @@ _Auto-generated from the dataset on 2026-12-25._
 15. **imec.istart** — 396
 
 ## Top industries
-1. **AI** — 4599
-2. **Fintech** — 3512
-3. **SaaS** — 2451
-4. **Healthcare** — 1899
+1. **AI** — 4814
+2. **Fintech** — 3589
+3. **SaaS** — 2511
+4. **Healthcare** — 1971
 5. **Artificial intelligence and machine learning** — 1686
-6. **Consumer** — 1428
-7. **Mobile** — 1249
-8. **Data** — 1249
+6. **Consumer** — 1445
+7. **Data** — 1303
+8. **Mobile** — 1249
 9. **Healthtech** — 1197
-10. **E-commerce** — 1095
-11. **Climate** — 1029
+10. **E-commerce** — 1141
+11. **Climate** — 1072
 12. **Health** — 962
-13. **Developer Tools** — 937
+13. **Developer Tools** — 959
 14. **Industrials** — 874
 15. **B2B Software** — 843
-16. **Manufacturing** — 811
-17. **Infrastructure** — 800
-18. **Energy** — 789
-19. **Robotics** — 678
-20. **Health & Longevity** — 660
+16. **Manufacturing** — 837
+17. **Energy** — 815
+18. **Infrastructure** — 800
+19. **Robotics** — 695
+20. **Gaming** — 693
 
 ## By region
 1. **Americas** — 5698

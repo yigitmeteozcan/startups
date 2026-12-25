@@ -219,7 +219,7 @@ test('rounds.json: rounds from elsewhere keep their address, their source and th
 
 test('API links: JSON from GitHub itself, feeds and CSV where they keep their type', () => {
   const meta = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '../data/meta.json'), 'utf8'));
-  const links = JSON.stringify(meta).match(/https:\/\/[^"]+\/data\/[^"]+/g);
+  const links = JSON.stringify(meta).match(/https:\/\/[^"]+(?<!\/src)\/data\/[^"]+/g);
   assert.ok(links.length > 100);
   for (const l of links) assert.match(l, /\.(xml|csv)$/.test(l) ? /\/data\// : /^https:\/\/raw\.githubusercontent\.com\//, l);
 });

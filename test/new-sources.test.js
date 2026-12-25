@@ -237,3 +237,30 @@ test('Antler cards: location, sector, year, website', () => {
   assert.equal(c.year, 2026);
   assert.equal(c.website, 'https://www.3square.ai');
 });
+
+test('Turkish programs: one record per startup and source, each with the page it comes from', () => {
+  const { fromList } = require('../src/sources/turkey-programs');
+  const { startups } = require('../src/data/turkey-programs.json');
+  const list = [
+    { name: 'Acme', site: 'https://acme.com', text: 'Makes things.', tags: ['SaaS'], in: [['workup', 'Workup 9', 2024, 'https://news.com/9'], ['workup', 'Workup 7', 2022, 'https://news.com/7'], ['pilot', 'PİLOT 10', 2023, 'https://news.com/p']] },
+    { name: 'Abroad', tags: [], country: 'Germany', in: [['pilot', 'PİLOT 10', 2023, 'https://news.com/p']] },
+    { name: 'Unknown', tags: [], country: '', in: [['pilot', 'PİLOT 10', 2023, 'https://news.com/p']] },
+  ];
+  const [a, ...none] = finalizeCompanies(fromList('workup', list));
+  assert.equal(none.length, 0);
+  assert.deepEqual([a.name, a.year, a.country, a.website, a.description], ['Acme', 2022, 'Turkey', 'https://acme.com', 'Makes things.']);
+  assert.deepEqual(a.extra.programs.map((p) => p.year), [2022, 2024], 'every program is named');
+  assert.deepEqual(finalizeCompanies(fromList('pilot', list)).map((c) => c.country || ''), ['Turkey', 'Germany', '']);
+
+  const names = new Set();
+  for (const s of startups) {
+    assert.ok(s.in.length && (s.site || s.text), `${s.name}: no website and no line`);
+    for (const id of new Set(s.in.map(([source]) => source))) {
+      assert.ok(!names.has(`${id} ${s.name.toLowerCase()}`), `${s.name} is in ${id} twice`);
+      names.add(`${id} ${s.name.toLowerCase()}`);
+    }
+    for (const [source, program, year, url] of s.in) {
+      assert.ok(source && program && (source === 'vc212' || (year >= 2010 && year <= 2030)) && /^https:\/\//.test(url), `${s.name}: ${program}`);
+    }
+  }
+});

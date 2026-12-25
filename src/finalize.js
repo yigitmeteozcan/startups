@@ -51,7 +51,8 @@ function idSlug(s) {
 // Q&A, duplicate urls, etc.) bloats all.json past jsDelivr's 20 MB per-file
 // limit; these are the only raw fields the CSV/stats/explorer read, and the rounds
 // a public directory tells (src/raises.js builds its list from them every time).
-const EXTRA_KEEP = ['city', 'state_province', 'country', 'investor', 'eicId', 'award', 'raised'];
+// 'programs': every Turkish program a startup was in, when it was more than one.
+const EXTRA_KEEP = ['city', 'state_province', 'country', 'investor', 'eicId', 'award', 'raised', 'programs'];
 function slimExtra(extra) {
   const e = extra || {};
   const kept = {};

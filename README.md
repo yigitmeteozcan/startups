@@ -1,10 +1,11 @@
 <h1 align="center">Startup Portfolios API</h1>
 
 <p align="center">
-  <b>The free, open API for 36,290 startups backed by the world's top accelerators and funds.</b><br>
+  <b>The free, open API for 37,087 startups backed by the world's top accelerators and funds.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
   Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network · Start-Up Chile · Village Global · Founders Factory · Alibaba Entrepreneurs Fund · ZhenFund · MiraclePlus · EIC Accelerator · imec.istart · Barcelona &amp; Catalonia Startup Hub · US SBIR awards<br>
   Andreessen Horowitz · Index Ventures · Khosla Ventures · Kima Ventures · Northzone · Point Nine · SV Angel<br>
+  Turkey: Workup · KWORKS · Lonca · PİLOT · QNBEYOND · Garanti BBVA Partners · Sabancı ARF · Endeavor ScaleUp · 212 · Simya VC and 25 more<br>
   JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. New startups and rounds all through the day. No sign-up, no key.
 </p>
 
@@ -45,7 +46,7 @@ Accelerator portfolios are scattered across more than thirty websites, each with
 - **Ship apps and dashboards** — a free, stable JSON API with no key and no scraping on your side.
 - **Train and evaluate models** — a labelled dataset of real companies with descriptions, industries and outcomes (companies in several portfolios are linked via `alsoIn`).
 
-**Sources:** [Y Combinator](https://www.ycombinator.com/companies) (6,470) · [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) (5,668) · [Techstars](https://www.techstars.com/portfolio) (5,208) · [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/list-of-startups) (2,465) · [500 Global](https://500.co/portfolio) (2,244) · [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) (2,215) · [US SBIR awards](https://www.sbir.gov/awards) (2,128) · [Creative Destruction Lab](https://creativedestructionlab.com/companies/) (1,923) · [Antler](https://www.antler.co/portfolio) (1,119) · [Kima Ventures](https://www.kimaventures.com/portfolio) (1,015) · [Andreessen Horowitz](https://a16z.com/portfolio/) (900) · [StartX](https://startx.com/companies) (876) · [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) (793) · [Entrepreneur First](https://www.joinef.com/portfolio/) (546) · [parallel18](https://parallel18.com/startup-directory/) (527) · [Alchemist](https://www.alchemistaccelerator.com/portfolio) (515) · [imec.istart](https://www.imecistart.com/portfolio) (396) · [ERA](https://www.eranyc.com/companies/) (384) · [Index Ventures](https://www.indexventures.com/companies/) (335) · [Seedcamp](https://seedcamp.com/our-companies/) (326) · [a16z speedrun](https://speedrun.a16z.com/companies) (323) · [Startmate](https://www.startmate.com/portfolio) (317) · [Startup Wise Guys](https://startupwiseguys.com/portfolio/) (305) · [J-Startup](https://www.j-startup.go.jp/en/startups/) (267) · [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) (229) · [Iterative](https://www.iterative.vc/companies) (199) · [Point Nine](https://www.pointnine.com/all-companies) (198) · [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) (187) · [SV Angel](https://svangel.com/portfolio) (162) · [Surge (Peak XV)](https://surge.peakxv.com/) (149) · [Northzone](https://northzone.com/portfolio) (143) · [Astana Hub](https://astanahub.com/en/) (122) · [Khosla Ventures](https://www.khoslaventures.com/portfolio) (115) · [Founder Institute](https://fi.co/graduates) (101) · [Platanus](https://platan.us/portafolio) (93) · [Alibaba Entrepreneurs Fund (HK)](https://www.ent-fund.org/en/portfolio/hk) (84) · [Baobab Network](https://thebaobabnetwork.com/portfolio) (62) · [Village Global](https://www.villageglobal.com/portfolio) (54) · [ZhenFund](https://www.zhenfund.com/en/company) (32) · [Founders Factory](https://foundersfactory.com/portfolio/) (29) · [Start-Up Chile](https://startupchile.org/en/portfolio/) (20) · [MiraclePlus](https://www.miracleplus.com/en/companies) (12)
+**Sources:** [Y Combinator](https://www.ycombinator.com/companies) (6,470) · [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) (5,668) · [Techstars](https://www.techstars.com/portfolio) (5,208) · [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/list-of-startups) (2,465) · [500 Global](https://500.co/portfolio) (2,244) · [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) (2,215) · [US SBIR awards](https://www.sbir.gov/awards) (2,128) · [Creative Destruction Lab](https://creativedestructionlab.com/companies/) (1,923) · [Antler](https://www.antler.co/portfolio) (1,119) · [Kima Ventures](https://www.kimaventures.com/portfolio) (1,015) · [Andreessen Horowitz](https://a16z.com/portfolio/) (900) · [StartX](https://startx.com/companies) (876) · [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) (793) · [Entrepreneur First](https://www.joinef.com/portfolio/) (546) · [parallel18](https://parallel18.com/startup-directory/) (527) · [Alchemist](https://www.alchemistaccelerator.com/portfolio) (515) · [More Turkish programs](https://github.com/yigitmeteozcan/startups/blob/main/src/data/turkey-programs.json) (431) · [imec.istart](https://www.imecistart.com/portfolio) (396) · [ERA](https://www.eranyc.com/companies/) (384) · [Index Ventures](https://www.indexventures.com/companies/) (335) · [Seedcamp](https://seedcamp.com/our-companies/) (326) · [a16z speedrun](https://speedrun.a16z.com/companies) (323) · [Startmate](https://www.startmate.com/portfolio) (317) · [Startup Wise Guys](https://startupwiseguys.com/portfolio/) (305) · [J-Startup](https://www.j-startup.go.jp/en/startups/) (267) · [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) (229) · [Iterative](https://www.iterative.vc/companies) (199) · [Point Nine](https://www.pointnine.com/all-companies) (198) · [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) (187) · [Workup (İş Bankası)](https://www.workup.ist/) (180) · [SV Angel](https://svangel.com/portfolio) (162) · [Surge (Peak XV)](https://surge.peakxv.com/) (149) · [Northzone](https://northzone.com/portfolio) (143) · [Astana Hub](https://astanahub.com/en/) (122) · [KWORKS](https://kworks.ku.edu.tr/) (118) · [Khosla Ventures](https://www.khoslaventures.com/portfolio) (115) · [Lonca (Kuveyt Türk)](https://www.loncagirisim.com/) (110) · [Founder Institute](https://fi.co/graduates) (101) · [Platanus](https://platan.us/portafolio) (93) · [Alibaba Entrepreneurs Fund (HK)](https://www.ent-fund.org/en/portfolio/hk) (84) · [PİLOT (Türk Telekom)](https://ttventures.com.tr/pilot) (79) · [Baobab Network](https://thebaobabnetwork.com/portfolio) (62) · [QNBEYOND](https://qnbeyond.com/) (60) · [Village Global](https://www.villageglobal.com/portfolio) (54) · [212 and Simya VC](https://212.vc/portfolio/) (48) · [ZhenFund](https://www.zhenfund.com/en/company) (32) · [Founders Factory](https://foundersfactory.com/portfolio/) (29) · [Start-Up Chile](https://startupchile.org/en/portfolio/) (20) · [MiraclePlus](https://www.miracleplus.com/en/companies) (12)
 
 ### 📥 Go through startups like an inbox
 
@@ -77,7 +78,7 @@ Raising instead? [Investors](https://yigitmeteozcan.github.io/startups/investors
 
 ### 🕴️ Find founders by where they worked before
 
-[Turkey's startup mafias](https://yigitmeteozcan.github.io/startups/alumni.html): 147 founders who left one of 41 Turkish companies, like [Peak](https://yigitmeteozcan.github.io/startups/alumni.html?from=peak), [Dream Games](https://yigitmeteozcan.github.io/startups/alumni.html?from=dream-games), [Akbank](https://yigitmeteozcan.github.io/startups/alumni.html?from=akbank) and [Getir](https://yigitmeteozcan.github.io/startups/alumni.html?from=getir). Each comes with the startup, its last known round and the proof: the news article that says so, or what founders write about themselves. The job has to come before the startup, and only proven ones are counted, so the real numbers are higher. The [family tree](https://yigitmeteozcan.github.io/startups/alumni.html?tree=Turkey) shows who came out of which company. The file holds founders from companies elsewhere too (2,815 in all, for example [Palantir](https://yigitmeteozcan.github.io/startups/alumni.html?from=palantir) and [Stripe](https://yigitmeteozcan.github.io/startups/alumni.html?from=stripe)). Data: [`alumni.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json).
+[Turkey's startup mafias](https://yigitmeteozcan.github.io/startups/alumni.html): 149 founders who left one of 41 Turkish companies, like [Peak](https://yigitmeteozcan.github.io/startups/alumni.html?from=peak), [Dream Games](https://yigitmeteozcan.github.io/startups/alumni.html?from=dream-games), [Akbank](https://yigitmeteozcan.github.io/startups/alumni.html?from=akbank) and [Getir](https://yigitmeteozcan.github.io/startups/alumni.html?from=getir). Each comes with the startup, its last known round and the proof: the news article that says so, or what founders write about themselves. The job has to come before the startup, and only proven ones are counted, so the real numbers are higher. The [family tree](https://yigitmeteozcan.github.io/startups/alumni.html?tree=Turkey) shows who came out of which company. The file holds founders from companies elsewhere too (2,819 in all, for example [Palantir](https://yigitmeteozcan.github.io/startups/alumni.html?from=palantir) and [Stripe](https://yigitmeteozcan.github.io/startups/alumni.html?from=stripe)). Data: [`alumni.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json).
 
 ### 📡 See who may raise next
 
@@ -116,11 +117,12 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [Antler](https://www.antler.co/portfolio) | 1,119 | 4 | 0.4% | 2 | 31 | United States | 2018–2026 | 9 |
 | [Kima Ventures](https://www.kimaventures.com/portfolio) | 1,015 | 58 | 5.7% | 7 | 30 | France | — | 27 |
 | [Andreessen Horowitz](https://a16z.com/portfolio/) | 900 | 213 | 23.7% | 52 | 27 | United States | — | 729 |
-| [StartX](https://startx.com/companies) | 876 | 44 | 5.0% | 4 | 20 | United States | — | 9 |
+| [StartX](https://startx.com/companies) | 876 | 44 | 5.0% | 4 | 21 | United States | — | 9 |
 | [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | 47 | 5.9% | 5 | 51 | United States | 1990–2026 | 1,632 |
 | [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | 7 | 1.3% | 0 | 8 | United Kingdom | 2014–2026 | 1,049 |
 | [parallel18](https://parallel18.com/startup-directory/) | 527 | 7 | 1.3% | 0 | 18 | Puerto Rico | — | 0 |
 | [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | 74 | 14.4% | 3 | 35 | United States | 2012–2026 | 1,014 |
+| [More Turkish programs](https://github.com/yigitmeteozcan/startups/blob/main/src/data/turkey-programs.json) | 431 | 0 | 0.0% | 0 | 1 | Turkey | 2018–2026 | 1 |
 | [imec.istart](https://www.imecistart.com/portfolio) | 396 | 53 | 13.4% | 0 | 4 | Belgium | 2008–2026 | 1 |
 | [ERA](https://www.eranyc.com/companies/) | 384 | 50 | 13.0% | 0 | 4 | United States | 2011–2026 | 774 |
 | [Index Ventures](https://www.indexventures.com/companies/) | 335 | 42 | 12.5% | 19 | 22 | United States | — | 160 |
@@ -133,16 +135,22 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [Iterative](https://www.iterative.vc/companies) | 199 | 2 | 1.0% | 1 | 12 | Singapore | 2020–2026 | 0 |
 | [Point Nine](https://www.pointnine.com/all-companies) | 198 | 63 | 31.8% | 7 | 33 | Germany | 2008–2026 | 3 |
 | [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | 31 | 16.6% | 0 | 6 | South Korea | 2000–2024 | 196 |
+| [Workup (İş Bankası)](https://www.workup.ist/) | 180 | 0 | 0.0% | 0 | 1 | Turkey | 2017–2026 | 2 |
 | [SV Angel](https://svangel.com/portfolio) | 162 | 43 | 26.5% | 67 | 7 | United States | — | 44 |
 | [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | 1 | 0.7% | 1 | 13 | India | — | 330 |
 | [Northzone](https://northzone.com/portfolio) | 143 | 44 | 30.8% | 2 | 17 | United States | — | 34 |
 | [Astana Hub](https://astanahub.com/en/) | 122 | 0 | 0.0% | 0 | 11 | Kazakhstan | 2022–2026 | 0 |
+| [KWORKS](https://kworks.ku.edu.tr/) | 118 | 0 | 0.0% | 0 | 1 | Turkey | 2020–2026 | 0 |
 | [Khosla Ventures](https://www.khoslaventures.com/portfolio) | 115 | 14 | 12.2% | 15 | 11 | United States | — | 30 |
+| [Lonca (Kuveyt Türk)](https://www.loncagirisim.com/) | 110 | 0 | 0.0% | 0 | 1 | Turkey | 2017–2026 | 0 |
 | [Founder Institute](https://fi.co/graduates) | 101 | 20 | 19.8% | 2 | 33 | United States | — | 120 |
 | [Platanus](https://platan.us/portafolio) | 93 | 0 | 0.0% | 0 | 10 | Chile | 2020–2025 | 0 |
 | [Alibaba Entrepreneurs Fund (HK)](https://www.ent-fund.org/en/portfolio/hk) | 84 | 5 | 6.0% | 1 | 7 | Hong Kong | 2016–2026 | 175 |
+| [PİLOT (Türk Telekom)](https://ttventures.com.tr/pilot) | 79 | 0 | 0.0% | 0 | 1 | Turkey | 2018–2025 | 0 |
 | [Baobab Network](https://thebaobabnetwork.com/portfolio) | 62 | 3 | 4.8% | 0 | 16 | Nigeria | — | 0 |
+| [QNBEYOND](https://qnbeyond.com/) | 60 | 0 | 0.0% | 0 | 2 | Turkey | 2020–2026 | 0 |
 | [Village Global](https://www.villageglobal.com/portfolio) | 54 | 2 | 3.7% | 1 | 8 | United States | — | 25 |
+| [212 and Simya VC](https://212.vc/portfolio/) | 48 | 1 | 2.1% | 0 | 11 | Turkey | — | 1 |
 | [ZhenFund](https://www.zhenfund.com/en/company) | 32 | 6 | 18.8% | 1 | 4 | China | — | 6 |
 | [Founders Factory](https://foundersfactory.com/portfolio/) | 29 | 1 | 3.4% | 0 | 7 | United Kingdom | — | 0 |
 | [Start-Up Chile](https://startupchile.org/en/portfolio/) | 20 | 0 | 0.0% | 1 | 3 | Chile | — | 11 |
@@ -154,11 +162,11 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 
 > Last updated: **2026-12-25**
 
-- **36,290** startups across **42** portfolio sources, in 39,256 records: a startup that went through two accelerators has one for each, linked by `sameAs`
-- **701** accelerator programs / cohorts
-- **839** industry verticals
+- **37,087** startups across **49** portfolio sources, in 40,282 records: a startup that went through two accelerators has one for each, linked by `sameAs`
+- **742** accelerator programs / cohorts
+- **842** industry verticals
 - **126** countries · **104** world regions, across **31** cohort years
-- 🦄 **237** unicorns · 💰 **3,387** exits · 🌱 **29** B Corps · 👤 **25,417** founder profiles
+- 🦄 **237** unicorns · 💰 **3,388** exits · 🌱 **29** B Corps · 👤 **25,421** founder profiles
 - 📦 **195** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
 
 ### Source freshness
@@ -181,6 +189,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 | [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | ✅ live | 2026-12-25 |
 | [parallel18](https://parallel18.com/startup-directory/) | 527 | ✅ live | 2026-12-25 |
 | [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | ⚠️ cached | 2026-12-16 |
+| [More Turkish programs](https://github.com/yigitmeteozcan/startups/blob/main/src/data/turkey-programs.json) | 431 | ✍️ by hand, from news pages | 2026-12-25 |
 | [imec.istart](https://www.imecistart.com/portfolio) | 396 | ✅ live | 2026-12-25 |
 | [ERA](https://www.eranyc.com/companies/) | 384 | ✅ live | 2026-12-25 |
 | [Index Ventures](https://www.indexventures.com/companies/) | 335 | ✅ live | 2026-12-25 |
@@ -193,16 +202,22 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 | [Iterative](https://www.iterative.vc/companies) | 199 | ⚠️ cached | 2026-12-23 |
 | [Point Nine](https://www.pointnine.com/all-companies) | 198 | ✅ live | 2026-12-25 |
 | [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | ✅ live | 2026-12-25 |
+| [Workup (İş Bankası)](https://www.workup.ist/) | 180 | ✍️ by hand, from news pages | 2026-12-25 |
 | [SV Angel](https://svangel.com/portfolio) | 162 | ✅ live | 2026-12-25 |
 | [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | ✅ live | 2026-12-25 |
 | [Northzone](https://northzone.com/portfolio) | 143 | ✅ live | 2026-12-25 |
 | [Astana Hub](https://astanahub.com/en/) | 122 | ✅ live | 2026-12-25 |
+| [KWORKS](https://kworks.ku.edu.tr/) | 118 | ✍️ by hand, from news pages | 2026-12-25 |
 | [Khosla Ventures](https://www.khoslaventures.com/portfolio) | 115 | ✅ live | 2026-12-25 |
+| [Lonca (Kuveyt Türk)](https://www.loncagirisim.com/) | 110 | ✍️ by hand, from news pages | 2026-12-25 |
 | [Founder Institute](https://fi.co/graduates) | 101 | ✅ live | 2026-12-25 |
 | [Platanus](https://platan.us/portafolio) | 93 | ✅ live | 2026-12-25 |
 | [Alibaba Entrepreneurs Fund (HK)](https://www.ent-fund.org/en/portfolio/hk) | 84 | ✅ live | 2026-12-25 |
+| [PİLOT (Türk Telekom)](https://ttventures.com.tr/pilot) | 79 | ✍️ by hand, from news pages | 2026-12-25 |
 | [Baobab Network](https://thebaobabnetwork.com/portfolio) | 62 | ✅ live | 2026-12-25 |
+| [QNBEYOND](https://qnbeyond.com/) | 60 | ✍️ by hand, from news pages | 2026-12-25 |
 | [Village Global](https://www.villageglobal.com/portfolio) | 54 | ✅ live | 2026-12-25 |
+| [212 and Simya VC](https://212.vc/portfolio/) | 48 | ✍️ by hand, from news pages | 2026-12-25 |
 | [ZhenFund](https://www.zhenfund.com/en/company) | 32 | ✅ live | 2026-12-25 |
 | [Founders Factory](https://foundersfactory.com/portfolio/) | 29 | ✅ live | 2026-12-25 |
 | [Start-Up Chile](https://startupchile.org/en/portfolio/) | 20 | ✅ live | 2026-12-25 |
@@ -221,7 +236,7 @@ curl https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-sour
 # just the unicorns
 curl https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/unicorns.json
 
-# everything (39,256 records)
+# everything (40,282 records)
 curl https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json
 ```
 
@@ -277,8 +292,8 @@ print(meta["collections"]["by-industry"][:3])
 - **As a weekly summary:** [What’s new](https://yigitmeteozcan.github.io/startups/today.html?post=1) has this week as a text ready to post: the biggest rounds, new startups and deadlines.
 - **Per company:** `rounds` in the JSON lists every known round, newest first.
 - **Coverage:** Europe, including Türkiye and the UK. Elsewhere `rounds` has what headlines and SEC filings tell; an empty list does not mean a company never raised.
-- **Turkey:** [1,100 rounds of Turkish startups](https://yigitmeteozcan.github.io/startups/funding.html?in=turkey) since 2008, with what each company does and its website ([`turkey-rounds.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-rounds.json), [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/turkey-rounds.csv)), and [125 Turkish companies that were bought](https://yigitmeteozcan.github.io/startups/funding.html?in=turkey&only=exits) ([`turkey-exits.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-exits.json)).
-- **More sources in one list:** [918 rounds](https://yigitmeteozcan.github.io/startups/funding.html?in=world) outside Tech.eu since 2024 ([`raises.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raises.json)). Most are in the US and the rest of the world, read from the news startups list on their pages at Y Combinator, their own announcements, Hacker News, TechNode (China), LatamList (Latin America) and Wamda (Middle East): only what a headline says plainly, with a link to the story. Small European rounds come from the [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/), which gives the month (`month: true`).
+- **Turkey:** [1,104 rounds of Turkish startups](https://yigitmeteozcan.github.io/startups/funding.html?in=turkey) since 2008, with what each company does and its website ([`turkey-rounds.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-rounds.json), [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/turkey-rounds.csv)), and [129 Turkish companies that were bought](https://yigitmeteozcan.github.io/startups/funding.html?in=turkey&only=exits) ([`turkey-exits.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-exits.json)).
+- **More sources in one list:** [932 rounds](https://yigitmeteozcan.github.io/startups/funding.html?in=world) outside Tech.eu since 2024 ([`raises.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raises.json)). Most are in the US and the rest of the world, read from the news startups list on their pages at Y Combinator, their own announcements, Hacker News, TechNode (China), LatamList (Latin America) and Wamda (Middle East): only what a headline says plainly, with a link to the story. Small European rounds come from the [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/), which gives the month (`month: true`).
 - **US rounds from the SEC:** [4,505 rounds](https://yigitmeteozcan.github.io/startups/funding.html?in=world&only=sec) US companies reported to the SEC on a Form D since October 2025 ([`filings.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/filings.json)): how much was sold, of how much, since when and to how many investors. Funds, listed companies and amendments are left out. Many of these rounds are never announced.
 - **Live:** [every new round in the world](https://yigitmeteozcan.github.io/startups/funding.html), newest first; the page looks for new ones by itself.
 - **In the US:** [3,549 grants to startups](https://yigitmeteozcan.github.io/startups/funding.html?in=us) from the National Science Foundation and the National Institutes of Health since 2024 ([`grants.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/grants.json)): who won, for building what, where and how much. The grant takes no shares.
@@ -316,7 +331,7 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 
 ## 🏢 Turkish technopark directory
 
-**The open directory of companies in Turkey's technoparks** (teknopark, teknokent): [11,037 companies in 79 parks](https://yigitmeteozcan.github.io/startups/parks.html), from the lists the parks publish. In Turkey: ODTÜ, Bilkent CYBERPARK, İTÜ ARI, Yıldız, Bilişim Vadisi (four campuses, one of them in Baku), Teknopark İstanbul, Teknopark İzmir, GOSB, Erciyes, Ankara, Entertech, Hacettepe, Antalya, Ulutek, Mersin and dozens more, from Aksaray to Zaim. Missing are the parks that publish no list or don't allow it to be read. A company its park's list lacks is added when another open source gives it an address there (the [GLEIF](https://www.gleif.org) register and [OpenAlex](https://openalex.org) papers, both CC0, CORDIS or its own website); `foundAt` says which. The file also keeps three research parks in the US and one in Baku (`parks[].country`), which the page leaves out. Name, park, sector and website; what the company does, its LinkedIn and X pages and the year it was founded where its own site says so; team size where the park gives it; rounds since 2024, and research projects paid by the EU ([CORDIS](https://cordis.europa.eu), © European Union, CC BY 4.0, matched by registered name); European patents ([linked open EP data](https://data.epo.org/linked-data), European Patent Office, CC BY 4.0, matched by hand). The young ones and those in a park's incubator come first.
+**The open directory of companies in Turkey's technoparks** (teknopark, teknokent): [11,039 companies in 79 parks](https://yigitmeteozcan.github.io/startups/parks.html), from the lists the parks publish. In Turkey: ODTÜ, Bilkent CYBERPARK, İTÜ ARI, Yıldız, Bilişim Vadisi (four campuses, one of them in Baku), Teknopark İstanbul, Teknopark İzmir, GOSB, Erciyes, Ankara, Entertech, Hacettepe, Antalya, Ulutek, Mersin and dozens more, from Aksaray to Zaim. Missing are the parks that publish no list or don't allow it to be read. A company its park's list lacks is added when another open source gives it an address there (the [GLEIF](https://www.gleif.org) register and [OpenAlex](https://openalex.org) papers, both CC0, CORDIS or its own website); `foundAt` says which. The file also keeps three research parks in the US and one in Baku (`parks[].country`), which the page leaves out. Name, park, sector and website; what the company does, its LinkedIn and X pages and the year it was founded where its own site says so; team size where the park gives it; rounds since 2024, and research projects paid by the EU ([CORDIS](https://cordis.europa.eu), © European Union, CC BY 4.0, matched by registered name); European patents ([linked open EP data](https://data.epo.org/linked-data), European Patent Office, CC BY 4.0, matched by hand). The young ones and those in a park's incubator come first.
 
 **A list of its own.** A technopark rents offices, in Turkey with a tax break for R&D, and picks nobody, so these companies are never mixed with the startups above or counted among them. Company facts only: no people and no phone numbers, and the only e-mail address is a general one (info@) that the company links on its own site. Where a park gives no website, we look for it, and take one only if the page shows the registered company name (`websiteFrom: "search"`). A line written by hand from another page carries that page (`source`). Universities, associations and other tenants that are no companies are marked (`kind`), innovation sites of large firms too (`corporate`). Data: [`technoparks.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/technoparks.json).
 
@@ -428,7 +443,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 ### 🏛️ By source
 
 <details open>
-<summary>42 portfolio sources — <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/index.json">index.json</a></summary>
+<summary>49 portfolio sources — <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/index.json">index.json</a></summary>
 
 | Source | Companies | API |
 |---|---|---|
@@ -448,6 +463,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | ef | 546 | [`by-source/ef.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/ef.json) |
 | parallel18 | 527 | [`by-source/parallel18.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/parallel18.json) |
 | alchemist | 515 | [`by-source/alchemist.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/alchemist.json) |
+| turkeyprograms | 431 | [`by-source/turkeyprograms.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/turkeyprograms.json) |
 | imec | 396 | [`by-source/imec.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/imec.json) |
 | era | 384 | [`by-source/era.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/era.json) |
 | indexventures | 335 | [`by-source/indexventures.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/indexventures.json) |
@@ -460,16 +476,22 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | iterative | 199 | [`by-source/iterative.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/iterative.json) |
 | pointnine | 198 | [`by-source/pointnine.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/pointnine.json) |
 | sparklabs | 187 | [`by-source/sparklabs.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/sparklabs.json) |
+| workup | 180 | [`by-source/workup.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/workup.json) |
 | svangel | 162 | [`by-source/svangel.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/svangel.json) |
 | surge | 149 | [`by-source/surge.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/surge.json) |
 | northzone | 143 | [`by-source/northzone.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/northzone.json) |
 | astanahub | 122 | [`by-source/astanahub.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/astanahub.json) |
+| kworks | 118 | [`by-source/kworks.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/kworks.json) |
 | khosla | 115 | [`by-source/khosla.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/khosla.json) |
+| lonca | 110 | [`by-source/lonca.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/lonca.json) |
 | founderinstitute | 101 | [`by-source/founderinstitute.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/founderinstitute.json) |
 | platanus | 93 | [`by-source/platanus.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/platanus.json) |
 | aef | 84 | [`by-source/aef.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/aef.json) |
+| pilot | 79 | [`by-source/pilot.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/pilot.json) |
 | baobab | 62 | [`by-source/baobab.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/baobab.json) |
+| qnbeyond | 60 | [`by-source/qnbeyond.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/qnbeyond.json) |
 | villageglobal | 54 | [`by-source/villageglobal.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/villageglobal.json) |
+| vc212 | 48 | [`by-source/vc212.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/vc212.json) |
 | zhenfund | 32 | [`by-source/zhenfund.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/zhenfund.json) |
 | foundersfactory | 29 | [`by-source/foundersfactory.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/foundersfactory.json) |
 | startupchile | 20 | [`by-source/startupchile.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/startupchile.json) |
@@ -485,16 +507,16 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Year | Companies | API |
 |---|---|---|
 | 2027 | 40 | [`by-year/2027.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2027.json) |
-| 2026 | 1518 | [`by-year/2026.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2026.json) |
-| 2025 | 1939 | [`by-year/2025.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2025.json) |
-| 2024 | 2452 | [`by-year/2024.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2024.json) |
-| 2023 | 2770 | [`by-year/2023.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2023.json) |
-| 2022 | 2710 | [`by-year/2022.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2022.json) |
-| 2021 | 2487 | [`by-year/2021.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2021.json) |
-| 2020 | 2344 | [`by-year/2020.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2020.json) |
-| 2019 | 2301 | [`by-year/2019.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2019.json) |
-| 2018 | 1502 | [`by-year/2018.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2018.json) |
-| 2017 | 1327 | [`by-year/2017.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2017.json) |
+| 2026 | 1631 | [`by-year/2026.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2026.json) |
+| 2025 | 2103 | [`by-year/2025.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2025.json) |
+| 2024 | 2587 | [`by-year/2024.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2024.json) |
+| 2023 | 2910 | [`by-year/2023.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2023.json) |
+| 2022 | 2814 | [`by-year/2022.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2022.json) |
+| 2021 | 2565 | [`by-year/2021.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2021.json) |
+| 2020 | 2459 | [`by-year/2020.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2020.json) |
+| 2019 | 2362 | [`by-year/2019.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2019.json) |
+| 2018 | 1551 | [`by-year/2018.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2018.json) |
+| 2017 | 1346 | [`by-year/2017.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2017.json) |
 | 2016 | 1172 | [`by-year/2016.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2016.json) |
 | 2015 | 1085 | [`by-year/2015.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2015.json) |
 | 2014 | 589 | [`by-year/2014.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2014.json) |
@@ -521,69 +543,69 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 ### 🏭 By industry
 
 <details>
-<summary>839 industry verticals — <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/index.json">index.json</a></summary>
+<summary>842 industry verticals — <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/index.json">index.json</a></summary>
 
 | Industry | Companies | API |
 |---|---|---|
-| AI | 4599 | [`by-industry/ai.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ai.json) |
-| Fintech | 3512 | [`by-industry/fintech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/fintech.json) |
-| SaaS | 2451 | [`by-industry/saas.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/saas.json) |
-| Healthcare | 1899 | [`by-industry/healthcare.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/healthcare.json) |
+| AI | 4814 | [`by-industry/ai.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ai.json) |
+| Fintech | 3589 | [`by-industry/fintech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/fintech.json) |
+| SaaS | 2511 | [`by-industry/saas.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/saas.json) |
+| Healthcare | 1971 | [`by-industry/healthcare.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/healthcare.json) |
 | Artificial intelligence and machine learning | 1686 | [`by-industry/artificial-intelligence-and-machine-learning.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/artificial-intelligence-and-machine-learning.json) |
-| Consumer | 1428 | [`by-industry/consumer.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/consumer.json) |
+| Consumer | 1445 | [`by-industry/consumer.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/consumer.json) |
+| Data | 1303 | [`by-industry/data.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/data.json) |
 | Mobile | 1249 | [`by-industry/mobile.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/mobile.json) |
-| Data | 1249 | [`by-industry/data.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/data.json) |
 | Healthtech | 1197 | [`by-industry/healthtech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/healthtech.json) |
-| E-commerce | 1095 | [`by-industry/e-commerce.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/e-commerce.json) |
-| Climate | 1029 | [`by-industry/climate.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/climate.json) |
+| E-commerce | 1141 | [`by-industry/e-commerce.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/e-commerce.json) |
+| Climate | 1072 | [`by-industry/climate.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/climate.json) |
 | Health | 962 | [`by-industry/health.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/health.json) |
-| Developer Tools | 937 | [`by-industry/developer-tools.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/developer-tools.json) |
+| Developer Tools | 959 | [`by-industry/developer-tools.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/developer-tools.json) |
 | Industrials | 874 | [`by-industry/industrials.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/industrials.json) |
 | B2B Software | 843 | [`by-industry/b2b-software.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/b2b-software.json) |
-| Manufacturing | 811 | [`by-industry/manufacturing.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/manufacturing.json) |
+| Manufacturing | 837 | [`by-industry/manufacturing.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/manufacturing.json) |
+| Energy | 815 | [`by-industry/energy.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/energy.json) |
 | Infrastructure | 800 | [`by-industry/infrastructure.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/infrastructure.json) |
-| Energy | 789 | [`by-industry/energy.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/energy.json) |
-| Robotics | 678 | [`by-industry/robotics.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/robotics.json) |
+| Robotics | 695 | [`by-industry/robotics.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/robotics.json) |
+| Gaming | 693 | [`by-industry/gaming.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/gaming.json) |
 | Health & Longevity | 660 | [`by-industry/health-longevity.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/health-longevity.json) |
 | Digital health | 652 | [`by-industry/digital-health.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/digital-health.json) |
 | Engineering, Product and Design | 641 | [`by-industry/engineering-product-and-design.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/engineering-product-and-design.json) |
-| Gaming | 640 | [`by-industry/gaming.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/gaming.json) |
 | Marketplace | 631 | [`by-industry/marketplace.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/marketplace.json) |
-| Biotech | 617 | [`by-industry/biotech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/biotech.json) |
+| Biotech | 626 | [`by-industry/biotech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/biotech.json) |
 | Enterprise | 608 | [`by-industry/enterprise.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/enterprise.json) |
 | Deeptech | 602 | [`by-industry/deeptech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/deeptech.json) |
-| Insurtech | 577 | [`by-industry/insurtech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/insurtech.json) |
+| Insurtech | 580 | [`by-industry/insurtech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/insurtech.json) |
+| Hardware | 559 | [`by-industry/hardware.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/hardware.json) |
+| Foodtech | 556 | [`by-industry/foodtech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/foodtech.json) |
+| Cybersecurity | 543 | [`by-industry/cybersecurity.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/cybersecurity.json) |
 | Climate tech | 541 | [`by-industry/climate-tech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/climate-tech.json) |
-| Hardware | 536 | [`by-industry/hardware.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/hardware.json) |
+| Education | 534 | [`by-industry/education.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/education.json) |
 | Edtech | 531 | [`by-industry/edtech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/edtech.json) |
-| Foodtech | 531 | [`by-industry/foodtech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/foodtech.json) |
-| Cybersecurity | 512 | [`by-industry/cybersecurity.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/cybersecurity.json) |
+| Media | 513 | [`by-industry/media.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/media.json) |
 | HRtech | 497 | [`by-industry/hrtech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/hrtech.json) |
-| Media | 495 | [`by-industry/media.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/media.json) |
-| Education | 491 | [`by-industry/education.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/education.json) |
 | Supply Chain | 489 | [`by-industry/supply-chain.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/supply-chain.json) |
-| Real Estate | 468 | [`by-industry/real-estate.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/real-estate.json) |
+| Real Estate | 484 | [`by-industry/real-estate.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/real-estate.json) |
+| Mobility | 443 | [`by-industry/mobility.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/mobility.json) |
 | Automation | 441 | [`by-industry/automation.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/automation.json) |
 | Brand & Retail | 439 | [`by-industry/brand-retail.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/brand-retail.json) |
 | Enterprise Software & SaaS | 433 | [`by-industry/enterprise-software-saas.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/enterprise-software-saas.json) |
-| Mobility | 427 | [`by-industry/mobility.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/mobility.json) |
+| Agriculture | 431 | [`by-industry/agriculture.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/agriculture.json) |
 | Cleantech | 423 | [`by-industry/cleantech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/cleantech.json) |
+| Marketing | 420 | [`by-industry/marketing.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/marketing.json) |
 | Mobility & Physical AI | 420 | [`by-industry/mobility-physical-ai.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/mobility-physical-ai.json) |
 | Big Data | 418 | [`by-industry/big-data.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/big-data.json) |
-| Agriculture | 405 | [`by-industry/agriculture.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/agriculture.json) |
 | Internet of Things | 403 | [`by-industry/internet-of-things.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/internet-of-things.json) |
+| Logistics | 402 | [`by-industry/logistics.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/logistics.json) |
 | Productivity | 402 | [`by-industry/productivity.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/productivity.json) |
 | Lifestyles of Health and Sustainability and wellness | 392 | [`by-industry/lifestyles-of-health-and-sustainability-and-wellness.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/lifestyles-of-health-and-sustainability-and-wellness.json) |
 | Security | 389 | [`by-industry/security.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/security.json) |
-| Marketing | 377 | [`by-industry/marketing.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/marketing.json) |
-| Logistics | 372 | [`by-industry/logistics.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/logistics.json) |
 | Analytics | 368 | [`by-industry/analytics.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/analytics.json) |
 | Construction | 350 | [`by-industry/construction.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/construction.json) |
 | Sustainability | 340 | [`by-industry/sustainability.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/sustainability.json) |
 | Technology, media and telecommunications | 339 | [`by-industry/technology-media-and-telecommunications.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/technology-media-and-telecommunications.json) |
+| Retail | 333 | [`by-industry/retail.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/retail.json) |
 | Media & Advertising | 327 | [`by-industry/media-advertising.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/media-advertising.json) |
 | Cloud & Edge Computing | 326 | [`by-industry/cloud-edge-computing.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/cloud-edge-computing.json) |
-| Retail | 313 | [`by-industry/retail.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/retail.json) |
 | Enterprise Software | 307 | [`by-industry/enterprise-software.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/enterprise-software.json) |
 | IoT & Sensors | 307 | [`by-industry/iot-sensors.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/iot-sensors.json) |
 | Advertising | 303 | [`by-industry/advertising.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/advertising.json) |
@@ -601,6 +623,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Food & Beverage | 251 | [`by-industry/food-beverage.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/food-beverage.json) |
 | Health Tech | 246 | [`by-industry/health-tech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/health-tech.json) |
 | Medtech | 239 | [`by-industry/medtech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/medtech.json) |
+| HR Tech | 238 | [`by-industry/hr-tech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/hr-tech.json) |
 | API | 228 | [`by-industry/api.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/api.json) |
 | Fintech & Insurtech | 228 | [`by-industry/fintech-insurtech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/fintech-insurtech.json) |
 | Enterprise & AI | 225 | [`by-industry/enterprise-ai.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/enterprise-ai.json) |
@@ -610,7 +633,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Medical devices | 217 | [`by-industry/medical-devices.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/medical-devices.json) |
 | Robotics and Drones | 213 | [`by-industry/robotics-and-drones.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/robotics-and-drones.json) |
 | AI/Machine Learning | 213 | [`by-industry/ai-machine-learning.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ai-machine-learning.json) |
-| HR Tech | 209 | [`by-industry/hr-tech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/hr-tech.json) |
+| Social | 209 | [`by-industry/social.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/social.json) |
 | Finance | 207 | [`by-industry/finance.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/finance.json) |
 | Supply chain technology | 206 | [`by-industry/supply-chain-technology.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/supply-chain-technology.json) |
 | Beauty | 205 | [`by-industry/beauty.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/beauty.json) |
@@ -618,7 +641,6 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Open Source | 198 | [`by-industry/open-source.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/open-source.json) |
 | Digital Assets | 198 | [`by-industry/digital-assets.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/digital-assets.json) |
 | Real estate tech | 196 | [`by-industry/real-estate-tech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/real-estate-tech.json) |
-| Social | 192 | [`by-industry/social.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/social.json) |
 | Operations | 189 | [`by-industry/operations.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/operations.json) |
 | ConsumerTech | 189 | [`by-industry/consumertech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/consumertech.json) |
 | Connectivity | 181 | [`by-industry/connectivity.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/connectivity.json) |
@@ -631,23 +653,25 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Real Estate and Construction | 169 | [`by-industry/real-estate-and-construction.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/real-estate-and-construction.json) |
 | Space | 168 | [`by-industry/space.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/space.json) |
 | Blockchain | 163 | [`by-industry/blockchain.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/blockchain.json) |
+| IoT | 162 | [`by-industry/iot.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/iot.json) |
 | Entertainment | 160 | [`by-industry/entertainment.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/entertainment.json) |
 | Sustainable mobility | 160 | [`by-industry/sustainable-mobility.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/sustainable-mobility.json) |
 | Mobility tech | 159 | [`by-industry/mobility-tech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/mobility-tech.json) |
 | Healthcare IT | 159 | [`by-industry/healthcare-it.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/healthcare-it.json) |
 | Semiconductors | 156 | [`by-industry/semiconductors.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/semiconductors.json) |
 | AI Agents | 156 | [`by-industry/ai-agents.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ai-agents.json) |
+| Fashion | 154 | [`by-industry/fashion.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/fashion.json) |
+| Sports | 150 | [`by-industry/sports.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/sports.json) |
 | Virtual reality | 149 | [`by-industry/virtual-reality.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/virtual-reality.json) |
 | Travel & Hospitality | 149 | [`by-industry/travel-hospitality.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/travel-hospitality.json) |
 | Smart Cities | 147 | [`by-industry/smart-cities.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/smart-cities.json) |
-| Sports | 147 | [`by-industry/sports.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/sports.json) |
 | Therapeutics | 144 | [`by-industry/therapeutics.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/therapeutics.json) |
 | Finance and Accounting | 143 | [`by-industry/finance-and-accounting.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/finance-and-accounting.json) |
 | Supply Chain and Logistics | 143 | [`by-industry/supply-chain-and-logistics.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/supply-chain-and-logistics.json) |
-| Fashion | 141 | [`by-industry/fashion.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/fashion.json) |
 | Legaltech | 141 | [`by-industry/legaltech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/legaltech.json) |
 | Insurance | 140 | [`by-industry/insurance.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/insurance.json) |
-| IoT | 138 | [`by-industry/iot.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/iot.json) |
+| Travel | 135 | [`by-industry/travel.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/travel.json) |
+| Legal tech | 133 | [`by-industry/legal-tech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/legal-tech.json) |
 | Logistic Tech | 133 | [`by-industry/logistic-tech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/logistic-tech.json) |
 | Human Health | 132 | [`by-industry/human-health.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/human-health.json) |
 | Cloudtech and DevOps | 131 | [`by-industry/cloudtech-and-devops.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/cloudtech-and-devops.json) |
@@ -655,10 +679,8 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | DLT/Blockchain | 128 | [`by-industry/dlt-blockchain.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/dlt-blockchain.json) |
 | Home and Personal | 125 | [`by-industry/home-and-personal.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/home-and-personal.json) |
 | Data & Analytics | 125 | [`by-industry/data-analytics.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/data-analytics.json) |
-| Travel | 124 | [`by-industry/travel.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/travel.json) |
 | Consumer Health and Wellness | 124 | [`by-industry/consumer-health-and-wellness.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/consumer-health-and-wellness.json) |
 | Sustainable materials | 123 | [`by-industry/sustainable-materials.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/sustainable-materials.json) |
-| Legal tech | 122 | [`by-industry/legal-tech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/legal-tech.json) |
 | HealthTech & Biotech | 122 | [`by-industry/healthtech-biotech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/healthtech-biotech.json) |
 | Impact investing | 119 | [`by-industry/impact-investing.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/impact-investing.json) |
 | Adtech | 117 | [`by-industry/adtech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/adtech.json) |
@@ -672,12 +694,12 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Data Engineering | 111 | [`by-industry/data-engineering.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/data-engineering.json) |
 | Consumer Health Services | 110 | [`by-industry/consumer-health-services.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/consumer-health-services.json) |
 | Enterprise Services | 109 | [`by-industry/enterprise-services.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/enterprise-services.json) |
+| Defense | 108 | [`by-industry/defense.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/defense.json) |
 | New Materials & Packaging | 108 | [`by-industry/new-materials-packaging.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/new-materials-packaging.json) |
 | Diagnostics | 105 | [`by-industry/diagnostics.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/diagnostics.json) |
 | Human Resources | 104 | [`by-industry/human-resources.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/human-resources.json) |
-| Defense | 104 | [`by-industry/defense.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/defense.json) |
+| Aerospace | 103 | [`by-industry/aerospace.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/aerospace.json) |
 | Quantum | 102 | [`by-industry/quantum.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/quantum.json) |
-| Aerospace | 101 | [`by-industry/aerospace.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/aerospace.json) |
 | Social Media | 98 | [`by-industry/social-media.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/social-media.json) |
 | Agritech | 95 | [`by-industry/agritech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/agritech.json) |
 | Video | 94 | [`by-industry/video.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/video.json) |
@@ -722,6 +744,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Cloud Computing | 67 | [`by-industry/cloud-computing.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/cloud-computing.json) |
 | Augmented reality | 66 | [`by-industry/augmented-reality.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/augmented-reality.json) |
 | Telecommunications | 66 | [`by-industry/telecommunications.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/telecommunications.json) |
+| Web3 | 66 | [`by-industry/web3.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/web3.json) |
 | Government | 64 | [`by-industry/government.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/government.json) |
 | Community | 63 | [`by-industry/community.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/community.json) |
 | Drug Discovery and Delivery | 63 | [`by-industry/drug-discovery-and-delivery.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/drug-discovery-and-delivery.json) |
@@ -729,6 +752,8 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Design Tools | 62 | [`by-industry/design-tools.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/design-tools.json) |
 | Crypto & Digital Assets | 62 | [`by-industry/crypto-digital-assets.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/crypto-digital-assets.json) |
 | ClimateTech | 61 | [`by-industry/climatetech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/climatetech.json) |
+| AR/VR | 61 | [`by-industry/ar-vr.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ar-vr.json) |
+| Materials | 61 | [`by-industry/materials.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/materials.json) |
 | Asset Management | 60 | [`by-industry/asset-management.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/asset-management.json) |
 | Real Estate & PropTech | 60 | [`by-industry/real-estate-proptech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/real-estate-proptech.json) |
 | Reinforcement Learning | 59 | [`by-industry/reinforcement-learning.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/reinforcement-learning.json) |
@@ -753,7 +778,6 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Hardware / Robotic | 52 | [`by-industry/hardware-robotic.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/hardware-robotic.json) |
 | Creator Economy | 51 | [`by-industry/creator-economy.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/creator-economy.json) |
 | Blue Economy | 51 | [`by-industry/blue-economy.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/blue-economy.json) |
-| AR/VR | 50 | [`by-industry/ar-vr.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ar-vr.json) |
 | Sports Tech | 49 | [`by-industry/sports-tech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/sports-tech.json) |
 | Collaboration | 49 | [`by-industry/collaboration.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/collaboration.json) |
 | Apparel and Cosmetics | 49 | [`by-industry/apparel-and-cosmetics.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/apparel-and-cosmetics.json) |
@@ -764,11 +788,11 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Manufacturing & Energy | 47 | [`by-industry/manufacturing-energy.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/manufacturing-energy.json) |
 | Industrial IoT | 47 | [`by-industry/industrial-iot.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/industrial-iot.json) |
 | Oncology | 46 | [`by-industry/oncology.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/oncology.json) |
+| Design | 46 | [`by-industry/design.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/design.json) |
 | Customer Support | 46 | [`by-industry/customer-support.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/customer-support.json) |
 | Aerospace & Defense | 46 | [`by-industry/aerospace-defense.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/aerospace-defense.json) |
 | Biomedical Engineering | 46 | [`by-industry/biomedical-engineering.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/biomedical-engineering.json) |
 | Messaging | 45 | [`by-industry/messaging.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/messaging.json) |
-| Design | 45 | [`by-industry/design.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/design.json) |
 | Media / Entertainment / Creator Economy | 45 | [`by-industry/media-entertainment-creator-economy.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/media-entertainment-creator-economy.json) |
 | AI Infra | 45 | [`by-industry/ai-infra.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ai-infra.json) |
 | Business Applications | 45 | [`by-industry/business-applications.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/business-applications.json) |
@@ -778,7 +802,6 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Crypto | 44 | [`by-industry/crypto.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/crypto.json) |
 | Future Food | 44 | [`by-industry/future-food.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/future-food.json) |
 | Sales Enablement | 43 | [`by-industry/sales-enablement.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/sales-enablement.json) |
-| Web3 | 43 | [`by-industry/web3.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/web3.json) |
 | Telecom | 42 | [`by-industry/telecom.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/telecom.json) |
 | Consumer Devices | 41 | [`by-industry/consumer-devices.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/consumer-devices.json) |
 | Food Supply Chain Solutions | 40 | [`by-industry/food-supply-chain-solutions.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/food-supply-chain-solutions.json) |
@@ -792,7 +815,6 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Environment | 39 | [`by-industry/environment.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/environment.json) |
 | Industry | 39 | [`by-industry/industry.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/industry.json) |
 | Wellness | 38 | [`by-industry/wellness.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/wellness.json) |
-| Materials | 38 | [`by-industry/materials.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/materials.json) |
 | Bioeconomy | 38 | [`by-industry/bioeconomy.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/bioeconomy.json) |
 | Mental Health Tech | 37 | [`by-industry/mental-health-tech.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/mental-health-tech.json) |
 | Subscriptions | 37 | [`by-industry/subscriptions.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/subscriptions.json) |
@@ -1134,6 +1156,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Bi | 4 | [`by-industry/bi.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/bi.json) |
 | Publishing | 4 | [`by-industry/publishing.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/publishing.json) |
 | In-App Purchase | 4 | [`by-industry/in-app-purchase.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/in-app-purchase.json) |
+| Art | 4 | [`by-industry/art.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/art.json) |
 | GraphQL | 3 | [`by-industry/graphql.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/graphql.json) |
 | Location-based | 3 | [`by-industry/location-based.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/location-based.json) |
 | Reviews | 3 | [`by-industry/reviews.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/reviews.json) |
@@ -1180,6 +1203,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Websites | 3 | [`by-industry/websites.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/websites.json) |
 | Marketing Services | 3 | [`by-industry/marketing-services.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/marketing-services.json) |
 | Photonics | 3 | [`by-industry/photonics.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/photonics.json) |
+| Pets | 3 | [`by-industry/pets.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/pets.json) |
 | Autonomous cars | 2 | [`by-industry/autonomous-cars.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/autonomous-cars.json) |
 | Coding Bootcamps | 2 | [`by-industry/coding-bootcamps.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/coding-bootcamps.json) |
 | Referrals | 2 | [`by-industry/referrals.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/referrals.json) |
@@ -1364,6 +1388,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | 3d | 1 | [`by-industry/3d.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/3d.json) |
 | Labour | 1 | [`by-industry/labour.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/labour.json) |
 | Content Management | 1 | [`by-industry/content-management.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/content-management.json) |
+| Trade | 1 | [`by-industry/trade.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/trade.json) |
 
 </details>
 
@@ -1488,13 +1513,14 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 
 | Country | Companies | API |
 |---|---|---|
-| United States | 16594 | [`by-country/united-states.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json) |
+| United States | 16598 | [`by-country/united-states.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json) |
 | Japan | 3135 | [`by-country/japan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/japan.json) |
 | Spain | 2941 | [`by-country/spain.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/spain.json) |
-| United Kingdom | 1795 | [`by-country/united-kingdom.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-kingdom.json) |
-| France | 1341 | [`by-country/france.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/france.json) |
-| Canada | 1241 | [`by-country/canada.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/canada.json) |
-| Germany | 819 | [`by-country/germany.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/germany.json) |
+| United Kingdom | 1797 | [`by-country/united-kingdom.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-kingdom.json) |
+| France | 1342 | [`by-country/france.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/france.json) |
+| Turkey | 1265 | [`by-country/turkey.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/turkey.json) |
+| Canada | 1243 | [`by-country/canada.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/canada.json) |
+| Germany | 822 | [`by-country/germany.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/germany.json) |
 | India | 594 | [`by-country/india.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/india.json) |
 | Singapore | 531 | [`by-country/singapore.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/singapore.json) |
 | Belgium | 442 | [`by-country/belgium.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/belgium.json) |
@@ -1503,18 +1529,17 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | South Korea | 372 | [`by-country/south-korea.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/south-korea.json) |
 | Australia | 355 | [`by-country/australia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/australia.json) |
 | Italy | 319 | [`by-country/italy.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/italy.json) |
-| Turkey | 286 | [`by-country/turkey.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/turkey.json) |
 | Sweden | 284 | [`by-country/sweden.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/sweden.json) |
 | Mexico | 263 | [`by-country/mexico.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/mexico.json) |
 | Denmark | 212 | [`by-country/denmark.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/denmark.json) |
 | Norway | 182 | [`by-country/norway.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/norway.json) |
-| United Arab Emirates | 179 | [`by-country/united-arab-emirates.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-arab-emirates.json) |
+| United Arab Emirates | 181 | [`by-country/united-arab-emirates.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-arab-emirates.json) |
 | Ireland | 172 | [`by-country/ireland.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/ireland.json) |
 | Finland | 170 | [`by-country/finland.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/finland.json) |
 | Nigeria | 157 | [`by-country/nigeria.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/nigeria.json) |
 | China | 155 | [`by-country/china.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/china.json) |
 | Estonia | 152 | [`by-country/estonia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/estonia.json) |
-| Switzerland | 150 | [`by-country/switzerland.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/switzerland.json) |
+| Switzerland | 151 | [`by-country/switzerland.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/switzerland.json) |
 | Indonesia | 145 | [`by-country/indonesia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/indonesia.json) |
 | Brazil | 142 | [`by-country/brazil.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/brazil.json) |
 | Hong Kong | 119 | [`by-country/hong-kong.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/hong-kong.json) |
@@ -1535,7 +1560,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Pakistan | 45 | [`by-country/pakistan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/pakistan.json) |
 | Vietnam | 42 | [`by-country/vietnam.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/vietnam.json) |
 | Puerto Rico | 42 | [`by-country/puerto-rico.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/puerto-rico.json) |
-| Hungary | 34 | [`by-country/hungary.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/hungary.json) |
+| Hungary | 35 | [`by-country/hungary.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/hungary.json) |
 | South Africa | 31 | [`by-country/south-africa.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/south-africa.json) |
 | Peru | 30 | [`by-country/peru.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/peru.json) |
 | Slovenia | 29 | [`by-country/slovenia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/slovenia.json) |
@@ -1549,7 +1574,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Iceland | 20 | [`by-country/iceland.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/iceland.json) |
 | Jordan | 19 | [`by-country/jordan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/jordan.json) |
 | Ghana | 19 | [`by-country/ghana.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/ghana.json) |
-| Romania | 17 | [`by-country/romania.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/romania.json) |
+| Romania | 18 | [`by-country/romania.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/romania.json) |
 | Luxembourg | 16 | [`by-country/luxembourg.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/luxembourg.json) |
 | Bulgaria | 14 | [`by-country/bulgaria.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/bulgaria.json) |
 | Croatia | 14 | [`by-country/croatia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/croatia.json) |
@@ -1579,8 +1604,8 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Russia | 5 | [`by-country/russia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/russia.json) |
 | Serbia | 5 | [`by-country/serbia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/serbia.json) |
 | Jamaica | 4 | [`by-country/jamaica.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/jamaica.json) |
+| Qatar | 4 | [`by-country/qatar.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/qatar.json) |
 | Costa Rica | 3 | [`by-country/costa-rica.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/costa-rica.json) |
-| Qatar | 3 | [`by-country/qatar.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/qatar.json) |
 | Tunisia | 3 | [`by-country/tunisia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/tunisia.json) |
 | Cambodia | 3 | [`by-country/cambodia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/cambodia.json) |
 | Tajikistan | 3 | [`by-country/tajikistan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/tajikistan.json) |
@@ -1620,7 +1645,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 ### 🏷️ By program
 
 <details>
-<summary>701 accelerator programs — <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/index.json">index.json</a></summary>
+<summary>742 accelerator programs — <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/index.json">index.json</a></summary>
 
 | Program | Companies | API |
 |---|---|---|
@@ -1676,6 +1701,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | YC Spring 2025 | 146 | [`by-program/yc-spring-2025.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-spring-2025.json) |
 | Creative Destruction Lab Atlantic | 146 | [`by-program/creative-destruction-lab-atlantic.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/creative-destruction-lab-atlantic.json) |
 | Northzone | 143 | [`by-program/northzone.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/northzone.json) |
+| Workup | 140 | [`by-program/workup.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/workup.json) |
 | Techstars Austin Accelerator | 138 | [`by-program/techstars-austin-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-austin-accelerator.json) |
 | YC Summer 2018 | 131 | [`by-program/yc-summer-2018.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-summer-2018.json) |
 | Techstars Berlin Accelerator | 129 | [`by-program/techstars-berlin-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-berlin-accelerator.json) |
@@ -1689,11 +1715,13 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Khosla Ventures | 115 | [`by-program/khosla-ventures.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/khosla-ventures.json) |
 | Techstars Space Accelerator | 110 | [`by-program/techstars-space-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-space-accelerator.json) |
 | YC Winter 2015 | 110 | [`by-program/yc-winter-2015.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-winter-2015.json) |
+| Lonca (Kuveyt Türk) | 110 | [`by-program/lonca-kuveyt-t-rk.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/lonca-kuveyt-t-rk.json) |
 | YC Summer 2015 | 105 | [`by-program/yc-summer-2015.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-summer-2015.json) |
 | Creative Destruction Lab | 104 | [`by-program/creative-destruction-lab.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/creative-destruction-lab.json) |
 | Techstars Toronto Accelerator | 102 | [`by-program/techstars-toronto-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-toronto-accelerator.json) |
 | YC Summer 2016 | 102 | [`by-program/yc-summer-2016.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-summer-2016.json) |
 | Founder Institute | 101 | [`by-program/founder-institute.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/founder-institute.json) |
+| KWORKS | 97 | [`by-program/kworks.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/kworks.json) |
 | YC Fall 2024 | 94 | [`by-program/yc-fall-2024.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-fall-2024.json) |
 | Techstars Future of Food Powered by Ecolab | 92 | [`by-program/techstars-future-of-food-powered-by-ecolab.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-future-of-food-powered-by-ecolab.json) |
 | Techstars Atlanta powered by Cox Enterprises | 86 | [`by-program/techstars-atlanta-powered-by-cox-enterprises.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-atlanta-powered-by-cox-enterprises.json) |
@@ -1702,6 +1730,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Techstars Tel Aviv Accelerator | 80 | [`by-program/techstars-tel-aviv-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-tel-aviv-accelerator.json) |
 | a16z speedrun SR007 | 80 | [`by-program/a16z-speedrun-sr007.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/a16z-speedrun-sr007.json) |
 | Build in Tulsa Techstars Accelerator | 79 | [`by-program/build-in-tulsa-techstars-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/build-in-tulsa-techstars-accelerator.json) |
+| PİLOT (Türk Telekom) | 79 | [`by-program/pi-lot-t-rk-telekom.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/pi-lot-t-rk-telekom.json) |
 | YC Summer 2014 | 78 | [`by-program/yc-summer-2014.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-summer-2014.json) |
 | YC Winter 2014 | 74 | [`by-program/yc-winter-2014.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-winter-2014.json) |
 | London Barclays Accelerator, powered by Techstars | 72 | [`by-program/london-barclays-accelerator-powered-by-techstars.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/london-barclays-accelerator-powered-by-techstars.json) |
@@ -1720,6 +1749,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Techstars Chicago powered by J.P. Morgan | 60 | [`by-program/techstars-chicago-powered-by-j-p-morgan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-chicago-powered-by-j-p-morgan.json) |
 | YC Summer 2011 | 60 | [`by-program/yc-summer-2011.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-summer-2011.json) |
 | a16z speedrun SR006 | 60 | [`by-program/a16z-speedrun-sr006.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/a16z-speedrun-sr006.json) |
+| QNBEYOND | 60 | [`by-program/qnbeyond.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/qnbeyond.json) |
 | Techstars Miami powered by J.P. Morgan | 59 | [`by-program/techstars-miami-powered-by-j-p-morgan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-miami-powered-by-j-p-morgan.json) |
 | a16z speedrun SR005 | 59 | [`by-program/a16z-speedrun-sr005.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/a16z-speedrun-sr005.json) |
 | New York Barclays Accelerator, powered by Techstars | 57 | [`by-program/new-york-barclays-accelerator-powered-by-techstars.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/new-york-barclays-accelerator-powered-by-techstars.json) |
@@ -1740,11 +1770,13 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | YC Winter 2011 | 45 | [`by-program/yc-winter-2011.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-winter-2011.json) |
 | Techstars Cloud | 44 | [`by-program/techstars-cloud.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-cloud.json) |
 | Techstars Impact powered by Cox Enterprises | 44 | [`by-program/techstars-impact-powered-by-cox-enterprises.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-impact-powered-by-cox-enterprises.json) |
+| Endeavor ScaleUp | 44 | [`by-program/endeavor-scaleup.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/endeavor-scaleup.json) |
 | Equinor & Techstars Energy Accelerator | 43 | [`by-program/equinor-techstars-energy-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/equinor-techstars-energy-accelerator.json) |
 | Distro 1 | 43 | [`by-program/distro-1.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/distro-1.json) |
 | a16z speedrun SR004 | 42 | [`by-program/a16z-speedrun-sr004.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/a16z-speedrun-sr004.json) |
 | Techstars Montréal AI Accelerator | 41 | [`by-program/techstars-montr-al-ai-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-montr-al-ai-accelerator.json) |
 | METRO Accelerator for Hospitality powered by Techstars | 41 | [`by-program/metro-accelerator-for-hospitality-powered-by-techstars.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/metro-accelerator-for-hospitality-powered-by-techstars.json) |
+| Sabancı ARF | 41 | [`by-program/sabanc-arf.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/sabanc-arf.json) |
 | Techstars Kansas City Accelerator | 40 | [`by-program/techstars-kansas-city-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-kansas-city-accelerator.json) |
 | SparkLabs | 40 | [`by-program/sparklabs.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/sparklabs.json) |
 | STANLEY+Techstars Accelerator | 39 | [`by-program/stanley-techstars-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/stanley-techstars-accelerator.json) |
@@ -1782,6 +1814,9 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Techstars Industries of the Future Accelerator | 28 | [`by-program/techstars-industries-of-the-future-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-industries-of-the-future-accelerator.json) |
 | GA 18 | 28 | [`by-program/ga-18.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/ga-18.json) |
 | Creative Destruction Lab Estonia | 28 | [`by-program/creative-destruction-lab-estonia.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/creative-destruction-lab-estonia.json) |
+| Boost The Future (Akbank) | 28 | [`by-program/boost-the-future-akbank.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/boost-the-future-akbank.json) |
+| HUBrica | 28 | [`by-program/hubrica.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/hubrica.json) |
+| Garanti BBVA Partners | 28 | [`by-program/garanti-bbva-partners.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/garanti-bbva-partners.json) |
 | Alexa Accelerator, Powered by Techstars | 27 | [`by-program/alexa-accelerator-powered-by-techstars.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/alexa-accelerator-powered-by-techstars.json) |
 | The Heritage Group Accelerator powered by Techstars | 27 | [`by-program/the-heritage-group-accelerator-powered-by-techstars.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/the-heritage-group-accelerator-powered-by-techstars.json) |
 | Techstars Equitech Accelerator | 27 | [`by-program/techstars-equitech-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-equitech-accelerator.json) |
@@ -1795,10 +1830,12 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | GA 20 | 26 | [`by-program/ga-20.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/ga-20.json) |
 | Creative Destruction Lab Berlin | 26 | [`by-program/creative-destruction-lab-berlin.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/creative-destruction-lab-berlin.json) |
 | Creative Destruction Lab Atlanta | 26 | [`by-program/creative-destruction-lab-atlanta.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/creative-destruction-lab-atlanta.json) |
+| TEKNOFEST Girişim | 26 | [`by-program/teknofest-giri-im.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/teknofest-giri-im.json) |
 | Eastern Pacific Accelerator Powered by Techstars | 25 | [`by-program/eastern-pacific-accelerator-powered-by-techstars.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/eastern-pacific-accelerator-powered-by-techstars.json) |
 | GA 27 | 25 | [`by-program/ga-27.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/ga-27.json) |
 | a16z speedrun SR001 | 25 | [`by-program/a16z-speedrun-sr001.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/a16z-speedrun-sr001.json) |
 | a16z speedrun SR002 | 25 | [`by-program/a16z-speedrun-sr002.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/a16z-speedrun-sr002.json) |
+| Yapı Kredi FRWRD | 25 | [`by-program/yap-kredi-frwrd.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yap-kredi-frwrd.json) |
 | Techstars Healthcare sponsored by Cedars-Sinai, Point32Health, UCI Health, and UnitedHealthcare | 24 | [`by-program/techstars-healthcare-sponsored-by-cedars-sinai-point32health-uci-health-and-unitedhealthcare.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-healthcare-sponsored-by-cedars-sinai-point32health-uci-health-and-unitedhealthcare.json) |
 | ARM Labs Lagos Techstars Accelerator | 24 | [`by-program/arm-labs-lagos-techstars-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/arm-labs-lagos-techstars-accelerator.json) |
 | HAX Seed 2024 | 24 | [`by-program/hax-seed-2024.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/hax-seed-2024.json) |
@@ -1806,6 +1843,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Techstars Payments Powered by Stellar and MoneyGram | 23 | [`by-program/techstars-payments-powered-by-stellar-and-moneygram.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-payments-powered-by-stellar-and-moneygram.json) |
 | GA 19 | 23 | [`by-program/ga-19.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/ga-19.json) |
 | HAX Seed 2023 | 23 | [`by-program/hax-seed-2023.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/hax-seed-2023.json) |
+| 212 Growth Fund | 23 | [`by-program/212-growth-fund.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/212-growth-fund.json) |
 | Techstars IoT Accelerator | 22 | [`by-program/techstars-iot-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-iot-accelerator.json) |
 | The Riyadh Techstars Accelerator | 22 | [`by-program/the-riyadh-techstars-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/the-riyadh-techstars-accelerator.json) |
 | Stockholm Techstars Accelerator | 22 | [`by-program/stockholm-techstars-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/stockholm-techstars-accelerator.json) |
@@ -1820,6 +1858,8 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Orbit Startups 2022 | 21 | [`by-program/orbit-startups-2022.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/orbit-startups-2022.json) |
 | Iterative Winter 2025 | 21 | [`by-program/iterative-winter-2025.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/iterative-winter-2025.json) |
 | Surge 11 | 21 | [`by-program/surge-11.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/surge-11.json) |
+| KWORKS Connect | 21 | [`by-program/kworks-connect.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/kworks-connect.json) |
+| Turkish Airlines Terminal | 21 | [`by-program/turkish-airlines-terminal.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/turkish-airlines-terminal.json) |
 | Techstars Lisbon in Partnership with Semapa Next | 20 | [`by-program/techstars-lisbon-in-partnership-with-semapa-next.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-lisbon-in-partnership-with-semapa-next.json) |
 | The Roux Institute Techstars Accelerator | 20 | [`by-program/the-roux-institute-techstars-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/the-roux-institute-techstars-accelerator.json) |
 | Techstars Hub71 Accelerator | 20 | [`by-program/techstars-hub71-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-hub71-accelerator.json) |
@@ -1868,6 +1908,9 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Startmate Summer 2022 | 16 | [`by-program/startmate-summer-2022.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startmate-summer-2022.json) |
 | Silkway Accelerator Batch 4 | 16 | [`by-program/silkway-accelerator-batch-4.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/silkway-accelerator-batch-4.json) |
 | AlchemistX & Silicon Valley Residency 2026 | 16 | [`by-program/alchemistx-silicon-valley-residency-2026.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/alchemistx-silicon-valley-residency-2026.json) |
+| Workup Gaming | 16 | [`by-program/workup-gaming.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/workup-gaming.json) |
+| in4startups | 16 | [`by-program/in4startups.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/in4startups.json) |
+| Başakşehir Living Lab | 16 | [`by-program/ba-ak-ehir-living-lab.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/ba-ak-ehir-living-lab.json) |
 | Mena 1 | 15 | [`by-program/mena-1.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/mena-1.json) |
 | GA 9 | 15 | [`by-program/ga-9.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/ga-9.json) |
 | GA 3 | 15 | [`by-program/ga-3.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/ga-3.json) |
@@ -1887,6 +1930,8 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Silkway Accelerator Batch 6 | 15 | [`by-program/silkway-accelerator-batch-6.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/silkway-accelerator-batch-6.json) |
 | Platanus 2023-1 | 15 | [`by-program/platanus-2023-1.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2023-1.json) |
 | Start-Up Chile | 15 | [`by-program/start-up-chile.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/start-up-chile.json) |
+| Arya Women | 15 | [`by-program/arya-women.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/arya-women.json) |
+| Simya VC | 15 | [`by-program/simya-vc.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/simya-vc.json) |
 | USC and Techstars Accelerator | 14 | [`by-program/usc-and-techstars-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/usc-and-techstars-accelerator.json) |
 | YC Winter 2007 | 14 | [`by-program/yc-winter-2007.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-winter-2007.json) |
 | GA 14 | 14 | [`by-program/ga-14.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/ga-14.json) |
@@ -1925,6 +1970,8 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Startmate Melbourne 2018 | 13 | [`by-program/startmate-melbourne-2018.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startmate-melbourne-2018.json) |
 | Iterative Winter 2022 | 13 | [`by-program/iterative-winter-2022.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/iterative-winter-2022.json) |
 | Surge 06 | 13 | [`by-program/surge-06.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/surge-06.json) |
+| Workup4Future | 13 | [`by-program/workup4future.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/workup4future.json) |
+| Visa Innovation Program | 13 | [`by-program/visa-innovation-program.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/visa-innovation-program.json) |
 | Techstars London Powered by Polygon | 12 | [`by-program/techstars-london-powered-by-polygon.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-london-powered-by-polygon.json) |
 | Techstars Crypto Boston Powered by Algorand | 12 | [`by-program/techstars-crypto-boston-powered-by-algorand.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-crypto-boston-powered-by-algorand.json) |
 | GA 2 | 12 | [`by-program/ga-2.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/ga-2.json) |
@@ -1947,6 +1994,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Surge 07 | 12 | [`by-program/surge-07.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/surge-07.json) |
 | Platanus 2024-2 | 12 | [`by-program/platanus-2024-2.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2024-2.json) |
 | MiraclePlus | 12 | [`by-program/miracleplus.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/miracleplus.json) |
+| StartGate Level Up | 12 | [`by-program/startgate-level-up.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startgate-level-up.json) |
 | Filecoin Techstars Accelerator | 11 | [`by-program/filecoin-techstars-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/filecoin-techstars-accelerator.json) |
 | Techstars Future of Ecommerce powered by eBay | 11 | [`by-program/techstars-future-of-ecommerce-powered-by-ebay.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-future-of-ecommerce-powered-by-ebay.json) |
 | Techstars Allied Space Accelerator | 11 | [`by-program/techstars-allied-space-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-allied-space-accelerator.json) |
@@ -1972,6 +2020,9 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Surge 12 | 11 | [`by-program/surge-12.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/surge-12.json) |
 | Surge 03 | 11 | [`by-program/surge-03.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/surge-03.json) |
 | Platanus 2023-2 | 11 | [`by-program/platanus-2023-2.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2023-2.json) |
+| Innogate | 11 | [`by-program/innogate.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/innogate.json) |
+| FİNTEXT | 11 | [`by-program/fi-ntext.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/fi-ntext.json) |
+| StartersHub | 11 | [`by-program/startershub.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startershub.json) |
 | Rakuten Accelerator, Powered by Techstars | 10 | [`by-program/rakuten-accelerator-powered-by-techstars.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/rakuten-accelerator-powered-by-techstars.json) |
 | Alchemist Blockchain Techstars Accelerator | 10 | [`by-program/alchemist-blockchain-techstars-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/alchemist-blockchain-techstars-accelerator.json) |
 | Microsoft Accelerator for Kinect, powered by Techstars | 10 | [`by-program/microsoft-accelerator-for-kinect-powered-by-techstars.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/microsoft-accelerator-for-kinect-powered-by-techstars.json) |
@@ -2011,6 +2062,11 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Silkway Accelerator Batch 1 | 10 | [`by-program/silkway-accelerator-batch-1.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/silkway-accelerator-batch-1.json) |
 | Silkway Accelerator Batch 2 | 10 | [`by-program/silkway-accelerator-batch-2.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/silkway-accelerator-batch-2.json) |
 | AlchemistX & Silicon Valley Residency 2024 | 10 | [`by-program/alchemistx-silicon-valley-residency-2024.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/alchemistx-silicon-valley-residency-2024.json) |
+| Bayer G4A Turkey | 10 | [`by-program/bayer-g4a-turkey.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/bayer-g4a-turkey.json) |
+| Enerjisa İVME | 10 | [`by-program/enerjisa-i-vme.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/enerjisa-i-vme.json) |
+| Eksim Pulse | 10 | [`by-program/eksim-pulse.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/eksim-pulse.json) |
+| Game Factory Booster | 10 | [`by-program/game-factory-booster.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/game-factory-booster.json) |
+| 212 NexT | 10 | [`by-program/212-next.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/212-next.json) |
 | Qualcomm Robotics Accelerator, powered by Techstars | 9 | [`by-program/qualcomm-robotics-accelerator-powered-by-techstars.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/qualcomm-robotics-accelerator-powered-by-techstars.json) |
 | Techstars Connection | 9 | [`by-program/techstars-connection.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-connection.json) |
 | Virgin Media Accelerator powered by Techstars | 9 | [`by-program/virgin-media-accelerator-powered-by-techstars.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/virgin-media-accelerator-powered-by-techstars.json) |
@@ -2039,6 +2095,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Surge 09 | 9 | [`by-program/surge-09.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/surge-09.json) |
 | Platanus 2024-1 | 9 | [`by-program/platanus-2024-1.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2024-1.json) |
 | Platanus 2022-2 | 9 | [`by-program/platanus-2022-2.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2022-2.json) |
+| Growth Circuit | 9 | [`by-program/growth-circuit.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/growth-circuit.json) |
 | Nike+ Accelerator, powered by Techstars | 8 | [`by-program/nike-accelerator-powered-by-techstars.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/nike-accelerator-powered-by-techstars.json) |
 | YC Summer 2005 | 8 | [`by-program/yc-summer-2005.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-summer-2005.json) |
 | GA 34 | 8 | [`by-program/ga-34.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/ga-34.json) |
@@ -2060,6 +2117,9 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Iterative Summer 2026 | 8 | [`by-program/iterative-summer-2026.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/iterative-summer-2026.json) |
 | Iterative Winter 2026 | 8 | [`by-program/iterative-winter-2026.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/iterative-winter-2026.json) |
 | Iterative Summer 2025 | 8 | [`by-program/iterative-summer-2025.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/iterative-summer-2025.json) |
+| Workup AStart | 8 | [`by-program/workup-astart.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/workup-astart.json) |
+| Techworks | 8 | [`by-program/techworks.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techworks.json) |
+| BTM Istanbul | 8 | [`by-program/btm-istanbul.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/btm-istanbul.json) |
 | Techstars Korea Accelerator | 7 | [`by-program/techstars-korea-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-korea-accelerator.json) |
 | Techstars Chicago | 7 | [`by-program/techstars-chicago.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-chicago.json) |
 | Techstars WaterTech & Sustainability | 7 | [`by-program/techstars-watertech-sustainability.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/techstars-watertech-sustainability.json) |
@@ -2151,6 +2211,8 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Silkway Accelerator Batch 7 | 5 | [`by-program/silkway-accelerator-batch-7.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/silkway-accelerator-batch-7.json) |
 | Platanus 2021-1 | 5 | [`by-program/platanus-2021-1.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2021-1.json) |
 | Platanus 2021-2 | 5 | [`by-program/platanus-2021-2.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2021-2.json) |
+| TRUK | 5 | [`by-program/truk.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/truk.json) |
+| B-Stars Mobility | 5 | [`by-program/b-stars-mobility.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/b-stars-mobility.json) |
 | Founder Catalyst in partnership with J.P. Morgan, Techstars Atlanta powered by Cox Enterprises | 4 | [`by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-atlanta-powered-by-cox-enterprises.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-atlanta-powered-by-cox-enterprises.json) |
 | USC and Techstars Accelerator, USC and Techstars University Catalyst | 4 | [`by-program/usc-and-techstars-accelerator-usc-and-techstars-university-catalyst.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/usc-and-techstars-accelerator-usc-and-techstars-university-catalyst.json) |
 | Founder Catalyst in partnership with J.P. Morgan, Techstars Impact powered by Cox Enterprises | 4 | [`by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-impact-powered-by-cox-enterprises.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-impact-powered-by-cox-enterprises.json) |
@@ -2190,6 +2252,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Startup Wise Guys CyberXcelerator 2023 | 4 | [`by-program/startup-wise-guys-cyberxcelerator-2023.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startup-wise-guys-cyberxcelerator-2023.json) |
 | Startup Wise Guys Cyber Growth Bilbao | 4 | [`by-program/startup-wise-guys-cyber-growth-bilbao.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startup-wise-guys-cyber-growth-bilbao.json) |
 | Platanus 2020 | 4 | [`by-program/platanus-2020.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2020.json) |
+| Mastercard Lighthouse | 4 | [`by-program/mastercard-lighthouse.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/mastercard-lighthouse.json) |
 | Disney Accelerator, powered by Techstars, Techstars Boulder Accelerator | 3 | [`by-program/disney-accelerator-powered-by-techstars-techstars-boulder-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/disney-accelerator-powered-by-techstars-techstars-boulder-accelerator.json) |
 | Founder Catalyst sponsored by Stanley Black & Decker, Techstars New York City Accelerator | 3 | [`by-program/founder-catalyst-sponsored-by-stanley-black-decker-techstars-new-york-city-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/founder-catalyst-sponsored-by-stanley-black-decker-techstars-new-york-city-accelerator.json) |
 | Founder Catalyst in partnership with J.P. Morgan, Techstars Equitech Accelerator | 3 | [`by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-equitech-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-equitech-accelerator.json) |
@@ -2222,6 +2285,9 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Startup Wise Guys Cyber Growth Bilbao 2023 | 3 | [`by-program/startup-wise-guys-cyber-growth-bilbao-2023.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startup-wise-guys-cyber-growth-bilbao-2023.json) |
 | Startup Wise Guys Web3 2023 | 3 | [`by-program/startup-wise-guys-web3-2023.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startup-wise-guys-web3-2023.json) |
 | Start-Up Chile The S Factory | 3 | [`by-program/start-up-chile-the-s-factory.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/start-up-chile-the-s-factory.json) |
+| Workup Agri | 3 | [`by-program/workup-agri.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/workup-agri.json) |
+| GENUp | 3 | [`by-program/genup.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/genup.json) |
+| Climate Technologies Accelerator | 3 | [`by-program/climate-technologies-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/climate-technologies-accelerator.json) |
 | Founder Catalyst sponsored by Stanley Black & Decker, Techstars Space Accelerator | 2 | [`by-program/founder-catalyst-sponsored-by-stanley-black-decker-techstars-space-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/founder-catalyst-sponsored-by-stanley-black-decker-techstars-space-accelerator.json) |
 | Founder Catalyst in partnership with J.P. Morgan, Techstars Workforce Development Accelerator | 2 | [`by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-workforce-development-accelerator.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-workforce-development-accelerator.json) |
 | Anjal Z Techstars Founder Catalyst, Techstars Atlanta powered by J.P. Morgan | 2 | [`by-program/anjal-z-techstars-founder-catalyst-techstars-atlanta-powered-by-j-p-morgan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/anjal-z-techstars-founder-catalyst-techstars-atlanta-powered-by-j-p-morgan.json) |
@@ -2337,7 +2403,7 @@ Each company is an object with the following fields:
 | Field | Type | Description |
 |---|---|---|
 | `id` | string | Stable unique id, e.g. `yc-airbnb` |
-| `source` | string | Portfolio source (`techstars`, `yc`, `antler`, `500`, `ef`, `alchemist`, `plugandplay`, `sosv`, `speedrun`, `itucekirdek`, `sparklabs`, `founderinstitute`, `cdl`, `startx`, `parallel18`, `era`, `seedcamp`, `startmate`, `startupwiseguys`, `jstartup`, `iterative`, `surge`, `astanahub`, `platanus`, `baobab`, `startupchile`, `villageglobal`, `foundersfactory`, `aef`, `zhenfund`, `miracleplus`, `imec`, `catalonia`, `sbir`, `kima`, `a16z`, `indexventures`, `northzone`, `svangel`, `pointnine`, `khosla`, `eic`) |
+| `source` | string | Portfolio source (`techstars`, `yc`, `antler`, `500`, `ef`, `alchemist`, `plugandplay`, `sosv`, `speedrun`, `itucekirdek`, `sparklabs`, `founderinstitute`, `cdl`, `startx`, `parallel18`, `era`, `seedcamp`, `startmate`, `startupwiseguys`, `jstartup`, `iterative`, `surge`, `astanahub`, `platanus`, `baobab`, `startupchile`, `villageglobal`, `foundersfactory`, `aef`, `zhenfund`, `miracleplus`, `imec`, `catalonia`, `sbir`, `kima`, `a16z`, `indexventures`, `northzone`, `svangel`, `pointnine`, `khosla`, `eic`, `workup`, `kworks`, `lonca`, `pilot`, `qnbeyond`, `turkeyprograms`, `vc212`) |
 | `name` | string | Company name |
 | `description` | string | Short description |
 | `website` | string | Company website URL |
@@ -2432,7 +2498,7 @@ See **[STATS.md](STATS.md)** for charts — companies per year, top countries an
 
 ## 🔄 How it stays fresh
 
-A scheduled job pulls each source — Techstars from its public search index, Y Combinator from its public company directory, 500 Global, Entrepreneur First, Alchemist, Plug and Play and SOSV from their public JSON endpoints, a16z speedrun, SparkLabs, Founder Institute and İTÜ Çekirdek from their public portfolio pages, Antler via a headless browser, eighteen more programs from Canada to China from their public lists (Astana Hub’s are kept by hand from its news articles, MiraclePlus’s from the alumni it names), seven funds and imec.istart from their portfolio pages (from Andreessen Horowitz and Index Ventures only facts, not their texts), the Barcelona & Catalonia Startup Hub, young US firms with an SBIR research award (the public award file, without any person’s contact details), and the EU’s EIC Accelerator from CORDIS — merges them into one dataset, rebuilds every JSON/CSV/XLSX file, regenerates the stats and this README, and commits the result. Between those daily builds, a small job looks for new startups, funding rounds, hackathons and calls several times a day.
+A scheduled job pulls each source — Techstars from its public search index, Y Combinator from its public company directory, 500 Global, Entrepreneur First, Alchemist, Plug and Play and SOSV from their public JSON endpoints, a16z speedrun, SparkLabs, Founder Institute and İTÜ Çekirdek from their public portfolio pages, Antler via a headless browser, eighteen more programs from Canada to China from their public lists (Astana Hub’s are kept by hand from its news articles, MiraclePlus’s from the alumni it names), seven funds and imec.istart from their portfolio pages (from Andreessen Horowitz and Index Ventures only facts, not their texts), the Barcelona & Catalonia Startup Hub, young US firms with an SBIR research award (the public award file, without any person’s contact details), the EU’s EIC Accelerator from CORDIS, and 33 Turkish programs and 212 VC from lists kept by hand (names, websites and the page that names them; the descriptions are ours) — merges them into one dataset, rebuilds every JSON/CSV/XLSX file, regenerates the stats and this README, and commits the result. Between those daily builds, a small job looks for new startups, funding rounds, hackathons and calls several times a day.
 
 Guard rails keep a bad scrape from damaging the data:
 
@@ -2502,4 +2568,4 @@ Spotted a wrong or missing company? [Open a data issue](https://github.com/yigit
 
 ## 📄 License
 
-The code is [MIT](LICENSE)-licensed. The data is sourced from the public Techstars, Y Combinator, Antler, 500 Global, Entrepreneur First, Alchemist, Plug and Play, SOSV, a16z speedrun, SparkLabs, Founder Institute, İTÜ Çekirdek, Creative Destruction Lab, StartX, parallel18, ERA, Seedcamp, Startmate, Startup Wise Guys, J-Startup, Iterative, Surge, Astana Hub, Platanus, Baobab Network, Start-Up Chile, Village Global, Founders Factory, Alibaba Hong Kong Entrepreneurs Fund, ZhenFund, MiraclePlus, imec.istart, Andreessen Horowitz, Index Ventures, Khosla Ventures, Kima Ventures, Northzone, Point Nine and SV Angel portfolios, from the [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/list-of-startups) (Government of Catalonia), from [SBIR.gov](https://www.sbir.gov/) (US government, public domain) and from the EIC Accelerator’s projects in [CORDIS](https://cordis.europa.eu/) (© European Union, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), names and descriptions shortened) and remains subject to each provider's terms — the MIT license covers the code, not their data. This project is not affiliated with or endorsed by any of them. Some missing countries, founding years, founders, stock exchanges and links are from [Wikidata](https://www.wikidata.org/) (CC0). US grants are from the [NSF Award Search](https://www.nsf.gov/awardsearch/) and [NIH RePORTER](https://reporter.nih.gov/), public data of the US government. FDA clearances are from [openFDA](https://open.fda.gov/) (CC0). Clinical studies are from [ClinicalTrials.gov](https://clinicaltrials.gov/), U.S. National Library of Medicine, read once a day; we match sponsors with startups by name, field and country, and keep the title, phase, status and link. Downloads are from the [npm registry](https://github.com/npm/registry/blob/main/docs/download-counts.md), trending models from [Hugging Face](https://huggingface.co/). Funding rounds are from the [Tech.eu Funding Explorer](https://funding.tech.eu/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)): if you reuse them, credit Tech.eu and link to it; we normalize country names and add the links to accelerators. Hackathons are from [Hack Club Hackathons](https://hackathons.hackclub.com/), conferences from [tech-conferences](https://github.com/tech-conferences/conference-data) (MIT), independent AI startups from [awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) (CC0), and funding calls from the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/) (© European Union, reused with the source acknowledged, summaries shortened). City coordinates in `geo.json` come from [GeoNames](https://www.geonames.org/) (CC BY 4.0); where the technoparks stand comes from [Wikidata](https://www.wikidata.org/) (CC0); the maps use [Leaflet](https://leafletjs.com) (BSD-2-Clause), [Natural Earth](https://www.naturalearthdata.com/) shapes (public domain) and, close up, pictures of [OpenStreetMap](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors, ODbL); the explorer is set in [Geist](https://github.com/vercel/geist-font) (SIL OFL 1.1). To request a correction to a company or founder record, [open an issue](https://github.com/yigitmeteozcan/startups/issues/new?template=data-issue.md).
+The code is [MIT](LICENSE)-licensed. The data is sourced from the public Techstars, Y Combinator, Antler, 500 Global, Entrepreneur First, Alchemist, Plug and Play, SOSV, a16z speedrun, SparkLabs, Founder Institute, İTÜ Çekirdek, Creative Destruction Lab, StartX, parallel18, ERA, Seedcamp, Startmate, Startup Wise Guys, J-Startup, Iterative, Surge, Astana Hub, Platanus, Baobab Network, Start-Up Chile, Village Global, Founders Factory, Alibaba Hong Kong Entrepreneurs Fund, ZhenFund, MiraclePlus, imec.istart, Andreessen Horowitz, Index Ventures, Khosla Ventures, Kima Ventures, Northzone, Point Nine, SV Angel and 212 portfolios, from news articles that name the cohorts of Turkish programs (kept by hand in [turkey-programs.json](src/data/turkey-programs.json), each with its article), from the [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/list-of-startups) (Government of Catalonia), from [SBIR.gov](https://www.sbir.gov/) (US government, public domain) and from the EIC Accelerator’s projects in [CORDIS](https://cordis.europa.eu/) (© European Union, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), names and descriptions shortened) and remains subject to each provider's terms — the MIT license covers the code, not their data. This project is not affiliated with or endorsed by any of them. Some missing countries, founding years, founders, stock exchanges and links are from [Wikidata](https://www.wikidata.org/) (CC0). US grants are from the [NSF Award Search](https://www.nsf.gov/awardsearch/) and [NIH RePORTER](https://reporter.nih.gov/), public data of the US government. FDA clearances are from [openFDA](https://open.fda.gov/) (CC0). Clinical studies are from [ClinicalTrials.gov](https://clinicaltrials.gov/), U.S. National Library of Medicine, read once a day; we match sponsors with startups by name, field and country, and keep the title, phase, status and link. Downloads are from the [npm registry](https://github.com/npm/registry/blob/main/docs/download-counts.md), trending models from [Hugging Face](https://huggingface.co/). Funding rounds are from the [Tech.eu Funding Explorer](https://funding.tech.eu/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)): if you reuse them, credit Tech.eu and link to it; we normalize country names and add the links to accelerators. Hackathons are from [Hack Club Hackathons](https://hackathons.hackclub.com/), conferences from [tech-conferences](https://github.com/tech-conferences/conference-data) (MIT), independent AI startups from [awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) (CC0), and funding calls from the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/) (© European Union, reused with the source acknowledged, summaries shortened). City coordinates in `geo.json` come from [GeoNames](https://www.geonames.org/) (CC BY 4.0); where the technoparks stand comes from [Wikidata](https://www.wikidata.org/) (CC0); the maps use [Leaflet](https://leafletjs.com) (BSD-2-Clause), [Natural Earth](https://www.naturalearthdata.com/) shapes (public domain) and, close up, pictures of [OpenStreetMap](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors, ODbL); the explorer is set in [Geist](https://github.com/vercel/geist-font) (SIL OFL 1.1). To request a correction to a company or founder record, [open an issue](https://github.com/yigitmeteozcan/startups/issues/new?template=data-issue.md).

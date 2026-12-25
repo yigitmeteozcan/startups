@@ -10021,7 +10021,12 @@
     },
     "id": "500-avatao",
     "country": "Hungary",
-    "alsoIn": [],
+    "alsoIn": [
+      "vc212"
+    ],
+    "sameAs": [
+      "vc212-avatao"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -12528,12 +12533,18 @@
     "country": "United Kingdom",
     "alsoIn": [
       "cdl",
-      "itucekirdek"
+      "itucekirdek",
+      "pilot",
+      "turkeyprograms",
+      "vc212"
     ],
     "tagsVia": "description",
     "sameAs": [
       "itucekirdek-syntonym",
-      "cdl-syntonym"
+      "cdl-syntonym",
+      "pilot-syntonym",
+      "turkeyprograms-syntonym",
+      "vc212-syntonym"
     ],
     "websiteFrom": "itucekirdek-syntonym",
     "websiteStatus": "ok",
@@ -12950,7 +12961,7 @@
     "name": "Bugbounter",
     "description": "Reliable Address to Discover and Fix Critical Cybersecurity Vulnerabilities Before You're Hacked",
     "logo": "",
-    "website": "",
+    "website": "https://bugbounter.com",
     "location": "Istanbul, Turkey",
     "region": "",
     "subregion": "",
@@ -12997,8 +13008,14 @@
       "country": "Turkey"
     },
     "country": "Turkey",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": [
+      "kworks"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "kworks-bugbounter"
+    ],
+    "websiteFrom": "kworks-bugbounter"
   },
   {
     "id": "alchemist-seccuri",
@@ -16519,7 +16536,12 @@
     },
     "id": "startupwiseguys-verilogy",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-verilogy"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -17858,7 +17880,14 @@
     },
     "id": "startupwiseguys-klart-ai",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "pilot",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "pilot-klart-ai",
+      "turkeyprograms-klart-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -26617,5 +26646,1241 @@
     "foundersFrom": "ef-crypto-quantique",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "workup",
+    "name": "FakeFind",
+    "description": "Finds fake social media accounts.",
+    "logo": "",
+    "website": "https://fakefind.app",
+    "sourceUrl": "https://webrazzi.com/2019/07/31/workup-girisimcilik-programi-besinci-donem/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Social"
+    ],
+    "year": 2019,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-fakefind",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "Justifi",
+    "description": "Checks whether a document is genuine.",
+    "logo": "",
+    "website": "https://justifi.co",
+    "sourceUrl": "https://webrazzi.com/2020/01/09/workup-girisimcilik-programi-nin-6-donemine-secilen-14-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "AI"
+    ],
+    "year": 2020,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-justifi",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "SHIM",
+    "description": "Gateway that lets companies use AI models without leaking their data, and lowers the cost.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2026/05/25/workup-girisimcilik-programinin-14-donemine-secilen-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Cybersecurity"
+    ],
+    "year": 2026,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-shim",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "workup",
+    "name": "SolonGate",
+    "description": "Firewall for AI agents that work in critical systems.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2026/05/25/workup-girisimcilik-programinin-14-donemine-secilen-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Workup",
+    "programSlugs": [
+      "workup"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "workup-solongate",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Forg3t Protocol",
+    "description": "Makes AI systems forget personal data, and proves it.",
+    "logo": "",
+    "website": "https://forg3t.io",
+    "sourceUrl": "https://egirisim.com/2026/04/15/kurum-ile-girisim-is-birliklerini-guclendiren-kworks-connect-programina-secilen-21-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Cybersecurity"
+    ],
+    "year": 2026,
+    "program": "KWORKS Connect",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-forg3t-protocol",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Ixion",
+    "description": "Fingerprint sensor inside contactless cards.",
+    "logo": "",
+    "website": "https://www.theixion.com",
+    "sourceUrl": "https://egirisim.com/2021/04/14/kworksun-2021-yili-hizlandirma-programlarina-secilen-girisimler-aciklandi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Hardware"
+    ],
+    "year": 2021,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-ixion",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "Oriana",
+    "description": "Security software that collects and explains events on devices.",
+    "logo": "",
+    "website": "https://www.oriana.tech",
+    "sourceUrl": "https://egirisim.com/2026/04/15/kurum-ile-girisim-is-birliklerini-guclendiren-kworks-connect-programina-secilen-21-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2026,
+    "program": "KWORKS Connect",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-oriana",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "kworks",
+    "name": "VulnHero",
+    "description": "Tracks security holes and patches in a company's IT.",
+    "logo": "",
+    "website": "https://www.vulnhero.com",
+    "sourceUrl": "https://webrazzi.com/2020/05/14/kworks-2020-hizlandirma-on-hizlandirma/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2020,
+    "program": "KWORKS",
+    "programSlugs": [
+      "kworks"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "kworks-vulnhero",
+    "country": "Turkey",
+    "alsoIn": [
+      "lonca"
+    ],
+    "sameAs": [
+      "lonca-vulnhero"
+    ]
+  },
+  {
+    "source": "lonca",
+    "name": "StrixEye",
+    "description": "Finds attacks in the traffic of a web app in real time.",
+    "logo": "",
+    "website": "https://strixeye.com",
+    "sourceUrl": "https://egirisim.com/2020/06/01/lonca-girisimcilik-merkezinin-besinci-donemine-secilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2020,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-strixeye",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "lonca",
+    "name": "VulnHero",
+    "description": "Tracks security holes and patches in a company's IT.",
+    "logo": "",
+    "website": "https://www.vulnhero.com",
+    "sourceUrl": "https://webrazzi.com/2021/03/12/lonca-girisimcilik-merkezi-nin-6-donemine-secilen-12-girisim-belli-oldu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2021,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-vulnhero",
+    "country": "Turkey",
+    "alsoIn": [
+      "kworks"
+    ],
+    "sameAs": [
+      "kworks-vulnhero"
+    ]
+  },
+  {
+    "source": "lonca",
+    "name": "Wallids",
+    "description": "Learns from attacks on a website and blocks them.",
+    "logo": "",
+    "website": "https://wallids.com",
+    "sourceUrl": "https://egirisim.com/2020/06/01/lonca-girisimcilik-merkezinin-besinci-donemine-secilen-9-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2020,
+    "program": "Lonca (Kuveyt Türk)",
+    "programSlugs": [
+      "lonca"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "lonca-wallids",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot"
+    ],
+    "sameAs": [
+      "pilot-wallids"
+    ]
+  },
+  {
+    "source": "pilot",
+    "name": "Adnsafe",
+    "description": "Protects ad budgets from fraud.",
+    "logo": "",
+    "website": "https://www.adnsafe.com",
+    "sourceUrl": "https://egirisim.com/2021/07/13/turk-telekomun-hizlandirma-programi-pilotun-9-donemine-secilen-18-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "Cybersecurity"
+    ],
+    "year": 2021,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-adnsafe",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "pilot",
+    "name": "Netbox",
+    "description": "Network security for small companies as a cloud service.",
+    "logo": "",
+    "website": "https://www.h2hsecure.com",
+    "sourceUrl": "https://webrazzi.com/2018/07/17/turk-telekomun-girisim-hizlandirma-programi-pilota-secilen-11-yeni-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2018,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-netbox",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "pilot",
+    "name": "PDAccess",
+    "description": "Access security for cloud systems.",
+    "logo": "",
+    "website": "https://www.pdaccess.com",
+    "sourceUrl": "https://egirisim.com/2020/07/28/turk-telekomun-girisim-hizlandirma-programi-pilotun-8-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2020,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-pdaccess",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "pilot",
+    "name": "Priam AI",
+    "description": "Finds cyber threats and responds to them with AI.",
+    "logo": "",
+    "website": "https://www.priam.ai",
+    "sourceUrl": "https://webrazzi.com/2025/08/26/turk-telekom-ventures-pilot-un-13-doneminde-yer-alan-10-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "AI"
+    ],
+    "year": 2025,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-priam-ai",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "pilot",
+    "name": "Sanction Scanner",
+    "description": "Money-laundering and fraud checks for financial companies.",
+    "logo": "",
+    "website": "https://sanctionscanner.com",
+    "sourceUrl": "https://egirisim.com/2020/07/28/turk-telekomun-girisim-hizlandirma-programi-pilotun-8-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Cybersecurity"
+    ],
+    "year": 2020,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-sanction-scanner",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-sanction-scanner"
+    ]
+  },
+  {
+    "source": "pilot",
+    "name": "Wallids",
+    "description": "Learns from attacks on a website and blocks them.",
+    "logo": "",
+    "website": "https://wallids.com",
+    "sourceUrl": "https://egirisim.com/2021/07/13/turk-telekomun-hizlandirma-programi-pilotun-9-donemine-secilen-18-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2021,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-wallids",
+    "country": "Turkey",
+    "alsoIn": [
+      "lonca"
+    ],
+    "sameAs": [
+      "lonca-wallids"
+    ]
+  },
+  {
+    "source": "pilot",
+    "name": "XENA VISION",
+    "description": "Detects emergencies on a thousand cameras or more.",
+    "logo": "",
+    "website": "https://xena-vision.com",
+    "sourceUrl": "https://egirisim.com/2021/07/13/turk-telekomun-hizlandirma-programi-pilotun-9-donemine-secilen-18-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "AI"
+    ],
+    "year": 2021,
+    "program": "PİLOT (Türk Telekom)",
+    "programSlugs": [
+      "pilot"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "pilot-xena-vision",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-xena-vision"
+    ]
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Alkonos",
+    "description": "Finds security holes in APIs that people and scanners miss.",
+    "logo": "",
+    "website": "https://www.alkonos.ai",
+    "sourceUrl": "https://egirisim.com/2025/04/22/qnbeyond-hizlandirma-programinin-7-donemine-secilen-8-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "AI"
+    ],
+    "year": 2025,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "qnbeyond-alkonos",
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "source": "qnbeyond",
+    "name": "Lagom",
+    "description": "Security and knowledge management across scattered data.",
+    "logo": "",
+    "website": "https://lagom.ai",
+    "sourceUrl": "https://egirisim.com/2020/03/04/qnbeyond-hizlandirma-programinin-ikinci-donemine-secilen-11-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "AI"
+    ],
+    "year": 2020,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "qnbeyond-lagom",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "qnbeyond",
+    "name": "TransferChain",
+    "description": "Private file sharing and password management for companies.",
+    "logo": "",
+    "website": "https://transferchain.io",
+    "sourceUrl": "https://egirisim.com/2022/04/11/qnbeyond-hizlandirma-programinin-dorduncu-donemine-secilen-8-girisim-belli-oldu/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Web3"
+    ],
+    "year": 2022,
+    "program": "QNBEYOND",
+    "programSlugs": [
+      "qnbeyond"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "qnbeyond-transferchain",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-transferchain"
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "FileOrbis",
+    "description": "File management and sharing for companies.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2026/08/27/yapi-kredi-frwrd-global-programinin-5-donemine-secilen-7-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "SaaS"
+    ],
+    "year": 2026,
+    "program": "Yapı Kredi FRWRD",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-fileorbis",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Fraud.com",
+    "description": "Identity checks and fraud prevention for banks.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2026/07/10/garanti-bbva-partners-tech-programinin-10-donemine-secilen-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Cybersecurity"
+    ],
+    "year": 2026,
+    "program": "Garanti BBVA Partners",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-fraud-com",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Holocrow",
+    "description": "Adds AI analysis to security cameras.",
+    "logo": "",
+    "website": "https://holocrow.com",
+    "sourceUrl": "https://webrazzi.com/2025/04/08/turk-hava-yollari-terminal-girisim-hizlandirma-programi-nin-ikinci-donemine-secilen-17-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Cybersecurity"
+    ],
+    "year": 2025,
+    "program": "Turkish Airlines Terminal",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-holocrow",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Phishup",
+    "description": "Protects companies from phishing.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2021/02/26/garanti-bbva-partnersin-2021-yili-ilk-donem-girisimleri-belli-oldu/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2021,
+    "program": "Garanti BBVA Partners",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-phishup",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "Sanction Scanner",
+    "description": "Money-laundering and fraud checks for financial companies.",
+    "logo": "",
+    "website": "https://sanctionscanner.com",
+    "sourceUrl": "https://egirisim.com/2022/12/16/scaleup-girisimci-hizlandirma-programinin-dorduncu-donemine-secilen-12-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Cybersecurity"
+    ],
+    "year": 2022,
+    "program": "Endeavor ScaleUp",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey",
+      "programs": [
+        {
+          "program": "Endeavor ScaleUp",
+          "year": 2022
+        },
+        {
+          "program": "Mastercard Lighthouse",
+          "year": 2024
+        }
+      ]
+    },
+    "id": "turkeyprograms-sanction-scanner",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot"
+    ],
+    "sameAs": [
+      "pilot-sanction-scanner"
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "SecwAI",
+    "description": "Keeps company data private when AI is used.",
+    "logo": "",
+    "website": "https://www.secwai.com",
+    "sourceUrl": "https://webrazzi.com/2025/04/30/sabanci-arf-hizlandirma-programinin-4-donemine-secilen-15-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "AI"
+    ],
+    "year": 2025,
+    "program": "Sabancı ARF",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-secwai",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-04-01",
+        "stage": "Crowdfunding",
+        "amountEur": 17449,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/892BDA12-2B41-40F7-B2DF-1EFDC58A35CF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "TransferChain",
+    "description": "Private file sharing and password management for companies.",
+    "logo": "",
+    "website": "https://transferchain.io",
+    "sourceUrl": "https://webrazzi.com/2024/10/31/mastercard-lighthouse-turkiye-hizlandirma-programina-secilen-6-girisim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Web3"
+    ],
+    "year": 2024,
+    "program": "Mastercard Lighthouse",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-transferchain",
+    "country": "Turkey",
+    "alsoIn": [
+      "qnbeyond"
+    ],
+    "sameAs": [
+      "qnbeyond-transferchain"
+    ]
+  },
+  {
+    "source": "turkeyprograms",
+    "name": "XENA VISION",
+    "description": "Detects emergencies on a thousand cameras or more.",
+    "logo": "",
+    "website": "https://xena-vision.com",
+    "sourceUrl": "https://webrazzi.com/2021/01/25/enerjisanin-ivme-hizlandirma-programina-kabul-edilen-girisimler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "AI"
+    ],
+    "year": 2021,
+    "program": "Enerjisa İVME",
+    "programSlugs": [
+      "turkeyprograms"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyprograms-xena-vision",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot"
+    ],
+    "sameAs": [
+      "pilot-xena-vision"
+    ]
+  },
+  {
+    "source": "vc212",
+    "name": "Avatao",
+    "description": "Hands-on security training for developers.",
+    "logo": "",
+    "website": "https://avatao.com",
+    "sourceUrl": "https://212.vc/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Education"
+    ],
+    "year": "",
+    "program": "212 Growth Fund",
+    "programSlugs": [
+      "vc212"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mark Felegyhazi",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Gábor Pék",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hungary"
+    },
+    "id": "vc212-avatao",
+    "country": "Hungary",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-avatao"
+    ],
+    "foundersFrom": "500-avatao",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "vc212",
+    "name": "SOCRadar",
+    "description": "Watches the internet for threats against a company and warns it.",
+    "logo": "",
+    "website": "https://socradar.io",
+    "sourceUrl": "https://212.vc/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": "",
+    "program": "212 Growth Fund",
+    "programSlugs": [
+      "vc212"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Huzeyfe Önal",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "vc212-socradar",
+    "country": "Turkey",
+    "alsoIn": [],
+    "foundersVia": "news"
   }
 ]

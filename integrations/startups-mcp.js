@@ -361,6 +361,7 @@ modules["match.js"] = (module, exports, load) => {
     baobab: "baobab", startupchile: "start-?up chile", villageglobal: "village global", foundersfactory: "founders factory",
     catalonia: "catalonia(?:n)? startup hub|barcelona (?:&|and) catalonia", sbir: "sbir|sttr", kima: "kima(?: ventures)?", a16z: "a16z(?! speedrun)|andreessen(?: horowitz)?", indexventures: "index ventures",
     northzone: "northzone", svangel: "sv angel", pointnine: "point ?nine", khosla: "khosla(?: ventures)?", imec: "imec(?:.?istart)?",
+    workup: "workup giri[sş]imcilik|i[sş] bankas[iı] workup", kworks: "kworks", lonca: "lonca giri[sş]imcilik|kuveyt t[uü]rk lonca", pilot: "t[uü]rk telekom p[iİ]lot", qnbeyond: "qnbeyond", turkeyprograms: "in4startups|hubrica", vc212: "212(?: vc| capital| growth fund| next)|simya vc",
     aef: "alibaba (?:hong kong )?entrepreneurs? fund|alibaba hk", zhenfund: "zhen ?fund", miracleplus: "miracle ?plus|yc china", eic: "eic accelerator|european innovation council|sme instrument",
   };
   const ACCELERATOR_NAMES = {
@@ -372,6 +373,7 @@ modules["match.js"] = (module, exports, load) => {
     baobab: "Baobab Network", startupchile: "Start-Up Chile", villageglobal: "Village Global", foundersfactory: "Founders Factory",
     catalonia: "Barcelona & Catalonia Startup Hub", sbir: "US SBIR awards", kima: "Kima Ventures", a16z: "Andreessen Horowitz", indexventures: "Index Ventures",
     northzone: "Northzone", svangel: "SV Angel", pointnine: "Point Nine", khosla: "Khosla Ventures", imec: "imec.istart",
+    workup: "Workup (İş Bankası)", kworks: "KWORKS", lonca: "Lonca (Kuveyt Türk)", pilot: "PİLOT (Türk Telekom)", qnbeyond: "QNBEYOND", turkeyprograms: "More Turkish programs", vc212: "212 and Simya VC",
     aef: "Alibaba Entrepreneurs Fund (HK)", zhenfund: "ZhenFund", miracleplus: "MiraclePlus", eic: "EIC Accelerator (EU)",
   };
   // Whatever comes in (a link, a form, the API), only known values come out.
@@ -1516,7 +1518,7 @@ const TOOLS = [
   {
     name: 'search_startups',
     title: 'Search startups',
-    description: 'Search over 36,000 startups backed by 42 accelerators and funds worldwide, among them Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, SOSV, Alchemist, a16z speedrun, Creative Destruction Lab, StartX, Seedcamp, Startmate, SparkLabs, Astana Hub, Baobab Network and İTÜ Çekirdek. Combine words with filters. For "which startups fit this fund", use match_thesis instead.',
+    description: 'Search over 37,000 startups backed by 49 accelerators and funds worldwide, among them Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, SOSV, Alchemist, a16z speedrun, Creative Destruction Lab, StartX, Seedcamp, Startmate, SparkLabs, Astana Hub, Baobab Network and İTÜ Çekirdek. Combine words with filters. For "which startups fit this fund", use match_thesis instead.',
     input: {
       query: str('Words that must appear in the name, description, tags or founders, e.g. "payroll" or "Collison"'),
       accelerator: str('One or more, comma-separated: "Y Combinator, Antler"'),

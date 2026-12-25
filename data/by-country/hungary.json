@@ -405,7 +405,12 @@
     },
     "id": "500-avatao",
     "country": "Hungary",
-    "alsoIn": [],
+    "alsoIn": [
+      "vc212"
+    ],
+    "sameAs": [
+      "vc212-avatao"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1914,5 +1919,61 @@
     "country": "Hungary",
     "alsoIn": [],
     "id": "eic-kinepict-health"
+  },
+  {
+    "source": "vc212",
+    "name": "Avatao",
+    "description": "Hands-on security training for developers.",
+    "logo": "",
+    "website": "https://avatao.com",
+    "sourceUrl": "https://212.vc/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Education"
+    ],
+    "year": "",
+    "program": "212 Growth Fund",
+    "programSlugs": [
+      "vc212"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mark Felegyhazi",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Gábor Pék",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Hungary"
+    },
+    "id": "vc212-avatao",
+    "country": "Hungary",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-avatao"
+    ],
+    "foundersFrom": "500-avatao",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

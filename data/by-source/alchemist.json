@@ -6475,12 +6475,18 @@
     "country": "United Kingdom",
     "alsoIn": [
       "cdl",
-      "itucekirdek"
+      "itucekirdek",
+      "pilot",
+      "turkeyprograms",
+      "vc212"
     ],
     "tagsVia": "description",
     "sameAs": [
       "itucekirdek-syntonym",
-      "cdl-syntonym"
+      "cdl-syntonym",
+      "pilot-syntonym",
+      "turkeyprograms-syntonym",
+      "vc212-syntonym"
     ],
     "websiteFrom": "itucekirdek-syntonym",
     "websiteStatus": "ok",
@@ -6918,12 +6924,16 @@
     "country": "United States",
     "alsoIn": [
       "500",
-      "startx"
+      "startx",
+      "turkeyprograms",
+      "vc212"
     ],
     "tagsVia": "description",
     "sameAs": [
       "500-mall-iq",
-      "startx-mall-iq-inc"
+      "startx-mall-iq-inc",
+      "turkeyprograms-mall-iq",
+      "vc212-mall-iq"
     ],
     "websiteFrom": "500-mall-iq",
     "websiteStatus": "ok",
@@ -7828,9 +7838,14 @@
       "country": "Türkiye"
     },
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "vc212"
+    ],
     "tagsVia": "description",
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "vc212-phitech"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -13708,7 +13723,7 @@
     "name": "Bugbounter",
     "description": "Reliable Address to Discover and Fix Critical Cybersecurity Vulnerabilities Before You're Hacked",
     "logo": "",
-    "website": "",
+    "website": "https://bugbounter.com",
     "location": "Istanbul, Turkey",
     "region": "",
     "subregion": "",
@@ -13755,8 +13770,14 @@
       "country": "Turkey"
     },
     "country": "Turkey",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": [
+      "kworks"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "kworks-bugbounter"
+    ],
+    "websiteFrom": "kworks-bugbounter"
   },
   {
     "id": "alchemist-qubik-logtech",

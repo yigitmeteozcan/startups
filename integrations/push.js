@@ -67,6 +67,7 @@ const SOURCE_LABELS = {
   pointnine: "Point Nine",
   khosla: "Khosla Ventures",
   imec: "imec.istart",
+  workup: "Workup (İş Bankası)", kworks: "KWORKS", lonca: "Lonca (Kuveyt Türk)", pilot: "PİLOT (Türk Telekom)", qnbeyond: "QNBEYOND", turkeyprograms: "More Turkish programs", vc212: "212 and Simya VC",
   aef: "Alibaba Entrepreneurs Fund (HK)",
   zhenfund: "ZhenFund",
   miracleplus: "MiraclePlus",

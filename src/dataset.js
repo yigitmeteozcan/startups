@@ -712,6 +712,13 @@ const SOURCE_SITES = {
   pointnine: 'https://www.pointnine.com/all-companies',
   khosla: 'https://www.khoslaventures.com/portfolio',
   imec: 'https://www.imecistart.com/portfolio',
+  workup: 'https://www.workup.ist/',
+  kworks: 'https://kworks.ku.edu.tr/',
+  lonca: 'https://www.loncagirisim.com/',
+  pilot: 'https://ttventures.com.tr/pilot',
+  qnbeyond: 'https://qnbeyond.com/',
+  turkeyprograms: 'https://github.com/yigitmeteozcan/startups/blob/main/src/data/turkey-programs.json',
+  vc212: 'https://212.vc/portfolio/',
   eic: 'https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en',
 };
 
@@ -757,6 +764,13 @@ const SOURCE_LABELS = {
   pointnine: 'Point Nine',
   khosla: 'Khosla Ventures',
   imec: 'imec.istart',
+  workup: 'Workup (İş Bankası)',
+  kworks: 'KWORKS',
+  lonca: 'Lonca (Kuveyt Türk)',
+  pilot: 'PİLOT (Türk Telekom)',
+  qnbeyond: 'QNBEYOND',
+  turkeyprograms: 'More Turkish programs',
+  vc212: '212 and Simya VC',
   eic: 'EIC Accelerator (EU)',
 };
 

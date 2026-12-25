@@ -5698,10 +5698,12 @@
     "id": "500-remotepass",
     "country": "United Arab Emirates",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "vc212"
     ],
     "sameAs": [
-      "plugandplay-remotepass"
+      "plugandplay-remotepass",
+      "vc212-remotepass"
     ],
     "websiteFrom": "plugandplay-remotepass",
     "websiteStatus": "ok",
@@ -7410,10 +7412,12 @@
     "id": "plugandplay-remotepass",
     "country": "United Arab Emirates",
     "alsoIn": [
-      "500"
+      "500",
+      "vc212"
     ],
     "sameAs": [
-      "500-remotepass"
+      "500-remotepass",
+      "vc212-remotepass"
     ],
     "foundersFrom": "500-remotepass",
     "websiteStatus": "ok",
@@ -8617,5 +8621,135 @@
     "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "vc212",
+    "name": "Flow48",
+    "description": "Finance for small companies, based on their future income.",
+    "logo": "",
+    "website": "https://flow48.com",
+    "sourceUrl": "https://212.vc/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "212 Growth Fund",
+    "programSlugs": [
+      "vc212"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Arab Emirates"
+    },
+    "id": "vc212-flow48",
+    "country": "United Arab Emirates",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-02-24",
+        "stage": "Series A",
+        "amountEur": 65927766,
+        "investors": [
+          "Breega",
+          "Daphni",
+          "Endeavor Catalyst",
+          "Evolution Ventures",
+          "plusVC",
+          "Speedinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/1BED050D-9790-48B5-81AF-620AC3E58677"
+      },
+      {
+        "date": "2023-11-28",
+        "stage": "Seed",
+        "amountEur": 22833135,
+        "investors": [
+          "Blockchain Founders Fund",
+          "Daphni",
+          "Endeavor Catalyst",
+          "Scott Sandell",
+          "SpeedInvest",
+          "TLG",
+          "Unpopular Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/A1579366-7DD2-4396-9C32-BB9183BF39D9"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 13,
+      "times": 2.4,
+      "phase": "later"
+    }
+  },
+  {
+    "source": "vc212",
+    "name": "RemotePass",
+    "description": "Hires and pays remote teams around the world.",
+    "logo": "",
+    "website": "https://remotepass.com",
+    "sourceUrl": "https://212.vc/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HR Tech",
+      "Fintech"
+    ],
+    "year": "",
+    "program": "212 Growth Fund",
+    "programSlugs": [
+      "vc212"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kamal Reggad",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/remotepass",
+      "twitter": "https://x.com/RemotePassCom",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/remotepass"
+    },
+    "extra": {
+      "country": "United Arab Emirates"
+    },
+    "id": "vc212-remotepass",
+    "country": "United Arab Emirates",
+    "alsoIn": [
+      "500",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "500-remotepass",
+      "plugandplay-remotepass"
+    ],
+    "foundersFrom": "500-remotepass",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q119138354"
   }
 ]

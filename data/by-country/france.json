@@ -13255,11 +13255,13 @@
     "id": "ef-ever-dye",
     "country": "France",
     "alsoIn": [
-      "eic"
+      "eic",
+      "vc212"
     ],
     "websiteVia": "Tech.eu",
     "sameAs": [
-      "eic-ever-dye"
+      "eic-ever-dye",
+      "vc212-everdye"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -25854,7 +25856,14 @@
     },
     "id": "startupwiseguys-klart-ai",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "pilot",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "pilot-klart-ai",
+      "turkeyprograms-klart-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -63193,12 +63202,14 @@
     ],
     "country": "France",
     "alsoIn": [
-      "ef"
+      "ef",
+      "vc212"
     ],
     "id": "eic-ever-dye",
     "websiteVia": "Tech.eu",
     "sameAs": [
-      "ef-ever-dye"
+      "ef-ever-dye",
+      "vc212-everdye"
     ],
     "foundersFrom": "ef-ever-dye",
     "websiteStatus": "ok",
@@ -73839,5 +73850,92 @@
     "country": "France",
     "alsoIn": [],
     "id": "eic-sileane"
+  },
+  {
+    "source": "vc212",
+    "name": "EverDye",
+    "description": "Pigments that dye textiles with little energy.",
+    "logo": "",
+    "website": "https://everdye.fr/",
+    "sourceUrl": "https://212.vc/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Materials"
+    ],
+    "year": "",
+    "program": "212 NexT",
+    "programSlugs": [
+      "vc212"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ilan Palacci",
+        "role": "Founding CEO",
+        "linkedin": "https://www.linkedin.com/in/ilan-palacci-463523bb/"
+      },
+      {
+        "name": "Amira Erokh",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/amira-errokh/"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/everdye",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "id": "vc212-everdye",
+    "country": "France",
+    "alsoIn": [
+      "ef",
+      "eic"
+    ],
+    "sameAs": [
+      "ef-ever-dye",
+      "eic-ever-dye"
+    ],
+    "websiteFrom": "ef-ever-dye",
+    "foundersFrom": "ef-ever-dye",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-06-25",
+        "stage": "Series A",
+        "amountEur": 15000000,
+        "investors": [
+          "212 NexT",
+          "Asterion Ventures",
+          "Crédit Mutuel Innovation",
+          "Daphni",
+          "European Innovation Council (EIC)",
+          "Maki.vc",
+          "Ring Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/01F6E337-1FAF-416E-A31F-90F6939418A8"
+      },
+      {
+        "date": "2023-02-01",
+        "stage": "Seed",
+        "amountEur": 3400000,
+        "investors": [
+          "Asterion Ventures",
+          "Entrepreneur First",
+          "Maki.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/47100CD2-9B3C-45DF-A787-B89CB3898201"
+      }
+    ]
   }
 ]

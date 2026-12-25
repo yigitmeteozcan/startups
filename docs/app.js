@@ -19,6 +19,7 @@
     baobab: "Baobab Network", startupchile: "Start-Up Chile", villageglobal: "Village Global", foundersfactory: "Founders Factory",
     catalonia: "Barcelona & Catalonia Startup Hub", sbir: "US SBIR awards", kima: "Kima Ventures", a16z: "Andreessen Horowitz", indexventures: "Index Ventures",
     northzone: "Northzone", svangel: "SV Angel", pointnine: "Point Nine", khosla: "Khosla Ventures", imec: "imec.istart",
+    workup: "Workup (İş Bankası)", kworks: "KWORKS", lonca: "Lonca (Kuveyt Türk)", pilot: "PİLOT (Türk Telekom)", qnbeyond: "QNBEYOND", turkeyprograms: "More Turkish programs", vc212: "212 and Simya VC",
     aef: "Alibaba Entrepreneurs Fund (HK)", zhenfund: "ZhenFund", miracleplus: "MiraclePlus", eic: "EIC Accelerator (EU)",
   };
   const SOURCE_SHORT = {
@@ -31,6 +32,7 @@
     baobab: "Baobab", startupchile: "Chile", villageglobal: "Village", foundersfactory: "F. Factory",
     catalonia: "Catalonia Hub", sbir: "US SBIR", kima: "Kima", a16z: "a16z", indexventures: "Index",
     northzone: "Northzone", svangel: "SV Angel", pointnine: "Point Nine", khosla: "Khosla", imec: "imec.istart",
+    workup: "Workup", kworks: "KWORKS", lonca: "Lonca", pilot: "PİLOT", qnbeyond: "QNBEYOND", turkeyprograms: "Turkish programs", vc212: "212 VC",
     aef: "Alibaba HK", zhenfund: "ZhenFund", miracleplus: "MiraclePlus", eic: "EIC",
   };
   // 1500000 -> "$1.5M"

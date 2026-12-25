@@ -341,6 +341,7 @@
     baobab: "baobab", startupchile: "start-?up chile", villageglobal: "village global", foundersfactory: "founders factory",
     catalonia: "catalonia(?:n)? startup hub|barcelona (?:&|and) catalonia", sbir: "sbir|sttr", kima: "kima(?: ventures)?", a16z: "a16z(?! speedrun)|andreessen(?: horowitz)?", indexventures: "index ventures",
     northzone: "northzone", svangel: "sv angel", pointnine: "point ?nine", khosla: "khosla(?: ventures)?", imec: "imec(?:.?istart)?",
+    workup: "workup giri[sş]imcilik|i[sş] bankas[iı] workup", kworks: "kworks", lonca: "lonca giri[sş]imcilik|kuveyt t[uü]rk lonca", pilot: "t[uü]rk telekom p[iİ]lot", qnbeyond: "qnbeyond", turkeyprograms: "in4startups|hubrica", vc212: "212(?: vc| capital| growth fund| next)|simya vc",
     aef: "alibaba (?:hong kong )?entrepreneurs? fund|alibaba hk", zhenfund: "zhen ?fund", miracleplus: "miracle ?plus|yc china", eic: "eic accelerator|european innovation council|sme instrument",
   };
   const ACCELERATOR_NAMES = {
@@ -352,6 +353,7 @@
     baobab: "Baobab Network", startupchile: "Start-Up Chile", villageglobal: "Village Global", foundersfactory: "Founders Factory",
     catalonia: "Barcelona & Catalonia Startup Hub", sbir: "US SBIR awards", kima: "Kima Ventures", a16z: "Andreessen Horowitz", indexventures: "Index Ventures",
     northzone: "Northzone", svangel: "SV Angel", pointnine: "Point Nine", khosla: "Khosla Ventures", imec: "imec.istart",
+    workup: "Workup (İş Bankası)", kworks: "KWORKS", lonca: "Lonca (Kuveyt Türk)", pilot: "PİLOT (Türk Telekom)", qnbeyond: "QNBEYOND", turkeyprograms: "More Turkish programs", vc212: "212 and Simya VC",
     aef: "Alibaba Entrepreneurs Fund (HK)", zhenfund: "ZhenFund", miracleplus: "MiraclePlus", eic: "EIC Accelerator (EU)",
   };
   // Whatever comes in (a link, a form, the API), only known values come out.
