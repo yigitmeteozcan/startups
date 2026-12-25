@@ -7,7 +7,7 @@ window.Full = (() => {
   const { h } = window.UI;
   const from = (url, medium, campaign) => `${url}?${new URLSearchParams({ utm_source: "startup-portfolios", utm_medium: medium, ...(campaign ? { utm_campaign: campaign } : {}) })}`;
   const call = (medium, campaign) => from("https://cal.com/paperfinch/demo", medium, campaign);
-  const demo = (medium, campaign) => from("https://paperfinch.io/demo/", medium, campaign);
+  const demo = () => "demo.html"; // the live demo, on this site
 
   const ROWS = [
     ["Finding startups", "36,000+ on a list", "The same list for every fund", "Founders on no list yet", "Its scout looks for the ones who match your fund’s own rules"],
@@ -30,8 +30,8 @@ window.Full = (() => {
         h("thead", {}, h("tr", {}, h("td", {}), h("th", { scope: "col" }, "Lite, this site"), h("th", { scope: "col" }, "Paperfinch"))),
         h("tbody", {}, ROWS.map(([name, a, b, c, d]) => h("tr", {}, h("th", { scope: "row" }, name), cell([a, b]), cell([c, d])))))),
       h("div", { class: "lite-acts" },
-        h("a", { class: "btn btn-ink", href: call("full"), target: "_blank", rel: "noopener" }, "Book a call"),
-        h("a", { class: "btn", href: demo("full"), target: "_blank", rel: "noopener" }, "Try the demo first"), stay));
+        h("a", { class: "btn btn-ink", href: demo() }, "Play the live demo"),
+        h("a", { class: "btn", href: call("full"), target: "_blank", rel: "noopener" }, "Book a call"), stay));
     for (const b of [x, stay]) b.addEventListener("click", () => box.close());
     box.addEventListener("click", (e) => { if (e.target === box) box.close(); }); // beside the box
     document.body.append(box);

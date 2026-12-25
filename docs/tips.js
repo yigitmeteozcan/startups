@@ -144,7 +144,7 @@ window.Tips = (() => {
       h("div", { class: "nudge-from" }, h("span", { class: "pf-mark", "aria-hidden": "true" }), h("b", {}, "Paperfinch"), h("span", {}, "the full one")), x,
       t.lab && h("span", { class: "lab-tag" }, t.lab), h("b", { class: "nudge-title" }, say(t.title)), h("p", {}, say(t.text)),
       h("div", { class: "nudge-acts" }, t.press ? h("button", { type: "button", class: "btn btn-sm btn-ink nudge-go" }, t.cta) : h("a", { class: "btn btn-sm btn-ink nudge-go", href: link(id), target: "_blank", rel: "noopener" }, t.cta || "See the full one"),
-        !t.press && !t.url && h("a", { class: "nudge-demo", href: window.Full.demo("tip", id), target: "_blank", rel: "noopener" }, "Demo"), fewer));
+        !t.press && !t.url && h("a", { class: "nudge-demo", href: window.Full.demo() }, "Live demo"), fewer));
     el.querySelector(".nudge-go").addEventListener("click", () => { onClose(false); if (t.press) document.querySelector(t.press).click(); });
     x.addEventListener("click", () => { read(); state.closed[id] = Date.now(); keep(); onClose(true); });
     fewer.addEventListener("click", () => {

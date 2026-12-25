@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<!-- Strict CSP: only our own scripts and styles. The demo asks the network for nothing. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="author" content="Paperfinch" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#1827aa" />
+<title>Paperfinch live demo: one Monday at a fund, twice</title>
+<meta name="description" content="A pitch, a founder hunt, six emails and your partner’s blurry photos. First by hand, then with Paperfinch. See the clock." />
+<link rel="canonical" href="https://yigitmeteozcan.github.io/startups/demo.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Paperfinch Lite" />
+<meta property="og:title" content="One Monday at a fund, twice" />
+<meta property="og:description" content="First by hand, then with Paperfinch. Play it and see the clock." />
+<meta property="og:url" content="https://yigitmeteozcan.github.io/startups/demo.html" />
+<meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-demo.png" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="640" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="vendor/fonts/Geist-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="demo.css" />
+<script src="demo-story.js" defer></script>
+<script src="demo.js" defer></script>
+</head>
+<body data-mode="hand">
+<div id="stage" hidden>
+  <header class="mbar">
+    <a href="./" class="mb-home" title="Back to the free startup data"><span class="mk" aria-hidden="true"></span></a>
+    <b id="appname">Mail</b><span class="mb-fake" aria-hidden="true">File</span><span class="mb-fake" aria-hidden="true">Edit</span><span class="mb-fake" aria-hidden="true">View</span><span class="mb-fake" aria-hidden="true">Window</span>
+    <span class="sp"></span>
+    <a class="mb-cta" href="https://cal.com/paperfinch/demo?utm_source=startup-portfolios&amp;utm_medium=live-demo-menu" target="_blank" rel="noopener">Book a demo</a>
+    <span id="menuclock" class="num">Mon 08:30</span>
+  </header>
+  <main id="desk" aria-label="The desktop"></main>
+  <aside class="side">
+    <div class="clocks" aria-label="Time spent">
+      <div class="ck-c ck-hand" id="hand-c"><span>By hand</span><b class="num" id="hand-t">08:30</b><small id="hand-m">not started</small><div class="ck-l"><i id="hand-b"></i></div></div>
+      <div class="ck-c ck-pf" id="pf-c"><span>With Paperfinch</span><b class="num" id="pf-t">08:30</b><small id="pf-m">not started</small><div class="ck-l"><i id="pf-b"></i></div></div>
+    </div>
+    <div class="note">
+      <nav id="chapters" aria-label="Chapters"></nav>
+      <p class="note-w"><span id="where"></span><span id="dots" class="num"></span></p>
+      <p id="say" aria-live="polite"></p>
+      <div class="note-a"><button type="button" class="btn btn-pf" id="do"><span>Do it</span><kbd>space</kbd></button><button type="button" class="btn btn-w" id="auto" aria-pressed="false"></button></div>
+      <button type="button" class="skip" id="skip">Skip to Paperfinch</button>
+    </div>
+  </aside>
+  <nav class="dock" id="dock" aria-label="Apps"></nav>
+  <p class="sample">Sample data. Every company and person here is made up.</p>
+  <div id="toast" role="status"></div>
+  <div id="pointer" hidden aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M5 2.5v17l4.4-4 2.8 6.4 2.9-1.3-2.8-6.2h6z" fill="#111318" stroke="#fff" stroke-width="1.4"></path></svg></div>
+</div>
+<div id="veil" class="veil" hidden></div>
+<section id="intro">
+  <div class="in-b">
+    <p class="in-pf"><span class="mk" aria-hidden="true"></span>Paperfinch, live demo</p>
+    <h1>One Monday at a fund.<br />You live it twice.</h1>
+    <div class="in-c">
+      <div><span>First by hand. You finish at</span><b class="num" id="intro-hand">17:00</b></div>
+      <div class="pf-side"><span>Then with Paperfinch. You finish at</span><b class="num" id="intro-pf">08:45</b></div>
+    </div>
+    <div class="in-a"><button type="button" class="btn btn-big" id="start">Start my Monday</button><button type="button" class="btn btn-t" id="watch">Just show me</button></div>
+    <p class="tiny">About four minutes, no sign-up. Every company and person is made up, and the times are our estimates.</p>
+  </div>
+</section>
+<noscript><p class="nojs">The demo needs JavaScript.</p></noscript>
+</body>
+</html>
