@@ -578,7 +578,7 @@ function writeDataset(
   const funds = writeFunds(base, funding);
   writeRaised(base, funding);
   writeDigest(base, { companies, rounds: funding, events });
-  const root = path.resolve(rootDir), turkish = base === path.join(root, 'data') ? { past: turkishPast(root), raisers: loadRaisers(root), exits: turkishExits({ exits: readExits(root), hand: byHand().exits }) } : {};
+  const root = path.resolve(rootDir), turkish = base === path.join(root, 'data') ? { past: turkishPast(root), raisers: loadRaisers(root), exits: turkishExits({ exits: readExits(root), raisers: loadRaisers(root), hand: byHand().exits }) } : {};
   const alumni = writeAlumni(base, companies, funding, turkish); // the feed says who came from where
   writeFeed(base, { companies, rounds: funding, events, news });
   writeSearchIndex(base, companies);

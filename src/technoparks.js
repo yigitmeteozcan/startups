@@ -975,7 +975,7 @@ function bySite(companies, rounds, raisers, raised) {
   }
   const taken = new Set([...raised.values()].flat().map((r) => r.url));
   for (const r of rounds) {
-    const id = homes.get(domainOf(r.site || (raisers[r.companyId] || {}).site));
+    const id = homes.get(domainOf(r.site || r.website || (raisers[r.companyId] || {}).site));
     if (!id || !r.date || taken.has(r.url)) continue;
     raised.set(id, [...(raised.get(id) || []), r].sort((x, y) => y.date.localeCompare(x.date)));
   }
@@ -1117,7 +1117,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
     if (round) raised.set(c.id, all.filter((r) => r.country === round.country && r.company === round.company).sort((a, b) => b.date.localeCompare(a.date)));
   }
   // Who was bought (data/europe-exits.json), by name.
-  const sold = matchRounds(data.companies, exits.filter((x) => x.country === 'Turkey' && x.by));
+  const left = exits.filter((x) => x.country === 'Turkey' && x.by), sold = bySite(data.companies, left, raisers, matchRounds(data.companies, left));
   for (const id of NAMESAKES) sold.delete(id);
   // The website the funding record gives, where neither the park nor the search has one.
   const backer = (c) => raisers[((raised.get(c.id) || []).find((r) => raisers[r.companyId]) || {}).companyId] || {};
