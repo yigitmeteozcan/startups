@@ -149,6 +149,16 @@ test('technoparks: a funding round only goes on the company with the same name',
   assert.deepEqual(m.get('1').map((x) => x.date), ['2026-05-01', '2026-01-01']);
 });
 
+test('technoparks: a round also goes on the company with the same website', () => {
+  const c = (id, website, more) => ({ id, website, ...more });
+  const list = [c('1', 'https://www.acme.com.tr/tr'), c('2', 'https://group.com'), c('3', 'http://group.com'), c('4', ''), c('5', 'https://gone.com', { leftAt: '2026-01-01' })];
+  const r = (url, companyId, date = '2026-01-01') => ({ url, companyId, date, company: 'Else' });
+  const raisers = { a: { site: 'http://acme.com.tr' }, g: { site: 'https://group.com' }, x: { site: 'https://gone.com' }, n: {} };
+  const m = T.bySite(list, [r('u1', 'a'), r('u2', 'a', '2026-05-01'), r('u3', 'g'), r('u4', 'x'), r('u5', 'n'), r('u6', 'none')], raisers, new Map());
+  assert.deepEqual([...m].map(([id, l]) => [id, l.map((x) => x.url)]), [['1', ['u2', 'u1']]]);
+  assert.equal(T.bySite(list, [r('u1', 'a')], raisers, new Map([['9', [r('u1', 'a')]]])).has('1'), false, 'a round matched by name stays where it is');
+});
+
 test('funding: a company sits where it says, and what the feed said stays', () => {
   const { loadFunding } = require('../src/funding');
   const rootDir = fs.mkdtempSync(path.join(os.tmpdir(), 'seats-'));
@@ -202,6 +212,7 @@ test('technoparks: a line in English for a Turkish page, nothing for an empty on
 
 test('technoparks: the lines written by hand are complete and carry no contact details', () => {
   const texts = require('../src/data/technopark-texts.json');
+  const byHand = new Set(require('../src/data/turkey-by-hand.json').rounds.map((r) => r.url));
   const sectors = new Set(Object.values(texts).map((t) => t.sector).filter(Boolean));
   assert.ok(sectors.size < 20, [...sectors].join(', '));
   for (const [id, t] of Object.entries(texts)) {
@@ -212,7 +223,7 @@ test('technoparks: the lines written by hand are complete and carry no contact d
     assert.ok(!t.site || t.site === 'other' || (/^https?:\/\/[^\s/]+\.[a-z]{2,}(\/\S*)?$/.test(t.site) && t.src), id);
     // Plain http only for a page of the company's own site, where that is all it has.
     assert.ok(!t.src || ((/^https:\/\/\S+$/.test(t.src) || (/^http:\/\/\S+$/.test(t.src) && t.site && t.src.startsWith(`${t.site}/`))) && (t.en || t.site) && (t.site || (!t.was && !t.drop))), id); // with `site`, the page that gives the address
-    assert.ok(!t.deal || /^https:\/\/funding\.tech\.eu\/deals\/[0-9A-F-]{36}$/.test(t.deal), id);
+    assert.ok(!t.deal || /^https:\/\/funding\.tech\.eu\/deals\/[0-9A-F-]{36}$/.test(t.deal) || byHand.has(t.deal), id); // or a round looked up by hand
     assert.ok(!t.foundedSrc || (t.founded && /^https:\/\/\S+$/.test(t.foundedSrc)), id);
     assert.ok(!t.kind || ['institution', 'service'].includes(t.kind), id);
     if (t.en) assert.match(t.en, /^[^@]{5,170}[.!]$/, id);

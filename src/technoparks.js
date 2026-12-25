@@ -964,6 +964,24 @@ function matchRounds(companies, rounds) {
   return out;
 }
 
+// "Rownd Precision" raised, the park says "Rownd": the same website is the same firm.
+// Not where two firms of the parks share it (a group), nor a shop window like an app store.
+function bySite(companies, rounds, raisers, raised) {
+  const homes = new Map();
+  for (const c of companies) {
+    const own = (TEXTS[c.id] || {}).site; // read by hand; 'other' is a wrong one
+    const d = !c.mergedInto && !c.leftAt && own !== 'other' && domainOf(own || c.website);
+    if (d && !SHARED_HOSTS.has(d)) homes.set(d, homes.has(d) ? null : c.id);
+  }
+  const taken = new Set([...raised.values()].flat().map((r) => r.url));
+  for (const r of rounds) {
+    const id = homes.get(domainOf(r.site || (raisers[r.companyId] || {}).site));
+    if (!id || !r.date || taken.has(r.url)) continue;
+    raised.set(id, [...(raised.get(id) || []), r].sort((x, y) => y.date.localeCompare(x.date)));
+  }
+  return raised;
+}
+
 // What a company's home page says about it, without contact details, and nothing
 // at all when the page is still the template it was made from.
 const EMPTY_PAGE = /\{\{|resm[iîİ] web ?sitesi$|^bluehost\b|\bwordpress [\w ]*theme|yapım aşama|under construction|coming soon|wordpress theme|lorem ipsum|just another wordpress|premium park sayfas|domain has expired|markas[ıi] natro\b|(?:html5?|website|construction|joomla|services?) (?:html )?template|registered by \w*domain|web ?sitesi yenileniyor|welcome to your site|homepage of the website|company example description|^simple landing page|açıklama alanı$|ana sayfa açıklama|-{3,} text area|^privacy policy for|planlı bakım|^.{0,70}ho[şs] ?geldiniz[.!]?$|açıklamalar ve duyurular$|woocommerce theme|avada corporation|kurumsal (?:web )?(?:sitesi|sayfası)\S*$/i;
@@ -1092,6 +1110,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
   placeParks(data.parks);
   // Also the Turkish rounds before 2024 (data/rounds-past.json).
   const all = [...rounds, ...past.filter((r) => r.country === 'Turkey')], raised = matchRounds(data.companies, all);
+  bySite(data.companies, all, raisers, raised);
   // The same company under another name there, compared by hand: `deal` is the round's page.
   for (const c of data.companies) {
     const own = (TEXTS[c.id] || {}).deal, round = own && all.find((r) => r.url === own);
@@ -1161,4 +1180,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { addFound, placeParks, euOf, marketOf, told, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, withMore, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
+module.exports = { addFound, placeParks, euOf, marketOf, told, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, bySite, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, withMore, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
