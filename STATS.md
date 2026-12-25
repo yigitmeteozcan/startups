@@ -4,8 +4,8 @@ _Auto-generated from the dataset on 2026-12-25._
 
 | Metric | Count |
 |---|---|
-| Startups | **36,289** |
-| Portfolio entries (a startup in two accelerators has two) | **39,255** |
+| Startups | **36,290** |
+| Portfolio entries (a startup in two accelerators has two) | **39,256** |
 | 🦄 Unicorns ($1B+) | **415** |
 | 💰 Exits | **3833** |
 | 🌱 B Corps | **29** |
@@ -21,7 +21,7 @@ _Auto-generated from the dataset on 2026-12-25._
 | techstars | 5,208 |
 | catalonia | 2,465 |
 | 500 | 2,244 |
-| eic | 2,214 |
+| eic | 2,215 |
 | sbir | 2,128 |
 | cdl | 1,923 |
 | antler | 1,119 |
@@ -91,15 +91,15 @@ _Auto-generated from the dataset on 2026-12-25._
 2023  ████████████████████████████ 2770
 2024  █████████████████████████░░░ 2452
 2025  ████████████████████░░░░░░░░ 1939
-2026  ███████████████░░░░░░░░░░░░░ 1517
+2026  ███████████████░░░░░░░░░░░░░ 1518
 2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 40
 ```
 
 ## Top countries
-1. **United States** — 16591
+1. **United States** — 16592
 2. **Japan** — 3135
 3. **Spain** — 2941
-4. **United Kingdom** — 1796
+4. **United Kingdom** — 1795
 5. **France** — 1341
 6. **Canada** — 1241
 7. **Germany** — 819
@@ -139,7 +139,7 @@ _Auto-generated from the dataset on 2026-12-25._
 7. **Kima Ventures** — 1015
 8. **Andreessen Horowitz portfolio** — 900
 9. **StartX** — 876
-10. **EIC Accelerator** — 777
+10. **EIC Accelerator** — 778
 11. **Entrepreneur First** — 546
 12. **Creative Destruction Lab Toronto** — 496
 13. **parallel18** — 456
@@ -152,17 +152,17 @@ _Auto-generated from the dataset on 2026-12-25._
 3. **SaaS** — 2451
 4. **Healthcare** — 1899
 5. **Artificial intelligence and machine learning** — 1686
-6. **Consumer** — 1427
+6. **Consumer** — 1428
 7. **Mobile** — 1249
 8. **Data** — 1249
 9. **Healthtech** — 1197
 10. **E-commerce** — 1095
-11. **Climate** — 1028
+11. **Climate** — 1029
 12. **Health** — 962
 13. **Developer Tools** — 937
 14. **Industrials** — 874
 15. **B2B Software** — 843
-16. **Manufacturing** — 810
+16. **Manufacturing** — 811
 17. **Infrastructure** — 800
 18. **Energy** — 789
 19. **Robotics** — 678
@@ -170,14 +170,14 @@ _Auto-generated from the dataset on 2026-12-25._
 
 ## By region
 1. **Americas** — 5698
-2. **United States of America** — 4831
+2. **United States of America** — 4832
 3. **Asia** — 3112
 4. **Europe** — 1026
 5. **North America** — 902
 6. **EMEA** — 824
 7. **Middle East & Africa** — 284
 8. **South Asia** — 264
-9. **United Kingdom** — 230
+9. **United Kingdom** — 229
 10. **India** — 219
 11. **Canada** — 218
 12. **Latin America** — 163
