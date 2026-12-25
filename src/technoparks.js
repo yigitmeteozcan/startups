@@ -1116,8 +1116,9 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
     if (c.foundedFrom) { c.founded = null; delete c.foundedFrom; }
     // Read by hand: the year it gives in its own words, or 0 for a year that is another body's.
     const read = (TEXTS[c.id] || {}).founded;
-    const f = !c.founded && (read || (read !== 0 && !['parked', 'moved'].includes(s.websiteStatus) && (websites[domainOf(c.website)] || {}).f));
-    if (f) Object.assign(c, { founded: f, foundedFrom: read && (TEXTS[c.id] || {}).foundedSrc ? 'association' : 'website' }); // `foundedSrc`: its page at the software makers' association
+    const f = read || (read !== 0 && !['parked', 'moved'].includes(s.websiteStatus) && (websites[domainOf(c.website)] || {}).f);
+    // A park gives the year of the company in the register; the firm may say it is older than that.
+    if (f && (!c.founded || f < c.founded - 1 || (read && f !== c.founded))) Object.assign(c, { founded: f, foundedFrom: read && (TEXTS[c.id] || {}).foundedSrc ? 'association' : 'website' }); // `foundedSrc`: its page at the software makers' association
     // `same`: the startup here it is, where only one of the two gives a website.
     const twin = byId.get((TEXTS[c.id] || {}).same) || byDomain.get(domainOf(c.website));
     if (twin && !c.website && twin.website) Object.assign(c, { website: twin.website, websiteFrom: 'search' });

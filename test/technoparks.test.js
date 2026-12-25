@@ -547,3 +547,10 @@ test('a card that kept another firm\'s title takes its name from its own page', 
   const list = T.parse.bursa(card('amaris', 'Yeni Nesil', 'https://amaris.com') + card('seka', 'Sevinç Kardeşler', 'http://www.sevinckardesler.com/') + card('dr-kochers', 'Codemine', 'https://www.veturel.com/') + card('gna-cevre', 'GNA', '#'));
   assert.deepEqual(list.map((c) => c.legal), ['Amaris', 'Sevinç Kardeşler', 'Dr Kochers', 'GNA']);
 });
+
+test('the firm is as old as it says itself, not as its entry in the register', () => {
+  const { companies } = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'technoparks.json'), 'utf8'));
+  const year = (id) => companies.find((c) => c.id === id).founded;
+  assert.deepEqual(['tp-billur', 'tp-tabit', 'tp-mildmania'].map(year), [1989, 2004, 2013]);
+  assert.ok(companies.every((c) => !c.founded || (c.founded > 1800 && c.founded <= new Date().getUTCFullYear())));
+});
