@@ -131,6 +131,7 @@ test('the year a company says it was founded in', () => {
     ['2014 yılında kurulan CnrSoft', 2014], ['Crs Soft was founded in October 2010 by engineers', 2010], ['2021 yılında Yıldız Teknopark’ta kurulmuştur', 2021], ['Kuruluş Yılı: 2012', 2012], ['Şirketimiz 2019’da kuruldu.', 2019],
     ['Agbiyo was founded in Ankara in 2019 to carry out research', 2019], ['was established at the university technopolis area in October 2014, in order to', 2014], ['20 yılı aşkın tecrübe ile 2020 Haziran ayında kurulan TyX', 2020], ['founded in Ankara by two engineers. In 2015', 0],
     ['1998’den bu yana savunma için', 0], ['accredited partner since 2005', 0], ['1981 yılında Avkan Eczanesi’nin kurulmasıyla', 0], ['2015 yılında kuruldu. 2018 yılında kurulan ikinci şirket', 0], ['1998 yılında Hacettepe Üniversitesi bünyesinde kurulan', 0], ['Founded in 2099', 0],
+    ['Yönetim kurulunda yer alıyor. 2005’te kurulan Acme Ventures’ın kurucu ortağı', 0], ['2005’te kurulan Acme, Ankara’nın ilk yazılım firması', 2005],
     ['The agreement builds on a technical collaboration established in 2024 that joined both teams.', 0],
   ]) assert.equal(foundedIn(`<p>${text}</p>`), year, text);
 });

@@ -277,12 +277,14 @@ const FOUNDED = [
 ];
 const SOMEBODY = /derneğ|vakf|üniversite|fakülte|n[ıiuü]n\s|\bholding|\bgrub/iu; // another body was founded
 const TOGETHER = /(?:collaboration|partnership|cooperation|relationship|joint venture|programme?|işbirliği|iş birliği)[\s,]*$/iu; // "a collaboration established in 2024"
+// "2005'te kurulan Acme'nin kurucu ortağı": the firm somebody on the page comes from.
+const THEIRS = /^\s[^.!?]{2,50}['’](?:n?[ıiuü]n)\s[^.!?]{0,30}(?:kurucu|ortağ|yönetici|ceo\b)/iu;
 function founding(html, now = Date.now()) {
   const text = cleanText(html.replace(/<(script|style|noscript|svg|template)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ');
   const years = new Map();
   for (const re of FOUNDED) for (const m of text.matchAll(re)) {
     const [year, between] = /^\d{4}$/.test(m[1]) ? [Number(m[1]), m[2]] : [Number(m[2]), ''];
-    if (!SOMEBODY.test(between || '') && !TOGETHER.test(text.slice(Math.max(0, m.index - 40), m.index)) && year <= new Date(now).getUTCFullYear() && !years.has(year)) years.set(year, text.slice(Math.max(0, m.index - 60), m.index + m[0].length + 30));
+    if (!SOMEBODY.test(between || '') && !TOGETHER.test(text.slice(Math.max(0, m.index - 40), m.index)) && !THEIRS.test(text.slice(m.index + m[0].length, m.index + m[0].length + 100)) && year <= new Date(now).getUTCFullYear() && !years.has(year)) years.set(year, text.slice(Math.max(0, m.index - 60), m.index + m[0].length + 30));
   }
   if (years.size !== 1) return { year: 0, said: '' };
   const [[year, said]] = years;

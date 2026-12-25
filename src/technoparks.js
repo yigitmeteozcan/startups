@@ -667,7 +667,9 @@ const SAME_FIRM = { artificaxtechnologies: 'artificaxbilisim', gisoft: 'baldembi
   ithinkayazilim: 'ithinkabilisimyazilimdanismanlikhizmetleri', sesasisbilgiteknolojileriyazilimegitimdanismanlikenerjiinsaattaahhutithalatihrac: 'sesasisbilgiteknolojileriyazilimegitimdanismanlikenerjiinsaattaahhut', atabioteknolojileriilac: 'atabioteknolojigidailackozmetik', intechnerobotikteknolojileri: 'intechne',
   tanbilgiteknolojileriyaz: 'tanbilgiteknolojileriyazilim',
   // The same park has the firm twice, once under a short name (25 December 2026).
-  callcenterressourcesdanismanlik: 'callcenterresourcesdan', etenarge: 'etenarastirmagelistirmemuhendislikmimarlikinsaatbilgisayar', sptr: 'sptrverianalizi' };
+  callcenterressourcesdanismanlik: 'callcenterresourcesdan', etenarge: 'etenarastirmagelistirmemuhendislikmimarlikinsaatbilgisayar', sptr: 'sptrverianalizi',
+  // Biruni writes the app's name, the others the company's.
+  midasfinansalteknolojiler: 'midas' };
 const longKey = (c) => { const k = bare(withoutForm(c.legalName)); return SAME_FIRM[k] || (/^softtechyazilimteknolojileri/.test(k) ? 'softtechyazilimteknolojileri' : k); };
 const firstWord = (c) => bare(c.name.split(' ')[0]);
 function finder(list) {
