@@ -105,7 +105,7 @@
     if (c.eu) why.push(`${c.eu.projects} EU research ${c.eu.projects === 1 ? "project" : "projects"}${c.eu.amountEur ? ` with ${money(c.eu.amountEur)} of EU money` : ""}${c.eu.leads ? `, ${c.eu.leads === c.eu.projects ? "as the leader" : `leading ${c.eu.leads}`}` : ""}, the last one from ${month(c.eu.latest.date)}`);
     if (c.patents) why.push(`${c.patents.applications} European ${c.patents.applications === 1 ? "patent application" : "patent applications"}${c.patents.granted ? `, ${c.patents.granted} granted` : ""}, the last one from ${month(c.patents.latest.date)}`);
     if (accelerator) why.push(`Picked by ${accelerator}`);
-    if (c.founded) why.push(`Founded in ${c.founded}${c.foundedFrom === "website" ? ", as its website says" : c.foundedFrom ? ", as its trade association says" : ""}`);
+    if (c.founded) why.push(`Founded in ${c.founded}${{ website: ", as its website says", association: ", as its trade association says", park: ", as its technopark says", page: ", according to a page about it" }[c.foundedFrom] || ""}`);
     if (c.incubator) why.push("In the park’s incubator");
     if (c.team) why.push(`${c.team} ${c.team === 1 ? "person" : "people"}`);
     if (parks.length > 1) why.push(`Offices in ${parks.length} parks: ${and(parks)}`);

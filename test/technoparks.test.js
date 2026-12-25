@@ -566,3 +566,8 @@ test('the firm is as old as it says itself, not as its entry in the register', (
   assert.deepEqual(['tp-billur', 'tp-tabit', 'tp-mildmania'].map(year), [1989, 2004, 2013]);
   assert.ok(companies.every((c) => !c.founded || (c.founded > 1800 && c.founded <= new Date().getUTCFullYear())));
 });
+
+test('a founding year names who gives it: the site, an association, the park, or a page about it', () => {
+  const { yearFrom } = require('../src/technoparks');
+  assert.deepEqual(['', 'https://www.rekare.com.tr/a', 'https://www.yasad.org.tr/x', 'https://www.cyberpark.com.tr/b', 'https://www.ekonomist.com.tr/c'].map((u) => yearFrom(u, 'https://rekare.com.tr')), ['website', 'website', 'association', 'park', 'page']);
+});

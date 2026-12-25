@@ -1101,6 +1101,15 @@ function placeParks(parks, places = PLACES) {
 // Not the company of that name that was bought: a wellness app, a maker of banking apps.
 const NAMESAKES = ['tp-patika', 'tp-pozitron-yaz-l-m'];
 
+// Who gives a founding year that was read by hand (`foundedSrc`): its own website, an
+// association it is a member of, a technopark, or a page about it (press, a profile).
+const SAYS = [['association', /(^|\.)(yasad|tubisad|sasad|sahaistanbul)\.org\.tr$/], ['park', /tekno(park|kent|pol)|cyberpark|technoscope|ulutek|bilisimvadisi/]];
+function yearFrom(src, website) {
+  const host = domainOf(src);
+  if (!host || host === domainOf(website)) return 'website';
+  return (SAYS.find(([, re]) => re.test(host)) || ['page'])[0];
+}
+
 // Puts on what is known today: the startup here with the same website, how old the
 // company is by now, and what its own home page says about it.
 function completeTechnoparks(rootDir, companies, websites, rounds = [], found = {}, { past = [], raisers = {}, exits = [] } = {}) {
@@ -1145,7 +1154,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
     const read = (TEXTS[c.id] || {}).founded;
     const f = read || (read !== 0 && !['parked', 'moved'].includes(s.websiteStatus) && (websites[domainOf(c.website)] || {}).f);
     // A park gives the year of the company in the register; the firm may say it is older than that.
-    if (f && (!c.founded || f < c.founded - 1 || (read && f !== c.founded))) Object.assign(c, { founded: f, foundedFrom: read && (TEXTS[c.id] || {}).foundedSrc ? 'association' : 'website' }); // `foundedSrc`: its page at the software makers' association
+    if (f && (!c.founded || f < c.founded - 1 || (read && f !== c.founded))) Object.assign(c, { founded: f, foundedFrom: read ? yearFrom((TEXTS[c.id] || {}).foundedSrc, c.website) : 'website' });
     // `same`: the startup here it is, where only one of the two gives a website.
     const twin = byId.get((TEXTS[c.id] || {}).same) || byDomain.get(domainOf(c.website));
     if (twin && !c.website && twin.website) Object.assign(c, { website: twin.website, websiteFrom: 'search' });
@@ -1182,4 +1191,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { addFound, placeParks, euOf, marketOf, told, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, bySite, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, withMore, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
+module.exports = { yearFrom, addFound, placeParks, euOf, marketOf, told, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, bySite, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, withMore, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
