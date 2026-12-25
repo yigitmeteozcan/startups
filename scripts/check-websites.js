@@ -22,7 +22,7 @@ const { readSilent } = require('../src/browser-read');
 const { asSites, withFound } = require('../src/technoparks');
 const { waiting, candidates, askAll } = require('../src/park-found');
 const { loadRaisers } = require('../src/turkey');
-const { findSites, loadParkSites, saveParkSites } = require('../src/find-sites');
+const { findSites, ASKED, loadParkSites, saveParkSites } = require('../src/find-sites');
 const { updatePatents } = require('../src/patents');
 const { domainOf } = require('../src/data/unicorns');
 const { checkInvestors, loadInvestorSites, saveInvestorSites } = require('../src/investor-homes');
@@ -45,7 +45,7 @@ async function main() {
       if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n\n`);
     }
     // The same for Turkish companies in open registers that may sit in a park nobody listed them for.
-    const ask = batch ? await findSites({ parks: data.parks, companies: candidates(found) }, found, { batch, budgetMs: 15 * 60 * 1000 }) : { looked: 0 };
+    const ask = batch ? await findSites({ parks: data.parks, companies: candidates(found) }, found, { batch, look: ASKED, budgetMs: 15 * 60 * 1000 }) : { looked: 0 };
     if (ask.looked) {
       saveParkSites(rootDir, found);
       console.log(`✅ Companies in open registers: ${ask.looked.toLocaleString()} looked up, ${ask.found.toLocaleString()} websites found.`);

@@ -6,6 +6,7 @@
 //          Teknolojileri San. ve Tic. Ltd. Şti."). A short name also needs the
 //          park, or the city, on the page.
 //   park   the brand in the page's title, and the company's own park on the page.
+//          For a name whose park nobody knows: the address of any park.
 //   town   its whole name, word for word, on an address made of that name, in the
 //          city of its park, and not one of those pages that name every city.
 //
@@ -27,10 +28,12 @@ const dns = require('dns');
 const { visit, readText, robotsAllow, seatPages, baseDomain, isTaken } = require('./websites');
 const { domainOf } = require('./data/unicorns');
 const { withoutForm } = require('./technoparks');
+const { parksIn } = require('./park-address');
 
 const FILE = path.join('data', '_state', 'park-sites.json');
 const AGAIN_DAYS = 90;
-const LOOK = 3; // 2: also the about and KVKK pages, pages drawn by a script, and `town`; 3: more addresses, and `maybe`
+const LOOK = 3, ASKED = 4; // ASKED: names whose park nobody knows, since `park` also counts for them
+// LOOK 2: also the about and KVKK pages, pages drawn by a script, and `town`; 3: more addresses, and `maybe`
 const day = (d) => new Date(d).toISOString().slice(0, 10);
 
 const fold = (s) => String(s || '').toLocaleLowerCase('tr').replace(/ı/g, 'i').normalize('NFKD').replace(/\p{M}/gu, '');
@@ -116,7 +119,7 @@ function whose(c, parks, html, title, host = '') {
     if (here && (strong || (near && own.join('').length >= 2))) return { by: 'name', said: reg.said.slice(0, 120) };
   }
   const brand = own.join('');
-  if (brand.length >= 5 && ANY_PARK.test(flat) && inPark && words(title).join('').includes(brand)) return { by: 'park', said: words(title).join(' ').slice(0, 120) };
+  if (brand.length >= 5 && ANY_PARK.test(flat) && (c.parks.length ? inPark : parksIn(text).length) && words(title).join('').includes(brand)) return { by: 'park', said: words(title).join(' ').slice(0, 120) };
   // Half the country is in the three big cities: there the name has to say more.
   const big = c.parks.map((p) => fold((parks.get(p) || {}).city)).some((x) => PLACES.test(x) && page.includes(x));
   const site = words(host.replace(/^www\./, '').split('.')[0]).join('');
@@ -177,10 +180,10 @@ async function findSite(c, parks, { exists = defaultExists, opened = open, tries
 }
 
 // `gone`: is the website the park gives dead? Then it is looked for like a missing one.
-async function findSites(data, state, { batch = 1700, concurrency = 50, budgetMs = 30 * 60 * 1000, now = Date.now(), find = findSite, gone = () => false, log = console.log } = {}) {
+async function findSites(data, state, { batch = 1700, concurrency = 50, budgetMs = 30 * 60 * 1000, now = Date.now(), find = findSite, gone = () => false, look = LOOK, log = console.log } = {}) {
   const parks = new Map(data.parks.map((p) => [p.id, p]));
   const age = (c) => (now - Date.parse(state[c.id].at)) / 86400000;
-  const todo = data.companies.filter((c) => (!c.website || (!c.websiteFrom && gone(c))) && !c.mergedInto && !c.leftAt && (!state[c.id] || (!state[c.id].url && ((state[c.id].v || 1) < LOOK || age(c) >= AGAIN_DAYS))))
+  const todo = data.companies.filter((c) => (!c.website || (!c.websiteFrom && gone(c))) && !c.mergedInto && !c.leftAt && (!state[c.id] || (!state[c.id].url && ((state[c.id].v || 1) < look || age(c) >= AGAIN_DAYS))))
     .sort((a, b) => Number(Boolean(state[a.id])) - Number(Boolean(state[b.id]))).slice(0, batch); // never asked first
   const until = Date.now() + budgetMs;
   const stats = { looked: 0, found: 0 };
@@ -190,7 +193,7 @@ async function findSites(data, state, { batch = 1700, concurrency = 50, budgetMs
       const c = todo[next++];
       const maybe = [];
       const hit = await find(c, parks, { maybe }).catch(() => null);
-      state[c.id] = { at: day(now), v: LOOK, ...(hit || {}), ...(hit && c.website ? { was: domainOf(c.website) } : {}), ...(!hit && maybe.length ? { maybe: maybe.slice(0, 3) } : {}) };
+      state[c.id] = { at: day(now), v: look, ...(hit || {}), ...(hit && c.website ? { was: domainOf(c.website) } : {}), ...(!hit && maybe.length ? { maybe: maybe.slice(0, 3) } : {}) };
       stats.looked++;
       if (hit) stats.found++;
       if (stats.looked % 250 === 0) log(`   ${stats.looked} of ${todo.length} park companies looked up, ${stats.found} websites found`);
@@ -208,4 +211,4 @@ function save(rootDir, state) {
   fs.writeFileSync(file, `{\n${Object.keys(state).sort().map((k) => `${JSON.stringify(k)}:${JSON.stringify(state[k])}`).join(',\n')}\n}\n`);
 }
 
-module.exports = { addresses, registered, whose, findSite, findSites, loadParkSites: load, saveParkSites: save };
+module.exports = { ASKED, addresses, registered, whose, findSite, findSites, loadParkSites: load, saveParkSites: save };

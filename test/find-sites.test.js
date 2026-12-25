@@ -213,3 +213,11 @@ test('the name a company uses on its own site is kept when the portfolio has ano
   assert.deepEqual(one.want.called, ['lready']);
   assert.equal(pickSites([{ id: 'a', name: 'Life360', source: '500', website: 'https://life360.com', description: 'A family locator app.', country: 'United States' }], { 'life360.com': { at: '2026-12-20', s: 'ok', c: '' } }, { now: Date.parse('2026-12-23') }).length, 0);
 });
+
+test('a name whose park nobody knows: the brand in the title and the address of a park are enough', () => {
+  const c = { id: 'ask-arvento', name: 'Kuzgun Robotik', legalName: 'Kuzgun Robotik', parks: [] };
+  const at = '<p>Teknopark Bulvarı No:1/4A Pendik İstanbul 34906</p>';
+  assert.equal(whose(c, new Map(), `<title>Kuzgun</title>${at}`, 'Kuzgun Robotics').by, 'park');
+  assert.equal(whose(c, new Map(), `<title>Başka</title>${at}`, 'Başka'), null, 'another name');
+  assert.equal(whose(c, new Map(), '<p>We visited a teknopark</p>', 'Kuzgun Robotics'), null, 'no address');
+});
