@@ -120,7 +120,7 @@ function turkishExits({ exits: known = [], raisers = {}, hand = [] }) {
   const exits = [...known.filter((x) => x.country !== COUNTRY || !ours.has(sameName(x.company))), ...hand];
   return exits.filter((x) => x.country === COUNTRY && x.company && x.date && x.by && !NOT_OURS.has(x.company.toLowerCase()) && !PART.has(x.company.toLowerCase())).map((x) => {
     const who = raisers[x.companyId] || named.get(sameName(x.company)) || {};
-    return { date: x.date, company: repaired(x.company), by: buyers(x.by), kind: x.type, valueEur: x.valueEur || null, country: COUNTRY, city: x.city || who.city || '', sectors: (x.sectors || []).length ? x.sectors : who.sectors || [], about: x.about || who.about || '', website: x.site || who.site || '', founded: who.founded || null, url: x.url, source: x.source || CREDIT };
+    return { date: x.date, company: repaired(x.company), by: buyers(x.by), kind: x.type, valueEur: x.valueEur || null, country: COUNTRY, city: x.city || who.city || '', sectors: sectorsOf((x.sectors || []).length ? x.sectors : who.sectors), about: x.about || who.about || '', website: x.site || who.site || '', founded: who.founded || null, url: x.url, source: x.source || CREDIT };
   }).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.company < b.company ? -1 : 1));
 }
 
@@ -135,7 +135,7 @@ function turkishRounds({ rounds = [], raises = [], past = [], raisers = {}, comp
     .map((r) => {
       const who = raisers[r.companyId] || named.get(sameName(r.company)) || {}, line = said.get(sameName(r.company)) || {}, own = byId.get((r.portfolio || [])[0]) || byRound.get(r.url + r.company.toLowerCase()) || {};
       return {
-        date: r.month ? r.date.slice(0, 7) : r.date, company: repaired(r.company), country: COUNTRY, city: town(r.city) || who.city || '', sectors: r.sectors, stage: r.stage || '',
+        date: r.month ? r.date.slice(0, 7) : r.date, company: repaired(r.company), country: COUNTRY, city: town(r.city) || who.city || '', sectors: sectorsOf(r.sectors), stage: r.stage || '',
         amountEur: r.amountEur || null, investors: r.investors.map((x) => repaired(x).trim()), ...(r.unnamedInvestors ? { unnamedInvestors: r.unnamedInvestors } : {}),
         about: who.about || line.about || lineOf(own.description), website: who.site || siteOf(r.site || line.site) || siteOf(own.website), founded: r.founded || who.founded || own.founded || null,
         ...(((x) => x && x.date >= r.date.slice(0, 7) ? { exit: { date: x.date, by: x.by } } : {})(sold.get(sameName(r.company)))),
@@ -150,6 +150,10 @@ const csvCell = (v) => {
   if (/^[=+\-@]/.test(s)) s = `'${s}`;
   return /[",]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 };
+// One name for one field: the rounds come from several places, and a filter that says
+// "Healthtech" must not miss the ones that say "Health".
+const SECTOR = { Health: 'Healthtech', 'Cyber Security': 'Cybersecurity', Agriculture: 'Agritech', HR: 'HRtech', 'Real Estate': 'Proptech', Food: 'Foodtech', 'Artificial Intelligence': 'AI', Mobility: 'Transportation' };
+const sectorsOf = (list) => [...new Set((list || []).map((x) => SECTOR[x] || x))];
 const COLUMNS = ['date', 'company', 'about', 'website', 'city', 'founded', 'sectors', 'stage', 'amountEur', 'investors', 'url', 'source'];
 const EXIT_COLUMNS = ['date', 'company', 'by', 'kind', 'valueEur', 'about', 'website', 'city', 'founded', 'sectors', 'url', 'source'];
 const toCsv = (rows, columns = COLUMNS) => `${[columns, ...rows.map((r) => columns.map((k) => (Array.isArray(r[k]) ? r[k].join('; ') : r[k] ?? '')))].map((row) => row.map(csvCell).join(',')).join('\r\n')}\r\n`;
