@@ -1228,19 +1228,19 @@
     "stage": "Early",
     "founders": [
       {
+        "name": "Edvin Fernqvist",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/edvin-fernqvist-88102616a/",
+        "bio": "During the onset of the Corona pandemic I looked for ways to help out and started to source and produce PPE. Coming in contact with the hard pressed nurses and doctors working in ICUs and other facilities I soon found there were other more pressing issues to be solved. When I met my co-founders we decided to band together to create Bemlo and reverse the deteriorating situation we saw in healthcare staffing and recruiting.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/58e1543eab043a9f90b3c673a715abdf4dea6825.jpg"
+      },
+      {
         "name": "Alexander Björkenstam",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/alexander-bjorkenstam/",
         "twitter": "https://twitter.com/BjorkenstamAlex",
         "bio": "Hey, I’m Alex! I like building stuff 🧑‍💻",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9cb4e4af9ddcc5b2cb29fde0aee5daaa10fbf530.jpg"
-      },
-      {
-        "name": "Edvin Fernqvist",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/edvin-fernqvist-88102616a/",
-        "bio": "During the onset of the Corona pandemic I looked for ways to help out and started to source and produce PPE. Coming in contact with the hard pressed nurses and doctors working in ICUs and other facilities I soon found there were other more pressing issues to be solved. When I met my co-founders we decided to band together to create Bemlo and reverse the deteriorating situation we saw in healthcare staffing and recruiting.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/58e1543eab043a9f90b3c673a715abdf4dea6825.jpg"
       }
     ],
     "social": {
@@ -1344,11 +1344,11 @@
     "alsoIn": [
       "svangel"
     ],
-    "founded": 2023,
-    "partner": "Gustaf Alstromer",
     "sameAs": [
       "svangel-legora"
     ],
+    "founded": 2023,
+    "partner": "Gustaf Alstromer",
     "openRoles": 2,
     "latestNews": {
       "title": "Legora opens a Tokyo office and partners with Bengo4.com to enter Japan",
@@ -1796,11 +1796,11 @@
     "alsoIn": [
       "northzone"
     ],
-    "founded": 2025,
-    "partner": "Pete Koomen",
     "sameAs": [
       "northzone-brickanta"
     ],
+    "founded": 2025,
+    "partner": "Pete Koomen",
     "openRoles": 20,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -2024,10 +2024,10 @@
     "extra": {},
     "id": "yc-stilta",
     "country": "Sweden",
+    "tagsVia": "description",
     "alsoIn": [],
     "founded": 2026,
     "partner": "Gustaf Alstromer",
-    "tagsVia": "description",
     "latestNews": {
       "title": "Stilta raises $10.5M from a16z and YC to help companies rediscover the patents they forgot they had | TechCrunch",
       "url": "https://techcrunch.com/2026/05/19/legal-tech-announced-stilta-announces-10m-seed-backed-by-yc-and-a16z-months-after-launch/",
@@ -2110,9 +2110,9 @@
     "extra": {},
     "id": "yc-elyra",
     "country": "Sweden",
+    "tagsVia": "description",
     "alsoIn": [],
     "partner": "Pete Koomen",
-    "tagsVia": "description",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -7976,7 +7976,6 @@
     "extra": {
       "country": "Sweden"
     },
-    "founded": 2016,
     "id": "northzone-einride",
     "country": "Sweden",
     "alsoIn": [
@@ -8087,6 +8086,8 @@
       }
     ],
     "wikidata": "Q48779445",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "eu",
