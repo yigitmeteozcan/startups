@@ -1,6 +1,6 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-25._
+_Auto-generated from the dataset on 2026-12-26._
 
 | Metric | Count |
 |---|---|
@@ -154,7 +154,7 @@ _Auto-generated from the dataset on 2026-12-25._
 15. **imec.istart** — 396
 
 ## Top industries
-1. **AI** — 4814
+1. **AI** — 4816
 2. **Fintech** — 3589
 3. **SaaS** — 2511
 4. **Healthcare** — 1971
