@@ -489,7 +489,7 @@
         h("section", {}, h("h3", {}, "Pipeline by stage"), stages.map(([t, n]) => h("div", { class: "hr one" }, h("span", {}, t), h("div", {}, h("div", {}, len(n, top, "k-p"), h("b", { class: "num" }, n)))))),
         h("section", {}, h("h3", {}, "Needs you this week"), h("ul", { class: "lst" }, P.next.map(([a, b]) => h("li", {}, h("i", {}, a), b)))),
         h("section", {}, h("h3", {}, "What it knows about your fund"), kv(P.rules)),
-        h("section", { class: "wide" }, h("h3", {}, "What it costs"), h("p", {}, "In a simulation of 1,000 startups a month, Finch costs less in 17 of 18 price comparisons with a workflow that a fund builds itself. The most expensive one costs 10.6 times as much. A finished deal record costs $0.78, analyst included. The Finch price in it is a proposal."), h("a", { href: BENCH, target: "_blank", rel: "noopener" }, `Read the ${T.MODEL} benchmark, 8 pages`))));
+        h("section", { class: "wide" }, h("h3", {}, "What it costs"), h("p", {}, "One startup, fully researched with 35 web searches, costs $0.235 with Finch. The same work costs 6.1 to 19.9 times as much in a workflow that a fund builds itself with n8n or Zapier. These are running costs, calculated from list prices."), h("a", { href: BENCH, target: "_blank", rel: "noopener" }, `Read the ${T.MODEL} benchmark, 8 pages`))));
   }
 
   // The laboratory: people as points, the signals that weigh them, and the runs.
