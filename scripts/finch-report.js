@@ -19,5 +19,5 @@ const font = (f) => `data:font/woff2;base64,${fs.readFileSync(path.join(docs, 'v
   await page.pdf({ path: process.argv[2] || path.join(docs, 'finch-1.5-benchmark.pdf'), preferCSSPageSize: true, printBackground: true });
   await browser.close();
   const n = numbers();
-  console.log(`Finch costs less in ${n.wins} of ${n.all.length}, ${n.low.times.toFixed(1)}× to ${n.top.times.toFixed(1)}×.`);
+  console.log(`Finch costs less in ${n.wins} of ${n.rows.length}, ${n.low.times.toFixed(1)}× to ${n.top.times.toFixed(1)}×.`);
 })();
