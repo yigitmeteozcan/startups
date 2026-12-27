@@ -1066,7 +1066,7 @@
       {
         "date": "2024-03-26",
         "stage": "",
-        "amountEur": 9510000,
+        "amountEur": 9520000,
         "amountUsd": 11000000,
         "investors": [],
         "url": "https://siliconangle.com/2024/03/26/activeloop-raises-11m-grow-specialized-database-ai-training-inference/",
@@ -4875,7 +4875,7 @@
       {
         "date": "2026-11-17",
         "stage": "",
-        "amountEur": 49700000,
+        "amountEur": 49800000,
         "amountUsd": 57500000,
         "investors": [],
         "url": "https://siliconangle.com/2026/11/17/lancedb-raises-57-5m-to-accelerate-ai-model-training-with-multimodal-data-platform/",
@@ -4884,7 +4884,7 @@
       {
         "date": "2025-06-24",
         "stage": "Series A",
-        "amountEur": 25900000,
+        "amountEur": 26000000,
         "amountUsd": 30000000,
         "investors": [],
         "url": "https://lancedb.com/blog/series-a-funding/",
@@ -8047,7 +8047,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Epsilla"
@@ -8075,6 +8075,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
+    "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -8749,7 +8750,7 @@
       {
         "date": "2025-05-06",
         "stage": "",
-        "amountEur": 2850000,
+        "amountEur": 2860000,
         "amountUsd": 3300000,
         "investors": [],
         "url": "https://siliconangle.com/2025/05/06/tesseral-launches-3-3m-simplify-b2b-authentication-software-developers/",
@@ -9166,7 +9167,7 @@
       {
         "date": "2026-03-18",
         "stage": "",
-        "amountEur": 4320000,
+        "amountEur": 4330000,
         "amountUsd": 5000000,
         "investors": [],
         "url": "https://siliconangle.com/2026/03/18/respan-raises-5m-bring-proactive-observability-ai-agents/",
@@ -9712,20 +9713,20 @@
     ],
     "founders": [
       {
-        "name": "Mark Rachapoom",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/markrachapoom/",
-        "twitter": "https://www.twitter.com/markrachapoom",
-        "bio": "Co-Founder & CEO of Dench (dench.com); Founded Merse; Vercel AI Accelerator; Previously developed a top-ranking iOS app, reaching #3 on the App Store.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8339589ffeff0106c972f2c1f6007982bf97032a.jpg"
-      },
-      {
         "name": "Kumar Abhirup",
-        "role": "Founder/CTO",
+        "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/kumareth",
         "twitter": "https://twitter.com/kumareth",
-        "bio": "Founder of Dench.com, formerly Merse. Worked alongside Naval Ravikant as engineer at Airchat. Sold my first company Beam (Substack for Texting) at the age of 16.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f2425f44553622613beb7926bf732200feb36c8.jpg"
+        "bio": "I’m the co-founder & CEO of Dench.com. I help companies build exceptional revenue engines. At the age of 19, I worked alongside Naval Ravikant on Airchat. There I worked on web, analytics and audio. As described in Techcrunch, “Airchat wouldn’t be worth using if the transcriptions were sub-par, but it’s the best speech-to-text product I’ve ever used.”",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/75fd063c773d2f38298e6a77a4f84f31735d609f.jpg"
+      },
+      {
+        "name": "Mark Rachapoom",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/markrachapoom/",
+        "twitter": "https://www.twitter.com/markrachapoom",
+        "bio": "Co-Founder of Dench (dench.com); Founded Merse; Vercel AI Accelerator; Previously developed a top-ranking iOS app, reaching #3 on the App Store.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8339589ffeff0106c972f2c1f6007982bf97032a.jpg"
       }
     ],
     "social": {
@@ -10552,7 +10553,7 @@
       {
         "name": "Francesco Bonacci",
         "role": "Founder/CTO",
-        "linkedin": "https://linkedin.com/in/francesco-bonacci-70428a121",
+        "linkedin": "https://www.linkedin.com/in/francesco-bonacci-70428a121",
         "twitter": "https://x.com/francedot",
         "bio": "Give every agent a cloud desktop at Cua. Previously at Xbox, Microsoft AI.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9842ea7094a498d290c5c7a8cffce927e22c3e73.jpg"
@@ -10769,7 +10770,7 @@
       {
         "date": "2025-06-25",
         "stage": "",
-        "amountEur": 4320000,
+        "amountEur": 4330000,
         "amountUsd": 5000000,
         "investors": [],
         "url": "https://techcrunch.com/2025/06/25/this-self-taught-ethiopian-dev-built-an-authentication-tool-and-got-into-yc/",
@@ -11455,7 +11456,8 @@
   {
     "source": "yc",
     "name": "Expected Parrot",
-    "description": "Simulate your customers with AI agents",
+    "description": "Programmable research. Expected Parrot gives AI agents the tools to conduct rigorous empirical research into how people think, behave, and make decisions.",
+    "oneLiner": "Programmable research",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fb8df693185d3d01a607d26dc392fa6f5307be2a.png",
     "website": "https://www.expectedparrot.com",
     "sourceUrl": "https://www.ycombinator.com/companies/expected-parrot",
@@ -11465,7 +11467,8 @@
     "tags": [
       "Generative AI",
       "SaaS",
-      "Open Source"
+      "Open Source",
+      "Market Research"
     ],
     "year": 2025,
     "program": "YC Fall 2025",
@@ -13420,8 +13423,8 @@
     "extra": {
       "country": ""
     },
-    "id": "indexventures-otterize",
     "status": "acquired",
+    "id": "indexventures-otterize",
     "country": "Israel",
     "acquirer": "Cyera",
     "acquiredYear": 2025,

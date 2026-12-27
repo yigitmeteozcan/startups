@@ -3388,7 +3388,7 @@
       {
         "date": "2024-11-27",
         "stage": "",
-        "amountEur": 51000000,
+        "amountEur": 51100000,
         "amountUsd": 59000000,
         "investors": [],
         "url": "https://www.bloomberg.com/news/articles/2024-11-28/google-backed-r2-raises-59-million-in-equity-debt-for-lending?embedded-checkout=true",
@@ -13269,20 +13269,19 @@
   },
   {
     "source": "platanus",
-    "name": "Altur",
-    "description": "Automates debt collection and payment reminders by phone and message at scale, with AI agents designed to feel as human as possible.",
+    "name": "Meefi",
+    "description": "Meefi offers checking accounts, domestic/international wires, collection & expense management, short & long term investment accounts, and invoicing for SME's.",
     "logo": "",
-    "website": "https://www.altur.io",
-    "sourceUrl": "https://platan.us/startups/altur",
+    "website": "https://meefi.io",
+    "sourceUrl": "https://platan.us/startups/meefi",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "AI",
       "Fintech"
     ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
+    "year": 2024,
+    "program": "Platanus 2024-1",
     "programSlugs": [
       "platanus"
     ],
@@ -13290,24 +13289,9 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Luis Olave",
-        "role": "Founder/CEO",
-        "linkedin": "https://linkedin.com/in/luis-olave",
-        "bio": "CEO @ Altur",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
-      },
-      {
-        "name": "Pedro Fernández",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
-        "bio": "CTO @ Altur",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
-      }
-    ],
+    "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/alturio",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -13315,19 +13299,93 @@
     "extra": {
       "country": "Mexico"
     },
-    "id": "platanus-altur",
+    "id": "platanus-meefi",
     "country": "Mexico",
-    "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
     "tagsVia": "description",
-    "alsoIn": [
-      "yc"
-    ],
-    "sameAs": [
-      "yc-altur"
-    ],
-    "foundersFrom": "yc-altur",
+    "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Trendi",
+    "description": "YC for creators: speeds up their careers with training and a community.",
+    "logo": "",
+    "website": "https://jointrendi.com/",
+    "sourceUrl": "https://platan.us/startups/trendi",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-trendi",
+    "country": "Mexico",
+    "descriptionOriginal": "El YC para los creadores: aceleramos la carrera de los creadores a través de un programa de educación y una comunidad.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "platanus",
+    "name": "Crecy",
+    "description": "Lends regular money at a preferential rate to people who leave their crypto as collateral.",
+    "logo": "",
+    "website": "https://www.crecy.io",
+    "sourceUrl": "https://platan.us/startups/crecy",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Blockchain",
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-crecy",
+    "country": "Mexico",
+    "descriptionOriginal": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -13376,87 +13434,6 @@
   },
   {
     "source": "platanus",
-    "name": "Fiscoclic",
-    "description": "Runs payroll for small businesses in 40 seconds, without an HR department. Operating in Mexico.",
-    "logo": "",
-    "website": "https://www.fiscoclic.mx/",
-    "sourceUrl": "https://platan.us/startups/fiscoclic",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "HRtech",
-      "Fintech"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/fiscoclic",
-      "twitter": "https://x.com/fiscoclic",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-fiscoclic",
-    "country": "Mexico",
-    "descriptionOriginal": "FiscoClic gestiona la nómina de sueldos de los pequeños negocios en 40 segundos sin necesidad de un área de Recursos Humanos. Actualmente con operaciones en México.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Trendi",
-    "description": "YC for creators: speeds up their careers with training and a community.",
-    "logo": "",
-    "website": "https://jointrendi.com/",
-    "sourceUrl": "https://platan.us/startups/trendi",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Media"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-trendi",
-    "country": "Mexico",
-    "descriptionOriginal": "El YC para los creadores: aceleramos la carrera de los creadores a través de un programa de educación y una comunidad.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
-  },
-  {
-    "source": "platanus",
     "name": "GOPA",
     "description": "Connects car sellers with financing so that they can keep buying more cars.",
     "logo": "",
@@ -13498,100 +13475,19 @@
   },
   {
     "source": "platanus",
-    "name": "Wayak",
-    "description": "Wayak´s AI OS helps companies consolidate their fragmented data by building a semantic layer that allows companies to interact with their data seamlessly.",
+    "name": "Appio",
+    "description": "Appio is an all-in-one platform that helps restaurants manage their online presence. We provide unlimited drivers for direct orders, improve WhatsApp sales, and centralize UberEats, Rappi, and Didi for better profits. Our SEO-optimized websites help restaurants rank high on Google. Our goal is to support small restaurants in Latin America by offering the same growth tools used by big chains like Starbucks and Domino's.",
     "logo": "",
-    "website": "https://wayak.io",
-    "sourceUrl": "https://platan.us/startups/wayak",
+    "website": "https://www.appio.ai/",
+    "sourceUrl": "https://platan.us/startups/fudata",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "AI",
-      "Analytics"
+      "Foodtech"
     ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/wayak-ai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-wayak",
-    "country": "Mexico",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Artu",
-    "description": "AI software that turns the manual work of monitoring laws and regulations in Mexico into an automated, efficient process.",
-    "logo": "",
-    "website": "https://artu.ai",
-    "sourceUrl": "https://platan.us/startups/artu",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Compliance"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/artuai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-artu",
-    "country": "Mexico",
-    "descriptionOriginal": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Meefi",
-    "description": "Meefi offers checking accounts, domestic/international wires, collection & expense management, short & long term investment accounts, and invoicing for SME's.",
-    "logo": "",
-    "website": "https://meefi.io",
-    "sourceUrl": "https://platan.us/startups/meefi",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
+    "year": 2022,
+    "program": "Platanus 2022-2",
     "programSlugs": [
       "platanus"
     ],
@@ -13609,52 +13505,12 @@
     "extra": {
       "country": "Mexico"
     },
-    "id": "platanus-meefi",
+    "id": "platanus-appio",
     "country": "Mexico",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Mirlo",
-    "description": "Handle WhatsApp, Instagram, Messenger, webchat, email and calls from one shared inbox. AI agents, CRM, virtual phone system and mobile lines. No lock-in.",
-    "logo": "",
-    "website": "https://mirlo.mx/",
-    "sourceUrl": "https://mirlo.mx/",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Sales"
-    ],
-    "year": "",
-    "program": "Platanus",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/mirlo.com",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-mirlo",
-    "country": "Mexico",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "mirlo.com"
   },
   {
     "source": "platanus",
@@ -13693,6 +13549,123 @@
     "descriptionOriginal": "Movana es una plataforma que conecta empresas industriales con operadores para un transporte eficiente y puntual",
     "tagsVia": "description",
     "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Onda",
+    "description": "Onda is a marketplace where people buy and sell over live video auctions. We take a 10% cut of each sale. Think of it as \"Twitch meets Ebay\". We're bringing a proven model to Latin America: Whatnot, our U.S equivalent, is valued at $3.7B (backed by A16z/DST/YC Continuity) and did $800M of GMV in 2022.",
+    "logo": "",
+    "website": "https://www.onda.lol",
+    "sourceUrl": "https://platan.us/startups/onda",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Marketplace"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-onda",
+    "country": "Mexico",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "JARO",
+    "description": "Helps every carrier build and scale its own freight network, connecting it with quality companies through technology, guaranteed payments and embedded financing.",
+    "logo": "",
+    "website": "https://www.jaro.mx",
+    "sourceUrl": "https://platan.us/startups/jaro",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-jaro",
+    "country": "Mexico",
+    "descriptionOriginal": "JARO empodera a cada transportista para construir y escalar su propia red de carga — conectando con empresas de calidad mediante tecnología, pagos garantizados y soluciones financieras embebidas. Estamos construyendo la red logística más confiable del mercado.",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Bree",
+    "description": "Marketplace where health and wellness professionals book consulting rooms and get software for their practice.",
+    "logo": "",
+    "website": "https://bree.mx/",
+    "sourceUrl": "https://platan.us/startups/bree",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Marketplace"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-bree",
+    "country": "Mexico",
+    "descriptionOriginal": "Bree es un marketplace donde profesionales de salud y bienestar pueden reservar consultorio y acceder a herramientas SaaS para agilizar su práctica",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -13810,20 +13783,81 @@
   },
   {
     "source": "platanus",
-    "name": "Bree",
-    "description": "Marketplace where health and wellness professionals book consulting rooms and get software for their practice.",
+    "name": "Altur",
+    "description": "Automates debt collection and payment reminders by phone and message at scale, with AI agents designed to feel as human as possible.",
     "logo": "",
-    "website": "https://bree.mx/",
-    "sourceUrl": "https://platan.us/startups/bree",
+    "website": "https://www.altur.io",
+    "sourceUrl": "https://platan.us/startups/altur",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Healthcare",
-      "Marketplace"
+      "AI",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Luis Olave",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/luis-olave",
+        "bio": "CEO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
+      },
+      {
+        "name": "Pedro Fernández",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
+        "bio": "CTO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/alturio",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-altur",
+    "country": "Mexico",
+    "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
+    "tagsVia": "description",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-altur"
+    ],
+    "foundersFrom": "yc-altur",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "platanus",
+    "name": "Carttera",
+    "description": "Collections and payment reconciliation over WhatsApp.",
+    "logo": "",
+    "website": "https://www.getcarttera.com/",
+    "sourceUrl": "https://platan.us/startups/verso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
     ],
     "year": 2022,
-    "program": "Platanus 2022-2",
+    "program": "Platanus 2022-1",
     "programSlugs": [
       "platanus"
     ],
@@ -13841,27 +13875,27 @@
     "extra": {
       "country": "Mexico"
     },
-    "id": "platanus-bree",
+    "id": "platanus-carttera",
     "country": "Mexico",
-    "descriptionOriginal": "Bree es un marketplace donde profesionales de salud y bienestar pueden reservar consultorio y acceder a herramientas SaaS para agilizar su práctica",
+    "descriptionOriginal": "Cobranza y conciliación a través de Whatsapp",
     "tagsVia": "description",
     "alsoIn": [],
-    "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
   },
   {
     "source": "platanus",
-    "name": "Onda",
-    "description": "Onda is a marketplace where people buy and sell over live video auctions. We take a 10% cut of each sale. Think of it as \"Twitch meets Ebay\". We're bringing a proven model to Latin America: Whatnot, our U.S equivalent, is valued at $3.7B (backed by A16z/DST/YC Continuity) and did $800M of GMV in 2022.",
+    "name": "Wayak",
+    "description": "Wayak´s AI OS helps companies consolidate their fragmented data by building a semantic layer that allows companies to interact with their data seamlessly.",
     "logo": "",
-    "website": "https://www.onda.lol",
-    "sourceUrl": "https://platan.us/startups/onda",
+    "website": "https://wayak.io",
+    "sourceUrl": "https://platan.us/startups/wayak",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "E-commerce",
-      "Marketplace"
+      "AI",
+      "Analytics"
     ],
     "year": 2024,
     "program": "Platanus 2024-1",
@@ -13874,7 +13908,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wayak-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -13882,10 +13916,93 @@
     "extra": {
       "country": "Mexico"
     },
-    "id": "platanus-onda",
+    "id": "platanus-wayak",
     "country": "Mexico",
     "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Mirlo",
+    "description": "Handle WhatsApp, Instagram, Messenger, webchat, email and calls from one shared inbox. AI agents, CRM, virtual phone system and mobile lines. No lock-in.",
+    "logo": "",
+    "website": "https://mirlo.mx/",
+    "sourceUrl": "https://mirlo.mx/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Sales"
+    ],
+    "year": "",
+    "program": "Platanus",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mirlo.com",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-mirlo",
+    "country": "Mexico",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "mirlo.com"
+  },
+  {
+    "source": "platanus",
+    "name": "Fiscoclic",
+    "description": "Runs payroll for small businesses in 40 seconds, without an HR department. Operating in Mexico.",
+    "logo": "",
+    "website": "https://www.fiscoclic.mx/",
+    "sourceUrl": "https://platan.us/startups/fiscoclic",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HRtech",
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fiscoclic",
+      "twitter": "https://x.com/fiscoclic",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-fiscoclic",
+    "country": "Mexico",
+    "descriptionOriginal": "FiscoClic gestiona la nómina de sueldos de los pequeños negocios en 40 segundos sin necesidad de un área de Recursos Humanos. Actualmente con operaciones en México.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -13927,16 +14044,17 @@
   },
   {
     "source": "platanus",
-    "name": "JARO",
-    "description": "Helps every carrier build and scale its own freight network, connecting it with quality companies through technology, guaranteed payments and embedded financing.",
+    "name": "Artu",
+    "description": "AI software that turns the manual work of monitoring laws and regulations in Mexico into an automated, efficient process.",
     "logo": "",
-    "website": "https://www.jaro.mx",
-    "sourceUrl": "https://platan.us/startups/jaro",
+    "website": "https://artu.ai",
+    "sourceUrl": "https://platan.us/startups/artu",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Logistics"
+      "AI",
+      "Compliance"
     ],
     "year": 2024,
     "program": "Platanus 2024-2",
@@ -13949,7 +14067,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/artuai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -13957,90 +14075,12 @@
     "extra": {
       "country": "Mexico"
     },
-    "id": "platanus-jaro",
+    "id": "platanus-artu",
     "country": "Mexico",
-    "descriptionOriginal": "JARO empodera a cada transportista para construir y escalar su propia red de carga — conectando con empresas de calidad mediante tecnología, pagos garantizados y soluciones financieras embebidas. Estamos construyendo la red logística más confiable del mercado.",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Appio",
-    "description": "Appio is an all-in-one platform that helps restaurants manage their online presence. We provide unlimited drivers for direct orders, improve WhatsApp sales, and centralize UberEats, Rappi, and Didi for better profits. Our SEO-optimized websites help restaurants rank high on Google. Our goal is to support small restaurants in Latin America by offering the same growth tools used by big chains like Starbucks and Domino's.",
-    "logo": "",
-    "website": "https://www.appio.ai/",
-    "sourceUrl": "https://platan.us/startups/fudata",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Foodtech"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-appio",
-    "country": "Mexico",
+    "descriptionOriginal": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Crecy",
-    "description": "Lends regular money at a preferential rate to people who leave their crypto as collateral.",
-    "logo": "",
-    "website": "https://www.crecy.io",
-    "sourceUrl": "https://platan.us/startups/crecy",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Blockchain",
-      "Fintech"
-    ],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-crecy",
-    "country": "Mexico",
-    "descriptionOriginal": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
@@ -14112,46 +14152,6 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@useboom.ai"
-  },
-  {
-    "source": "platanus",
-    "name": "Carttera",
-    "description": "Collections and payment reconciliation over WhatsApp.",
-    "logo": "",
-    "website": "https://www.getcarttera.com/",
-    "sourceUrl": "https://platan.us/startups/verso",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-carttera",
-    "country": "Mexico",
-    "descriptionOriginal": "Cobranza y conciliación a través de Whatsapp",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
   },
   {
     "source": "villageglobal",

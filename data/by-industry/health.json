@@ -1306,10 +1306,10 @@
       "country": "United States"
     },
     "id": "plugandplay-carevive-systems-inc",
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Health Catalyst",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "healthcatalyst.com",
@@ -2852,12 +2852,12 @@
       "country": "United States"
     },
     "id": "plugandplay-gyant",
+    "status": "acquired",
     "country": "United States",
+    "acquirer": "Fabric",
     "alsoIn": [
       "techstars"
     ],
-    "status": "acquired",
-    "acquirer": "Fabric",
     "sameAs": [
       "techstars-gyant"
     ],
@@ -2900,12 +2900,12 @@
       "country": "United States"
     },
     "id": "plugandplay-heal",
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Humana (CenterWell)",
     "acquiredYear": 2023,
     "acquiredSource": "https://www.healthcaredive.com/news/humana-centerwell-senior-primary-home-care/692239/",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "centerwell.com"
@@ -2986,12 +2986,12 @@
       "country": "Germany"
     },
     "id": "plugandplay-aaron-ai",
-    "country": "Germany",
-    "alsoIn": [],
     "status": "acquired",
+    "country": "Germany",
     "acquirer": "Doctolib",
     "acquiredYear": 2024,
     "acquiredSource": "https://tech.eu/2024/05/22/doctolib-acquires-aaronai/",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "info.doctolib.de",
@@ -5693,8 +5693,8 @@
     },
     "id": "plugandplay-minqi",
     "country": "Germany",
-    "alsoIn": [],
-    "descriptionOriginal": "MinQi ist Deine neue Business Pause"
+    "descriptionOriginal": "MinQi ist Deine neue Business Pause",
+    "alsoIn": []
   },
   {
     "source": "plugandplay",
@@ -16290,7 +16290,7 @@
   {
     "source": "plugandplay",
     "name": "Quadlytics",
-    "description": "Predicts epileptic seizures with its own wearable system and machine learning, and warns the patient.",
+    "description": "Quadlytics provides Medical device development, Software development, Consulting services related to medical services and data analysis.",
     "logo": "",
     "website": "https://www.quadlytics.com/",
     "location": "Japan",
@@ -16322,7 +16322,6 @@
     },
     "id": "plugandplay-unknown-quadlytics-com",
     "country": "Japan",
-    "descriptionOriginal": "独自のウェアラブルシステムと機械学習技術で、てんかん発作を事前に予測し、患者にアラートする",
     "alsoIn": [],
     "sameAs": [
       "plugandplay-quadlytics"
@@ -27675,12 +27674,13 @@
     "extra": {
       "country": ""
     },
-    "founded": 2016,
     "id": "cdl-kheiron-medical-technologies",
     "country": "United Kingdom",
     "alsoIn": [],
     "wikidata": "Q59536844",
-    "countryVia": "Wikidata"
+    "countryVia": "Wikidata",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -31799,7 +31799,7 @@
       {
         "date": "2026-07-20",
         "stage": "Series A",
-        "amountEur": 25900000,
+        "amountEur": 26000000,
         "amountUsd": 30000000,
         "investors": [],
         "url": "https://www.prnewswire.com/news-releases/tybr-health-announces-30-million-series-a-financing-to-expand-access-to-the-b3-gel-system-302830733.html",

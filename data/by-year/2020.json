@@ -48,13 +48,17 @@
     "region": "Americas",
     "subregion": "North America",
     "tags": [
+      "Advanced Manufacturing",
       "Cleantech",
       "Climate tech",
+      "Energy",
       "Industrials",
-      "Manufacturing",
-      "Fintech",
       "Infrastructure",
-      "Mobility tech"
+      "Manufacturing",
+      "Mobility tech",
+      "Robotics and Drones",
+      "Supply chain technology",
+      "Fintech"
     ],
     "year": 2020,
     "program": "Techstars Boston Accelerator",
@@ -31884,7 +31888,7 @@
       {
         "date": "2024-08-22",
         "stage": "",
-        "amountEur": 4320000,
+        "amountEur": 4330000,
         "amountUsd": 5000000,
         "investors": [],
         "url": "https://techcrunch.com/2024/08/22/kenyan-hr-and-payroll-startup-workpay-lands-visa-as-investor-in-5m-round/",
@@ -32712,7 +32716,7 @@
       {
         "date": "2026-11-18",
         "stage": "Series C",
-        "amountEur": 61800000,
+        "amountEur": 61900000,
         "amountUsd": 71500000,
         "investors": [],
         "url": "https://www.genomeweb.com/business-news/financial/financing/gnw-ansa-biotechnologies-series-c-20261118/",
@@ -33714,7 +33718,7 @@
       {
         "date": "2026-11-18",
         "stage": "",
-        "amountEur": 259000000,
+        "amountEur": 260000000,
         "amountUsd": 300000000,
         "investors": [],
         "url": "https://www.prnewswire.com/news-releases/jeeves-announces-300m-in-financing-adding-neuberger-berman-to-fuel-rapid-global-expansion-302944042.html",
@@ -34624,7 +34628,7 @@
       {
         "date": "2024-04-24",
         "stage": "Series A",
-        "amountEur": 9510000,
+        "amountEur": 9520000,
         "amountUsd": 11000000,
         "investors": [],
         "url": "https://techcrunch.com/2024/04/24/coffee-shop-software-dripos-square-toast/",
@@ -38063,7 +38067,7 @@
       {
         "date": "2025-08-27",
         "stage": "",
-        "amountEur": 25900000,
+        "amountEur": 26000000,
         "amountUsd": 30000000,
         "investors": [],
         "url": "https://www.atomicvest.com/news/atomic-raises-30-million-to-accelerate-global-expansion-of-its-embedded-investing-platform",
@@ -70281,7 +70285,7 @@
       "era-moon"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-26",
+    "websiteCheckedAt": "2026-12-27",
     "rounds": [
       {
         "date": "2026-03-05",
@@ -72480,7 +72484,6 @@
     "extra": {
       "country": ""
     },
-    "founded": 2018,
     "id": "cdl-seppure",
     "country": "Singapore",
     "alsoIn": [
@@ -72494,7 +72497,9 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@seppure.com",
-    "wikidata": "Q142541211"
+    "wikidata": "Q142541211",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -79392,6 +79397,147 @@
   },
   {
     "source": "platanus",
+    "name": "Reversso",
+    "description": "Software for e-commerce exchanges and returns. It connects shop platforms, reverse logistics and payments so that the process is self-service and automatic.",
+    "logo": "",
+    "website": "https://reversso.com",
+    "sourceUrl": "https://platan.us/startups/reversso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2020,
+    "program": "Platanus 2020",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/reversso",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-reversso",
+    "country": "Chile",
+    "descriptionOriginal": "Software para cambios y devoluciones de ecommerce. Integramos plataformas de ecommerce, logística inversa y medios de pago para que el proceso sea auto-atendido y automatizado.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Milla",
+    "description": "Simple management of your team’s travel.",
+    "logo": "",
+    "website": "https://www.milla.travel",
+    "sourceUrl": "https://platan.us/startups/milla",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Travel"
+    ],
+    "year": 2020,
+    "program": "Platanus 2020",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-milla",
+    "country": "Chile",
+    "descriptionOriginal": "Gestiona los viajes de tu equipo de forma simple.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "platanus",
+    "name": "Cardda",
+    "description": "Building banking infrastructure for global companies starting with corporate cards.",
+    "logo": "",
+    "website": "https://cardda.com",
+    "sourceUrl": "https://platan.us/startups/cardda",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2020,
+    "program": "Platanus 2020",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Cristóbal Grinbergs",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/cgrinbergs",
+        "twitter": "https://twitter.com/cgrinbergs",
+        "bio": "Cardda CEO and cofounder, the all-in-one spend management for business in Latam. Before, I built Rentz, a marketplace to rent heavy equipment that reached breakeven and worked at IBM and Procter and Gamble. Born in Chile 🇨🇱",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9376e353ab9c023b45929f0926d27351a3b12778.jpg"
+      },
+      {
+        "name": "Sebastián Hernández",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sebastián-hernández-cardda/",
+        "bio": "Cofounder & CTO @ Cardda. The all-in-one spending management platform for business in Latam. Built Rentz, a marketplace for heavy machinery rental before pivoting to Cardda during the pandemic. Made in Chile.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ff73beaac09f8d96876eb5d3b16f972d5b74334d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/cardda",
+      "twitter": "https://x.com/_Cardda",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/cardda"
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-cardda",
+    "country": "Chile",
+    "tagsVia": "description",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-cardda"
+    ],
+    "foundersFrom": "yc-cardda",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "platanus",
     "name": "Fintoc",
     "description": "Bank-to-bank payments in real time.",
     "logo": "",
@@ -79458,154 +79604,13 @@
       {
         "date": "2024-04-25",
         "stage": "",
-        "amountEur": 6050000,
+        "amountEur": 6060000,
         "amountUsd": 7000000,
         "investors": [],
         "url": "https://techcrunch.com/2024/04/25/fintoc-a2a-payments-chile-mexico/",
         "by": "techcrunch.com"
       }
     ]
-  },
-  {
-    "source": "platanus",
-    "name": "Cardda",
-    "description": "Building banking infrastructure for global companies starting with corporate cards.",
-    "logo": "",
-    "website": "https://cardda.com",
-    "sourceUrl": "https://platan.us/startups/cardda",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2020,
-    "program": "Platanus 2020",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Cristóbal Grinbergs",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/cgrinbergs",
-        "twitter": "https://twitter.com/cgrinbergs",
-        "bio": "Cardda CEO and cofounder, the all-in-one spend management for business in Latam. Before, I built Rentz, a marketplace to rent heavy equipment that reached breakeven and worked at IBM and Procter and Gamble. Born in Chile 🇨🇱",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9376e353ab9c023b45929f0926d27351a3b12778.jpg"
-      },
-      {
-        "name": "Sebastián Hernández",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/sebastián-hernández-cardda/",
-        "bio": "Cofounder & CTO @ Cardda. The all-in-one spending management platform for business in Latam. Built Rentz, a marketplace for heavy machinery rental before pivoting to Cardda during the pandemic. Made in Chile.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ff73beaac09f8d96876eb5d3b16f972d5b74334d.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/cardda",
-      "twitter": "https://x.com/_Cardda",
-      "facebook": "",
-      "crunchbase": "https://www.crunchbase.com/organization/cardda"
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-cardda",
-    "country": "Chile",
-    "tagsVia": "description",
-    "alsoIn": [
-      "yc"
-    ],
-    "sameAs": [
-      "yc-cardda"
-    ],
-    "foundersFrom": "yc-cardda",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "platanus",
-    "name": "Milla",
-    "description": "Simple management of your team’s travel.",
-    "logo": "",
-    "website": "https://www.milla.travel",
-    "sourceUrl": "https://platan.us/startups/milla",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Travel"
-    ],
-    "year": 2020,
-    "program": "Platanus 2020",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-milla",
-    "country": "Chile",
-    "descriptionOriginal": "Gestiona los viajes de tu equipo de forma simple.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
-  },
-  {
-    "source": "platanus",
-    "name": "Reversso",
-    "description": "Software for e-commerce exchanges and returns. It connects shop platforms, reverse logistics and payments so that the process is self-service and automatic.",
-    "logo": "",
-    "website": "https://reversso.com",
-    "sourceUrl": "https://platan.us/startups/reversso",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "E-commerce"
-    ],
-    "year": 2020,
-    "program": "Platanus 2020",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/reversso",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-reversso",
-    "country": "Chile",
-    "descriptionOriginal": "Software para cambios y devoluciones de ecommerce. Integramos plataformas de ecommerce, logística inversa y medios de pago para que el proceso sea auto-atendido y automatizado.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "aef",
@@ -79895,7 +79900,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2015,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -79921,6 +79925,7 @@
     "extra": {
       "country": "Hong Kong"
     },
+    "founded": 2015,
     "id": "aef-fano-labs",
     "country": "Hong Kong",
     "alsoIn": []
@@ -121795,7 +121800,9 @@
     },
     "id": "workup-agrinte",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-27"
   },
   {
     "source": "workup",
@@ -122001,7 +122008,9 @@
     },
     "id": "workup-bartme",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-27"
   },
   {
     "source": "workup",
@@ -123084,7 +123093,9 @@
     },
     "id": "workup-tuvisai",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-27"
   },
   {
     "source": "workup",
@@ -124136,7 +124147,9 @@
     },
     "id": "kworks-sentinel",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-27"
   },
   {
     "source": "kworks",
@@ -124173,7 +124186,9 @@
     },
     "id": "kworks-sentireai",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-27"
   },
   {
     "source": "kworks",
@@ -124368,7 +124383,9 @@
     },
     "id": "kworks-triprouter",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-27"
   },
   {
     "source": "kworks",
@@ -125674,7 +125691,9 @@
     ],
     "sameAs": [
       "pilot-piple"
-    ]
+    ],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-27"
   },
   {
     "source": "qnbeyond",
@@ -125832,7 +125851,9 @@
     },
     "id": "turkeyprograms-abilitypool",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-27"
   },
   {
     "source": "turkeyprograms",
@@ -125868,7 +125889,9 @@
     },
     "id": "turkeyprograms-accouchee",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-27"
   },
   {
     "source": "turkeyprograms",
@@ -126082,7 +126105,9 @@
     },
     "id": "turkeyprograms-freegy",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-27"
   },
   {
     "source": "turkeyprograms",
@@ -126332,7 +126357,9 @@
     },
     "id": "turkeyprograms-ottan",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-27"
   },
   {
     "source": "turkeyprograms",

@@ -8783,7 +8783,7 @@
       {
         "date": "2026-11-17",
         "stage": "",
-        "amountEur": 49700000,
+        "amountEur": 49800000,
         "amountUsd": 57500000,
         "investors": [],
         "url": "https://siliconangle.com/2026/11/17/lancedb-raises-57-5m-to-accelerate-ai-model-training-with-multimodal-data-platform/",
@@ -8792,7 +8792,7 @@
       {
         "date": "2025-06-24",
         "stage": "Series A",
-        "amountEur": 25900000,
+        "amountEur": 26000000,
         "amountUsd": 30000000,
         "investors": [],
         "url": "https://lancedb.com/blog/series-a-funding/",
@@ -12209,7 +12209,7 @@
       {
         "date": "2026-03-18",
         "stage": "",
-        "amountEur": 4320000,
+        "amountEur": 4330000,
         "amountUsd": 5000000,
         "investors": [],
         "url": "https://siliconangle.com/2026/03/18/respan-raises-5m-bring-proactive-observability-ai-agents/",
@@ -13096,7 +13096,7 @@
       {
         "date": "2024-10-10",
         "stage": "",
-        "amountEur": 2850000,
+        "amountEur": 2860000,
         "amountUsd": 3300000,
         "investors": [],
         "url": "https://www.freightwaves.com/news/cartage-secures-3-3m-to-support-shippers-and-carriers-with-automation",
@@ -14811,7 +14811,7 @@
         "name": "Lucas Otterling",
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/lucas-otterling/",
-        "bio": "Building Brickanta - agentic AI for society builders (construction and real estate). GTM-focused co-founder, ex-professional footballer and ex-indie app developer. International digital nomad with experience from living in Sweden, the US, the UK, Germany, South Africa, Italy. Vipassana Meditator :-)",
+        "bio": "GTM-focused co-founder, ex-professional footballer and ex-indie app developer. International digital nomad with experience from living in Sweden, the US, the UK, Germany, South Africa, Italy. Vipassana Meditator :-)",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/73da19e06e37ceaf7619b5c12857ac4c440cff35.jpg"
       },
       {
@@ -16380,6 +16380,77 @@
   },
   {
     "source": "yc",
+    "name": "Elite",
+    "description": "Super Intelligence for government and healthcare",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/950a2e88427ff9cd0ec85f5da8c2e8bd7d8333df.png",
+    "website": "https://elitehq.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/elite",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Engineering, Product and Design",
+      "Generative AI",
+      "Machine Learning",
+      "GovTech",
+      "Healthcare",
+      "AI",
+      "Healthcare IT"
+    ],
+    "year": 2026,
+    "program": "YC Summer 2026",
+    "programSlugs": [
+      "yc-summer-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Stratum",
+      "Stratum Industries"
+    ],
+    "founders": [
+      {
+        "name": "Raj Jagiasi",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/raj-jagiasi/",
+        "twitter": "https://x.com/raj_jagiasi",
+        "bio": "Co-founder @ Elite - Rebuilding critical American industries. Prev at Deel. College dropout.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/136a9babd34f78ebf558618f247fba37378307d3.jpg"
+      },
+      {
+        "name": "Vihaan Jagiasi",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/vihaanjagiasi/",
+        "twitter": "https://x.com/VihaanJagiasi",
+        "bio": "co-founder @ Elite. engineer #3 at cadastral (acq by Legora). waterloo dropout",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/32665114b168ae0427fec8e263c5cb49bd0d84c4.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/this-is-elite",
+      "twitter": "https://x.com/Stratum_Inc",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "id": "yc-elite",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "elitecompany.co",
+    "contactEmail": "founders@elitehq.ai"
+  },
+  {
+    "source": "yc",
     "name": "Risklytics",
     "description": "Insurance for Frontier Tech",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/879622d4fa103941586542ac659eaf9b60d897f0.png",
@@ -17244,11 +17315,19 @@
     "stage": "Early",
     "founders": [
       {
+        "name": "Joanne Wang",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/joanne-wang-156ba9154",
+        "twitter": "https://x.com/joannewang_",
+        "bio": "Cofounder & CEO of Epsilab (F26). 2nd time YC founder - previously built Copper Health (W24).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5fe6e2dc1c69e7f2236bd873498e0dfd4c1a6280.jpg"
+      },
+      {
         "name": "Evan Hu",
         "role": "Founder",
         "linkedin": "https://linkedin.com/in/evanhu1",
         "twitter": "https://x.com/vanders3nn",
-        "bio": "Co-founder at Epsilab (F26). Previously co-founder and CTO at Shortbread (YC W23). Berkeley EECS '24",
+        "bio": "Co-founder at Epsilab (F26). Previously co-founder and CTO at Shortbread (YC W23). Researched LLM in-context learning at Berkeley, EECS '24.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d8c8366e700621b4dfe77dd5dabe17789ed13809.jpg"
       },
       {
@@ -17265,14 +17344,6 @@
         "linkedin": "https://www.linkedin.com/in/fengjiao-peng/",
         "bio": "Cofounder at Epsilab. Previously co-founded Shortbread (YC W23), generating $500K revenue and 2M episodes sold for AI-created comics. ML Researcher at MIT Media Lab.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5862bd598d2f2176dc6aa4b24c4581b799eb3045.jpg"
-      },
-      {
-        "name": "Joanne Wang",
-        "role": "Founder",
-        "linkedin": "https://linkedin.com/in/joanne-wang-156ba9154",
-        "twitter": "https://x.com/joannewang_",
-        "bio": "Cofounder & CEO of Epsilab (F26). 2nd time YC founder - previously built Copper Health (W24).",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5fe6e2dc1c69e7f2236bd873498e0dfd4c1a6280.jpg"
       }
     ],
     "social": {
@@ -17287,7 +17358,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Pete Koomen",
-    "openRoles": 4,
+    "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

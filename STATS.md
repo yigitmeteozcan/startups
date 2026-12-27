@@ -1,6 +1,6 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-26._
+_Auto-generated from the dataset on 2026-12-27._
 
 | Metric | Count |
 |---|---|
@@ -170,7 +170,7 @@ _Auto-generated from the dataset on 2026-12-26._
 14. **Industrials** — 874
 15. **B2B Software** — 843
 16. **Manufacturing** — 837
-17. **Energy** — 815
+17. **Energy** — 816
 18. **Infrastructure** — 800
 19. **Robotics** — 695
 20. **Gaming** — 693

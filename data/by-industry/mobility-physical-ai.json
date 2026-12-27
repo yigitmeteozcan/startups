@@ -659,12 +659,12 @@
       "country": "United States"
     },
     "id": "plugandplay-hyperplane-ai",
+    "status": "acquired",
     "country": "United States",
+    "acquirer": "Nubank",
     "alsoIn": [
       "startx"
     ],
-    "status": "acquired",
-    "acquirer": "Nubank",
     "sameAs": [
       "startx-hyperplane-ai"
     ],
@@ -1078,10 +1078,10 @@
       "country": "United States"
     },
     "id": "plugandplay-orby-ai",
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Uniphore",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "uniphore.com"
@@ -1120,11 +1120,11 @@
       "country": "Sweden"
     },
     "id": "plugandplay-einride",
+    "status": "public",
     "country": "Sweden",
     "alsoIn": [
       "northzone"
     ],
-    "status": "public",
     "sameAs": [
       "northzone-einride"
     ],
@@ -1932,10 +1932,10 @@
       "country": "Netherlands"
     },
     "id": "plugandplay-swipeguide-capture",
-    "country": "Netherlands",
-    "alsoIn": [],
     "status": "acquired",
+    "country": "Netherlands",
     "acquirer": "L2L",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "l2l.com"
@@ -4467,10 +4467,10 @@
       "country": "United Kingdom"
     },
     "id": "plugandplay-senseye-senseye-io",
-    "country": "United Kingdom",
-    "alsoIn": [],
     "status": "acquired",
+    "country": "United Kingdom",
     "acquirer": "Siemens",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "siemens.com",
@@ -6544,7 +6544,7 @@
   {
     "source": "plugandplay",
     "name": "Cargo",
-    "description": "Build your GTM workforce",
+    "description": "Build your GTM workforce. We’re redefining how teams execute GTM by making them leaner, faster and engineer-driven.",
     "logo": "",
     "website": "https://www.getcargo.io",
     "location": "United States",
@@ -18536,7 +18536,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Calmarion",
+    "name": "カルマリオン",
     "description": "Automates structural design for parts and civil engineering with its own inverse analysis and simulation.",
     "logo": "",
     "website": "https://calmarion.com/",
@@ -18567,16 +18567,18 @@
       "state_province": "Japan",
       "country": "Japan"
     },
-    "id": "plugandplay-unknown-calmarion-com",
+    "id": "plugandplay-calmarion",
+    "formerNames": [
+      "CALMARION"
+    ],
+    "firstSeen": "2026-12-04",
     "country": "Japan",
-    "descriptionOriginal": "部品製造 / 土木工事などの構造設計を自動化する独自の逆解析アルゴリズムとシミュレーション技術の開発",
     "alsoIn": [],
     "sameAs": [
-      "plugandplay-calmarion"
+      "plugandplay-unknown-calmarion-com"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "カルマリオン"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19007,13 +19009,12 @@
       "state_province": "Japan",
       "country": "Japan"
     },
-    "id": "plugandplay-calmarion",
-    "firstSeen": "2026-12-04",
+    "id": "plugandplay-unknown-calmarion-com",
     "country": "Japan",
     "descriptionOriginal": "部品製造 / 土木工事などの構造設計を自動化する独自の逆解析アルゴリズムとシミュレーション技術の開発",
     "alsoIn": [],
     "sameAs": [
-      "plugandplay-unknown-calmarion-com"
+      "plugandplay-calmarion"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"

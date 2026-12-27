@@ -10756,11 +10756,11 @@
       "country": "United States"
     },
     "id": "plugandplay-eden",
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "sameAs": [
       "yc-eden-edenworkplace-com"
     ],
@@ -12200,10 +12200,10 @@
       "country": "United States"
     },
     "id": "plugandplay-airkit",
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
+    "country": "United States",
     "acquirer": "Salesforce",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "salesforce.com"
@@ -16521,7 +16521,7 @@
       {
         "date": "2025-04-02",
         "stage": "",
-        "amountEur": 4320000,
+        "amountEur": 4330000,
         "amountUsd": 5000000,
         "investors": [],
         "url": "https://www.furtherai.com/blog/furtherai-raises-5m-to-advance-its-specialized-ai-for-insurance",
@@ -18332,7 +18332,7 @@
   {
     "source": "plugandplay",
     "name": "リマイン",
-    "description": "A board where people with worries get answers from several kinds of experts, compare them, and book a session with the one that fits.",
+    "description": "",
     "logo": "",
     "website": "http://www.needy-mh.com",
     "location": "Japan",
@@ -18364,7 +18364,6 @@
     },
     "id": "plugandplay-unknown-needy-mh-com",
     "country": "Japan",
-    "descriptionOriginal": "心の悩みを相談しても解決できなかった人が、掲示板に悩みを書き込むことで各種専門家が回答してくれるサービスを作っています。相談者は、いろんな専門家の意見を聞きながら比較・検討をし、自分にぴったりな専門家に個別カウンセリングやセッションを依頼することができます。",
     "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
@@ -19076,10 +19075,10 @@
     "id": "plugandplay-digitaleaf-inc",
     "country": "Japan",
     "alsoIn": [],
-    "descriptionOriginal": "東京都江戸川区を拠点としたWEBシステム開発会社です。PHP・LAMPによる受託開発を主軸に、お客様に最適なWEBデータベースシステムを安価、短納期で開発します。基幹業務システム、Webシステム、ホームページ制作、国際的なIT事業など、お客様のあらゆるニーズにお応えします。",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "Digitaleaf, inc"
+    "nameOriginal": "Digitaleaf, inc",
+    "descriptionOriginal": "東京都江戸川区を拠点としたWEBシステム開発会社です。PHP・LAMPによる受託開発を主軸に、お客様に最適なWEBデータベースシステムを安価、短納期で開発します。基幹業務システム、Webシステム、ホームページ制作、国際的なIT事業など、お客様のあらゆるニーズにお応えします。"
   },
   {
     "source": "plugandplay",
@@ -19633,14 +19632,14 @@
       "country": "Japan"
     },
     "id": "plugandplay-uzabase",
-    "country": "Japan",
-    "alsoIn": [
-      "jstartup"
-    ],
     "status": "acquired",
+    "country": "Japan",
     "acquirer": "The Carlyle Group",
     "acquiredYear": 2022,
     "acquiredSource": "https://hl.com/about-us/transactions/houlihan-lokey-advises-uzabase-on-its-sales-by-tender-offer-to-the-carlyle-group/",
+    "alsoIn": [
+      "jstartup"
+    ],
     "sameAs": [
       "jstartup-uzabase-inc"
     ],
@@ -25766,6 +25765,8 @@
     },
     "id": "lonca-stuffapp",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-27"
   }
 ]
