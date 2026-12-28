@@ -1,17 +1,120 @@
 [
   {
     "source": "platanus",
-    "name": "Wizybot",
-    "description": "Automates customer support with ChatGPT for Shopify sellers, small to mid-market.",
+    "name": "Altur",
+    "description": "Automates debt collection and payment reminders by phone and message at scale, with AI agents designed to feel as human as possible.",
     "logo": "",
-    "website": "https://wizybot.com",
-    "sourceUrl": "https://platan.us/startups/wizybot",
+    "website": "https://www.altur.io",
+    "sourceUrl": "https://platan.us/startups/altur",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "Customer Support"
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Luis Olave",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/luis-olave",
+        "bio": "CEO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
+      },
+      {
+        "name": "Pedro Fernández",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
+        "bio": "CTO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/alturio",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-altur",
+    "country": "Mexico",
+    "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
+    "tagsVia": "description",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-altur"
+    ],
+    "foundersFrom": "yc-altur",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "platanus",
+    "name": "Identyz",
+    "description": "Adds identity verification to a service in hours instead of months. One standard integration gives access to many validation options, for fintechs, marketplaces and others that need KYC.",
+    "logo": "",
+    "website": "https://identyz.com",
+    "sourceUrl": "https://platan.us/startups/auth4all",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/identyz",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-identyz",
+    "country": "Chile",
+    "descriptionOriginal": "Identyz permite conectar verificación de identidad en tu servicio en horas en vez de meses. Con una única integración estándar (vía APIs u OAuth) accedes a múltiples alternativas de validación y puedes crear flujos de autentificación que se adapten a tu negocio. De esta forma, empresas financieras, de servicios online, fintechs, marketplaces y otras que requieren hacer KYC y/o validar la identidad de sus clientes o usuarios, pueden acceder a múltiples opciones de autentificación según sus necesidades en un solo servicio.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@identyz.com"
+  },
+  {
+    "source": "platanus",
+    "name": "Teambit",
+    "description": "Analyses code, time in meetings and interactions to measure and improve how software teams perform.",
+    "logo": "",
+    "website": "https://teambit.dev",
+    "sourceUrl": "https://platan.us/startups/teambit",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
     ],
     "year": 2023,
     "program": "Platanus 2023-2",
@@ -30,26 +133,29 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Colombia"
+      "country": "Chile"
     },
-    "id": "platanus-wizybot",
-    "country": "Colombia",
-    "descriptionOriginal": "Automatizamos el customer support a partir de ChatGPT para los vendedores de Shopify (SMBEs & Mid Market).",
+    "id": "platanus-teambit",
+    "country": "Chile",
+    "descriptionOriginal": "Teambit analiza código, tiempo en reuniones e interacciones para evaluar y potenciar la performance de equipos de desarrollo de software entregando métricas objetivas",
     "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
-    "name": "Skip",
-    "description": "Book doctors and tests, buy medicines and get health costs refunded automatically by your insurer in Chile.",
+    "name": "Blar",
+    "description": "Blar is a 24/7 AI senior developer that continuously monitors, optimizes, and self-heals your codebase for unmatched scalability, maintainability, and security.",
     "logo": "",
-    "website": "https://www.getskip.ai/",
-    "sourceUrl": "https://platan.us/startups/skip",
+    "website": "https://blar.io/",
+    "sourceUrl": "https://platan.us/startups/blar",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Healthcare"
+      "AI",
+      "Developer Tools"
     ],
     "year": 2023,
     "program": "Platanus 2023-2",
@@ -62,7 +168,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/get-skip",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -70,9 +176,48 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-skip",
+    "id": "platanus-blar",
     "country": "Chile",
-    "descriptionOriginal": "Agenda horas médicas y exámenes, compra medicamentos y reembolsa todos tus gastos de salud en tu Isapre y seguro automáticamente",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@blar.io"
+  },
+  {
+    "source": "platanus",
+    "name": "Plenti",
+    "description": "We are a global account in dollars, Colombian pesos, euros that allows you to: 1. Open a bank account in the United States. 2. Buy and sell dollars, euros at the best fx. 3. Make transfers to accounts in Colombia, the United States and Europe. 4. Buy with a multi-currency VISA card in more than 200 countries and 100 million establishments. 5. Receive rewards that vary from 5% APR to 10% APR. 6. Save in a multicurrency account. Redefine global financial accessibility with Plenti",
+    "logo": "",
+    "website": "https://plenti.com.co",
+    "sourceUrl": "https://platan.us/startups/plenti",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/somosplenti",
+      "twitter": "https://x.com/somosplenti",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Colombia"
+    },
+    "id": "platanus-plenti",
+    "country": "Colombia",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -161,117 +306,17 @@
   },
   {
     "source": "platanus",
-    "name": "Plenti",
-    "description": "We are a global account in dollars, Colombian pesos, euros that allows you to: 1. Open a bank account in the United States. 2. Buy and sell dollars, euros at the best fx. 3. Make transfers to accounts in Colombia, the United States and Europe. 4. Buy with a multi-currency VISA card in more than 200 countries and 100 million establishments. 5. Receive rewards that vary from 5% APR to 10% APR. 6. Save in a multicurrency account. Redefine global financial accessibility with Plenti",
+    "name": "Wizybot",
+    "description": "Automates customer support with ChatGPT for Shopify sellers, small to mid-market.",
     "logo": "",
-    "website": "https://plenti.com.co",
-    "sourceUrl": "https://platan.us/startups/plenti",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/somosplenti",
-      "twitter": "https://x.com/somosplenti",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "id": "platanus-plenti",
-    "country": "Colombia",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Altur",
-    "description": "Automates debt collection and payment reminders by phone and message at scale, with AI agents designed to feel as human as possible.",
-    "logo": "",
-    "website": "https://www.altur.io",
-    "sourceUrl": "https://platan.us/startups/altur",
+    "website": "https://wizybot.com",
+    "sourceUrl": "https://platan.us/startups/wizybot",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "Fintech"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Luis Olave",
-        "role": "Founder/CEO",
-        "linkedin": "https://linkedin.com/in/luis-olave",
-        "bio": "CEO @ Altur",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
-      },
-      {
-        "name": "Pedro Fernández",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
-        "bio": "CTO @ Altur",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/alturio",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-altur",
-    "country": "Mexico",
-    "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
-    "tagsVia": "description",
-    "alsoIn": [
-      "yc"
-    ],
-    "sameAs": [
-      "yc-altur"
-    ],
-    "foundersFrom": "yc-altur",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "platanus",
-    "name": "Teambit",
-    "description": "Analyses code, time in meetings and interactions to measure and improve how software teams perform.",
-    "logo": "",
-    "website": "https://teambit.dev",
-    "sourceUrl": "https://platan.us/startups/teambit",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
+      "Customer Support"
     ],
     "year": 2023,
     "program": "Platanus 2023-2",
@@ -290,29 +335,26 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Colombia"
     },
-    "id": "platanus-teambit",
-    "country": "Chile",
-    "descriptionOriginal": "Teambit analiza código, tiempo en reuniones e interacciones para evaluar y potenciar la performance de equipos de desarrollo de software entregando métricas objetivas",
+    "id": "platanus-wizybot",
+    "country": "Colombia",
+    "descriptionOriginal": "Automatizamos el customer support a partir de ChatGPT para los vendedores de Shopify (SMBEs & Mid Market).",
     "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "alsoIn": []
   },
   {
     "source": "platanus",
-    "name": "Identyz",
-    "description": "Adds identity verification to a service in hours instead of months. One standard integration gives access to many validation options, for fintechs, marketplaces and others that need KYC.",
+    "name": "Skip",
+    "description": "Book doctors and tests, buy medicines and get health costs refunded automatically by your insurer in Chile.",
     "logo": "",
-    "website": "https://identyz.com",
-    "sourceUrl": "https://platan.us/startups/auth4all",
+    "website": "https://www.getskip.ai/",
+    "sourceUrl": "https://platan.us/startups/skip",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Cybersecurity",
-      "Fintech"
+      "Healthcare"
     ],
     "year": 2023,
     "program": "Platanus 2023-2",
@@ -325,7 +367,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/identyz",
+      "linkedin": "https://www.linkedin.com/company/get-skip",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -333,14 +375,13 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-identyz",
+    "id": "platanus-skip",
     "country": "Chile",
-    "descriptionOriginal": "Identyz permite conectar verificación de identidad en tu servicio en horas en vez de meses. Con una única integración estándar (vía APIs u OAuth) accedes a múltiples alternativas de validación y puedes crear flujos de autentificación que se adapten a tu negocio. De esta forma, empresas financieras, de servicios online, fintechs, marketplaces y otras que requieren hacer KYC y/o validar la identidad de sus clientes o usuarios, pueden acceder a múltiples opciones de autentificación según sus necesidades en un solo servicio.",
+    "descriptionOriginal": "Agenda horas médicas y exámenes, compra medicamentos y reembolsa todos tus gastos de salud en tu Isapre y seguro automáticamente",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@identyz.com"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -382,47 +423,6 @@
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "with-duo.com"
-  },
-  {
-    "source": "platanus",
-    "name": "Blar",
-    "description": "Blar is a 24/7 AI senior developer that continuously monitors, optimizes, and self-heals your codebase for unmatched scalability, maintainability, and security.",
-    "logo": "",
-    "website": "https://blar.io/",
-    "sourceUrl": "https://platan.us/startups/blar",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-blar",
-    "country": "Chile",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@blar.io"
   },
   {
     "source": "platanus",

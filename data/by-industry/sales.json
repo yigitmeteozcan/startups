@@ -8572,7 +8572,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -14415,8 +14415,8 @@
     },
     "id": "founderinstitute-autobound",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14460,8 +14460,8 @@
     },
     "id": "founderinstitute-expando",
     "country": "Hong Kong",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -15250,92 +15250,6 @@
   },
   {
     "source": "platanus",
-    "name": "Mercately",
-    "description": "Helps businesses sell more through messaging apps such as WhatsApp.",
-    "logo": "",
-    "website": "https://mercately.com/",
-    "sourceUrl": "https://platan.us/startups/mercately",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Sales"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/mercately",
-      "twitter": "https://twitter.com/mercately",
-      "facebook": "https://facebook.com/mercately/",
-      "crunchbase": "https://crunchbase.com/organization/mercately"
-    },
-    "extra": {
-      "country": "Ecuador"
-    },
-    "id": "platanus-mercately",
-    "country": "Ecuador",
-    "descriptionOriginal": "Ayudamos a los negocios a vender más por aplicaciones de mensajería como WhatsApp.",
-    "tagsVia": "description",
-    "alsoIn": [
-      "techstars"
-    ],
-    "sameAs": [
-      "techstars-mercately"
-    ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Sendmage",
-    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
-    "logo": "",
-    "website": "https://sendmage.com",
-    "sourceUrl": "https://platan.us/startups/sendmage",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Sales"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-sendmage",
-    "country": "Argentina",
-    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
-  },
-  {
-    "source": "platanus",
     "name": "Mirlo",
     "description": "Handle WhatsApp, Instagram, Messenger, webchat, email and calls from one shared inbox. AI agents, CRM, virtual phone system and mobile lines. No lock-in.",
     "logo": "",
@@ -15415,6 +15329,92 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "founders@bircle.ai"
+  },
+  {
+    "source": "platanus",
+    "name": "Sendmage",
+    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
+    "logo": "",
+    "website": "https://sendmage.com",
+    "sourceUrl": "https://platan.us/startups/sendmage",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Sales"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-sendmage",
+    "country": "Argentina",
+    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "platanus",
+    "name": "Mercately",
+    "description": "Helps businesses sell more through messaging apps such as WhatsApp.",
+    "logo": "",
+    "website": "https://mercately.com/",
+    "sourceUrl": "https://platan.us/startups/mercately",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Sales"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/mercately",
+      "twitter": "https://twitter.com/mercately",
+      "facebook": "https://facebook.com/mercately/",
+      "crunchbase": "https://crunchbase.com/organization/mercately"
+    },
+    "extra": {
+      "country": "Ecuador"
+    },
+    "id": "platanus-mercately",
+    "country": "Ecuador",
+    "descriptionOriginal": "Ayudamos a los negocios a vender más por aplicaciones de mensajería como WhatsApp.",
+    "tagsVia": "description",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-mercately"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "zhenfund",

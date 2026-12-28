@@ -8221,8 +8221,8 @@
     },
     "id": "techstars-markit-social",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "markitai.com"
@@ -13450,8 +13450,8 @@
     },
     "id": "techstars-leagueswype",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -15253,8 +15253,8 @@
     },
     "id": "techstars-localaway",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@localaway.com"
@@ -17743,8 +17743,8 @@
     },
     "id": "techstars-star-kitchens-group",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -18862,8 +18862,8 @@
     },
     "id": "techstars-the-fetchery",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -69670,7 +69670,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -81015,10 +81015,10 @@
     },
     "id": "ef-omnea",
     "country": "United Kingdom",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "pointnine"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "pointnine-omnea"
     ],
@@ -81361,10 +81361,10 @@
     },
     "id": "ef-wexler",
     "country": "United Kingdom",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "seedcamp"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "seedcamp-wexler"
     ],
@@ -88735,10 +88735,10 @@
     },
     "id": "sosv-kredibank",
     "country": "Nigeria",
+    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "plugandplay-kredibank"
     ],
@@ -91906,6 +91906,7 @@
       "ef-arda-biomaterials",
       "plugandplay-arda-biomaterials"
     ],
+    "websiteFrom": "plugandplay-arda-biomaterials",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -95229,7 +95230,6 @@
     "extra": {
       "country": ""
     },
-    "founded": 2022,
     "id": "cdl-haiqu",
     "country": "Ukraine",
     "alsoIn": [],
@@ -95271,7 +95271,9 @@
       }
     ],
     "countryVia": "round",
-    "wikidata": "Q131431890"
+    "wikidata": "Q131431890",
+    "founded": 2022,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -96440,15 +96442,14 @@
     "extra": {
       "country": ""
     },
+    "founded": 2021,
     "id": "cdl-kipu-quantum",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "wikidata": "Q142611572",
-    "founded": 2021,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q142611572"
   },
   {
     "source": "cdl",
@@ -100422,7 +100423,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.6,
+      "times": 1.5,
       "phase": "early"
     }
   },
@@ -103916,7 +103917,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
+      "chance": 13,
       "times": 2.3,
       "phase": "a"
     }
@@ -105313,6 +105314,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2017,
     "id": "startmate-kara-technologies",
     "country": "New Zealand",
     "alsoIn": [
@@ -105323,9 +105325,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q140352069",
-    "founded": 2017,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q140352069"
   },
   {
     "source": "startmate",
@@ -108294,7 +108294,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.6,
+      "times": 1.5,
       "phase": "a"
     }
   },
@@ -109686,8 +109686,8 @@
     },
     "id": "astanahub-citix",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "astanahub",
@@ -109983,8 +109983,8 @@
     },
     "id": "astanahub-tripsome-com",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -110388,17 +110388,97 @@
   },
   {
     "source": "platanus",
-    "name": "Brolly",
-    "description": "Connects to a company's HR software to offer its employees financial education and low-cost loans.",
+    "name": "Lokal",
+    "description": "A wholesale marketplace that brings local brands and shops together in one place, so that people in Latin America can buy what their community makes.",
     "logo": "",
-    "website": "https://www.brolly.cl/",
-    "sourceUrl": "https://platan.us/startups/brolly",
+    "website": "https://somoslokal.cl",
+    "sourceUrl": "https://platan.us/startups/lokal",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Fintech",
-      "HRtech"
+      "Marketplace",
+      "E-commerce"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-lokal",
+    "country": "Chile",
+    "descriptionOriginal": "En Lokal estamos convencidos de que el futuro del comercio es local. Nuestro objetivo es potenciar a los emprendedores locales para que persigan sus sueños, simplificando el proceso de venta y compra al por mayor, reuniendo marcas locales y tiendas en un solo lugar. De esta manera, construir un futuro donde todos en Latam puedan consumir productos creados por su comunidad, de manera sustentable y socialmente responsable.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Saludtech",
+    "description": "Connects patients with health professionals through telemedicine.",
+    "logo": "",
+    "website": "https://www.saludtech.cl",
+    "sourceUrl": "https://platan.us/startups/saludtech",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/saludtech",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-saludtech",
+    "country": "Chile",
+    "descriptionOriginal": "Conectamos pacientes con profesionales de la salud a través de telemedicina",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "TiendaDa",
+    "description": "Lets entrepreneurs set up an online store connected to WhatsApp in less than two minutes.",
+    "logo": "",
+    "website": "https://tiendada.com",
+    "sourceUrl": "https://platan.us/startups/tiendada",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
     ],
     "year": 2022,
     "program": "Platanus 2022-1",
@@ -110411,17 +110491,17 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/brollychile",
+      "linkedin": "https://www.linkedin.com/company/tiendada",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Peru"
     },
-    "id": "platanus-brolly",
-    "country": "Chile",
-    "descriptionOriginal": "Brolly se integra al software de RRHH de las empresas para ofrecer una plataforma de inclusión financiera, en la que sus colaboradores pueden acceder a educación financiera y créditos de bajo costo.",
+    "id": "platanus-tiendada",
+    "country": "Peru",
+    "descriptionOriginal": "Hacemos posible que emprendedores creen una tienda virtual integrada con WhatsApp en menos de 2 minutos.",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -110474,17 +110554,176 @@
   },
   {
     "source": "platanus",
-    "name": "Lokal",
-    "description": "A wholesale marketplace that brings local brands and shops together in one place, so that people in Latin America can buy what their community makes.",
+    "name": "Fraccional",
+    "description": "Lets people enter the property market from US$150 by helping any developer sell by the square centimetre. A plug-and-play way to split properties, using legal structures people already know.",
     "logo": "",
-    "website": "https://somoslokal.cl",
-    "sourceUrl": "https://platan.us/startups/lokal",
+    "website": "https://fraccional.cl/",
+    "sourceUrl": "https://platan.us/startups/fraccional",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Marketplace",
-      "E-commerce"
+      "Real Estate",
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-fraccional",
+    "country": "Chile",
+    "descriptionOriginal": "Fraccional permite entrar al mercado inmobiliario por solo US$ 150, al facilitar que cualquier desarrollador inmobiliario venda por centímetros cuadrados. Creamos una solución Plug-and-play que fracciona propiedades con estructuras legales que la gente conoce, de la forma más simple posible.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Tiki",
+    "description": "Tiki ayuda a las personas a invertir fácilmente en criptomonedas.",
+    "logo": "",
+    "website": "https://tiki.cl/",
+    "sourceUrl": "https://platan.us/startups/tiki",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Blockchain",
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-tiki",
+    "country": "Chile",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "LarnU",
+    "description": "A mobile and web app to learn programming in an easy, playful way, five minutes a day, plus a gamified bootcamp for students who want to be hired as full-stack developers.",
+    "logo": "",
+    "website": "https://www.larnu.com/",
+    "sourceUrl": "https://platan.us/startups/larnu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-larnu",
+    "country": "Chile",
+    "descriptionOriginal": "LarnU es una aplicación móvil y web en la cual aprenderás a programar de forma fácil y divertida. Esto lo logramos con nuestra metodología gamificada y efectiva de tan solo 5 minutos al día. Además contamos con un Bootcamp gamificado para los estudiantes que quieran convertirse en full stack developers y ser contratados.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Fiscoclic",
+    "description": "Runs payroll for small businesses in 40 seconds, without an HR department. Operating in Mexico.",
+    "logo": "",
+    "website": "https://www.fiscoclic.mx/",
+    "sourceUrl": "https://platan.us/startups/fiscoclic",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HRtech",
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fiscoclic",
+      "twitter": "https://x.com/fiscoclic",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-fiscoclic",
+    "country": "Mexico",
+    "descriptionOriginal": "FiscoClic gestiona la nómina de sueldos de los pequeños negocios en 40 segundos sin necesidad de un área de Recursos Humanos. Actualmente con operaciones en México.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Vivvidero",
+    "description": "Remodels homes from start to finish, by a fixed date and at a fixed price.",
+    "logo": "",
+    "website": "https://www.vivvidero.com",
+    "sourceUrl": "https://platan.us/startups/vivvidero",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Real Estate"
     ],
     "year": 2022,
     "program": "Platanus 2022-2",
@@ -110503,15 +110742,97 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Colombia"
     },
-    "id": "platanus-lokal",
-    "country": "Chile",
-    "descriptionOriginal": "En Lokal estamos convencidos de que el futuro del comercio es local. Nuestro objetivo es potenciar a los emprendedores locales para que persigan sus sueños, simplificando el proceso de venta y compra al por mayor, reuniendo marcas locales y tiendas en un solo lugar. De esta manera, construir un futuro donde todos en Latam puedan consumir productos creados por su comunidad, de manera sustentable y socialmente responsable.",
+    "id": "platanus-vivvidero",
+    "country": "Colombia",
+    "descriptionOriginal": "Ofrecemos una solución end to end que conecta productos y servicios para remodelar la vivienda en un plazo fijo y con un precio inamovible",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Carttera",
+    "description": "Collections and payment reconciliation over WhatsApp.",
+    "logo": "",
+    "website": "https://www.getcarttera.com/",
+    "sourceUrl": "https://platan.us/startups/verso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-carttera",
+    "country": "Mexico",
+    "descriptionOriginal": "Cobranza y conciliación a través de Whatsapp",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "platanus",
+    "name": "Bircle",
+    "description": "AI agents that collect payments, sell and answer customers.",
+    "logo": "",
+    "website": "https://bircle.ai/",
+    "sourceUrl": "https://platan.us/startups/bircle",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Sales"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bircleai",
+      "twitter": "https://x.com/BircleAI",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-bircle",
+    "country": "Argentina",
+    "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "founders@bircle.ai"
   },
   {
     "source": "platanus",
@@ -110633,19 +110954,19 @@
   },
   {
     "source": "platanus",
-    "name": "Vivvidero",
-    "description": "Remodels homes from start to finish, by a fixed date and at a fixed price.",
+    "name": "Pulso Escolar",
+    "description": "A platform with surveys and sociograms to measure and manage school climate, social-emotional learning, the learning experience and other key topics.",
     "logo": "",
-    "website": "https://www.vivvidero.com",
-    "sourceUrl": "https://platan.us/startups/vivvidero",
+    "website": "https://www.pulsoescolar.cl/",
+    "sourceUrl": "https://platan.us/startups/pipoll",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Real Estate"
+      "Education"
     ],
     "year": 2022,
-    "program": "Platanus 2022-2",
+    "program": "Platanus 2022-1",
     "programSlugs": [
       "platanus"
     ],
@@ -110655,17 +110976,17 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pulso-escolar-latam",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Colombia"
+      "country": "Chile"
     },
-    "id": "platanus-vivvidero",
-    "country": "Colombia",
-    "descriptionOriginal": "Ofrecemos una solución end to end que conecta productos y servicios para remodelar la vivienda en un plazo fijo y con un precio inamovible",
+    "id": "platanus-pulso-escolar",
+    "country": "Chile",
+    "descriptionOriginal": "Plataforma con encuestas y sociogramas para medir y gestionar clima escolar, aprendizaje socioemocional, experiencia de aprendizaje y otros temas clave",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -110673,16 +110994,16 @@
   },
   {
     "source": "platanus",
-    "name": "Bemmbo",
-    "description": "Simplifies payments and collections for medium and large companies.",
+    "name": "Trendi",
+    "description": "YC for creators: speeds up their careers with training and a community.",
     "logo": "",
-    "website": "https://bemmbo.com/",
-    "sourceUrl": "https://platan.us/startups/bemmbo",
+    "website": "https://jointrendi.com/",
+    "sourceUrl": "https://platan.us/startups/trendi",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Fintech"
+      "Media"
     ],
     "year": 2022,
     "program": "Platanus 2022-1",
@@ -110701,13 +111022,56 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Mexico"
     },
-    "id": "platanus-bemmbo",
-    "country": "Chile",
-    "descriptionOriginal": "Simplificamos los pagos y cobros de medianas y grandes empresas.",
+    "id": "platanus-trendi",
+    "country": "Mexico",
+    "descriptionOriginal": "El YC para los creadores: aceleramos la carrera de los creadores a través de un programa de educación y una comunidad.",
     "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "platanus",
+    "name": "Bree",
+    "description": "Marketplace where health and wellness professionals book consulting rooms and get software for their practice.",
+    "logo": "",
+    "website": "https://bree.mx/",
+    "sourceUrl": "https://platan.us/startups/bree",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Marketplace"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-bree",
+    "country": "Mexico",
+    "descriptionOriginal": "Bree es un marketplace donde profesionales de salud y bienestar pueden reservar consultorio y acceder a herramientas SaaS para agilizar su práctica",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -110756,61 +111120,19 @@
   },
   {
     "source": "platanus",
-    "name": "Fiscoclic",
-    "description": "Runs payroll for small businesses in 40 seconds, without an HR department. Operating in Mexico.",
+    "name": "Watermelon Tools",
+    "description": "For software engineering teams that spend a lot of time reviewing pull requests, we provide an open-source copilot for code review.",
     "logo": "",
-    "website": "https://www.fiscoclic.mx/",
-    "sourceUrl": "https://platan.us/startups/fiscoclic",
+    "website": "https://www.watermelontools.com/",
+    "sourceUrl": "https://platan.us/startups/watermelon-tools",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "HRtech",
-      "Fintech"
+      "Developer Tools"
     ],
     "year": 2022,
     "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/fiscoclic",
-      "twitter": "https://x.com/fiscoclic",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-fiscoclic",
-    "country": "Mexico",
-    "descriptionOriginal": "FiscoClic gestiona la nómina de sueldos de los pequeños negocios en 40 segundos sin necesidad de un área de Recursos Humanos. Actualmente con operaciones en México.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Bree",
-    "description": "Marketplace where health and wellness professionals book consulting rooms and get software for their practice.",
-    "logo": "",
-    "website": "https://bree.mx/",
-    "sourceUrl": "https://platan.us/startups/bree",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthcare",
-      "Marketplace"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
     "programSlugs": [
       "platanus"
     ],
@@ -110826,15 +111148,12 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Mexico"
+      "country": "Colombia"
     },
-    "id": "platanus-bree",
-    "country": "Mexico",
-    "descriptionOriginal": "Bree es un marketplace donde profesionales de salud y bienestar pueden reservar consultorio y acceder a herramientas SaaS para agilizar su práctica",
+    "id": "platanus-watermelon-tools",
+    "country": "Colombia",
     "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-23"
+    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -110878,16 +111197,15 @@
   },
   {
     "source": "platanus",
-    "name": "Tiki",
-    "description": "Tiki ayuda a las personas a invertir fácilmente en criptomonedas.",
+    "name": "Bemmbo",
+    "description": "Simplifies payments and collections for medium and large companies.",
     "logo": "",
-    "website": "https://tiki.cl/",
-    "sourceUrl": "https://platan.us/startups/tiki",
+    "website": "https://bemmbo.com/",
+    "sourceUrl": "https://platan.us/startups/bemmbo",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Blockchain",
       "Fintech"
     ],
     "year": 2022,
@@ -110909,23 +111227,25 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-tiki",
+    "id": "platanus-bemmbo",
     "country": "Chile",
+    "descriptionOriginal": "Simplificamos los pagos y cobros de medianas y grandes empresas.",
     "tagsVia": "description",
     "alsoIn": []
   },
   {
     "source": "platanus",
-    "name": "TiendaDa",
-    "description": "Lets entrepreneurs set up an online store connected to WhatsApp in less than two minutes.",
+    "name": "Brolly",
+    "description": "Connects to a company's HR software to offer its employees financial education and low-cost loans.",
     "logo": "",
-    "website": "https://tiendada.com",
-    "sourceUrl": "https://platan.us/startups/tiendada",
+    "website": "https://www.brolly.cl/",
+    "sourceUrl": "https://platan.us/startups/brolly",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "E-commerce"
+      "Fintech",
+      "HRtech"
     ],
     "year": 2022,
     "program": "Platanus 2022-1",
@@ -110938,84 +111258,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/tiendada",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Peru"
-    },
-    "id": "platanus-tiendada",
-    "country": "Peru",
-    "descriptionOriginal": "Hacemos posible que emprendedores creen una tienda virtual integrada con WhatsApp en menos de 2 minutos.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Watermelon Tools",
-    "description": "For software engineering teams that spend a lot of time reviewing pull requests, we provide an open-source copilot for code review.",
-    "logo": "",
-    "website": "https://www.watermelontools.com/",
-    "sourceUrl": "https://platan.us/startups/watermelon-tools",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "id": "platanus-watermelon-tools",
-    "country": "Colombia",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Saludtech",
-    "description": "Connects patients with health professionals through telemedicine.",
-    "logo": "",
-    "website": "https://www.saludtech.cl",
-    "sourceUrl": "https://platan.us/startups/saludtech",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthcare"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/saludtech",
+      "linkedin": "https://www.linkedin.com/company/brollychile",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -111023,9 +111266,9 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-saludtech",
+    "id": "platanus-brolly",
     "country": "Chile",
-    "descriptionOriginal": "Conectamos pacientes con profesionales de la salud a través de telemedicina",
+    "descriptionOriginal": "Brolly se integra al software de RRHH de las empresas para ofrecer una plataforma de inclusión financiera, en la que sus colaboradores pueden acceder a educación financiera y créditos de bajo costo.",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -111065,249 +111308,6 @@
     },
     "id": "platanus-appio",
     "country": "Mexico",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Carttera",
-    "description": "Collections and payment reconciliation over WhatsApp.",
-    "logo": "",
-    "website": "https://www.getcarttera.com/",
-    "sourceUrl": "https://platan.us/startups/verso",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-carttera",
-    "country": "Mexico",
-    "descriptionOriginal": "Cobranza y conciliación a través de Whatsapp",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
-  },
-  {
-    "source": "platanus",
-    "name": "Trendi",
-    "description": "YC for creators: speeds up their careers with training and a community.",
-    "logo": "",
-    "website": "https://jointrendi.com/",
-    "sourceUrl": "https://platan.us/startups/trendi",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Media"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-trendi",
-    "country": "Mexico",
-    "descriptionOriginal": "El YC para los creadores: aceleramos la carrera de los creadores a través de un programa de educación y una comunidad.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
-  },
-  {
-    "source": "platanus",
-    "name": "Pulso Escolar",
-    "description": "A platform with surveys and sociograms to measure and manage school climate, social-emotional learning, the learning experience and other key topics.",
-    "logo": "",
-    "website": "https://www.pulsoescolar.cl/",
-    "sourceUrl": "https://platan.us/startups/pipoll",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Education"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/pulso-escolar-latam",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-pulso-escolar",
-    "country": "Chile",
-    "descriptionOriginal": "Plataforma con encuestas y sociogramas para medir y gestionar clima escolar, aprendizaje socioemocional, experiencia de aprendizaje y otros temas clave",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "LarnU",
-    "description": "A mobile and web app to learn programming in an easy, playful way, five minutes a day, plus a gamified bootcamp for students who want to be hired as full-stack developers.",
-    "logo": "",
-    "website": "https://www.larnu.com/",
-    "sourceUrl": "https://platan.us/startups/larnu",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Education"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-larnu",
-    "country": "Chile",
-    "descriptionOriginal": "LarnU es una aplicación móvil y web en la cual aprenderás a programar de forma fácil y divertida. Esto lo logramos con nuestra metodología gamificada y efectiva de tan solo 5 minutos al día. Además contamos con un Bootcamp gamificado para los estudiantes que quieran convertirse en full stack developers y ser contratados.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Bircle",
-    "description": "AI agents that collect payments, sell and answer customers.",
-    "logo": "",
-    "website": "https://bircle.ai/",
-    "sourceUrl": "https://platan.us/startups/bircle",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Sales"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/bircleai",
-      "twitter": "https://x.com/BircleAI",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-bircle",
-    "country": "Argentina",
-    "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "founders@bircle.ai"
-  },
-  {
-    "source": "platanus",
-    "name": "Fraccional",
-    "description": "Lets people enter the property market from US$150 by helping any developer sell by the square centimetre. A plug-and-play way to split properties, using legal structures people already know.",
-    "logo": "",
-    "website": "https://fraccional.cl/",
-    "sourceUrl": "https://platan.us/startups/fraccional",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Real Estate",
-      "Fintech"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-fraccional",
-    "country": "Chile",
-    "descriptionOriginal": "Fraccional permite entrar al mercado inmobiliario por solo US$ 150, al facilitar que cualquier desarrollador inmobiliario venda por centímetros cuadrados. Creamos una solución Plug-and-play que fracciona propiedades con estructuras legales que la gente conoce, de la forma más simple posible.",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -111485,7 +111485,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -111516,6 +111515,7 @@
     "extra": {
       "country": "Hong Kong"
     },
+    "founded": 2021,
     "id": "aef-kickscrew",
     "country": "Hong Kong",
     "alsoIn": []
@@ -129447,7 +129447,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 8,
       "times": 1.6,
       "phase": "later"
     }
@@ -129951,7 +129951,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -130419,8 +130419,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.8,
+      "chance": 9,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -132296,7 +132296,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 12,
-      "times": 2.3,
+      "times": 2.2,
       "phase": "later"
     }
   },
@@ -134053,7 +134053,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -135763,7 +135763,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.6,
+      "times": 1.5,
       "phase": "later"
     }
   },
@@ -138904,8 +138904,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.8,
+      "chance": 9,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -139290,8 +139290,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.2,
+      "chance": 13,
+      "times": 2.4,
       "phase": "later"
     }
   },

@@ -168,13 +168,7 @@
         ],
         "url": "https://funding.tech.eu/deals/19879487-78F9-4007-B35A-25D04DEDA70C"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.6,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "techstars",
@@ -20212,7 +20206,13 @@
         ],
         "url": "https://funding.tech.eu/deals/6977D42B-28C4-4BF4-9825-70410C9AB85E"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "a"
+    }
   },
   {
     "source": "speedrun",
@@ -21690,8 +21690,8 @@
     },
     "id": "founderinstitute-gameconomy",
     "country": "Malaysia",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -21737,8 +21737,8 @@
     "country": "Hong Kong",
     "acquirer": "Coda Payments",
     "acquiredYear": 2021,
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "cdl",
@@ -22639,6 +22639,7 @@
     "programSlugs": [
       "aef"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22659,7 +22660,6 @@
     "extra": {
       "country": "Hong Kong"
     },
-    "founded": 2023,
     "id": "aef-realeague",
     "country": "Hong Kong",
     "alsoIn": [],
@@ -24330,6 +24330,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -24345,7 +24346,6 @@
       "country": "Spain"
     },
     "teamSize": 4,
-    "founded": 2017,
     "id": "catalonia-future-genius-play-big",
     "country": "Spain",
     "alsoIn": [],
@@ -24871,6 +24871,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -24896,7 +24897,6 @@
       ]
     },
     "teamSize": 8,
-    "founded": 2021,
     "id": "catalonia-identify-travel",
     "country": "Spain",
     "alsoIn": [],
@@ -24939,7 +24939,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -24955,6 +24954,7 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2023,
     "id": "catalonia-imagine-to-create",
     "country": "Spain",
     "alsoIn": []
@@ -24984,6 +24984,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -24999,7 +25000,6 @@
       "country": "Spain"
     },
     "teamSize": 6,
-    "founded": 2018,
     "id": "catalonia-immersium-studio",
     "country": "Spain",
     "alsoIn": [],
@@ -25178,6 +25178,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -25193,7 +25194,6 @@
       "country": "Spain"
     },
     "teamSize": 4,
-    "founded": 2024,
     "id": "catalonia-jotavirtual",
     "country": "Spain",
     "alsoIn": [],
@@ -25814,7 +25814,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -25841,6 +25840,7 @@
       ]
     },
     "teamSize": 3,
+    "founded": 2021,
     "id": "catalonia-minicoders",
     "country": "Spain",
     "alsoIn": [],
@@ -25958,7 +25958,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -25974,6 +25973,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2016,
     "id": "catalonia-moobeat",
     "country": "Spain",
     "alsoIn": [],
@@ -26007,6 +26007,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -26022,7 +26023,6 @@
       "country": "Spain"
     },
     "teamSize": 2,
-    "founded": 2022,
     "id": "catalonia-mrplay",
     "country": "Spain",
     "alsoIn": [],
@@ -26855,6 +26855,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -26870,7 +26871,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2024,
     "id": "catalonia-simple-gameplay",
     "country": "Spain",
     "alsoIn": [],
@@ -27352,7 +27352,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -27367,6 +27366,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2016,
     "id": "catalonia-thegameforger",
     "country": "Spain",
     "alsoIn": []
@@ -29882,6 +29882,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2012,
     "id": "indexventures-super-evil-megacorp",
     "country": "United States",
     "alsoIn": [
@@ -29893,9 +29894,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q54308709",
-    "countryVia": "Wikidata",
-    "founded": 2012,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
     "source": "indexventures",

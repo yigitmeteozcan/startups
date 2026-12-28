@@ -3949,8 +3949,8 @@
     },
     "id": "founderinstitute-xcapit",
     "country": "Argentina",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -3977,12 +3977,12 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Alex Vaisberg",
+        "name": "Leandro Rosenthal",
         "role": "",
         "linkedin": ""
       },
       {
-        "name": "Leandro Rosenthal",
+        "name": "Alex Vaisberg",
         "role": "",
         "linkedin": ""
       }
@@ -3998,8 +3998,8 @@
     },
     "id": "founderinstitute-klouser",
     "country": "Argentina",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -4638,8 +4638,8 @@
     },
     "id": "parallel18-zenrise",
     "country": "Argentina",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -4699,6 +4699,45 @@
   },
   {
     "source": "platanus",
+    "name": "ElCeroKm",
+    "description": "A marketplace for new cars that connects buyers with official dealers in Latin America. It makes prices and stock transparent and cuts costs for dealers.",
+    "logo": "",
+    "website": "https://www.elcerokm.com",
+    "sourceUrl": "https://platan.us/startups/elcerokm",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "Marketplace"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-elcerokm",
+    "country": "Argentina",
+    "descriptionOriginal": "El Cero Km es un marketplace de autos nuevos que conecta a compradores con concesionarios oficiales en LATAM. Digitalizamos la experiencia de compra de autos para el comprador de hoy, abordando la transparencia de precios y stock, reduciendo costos para los concesionarios y empoderando a los compradores.",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
     "name": "Tu Mejor Amigo",
     "description": "Pet services by subscription, starting with dog walks.",
     "logo": "",
@@ -4739,20 +4778,20 @@
   },
   {
     "source": "platanus",
-    "name": "ElCeroKm",
-    "description": "A marketplace for new cars that connects buyers with official dealers in Latin America. It makes prices and stock transparent and cuts costs for dealers.",
+    "name": "Bircle",
+    "description": "AI agents that collect payments, sell and answer customers.",
     "logo": "",
-    "website": "https://www.elcerokm.com",
-    "sourceUrl": "https://platan.us/startups/elcerokm",
+    "website": "https://bircle.ai/",
+    "sourceUrl": "https://platan.us/startups/bircle",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Mobility",
-      "Marketplace"
+      "AI",
+      "Sales"
     ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
+    "year": 2022,
+    "program": "Platanus 2022-2",
     "programSlugs": [
       "platanus"
     ],
@@ -4762,19 +4801,22 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bircleai",
+      "twitter": "https://x.com/BircleAI",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": "Argentina"
     },
-    "id": "platanus-elcerokm",
+    "id": "platanus-bircle",
     "country": "Argentina",
-    "descriptionOriginal": "El Cero Km es un marketplace de autos nuevos que conecta a compradores con concesionarios oficiales en LATAM. Digitalizamos la experiencia de compra de autos para el comprador de hoy, abordando la transparencia de precios y stock, reduciendo costos para los concesionarios y empoderando a los compradores.",
+    "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
     "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "founders@bircle.ai"
   },
   {
     "source": "platanus",
@@ -4857,48 +4899,6 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Bircle",
-    "description": "AI agents that collect payments, sell and answer customers.",
-    "logo": "",
-    "website": "https://bircle.ai/",
-    "sourceUrl": "https://platan.us/startups/bircle",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Sales"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/bircleai",
-      "twitter": "https://x.com/BircleAI",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-bircle",
-    "country": "Argentina",
-    "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "founders@bircle.ai"
   },
   {
     "source": "platanus",

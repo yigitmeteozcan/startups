@@ -118,8 +118,8 @@
     },
     "id": "techstars-bentobox",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -1273,10 +1273,10 @@
     },
     "id": "techstars-deliverart",
     "country": "Italy",
+    "tagsVia": "description",
     "alsoIn": [
       "startupwiseguys"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "startupwiseguys-deliverart"
     ],
@@ -4352,8 +4352,8 @@
     },
     "id": "techstars-star-kitchens-group",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -4889,8 +4889,8 @@
     },
     "id": "techstars-occo",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -4926,8 +4926,8 @@
     },
     "id": "techstars-naca-fermentation",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -5303,8 +5303,8 @@
     },
     "id": "techstars-candy-jar",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -6456,8 +6456,8 @@
     },
     "id": "founderinstitute-oddbox",
     "country": "United Kingdom",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -6520,8 +6520,8 @@
     },
     "id": "founderinstitute-totalctrl",
     "country": "Norway",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "rounds": [
       {
         "date": "2022-09-06",
@@ -6575,8 +6575,8 @@
     },
     "id": "founderinstitute-shapshap",
     "country": "Nigeria",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25",
     "wikidata": "Q113546482",
@@ -6628,10 +6628,10 @@
     },
     "id": "founderinstitute-foodini",
     "country": "Australia",
+    "tagsVia": "description",
     "alsoIn": [
       "antler"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "antler-foodini"
     ],
@@ -8197,6 +8197,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2018,
     "id": "cdl-seppure",
     "country": "Singapore",
     "alsoIn": [
@@ -8210,9 +8211,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@seppure.com",
-    "wikidata": "Q142541211",
-    "founded": 2018,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q142541211"
   },
   {
     "source": "cdl",
@@ -10899,45 +10898,6 @@
   },
   {
     "source": "platanus",
-    "name": "Appio",
-    "description": "Appio is an all-in-one platform that helps restaurants manage their online presence. We provide unlimited drivers for direct orders, improve WhatsApp sales, and centralize UberEats, Rappi, and Didi for better profits. Our SEO-optimized websites help restaurants rank high on Google. Our goal is to support small restaurants in Latin America by offering the same growth tools used by big chains like Starbucks and Domino's.",
-    "logo": "",
-    "website": "https://www.appio.ai/",
-    "sourceUrl": "https://platan.us/startups/fudata",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Foodtech"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-appio",
-    "country": "Mexico",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Morfy",
     "description": "App and social marketplace that shows all the food places of a city and saves money on every visit.",
     "logo": "",
@@ -10972,6 +10932,45 @@
     "id": "platanus-morfy",
     "country": "Argentina",
     "descriptionOriginal": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Appio",
+    "description": "Appio is an all-in-one platform that helps restaurants manage their online presence. We provide unlimited drivers for direct orders, improve WhatsApp sales, and centralize UberEats, Rappi, and Didi for better profits. Our SEO-optimized websites help restaurants rank high on Google. Our goal is to support small restaurants in Latin America by offering the same growth tools used by big chains like Starbucks and Domino's.",
+    "logo": "",
+    "website": "https://www.appio.ai/",
+    "sourceUrl": "https://platan.us/startups/fudata",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-appio",
+    "country": "Mexico",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11131,7 +11130,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11147,6 +11145,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2021,
     "id": "catalonia-agrouping",
     "country": "Spain",
     "alsoIn": []
@@ -11222,6 +11221,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11237,7 +11237,6 @@
       "country": "Spain"
     },
     "teamSize": 3,
-    "founded": 2019,
     "id": "catalonia-algabrava",
     "country": "Spain",
     "alsoIn": [],
@@ -11358,6 +11357,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11372,7 +11372,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2022,
     "id": "catalonia-aloaltofoods",
     "country": "Spain",
     "alsoIn": []
@@ -11571,7 +11570,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11597,6 +11595,7 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2020,
     "id": "catalonia-bio2coat",
     "country": "Spain",
     "alsoIn": [],
@@ -11641,6 +11640,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11666,7 +11666,6 @@
       ]
     },
     "teamSize": 7,
-    "founded": 2016,
     "id": "catalonia-bioeclosion",
     "country": "Spain",
     "alsoIn": [],
@@ -11926,6 +11925,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11941,7 +11941,6 @@
       "country": "Spain"
     },
     "teamSize": 2,
-    "founded": 2020,
     "id": "catalonia-bytc-byotic",
     "country": "Spain",
     "alsoIn": [],
@@ -12001,6 +12000,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12016,7 +12016,6 @@
       "country": "Spain"
     },
     "teamSize": 11,
-    "founded": 2021,
     "id": "catalonia-cactus",
     "country": "Spain",
     "notStartup": "services",
@@ -12044,7 +12043,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12059,6 +12057,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2018,
     "id": "catalonia-carrot-culinary",
     "country": "Spain",
     "alsoIn": [],
@@ -12315,6 +12314,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12330,7 +12330,6 @@
       "country": "Spain"
     },
     "teamSize": 7,
-    "founded": 2018,
     "id": "catalonia-colorsensing",
     "country": "Spain",
     "alsoIn": []
@@ -12645,7 +12644,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12662,6 +12660,7 @@
       "country": "Spain"
     },
     "teamSize": 23,
+    "founded": 2018,
     "id": "catalonia-cuick",
     "country": "Spain",
     "alsoIn": [],
@@ -13331,6 +13330,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13347,7 +13347,6 @@
       "country": "Spain"
     },
     "teamSize": 14,
-    "founded": 2017,
     "id": "catalonia-factic",
     "country": "Spain",
     "alsoIn": [],
@@ -16695,7 +16694,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16711,6 +16709,7 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2022,
     "id": "catalonia-prezo",
     "country": "Spain",
     "alsoIn": [],
@@ -16801,7 +16800,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16817,6 +16815,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2023,
     "id": "catalonia-qiplantb3",
     "country": "Spain",
     "alsoIn": [],
@@ -16953,7 +16952,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16969,6 +16967,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2021,
     "id": "catalonia-rebel-brands",
     "country": "Spain",
     "alsoIn": [],
@@ -17141,6 +17140,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -17156,7 +17156,6 @@
       "country": "Spain"
     },
     "teamSize": 6,
-    "founded": 2021,
     "id": "catalonia-solitek",
     "country": "Spain",
     "alsoIn": [],
@@ -17516,8 +17515,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 17,
-      "times": 3.2,
+      "chance": 20,
+      "times": 3.6,
       "phase": "later"
     }
   },
@@ -19319,8 +19318,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.2,
+      "chance": 13,
+      "times": 2.4,
       "phase": "later"
     }
   },
@@ -21250,8 +21249,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 10,
+      "times": 1.9,
       "phase": "a"
     }
   },
@@ -21374,7 +21373,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.9,
+      "times": 1.8,
       "phase": "a"
     }
   },

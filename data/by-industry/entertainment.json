@@ -6526,13 +6526,7 @@
         ],
         "url": "https://funding.tech.eu/deals/901A506B-28A5-4DB3-B933-E8EF6EDA10D1"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "a"
-    }
+    ]
   },
   {
     "source": "kima",
@@ -7591,9 +7585,8 @@
     "extra": {
       "country": "Israel"
     },
-    "founded": 2003,
-    "status": "acquired",
     "id": "indexventures-myheritage",
+    "status": "acquired",
     "country": "Israel",
     "acquirer": "Francisco Partners",
     "acquiredYear": 2021,
@@ -7601,7 +7594,9 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q589757"
+    "wikidata": "Q589757",
+    "founded": 2003,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "indexventures",
@@ -7872,6 +7867,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2012,
     "id": "indexventures-super-evil-megacorp",
     "country": "United States",
     "alsoIn": [
@@ -7883,9 +7879,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q54308709",
-    "countryVia": "Wikidata",
-    "founded": 2012,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
     "source": "indexventures",

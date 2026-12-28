@@ -66,7 +66,7 @@ Write what a fund backs in plain words and get [the startups that fit](https://y
 > *We back pre-seed and seed fintech and AI startups in Turkey and MENA. No crypto.*
 
 - **It shows its work.** Each startup says what matches (✓), what is probable (≈) and what the data doesn't know (?). Exited, acquired and closed companies are left out.
-- **Start from a real fund.** Pick one of 2,361 investors and the filters fill in from the sectors, countries and stages it has backed in Europe since 2024.
+- **Start from a real fund.** Pick one of 2,364 investors and the filters fill in from the sectors, countries and stages it has backed in Europe since 2024.
 - **Use it anywhere.** Every thesis is a link you can share, a CSV, a list in your [pipeline](#-push-startups-into-your-pipeline), `--thesis="…"` in [push.js](integrations/README.md) or `?thesis=` on the [REST server](#rest-api-server).
 - **It stays with you.** Matching runs in your browser with [plain rules](docs/match.js), no AI service: what you type isn't sent anywhere.
 
@@ -82,7 +82,7 @@ Raising instead? [Investors](https://yigitmeteozcan.github.io/startups/investors
 
 ### 📡 See who may raise next
 
-[Raise radar](https://yigitmeteozcan.github.io/startups/raise.html) ranks 7,040 European startups by the odds of a new round in the next 6 months. A machine learning model (boosted trees) learned them from 52,922 European rounds since the 1990s: the startup's own pace, the size and stage of the last round, how often other startups of its investors raised again, and how busy its sector and country are. Whoever raised in the last six months is left out, and startups before a Series A have a model of their own. We tested it on 13 days in the past, using only what was known that day: **17% of the top 100 raised within 6 months, against 5% of all; within a year 29%, against 10%**; of the startups before a Series A, 11% against 5%. The first list of every month is [kept unchanged](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-log.json), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [`raise.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise.json).
+[Raise radar](https://yigitmeteozcan.github.io/startups/raise.html) ranks 7,032 European startups by the odds of a new round in the next 6 months. A machine learning model (boosted trees) learned them from 52,955 European rounds since the 1990s: the startup's own pace, the size and stage of the last round, how often other startups of its investors raised again, and how busy its sector and country are. Whoever raised in the last six months is left out, and startups before a Series A have a model of their own. We tested it on 13 days in the past, using only what was known that day: **17% of the top 100 raised within 6 months, against 5% of all; within a year 29%, against 10%**; of the startups before a Series A, 11% against 5%. The first list of every month is [kept unchanged](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-log.json), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [`raise.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise.json).
 
 ### 📈 Is this round normal?
 
@@ -174,54 +174,54 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 | Source | Companies | Status | Last live fetch |
 |---|---|---|---|
 | [Y Combinator](https://www.ycombinator.com/companies) | 6,471 | ✅ live | 2026-12-28 |
-| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ✅ live | 2026-12-27 |
-| [Techstars](https://www.techstars.com/portfolio) | 5,208 | ✅ live | 2026-12-27 |
-| [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/list-of-startups) | 2,465 | ✅ live | 2026-12-27 |
+| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ⚠️ cached | 2026-12-27 |
+| [Techstars](https://www.techstars.com/portfolio) | 5,208 | ✅ live | 2026-12-28 |
+| [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/list-of-startups) | 2,465 | ✅ live | 2026-12-28 |
 | [500 Global](https://500.co/portfolio) | 2,244 | ✅ live | 2026-12-28 |
 | [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | 2,215 | ✅ live | 2026-12-28 |
-| [US SBIR awards](https://www.sbir.gov/awards) | 2,128 | ✅ live | 2026-12-27 |
-| [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | ✅ live | 2026-12-27 |
-| [Antler](https://www.antler.co/portfolio) | 1,119 | ✅ live | 2026-12-27 |
-| [Kima Ventures](https://www.kimaventures.com/portfolio) | 1,015 | ✅ live | 2026-12-27 |
-| [Andreessen Horowitz](https://a16z.com/portfolio/) | 900 | ✅ live | 2026-12-27 |
+| [US SBIR awards](https://www.sbir.gov/awards) | 2,128 | ✅ live | 2026-12-28 |
+| [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | ✅ live | 2026-12-28 |
+| [Antler](https://www.antler.co/portfolio) | 1,119 | ✅ live | 2026-12-28 |
+| [Kima Ventures](https://www.kimaventures.com/portfolio) | 1,015 | ✅ live | 2026-12-28 |
+| [Andreessen Horowitz](https://a16z.com/portfolio/) | 900 | ✅ live | 2026-12-28 |
 | [StartX](https://startx.com/companies) | 876 | ✅ live | 2026-12-28 |
-| [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | ✅ live | 2026-12-27 |
-| [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | ✅ live | 2026-12-27 |
-| [parallel18](https://parallel18.com/startup-directory/) | 527 | ✅ live | 2026-12-27 |
+| [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | ✅ live | 2026-12-28 |
+| [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | ✅ live | 2026-12-28 |
+| [parallel18](https://parallel18.com/startup-directory/) | 527 | ✅ live | 2026-12-28 |
 | [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | ⚠️ cached | 2026-12-16 |
-| [More Turkish programs](https://github.com/yigitmeteozcan/startups/blob/main/src/data/turkey-programs.json) | 431 | ✍️ by hand, from news pages | 2026-12-27 |
-| [imec.istart](https://www.imecistart.com/portfolio) | 396 | ✅ live | 2026-12-27 |
+| [More Turkish programs](https://github.com/yigitmeteozcan/startups/blob/main/src/data/turkey-programs.json) | 431 | ✍️ by hand, from news pages | 2026-12-28 |
+| [imec.istart](https://www.imecistart.com/portfolio) | 396 | ✅ live | 2026-12-28 |
 | [ERA](https://www.eranyc.com/companies/) | 384 | ✅ live | 2026-12-28 |
-| [Index Ventures](https://www.indexventures.com/companies/) | 335 | ✅ live | 2026-12-27 |
+| [Index Ventures](https://www.indexventures.com/companies/) | 335 | ✅ live | 2026-12-28 |
 | [Seedcamp](https://seedcamp.com/our-companies/) | 326 | ✅ live | 2026-12-28 |
-| [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | ✅ live | 2026-12-27 |
-| [Startmate](https://www.startmate.com/portfolio) | 317 | ✅ live | 2026-12-27 |
-| [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | ✅ live | 2026-12-27 |
-| [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | ✅ live | 2026-12-27 |
-| [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | ⚠️ cached | 2026-12-26 |
+| [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | ✅ live | 2026-12-28 |
+| [Startmate](https://www.startmate.com/portfolio) | 317 | ✅ live | 2026-12-28 |
+| [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | ✅ live | 2026-12-28 |
+| [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | ✅ live | 2026-12-28 |
+| [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | ✅ live | 2026-12-28 |
 | [Iterative](https://www.iterative.vc/companies) | 199 | ⚠️ cached | 2026-12-23 |
-| [Point Nine](https://www.pointnine.com/all-companies) | 198 | ✅ live | 2026-12-27 |
-| [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | ✅ live | 2026-12-27 |
-| [Workup (İş Bankası)](https://www.workup.ist/) | 180 | ✍️ by hand, from news pages | 2026-12-27 |
-| [SV Angel](https://svangel.com/portfolio) | 162 | ✅ live | 2026-12-27 |
-| [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | ✅ live | 2026-12-27 |
-| [Northzone](https://northzone.com/portfolio) | 143 | ✅ live | 2026-12-27 |
-| [Astana Hub](https://astanahub.com/en/) | 122 | ✅ live | 2026-12-27 |
-| [KWORKS](https://kworks.ku.edu.tr/) | 118 | ✍️ by hand, from news pages | 2026-12-27 |
-| [Khosla Ventures](https://www.khoslaventures.com/portfolio) | 115 | ✅ live | 2026-12-27 |
-| [Lonca (Kuveyt Türk)](https://www.loncagirisim.com/) | 110 | ✍️ by hand, from news pages | 2026-12-27 |
-| [Founder Institute](https://fi.co/graduates) | 101 | ✅ live | 2026-12-27 |
+| [Point Nine](https://www.pointnine.com/all-companies) | 198 | ✅ live | 2026-12-28 |
+| [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | ✅ live | 2026-12-28 |
+| [Workup (İş Bankası)](https://www.workup.ist/) | 180 | ✍️ by hand, from news pages | 2026-12-28 |
+| [SV Angel](https://svangel.com/portfolio) | 162 | ✅ live | 2026-12-28 |
+| [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | ✅ live | 2026-12-28 |
+| [Northzone](https://northzone.com/portfolio) | 143 | ✅ live | 2026-12-28 |
+| [Astana Hub](https://astanahub.com/en/) | 122 | ✅ live | 2026-12-28 |
+| [KWORKS](https://kworks.ku.edu.tr/) | 118 | ✍️ by hand, from news pages | 2026-12-28 |
+| [Khosla Ventures](https://www.khoslaventures.com/portfolio) | 115 | ✅ live | 2026-12-28 |
+| [Lonca (Kuveyt Türk)](https://www.loncagirisim.com/) | 110 | ✍️ by hand, from news pages | 2026-12-28 |
+| [Founder Institute](https://fi.co/graduates) | 101 | ✅ live | 2026-12-28 |
 | [Platanus](https://platan.us/portafolio) | 93 | ✅ live | 2026-12-28 |
-| [Alibaba Entrepreneurs Fund (HK)](https://www.ent-fund.org/en/portfolio/hk) | 84 | ✅ live | 2026-12-27 |
-| [PİLOT (Türk Telekom)](https://ttventures.com.tr/pilot) | 79 | ✍️ by hand, from news pages | 2026-12-27 |
-| [Baobab Network](https://thebaobabnetwork.com/portfolio) | 62 | ✅ live | 2026-12-27 |
-| [QNBEYOND](https://qnbeyond.com/) | 60 | ✍️ by hand, from news pages | 2026-12-27 |
+| [Alibaba Entrepreneurs Fund (HK)](https://www.ent-fund.org/en/portfolio/hk) | 84 | ✅ live | 2026-12-28 |
+| [PİLOT (Türk Telekom)](https://ttventures.com.tr/pilot) | 79 | ✍️ by hand, from news pages | 2026-12-28 |
+| [Baobab Network](https://thebaobabnetwork.com/portfolio) | 62 | ✅ live | 2026-12-28 |
+| [QNBEYOND](https://qnbeyond.com/) | 60 | ✍️ by hand, from news pages | 2026-12-28 |
 | [Village Global](https://www.villageglobal.com/portfolio) | 54 | ✅ live | 2026-12-28 |
-| [212 and Simya VC](https://212.vc/portfolio/) | 48 | ✍️ by hand, from news pages | 2026-12-27 |
-| [ZhenFund](https://www.zhenfund.com/en/company) | 32 | ✅ live | 2026-12-27 |
-| [Founders Factory](https://foundersfactory.com/portfolio/) | 29 | ✅ live | 2026-12-27 |
-| [Start-Up Chile](https://startupchile.org/en/portfolio/) | 20 | ✅ live | 2026-12-27 |
-| [MiraclePlus](https://www.miracleplus.com/en/companies) | 12 | ✅ live | 2026-12-27 |
+| [212 and Simya VC](https://212.vc/portfolio/) | 48 | ✍️ by hand, from news pages | 2026-12-28 |
+| [ZhenFund](https://www.zhenfund.com/en/company) | 32 | ✅ live | 2026-12-28 |
+| [Founders Factory](https://foundersfactory.com/portfolio/) | 29 | ✅ live | 2026-12-28 |
+| [Start-Up Chile](https://startupchile.org/en/portfolio/) | 20 | ✅ live | 2026-12-28 |
+| [MiraclePlus](https://www.miracleplus.com/en/companies) | 12 | ✅ live | 2026-12-28 |
 
 _"cached" means the last live fetch failed or looked broken, so the previously committed records were kept rather than dropped._
 
@@ -282,7 +282,7 @@ print(meta["collections"]["by-industry"][:3])
 
 ## 💶 Funding rounds
 
-**10,822 European funding rounds since 2024**, refreshed several times a day from the [Tech.eu Funding Explorer](https://funding.tech.eu/) (CC BY 4.0). Rounds of companies in this dataset are linked to them, so you can go from *who just raised* to *who founded it and which accelerator backed it*.
+**10,855 European funding rounds since 2024**, refreshed several times a day from the [Tech.eu Funding Explorer](https://funding.tech.eu/) (CC BY 4.0). Rounds of companies in this dataset are linked to them, so you can go from *who just raised* to *who founded it and which accelerator backed it*.
 
 - **Browse** them on the [funding page](https://yigitmeteozcan.github.io/startups/funding.html): search by investor, filter by country, sector, stage and size, and export what you need. *Make a post* turns a country or sector into a [picture and a text](https://yigitmeteozcan.github.io/startups/funding.html?recap=year) for LinkedIn.
 - **Get them in Slack or a feed reader:** subscribe to [`funding.xml`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml) (in Slack with the RSS app: `/feed subscribe https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml`).
@@ -292,9 +292,9 @@ print(meta["collections"]["by-industry"][:3])
 - **As a weekly summary:** [What’s new](https://yigitmeteozcan.github.io/startups/today.html?post=1) has this week as a text ready to post: the biggest rounds, new startups and deadlines.
 - **Per company:** `rounds` in the JSON lists every known round, newest first.
 - **Coverage:** Europe, including Türkiye and the UK. Elsewhere `rounds` has what headlines and SEC filings tell; an empty list does not mean a company never raised.
-- **Turkey:** [1,104 rounds of Turkish startups](https://yigitmeteozcan.github.io/startups/funding.html?in=turkey) since 2008, with what each company does and its website ([`turkey-rounds.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-rounds.json), [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/turkey-rounds.csv)), and [129 Turkish companies that were bought](https://yigitmeteozcan.github.io/startups/funding.html?in=turkey&only=exits) ([`turkey-exits.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-exits.json)).
-- **More sources in one list:** [932 rounds](https://yigitmeteozcan.github.io/startups/funding.html?in=world) outside Tech.eu since 2024 ([`raises.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raises.json)). Most are in the US and the rest of the world, read from the news startups list on their pages at Y Combinator, their own announcements, Hacker News, TechNode (China), LatamList (Latin America) and Wamda (Middle East): only what a headline says plainly, with a link to the story. Small European rounds come from the [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/), which gives the month (`month: true`).
-- **US rounds from the SEC:** [4,505 rounds](https://yigitmeteozcan.github.io/startups/funding.html?in=world&only=sec) US companies reported to the SEC on a Form D since October 2025 ([`filings.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/filings.json)): how much was sold, of how much, since when and to how many investors. Funds, listed companies and amendments are left out. Many of these rounds are never announced.
+- **Turkey:** [1,127 rounds of Turkish startups](https://yigitmeteozcan.github.io/startups/funding.html?in=turkey) since 2008, with what each company does and its website ([`turkey-rounds.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-rounds.json), [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/turkey-rounds.csv)), and [129 Turkish companies that were bought](https://yigitmeteozcan.github.io/startups/funding.html?in=turkey&only=exits) ([`turkey-exits.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-exits.json)).
+- **More sources in one list:** [925 rounds](https://yigitmeteozcan.github.io/startups/funding.html?in=world) outside Tech.eu since 2024 ([`raises.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raises.json)). Most are in the US and the rest of the world, read from the news startups list on their pages at Y Combinator, their own announcements, Hacker News, TechNode (China), LatamList (Latin America) and Wamda (Middle East): only what a headline says plainly, with a link to the story. Small European rounds come from the [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/), which gives the month (`month: true`).
+- **US rounds from the SEC:** [4,508 rounds](https://yigitmeteozcan.github.io/startups/funding.html?in=world&only=sec) US companies reported to the SEC on a Form D since October 2025 ([`filings.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/filings.json)): how much was sold, of how much, since when and to how many investors. Funds, listed companies and amendments are left out. Many of these rounds are never announced.
 - **Live:** [every new round in the world](https://yigitmeteozcan.github.io/startups/funding.html), newest first; the page looks for new ones by itself.
 - **In the US:** [3,549 grants to startups](https://yigitmeteozcan.github.io/startups/funding.html?in=us) from the National Science Foundation and the National Institutes of Health since 2024 ([`grants.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/grants.json)): who won, for building what, where and how much. The grant takes no shares.
 
@@ -318,7 +318,7 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 
 ## 🌱 Early projects: hackathon winners and new launches
 
-[819 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [111 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,930 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
+[824 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [111 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,930 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
 
 <p align="center">
   <a href="https://yigitmeteozcan.github.io/startups/projects.html"><img src="docs/screenshot-early.png" alt="Early projects: hackathon winners with what the team says it won, whether it is still being built, its website and its topics" width="760"></a>
@@ -2093,8 +2093,8 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Startup Wise Guys SaaS Milan 2023 | 9 | [`by-program/startup-wise-guys-saas-milan-2023.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startup-wise-guys-saas-milan-2023.json) |
 | Surge 01 | 9 | [`by-program/surge-01.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/surge-01.json) |
 | Surge 09 | 9 | [`by-program/surge-09.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/surge-09.json) |
-| Platanus 2022-2 | 9 | [`by-program/platanus-2022-2.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2022-2.json) |
 | Platanus 2024-1 | 9 | [`by-program/platanus-2024-1.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2024-1.json) |
+| Platanus 2022-2 | 9 | [`by-program/platanus-2022-2.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2022-2.json) |
 | Growth Circuit | 9 | [`by-program/growth-circuit.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/growth-circuit.json) |
 | Nike+ Accelerator, powered by Techstars | 8 | [`by-program/nike-accelerator-powered-by-techstars.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/nike-accelerator-powered-by-techstars.json) |
 | YC Summer 2005 | 8 | [`by-program/yc-summer-2005.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-summer-2005.json) |
@@ -2209,8 +2209,8 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Startup Wise Guys Sustainability Copenhagen 2023 | 5 | [`by-program/startup-wise-guys-sustainability-copenhagen-2023.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startup-wise-guys-sustainability-copenhagen-2023.json) |
 | Startup Wise Guys XR 2023 | 5 | [`by-program/startup-wise-guys-xr-2023.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startup-wise-guys-xr-2023.json) |
 | Silkway Accelerator Batch 7 | 5 | [`by-program/silkway-accelerator-batch-7.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/silkway-accelerator-batch-7.json) |
-| Platanus 2021-1 | 5 | [`by-program/platanus-2021-1.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2021-1.json) |
 | Platanus 2021-2 | 5 | [`by-program/platanus-2021-2.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2021-2.json) |
+| Platanus 2021-1 | 5 | [`by-program/platanus-2021-1.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2021-1.json) |
 | TRUK | 5 | [`by-program/truk.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/truk.json) |
 | B-Stars Mobility | 5 | [`by-program/b-stars-mobility.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/b-stars-mobility.json) |
 | Founder Catalyst in partnership with J.P. Morgan, Techstars Atlanta powered by Cox Enterprises | 4 | [`by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-atlanta-powered-by-cox-enterprises.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-atlanta-powered-by-cox-enterprises.json) |

@@ -8173,8 +8173,8 @@
     },
     "id": "techstars-starbem",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -8670,8 +8670,8 @@
     },
     "id": "techstars-townfolio",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "catalisgov.com"
@@ -10436,8 +10436,8 @@
     },
     "id": "techstars-distributedid",
     "country": "Canada",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -36141,8 +36141,8 @@
     },
     "id": "sosv-topologiq-topologiq-ai",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "sameAs": [
       "sosv-topologiq-topologiq-ai-2",
       "sosv-topologiq-topologiq-ai-3"
@@ -36185,8 +36185,8 @@
     },
     "id": "sosv-topologiq-topologiq-ai-2",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "sameAs": [
       "sosv-topologiq-topologiq-ai",
       "sosv-topologiq-topologiq-ai-3"
@@ -36229,8 +36229,8 @@
     },
     "id": "sosv-topologiq-topologiq-ai-3",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "sameAs": [
       "sosv-topologiq-topologiq-ai",
       "sosv-topologiq-topologiq-ai-2"
@@ -39211,10 +39211,10 @@
     },
     "id": "founderinstitute-asenion",
     "country": "Canada",
+    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-fairly-ai"
     ],
@@ -39260,10 +39260,10 @@
     },
     "id": "founderinstitute-unito",
     "country": "Canada",
+    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "500-unito"
     ],
@@ -39310,11 +39310,11 @@
     },
     "id": "founderinstitute-fightcamp",
     "country": "Canada",
+    "tagsVia": "description",
     "alsoIn": [
       "500",
       "yc"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "yc-fightcamp",
       "500-hykso"
@@ -39362,10 +39362,10 @@
     },
     "id": "founderinstitute-bridgr",
     "country": "Canada",
+    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-bridgr"
     ]
@@ -39409,8 +39409,8 @@
     },
     "id": "founderinstitute-expedier",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -39453,8 +39453,8 @@
     },
     "id": "founderinstitute-intelocate",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -44967,6 +44967,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2015,
     "id": "cdl-g2v-optics",
     "country": "Canada",
     "alsoIn": [],
@@ -44974,9 +44975,7 @@
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
     "contactEmail": "info@g2voptics.com",
-    "wikidata": "Q111455667",
-    "founded": 2015,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q111455667"
   },
   {
     "source": "cdl",
@@ -47192,6 +47191,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2015,
     "id": "cdl-kepler",
     "country": "Canada",
     "alsoIn": [
@@ -47205,9 +47205,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@kepler.space",
-    "wikidata": "Q28163140",
-    "founded": 2015,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q28163140"
   },
   {
     "source": "cdl",
@@ -48144,14 +48142,15 @@
     "extra": {
       "country": ""
     },
-    "founded": 2012,
     "id": "cdl-managinglife",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q142250151",
-    "countryVia": "Wikidata"
+    "countryVia": "Wikidata",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -49462,7 +49461,6 @@
     "extra": {
       "country": ""
     },
-    "founded": 2022,
     "id": "cdl-nordspace-corp",
     "country": "Canada",
     "alsoIn": [],
@@ -49471,7 +49469,9 @@
     "countryVia": "website",
     "contactEmail": "contact@nordspace.com",
     "nameOriginal": "NordSpace Corp.",
-    "wikidata": "Q136039192"
+    "wikidata": "Q136039192",
+    "founded": 2022,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -50182,14 +50182,15 @@
     "extra": {
       "country": ""
     },
-    "founded": 2011,
     "id": "cdl-optina-diagnostic",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q30267298",
-    "countryVia": "Wikidata"
+    "countryVia": "Wikidata",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -55620,7 +55621,6 @@
     "extra": {
       "country": ""
     },
-    "founded": 2018,
     "id": "cdl-wyvern",
     "country": "Canada",
     "alsoIn": [
@@ -55631,7 +55631,9 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q136915840"
+    "wikidata": "Q136915840",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",

@@ -11012,8 +11012,8 @@
     },
     "id": "ef-firstocean",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "id": "alchemist-hera-health-solutions",
@@ -12246,8 +12246,8 @@
     },
     "id": "sosv-xtelligence",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -12286,10 +12286,10 @@
     },
     "id": "sosv-opal-therapeutics",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-opal-therapeutics"
     ],
@@ -13149,14 +13149,15 @@
     "extra": {
       "country": ""
     },
-    "founded": 2017,
     "id": "cdl-prime-discoveries",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "wikidata": "Q61933104"
+    "wikidata": "Q61933104",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -17720,15 +17721,14 @@
     "extra": {
       "country": "Japan"
     },
+    "founded": 2001,
     "id": "jstartup-allm-inc",
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "Allm Inc.",
-    "wikidata": "Q11311422",
-    "founded": 2001,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q11311422"
   },
   {
     "source": "jstartup",
@@ -19748,6 +19748,7 @@
     "extra": {
       "country": "Japan"
     },
+    "founded": 2003,
     "id": "jstartup-reprocell-incorporated",
     "country": "Japan",
     "alsoIn": [
@@ -19759,9 +19760,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "ReproCELL Incorporated",
-    "wikidata": "Q59536001",
-    "founded": 2003,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q59536001"
   },
   {
     "source": "jstartup",
@@ -20216,6 +20215,7 @@
     "programSlugs": [
       "aef"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20251,7 +20251,6 @@
     "extra": {
       "country": "China"
     },
-    "founded": 2021,
     "id": "aef-base-therapeutics",
     "country": "China",
     "alsoIn": [],
@@ -20276,7 +20275,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20302,6 +20300,7 @@
     "extra": {
       "country": "Hong Kong"
     },
+    "founded": 2019,
     "id": "aef-great-bay-bio",
     "country": "Hong Kong",
     "alsoIn": [
@@ -29494,7 +29493,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.9,
+      "times": 1.8,
       "phase": "a"
     }
   },

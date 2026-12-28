@@ -2240,8 +2240,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 12,
+      "times": 2.2,
       "phase": "later"
     }
   },
@@ -6127,8 +6127,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -11427,8 +11427,8 @@
     },
     "id": "ef-open-cosmos",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -11709,8 +11709,8 @@
     },
     "id": "ef-alcemy",
     "country": "Germany",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@alcemy.tech",
@@ -11792,8 +11792,8 @@
     },
     "id": "ef-faircraft",
     "country": "France",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -11946,8 +11946,8 @@
     },
     "id": "ef-pact",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -12120,8 +12120,8 @@
     },
     "id": "ef-guided-energy",
     "country": "France",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -12183,11 +12183,11 @@
     },
     "id": "ef-ever-dye",
     "country": "France",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "eic",
       "vc212"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-ever-dye",
       "vc212-everdye"
@@ -12677,8 +12677,8 @@
     },
     "id": "ef-a-b-smart-materials",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -12706,7 +12706,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.6,
+      "times": 1.5,
       "phase": "early"
     }
   },
@@ -12756,8 +12756,8 @@
     },
     "id": "ef-leakmited",
     "country": "France",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -12918,8 +12918,8 @@
     },
     "id": "ef-thermosphr",
     "country": "Germany",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@thermosphr.com",
@@ -14188,8 +14188,8 @@
     },
     "id": "sosv-hoofprint-biome",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "milestones": [
@@ -14251,8 +14251,8 @@
     },
     "id": "founderinstitute-orange-charger",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14300,10 +14300,10 @@
     },
     "id": "founderinstitute-scrapays",
     "country": "Nigeria",
+    "tagsVia": "description",
     "alsoIn": [
       "startupwiseguys"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "startupwiseguys-scrapays-inc"
     ],
@@ -14799,6 +14799,7 @@
       "ef-arda-biomaterials",
       "plugandplay-arda-biomaterials"
     ],
+    "websiteFrom": "plugandplay-arda-biomaterials",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -15188,7 +15189,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -16043,13 +16044,7 @@
         ],
         "url": "https://funding.tech.eu/deals/3191DC80-2921-493B-BDEC-5EBAD2C39298"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "cdl",
@@ -20323,7 +20318,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.9,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -23606,7 +23601,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -24657,7 +24652,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 12,
-      "times": 2.3,
+      "times": 2.2,
       "phase": "later"
     }
   },
@@ -26912,8 +26907,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.8,
+      "chance": 9,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -27166,8 +27161,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.2,
+      "chance": 13,
+      "times": 2.4,
       "phase": "later"
     }
   },
@@ -36463,7 +36458,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 21,
-      "times": 4,
+      "times": 3.9,
       "phase": "later"
     }
   },
@@ -36645,7 +36640,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "early"
     }
   },
@@ -39432,13 +39427,7 @@
         ],
         "url": "https://funding.tech.eu/deals/3191DC80-2921-493B-BDEC-5EBAD2C39298"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "eic",
@@ -40233,8 +40222,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 10,
+      "times": 1.9,
       "phase": "a"
     }
   },
@@ -40904,13 +40893,7 @@
         ],
         "url": "https://funding.tech.eu/deals/0459504B-3445-4829-8516-A855059226B9"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "eic",

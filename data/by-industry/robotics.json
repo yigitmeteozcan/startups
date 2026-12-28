@@ -1441,8 +1441,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 12,
+      "times": 2.2,
       "phase": "later"
     }
   },
@@ -13018,8 +13018,8 @@
     },
     "id": "ef-narion-technologies",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "ef",
@@ -13351,8 +13351,8 @@
     },
     "id": "ef-mutable-tactics",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -14921,8 +14921,8 @@
     },
     "id": "sosv-rb-ware",
     "country": "South Korea",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14960,8 +14960,8 @@
     },
     "id": "sosv-robotic-actuators-company",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "sameAs": [
       "sosv-robotic-actuators-company-2"
     ]
@@ -15042,8 +15042,8 @@
     },
     "id": "sosv-cargo-robotics",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "cargorobotics.ai"
@@ -15178,8 +15178,8 @@
     },
     "id": "sosv-gemma-robotics",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "team@gemmarobotics.com"
@@ -19604,8 +19604,8 @@
     },
     "id": "founderinstitute-aonic",
     "country": "Malaysia",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "founderinstitute",
@@ -19647,10 +19647,10 @@
     },
     "id": "founderinstitute-easy-aerial",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "sbir"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "sbir-easy-aerial"
     ],
@@ -19698,10 +19698,10 @@
     },
     "id": "founderinstitute-endiatx",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "plugandplay-endiatx"
     ],
@@ -19758,10 +19758,10 @@
     },
     "id": "founderinstitute-ceres-robotics-inc",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "sbir"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "sbir-ceres-robotics"
     ],
@@ -21152,7 +21152,6 @@
     "extra": {
       "country": "Japan"
     },
-    "founded": 2015,
     "id": "jstartup-groove-x",
     "country": "Japan",
     "alsoIn": [
@@ -21163,7 +21162,9 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q138309744"
+    "wikidata": "Q138309744",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "jstartup",
@@ -24166,7 +24167,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.6,
+      "times": 1.5,
       "phase": "later"
     }
   },
@@ -24873,8 +24874,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.8,
+      "chance": 9,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -28308,7 +28309,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.9,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -32656,13 +32657,7 @@
         ],
         "url": "https://funding.tech.eu/deals/0459504B-3445-4829-8516-A855059226B9"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "eic",
