@@ -1251,9 +1251,9 @@
     "firstSeen": "2026-11-25",
     "country": "United States",
     "alsoIn": [],
+    "newSince": "2026-11-25",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "newSince": "2026-11-25"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "techstars",
@@ -4742,9 +4742,9 @@
     "firstSeen": "2026-11-24",
     "country": "United States",
     "alsoIn": [],
+    "newSince": "2026-11-24",
     "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-24",
-    "newSince": "2026-11-24"
+    "websiteCheckedAt": "2026-12-24"
   },
   {
     "source": "techstars",
@@ -5832,9 +5832,9 @@
     "firstSeen": "2026-12-05",
     "country": "United States",
     "alsoIn": [],
+    "newSince": "2026-12-05",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "newSince": "2026-12-05"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "techstars",
@@ -14257,7 +14257,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Patrona"
@@ -14307,6 +14307,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Gustaf Alstromer",
+    "openRoles": 3,
     "latestNews": {
       "title": "Stilta raises $10.5M from a16z and YC to help companies rediscover the patents they forgot they had | TechCrunch",
       "url": "https://techcrunch.com/2026/05/19/legal-tech-announced-stilta-announces-10m-seed-backed-by-yc-and-a16z-months-after-launch/",
@@ -19957,7 +19958,7 @@
     "name": "Cova",
     "description": "Financial infrastructure for family caregiving",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f5957b2978f1b449f3a1df378e82a5b36cad3c98.png",
-    "website": "https://cova.care/",
+    "website": "https://carewithcova.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/cova",
     "location": "New York City, NY, USA",
     "region": "United States of America",
@@ -20012,9 +20013,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
-    "openRoles": 1,
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "openRoles": 1
   },
   {
     "source": "yc",
@@ -34353,8 +34352,8 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8edd99606159933b27bd8c7f3992e7ad9e5b4dea.png",
     "website": "https://www.conus-med.com",
     "sourceUrl": "https://www.ycombinator.com/companies/conus",
-    "location": "Cologne, NRW, Germany",
-    "region": "Germany",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
     "subregion": "",
     "tags": [
       "Healthcare",
@@ -34405,7 +34404,7 @@
     },
     "extra": {},
     "id": "yc-conus",
-    "country": "Germany",
+    "country": "United States",
     "alsoIn": [],
     "partner": "Grey Baker",
     "websiteStatus": "ok",
@@ -39784,9 +39783,9 @@
   {
     "source": "yc",
     "name": "Elite",
-    "description": "Super Intelligence for government and healthcare",
+    "description": "SuperIntelligence for government and healthcare",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/950a2e88427ff9cd0ec85f5da8c2e8bd7d8333df.png",
-    "website": "https://elitehq.ai/",
+    "website": "https://elitecompany.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/elite",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -39846,11 +39845,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Jared Friedman",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "elitecompany.co",
-    "contactEmail": "founders@elitehq.ai"
+    "partner": "Jared Friedman"
   },
   {
     "source": "yc",
@@ -48684,11 +48679,11 @@
   },
   {
     "source": "yc",
-    "name": "Topos",
+    "name": "Swarmageddon",
     "description": "Unleashing Swarms",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/07dc8cbe943d3786ff88a0ef85951aa9f324ee98.png",
-    "website": "https://www.toposlab.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/topos",
+    "website": "https://www.swarmageddon.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/swarmageddon",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -48710,6 +48705,9 @@
     "teamSize": 2,
     "isHiring": true,
     "stage": "Early",
+    "formerNames": [
+      "Topos"
+    ],
     "founders": [
       {
         "name": "Ryan Min June Shin",
@@ -48739,9 +48737,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Charlie Warren",
-    "openRoles": 1,
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "openRoles": 1
   },
   {
     "source": "yc",
@@ -61668,8 +61664,8 @@
     "extra": {},
     "id": "antler-avertec",
     "country": "Australia",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -61858,9 +61854,9 @@
     "firstSeen": "2026-11-26",
     "country": "Australia",
     "alsoIn": [],
+    "newSince": "2026-11-26",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "newSince": "2026-11-26"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "antler",
@@ -62456,9 +62452,9 @@
     "firstSeen": "2026-11-30",
     "country": "",
     "alsoIn": [],
+    "newSince": "2026-11-30",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "newSince": "2026-11-30"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "antler",
@@ -63644,9 +63640,9 @@
     "firstSeen": "2026-11-30",
     "country": "",
     "alsoIn": [],
+    "newSince": "2026-11-30",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "newSince": "2026-11-30"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "antler",
@@ -63871,10 +63867,10 @@
     "firstSeen": "2026-11-23",
     "country": "Germany",
     "alsoIn": [],
+    "newSince": "2026-11-23",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website",
-    "newSince": "2026-11-23"
+    "countryVia": "website"
   },
   {
     "source": "antler",
@@ -67312,8 +67308,8 @@
     },
     "id": "ef-cofibrant",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -67359,8 +67355,8 @@
     },
     "id": "ef-collective-intuition",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -67406,8 +67402,8 @@
     },
     "id": "ef-era-compute",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -67453,8 +67449,8 @@
     },
     "id": "ef-firstocean",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -67550,8 +67546,8 @@
     },
     "id": "ef-seeft",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -67742,8 +67738,8 @@
     },
     "id": "ef-promethee",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -67784,8 +67780,8 @@
     },
     "id": "ef-pragma",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -67873,8 +67869,8 @@
     },
     "id": "ef-omnibook",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -67915,8 +67911,8 @@
     },
     "id": "ef-narion-technologies",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -68009,8 +68005,8 @@
     },
     "id": "ef-marv-labs",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -69368,8 +69364,8 @@
     },
     "id": "sosv-paladin-space",
     "country": "Australia",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -69407,8 +69403,8 @@
     },
     "id": "sosv-versa-materials-technology-inc",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "Versa Materials Technology Inc"
@@ -69447,8 +69443,8 @@
     },
     "id": "sosv-topologiq-topologiq-ai-2",
     "country": "Canada",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "sameAs": [
       "sosv-topologiq-topologiq-ai",
       "sosv-topologiq-topologiq-ai-3"
@@ -69492,10 +69488,10 @@
     },
     "id": "sosv-opal-therapeutics",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "techstars-opal-therapeutics"
     ],
@@ -69561,8 +69557,8 @@
     },
     "id": "sosv-zenithon",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "rounds": [
       {
         "date": "2026-09-30",
@@ -69616,8 +69612,8 @@
     },
     "id": "sosv-topologiq-topologiq-ai-3",
     "country": "Canada",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "sameAs": [
       "sosv-topologiq-topologiq-ai",
       "sosv-topologiq-topologiq-ai-2"
@@ -69661,8 +69657,8 @@
     },
     "id": "sosv-rb-ware",
     "country": "South Korea",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -69792,8 +69788,8 @@
     },
     "id": "sosv-robotic-actuators-company",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "sameAs": [
       "sosv-robotic-actuators-company-2"
     ]
@@ -69832,8 +69828,8 @@
     },
     "id": "sosv-halltech-b-v",
     "country": "Netherlands",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "halltech.com",
@@ -78751,8 +78747,8 @@
     },
     "id": "astanahub-welcomevideo",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "astanahub",
@@ -88049,8 +88045,8 @@
     },
     "id": "workup-wide-game-studio",
     "country": "Turkey",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "rounds": [
@@ -90752,7 +90748,7 @@
     "country": "Turkey",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-27",
+    "websiteCheckedAt": "2026-12-28",
     "contactEmail": "info@kidosense.com"
   },
   {

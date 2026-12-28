@@ -5173,7 +5173,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -5204,6 +5204,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
+    "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9784,7 +9785,7 @@
   {
     "source": "yc",
     "name": "Unusual",
-    "description": "Win your AI audience. Unusual is a research-driven growth consultancy that helps companies build a program to win AI recommendations at scale.",
+    "description": "Win your AI audience. Unusual is the complete platform to market to and win the AI audience.",
     "oneLiner": "Win your AI audience",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37529689dae4605d25132c2a4cc2940590e105af.png",
     "website": "https://unusual.ai",
@@ -14163,8 +14164,8 @@
     },
     "id": "plugandplay-project-group",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14203,8 +14204,8 @@
     },
     "id": "plugandplay-rockets",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14243,8 +14244,8 @@
     },
     "id": "plugandplay-sales-navi",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14283,8 +14284,8 @@
     },
     "id": "plugandplay-aidma-holdings",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14323,8 +14324,8 @@
     },
     "id": "plugandplay-smartwill",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14364,8 +14365,8 @@
     },
     "id": "plugandplay-mazrica",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14414,8 +14415,8 @@
     },
     "id": "founderinstitute-autobound",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14459,8 +14460,8 @@
     },
     "id": "founderinstitute-expando",
     "country": "Hong Kong",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -15249,89 +15250,6 @@
   },
   {
     "source": "platanus",
-    "name": "Sendmage",
-    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
-    "logo": "",
-    "website": "https://sendmage.com",
-    "sourceUrl": "https://platan.us/startups/sendmage",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Sales"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-sendmage",
-    "country": "Argentina",
-    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
-  },
-  {
-    "source": "platanus",
-    "name": "Bircle",
-    "description": "AI agents that collect payments, sell and answer customers.",
-    "logo": "",
-    "website": "https://bircle.ai/",
-    "sourceUrl": "https://platan.us/startups/bircle",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Sales"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/bircleai",
-      "twitter": "https://x.com/BircleAI",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-bircle",
-    "country": "Argentina",
-    "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "founders@bircle.ai"
-  },
-  {
-    "source": "platanus",
     "name": "Mercately",
     "description": "Helps businesses sell more through messaging apps such as WhatsApp.",
     "logo": "",
@@ -15377,6 +15295,47 @@
   },
   {
     "source": "platanus",
+    "name": "Sendmage",
+    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
+    "logo": "",
+    "website": "https://sendmage.com",
+    "sourceUrl": "https://platan.us/startups/sendmage",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Sales"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-sendmage",
+    "country": "Argentina",
+    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "platanus",
     "name": "Mirlo",
     "description": "Handle WhatsApp, Instagram, Messenger, webchat, email and calls from one shared inbox. AI agents, CRM, virtual phone system and mobile lines. No lock-in.",
     "logo": "",
@@ -15414,6 +15373,48 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "mirlo.com"
+  },
+  {
+    "source": "platanus",
+    "name": "Bircle",
+    "description": "AI agents that collect payments, sell and answer customers.",
+    "logo": "",
+    "website": "https://bircle.ai/",
+    "sourceUrl": "https://platan.us/startups/bircle",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Sales"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bircleai",
+      "twitter": "https://x.com/BircleAI",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-bircle",
+    "country": "Argentina",
+    "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "founders@bircle.ai"
   },
   {
     "source": "zhenfund",

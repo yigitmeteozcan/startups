@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:42:09.557Z",
+  "generatedAt": "2026-12-28T11:11:49.180Z",
   "sources": [
     {
       "name": "500",
@@ -7,17 +7,17 @@
       "site": "https://500.co/portfolio",
       "count": 2244,
       "status": "live",
-      "lastLiveFetch": "2026-12-27T13:42:09.557Z",
+      "lastLiveFetch": "2026-12-28T11:11:49.180Z",
       "note": "83 no longer listed upstream (kept, flagged listed:false)"
     },
     {
       "name": "yc",
       "label": "Y Combinator",
       "site": "https://www.ycombinator.com/companies",
-      "count": 6470,
+      "count": 6471,
       "status": "live",
-      "lastLiveFetch": "2026-12-27T13:42:09.557Z",
-      "note": "45 no longer listed upstream (kept, flagged listed:false)"
+      "lastLiveFetch": "2026-12-28T11:11:49.180Z",
+      "note": "1 new; 45 no longer listed upstream (kept, flagged listed:false)"
     },
     {
       "name": "plugandplay",
@@ -52,7 +52,7 @@
       "site": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
       "count": 2215,
       "status": "live",
-      "lastLiveFetch": "2026-12-27T13:42:09.557Z",
+      "lastLiveFetch": "2026-12-28T11:11:49.180Z",
       "note": "1 no longer listed upstream (kept, flagged listed:false)"
     },
     {
@@ -106,7 +106,7 @@
       "site": "https://startx.com/companies",
       "count": 876,
       "status": "live",
-      "lastLiveFetch": "2026-12-27T13:42:09.557Z",
+      "lastLiveFetch": "2026-12-28T11:11:49.180Z",
       "note": ""
     },
     {
@@ -169,7 +169,7 @@
       "site": "https://www.eranyc.com/companies/",
       "count": 384,
       "status": "live",
-      "lastLiveFetch": "2026-12-27T13:42:09.557Z",
+      "lastLiveFetch": "2026-12-28T11:11:49.180Z",
       "note": ""
     },
     {
@@ -187,7 +187,7 @@
       "site": "https://seedcamp.com/our-companies/",
       "count": 326,
       "status": "live",
-      "lastLiveFetch": "2026-12-27T13:42:09.557Z",
+      "lastLiveFetch": "2026-12-28T11:11:49.180Z",
       "note": ""
     },
     {
@@ -349,7 +349,7 @@
       "site": "https://platan.us/portafolio",
       "count": 93,
       "status": "live",
-      "lastLiveFetch": "2026-12-27T13:42:09.557Z",
+      "lastLiveFetch": "2026-12-28T11:11:49.180Z",
       "note": ""
     },
     {
@@ -394,7 +394,7 @@
       "site": "https://www.villageglobal.com/portfolio",
       "count": 54,
       "status": "live",
-      "lastLiveFetch": "2026-12-27T13:42:09.557Z",
+      "lastLiveFetch": "2026-12-28T11:11:49.180Z",
       "note": ""
     },
     {
@@ -445,11 +445,11 @@
   ],
   "cdn": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data",
   "raw": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data",
-  "total": 40282,
-  "startups": 37087,
+  "total": 40283,
+  "startups": 37088,
   "endpoints": {
     "all": {
-      "count": 40282,
+      "count": 40283,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/all.csv",
       "xlsx": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.xlsx"
@@ -459,7 +459,7 @@
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/unicorns.json"
     },
     "exits": {
-      "count": 3834,
+      "count": 3835,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/exits.json"
     },
     "bCorps": {
@@ -471,23 +471,23 @@
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/current.json"
     },
     "hiring": {
-      "count": 1470,
+      "count": 1473,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/hiring.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/hiring.csv"
     },
     "new": {
-      "count": 23,
+      "count": 24,
       "days": 30,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/new.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.csv",
       "atom": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.xml"
     },
     "founders": {
-      "count": 25421,
+      "count": 25423,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/founders.json"
     },
     "jobs": {
-      "count": 6377,
+      "count": 6384,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/jobs.json"
     },
     "news": {
@@ -533,7 +533,7 @@
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv"
     },
     "projects": {
-      "count": 813,
+      "count": 819,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/projects.json",
       "note": "Hackathon results as the teams state them on GitHub"
     },
@@ -557,17 +557,17 @@
       "note": "Horizon Europe and Horizon 2020 projects these startups take part in, with the money each one gets. Matched by us: by number for EIC startups, on name, country and field for all others"
     },
     "movers": {
-      "count": 384,
+      "count": 386,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/movers.json",
       "note": "Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, asking for people in \"Who is hiring?\", FDA clearances and new clinical studies; counted several times a day"
     },
     "game": {
-      "count": 33,
+      "count": 34,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/game.json",
       "note": "Would you have backed it? Five old startups a day, with the answers"
     },
     "indie": {
-      "count": 1928,
+      "count": 1930,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/indie.json",
       "note": "Independent AI startups from the open list awesome-ai-startups (CC0), newest first."
     },
@@ -624,7 +624,7 @@
         "count": 149,
         "places": 41
       },
-      "read": 9728,
+      "read": 9730,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json",
       "note": "Founders who worked at companies like Palantir, Stripe or Google, read from what they write about themselves on their accelerator’s page, with the words it was read from; for companies outside the US, like Peak, Careem or Klarna, also from startup news, with the article (`by`); `thin` marks founders of whom the startup’s text, year, country or profile is not known, they are not counted"
     },
@@ -643,7 +643,7 @@
       "note": "European rounds of the last 24 months by stage, sector and country, the middle round per year, and how many startups raise again, next to what published reports say"
     },
     "search": {
-      "count": 40282,
+      "count": 40283,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/search.json"
     },
     "live": {
@@ -664,7 +664,7 @@
       {
         "name": "yc",
         "slug": "yc",
-        "count": 6470,
+        "count": 6471,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/yc.json"
       },
       {
@@ -1080,7 +1080,7 @@
       {
         "name": "2027",
         "slug": "2027",
-        "count": 40,
+        "count": 41,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2027.json"
       },
       {
@@ -1932,6 +1932,12 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/stanley-techstars-accelerator.json"
       },
       {
+        "name": "YC Winter 2027",
+        "slug": "yc-winter-2027",
+        "count": 39,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-winter-2027.json"
+      },
+      {
         "name": "parallel18 Xpand",
         "slug": "parallel18-xpand",
         "count": 39,
@@ -1942,12 +1948,6 @@
         "slug": "barclays-accelerator-powered-by-techstars-tel-aviv",
         "count": 38,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/barclays-accelerator-powered-by-techstars-tel-aviv.json"
-      },
-      {
-        "name": "YC Winter 2027",
-        "slug": "yc-winter-2027",
-        "count": 38,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/yc-winter-2027.json"
       },
       {
         "name": "Techstars Tokyo Accelerator",
@@ -3810,16 +3810,16 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/surge-09.json"
       },
       {
-        "name": "Platanus 2024-1",
-        "slug": "platanus-2024-1",
-        "count": 9,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2024-1.json"
-      },
-      {
         "name": "Platanus 2022-2",
         "slug": "platanus-2022-2",
         "count": 9,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2022-2.json"
+      },
+      {
+        "name": "Platanus 2024-1",
+        "slug": "platanus-2024-1",
+        "count": 9,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2024-1.json"
       },
       {
         "name": "Growth Circuit",
@@ -5608,7 +5608,7 @@
       {
         "name": "United States of America",
         "slug": "united-states-of-america",
-        "count": 4832,
+        "count": 4834,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-region/united-states-of-america.json"
       },
       {
@@ -5720,16 +5720,16 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-region/oceania.json"
       },
       {
-        "name": "Germany",
-        "slug": "germany",
-        "count": 74,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-region/germany.json"
-      },
-      {
         "name": "Remote",
         "slug": "remote",
         "count": 73,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-region/remote.json"
+      },
+      {
+        "name": "Germany",
+        "slug": "germany",
+        "count": 73,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-region/germany.json"
       },
       {
         "name": "Brazil",
@@ -6228,7 +6228,7 @@
       {
         "name": "United States",
         "slug": "united-states",
-        "count": 16600,
+        "count": 16602,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json"
       },
       {
@@ -6270,7 +6270,7 @@
       {
         "name": "Germany",
         "slug": "germany",
-        "count": 822,
+        "count": 821,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/germany.json"
       },
       {
@@ -6986,7 +6986,7 @@
       {
         "name": "AI",
         "slug": "ai",
-        "count": 4816,
+        "count": 4817,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ai.json"
       },
       {
@@ -7154,7 +7154,7 @@
       {
         "name": "Hardware",
         "slug": "hardware",
-        "count": 559,
+        "count": 560,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/hardware.json"
       },
       {
@@ -8106,6 +8106,12 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/aiops.json"
       },
       {
+        "name": "Automotive",
+        "slug": "automotive",
+        "count": 70,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/automotive.json"
+      },
+      {
         "name": "Investing",
         "slug": "investing",
         "count": 70,
@@ -8134,12 +8140,6 @@
         "slug": "ai-reasoning-decision-support",
         "count": 70,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ai-reasoning-decision-support.json"
-      },
-      {
-        "name": "Automotive",
-        "slug": "automotive",
-        "count": 69,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/automotive.json"
       },
       {
         "name": "Industrial & Manufacturing",

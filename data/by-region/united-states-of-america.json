@@ -150029,7 +150029,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -150060,6 +150060,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
+    "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -150971,7 +150972,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 16,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Placid Money",
@@ -151004,6 +151005,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
+    "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hi@gauss.money"
@@ -159130,7 +159132,9 @@
       "title": "Our 11 favorite companies from YC's S22 Demo Day: Part 1 • TechCrunch",
       "url": "https://techcrunch.com/2022/09/07/11-favorite-yc-demo-day-s22-startups/",
       "date": "2022-09-07"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-28"
   },
   {
     "source": "yc",
@@ -223206,7 +223210,7 @@
   {
     "source": "yc",
     "name": "Unusual",
-    "description": "Win your AI audience. Unusual is a research-driven growth consultancy that helps companies build a program to win AI recommendations at scale.",
+    "description": "Win your AI audience. Unusual is the complete platform to market to and win the AI audience.",
     "oneLiner": "Win your AI audience",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37529689dae4605d25132c2a4cc2940590e105af.png",
     "website": "https://unusual.ai",
@@ -226170,7 +226174,7 @@
     "source": "yc",
     "name": "Bild AI",
     "description": "AI estimating & detailing for Division 8 doors, frames & hardware",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8e9f3a32db39a8212bb016c786d67f53ed0bf27c.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/16182113bf7b48bcd2a7cf79b6af90024f8ebc99.png",
     "website": "https://www.bild.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/bild-ai",
     "location": "San Francisco, CA, USA",
@@ -259472,8 +259476,8 @@
   {
     "source": "yc",
     "name": "Freeport Markets",
-    "description": "Trade Anything",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7785e7f2104cbe8c0fd7a9462d42a9b03d5aeb86.png",
+    "description": "Fractional options 24/7. Stock and pre-IPO perpetual futures.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1aee748422a7ac43551f7f97b04e8173e63d6cb7.png",
     "website": "https://www.freeportmarkets.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/freeport-markets",
     "location": "New York City, NY, USA",
@@ -270874,7 +270878,7 @@
     "name": "Cova",
     "description": "Financial infrastructure for family caregiving",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f5957b2978f1b449f3a1df378e82a5b36cad3c98.png",
-    "website": "https://cova.care/",
+    "website": "https://carewithcova.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/cova",
     "location": "New York City, NY, USA",
     "region": "United States of America",
@@ -270929,9 +270933,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
-    "openRoles": 1,
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "openRoles": 1
   },
   {
     "source": "yc",
@@ -283000,6 +283002,71 @@
   },
   {
     "source": "yc",
+    "name": "CONUS",
+    "description": "Medical Device Platform for Hospitals",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8edd99606159933b27bd8c7f3992e7ad9e5b4dea.png",
+    "website": "https://www.conus-med.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/conus",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Fall 2026",
+    "programSlugs": [
+      "yc-fall-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Vincent Paffrath",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/vincent-paffrath",
+        "twitter": "https://x.com/vincentpaffrath",
+        "bio": "Former PhD researcher on generative and agentic AI with ETH Zurich. Part of the core team driving GenAI adoption across Bosch, from strategy to company-wide rollout. Previously in healthcare strategy consulting.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/37208f211b79d80cadf4e2809047690091e4af08.jpg"
+      },
+      {
+        "name": "Maximilian Becker",
+        "role": "Founder/CPO",
+        "linkedin": "https://www.linkedin.com/in/maximilian-becker-koeln/",
+        "bio": "Industrial engineer and former AI researcher at ETH Zurich. Joined Cleansort as engineer #10 and helped scale it from prototype-stage startup to 50+ employees, building across hardware, manufacturing and automation software.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c28ba1ae4660614a8e46e2a6d647434c5ad18fb0.jpg"
+      },
+      {
+        "name": "Alexander Schulz",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/alexander-schulz-k%C3%B6ln/",
+        "bio": "Electrical engineer from RWTH Aachen, Germany. Built high-speed electronics and embedded software for biomedical instruments at Miltenyi Biotec, one of Europe’s largest biotech companies scaled to 5,000+ employees.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d5c84862244b9555e4b8fe425b5c4b2c6eaad6bd.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/conus-med",
+      "twitter": "https://x.com/CONUS_med",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/conus-b658"
+    },
+    "extra": {},
+    "id": "yc-conus",
+    "country": "United States",
+    "alsoIn": [],
+    "partner": "Grey Baker",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "yc",
     "name": "RightNow",
     "description": "GPU kernel optimization for any Hugging Face model",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ff9ff8e9954b9ef735ba6d947c3a427df77bd519.png",
@@ -287961,9 +288028,9 @@
   {
     "source": "yc",
     "name": "Elite",
-    "description": "Super Intelligence for government and healthcare",
+    "description": "SuperIntelligence for government and healthcare",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/950a2e88427ff9cd0ec85f5da8c2e8bd7d8333df.png",
-    "website": "https://elitehq.ai/",
+    "website": "https://elitecompany.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/elite",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -288023,11 +288090,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Jared Friedman",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "elitecompany.co",
-    "contactEmail": "founders@elitehq.ai"
+    "partner": "Jared Friedman"
   },
   {
     "source": "yc",
@@ -296060,11 +296123,11 @@
   },
   {
     "source": "yc",
-    "name": "Topos",
+    "name": "Swarmageddon",
     "description": "Unleashing Swarms",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/07dc8cbe943d3786ff88a0ef85951aa9f324ee98.png",
-    "website": "https://www.toposlab.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/topos",
+    "website": "https://www.swarmageddon.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/swarmageddon",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -296086,6 +296149,9 @@
     "teamSize": 2,
     "isHiring": true,
     "stage": "Early",
+    "formerNames": [
+      "Topos"
+    ],
     "founders": [
       {
         "name": "Ryan Min June Shin",
@@ -296115,9 +296181,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Charlie Warren",
-    "openRoles": 1,
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "openRoles": 1
   },
   {
     "source": "yc",
@@ -307931,7 +307995,7 @@
   {
     "source": "yc",
     "name": "Fluid",
-    "description": "Portable, stateful compute for AI workloads",
+    "description": "The best GPU VMs for AI agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ef8da1a0e6cefdc351dcdda8b2585115c0d5e908.png",
     "website": "https://fluid.sh/",
     "sourceUrl": "https://www.ycombinator.com/companies/fluid",
@@ -308551,6 +308615,67 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "newSince": "2026-12-08"
+  },
+  {
+    "id": "yc-torque",
+    "source": "yc",
+    "name": "Torque",
+    "description": "Supercharging Service Lanes",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cebfafbae9f5eef551a27e0ee2f8854bc732b1bb.png",
+    "website": "https://trytorque.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/torque",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Hardware",
+      "AI",
+      "Automotive"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Naga Chaitanya Varma",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/knowchay",
+        "twitter": "https://x.com/vchaitanyav",
+        "bio": "Co-Founder & CEO at Torque. Previously an early engineer at Pocket (W26) and Swifey (ALL13). Built products used by 1M+ people.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a7774e9b7d6b2dbfa2fb7f9da39f2d03ccb3d9d7.jpg"
+      },
+      {
+        "name": "Harsh Gupta",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/harsh-gupta-29-/",
+        "twitter": "https://x.com/whyharshi",
+        "bio": "Co-Founder & CTO at Torque. Previously a founding AI researcher at GENIE AI, where I built the agent stack powering 200K+ legal professionals. AI research at ETH Zurich & published at IEEE CDC 2023.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dd162c40212f8bd72b087e9f801ee2ea85f46d5b.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/trytorqueai",
+      "twitter": "https://x.com/trytorqueai",
+      "facebook": "",
+      "crunchbase": "",
+      "github": "https://github.com/ecstatiainc"
+    },
+    "extra": {},
+    "firstSeen": "2026-12-28",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Raphael Schaad",
+    "newSince": "2026-12-28"
   },
   {
     "source": "yc",

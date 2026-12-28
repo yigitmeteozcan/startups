@@ -1,15 +1,17 @@
 [
   {
     "source": "platanus",
-    "name": "Caudal",
-    "description": "Gives people in rural areas who get their water from tank trucks the experience of running water. Grouped orders, better routes and pay-per-litre save users up to 25% a month; AI to predict consumption and avoid shortages is planned.",
+    "name": "Lummy",
+    "description": "Personal support for mental wellbeing, by voice or text at any hour, with guides, articles and meditations.",
     "logo": "",
-    "website": "https://caudal.app",
-    "sourceUrl": "https://platan.us/startups/unacuarta",
+    "website": "https://www.getlummy.com",
+    "sourceUrl": "https://platan.us/startups/telaio",
     "location": "",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Healthcare"
+    ],
     "year": 2023,
     "program": "Platanus 2023-1",
     "programSlugs": [
@@ -29,11 +31,12 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-caudal",
+    "id": "platanus-lummy",
     "country": "Chile",
-    "descriptionOriginal": "Caudal ofrece la experiencia de agua urbanizada para personas que se abastecen con camiones aljibe en zonas rurales. Hoy permitimos que los usuarios ahorren hasta un 25% mensual al agrupar pedidos, optimizar las rutas y cobrar por litros entregados. Además, usaremos IA para predecir el consumo y evitar cortes en el suministro.",
+    "descriptionOriginal": "Habla o escribe a Lummy en cualquier momento; estará siempre disponible para acompañarte. Encuentra apoyo y comprensión personalizada para tu bienestar mental. En Lummy, tendrás acompañamiento 24/7, además de guías, artículos y meditaciones para cuidar de tu salud mental.",
+    "tagsVia": "description",
     "alsoIn": [],
-    "websiteStatus": "ok",
+    "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
@@ -74,6 +77,164 @@
     "descriptionOriginal": "Hacemos que el trabajo de administrar los softwares en una empresa sea facilísimo, disminuimos decenas de horas a los CFOs y generamos ahorros de hasta el 20%",
     "tagsVia": "description",
     "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Konstruedu",
+    "description": "Online training in new technologies for engineering, construction and architecture professionals across Latin America.",
+    "logo": "",
+    "website": "https://konstruedu.com/es/",
+    "sourceUrl": "https://platan.us/startups/konstruedu-com",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/konstruedu",
+      "twitter": "https://x.com/konstruedu",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Peru"
+    },
+    "id": "platanus-konstruedu",
+    "country": "Peru",
+    "descriptionOriginal": "Konstruedu.com es una plataforma de educación online que forma a profesionales de la ingeniería, construcción y arquitectura de todo LATAM con las nuevas tecnologías del sector.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Sento",
+    "description": "Audits all of a company’s calls automatically, to find what to improve, possible risks and insights into customers.",
+    "logo": "",
+    "website": "https://sento-ai.com/",
+    "sourceUrl": "https://platan.us/startups/sento",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Marketing"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Guatemala"
+    },
+    "id": "platanus-sento",
+    "country": "Guatemala",
+    "descriptionOriginal": "Sento es un software que permite que las empresas puedan auditar de forma automática todas sus llamadas, para detectar puntos de mejora, potenciales riesgos e insights del comportamiento de consumidor.",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Winston",
+    "description": "Executive coaching as software: AI and human coaches train all of a company’s managers in leadership, in sessions of 20 minutes.",
+    "logo": "",
+    "website": "https://www.elwinston.io",
+    "sourceUrl": "https://platan.us/startups/winston",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "HRtech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-winston",
+    "country": "Chile",
+    "descriptionOriginal": "En Winston potenciamos el coaching con IA para cambiar la lógica en que las empresas desarrollan a sus managers. Creamos una plataforma de coaching ejecutivo en modelo SaaS, que combina la eficiencia de la tecnología con la cercanía de nuestros coaches, para que las empresas puedan entrenar a todos sus managers en competencias de liderazgo, con sesiones de sólo 20 minutos.",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Tu Mejor Amigo",
+    "description": "Pet services by subscription, starting with dog walks.",
+    "logo": "",
+    "website": "https://www.tumejoramigo.com.mx/",
+    "sourceUrl": "https://platan.us/startups/tu-mejor-amigo",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-tu-mejor-amigo",
+    "country": "Argentina",
+    "descriptionOriginal": "Tu Mejor Amigo es una suscripción de servicios para mascotas. Empezando con paseos para perros, nuestra visión es incorporar nuevas soluciones para todos los servicios en la industria.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
   },
   {
     "source": "platanus",
@@ -173,130 +334,11 @@
   },
   {
     "source": "platanus",
-    "name": "Sento",
-    "description": "Audits all of a company’s calls automatically, to find what to improve, possible risks and insights into customers.",
+    "name": "Caudal",
+    "description": "Gives people in rural areas who get their water from tank trucks the experience of running water. Grouped orders, better routes and pay-per-litre save users up to 25% a month; AI to predict consumption and avoid shortages is planned.",
     "logo": "",
-    "website": "https://sento-ai.com/",
-    "sourceUrl": "https://platan.us/startups/sento",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Marketing"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Guatemala"
-    },
-    "id": "platanus-sento",
-    "country": "Guatemala",
-    "descriptionOriginal": "Sento es un software que permite que las empresas puedan auditar de forma automática todas sus llamadas, para detectar puntos de mejora, potenciales riesgos e insights del comportamiento de consumidor.",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Konstruedu",
-    "description": "Online training in new technologies for engineering, construction and architecture professionals across Latin America.",
-    "logo": "",
-    "website": "https://konstruedu.com/es/",
-    "sourceUrl": "https://platan.us/startups/konstruedu-com",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Education"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/konstruedu",
-      "twitter": "https://x.com/konstruedu",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Peru"
-    },
-    "id": "platanus-konstruedu",
-    "country": "Peru",
-    "descriptionOriginal": "Konstruedu.com es una plataforma de educación online que forma a profesionales de la ingeniería, construcción y arquitectura de todo LATAM con las nuevas tecnologías del sector.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Tu Mejor Amigo",
-    "description": "Pet services by subscription, starting with dog walks.",
-    "logo": "",
-    "website": "https://www.tumejoramigo.com.mx/",
-    "sourceUrl": "https://platan.us/startups/tu-mejor-amigo",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Consumer"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-tu-mejor-amigo",
-    "country": "Argentina",
-    "descriptionOriginal": "Tu Mejor Amigo es una suscripción de servicios para mascotas. Empezando con paseos para perros, nuestra visión es incorporar nuevas soluciones para todos los servicios en la industria.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
-  },
-  {
-    "source": "platanus",
-    "name": "Perhaps",
-    "description": "Faces helps founders create interactive, explorable decks that truly deliver",
-    "logo": "",
-    "website": "https://www.perhaps.inc",
-    "sourceUrl": "https://platan.us/startups/wireworks",
+    "website": "https://caudal.app",
+    "sourceUrl": "https://platan.us/startups/unacuarta",
     "location": "",
     "region": "",
     "subregion": "",
@@ -320,9 +362,52 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-perhaps",
+    "id": "platanus-caudal",
     "country": "Chile",
-    "alsoIn": []
+    "descriptionOriginal": "Caudal ofrece la experiencia de agua urbanizada para personas que se abastecen con camiones aljibe en zonas rurales. Hoy permitimos que los usuarios ahorren hasta un 25% mensual al agrupar pedidos, optimizar las rutas y cobrar por litros entregados. Además, usaremos IA para predecir el consumo y evitar cortes en el suministro.",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Flair",
+    "description": "Real-time control and optimization of ventilation and climate systems for old real estate (Retrofit)",
+    "logo": "",
+    "website": "https://www.goflair.cl",
+    "sourceUrl": "https://platan.us/startups/flair",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Real Estate"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/goflair",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-flair",
+    "country": "Chile",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -362,45 +447,6 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Winston",
-    "description": "Executive coaching as software: AI and human coaches train all of a company’s managers in leadership, in sessions of 20 minutes.",
-    "logo": "",
-    "website": "https://www.elwinston.io",
-    "sourceUrl": "https://platan.us/startups/winston",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "HRtech"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-winston",
-    "country": "Chile",
-    "descriptionOriginal": "En Winston potenciamos el coaching con IA para cambiar la lógica en que las empresas desarrollan a sus managers. Creamos una plataforma de coaching ejecutivo en modelo SaaS, que combina la eficiencia de la tecnología con la cercanía de nuestros coaches, para que las empresas puedan entrenar a todos sus managers en competencias de liderazgo, con sesiones de sólo 20 minutos.",
-    "tagsVia": "description",
-    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -445,6 +491,40 @@
   },
   {
     "source": "platanus",
+    "name": "Perhaps",
+    "description": "Faces helps founders create interactive, explorable decks that truly deliver",
+    "logo": "",
+    "website": "https://www.perhaps.inc",
+    "sourceUrl": "https://platan.us/startups/wireworks",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-perhaps",
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
     "name": "Calypso",
     "description": "Multimodal Retrieval-Augmented Generation, made easy. Launch a hosted Multimodal Search RAG layer that answers from your PDFs, docs, screenshots, charts, diagrams, help center, FAQs, and images with citations people can verify. Calypso gives your website, AI agents, workflows, and product UI one reusable knowledge layer for grounded answers across text and visual content.",
     "logo": "",
@@ -486,46 +566,6 @@
   },
   {
     "source": "platanus",
-    "name": "Flair",
-    "description": "Real-time control and optimization of ventilation and climate systems for old real estate (Retrofit)",
-    "logo": "",
-    "website": "https://www.goflair.cl",
-    "sourceUrl": "https://platan.us/startups/flair",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Climate",
-      "Real Estate"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/goflair",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-flair",
-    "country": "Chile",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Trutix",
     "description": "Lets people buy and sell event tickets safely on the secondary market: it verifies the sellers’ tickets, so buyers have a full guarantee.",
     "logo": "",
@@ -562,46 +602,6 @@
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Lummy",
-    "description": "Personal support for mental wellbeing, by voice or text at any hour, with guides, articles and meditations.",
-    "logo": "",
-    "website": "https://www.getlummy.com",
-    "sourceUrl": "https://platan.us/startups/telaio",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthcare"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-lummy",
-    "country": "Chile",
-    "descriptionOriginal": "Habla o escribe a Lummy en cualquier momento; estará siempre disponible para acompañarte. Encuentra apoyo y comprensión personalizada para tu bienestar mental. En Lummy, tendrás acompañamiento 24/7, además de guías, artículos y meditaciones para cuidar de tu salud mental.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   }
 ]

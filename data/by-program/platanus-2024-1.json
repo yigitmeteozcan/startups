@@ -36,16 +36,17 @@
   },
   {
     "source": "platanus",
-    "name": "Meefi",
-    "description": "Meefi offers checking accounts, domestic/international wires, collection & expense management, short & long term investment accounts, and invoicing for SME's.",
+    "name": "Fireflux",
+    "description": "A no-code platform to build field apps, made for business users. It uses AI to capture and analyse data.",
     "logo": "",
-    "website": "https://meefi.io",
-    "sourceUrl": "https://platan.us/startups/meefi",
+    "website": "https://fireflux.app",
+    "sourceUrl": "https://platan.us/startups/utomata",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Fintech"
+      "AI",
+      "SaaS"
     ],
     "year": 2024,
     "program": "Platanus 2024-1",
@@ -66,12 +67,49 @@
     "extra": {
       "country": "Mexico"
     },
-    "id": "platanus-meefi",
+    "id": "platanus-fireflux",
+    "country": "Mexico",
+    "descriptionOriginal": "Plataforma no-code para crear aplicaciones de campo. Diseñada para ser utilizada por perfiles de negocio. Utiliza inteligencia artificial para la captura y análisis de datos.",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Onda",
+    "description": "Onda is a marketplace where people buy and sell over live video auctions. We take a 10% cut of each sale. Think of it as \"Twitch meets Ebay\". We're bringing a proven model to Latin America: Whatnot, our U.S equivalent, is valued at $3.7B (backed by A16z/DST/YC Continuity) and did $800M of GMV in 2022.",
+    "logo": "",
+    "website": "https://www.onda.lol",
+    "sourceUrl": "https://platan.us/startups/onda",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Marketplace"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-onda",
     "country": "Mexico",
     "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -116,17 +154,56 @@
   },
   {
     "source": "platanus",
-    "name": "Onda",
-    "description": "Onda is a marketplace where people buy and sell over live video auctions. We take a 10% cut of each sale. Think of it as \"Twitch meets Ebay\". We're bringing a proven model to Latin America: Whatnot, our U.S equivalent, is valued at $3.7B (backed by A16z/DST/YC Continuity) and did $800M of GMV in 2022.",
+    "name": "comOS",
+    "description": "A communications operating system that connects a human team with AI employees, around the clock, on one omnichannel platform. They make calls, chat on WhatsApp, qualify leads, fill in the CRM and answer questions in seconds.",
     "logo": "",
-    "website": "https://www.onda.lol",
-    "sourceUrl": "https://platan.us/startups/onda",
+    "website": "https://www.comos.ai/",
+    "sourceUrl": "https://platan.us/startups/comos",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "E-commerce",
-      "Marketplace"
+      "AI"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/comos-ai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-comos",
+    "country": "Chile",
+    "descriptionOriginal": "comOS es el sistema operativo de comunicaciones que conecta a tu equipo humano con empleados IA 24/7 en una plataforma omnicanal. Nuestros empleados IA automatizan el proceso comercial: realizan llamadas y conversaciones por WhatsApp por ti, califican prospectos, completan datos en el CRM, responden dudas en segundos y disparan acciones automáticas. Con comOS, multiplicas la capacidad de tu equipo sin sumar equipo.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Meefi",
+    "description": "Meefi offers checking accounts, domestic/international wires, collection & expense management, short & long term investment accounts, and invoicing for SME's.",
+    "logo": "",
+    "website": "https://meefi.io",
+    "sourceUrl": "https://platan.us/startups/meefi",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
     ],
     "year": 2024,
     "program": "Platanus 2024-1",
@@ -147,10 +224,12 @@
     "extra": {
       "country": "Mexico"
     },
-    "id": "platanus-onda",
+    "id": "platanus-meefi",
     "country": "Mexico",
     "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -226,85 +305,6 @@
     "country": "Mexico",
     "tagsVia": "description",
     "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Fireflux",
-    "description": "A no-code platform to build field apps, made for business users. It uses AI to capture and analyse data.",
-    "logo": "",
-    "website": "https://fireflux.app",
-    "sourceUrl": "https://platan.us/startups/utomata",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "SaaS"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-fireflux",
-    "country": "Mexico",
-    "descriptionOriginal": "Plataforma no-code para crear aplicaciones de campo. Diseñada para ser utilizada por perfiles de negocio. Utiliza inteligencia artificial para la captura y análisis de datos.",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "comOS",
-    "description": "A communications operating system that connects a human team with AI employees, around the clock, on one omnichannel platform. They make calls, chat on WhatsApp, qualify leads, fill in the CRM and answer questions in seconds.",
-    "logo": "",
-    "website": "https://www.comos.ai/",
-    "sourceUrl": "https://platan.us/startups/comos",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/comos-ai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-comos",
-    "country": "Chile",
-    "descriptionOriginal": "comOS es el sistema operativo de comunicaciones que conecta a tu equipo humano con empleados IA 24/7 en una plataforma omnicanal. Nuestros empleados IA automatizan el proceso comercial: realizan llamadas y conversaciones por WhatsApp por ti, califican prospectos, completan datos en el CRM, responden dudas en segundos y disparan acciones automáticas. Con comOS, multiplicas la capacidad de tu equipo sin sumar equipo.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",

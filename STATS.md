@@ -1,22 +1,22 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-27._
+_Auto-generated from the dataset on 2026-12-28._
 
 | Metric | Count |
 |---|---|
-| Startups | **37,087** |
-| Portfolio entries (a startup in two accelerators has two) | **40,282** |
+| Startups | **37,088** |
+| Portfolio entries (a startup in two accelerators has two) | **40,283** |
 | 🦄 Unicorns ($1B+) | **415** |
-| 💰 Exits | **3834** |
+| 💰 Exits | **3835** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **25,421** |
+| 👤 Founder profiles | **25,423** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,470 |
+| yc | 6,471 |
 | plugandplay | 5,668 |
 | techstars | 5,208 |
 | catalonia | 2,465 |
@@ -99,18 +99,18 @@ _Auto-generated from the dataset on 2026-12-27._
 2024  █████████████████████████░░░ 2587
 2025  ████████████████████░░░░░░░░ 2103
 2026  ████████████████░░░░░░░░░░░░ 1631
-2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 40
+2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 41
 ```
 
 ## Top countries
-1. **United States** — 16600
+1. **United States** — 16602
 2. **Japan** — 3135
 3. **Spain** — 2941
 4. **United Kingdom** — 1797
 5. **France** — 1342
 6. **Turkey** — 1265
 7. **Canada** — 1243
-8. **Germany** — 822
+8. **Germany** — 821
 9. **India** — 594
 10. **Singapore** — 531
 11. **Belgium** — 442
@@ -154,7 +154,7 @@ _Auto-generated from the dataset on 2026-12-27._
 15. **imec.istart** — 396
 
 ## Top industries
-1. **AI** — 4816
+1. **AI** — 4817
 2. **Fintech** — 3589
 3. **SaaS** — 2511
 4. **Healthcare** — 1971
@@ -177,7 +177,7 @@ _Auto-generated from the dataset on 2026-12-27._
 
 ## By region
 1. **Americas** — 5698
-2. **United States of America** — 4832
+2. **United States of America** — 4834
 3. **Asia** — 3112
 4. **Europe** — 1026
 5. **North America** — 902
@@ -196,8 +196,8 @@ _Auto-generated from the dataset on 2026-12-27._
 18. **France** — 83
 19. **Mexico** — 77
 20. **Oceania** — 74
-21. **Germany** — 74
-22. **Remote** — 73
+21. **Remote** — 73
+22. **Germany** — 73
 23. **Brazil** — 69
 24. **Singapore** — 54
 25. **Nigeria** — 43
