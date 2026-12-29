@@ -35,6 +35,7 @@ const LINES = {
   kolsara: 'Appointment platform for imaging centers, private laboratories and veterinary imaging centers.',
   'Bir Bilene Sor': 'Questions and answers for pupils who prepare for exams.', 'Drive YOYO': 'Car sharing: take a car and leave it.',
   'Loom Games': 'Mobile puzzle games, Pixel Flow among them; valued above $1 billion when Scopely took a majority in 2026.', Rollic: 'Hyper-casual mobile games.', Alictus: 'Casual mobile games.', Arvento: 'Vehicle tracking and fleet management.',
+  MehirApp: 'Turns the mehir, the sum promised at the start of a marriage, into a digital contract with a payment plan.',
   GittiGidiyor: 'Online marketplace and auctions.', Pozitron: 'Mobile banking and payment apps.', Hadi: 'Live quiz shows on the phone.', Peki: 'Platform to develop AI assistants.', Mynet: 'Web portal with news, mail and games.',
   'Flat4Day': 'Daily rental flats in Turkey.', 'MARS': 'Manages a company\'s whole financial process from one place.', F4e: 'AI-powered performance management.',
 };
