@@ -142,6 +142,7 @@ const PLACES = [
   ['hazelcast', 'Hazelcast', 'Hazelcast', 'Turkey'],
   ['akbank', 'Akbank', 'Akbank', 'Turkey'],
   ['kuveyt-turk', 'Kuveyt Türk', 'Kuveyt ?T[uü]rk', 'Turkey'],
+  ['ciceksepeti', 'Çiçeksepeti', '[CÇ]i[cç]ek ?[Ss]epeti', 'Turkey'],
   ['gittigidiyor', 'GittiGidiyor', 'Gitti[Gg]idiyor', 'Turkey'],
   ['markafoni', 'Markafoni', 'Markafoni', 'Turkey'],
   ['pozitron', 'Pozitron', 'Pozitron', 'Turkey'],
