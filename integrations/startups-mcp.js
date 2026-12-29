@@ -896,7 +896,8 @@ modules["find.js"] = (module, exports, load) => {
     const rows = companies.map((c) => {
       const year = Number(c.year) || 0;
       const over = c.listed === false || c.isExit || OVER.has(c.status);
-      const told = Boolean(c.description && c.website);
+      // A website that is for sale or fails to open visit after visit: below those that open.
+      const told = Boolean(c.description && c.website && !["parked", "down"].includes(c.websiteStatus));
       const round = (c.rounds || [])[0];
       const since = over || !told ? "" : [c.newSince || "", round && year >= young ? round.date : ""].sort().pop();
       const raised = Boolean(round && round.date >= cut);

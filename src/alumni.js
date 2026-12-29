@@ -157,6 +157,7 @@ const PLACES = [
   ['ruby-games', 'Ruby Games', 'Ruby Games', 'Turkey'],
   ['app-samurai', 'App Samurai', 'App ?Samurai', 'Turkey'],
   ['vistek', 'Vistek', 'Vistek', 'Turkey'],
+  ['mikro', 'Mikro Yazılım', 'Mikro Yaz[ıi]l[ıi]m', 'Turkey'],
   ['mikro-odeme', 'Mikro Ödeme (3pay)', 'Mikro [ÖO]deme|3pay', 'Turkey'],
   ['turkcell', 'Turkcell', 'Turkcell', 'Turkey'],
   ['garanti', 'Garanti BBVA', 'Garanti(?: BBVA| Bank(?:ası)?)', 'Turkey'],

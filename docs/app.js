@@ -725,6 +725,7 @@
       !c.isExit && StartupFind.reason(c) && h("span", { class: "badge b-why", title: StartupFind.reason(c).title }, StartupFind.reason(c).text),
       c.isExit && h("span", { class: "badge b-exit" }, c.status === "public" ? "Public" : c.status === "acquired" ? "Acquired" : "Exit"),
       c.status === "inactive" && h("span", { class: "badge b-delisted", title: `${sourceLabel(c.source)} lists this company as inactive` }, "Inactive"),
+      !c.isExit && c.status !== "inactive" && ["parked", "down"].includes(c.websiteStatus) && h("span", { class: "badge b-delisted", title: c.websiteStatus === "parked" ? "Its website is for sale or no longer theirs" : "Its website didn’t open on two visits, days apart" }, "Website gone"),
       c.isHiring && hiringBadge(c),
       c.topCompany && h("span", { class: "badge b-top", title: "On Y Combinator's list of top companies" }, "Top YC"),
       c.isBCorp && h("span", { class: "badge b-bcorp" }, "B Corp"),

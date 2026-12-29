@@ -129,7 +129,8 @@ test('the list from the news: every place is known, every startup has its articl
   const slugs = new Set(PLACES.map((p) => p.slug));
   for (const slug of Object.keys(press.places)) assert.ok(slugs.has(slug), slug);
   for (const s of press.startups) {
-    assert.match(s.url, /^https:\/\/[^/]+\/.{5}/, `${s.startup}: the article, not a front page`);
+    // A founder's own site is one page about that founder.
+    assert.match(s.url, /own site$/.test(s.source) ? /^https:\/\// : /^https:\/\/[^/]+\/.{5}/, `${s.startup}: the article, not a front page`);
     assert.ok(s.country, `${s.startup}: country`);
     assert.ok(s.what && s.source && (s.team || s.people.length), s.startup);
     for (const p of s.people || [{}]) {

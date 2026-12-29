@@ -20,6 +20,11 @@ test('what just happened comes first, then the newest cohorts, closed ones last'
   assert.deepEqual(F.freshest(list, NOW).map((c) => c.name), ['Raised', 'Joined', 'Cohort', 'Old round', 'Famous', 'Undated', 'Sold']);
 });
 
+test('a startup whose website is gone comes after those whose website opens', () => {
+  const list = [co({ name: 'Gone', year: 2025, country: 'Turkey', websiteStatus: 'down' }), co({ name: 'For sale', year: 2025, country: 'Turkey', websiteStatus: 'parked' }), co({ name: 'Opens', year: 2019, country: 'Turkey', websiteStatus: 'ok' })];
+  assert.equal(F.freshest(list, NOW)[0].name, 'Opens');
+});
+
 test('new, just raised and growing ones take turns', () => {
   const soon = { chance: 13, times: 2.5, phase: 'early' };
   const list = [

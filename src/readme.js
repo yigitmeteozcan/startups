@@ -634,6 +634,7 @@ Spotted a wrong or missing company? [Open a data issue](${GH}/issues/new?templat
 
 ## 🔍 How the data is kept right
 
+- **Nobody can list themselves.** A startup is here because an accelerator, a fund, a public grant or a funding round names it, and the record says which.
 - **Each startup once.** One that went through two accelerators has two records, linked by \`sameAs\`. Totals, trends and lists count it once. Records are linked by website, or by name when a founder, the text or the country and trade fit too, and a startup that took a new name keeps its old record and is not called new ([\`twins.json\`](src/data/twins.json) lists the ones we looked up).
 - **Ids never change.** A startup keeps its \`id\` when it is renamed or a namesake joins, so what you saved keeps working.
 - **Wrong at the source, right here.** Portfolio pages carry mistakes too, such as the text of another company. What we found is in [\`corrections.json\`](src/data/corrections.json), each with its reason; when the source repairs its page, the source counts again.

@@ -84,7 +84,8 @@ window.Inbox = (() => {
       const fit = hooks.fitOf(c);
       const last = (c.rounds || [])[0];
       const saved = marks.has("saved", c.id);
-      const tags = [fit && FIT[fit.fit], c.isHiring && "Hiring"].filter(Boolean);
+      const gone = !c.isExit && c.status !== "inactive" && ["parked", "down"].includes(c.websiteStatus);
+      const tags = [fit && FIT[fit.fit], c.isHiring && "Hiring", gone && "Website gone"].filter(Boolean);
       // The last round says more than the year of its accelerator.
       const raised = last && [paid(last) || last.stage || "Raised", fmt(last.date, { day: undefined })].join(", ");
       const why = last && last.date >= hooks.recent() ? null : window.StartupFind.reason(c); // a round of these weeks says more
