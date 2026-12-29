@@ -76,7 +76,7 @@
         h("div", { class: "al-who" }, h("p", { class: "al-co" }, own(x), x.year && h("span", {}, String(x.year)), x.over && h("span", { class: "badge b-exit" }, x.over), x.what && h("span", { class: "al-what" }, x.what)),
           facts.length > 0 && h("p", { class: "al-facts" }, facts.flatMap((f, i) => (i ? [" · ", f] : [f]))),
           h("div", { class: "al-names" }, them.map((y) => h("div", {}, h("div", { class: "name" }, pick.box(y, y.name), h("span", {}, y.name), extLink(y.linkedin, "LinkedIn", { class: "al-in", "aria-label": `${y.name} on LinkedIn` })),
-            y.also && h("p", { class: "al-also" }, "Before: ", y.also.flatMap((z, i) => [i ? ", " : "", own(z), z.year ? ` (${z.year})` : ""])))))),
+            y.also && h("p", { class: "al-also" }, "Also founded: ", y.also.flatMap((z, i) => [i ? ", " : "", own(z), z.year ? ` (${z.year})` : ""])))))),
         h("div", {}, said,
           h("div", { class: "meta" }, jobs.map((a) => h("button", { type: "button", class: "chip chip-btn", "data-from": a.slug, title: `Everybody who worked at ${brief(a.slug)}` }, `${a.intern ? "Intern at " : "ex-"}${brief(a.slug)}`))))));
   }
@@ -195,7 +195,7 @@
     list: () => list, shown: () => groups.slice(page * PER_PAGE, (page + 1) * PER_PAGE).flat(),
     columns: () => [
       ["Founder", (x) => x.name, "Founder"], ["Worked at", (x) => x.at.map((a) => `${brief(a.slug)}${a.intern ? " (intern)" : ""}`).join(", "), "Founder"], ["Proof", (x) => x.at.map((a) => a.said).filter((s, i, l) => l.indexOf(s) === i).join(" / "), "Founder"], ["Source", (x) => (x.by ? x.by.url : link(x)), "Founder"], ["LinkedIn", (x) => x.linkedin || "", "Founder"],
-      ["Startup", (x) => x.startup, "Startup"], ["What it does", (x) => x.what, "Startup"], ["Year", (x) => x.year, "Startup"], ["Country", (x) => x.country || "", "Startup"], ["Website", (x) => x.website || "", "Startup"], ["People", (x) => x.size || "", "Startup"], ["Hiring", (x) => (x.hiring ? "yes" : ""), "Startup"], ["Last round", (x) => (x.round ? x.round.date : ""), "Startup"], ["Last round (EUR)", (x) => (x.round && x.round.eur) || "", "Startup"], ["Today", (x) => x.over || "", "Startup"], ["Earlier startups", (x) => (x.also || []).map((y) => `${y.startup}${y.year ? ` (${y.year})` : ""}`).join(", "), "Startup"], ["Profile", (x) => (x.id ? link(x) : ""), "Startup"],
+      ["Startup", (x) => x.startup, "Startup"], ["What it does", (x) => x.what, "Startup"], ["Year", (x) => x.year, "Startup"], ["Country", (x) => x.country || "", "Startup"], ["Website", (x) => x.website || "", "Startup"], ["People", (x) => x.size || "", "Startup"], ["Hiring", (x) => (x.hiring ? "yes" : ""), "Startup"], ["Last round", (x) => (x.round ? x.round.date : ""), "Startup"], ["Last round (EUR)", (x) => (x.round && x.round.eur) || "", "Startup"], ["Today", (x) => x.over || "", "Startup"], ["Other startups", (x) => (x.also || []).map((y) => `${y.startup}${y.year ? ` (${y.year})` : ""}`).join(", "), "Startup"], ["Profile", (x) => (x.id ? link(x) : ""), "Startup"],
     ],
     save: (items) => { const ids = [...new Set(items.map((x) => x.id).filter(Boolean))]; marks.setMany("saved", ids, true); return ids.length; },
     line: (x) => `${x.name}, ${x.startup}${x.year ? ` (${x.year})` : ""}: ex-${x.at.map((a) => brief(a.slug)).join(", ex-")}`,
