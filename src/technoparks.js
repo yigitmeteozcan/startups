@@ -941,7 +941,8 @@ function addFound(data, firms) {
     let c = active.find(e) || (brand.length > 4 && here((n) => bare(n) === brand)) || (core.length > 2 && here((n) => tradeless(n) === core));
     if (!c) {
       const left = gone.find(e);
-      if (left && !(f.proof.seen > left.leftAt)) continue; // its park took it off the list later
+      const moved = left && !left.parks.includes(f.park) && f.proof.seen === left.leftAt; // left one park, found in another the same day
+      if (left && !moved && !(f.proof.seen > left.leftAt)) continue; // its park took it off the list later
       if (left) { delete left.leftAt; left.parks = []; left.foundAt = []; c = left; } else {
         let id = `tp-${slugify(e.name) || slugify(domainOf(e.website))}`;
         for (let n = 2; ids.has(id); n++) id = `${id.replace(/-\d+$/, '')}-${n}`;
