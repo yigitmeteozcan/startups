@@ -74,16 +74,19 @@ function lines({ rounds = [], exits = [], people = [] }) {
   return out;
 }
 
+// Two startups can have one name: Hadi the quiz app and Hadi the games studio.
+const same = (a, b) => !domainOf(a) || !domainOf(b) || domainOf(a) === domainOf(b);
+
 function fromRounds(rounds, people = []) {
   const who = new Map();
-  for (const p of people) if (p.country === 'Turkey' && !p.thin) who.set(key(p.startup), [...(who.get(key(p.startup)) || []), p.name]);
+  for (const p of people) if (p.country === 'Turkey' && !p.thin) who.set(key(p.startup), [...(who.get(key(p.startup)) || []), p]);
   return raised(rounds).map((list) => {
     // The newest line names it, any line may know the rest.
     const has = (k) => (list.find((r) => (Array.isArray(r[k]) ? r[k].length : r[k])) || {})[k];
     const { name, was } = named(list[0].company), first = list[list.length - 1], sale = list.find((r) => r.exit), exit = sale && sale.exit;
     const rec = record(ID, {
       name, website: has('website'), description: LINES[list[0].company] || has('about') || '', tags: [...new Set(list.flatMap((r) => r.sectors || []))],
-      year: first.only ? '' : first.date.slice(0, 4), program: first.only || 'Raised a round in Turkey', founders: [...new Set(who.get(key(name)) || [])].map((n) => ({ name: n, role: 'Founder' })), sourceUrl: list[0].url, country: 'Turkey', location: [has('city'), 'Turkey'].filter(Boolean).join(', '),
+      year: first.only ? '' : first.date.slice(0, 4), program: first.only || 'Raised a round in Turkey', founders: [...new Set((who.get(key(name)) || []).filter((p) => same(p.website, has('website'))).map((p) => p.name))].map((n) => ({ name: n, role: 'Founder' })), sourceUrl: list[0].url, country: 'Turkey', location: [has('city'), 'Turkey'].filter(Boolean).join(', '),
       ...(has('founded') ? { founded: has('founded') } : {}), ...(exit || list.some((r) => r.over === 'Acquired') ? { status: 'acquired' } : {}),
     });
     if (was) rec.formerNames = [was];

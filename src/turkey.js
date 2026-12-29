@@ -124,13 +124,33 @@ function turkishExits({ exits: known = [], raisers = {}, hand = [] }) {
   }).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.company < b.company ? -1 : 1));
 }
 
+// One round that two sources write under two names of the company ("Kulunk Teknoloji", "Külünk
+// Makine"): the same website, the same day and nearly the same sum. The line that says more stays.
+function joined(rows) {
+  const out = [], at = (r) => siteOf(r.website).replace(/^https?:\/\/(www\.)?/, ''), full = (r) => (r.stage ? 2 : 0) + (r.investors.length ? 1 : 0);
+  for (const r of rows) {
+    const i = out.findIndex((x) => x.date === r.date && r.website && at(x) === at(r) && x.amountEur && r.amountEur && Math.abs(x.amountEur - r.amountEur) <= 0.03 * Math.max(x.amountEur, r.amountEur));
+    if (i < 0) { out.push(r); continue; }
+    const [keep, other] = full(r) > full(out[i]) ? [r, out[i]] : [out[i], r];
+    const names = new Set(keep.investors.map(sameName));
+    out[i] = { ...keep, investors: [...keep.investors, ...other.investors.filter((x) => !names.has(sameName(x)))] };
+  }
+  // A company has one name, its newest one ("Saykal Electronics" is "Saykal Elektronik" now).
+  const newest = new Map(), plain = (name) => sameName(name).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i');
+  for (const r of out) if (r.website && !newest.has(at(r))) newest.set(at(r), r.company);
+  return out.map((r) => {
+    const name = r.website && newest.get(at(r));
+    return !name || name === r.company ? r : { ...r, company: name, ...(plain(name) === plain(r.company) ? {} : { was: r.company }) };
+  });
+}
+
 function turkishRounds({ rounds = [], raises = [], past = [], raisers = {}, companies = [], parks = [], exits = [] }) {
   const sold = new Map(exits.map((x) => [sameName(x.company), x])), named = new Map(Object.values(raisers).map((r) => [sameName(r.name), r]));
   const said = new Map([...past].reverse().filter((r) => r.about || r.site).map((r) => [sameName(r.company), r])); // on one of its lines by hand
   // What this dataset itself says about the company: a startup in a portfolio, or a technopark firm with that round.
   const byId = new Map(companies.map((c) => [c.id, c])), byRound = new Map(parks.filter((c) => c.raised && c.raised.url).map((c) => [c.raised.url + c.name.toLowerCase(), c]));
   const all = [...rounds, ...raises, ...past].filter((r) => !replaced.has(r.url) && r.country === COUNTRY && r.company && r.date && !NOT_OURS.has(r.company.toLowerCase()));
-  return once(all.map((r) => ({ ...r, investors: r.investors || [], sectors: r.sectors || [] })))
+  return joined(once(all.map((r) => ({ ...r, investors: r.investors || [], sectors: r.sectors || [] })))
     .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.company < b.company ? -1 : 1))
     .map((r) => {
       const who = raisers[r.companyId] || named.get(sameName(r.company)) || {}, line = said.get(sameName(r.company)) || {}, own = byId.get((r.portfolio || [])[0]) || byRound.get(r.url + r.company.toLowerCase()) || {};
@@ -142,7 +162,7 @@ function turkishRounds({ rounds = [], raises = [], past = [], raisers = {}, comp
         ...((r.portfolio || []).length ? { portfolio: r.portfolio, accelerators: r.accelerators } : {}),
         url: r.url, source: r.source && r.source !== CREDIT ? r.reportedBy || r.source : CREDIT,
       };
-    });
+    }));
 }
 
 const csvCell = (v) => {

@@ -8,7 +8,9 @@
   const PER_PAGE = 25;
   const LAND = "Turkey", NOBODY = "a Turkish company";
   const LATELY = new Date().getFullYear() - 1;
-  let data = null, everybody = [], list = [], groups = [], page = 0, from = "", when = "", tree = "";
+  const YEAR_AGO = iso(new Date(Date.now() - 365 * 864e5));
+  const NOW = { raised: (x) => Boolean(x.round) && x.round.date >= YEAR_AGO.slice(0, x.round.date.length), soon: (x) => Boolean(x.soon), hiring: (x) => Boolean(x.hiring) };
+  let data = null, everybody = [], list = [], groups = [], page = 0, from = "", when = "", now = "", tree = "";
   const placeOf = new Map();
   const nameOf = (slug) => (placeOf.get(slug) || {}).name || slug;
   const brief = (slug) => nameOf(slug).replace(/ \(.*/, ""); // "Meta (Facebook)"
@@ -29,11 +31,26 @@
     if (tree) list = data.people.filter((x) => x.at.some((a) => !a.intern && placeOf.get(a.slug).country === tree));
     if (from) list = [...list.filter((x) => !internAt(x)), ...list.filter(internAt)];
     groups = cards();
+    drawNow();
+    if (now) groups = groups.filter(([x]) => NOW[now](x));
+    if (now === "raised") groups.sort(([a], [b]) => (a.round.date < b.round.date ? 1 : a.round.date > b.round.date ? -1 : 0));
     list = groups.flat();
     const pages = Math.max(1, Math.ceil(groups.length / PER_PAGE));
     page = keep ? Math.min(page, pages - 1) : 0;
     render(pages);
     writeUrl();
+  }
+  // Who of them just raised, may raise or hires: how many startups each button leaves.
+  function drawNow() {
+    let any = false;
+    for (const b of document.querySelectorAll("[data-now]")) {
+      const k = groups.filter(([x]) => NOW[b.dataset.now](x)).length, on = now === b.dataset.now;
+      b.replaceChildren(b.firstChild, h("b", {}, n(k)));
+      b.hidden = !k && !on;
+      b.setAttribute("aria-pressed", String(on));
+      any = any || !b.hidden;
+    }
+    $("now").hidden = Boolean(tree) || !any;
   }
   const internAt = (x) => x.at.some((a) => a.slug === from && a.intern);
 
@@ -79,7 +96,7 @@
     const slice = groups.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     $("results").replaceChildren(...(slice.length
       ? window.Tips.between(["before", "scout", "founder", "lite"], slice.map(row), 8)
-      : [h("div", { class: "loading" }, "Nobody matches.", h("small", {}, "Try another company, or all years."))]));
+      : [h("div", { class: "loading" }, "Nobody matches.", h("small", {}, "Try another company, all years, or fewer filters."))]));
     pager($("pager"), page, pages, (p) => { page = p; render(pages); writeUrl(true); $("results").scrollIntoView({ block: "start" }); });
     pick.sync();
   }
@@ -136,6 +153,7 @@
     $("q").value = p.get("q") || "";
     from = placeOf.has(p.get("from")) ? p.get("from") : "";
     when = p.get("when") === "new" ? "new" : "";
+    now = Object.hasOwn(NOW, p.get("now") || "") ? p.get("now") : "";
     tree = !from && p.get("tree") ? LAND : "";
     const c = p.get("country") || "";
     $("country").value = [...$("country").options].some((o) => o.value === c) ? c : "";
@@ -146,6 +164,7 @@
     if (tree) return new URLSearchParams({ tree });
     if (from) p.set("from", from);
     if (when) p.set("when", when);
+    if (now) p.set("now", now);
     if ($("country").value) p.set("country", $("country").value);
     if ($("q").value.trim()) p.set("q", $("q").value.trim());
     return p;
@@ -163,11 +182,11 @@
       return void shareMenu($("btn-share"), { url: `${SITE}alumni.html?${params()}`, text: `The startup family tree of ${tree}: who came out of which company, each with its proof.\n\n${top}` });
     }
     // Names that people know first, then the newest.
-    const best = from && !when && !$("q").value.trim() && !$("country").value ? placeOf.get(from).known || [] : [];
+    const best = from && !when && !now && !$("q").value.trim() && !$("country").value ? placeOf.get(from).known || [] : [];
     const lines = [...best.map((x) => ({ ...x, name: x.who[0] })), ...list.filter((x) => !best.some((y) => y.startup === x.startup))].slice(0, 5).map((x) => `• ${x.name}: ${x.startup}${x.year ? ` (${x.year})` : ""}`).join("\n");
     shareMenu($("btn-share"), {
       url: `${SITE}alumni.html${params().size ? `?${params()}` : ""}`,
-      text: `${from ? `The ${brief(from)} mafia` : "Founder mafias"}: ${n(list.length)} founders who worked ${from ? "there" : "at Turkish companies like Peak, Getir or Akbank"}${when ? ", with a startup from the last two years" : ""}.\n\n${lines}`,
+      text: `${from ? `The ${brief(from)} mafia` : "Founder mafias"}: ${n(list.length)} founders who worked ${from ? "there" : "at Turkish companies like Peak, Getir or Akbank"}${when ? ", with a startup from the last two years" : ""}${now ? { raised: ", whose startup just raised", soon: ", whose startup may raise soon", hiring: ", whose startup is hiring" }[now] : ""}.\n\n${lines}`,
     });
   });
   const pick = window.Export.list({
@@ -186,12 +205,13 @@
   $("from").addEventListener("change", () => { tree = ""; from = $("from").value; apply(); });
   $("country").addEventListener("change", () => { tree = ""; apply(); });
   document.addEventListener("click", (e) => {
-    const b = e.target instanceof Element && e.target.closest("[data-from], [data-when], [data-startup], #btn-tree");
+    const b = e.target instanceof Element && e.target.closest("[data-from], [data-when], [data-now], [data-startup], #btn-tree");
     if (!b || !data) return;
     if (b.id === "btn-tree") { [tree, from, $("q").value] = [tree ? "" : LAND, "", ""]; apply(); return; }
     tree = "";
-    if ("startup" in b.dataset) { [from, when, $("q").value] = ["", "", b.dataset.startup]; scrollTo({ top: 0 }); }
+    if ("startup" in b.dataset) { [from, when, now, $("q").value] = ["", "", "", b.dataset.startup]; scrollTo({ top: 0 }); }
     else if ("when" in b.dataset) when = b.dataset.when;
+    else if ("now" in b.dataset) now = now === b.dataset.now ? "" : b.dataset.now;
     else {
       from = b.closest(".picks") && from === b.dataset.from ? "" : b.dataset.from;
       if (!b.closest(".picks")) scrollTo({ top: 0 });

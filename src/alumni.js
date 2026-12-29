@@ -444,6 +444,7 @@ function facts(c, rounds) {
     ...(c && c.website ? { website: c.website } : {}),
     ...(c && c.teamSize ? { size: Number(c.teamSize) } : {}),
     ...(c && c.isHiring && !over(c) ? { hiring: true } : {}),
+    ...(c && c.raiseSoon && !over(c) ? { soon: true } : {}),
     ...(last ? { round: { date: last.date, ...(last.stage ? { stage: last.stage } : {}), ...(last.amountEur ? { eur: last.amountEur } : {}), ...(last.url ? { url: last.url } : {}) } } : {}),
   };
 }

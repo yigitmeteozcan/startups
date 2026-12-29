@@ -23,6 +23,11 @@ test('Turkish startups that were sold or began in a founder mafia are there too,
   assert.deepEqual([bulut.founded, bulut.status, bulut.acquirer], [2022, 'acquired', undefined]);
 });
 
+test('founders go by name only where the website does not say it is another startup', () => {
+  const people = [{ name: 'Ada Kaya', startup: 'Kule', country: 'Turkey', website: 'https://kule.games' }, { name: 'Can Er', startup: 'Kule', country: 'Turkey', website: 'https://www.kule.com' }];
+  assert.deepEqual(fromRounds([round()], people)[0].founders.map((f) => f.name), ['Can Er']);
+});
+
 test('Turkish startups that raised: rounds go on the right startup only, and get its id', () => {
   const c = (o) => ({ id: 'x-kule', source: 'x', name: 'Kule', country: 'Turkey', website: 'https://www.kule.com/', ...o });
   const list = [c(), c({ id: 'y-kule', website: 'https://kule.dev' }), c({ id: 'z-kule', country: 'Germany' }), c({ id: 'w-kule', website: '' }), c({ id: 'turkeyraised-kule', source: 'turkeyraised' })];

@@ -285378,7 +285378,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sina Afra",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Emre Tekin",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Dinçer Karaduman",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -287204,7 +287220,6 @@
     ]
   },
   {
-    "id": "turkeyraised-peki",
     "source": "turkeyraised",
     "name": "Peki",
     "description": "Platform to develop AI assistants.",
@@ -287240,6 +287255,7 @@
     "acquirer": "ANDX Global",
     "acquiredYear": 2025,
     "acquiredSource": "https://funding.tech.eu/companies/peki-5c009718",
+    "id": "turkeyraised-peki",
     "firstSeen": "2026-12-29",
     "country": "Turkey",
     "alsoIn": []

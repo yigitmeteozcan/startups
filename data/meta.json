@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:12:14.715Z",
+  "generatedAt": "2026-12-29T08:49:44.947Z",
   "sources": [
     {
       "name": "500",
@@ -104,10 +104,10 @@
       "name": "turkeyraised",
       "label": "Turkish startups with a round or exit",
       "site": "https://yigitmeteozcan.github.io/startups/funding.html?in=turkey",
-      "count": 880,
-      "status": "cached",
-      "lastLiveFetch": null,
-      "note": ""
+      "count": 881,
+      "status": "live",
+      "lastLiveFetch": "2026-12-29T08:45:05.315Z",
+      "note": "1 new"
     },
     {
       "name": "startx",
@@ -454,11 +454,11 @@
   ],
   "cdn": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data",
   "raw": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data",
-  "total": 41166,
-  "startups": 37747,
+  "total": 41167,
+  "startups": 37748,
   "endpoints": {
     "all": {
-      "count": 41166,
+      "count": 41167,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json",
       "csv": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.csv",
       "xlsx": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.xlsx"
@@ -492,7 +492,7 @@
       "atom": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.xml"
     },
     "founders": {
-      "count": 25569,
+      "count": 25575,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/founders.json"
     },
     "jobs": {
@@ -517,14 +517,14 @@
       "note": "Rounds outside Tech.eu, most of them in the United States: who, how much, which round and the address of the story. With month: true only the month is known"
     },
     "turkeyRounds": {
-      "count": 1126,
+      "count": 1124,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-rounds.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/turkey-rounds.csv",
       "credit": "Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
       "note": "Every known round of a Turkish startup since 2008, with what the company does and its website. A round from elsewhere names its page in `source`"
     },
     "turkeyExits": {
-      "count": 129,
+      "count": 130,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-exits.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/turkey-exits.csv",
       "credit": "Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
@@ -581,10 +581,10 @@
       "note": "Independent AI startups from the open list awesome-ai-startups (CC0), newest first."
     },
     "technoparks": {
-      "count": 11420,
+      "count": 11485,
       "parks": 83,
       "turkey": {
-        "count": 11090,
+        "count": 11155,
         "parks": 79
       },
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/technoparks.json",
@@ -627,10 +627,10 @@
       "note": "Our estimate of who raises next, with how earlier ones did. Not investment advice"
     },
     "alumni": {
-      "count": 2816,
-      "places": 228,
+      "count": 2824,
+      "places": 229,
       "turkey": {
-        "count": 149,
+        "count": 155,
         "places": 41
       },
       "read": 9734,
@@ -652,7 +652,7 @@
       "note": "European rounds of the last 24 months by stage, sector and country, the middle round per year, and how many startups raise again, next to what published reports say"
     },
     "search": {
-      "count": 41166,
+      "count": 41167,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/search.json"
     },
     "live": {
@@ -739,7 +739,7 @@
       {
         "name": "turkeyraised",
         "slug": "turkeyraised",
-        "count": 880,
+        "count": 881,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/turkeyraised.json"
       },
       {
@@ -2997,6 +2997,12 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2022-1.json"
       },
       {
+        "name": "Started by people of other startups",
+        "slug": "started-by-people-of-other-startups",
+        "count": 14,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/started-by-people-of-other-startups.json"
+      },
+      {
         "name": "Mena 4",
         "slug": "mena-4",
         "count": 13,
@@ -3109,12 +3115,6 @@
         "slug": "visa-innovation-program",
         "count": 13,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/visa-innovation-program.json"
-      },
-      {
-        "name": "Started by people of other startups",
-        "slug": "started-by-people-of-other-startups",
-        "count": 13,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/started-by-people-of-other-startups.json"
       },
       {
         "name": "Techstars London Powered by Polygon",
@@ -6285,7 +6285,7 @@
       {
         "name": "Turkey",
         "slug": "turkey",
-        "count": 2147,
+        "count": 2148,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/turkey.json"
       },
       {

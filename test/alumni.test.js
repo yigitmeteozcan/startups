@@ -44,6 +44,14 @@ test('where founders worked: only what says they worked there', () => {
   assert.equal(workedAt('Previously at Palantir.')[0].said, 'Previously at Palantir.');
 });
 
+test('the mafia page asks who raised, may raise or hires with what the data says', () => {
+  const read = (f) => require('node:fs').readFileSync(require('node:path').join(__dirname, '..', f), 'utf8');
+  const asked = [...read('docs/alumni.html').matchAll(/data-now="(\w+)"/g)].map((m) => m[1]);
+  assert.deepEqual(asked, ['raised', 'soon', 'hiring']);
+  const now = read('docs/alumni.js').match(/const NOW = \{(.*)\};/)[1];
+  for (const k of asked) assert.ok(now.includes(`${k}: (x)`), k);
+});
+
 test('founder mafias: each founder once, newest first, with what became of the startup', () => {
   const co = (id, more) => ({ id, name: id, description: 'Does things', year: 2026, country: 'United States', founders: [{ name: 'Ann', bio: 'ex-Stripe', linkedin: 'https://linkedin.com/in/ann' }], ...more });
   const d = alumni([co('old', { year: 2015, status: 'acquired' }), co('new', { founders: [{ name: 'Ann', bio: 'ex-Stripe', linkedin: 'https://linkedin.com/in/ann' }, { name: 'Di', bio: 'ex-Stripe', linkedin: 'https://www.linkedin.com/in/di/' }] }), co('Rippling', { year: 2017, founders: [{ name: 'Di D.', bio: 'Worked at Google.', linkedin: 'https://linkedin.com/in/di' }] }), co('copy', { foundersFrom: 'new' }), co('none', { founders: [{ name: 'Bo' }] }), co('intern', { year: 2020, founders: [{ name: 'Cy', bio: 'Interned at Stripe.', linkedin: 'https://linkedin.com/in/cy' }] })]);

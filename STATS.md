@@ -4,12 +4,12 @@ _Auto-generated from the dataset on 2026-12-29._
 
 | Metric | Count |
 |---|---|
-| Startups | **37,747** |
-| Portfolio entries (a startup in two accelerators has two) | **41,166** |
+| Startups | **37,748** |
+| Portfolio entries (a startup in two accelerators has two) | **41,167** |
 | 🦄 Unicorns ($1B+) | **427** |
 | 💰 Exits | **3945** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **25,569** |
+| 👤 Founder profiles | **25,575** |
 | Current session | **0** |
 
 ## By source
@@ -27,7 +27,7 @@ _Auto-generated from the dataset on 2026-12-29._
 | antler | 1,119 |
 | kima | 1,015 |
 | a16z | 900 |
-| turkeyraised | 880 |
+| turkeyraised | 881 |
 | startx | 876 |
 | sosv | 793 |
 | ef | 546 |
@@ -107,7 +107,7 @@ _Auto-generated from the dataset on 2026-12-29._
 1. **United States** — 16605
 2. **Japan** — 3135
 3. **Spain** — 2941
-4. **Turkey** — 2147
+4. **Turkey** — 2148
 5. **United Kingdom** — 1797
 6. **France** — 1342
 7. **Canada** — 1243

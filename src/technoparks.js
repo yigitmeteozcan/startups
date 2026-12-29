@@ -1130,6 +1130,12 @@ function yearFrom(src, website) {
   return (SAYS.find(([, re]) => re.test(host)) || ['page'])[0];
 }
 
+// The company page its own website links, or the one that shows its address in the park.
+function linkedinOf(site, c) {
+  const url = (site.social && site.social.linkedin) || ((c.foundAt || []).find((x) => x.by === 'linkedin' && /linkedin\.com\/company\//.test(x.url)) || {}).url;
+  return url ? { linkedin: url } : {};
+}
+
 // Puts on what is known today: the startup here with the same website, how old the
 // company is by now, and what its own home page says about it.
 function completeTechnoparks(rootDir, companies, websites, rounds = [], found = {}, { past = [], raisers = {}, exits = [] } = {}) {
@@ -1196,7 +1202,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
       ...((([x]) => (x ? { exit: { date: x.date, by: x.by, ...(x.valueEur ? { valueEur: x.valueEur } : {}), url: x.url } } : {}))(sold.get(c.id) || [])),
       ...(projects.has(c.id) ? { eu: projects.get(c.id) } : {}),
       ...(patents.has(c.id) ? { patents: patents.get(c.id) } : {}),
-      ...(s.social && s.social.linkedin ? { linkedin: s.social.linkedin } : {}),
+      ...linkedinOf(s, c),
       ...(s.social && s.social.twitter ? { twitter: s.social.twitter } : {}),
       ...(s.contactEmail ? { contactEmail: s.contactEmail } : {}),
       ...(s.websiteStatus && s.websiteStatus !== 'ok' ? { websiteStatus: s.websiteStatus } : {}),
