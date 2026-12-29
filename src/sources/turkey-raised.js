@@ -29,6 +29,7 @@ const NAMES = {
   'Kulunk Teknoloji': 'Külünk Makine',   'HepsiBurada.com': 'Hepsiburada', CicekSepeti: 'Çiçeksepeti', Fundbulucu: 'Fonbulucu', 'iyzi payments': 'iyzico', 'adMingle - Share Your Passion!': 'adMingle',
   'Reachpod - Inovaktif Bilisim': 'Reachpod', 'Obilet.com': 'Obilet', 'Nerde içek': 'Nerde İçek', Dusyeri: 'Düşyeri', Dugun: 'Düğün.com', Odeal: 'Ödeal', Iletmen: 'İletmen', Incir: 'İncir', 'Demiroren Robotik': 'Demirören Robotik',
   'Lastik Borsasi': 'Lastik Borsası', 'Nesa Havacilik': 'Nesa Havacılık', 'App On Yazilim': 'App On Yazılım', 'Geoco Yazilim': 'Geoco Yazılım', 'Palinga Yazilim': 'Palinga Yazılım', 'Hemen Kiralik': 'Hemen Kiralık', Yapisoft: 'Yapısoft', KrediKarti: 'Kredi Kartı',
+  VOLE: 'Vole', Hotelrunner: 'HotelRunner',
   'Boutique Experiences': 'Boutiquexperiences', Tasit: 'Taşıt.com', Annelutfen: 'Anne Lütfen',
 };
 // A line that lost its first letters on the way, or says nothing about the company.

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:22:25.878Z",
+  "generatedAt": "2026-12-29T19:47:02.945Z",
   "sources": [
     {
       "name": "500",
@@ -95,10 +95,10 @@
       "name": "turkeyraised",
       "label": "Turkish startups with a round or exit",
       "site": "https://yigitmeteozcan.github.io/startups/funding.html?in=turkey",
-      "count": 908,
+      "count": 909,
       "status": "live",
-      "lastLiveFetch": "2026-12-29T18:04:17.992Z",
-      "note": ""
+      "lastLiveFetch": "2026-12-29T19:45:54.191Z",
+      "note": "1 new"
     },
     {
       "name": "a16z",
@@ -454,11 +454,11 @@
   ],
   "cdn": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data",
   "raw": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data",
-  "total": 41196,
+  "total": 41197,
   "startups": 37764,
   "endpoints": {
     "all": {
-      "count": 41196,
+      "count": 41197,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json",
       "csv": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.csv",
       "xlsx": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.xlsx"
@@ -492,7 +492,7 @@
       "atom": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.xml"
     },
     "founders": {
-      "count": 25620,
+      "count": 25632,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/founders.json"
     },
     "turkeyJobs": {
@@ -658,7 +658,7 @@
       "note": "European rounds of the last 24 months by stage, sector and country, the middle round per year, and how many startups raise again, next to what published reports say"
     },
     "search": {
-      "count": 41196,
+      "count": 41197,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/search.json"
     },
     "live": {
@@ -739,7 +739,7 @@
       {
         "name": "turkeyraised",
         "slug": "turkeyraised",
-        "count": 908,
+        "count": 909,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/turkeyraised.json"
       },
       {
@@ -1223,7 +1223,7 @@
       {
         "name": "Raised a round in Turkey",
         "slug": "raised-a-round-in-turkey",
-        "count": 822,
+        "count": 821,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/raised-a-round-in-turkey.json"
       },
       {
@@ -2379,6 +2379,12 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/iterative-winter-2024.json"
       },
       {
+        "name": "Started by people of other startups",
+        "slug": "started-by-people-of-other-startups",
+        "count": 22,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/started-by-people-of-other-startups.json"
+      },
+      {
         "name": "R/GA Accelerator, powered by Techstars",
         "slug": "r-ga-accelerator-powered-by-techstars",
         "count": 21,
@@ -2503,12 +2509,6 @@
         "slug": "hax-2022",
         "count": 20,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/hax-2022.json"
-      },
-      {
-        "name": "Started by people of other startups",
-        "slug": "started-by-people-of-other-startups",
-        "count": 20,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/started-by-people-of-other-startups.json"
       },
       {
         "name": "Colliers Proptech Accelerator Powered by Techstars",
@@ -6273,7 +6273,7 @@
       {
         "name": "United States",
         "slug": "united-states",
-        "count": 16605,
+        "count": 16606,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json"
       },
       {
@@ -6291,7 +6291,7 @@
       {
         "name": "Turkey",
         "slug": "turkey",
-        "count": 2175,
+        "count": 2176,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/turkey.json"
       },
       {

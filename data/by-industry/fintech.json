@@ -159408,7 +159408,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Taavi Tamkivi",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jeff McClelland",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sergei Rumjantsev",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/salvtechnology",
       "twitter": "",
@@ -159423,7 +159439,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "known"
+    "countryVia": "news",
+    "foundersVia": "news"
   },
   {
     "source": "seedcamp",
@@ -173136,7 +173153,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mikael Hussain",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sven Perkmann",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Filip Polhem",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/anyfin",
       "twitter": "",
@@ -173150,7 +173183,8 @@
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "foundersVia": "news"
   },
   {
     "source": "northzone",
@@ -178016,12 +178050,14 @@
     "id": "workup-bakiyem",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-bakiyem"
+      "turkeyprograms-bakiyem",
+      "turkeyraised-bakiyem"
     ],
-    "foundersVia": "news"
+    "foundersFrom": "turkeyraised-bakiyem"
   },
   {
     "source": "workup",
@@ -179807,12 +179843,14 @@
     "id": "turkeyprograms-bakiyem",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-bakiyem"
+      "workup-bakiyem",
+      "turkeyraised-bakiyem"
     ],
-    "foundersVia": "news"
+    "foundersFrom": "turkeyraised-bakiyem"
   },
   {
     "source": "turkeyprograms",
@@ -184488,8 +184526,7 @@
         ],
         "url": "https://funding.tech.eu/deals/EEAB1980-9514-4B49-A956-0638994A653E"
       }
-    ],
-    "foundersVia": "news"
+    ]
   },
   {
     "source": "turkeyraised",
@@ -185004,7 +185041,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Emre Ertan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Seçkin Çağlın",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sırrı Perek",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Buğra Çakmak",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cenoaapp",
       "twitter": "https://x.com/cenoaapp",
@@ -185032,7 +185090,8 @@
         ],
         "url": "https://funding.tech.eu/deals/48AA3CF6-ADC3-4FE3-B6BE-97D4ADFED1D5"
       }
-    ]
+    ],
+    "foundersVia": "news"
   },
   {
     "source": "turkeyraised",

@@ -143817,12 +143817,14 @@
     "id": "turkeyprograms-bakiyem",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-bakiyem"
+      "workup-bakiyem",
+      "turkeyraised-bakiyem"
     ],
-    "foundersVia": "news"
+    "foundersFrom": "turkeyraised-bakiyem"
   },
   {
     "source": "turkeyprograms",
@@ -147139,10 +147141,11 @@
       "Software"
     ],
     "year": 2023,
-    "program": "Raised a round in Turkey",
+    "program": "Started by people of other startups",
     "programSlugs": [
       "turkeyraised"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -147539,8 +147542,7 @@
         ],
         "url": "https://funding.tech.eu/deals/2B737A3E-841B-457C-919A-99DD7DF4DFB2"
       }
-    ],
-    "foundersVia": "news"
+    ]
   },
   {
     "source": "turkeyraised",
@@ -149837,8 +149839,7 @@
         ],
         "url": "https://funding.tech.eu/deals/99296CE6-5792-4F32-881C-864132239A82"
       }
-    ],
-    "foundersVia": "news"
+    ]
   },
   {
     "source": "turkeyraised",
@@ -149903,8 +149904,7 @@
         ],
         "url": "https://funding.tech.eu/deals/EEAB1980-9514-4B49-A956-0638994A653E"
       }
-    ],
-    "foundersVia": "news"
+    ]
   },
   {
     "source": "turkeyraised",
@@ -153888,7 +153888,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Emre Ertan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Seçkin Çağlın",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sırrı Perek",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Buğra Çakmak",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cenoaapp",
       "twitter": "https://x.com/cenoaapp",
@@ -153916,7 +153937,8 @@
         ],
         "url": "https://funding.tech.eu/deals/48AA3CF6-ADC3-4FE3-B6BE-97D4ADFED1D5"
       }
-    ]
+    ],
+    "foundersVia": "news"
   },
   {
     "source": "turkeyraised",

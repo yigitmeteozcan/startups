@@ -26858,7 +26858,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Emre Talay",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Orkhan Abdullayev",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nicolas Thouzeau",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/payrails",
       "twitter": "https://twitter.com/Payrails_com",
@@ -26920,6 +26936,7 @@
     "wikidata": "Q137211152",
     "founded": 2021,
     "foundedVia": "Wikidata",
+    "foundersVia": "news",
     "raiseSoon": {
       "months": 6,
       "chance": 10,

@@ -255375,7 +255375,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andi Peng",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Georges Harik",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/humansand",
@@ -255386,10 +255397,12 @@
       "country": ""
     },
     "id": "svangel-humans",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "news",
+    "foundersVia": "news"
   },
   {
     "source": "svangel",

@@ -462,9 +462,11 @@ const isTop = (c) => Boolean(c && over(c) !== 'Closed' && (c.isUnicorn || over(c
 // founders together, not of this one.
 function fromNews(companies, funding, press, sites = new Map()) {
   const byId = new Map(companies.map((c) => [c.id, c]));
+  // A Turkish startup without an id here: its own record, by name.
+  const turkish = new Map(companies.filter((c) => c.country === 'Turkey' && c.source === 'turkeyraised').map((c) => [fold(c.name), c]));
   const out = [];
   for (const s of press.startups) {
-    const c = s.id && byId.get(s.id);
+    const c = s.id ? byId.get(s.id) : s.country === 'Turkey' ? turkish.get(fold(s.startup)) : null;
     const rounds = c && c.rounds && c.rounds.length ? c.rounds : funding.filter((r) => fold(r.company) === fold(s.funding || s.startup) && (!r.country || r.country === s.country));
     const row = { ...(s.top || isTop(c) ? { top: true } : {}), startup: c ? c.name : s.startup, ...(c ? { id: c.id } : {}), what: s.what, year: s.year || null, ...(s.country ? { country: s.country } : {}), ...((c && over(c)) || s.over ? { over: (c && over(c)) || s.over } : {}) };
     const more = { ...facts({ ...(c || {}), website: s.website || (c && c.website) || (s.country === 'Turkey' && sites.get(fold(s.funding || s.startup))) }, rounds), by: { name: s.source, url: s.url } };

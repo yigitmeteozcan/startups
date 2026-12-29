@@ -166,3 +166,15 @@ test('a Turkish startup of the mafia page did not begin after its first round', 
   assert.ok(seen.length > 20, `${seen.length} with a round`);
   for (const s of seen) assert.ok(s.year <= Number(first.get(s.startup).slice(0, 4)), `${s.startup}: ${s.year}, first round ${first.get(s.startup)}`);
 });
+
+test('a Turkish startup of the mafias is tied to its own record, by name when no id is given', () => {
+  const companies = [
+    { id: 'turkeyraised-abc', source: 'turkeyraised', name: 'ABC Oyun', country: 'Turkey', website: 'https://abc.example', rounds: [{ date: '2025-01-01', amountEur: 5 }] },
+    { id: 'techstars-abc', source: 'techstars', name: 'ABC Oyun', country: 'United States', website: 'https://other.example' },
+  ];
+  const press = { places: {}, startups: [{ startup: 'ABC Oyun', year: 2024, country: 'Turkey', what: 'Games', source: 'S', url: 'https://s.example/a', at: ['peak'], said: 'From Peak.', people: [{ name: 'A B' }] }] };
+  const [p] = alumni(companies, { press }).people;
+  assert.equal(p.id, 'turkeyraised-abc');
+  assert.equal(p.website, 'https://abc.example');
+  assert.equal(p.round.date, '2025-01-01');
+});

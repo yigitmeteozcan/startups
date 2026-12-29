@@ -5,11 +5,11 @@ _Auto-generated from the dataset on 2026-12-29._
 | Metric | Count |
 |---|---|
 | Startups | **37,764** |
-| Portfolio entries (a startup in two accelerators has two) | **41,196** |
+| Portfolio entries (a startup in two accelerators has two) | **41,197** |
 | 🦄 Unicorns ($1B+) | **427** |
 | 💰 Exits | **3945** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **25,620** |
+| 👤 Founder profiles | **25,632** |
 | Current session | **0** |
 
 ## By source
@@ -26,7 +26,7 @@ _Auto-generated from the dataset on 2026-12-29._
 | cdl | 1,923 |
 | antler | 1,119 |
 | kima | 1,015 |
-| turkeyraised | 908 |
+| turkeyraised | 909 |
 | a16z | 900 |
 | startx | 876 |
 | sosv | 793 |
@@ -104,10 +104,10 @@ _Auto-generated from the dataset on 2026-12-29._
 ```
 
 ## Top countries
-1. **United States** — 16605
+1. **United States** — 16606
 2. **Japan** — 3135
 3. **Spain** — 2943
-4. **Turkey** — 2175
+4. **Turkey** — 2176
 5. **United Kingdom** — 1797
 6. **France** — 1342
 7. **Canada** — 1243
@@ -147,7 +147,7 @@ _Auto-generated from the dataset on 2026-12-29._
 7. **Kima Ventures** — 1015
 8. **Andreessen Horowitz portfolio** — 900
 9. **StartX** — 876
-10. **Raised a round in Turkey** — 822
+10. **Raised a round in Turkey** — 821
 11. **EIC Accelerator** — 778
 12. **Entrepreneur First** — 546
 13. **Creative Destruction Lab Toronto** — 496
