@@ -33,6 +33,7 @@ const NAMES = {
 };
 // A line that lost its first letters on the way, or says nothing about the company.
 const LINES = {
+  Alfateksan: 'Navigation units that work without GPS, and motion sensors, for defence.',
   kolsara: 'Appointment platform for imaging centers, private laboratories and veterinary imaging centers.',
   'Bir Bilene Sor': 'Questions and answers for pupils who prepare for exams.', 'Drive YOYO': 'Car sharing: take a car and leave it.',
   'Loom Games': 'Mobile puzzle games, Pixel Flow among them; valued above $1 billion when Scopely took a majority in 2026.', Rollic: 'Hyper-casual mobile games.', Alictus: 'Casual mobile games.', Arvento: 'Vehicle tracking and fleet management.',

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:48:22.640Z",
+  "generatedAt": "2026-12-29T18:02:26.021Z",
   "sources": [
     {
       "name": "500",
@@ -95,9 +95,9 @@
       "name": "turkeyraised",
       "label": "Turkish startups with a round or exit",
       "site": "https://yigitmeteozcan.github.io/startups/funding.html?in=turkey",
-      "count": 906,
+      "count": 908,
       "status": "live",
-      "lastLiveFetch": "2026-12-29T15:23:33.655Z",
+      "lastLiveFetch": "2026-12-29T18:01:34.871Z",
       "note": "2 new"
     },
     {
@@ -454,11 +454,11 @@
   ],
   "cdn": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data",
   "raw": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data",
-  "total": 41194,
-  "startups": 37763,
+  "total": 41196,
+  "startups": 37764,
   "endpoints": {
     "all": {
-      "count": 41194,
+      "count": 41196,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json",
       "csv": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.csv",
       "xlsx": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.xlsx"
@@ -492,7 +492,7 @@
       "atom": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.xml"
     },
     "founders": {
-      "count": 25607,
+      "count": 25610,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/founders.json"
     },
     "jobs": {
@@ -581,10 +581,10 @@
       "note": "Independent AI startups from the open list awesome-ai-startups (CC0), newest first."
     },
     "technoparks": {
-      "count": 11726,
+      "count": 11747,
       "parks": 83,
       "turkey": {
-        "count": 11396,
+        "count": 11417,
         "parks": 79
       },
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/technoparks.json",
@@ -652,7 +652,7 @@
       "note": "European rounds of the last 24 months by stage, sector and country, the middle round per year, and how many startups raise again, next to what published reports say"
     },
     "search": {
-      "count": 41194,
+      "count": 41196,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/search.json"
     },
     "live": {
@@ -733,7 +733,7 @@
       {
         "name": "turkeyraised",
         "slug": "turkeyraised",
-        "count": 906,
+        "count": 908,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-source/turkeyraised.json"
       },
       {
@@ -981,7 +981,7 @@
       {
         "name": "2022",
         "slug": "2022",
-        "count": 2937,
+        "count": 2938,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-year/2022.json"
       },
       {
@@ -1217,7 +1217,7 @@
       {
         "name": "Raised a round in Turkey",
         "slug": "raised-a-round-in-turkey",
-        "count": 821,
+        "count": 822,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/raised-a-round-in-turkey.json"
       },
       {
@@ -2499,6 +2499,12 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/hax-2022.json"
       },
       {
+        "name": "Started by people of other startups",
+        "slug": "started-by-people-of-other-startups",
+        "count": 20,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/started-by-people-of-other-startups.json"
+      },
+      {
         "name": "Colliers Proptech Accelerator Powered by Techstars",
         "slug": "colliers-proptech-accelerator-powered-by-techstars",
         "count": 19,
@@ -2581,12 +2587,6 @@
         "slug": "iterative-summer-2022",
         "count": 19,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/iterative-summer-2022.json"
-      },
-      {
-        "name": "Started by people of other startups",
-        "slug": "started-by-people-of-other-startups",
-        "count": 19,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/started-by-people-of-other-startups.json"
       },
       {
         "name": "Disney Accelerator, powered by Techstars",
@@ -6285,7 +6285,7 @@
       {
         "name": "Turkey",
         "slug": "turkey",
-        "count": 2173,
+        "count": 2175,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/turkey.json"
       },
       {
@@ -7235,7 +7235,7 @@
       {
         "name": "HRtech",
         "slug": "hrtech",
-        "count": 511,
+        "count": 512,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/hrtech.json"
       },
       {
@@ -7415,7 +7415,7 @@
       {
         "name": "Software",
         "slug": "software",
-        "count": 281,
+        "count": 282,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/software.json"
       },
       {

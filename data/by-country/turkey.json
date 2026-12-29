@@ -55588,10 +55588,12 @@
     "id": "turkeyprograms-twiser",
     "country": "Turkey",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "turkeyraised"
     ],
     "sameAs": [
-      "plugandplay-twiser"
+      "plugandplay-twiser",
+      "turkeyraised-twiser"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -71573,7 +71575,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Berkay Özuygur",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -88391,7 +88399,7 @@
     "name": "MotionWorks",
     "description": "Video and advertising infrastructure.",
     "logo": "",
-    "website": "",
+    "website": "https://www.mworks.com",
     "sourceUrl": "https://funding.tech.eu/deals/3DF71DAA-7150-41F1-AFDB-E7BF95300EBA",
     "location": "Turkey",
     "region": "",
@@ -88404,6 +88412,7 @@
     "programSlugs": [
       "turkeyraised"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -93572,6 +93581,65 @@
     ]
   },
   {
+    "id": "turkeyraised-twiser",
+    "source": "turkeyraised",
+    "name": "Twiser",
+    "description": "Performance and goal (OKR) software for HR teams, with AI.",
+    "logo": "",
+    "website": "https://twiser.com",
+    "sourceUrl": "https://webrazzi.com/2022/09/23/twiser-20-milyon-dolar-degerleme-uzerinden-yatirim-aldi/",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HRtech",
+      "Software"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/twiseroperatingsystem",
+      "twitter": "https://x.com/TwiserApp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [
+      "plugandplay",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "plugandplay-twiser",
+      "turkeyprograms-twiser"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-09-23",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Plug and Play"
+        ],
+        "url": "https://webrazzi.com/2022/09/23/twiser-20-milyon-dolar-degerleme-uzerinden-yatirim-aldi/",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
     "source": "turkeyraised",
     "name": "VavaCars",
     "description": "Second-hand vehicle buying and selling online trading platform.",
@@ -93760,7 +93828,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tolga Kabataş",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -110034,48 +110108,6 @@
   },
   {
     "source": "turkeyraised",
-    "name": "Roombadi",
-    "description": "Finds you a flatmate",
-    "logo": "",
-    "website": "https://roombadi.com/tr",
-    "sourceUrl": "https://egirisim.com/2023/10/26/ev-arkadasi-bulabileceginiz-roombadi-2-milyon-dolar-degerleme-uzerinden-yatirim-aldi/",
-    "location": "Turkey",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": "",
-    "program": "Started by people of other startups",
-    "programSlugs": [
-      "turkeyraised"
-    ],
-    "founded": 2023,
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Bahattin Öktemer",
-        "role": "Founder",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Turkey"
-    },
-    "id": "turkeyraised-roombadi",
-    "firstSeen": "2026-12-29",
-    "country": "Turkey",
-    "alsoIn": []
-  },
-  {
-    "source": "turkeyraised",
     "name": "Playabit",
     "description": "Casual puzzle games, a studio opened with Wildlife Studios",
     "logo": "",
@@ -110265,6 +110297,90 @@
       "country": "Turkey"
     },
     "id": "turkeyraised-resmo",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Roombadi",
+    "description": "Finds you a flatmate",
+    "logo": "",
+    "website": "https://roombadi.com/tr",
+    "sourceUrl": "https://swipeline.co/ev-arkadasi-bulmaya-yardimci-olan-roombadi-2-milyon-dolar-degerlemeyle-yatirim-aldi/",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Started by people of other startups",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2021,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Bahattin Öktemer",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-roombadi",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "id": "turkeyraised-stardust-games",
+    "source": "turkeyraised",
+    "name": "Stardust Games",
+    "description": "Mobile games",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2021/10/12/ludus-girisim-studyosu-3-tanesi-yerli-olmak-uzere-toplam-5-oyun-girisimine-yatirim-yapti/",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Started by people of other startups",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2021,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Berkay Soyer",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
     "firstSeen": "2026-12-29",
     "country": "Turkey",
     "alsoIn": []
@@ -110559,7 +110675,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "turkeyraised-osevio",
     "source": "turkeyraised",
     "name": "Osevio",
     "description": "Online shop for designed flower arrangements",
@@ -110596,6 +110711,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "turkeyraised-osevio",
     "firstSeen": "2026-12-29",
     "country": "Turkey",
     "alsoIn": []
@@ -110663,7 +110779,6 @@
     "alsoIn": []
   },
   {
-    "id": "turkeyraised-ipara",
     "source": "turkeyraised",
     "name": "iPara",
     "description": "Online payments with buyer protection",
@@ -110705,6 +110820,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "turkeyraised-ipara",
     "firstSeen": "2026-12-29",
     "country": "Turkey",
     "alsoIn": []
