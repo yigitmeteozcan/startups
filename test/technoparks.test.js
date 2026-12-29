@@ -211,7 +211,9 @@ test('funding: a fact read elsewhere counts only while the feed says what it sai
 test('technoparks: a line in English for a Turkish page, nothing for an empty one, only while the page says the same', () => {
   const texts = { a: { was: 'Yapay zekâ ile', en: 'AI for farms.', sector: 'Food & Agriculture' }, b: { was: 'Welcome', drop: true } };
   assert.deepEqual(T.told('a', 'Yapay zekâ ile tarım', texts), { description: 'AI for farms.', descriptionOriginal: 'Yapay zekâ ile tarım' });
-  assert.deepEqual(T.told('a', 'Yeni bir sayfa', texts), { description: 'Yeni bir sayfa' });
+  assert.deepEqual(T.told('a', 'Yeni bir sayfa', texts), { description: 'AI for farms.', descriptionOriginal: 'Yeni bir sayfa' }, 'new words in Turkish: our English line stays');
+  assert.deepEqual(T.told('a', 'Now we make pumps for the sea', texts), { description: 'Now we make pumps for the sea' }, 'new words in English are shown');
+  assert.ok(T.inTurkish('Dental yazıcı ve reçine üretimi') && !T.inTurkish('Mühendislik software for the energy sector') && !T.inTurkish('Drones.'));
   assert.deepEqual(T.told('b', 'Welcome to our page', texts), {});
   assert.deepEqual(T.told('c', '', texts), {});
   assert.deepEqual(T.told('f', 'Home. Welcome', { f: { was: 'Home', drop: true, en: 'Makes pumps.' } }), { description: 'Makes pumps.' }, 'their words say nothing, ours do');

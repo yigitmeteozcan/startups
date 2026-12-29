@@ -647,7 +647,7 @@ function entry(parkId, raw, seenAt) {
   return { name, legalName, sector: sector || sectorFromName(legalName), sectorFrom: sector ? 'park' : 'name', website, founded: raw.founded || null, team: raw.team || null, incubator: Boolean(raw.incubator), parks: [parkId], addedAt: seenAt };
 }
 // One firm, written in ways no rule would join.
-const SAME_FIRM = { mesebilisimyazilimmekatronikegitim: 'mesebilisimyazilim', jetteknoloji: 'jetborsateknoloji', mehirapp: 'mehirbilisimteknolojileri', onediobilisimmedyatekn: 'onediobilisimyazilimmedyateknoloji', threatmonit: 'threatmon', malwationthreatzone: 'malwation', timereactoryapayzekasistemleri: 'timereactor', artificaxtechnologies: 'artificaxbilisim', gisoft: 'baldembilisim', snibilisimteknolojileri: 'snibilisimteknoloji', archtechnology: 'archteknoloji', prientesoftwareyazilim: 'priente', kftbilisim: 'kftbilisimsistemleri', i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
+const SAME_FIRM = { mglbilimsel: 'mglnaturalproducts', binfogis: 'bmuhendislikyazilimdonanim', mesebilisimyazilimmekatronikegitim: 'mesebilisimyazilim', jetteknoloji: 'jetborsateknoloji', mehirapp: 'mehirbilisimteknolojileri', onediobilisimmedyatekn: 'onediobilisimyazilimmedyateknoloji', threatmonit: 'threatmon', malwationthreatzone: 'malwation', timereactoryapayzekasistemleri: 'timereactor', artificaxtechnologies: 'artificaxbilisim', gisoft: 'baldembilisim', snibilisimteknolojileri: 'snibilisimteknoloji', archtechnology: 'archteknoloji', prientesoftwareyazilim: 'priente', kftbilisim: 'kftbilisimsistemleri', i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
   zenithfpv: 'zenithteknikenerji', tei: 'tusasmotorsanayiiastubitakmamteknolojiserbestbolgesi', krontech: 'kron', kronteknoloji: 'kron',
   // One firm under its brand and under its legal name, on one website.
   startupfonkitlefonlama: 'startupfonkitlefonlamaplatformu', istanbulcekirdek: 'istanbulcekirdekarastirmagelistirmeveyazilimdanismanlik', smartalpha: 'smartalfateknoloji', tdkteknoloji: 'tasitdinamigikontrolteknolojileri', inofatechnology: 'inofateknoloji', maroteknoloji: 'marouluslararasibilgiteknolojileridanismanlikgelistirmedestekhizmetleri', drampaai: 'drampagorseliletisim', resimlifilimanimasyonstudyosu: 'resimlifilimproduksiyon', gmteknoloji: 'gmargebilisimdanismanlikreklamcilik', anova: 'anovaargeteknolojileri',
@@ -1071,6 +1071,10 @@ function spelled(name, texts) {
 // English for a page in Turkish, the sector it works in, and texts that say nothing
 // or are somebody else's. A line counts as long as the page still begins the same way.
 const TEXTS = require('./data/technopark-texts.json');
+const TR_WORDS = /(?<!\p{L})(ve|ile|için|bir|olarak|yazılım\p{L}*|geliştir\p{L}*|sistemler\p{L}*|çözümler\p{L}*|hizmet\p{L}*|uygulama\p{L}*|üretim\p{L}*|mühendisli\p{L}*|danışmanlı\p{L}*|firması|teknolojiler\p{L}*|sunuyoruz|sunar|tasarım\p{L}*|programı|platformu|şirketi|dijital|daha|yapay|zek[aâ]\p{L}*|merkezi|eğitim\p{L}*)(?!\p{L})/giu;
+const EN_WORDS = /\b(the|and|for|of|with|that|from|to|in|on|a|an|is|are|software|company|makes)\b/gi;
+// Written in Turkish: more of its small words are Turkish than English.
+const inTurkish = (text) => { const tr = (text.match(TR_WORDS) || []).length; return tr > 0 && tr > (text.match(EN_WORDS) || []).length; };
 function told(id, about, texts = TEXTS) {
   const note = texts[id];
   // A line of ours for a site that says nothing about itself: only while it says nothing.
@@ -1078,6 +1082,8 @@ function told(id, about, texts = TEXTS) {
   if (note && note.en && !note.was && (!about || note.src)) return { description: note.en, ...(note.src ? { source: note.src } : {}) };
   // Its site does not open today, or says nothing any more: what it said when we read it.
   if (note && note.en && !about && note.site !== 'other') return { description: note.en };
+  // The page has new words, in Turkish still: our English line stays until we read it again.
+  if (note && note.en && note.was && !note.drop && note.site !== 'other' && !about.startsWith(note.was) && inTurkish(about)) return { description: note.en, ...(note.alone ? {} : { descriptionOriginal: about }) };
   if (!note || !about.startsWith(note.was)) return about ? { description: whole(about) } : {};
   if (note.drop) return note.en ? { description: note.en } : {};
   if (!note.en) return { description: whole(about) };
@@ -1235,4 +1241,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { yearFrom, addFound, placeParks, euOf, marketOf, told, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, bySite, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, withMore, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
+module.exports = { yearFrom, addFound, placeParks, euOf, marketOf, told, inTurkish, whole, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, bySite, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, withMore, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
