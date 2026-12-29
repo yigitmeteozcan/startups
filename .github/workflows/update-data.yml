@@ -2,8 +2,14 @@ name: Update dataset
 
 on:
   schedule:
-    - cron: '17 6 * * *' # daily at 06:17 UTC
-  workflow_dispatch: {} # allow manual runs
+    - cron: '17 6 * * *' # GitHub starts it hours late; Keep fresh (keep-fresh.yml) fills in
+  workflow_dispatch:
+    inputs:
+      xlsx:
+        description: Write all.xlsx anew now, or weekly as the timed runs do
+        default: always
+        type: choice
+        options: [always, weekly]
 
 permissions:
   contents: write
@@ -49,8 +55,8 @@ jobs:
           # Optional. Without it, Techstars is scraped in a headless browser.
           TYPESENSE_API_KEY: ${{ secrets.TYPESENSE_API_KEY }}
           # all.xlsx is a large binary git can't delta-compress: rewrite it
-          # weekly on scheduled runs (manual runs always rewrite it).
-          XLSX_REFRESH: ${{ github.event_name == 'workflow_dispatch' && 'always' || 'weekly' }}
+          # weekly on scheduled runs (manual runs rewrite it unless told otherwise).
+          XLSX_REFRESH: ${{ inputs.xlsx || 'weekly' }}
         run: npm run fetch:data
 
       - name: Commit updated data
@@ -119,3 +125,27 @@ jobs:
         run: |
           echo "::warning::Not fetched live for 3+ days: ${ALERT}. Committed records were kept; see the job summary for the reason."
           echo "### ⚠️ Stale sources: ${ALERT}" >> "$GITHUB_STEP_SUMMARY"
+
+  # Another data job may be late by now (see keep-fresh.yml).
+  next:
+    needs: update
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write # to start it
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          sparse-checkout: scripts
+          persist-credentials: false
+      - name: Start what is late
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+          ME: ${{ github.run_id }}
+          RESULT: ${{ needs.update.result }}
+        run: node scripts/keep-fresh.js

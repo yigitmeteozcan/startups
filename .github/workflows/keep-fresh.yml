@@ -1,0 +1,60 @@
+name: Keep fresh
+
+# Starts whichever data job is late (scripts/keep-fresh.js). GitHub leaves out most runs of
+# a job that is asked for every ten minutes, but it does run a daily one every day. So
+# each hour has a daily line of its own. The data jobs also look for the next one when they end.
+# This job itself takes seconds and changes nothing in the repository.
+on:
+  schedule:
+    - cron: '3,13,23,33,43,53 * * * *'
+    - cron: '7 0 * * *'
+    - cron: '41 1 * * *'
+    - cron: '19 2 * * *'
+    - cron: '53 3 * * *'
+    - cron: '11 4 * * *'
+    - cron: '37 5 * * *'
+    - cron: '23 6 * * *'
+    - cron: '49 7 * * *'
+    - cron: '13 8 * * *'
+    - cron: '43 9 * * *'
+    - cron: '29 10 * * *'
+    - cron: '56 11 * * *'
+    - cron: '9 12 * * *'
+    - cron: '47 13 * * *'
+    - cron: '17 14 * * *'
+    - cron: '51 15 * * *'
+    - cron: '27 16 * * *'
+    - cron: '39 17 * * *'
+    - cron: '5 18 * * *'
+    - cron: '33 19 * * *'
+    - cron: '21 20 * * *'
+    - cron: '57 21 * * *'
+    - cron: '14 22 * * *'
+    - cron: '44 23 * * *'
+  workflow_dispatch: {}
+
+permissions: {}
+
+concurrency:
+  group: keep-fresh
+  cancel-in-progress: false
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write # to start the other jobs
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          sparse-checkout: scripts
+          persist-credentials: false
+      - name: Start what is late
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: node scripts/keep-fresh.js

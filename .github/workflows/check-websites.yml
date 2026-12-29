@@ -57,3 +57,27 @@ jobs:
           JOIN: scripts/join-websites.js
         run: |
           .github/publish.sh "chore: check startup websites ($(date -u +%Y-%m-%d))" data/_state/websites.json data/_state/park-sites.json data/_state/investor-sites.json data/_state/park-patents.json
+
+  # Another data job may be late by now (see keep-fresh.yml).
+  next:
+    needs: websites
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write # to start it
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          sparse-checkout: scripts
+          persist-credentials: false
+      - name: Start what is late
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+          ME: ${{ github.run_id }}
+          RESULT: ${{ needs.websites.result }}
+        run: node scripts/keep-fresh.js

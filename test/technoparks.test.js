@@ -86,13 +86,37 @@ test('technoparks: one firm in two parks is one line, firms of a group stay apar
   const first = await run('2026-12-01');
   assert.equal(first.companies[0].companyId, 'yc-aaa');
   names = names.slice(1);
-  assert.equal((await run('2026-12-03')).checkedAt, '2026-12-01'); // once a week
+  assert.equal((await run('2026-12-02')).checkedAt, '2026-12-01'); // every second day
   const later = await run('2026-12-10');
   assert.equal(later.companies.length, 6);
   assert.equal(later.companies.find((c) => c.name === 'Aaa').leftAt, '2026-12-10');
   assert.deepEqual(later.companies.map((c) => c.id), first.companies.map((c) => c.id));
   names = ['Bbb']; // a broken page is not an empty park
   assert.equal((await run('2026-12-20')).companies.filter((c) => !c.leftAt).length, 5);
+});
+
+test('technoparks: a firm found elsewhere stays when its park cannot be read, and that park is asked again the next day', async () => {
+  const rootDir = fs.mkdtempSync(path.join(os.tmpdir(), 'parks-'));
+  fs.mkdirSync(path.join(rootDir, 'data'));
+  const proof = { park: 'p', by: 'site', seen: '2026-12-01', url: 'https://zzz.com' };
+  const line = (id, more) => ({ id: `tp-${id}`, name: id, legalName: id, parks: ['p'], sector: '', sectorFrom: '', website: `https://${id}.com`, founded: null, team: null, incubator: false, young: false, companyId: '', addedAt: '2026-12-01', ...more });
+  const names = ['aaa', 'bbb', 'ccc', 'ddd', 'eee', 'fff'];
+  fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), JSON.stringify({ checkedAt: '2026-12-01', parks: [{ id: 'p' }, { id: 'q' }], companies: [...names.map((n) => line(n)), line('zzz', { foundAt: [proof] })] }));
+  let down = true, asked = 0;
+  const parks = [
+    { id: 'p', name: 'P', city: 'Ankara', url: 'https://p.example/', read: async () => { asked++; if (down) throw new Error('HTTP 503'); return names.map((n) => ({ legal: n, site: `https://${n}.com` })); } },
+    { id: 'q', name: 'Q', city: 'Ankara', url: 'https://q.example/', read: async () => ['kkk', 'lll', 'mmm', 'nnn', 'ooo'].map((n) => ({ legal: n, site: `https://${n}.com` })) },
+  ];
+  const run = (now) => T.updateTechnoparks({ rootDir, parks, wait: 0, log: () => {}, now: new Date(now), companies: [] });
+  const zzz = (data) => { const c = data.companies.find((x) => x.id === 'tp-zzz'); return [c.parks, c.foundAt, c.leftAt]; };
+  const bad = await run('2026-12-05');
+  assert.deepEqual(zzz(bad), [['p'], [proof], undefined]);
+  assert.deepEqual(bad.parks.map((p) => p.readAt), ['2026-12-01', '2026-12-05']);
+  down = false;
+  const good = await run('2026-12-06');
+  assert.deepEqual([asked, good.parks.map((p) => p.readAt)], [2, ['2026-12-06', '2026-12-05']]);
+  assert.deepEqual(zzz(good), [['p'], [proof], undefined]);
+  assert.equal(good.companies.filter((c) => c.leftAt).length, 0);
 });
 
 test('technoparks: never among the startups, and no personal details', () => {
@@ -377,7 +401,7 @@ test('technoparks: the parks added in December 2026', () => {
   assert.deepEqual(P.cankiri('{"data":[{"name":"Acme","sector":"Yazılım","category":"kulucka"}]}'), [{ legal: 'Acme', sector: 'Yazılım', incubator: true }]);
   assert.deepEqual(P.agropark('<tr><td><b>LOGO</b></td><td><b>FİRMALAR</b></td></tr><tr><td><img></td><td><a href="https://acme.com">Zamir T<span>eknoloji</span></a></td></tr>'), [{ legal: 'Zamir Teknoloji', site: 'https://acme.com' }]);
   assert.deepEqual(P.osmaniye('<h5 class="card-title">Acme</h5><a href="https://acme.com">Web</a>'), [{ legal: 'Acme', site: 'https://acme.com' }]);
-  assert.deepEqual(P.itu1773('<h3 class="firma-title">Acme A.Ş. (Ali Veli)</h3>'), [{ legal: 'Acme A.Ş.' }]);
+  assert.deepEqual(P.itu1773('<article class="fk2-kart acilir" data-ara="Acme Acme Yazılım Ltd. Şti. ACME YAZILIM LİMİTED ŞİRKETİ Yazılım A.Ş."><h2 class="fk2-ad">Acme</h2><div class="fk2-alani">Yazılım ve yapay zekâ</div><a class="fk2-dgm" href="https://acme.com">Web</a></article><article class="fk2-kart" data-ara="Solo Yazılım"><h2 class="fk2-ad">Solo</h2></article>'), [{ legal: 'Acme Yazılım Ltd. Şti.', sector: 'Yazılım ve yapay zekâ', site: 'https://acme.com' }, { legal: 'Solo', sector: undefined, site: undefined }]);
   const hand = require('../src/data/parks-by-hand.json');
   for (const id of ['aksaray', 'gtu', 'gaosb', 'bogazici']) assert.ok(hand[id].split(';').every((x) => /^[^|]{2,}(\|[a-z0-9.-]+\.[a-z]{2,})?$/.test(x)), id);
 });

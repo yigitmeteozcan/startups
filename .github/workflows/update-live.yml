@@ -3,60 +3,25 @@ name: Update live feed
 # Between the daily full builds: new startups from the portfolios that answer in
 # one request, new funding rounds (Tech.eu), hackathons, funding calls, hackathon
 # winners on GitHub and the live bar. Small JSON requests, no browser.
+#
+# Keep fresh (keep-fresh.yml) starts it: everything when the last whole update is two and
+# a half hours old, only new rounds (a minute) after 40 minutes.
 on:
-  schedule:
-    # GitHub starts timed jobs late and leaves many out. So this asks every ten minutes,
-    # and `due` says how much there is to do: everything when the last whole update is
-    # two and a half hours old, only new rounds (a minute) after 40 minutes, else nothing.
-    - cron: '3,13,23,33,43,53 * * * *'
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      what:
+        description: Everything, or only new funding rounds
+        default: all
+        type: choice
+        options: [all, rounds]
+
+run-name: "Update live feed: ${{ inputs.what }}"
 
 permissions:
   contents: read
 
 jobs:
-  due:
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      contents: read
-      actions: read
-    outputs:
-      go: ${{ steps.due.outputs.go }}
-      what: ${{ steps.due.outputs.what }}
-    steps:
-      - name: Is it time?
-        id: due
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          REPO: ${{ github.repository }}
-          BRANCH: ${{ github.ref_name }}
-          EVENT: ${{ github.event_name }}
-          ME: ${{ github.run_id }}
-        run: |
-          go=true what=all
-          if [ "$EVENT" = schedule ]; then
-            newest() { gh api "repos/${REPO}/commits?sha=${BRANCH}&per_page=100" --jq "[.[] | select(.commit.message | test(\"$1\"))][0].commit.committer.date // empty" || true; }
-            older() { [ -z "$1" ] || [ $(( $(date +%s) - $(date -d "$1" +%s) )) -ge "$2" ]; }
-            whole=$(newest '^chore: update funding rounds and events')
-            any=$(newest '^chore: (update funding rounds|look for new rounds|update startup portfolios)')
-            echo "Last whole update: ${whole:-not known}, last look for rounds: ${any:-not known}"
-            if ! older "$whole" 9000; then
-              what=rounds
-              if ! older "$any" 2400; then go=false; fi
-            fi
-            # Never stand in line behind another data job: only one can wait there,
-            # and a newcomer would push the waiting one out.
-            busy=$(gh api "repos/${REPO}/actions/runs?per_page=50" --jq "[.workflow_runs[] | select(.status != \"completed\" and (.name == \"Update dataset\" or .name == \"Check websites\" or (.name == \"Update live feed\" and .id < ${ME})))] | length" || echo 0)
-            echo "Other data jobs under way: ${busy}"
-            if [ "$busy" != 0 ]; then go=false; fi
-          fi
-          echo "Start: ${go} (${what})"
-          { echo "go=${go}"; echo "what=${what}"; } >> "$GITHUB_OUTPUT"
-
   live:
-    needs: due
-    if: needs.due.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     permissions:
@@ -82,7 +47,7 @@ jobs:
 
       # Builds the dataset only when there are any. A build that breaks halfway leaves nothing.
       - name: Look for new startups
-        if: needs.due.outputs.what == 'all'
+        if: inputs.what == 'all'
         run: npm run fetch:new || { git checkout -- . ; echo "::warning::New startups were not added this time"; }
 
       - name: Fetch rounds and events
@@ -91,7 +56,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # Who asks the SEC for filings; without it that step is left out.
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
-          WHAT: ${{ needs.due.outputs.what }}
+          WHAT: ${{ inputs.what }}
         run: npm run fetch:live -- "--${WHAT}"
 
       - name: Publish
@@ -102,7 +67,7 @@ jobs:
           BRANCH: ${{ github.ref_name }}
           # live.json always carries a new time; that alone is not news.
           QUIET: data/live.json
-          SAY: ${{ needs.due.outputs.what == 'all' && 'update funding rounds and events' || 'look for new rounds' }}
+          SAY: ${{ inputs.what == 'all' && 'update funding rounds and events' || 'look for new rounds' }}
         run: |
           .github/publish.sh "chore: ${SAY} ($(date -u +'%Y-%m-%d %H:%M'))" data docs/first.json docs/near.json docs/d docs/calendar docs/brief STATS.md README.md
 
@@ -111,7 +76,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
-          WHAT: ${{ needs.due.outputs.what }}
+          WHAT: ${{ inputs.what }}
         run: |
           if [ "$WHAT" = all ]; then npm run fetch:new || git checkout -- . ; fi
           npm run fetch:live -- "--${WHAT}"
@@ -124,7 +89,7 @@ jobs:
           REPO: ${{ github.repository }}
           BRANCH: ${{ github.ref_name }}
           QUIET: data/live.json
-          SAY: ${{ needs.due.outputs.what == 'all' && 'update funding rounds and events' || 'look for new rounds' }}
+          SAY: ${{ inputs.what == 'all' && 'update funding rounds and events' || 'look for new rounds' }}
         run: |
           .github/publish.sh "chore: ${SAY} ($(date -u +'%Y-%m-%d %H:%M'))" data docs/first.json docs/near.json docs/d docs/calendar docs/brief STATS.md README.md
 
@@ -137,3 +102,27 @@ jobs:
         run: |
           git diff --name-only HEAD~1 HEAD -- data | grep '\.\(json\|csv\|xml\)$' | head -2000 |
             xargs -P 8 -n 1 sh -c 'curl -fsS -m 30 -o /dev/null "https://purge.jsdelivr.net/gh/${REPO}@${BRANCH}/$1" 2>/dev/null || true' _
+
+  # Another data job may be late by now (see keep-fresh.yml).
+  next:
+    needs: live
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write # to start it
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          sparse-checkout: scripts
+          persist-credentials: false
+      - name: Start what is late
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+          ME: ${{ github.run_id }}
+          RESULT: ${{ needs.live.result }}
+        run: node scripts/keep-fresh.js

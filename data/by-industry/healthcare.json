@@ -34,8 +34,8 @@
     },
     "id": "techstars-starbem",
     "country": "Canada",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -74,8 +74,8 @@
     },
     "id": "techstars-strohl-medical-technologies",
     "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "yc",
@@ -257,10 +257,10 @@
     "alsoIn": [
       "indexventures"
     ],
+    "founded": 2011,
     "sameAs": [
       "indexventures-science-exchange"
     ],
-    "founded": 2011,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q7433515",
@@ -506,10 +506,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2009,
     "sameAs": [
       "500-drchrono"
     ],
-    "founded": 2009,
     "latestNews": {
       "title": "DrChrono acquired by software-as-a-service platform EverCommerce | Healthcare IT News",
       "url": "https://www.healthcareitnews.com/news/drchrono-acquired-software-service-platform-evercommerce",
@@ -645,10 +645,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2013,
     "sameAs": [
       "plugandplay-healthsherpa-insurance-agency"
     ],
-    "founded": 2013,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2252,10 +2252,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2015,
     "sameAs": [
       "plugandplay-akido"
     ],
-    "founded": 2015,
     "latestNews": {
       "title": "EXCLUSIVE: Akido Labs Raises $60 Million for AI Assistant for Doctors",
       "url": "https://www.newcomer.co/p/exclusive-akido-labs-raises-60-million",
@@ -2657,10 +2657,10 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2014,
     "sameAs": [
       "startx-industrial-microbes"
     ],
-    "founded": 2014,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -2764,10 +2764,10 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2014,
     "sameAs": [
       "startx-zenflow"
     ],
-    "founded": 2014,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -3200,17 +3200,7 @@
     "id": "yc-spire-health",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013,
-    "milestones": [
-      {
-        "kind": "trial",
-        "date": "2024-05-02",
-        "title": "Spire Health Remote Patient Monitor Human Factors Summative Study Protocol",
-        "step": "Study",
-        "status": "completed",
-        "url": "https://clinicaltrials.gov/study/NCT06395350"
-      }
-    ]
+    "founded": 2013
   },
   {
     "source": "yc",
@@ -3724,10 +3714,10 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2015,
     "sameAs": [
       "kima-circle-medical"
     ],
-    "founded": 2015,
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -4323,11 +4313,11 @@
       "cdl",
       "startx"
     ],
+    "founded": 2015,
     "sameAs": [
       "cdl-innovein",
       "startx-innovein"
-    ],
-    "founded": 2015
+    ]
   },
   {
     "source": "yc",
@@ -4568,11 +4558,11 @@
       "khosla",
       "sosv"
     ],
+    "founded": 2014,
     "sameAs": [
       "sosv-opentrons",
       "khosla-opentrons"
     ],
-    "founded": 2014,
     "latestNews": {
       "title": "Exclusive: Opentrons Labworks raises $40M Series E",
       "url": "https://www.axios.com/pro/biotech-deals/2026/10/29/opentrons-labworks-raises-40m",
@@ -4851,8 +4841,8 @@
     "extra": {},
     "id": "yc-sanitation-and-health-rights-in-india-shri",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5212,17 +5202,7 @@
     },
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@qvin.com",
-    "milestones": [
-      {
-        "kind": "trial",
-        "date": "2025-12-15",
-        "title": "Evaluation of the Q-Pad hrHPV Test System for Identifying Precancer",
-        "step": "Study",
-        "status": "recruiting",
-        "url": "https://clinicaltrials.gov/study/NCT07281599"
-      }
-    ]
+    "contactEmail": "hello@qvin.com"
   },
   {
     "source": "yc",
@@ -5278,11 +5258,11 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2016,
+    "partner": "Jared Friedman",
     "sameAs": [
       "500-billiontoone"
     ],
-    "founded": 2016,
-    "partner": "Jared Friedman",
     "openRoles": 2,
     "latestNews": {
       "title": "Molecular Diagnosis Firm BillionToOne Raises $273 Million in IPO - Bloomberg",
@@ -5373,11 +5353,11 @@
     "alsoIn": [
       "svangel"
     ],
+    "founded": 2015,
+    "partner": "Jared Friedman",
     "sameAs": [
       "svangel-vetcove"
     ],
-    "founded": 2015,
-    "partner": "Jared Friedman",
     "openRoles": 2
   },
   {
@@ -6147,10 +6127,10 @@
     "alsoIn": [
       "alchemist"
     ],
+    "founded": 2016,
     "sameAs": [
       "alchemist-clear-genetics"
     ],
-    "founded": 2016,
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "invitae.com"
@@ -6653,11 +6633,11 @@
     "alsoIn": [
       "sbir"
     ],
+    "founded": 2014,
+    "partner": "Jared Friedman",
     "sameAs": [
       "sbir-mednet"
     ],
-    "founded": 2014,
-    "partner": "Jared Friedman",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -7103,10 +7083,10 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2017,
     "sameAs": [
       "startx-delee-corp"
     ],
-    "founded": 2017,
     "latestNews": {
       "title": "52 Women-Led Startups Driving The Future Of HealthTech And FemTech",
       "url": "https://www.forbes.com/sites/allysonkapin/2021/06/24/52-women-led-startups-driving-the-future-of-healthtech-and-femtech/?sh=53aee317107c",
@@ -7168,10 +7148,10 @@
     "alsoIn": [
       "sosv"
     ],
+    "founded": 2015,
     "sameAs": [
       "sosv-indee-labs"
     ],
-    "founded": 2015,
     "latestNews": {
       "title": "Indee Labs Announces Strategic Investment from BroadOak BioTools Venture Fund",
       "url": "https://www.prnewswire.com/news-releases/indee-labs-announces-strategic-investment-from-broadoak-biotools-venture-fund-301794866.html",
@@ -7211,8 +7191,7 @@
     "isHiring": false,
     "stage": "Growth",
     "formerNames": [
-      "LIVELY",
-      "Lively"
+      "LIVELY"
     ],
     "founders": [
       {
@@ -7434,11 +7413,11 @@
       "a16z",
       "svangel"
     ],
+    "founded": 2016,
     "sameAs": [
       "a16z-ribbon-health",
       "svangel-ribbon-health"
     ],
-    "founded": 2016,
     "latestNews": {
       "title": "H1 acquires provider data company Ribbon Health",
       "url": "https://www.fiercehealthcare.com/health-tech/h1-acquires-ribbon-health-expand-its-reach-health-plan-digital-health-markets",
@@ -7497,10 +7476,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2016,
     "sameAs": [
       "plugandplay-helium-health"
     ],
-    "founded": 2016,
     "latestNews": {
       "title": "Helium Health secures $2.5 million Google grant to tackle maternal deaths with AI",
       "url": "https://techcabal.com/2026/11/04/helium-health-2-5-million-google-grant/",
@@ -8036,10 +8015,10 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2017,
     "sameAs": [
       "startx-spect"
     ],
-    "founded": 2017,
     "latestNews": {
       "title": "Start-Up Spect Advances Health Equity with Mobile Diabetes Eye Exams - California Health Care Foundation",
       "url": "https://www.chcf.org/blog/start-up-spect-advances-health-equity-mobile-diabetes-eye-exams/",
@@ -9371,10 +9350,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2016,
     "sameAs": [
       "plugandplay-aesculatech"
-    ],
-    "founded": 2016
+    ]
   },
   {
     "source": "yc",
@@ -9775,10 +9754,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2017,
     "sameAs": [
       "a16z-memora-health"
     ],
-    "founded": 2017,
     "latestNews": {
       "title": "Memora Health nabs $30M to scale up complex care management solution",
       "url": "https://www.fiercehealthcare.com/health-tech/memora-health-nabs-30m-scale-complex-care-management-solution",
@@ -9847,11 +9826,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2018,
     "sameAs": [
       "plugandplay-algosurg-inc-algosurg-ai",
       "plugandplay-algosurg-inc-algosurg-ai-2"
     ],
-    "founded": 2018,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "AlgoSurg Inc"
@@ -10461,11 +10440,11 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2017,
+    "partner": "Jared Friedman",
     "sameAs": [
       "startx-curebase"
     ],
-    "founded": 2017,
-    "partner": "Jared Friedman",
     "latestNews": {
       "title": "Meet Two New Additions to the Curebase Advisory Team | Curebase News",
       "url": "https://www.curebase.ai/resources/news/meet-two-new-additions-to-the-curebase-advisory-team",
@@ -10586,10 +10565,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2018,
     "sameAs": [
       "plugandplay-c16-biosciences"
     ],
-    "founded": 2018,
     "latestNews": {
       "title": "Startup brewing waste to replace palm oil gets Gates Foundation cash | TechCrunch",
       "url": "https://techcrunch.com/2024/01/25/startup-brewing-waste-to-replace-palm-oil-gets-gates-foundation-cash/",
@@ -11068,10 +11047,10 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2015,
     "sameAs": [
       "startx-hepatx-corporation"
     ],
-    "founded": 2015,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "milestones": [
@@ -11266,10 +11245,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2016,
     "sameAs": [
       "plugandplay-meru-health"
     ],
-    "founded": 2016,
     "openRoles": 1,
     "latestNews": {
       "title": "Curebase partners with Meru Health for 3-year mental health trial",
@@ -12101,12 +12080,12 @@
       "alchemist",
       "parallel18"
     ],
+    "founded": 2017,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "alchemist-brainhi",
       "parallel18-brainhi"
     ],
-    "founded": 2017,
-    "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -12449,10 +12428,10 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2018,
     "sameAs": [
       "startx-dorian-therapeutics"
     ],
-    "founded": 2018,
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "altoslabs.com"
@@ -12518,10 +12497,10 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2018,
     "sameAs": [
       "startx-rejuvenation-technologies"
     ],
-    "founded": 2018,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "Rejuvenation Technologies Inc.",
@@ -12736,12 +12715,12 @@
       "cdl",
       "techstars"
     ],
+    "founded": 2016,
+    "partner": "Andrew Miklas",
     "sameAs": [
       "techstars-trexo-robotics",
       "cdl-trexo-robotics"
     ],
-    "founded": 2016,
-    "partner": "Andrew Miklas",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@trexorobotics.com",
@@ -12947,10 +12926,10 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2018,
     "sameAs": [
       "startx-brainkey"
     ],
-    "founded": 2018,
     "latestNews": {
       "title": "Can we change how our brains age? Scientists think it’s possible",
       "url": "https://www.bbc.com/news/articles/c0www3qvx2zo",
@@ -13338,11 +13317,11 @@
     "alsoIn": [
       "khosla"
     ],
+    "founded": 2022,
+    "partner": "Ankit Gupta",
     "sameAs": [
       "khosla-bunkerhill-health"
     ],
-    "founded": 2022,
-    "partner": "Ankit Gupta",
     "openRoles": 2,
     "latestNews": {
       "title": "Building the Agentic AI Platform for Hospitals",
@@ -14023,11 +14002,11 @@
       "cdl",
       "ef"
     ],
+    "founded": 2018,
     "sameAs": [
       "ef-shiok-meats",
       "cdl-shiok-meats"
     ],
-    "founded": 2018,
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -14850,10 +14829,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2018,
     "sameAs": [
       "cdl-voyage-biomedical"
-    ],
-    "founded": 2018
+    ]
   },
   {
     "source": "yc",
@@ -15032,11 +15011,11 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2018,
+    "partner": "Jared Friedman",
     "sameAs": [
       "startx-gen1e-lifesciences-inc"
     ],
-    "founded": 2018,
-    "partner": "Jared Friedman",
     "latestNews": {
       "title": "UMB, in partnership with alumni, wants to commercialize rare disease treatments - Technical.ly",
       "url": "https://technical.ly/startups/gen1e-lifesciences-umb-rare-disease-treatments/",
@@ -15119,11 +15098,11 @@
     "alsoIn": [
       "startmate"
     ],
+    "founded": 2018,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "startmate-mindset-health"
     ],
-    "founded": 2018,
-    "partner": "Gustaf Alstromer",
     "latestNews": {
       "title": "Melbourne brothers build $77m business Mindset Health from hypnotherapy apps",
       "url": "https://www.afr.com/technology/melbourne-brothers-build-a-77m-business-from-hypnotherapy-apps-20230306-p5cpsk",
@@ -15245,11 +15224,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2018,
     "sameAs": [
       "plugandplay-z-imaging",
       "plugandplay-zeta-surgical"
     ],
-    "founded": 2018,
     "latestNews": {
       "title": "Zeta Surgical’s robotic TMS system receives FDA clearance | MobiHealthNews",
       "url": "https://www.mobihealthnews.com/news/zeta-surgicals-robotic-tms-system-receives-fda-clearance",
@@ -15908,10 +15887,10 @@
     "alsoIn": [
       "iterative"
     ],
+    "founded": 2017,
     "sameAs": [
       "iterative-loop-health"
     ],
-    "founded": 2017,
     "latestNews": {
       "title": "Healthtech Startup Loop Health Secures $25 Mn To Drive Sales",
       "url": "https://inc42.com/buzz/healthtech-startup-loop-health-secures-25-mn-to-drive-sales-acquire-talent/",
@@ -16489,10 +16468,10 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2019,
     "sameAs": [
       "startx-segmed"
     ],
-    "founded": 2019,
     "latestNews": {
       "title": "Segmed Secures $10.4 Million Series A Funding, Led by iGan Partners and Advocate",
       "url": "https://www.segmed.ai/news/segmed-secures-10-4-million-series-a-funding-led-by-igan-partners-and-advocate-health",
@@ -17033,10 +17012,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2019,
     "sameAs": [
       "cdl-altay-therapeutics"
     ],
-    "founded": 2019,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@altaytherapeutics.com",
@@ -17475,11 +17454,11 @@
     "alsoIn": [
       "pointnine"
     ],
+    "founded": 2021,
+    "partner": "Aaron Epstein",
     "sameAs": [
       "pointnine-junction"
     ],
-    "founded": 2021,
-    "partner": "Aaron Epstein",
     "openRoles": 4,
     "latestNews": {
       "title": "Junction, an API to link health wearables with labs, raises $18M | TechCrunch",
@@ -18325,11 +18304,11 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2017,
+    "partner": "Jared Friedman",
     "sameAs": [
       "cdl-nomic-bio"
     ],
-    "founded": 2017,
-    "partner": "Jared Friedman",
     "openRoles": 4,
     "latestNews": {
       "title": "100 Million-Cell AI-Ready Dataset with Single-Cell and Proteomic Data Created by Parse and Nomic",
@@ -18392,10 +18371,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2019,
     "sameAs": [
       "plugandplay-healthlane"
-    ],
-    "founded": 2019
+    ]
   },
   {
     "source": "yc",
@@ -18659,11 +18638,11 @@
     "alsoIn": [
       "sbir"
     ],
+    "founded": 2018,
+    "partner": "Jared Friedman",
     "sameAs": [
       "sbir-ansa-biotechnologies"
     ],
-    "founded": 2018,
-    "partner": "Jared Friedman",
     "latestNews": {
       "title": "Ansa Biotechnologies Closes $71.5M Series C Round to Scale DNA Synthesis",
       "url": "https://www.genomeweb.com/business-news/financial/financing/gnw-ansa-biotechnologies-series-c-20261118/",
@@ -18732,10 +18711,10 @@
     "alsoIn": [
       "ef"
     ],
+    "founded": 2019,
     "sameAs": [
       "ef-ochre-bio"
     ],
-    "founded": 2019,
     "latestNews": {
       "title": "Boehringer signs $1.3B MASH collab with RNA biotech Ochre",
       "url": "https://www.fiercebiotech.com/biotech/boehringer-signs-13b-deal-rna-biotech-ochre-bio-team-tackle-mash",
@@ -19142,10 +19121,10 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2020,
     "sameAs": [
       "startx-known-medicine"
     ],
-    "founded": 2020,
     "latestNews": {
       "title": "Known Medicine is using machine learning to cure cancer",
       "url": "https://www.utahbusiness.com/known-medicine-is-using-machine-learning-to-cure-cancer/",
@@ -19573,10 +19552,10 @@
     "alsoIn": [
       "sbir"
     ],
+    "founded": 2019,
     "sameAs": [
       "sbir-biocogniv"
-    ],
-    "founded": 2019
+    ]
   },
   {
     "source": "yc",
@@ -19975,12 +19954,12 @@
       "startx",
       "techstars"
     ],
+    "founded": 2022,
+    "partner": "Jared Friedman",
     "sameAs": [
       "techstars-nephrogen",
       "startx-nephrogen"
     ],
-    "founded": 2022,
-    "partner": "Jared Friedman",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -21269,11 +21248,11 @@
     "alsoIn": [
       "indexventures"
     ],
+    "founded": 2021,
+    "partner": "Jared Friedman",
     "sameAs": [
       "indexventures-nourish"
     ],
-    "founded": 2021,
-    "partner": "Jared Friedman",
     "openRoles": 3,
     "latestNews": {
       "title": "Nourish raises $100M, plans to expand care model with physicians",
@@ -21899,10 +21878,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2019,
     "sameAs": [
       "500-terapify"
     ],
-    "founded": 2019,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -21973,11 +21952,11 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2021,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "a16z-camber"
     ],
-    "founded": 2021,
-    "partner": "Nicolas Dessaigne",
     "openRoles": 4,
     "latestNews": {
       "title": "Camber raises $30M: Medical claims automation, billing, RCM",
@@ -22543,10 +22522,10 @@
     "alsoIn": [
       "surge"
     ],
+    "founded": 2020,
     "sameAs": [
       "surge-veera-health"
     ],
-    "founded": 2020,
     "latestNews": {
       "title": "Digital Health Startup Veera Health Raises $3 Mn Funding",
       "url": "https://www.entrepreneur.com/article/378354",
@@ -22812,10 +22791,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2020,
     "sameAs": [
       "a16z-biodock"
     ],
-    "founded": 2020,
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -22876,11 +22855,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2022,
+    "partner": "Jared Friedman",
     "sameAs": [
       "plugandplay-lamar-health"
     ],
-    "founded": 2022,
-    "partner": "Jared Friedman",
     "openRoles": 3,
     "latestNews": {
       "title": "Top 10 Digital Health Startups in 2023",
@@ -23944,11 +23923,11 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2020,
+    "partner": "Jared Friedman",
     "sameAs": [
       "cdl-aoa-dx-inc"
     ],
-    "founded": 2020,
-    "partner": "Jared Friedman",
     "latestNews": {
       "title": "Exclusive: Liquid-biopsy startup closes $17M to fund ovarian cancer diagnostic test – Endpoints News",
       "url": "https://endpts.com/exclusive-liquid-biopsy-startup-closes-17m-series-b-to-fund-ovarian-cancer-diagnostic-test/",
@@ -24030,11 +24009,11 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2020,
+    "partner": "Jared Friedman",
     "sameAs": [
       "cdl-talus-bio"
     ],
-    "founded": 2020,
-    "partner": "Jared Friedman",
     "latestNews": {
       "title": "Seattle startup Talus Bio lands $14M for AI that targets floppy, hard-to-drug proteins",
       "url": "https://www.geekwire.com/2026/seattle-startup-talus-bio-lands-14m-for-ai-that-targets-floppy-hard-to-drug-proteins/",
@@ -24416,10 +24395,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2020,
     "sameAs": [
       "cdl-catena-biosciences"
     ],
-    "founded": 2020,
     "latestNews": {
       "title": "19 Dec - Catena Biosciences",
       "url": "https://eqtfoundation.com/christmas-calendar/19-dec-catena-biosciences/",
@@ -24490,10 +24469,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2020,
     "sameAs": [
       "cdl-ananya-health"
     ],
-    "founded": 2020,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "milestones": [
@@ -24570,10 +24549,10 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2019,
     "sameAs": [
       "plugandplay-zeit-medical"
     ],
-    "founded": 2019,
     "latestNews": {
       "title": "Zeit secures $2M in seed funding for its stroke-detecting wearable – TechCrunch",
       "url": "https://techcrunch.com/2021/10/29/zeit-secures-2m-in-seed-funding-for-its-stroke-detecting-wearable/?tpcc=tcplustwitter",
@@ -24760,11 +24739,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2021,
+    "partner": "Jared Friedman",
     "sameAs": [
       "plugandplay-bluumbio"
     ],
-    "founded": 2021,
-    "partner": "Jared Friedman",
     "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -25122,11 +25101,11 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2021,
+    "partner": "Jared Friedman",
     "sameAs": [
       "startx-safebeat-rx-inc"
     ],
-    "founded": 2021,
-    "partner": "Jared Friedman",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -25935,10 +25914,10 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2021,
     "sameAs": [
       "startx-shimmer"
     ],
-    "founded": 2021,
     "openRoles": 1,
     "latestNews": {
       "title": "Shimmer, a platform for 1:1 personalized ADHD coaching, raises $2.2M",
@@ -26463,10 +26442,10 @@
     "alsoIn": [
       "500"
     ],
+    "founded": 2019,
     "sameAs": [
       "500-tamade"
     ],
-    "founded": 2019,
     "latestNews": {
       "title": "Flowly - VR & biofeedback to take control of body because pain sucks | Product Hunt",
       "url": "https://www.producthunt.com/posts/flowly-2",
@@ -26797,11 +26776,11 @@
     "alsoIn": [
       "platanus"
     ],
+    "founded": 2021,
+    "partner": "Aaron Epstein",
     "sameAs": [
       "platanus-examedi"
     ],
-    "founded": 2021,
-    "partner": "Aaron Epstein",
     "latestNews": {
       "title": "The Pitch Deck Examedi Used to Raise $17 Million From General Catalyst",
       "url": "https://www.businessinsider.com/pitch-deck-general-catalyst-examedi-lab-testing-2022-6",
@@ -27000,13 +26979,13 @@
       "jstartup",
       "startx"
     ],
+    "founded": 2017,
+    "partner": "Jared Friedman",
     "sameAs": [
       "500-awakens",
       "startx-genomelink",
       "jstartup-genomelink-awakens-inc-delaware-the-u-s"
     ],
-    "founded": 2017,
-    "partner": "Jared Friedman",
     "latestNews": {
       "title": "YourRoots Map Launches: A New Way to Explore Your Family Tree on a Global Scale",
       "url": "https://yourroots.com/blog/yourroots-map-launches-a-new-way-to-explore-your-family-tree-on-a-global-scale",
@@ -27075,10 +27054,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2019,
     "sameAs": [
       "cdl-humane-genomics"
     ],
-    "founded": 2019,
     "latestNews": {
       "title": "Humane Genomics is 3D-printing oncolytic viruses to treat rare cancers | FierceBiotech",
       "url": "https://www.fiercebiotech.com/biotech/humane-genomics-3d-printing-oncolytic-viruses-to-treat-rare-cancers",
@@ -27582,10 +27561,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2020,
     "sameAs": [
       "cdl-cellchorus"
     ],
-    "founded": 2020,
     "latestNews": {
       "title": "NCI Award CellChorus and Stanford Medicine SBIR award — CellChorus",
       "url": "https://cellchorus.com/news/nci-award-cellchorus-and-stanford-medicine-sbir-award",
@@ -27980,11 +27959,11 @@
     "alsoIn": [
       "eic"
     ],
+    "founded": 2019,
+    "partner": "Jared Friedman",
     "sameAs": [
       "eic-luminate-medical"
     ],
-    "founded": 2019,
-    "partner": "Jared Friedman",
     "latestNews": {
       "title": "Luminate raises $2.5m in additional funding for cancer care products – The Irish Times",
       "url": "https://www.irishtimes.com/business/2024/12/04/luminate-raises-25m-in-additional-funding-for-cancer-care-products/",
@@ -28386,11 +28365,11 @@
       "500",
       "plugandplay"
     ],
+    "founded": 2023,
     "sameAs": [
       "500-sully-ai",
       "plugandplay-sully-ai"
     ],
-    "founded": 2023,
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -28532,11 +28511,11 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2019,
+    "partner": "Brad Flora",
     "sameAs": [
       "cdl-revolve-surgical"
     ],
-    "founded": 2019,
-    "partner": "Brad Flora",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "milestones": [
@@ -28659,10 +28638,10 @@
     "alsoIn": [
       "ef"
     ],
+    "founded": 2021,
     "sameAs": [
       "ef-spot"
     ],
-    "founded": 2021,
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -29059,11 +29038,11 @@
       "cdl",
       "plugandplay"
     ],
+    "founded": 2020,
     "sameAs": [
       "plugandplay-tybr-health",
       "cdl-tybr-health"
     ],
-    "founded": 2020,
     "latestNews": {
       "title": "TYBR Health Announces $30 Million Series A Financing to Expand Access to the B3 GEL® System",
       "url": "https://www.prnewswire.com/news-releases/tybr-health-announces-30-million-series-a-financing-to-expand-access-to-the-b3-gel-system-302830733.html",
@@ -29651,10 +29630,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2021,
     "sameAs": [
       "cdl-brown-foods-unreal-milk"
     ],
-    "founded": 2021,
     "latestNews": {
       "title": "First Lab-Grown Whole Cow’s Milk To Debut In The U.S.",
       "url": "https://www.forbes.com/sites/daphneewingchow/2025/02/24/first-lab-grown-whole-cows-milk-to-debut-in-the-us/",
@@ -29894,10 +29873,10 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2022,
     "sameAs": [
       "startx-alixia"
     ],
-    "founded": 2022,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@alixia.com"
@@ -29953,10 +29932,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2021,
     "sameAs": [
       "cdl-corveus-medical"
     ],
-    "founded": 2021,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -30361,10 +30340,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2022,
     "sameAs": [
       "cdl-nearwave"
     ],
-    "founded": 2022,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -30740,10 +30719,10 @@
     "alsoIn": [
       "surge"
     ],
+    "founded": 2020,
     "sameAs": [
       "surge-arintra"
     ],
-    "founded": 2020,
     "latestNews": {
       "title": "Arintra Raises $25M to Pioneer Revenue Assurance for America's Health Systems",
       "url": "https://www.prnewswire.com/news-releases/arintra-raises-25m-to-pioneer-revenue-assurance-for-americas-health-systems-302860106.html",
@@ -31577,10 +31556,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2015,
     "sameAs": [
       "cdl-origami-therapeutics"
     ],
-    "founded": 2015,
     "nameOriginal": "Origami Therapeutics, Inc.",
     "milestones": [
       {
@@ -33172,10 +33151,10 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2022,
     "sameAs": [
       "startx-knowtex"
     ],
-    "founded": 2022,
     "openRoles": 1,
     "latestNews": {
       "title": "VA chooses finalists in health care worker burnout",
@@ -33476,10 +33455,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2022,
     "sameAs": [
       "cdl-guardian-bio"
     ],
-    "founded": 2022,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -33933,11 +33912,11 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
     "sameAs": [
       "a16z-tennr"
     ],
-    "founded": 2021,
-    "partner": "Gustaf Alstromer",
     "openRoles": 10,
     "latestNews": {
       "title": "Exclusive: Health tech startup Tennr raises $101 million Series C at $605 million valuation to fix the patient referral process | Fortune",
@@ -34915,10 +34894,10 @@
     "alsoIn": [
       "eic"
     ],
+    "founded": 2022,
     "sameAs": [
       "eic-invitris"
     ],
-    "founded": 2022,
     "latestNews": {
       "title": "Innovation and Start-up Center Biotechnology (IZB) welcomes Invitris - Innovations- und Gründerzentrum Biotechnologie IZB",
       "url": "https://www.izb-online.de/en/media-library/press-release/press-release-izb-martinsried/innovation-and-start-up-center-biotechnology-izb-welcomes-invitris/",
@@ -35060,10 +35039,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2021,
     "sameAs": [
       "cdl-modulari-t"
     ],
-    "founded": 2021,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -35120,10 +35099,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2022,
     "sameAs": [
       "cdl-pando-biosciences"
     ],
-    "founded": 2022,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@pando.bio"
@@ -35650,11 +35629,11 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2023,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "a16z-prosper-ai"
     ],
-    "founded": 2023,
-    "partner": "Nicolas Dessaigne",
     "openRoles": 2,
     "latestNews": {
       "title": "Prosper AI lands $30M backed by Andreessen Horowitz to build AI workforce for healthcare operations | Fierce Healthcare",
@@ -36313,11 +36292,11 @@
     "alsoIn": [
       "a16z"
     ],
+    "founded": 2023,
+    "partner": "Garry Tan",
     "sameAs": [
       "a16z-fortuna-health"
     ],
-    "founded": 2023,
-    "partner": "Garry Tan",
     "openRoles": 3,
     "latestNews": {
       "title": "Exclusive: Medicaid navigator Fortuna Health inks $4M seed joined by John Legend",
@@ -36469,10 +36448,10 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2022,
     "sameAs": [
       "cdl-lifestylerx"
     ],
-    "founded": 2022,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -36655,11 +36634,11 @@
     "alsoIn": [
       "startx"
     ],
+    "founded": 2023,
+    "partner": "Garry Tan",
     "sameAs": [
       "startx-andromeda-surgical-inc"
     ],
-    "founded": 2023,
-    "partner": "Garry Tan",
     "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -37776,10 +37755,10 @@
     "extra": {},
     "id": "yc-newton",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
     "founded": 2023,
     "partner": "Brad Flora",
+    "tagsVia": "description",
     "openRoles": 2,
     "latestNews": {
       "title": "Newton Raises $3.8 Million to Bring AI-Native Workflow Automation to Dental Practices – Unite.AI",
@@ -38583,11 +38562,11 @@
     "firstSeen": "2026-12-09",
     "country": "United States",
     "alsoIn": [],
+    "founded": 2024,
+    "partner": "Tom Blomfield",
     "sameAs": [
       "yc-gloglo"
     ],
-    "founded": 2024,
-    "partner": "Tom Blomfield",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -38710,11 +38689,11 @@
     "alsoIn": [
       "indexventures"
     ],
+    "founded": 2024,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "indexventures-parallel"
     ],
-    "founded": 2024,
-    "partner": "Nicolas Dessaigne",
     "openRoles": 11,
     "latestNews": {
       "title": "Parallel raises $20M to scale AI solutions for hospital administration - Tech.eu",
@@ -40534,10 +40513,10 @@
     "extra": {},
     "id": "yc-substrate-substrate-cc",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
     "founded": 2024,
     "partner": "Garry Tan",
+    "tagsVia": "description",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -41182,11 +41161,11 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2024,
+    "partner": "Garry Tan",
     "sameAs": [
       "kima-vera-health"
     ],
-    "founded": 2024,
-    "partner": "Garry Tan",
     "openRoles": 1,
     "latestNews": {
       "title": "Vera Health secures $28.5M series A for AI-driven clinical search engine",
@@ -41265,10 +41244,10 @@
     "extra": {},
     "id": "yc-hey-revia",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
     "founded": 2024,
     "partner": "Aaron Epstein",
+    "tagsVia": "description",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "openloophealth.com"
@@ -41467,11 +41446,11 @@
     "alsoIn": [
       "cdl"
     ],
+    "founded": 2024,
+    "partner": "Jared Friedman",
     "sameAs": [
       "cdl-exin-therapeutics-inc"
     ],
-    "founded": 2024,
-    "partner": "Jared Friedman",
     "openRoles": 1,
     "latestNews": {
       "title": "An AI Agent Injected Drugs Into a Live Mouse’s Brain",
@@ -42781,11 +42760,11 @@
       "a16z",
       "indexventures"
     ],
+    "partner": "Harj Taggar",
     "sameAs": [
       "a16z-valkai",
       "indexventures-valkai"
     ],
-    "partner": "Harj Taggar",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@valkai.com"
@@ -43389,11 +43368,11 @@
     "alsoIn": [
       "kima"
     ],
+    "founded": 2025,
+    "partner": "Nicolas Dessaigne",
     "sameAs": [
       "kima-lucis"
     ],
-    "founded": 2025,
-    "partner": "Nicolas Dessaigne",
     "openRoles": 4,
     "latestNews": {
       "title": "Lucis raises $20M Series A to expand AI-driven preventive healthcare platform - Tech.eu",
@@ -44422,11 +44401,11 @@
     "firstSeen": "2026-12-09",
     "country": "United States",
     "alsoIn": [],
+    "founded": 2025,
+    "partner": "Jon Xu",
     "sameAs": [
       "yc-avelis-health"
     ],
-    "founded": 2025,
-    "partner": "Jon Xu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -45067,11 +45046,11 @@
     "alsoIn": [
       "speedrun"
     ],
+    "founded": 2024,
+    "partner": "Garry Tan",
     "sameAs": [
       "speedrun-sunflower"
     ],
-    "founded": 2024,
-    "partner": "Garry Tan",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -45956,8 +45935,7 @@
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
-      "HouseAI",
-      "Prescience"
+      "HouseAI"
     ],
     "founders": [
       {
@@ -46412,10 +46390,10 @@
     "extra": {},
     "id": "yc-tepali",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
     "founded": 2026,
     "partner": "Diana Hu",
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@tepali.com"
@@ -46547,11 +46525,11 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2024,
+    "partner": "Tyler Bosmeny",
     "sameAs": [
       "plugandplay-mango-medical"
     ],
-    "founded": 2024,
-    "partner": "Tyler Bosmeny",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "mangomedical.com"
@@ -49041,11 +49019,11 @@
     "alsoIn": [
       "startmate"
     ],
+    "founded": 2024,
+    "partner": "Jon Xu",
     "sameAs": [
       "startmate-caregp"
     ],
-    "founded": 2024,
-    "partner": "Jon Xu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "business@caregp.com.au"
@@ -50253,9 +50231,9 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Ankit Gupta",
+    "newSince": "2026-12-15",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "newSince": "2026-12-15"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
@@ -50333,6 +50311,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jon Xu",
+    "newSince": "2026-12-17",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@calmea.com",
@@ -50346,8 +50325,7 @@
         ],
         "url": "https://funding.tech.eu/deals/45B3A365-2613-48BD-A7F2-45E59250CA45"
       }
-    ],
-    "newSince": "2026-12-17"
+    ]
   },
   {
     "source": "yc",
@@ -50393,10 +50371,10 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Vivian Midha Shen",
+    "newSince": "2026-12-12",
     "openRoles": 1,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "newSince": "2026-12-12"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-certainly-health",
@@ -51411,8 +51389,8 @@
     },
     "id": "500-carevision-inc",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "Carevision Inc."
@@ -51508,8 +51486,8 @@
     },
     "id": "500-chi-longevity",
     "country": "Singapore",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -51618,8 +51596,8 @@
     },
     "id": "500-clinovas-ltd",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "Clinovas LTD"
@@ -51843,8 +51821,8 @@
     },
     "id": "500-daleela",
     "country": "Netherlands",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -53309,8 +53287,8 @@
     },
     "id": "500-optimal",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -53457,8 +53435,8 @@
     },
     "id": "500-pcv",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@precision-cv.com"
@@ -53864,8 +53842,8 @@
     },
     "id": "500-rette",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -55885,8 +55863,8 @@
     },
     "id": "ef-scarlet",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@scarlet.cc",
@@ -56001,10 +55979,10 @@
     },
     "id": "ef-chipiron",
     "country": "France",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "eic"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-chipiron"
     ],
@@ -56122,10 +56100,10 @@
     },
     "id": "ef-level-zero-health",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "sosv"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "sosv-level-zero-health"
     ],
@@ -56901,8 +56879,8 @@
     },
     "id": "ef-tortus",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -57034,8 +57012,8 @@
     },
     "id": "ef-assuric",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@assuric.com",
@@ -57246,10 +57224,10 @@
     },
     "id": "ef-squaremind",
     "country": "France",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "eic"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-squaremind"
     ],
@@ -57475,8 +57453,8 @@
     },
     "id": "ef-asterix-health",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -57910,8 +57888,8 @@
     },
     "id": "ef-polari-labs",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -58113,8 +58091,8 @@
     },
     "id": "ef-juno-bio",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -58376,8 +58354,8 @@
     },
     "id": "ef-thinksono",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@thinksono.com",
@@ -58596,10 +58574,10 @@
     },
     "id": "ef-uncovr",
     "country": "France",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "seedcamp"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "seedcamp-uncovr"
     ],
@@ -63691,10 +63669,10 @@
     },
     "id": "sosv-opal-therapeutics",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "techstars-opal-therapeutics"
     ],
@@ -63867,8 +63845,8 @@
     },
     "id": "sosv-innsight-technology",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "milestones": [
@@ -69568,8 +69546,8 @@
     },
     "id": "founderinstitute-sleepup",
     "country": "Brazil",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -69613,8 +69591,8 @@
     },
     "id": "founderinstitute-essenvia",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -69658,10 +69636,10 @@
     },
     "id": "founderinstitute-endiatx",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "plugandplay-endiatx"
     ],
@@ -69725,10 +69703,10 @@
     "country": "United States",
     "acquirer": "Prima Temp",
     "acquiredYear": 2019,
-    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "500-kindara"
     ],
@@ -69783,10 +69761,10 @@
     },
     "id": "founderinstitute-doc-doc",
     "country": "Colombia",
-    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "500-doc-doc"
     ],
@@ -72769,8 +72747,8 @@
     },
     "id": "startx-aether-biomedical",
     "country": "Poland",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -72808,8 +72786,8 @@
     },
     "id": "startx-all-labs",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -72864,10 +72842,10 @@
     },
     "id": "startx-andromeda-surgical-inc",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-andromeda-surgical"
     ],
@@ -72929,8 +72907,8 @@
     },
     "id": "startx-arboreal-ai",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -72985,10 +72963,10 @@
     },
     "id": "startx-arithmedics",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "alchemist"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "alchemist-arithmedics"
     ],
@@ -73032,8 +73010,8 @@
     },
     "id": "startx-augmedix",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -73072,10 +73050,10 @@
     },
     "id": "startx-awair",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "techstars-bitfinder"
     ],
@@ -73124,10 +73102,10 @@
     },
     "id": "startx-brainkey",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-brainkey"
     ],
@@ -73170,8 +73148,8 @@
     },
     "id": "startx-clarify-health-solutions-inc",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "Clarify Health Solutions, Inc."
@@ -73210,10 +73188,10 @@
     },
     "id": "startx-concha-labs",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "cdl"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "cdl-concha-labs"
     ],
@@ -73264,8 +73242,8 @@
     },
     "id": "startx-copilots-in-care",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -73316,10 +73294,10 @@
     },
     "id": "startx-curebase",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-curebase"
     ],
@@ -73364,10 +73342,10 @@
     },
     "id": "startx-exin-health-ai",
     "country": "Turkey",
-    "tagsVia": "description",
     "alsoIn": [
       "pilot"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "pilot-exin-health-ai"
     ],
@@ -73408,8 +73386,8 @@
     },
     "id": "startx-fibralign",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@fibralignbio.com",
@@ -73452,8 +73430,8 @@
     },
     "id": "startx-foldscope-instruments-inc",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -73496,10 +73474,10 @@
     "id": "startx-freenome-inc",
     "status": "public",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "a16z"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "a16z-freenome"
     ],
@@ -73563,12 +73541,12 @@
     },
     "id": "startx-genomelink",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "500",
       "jstartup",
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-genomelink",
       "500-awakens",
@@ -73613,8 +73591,8 @@
     },
     "id": "startx-healthy-horizons",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -73652,10 +73630,10 @@
     },
     "id": "startx-hinlab-inc",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "kima"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "kima-hinlab"
     ],
@@ -73706,8 +73684,8 @@
     },
     "id": "startx-hint-health",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -73747,10 +73725,10 @@
     },
     "id": "startx-inflammatix-inc",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "khosla"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "khosla-inflammatix"
     ],
@@ -73832,11 +73810,11 @@
     },
     "id": "startx-innovein",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "cdl",
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-innovein",
       "cdl-innovein"
@@ -73877,8 +73855,8 @@
     },
     "id": "startx-kangaroohealth-inc",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "KangarooHealth Inc."
@@ -73918,10 +73896,10 @@
     },
     "id": "startx-karius",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "khosla"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "khosla-karius"
     ],
@@ -73999,10 +73977,10 @@
     },
     "id": "startx-knowtex",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-knowtex"
     ],
@@ -74044,8 +74022,8 @@
     },
     "id": "startx-lioness",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -74083,8 +74061,8 @@
     },
     "id": "startx-lully",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -74123,8 +74101,8 @@
     },
     "id": "startx-luma-health",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -74167,8 +74145,8 @@
       "Pre Health Technology"
     ],
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -74206,8 +74184,8 @@
     },
     "id": "startx-lumos",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -74246,8 +74224,8 @@
     },
     "id": "startx-mediwhale-inc",
     "country": "South Korea",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "Mediwhale Inc.",
@@ -74297,10 +74275,10 @@
     },
     "id": "startx-miicare",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "plugandplay-miicare"
     ],
@@ -74342,8 +74320,8 @@
     },
     "id": "startx-motiv",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -74381,8 +74359,8 @@
     },
     "id": "startx-myopiaai",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -74446,10 +74424,10 @@
     },
     "id": "startx-naluri",
     "country": "Singapore",
-    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "500-naluri"
     ],
@@ -74492,8 +74470,8 @@
     },
     "id": "startx-nanowear",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@nanowearinc.com"
@@ -74532,8 +74510,8 @@
     },
     "id": "startx-naya",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -74573,8 +74551,8 @@
     },
     "id": "startx-ortho-bullets",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -74613,8 +74591,8 @@
     },
     "id": "startx-pandia-health",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -74652,8 +74630,8 @@
     },
     "id": "startx-peak-response-inc",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "Peak Response Inc."
@@ -74692,8 +74670,8 @@
     },
     "id": "startx-picnichealth",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -74731,10 +74709,10 @@
     },
     "id": "startx-piction-health",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "techstars-piction-health"
     ],
@@ -74776,8 +74754,8 @@
     },
     "id": "startx-piper-biosciences",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -74817,8 +74795,8 @@
     },
     "id": "startx-promofarma",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -74856,8 +74834,8 @@
     },
     "id": "startx-puracath-medical",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -74908,8 +74886,8 @@
     },
     "id": "startx-pyrames",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -74948,10 +74926,10 @@
     },
     "id": "startx-renovorx",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "plugandplay-renovorx"
     ],
@@ -75022,10 +75000,10 @@
     },
     "id": "startx-segmed",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-segmed"
     ],
@@ -75094,10 +75072,10 @@
     },
     "id": "startx-shimmer",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-shimmer"
     ],
@@ -75150,8 +75128,8 @@
     },
     "id": "startx-smartwalk",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -75190,8 +75168,8 @@
     },
     "id": "startx-sumr-labs-inc",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "SUMR Labs, Inc."
@@ -75230,8 +75208,8 @@
     },
     "id": "startx-trainfes",
     "country": "Chile",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "trainfes.cl",
@@ -75271,10 +75249,10 @@
     },
     "id": "startx-twentyeight-health",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "kima"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "kima-twentyeight"
     ],
@@ -75315,8 +75293,8 @@
     },
     "id": "startx-vida-health",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -75356,8 +75334,8 @@
     },
     "id": "startx-wellsheet",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -75396,8 +75374,8 @@
     },
     "id": "startx-world-medical-concierge-inc",
     "country": "",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@topmdhealth.com",
@@ -77313,8 +77291,8 @@
     "id": "platanus-saludtech",
     "country": "Chile",
     "descriptionOriginal": "Conectamos pacientes con profesionales de la salud a través de telemedicina",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -77353,8 +77331,8 @@
     "id": "platanus-neopausia",
     "country": "Chile",
     "descriptionOriginal": "En Neopausia estamos creando una super app para la menopausia que busca empoderar, educar y tratar a las mujeres durante toda su transición menopáusica. Ofrecemos terapia de reemplazo hormonal y no hormonal, prescrita por médicos, respaldada por la ciencia y enviada directamente a tu puerta. El 95% de las mujeres no reciben una terapia eficaz e integral durante su menopausia y son alrededor de 42 millones de mujeres pasando por esta etapa solamente en LATAM.",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -77417,10 +77395,10 @@
     "id": "platanus-cero",
     "country": "Chile",
     "descriptionOriginal": "En Cero nos aseguramos de que los pacientes lleguen a su hora médica, preparados y a tiempo, abriendo un canal de comunicación efectivo entre los centros de salud y los pacientes.",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-cero"
     ],
@@ -77463,8 +77441,8 @@
     },
     "id": "platanus-superposition-labs",
     "country": "Chile",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@superposition.company"
@@ -77504,8 +77482,8 @@
     "id": "platanus-lummy",
     "country": "Chile",
     "descriptionOriginal": "Habla o escribe a Lummy en cualquier momento; estará siempre disponible para acompañarte. Encuentra apoyo y comprensión personalizada para tu bienestar mental. En Lummy, tendrás acompañamiento 24/7, además de guías, artículos y meditaciones para cuidar de tu salud mental.",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -77545,8 +77523,8 @@
     "id": "platanus-bree",
     "country": "Mexico",
     "descriptionOriginal": "Bree es un marketplace donde profesionales de salud y bienestar pueden reservar consultorio y acceder a herramientas SaaS para agilizar su práctica",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -77585,8 +77563,8 @@
     "id": "platanus-skip",
     "country": "Chile",
     "descriptionOriginal": "Agenda horas médicas y exámenes, compra medicamentos y reembolsa todos tus gastos de salud en tu Isapre y seguro automáticamente",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -77640,10 +77618,10 @@
     },
     "id": "platanus-examedi",
     "country": "Chile",
-    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "yc-examedi"
     ],
@@ -78225,7 +78203,17 @@
     "country": "Hong Kong",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-08-06",
+        "title": "Safety and Efficacy Study of GEB-101 Injection in Subjects With TGFBI-related Corneal Dystrophy",
+        "step": "Phase 1 and Phase 2",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07750678"
+      }
+    ]
   },
   {
     "source": "aef",
@@ -79812,6 +79800,30 @@
     "id": "eic-crannmed",
     "tagsVia": "description",
     "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-11-21",
+        "title": "SakuraBead Used as Resorbable Embolic for Plantar Fascia Embolization",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07241884"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-12-05",
+        "title": "First in Human Study of SakuraBead for Genicular Artery Embolization to Treat Pain Secondary to Knee Osteoarthritis",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06718478"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-08-12",
+        "title": "SakuraBead Used as Resorbable Embolic for Genicular Artery Embolization",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06550024"
+      },
       {
         "kind": "eu",
         "date": "2019-07-18",
@@ -89088,7 +89100,17 @@
     "country": "Germany",
     "alsoIn": [],
     "id": "eic-angiolutions",
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-01-09",
+        "title": "First-in-Human Trial of the A3-Shield System for Stabilizing Abdominal Aortic Aneurysms",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07330752"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -93981,7 +94003,25 @@
     "country": "Netherlands",
     "alsoIn": [],
     "id": "eic-nextkidney",
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-16",
+        "title": "Multi-centRE Clinical Investigation With the NEokidney System With Closed-loop Dialysate Regeneration to Evaluate the Performance and Safety of Short Frequent HemoDialysis.",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07997080"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-05-29",
+        "title": "Early Feasibility Study to Evaluate the Safety and Efficacy of PAK HD in ESRD Patients",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06433193"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -96399,6 +96439,22 @@
       }
     ],
     "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-30",
+        "title": "Proof-of-Concept for a Novel Optical Aperture Contact Lens in Presbyopia and Keratoconus",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07559188"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-05",
+        "title": "KeratoConus Data Acquisition With Topography and Aberrometry",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06859398"
+      },
       {
         "kind": "eu",
         "date": "2024-04-02",
@@ -101895,7 +101951,25 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-usmima",
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-02-19",
+        "title": "MowOot and Trans-anal Irrigation fOr coNstipation",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06833684"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-11-19",
+        "title": "Comparing Manual and Automatic Colonic Massage for Chronic Constipation.",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06695754"
+      }
+    ]
   },
   {
     "source": "eic",

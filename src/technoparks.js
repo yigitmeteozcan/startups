@@ -33,7 +33,7 @@ const { foundFirms, askAll } = require('./park-found');
 const { patentsOf } = require('./patents');
 
 const HEADERS = { 'User-Agent': 'open-dataset-sync/1.0', Accept: 'text/html,application/json;q=0.9,*/*;q=0.5' };
-const DAYS = 6; // the lists change slowly
+const DAYS = 2; // a list is read every second day; one that did not open, again the next day
 const DETAILS = 600; // pages of single companies per run
 // "&amp;amp;amp;": some parks write an ampersand that was encoded again with every save.
 const clean = (s) => decodeHtml(String(s ?? '').replace(/<[^>]*>/g, ' ').replace(/&(?:amp;)+/g, '&amp;')).replace(/\s+/g, ' ').trim();
@@ -242,7 +242,13 @@ const parse = {
   // One heading a company, its text, then a button to its own page.
   silivri: (html) => String(html).split(/<h6 class="elementor-heading-title[^"]*">/).slice(1).filter((card) => /Detaylı Bilgi/.test(card)).map((card) => ({ legal: clean(card.split('</h6>')[0]).split(' /')[0] })),
   osmaniye: (html) => String(html).split(/<h[56] class="card-title[^"]*">/).slice(1).map((card) => ({ legal: clean(card.split(/<\/h[56]>/)[0]), site: (card.match(/<a href="(https?:[^"]+)"/) || [])[1] })),
-  itu1773: (html) => all(/<h3 class="firma-title">([^<]*)<\/h3>/g, html).map((m) => ({ legal: clean(m[1]).replace(/\s*\(.*\)$/, '') })),
+  // The search words of a card hold the short name, the registered one, and a text that is not taken.
+  itu1773: (html) => String(html).split('<article class="fk2-kart').slice(1).map((card) => {
+    const short = clean((card.match(/<h2 class="fk2-ad">([^<]*)/) || [])[1]);
+    const words = clean((card.match(/data-ara="([^"]*)"/) || [])[1]);
+    const [, legal] = (words.startsWith(short) ? words.slice(short.length) : words).match(/^\s*(.{2,140}?\s(?:A\.?\s?Ş\.?|Ltd\.?\s?Şti\.?|Anonim Şirketi|Limited Şirketi)(?=\s|$))/i) || [];
+    return { legal: (legal || short).replace(/\s*\([^()]*\)$/, ''), sector: (card.match(/fk2-alani">([^<]*)/) || [])[1], site: (card.match(/<a class="fk2-dgm" href="([^"]*)"/) || [])[1] };
+  }),
   // "Bilkent Üniversitesi (NANOTAM)": the university itself. Its firm stands there too.
   bilkent: (html) => all(/<a(?: href="([^"]*)")? target="_blank">\s*<div class="e-bulletin-image-box[\s\S]*?<h3 class="title"[^>]*>([\s\S]*?)<\/h3>\s*<p[^>]*>([\s\S]*?)<\/p>/g, html).map((m) => ({ legal: clean(m[2]), site: m[1], sector: m[3] })).filter((c) => !/^Bİ?LKENT ÜNİVERSİTESİ/i.test(c.legal)),
   mersin: (html) => all(/<h4 class="blog__title[^"]*"><a href="(https:\/\/www\.technoscope\.com\.tr\/[^"]+)"[^>]*>([^<]*)<\/a>/g, html).map((m) => ({ page: m[1], legal: m[2] })),
@@ -752,13 +758,15 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
   const before = readJson(file, { parks: [], companies: [] });
   // Lines written before a rule for sole traders was here lose the person's name too.
   before.companies = before.companies.map((c) => {
-    const legalName = withoutPeople(c.legalName) || brandOf(c.legalName, c.website);
+    const legalName = BRANDS.get(bare(c.legalName)) || withoutPeople(c.legalName) || brandOf(c.legalName, c.website);
     return legalName && legalName !== c.legalName ? { ...c, legalName, name: shortName(legalName, c.website) } : c;
   });
   // What we found out ourselves is not the park's word: completeTechnoparks adds it again.
   before.companies = before.companies.map(({ websiteFrom, foundedFrom, ...c }) => ({ ...c, ...(websiteFrom ? { website: '' } : {}), ...(foundedFrom ? { founded: null } : {}) }));
   const today = day(now);
-  if (!force && before.checkedAt && Date.parse(today) - Date.parse(before.checkedAt) < DAYS * 86400000) return before;
+  const readAt = new Map(before.parks.map((p) => [p.id, p.readAt || before.checkedAt]));
+  const fresh = (id) => !force && readAt.get(id) && Date.parse(today) - Date.parse(readAt.get(id)) < DAYS * 86400000;
+  if (parks.every((p) => p.partial || fresh(p.id))) return before;
   if (fetchFn === fetchWithTimeout) addMissingLink();
   const old = new Map(before.companies.map((c) => [c.id, c]));
   const earlier = bySide(before.companies.filter((c) => !c.mergedInto), finder);
@@ -771,11 +779,19 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
     return text;
   };
 
-  const kept = new Set();
+  const kept = new Set(), failed = [];
   const persons = new Map(); // park -> firms listed under nothing but a person's name: counted, never named
   const read = await Promise.all(parks.map(async (park) => {
     if (park.partial) return []; // no list to read: addFound knows its companies
-    const had = before.companies.filter((c) => c.parks.includes(park.id) && !c.mergedInto && !c.leftAt);
+    // Without the firms that the park's own list never had: a park that fails today would
+    // turn them into its own, and the next good read would call them gone.
+    const had = before.companies.filter((c) => c.parks.includes(park.id) && !c.mergedInto && !c.leftAt && !(c.foundAt || []).some((x) => x.park === park.id));
+    const asBefore = () => {
+      kept.add(park.id);
+      persons.set(park.id, (before.parks.find((p) => p.id === park.id) || {}).persons);
+      return had.map((c) => ({ ...c, parks: [park.id] }));
+    };
+    if (fresh(park.id)) return asBefore();
     try {
       const list = (await park.read(get)).filter((c) => clean(c.legal));
       if (list.length < Math.max(5, had.length / 2)) throw new Error(`only ${list.length} companies, ${had.length} before`);
@@ -806,12 +822,12 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
         }
         entries.push(e);
       }
+      readAt.set(park.id, today);
       return entries;
     } catch (err) {
       log(`::warning::${park.name} was not updated: ${err.message}`);
-      kept.add(park.id);
-      persons.set(park.id, (before.parks.find((p) => p.id === park.id) || {}).persons);
-      return had.map((c) => ({ ...c, parks: [park.id] }));
+      failed.push(park.id);
+      return asBefore();
     }
   }));
   if (kept.size === parks.length) return before;
@@ -838,16 +854,18 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
     const same = now1.find(c);
     const into = c.mergedInto || (same && c.parks.every((p) => same.parks.includes(p)) && same.id);
     if (into) { const { leftAt, ...rest } = c; return { ...rest, mergedInto: into }; }
-    if (c.foundAt) return c; // not from a park's list, so its absence there says nothing
+    // Not from a park's list, so its absence there says nothing. A second park that did
+    // list it, and no longer does, comes off.
+    if (c.foundAt && c.foundAt.length) return { ...c, parks: c.parks.filter((p) => kept.has(p) || !parks.some((x) => x.id === p) || c.foundAt.some((x) => x.park === p)) };
     return { ...c, leftAt: c.leftAt || today };
   });
   const out = {
     checkedAt: today,
-    parks: parks.map((p) => ({ id: p.id, name: p.name, city: p.city, ...(p.region ? { region: p.region } : {}), country: p.country || 'Turkey', url: p.url, ...(p.partial ? { partial: true } : {}), companies: list.filter((c) => c.parks.includes(p.id)).length, ...(persons.get(p.id) ? { persons: persons.get(p.id) } : {}) })),
+    parks: parks.map((p) => ({ id: p.id, name: p.name, city: p.city, ...(p.region ? { region: p.region } : {}), country: p.country || 'Turkey', url: p.url, ...(p.partial ? { partial: true } : { readAt: readAt.get(p.id) || '' }), companies: list.filter((c) => c.parks.includes(p.id)).length, ...(persons.get(p.id) ? { persons: persons.get(p.id) } : {}) })),
     companies: [...list, ...gone].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0)),
   };
   saveTechnoparks(rootDir, out);
-  log(`   Technoparks: ${list.length.toLocaleString()} companies in ${parks.length} parks, ${list.filter((c) => c.young).length} young ones, ${list.filter((c) => c.companyId).length} also in a portfolio here${kept.size ? `; not read this time: ${[...kept].join(', ')}` : ''}.`);
+  log(`   Technoparks: ${list.length.toLocaleString()} companies in ${parks.length} parks, ${list.filter((c) => c.young).length} young ones, ${list.filter((c) => c.companyId).length} also in a portfolio here; ${parks.filter((p) => !p.partial && !kept.has(p.id)).length} parks read now${failed.length ? `, not opened: ${failed.join(', ')}` : ''}.`);
   return out;
 }
 
