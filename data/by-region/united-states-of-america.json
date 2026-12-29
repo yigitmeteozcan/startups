@@ -169423,7 +169423,7 @@
   {
     "source": "yc",
     "name": "Magic Patterns",
-    "description": "The design layer of your software facotry.",
+    "description": "AI prototyping tool",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/acb118bb1671c85fc3de907db16b87195eb84a83.png",
     "website": "https://www.magicpatterns.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/magic-patterns",
@@ -181381,16 +181381,18 @@
   },
   {
     "source": "yc",
-    "name": "Docket",
-    "description": "",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2b4a23a8b8faf14c756369b5ba1634b5f3724a3f.png",
-    "website": "",
-    "sourceUrl": "https://www.ycombinator.com/companies/docket-2",
+    "name": "Reworkd",
+    "description": "Simplifying web data extraction at scale.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6d2088665966fc5c18cfe466cd76dcadb1431546.png",
+    "website": "https://www.reworkd.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/reworkd",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "AI"
+      "AI",
+      "Generative AI",
+      "Open Source"
     ],
     "year": 2023,
     "program": "YC Summer 2023",
@@ -181403,11 +181405,11 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 1,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Reworkd",
-      "Reworkd AI"
+      "Reworkd AI",
+      "Docket"
     ],
     "founders": [
       {
@@ -181415,7 +181417,7 @@
         "role": "Founder",
         "linkedin": "https://linkedin.com/in/srijansubedi",
         "twitter": "https://twitter.com/SrijanSubedii",
-        "bio": "Founder at Docket. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
+        "bio": "Founder at Reworkd. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6d05d7ab7f00e36bfc1345ced4b47de0c1d85e5.jpg"
       }
     ],
@@ -181426,20 +181428,20 @@
       "crunchbase": ""
     },
     "extra": {},
-    "id": "yc-docket",
-    "firstSeen": "2026-12-16",
+    "id": "yc-reworkd",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
     "sameAs": [
-      "yc-reworkd"
+      "yc-docket"
     ],
-    "openRoles": 1,
     "latestNews": {
       "title": "After AgentGPT's success, Reworkd pivots to web-scraping AI agents | TechCrunch",
       "url": "https://techcrunch.com/2024/07/24/reworkd-paul-graham-nat-friedman-daniel-gross-scrape-ai-agents/",
       "date": "2024-07-24"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
@@ -224283,9 +224285,9 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "inactive",
     "teamSize": 3,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -224309,7 +224311,6 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "David Lieb",
-    "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -237881,7 +237882,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 6,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -243835,7 +243836,10 @@
     "subregion": "",
     "tags": [
       "Fintech",
-      "Payments"
+      "Payments",
+      "Finance",
+      "Payroll",
+      "Neobank"
     ],
     "year": 2025,
     "program": "YC Summer 2025",
@@ -243847,7 +243851,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 5,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -251189,18 +251193,21 @@
   },
   {
     "source": "yc",
-    "name": "CLODO",
-    "description": "Planet-scale people discovery.",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f11e383f1603855e0c14f84e4d86a8e59ed719ed.png",
-    "website": "https://clodo.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/clodo",
+    "name": "Primary",
+    "description": "Manufacturing superintelligence.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/403bf8a5e2e3b66f4730c39ffa3ef83fb53ab9ea.png",
+    "website": "https://primarymade.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/primary",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
+      "Industrials",
+      "Manufacturing and Robotics",
+      "Manufacturing",
+      "AI",
       "Sales",
       "Recruiting",
-      "AI",
       "AI Assistant"
     ],
     "year": 2025,
@@ -251217,7 +251224,9 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Disclodocs"
+      "Disclodocs",
+      "Clodo",
+      "CLODO"
     ],
     "founders": [
       {
@@ -251248,10 +251257,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Tyler Bosmeny",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@clodo.ai"
+    "partner": "Tyler Bosmeny"
   },
   {
     "source": "yc",
@@ -259610,7 +259616,8 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "TheHog"
+      "TheHog",
+      "HonestBot"
     ],
     "founders": [
       {
@@ -265396,7 +265403,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -285560,7 +285567,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -285590,17 +285597,18 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
+    "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@verdantapp.com"
   },
   {
     "source": "yc",
-    "name": "General Context Labs",
+    "name": "General Context",
     "description": "Building Products and Datasets for Frontier Models",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0321fc7ea5809962e3910e985c4d9d2acbbed27a.png",
     "website": "https://generalcontextlabs.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/general-context-labs",
+    "sourceUrl": "https://www.ycombinator.com/companies/general-context",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -285619,10 +285627,11 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
+      "General Context Labs",
       "Instaplay"
     ],
     "founders": [
@@ -286487,7 +286496,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 6,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -286518,6 +286527,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Brad Flora",
+    "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@deepreach.ai",
@@ -289333,7 +289343,7 @@
   {
     "source": "yc",
     "name": "Fabraix",
-    "description": "The world's frontier hacker of AI agents.",
+    "description": "Offensive AI infra to continuously test, fix, and monitor software.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d3d83aa2013bbe6b22b37f316b294d0c717eea35.png",
     "website": "https://fabraix.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fabraix",
@@ -289356,7 +289366,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 6,
+    "teamSize": 8,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -291676,9 +291686,9 @@
   {
     "source": "yc",
     "name": "Axelrod",
-    "description": "Hotels that run themselves",
+    "description": "Luxury hotels that run themselves",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7fbd96bca4da9de9db65dd46c8e36b9fdaa3e168.png",
-    "website": "https://axelrodlabs.com/",
+    "website": "https://axelrod.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/axelrod",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -291733,9 +291743,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Brad Flora",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "partner": "Brad Flora"
   },
   {
     "source": "yc",
@@ -301979,6 +301987,61 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
+    "id": "yc-hexera",
+    "source": "yc",
+    "name": "Hexera",
+    "description": "Automating your simulation preprocessing workflow",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/93de6e40ecc901b622b1d44dd6e99cbd59e5b32a.png",
+    "website": "https://hexera.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/hexera",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Engineering, Product and Design",
+      "Hard Tech",
+      "Workflow Automation",
+      "Aerospace",
+      "AI",
+      "Automotive"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Pranav Kannepalli",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/pranav-kannepalli",
+        "bio": "Founder at Hexera. EECS + Business in UC Berkeley's M.E.T. program. Previously AI engineering at HABIT Labs and Outmarket AI.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/690def13d459a248c828b8119453874a27d3d02d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hexera-org",
+      "twitter": "https://x.com/hexeraai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-29",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Raphael Schaad",
+    "newSince": "2026-12-29"
+  },
+  {
     "source": "yc",
     "name": "Shire Intelligence",
     "description": "We automate everything in restaurants except hospitality",
@@ -307918,6 +307981,79 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
+    "id": "yc-cloudfield",
+    "source": "yc",
+    "name": "Cloudfield",
+    "description": "Multiplayer cloud sandboxes for AI coding agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/691965070a90e3af1d70b98225e18e4fe8f0abb4.png",
+    "website": "https://cloudfield.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/cloudfield",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "Developer Tools",
+      "Swarm AI",
+      "DevOps",
+      "Enterprise Software"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Aether Cloud"
+    ],
+    "founders": [
+      {
+        "name": "Hugo Huang",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/hugohfy/",
+        "bio": "Cofounder @ Cloudfield; Prev. SDE/AI Eng @ Infera Biosystems (YC P26)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0a0112ac883b486e4a20f8435bebd5f784cd9ed0.jpg"
+      },
+      {
+        "name": "Artemii Remizov",
+        "role": "Co-founder",
+        "linkedin": "https://www.linkedin.com/in/artemii-remizov-62783631b/",
+        "bio": "Co-Founder at Cloudfield, on leave from Stanford. AI research at the UW Math AI Lab: Theorem Search over 9M+ math theorems (NeurIPS 2026, ICLR 2026) and TheoremGraph (ICLR 2027). First author on cardiac arrhythmia research at Washington State University (SIAM 2025).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6f5b486b145f0cf3d1cef25515b3c61ddb4a2425.jpg"
+      },
+      {
+        "name": "Varsh Satti",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/varshith-satti/",
+        "twitter": "https://x.com/varshsatti",
+        "bio": "Co-founder at Cloudfield. Previously built an internet safety tool at 12, scaled to 2M+ monthly users and a 100k+ member Discord.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c6c476178a67cc51011f65d0deb801f10f0cf765.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/cloudfield-ai",
+      "twitter": "https://x.com/cloudfield_ai",
+      "facebook": "",
+      "crunchbase": "",
+      "github": "https://github.com/cloudfield-ai"
+    },
+    "extra": {},
+    "firstSeen": "2026-12-29",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Jared Friedman",
+    "newSince": "2026-12-29"
+  },
+  {
     "source": "yc",
     "name": "ProtoFlow AI",
     "description": "AI Native PCB Design. From prompt to verifiable output.",
@@ -308740,7 +308876,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4f9331150b8206555535a1875c17997c7aa263e0.png",
     "website": "http://infinilearn.com",
     "sourceUrl": "https://www.ycombinator.com/companies/infinilearn",
-    "location": "Los Angeles, CA, USA",
+    "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -308862,6 +308998,122 @@
     "newSince": "2026-12-23",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "yc-archean-sciences",
+    "source": "yc",
+    "name": "Archean Sciences",
+    "description": "Engineered neural tissue for human health and biohybrid computing.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ffaf1a35f120d48c534391a6e2c20c03932d1ff7.png",
+    "website": "https://archean.bio/",
+    "sourceUrl": "https://www.ycombinator.com/companies/archean-sciences",
+    "location": "Champaign, IL, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Industrial Bio",
+      "Hardware",
+      "Neurotechnology",
+      "Synthetic Biology"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Archean Sciences, Inc."
+    ],
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/archean-sciences",
+      "twitter": "https://x.com/ArcheanSciences",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-29",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Gustaf Alstromer",
+    "newSince": "2026-12-29",
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "contact@archean.bio"
+  },
+  {
+    "source": "yc",
+    "name": "Docket",
+    "description": "",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2b4a23a8b8faf14c756369b5ba1634b5f3724a3f.png",
+    "website": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/docket-2",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2023,
+    "program": "YC Summer 2023",
+    "programSlugs": [
+      "yc-summer-2023"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Reworkd",
+      "Reworkd AI"
+    ],
+    "founders": [
+      {
+        "name": "Srijan Subedi",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/srijansubedi",
+        "twitter": "https://twitter.com/SrijanSubedii",
+        "bio": "Founder at Docket. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6d05d7ab7f00e36bfc1345ced4b47de0c1d85e5.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/reworkd",
+      "twitter": "https://x.com/reworkdai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "id": "yc-docket",
+    "firstSeen": "2026-12-16",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2023,
+    "listed": false,
+    "delistedAt": "2026-12-29",
+    "sameAs": [
+      "yc-reworkd"
+    ],
+    "latestNews": {
+      "title": "After AgentGPT's success, Reworkd pivots to web-scraping AI agents | TechCrunch",
+      "url": "https://techcrunch.com/2024/07/24/reworkd-paul-graham-nat-friedman-daniel-gross-scrape-ai-agents/",
+      "date": "2024-07-24"
+    }
   },
   {
     "source": "yc",
@@ -309305,65 +309557,6 @@
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "forfeit.app"
-  },
-  {
-    "id": "yc-reworkd",
-    "source": "yc",
-    "name": "Reworkd",
-    "description": "The simplest way to extract web data at scale",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b0530c04819d4d4e9f06ad3bb6fed6b85f152baf.png",
-    "website": "https://reworkd.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/reworkd",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Generative AI",
-      "Open Source",
-      "AI"
-    ],
-    "year": 2023,
-    "program": "YC Summer 2023",
-    "programSlugs": [
-      "yc-summer-2023"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 1,
-    "isHiring": false,
-    "stage": "Early",
-    "formerNames": [
-      "Reworkd AI"
-    ],
-    "founders": [
-      {
-        "name": "Srijan Subedi",
-        "role": "Founder",
-        "linkedin": "https://linkedin.com/in/srijansubedi",
-        "twitter": "https://twitter.com/SrijanSubedii",
-        "bio": "Co-founder at Reworkd AI. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6d05d7ab7f00e36bfc1345ced4b47de0c1d85e5.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/reworkd",
-      "twitter": "https://x.com/reworkdai",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": [],
-    "listed": false,
-    "delistedAt": "2026-12-16",
-    "sameAs": [
-      "yc-docket"
-    ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-whip",

@@ -11573,18 +11573,21 @@
   },
   {
     "source": "yc",
-    "name": "CLODO",
-    "description": "Planet-scale people discovery.",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f11e383f1603855e0c14f84e4d86a8e59ed719ed.png",
-    "website": "https://clodo.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/clodo",
+    "name": "Primary",
+    "description": "Manufacturing superintelligence.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/403bf8a5e2e3b66f4730c39ffa3ef83fb53ab9ea.png",
+    "website": "https://primarymade.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/primary",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
+      "Industrials",
+      "Manufacturing and Robotics",
+      "Manufacturing",
+      "AI",
       "Sales",
       "Recruiting",
-      "AI",
       "AI Assistant"
     ],
     "year": 2025,
@@ -11601,7 +11604,9 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Disclodocs"
+      "Disclodocs",
+      "Clodo",
+      "CLODO"
     ],
     "founders": [
       {
@@ -11632,10 +11637,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Tyler Bosmeny",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@clodo.ai"
+    "partner": "Tyler Bosmeny"
   },
   {
     "source": "yc",
@@ -15250,6 +15252,47 @@
   },
   {
     "source": "platanus",
+    "name": "Sendmage",
+    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
+    "logo": "",
+    "website": "https://sendmage.com",
+    "sourceUrl": "https://platan.us/startups/sendmage",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Sales"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-sendmage",
+    "country": "Argentina",
+    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "platanus",
     "name": "Mirlo",
     "description": "Handle WhatsApp, Instagram, Messenger, webchat, email and calls from one shared inbox. AI agents, CRM, virtual phone system and mobile lines. No lock-in.",
     "logo": "",
@@ -15329,47 +15372,6 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "founders@bircle.ai"
-  },
-  {
-    "source": "platanus",
-    "name": "Sendmage",
-    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
-    "logo": "",
-    "website": "https://sendmage.com",
-    "sourceUrl": "https://platan.us/startups/sendmage",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Sales"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-sendmage",
-    "country": "Argentina",
-    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
   },
   {
     "source": "platanus",

@@ -5673,7 +5673,7 @@
     "status": "inactive",
     "teamSize": 35,
     "isHiring": false,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "ExVivo Labs"
     ],
@@ -50381,6 +50381,59 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
+    "id": "yc-archean-sciences",
+    "source": "yc",
+    "name": "Archean Sciences",
+    "description": "Engineered neural tissue for human health and biohybrid computing.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ffaf1a35f120d48c534391a6e2c20c03932d1ff7.png",
+    "website": "https://archean.bio/",
+    "sourceUrl": "https://www.ycombinator.com/companies/archean-sciences",
+    "location": "Champaign, IL, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Industrial Bio",
+      "Hardware",
+      "Neurotechnology",
+      "Synthetic Biology"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Archean Sciences, Inc."
+    ],
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/archean-sciences",
+      "twitter": "https://x.com/ArcheanSciences",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-29",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Gustaf Alstromer",
+    "newSince": "2026-12-29",
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "contact@archean.bio"
+  },
+  {
     "id": "yc-certainly-health",
     "source": "yc",
     "name": "Certainly Health",
@@ -77295,19 +77348,19 @@
   },
   {
     "source": "platanus",
-    "name": "Saludtech",
-    "description": "Connects patients with health professionals through telemedicine.",
+    "name": "Skip",
+    "description": "Book doctors and tests, buy medicines and get health costs refunded automatically by your insurer in Chile.",
     "logo": "",
-    "website": "https://www.saludtech.cl",
-    "sourceUrl": "https://platan.us/startups/saludtech",
+    "website": "https://www.getskip.ai/",
+    "sourceUrl": "https://platan.us/startups/skip",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "Healthcare"
     ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
+    "year": 2023,
+    "program": "Platanus 2023-2",
     "programSlugs": [
       "platanus"
     ],
@@ -77317,7 +77370,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/saludtech",
+      "linkedin": "https://www.linkedin.com/company/get-skip",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -77325,49 +77378,9 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-saludtech",
+    "id": "platanus-skip",
     "country": "Chile",
-    "descriptionOriginal": "Conectamos pacientes con profesionales de la salud a través de telemedicina",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Neopausia",
-    "description": "A super app for menopause that informs, supports and treats women through the whole transition, with doctor-prescribed hormonal and non-hormonal therapy sent to their door.",
-    "logo": "",
-    "website": "https://neopausia.com",
-    "sourceUrl": "https://platan.us/startups/neopausia",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthcare"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-neopausia",
-    "country": "Chile",
-    "descriptionOriginal": "En Neopausia estamos creando una super app para la menopausia que busca empoderar, educar y tratar a las mujeres durante toda su transición menopáusica. Ofrecemos terapia de reemplazo hormonal y no hormonal, prescrita por médicos, respaldada por la ciencia y enviada directamente a tu puerta. El 95% de las mujeres no reciben una terapia eficaz e integral durante su menopausia y son alrededor de 42 millones de mujeres pasando por esta etapa solamente en LATAM.",
+    "descriptionOriginal": "Agenda horas médicas y exámenes, compra medicamentos y reembolsa todos tus gastos de salud en tu Isapre y seguro automáticamente",
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
@@ -77445,168 +77458,6 @@
   },
   {
     "source": "platanus",
-    "name": "Superposition Labs",
-    "description": "Medical superintelligence will surpass human doctors in diagnosis and treatment. Regulation will follow due to the shortage of health professionals. The bottleneck is the infrastructure and trust layer needed to deploy it safely, We're building it now.",
-    "logo": "",
-    "website": "https://superposition.company",
-    "sourceUrl": "https://platan.us/startups/signature-api",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Healthcare"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-superposition-labs",
-    "country": "Chile",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "contact@superposition.company"
-  },
-  {
-    "source": "platanus",
-    "name": "Lummy",
-    "description": "Personal support for mental wellbeing, by voice or text at any hour, with guides, articles and meditations.",
-    "logo": "",
-    "website": "https://www.getlummy.com",
-    "sourceUrl": "https://platan.us/startups/telaio",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthcare"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-lummy",
-    "country": "Chile",
-    "descriptionOriginal": "Habla o escribe a Lummy en cualquier momento; estará siempre disponible para acompañarte. Encuentra apoyo y comprensión personalizada para tu bienestar mental. En Lummy, tendrás acompañamiento 24/7, además de guías, artículos y meditaciones para cuidar de tu salud mental.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Bree",
-    "description": "Marketplace where health and wellness professionals book consulting rooms and get software for their practice.",
-    "logo": "",
-    "website": "https://bree.mx/",
-    "sourceUrl": "https://platan.us/startups/bree",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthcare",
-      "Marketplace"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-bree",
-    "country": "Mexico",
-    "descriptionOriginal": "Bree es un marketplace donde profesionales de salud y bienestar pueden reservar consultorio y acceder a herramientas SaaS para agilizar su práctica",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Skip",
-    "description": "Book doctors and tests, buy medicines and get health costs refunded automatically by your insurer in Chile.",
-    "logo": "",
-    "website": "https://www.getskip.ai/",
-    "sourceUrl": "https://platan.us/startups/skip",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthcare"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/get-skip",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-skip",
-    "country": "Chile",
-    "descriptionOriginal": "Agenda horas médicas y exámenes, compra medicamentos y reembolsa todos tus gastos de salud en tu Isapre y seguro automáticamente",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Examedi",
     "description": "SuperApp for all healthcare solutions at home, starting with Lab Testing.",
     "logo": "",
@@ -77665,6 +77516,208 @@
     "foundersFrom": "yc-examedi",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "platanus",
+    "name": "Saludtech",
+    "description": "Connects patients with health professionals through telemedicine.",
+    "logo": "",
+    "website": "https://www.saludtech.cl",
+    "sourceUrl": "https://platan.us/startups/saludtech",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/saludtech",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-saludtech",
+    "country": "Chile",
+    "descriptionOriginal": "Conectamos pacientes con profesionales de la salud a través de telemedicina",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Bree",
+    "description": "Marketplace where health and wellness professionals book consulting rooms and get software for their practice.",
+    "logo": "",
+    "website": "https://bree.mx/",
+    "sourceUrl": "https://platan.us/startups/bree",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Marketplace"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-bree",
+    "country": "Mexico",
+    "descriptionOriginal": "Bree es un marketplace donde profesionales de salud y bienestar pueden reservar consultorio y acceder a herramientas SaaS para agilizar su práctica",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Lummy",
+    "description": "Personal support for mental wellbeing, by voice or text at any hour, with guides, articles and meditations.",
+    "logo": "",
+    "website": "https://www.getlummy.com",
+    "sourceUrl": "https://platan.us/startups/telaio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-lummy",
+    "country": "Chile",
+    "descriptionOriginal": "Habla o escribe a Lummy en cualquier momento; estará siempre disponible para acompañarte. Encuentra apoyo y comprensión personalizada para tu bienestar mental. En Lummy, tendrás acompañamiento 24/7, además de guías, artículos y meditaciones para cuidar de tu salud mental.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Neopausia",
+    "description": "A super app for menopause that informs, supports and treats women through the whole transition, with doctor-prescribed hormonal and non-hormonal therapy sent to their door.",
+    "logo": "",
+    "website": "https://neopausia.com",
+    "sourceUrl": "https://platan.us/startups/neopausia",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-neopausia",
+    "country": "Chile",
+    "descriptionOriginal": "En Neopausia estamos creando una super app para la menopausia que busca empoderar, educar y tratar a las mujeres durante toda su transición menopáusica. Ofrecemos terapia de reemplazo hormonal y no hormonal, prescrita por médicos, respaldada por la ciencia y enviada directamente a tu puerta. El 95% de las mujeres no reciben una terapia eficaz e integral durante su menopausia y son alrededor de 42 millones de mujeres pasando por esta etapa solamente en LATAM.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Superposition Labs",
+    "description": "Medical superintelligence will surpass human doctors in diagnosis and treatment. Regulation will follow due to the shortage of health professionals. The bottleneck is the infrastructure and trust layer needed to deploy it safely, We're building it now.",
+    "logo": "",
+    "website": "https://superposition.company",
+    "sourceUrl": "https://platan.us/startups/signature-api",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-superposition-labs",
+    "country": "Chile",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@superposition.company"
   },
   {
     "source": "baobab",

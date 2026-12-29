@@ -15591,7 +15591,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -20824,19 +20824,20 @@
   {
     "source": "yc",
     "name": "Artil",
-    "description": "Let your agents message teammates and other agents",
+    "description": "Team of shared AI agents automating routine business work",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e50d8dfa254f692b3d51a22620ca8519141e9ed2.png",
-    "website": "https://artil.ai/connect",
+    "website": "https://artil.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/artil",
     "location": "London, England, United Kingdom",
     "region": "United Kingdom",
     "subregion": "",
     "tags": [
       "Infrastructure",
-      "Developer Tools",
       "Messaging",
+      "Automation",
       "Email",
-      "AI"
+      "AI",
+      "Developer Tools"
     ],
     "year": 2025,
     "program": "YC Winter 2025",
@@ -20848,7 +20849,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -25369,7 +25370,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 6,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -32017,7 +32018,10 @@
     "subregion": "",
     "tags": [
       "Fintech",
-      "Payments"
+      "Payments",
+      "Finance",
+      "Payroll",
+      "Neobank"
     ],
     "year": 2025,
     "program": "YC Summer 2025",
@@ -32029,7 +32033,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 5,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -39346,18 +39350,21 @@
   },
   {
     "source": "yc",
-    "name": "CLODO",
-    "description": "Planet-scale people discovery.",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f11e383f1603855e0c14f84e4d86a8e59ed719ed.png",
-    "website": "https://clodo.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/clodo",
+    "name": "Primary",
+    "description": "Manufacturing superintelligence.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/403bf8a5e2e3b66f4730c39ffa3ef83fb53ab9ea.png",
+    "website": "https://primarymade.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/primary",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
+      "Industrials",
+      "Manufacturing and Robotics",
+      "Manufacturing",
+      "AI",
       "Sales",
       "Recruiting",
-      "AI",
       "AI Assistant"
     ],
     "year": 2025,
@@ -39374,7 +39381,9 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Disclodocs"
+      "Disclodocs",
+      "Clodo",
+      "CLODO"
     ],
     "founders": [
       {
@@ -39405,10 +39414,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Tyler Bosmeny",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@clodo.ai"
+    "partner": "Tyler Bosmeny"
   },
   {
     "source": "yc",
@@ -48688,7 +48694,8 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "TheHog"
+      "TheHog",
+      "HonestBot"
     ],
     "founders": [
       {

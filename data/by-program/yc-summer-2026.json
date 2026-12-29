@@ -5179,7 +5179,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -5209,17 +5209,18 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
+    "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@verdantapp.com"
   },
   {
     "source": "yc",
-    "name": "General Context Labs",
+    "name": "General Context",
     "description": "Building Products and Datasets for Frontier Models",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0321fc7ea5809962e3910e985c4d9d2acbbed27a.png",
     "website": "https://generalcontextlabs.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/general-context-labs",
+    "sourceUrl": "https://www.ycombinator.com/companies/general-context",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -5238,10 +5239,11 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
+      "General Context Labs",
       "Instaplay"
     ],
     "founders": [
@@ -5972,7 +5974,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 6,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -6003,6 +6005,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Brad Flora",
+    "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@deepreach.ai",
@@ -8939,7 +8942,7 @@
   {
     "source": "yc",
     "name": "Fabraix",
-    "description": "The world's frontier hacker of AI agents.",
+    "description": "Offensive AI infra to continuously test, fix, and monitor software.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d3d83aa2013bbe6b22b37f316b294d0c717eea35.png",
     "website": "https://fabraix.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fabraix",
@@ -8962,7 +8965,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 6,
+    "teamSize": 8,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -11223,9 +11226,9 @@
   {
     "source": "yc",
     "name": "Axelrod",
-    "description": "Hotels that run themselves",
+    "description": "Luxury hotels that run themselves",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7fbd96bca4da9de9db65dd46c8e36b9fdaa3e168.png",
-    "website": "https://axelrodlabs.com/",
+    "website": "https://axelrod.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/axelrod",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -11280,9 +11283,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Brad Flora",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "partner": "Brad Flora"
   },
   {
     "source": "yc",
@@ -12342,7 +12343,7 @@
   {
     "source": "yc",
     "name": "Verdict Machine",
-    "description": "AI cybersecurity for financial institutions' digital assets",
+    "description": "The risk platform for digital assets, built around your organization.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/efc3c74e529cc296ebd75ff470655d005300ddf0.png",
     "website": "https://verdictmachine.com",
     "sourceUrl": "https://www.ycombinator.com/companies/verdict-machine",

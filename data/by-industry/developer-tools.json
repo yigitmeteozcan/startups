@@ -31084,19 +31084,20 @@
   {
     "source": "yc",
     "name": "Artil",
-    "description": "Let your agents message teammates and other agents",
+    "description": "Team of shared AI agents automating routine business work",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e50d8dfa254f692b3d51a22620ca8519141e9ed2.png",
-    "website": "https://artil.ai/connect",
+    "website": "https://artil.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/artil",
     "location": "London, England, United Kingdom",
     "region": "United Kingdom",
     "subregion": "",
     "tags": [
       "Infrastructure",
-      "Developer Tools",
       "Messaging",
+      "Automation",
       "Email",
-      "AI"
+      "AI",
+      "Developer Tools"
     ],
     "year": 2025,
     "program": "YC Winter 2025",
@@ -31108,7 +31109,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -32121,7 +32122,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 6,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -35887,7 +35888,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -41030,6 +41031,79 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "founders@spitalabs.com"
+  },
+  {
+    "id": "yc-cloudfield",
+    "source": "yc",
+    "name": "Cloudfield",
+    "description": "Multiplayer cloud sandboxes for AI coding agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/691965070a90e3af1d70b98225e18e4fe8f0abb4.png",
+    "website": "https://cloudfield.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/cloudfield",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "Developer Tools",
+      "Swarm AI",
+      "DevOps",
+      "Enterprise Software"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Aether Cloud"
+    ],
+    "founders": [
+      {
+        "name": "Hugo Huang",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/hugohfy/",
+        "bio": "Cofounder @ Cloudfield; Prev. SDE/AI Eng @ Infera Biosystems (YC P26)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0a0112ac883b486e4a20f8435bebd5f784cd9ed0.jpg"
+      },
+      {
+        "name": "Artemii Remizov",
+        "role": "Co-founder",
+        "linkedin": "https://www.linkedin.com/in/artemii-remizov-62783631b/",
+        "bio": "Co-Founder at Cloudfield, on leave from Stanford. AI research at the UW Math AI Lab: Theorem Search over 9M+ math theorems (NeurIPS 2026, ICLR 2026) and TheoremGraph (ICLR 2027). First author on cardiac arrhythmia research at Washington State University (SIAM 2025).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6f5b486b145f0cf3d1cef25515b3c61ddb4a2425.jpg"
+      },
+      {
+        "name": "Varsh Satti",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/varshith-satti/",
+        "twitter": "https://x.com/varshsatti",
+        "bio": "Co-founder at Cloudfield. Previously built an internet safety tool at 12, scaled to 2M+ monthly users and a 100k+ member Discord.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c6c476178a67cc51011f65d0deb801f10f0cf765.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/cloudfield-ai",
+      "twitter": "https://x.com/cloudfield_ai",
+      "facebook": "",
+      "crunchbase": "",
+      "github": "https://github.com/cloudfield-ai"
+    },
+    "extra": {},
+    "firstSeen": "2026-12-29",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Jared Friedman",
+    "newSince": "2026-12-29"
   },
   {
     "id": "yc-opslane",
@@ -56687,16 +56761,92 @@
   },
   {
     "source": "platanus",
-    "name": "Calypso",
-    "description": "Multimodal Retrieval-Augmented Generation, made easy. Launch a hosted Multimodal Search RAG layer that answers from your PDFs, docs, screenshots, charts, diagrams, help center, FAQs, and images with citations people can verify. Calypso gives your website, AI agents, workflows, and product UI one reusable knowledge layer for grounded answers across text and visual content.",
+    "name": "Frust",
+    "description": "Helps companies save on cloud costs without touching what their engineers do. It works automatically, keeps improving, and charges only a share of the savings it makes.",
     "logo": "",
-    "website": "https://www.calypso.so/",
-    "sourceUrl": "https://platan.us/startups/calypso",
+    "website": "https://frust.co",
+    "sourceUrl": "https://platan.us/startups/frust",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "AI",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/frust",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-frust",
+    "country": "Chile",
+    "descriptionOriginal": "Ayudamos a las empresas a ahorrar en cloud. Nuestra solución no interfiere con el trabajo que hace ingeniería y cobramos sólo un % de los ahorros efectivos. Lo valioso es que esto es automático, mejora continuamente y solo pagas por resultados.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Watermelon Tools",
+    "description": "For software engineering teams that spend a lot of time reviewing pull requests, we provide an open-source copilot for code review.",
+    "logo": "",
+    "website": "https://www.watermelontools.com/",
+    "sourceUrl": "https://platan.us/startups/watermelon-tools",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Colombia"
+    },
+    "id": "platanus-watermelon-tools",
+    "country": "Colombia",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "source": "platanus",
+    "name": "Blokay",
+    "description": "Create dashboards, backoffices, API endpoints in seconds to your app.",
+    "logo": "",
+    "website": "https://blokay.com/",
+    "sourceUrl": "https://platan.us/startups/pronty",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
       "Developer Tools"
     ],
     "year": 2023,
@@ -56710,21 +56860,57 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/calypso1",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "United States"
+      "country": "Colombia"
     },
-    "id": "platanus-calypso",
-    "country": "United States",
+    "id": "platanus-blokay",
+    "country": "Colombia",
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@calypso.so"
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Kapso",
+    "description": "The fastest way to add WhatsApp to your product. Connect via API, build AI agents, or design conversation flows. Ship to 3 billion WhatsApp users today.",
+    "logo": "",
+    "website": "https://www.kapso.ai/",
+    "sourceUrl": "https://platan.us/startups/kapso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-kapso",
+    "country": "Chile",
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "platanus",
@@ -56785,56 +56971,20 @@
   },
   {
     "source": "platanus",
-    "name": "Kapso",
-    "description": "The fastest way to add WhatsApp to your product. Connect via API, build AI agents, or design conversation flows. Ship to 3 billion WhatsApp users today.",
+    "name": "Calypso",
+    "description": "Multimodal Retrieval-Augmented Generation, made easy. Launch a hosted Multimodal Search RAG layer that answers from your PDFs, docs, screenshots, charts, diagrams, help center, FAQs, and images with citations people can verify. Calypso gives your website, AI agents, workflows, and product UI one reusable knowledge layer for grounded answers across text and visual content.",
     "logo": "",
-    "website": "https://www.kapso.ai/",
-    "sourceUrl": "https://platan.us/startups/kapso",
+    "website": "https://www.calypso.so/",
+    "sourceUrl": "https://platan.us/startups/calypso",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Developer Tools"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-kapso",
-    "country": "Chile",
-    "alsoIn": [],
-    "tagsVia": "description"
-  },
-  {
-    "source": "platanus",
-    "name": "Teambit",
-    "description": "Analyses code, time in meetings and interactions to measure and improve how software teams perform.",
-    "logo": "",
-    "website": "https://teambit.dev",
-    "sourceUrl": "https://platan.us/startups/teambit",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
+      "AI",
       "Developer Tools"
     ],
     "year": 2023,
-    "program": "Platanus 2023-2",
+    "program": "Platanus 2023-1",
     "programSlugs": [
       "platanus"
     ],
@@ -56844,21 +56994,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/calypso1",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "United States"
     },
-    "id": "platanus-teambit",
-    "country": "Chile",
-    "descriptionOriginal": "Teambit analiza código, tiempo en reuniones e interacciones para evaluar y potenciar la performance de equipos de desarrollo de software entregando métricas objetivas",
+    "id": "platanus-calypso",
+    "country": "United States",
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@calypso.so"
   },
   {
     "source": "platanus",
@@ -56903,11 +57053,11 @@
   },
   {
     "source": "platanus",
-    "name": "Frust",
-    "description": "Helps companies save on cloud costs without touching what their engineers do. It works automatically, keeps improving, and charges only a share of the savings it makes.",
+    "name": "Teambit",
+    "description": "Analyses code, time in meetings and interactions to measure and improve how software teams perform.",
     "logo": "",
-    "website": "https://frust.co",
-    "sourceUrl": "https://platan.us/startups/frust",
+    "website": "https://teambit.dev",
+    "sourceUrl": "https://platan.us/startups/teambit",
     "location": "",
     "region": "",
     "subregion": "",
@@ -56925,7 +57075,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/frust",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -56933,48 +57083,9 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-frust",
+    "id": "platanus-teambit",
     "country": "Chile",
-    "descriptionOriginal": "Ayudamos a las empresas a ahorrar en cloud. Nuestra solución no interfiere con el trabajo que hace ingeniería y cobramos sólo un % de los ahorros efectivos. Lo valioso es que esto es automático, mejora continuamente y solo pagas por resultados.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Blokay",
-    "description": "Create dashboards, backoffices, API endpoints in seconds to your app.",
-    "logo": "",
-    "website": "https://blokay.com/",
-    "sourceUrl": "https://platan.us/startups/pronty",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "id": "platanus-blokay",
-    "country": "Colombia",
+    "descriptionOriginal": "Teambit analiza código, tiempo en reuniones e interacciones para evaluar y potenciar la performance de equipos de desarrollo de software entregando métricas objetivas",
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
@@ -57020,43 +57131,6 @@
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "with-duo.com"
-  },
-  {
-    "source": "platanus",
-    "name": "Watermelon Tools",
-    "description": "For software engineering teams that spend a lot of time reviewing pull requests, we provide an open-source copilot for code review.",
-    "logo": "",
-    "website": "https://www.watermelontools.com/",
-    "sourceUrl": "https://platan.us/startups/watermelon-tools",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "id": "platanus-watermelon-tools",
-    "country": "Colombia",
-    "alsoIn": [],
-    "tagsVia": "description"
   },
   {
     "source": "startupchile",

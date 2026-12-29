@@ -98086,7 +98086,10 @@
     "subregion": "",
     "tags": [
       "Fintech",
-      "Payments"
+      "Payments",
+      "Finance",
+      "Payroll",
+      "Neobank"
     ],
     "year": 2025,
     "program": "YC Summer 2025",
@@ -98098,7 +98101,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 5,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -167666,109 +167669,6 @@
   },
   {
     "source": "platanus",
-    "name": "Altur",
-    "description": "Automates debt collection and payment reminders by phone and message at scale, with AI agents designed to feel as human as possible.",
-    "logo": "",
-    "website": "https://www.altur.io",
-    "sourceUrl": "https://platan.us/startups/altur",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Fintech"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Luis Olave",
-        "role": "Founder/CEO",
-        "linkedin": "https://linkedin.com/in/luis-olave",
-        "bio": "CEO @ Altur",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
-      },
-      {
-        "name": "Pedro Fernández",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
-        "bio": "CTO @ Altur",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/alturio",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-altur",
-    "country": "Mexico",
-    "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
-    "alsoIn": [
-      "yc"
-    ],
-    "tagsVia": "description",
-    "sameAs": [
-      "yc-altur"
-    ],
-    "foundersFrom": "yc-altur",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "platanus",
-    "name": "Crecy",
-    "description": "Lends regular money at a preferential rate to people who leave their crypto as collateral.",
-    "logo": "",
-    "website": "https://www.crecy.io",
-    "sourceUrl": "https://platan.us/startups/crecy",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Blockchain",
-      "Fintech"
-    ],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-crecy",
-    "country": "Mexico",
-    "descriptionOriginal": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Taxflow",
     "description": "AI tax preparation agents for tax firms in the US.",
     "logo": "",
@@ -167879,6 +167779,88 @@
   },
   {
     "source": "platanus",
+    "name": "Brolly",
+    "description": "Connects to a company's HR software to offer its employees financial education and low-cost loans.",
+    "logo": "",
+    "website": "https://www.brolly.cl/",
+    "sourceUrl": "https://platan.us/startups/brolly",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "HRtech"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/brollychile",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-brolly",
+    "country": "Chile",
+    "descriptionOriginal": "Brolly se integra al software de RRHH de las empresas para ofrecer una plataforma de inclusión financiera, en la que sus colaboradores pueden acceder a educación financiera y créditos de bajo costo.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "GOPA",
+    "description": "Connects car sellers with financing so that they can keep buying more cars.",
+    "logo": "",
+    "website": "https://www.gopa.mx/",
+    "sourceUrl": "https://platan.us/startups/gopa",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-gopa",
+    "country": "Mexico",
+    "descriptionOriginal": "Conectamos financiamiento a vendedores de autos para que sigan comprando más autos",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "platanus",
     "name": "Crema",
     "description": "A borderless bank account for international employees and freelancers: receive payments without commission, cash out crypto, get salary and invoice advances and a credit line, with one USD card backed by Mastercard.",
     "logo": "",
@@ -167924,20 +167906,99 @@
   },
   {
     "source": "platanus",
-    "name": "GOPA",
-    "description": "Connects car sellers with financing so that they can keep buying more cars.",
+    "name": "Fraccional",
+    "description": "Lets people enter the property market from US$150 by helping any developer sell by the square centimetre. A plug-and-play way to split properties, using legal structures people already know.",
     "logo": "",
-    "website": "https://www.gopa.mx/",
-    "sourceUrl": "https://platan.us/startups/gopa",
+    "website": "https://fraccional.cl/",
+    "sourceUrl": "https://platan.us/startups/fraccional",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Mobility",
+      "Real Estate",
       "Fintech"
     ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-fraccional",
+    "country": "Chile",
+    "descriptionOriginal": "Fraccional permite entrar al mercado inmobiliario por solo US$ 150, al facilitar que cualquier desarrollador inmobiliario venda por centímetros cuadrados. Creamos una solución Plug-and-play que fracciona propiedades con estructuras legales que la gente conoce, de la forma más simple posible.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Bemmbo",
+    "description": "Simplifies payments and collections for medium and large companies.",
+    "logo": "",
+    "website": "https://bemmbo.com/",
+    "sourceUrl": "https://platan.us/startups/bemmbo",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-bemmbo",
+    "country": "Chile",
+    "descriptionOriginal": "Simplificamos los pagos y cobros de medianas y grandes empresas.",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "source": "platanus",
+    "name": "Crecy",
+    "description": "Lends regular money at a preferential rate to people who leave their crypto as collateral.",
+    "logo": "",
+    "website": "https://www.crecy.io",
+    "sourceUrl": "https://platan.us/startups/crecy",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Blockchain",
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-2",
     "programSlugs": [
       "platanus"
     ],
@@ -167955,13 +168016,131 @@
     "extra": {
       "country": "Mexico"
     },
-    "id": "platanus-gopa",
+    "id": "platanus-crecy",
     "country": "Mexico",
-    "descriptionOriginal": "Conectamos financiamiento a vendedores de autos para que sigan comprando más autos",
+    "descriptionOriginal": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Kambia",
+    "description": "Kambia builds the direct debit infrastructure to collect charged-off debt straight from the debtor's accounts across multiple banks, wallets, and other rails. We collect the full amount owed in a single operation: no calls, messages, visits, or agencies. Fully traceable for reconciliation.",
+    "logo": "",
+    "website": "https://kambia.app/",
+    "sourceUrl": "https://platan.us/startups/kambia",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Peru"
+    },
+    "id": "platanus-kambia",
+    "country": "Peru",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Con Yappa",
+    "description": "A savings account that can win prizes drawn at random: the more you save, the better the chances.",
+    "logo": "",
+    "website": "https://conyappa.cl",
+    "sourceUrl": "https://platan.us/startups/con-yappa",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-con-yappa",
+    "country": "Chile",
+    "descriptionOriginal": "Cuenta de ahorro con la que puedes ganar premios sorteados al azar. Mientras más ahorras, más probabilidades de ganar.",
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "platanus",
+    "name": "Kunzapp",
+    "description": "Makes it easy to manage the software a company uses: saves CFOs dozens of hours and up to 20% of the cost.",
+    "logo": "",
+    "website": "https://www.kunzapp.com/",
+    "sourceUrl": "https://platan.us/startups/kunzapp",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-kunzapp",
+    "country": "Chile",
+    "descriptionOriginal": "Hacemos que el trabajo de administrar los softwares en una empresa sea facilísimo, disminuimos decenas de horas a los CFOs y generamos ahorros de hasta el 20%",
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "platanus",
@@ -168007,20 +168186,19 @@
   },
   {
     "source": "platanus",
-    "name": "Fraccional",
-    "description": "Lets people enter the property market from US$150 by helping any developer sell by the square centimetre. A plug-and-play way to split properties, using legal structures people already know.",
+    "name": "Shinkansen",
+    "description": "Automates the movement of money for companies.",
     "logo": "",
-    "website": "https://fraccional.cl/",
-    "sourceUrl": "https://platan.us/startups/fraccional",
+    "website": "https://shinkansen.finance",
+    "sourceUrl": "https://shinkansen.finance/",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Real Estate",
       "Fintech"
     ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
+    "year": "",
+    "program": "Platanus",
     "programSlugs": [
       "platanus"
     ],
@@ -168038,51 +168216,296 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-fraccional",
+    "id": "platanus-shinkansen",
     "country": "Chile",
-    "descriptionOriginal": "Fraccional permite entrar al mercado inmobiliario por solo US$ 150, al facilitar que cualquier desarrollador inmobiliario venda por centímetros cuadrados. Creamos una solución Plug-and-play que fracciona propiedades con estructuras legales que la gente conoce, de la forma más simple posible.",
+    "descriptionOriginal": "Automatizamos el movimiento de la plata, para empresas.",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "source": "platanus",
+    "name": "Grupalia",
+    "description": "Grupalia provides digital group loans for micro-entrepreneurs in Latin America. Currently, over 6M people in Mexico use group loans, a formal version of the \"tanda\", making it a US$5B underserved market and +$25B for LatAm. Despite its low risk, obtaining one is still an offline, time-consuming and expensive process. Grupalia redesigned the group lending experience to be online, more affordable and 4x faster than traditional offerings.",
+    "logo": "",
+    "website": "https://creditogrupalia.com/",
+    "sourceUrl": "https://platan.us/startups/grupalia",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-grupalia",
+    "country": "Mexico",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "source": "platanus",
+    "name": "Fintoc",
+    "description": "Bank-to-bank payments in real time.",
+    "logo": "",
+    "website": "https://fintoc.com",
+    "sourceUrl": "https://platan.us/startups/fintoc",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2020,
+    "program": "Platanus 2020",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Cristóbal Griffero",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/griffero/",
+        "twitter": "https://twitter.com/cgriffero",
+        "bio": "CS Engineer from Chile 🇨🇱.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5d273dc88c27c075cc3da2e20bac71e16dc77294.jpg"
+      },
+      {
+        "name": "Lukas Zorich",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/lezorich/",
+        "bio": "Software engineer from Chile. In one of my previous startups, I spent a lot of time manually verifying bank transfer payments. Frustrated by the fact that we couldn't write a program that could simply tell me how much money I have in my bank account, we decided to build a banking API ourselves.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3728155e68dc2103d279add8e8ec66f71209a7af.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fintoc",
+      "twitter": "https://x.com/usefintoc",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/fintoc",
+      "github": "https://github.com/fintoc-com"
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-fintoc",
+    "country": "Chile",
+    "descriptionOriginal": "Pagos de banco a banco en tiempo real.",
+    "alsoIn": [
+      "plugandplay",
+      "yc"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "yc-fintoc",
+      "plugandplay-fintoc"
+    ],
+    "foundersFrom": "yc-fintoc",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-04-25",
+        "stage": "",
+        "amountEur": 6060000,
+        "amountUsd": 7000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2024/04/25/fintoc-a2a-payments-chile-mexico/",
+        "by": "techcrunch.com"
+      }
+    ]
+  },
+  {
+    "source": "platanus",
+    "name": "Plutto",
+    "description": "A fintech that lets institutions run due diligence on customers and suppliers, automate onboarding and stay compliant with local regulations.",
+    "logo": "",
+    "website": "https://getplutto.com",
+    "sourceUrl": "https://platan.us/startups/plutto",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Compliance"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Antonia San Martin",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/antoniasanmartinsola/",
+        "bio": "Founder at Plutto, building a verification service for businesses in Latin America.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/eec5d2c3c3657fe3e4bf2fc4dd52b98666c13426.jpg"
+      },
+      {
+        "name": "Felipe Domínguez",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/fdominguezc",
+        "bio": "Fullstack Dev for some years, now co-founder @ Plutto. I spend a lot of time in the mountains.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c43fec48919ef86d4ed15645fd81c9af5c1a2280.jpg"
+      },
+      {
+        "name": "Ignacio Márquez",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ignaciomarquezc/",
+        "twitter": "https://twitter.com/iMarquezc",
+        "bio": "Graduated as Software Engineer. Worked a couple years as a full-stack developer and scrum master in Platanus, Chile. Co-founded a travel startup for 1 year. Now I'm CTO @ Plutto, building KYB solutions for Latin America.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/41ca14f3cd19638bf2b82772ff4191cae981864d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/plutto",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-plutto",
+    "country": "Chile",
+    "descriptionOriginal": "Plutto es una fintech que permite a instituciones realizar proceos de debida diligencia sobre clientes y proveedores, automatizar sus procesos de onboarding y mantenerse en cumplimiento con regulaciones locales",
+    "alsoIn": [
+      "yc"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "yc-plutto"
+    ],
+    "foundersFrom": "yc-plutto",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142342156"
+  },
+  {
+    "source": "platanus",
+    "name": "Altur",
+    "description": "Automates debt collection and payment reminders by phone and message at scale, with AI agents designed to feel as human as possible.",
+    "logo": "",
+    "website": "https://www.altur.io",
+    "sourceUrl": "https://platan.us/startups/altur",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Luis Olave",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/luis-olave",
+        "bio": "CEO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
+      },
+      {
+        "name": "Pedro Fernández",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
+        "bio": "CTO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/alturio",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-altur",
+    "country": "Mexico",
+    "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
+    "alsoIn": [
+      "yc"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "yc-altur"
+    ],
+    "foundersFrom": "yc-altur",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "platanus",
+    "name": "Plenti",
+    "description": "We are a global account in dollars, Colombian pesos, euros that allows you to: 1. Open a bank account in the United States. 2. Buy and sell dollars, euros at the best fx. 3. Make transfers to accounts in Colombia, the United States and Europe. 4. Buy with a multi-currency VISA card in more than 200 countries and 100 million establishments. 5. Receive rewards that vary from 5% APR to 10% APR. 6. Save in a multicurrency account. Redefine global financial accessibility with Plenti",
+    "logo": "",
+    "website": "https://plenti.com.co",
+    "sourceUrl": "https://platan.us/startups/plenti",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/somosplenti",
+      "twitter": "https://x.com/somosplenti",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Colombia"
+    },
+    "id": "platanus-plenti",
+    "country": "Colombia",
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Tiki",
-    "description": "Tiki ayuda a las personas a invertir fácilmente en criptomonedas.",
-    "logo": "",
-    "website": "https://tiki.cl/",
-    "sourceUrl": "https://platan.us/startups/tiki",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Blockchain",
-      "Fintech"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-tiki",
-    "country": "Chile",
-    "alsoIn": [],
-    "tagsVia": "description"
   },
   {
     "source": "platanus",
@@ -168170,54 +168593,16 @@
   },
   {
     "source": "platanus",
-    "name": "Kunzapp",
-    "description": "Makes it easy to manage the software a company uses: saves CFOs dozens of hours and up to 20% of the cost.",
+    "name": "Tiki",
+    "description": "Tiki ayuda a las personas a invertir fácilmente en criptomonedas.",
     "logo": "",
-    "website": "https://www.kunzapp.com/",
-    "sourceUrl": "https://platan.us/startups/kunzapp",
+    "website": "https://tiki.cl/",
+    "sourceUrl": "https://platan.us/startups/tiki",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "SaaS",
-      "Fintech"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-kunzapp",
-    "country": "Chile",
-    "descriptionOriginal": "Hacemos que el trabajo de administrar los softwares en una empresa sea facilísimo, disminuimos decenas de horas a los CFOs y generamos ahorros de hasta el 20%",
-    "alsoIn": [],
-    "tagsVia": "description"
-  },
-  {
-    "source": "platanus",
-    "name": "Carttera",
-    "description": "Collections and payment reconciliation over WhatsApp.",
-    "logo": "",
-    "website": "https://www.getcarttera.com/",
-    "sourceUrl": "https://platan.us/startups/verso",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
+      "Blockchain",
       "Fintech"
     ],
     "year": 2022,
@@ -168237,319 +168622,12 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-carttera",
-    "country": "Mexico",
-    "descriptionOriginal": "Cobranza y conciliación a través de Whatsapp",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
-  },
-  {
-    "source": "platanus",
-    "name": "Fintoc",
-    "description": "Bank-to-bank payments in real time.",
-    "logo": "",
-    "website": "https://fintoc.com",
-    "sourceUrl": "https://platan.us/startups/fintoc",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2020,
-    "program": "Platanus 2020",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Cristóbal Griffero",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/griffero/",
-        "twitter": "https://twitter.com/cgriffero",
-        "bio": "CS Engineer from Chile 🇨🇱.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5d273dc88c27c075cc3da2e20bac71e16dc77294.jpg"
-      },
-      {
-        "name": "Lukas Zorich",
-        "role": "Founder",
-        "linkedin": "https://linkedin.com/in/lezorich/",
-        "bio": "Software engineer from Chile. In one of my previous startups, I spent a lot of time manually verifying bank transfer payments. Frustrated by the fact that we couldn't write a program that could simply tell me how much money I have in my bank account, we decided to build a banking API ourselves.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3728155e68dc2103d279add8e8ec66f71209a7af.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/fintoc",
-      "twitter": "https://x.com/usefintoc",
-      "facebook": "",
-      "crunchbase": "https://www.crunchbase.com/organization/fintoc",
-      "github": "https://github.com/fintoc-com"
-    },
-    "extra": {
       "country": "Chile"
     },
-    "id": "platanus-fintoc",
+    "id": "platanus-tiki",
     "country": "Chile",
-    "descriptionOriginal": "Pagos de banco a banco en tiempo real.",
-    "alsoIn": [
-      "plugandplay",
-      "yc"
-    ],
-    "tagsVia": "description",
-    "sameAs": [
-      "yc-fintoc",
-      "plugandplay-fintoc"
-    ],
-    "foundersFrom": "yc-fintoc",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "rounds": [
-      {
-        "date": "2024-04-25",
-        "stage": "",
-        "amountEur": 6060000,
-        "amountUsd": 7000000,
-        "investors": [],
-        "url": "https://techcrunch.com/2024/04/25/fintoc-a2a-payments-chile-mexico/",
-        "by": "techcrunch.com"
-      }
-    ]
-  },
-  {
-    "source": "platanus",
-    "name": "Con Yappa",
-    "description": "A savings account that can win prizes drawn at random: the more you save, the better the chances.",
-    "logo": "",
-    "website": "https://conyappa.cl",
-    "sourceUrl": "https://platan.us/startups/con-yappa",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2021,
-    "program": "Platanus 2021-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-con-yappa",
-    "country": "Chile",
-    "descriptionOriginal": "Cuenta de ahorro con la que puedes ganar premios sorteados al azar. Mientras más ahorras, más probabilidades de ganar.",
     "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
-  },
-  {
-    "source": "platanus",
-    "name": "Kambia",
-    "description": "Kambia builds the direct debit infrastructure to collect charged-off debt straight from the debtor's accounts across multiple banks, wallets, and other rails. We collect the full amount owed in a single operation: no calls, messages, visits, or agencies. Fully traceable for reconciliation.",
-    "logo": "",
-    "website": "https://kambia.app/",
-    "sourceUrl": "https://platan.us/startups/kambia",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Peru"
-    },
-    "id": "platanus-kambia",
-    "country": "Peru",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Plenti",
-    "description": "We are a global account in dollars, Colombian pesos, euros that allows you to: 1. Open a bank account in the United States. 2. Buy and sell dollars, euros at the best fx. 3. Make transfers to accounts in Colombia, the United States and Europe. 4. Buy with a multi-currency VISA card in more than 200 countries and 100 million establishments. 5. Receive rewards that vary from 5% APR to 10% APR. 6. Save in a multicurrency account. Redefine global financial accessibility with Plenti",
-    "logo": "",
-    "website": "https://plenti.com.co",
-    "sourceUrl": "https://platan.us/startups/plenti",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/somosplenti",
-      "twitter": "https://x.com/somosplenti",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "id": "platanus-plenti",
-    "country": "Colombia",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Plutto",
-    "description": "A fintech that lets institutions run due diligence on customers and suppliers, automate onboarding and stay compliant with local regulations.",
-    "logo": "",
-    "website": "https://getplutto.com",
-    "sourceUrl": "https://platan.us/startups/plutto",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech",
-      "Compliance"
-    ],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Antonia San Martin",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/antoniasanmartinsola/",
-        "bio": "Founder at Plutto, building a verification service for businesses in Latin America.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/eec5d2c3c3657fe3e4bf2fc4dd52b98666c13426.jpg"
-      },
-      {
-        "name": "Felipe Domínguez",
-        "role": "Founder",
-        "linkedin": "https://linkedin.com/in/fdominguezc",
-        "bio": "Fullstack Dev for some years, now co-founder @ Plutto. I spend a lot of time in the mountains.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c43fec48919ef86d4ed15645fd81c9af5c1a2280.jpg"
-      },
-      {
-        "name": "Ignacio Márquez",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/ignaciomarquezc/",
-        "twitter": "https://twitter.com/iMarquezc",
-        "bio": "Graduated as Software Engineer. Worked a couple years as a full-stack developer and scrum master in Platanus, Chile. Co-founded a travel startup for 1 year. Now I'm CTO @ Plutto, building KYB solutions for Latin America.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/41ca14f3cd19638bf2b82772ff4191cae981864d.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/plutto",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-plutto",
-    "country": "Chile",
-    "descriptionOriginal": "Plutto es una fintech que permite a instituciones realizar proceos de debida diligencia sobre clientes y proveedores, automatizar sus procesos de onboarding y mantenerse en cumplimiento con regulaciones locales",
-    "alsoIn": [
-      "yc"
-    ],
-    "tagsVia": "description",
-    "sameAs": [
-      "yc-plutto"
-    ],
-    "foundersFrom": "yc-plutto",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q142342156"
-  },
-  {
-    "source": "platanus",
-    "name": "Meefi",
-    "description": "Meefi offers checking accounts, domestic/international wires, collection & expense management, short & long term investment accounts, and invoicing for SME's.",
-    "logo": "",
-    "website": "https://meefi.io",
-    "sourceUrl": "https://platan.us/startups/meefi",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-meefi",
-    "country": "Mexico",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "tagsVia": "description"
   },
   {
     "source": "platanus",
@@ -168592,19 +168670,19 @@
   },
   {
     "source": "platanus",
-    "name": "Shinkansen",
-    "description": "Automates the movement of money for companies.",
+    "name": "Meefi",
+    "description": "Meefi offers checking accounts, domestic/international wires, collection & expense management, short & long term investment accounts, and invoicing for SME's.",
     "logo": "",
-    "website": "https://shinkansen.finance",
-    "sourceUrl": "https://shinkansen.finance/",
+    "website": "https://meefi.io",
+    "sourceUrl": "https://platan.us/startups/meefi",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "Fintech"
     ],
-    "year": "",
-    "program": "Platanus",
+    "year": 2024,
+    "program": "Platanus 2024-1",
     "programSlugs": [
       "platanus"
     ],
@@ -168620,13 +168698,14 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Mexico"
     },
-    "id": "platanus-shinkansen",
-    "country": "Chile",
-    "descriptionOriginal": "Automatizamos el movimiento de la plata, para empresas.",
+    "id": "platanus-meefi",
+    "country": "Mexico",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -168688,43 +168767,6 @@
     "foundersFrom": "yc-cardda",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "platanus",
-    "name": "Grupalia",
-    "description": "Grupalia provides digital group loans for micro-entrepreneurs in Latin America. Currently, over 6M people in Mexico use group loans, a formal version of the \"tanda\", making it a US$5B underserved market and +$25B for LatAm. Despite its low risk, obtaining one is still an offline, time-consuming and expensive process. Grupalia redesigned the group lending experience to be online, more affordable and 4x faster than traditional offerings.",
-    "logo": "",
-    "website": "https://creditogrupalia.com/",
-    "sourceUrl": "https://platan.us/startups/grupalia",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-grupalia",
-    "country": "Mexico",
-    "alsoIn": [],
-    "tagsVia": "description"
   },
   {
     "source": "platanus",
@@ -168807,11 +168849,11 @@
   },
   {
     "source": "platanus",
-    "name": "Bemmbo",
-    "description": "Simplifies payments and collections for medium and large companies.",
+    "name": "Carttera",
+    "description": "Collections and payment reconciliation over WhatsApp.",
     "logo": "",
-    "website": "https://bemmbo.com/",
-    "sourceUrl": "https://platan.us/startups/bemmbo",
+    "website": "https://www.getcarttera.com/",
+    "sourceUrl": "https://platan.us/startups/verso",
     "location": "",
     "region": "",
     "subregion": "",
@@ -168835,54 +168877,15 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Mexico"
     },
-    "id": "platanus-bemmbo",
-    "country": "Chile",
-    "descriptionOriginal": "Simplificamos los pagos y cobros de medianas y grandes empresas.",
-    "alsoIn": [],
-    "tagsVia": "description"
-  },
-  {
-    "source": "platanus",
-    "name": "Brolly",
-    "description": "Connects to a company's HR software to offer its employees financial education and low-cost loans.",
-    "logo": "",
-    "website": "https://www.brolly.cl/",
-    "sourceUrl": "https://platan.us/startups/brolly",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech",
-      "HRtech"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/brollychile",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-brolly",
-    "country": "Chile",
-    "descriptionOriginal": "Brolly se integra al software de RRHH de las empresas para ofrecer una plataforma de inclusión financiera, en la que sus colaboradores pueden acceder a educación financiera y créditos de bajo costo.",
+    "id": "platanus-carttera",
+    "country": "Mexico",
+    "descriptionOriginal": "Cobranza y conciliación a través de Whatsapp",
     "alsoIn": [],
     "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
   },
   {
     "source": "villageglobal",
@@ -178134,11 +178137,11 @@
     "alsoIn": [
       "turkeyraised"
     ],
-    "status": "acquired",
-    "acquirer": "Papara",
     "sameAs": [
       "turkeyraised-finfree"
     ],
+    "status": "acquired",
+    "acquirer": "Papara",
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-26",
     "rounds": [

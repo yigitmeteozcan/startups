@@ -48282,16 +48282,18 @@
   },
   {
     "source": "yc",
-    "name": "Docket",
-    "description": "",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2b4a23a8b8faf14c756369b5ba1634b5f3724a3f.png",
-    "website": "",
-    "sourceUrl": "https://www.ycombinator.com/companies/docket-2",
+    "name": "Reworkd",
+    "description": "Simplifying web data extraction at scale.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6d2088665966fc5c18cfe466cd76dcadb1431546.png",
+    "website": "https://www.reworkd.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/reworkd",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "AI"
+      "AI",
+      "Generative AI",
+      "Open Source"
     ],
     "year": 2023,
     "program": "YC Summer 2023",
@@ -48304,11 +48306,11 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 1,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Reworkd",
-      "Reworkd AI"
+      "Reworkd AI",
+      "Docket"
     ],
     "founders": [
       {
@@ -48316,7 +48318,7 @@
         "role": "Founder",
         "linkedin": "https://linkedin.com/in/srijansubedi",
         "twitter": "https://twitter.com/SrijanSubedii",
-        "bio": "Founder at Docket. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
+        "bio": "Founder at Reworkd. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6d05d7ab7f00e36bfc1345ced4b47de0c1d85e5.jpg"
       }
     ],
@@ -48327,20 +48329,20 @@
       "crunchbase": ""
     },
     "extra": {},
-    "id": "yc-docket",
-    "firstSeen": "2026-12-16",
+    "id": "yc-reworkd",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
     "sameAs": [
-      "yc-reworkd"
+      "yc-docket"
     ],
-    "openRoles": 1,
     "latestNews": {
       "title": "After AgentGPT's success, Reworkd pivots to web-scraping AI agents | TechCrunch",
       "url": "https://techcrunch.com/2024/07/24/reworkd-paul-graham-nat-friedman-daniel-gross-scrape-ai-agents/",
       "date": "2024-07-24"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
@@ -89627,19 +89629,20 @@
   {
     "source": "yc",
     "name": "Artil",
-    "description": "Let your agents message teammates and other agents",
+    "description": "Team of shared AI agents automating routine business work",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e50d8dfa254f692b3d51a22620ca8519141e9ed2.png",
-    "website": "https://artil.ai/connect",
+    "website": "https://artil.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/artil",
     "location": "London, England, United Kingdom",
     "region": "United Kingdom",
     "subregion": "",
     "tags": [
       "Infrastructure",
-      "Developer Tools",
       "Messaging",
+      "Automation",
       "Email",
-      "AI"
+      "AI",
+      "Developer Tools"
     ],
     "year": 2025,
     "program": "YC Winter 2025",
@@ -89651,7 +89654,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -92236,7 +92239,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 6,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -101316,18 +101319,21 @@
   },
   {
     "source": "yc",
-    "name": "CLODO",
-    "description": "Planet-scale people discovery.",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f11e383f1603855e0c14f84e4d86a8e59ed719ed.png",
-    "website": "https://clodo.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/clodo",
+    "name": "Primary",
+    "description": "Manufacturing superintelligence.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/403bf8a5e2e3b66f4730c39ffa3ef83fb53ab9ea.png",
+    "website": "https://primarymade.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/primary",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
+      "Industrials",
+      "Manufacturing and Robotics",
+      "Manufacturing",
+      "AI",
       "Sales",
       "Recruiting",
-      "AI",
       "AI Assistant"
     ],
     "year": 2025,
@@ -101344,7 +101350,9 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Disclodocs"
+      "Disclodocs",
+      "Clodo",
+      "CLODO"
     ],
     "founders": [
       {
@@ -101375,10 +101383,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Tyler Bosmeny",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@clodo.ai"
+    "partner": "Tyler Bosmeny"
   },
   {
     "source": "yc",
@@ -110462,7 +110467,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -121336,7 +121341,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -121366,17 +121371,18 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
+    "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@verdantapp.com"
   },
   {
     "source": "yc",
-    "name": "General Context Labs",
+    "name": "General Context",
     "description": "Building Products and Datasets for Frontier Models",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0321fc7ea5809962e3910e985c4d9d2acbbed27a.png",
     "website": "https://generalcontextlabs.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/general-context-labs",
+    "sourceUrl": "https://www.ycombinator.com/companies/general-context",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -121395,10 +121401,11 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
+      "General Context Labs",
       "Instaplay"
     ],
     "founders": [
@@ -122055,7 +122062,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 6,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -122086,6 +122093,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Brad Flora",
+    "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@deepreach.ai",
@@ -124056,7 +124064,7 @@
   {
     "source": "yc",
     "name": "Fabraix",
-    "description": "The world's frontier hacker of AI agents.",
+    "description": "Offensive AI infra to continuously test, fix, and monitor software.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d3d83aa2013bbe6b22b37f316b294d0c717eea35.png",
     "website": "https://fabraix.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fabraix",
@@ -124079,7 +124087,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 6,
+    "teamSize": 8,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -125713,9 +125721,9 @@
   {
     "source": "yc",
     "name": "Axelrod",
-    "description": "Hotels that run themselves",
+    "description": "Luxury hotels that run themselves",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7fbd96bca4da9de9db65dd46c8e36b9fdaa3e168.png",
-    "website": "https://axelrodlabs.com/",
+    "website": "https://axelrod.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/axelrod",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -125770,9 +125778,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Brad Flora",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "partner": "Brad Flora"
   },
   {
     "source": "yc",
@@ -126494,7 +126500,7 @@
   {
     "source": "yc",
     "name": "Verdict Machine",
-    "description": "AI cybersecurity for financial institutions' digital assets",
+    "description": "The risk platform for digital assets, built around your organization.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/efc3c74e529cc296ebd75ff470655d005300ddf0.png",
     "website": "https://verdictmachine.com",
     "sourceUrl": "https://www.ycombinator.com/companies/verdict-machine",
@@ -133185,6 +133191,61 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
+    "id": "yc-hexera",
+    "source": "yc",
+    "name": "Hexera",
+    "description": "Automating your simulation preprocessing workflow",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/93de6e40ecc901b622b1d44dd6e99cbd59e5b32a.png",
+    "website": "https://hexera.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/hexera",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Engineering, Product and Design",
+      "Hard Tech",
+      "Workflow Automation",
+      "Aerospace",
+      "AI",
+      "Automotive"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Pranav Kannepalli",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/pranav-kannepalli",
+        "bio": "Founder at Hexera. EECS + Business in UC Berkeley's M.E.T. program. Previously AI engineering at HABIT Labs and Outmarket AI.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/690def13d459a248c828b8119453874a27d3d02d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hexera-org",
+      "twitter": "https://x.com/hexeraai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-29",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Raphael Schaad",
+    "newSince": "2026-12-29"
+  },
+  {
     "source": "yc",
     "name": "Latent",
     "description": "Automated post-training for LLMs",
@@ -137438,6 +137499,69 @@
   },
   {
     "source": "yc",
+    "name": "Docket",
+    "description": "",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2b4a23a8b8faf14c756369b5ba1634b5f3724a3f.png",
+    "website": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/docket-2",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2023,
+    "program": "YC Summer 2023",
+    "programSlugs": [
+      "yc-summer-2023"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Reworkd",
+      "Reworkd AI"
+    ],
+    "founders": [
+      {
+        "name": "Srijan Subedi",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/srijansubedi",
+        "twitter": "https://twitter.com/SrijanSubedii",
+        "bio": "Founder at Docket. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6d05d7ab7f00e36bfc1345ced4b47de0c1d85e5.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/reworkd",
+      "twitter": "https://x.com/reworkdai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "id": "yc-docket",
+    "firstSeen": "2026-12-16",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2023,
+    "listed": false,
+    "delistedAt": "2026-12-29",
+    "sameAs": [
+      "yc-reworkd"
+    ],
+    "latestNews": {
+      "title": "After AgentGPT's success, Reworkd pivots to web-scraping AI agents | TechCrunch",
+      "url": "https://techcrunch.com/2024/07/24/reworkd-paul-graham-nat-friedman-daniel-gross-scrape-ai-agents/",
+      "date": "2024-07-24"
+    }
+  },
+  {
+    "source": "yc",
     "name": "Talking Computers",
     "description": "Real-time interaction models for voice agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/128accc2541817ad412100385d460be4311cfcf8.png",
@@ -137565,65 +137689,6 @@
     "delistedAt": "2026-12-19",
     "sameAs": [
       "yc-veriad"
-    ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "id": "yc-reworkd",
-    "source": "yc",
-    "name": "Reworkd",
-    "description": "The simplest way to extract web data at scale",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b0530c04819d4d4e9f06ad3bb6fed6b85f152baf.png",
-    "website": "https://reworkd.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/reworkd",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Generative AI",
-      "Open Source",
-      "AI"
-    ],
-    "year": 2023,
-    "program": "YC Summer 2023",
-    "programSlugs": [
-      "yc-summer-2023"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 1,
-    "isHiring": false,
-    "stage": "Early",
-    "formerNames": [
-      "Reworkd AI"
-    ],
-    "founders": [
-      {
-        "name": "Srijan Subedi",
-        "role": "Founder",
-        "linkedin": "https://linkedin.com/in/srijansubedi",
-        "twitter": "https://twitter.com/SrijanSubedii",
-        "bio": "Co-founder at Reworkd AI. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6d05d7ab7f00e36bfc1345ced4b47de0c1d85e5.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/reworkd",
-      "twitter": "https://x.com/reworkdai",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": [],
-    "listed": false,
-    "delistedAt": "2026-12-16",
-    "sameAs": [
-      "yc-docket"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -182599,82 +182664,19 @@
   },
   {
     "source": "platanus",
-    "name": "Altur",
-    "description": "Automates debt collection and payment reminders by phone and message at scale, with AI agents designed to feel as human as possible.",
+    "name": "comOS",
+    "description": "A communications operating system that connects a human team with AI employees, around the clock, on one omnichannel platform. They make calls, chat on WhatsApp, qualify leads, fill in the CRM and answer questions in seconds.",
     "logo": "",
-    "website": "https://www.altur.io",
-    "sourceUrl": "https://platan.us/startups/altur",
+    "website": "https://www.comos.ai/",
+    "sourceUrl": "https://platan.us/startups/comos",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "AI",
-      "Fintech"
+      "AI"
     ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Luis Olave",
-        "role": "Founder/CEO",
-        "linkedin": "https://linkedin.com/in/luis-olave",
-        "bio": "CEO @ Altur",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
-      },
-      {
-        "name": "Pedro Fernández",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
-        "bio": "CTO @ Altur",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/alturio",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-altur",
-    "country": "Mexico",
-    "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
-    "alsoIn": [
-      "yc"
-    ],
-    "tagsVia": "description",
-    "sameAs": [
-      "yc-altur"
-    ],
-    "foundersFrom": "yc-altur",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "platanus",
-    "name": "Calypso",
-    "description": "Multimodal Retrieval-Augmented Generation, made easy. Launch a hosted Multimodal Search RAG layer that answers from your PDFs, docs, screenshots, charts, diagrams, help center, FAQs, and images with citations people can verify. Calypso gives your website, AI agents, workflows, and product UI one reusable knowledge layer for grounded answers across text and visual content.",
-    "logo": "",
-    "website": "https://www.calypso.so/",
-    "sourceUrl": "https://platan.us/startups/calypso",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
+    "year": 2024,
+    "program": "Platanus 2024-1",
     "programSlugs": [
       "platanus"
     ],
@@ -182684,38 +182686,38 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/calypso1",
+      "linkedin": "https://www.linkedin.com/company/comos-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "United States"
+      "country": "Chile"
     },
-    "id": "platanus-calypso",
-    "country": "United States",
+    "id": "platanus-comos",
+    "country": "Chile",
+    "descriptionOriginal": "comOS es el sistema operativo de comunicaciones que conecta a tu equipo humano con empleados IA 24/7 en una plataforma omnicanal. Nuestros empleados IA automatizan el proceso comercial: realizan llamadas y conversaciones por WhatsApp por ti, califican prospectos, completan datos en el CRM, responden dudas en segundos y disparan acciones automáticas. Con comOS, multiplicas la capacidad de tu equipo sin sumar equipo.",
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@calypso.so"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
-    "name": "Winston",
-    "description": "Executive coaching as software: AI and human coaches train all of a company’s managers in leadership, in sessions of 20 minutes.",
+    "name": "Sendmage",
+    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
     "logo": "",
-    "website": "https://www.elwinston.io",
-    "sourceUrl": "https://platan.us/startups/winston",
+    "website": "https://sendmage.com",
+    "sourceUrl": "https://platan.us/startups/sendmage",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "HRtech"
+      "Sales"
     ],
     "year": 2023,
-    "program": "Platanus 2023-1",
+    "program": "Platanus 2023-2",
     "programSlugs": [
       "platanus"
     ],
@@ -182731,13 +182733,15 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Argentina"
     },
-    "id": "platanus-winston",
-    "country": "Chile",
-    "descriptionOriginal": "En Winston potenciamos el coaching con IA para cambiar la lógica en que las empresas desarrollan a sus managers. Creamos una plataforma de coaching ejecutivo en modelo SaaS, que combina la eficiencia de la tecnología con la cercanía de nuestros coaches, para que las empresas puedan entrenar a todos sus managers en competencias de liderazgo, con sesiones de sólo 20 minutos.",
+    "id": "platanus-sendmage",
+    "country": "Argentina",
+    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
   },
   {
     "source": "platanus",
@@ -182890,6 +182894,229 @@
   },
   {
     "source": "platanus",
+    "name": "Partsflow",
+    "description": "Partsflow.ai automates parts sales with AI agents for dealers and retailers, improving the speed of response, management of quotes and conversion, without hiring more staff.",
+    "logo": "",
+    "website": "https://partsflow.ai",
+    "sourceUrl": "https://platan.us/startups/repartes",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Mobility"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-partsflow",
+    "country": "Chile",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Winston",
+    "description": "Executive coaching as software: AI and human coaches train all of a company’s managers in leadership, in sessions of 20 minutes.",
+    "logo": "",
+    "website": "https://www.elwinston.io",
+    "sourceUrl": "https://platan.us/startups/winston",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "HRtech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-winston",
+    "country": "Chile",
+    "descriptionOriginal": "En Winston potenciamos el coaching con IA para cambiar la lógica en que las empresas desarrollan a sus managers. Creamos una plataforma de coaching ejecutivo en modelo SaaS, que combina la eficiencia de la tecnología con la cercanía de nuestros coaches, para que las empresas puedan entrenar a todos sus managers en competencias de liderazgo, con sesiones de sólo 20 minutos.",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "source": "platanus",
+    "name": "Calypso",
+    "description": "Multimodal Retrieval-Augmented Generation, made easy. Launch a hosted Multimodal Search RAG layer that answers from your PDFs, docs, screenshots, charts, diagrams, help center, FAQs, and images with citations people can verify. Calypso gives your website, AI agents, workflows, and product UI one reusable knowledge layer for grounded answers across text and visual content.",
+    "logo": "",
+    "website": "https://www.calypso.so/",
+    "sourceUrl": "https://platan.us/startups/calypso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/calypso1",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "id": "platanus-calypso",
+    "country": "United States",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@calypso.so"
+  },
+  {
+    "source": "platanus",
+    "name": "Artu",
+    "description": "AI software that turns the manual work of monitoring laws and regulations in Mexico into an automated, efficient process.",
+    "logo": "",
+    "website": "https://artu.ai",
+    "sourceUrl": "https://platan.us/startups/artu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Compliance"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/artuai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-artu",
+    "country": "Mexico",
+    "descriptionOriginal": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Altur",
+    "description": "Automates debt collection and payment reminders by phone and message at scale, with AI agents designed to feel as human as possible.",
+    "logo": "",
+    "website": "https://www.altur.io",
+    "sourceUrl": "https://platan.us/startups/altur",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Luis Olave",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/luis-olave",
+        "bio": "CEO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
+      },
+      {
+        "name": "Pedro Fernández",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
+        "bio": "CTO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/alturio",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-altur",
+    "country": "Mexico",
+    "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
+    "alsoIn": [
+      "yc"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "yc-altur"
+    ],
+    "foundersFrom": "yc-altur",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "platanus",
     "name": "Horizon",
     "description": "Horizon helps companies detect inefficiencies, repetitive and automatable tasks 10x faster than traditional consulting.—showing exactly where to implement AI Our AI Business Analyst interviews every employee at once, uncovering hidden challenges in just 25 minutes—insights companies usually miss. In just 18 weeks, hit $16k MRR, grew 66% MoM, 118% NRR. Second-time founders located in SF, with 10+ years in consulting and 8+ years in ML, supported by AWS on Global Gen AI Accelerator, Nvidia Inception, and uniquely positioned to tackle this $39B opportunity growing at 45% CAGR",
     "logo": "",
@@ -182972,20 +183199,20 @@
   },
   {
     "source": "platanus",
-    "name": "Artu",
-    "description": "AI software that turns the manual work of monitoring laws and regulations in Mexico into an automated, efficient process.",
+    "name": "Magnar",
+    "description": "Building the legal AI infrastructure for Latin America. It automates legal analysis, drafting and complex workflows for law firms, prosecutors and companies, trained on case law and official regulations.",
     "logo": "",
-    "website": "https://artu.ai",
-    "sourceUrl": "https://platan.us/startups/artu",
+    "website": "https://www.magnar.ai/",
+    "sourceUrl": "https://www.magnar.ai/",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "Compliance"
+      "Legal tech"
     ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
+    "year": "",
+    "program": "Platanus",
     "programSlugs": [
       "platanus"
     ],
@@ -182995,17 +183222,17 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/artuai",
+      "linkedin": "https://www.linkedin.com/company/magnar-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Mexico"
+      "country": "Chile"
     },
-    "id": "platanus-artu",
-    "country": "Mexico",
-    "descriptionOriginal": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
+    "id": "platanus-magnar",
+    "country": "Chile",
+    "descriptionOriginal": "Magnar está construyendo la infraestructura de IA legal para Latinoamérica. Automatiza el análisis jurídico, la redacción de escritos y la ejecución de flujos legales complejos, permitiendo a estudios, fiscalías y empresas enfocarse en lo estratégico. Entrenado con jurisprudencia y normativa oficial, entrega respuestas confiables y seguras.",
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
@@ -183013,20 +183240,20 @@
   },
   {
     "source": "platanus",
-    "name": "Sento",
-    "description": "Audits all of a company’s calls automatically, to find what to improve, possible risks and insights into customers.",
+    "name": "Wayak",
+    "description": "Wayak´s AI OS helps companies consolidate their fragmented data by building a semantic layer that allows companies to interact with their data seamlessly.",
     "logo": "",
-    "website": "https://sento-ai.com/",
-    "sourceUrl": "https://platan.us/startups/sento",
+    "website": "https://wayak.io",
+    "sourceUrl": "https://platan.us/startups/wayak",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "Marketing"
+      "Analytics"
     ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
+    "year": 2024,
+    "program": "Platanus 2024-1",
     "programSlugs": [
       "platanus"
     ],
@@ -183036,19 +183263,20 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wayak-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Guatemala"
+      "country": "Mexico"
     },
-    "id": "platanus-sento",
-    "country": "Guatemala",
-    "descriptionOriginal": "Sento es un software que permite que las empresas puedan auditar de forma automática todas sus llamadas, para detectar puntos de mejora, potenciales riesgos e insights del comportamiento de consumidor.",
+    "id": "platanus-wayak",
+    "country": "Mexico",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -183091,87 +183319,6 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "founders@bircle.ai"
-  },
-  {
-    "source": "platanus",
-    "name": "Partsflow",
-    "description": "Partsflow.ai automates parts sales with AI agents for dealers and retailers, improving the speed of response, management of quotes and conversion, without hiring more staff.",
-    "logo": "",
-    "website": "https://partsflow.ai",
-    "sourceUrl": "https://platan.us/startups/repartes",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Mobility"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-partsflow",
-    "country": "Chile",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Sendmage",
-    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
-    "logo": "",
-    "website": "https://sendmage.com",
-    "sourceUrl": "https://platan.us/startups/sendmage",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Sales"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-sendmage",
-    "country": "Argentina",
-    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
   },
   {
     "source": "platanus",
@@ -183296,20 +183443,20 @@
   },
   {
     "source": "platanus",
-    "name": "Magnar",
-    "description": "Building the legal AI infrastructure for Latin America. It automates legal analysis, drafting and complex workflows for law firms, prosecutors and companies, trained on case law and official regulations.",
+    "name": "Sento",
+    "description": "Audits all of a company’s calls automatically, to find what to improve, possible risks and insights into customers.",
     "logo": "",
-    "website": "https://www.magnar.ai/",
-    "sourceUrl": "https://www.magnar.ai/",
+    "website": "https://sento-ai.com/",
+    "sourceUrl": "https://platan.us/startups/sento",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "Legal tech"
+      "Marketing"
     ],
-    "year": "",
-    "program": "Platanus",
+    "year": 2023,
+    "program": "Platanus 2023-1",
     "programSlugs": [
       "platanus"
     ],
@@ -183319,101 +183466,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/magnar-ai",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Guatemala"
     },
-    "id": "platanus-magnar",
-    "country": "Chile",
-    "descriptionOriginal": "Magnar está construyendo la infraestructura de IA legal para Latinoamérica. Automatiza el análisis jurídico, la redacción de escritos y la ejecución de flujos legales complejos, permitiendo a estudios, fiscalías y empresas enfocarse en lo estratégico. Entrenado con jurisprudencia y normativa oficial, entrega respuestas confiables y seguras.",
+    "id": "platanus-sento",
+    "country": "Guatemala",
+    "descriptionOriginal": "Sento es un software que permite que las empresas puedan auditar de forma automática todas sus llamadas, para detectar puntos de mejora, potenciales riesgos e insights del comportamiento de consumidor.",
     "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "comOS",
-    "description": "A communications operating system that connects a human team with AI employees, around the clock, on one omnichannel platform. They make calls, chat on WhatsApp, qualify leads, fill in the CRM and answer questions in seconds.",
-    "logo": "",
-    "website": "https://www.comos.ai/",
-    "sourceUrl": "https://platan.us/startups/comos",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/comos-ai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-comos",
-    "country": "Chile",
-    "descriptionOriginal": "comOS es el sistema operativo de comunicaciones que conecta a tu equipo humano con empleados IA 24/7 en una plataforma omnicanal. Nuestros empleados IA automatizan el proceso comercial: realizan llamadas y conversaciones por WhatsApp por ti, califican prospectos, completan datos en el CRM, responden dudas en segundos y disparan acciones automáticas. Con comOS, multiplicas la capacidad de tu equipo sin sumar equipo.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Wayak",
-    "description": "Wayak´s AI OS helps companies consolidate their fragmented data by building a semantic layer that allows companies to interact with their data seamlessly.",
-    "logo": "",
-    "website": "https://wayak.io",
-    "sourceUrl": "https://platan.us/startups/wayak",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Analytics"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/wayak-ai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-wayak",
-    "country": "Mexico",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "tagsVia": "description"
   },
   {
     "source": "baobab",
@@ -279563,11 +279628,11 @@
     "alsoIn": [
       "turkeyraised"
     ],
-    "status": "acquired",
-    "acquirer": "iMerit",
     "sameAs": [
       "turkeyraised-ango-ai"
     ],
+    "status": "acquired",
+    "acquirer": "iMerit",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -280084,13 +280149,13 @@
     "alsoIn": [
       "turkeyraised"
     ],
+    "sameAs": [
+      "turkeyraised-mindbehind"
+    ],
     "status": "acquired",
     "acquirer": "Insider",
     "acquiredYear": 2023,
     "acquiredSource": "https://funding.tech.eu/companies/mindbehind-060ffa18",
-    "sameAs": [
-      "turkeyraised-mindbehind"
-    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-24",
     "websiteMovedTo": "insiderone.com"

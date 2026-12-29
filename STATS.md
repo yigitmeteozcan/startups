@@ -4,19 +4,19 @@ _Auto-generated from the dataset on 2026-12-29._
 
 | Metric | Count |
 |---|---|
-| Startups | **37,745** |
-| Portfolio entries (a startup in two accelerators has two) | **41,163** |
+| Startups | **37,748** |
+| Portfolio entries (a startup in two accelerators has two) | **41,166** |
 | 🦄 Unicorns ($1B+) | **427** |
 | 💰 Exits | **3945** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **25,565** |
+| 👤 Founder profiles | **25,569** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,471 |
+| yc | 6,474 |
 | plugandplay | 5,668 |
 | techstars | 5,208 |
 | catalonia | 2,465 |
@@ -100,11 +100,11 @@ _Auto-generated from the dataset on 2026-12-29._
 2024  █████████████████████████░░░ 2679
 2025  █████████████████████░░░░░░░ 2234
 2026  ████████████████░░░░░░░░░░░░ 1740
-2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 41
+2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 44
 ```
 
 ## Top countries
-1. **United States** — 16602
+1. **United States** — 16605
 2. **Japan** — 3135
 3. **Spain** — 2941
 4. **Turkey** — 2147
@@ -155,10 +155,10 @@ _Auto-generated from the dataset on 2026-12-29._
 15. **YC Winter 2022** — 401
 
 ## Top industries
-1. **AI** — 4858
+1. **AI** — 4859
 2. **Fintech** — 3681
 3. **SaaS** — 2511
-4. **Healthcare** — 1971
+4. **Healthcare** — 1972
 5. **Artificial intelligence and machine learning** — 1686
 6. **Consumer** — 1460
 7. **Data** — 1303
@@ -167,18 +167,18 @@ _Auto-generated from the dataset on 2026-12-29._
 10. **E-commerce** — 1192
 11. **Climate** — 1072
 12. **Health** — 962
-13. **Developer Tools** — 960
-14. **Industrials** — 874
+13. **Developer Tools** — 961
+14. **Industrials** — 875
 15. **B2B Software** — 843
-16. **Manufacturing** — 838
+16. **Manufacturing** — 839
 17. **Energy** — 833
-18. **Infrastructure** — 800
+18. **Infrastructure** — 801
 19. **Gaming** — 792
 20. **Robotics** — 710
 
 ## By region
 1. **Americas** — 5698
-2. **United States of America** — 4834
+2. **United States of America** — 4837
 3. **Asia** — 3112
 4. **Europe** — 1026
 5. **North America** — 902
