@@ -150,6 +150,7 @@ const PLACES = [
   ['airties', 'AirTies', 'Air[Tt]ies', 'Turkey'],
   ['blutv', 'BluTV', 'BluTV', 'Turkey'],
   ['aselsan', 'ASELSAN', 'ASELSAN|Aselsan', 'Turkey'],
+  ['bites', 'BİTES', 'B[İI]TES', 'Turkey'],
   ['tusas', 'TUSAŞ (Turkish Aerospace)', 'TUSA[SŞ]|Turkish Aerospace(?: Industries)?', 'Turkey'],
   ['fomo-games', 'Fomo Games', 'Fomo Games', 'Turkey'],
   ['zerosum-games', 'Zerosum Games', 'Zerosum Games', 'Turkey'],
