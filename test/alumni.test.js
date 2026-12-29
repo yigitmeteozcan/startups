@@ -155,3 +155,13 @@ test('a Turkish founder’s startup gets its website and an older round from the
   assert.equal(people[0].website, 'https://acme.games');
   assert.equal(people[0].round.eur, 1e6);
 });
+
+test('a Turkish startup of the mafia page did not begin after its first round', () => {
+  const press = require('../src/data/mafias.json');
+  const rounds = require('../data/turkey-rounds.json');
+  const first = new Map();
+  for (const r of rounds) if (!first.has(r.company) || r.date < first.get(r.company)) first.set(r.company, r.date);
+  const seen = press.startups.filter((s) => s.country === 'Turkey' && first.has(s.startup));
+  assert.ok(seen.length > 20, `${seen.length} with a round`);
+  for (const s of seen) assert.ok(s.year <= Number(first.get(s.startup).slice(0, 4)), `${s.startup}: ${s.year}, first round ${first.get(s.startup)}`);
+});
