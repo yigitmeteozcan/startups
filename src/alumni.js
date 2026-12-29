@@ -164,6 +164,7 @@ const PLACES = [
   ['garanti', 'Garanti BBVA', 'Garanti(?: BBVA| Bank(?:ası)?)', 'Turkey'],
   ['qnb-finansbank', 'QNB Finansbank', 'QNB Finansbank|Finansbank', 'Turkey'],
   ['multinet', 'Multinet', 'Multinet', 'Turkey'],
+  ['euromessage', 'euro.message', '[Ee]uro\\.?[Mm]essage', 'Turkey'],
   ['crytek', 'Crytek', 'Crytek', 'Germany'],
   ['gorillas', 'Gorillas', '', 'Germany'],
   ['pepsico', 'PepsiCo', 'Pepsi[Cc]o'],
